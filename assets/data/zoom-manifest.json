@@ -4952,6 +4952,48 @@
       "sha256": "525a791cdef6c37cfee25cd5d426e542fd5867cfc28f1f6ea97c48f418f8728a"
     },
     {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-01-zoom.jpg",
+      "width": 2576,
+      "height": 1760,
+      "bytes": 649460,
+      "sha256": "684a98bceeb7927cac32174e9c642a12ddba2aa72177bb691efcadf251be06a3"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-02-zoom.jpg",
+      "width": 1682,
+      "height": 2576,
+      "bytes": 435246,
+      "sha256": "6b3ce9734c5b6e3815dd2d6676e25a8b421d76830ef9e7f639e48ca9fbd0bc39"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-03-zoom.jpg",
+      "width": 1928,
+      "height": 2576,
+      "bytes": 1009039,
+      "sha256": "7a9a0f61fdccc0bd600be1f781d66d80e0b8a24032a6b408c9486c641faa80c0"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-05-zoom.jpg",
+      "width": 2576,
+      "height": 1662,
+      "bytes": 1015456,
+      "sha256": "af849059ed723d90eb360c1f430045280521291126f3ab70583fe3c96a90c535"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-06-zoom.jpg",
+      "width": 2576,
+      "height": 2042,
+      "bytes": 812079,
+      "sha256": "217af32ab7d59c7c6ad758e4a98072009ea95b27a4acdd3e00012d787fcdc866"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-07-zoom.jpg",
+      "width": 2549,
+      "height": 2576,
+      "bytes": 1163489,
+      "sha256": "13e79f274860233f077e2f3baa2cfc333fd4200d96f6045e3b1656e613c64b76"
+    },
+    {
       "path": "Images/Primo-Maestro-della-Beata-Chiara-da-Montefalco/primo-maestro-della-beata-chiara-da-montefalco-01-zoom.jpg",
       "width": 1243,
       "height": 1752,
