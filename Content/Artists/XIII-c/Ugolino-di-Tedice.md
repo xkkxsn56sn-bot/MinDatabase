@@ -2,7 +2,7 @@
 layout: entry
 title: "Ugolino di Tedice"
 subtitle: "Pisan painter of the third quarter of the thirteenth century, follower of Giunta Pisano, known from two documents and from a small signed cross in the Hermitage"
-dates: "Documented 1273 and 1277; dead before the signature of his son Ranieri"
+dates: "Documented 1251–1277; dead by 1286"
 century: "XIII"
 
 meta:
@@ -13,9 +13,9 @@ meta:
       - label: "Signed work"
         value: "Painted cross, signed VGOL[I]NVS on the panel below the feet of Christ - Saint Petersburg, State Hermitage Museum, ГЭ-4167"
       - label: "Documents"
-        value: "Pisa, 15 March 1273 (Ugolino pictore q. Tedicis, present at a payment) and 26 July 1277 (receives land in lease from Archbishop Federico Visconti)"
+        value: "Pisa, from 1251, when he was already of age, to 1277; among them 15 March 1273 (Ugolino pictore q. Tedicis, present at a payment) and 26 July 1277 (receives land in lease from Archbishop Federico Visconti)"
       - label: "Family"
-        value: "Probably the younger brother of Enrico di Tedice; father of the painter Ranieri di Ugolino"
+        value: "Of the Pisan Burellino family; probably the younger brother of Enrico di Tedice; father of the painter Ranieri di Ugolino (documented 1286–1309)"
       - label: "Region"
         value: "Pisa"
 
@@ -24,24 +24,31 @@ meta:
       - "The Hermitage cross is the only work that carries his name"
       - "The two documents record him as a painter but name no work"
       - "His father Tedice is known only from the patronymic; the 'Maestro Tedice' of Sirén is a modern construction"
-      - "His identification with the Maestro di San Martino, proposed by Luciano Bellosi, remains a hypothesis"
+      - "His identification with the Maestro di San Martino, proposed by Luciano Bellosi, remains a hypothesis; Offner, Garrison, De Marchi and the Boskovits corpus give the Maestro instead to his son Ranieri"
+      - "Caterina Bay and Pierluigi Nieri (2025) consider the question open and keep the conventional name of the Maestro"
 
   - title: "CHRONOLOGY"
     pairs:
+      - label: "1251"
+        value: "First recorded in Pisa, already of age"
       - label: "1254"
         value: "Enrico di Tedice, probably his elder brother, witness to an act in Pisa"
-      - label: "c. 1260–1270"
-        value: "Painted cross now in the Hermitage (1260–1265 for Lasareff; c. 1270 for the museum)"
+      - label: "c. 1250–1270"
+        value: "Painted cross now in the Hermitage (c. 1250–1260 for Bay and Nieri; 1260–1265 for Lasareff; c. 1270 for the museum)"
       - label: "15 March 1273"
         value: "Present at a payment in the archbishop's palace in Pisa"
       - label: "26 July 1277"
         value: "Receives a piece of land in lease from Archbishop Federico Visconti"
-      - label: "1280s"
-        value: "His son Ranieri signs a cross as Rainerius quondam Ugolini, after his father's death"
+      - label: "1286"
+        value: "His son Ranieri is recorded, his father already dead; Ranieri signs a cross as Rainerius quondam Ugolini"
       - label: "1926"
         value: "The signed cross enters the Hermitage from the Stroganov collection"
       - label: "1955"
         value: "Viktor Lasareff publishes the signed cross in Paragone"
+      - label: "1998–2000"
+        value: "Luciano Bellosi proposes to identify Ugolino with the Maestro di San Martino"
+      - label: "2015 and 2024"
+        value: "Restorations of the Madonna of San Martino, studied by Bay and Nieri in Technè (2025)"
 
   - title: "KEY WORKS"
     list:
@@ -49,8 +56,8 @@ meta:
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Works of the Maestro di San Martino - Pisa, Museo Nazionale di San Matteo: given to Ugolino by Bellosi; kept apart from the Tedice family by Lasareff"
-      - "Madonna and Child with two angels - Pisa, San Biagio in Cisanello: given to Ranieri by Cuppini, labelled as Ugolino (attributed) in recent photography; judged unrecognisable through repainting by Lasareff"
+      - "Works of the Maestro di San Martino - Pisa, Museo Nazionale di San Matteo: given to Ugolino by Bellosi (1998, 2000); to Ranieri by Offner, Garrison, De Marchi and the Boskovits corpus (2021); kept apart from the Tedice family by Lasareff; left under the conventional name by Bay and Nieri (2025)"
+      - "Madonna and Child with two angels - Pisa, San Biagio in Cisanello: given to Ranieri by Cuppini; judged unrecognisable through repainting by Lasareff; regarded by Bay and Nieri as the earliest work given to the Maestro di San Martino on stylistic grounds"
       - "Painted cross of San Pierino, Pisa: given to Ugolino by Bacci; rejected by Lasareff"
       - "Works of the Master of the Castellare Crucifix: identified with Ugolino by Garrison; rejected by Lasareff"
       - "The panel of Saint Francis in San Francesco and cross no. 20 of the Pisan museum: given to Ugolino by Sirén; rejected by Lasareff"
@@ -78,8 +85,12 @@ scholars:
     url: "/scholars.html#bacci-peleo"
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
   - title: "Cuppini, Luciano"
     url: "/scholars.html#cuppini-luciano"
+  - title: "De Marchi, Andrea"
+    url: "/scholars.html#de-marchi-andrea"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
   - title: "Lazarev, Viktor Nikitich"
@@ -110,19 +121,19 @@ The cross is small, about 90 centimetres high. Lasareff gave its dimensions as 0
 
 After its arrival at the Hermitage the cross was restored. The repainting was removed, the losses were left visible according to the practice of Soviet restoration, and the cross was shown in its damaged but authentic state, with most of its original silver ground and the gold of the halo lost.
 
-The cross, the documents and the signatures of his brother and son form the evidence for Ugolino. They show a member of a family of painters active in Pisa for at least two generations, working in the manner of Giunta Pisano in the third quarter of the thirteenth century.
+The cross, the documents and the signatures of his brother and son form the evidence for Ugolino. They show a member of a family of painters active in Pisa for at least two generations, working in the manner of Giunta Pisano in the third quarter of the thirteenth century; Caterina Bay and Pierluigi Nieri, in 2025, date the cross even earlier, to about 1250–1260.
 
 ## The Tedice Family
 
-The family is known through three painters and a patronymic. Enrico di Tedice appears as a witness in a Pisan document of 12 October 1254 and signed the cross of San Martino; Ugolino di Tedice is recorded in 1273 and 1277; Ranieri di Ugolino signed a cross now in the Museo Nazionale di San Matteo.
+The family, which recent studies call the Burellino, is known through three painters and a patronymic. Enrico di Tedice appears as a witness in a Pisan document of 12 October 1254 and signed the cross of San Martino; Ugolino di Tedice is recorded from 1251, when he was already of age, to 1277; Ranieri di Ugolino is recorded from 1286 to 1309 and signed a cross now in the Museo Nazionale di San Matteo.
 
-Ugolino's two documents were both drawn up in the archbishop's palace near the church of San Pietro in Vinculis, called San Pierino. In the first, of 15 March 1273, "Ugolino pictore q. Tedicis", the painter Ugolino son of the late Tedice, is present at a payment. In the second, of 26 July 1277, he receives a piece of land in lease from Archbishop Federico Visconti.
+The two documents published by Lasareff were both drawn up in the archbishop's palace near the church of San Pietro in Vinculis, called San Pierino. In the first, of 15 March 1273, "Ugolino pictore q. Tedicis", the painter Ugolino son of the late Tedice, is present at a payment. In the second, of 26 July 1277, he receives a piece of land in lease from Archbishop Federico Visconti.
 
-The documents were published by [Péleo Bacci](/scholars.html#bacci-peleo) in 1918 and 1924–1925. They show that Ugolino's father Tedice was dead by 1273, and they place the painter in the circle of the archbishop, the most important ecclesiastical patron of the city.
+These documents were published by [Péleo Bacci](/scholars.html#bacci-peleo) in 1918 and 1924–1925; the earlier record of 1251 was collected by Fanucci Lovitch in her repertory of artists active in Pisa (1991). They show that Ugolino's father Tedice was dead by 1273, and they place the painter in the circle of the archbishop, the most important ecclesiastical patron of the city.
 
 Enrico appears twenty years earlier than Ugolino, and both are named as sons of Tedice. Lasareff concluded that Enrico was probably the elder brother. The two shared a father's name and a trade, but, as their crosses show, not the same artistic formation.
 
-Ranieri di Ugolino is known from his signed cross, which came from the infirmary of the hospital of Santa Chiara in Pisa and entered the city's museum in 1894. The word *quondam* in his signature shows that his father was dead when he painted it, in the 1280s according to Lasareff.
+Ranieri di Ugolino is recorded from 1286, when his father was already dead, to 1309. His signed cross came from the infirmary of the hospital of Santa Chiara in Pisa and entered the city's museum in 1894; the word *quondam* in its signature confirms that Ugolino was dead when it was painted.
 
 The father, Tedice, is known only from the patronymic of his sons. Osvald Sirén, in 1922, nevertheless attempted to reconstruct the work of a "Maestro Tedice" active in the early thirteenth century, assembling around the name a group of Pisan paintings. Lasareff dismissed the construction as a "mythical" figure, unrecorded in any document.
 
@@ -142,7 +153,7 @@ The colouring is unusual. The cross on which Christ hangs is dark green, almost 
 
 The Hermitage's own description emphasises the same qualities: the inaccurate proportions of the tortured body, the suffering face, the wound from which blood flows in narrow trickles, and the combination of black, olive green and red tones that gives the work its tense, tragic mood.
 
-Lasareff dated the cross between 1260 and 1265, before the documents of the 1270s. He placed it alongside the cross of Rainaldo di Ranuccio, dated 1265, in the Pinacoteca of Bologna, and before the cross of the Master of Saint Francis dated 1272 in Perugia. The museum dates it to about 1270.
+Lasareff dated the cross between 1260 and 1265, before the documents of the 1270s; Bay and Nieri place it around 1250–1260. He placed it alongside the cross of Rainaldo di Ranuccio, dated 1265, in the Pinacoteca of Bologna, and before the cross of the Master of Saint Francis dated 1272 in Perugia. The museum dates it to about 1270.
 
 Lasareff also concluded that Ugolino did not come from the workshop of his brother Enrico. Enrico's cross in San Martino belongs to another current, more popular and freer, with roots in the art of the Christian East; the only point of contact between the two brothers' crosses is the identical stepped ornament of the borders.
 
@@ -174,13 +185,13 @@ The search for a name for this master began with Ugolino's son. [Richard Offner]
 
 Lasareff rejected these proposals. Ranieri's signed cross, intense and passionate, seemed to him unlike the calm, epic Madonna and Saint Anne of the Maestro di San Martino. He admitted a certain likeness between the head of Saint John on Ugolino's cross and the angels of the San Martino Madonna, but judged it too superficial for any conclusion, and saw no connection between the master and the Tedice family.
 
-Bellosi later proposed the identification with Ugolino himself. His argument rests on the comparison of two faces: the sleeping Joachim in one of the scenes of the San Martino Madonna and the dead Christ of the Hermitage cross, which share the same physiognomy and the same scratch-like mark running down the cheek from the eye.
-
-He also pointed to the luminous striations of John's robe on the cross, which resemble the bright streaks of the Pisan panel. On this basis the works grouped by Longhi around the Madonna of San Martino would form the mature work of Ugolino di Tedice.
+Bellosi later proposed the identification with Ugolino himself. His argument rests on the comparison of two faces: the sleeping Joachim in one of the scenes of the San Martino Madonna and the dead Christ of the Hermitage cross, which share the same physiognomy and the same scratch-like mark running down the cheek from the eye. He also pointed to the luminous striations of John's robe on the cross, which resemble the bright streaks of the Pisan panel; on this basis the works grouped by Longhi around the Madonna of San Martino would form the mature work of Ugolino di Tedice.
 
 The hypothesis is attractive. It would give a name to one of the finest Pisan painters of the century and a body of work to a painter known from a single small cross. It would also link the Maestro di San Martino to a documented family, through his brother Enrico and his son Ranieri.
 
-It also raises difficulties. The comparison rests on details of two works of very different size and function, one a small private cross and the other a monumental altar panel; Ugolino's documents end in 1277, while the Maestro di San Martino's works are often dated in the last quarter of the century. The identification therefore remains a proposal, not an established fact.
+It also raises difficulties. The identification is bound up with the date of the San Martino panel. Bellosi, giving it to Ugolino, dated it as early as the 1260s and saw it as a model for Cimabue's great Maestà from San Francesco in Pisa, now in the Louvre; those who give it to Ranieri, among them [Andrea De Marchi](/scholars.html#de-marchi-andrea) and the corpus edited after [Miklós Boskovits](/scholars.html#boskovits-miklos) in 2021, date it to the 1280s, as a reflection of Cimabue.
+
+Caterina Bay and Pierluigi Nieri, who studied the panel during its restorations of 2015 and 2024, found Bellosi's comparisons close, and noted that the pendants on the sleeve of the Virgin's mantle on the Hermitage cross recur in the Madonna of San Biagio in Cisanello and in the Saint Anne. They nevertheless judged the question open: the panel might be one of Ugolino's last works, a collaboration with his son, or a work of Ranieri still close to his father, and they dated it about 1275–1285, after Cimabue's Maestà. The identification therefore remains a proposal, not an established fact.
 
 The evidence on which the debate rests consists of the signed cross, the principal works of the Maestro di San Martino, the panel of San Biagio in Cisanello and the signed cross of Ranieri di Ugolino, which must be judged together.
 
@@ -265,7 +276,7 @@ Longhi also suggested that the Maestro di San Martino might be the same painter 
 
 The group usually assigned to the master includes, besides the Madonna, the panel of Saint Anne with the infant Virgin and two angels, and two small panels of the Virgin and Child and of Christ blessing, all in the Museo Nazionale di San Matteo.
 
-Richard Offner and Edward B. Garrison identified the master with Ranieri di Ugolino; Lasareff rejected the identification and denied any link between the master and the Tedice family. Luciano Bellosi proposed instead to identify him with Ugolino himself.
+Richard Offner and Edward B. Garrison identified the master with Ranieri di Ugolino, a view taken up recently by Andrea De Marchi and by the corpus edited after Miklós Boskovits (2021); Lasareff rejected it and denied any link between the master and the Tedice family. Luciano Bellosi, in 1998 and 2000, proposed instead to identify him with Ugolino himself, dating the Madonna as early as the 1260s.
 
 Bellosi's argument rests on the comparison between the face of the sleeping Joachim in one of the scenes of the Madonna and the face of Christ on the Hermitage cross, and on the bright striations of the draperies. If the identification is accepted, the works of the group belong to Ugolino's maturity.
 
@@ -274,8 +285,8 @@ The works are catalogued under the name of the Maestro di San Martino; their ide
 ### The Madonna of San Martino
 
 <figure>
-  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-04.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-04-zoom.jpg" alt="A large rectangular panel on a gold ground. At the centre the Virgin, in a dark blue-black mantle with a star on the shoulder, sits on a high throne with towers and arcades, holding the Child, who wears a brown robe and holds a red scroll, his right hand raised; two angels with tall multicoloured wings lean over the back of the throne. Below the throne a small lobed panel with a horseman cutting his cloak for a beggar. At each side six small scenes in red frames: an angel appearing to a woman, a man before a group, shepherds with flocks, a man sleeping among sheep with an angel above, an embrace before a city gate, a man at an altar; on the right a feast, a woman in a red bed with an angel, angels at an altar, men with flocks, a birth with women bathing a child, and four standing saints.">
-  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), the Madonna and Child enthroned with two angels and stories of Joachim and Anna, from San Martino, Pisa. Tempera on panel. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_ofi_san_martino_Madonna_with_Child_san_matteo_pisa.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-04.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-04-zoom.jpg" alt="A large rectangular panel on a gold ground. At the centre the Virgin, in a dark blue-black mantle with a star on the shoulder, sits on a high throne with towers and arcades, holding the Child, who wears a brown robe and holds a red scroll, his right hand raised; two angels with tall multicoloured wings lean over the back of the throne. Below the throne a small lobed panel with a horseman cutting his cloak for a beggar. At each side six small scenes in red frames: the Annunciation, a man before a group, shepherds with flocks, a man sleeping among sheep with an angel above, an embrace before a city gate, a man at an altar; on the right a feast, a woman in a red bed with an angel, angels at an altar, men with flocks, a birth with women bathing a child, and four standing saints.">
+  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), the Madonna and Child enthroned with two angels and stories of Joachim and Anna, from San Martino, Pisa, c. 1275–1285 (Bay and Nieri). Tempera and gold on panel, 163 × 130 cm. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_ofi_san_martino_Madonna_with_Child_san_matteo_pisa.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel is large and rectangular, with a gold ground. At its centre the Virgin sits on a high throne, holding the Child on her left arm; at each side a column of six small scenes tells the story of her parents, Joachim and Anna, and of her own birth.
@@ -286,9 +297,9 @@ The Child, in a brown robe highlighted with gold, sits upright on her arm. He ra
 
 The throne rises behind them in a structure of towers and arcades, painted in dark ochre with patterned panels. Over its back lean two angels with tall wings of many colours, their faces turned towards the Virgin. Beneath the footstool a small lobed panel shows Saint Martin on horseback cutting his cloak for a beggar, the patron of the church from which the panel came.
 
-On the left the scenes tell the story of Joachim and Anna: among them, in the fourth panel, Joachim sleeps among his sheep while an angel appears above him, and, in the fifth, Joachim and Anna embrace before the Golden Gate of Jerusalem, surrounded by women.
+The scenes, as catalogued, comprise ten stories of Joachim and Anna and the Annunciation. On the left, the first panel shows the Annunciation, with the angel before the Virgin standing at a tower; among the stories that follow, in the fourth panel, Joachim sleeps among his sheep while an angel appears above him, and, in the fifth, Joachim and Anna embrace before the Golden Gate of Jerusalem, surrounded by women.
 
-On the right the scenes continue with episodes of the same legend, among them the birth of the Virgin, in which Anna lies in a red bed while women bathe the newborn child, and, at the bottom, four standing saints. Each scene is set in a landscape of rocks or buildings on the gold ground.
+On the right the scenes continue with episodes of the same legend, among them the birth of the Virgin, in which Anna lies in a red bed while women bathe the newborn child, and, at the bottom, four standing saints: Peter, Paul, James and John the Baptist. Each scene is set in a landscape of rocks or buildings on the gold ground.
 
 The sleeping Joachim of the fourth scene on the left is the figure that Bellosi compared with the dead Christ of the Hermitage cross: the long face with closed eyes and the mark running down the cheek from the eye are, in his view, the same in both works.
 
@@ -315,7 +326,7 @@ The face of the sleeping Joachim is the detail on which Bellosi based his compar
 
 <figure>
   <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-05.jpg" alt="A tall panel with a pointed gable on a gold ground. Saint Anne, in a white veil and a long red-orange mantle over a dark dress, sits on a broad throne patterned with arcades and leaves, with a green cushion; she holds the infant Virgin, dressed in dark brown with a veil, on her left knee, and raises her right hand. The inscription SA ANNA beside her head. Behind the throne two angels with dark wings look on. A green footstool at the bottom.">
-  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), Saint Anne enthroned with the infant Virgin and two angels. Tempera on panel. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_sant%27anna_con_la_vergine_bambina.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), Saint Anne enthroned with the infant Virgin and two angels, c. 1270–1280. Tempera and gold on panel, 126 × 76 cm. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_sant%27anna_con_la_vergine_bambina.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel has the shape of a house with a pointed gable, and its whole surface is filled by a single figure enthroned: Saint Anne, the mother of the Virgin, named SA ANNA in the inscription beside her head.
@@ -332,7 +343,7 @@ Lasareff, describing the works of the Maestro di San Martino, contrasted the cal
 
 The figure is broad and monumental, and its draperies, with their fine gold striations, are among the features that Bellosi compared with the striped highlights of the Hermitage cross.
 
-The panel is a rare image of its subject in Duecento painting, and one of the most impressive works of the group: a single figure, a throne and two angels, filling the whole field with colour.
+Bay and Nieri date the panel about 1270–1280, perhaps earlier than the Madonna of San Martino: its frontal throne, close to the one on the seal of the Commune of Pisa of 1269, is more traditional than the oblique throne of the larger panel. The haloes of Anne and of the Virgin repeat the double ring of punched rosettes found on the San Martino Madonna.
 
 ### The Small Madonna and Child
 
@@ -439,7 +450,7 @@ The painting has been heavily restored and repainted. Lasareff described it as a
 
 Luciano Cuppini attributed the panel to Ranieri di Ugolino, as part of his attempt to identify Ranieri with the Maestro di San Martino. Lasareff rejected the attribution as arbitrary, given the state of the painting.
 
-Recent photographs on Wikimedia Commons label the panel as attributed to Ugolino di Tedice and date it between 1250 and 1290. The breadth of the dating reflects the difficulty of judging a work whose original surface is largely hidden.
+Caterina Bay and Pierluigi Nieri regard it as the earliest work given to the Maestro di San Martino on stylistic grounds, and note that the pendants on the sleeve of the Virgin's mantle recur on the mourning Virgin of the Hermitage cross and in the Saint Anne. Recent photographs label it as attributed to Ugolino di Tedice, with a date between 1250 and 1290.
 
 The panel is nevertheless one of the works traditionally connected with the Tedice family and with the Maestro di San Martino. Its type, with the Virgin turning towards the Child, the Child holding a scroll and the two angels above, is that of the Pisan Hodegetria of the second half of the century.
 
@@ -449,7 +460,7 @@ Its presence in a parish church on the edge of the city recalls the original set
 
 <figure>
   <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-11.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-11-zoom.jpg" alt="A rectangular panel in a plain wooden frame on a brown speckled ground. The Virgin at half length in a dark green mantle with a red and brown veil edge, a pearled neckline and a pearled cuff, turns her long face slightly and raises her right hand before her breast. On her left arm the Child, in an orange-red tunic and a brown mantle, holds a white scroll with red bands and touches her neckline; his feet are bound with cords. In the upper corners two small half-length angels: the one at the left largely lost, the one at the right in pink holding a small vessel.">
-  <figcaption>Attributed to Ugolino di Tedice (Ranieri di Ugolino for Cuppini), the Madonna and Child with two angels, second half of the thirteenth century, heavily repainted. Tempera on panel. Pisa, San Biagio in Cisanello. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ugolino_di_tedice_(attr.),_madonna_col_bambino_hodigitria_e_due_angeli,_1250-90_ca._02,0.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di San Martino (Bay and Nieri; Ugolino di Tedice in recent attributions; Ranieri di Ugolino for Cuppini), the Madonna and Child with two angels, second half of the thirteenth century, heavily repainted. Tempera on panel. Pisa, San Biagio in Cisanello. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ugolino_di_tedice_(attr.),_madonna_col_bambino_hodigitria_e_due_angeli,_1250-90_ca._02,0.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel shows the Virgin at half length holding the Child, against a brown, speckled ground that has replaced the original gold. A plain wooden frame surrounds it.
@@ -510,7 +521,7 @@ The signature, on the suppedaneum below the feet of Christ, is now largely oblit
 
 The cross comes from the hospital of Santa Chiara in Pisa, where it hung on the entrance wall of the men's infirmary. In 1894 it was deposited, in poor condition, in the city's new museum. It was restored in 1986–1987 by F. Crisanti.
 
-Lasareff dated it to about 1280–1285, in the ninth decade of the century; the national catalogue dates it to the 1290s. It was once attributed to Giunta Pisano, by Bellini Pietri in 1906.
+Ranieri is documented from 1286 to 1309. Lasareff dated the cross to about 1280–1285, the national catalogue to the 1290s, and Bay and Nieri to the end of the century, noting that it presupposes knowledge of Cimabue and perhaps of Giotto. It was once attributed to Giunta Pisano, by Bellini Pietri in 1906.
 
 Lasareff saw in it the direct artistic inheritance of Ugolino, but a later and more anxious phase: the legs of Christ crossed and fixed with a single nail, a Gothic detail, and an asymmetrical silhouette with a heightened emotional tension.
 
