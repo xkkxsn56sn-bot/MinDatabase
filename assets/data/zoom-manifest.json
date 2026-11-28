@@ -3272,6 +3272,69 @@
       "sha256": "f639488bdf2f1dafabceccc2500fa4d5f61f7b61f3cde51e51888d750482fda2"
     },
     {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-01-zoom.jpg",
+      "width": 2576,
+      "height": 2042,
+      "bytes": 812079,
+      "sha256": "d72e894f4b88e5c849d097231341609a5b2c8c3a7a083e862a3aca1f9c3da8ea"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-02-zoom.jpg",
+      "width": 1273,
+      "height": 2576,
+      "bytes": 616224,
+      "sha256": "31e1b38d7edf10348a0137fb7ebbb26c21e382e215b2b3acae87bad0d1bc4e5e"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-03-zoom.jpg",
+      "width": 1377,
+      "height": 2576,
+      "bytes": 725589,
+      "sha256": "982cf0ac0de19082dcdd49cb0d0373bdb5a0d9fc197dddf9b0102fff36706a85"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-04-zoom.jpg",
+      "width": 1398,
+      "height": 2576,
+      "bytes": 690152,
+      "sha256": "e84415a3f41dcfff3e0c5c975ab906f1180e1a1ae7079402035f263ca8a01c71"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-05-zoom.jpg",
+      "width": 2576,
+      "height": 2427,
+      "bytes": 938503,
+      "sha256": "d4d522812062c3a967e0438dce207d836991724105873862ae2d4f38e8591b03"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-06-zoom.jpg",
+      "width": 2309,
+      "height": 2576,
+      "bytes": 1017149,
+      "sha256": "ea378e419c96827f61507217bb2f5b2611a904fc24d63e1f85642e858091b24b"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-07-zoom.jpg",
+      "width": 1507,
+      "height": 2576,
+      "bytes": 498200,
+      "sha256": "aa37cfb12b1e1329cf216b195718a55302475b283328d3fe059f4da3c28ec624"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-08-zoom.jpg",
+      "width": 2424,
+      "height": 2576,
+      "bytes": 1334951,
+      "sha256": "c3837a41f307c9aeea36b6ac4318e736a6c81716d68232443ffdea9a65efb55a"
+    },
+    {
+      "path": "Images/Maestro-di-Panzano/maestro-di-panzano-11-zoom.jpg",
+      "width": 2021,
+      "height": 2576,
+      "bytes": 936329,
+      "sha256": "a1a789d93c80d5a4d0304ab94362d82413f5a3dc41ad6578971b0d2ba48347ef"
+    },
+    {
       "path": "Images/Maestro-di-Rosano/maestro-di-rosano-01-zoom.jpg",
       "width": 2074,
       "height": 2576,
