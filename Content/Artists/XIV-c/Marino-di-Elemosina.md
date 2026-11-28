@@ -141,7 +141,7 @@ Around the Valdiponte panel scholars have assembled other works. [Pietro Scarpel
 
 These are votive images, many of them in roadside shrines later enclosed in chapels, which repeat the type of the enthroned Madonna with angels and saints. Scarpellini's grouping made Marino the head of a current of Perugian painting active in the city and the countryside in the second decade of the fourteenth century.
 
-[Filippo Todini](/scholars.html#todini-filippo) went further and identified Marino with the anonymous Maestro della Maestà delle Volte, the painter of the fresco in the Perugian church of that name, attributing to him also choir books made for San Domenico before 1321. On this view Marino would have been active both as a painter of altarpieces and frescoes and as an illuminator.
+[Filippo Todini](/scholars.html#todini-filippo) went further and identified Marino with the anonymous [Maestro della Maestà delle Volte](/Content/Artists/XIV-c/Maestro-della-Maesta-delle-Volte.html), the painter of the fresco in the Perugian church of that name, attributing to him also choir books made for San Domenico before 1321. On this view Marino would have been active both as a painter of altarpieces and frescoes and as an illuminator.
 
 [Elvio Lunghi](/scholars.html#lunghi-elvio), returning to the question in 2015 after the restoration of several of these frescoes, found that the group no longer appeared homogeneous. Rather than the work of a single painter, he saw in it repetitions of a venerated prototype that must have stood in a Perugian church, perhaps the cathedral of San Lorenzo, and perhaps a Maestà by Duccio, to which the painters of the country Madonnas looked.
 
