@@ -1,208 +1,229 @@
 ---
 layout: entry
 title: "Marino di Elemosina"
-subtitle: "Umbrian painter active in Perugia, author of a refined Marian Maesta for the abbey of San Paolo di Valdiponte"
-dates: "Documented c. 1309-1313 (fl. early XIV century)"
+subtitle: "Perugian painter of the early fourteenth century, who signed the Maestà from the abbey of San Paolo di Valdiponte, now in the Galleria Nazionale dell'Umbria"
+dates: "Documented in Perugia 1309–1310; the signed Maestà dated c. 1313 or earlier"
+century: "XIV"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Marino di Elemosina (also cited as Marino d'Elemosina; signature: Marinus P.)"
-      - label: "Role"
-        value: "Umbrian panel painter active in Perugia; possible overlap with miniature culture"
-      - label: "Period"
-        value: "Early Trecento (late Duecento to early XIV-century transition)"
-      - label: "Documentary status"
-        value: "Sparse record; securely tied to one major Marian panel and civic restoration notice"
+        value: "Marino (MARINUS), identified with Marino d'Elemosina, documented in Perugia; also called Marino da Perugia"
+      - label: "Signed work"
+        value: "Madonna and Child enthroned with Saint Paul, a monk saint and four angels, signed MARINUS P(INXIT) on the sword of Saint Paul - Perugia, Galleria Nazionale dell'Umbria, inv. 14"
+      - label: "Documents"
+        value: "Marino d'Elemosina, recorded in Perugia in 1309–1310 and paid in 1310 for restoring paintings in the Palazzo dei Priori"
+      - label: "Activity"
+        value: "Perugia and its contado, in the first quarter of the fourteenth century"
+      - label: "Region"
+        value: "Umbria"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "The signature on the Valdiponte panel gives only the name Marinus; its identification with the documented Marino d'Elemosina is probable but not certain (Caleca)"
+      - "A Marino di Oderisio, head of the guild of painters in 1318, has also been proposed as the same person"
+      - "No other work carries his name; the attributions around the signed panel are disputed"
+      - "Birth, training and death are not recorded"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "First attestation"
-        value: "c. 1309-1310, payment for restoration work in Palazzo dei Priori, Perugia"
-      - label: "Signed evidence"
-        value: "Marinus P. on Saint Paul's sword in the Maesta"
-      - label: "Main work"
-        value: "Madonna in trono col Bambino tra i santi Paolo, Pietro Celestino e quattro angeli"
-      - label: "Date range in debate"
-        value: "Commonly c. 1313, with arguments for an earlier dating near c. 1295"
+      - label: "c. 1295 or c. 1313"
+        value: "The signed Maestà for San Paolo di Valdiponte: c. 1313 if the monk saint is Peter Celestine (Boskovits); c. 1295 if the black Benedictine habit is taken as decisive"
+      - label: "1309–1310"
+        value: "Marino d'Elemosina recorded in Perugia; in 1310 paid for restorations in the Palazzo dei Priori"
+      - label: "1318"
+        value: "A Marino di Oderisio head of the painters' guild in Perugia"
+      - label: "1863"
+        value: "The panel enters the Pinacoteca of Perugia after the suppression of the abbey"
+      - label: "1921"
+        value: "Restoration reveals the signature on the sword of Saint Paul"
 
-  - title: "LOCATIONS"
+  - title: "KEY WORKS"
     list:
-      - "Perugia (primary documented center)"
-      - "Palazzo dei Priori, Perugia (documented restoration activity)"
-      - "Abbey of San Paolo di Valdiponte, Civitella Benazzone (original destination of principal panel)"
-      - "Galleria Nazionale dell'Umbria, Perugia (current location of principal panel)"
+      - "Madonna and Child enthroned with Saint Paul, a monk saint and four angels, tempera and gold on panel, 233.5 × 151 cm - Perugia, Galleria Nazionale dell'Umbria, inv. 14, from San Paolo di Valdiponte (signed)"
 
-  - title: "PATRONAGE PROFILE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Communal patronage: Perugian civic institutions"
-      - "Monastic patronage: San Paolo di Valdiponte"
-      - "Ecclesiastical networks linked to cathedral and convent contexts"
-      - "Institutional commissions prioritized doctrinal clarity and liturgical usability"
+      - "The Valdiponte panel itself: formerly given to Guido da Siena and to Meo da Siena, before the discovery of the signature"
+      - "Frescoes of the Maestà delle Volte (Perugia), Badia di Valfabbrica, Maestà di Piazza (Assisi), Pieve Pagliaccia and Sant'Egidio: grouped around the signed panel by Scarpellini (1980); no longer homogeneous for Lunghi (2015)"
+      - "The Maestro della Maestà delle Volte and choir books for San Domenico before 1321: identified with Marino by Todini"
+      - "The Primo maestro dei corali di San Lorenzo: at times confused with Marino (Caleca)"
 
-  - title: "STYLE SUMMARY"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Maesta structure balancing hieratic frontality and affective exchange"
-      - "Byzantine residues with early Giottesque volumetric awareness"
-      - "Sienese chromatic refinement filtered through Umbrian legibility"
-      - "Materially attentive surfaces: gold ground, drapery rhythm, ornamental precision"
-      - "Miniature-like descriptive detail in facial and textile treatment"
+      - "A strongly expressive manner rooted in the Giottesque tradition of Assisi"
+      - "Iconographic links with Duccio's Maestà and with Duccio's Madonna for San Domenico in Perugia"
+      - "Close relations with Perugian manuscript illumination of the early fourteenth century"
+      - "Rich surface technique: gold on red bole, mordant gilding on the garments, a green lake over silver leaf in the Virgin's mantle"
 
-  - title: "INFLUENCE FIELD"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Assisi pictorial grammar as structural regional matrix"
-      - "Sienese inputs: Duccio and related currents"
-      - "Umbrian workshop circulation between panel painting and illumination"
-      - "Selective adaptation rather than direct imitation"
+      - "The Benedictine abbey of San Paolo di Valdiponte, near Civitella Benazzone, for the high altar of its church"
+      - "The commune of Perugia, for restorations in the Palazzo dei Priori (if the identification with Marino d'Elemosina holds)"
 
-  - title: "HISTORIOGRAPHICAL NOTES"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Biography depends on connoisseurship and institutional records"
-      - "Identity and chronology remain open to technical and archival revision"
-      - "Iconography of the right-hand monastic saint affects dating arguments"
-      - "Best read as a provisional but historically useful artistic personality"
+      - "The signature, found in 1921, gave a name to one of the most important Perugian panels of the early Trecento"
+      - "The identification of the monk saint has made the panel a test case for the dating of Perugian painting around 1300"
+      - "Scarpellini's group of Maestà frescoes made Marino the reference point for the votive Madonnas of the Perugian contado"
 
 scholars:
-  - title: "Roberto Longhi"
-    url: "/scholars.html#longhi-roberto"
-  - title: "Alessandro Conti"
-    url: "/scholars.html#conti-alessandro"
-  - title: "Enrica Neri Lusanna"
-    url: "/scholars.html#neri-lusanna-enrica"
-  - title: "Filippo Todini"
-    url: "/scholars.html#todini-filippo"
-  - title: "Elvio Lunghi"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
+  - title: "Caleca, Antonino"
+    url: "/scholars.html#caleca-antonino"
+  - title: "Lunghi, Elvio"
     url: "/scholars.html#lunghi-elvio"
-  - title: "Pietro Scarpellini"
+  - title: "Scarpellini, Pietro"
     url: "/scholars.html#scarpellini-pietro"
+  - title: "Todini, Filippo"
+    url: "/scholars.html#todini-filippo"
 ---
 
-The artist knowwn as *Marino d’Elemosina* is a very sparsely documented Umbrian painter, active in Perugia in the first quarter of the fourteenth century and known with certainty from a single large Marian altarpiece and a brief archival notice. His exact date and place of birth, as well as the date and cause of his death, are not recorded in surviving sources; on strictly documentary grounds we can say only that he is attested in Perugia between about 1309 and 1313.
+## A Signature on a Sword
 
-## Sources and biographical limits
+*Marino* is known from a single word. On the blade of the sword that Saint Paul holds in the great panel from the abbey of San Paolo di Valdiponte, now in the Galleria Nazionale dell'Umbria in Perugia, brush-painted capitals read MARINUS P, completed in the national catalogue as *Marinus p(inxit)*, "Marino painted [this]". Others have read the final letter as the initial of Perugia, "Marino of Perugia".
 
-Modern scholarship on Perugian medieval painting converges on the fact that Marino appears in the records as a painter “documented in Perugia from 1309 to 1310,” without any accompanying information about his family, training, or origins. The Galleria Nazionale dell’Umbria, which now preserves his principal work, summarises his profile simply as “Marino d’Elemosina, active in the first quarter of the fourteenth century; documented in Perugia, 1309–1310,” underscoring the narrowness of the evidentiary basis. A Treccani entry on Perugia’s artistic life in the Duecento and Trecento notes Marino among the painters active around the civic building campaigns and restoration projects of the early fourteenth century, again without supplying personal data beyond his presence in the city.
+The signature came to light only in 1921, during a restoration of the panel. Before then the painting had been given to Sienese masters, to Guido da Siena and to Meo da Siena, and later to an unnamed Umbrian painter influenced by Rimini, Siena or Florence. The discovery gave the work an author, but an author with only a first name.
 
-Because no baptismal, testamentary, or guild records have yet been linked securely to him, any statement about his year or place of birth remains conjectural; at most, historians infer that a painter documented around 1310 would likely have been born in the later decades of the thirteenth century, probably within the orbit of Perugia or its contado. Similarly, there is no documentary trace of his last years, so neither the date nor the circumstances of his death can be established; the only secure terminus post quem is the execution of his Maestà around 1313, after which the archival trail falls silent. In what follows, therefore, “biography” must be understood in an extended sense: a reconstruction of Marino’s social and artistic circumstances rather than a life narrated through individual events, always distinguishing firmly between documented facts and contextual hypotheses.
+The documents of Perugia offer a candidate. A painter called Marino d'Elemosina is recorded in the city in 1309 and 1310, and in 1310 he was paid for restoring paintings in the Palazzo dei Priori, the seat of the commune. The Galleria Nazionale catalogues the panel under his name, with the dates "documented in Perugia from 1309 to 1310".
 
-This cautious method follows the line adopted by scholars such as [Roberto Longhi](/scholars.html#longhi-roberto) and [Alessandro Conti](/scholars.html#conti-alessandro), who treated early Umbrian Trecento personalities as attributional problems to be argued from objects, technique, and context rather than from missing biographical records. In Marino's case, this means giving priority to the signed evidence of the Maestà and to the documented Perugian payment notices, while resisting attempts to build a fuller life narrative from stylistic analogy alone.
+The identification is reasonable but not proven. [Antonino Caleca](/scholars.html#caleca-antonino), in the *Enciclopedia dell'Arte Medievale*, judged it uncertain whether the Marino of the signature is the Marino d'Elemosina of the documents. A third name has also been proposed: Marino di Oderisio, head of the guild of painters in Perugia in 1318, who may be the same man under another patronymic.
 
-The debate is sharpened by later scholarship, especially [Enrica Neri Lusanna](/scholars.html#neri-lusanna-enrica) and [Filippo Todini](/scholars.html#todini-filippo), who emphasized how porous the boundaries are between panel painters, fresco specialists, and illuminators in Umbria around 1300. Their work helps explain why Marino can appear both as a discrete personality and as part of a wider workshop ecology, where closely related hands share formulas, pigments, and iconographic conventions.
+What the documents show, if they concern the painter of the panel, is a master trusted by the commune with its most important civic building and active in the years when Perugia was renewing the decoration of its churches and palaces. What they do not show is anything about his life: his birth, his family, his training and his death are unrecorded.
 
-For local archival framing, [Elvio Lunghi](/scholars.html#lunghi-elvio) remains particularly relevant, because his studies of Perugia, Assisi, and the surrounding contado clarify the institutional settings in which artists like Marino operated. Read together, these scholars support a deliberately provisional biography: one anchored in signed and documented facts, transparent about uncertainties, and open to future reattributions as technical analysis and archival discoveries advance.
+The signed panel is therefore the foundation of every account of Marino. It is a large gabled Maestà, the Virgin and Child enthroned among four angels, with Saint Paul, the titular saint of the abbey, at the lower left and a monk saint at the lower right. It is one of the most important Perugian paintings of the early fourteenth century.
 
-## Family and social background
+Its date depends on the identity of the monk. If he is Peter Celestine, canonised in 1313, the panel belongs to about that year; if he is not, it may be considerably earlier. The question has made the Valdiponte panel a test case for the chronology of Perugian painting around 1300.
 
-No surviving document mentions Marino’s parents, marital status, or kin, and there is no evidence that any relative of his appears among Perugia’s known painters or miniaturists of the period. The patronymic “d’Elemosina” has sometimes been read as a sobriquet rather than a true family name, perhaps alluding to charitable activity or to a confraternal affiliation, but no archival source explicitly explains or confirms this interpretation. The signature on his Maestà, *Marinus P.*, on the sword of Saint Paul, read as *Marino da Perugia*, connects him to the city in professional terms, yet even here scholars disagree whether the painter of the panel should be equated with the miniaturist Marino d’Elemosina or with another Marino, such as Marino di Oderisio, head of the painters’ guild in 1318.
+Around the signed panel, scholars have gathered frescoes, illuminated choir books and another anonymous master. These proposals vary in strength, and none rests on a second signature. The signed panel, the documents and the debate over the monk saint form the secure core of what can be said.
 
-Given this silence, scholars approach Marino’s family background indirectly, by analogy with better-documented Perugian painters of the same milieu, who typically belonged to the urban artisan class and were integrated into the guild system that regulated workshops and commissions. The fact that Marino could be entrusted with both restoration work in the Palazzo dei Priori and the execution of a prestigious altarpiece for a major abbey suggests that he enjoyed a recognised professional standing, which usually depended on workshop networks and client relationships cultivated across generations, even if the names of his own masters and descendants are lost. For an artist active in this sphere, family identity was often intertwined with participation in lay confraternities and in parish communities; yet, in Marino’s case, any specific affiliation—whether to a devotional sodality, to a quarter of the city, or to a lineage of painters—remains beyond our current documentary reach.
+## The Abbey of San Paolo di Valdiponte
 
-A further complication is onomastic. In early Trecento documentation, abbreviated names, shifting patronymics, and local nicknames can generate apparent identifications that collapse under closer scrutiny. For Marino, the recurrence of the name in related Umbrian contexts does not by itself prove familial continuity, workshop inheritance, or direct kinship ties. The prudent method is therefore prosopographic: to compare offices, dates, and institutional roles without forcing equivalences where the archival record is too thin.
+The panel comes from the abbey of San Paolo di Valdiponte, a Benedictine house on the left bank of the Tiber near Civitella Benazzone, a few kilometres north of Perugia. It stood on the high altar of the abbey church, whose titular saint, Paul, appears at the Virgin's right hand.
 
-Socially, Marino is best situated within the intermediate stratum of professional artisans who moved between civic and ecclesiastical commissions and who depended on institutional trust as much as on individual fame. His attested work in the Palazzo dei Priori and at San Paolo di Valdiponte implies an ability to operate within formal patronage systems that required reliability, contractual discipline, and technical consistency. Even without personal records, this profile suggests integration into a functioning urban workshop economy rather than isolated, occasional activity.
+The abbey was later known as the Badia Celestina, and this name has long been connected with the monk saint on the panel. The connection is misleading. The name "Celestina" was given to the house only after 1585, when it passed to the canons of the Congregazione di San Giorgio in Alga, whose blue habit, *celeste*, gave it the name. There is no evidence that the abbey belonged to the Celestine congregation founded by Peter of Morrone.
 
-For this reason, the "family" dimension of Marino's biography should be framed less as genealogy and more as social embedding: workshop proximity, patron-mediated reputation, and participation in the communal religious culture of Perugia and its contado. Until new archival discoveries emerge, this remains the most defensible reconstruction. It preserves methodological caution while still explaining how an artist otherwise almost invisible in personal documentation could execute a major altarpiece of high institutional significance.
+The monk at the lower right wears a black habit, the dress of the Benedictines, and holds a red book. [Miklós Boskovits](/scholars.html#boskovits-miklos), in his study of the Umbrian and Marchigian paintings of the Galleria Nazionale published in 1973, identified him as Saint Peter Celestine, the hermit Peter of Morrone, elected pope as Celestine V in 1294, who abdicated the same year and was canonised in 1313.
 
-## Patrons and institutional context
+On this identification Boskovits dated the panel to about 1313, the year of the canonisation, and the date has been widely adopted; the Galleria Nazionale gives "circa 1313". The national catalogue dates the panel more broadly to about 1310–1320.
 
-The clearest glimpse of Marino’s patrons comes from his association with two powerful institutions: the commune of Perugia and the abbey of San Paolo di Valdiponte, later known as the Badia Celestina at Civitella Benazzone. A Treccani synthesis of Perugia’s civic enterprises records that in 1310 a painter named Marino d’Elemosina was paid for restoration work on painted decorations in the Palazzo dei Priori, aligning him with the team of artists who maintained and updated the imagery of this emblematic civic complex. Such a commission presupposes recognition by communal authorities and situates Marino within the visual propaganda of the Perugian republic, which used frescoes and panel paintings to articulate civic identity, the cult of local saints, and allegiance to the papacy.
+The habit raises a difficulty. The Celestines wore white, not black, and a Celestine saint would normally be shown in the habit of his order. The national catalogue records that, for this reason, an earlier date has been proposed, around 1295, which would place the panel in the years immediately following Celestine's brief pontificate.
 
-Even more important for understanding his patronage is the great altarpiece *Madonna in trono col Bambino tra i santi Paolo, Pietro Celestino e quattro angeli*, painted around 1313 for the high altar of the abbey church of San Paolo di Valdiponte. The panel, a large cusped tempera on panel now in the Galleria Nazionale dell’Umbria, is explicitly linked in museum catalogues to that abbey, indicating that the original patrons were the monastic community and its superior, who sought an imposing Marian image flanked by their titular saint, Paul, and a monastic prelate traditionally identified as Saint Peter Celestine.
+The figure is badly damaged, with large losses in the lower part of the habit, and no inscription names him. He may be a Benedictine saint connected with the abbey or its order, Saint Benedict himself or another monk venerated at Valdiponte. Without an inscription or a clear attribute, his identity, and with it the date of the panel, remains open.
 
-Modern research has nuanced this Celestinian identification: while the right-hand monk saint has often been read as Pope Celestine V<a href="/endnotes.html#fn-pope-celestine-v" class="footnote"><sup>1</sup></a>, the abbey itself did not belong to the Celestine congregation in the early Trecento, and the epithet “Celestina” for the house in fact dates only from the late sixteenth century, when it passed to the Congregazione di San Giorgio in Alga and its blue-habited canons. The altarpiece nonetheless shows that Marino’s clientele extended beyond the city’s civic apparatus into the world of reformed Benedictine monasticism, an environment attentive both to theological content and to the prestige value of imported or updated pictorial idioms.
+The panel left the abbey in the nineteenth century. After the nationalisation of ecclesiastical property in 1863, the abbey buildings were sold to private owners and the painting entered the Pinacoteca of Perugia, the core of the present Galleria Nazionale dell'Umbria, where it is inventory number 14.
 
-Patronage debates also touch on Marino’s possible activity as a miniaturist for the Perugian cathedral of San Lorenzo, since some early scholarship conflated him with the so‑called *Primo maestro dei corali di San Lorenzo*, an anonymous illuminator of choir books whose style shares certain traits with the Maestà. More recent art history tends to distinguish the panel painter Marino d’Elemosina from this miniaturist, while nonetheless recognising that both operated within the same ecclesiastical patronage circuits—cathedral chapter, monasteries, and confraternities—that fostered a tight interplay between large-scale panel painting and luxury manuscript production. In all these cases, Marino appears as an artist serving institutional patrons rather than private lay commissioners, reflecting the dominant structure of the Umbrian art market around 1300, in which civic bodies and religious houses were the primary arbiters of taste and style.
+At some point the panel was cut along its lower edge and reduced from its original size. The throne and the feet of the figures are lost, and the saints are now visible only from the knees up. The original height of the panel, and its place on the altar, can no longer be reconstructed with certainty.
 
-A separate question concerns the anonymous painter of the [Maestà delle Volte](/Content/Artists/XIV-c/Maestro-della-Maesta-delle-Volte.html) in Perugia. [Filippo Todini](/scholars.html#todini-filippo) has proposed to identify that master with Marino himself, attributing to him choir books made for San Domenico before 1321; [Pietro Scarpellini](/scholars.html#scarpellini-pietro), by contrast, related the Valdiponte Madonna to the Maestà delle Volte on grounds of stylistic affinity, without identifying the two painters.
+## Perugia, Siena and Assisi
 
-This pattern of institutional patronage is consistent with the commissioning logic of early Trecento Umbria, where major painted works were often tied to liturgical visibility and corporate identity rather than to private domestic devotion. In this environment, an altarpiece functioned not only as an object of worship but also as a visual statement of jurisdiction, memory, and prestige. Marino's documented contexts suggest that his work participated in this representational economy, addressing communities that required doctrinal clarity, iconographic decorum, and durable ceremonial impact.
+Perugia around 1300 was one of the richest communes of central Italy and a frequent residence of the papacy. Its painters worked in a city open to several artistic currents: the frescoes of the basilica of San Francesco at Assisi, a few kilometres away, and the panels brought from Siena or painted in Perugia by Sienese masters.
 
-The Perugian civic dimension is especially significant. Restoration campaigns in the Palazzo dei Priori were not neutral maintenance operations; they were part of a broader program through which the commune curated its own image in relation to justice, religion, and papal allegiance. If Marino was entrusted with interventions in that setting, even at a technical level, this implies integration into a trusted artisan pool accustomed to politically sensitive iconographic spaces and to strict oversight by magistracies and civic officers.
+The most important Sienese work in Perugia was Duccio's Madonna with six angels, painted for the Dominicans of San Domenico around 1300–1305 and now in the Galleria Nazionale. The national catalogue relates Marino's panel to Duccio's art, especially in its iconography, and the comparison with the Perugia Madonna shows the debt clearly.
 
-At San Paolo di Valdiponte, patronage priorities appear complementary but distinct: monastic liturgy, local saintly mediation, and the prestige of a monumentally scaled Marian image. The commissioning of a large cusped panel with a hieratic yet affective program would have served both devotional and institutional needs, stabilizing the abbey's liturgical focus while also signaling cultural ambition within the regional network of monastic houses. Marino's role in this commission indicates that he could satisfy highly specific theological and ceremonial expectations.
+Sienese painters also settled in the city. Meo da Siena took Perugian citizenship in 1319 and painted, among other works, a great polyptych for the abbey of Montelabate. His presence, and that of other Sienese masters, gave Perugian painting a refinement of colour and pose that can also be felt in Marino's panel.
 
-A further institutional layer may be inferred from routes of circulation. Works destined for abbeys and urban churches were seen by clerics, confraternity members, pilgrims, and administrative visitors, creating overlapping publics rather than a single enclosed audience. In this sense, Marino's patronage context likely involved negotiated readability across social groups: imagery legible to monastic users, persuasive to lay observers, and formally aligned with the broader visual language emerging from Assisi and Perugia.
+The national catalogue nevertheless describes the Valdiponte panel as marked by a strong expressive quality, rooted in the Giottesque tradition of Assisi. The large faces of the angels, the heavy features of Saint Paul and the direct gaze of the Virgin belong less to Siena than to the painters who had worked on the walls of the Franciscan basilica.
 
-Economic conditions also matter for understanding patronage structure. Around 1300, painters working for communes and religious houses frequently operated through staged payments, material specifications, and workshop accountability norms that favored reliable execution over individual signature culture. Marino's sparse documentary footprint is therefore not exceptional; it reflects a system in which institutional continuity often overshadowed artist-centered biography. His surviving profile aligns with this contract-based economy of service.
+Perugian manuscript illumination was the third current. Caleca records that the anonymous Primo maestro dei corali di San Lorenzo, the illuminator of choir books for the cathedral, has at times been confused with "Marino da P.", and that this illuminator, a follower of the so-called Primo miniatore perugino, absorbed after 1317 the innovations of Giotto, Pietro Lorenzetti and Simone Martini.
 
-Taken together, the available evidence supports a model of Marino as an institutional painter in the strongest sense: active at the intersection of civic administration, monastic commission, and ecclesiastical visual culture. This does not diminish his artistic individuality; rather, it clarifies the framework within which that individuality became legible. His patronage history is best read as a map of institutions that selected, constrained, and amplified his work, even when the personal archival record remains minimal.
+Marino's panel shares with this illumination its taste for precious surfaces. The national catalogue records gold laid over red bole on the ground and the haloes, mordant gilding on the garments, and, in the Virgin's mantle, a green lake glazed over silver leaf, which gave the dark cloth a cool, metallic sheen beneath its gold striations.
 
-## Painting style
+The panel thus combines a Sienese type of Maestà, an Assisian vigour of figure and a refinement of surface close to the illuminated page. This combination, rather than any single source, defines what is known of Marino's art.
 
-Because Marino’s oeuvre is essentially restricted to a single securely attributed panel, stylistic assessments focus on the Madonna in trono col Bambino tra i santi Paolo, Pietro Celestino e quattro angeli, whose authorship is guaranteed by the signature “Marinus P.” on Saint Paul’s sword. Catalogues and scholarly syntheses describe the work as a Maestà-type image in which the enthroned Virgin and Child dominate the central field, flanked by the two standing saints and attended by angels, against a gold ground, in a format that mediates between late Duecento dossals and the emerging polyptych structures of the early Trecento. Treccani’s discussion characterises Marino’s manner here as “less academic, more expressive and descriptive,” linking it to the contemporaneous Perugian miniature tradition and to currents arriving from Siena and from the fresco cycles at Assisi.
+If the documents of 1309–1310 concern the same painter, Marino was also a practical craftsman, able to restore the paintings of the Palazzo dei Priori. The two activities, the great altarpiece and the maintenance of civic decoration, were normal for a leading painter in a commune of the period.
 
-Within this framework, Marino’s figures are understood to balance residual Byzantine hieraticism, visible in the frontal rigidity of the Madonna and the solemn symmetry of the composition, with a growing interest in psychological nuance and narrative detail, particularly in the expressive heads and the careful description of garments and liturgical attributes. Scholars situate his palette and ornamental vocabulary in relation to the broader renewal of Umbrian painting *on the Assisi–Perugia–Gubbio axis,* where the pathos-inflected linearity of Giunta Pisano and his followers was being reworked under the impact of Cimabue’s Assisi frescoes and the more volumetric, emotionally complex language of early Giotto. Marino’s style, as reconstructed from the Maestà, thus appears as a hybrid: on the one hand indebted to the refined colour harmonies and elegant silhouettes associated with Sienese artists such as Duccio, already active in Perugia by the first decade of the century; on the other, open to the stronger plastic modelling and intensified drama that would come to mark Giottesque currents in Umbria.
+## The Group around the Signed Panel
 
-Particularly revealing is Marino's management of hierarchy within the panel. The Virgin and Child maintain a commanding frontal centrality, yet the flanking saints and angels are not reduced to inert accessories; their directional glances, hand gestures, and chromatic correspondences create a controlled visual circulation across the surface. This balance between monumental stasis and subtle relational movement is one of the painter's most distinctive achievements and helps explain why the composition reads as both solemn and emotionally available.
+Around the Valdiponte panel scholars have assembled other works. [Pietro Scarpellini](/scholars.html#scarpellini-pietro), in 1980, connected with it a group of frescoes in Perugia and its contado: the Maestà delle Volte in Perugia, a Madonna in the Badia di Valfabbrica, the Maestà di Piazza at Assisi, a Madonna with two angels at Pieve Pagliaccia and the Maestà at the gates of the castle of Sant'Egidio.
 
-His drapery language likewise occupies an intermediate stylistic position. Folds are articulated with linear precision inherited from Duecento conventions, but they are modulated to suggest bodily presence beneath the cloth rather than merely decorative contouring. The effect is most evident in transitions from mantle to tunic and in the handling of sleeves and hems, where Marino uses rhythmically repeated highlights to stabilize form while preserving a courtly elegance. Such treatment supports the broader interpretation of his style as synthetic rather than programmatically archaizing.
+These are votive images, many of them in roadside shrines later enclosed in chapels, which repeat the type of the enthroned Madonna with angels and saints. Scarpellini's grouping made Marino the head of a current of Perugian painting active in the city and the countryside in the second decade of the fourteenth century.
 
-The chromatic system deserves separate emphasis. Against the gold ground, Marino deploys saturated reds and deep blues as structuring tones, then softens transitions through controlled intermediate hues that prevent abrupt contrasts. This method reinforces legibility at a distance, an important functional requirement for an altarpiece, while still rewarding close viewing through fine tonal inflections in flesh passages and textile ornament. Color, in this sense, is not merely decorative but compositional and liturgical, guiding attention toward the devotional core of the image.
+[Filippo Todini](/scholars.html#todini-filippo) went further and identified Marino with the anonymous Maestro della Maestà delle Volte, the painter of the fresco in the Perugian church of that name, attributing to him also choir books made for San Domenico before 1321. On this view Marino would have been active both as a painter of altarpieces and frescoes and as an illuminator.
 
-Finally, Marino's style can be described as materially attentive: surface finish, edge control, and ornamental detail all suggest a painter responsive to viewers moving between ritual and inspection. The panel sustains both collective devotional use and the analytic gaze of clerical and learned audiences familiar with regional pictorial currents. This dual readability may be one reason the work remained historiographically significant despite the scarcity of documents for the artist himself: style, in Marino's case, functions as the principal archive.
+[Elvio Lunghi](/scholars.html#lunghi-elvio), returning to the question in 2015 after the restoration of several of these frescoes, found that the group no longer appeared homogeneous. Rather than the work of a single painter, he saw in it repetitions of a venerated prototype that must have stood in a Perugian church, perhaps the cathedral of San Lorenzo, and perhaps a Maestà by Duccio, to which the painters of the country Madonnas looked.
 
-## Artistic influences
+Lunghi's view changes the meaning of the resemblances. The likeness between the Valdiponte panel and the Maestà frescoes would then reflect a shared model rather than a shared hand, and Marino would appear as one of several painters who adapted a Sienese prototype to Perugian devotion.
 
-The Treccani synthesis of Umbrian painting around 1300 explicitly lists Marino d’Elemosina alongside the Maestro del Farneto and the so‑called Espressionista di Santa Chiara as exponents of a new phase in regional art, one in which Giunta Pisano’s Italo‑Byzantine crucifixes and Cimabue’s Assisi frescoes were progressively reinterpreted through Giotto’s innovations and, later, through the example of Pietro Lorenzetti. Within this constellation, Marino’s Maestà has been read as manifesting both a lingering attachment to the linear elegance and surface patterning characteristic of late Duecento painting and an incipient responsiveness to Giotto’s emphasis on bodily weight, spatial coherence, and affective interaction among figures. The work’s affinities with contemporary miniatures—for instance in the treatment of ornamental borders and in the delicate, descriptive handling of faces and draperies—also point to the influence of local illuminators, whether or not Marino himself practised the art of the codex.
+The confusion with the Primo maestro dei corali di San Lorenzo, recorded by Caleca, belongs to the same pattern. The illuminator and the panel painter worked in the same city and for similar patrons, and their works share features of style; but no document or signature joins them.
 
-Sienese influence reaches Marino not only through Duccio’s Madonna dei domenicani, painted for San Domenico in Perugia and now a centrepiece of the same museum room as Marino’s panel, but also through the Montelabate polyptych and other works by *Meo di Guido*, which introduce into the Umbrian context a courtly refinement of pose and a softening of facial types. At the same time, the broader climate of civic building and sculptural decoration, most notably the Fontana Maggiore and the works associated with *Fra' Bevignate, Nicola and Giovanni Pisano, and Arnolfo di Cambio*, provided models for a classicising yet expressive figuration to which Marino’s more descriptive mode responds in an attenuated, painterly key. His position is therefore best understood not as that of an isolated master but as one node in a dense network of visual exchange linking panel painting, mural cycles, sculpture, and manuscript illumination across central Italy in the decades around 1300.
+The attributions are therefore of different weight. The signed panel is certain; the identification with the documented Marino d'Elemosina is probable; the frescoes, the Maestro della Maestà delle Volte and the choir books are hypotheses, some of them now questioned.
 
-The Assisi component of this network should be read as structural rather than occasional. Even when no direct workshop participation can be demonstrated, the circulation of compositional formulas, facial types, and devotional emphases from the Franciscan basilica created a shared visual grammar for Umbrian painters. Marino's handling of affective restraint, hieratic order, and soft volumetric transitions suggests reception of that grammar through regional mediation, especially via Perugian artists working in the Assisi orbit.
+What remains is the image of a Perugian master of the early Trecento who signed one of the great altarpieces of his city and whose art stood at the meeting point of Siena, Assisi and the illuminators of Perugia. The signed panel and its comparison with Duccio's Perugia Madonna show that meeting point most clearly.
 
-Equally important is the role of local transmission through objects rather than texts. Altarpieces, processional images, and illuminated choir books functioned as mobile carriers of style, allowing painters to absorb solutions in drapery, chromatic balance, and figure interaction across institutional boundaries. In Marino's case, the convergence of panel-painting and miniature-like detail supports the view that his influences were accumulated through sustained exposure to workshop products circulating between cathedral, convent, and commune.
+## Catalogue Entry
 
-The influence field also helps explain Marino's stylistic selectivity. He does not simply reproduce Sienese grace or Giottesque massing; instead, he filters both through a Perugian preference for legible frontality and liturgical clarity. This selective adaptation is a hallmark of regional artistic intelligence in the early Trecento: innovation is accepted where it serves devotional and institutional function, and restrained where it might compromise iconographic readability.
+### The Maestà of Valdiponte: History
 
-For historiography, this means that "influence" should be treated as a relational map rather than a linear genealogy. Marino is best positioned at the intersection of concurrent currents, where Sienese refinement, Assisian monumental culture, and local Umbrian workshop practice are recombined in a single altar image. The resulting style is not derivative in a passive sense; it is a regional synthesis shaped by patron expectations, visual memory, and the practical demands of communal religious life.
+The panel is in the Galleria Nazionale dell'Umbria in Perugia, inventory 14. It is painted in tempera with gold on panel and measures 233.5 centimetres in height and 151 in width, with a thickness of 6.3 centimetres. Its top is gabled, and its lower edge has been cut down.
 
-## Travels and geographic horizon
+It comes from the high altar of the church of San Paolo di Valdiponte, near Civitella Benazzone, a Benedictine abbey later called the Badia Celestina. After the nationalisation of 1863 it entered the Pinacoteca of Perugia.
 
-No surviving document records any journey undertaken by Marino d’Elemosina; there are no contracts that place him outside Perugia, nor any signatures securely ascribed to him in other cities. Nonetheless, the stylistic hybridity of his Maestà, combining Sienese refinements with lessons drawn from Assisi and the Umbrian Giottesque, strongly implies at least indirect exposure to works in those centres, whether through personal travel, through the circulation of drawings and workshop models, or through the presence in Perugia of artists trained elsewhere. In particular, the proximity of his altarpiece to Duccio’s Madonna dei domenicani and to Meo di Guido’s panels in the Galleria Nazionale makes it highly likely that Marino’s visual horizon included both Sienese and Assisan exempla, which, in the absence of photographic reproductions, would normally have been studied in situ.
+The signature MARINUS P, brush-painted in Latin capitals on the sword of Saint Paul, was revealed by the restoration of 1921. It is read as *Marinus p(inxit)* or as "Marinus P(erusinus)", Marino of Perugia.
 
-The mention of Marino in discussions of Umbrian painted crosses “at the time of Giunta and Giotto” further suggests that he belongs to a generation of painters for whom pilgrimage, mendicant networks, and the movement of patrons between Assisi, Perugia, Gubbio, and smaller centres like Montelabate and Civitella Benazzone created fluid channels for stylistic diffusion. While we cannot trace his itinerary in detail, the fact that his one secure commission comes from an abbey outside the city proper indicates that he worked at least within the broader contado, and that his practice intersected with the rural monastic world as well as with the urban commune. Any more precise map of his travels—whether to Siena, to Florence, or beyond—would go beyond what the sources allow; for the moment, his “geography” must be reconstructed as a stylistic rather than a biographical one, charted through the visual dialogues his sole surviving panel establishes with the art of neighbouring centres.
+Earlier scholars gave the panel to Guido da Siena or to Meo da Siena. Since the discovery of the signature it has been catalogued as the work of Marino, identified with Marino d'Elemosina, documented in Perugia in 1309–1310.
 
-## Works and iconography
+Boskovits, identifying the monk saint as Peter Celestine, dated the panel to about 1313; the Galleria Nazionale gives "circa 1313" and the national catalogue "c. 1310–1320". The black Benedictine habit of the monk has led to the proposal of an earlier date, around 1295.
 
-### Madonna Enthroned with Child between Saints Paul, Peter Celestine, and Four Angels
+The bibliography recorded by the national catalogue includes Boskovits (1973), Scarpellini (1980), Todini (1980, 1982, 1986), Molinari (1992), Lunghi (1994) and Garibaldi (2015).
+
+### The Maestà of Valdiponte
+
+The panel has the shape of a house with a gabled top, the usual form of the great Marian panels of central Italy around 1300. Its gold ground fills the whole field, and the figures are arranged symmetrically around the Virgin, who occupies the centre and most of the height. The lower edge has been cut, so that the throne and the full figures of the saints are lost.
+
+The Virgin sits turned slightly to her left, her head inclined towards the Child. She wears a dark green mantle, almost black, covering her head and body and worked with dense striations of gold that follow its folds, a technique derived from Byzantine chrysography; the national catalogue records that the green is a lake glazed over silver leaf. A gold border edges the mantle, and beneath it she wears a violet dress.
+
+Her face is long and pale, with a long straight nose, heavy-lidded eyes and a small mouth, the flesh modelled over a greenish underpaint with pink on the cheeks. Her expression is grave, and she looks out of the panel towards the viewer rather than at the Child. A pale gold veil frames the face, and her large halo is incised with a pattern now worn.
+
+The Child sits upright on her left knee in a pink tunic edged with gold. He reaches up with one hand to grasp the edge of his mother's veil, a gesture of intimacy that recalls the Madonnas of Duccio, and lays the other on her breast; his bare foot rests in the Virgin's hand. His face is round, with red hair and large eyes raised towards her, and his halo is decorated with rays in relief.
+
+Behind the Virgin two angels, at the upper corners beneath the gable, hold up a cloth of honour, raising it above their heads so that it falls behind her like the back of a throne. The cloth is red, patterned in a regular grid with small gold and blue flowers, imitating the precious silks imported from the East or woven in Italy in the period. The arrangement presents the Virgin as a queen enthroned beneath a canopy.
+
+The upper angels have broad faces framed by thick red hair, with large eyes and straight noses; they wear red and violet, and fragments of green and blue wings appear behind them against the gold. Below them, on each side, a second angel in a pale blue robe stands with hands crossed on the breast in adoration, gazing up at the Virgin. The four angels give the panel its vertical rhythm, and their seriousness is related by the national catalogue to the expressive tradition of Assisi.
+
+At the lower left, at the Virgin's right hand, stands Saint Paul, the titular saint of the abbey, with a bald forehead, a fringe of red hair, a long red-brown beard and a lean, intense face modelled with strong shadows. He wears a red tunic and a pink mantle, holds a book under his arm and raises the sword of his martyrdom against his shoulder, its broad blade crossing his body. His is the most vigorous head of the panel.
+
+On the blade of the sword the painter wrote his name in brush-painted capitals, MARINUS P, discovered in the restoration of 1921. Placing the signature on the attribute of the patron saint joined the painter's name to the saint of the house for which he worked, and set it at the height of the eyes of those who stood before the altar.
+
+At the lower right, at the Virgin's left hand, stands the monk saint: old, tonsured, with a lined face and deep-set eyes, in a dark habit, holding a red book against his breast. Much of the surface around him is lost, and the lower part of his figure survives only in patches of dark paint and bare preparation. Without an inscription or a distinctive attribute, he remains unnamed.
+
+His identity is the key to the date of the panel. Boskovits recognised in him Peter Celestine, the hermit pope canonised in 1313; the black Benedictine habit, rather than the white of the Celestines, and the late origin of the name "Badia Celestina", given to the abbey only after 1585, point instead to a Benedictine saint, a natural companion for Paul in a Benedictine house, and to an earlier date around 1295.
+
+### Duccio's Madonna for San Domenico: History
+
+The Madonna and Child with six angels by Duccio di Buoninsegna is in the Galleria Nazionale dell'Umbria, in the same collection as Marino's panel. It is dated about 1300–1305.
+
+It comes from the Dominican convent of San Domenico in Perugia, where until 1863 it hung above the door of the sacristy. Like Marino's panel, it entered the Pinacoteca after the suppression of the religious houses.
+
+The panel shows the Virgin at half length, holding the Child, beneath an arch on which six small angels kneel or lean in adoration. It is one of the works by which the art of Duccio became known in Perugia.
+
+The national catalogue relates Marino's Valdiponte panel to Duccio, especially in its iconography. The comparison with this Perugian Madonna shows the Sienese model closest at hand for the painter.
+
+Lunghi has suggested that a venerated Maestà, perhaps by Duccio and perhaps in the cathedral of San Lorenzo, served as the prototype for the Madonnas painted in the Perugian contado. The San Domenico Madonna, though smaller and of another type, shows the Sienese manner that such a prototype would have carried.
+
+The panel is a comparison, not a work of Marino; Duccio's work as a whole is treated in the entry on [Duccio di Buoninsegna](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
+
+### Duccio, Madonna and Child with Six Angels
 
 <figure>
-  <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-01.jpg" alt="Madonna Enthroned with Child between Saints Paul, Peter Celestine, and Four Angels">
-  <figcaption>Madonna Enthroned with Child between Saints Paul, Peter Celestine, and Four Angels, c. 1295, tempera on panel, 151 x 233 cm, Galleria Nazionale dell'Umbria, Perugia.</figcaption>
+  <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-06.jpg" data-zoom-src="/Images/Marino-di-Elemosina/marino-di-elemosina-06-zoom.jpg" alt="A rectangular panel with a round arch on a gold ground in a plain frame. The Virgin at half length in a dark mantle with fine gold lines over a red dress and a pale veil turns her head towards the Child, who sits on her left arm in a transparent white shirt over a red cloth and grasps the edge of her veil, looking up at her. Above the arch, three small angels at each side, in red, green and blue, with wings and haloes, lean towards the centre in adoration.">
+  <figcaption>Duccio di Buoninsegna, Madonna and Child with six angels, c. 1300–1305. Tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria, from San Domenico. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_008.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This is a cuspidate panel has been cut down at the bottom and reduced from its original dimensions, so what is shown is a truncated central panel — probably once the centrepiece of a dismembered polyptych — which explains why the lower saints seem cropped and no throne base survives.
+The panel shows the Virgin at half length within a round arch, on a gold ground. Above the arch, in the spandrels, six small angels kneel and lean towards the centre, three at each side, their hands joined or raised in adoration.
 
-Overall, thi is a tall gabled (cuspidate) panel on a burnished gold ground, organised as a central enthroned Virgin and Child flanked by two vertical tiers of subsidiary figures — two angels above, one saint below, on each side. Behind the Virgin, two of the angels hold up a cloth of honour (*drappo d'onore*): a crimson brocade patterned with gold floral roundels, the standard textile backdrop that dignifies the Marian throne.
+The Virgin wears a dark mantle, worked with fine lines of gold, over a red dress and a pale veil with a gold border. Her head is inclined towards the Child, and her long face, with its thin nose and almond-shaped eyes, has the melancholy grace of Duccio's Madonnas.
 
-The Virgin dominates the panel, seated and turned slightly toward the Child on her left arm. She wears the dark blue-green *maphorion* (mantle) worked with dense gold striations (*chrysography*) over a violet tunic — the Byzantine gold-hatching convention carried into Italian panel painting. A gold-and-red ornament marks the veil at her brow (the traditional star of the *maphorion*). The face is the elongated Gothic oval, small-featured, with softly flushed cheeks, the head inclined tenderly toward her son. A large incised gold nimbus frames her head.
+The Child sits on her left arm, wrapped in a transparent white shirt over a red cloth, and grasps the edge of her veil with one hand, looking up into her face. The gesture is the same as in Marino's panel, where the Child also reaches for his mother's veil.
 
-Set on the Virgin's left arm (your right), the Child wears a rose-pink tunic striated in gold, with a cruciform nimbus. He turns up toward his mother in the affective *glykophilousa*-derived gesture, reaching a hand toward her veil/chin — the intimate exchange of glances between mother and son that Trecento painters used to humanise the hieratic Byzantine schema.
+The Virgin's hands support the Child, one beneath his body and one across his legs. Their long fingers and the delicate modelling of the flesh show the refinement of Duccio's technique.
 
-- The four angels
+The comparison with Marino's panel shows both the debt and the difference. The type of the Virgin with her dark mantle striated in gold, the gesture of the Child and the adoring angels come from Duccio; the broad faces, the heavier features and the direct gaze of Marino's figures belong to another, more emphatic manner.
 
-Two per side, all haloed. The upper pair (in warm rose tones) hold the ends of the brocade cloth of honour aloft behind the throne. The lower pair (in blue) stand with hands crossed devotionally on the breast, flanking the Virgin at shoulder-to-chest height. These are the *quattro angeli* of the title.
+The small angels above the arch, with their varied colours and inclined heads, correspond to the four angels of the Valdiponte panel, who are larger and more solemn. Marino turned Duccio's ornamental angels into monumental attendants of the throne.
 
-- Saint Paul (lower left, your left)
+The transparent shirt of the Child, a refinement of Duccio's art, has no equivalent in Marino's panel, where the Child wears an opaque pink tunic. The Perugian painter took the composition and the gestures but not the most delicate effects of his model.
 
-A bearded figure in red over a mauve/rose robe, holding his two attributes: the sword (upright, the instrument of his martyrdom and emblem of the Word) and the book of his Epistles.
-
-- Saint Peter Celestine (lower right, your right) — and a live iconographic problem
-
-Traditionally identified as St Peter Celestine (Pietro da Morrone, Pope Celestine V), the hermit-monk elected pope in 1294 who abdicated the same year, shown here as an aged, bearded saint in dark monastic robes holding a red book. But recently it has been observed that the saint wears the black habit of the Benedictines, not the white of the Celestines (the order Celestine V founded). On that basis some scholars have proposed pulling the date back — to c. 1295, before the relevant abbey joined Celestine's Congregazione di Santo Spirito, or even to 1294, the year of the conclave Celestine held at Perugia in the presence of Charles II of Anjou. This would make the panel considerably earlier than the "c. 1313" (or c. 1310–20) usually given, and it destabilises the very identification embedded in the catalogue title.
-
-## Conclusion
-
-Marino di Elemosina remains one of the clearest examples of how medieval art history often operates at the edge of documentation. The archival record is narrow, the personal biography is fragmentary, and yet the surviving panel allows a substantial reconstruction of artistic identity, workshop context, and institutional function. What emerges is not a full life in the modern biographical sense, but a rigorously argued historical profile anchored in material and documentary evidence.
-
-The strongest foundation of that profile is methodological caution. Across this entry, the distinction between documented fact and interpretive hypothesis has been kept explicit: signed evidence and payment notices establish a secure minimum, while questions of family, training, and exact chronology remain open. This balance is essential for Marino, because overconfidence would produce a fictional biography, whereas excessive skepticism would erase a meaningful regional artistic personality.
-
-Patronage analysis confirms that Marino should be understood primarily as an institutional painter. His activity is framed by the commune of Perugia and by monastic commissioning structures, not by private elite collecting. In that environment, artworks functioned simultaneously as devotional images, liturgical instruments, and declarations of corporate prestige. Marino's known work sits precisely at that intersection, where artistic decisions were shaped by doctrine, ritual, and civic-religious representation.
-
-Stylistically, the Maesta attributed to Marino reveals a productive synthesis rather than a simple dependence on one school. Byzantine hieratic order, Sienese elegance, Assisian monumental logic, and early Giottesque volumetric tendencies are all present, but each is selectively adapted to local Umbrian requirements of legibility and devotional clarity. This selective adaptation is itself an index of artistic intelligence: Marino does not imitate passively, but reconfigures inherited models for specific institutional audiences.
-
-The dating and identification problems surrounding the right-hand monastic saint sharpen the importance of this case. If the figure is interpreted through Benedictine rather than Celestinian markers, chronological and iconographic assumptions shift significantly, with consequences for how the panel is situated within regional history. That instability does not weaken the study; it strengthens it, because it shows how technical observation, iconography, and patronage history must be read together rather than in isolation.
-
-More broadly, Marino's dossier demonstrates that scarcity of documents does not entail scarcity of historical meaning. Through one major panel and a handful of archival traces, it is possible to map networks of production, circulation, and reception across Perugia, Assisi, and the surrounding contado. His profile helps illuminate the mechanisms by which Trecento Umbrian painting evolved through workshop exchange, institutional demand, and layered visual memory.
-
-The most defensible final position is therefore a provisional one: Marino di Elemosina should be retained as a historically useful artistic identity, while his chronology, workshop boundaries, and iconographic attributions remain open to revision. Future archival discoveries, technical imaging, and comparative study may refine or alter current conclusions. Until then, the present synthesis offers a transparent framework that does justice both to the limits of the evidence and to the real artistic quality and historical importance of the work.
+Placed side by side in the same museum, the two panels show how the Sienese Madonna of the early fourteenth century was received in Perugia: adopted in its iconography, and reinterpreted in a stronger, more direct idiom.
