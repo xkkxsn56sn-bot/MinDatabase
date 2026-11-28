@@ -1,253 +1,540 @@
 ---
 layout: entry
 title: "Ugolino di Tedice"
-subtitle: "Pisan painter between Giunta Pisano and the Master of San Martino"
-dates: "active 1251–1277; deceased before 1286"
+subtitle: "Pisan painter of the third quarter of the thirteenth century, follower of Giunta Pisano, known from two documents and from a small signed cross in the Hermitage"
+dates: "Documented 1273 and 1277; dead before the signature of his son Ranieri"
+century: "XIII"
 
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Full name
-        value: Ugolino di Tedice
-      - label: Alternative forms
-        value: Ugolinus (in Latin signatures and documents)
-      - label: Occupation
-        value: Painter (pictor)
-      - label: Social status
-        value: Member of a notable Pisan family, active in civic life
-      - label: Origin
-        value: Pisa (documented resident and operative) 
-      - label: Family network
-        value: Brother of the painter Enrico di Tedice; father of the painter Ranieri di Ugolino
+      - label: "Name"
+        value: "Ugolino di Tedice (Ugolinus quondam Tedici)"
+      - label: "Signed work"
+        value: "Painted cross, signed VGOL[I]NVS on the panel below the feet of Christ - Saint Petersburg, State Hermitage Museum, ГЭ-4167"
+      - label: "Documents"
+        value: "Pisa, 15 March 1273 (Ugolino pictore q. Tedicis, present at a payment) and 26 July 1277 (receives land in lease from Archbishop Federico Visconti)"
+      - label: "Family"
+        value: "Probably the younger brother of Enrico di Tedice; father of the painter Ranieri di Ugolino"
+      - label: "Region"
+        value: "Pisa"
 
-  - title: Chronology and documents
-    pairs:
-      - label: First documentary mention
-        value: Mid‑Duecento (tax and notarial records in Pisa) 
-      - label: Documented activity
-        value: Recorded in 1273 and 1277 among Pisan painters
-      - label: Traditional activity span
-        value: ca. 1251–1277, inferred from stylistic development and archival traces
-      - label: Last record
-        value: Absent from family documentation by 1286, implying his death before that date 
-      - label: Place of activity
-        value: Mainly Pisa and its territory, within the sphere of Pisan ecclesiastical patrons
-
-  - title: Family and workshop context
-    pairs:
-      - label: Pictorial lineage
-        value: Part of a multi‑generational dynasty of Pisan painters (Tedice–Ugolino–Ranieri) 
-      - label: Workshop structure
-        value: Likely shared shop practices and models with Enrico di Tedice and later with Ranieri 
-      - label: Local clientele
-        value: Religious institutions and confraternities in Pisa, with commissions centered on processional crucifixes
-
-  - title: Signed and attributed works
-    pairs:
-      - label: Only signed work
-        value: Large painted Crucifix, Hermitage, Saint Petersburg, signed “Ugolinus” on the titulus
-      - label: Dating of signed Crucifix
-        value: Commonly placed between 1265 and 1275 on stylistic grounds 
-      - label: Identification with a master
-        value: Frequently identified with the so‑called Master of San Martino 
-      - label: Core attributed nucleus
-        value: Group of works linked to the San Martino Crucifix in Pisa and related panels 
-      - label: Geographic distribution
-        value: Surviving paintings mainly in Pisa and Tuscan collections, with the Hermitage Crucifix as the main exception 
-      - label: Medium and technique
-        value: Tempera on panel with gilded and punched backgrounds, according to contemporary Pisan practice
-
-  - title: Style and artistic profile
-    pairs:
-      - label: Primary model
-        value: Deeply indebted to Giunta Pisano’s monumental crucifixes and pathos‑charged Christus patiens type
-      - label: Formal character
-        value: Elongated, somewhat rigid bodies combined with more energetic drawing and incisive contours
-      - label: Treatment of the body of Christ
-        value: Emphasis on weight, torsion, and sagging of the body, with marked attention to anatomical strain
-      - label: Facial types
-        value: Angular faces, sharp noses, and intense, deep‑set eyes reflecting an advanced neo‑Hellenic Byzantine taste
-      - label: Relationship to the Master of San Martino
-        value: Shares the Master’s more vigorous realism and dramatic emphasis, beyond Giunta’s comparatively hieratic models
-      - label: Ornament and color
-        value: Rich chrysography, dense use of gold ground, and saturated reds and blues typical of Pisan Duecento painting
-
-  - title: Artistic context
-    pairs:
-      - label: Local school
-        value: Leading figure within the Pisan school of the mid‑thirteenth century
-      - label: Byzantine connections
-        value: Reflects the reception of advanced neo‑Hellenic Byzantine models circulating in Pisa via maritime contacts
-      - label: Tuscan framework
-        value: Stands at a crossroads between Pisan Giuntesque tradition and broader Tuscan developments toward greater naturalism
-      - label: Relationship to contemporaries
-        value: Chronologically and stylistically positioned just before Cimabue’s Florentine and Pisan activity
-
-  - title: Reception and historiography
-    pairs:
-      - label: Role in narratives of early Italian painting
-        value: Recognized as an important predecessor of Cimabue in modern art‑historical literature
-      - label: Evaluation of quality
-        value: Often described as one of the most distinguished Pisan masters of the Duecento
-      - label: Scope of patronage
-        value: Despite high artistic level, his production seems largely confined to local Pisan patrons
-      - label: Scholarly debates
-        value: Ongoing discussion concerns his precise identification with the Master of San Martino and the delimitation of his oeuvre
-
-  - title: Legacy
-    pairs:
-      - label: Influence on Ranieri di Ugolino
-        value: His workshop models and iconographic schemes were transmitted to his son Ranieri and to later Pisan painters
-      - label: Place in modern collections
-        value: The Hermitage Crucifix gives his work an international visibility that contrasts with his originally local activity
-
-  - title: Thematic keywords
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Christus patiens crucifix iconography"
-      - "Pisan school of painting, mid‑thirteenth century"
-      - "Giuntesque tradition and its transformation"
-      - "Neo‑Hellenic Byzantine reception in Tuscany"
-      - "Multi‑generational Pisan workshop dynasty"
-      - "Connoisseurship and the Master of San Martino problem"
-      - "Tempera on panel, Duecento technique"
-      - "Christological affect and Passion devotion"
-      - "Precursor of Cimabue"
+      - "The Hermitage cross is the only work that carries his name"
+      - "The two documents record him as a painter but name no work"
+      - "His father Tedice is known only from the patronymic; the 'Maestro Tedice' of Sirén is a modern construction"
+      - "His identification with the Maestro di San Martino, proposed by Luciano Bellosi, remains a hypothesis"
 
-  - title: Related entries
-    links:
-      - title: "Enrico di Tedice"
-        url: "/Content/Artists/XIII-c/Enrico-di-Tedice.html"
-      - title: "Ranieri di Ugolino"
-        url: "/Content/Artists/XIII-c/Ranieri-di-Ugolino.html"
-      - title: "Giunta Pisano"
-        url: "/Content/Artists/XIII-c/Giunta-Pisano.html"
-      - title: "Master of San Martino"
-        url: "/Content/Artists/XIII-c/Maestro-di-San-Martino.html"
-      - title: "Third Master of Anagni"
-        url: "/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1254"
+        value: "Enrico di Tedice, probably his elder brother, witness to an act in Pisa"
+      - label: "c. 1260–1270"
+        value: "Painted cross now in the Hermitage (1260–1265 for Lasareff; c. 1270 for the museum)"
+      - label: "15 March 1273"
+        value: "Present at a payment in the archbishop's palace in Pisa"
+      - label: "26 July 1277"
+        value: "Receives a piece of land in lease from Archbishop Federico Visconti"
+      - label: "1280s"
+        value: "His son Ranieri signs a cross as Rainerius quondam Ugolini, after his father's death"
+      - label: "1926"
+        value: "The signed cross enters the Hermitage from the Stroganov collection"
+      - label: "1955"
+        value: "Viktor Lasareff publishes the signed cross in Paragone"
 
-thematic_keywords:
-  - "Christus patiens"
-  - "Pisan Duecento painting"
-  - "Giuntesque tradition"
-  - "Byzantine neo‑Hellenic reception"
-  - "Processional and devotional crucifixes"
-  - "Master of San Martino attribution"
-  - "Workshop dynasty"
-  - "Precursor of Cimabue"
+  - title: "KEY WORKS"
+    list:
+      - "Painted cross with the Virgin and Saint John, tempera on poplar panel, 90 × 82 cm (Lasareff; 90 × 62 cm in the museum's record) - Saint Petersburg, State Hermitage Museum, ГЭ-4167 (signed)"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Works of the Maestro di San Martino - Pisa, Museo Nazionale di San Matteo: given to Ugolino by Bellosi; kept apart from the Tedice family by Lasareff"
+      - "Madonna and Child with two angels - Pisa, San Biagio in Cisanello: given to Ranieri by Cuppini, labelled as Ugolino (attributed) in recent photography; judged unrecognisable through repainting by Lasareff"
+      - "Painted cross of San Pierino, Pisa: given to Ugolino by Bacci; rejected by Lasareff"
+      - "Works of the Master of the Castellare Crucifix: identified with Ugolino by Garrison; rejected by Lasareff"
+      - "The panel of Saint Francis in San Francesco and cross no. 20 of the Pisan museum: given to Ugolino by Sirén; rejected by Lasareff"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Trained in the school of Giunta Pisano rather than in the workshop of his brother Enrico (Lasareff)"
+      - "The Christus patiens of Giunta: a curved body, the head fallen on the shoulder, closed eyes"
+      - "A dark, dramatic colouring of black-green, olive and red on an original silver ground"
+      - "Mourners at half length on the terminals: the Virgin drying her tears, Saint John resting his head on his hand"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Pisa, in the circle of the archbishop's palace near San Pietro in Vinculis (San Pierino)"
+      - "The small size of the Hermitage cross suggests a family chapel or a private house (Lasareff)"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "His son Ranieri di Ugolino continued the family's activity as a painter of crosses"
+      - "Lasareff proposed that his workshop was the channel through which Giunta's type of cross reached Emilia"
+      - "His name has been attached to many works by Bacci, Sirén, Garrison and later scholars; the signed cross is the only secure point"
+
+scholars:
+  - title: "Bacci, Péleo"
+    url: "/scholars.html#bacci-peleo"
+  - title: "Bellosi, Luciano"
+    url: "/scholars.html#bellosi-luciano"
+  - title: "Cuppini, Luciano"
+    url: "/scholars.html#cuppini-luciano"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
+  - title: "Lazarev, Viktor Nikitich"
+    url: "/scholars.html#lazarev-viktor-nikitich"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Offner, Richard"
+    url: "/scholars.html#offner-richard"
+  - title: "Sirén, Osvald"
+    url: "/scholars.html#siren-osvald"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
 ---
 
-## Origin 
+## A Name on a Cartellino
 
-*Ugolino di Tedice* was an Italian painter active in Pisa in the middle decades of the thirteenth century. Medieval sources do not preserve a secure birth year for him, but modern reference tradition places his origins in Pisa. He belonged to a family workshop whose historical importance has been compared with that of the Berlinghieri. Within this kin-based professional milieu, he is recorded as the younger brother of Enrico di Tedice. He was also the father of Ranieri di Ugolino, who continued the craft into the next generation. In documentary terms, Ugolino is explicitly attested as a painter in Pisa in two records dated 1273 and 1277. Older synthetic biographies extend his period of activity more broadly, from 1251 to 1277, to accommodate stylistic chronology. He was certainly dead by 1286, which provides the firmest terminus for the end of his life. The cause of his death is not reported in surviving notices and cannot be reconstructed from current evidence.
+*Ugolino di Tedice* is known from a single signed work. At the foot of a small painted cross in the State Hermitage Museum in Saint Petersburg, on a cartellino cut in half when the base of the cross was sawn off, a few letters can still be read: VGOL·NVS. The name, completed as Ugolinus, is that of a Pisan painter recorded in documents of the 1270s.
 
-The familial frame within which Ugolino worked is best grasped through the better-documented figure of *Enrico di Tedice*, whose biography is explicitly linked to his brother’s in modern scholarship. Treccani notes that Enrico’s personal life dates are unknown, yet places him in activity around the mid-thirteenth century. Enrico appears as a witness in an archiepiscopal act of 1254, a detail that situates the family within Pisa’s institutional networks. The same entry attributes to Enrico a painted cross in Pisa, in the church of San Martino, originally bearing his signature. This anchored commission clarifies the kind of ecclesiastical setting in which the Tedice workshop could function, even when individual contracts are lost. The documentary bridge to Ugolino is explicit, since Treccani states that Ugolino was, with every likelihood, Enrico’s brother. In that same discussion, Ugolino is recognized as the author of a painted cross in Saint Petersburg, signed “Ugolinus.” The family thus emerges not as a vague genealogical claim but as a historically legible cluster of painters connected by both textual and stylistic evidence. Such connections remain crucial because, for Ugolino himself, secure archival anchors are otherwise exceptionally sparse.
+The cross came to the Hermitage in 1926 from the collection of the Counts Stroganov in Saint Petersburg. It remained unpublished for almost thirty years. [Viktor Lasareff](/scholars.html#lazarev-viktor-nikitich) mentioned it in 1936, in an article on the Pisan school in *The Burlington Magazine*, and published it in full in *Paragone* in 1955, under the title "Un crocifisso firmato di Ugolino di Tedice".
 
-The third identifiable member of this lineage, *Ranieri di Ugolino*, clarifies how familial transmission operated after Ugolino’s death. Treccani explicitly identifies Ranieri as Ugolino’s son and Enrico’s nephew. It further describes him as the last member of the family for whom there is surviving notice as a painter. Ranieri is credited with a painted cross now in Pisa’s Museo Nazionale di San Matteo and dated around 1290.
+The last letter of the name, Lasareff noted, is almost illegible, because there was too little space left on the cartellino, and the I has disappeared with the loss of the paint down to the ground. He suggested that the signature continued on the lost base of the cross, and proposed to restore it as *Ugolinus quondam Tedici me pinxit*, "Ugolino, son of the late Tedice, painted me".
 
-The same passage interprets Ranieri’s style as retaining Giunta-derived forms learned plausibly in his father’s workshop. It also observes that, in this later work, a reflection of Cimabue’s lesson is already visible. The implication is that the Tedice household did not merely repeat a static idiom but absorbed new visual languages as they became culturally persuasive. Through Ranieri, Ugolino’s position becomes that of an intermediate generational pivot between Giunta’s Pisan innovations and the broader prestige of late thirteenth-century Tuscan painting. Even so, the extant sources do not yield personal details—marriage alliances, property holdings, or guild structures—that would allow a full social history of the family. What survives is principally the professional genealogy of painters, not the complete domestic biography.
+The restoration is a hypothesis, but it follows the formula of Pisan signatures of the period. The cross of Enrico di Tedice in San Martino was signed *Enricus quondam Tedici me pinxit*, and the cross of Ranieri di Ugolino in the Museo Nazionale di San Matteo carries the words *Rainerius quondam Ugolini Pisanus me pinxit*.
 
-Italian reference summaries stress that Ugolino belonged to a “celebrated” family of painters, a characterization that signals both local renown and subsequent historiographic interest. The same account notes his fraternal relationship to Enrico and identifies Ranieri as his son, giving the family line an unusually clear outline for such an early period. English-language syntheses repeat the comparison with the Berlinghieri, underlining that the Tedice were understood as a workshop phenomenon rather than an isolated artistic personality. 
+Before the publication of the Hermitage cross, the name of Ugolino had been attached to a series of works in Pisa on the basis of the documents alone. Lasareff, following [Pietro Toesca](/scholars.html#toesca-pietro) and [Roberto Longhi](/scholars.html#longhi-roberto), argued that only the signed cross could form the basis of any reconstruction of the painter's work.
 
-This emphasis is methodologically significant because it warns against reading Ugolino’s œuvre through a modern lens of solitary authorship. Instead, the evidentiary situation suggests a workshop culture in which signatures are rare, styles circulate rapidly, and attribution often rests on connoisseurship rather than contracts. The scarcity of signed works makes the single autograph cross especially weighty because it functions as the fixed point around which related paintings are grouped. At the same time, the limited number of documents—two explicit mentions in the 1270s—implies that much of the family’s production circulated in ecclesiastical spaces whose archives did not survive or were never systematically kept. Consequently, reconstructions of Ugolino’s career tend to move from family relations to stylistic networks rather than from a continuous chronological narrative. This is a typical predicament for Pisan panel painting of the Duecento, where preservation patterns often privilege objects over paperwork.
+The cross is small, about 90 centimetres high. Lasareff gave its dimensions as 0.90 by 0.82 metres, which correspond to the proportions of the whole cross; the museum's record gives 90 by 62 centimetres. Its size suggests that it was made for a family chapel or a private house rather than for the screen or the apse of a church.
 
-Modern art history further complicates the family story by associating Ugolino with an anonymous personality, the so-called Master of San Martino. The Web Gallery of Art states that Ugolino is identified as this Master and is recognized as an important predecessor of Cimabue. The Italian discussion of the *Master of San Martino* explains that Roberto Longhi reconstructed a corpus around the Madonna of San Martino in Pisa’s Museo Nazionale di San Matteo. Longhi also hypothesized that the Master might be identifiable with the *Terzo Maestro di Anagni* (Third Master of Anagni), a conjecture that extends the interpretive horizon beyond Pisa. Later, Luciano Bellosi proposed the identification of the Master with Ugolino di Tedice, grounding the claim in close physiognomic comparison between figures. Specifically, the argument compares the sleeping Joachim in a scene within the Madonna of San Martino to the suffering Christ on the Hermitage cross, noting shared facial structure and a distinctive mark on the cheek. Such reasoning shows how, in the absence of abundant documents, family biography, object biography, and connoisseurship become interdependent modes of historical knowledge. Yet it also means that any life of Ugolino must be written with explicit awareness of evidentiary tiers, distinguishing what is signed, what is documented, and what is plausibly attributed. The resulting portrait is therefore rigorous only when it remains transparent about degrees of certainty.
+After its arrival at the Hermitage the cross was restored. The repainting was removed, the losses were left visible according to the practice of Soviet restoration, and the cross was shown in its damaged but authentic state, with most of its original silver ground and the gold of the halo lost.
 
-## Patronage
+The cross, the documents and the signatures of his brother and son form the evidence for Ugolino. They show a member of a family of painters active in Pisa for at least two generations, working in the manner of Giunta Pisano in the third quarter of the thirteenth century.
 
-The patronage of Ugolino di Tedice can be approached securely only from the narrow base of documentary attestations and from the institutional nature of the works associated with him. Treccani records him as a painter in Pisa in 1273 and again in 1277, implying professional recognition within the city’s legal culture. The Getty ULAN similarly classifies him as an Italian painter “active 1273–1277,” which aligns with the archival horizon. Beyond those dates, the names of individual commissioners are not preserved, and modern scholarship therefore reconstructs his patrons largely as corporate ecclesiastical bodies rather than as identifiable private donors. 
+## The Tedice Family
 
-In Pisa of the Duecento, painted crosses and Marian panels were typically embedded in liturgical and devotional settings, which makes churches and their clerical administrations the most plausible commissioning agents even when no contract survives. The available evidence, however, demands precision: one can describe contexts, but one must not invent a patron where the sources are silent. What can be said with confidence is that Ugolino’s securely known production belongs to the visual economy of sacred interiors, designed for ritual visibility and devotional address. The institutional patron, in such cases, is frequently less an individual than a community—chapter, clergy, confraternity, or monastic household—whose collective memory is not always recorded in surviving texts. This is one reason why his biography is written through objects, because the paintings outlast the administrative traces of their making. Patronage analysis here, therefore, becomes an inquiry into function and placement, disciplined by the thinness of named documentation.
+The family is known through three painters and a patronymic. Enrico di Tedice appears as a witness in a Pisan document of 12 October 1254 and signed the cross of San Martino; Ugolino di Tedice is recorded in 1273 and 1277; Ranieri di Ugolino signed a cross now in the Museo Nazionale di San Matteo.
 
-Ugolino’s only signed work is a painted cross, and this single object necessarily dominates any discussion of his commissions. The Web Gallery of Art specifies that the only signed work is a Crucifix now in the Hermitage in Saint Petersburg. Treccani likewise recognizes Ugolino as the author of a painted cross in the Hermitage, explicitly noting the presence of the signature “Ugolinus.” The Fondazione Zeri catalogue dates the work broadly to the thirteenth century and more narrowly to circa 1250–1260. 
+Ugolino's two documents were both drawn up in the archbishop's palace near the church of San Pietro in Vinculis, called San Pierino. In the first, of 15 March 1273, "Ugolino pictore q. Tedicis", the painter Ugolino son of the late Tedice, is present at a payment. In the second, of 26 July 1277, he receives a piece of land in lease from Archbishop Federico Visconti.
 
-The same catalogue records it as a panel (“tavola”) with measurements of 90 by 82 centimeters, confirming the work’s material and scale. Because the cross is signed, it anchors the artist’s name to a specific pictorial language and allows patronage discussion to begin from a stable attribution rather than from stylistic probability. Yet, despite this relative security, the provenance is not given as a known ecclesiastical origin in the corpus summary for the Master of San Martino, where the cross is described as having unknown provenance. That absence cautions against attaching the commission to a particular Pisan church without further evidence. The patron, in strict terms, remains anonymous, even if the object type strongly suggests a liturgical environment. Patronage here must therefore be formulated as a structured uncertainty: a sacred commission with an unknown commissioner, later absorbed into the modern museum system.
+The documents were published by [Péleo Bacci](/scholars.html#bacci-peleo) in 1918 and 1924–1925. They show that Ugolino's father Tedice was dead by 1273, and they place the painter in the circle of the archbishop, the most important ecclesiastical patron of the city.
 
-The iconography of the Hermitage cross clarifies what kind of devotional message its patron, whoever that was, wished to present. The Zeri title identifies the components succinctly as the Crucified Christ accompanied by the Virgin Mary and Saint John the Evangelist. Wikimedia Commons’ description specifies that this Pisan cross depicts the grieving Mary and Saint John in square compartments at the ends of the cross arms. Such a program focuses the viewer’s attention on the emotional polarity between the suffering body of Christ and the human responses of the mourning witnesses. In commissioning terms, the choice of Mary and John as terminal figures is consistent with a didactic aim: the beholder is invited to read the Passion not only as an event but as an affective model of compassion. 
+Enrico appears twenty years earlier than Ugolino, and both are named as sons of Tedice. Lasareff concluded that Enrico was probably the elder brother. The two shared a father's name and a trade, but, as their crosses show, not the same artistic formation.
 
-Treccani’s stylistic note, that Ugolino’s cross derives from Giunta’s exemplars but distinguishes itself by a greater realistic vigor, suggests a patron receptive to intensified pathos. The cross thus belongs to a moment when Pisan painting experimented with more forceful corporeality while remaining within a recognizably Byzantine-inflected sacred idiom. This tension between tradition and heightened realism may reflect devotional expectations within ecclesiastical spaces that sought stronger emotional engagement from congregations. Nevertheless, since no dedicatory inscription or archival payment survives, one cannot name a specific church, order, or donor as commissioner, only the likely devotional function. The object’s present location in Saint Petersburg further underscores how patronage histories can be severed by later collecting and displacement, leaving iconography as the primary witness to original intent.
+Ranieri di Ugolino is known from his signed cross, which came from the infirmary of the hospital of Santa Chiara in Pisa and entered the city's museum in 1894. The word *quondam* in his signature shows that his father was dead when he painted it, in the 1280s according to Lasareff.
 
-A second nucleus for patronage discussion lies in the group of works assembled around the Master of San Martino, especially the *Madonna of San Martino*. The Italian account states that Longhi reconstructed the Master’s corpus beginning from this Madonna, now in the Museo Nazionale di San Matteo in Pisa and formerly in the church of San Martino. That provenance, unlike the Hermitage cross, connects the panel to a specific ecclesiastical site, which is itself a meaningful indicator of patronage. While the surviving summary does not preserve a named donor, a work destined for a particular church typically implies commissioning by the institution, by a cleric attached to it, or by a lay benefactor acting through the church’s structures. 
+The father, Tedice, is known only from the patronymic of his sons. Osvald Sirén, in 1922, nevertheless attempted to reconstruct the work of a "Maestro Tedice" active in the early thirteenth century, assembling around the name a group of Pisan paintings. Lasareff dismissed the construction as a "mythical" figure, unrecorded in any document.
 
-The same page reports that Bellosi’s identification of the Master with Ugolino rests partly on a comparison involving a narrative panel of the Dream of Joachim within the Madonna of San Martino. This detail indicates that the Marian panel was not merely an iconic image but included narrative elaboration, which tends to correspond to more complex devotional programming and, potentially, to a more articulated patronal agenda. In patronage terms, narrative enrichment can suggest a community invested in teaching salvation history through images, especially in a period when painted panels complemented preaching and liturgy. Even here, however, the evidentiary line remains cautious: the place is known, the commissioner is not, and the interpretive task is to relate function to institutional setting without over-personalizing agency.  The Madonna’s later transfer to the museum indicates the modern re-contextualization of ecclesiastical commissions into civic collections, which reshapes how patronage is perceived by subsequent audiences. The church-to-museum trajectory also reinforces the centrality of Pisa as the geographic frame for the Master’s activity, and by extension for Ugolino if the identification is accepted.
+The Tedice family is one of several families of painters in Duecento Pisa and Lucca, like the Berlinghieri of Lucca, in which the trade passed from father to son and from brother to brother. The signatures of three of its members are a rare survival for the period.
 
-Other works associated with the Master of San Martino further delineate the likely patronal spectrum as predominantly local and ecclesiastical. The same overview lists a *Saint Anne enthroned with the Virgin Mary as a child and two angels*, with unknown provenance, now in the Museo Nazionale di San Matteo in Pisa. It also lists small panels of the Madonna and Child and of Christ Blessing, likewise of unknown provenance, now in the same museum. These works, even when stripped of their original placements, suggest patronage geared to intimate devotion as well as to public worship, because small panels often served side altars, private chapels, or portable devotional use. 
+Lasareff warned, however, against attaching to the few recorded names all the surviving Pisan paintings of the century. Many painters worked in Pisa whose names have not come down to us, and the documents that survive are a small and accidental selection.
 
-The list includes a *Madonna and Child* still located in the church of San Biagio in Cisanello in Pisa, which provides a rare instance of a work remaining in a sacred setting rather than being absorbed into a museum. In that case, the patronal environment may be approached through the church’s own liturgical identity and local community, even if no personal donor is recorded. The recurrence of Marian imagery in these associated works points to the strength of Marian devotion in the city’s visual culture, a devotion readily supported by communal patrons and by the pastoral priorities of church institutions. Yet patronage must again be articulated as a network rather than as a named biography, because the sources offered here provide locations and subjects but not contracts. The practical consequence is that Ugolino’s patronage profile reads as consistent but not individuated: Pisan ecclesiastical contexts, likely varying between major churches and minor sites, without securely preserved personal commissioners. This pattern is itself historically meaningful because it indicates how artistic labor could be widely embedded in urban religious life while leaving minimal individualized archival residue.
+## A Follower of Giunta Pisano
 
-The final component of patronage, in this case, is historiographic and comparative because the Master of San Martino is explicitly contrasted with *Cimabue* in terms of prestige and geographic reach. The Italian summary states that the Master did not have the fortune enjoyed by Cimabue. It explains that both artists took *Giunta Pisano* as a principle of inspiration and sought to develop his pictorial language, albeit with different approaches and results. Crucially for patronage, it adds that only Cimabue received commissions outside the Pisan territory and, in particular, commissions of high prestige. This comparative claim implies that Ugolino, if he is indeed the Master, was primarily sustained by local demand rather than by supra-regional patronal competition. 
+The Hermitage cross shows the dead Christ, the Christus patiens introduced into Italian painting by Giunta Pisano. The body curves to the left, the head falls on the right shoulder, the eyes are closed; at the ends of the arms the Virgin, at half length, dries her tears with a cloth, and Saint John rests his head on his hand and holds a book.
 
-The same discussion attributes this difference partly to the Master’s inability to depart from Byzantine canons, suggesting that patrons with broader ambitions preferred more visibly innovative idioms. Patronage, therefore, appears as an engine that both enables and limits stylistic change: local ecclesiastical communities could support refined production, yet their expectations might also favor continuity and recognizability. In such a framework, Ugolino’s career becomes a case study in how a city’s religious institutions could sustain significant painters whose fame remained more provincial than pan-Italian.  The distribution of his associated works—clustered in Pisa and one crucial object now far away—accords with this interpretation of largely local commissioning structures. Patronage analysis for Ugolino must therefore be written as a disciplined interaction between known locations, object types, and comparative prestige, rather than as a catalog of named patrons.
+Lasareff compared the cross with Giunta's mature works, the cross of San Ranierino in Pisa and that of San Domenico in Bologna. He found in all three the same curve of the body, the same fall of the head, the same weeping Virgin pressing a cloth to her cheek and the same Saint John holding his cheek and his Gospel. In this cross, he concluded, Ugolino appears as the direct pupil of Giunta.
 
-## Painting style
+He also saw a difference. Giunta's art, in his view, had a more virtuoso but colder Byzantine manner; Ugolino rendered the suffering of Christ with more warmth and directness. The face of Christ, the thin, helpless arms and the frail body of the Hermitage cross express a suffering more human than Giunta's, and the Virgin and John share the same intimacy.
 
-Ugolino’s style is consistently described as closely aligned with the innovations introduced in Pisa by Giunta Pisano. The Web Gallery of Art characterizes the signed Crucifix as painted closely in Giunta’s manner. Treccani likewise situates the Hermitage cross as stylistically derived from Giunta’s examples. At the same time, Treccani differentiates Ugolino from his model by emphasizing a greater realistic vigor. This is a significant nuance because it implies not a passive imitation but an intensification of corporeal presence within an inherited iconographic framework. The Italian profile of the Master of San Martino, again pointing to Giunta’s primacy, describes Giunta’s pictorialism as built from extremely fine filaments laid with the brush tip to generate flesh chiaroscuro. It then notes that this filamentary method is transformed by the Master into so-called “strigilature luminose,” extremely fine luminous stripes that embellish garments and landscapes and that, on flesh, become tiny golden splinters.   Even if one keeps the identification with Ugolino as a hypothesis, the stylistic vocabulary defined here usefully maps the technical-poetic register in which his name is discussed. Ugolino’s artistic personality, in modern writing, therefore emerges as a mediator: a painter who receives Giunta’s pictorial energy and redirects it toward a distinctive surface brilliance.
+The colouring is unusual. The cross on which Christ hangs is dark green, almost black, with a white border marked with a stepped ornament; the body is modelled in white over a green underpaint, now visible where the upper layers are lost; the loincloth is dark, with bluish-white folds and red stripes. The original silver ground, of which only traces remain, would have set these dark tones in a field of cool light.
 
-The material character of his production confirms his position within the tradition of Tuscan panel painting. The Zeri record describes the signed work as a panel (“tavola”), emphasizing its constructed support rather than fresco technique. The same entry provides measurements of 90 by 82 centimeters, which implies a substantial object intended for visibility at some distance. Its dating, circa 1250–1260, places it in the formative period of Pisan experiments with more affective crucifix imagery. Treccani’s note that the cross bears the signature “Ugolinus” also suggests a self-consciousness about authorship unusual enough to be remarked upon. The Web Gallery of Art confirms that this Crucifix is the only signed work attributed to him. Another Web Gallery page for the artist lists a “Crucifixion” at the Hermitage and specifies tempera on panel, reinforcing the technique typical for such objects. The combination of signature, medium, and museum location has made this object the stylistic touchstone for attributions, since it is the single secure specimen against which the Master of San Martino corpus is tested. In stylistic terms, the very choice of the painted cross format places Ugolino within a Pisan tradition where the cross was both an image and a liturgical sign, inviting a fusion of iconic fixity with heightened bodily expressiveness. His manner must therefore be read not only as “style” in the abstract but as a set of pictorial decisions shaped by the devotional technology of the panel-cross.
+The Hermitage's own description emphasises the same qualities: the inaccurate proportions of the tortured body, the suffering face, the wound from which blood flows in narrow trickles, and the combination of black, olive green and red tones that gives the work its tense, tragic mood.
 
-The Master of San Martino profile explicitly frames this painter’s language as an adherence to the most advanced Byzantine art of the epoch, described as a neo-Hellenic current with strong classical recalls. This formulation matters because it rejects a simplistic opposition between “Byzantine” rigidity and “Western” naturalism and instead emphasizes the sophistication of the Byzantine sources being absorbed.   In this account, classicizing impulses are not external additions but internal to the Byzantine stream that Pisa could access through cultural exchange. The same profile presents the “strigilature luminose” as a signature effect, implying an aesthetic of surface animation achieved through minute luminous articulation. Such techniques produce a vibratory shimmer in drapery and terrain, while on flesh it results in tiny golden flickers that intensify the sense of living presence. This is not merely decorative: it creates a devotional optics in which sanctity is registered through light-like modulation. If Ugolino is indeed the Master, then his stylistic identity would lie in this controlled transposition of Giunta’s filamentary modeling into a more jewel-like linear radiance. The approach differs from Giunta’s while remaining “sublime” in pictorialism, as the Italian text explicitly argues. Such a claim positions Ugolino within a micro-history of technique, where innovation is measured less by radical iconographic rupture than by refinements in how paint simulates the sacred body’s luminosity. Style, here, is a theology of visibility executed through brushwork.
+Lasareff dated the cross between 1260 and 1265, before the documents of the 1270s. He placed it alongside the cross of Rainaldo di Ranuccio, dated 1265, in the Pinacoteca of Bologna, and before the cross of the Master of Saint Francis dated 1272 in Perugia. The museum dates it to about 1270.
 
-The signed cross, however, remains the firmest basis for stylistic description because its authorship is not contingent upon connoisseurship. Treccani states that the Hermitage cross, though derived from Giunta, is distinguished by a stronger realistic vigor. This phrase can be unpacked as a heightened insistence on corporeal weight and suffering, an insistence that aligns with mid-thirteenth-century developments toward more affective Passion imagery. The Web Gallery of Art likewise presents Ugolino as an artist who brought forward Giunta’s innovations with “sensibility and originality,” which implies qualitative transformation rather than mechanical dependence. When such judgments are anchored to a signed work, they function as interpretive descriptions of observable pictorial character rather than as speculative rhetoric. In this light, “realistic vigor” does not necessarily mean anatomical accuracy in a modern sense, but rather an intensified immediacy that makes the sacred figure feel present to the beholder. The iconographic inclusion of Mary and John, explicitly part of the object’s description, reinforces this immediacy by placing human grief as a frame for divine suffering. Stylistic reading must therefore hold together three layers: inherited Byzantine conventions, Giuntesque innovations, and Ugolino’s own sharpening of affective force. The result is a painting language that can appear conservative in iconographic grammar yet forceful in emotional address. Such a combination helps explain why the Master of San Martino could be judged among the best masters of the Duecento while still being described as remaining within Byzantine canons.
+Lasareff also concluded that Ugolino did not come from the workshop of his brother Enrico. Enrico's cross in San Martino belongs to another current, more popular and freer, with roots in the art of the Christian East; the only point of contact between the two brothers' crosses is the identical stepped ornament of the borders.
 
-Connoisseurial arguments for identifying Ugolino with the Master of San Martino also supply stylistic markers of unusual specificity. The Bellosi proposal, as summarized in Italian, relies on the similarity between the face of the sleeping Joachim in a scene of the Dream of Joachim and the suffering Christ on the Hermitage cross. It notes that the two faces share a similar physiognomy and a distinctive “claw-like” mark on the cheek descending from the eye. This kind of micro-morphological observation implies a workshop habit of facial construction, a repeated formula that can persist across different subjects and formats. The same text links the luminous stripes of the grieving John’s garment on the cross to the “strigilature luminose” found in the Pisan Marian panel. Here, style is conceived not as a general “look” but as a repertoire of small procedures—how highlights are scratched, how cheeks are notched, how cloth is made to glint. Such procedures, if consistently observable, provide the strongest bridge between signed and attributed works. At the same time, these arguments underscore how fragile attribution can be: the evidence is visual, comparative, and interpretive, and it therefore remains open to revision. Nevertheless, the very sophistication of these stylistic diagnostics indicates that Ugolino’s painting, whether as named master or anonymous persona, was sufficiently distinctive to invite precise formal analysis. In this sense, style becomes the substitute archive, preserving in pigment what parchment no longer provides.
+Ugolino therefore stands, in Lasareff's reading, between the two main currents of Pisan painting of the mid-thirteenth century: faithful to Giunta's type and to his Byzantine sources, but keeping an immediacy of expression that brings him close to the painters of the other camp.
 
-Longhi’s reconstruction of the Master’s corpus, beginning from the Madonna of San Martino, implies that Ugolino’s style, at least in the attributed works, was capable of handling not only iconic presentation but also narrative articulation. The mention of the Dream of Joachim scene within that Madonna further indicates a capacity for storytelling within a Marian context. Narrative scenes in such panels demand compositional clarity, figure differentiation, and the ability to convey meaning through gesture and facial expression, even when executed within a relatively conservative pictorial grammar. Although the Italian summary does not describe the full sequence of scenes, it establishes that the Madonna is complex enough to support connoisseurial comparison at the level of individual heads and garments. The same corpus list includes small devotional panels—Christ Blessing, Madonna and Child—which suggest a stylistic adaptability across scale. In stylistic terms, moving between a large Marian panel and intimate icons requires control over both broad design and miniature detail. The emphasis on fine luminous striations suggests that this painter’s technique was particularly effective at smaller scales, where minute brushwork can register as precious refinement. Yet the signed cross demonstrates that he could also sustain such effects on a larger, more public object. Style, for Ugolino, therefore appears as a continuum: the same micro-techniques of light and line operate across different devotional technologies, producing cohesion across the attributed body of work. This cohesion is precisely what has encouraged historians to entertain the identification between the named Ugolino and the otherwise anonymous Master.
+## Attributions Old and New
 
-A final stylistic dimension is the question of innovation and historical role. The Web Gallery of Art explicitly calls Ugolino an artist who advanced Giunta’s innovations with originality. It also states that he is recognized as an important predecessor of Cimabue. The Italian profile of the Master of San Martino, however, argues that this painter did not succeed in departing from Byzantine canons and that the results were consequently less far-reaching than Cimabue’s. This apparent tension is instructive: it suggests that Ugolino’s “innovation” lay within a bounded field, refining pictorialism rather than overturning the underlying sacred conventions. In other words, he may be historically pivotal not because he broke with the Byzantine model, but because he pushed it to a heightened expressive and luminous intensity. Such a role can indeed make an artist a “predecessor” to later developments since it prepares viewers for stronger affect and more corporeal immediacy. At the same time, the comparative narrative in the Italian text reminds us that stylistic excellence does not automatically yield institutional prestige or broad geographic diffusion. Ugolino’s style, therefore, is best understood as locally authoritative: a Pisan elaboration of Giuntesque pictorialism that could achieve sublime surface effects yet remain structurally attached to Byzantine-derived norms. This is precisely the kind of stylistic position that can be central to a city’s artistic ecology while remaining marginal in later grand narratives centered on Florence and Assisi.
+Before 1955 the name of Ugolino had been attached to several works. Bacci, noting that the documents of 1273 and 1277 had been drawn up near San Pierino, concluded that the painted cross of that church must be by Ugolino. Sirén and others accepted the suggestion, and one author even described the San Pierino cross as signed by him.
 
-## Artistic influences
+Lasareff rejected the inference. That two legal documents were drawn up in the archbishop's palace beside San Pierino, he wrote, does not mean that the cross in that church was painted by the man named in them as a witness and a tenant. The San Pierino cross was given later, by Burresi and Caleca, to [Michele di Baldovino](/Content/Artists/XIII-c/Michele-di-Baldovino.html).
 
-The primary artistic influence on Ugolino, stated repeatedly across modern reference writing, is Giunta Pisano. The Web Gallery of Art says that Ugolino’s only signed crucifix is painted closely in Giunta’s style. Treccani similarly describes the Hermitage cross as stylistically derived from Giunta’s models. A Treccani entry on Giunta further notes that the master’s influence on central Italian, and particularly Umbrian-Tuscan, painting was great, explicitly naming Ugolino di Tedice within that sphere. This is more than a general contextual claim because it places Ugolino within a mapped genealogy of influence as recognized by a major Italian reference institution. At the same time, Treccani’s remark that Ugolino differentiates himself by stronger realistic vigor suggests an influence that becomes a point of departure. Influence here should be read as a dynamic workshop and city-wide phenomenon, in which dominant pictorial solutions circulate and are sharpened by gifted practitioners. The Italian profile of the Master of San Martino, by analyzing Giunta’s filamentary pictorialism and its transformation into “strigilature luminose,” supplies the most concrete account of how such influence could operate at the level of technique. Ugolino’s relationship to Giunta, whether direct or mediated, is therefore best conceptualized as an apprenticeship in pictorial means rather than as mere borrowing of iconography.
+[Osvald Sirén](/scholars.html#siren-osvald) added to Ugolino the panel of Saint Francis in San Francesco at Pisa and the cross numbered 20 in the Pisan museum, and [Edward B. Garrison](/scholars.html#garrison-edward) identified him with the anonymous Master of the Castellare Crucifix, giving him the Madonna of the Bargello, the cross of Castellare and a Madonna in Santi Eufrasia e Barbara. Lasareff rejected all these attributions as having no connection with the signed cross.
 
-A second strand of influence is internal to the Tedice family itself, which contained different stylistic orientations. The Web Gallery of Art describes Enrico di Tedice, Ugolino’s elder brother, as a painter in Byzantine style. Treccani’s biography of Enrico further demonstrates that the family worked on painted crosses within Pisa’s churches, embedding their practice in a specific devotional object tradition. This is important for influence because it suggests that Ugolino’s earliest formation could have been shaped by a familial workshop already fluent in Byzantine-derived formulas. In such a setting, the later absorption of Giunta’s innovations would not replace an earlier language but would intensify and redirect it. The very fact that scholars have sometimes debated identities and attributions among Pisan masters indicates how closely related these workshop languages could be, making family influence difficult to separate from city influence. Yet, even within this closeness, reference writing distinguishes the brothers: Enrico is associated with one set of tendencies, Ugolino with a stronger Giuntesque impact. The family thus provides a structural environment for influence, where stylistic options were encountered as living practice rather than as distant exemplars. This internal matrix also helps explain how Ranieri, Ugolino’s son, could retain Giunta-derived forms “learned plausibly in his father’s workshop,” as Treccani explicitly states. Influence, in this lineage, is therefore simultaneously vertical (father to son) and lateral (brother to brother), mediated by the shared production of painted crosses.
+He was equally cautious about his own proposals. In his view no surviving Duecento painting could be attributed to Ugolino with full certainty, but a group of crosses showed an unmistakable likeness to the Hermitage cross: crosses at Faenza, in San Francesco and San Michele in Bosco at Bologna, at Smith College in Northampton, and the Virgin and Saint John in the National Gallery of Art in Washington.
 
-The Master of San Martino profile adds a crucial third influence: adherence to the most advanced Byzantine art of the time, described as neo-Hellenic and marked by strong classical echoes. This formulation implies that the painter’s Byzantine orientation was not archaic residue but engagement with a sophisticated current.   In Pisa, a maritime republic with wide connections, the presence of Byzantine objects, manuscripts, and icons would have provided a visual environment in which such advanced models could be encountered, although specific encounters cannot be documented for Ugolino individually. The summary’s insistence on classical recalls suggests that influence was transmitted through an aesthetic of idealized form and luminous surface rather than through narrative naturalism. The same text’s technical vocabulary—luminous striations in garments and landscapes, golden splinters in flesh—can be read as a painterly analogue to the preciousness associated with Byzantine luxury arts. In this sense, influence is not simply a matter of who taught whom, but of what kind of sacred beauty was considered authoritative. Ugolino’s art, positioned at the intersection of Giuntesque expressivity and neo-Hellenic refinement, would thus reflect a dual inheritance: intensified Passion affect and heightened surface brilliance. Such a duality helps account for why the Master’s work can be described as “sublime” in pictorialism while remaining within Byzantine canons. Influence here should therefore be modeled as layered reception, where different strands—family Byzantinism, Giunta’s innovation, and advanced Byzantine classicism—interweave rather than compete.
+These works are usually considered Bolognese, painted in the circle of Giunta between the 1250s and the 1270s. Lasareff suggested that their painters had trained in Pisa, and most probably in Ugolino's workshop, which would thus have been the centre from which Giunta's type of cross spread into Emilia.
 
-Longhi’s hypothesis that the Master of San Martino might be identifiable with the Third Master of Anagni introduces a possible influence from central Italian monumental painting traditions. The Italian summary attributes this conjecture directly to Longhi, emphasizing its status as an interpretive proposal rather than a settled fact. If taken seriously, the conjecture would imply stylistic affinities between Pisan panel painting and the pictorial culture of Latium, an area with significant connections to papal commissions and to Byzantine-inspired mural cycles. Yet, because the statement is framed as a hypothesis, it should be treated as an invitation to comparative analysis, not as biographical certainty. What matters in an influence discussion is the methodological point: scholars have perceived in this painter a level of quality and specificity that invites identification across regional corpora. Such cross-regional linking suggests that the painter’s language was not merely local craft but part of a wider Italian negotiation with Byzantine forms. Even so, without documents proving travel or direct participation in Anagni’s projects, one must restrict the claim to stylistic resonance. Influence, in this register, becomes a question of shared visual solutions rather than of direct transmission. The hypothesis also reinforces how connoisseurship can expand an artist’s “field of influence” beyond what archives allow, by using formal analysis to propose networks of artistic identity. For Ugolino’s biography, the value of this point lies less in confirming an Anagni connection and more in showing how his attributed style has been judged significant enough to warrant such ambitious comparisons.
+The proposal has not been generally adopted, but it shows the place Lasareff gave to Ugolino: not a provincial follower but a master whose workshop could have formed other painters. It also underlines how much the reconstruction of the painter depends on a single small work.
 
-Finally, Ugolino’s position within influence networks can be read forward, toward later developments in Tuscan painting. The Web Gallery of Art explicitly describes him as an important predecessor of Cimabue. That characterization implies that the Giuntesque innovations he absorbed and advanced became part of the visual preconditions for Cimabue’s more widely influential achievements. Treccani’s account of Ranieri di Ugolino further indicates that, by around 1290, the family workshop shows reflections of Cimabue’s lessons. This suggests a two-way historical relationship: Ugolino is positioned as earlier than Cimabue in one narrative, yet Cimabue’s style later feeds back into the Tedice lineage through the next generation. Influence, therefore, is not a simple arrow but a temporal braid, where innovations circulate, are transformed, and return in new guises. The Italian summary’s contrast between the Master of San Martino and Cimabue, emphasizing Cimabue’s broader commissions and school, also indicates why influence in the historiographic sense becomes unevenly distributed. Ugolino’s influence may have been strong within Pisa’s devotional painting ecology, yet it did not crystallize into a “school” recognized by later narratives in the same way. Nonetheless, the continued scholarly attention to the Master of San Martino corpus demonstrates that influence can persist as a matter of formal legacy even when biographical fame is limited. In sum, Ugolino’s influences are best understood as a complex interchange among Giunta, advanced Byzantine art, familial workshop tradition, and the later Cimabuesque horizon that his own lineage eventually absorbed.
+Later attributions have taken another direction. The most important is the proposal of [Luciano Bellosi](/scholars.html#bellosi-luciano) to identify Ugolino with the anonymous Maestro di San Martino, the author of the great Madonna from San Martino in the Museo Nazionale di San Matteo.
 
-## Travels
+The attributions illustrate the problem of the Pisan Duecento. A handful of names survives in signatures and documents, and a much larger number of paintings survives without names; the temptation to join the two has produced, in Lasareff's words, an "irresponsible game of attribution", from which the signed cross is the only secure escape.
 
-No secure record survives of Ugolino’s personal travels, and modern reference writing, therefore, frames him primarily as a painter active in Pisa. The Web Gallery of Art explicitly situates his activity in Pisa and dates it from 1251 to 1277. The Getty ULAN likewise characterizes him as active in the years 1273–1277, aligning with the narrow documentary frame. Treccani’s statement that he is attested in Pisa in two documents dated 1273 and 1277 further anchors him to the city rather than to itinerant courtly or papal circuits. Because the archival horizon is so thin, any claim of journeys beyond Pisa would be speculative unless supported by external documentation. Even so, “travel” in the artistic sense can be reframed as the movement of models and objects, not only of bodies, especially in a port city where imported artworks could function as teachers. Pisa’s position in Mediterranean exchange would have made Byzantine icons, manuscripts, and luxury goods visually available, offering a kind of vicarious mobility that does not require the painter’s physical relocation. The Master of San Martino profile’s emphasis on advanced Byzantine neo-Hellenic art is consistent with such a scenario of imported influence, though it does not document Ugolino’s movements. In this respect, the most responsible statement is a negative one: the sources support local activity, while the broader cultural environment explains how “foreign” stylistic currents could be assimilated without recorded travel. Ugolino’s biography thus illustrates how, for many Duecento painters, artistic geography can be reconstructed more confidently from stylistic reception than from itineraries.
+## Ugolino and the Maestro di San Martino
 
-If one widens the lens from the painter’s body to the locations of the works associated with him or with the Master of San Martino, a pattern of strong local concentration emerges. The Madonna of San Martino is explicitly said to come from the church of San Martino in Pisa and is now in the Museo Nazionale di San Matteo, also in Pisa. The same corpus list includes a Madonna and Child in the church of San Biagio in Cisanello in Pisa, indicating an additional local ecclesiastical destination. Several further panels—Saint Anne enthroned with the Virgin as a child and two angels, a small Madonna and Child, and a small Christ Blessing—are listed as being in the Museo Nazionale di San Matteo, with unknown provenance. This distribution suggests that, whether or not Ugolino traveled, his attributed production is largely anchored in Pisan devotional infrastructure. In such a case, “travel” would more plausibly have meant short-range movement between churches, workshops, and patrons within the urban fabric and its immediate surroundings. The one striking exception is the painted cross now in the Hermitage, which is listed as having unknown provenance in the Master of San Martino corpus and is securely linked to Ugolino through a signature in Treccani’s account. That object’s presence in Saint Petersburg reflects not medieval travel but modern collecting, acquisition, and museum history, processes that relocated Italian sacred panels far from their original liturgical homes. The result is that the modern scholar must often “follow” the works across borders even when the medieval painter likely did not. In Ugolino’s case, the geography of reception and preservation is thus more global than the geography of production.
+The Maestro di San Martino is the name given to the painter of the Madonna and Child enthroned with stories of Joachim and Anna, from the church of San Martino in Pisa and now in the Museo Nazionale di San Matteo. Longhi, in his "Giudizio sul Duecento" of 1948, reconstructed a group of works around this panel and ranked its painter among the greatest masters of the century.
 
-The comparative remarks about Cimabue sharpen this local profile by making geographic reach a key criterion of historical fortune. The Italian summary explicitly states that only Cimabue received commissions outside Pisan territory and, especially, commissions of prestige. By contrast, the Master of San Martino is described as lacking that broader success, despite sharing Giunta as a principle of inspiration. If Ugolino is accepted as the Master, this suggests that his professional horizon was likely bounded by local demand rather than expanded by itinerant opportunities.   Such boundedness should not be equated with artistic inferiority, since Longhi judged the Master among the best of the Duecento and reconstructed a significant corpus around him. Rather, it highlights how travel and patronage are structurally linked: artists travel when patrons elsewhere seek them, and patrons seek them when their idiom matches wider ambitions. The same text proposes that the Master did not succeed in departing from Byzantine canons, implying that stylistic conservatism could reduce the impetus for extra-local commissions. This observation, even if simplified, offers a plausible explanation for limited mobility: an artist profoundly effective within a local Byzantine-Giuntesque synthesis might not have been the preferred choice for patrons pursuing novel visual languages in other regions. In this light, the absence of travel records becomes historically legible, not merely accidental, because it fits the pattern of a Pisan devotional specialist. The biographical consequence is that Ugolino’s “travels,” insofar as we can speak of them, likely remained within the orbit of Pisa’s churches and workshop networks rather than along the major inter-city routes of late thirteenth-century artistic prestige.
+The search for a name for this master began with Ugolino's son. [Richard Offner](/scholars.html#offner-richard) and Garrison identified the Maestro di San Martino with Ranieri di Ugolino, and [Luciano Cuppini](/scholars.html#cuppini-luciano) extended Ranieri's catalogue with works such as the Madonna of San Biagio in Cisanello.
 
-A final dimension of travel concerns the end of Ugolino’s life and the subsequent movement of his legacy through time rather than space. The Web Gallery of Art provides the crucial chronological note that he was certainly dead by 1286. Since the last documentary attestations place him in Pisa in 1273 and 1277, his death occurred sometime after these appearances but before 1286.   The cause of death remains unknown because none of the cited reference summaries preserve such a detail, and no death record is provided in the available notices.  After his death, the Tedice lineage continued through Ranieri, whose cross around 1290 is preserved in Pisa’s Museo Nazionale di San Matteo, indicating that the workshop’s pictorial knowledge persisted locally. Over the longer term, however, the modern dispersal of objects—most notably the signed cross in the Hermitage—means that Ugolino’s reputation now “travels” through international collections and scholarship. The Zeri record’s bibliography points to modern exhibition and catalog contexts, including “Cimabue a Pisa,” which shows that the afterlife of his work is mediated by scholarly mobility and curatorial framing. In this sense, the artist’s modern itinerary is the itinerary of research: works are reassembled conceptually across institutions, and anonymous corpora are tested against named signatures. Ugolino’s biography, constrained in its medieval movements, thus becomes expansive in its modern intellectual geography, stretching from Pisa’s churches to Saint Petersburg’s museum and to the bibliographic circuits that continually reinterpret Duecento painting. The contrast between minimal recorded travel in life and extensive posthumous displacement of works is not incidental; it is characteristic of medieval panel painting whose survival depends on later collectors and institutions. Ugolino’s “travels,” ultimately, are therefore best narrated as the movement of objects and attributions across centuries, rather than as a documented itinerary of the painter himself.
+Lasareff rejected these proposals. Ranieri's signed cross, intense and passionate, seemed to him unlike the calm, epic Madonna and Saint Anne of the Maestro di San Martino. He admitted a certain likeness between the head of Saint John on Ugolino's cross and the angels of the San Martino Madonna, but judged it too superficial for any conclusion, and saw no connection between the master and the Tedice family.
 
-## Major works
+Bellosi later proposed the identification with Ugolino himself. His argument rests on the comparison of two faces: the sleeping Joachim in one of the scenes of the San Martino Madonna and the dead Christ of the Hermitage cross, which share the same physiognomy and the same scratch-like mark running down the cheek from the eye.
+
+He also pointed to the luminous striations of John's robe on the cross, which resemble the bright streaks of the Pisan panel. On this basis the works grouped by Longhi around the Madonna of San Martino would form the mature work of Ugolino di Tedice.
+
+The hypothesis is attractive. It would give a name to one of the finest Pisan painters of the century and a body of work to a painter known from a single small cross. It would also link the Maestro di San Martino to a documented family, through his brother Enrico and his son Ranieri.
+
+It also raises difficulties. The comparison rests on details of two works of very different size and function, one a small private cross and the other a monumental altar panel; Ugolino's documents end in 1277, while the Maestro di San Martino's works are often dated in the last quarter of the century. The identification therefore remains a proposal, not an established fact.
+
+The evidence on which the debate rests consists of the signed cross, the principal works of the Maestro di San Martino, the panel of San Biagio in Cisanello and the signed cross of Ranieri di Ugolino, which must be judged together.
+
+## Catalogue Entry
+
+### The Signed Cross, Hermitage: History
+
+The cross is in the State Hermitage Museum in Saint Petersburg, inventory ГЭ-4167. It is painted in tempera on a poplar panel. Lasareff gave its dimensions as 90 by 82 centimetres; the museum's record gives 90 by 62. The museum catalogues it as the work of Ugolino di Tedice, active in the 1260s and 1270s, and dates it to about 1270.
+
+It entered the Hermitage in 1926, transferred from the collection of the Counts Stroganov. Nothing is known of its earlier history, or of the church or house for which it was made. Its small size led Lasareff to think of a family chapel or a private dwelling.
+
+The cross has lost its base and the clipeus that once crowned the cimasa. The cartellino with the signature below the feet of Christ is cut in half, and Lasareff supposed that the inscription continued on the sawn-off base.
+
+The panel was restored at the Hermitage after 1926. The repainting was removed, revealing large losses of the original paint, which were not reconstructed. The silver ground of the shaft, the terminals and the suppedaneum survives only as a red-brown preparation with a few particles of silver, and the gold of Christ's halo is lost.
+
+Lasareff, who first mentioned the cross in 1936, published it in *Paragone* in 1955 and dated it between 1260 and 1265. A study by M. Shcherbacheva in Russian was in preparation for the Hermitage's bulletin at the same time.
+
+The cross is the foundation of every reconstruction of Ugolino's work. It shows his relation to Giunta Pisano, it establishes his manner of painting faces and bodies, and it is the term of comparison for all the works that have been attributed to him.
+
+### The Signed Cross
 
 <figure>
-  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-01.jpg" alt="Crucifix">
-  <figcaption>Crucifix, 1250-60, tempera on poplar panel, 90 x 62 cm, Hermitage Museum, Saint Petersburg.</figcaption>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-01.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-01-zoom.jpg" alt="A painted cross against a black background, its gold and silver ground worn to a warm brown. At the top a red titulus with white letters IHS NASARENV REX IVDEORVM. Christ hangs dead, his head with dark hair fallen on his right shoulder, eyes closed, against a worn halo; his pale greenish body curves to the left, the ribs and abdomen strongly marked, the loincloth dark blue-black with red lines; his feet are nailed one over the other on a small brown suppedaneum. The cross behind him is dark green, almost black, with a white stepped border. At the left end the Virgin at half length in a dark mantle presses a pink cloth to her eye; at the right Saint John at half length rests his cheek on his hand and holds a red book. Below the feet a dark strip with white letters VGOL NVS.">
+  <figcaption>Ugolino di Tedice, painted cross with the Virgin and Saint John, signed, c. 1260–1270. Tempera on poplar panel, 90 × 82 cm (Lasareff). Saint Petersburg, State Hermitage Museum, ГЭ-4167. Photo: <a href="https://commons.wikimedia.org/wiki/File:36852-StPetersburg-Hermitage_-_27764209061.jpg">xiquinhosilva</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The most important work that can be assigned to Ugolino di Tedice with absolute certainty is the painted **Cross** now in the State Hermitage Museum, Saint Petersburg. Both the Web Gallery of Art and Treccani identify it as his only signed work, and Treccani specifies that the signature reads “Ugolinus.” The Fondazione Zeri catalogue records it as a panel and dates it broadly within the thirteenth century, more specifically around 1250–1260, while the Hermitage describes it as tempera on poplar panel. The Hermitage also explains that the cross entered the museum in 1926 from the Stroganov collection, a modern collecting history that has severed it from its original medieval setting. Its original patron is not known, and the sources presently available do not preserve the name of the church, confraternity, or private donor who commissioned it. 
+The cross has the shape usual in Pisa in the mid-thirteenth century: a broad shaft, a crossbar with square terminals, a rectangular cimasa above and a short base below. It has no narrative scenes; the only figures besides Christ are the two mourners at the ends of the arms.
 
-Even so, the object’s form makes clear that it was conceived for a religious environment, since the Hermitage notes that painted crosses were a traditional element of thirteenth-century religious processions in Italy. The image centers on the dying Christ nailed to the cross, with the sorrowing Virgin and Saint John placed at the ends of the horizontal arms, according to the standard Byzantine-derived arrangement. The Hermitage emphasizes the emotional intensity of the work by describing the distorted proportions of the body, the suffering expression of Christ, and the blood issuing in narrow streams from the wound. It further notes the tense chromatic combination of black, olive green, and red, which deepens the tragic force of the Passion image. For art history, this panel is fundamental because it is the fixed documentary and stylistic point from which the broader corpus associated with Ugolino or with the Master of San Martino has been constructed. 
+At the top a red titulus carries the inscription IHS NASARENV(S) REX IVDEORVM in white capitals, in two lines. Lasareff noted that the cimasa was once crowned by a clipeus, now lost, which would probably have held a half-length Christ or angels.
+
+Christ hangs dead against the dark green, almost black, cross, which is bordered with a white band marked with a red stepped pattern. His head falls on his right shoulder, his eyes are closed, and his dark hair falls in locks over his shoulders.
+
+His body curves to the left in a long arc. The chest is narrow, the ribs and the muscles of the abdomen are drawn with strong curved lines, and the flesh, painted white over a green underpaint, has a greenish pallor where the upper layers are worn.
+
+The loincloth is dark, almost black-blue, wrapped low on the hips and falling to the knees, with folds highlighted in bluish white and narrow red stripes. The legs are thin, and the feet rest on a small suppedaneum, from whose wounds thin red streams of blood run.
+
+At the left end of the crossbar the Virgin appears at half length, wrapped in a dark mantle over a red headdress, and presses a pink cloth to her eye. At the right end Saint John, young and beardless, rests his cheek on his right hand and holds a red book in his left.
+
+Around the body the ground is worn to a warm brown. It was originally silver, as Lasareff observed, and only traces of the metal remain. The dark cross, the pale body and the silver ground once formed a contrast of cold, sombre tones that the photograph can only suggest.
+
+Below the feet, on a dark strip, the letters VGOL·NVS are visible: the signature of the painter, cut by the loss of the base. The cross is thus one of the few Pisan paintings of the century that carry the name of their author.
+
+### The Signed Cross: the Crossbar and the Mourners
 
 <figure>
-  <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-01.jpg" alt="Madonna with child">
-  <figcaption>Madonna with child, c. 1270, tempera on panel, 162 x 125 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-02.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-02-zoom.jpg" alt="Detail of a painted cross. At the top the red titulus with white letters. At the centre the head of the dead Christ fallen on his shoulder, with dark hair and beard, against a worn gold halo; his thin arms stretch along a black crossbar edged with a white stepped border, with red streams of blood from the hands. At the left the Virgin at half length in a dark mantle and red headdress, pressing a pink cloth to her eye; at the right Saint John at half length, resting his cheek on his hand, holding a red book.">
+  <figcaption>Ugolino di Tedice, the head of Christ, the Virgin and Saint John, detail of the signed cross. Saint Petersburg, State Hermitage Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:36852-StPetersburg-Hermitage_-_27764209061.jpg">xiquinhosilva</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-A second work of exceptional importance is the so-called *Pala* or *Madonna di San Martino*, today in the Museo Nazionale di San Matteo in Pisa. The official Italian catalogue describes it as a large rectangular panel composed of four vertical planks and centered on the Virgin and Child enthroned. Around this central image are narrative scenes connected chiefly with the cycle of Saints Anne and Joachim, although the catalogue specifies that the Annunciation and four apostles also appear within the lateral sequence. The Virgin is described as wearing a blue veil edged with gold over red garments, while the Child is shown frontally in blessing and holding a red rotulus in his left hand. The throne is richly decorated with gold vegetal ornament, and in the opening at its base appears Saint Martin on horseback dividing his cloak with the poor man, a detail that clearly links the panel to the church from which it came. 
+The detail shows the upper part of the cross. Christ's head lies on his right shoulder, his face long and thin, with a straight nose, a dark beard and closed eyes; the brows are raised in a line of pain, and the mouth is slightly open.
 
-The same official record states that before the Napoleonic suppressions the work was preserved in the mortuary room of the convent of San Martino, formerly the seat of a community of Poor Clares suppressed in 1786. This information does not reveal the original individual donor, but it does strongly indicate an institutional patronage bound to the church and convent of San Martino and to a devotional program in which Marian piety was especially important. The catalogue explicitly remarks that the centrality of the Virgin testifies to a rooted Marian cult in San Martino and that the lateral scenes seem to allude to liturgical feasts connected with the Annunciation of Christ and the Nativity of the Virgin. It also states that the panel became the work around which the artistic personality of the Master of San Martino was defined and that other paintings, including the Madonna of San Biagio in Cisanello and the Saint Anne panel, were later associated with it. If one accepts Bellosi’s identification of the Master of San Martino with Ugolino di Tedice, then this Pisan panel must be regarded not merely as an attributed work but as one of the central monuments of his career. 
+His arms are thin and long, stretched along the black crossbar between the white stepped borders. They bend slightly under the weight of the body, and the hands, drawn in red lines, are turned a little towards the viewer, the thumb covering the palm. Lasareff noted this foreshortening as a realistic detail already established in Pisan painting.
 
-The content of the Madonna di San Martino deserves special emphasis because it shows that the painter was capable of integrating iconic solemnity with narrative expansion. The enthroned Virgin and Child form the visual and theological center, but the surrounding scenes transform the panel into a compressed history of sacred expectation and fulfillment.   The official catalogue notes that the lateral scenes unfold horizontally and connect the image to the cycle of Anne and Joachim, thereby grounding Marian devotion in the sacred genealogy that precedes the Incarnation.   The inserted episode of Saint Martin sharing his cloak with the poor, placed in the base of the throne, ties the universal theme of salvation to the local titular saint of the church. 
+From the wounds of the hands thin red streams of blood run down, ending in small drops. The red lines of the hands and the blood stand out against the dark wood of the cross.
 
-This combination of Marian centrality and Martinian reference indicates a sophisticated patronal program in which universal theology and local cult were deliberately fused. The same record compares the composition to other thirteenth-century Pisan works that combine a sacred protagonist with narrative compartments, but it stresses that the format and vertical organization of this panel are distinctive. It further suggests possible formal antecedents in central Italian wooden tabernacles and in Byzantine icons intended for private devotion, both of which help explain the panel’s hybrid structure. In stylistic terms, the catalogue speaks of a complex elaboration formed by Byzantine painting, attention to antiquity, and naturalistic experiment, while also noting affinities with Cimabue and even, by analogy, with the sculptural classicism of Nicola Pisano. For this reason the work has long occupied a central place in debates over the status of Pisan painting in the later Duecento, and some scholars even once attributed it to Cimabue before the autonomous personality of the Master of San Martino was more clearly defined. Whether read under the name of Ugolino or under the conventional label of the Master, the panel stands as one of the highest achievements of medieval painting in Pisa according to the judgement recorded in the official catalogue. 
+At the left the Virgin, wrapped in a dark green mantle that covers her head, over a red cap and a pink sleeve, lifts a cloth of delicate pinkish orange to her eye. Her face is greenish, warmed with pink on the cheeks, and her expression is one of quiet grief.
+
+At the right Saint John, in a dark green tunic with a red clavus and a dark mantle, rests his head on his right hand and holds a red book. His face is damaged by losses, but it keeps the inclined pose and the melancholy that Lasareff saw as characteristic of Ugolino.
+
+### The Signed Cross: the Body of Christ and the Signature
 
 <figure>
-  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-02.jpg" alt="Madonna and Child with two angels">
-  <figcaption>Madonna and Child with two angels, c. 1250, tempera on panel, church of San Biagio, Cisanello.</figcaption>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-03.jpg" alt="Detail of a painted cross: the shaft. The dead Christ with his head fallen on his shoulder, his thin pale greenish body curving to the left, the abdomen marked in rounded segments, a wound in his side; a dark blue-black loincloth with red lines falls to his knees; his thin legs descend to feet nailed one over the other with red streams of blood. The background is a worn brown ground; the cross behind is black with a white stepped border. Below, a dark strip with white letters VGOL NVS.">
+  <figcaption>Ugolino di Tedice, the body of Christ and the signature, detail of the signed cross. Saint Petersburg, State Hermitage Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:36852-StPetersburg-Hermitage_-_27764209061.jpg">xiquinhosilva</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-Among the other important paintings associated with this artistic personality, the *Madonna and Child with two angels* in the church of San Biagio in Cisanello is especially significant because it remains in a sacred setting in Pisa rather than only in a museum collection. The Italian profile of the Master of San Martino lists it explicitly among the works connected with the corpus. Although the concise source available here does not provide a full iconographic description, the title itself indicates a Marian devotional image centered on the Mother and Child, consistent with the strong Marian orientation already visible in the Pala di San Martino. Its present location in the church of San Biagio in Cisanello also matters historically, because it preserves something of the ecclesiastical context in which such images originally functioned. The individual patron is not named in the surviving summary, and one should therefore speak of church-based or communal religious patronage rather than of a documented private commissioner. 
+The detail shows the whole body of Christ against the shaft. The figure is long and thin, and its curve to the left is accentuated by the narrow legs, which descend almost straight to the feet.
 
-The same corpus list also includes a panel of Saint Anne enthroned with the Virgin Mary as a child and two angels, now in the Museo Nazionale di San Matteo.   That subject is especially revealing because it extends the Marian genealogy already important in the Pala di San Martino and suggests an audience attentive to the holy lineage of the Virgin. The list further mentions a small Madonna and Child and a small Christ Blessing, both in the Museo Nazionale di San Matteo and both of unknown provenance. These smaller works point toward a range of devotional functions, from side-altars to more intimate forms of worship, though the absence of provenance prevents any precise reconstruction of their original patrons. Taken together, these associated works show that the painter’s production was not limited to monumental public imagery but extended into smaller formats that circulated within the broader devotional life of Pisa. 
+The abdomen is divided into rounded segments by strong lines, and the wound in the side is marked by a small red patch beneath the ribs. The green underpaint shows through the worn white of the flesh, especially on the chest and the arms.
+
+The loincloth is wrapped round the hips with a knot at the waist and falls in a long fold to below the knee on the left, its dark surface traced with red lines and bluish highlights. Its weight seems to pull the body down.
+
+The feet are nailed one over the other, and the red streams of blood run from the wounds over the toes. The surface around the feet is much damaged, as Lasareff observed, with the upper layers of colour lost.
+
+Below, on the dark strip of the cartellino, the white letters VGOL·NVS can be read. They are the only words in which the painter's name has survived on a work, and the reason why this small, worn cross is the starting point for any study of Ugolino.
+
+### The Maestro di San Martino: History
+
+The Maestro di San Martino takes his name from the Madonna and Child enthroned with stories of Joachim and Anna that comes from the church of San Martino in Pisa and is now in the Museo Nazionale di San Matteo. Roberto Longhi, in 1948, reconstructed the painter's work around this panel and placed him among the greatest masters of the Duecento.
+
+Longhi also suggested that the Maestro di San Martino might be the same painter as the Third Master of Anagni, whom he considered one of the greatest painters of the first half of the century. The suggestion has not found general acceptance.
+
+The group usually assigned to the master includes, besides the Madonna, the panel of Saint Anne with the infant Virgin and two angels, and two small panels of the Virgin and Child and of Christ blessing, all in the Museo Nazionale di San Matteo.
+
+Richard Offner and Edward B. Garrison identified the master with Ranieri di Ugolino; Lasareff rejected the identification and denied any link between the master and the Tedice family. Luciano Bellosi proposed instead to identify him with Ugolino himself.
+
+Bellosi's argument rests on the comparison between the face of the sleeping Joachim in one of the scenes of the Madonna and the face of Christ on the Hermitage cross, and on the bright striations of the draperies. If the identification is accepted, the works of the group belong to Ugolino's maturity.
+
+The works are catalogued under the name of the Maestro di San Martino; their identification as works of Ugolino remains a hypothesis.
+
+### The Madonna of San Martino
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-04.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-04-zoom.jpg" alt="A large rectangular panel on a gold ground. At the centre the Virgin, in a dark blue-black mantle with a star on the shoulder, sits on a high throne with towers and arcades, holding the Child, who wears a brown robe and holds a red scroll, his right hand raised; two angels with tall multicoloured wings lean over the back of the throne. Below the throne a small lobed panel with a horseman cutting his cloak for a beggar. At each side six small scenes in red frames: an angel appearing to a woman, a man before a group, shepherds with flocks, a man sleeping among sheep with an angel above, an embrace before a city gate, a man at an altar; on the right a feast, a woman in a red bed with an angel, angels at an altar, men with flocks, a birth with women bathing a child, and four standing saints.">
+  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), the Madonna and Child enthroned with two angels and stories of Joachim and Anna, from San Martino, Pisa. Tempera on panel. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_ofi_san_martino_Madonna_with_Child_san_matteo_pisa.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel is large and rectangular, with a gold ground. At its centre the Virgin sits on a high throne, holding the Child on her left arm; at each side a column of six small scenes tells the story of her parents, Joachim and Anna, and of her own birth.
+
+The Virgin wears a dark blue-black mantle, with a gold star on the shoulder, over a red dress whose hem falls in folds at her feet. Her face is long and pale, with a thin nose and large eyes, turned slightly towards the viewer; her right hand rests on the Child's knee.
+
+The Child, in a brown robe highlighted with gold, sits upright on her arm. He raises his right hand towards his mother's veil and holds a red scroll in his left. His round face, with its full cheeks, has the gravity of the Byzantine type.
+
+The throne rises behind them in a structure of towers and arcades, painted in dark ochre with patterned panels. Over its back lean two angels with tall wings of many colours, their faces turned towards the Virgin. Beneath the footstool a small lobed panel shows Saint Martin on horseback cutting his cloak for a beggar, the patron of the church from which the panel came.
+
+On the left the scenes tell the story of Joachim and Anna: among them, in the fourth panel, Joachim sleeps among his sheep while an angel appears above him, and, in the fifth, Joachim and Anna embrace before the Golden Gate of Jerusalem, surrounded by women.
+
+On the right the scenes continue with episodes of the same legend, among them the birth of the Virgin, in which Anna lies in a red bed while women bathe the newborn child, and, at the bottom, four standing saints. Each scene is set in a landscape of rocks or buildings on the gold ground.
+
+The sleeping Joachim of the fourth scene on the left is the figure that Bellosi compared with the dead Christ of the Hermitage cross: the long face with closed eyes and the mark running down the cheek from the eye are, in his view, the same in both works.
+
+The panel is the masterpiece of the Maestro di San Martino and one of the great Pisan paintings of the century. Its monumental Virgin, its rich throne and its lively narrative scenes show a painter far more ambitious than the small Hermitage cross alone would suggest.
+
+### The Madonna of San Martino: the Dream of Joachim
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-15.jpg" alt="Detail of a panel: a small scene on a gold ground. At the upper left a haloed bearded man in a dark mantle sleeps stretched on a red cloth, while a winged angel bends over him from above. At the centre the same man, standing, in a dark mantle over a pink tunic, raises his hand as he speaks. At the right, before a red rocky mountain, a group of shepherds in caps and tunics watch. Below, a flock of brown goats and white sheep.">
+  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), the dream of Joachim, detail of the Madonna of San Martino. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_ofi_san_martino_Madonna_with_Child_san_matteo_pisa.jpg">public domain</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The scene is the fourth on the left side of the Madonna of San Martino. It tells the episode of the legend in which Joachim, expelled from the Temple because his marriage was childless, withdrew among his shepherds in the wilderness, and an angel announced to him in a dream that Anne would bear a child.
+
+At the upper left Joachim lies asleep on a red cloth, his head resting on his arm, wrapped in a dark mantle. His face, with its closed eyes and dark beard, is turned towards the viewer. Above him a winged angel bends down and gestures towards him, delivering the message.
+
+At the centre the same Joachim, awake, stands in a dark mantle over a pink tunic and raises his hand as he speaks, turning towards the shepherds. At the right, before a red mountain, the shepherds in caps and short tunics gather to listen.
+
+Below, a flock of brown goats and white sheep crosses the scene, filling the lower half with their bodies. The animals and the mountain place the episode in the open country, far from the city and the Temple.
+
+The face of the sleeping Joachim is the detail on which Bellosi based his comparison with the dead Christ of the Hermitage cross. The size of the scene, a few centimetres across, and the condition of both works make the comparison a matter of fine judgement, but it is the point on which the identification of the Maestro di San Martino with Ugolino rests.
+
+### Saint Anne with the Infant Virgin and Two Angels
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-05.jpg" alt="A tall panel with a pointed gable on a gold ground. Saint Anne, in a white veil and a long red-orange mantle over a dark dress, sits on a broad throne patterned with arcades and leaves, with a green cushion; she holds the infant Virgin, dressed in dark brown with a veil, on her left knee, and raises her right hand. The inscription SA ANNA beside her head. Behind the throne two angels with dark wings look on. A green footstool at the bottom.">
+  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), Saint Anne enthroned with the infant Virgin and two angels. Tempera on panel. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_sant%27anna_con_la_vergine_bambina.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel has the shape of a house with a pointed gable, and its whole surface is filled by a single figure enthroned: Saint Anne, the mother of the Virgin, named SA ANNA in the inscription beside her head.
+
+Anne wears a white veil wound round her head and shoulders and a long red-orange mantle that covers her body to the feet, its folds traced with fine gold lines. Her face, long and pale, with large eyes, is turned slightly towards the viewer, and her right hand is raised before her breast.
+
+On her left knee she holds the infant Virgin, a small figure in a dark brown dress and veil, who raises both hands in a gesture of prayer or acclamation. The child is presented as a miniature of the Virgin of the Madonna panels, already veiled and solemn.
+
+The throne is broad and richly decorated, its sides patterned with rows of small arcades and leaves, its seat covered by a green cushion. Behind it, at the top, two angels with dark wings lean in towards Anne, as in the Madonna of San Martino.
+
+The cult of Saint Anne grew in the thirteenth century, and images of Anne holding the Virgin presented the holy lineage of Christ. The panel extends the theme of the San Martino Madonna, whose side scenes tell the story of Anne and Joachim.
+
+Lasareff, describing the works of the Maestro di San Martino, contrasted the calm, epic character of this Saint Anne and of the Madonna with the passionate intensity of the cross of Ranieri di Ugolino. The comparison was his main argument against identifying the master with Ranieri.
+
+The figure is broad and monumental, and its draperies, with their fine gold striations, are among the features that Bellosi compared with the striped highlights of the Hermitage cross.
+
+The panel is a rare image of its subject in Duecento painting, and one of the most impressive works of the group: a single figure, a throne and two angels, filling the whole field with colour.
+
+### The Small Madonna and Child
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-06.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-06-zoom.jpg" alt="A small rectangular panel with rounded upper corners on a worn gold ground, shown on a black stand. The Virgin at half length, in a dark blue-black mantle with fine gold lines over a red sleeve, with a red edge to her veil, turns her long face towards the viewer and raises her right hand before her breast. On her left arm the Child, in a bright red robe with gold lines, holds a white scroll and stretches his hand to the edge of her mantle; his bare feet are tied with thin cords.">
+  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), the Madonna and Child. Tempera on panel. Pisa, Museo Nazionale di San Matteo, inv. 5725. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madone_Pisa_San_Matteo_inv5725.JPG">Mbergeot</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel is small and rectangular, its upper corners rounded, its gold ground worn and pitted. It shows the Virgin at half length holding the Child, in the type of the Hodegetria, the Virgin who shows the way.
+
+The Virgin wears a dark blue-black mantle covering her head and shoulders, its folds marked by fine lines of gold, the chrysography of Byzantine icons. The edge of her red veil frames her face, and a red sleeve appears at her wrist.
+
+Her face is long and pale, with a long thin nose, large eyes under arched brows, a small red mouth and rosy cheeks. She turns her head slightly towards the Child but looks out at the viewer.
+
+Her right hand is raised before her breast, the palm open towards the Child, in the gesture of presentation of the Hodegetria. Her left arm supports the Child, whose small figure fills the right side of the panel.
+
+The Child wears a bright red robe, also striped with gold, and holds a white scroll in his left hand. With his right he reaches towards the edge of his mother's mantle. His bare feet, tied with thin cords, hang over her arm.
+
+The panel is of unknown provenance. Its small size suggests a private devotional image or an icon for a side altar.
+
+The colours, the dark mantle, the bright red of the Child's robe and the gold ground, are strong and simple, and the gold striations of the draperies give the surface a flickering brilliance.
+
+The panel is one of the works grouped by Longhi and later scholars around the Maestro di San Martino. Its Virgin, with her long face and large eyes, is close to the Virgin of the great San Martino Madonna.
+
+### The Small Madonna: the Virgin
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-07.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-07-zoom.jpg" alt="Detail of a panel. The head of the Virgin on a worn gold ground: a long pale face with rosy cheeks, a long thin nose, large brown eyes under arched brows and a small red mouth, framed by a red veil edge and a dark blue-black mantle with gold lines. At the lower right the Child's hand grasps the edge of her mantle, and part of his face and red robe appear.">
+  <figcaption>Maestro di San Martino, the head of the Virgin, detail of the Madonna and Child. Pisa, Museo Nazionale di San Matteo, inv. 5725. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madone_Pisa_San_Matteo_inv5725.JPG">Mbergeot</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The detail shows the head of the Virgin. Her face is a long oval, modelled with a greenish underpaint and warmed with pink on the cheeks and lips, in the Byzantine manner of building flesh in layers.
+
+The nose is long and thin, its ridge drawn with a white highlight; the eyes are large and almond-shaped, with brown irises and heavy lids, set under high arched brows. The mouth is small and red, the chin rounded.
+
+Her dark mantle covers her head and falls over her shoulders. Its surface, blue-black where the colour survives, is traced with fine gold lines that follow the folds, and a band of red edges the veil around the face.
+
+Below, the Child's small hand grasps the edge of the mantle, and his face appears at the right, round and grave. The gold ground around them is worn, showing the red-brown preparation beneath.
+
+The face has the melancholy gravity of the great Madonna of San Martino. Its long proportions and the shape of the eyes are among the features that connect the small panel with the group.
+
+### The Small Madonna: the Child
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-08.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-08-zoom.jpg" alt="Detail of a panel. The Child in a bright red robe striped with gold sits on the Virgin's arm against a worn gold ground; he has a round face with rosy cheeks and large dark eyes, reaches with his right hand to the dark gold-lined edge of his mother's mantle, and holds a white scroll in his left. His bare feet are tied with thin cords; the Virgin's hand supports him from below.">
+  <figcaption>Maestro di San Martino, the Child, detail of the Madonna and Child. Pisa, Museo Nazionale di San Matteo, inv. 5725. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madone_Pisa_San_Matteo_inv5725.JPG">Mbergeot</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The detail shows the Child seated on his mother's arm. He wears a bright red robe, its folds marked by gold striations that catch the light, and sits upright with his legs crossed.
+
+His face is round, with full rosy cheeks, large dark eyes and a small mouth, and he looks out of the panel with the serious expression of the Byzantine Child, a small adult rather than an infant.
+
+With his right hand he reaches across to the edge of his mother's dark mantle, a gesture that joins the two figures. In his left he holds a white scroll, the sign of the divine word.
+
+His bare feet hang over his mother's arm, tied with thin cords at the ankles, a detail that recurs in Pisan images of the Child. The Virgin's large hand supports him from below.
+
+The gold striations of the robe, applied in fine strokes over the red, are the luminous streaks that Bellosi compared with the highlights of Saint John's robe on the Hermitage cross.
+
+### Christ Blessing
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-09.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-09-zoom.jpg" alt="A small rectangular panel on a worn gold ground, shown on a black stand. Christ at half length, frontal, with long brown hair falling over his shoulders and a short forked beard, wears a dark green tunic and a red mantle over his left shoulder; he raises his right hand in blessing with long fingers before his breast; his left hand rests at the lower right. Traces of an incised halo around the head. The lower edge is cut in a curve.">
+  <figcaption>Maestro di San Martino (Ugolino di Tedice for Bellosi), Christ blessing. Tempera on panel. Pisa, Museo Nazionale di San Matteo, inv. 1579. Photo: <a href="https://commons.wikimedia.org/wiki/File:Christo_Benedicente_Pisa_San_Matteo_inv1579.JPG">Mbergeot</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel shows Christ at half length, frontal, against a gold ground. It is a small panel of unknown provenance, now in the Museo Nazionale di San Matteo, and it is one of the works grouped around the Maestro di San Martino.
+
+Christ's head is set high in the panel, surrounded by a halo of which only the incised outline survives in the worn gold. His long brown hair, parted in the middle, falls in locks over his shoulders, and a short beard ends in curling points.
+
+His face is long and grave, with large eyes under arched brows, a long straight nose and a small mouth. He looks directly at the viewer, in the manner of the Byzantine image of Christ Pantocrator.
+
+He wears a dark green tunic with a red clavus, and a red mantle drawn over his left shoulder and arm, its folds marked by darker lines and highlights. The colours are those of the traditional image of Christ, red and green, the earthly and the heavenly.
+
+His right hand is raised before his breast in blessing, with the long fingers extended and the thumb touching the ring finger. His left hand appears at the lower right, resting on what was probably a book, now lost with the lower part of the panel.
+
+The lower edge of the panel is cut in a curve, following the outline of the figure, so that the panel may originally have been part of a larger structure, perhaps the clipeus or the gable of a cross or an altarpiece.
+
+The gold ground is badly worn and blistered, showing the red-brown preparation in many places. The figure, by contrast, is well preserved, especially the face, whose fine modelling is the best preserved part of the panel.
+
+The panel shows the Maestro di San Martino's capacity to give an iconic image a grave, human presence. Its face, with its long proportions and large eyes, belongs to the same type as the Virgin of the small Madonna.
+
+### Christ Blessing: the Face
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-10.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-10-zoom.jpg" alt="Detail of a panel. The head of Christ, frontal, on a worn and blistered gold ground with traces of an incised halo: long brown hair parted in the middle falling behind the ears, a greenish face with large grey-brown eyes, arched brows, a long straight nose and a small red mouth, and a short brown beard ending in curls. Below, the neckline of a dark green tunic and a red mantle.">
+  <figcaption>Maestro di San Martino, the face of Christ, detail of Christ blessing. Pisa, Museo Nazionale di San Matteo, inv. 1579. Photo: <a href="https://commons.wikimedia.org/wiki/File:Christo_Benedicente_Pisa_San_Matteo_inv1579.JPG">Mbergeot</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The detail shows the face of Christ at close range. The flesh is built on a greenish underpaint, over which lighter tones model the forehead, the nose and the cheeks, while the shadows keep the green of the ground.
+
+The eyes are large, with grey-brown irises, heavy upper lids and lines beneath them; the brows are high and arched, and a small vertical furrow between them gives the face a concentrated expression.
+
+The nose is long and straight, outlined with a dark line along one side and highlighted along the ridge. The mouth is small, with a full red lower lip, set above a short beard painted in fine brown strokes that end in tight curls.
+
+The hair falls from a central parting in smooth brown masses, leaving the ears visible, and turns into locks on the shoulders. The incised circles of the halo can be traced in the worn gold behind.
+
+The face has a stillness and a gravity that differ from the suffering face of the Hermitage Christ. The comparison shows the difficulty of the identification: an iconic image of the living Christ and a dead Christ on a small cross offer few common points for judging a single hand.
+
+### The Madonna of San Biagio in Cisanello: History
+
+The panel of the Virgin and Child with two angels belongs to the church of San Biagio in Cisanello, on the eastern edge of Pisa. It is a large icon of the Hodegetria type, of which the upper corners carry two small angels at half length.
+
+The painting has been heavily restored and repainted. Lasareff described it as altered beyond recognition by later restorations and repaintings, and the surface visible today, with its smooth modelling and uniform ground, shows the extent of the intervention.
+
+Luciano Cuppini attributed the panel to Ranieri di Ugolino, as part of his attempt to identify Ranieri with the Maestro di San Martino. Lasareff rejected the attribution as arbitrary, given the state of the painting.
+
+Recent photographs on Wikimedia Commons label the panel as attributed to Ugolino di Tedice and date it between 1250 and 1290. The breadth of the dating reflects the difficulty of judging a work whose original surface is largely hidden.
+
+The panel is nevertheless one of the works traditionally connected with the Tedice family and with the Maestro di San Martino. Its type, with the Virgin turning towards the Child, the Child holding a scroll and the two angels above, is that of the Pisan Hodegetria of the second half of the century.
+
+Its presence in a parish church on the edge of the city recalls the original setting of many such icons, which were venerated in local churches long after the great panels of the city churches had entered the museum.
+
+### The Madonna of San Biagio in Cisanello
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-11.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-11-zoom.jpg" alt="A rectangular panel in a plain wooden frame on a brown speckled ground. The Virgin at half length in a dark green mantle with a red and brown veil edge, a pearled neckline and a pearled cuff, turns her long face slightly and raises her right hand before her breast. On her left arm the Child, in an orange-red tunic and a brown mantle, holds a white scroll with red bands and touches her neckline; his feet are bound with cords. In the upper corners two small half-length angels: the one at the left largely lost, the one at the right in pink holding a small vessel.">
+  <figcaption>Attributed to Ugolino di Tedice (Ranieri di Ugolino for Cuppini), the Madonna and Child with two angels, second half of the thirteenth century, heavily repainted. Tempera on panel. Pisa, San Biagio in Cisanello. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ugolino_di_tedice_(attr.),_madonna_col_bambino_hodigitria_e_due_angeli,_1250-90_ca._02,0.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel shows the Virgin at half length holding the Child, against a brown, speckled ground that has replaced the original gold. A plain wooden frame surrounds it.
+
+The Virgin wears a dark green mantle that covers her head and falls over her shoulders, edged with a band of brown and red; her neckline and her cuff are decorated with rows of small pearls. Her right hand is raised before her breast, its long fingers open.
+
+Her face is long and broad, with a long nose ending in a rounded tip, large eyes with heavy lids and pink cheeks. She turns her head slightly towards the Child, while her eyes look out at the viewer.
+
+The Child sits on her left arm in an orange-red tunic and a brown mantle wrapped round his body. He touches his mother's neckline with his right hand and holds a white scroll with red bands in his left; his feet, crossed, are bound with cords at the ankles.
+
+In the upper corners two small angels appear at half length. The one at the left is largely lost, with only part of the face and a fragment of green drapery surviving; the one at the right, in a pink robe, holds a small vessel to his face.
+
+The modelling of the faces is smooth and soft, with rounded forms that differ from the sharp drawing of Duecento painting. This softness is the result of later repainting, which has given the figures a surface that cannot be taken as the work of the thirteenth-century painter.
+
+Beneath the repainting the composition remains that of a Pisan Hodegetria of the thirteenth century: the frontal Virgin, the gesture of her hand, the Child with his scroll and his bound feet, the angels in the corners.
+
+The panel shows how far the judgement of attribution depends on the condition of a work. Lasareff's warning, that attributions based on paintings so altered become arbitrary, applies with special force here.
+
+### The Madonna of San Biagio in Cisanello: the Virgin
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-12.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-12-zoom.jpg" alt="Detail of a panel. The head of the Virgin on a brown speckled ground: a long pale face with pink cheeks, large brown eyes with heavy lids, a long nose with a rounded tip and a small red mouth, framed by a brown and red veil edge and a dark green mantle; a pearled neckline. At the lower right the Child's hand touches her neckline, and part of his orange sleeve appears.">
+  <figcaption>The head of the Virgin, detail of the Madonna of San Biagio in Cisanello. Pisa, San Biagio in Cisanello. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ugolino_di_tedice_(attr.),_madonna_col_bambino_hodigitria_e_due_angeli,_1250-90_ca._02,0.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The detail shows the head of the Virgin. Her face is long and full, with a broad forehead and a rounded chin, modelled in pale, smooth tones with strong pink on the cheeks.
+
+The eyes are large, with brown irises and heavy lids, set under a long arched line of shadow that joins the brow to the nose. The nose is long and ends in a rounded tip, and the mouth is small and red.
+
+The veil is edged with a band of brown and red, drawn as a broken line around the face, and the dark green mantle surrounds it. At the neck, a band of small pearls marks the edge of the dress.
+
+At the lower right the Child's small hand touches the neckline, and part of his orange sleeve can be seen. The ground around the head is brown and speckled, without any trace of the original gold or of a halo.
+
+The features keep the scheme of the Pisan Byzantine type, but their soft, rounded modelling belongs to the repainting. The detail shows why the panel can be used only with great caution in any reconstruction of Ugolino's work.
+
+### The Madonna of San Biagio in Cisanello: the Child
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-13.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-13-zoom.jpg" alt="Detail of a panel. The Child seated on the Virgin's arm, in an orange-red tunic and a brown mantle wrapped round his body, with a round head of short hair, large eyes looking up and to the left, and pink cheeks; he touches his mother's pearled neckline with his right hand and holds a white scroll with red bands in his left; his crossed feet are bound with cords. The Virgin's large hand supports him from below; a wooden frame at the right.">
+  <figcaption>The Child, detail of the Madonna of San Biagio in Cisanello. Pisa, San Biagio in Cisanello. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ugolino_di_tedice_(attr.),_madonna_col_bambino_hodigitria_e_due_angeli,_1250-90_ca._02,0.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The detail shows the Child seated on his mother's arm. His head is round, with short hair, and he looks up towards her with large eyes; his cheeks are pink and his mouth small and pursed.
+
+He wears an orange-red tunic, its sleeve stretched as he reaches with his right hand to touch his mother's neckline. A brown mantle is wrapped round his body and legs in broad folds outlined in dark lines.
+
+In his left hand he holds a white scroll bound with red bands, the sign of the word of God. His crossed feet are bound with cords at the ankles, as in the small Madonna of San Matteo.
+
+The Virgin's large hand, with long fingers, supports him from below. At the right the edge of the wooden frame closes the panel.
+
+The pose of the Child, turned towards his mother while sitting upright, belongs to the Pisan tradition of the Hodegetria. His soft features and his heavy, rounded mantle, however, show the extent to which the original painting has been covered.
+
+### The Cross of Ranieri di Ugolino: History
+
+The cross of Ranieri di Ugolino is in the Museo Nazionale di San Matteo in Pisa. It is painted in tempera and gold on panel and measures 240 by 180 centimetres. It is the only signed work of Ugolino's son.
+
+The signature, on the suppedaneum below the feet of Christ, is now largely obliterated. It reads, in its reconstructed form, *Rainerius quondam Ugolini Pisanus me pinxit* or *depinxit*: "Ranieri, son of the late Ugolino, a Pisan, painted me". The word *quondam* shows that Ugolino was dead when the cross was made.
+
+The cross comes from the hospital of Santa Chiara in Pisa, where it hung on the entrance wall of the men's infirmary. In 1894 it was deposited, in poor condition, in the city's new museum. It was restored in 1986–1987 by F. Crisanti.
+
+Lasareff dated it to about 1280–1285, in the ninth decade of the century; the national catalogue dates it to the 1290s. It was once attributed to Giunta Pisano, by Bellini Pietri in 1906.
+
+Lasareff saw in it the direct artistic inheritance of Ugolino, but a later and more anxious phase: the legs of Christ crossed and fixed with a single nail, a Gothic detail, and an asymmetrical silhouette with a heightened emotional tension.
+
+The cross is the only certain evidence of the third generation of the family. It shows the type of Giunta and Ugolino continued by Ranieri into the last decades of the century, with the influence of Cimabue that the national catalogue recognises in its modelling.
+
+### The Cross of Ranieri di Ugolino
+
+<figure>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-14.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-14-zoom.jpg" alt="A large painted cross against a black background, on a gold ground with painted bosses along the edges. At the top a small round clipeus with Christ blessing in a red mantle. Below, a rectangular panel with a worn titulus. Christ hangs dead, his head lost to damage within a halo set with bosses; his greenish body curves to the left, with a dark brown loincloth richly folded; his legs are crossed and the feet fixed with a single nail on a dark suppedaneum with traces of an inscription. At the ends of the arms, the Virgin at half length in a dark mantle at the left and Saint John at half length with his hand to his face at the right.">
+  <figcaption>Ranieri di Ugolino, painted cross, signed, 1280s–1290s. Tempera and gold on panel, 240 × 180 cm. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_d%27Ugolino,_Croce_dipinta,_VIII-IX_decennio_del_XIII_secolo._Pisa,_Museo_Nazionale_di_San_Matteo_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg">public domain</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The cross is large, about two and a half metres high, and has the full Pisan form: a long shaft, a crossbar with square terminals, a rectangular cimasa and a small round clipeus at the top. Its edges are decorated with painted bosses imitating nails.
+
+In the clipeus Christ appears at half length, blessing, in a red mantle against a dark ground. Below, in the rectangle of the cimasa, the titulus with the inscription IESUS NAZARENUS REX IUDEORUM has been almost entirely lost.
+
+Christ hangs dead against the dark cross. His head, within a halo set with bosses in relief, is largely destroyed by a loss of paint that extends across the face and the upper chest, leaving only the outline of the hair and the fall of the head.
+
+His body is painted in greenish tones and curves strongly to the left, the arms stretched almost straight along the crossbar. The loincloth, of dark brown cloth richly folded and once decorated with gold, falls to the knees, its edges fluttering at the sides.
+
+The legs are crossed and the feet are fixed with a single nail, one over the other, on the dark suppedaneum. Lasareff saw in this detail a Gothic feature that distinguishes Ranieri's cross from that of his father.
+
+On the suppedaneum, below the feet, traces of the inscription can be seen in lighter letters. The signature, almost completely obliterated, has been read as *Rainerius quondam Ugolini Pisanus me pinxit*.
+
+At the ends of the arms the Virgin and Saint John appear at half length, as on Ugolino's cross. The Virgin, at the left, wears a dark mantle with gold striations and raises her hand; Saint John, at the right, inclines his head and raises his hand to his face.
+
+Compared with the Hermitage cross, Ranieri's is larger, more monumental and more agitated, with the swaying silhouette of the body and the crossed legs. Lasareff saw it as the art of a son who inherited his father's type but carried it into a more pathetic phase.

@@ -6821,6 +6821,90 @@
       "sha256": "d94710f24d7400edbb44ad38c0951fec0cd70f4687db69a52f8f8309ac99e201"
     },
     {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-01-zoom.jpg",
+      "width": 2334,
+      "height": 2576,
+      "bytes": 649519,
+      "sha256": "cf5d0a7d2aecdd2ca85a2e2a7e4f7907b2502fbeef0674d7fde4ddd5c38bdb55"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-02-zoom.jpg",
+      "width": 2500,
+      "height": 1379,
+      "bytes": 527879,
+      "sha256": "aa76d525c908ab6495ffe14deaa167b519214120a9034af62223cfb31d873e86"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-04-zoom.jpg",
+      "width": 1471,
+      "height": 1839,
+      "bytes": 1103643,
+      "sha256": "61a5d50e4b7e0fe9228ae1bf6b58c1ab72074460c2c2fb709938b1d429bb10f9"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-06-zoom.jpg",
+      "width": 1717,
+      "height": 2576,
+      "bytes": 822439,
+      "sha256": "5f32e1d331e54aa92b5fe8a7a75e7479b214a471a6121566a742318a5840f797"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-07-zoom.jpg",
+      "width": 1919,
+      "height": 2576,
+      "bytes": 1100997,
+      "sha256": "90013cf5ff36a95579c1158736e31397b156b6395713b820b8de0dd6f6e0e57c"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-08-zoom.jpg",
+      "width": 1722,
+      "height": 2576,
+      "bytes": 855754,
+      "sha256": "8fc94a8e70880c820c247687b50cea706b263734cf01dd800fbcc0971b0acbd1"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-09-zoom.jpg",
+      "width": 2238,
+      "height": 2576,
+      "bytes": 815115,
+      "sha256": "18c60757bce58f9fadbc88d2cff31acec736c946451aa9702a8738e45f611f47"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-10-zoom.jpg",
+      "width": 1818,
+      "height": 1563,
+      "bytes": 626273,
+      "sha256": "11c80ebc6f3b5b6da2e57f6fb95961b1499fbec8400c3bc381d1a7f1a175a3c3"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-11-zoom.jpg",
+      "width": 1880,
+      "height": 2576,
+      "bytes": 845790,
+      "sha256": "09f9ff1a30daa23ee41dd7bb3c6b7ae30643f1b91099654dc7b2c9e85431eb56"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-12-zoom.jpg",
+      "width": 1438,
+      "height": 2065,
+      "bytes": 588708,
+      "sha256": "cb2d14dca9bf318de7a0bb3077ed8ac59c42f9eec3b0603dfc752420e91c6b2d"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-13-zoom.jpg",
+      "width": 1582,
+      "height": 2416,
+      "bytes": 788198,
+      "sha256": "6fa8e9595e3de34eabaf89ca0637b79f0a31811ef5979fd7f13e956ff219d064"
+    },
+    {
+      "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-14-zoom.jpg",
+      "width": 1607,
+      "height": 2134,
+      "bytes": 451230,
+      "sha256": "a27938ca584e95de0c530074a811f44cb4656fc0b02ef1b6cb82a0438005a2b8"
+    },
+    {
       "path": "Images/Vitale-da-Bologna/vitale-da-bologna-20-zoom.jpg",
       "width": 1925,
       "height": 3000,
