@@ -279,7 +279,7 @@ Its form, a low rectangle with a central image and narrative scenes at the sides
 
 ### The Panzano Triptych: History
 
-The triptych is painted in tempera and gold on panel. The central panel shows the Virgin and Child with Saint Catherine of Alexandria; the left panel Saint Paul; the right panel Saint Peter. In the gables above are Christ blessing and two saints.
+The triptych is painted in tempera and gold on panel. The central panel shows the Virgin and Child with Saint Catherine of Alexandria; the left panel Saint Paul; the right panel Saint Peter. In the gables above are Christ blessing, Saint Anthony Abbot and a bishop saint.
 
 It comes from the small church of San Pietro in Pesa, one of the churches annexed to the pieve, and is now kept at San Leolino. The dedication of San Pietro explains the presence of the two apostles, Peter and Paul, at the sides of the Virgin.
 
@@ -294,7 +294,7 @@ The mystic marriage of Saint Catherine of Alexandria, in which the Child places 
 ### The Panzano Triptych
 
 <figure>
-  <img src="/Images/Pieve-di-San-Leolino/pieve-di-san-leolino-06.jpg" data-zoom-src="/Images/Pieve-di-San-Leolino/pieve-di-san-leolino-06-zoom.jpg" alt="A triptych in a brown wooden frame with three pointed gables decorated with crockets and two tall pinnacles, against a wall of pale squared stone. In the centre, on a gold ground, the Virgin in a dark green mantle holds the Child in a patterned tunic, who turns to a crowned young saint in pink at the right holding a palm. In the left panel Saint Paul, bald with a long dark beard, in an orange tunic and grey mantle, holds a sword and a book; in the right panel Saint Peter, with grey hair and beard, in a yellow mantle, holds large keys and a red book. In the gables, Christ blessing at the centre, a bearded monk saint at the left and a mitred saint at the right.">
+  <img src="/Images/Pieve-di-San-Leolino/pieve-di-san-leolino-06.jpg" data-zoom-src="/Images/Pieve-di-San-Leolino/pieve-di-san-leolino-06-zoom.jpg" alt="A triptych in a brown wooden frame with three pointed gables decorated with crockets and two tall pinnacles, against a wall of pale squared stone. In the centre, on a gold ground, the Virgin in a dark green mantle holds the Child in a patterned tunic, who turns to a crowned young saint in pink at the right holding a palm. In the left panel Saint Paul, bald with a long dark beard, in an orange tunic and grey mantle, holds a sword and a book; in the right panel Saint Peter, with grey hair and beard, in a yellow mantle, holds large keys and a red book. In the gables, Christ blessing at the centre, Saint Anthony Abbot with a T-shaped staff at the left and a bishop saint at the right.">
   <figcaption>Maestro di Panzano, triptych with the mystic marriage of Saint Catherine between Saint Paul and Saint Peter, c. 1385. Tempera and gold on panel. From San Pietro in Pesa; Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -306,7 +306,7 @@ Saint Paul stands in the left panel, bald, with a long dark beard and a severe e
 
 Saint Peter stands in the right panel, with short grey hair and a curly beard, in a yellow mantle over a green tunic. He holds large keys and a red book. His face, turned slightly towards the centre, is modelled with soft shadows, and his hands are drawn with care.
 
-In the central gable Christ blesses with his right hand and holds a red book. In the left gable a monk saint with a long white beard holds a red book; in the right gable a saint in a mitre, partly hidden by the frame, appears in a red ground.
+In the central gable Christ blesses with his right hand and holds a red book. In the left gable Saint Anthony Abbot, with a long white beard and a dark habit, holds a red book and the T-shaped staff with a small bell that are his attributes; in the right gable a bishop saint in a white mitre and a red cope looks out at the viewer.
 
 The frame, painted brown, carries three pointed gables decorated with crockets and two tall pinnacles at the sides. It gives the triptych its Gothic outline, but the gold grounds of the panels, with their cusped arches, preserve the original form of the painted surface.
 
