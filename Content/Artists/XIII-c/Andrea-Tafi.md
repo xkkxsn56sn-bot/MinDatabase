@@ -282,7 +282,7 @@ The segment with Christ and the highest orders is the centre of the composition 
 
 <figure>
   <img src="/Images/Andrea-Tafi/andrea-tafi-05.jpg" data-zoom-src="/Images/Andrea-Tafi/andrea-tafi-05-zoom.jpg" alt="Detail of a gold-ground mosaic. Under the inscription POTESTATES, two winged angels stand side by side as soldiers: each wears a helmet with a blue plume, a cuirass of red scales, a belt and a short skirt, boots and a flowing blue cloak; each holds a long lance in his right hand and has a sword at his side, with a round shield painted with rays behind his legs. Their wings are dark blue, red and black. Twisted columns frame the field.">
-  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Powers, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n07_-_crop.jpg">battistero di San Giovanni</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption></figcaption>
+  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Powers, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n07_-_crop.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 Under the inscription POTESTATES, the Powers stand as warriors. Each wears a helmet with a plume, a cuirass of overlapping red scales, a belt knotted at the waist and a short skirt over the thighs; their legs are protected by boots, and a blue cloak falls from their shoulders.
@@ -299,7 +299,7 @@ The rich colour of the armour and of the wings, red, blue, green and black, and 
 
 <figure>
   <img src="/Images/Andrea-Tafi/andrea-tafi-06.jpg" data-zoom-src="/Images/Andrea-Tafi/andrea-tafi-06-zoom.jpg" alt="Detail of a gold-ground mosaic. Under the inscription ARCANGELI, two winged angels stand frontally in long blue tunics, each wearing over them a broad jewelled stole that crosses the chest and falls to the hem, set with rows of pearls and gems; each holds open in both hands a long scroll with an inscription. Their wings are brown, blue and red. Twisted columns frame the field.">
-  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Archangels, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n04.jpg">battistero di San Giovanni</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption></figcaption>
+  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Archangels, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n04.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 Under the inscription ARCANGELI, two archangels stand frontally in long blue tunics. Over them they wear the loros, the jewelled stole of the Byzantine emperors, which crosses the chest and falls to the hem, set with rows of pearls and gems.
@@ -333,7 +333,7 @@ The two angels, mirror images of each other, show the method of the workshop: a 
 
 <figure>
   <img src="/Images/Andrea-Tafi/andrea-tafi-08.jpg" data-zoom-src="/Images/Andrea-Tafi/andrea-tafi-08-zoom.jpg" alt="Detail of a gold-ground mosaic. Under the inscription VIRTUTES, two tall winged angels in blue tunics and red mantles each hold a long sceptre topped with a lily and stretch out a hand over a small seated man at their feet, who raises his arms; from each man's head a small dark winged demon flies upwards. Twisted columns frame the field.">
-  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Virtues, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n06.jpg">battistero di San Giovanni</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption></figcaption>
+  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Virtues, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n06.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 Under the inscription VIRTUTES, two tall angels stand in blue tunics and red mantles, each holding a long sceptre topped with a lily. They stretch out a hand over a small figure seated at their feet.
@@ -350,7 +350,7 @@ The difference of scale between the angels and the men, the latter barely reachi
 
 <figure>
   <img src="/Images/Andrea-Tafi/andrea-tafi-09.jpg" data-zoom-src="/Images/Andrea-Tafi/andrea-tafi-09-zoom.jpg" alt="Detail of a gold-ground mosaic. Under the inscription TRONI, two winged angels stand in long red and blue robes with a broad jewelled band down the front and around the hem, set with large pearls; each holds a round blue-grey disk with both hands against the chest. Their wings are blue, white and black. Twisted columns frame the field; at the right, part of a many-winged seraph.">
-  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Thrones, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n08.jpg">battistero di San Giovanni</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption></figcaption>
+  <figcaption>The angelic hierarchies of the dome of San Giovanni: the Thrones, c. 1240–1260. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n08.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 Under the inscription TRONI, two angels stand in long robes of red and blue, decorated with broad jewelled bands that run down the front and around the hem. The bands are set with large pearls, rendered in raised white tesserae.
@@ -435,7 +435,7 @@ The Genesis register is not connected with Andrea Tafi either by Vasari or by mo
 
 <figure>
   <img src="/Images/Andrea-Tafi/andrea-tafi-12.jpg" data-zoom-src="/Images/Andrea-Tafi/andrea-tafi-12-zoom.jpg" alt="A mosaic panel on a gold ground. At the top, in a semicircle of dark blue sky full of gold stars, Christ the Creator at half length, with long hair and a cruciform halo, in a red tunic and blue mantle, raises both hands. Below at the left a red sun with a face and rays, at the right a pale blue moon with a face. On a brown hill in the middle, animals: a bull, a goat, a deer, a ram, a bird with spread wings, a horse and a lion; below, blue waves with two pairs of large fish. At the left edge a dark naked man, at the right a pale naked woman, both raising a hand.">
-  <figcaption>God gives life to Creation, first panel of the stories of Genesis, third register of the dome of San Giovanni, c. 1270–1295. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n13.jpg">Florence Baptistery</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>God gives life to Creation, first panel of the stories of Genesis, third register of the dome of San Giovanni, c. 1270–1295. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni_mosaics_n13.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the top of the panel, in a semicircle of dark blue sky studded with gold stars, Christ appears at half length as the Creator, the Word through whom, according to the Gospel of John, all things were made. He raises both hands in the gesture of creation.
