@@ -17,11 +17,11 @@ meta:
       - label: "Shelfmark"
         value: "MS 56 (formerly A.4.6)"
       - label: "Sigla"
-        value: "r² (older system); VL 28 (Beuron); CLA II, no. 272"
+        value: "r² (older system); VL 28 (Beuron); CLA II, no. 272; McGurk, Latin Gospel Books, no. 85"
       - label: "Origin"
         value: "Ireland, c. 800; traditionally associated with the monastery on Ireland's Eye"
       - label: "Extent and size"
-        value: "86 surviving leaves, about 241 × 192 mm; written area about 200 × 150 mm"
+        value: "86 surviving leaves, about 243 × 175 mm; written area about 200 × 150 mm"
       - label: "Script"
         value: "Insular hand of mixed grade, by at least four scribes; one column of 26 lines"
 
@@ -31,7 +31,7 @@ meta:
       - "Not the Codex Usserianus Primus (MS 55; r¹, VL 14, CLA II, no. 271), an older Old Latin Gospel book with which it is shelved"
       - "The name «Garland» is a corruption of the Irish Ceithre Leabhair, «four books», not a description of the decoration"
       - "The Ussher name does not prove that Archbishop Ussher owned the book; it records its place in the collections he helped to form"
-      - "Large parts of all four Gospels are lost; John survives only from 5:12 to 10:3"
+      - "Large parts of all four Gospels are lost; of John only 5:12–6:25 and 8:7–10:3 survive"
 
   - title: "CHRONOLOGY"
     pairs:
@@ -152,7 +152,7 @@ In the apparatus of biblical scholarship the book is r² (with the Primus as r o
 
 ## The Book and Its Script
 
-The book is written on parchment. It now has 86 leaves, measuring about 241 × 192 mm, with a written area of about 200 × 150 mm.
+The book is written on parchment. It now has 86 leaves, measuring about 243 × 175 mm, with a written area of about 200 × 150 mm.
 
 The format is that of an ordinary Gospel book for use. It is much smaller than the Book of Kells, but much larger than the Irish pocket Gospel books such as the Book of Dimma and the Book of Mulling.
 
@@ -172,7 +172,7 @@ Omissions, repetitions and wrongly expanded abbreviations are frequent. Some err
 
 The book survives as a fragment. Its 86 leaves contain parts of all four Gospels, but the losses are large and unevenly distributed.
 
-Matthew lacks 27:59–28:20; Mark lacks 5:31–6:13; Luke lacks 1:1–13 and 23:15–24:53. Mark is otherwise well preserved, while John survives only from 5:12 to 10:3, about a fifth of the Gospel.
+Matthew survives in six portions, from 1:18 to 27:58, with the first half reduced to three short passages; Mark lacks 3:24–4:18 and 5:37–6:35; Luke lacks its opening verses, several passages and the end from 23:15. Mark is the best preserved, while of John only 5:12–6:25 and 8:7–10:3 remain.
 
 The back of the leaf on which Matthew breaks off in mid-verse is blank. The end of the Gospel may never have been copied, and the production of the book may have been interrupted.
 
@@ -212,13 +212,13 @@ The text of Matthew from about chapter 16 is Old Latin, the translation used bef
 
 Measured against the Stuttgart Vulgate, the overall agreement of the book is 78.9%. This places it among the twenty Latin Gospel manuscripts that differ most from the standard text.
 
-In individual passages the figures are more striking. Agreement ranges from 85.8% in a passage of Luke to 56.5% in a passage of Matthew 26–27, the greatest divergence from the Vulgate of any Latin Gospel manuscript copied in the first millennium.
+In individual passages the figures are more striking. Agreement ranges from 85.8% in a passage of Mark to 56.5% in a passage of Matthew 26–27, the greatest divergence from the Vulgate of any Latin Gospel manuscript copied in the first millennium.
 
 The figure must be read with care. Two of the oldest and most divergent Old Latin witnesses do not survive for that passage, so the comparison is incomplete; even so, the divergence exceeds that of well-known Old Latin codices.
 
 In the Old Latin part of Matthew the closest relatives are the Codex Usserianus Primus (VL 14) and the Codex Claromontanus (VL 12). Many readings are shared with one or both of them and with no other surviving Old Latin manuscript; together they form a «Gallo-Irish» group whose text may go back to fourth-century Italy.
 
-The book also preserves Old Latin additions known from other witnesses. At Matthew 27:49 it adds a long passage from John's account of the piercing of Christ's side; the addition is not found in the directly transmitted Old Latin tradition, but appears in Greek majuscule manuscripts.
+The book also preserves Old Latin additions known from other witnesses. At the end of Matthew 27:49 it adds a long passage based on John 19:34, the piercing of Christ's side; the addition is absent from the Old Latin manuscripts reported in the Itala, but appears in VL 30 and in several Greek majuscule manuscripts, a sign of its antiquity.
 
 The book is therefore an Old Latin witness mainly for Matthew. In John it is essentially Vulgate, and the editors of the Vetus Latina edition of Mark excluded it as a Vulgate text; its overall character is that of a mixed Irish Gospel text in which Old Latin readings survived later than elsewhere in the Latin West.
 
@@ -236,7 +236,7 @@ In 1919 [H. C. Hoskier](/scholars.html#hoskier-herman-charles) published the ful
 
 The edition is a typographical facsimile of the text. It remains useful for damaged passages, but the preserved abbreviations make it difficult for readers who are not specialists.
 
-Hoskier judged Abbott's collation severely, listing about a thousand errors of omission and commission and more than two thousand unreported spellings. His own transcription is generally accurate, though he missed the opening words of Matthew 1:18 on the first surviving page.
+Hoskier judged Abbott's collation severely, listing about a thousand errors of omission and commission and more than two thousand unreported spellings. His own transcription is generally accurate, though Patrick McGurk later observed that he had missed the text of Matthew 1:18 on the first surviving page.
 
 His introduction listed a dozen readings of interest for each Gospel, several of them used to support his theory that the Latin version derived from a bilingual manuscript. He did not discuss the place of the book in the Latin tradition or its block mixture.
 
@@ -248,7 +248,7 @@ Unlike the manuscripts numbered on either side of it, it was not excerpted for t
 
 As a result, a significant witness was missing from the standard tools. Its readings were not available to those who used the editions and the database.
 
-In the 1980s Bonifatius Fischer collated test passages in more than 450 Latin Gospel manuscripts by computer. His statistical tables showed for the first time how far the text of Matthew in the Garland of Howth departs from the Vulgate.
+Bonifatius Fischer collated test passages in more than 450 Latin Gospel manuscripts of the first millennium by computer; the collations appeared in the late 1980s, and the table of overall agreements was published after his death. These data showed for the first time how far the text of Matthew in the Garland of Howth departs from the Vulgate.
 
 In 2019 H. A. G. Houghton published a new analysis. He combined the data of the computer collations with a full electronic transcription of Matthew made from the images of the Trinity project.
 
@@ -256,7 +256,7 @@ The study confirmed the Old Latin character of the second half of Matthew and me
 
 Houghton described the Garland of Howth as a neglected Old Latin witness, and identified readings of real value for the history of the Latin Gospels. His study is the starting point for any work on the text.
 
-A further transcription of Matthew has been made by a related project on the Irish Gospel books. The book has thus passed from neglect to full digital availability within a few years.
+The transcription of Matthew on which the study rests was made in 2017 by Alan Taylor Farnes for the Irish Latin Gospel Books Transcription Project, and is freely available online. The book has thus passed from neglect to full digital availability within a few years.
 
 ## The Date
 
@@ -292,7 +292,7 @@ The book has no colophon or note naming its place of origin. Its making on Irela
 
 The evidence does establish an Irish origin. The Insular script, the Insular exemplar behind the text and an incorporated Irish-language gloss all point to an Irish scriptorium.
 
-In Matthew a copyist wrote a garbled form of an Irish rendering of «the money that was taken», *airgid gabtha*, in place of the Latin. The error shows both the Irish-speaking setting of the scribe and the Insular character of the exemplar he was copying.
+At Matthew 27:5, in place of *argenteis*, a copyist wrote *arcadgabuthc*, a garbled form of the Irish *airgid gabtha*, «the money taken», a gloss that had entered the text. The error shows both the Irish-speaking setting of the scribe and the Insular character of the exemplar he was copying.
 
 ## Relic and Swearing-Book
 
@@ -579,17 +579,17 @@ The church is the setting in which the Garland of Howth was kept and venerated f
 
 **Shelfmark:** Dublin, Trinity College Library, MS 56 (formerly A.4.6).
 
-**Contents:** The four Gospels in the Vulgate order, incomplete. Main losses: Matthew 27:59–28:20; Mark 5:31–6:13; Luke 1:1–13 and 23:15–24:53; John survives only from 5:12 to 10:3.
+**Contents:** The four Gospels in the Vulgate order, incomplete: Matthew 1:18–2:7; 4:24–5:29; 13:7–14:1; 16:13–18:31; 19:26–26:18; 26:45–27:58; Mark 1:1–3:23; 4:19–5:36; 6:36–16:20; Luke 1:13–2:15; 3:8–6:39; 7:11–11:54; 12:45–14:18; 15:25–16:15; 17:7–19:10; 19:38–22:35; 22:59–23:14; John 5:12–6:25; 8:7–10:3.
 
 **Text:** Mixed: Old Latin in Matthew from about chapter 16; elsewhere close to the Vulgate. Closest relatives in the Old Latin of Matthew: Codex Usserianus Primus (VL 14) and Codex Claromontanus (VL 12).
 
-**Sigla:** r²; VL 28; CLA II, no. 272.
+**Sigla:** r²; VL 28; CLA II, no. 272; McGurk, no. 85.
 
 **Date and origin:** Ireland, c. 800 (saec. viii/ix); traditionally associated with the monastery on Ireland's Eye.
 
 **Scribes:** At least four.
 
-**Material and format:** Parchment, 86 leaves, about 241 × 192 mm; written area about 200 × 150 mm; one column of 26 lines.
+**Material and format:** Parchment, 86 leaves, about 243 × 175 mm; written area about 200 × 150 mm; one column of 26 lines.
 
 **Script:** Insular hand of mixed grade, described as Irish majuscule and as insular minuscule; diminuendo; extensive Insular abbreviation.
 
@@ -599,4 +599,4 @@ The church is the setting in which the Garland of Howth was kept and venerated f
 
 **Conservation:** Trinity College Dublin, 2014–2017, directed by Susie Bioletti and Rachel Moss; digitised, online since 2016.
 
-**Bibliography:** T. K. Abbott, *Evangeliorum versio antehieronymiana ex codice Usseriano (Dublinensi), adiecta collatione codicis Usseriani alterius*, Dublin, 1884; H. J. Lawlor, *Chapters on the Book of Mulling*, Edinburgh, 1897; H. C. Hoskier, *The Text of Codex Usserianus 2. r². («Garland of Howth»)*, London, 1919; E. A. Lowe, *Codices Latini Antiquiores*, II, Oxford, 1935, no. 272; H. A. G. Houghton, *The Latin New Testament: A Guide to Its Early History, Texts, and Manuscripts*, Oxford, 2016.
+**Bibliography:** T. K. Abbott, *Evangeliorum versio antehieronymiana ex codice Usseriano (Dublinensi), adiecta collatione codicis Usseriani alterius*, Dublin, Hodges, Figgis & Co., 1884, appendix pp. 819–863; H. J. Lawlor, *Chapters on the Book of Mulling*, Edinburgh, David Douglas, 1897; H. C. Hoskier, *The Text of Codex Usserianus 2. r². («Garland of Howth»). With Critical Notes to Supplement and Correct the Collation of the Late T. K. Abbott*, London, Bernard Quaritch, 1919; E. A. Lowe, *Codices Latini Antiquiores*, II, Oxford, 1935, 2nd ed. 1972, no. 272; P. McGurk, *Latin Gospel Books from A.D. 400 to A.D. 800*, Paris, Érasme, 1961, no. 85; H. A. G. Houghton, *The Latin New Testament: A Guide to Its Early History, Texts, and Manuscripts*, Oxford, 2016; R. Moss, «The Garland of Howth (TCD MS 56)», in R. Moss, F. O'Mahony and J. Maxwell (eds), *An Insular Odyssey: Manuscript Culture in Early Christian Ireland and Beyond*, Dublin, Four Courts Press, 2017, pp. 260–282; H. A. G. Houghton, «The Garland of Howth (Vetus Latina 28): A Neglected Old Latin Witness in Matthew», in G. V. Allen (ed.), *The Future of New Testament Textual Scholarship: From H. C. Hoskier to the Editio Critica Maior and Beyond*, Tübingen, Mohr Siebeck, 2019, pp. 247–264.
