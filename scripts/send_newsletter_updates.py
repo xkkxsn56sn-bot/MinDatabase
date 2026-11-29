@@ -25,7 +25,13 @@ from typing import Iterable
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 NOTICES_PATH = REPO_ROOT / "assets" / "data" / "push_notices.json"
-SUBSCRIBERS_PATH = REPO_ROOT / "newsletter_subscribers.csv"
+# La lista iscritti vive fuori dal repository (~/.config/medievalvisions/
+# subscribers.csv): scripts/publish.sh la passa con NEWSLETTER_SUBSCRIBERS_FILE.
+# Senza variabile vale il file nella radice, che e' quello che scriveva il
+# workflow di GitHub Actions.
+SUBSCRIBERS_PATH = Path(
+    os.environ.get("NEWSLETTER_SUBSCRIBERS_FILE") or REPO_ROOT / "newsletter_subscribers.csv"
+)
 STATE_PATH = REPO_ROOT / "assets" / "data" / "newsletter_last_notified.json"
 
 
@@ -434,7 +440,7 @@ def main(argv: list[str] | None = None) -> int:
         recipients = [item.strip().lower() for item in recipient_override.split(",") if item.strip()]
 
     if not recipients:
-        print("No recipients found in newsletter_subscribers.csv. Skipping.")
+        print(f"No recipients found in {SUBSCRIBERS_PATH.name}. Skipping.")
         return 0
 
     print(f"Resolved {len(recipients)} newsletter recipient(s).")

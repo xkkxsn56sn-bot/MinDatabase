@@ -32,12 +32,16 @@ import io
 import json
 import re
 import shutil
+import os
 import subprocess
 import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_CSV = REPO_ROOT / "newsletter_subscribers.csv"
+# Dopo il passaggio alla pubblicazione locale la lista sta fuori dal
+# repository; finche' quel file non c'e' vale ancora quello nella radice.
+LOCAL_LIST = Path.home() / ".config" / "medievalvisions" / "subscribers.csv"
+DEFAULT_CSV = LOCAL_LIST if LOCAL_LIST.exists() else REPO_ROOT / "newsletter_subscribers.csv"
 DEFAULT_BACKUP_DIR = REPO_ROOT / "drafts" / "_backup"
 SECRET_NAME = "NEWSLETTER_SUBSCRIBERS"
 DRY_RUN_SCRIPT = REPO_ROOT / "scripts" / "send_newsletter_updates.py"
@@ -281,10 +285,11 @@ def set_secret(csv_path: Path, repo: str) -> bool:
     return proc.returncode == 0
 
 
-def run_dry_run() -> int | None:
+def run_dry_run(csv_path: Path) -> int | None:
     proc = subprocess.run(
         [sys.executable, str(DRY_RUN_SCRIPT), "--dry-run"],
         cwd=REPO_ROOT, capture_output=True, text=True,
+        env={**os.environ, "NEWSLETTER_SUBSCRIBERS_FILE": str(csv_path)},
     )
     if proc.returncode != 0:
         raise Stop(EXIT_DRY_RUN, f"il dry run della newsletter e' uscito con codice {proc.returncode}")
@@ -373,9 +378,7 @@ def run(args: argparse.Namespace, ui: UI) -> int:
     after = count_recipients(csv_path)
     recipients = after
     if not args.no_dry_run:
-        if csv_path != DEFAULT_CSV:
-            print("Attenzione: il dry run legge newsletter_subscribers.csv, non il file indicato con --csv.")
-        reported = run_dry_run()
+        reported = run_dry_run(csv_path)
         if reported is None:
             print("Il dry run non riporta Recipients (nessuna notizia nel push corrente): uso il conteggio del CSV.")
         else:
@@ -391,7 +394,7 @@ def run(args: argparse.Namespace, ui: UI) -> int:
 
 def parse_args(argv: list[str] | None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Aggiunge un iscritto alla newsletter.")
-    parser.add_argument("--csv", help="CSV da modificare (default: newsletter_subscribers.csv)")
+    parser.add_argument("--csv", help="CSV da modificare (default: ~/.config/medievalvisions/subscribers.csv se esiste, altrimenti newsletter_subscribers.csv)")
     parser.add_argument("--no-secret", action="store_true", help="non aggiornare il secret GitHub")
     parser.add_argument("--no-dry-run", action="store_true", help="non lanciare il dry run della newsletter")
     parser.add_argument("--script-answers", help=argparse.SUPPRESS)  # solo test: JSON con le risposte

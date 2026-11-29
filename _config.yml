@@ -41,6 +41,9 @@ exclude:
   - Autorizzazioni/
   - My-Site-Docs/
   - vendor/
+  # Sul Mac c'e' (npm ci per i test e per wrangler): senza questa riga la
+  # build locale copia in _site dodicimila file che .assetsignore poi scarta.
+  - node_modules/
   - Gemfile
   - Gemfile.lock
 
