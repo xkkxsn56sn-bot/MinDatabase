@@ -451,7 +451,17 @@ def target(src):
             out = str(p.with_suffix(".html"))
     else:
         out = src
-    return out if (root / out).is_file() else None
+    if not (root / out).is_file():
+        return None
+    # I file elencati in .assetsignore stanno in _site ma non vengono
+    # pubblicati: sul sito rispondono 404 per scelta.
+    if any(out == pat or out.startswith(pat.rstrip("/") + "/") for pat in IGNORED):
+        return None
+    return out
+IGNORED = []
+if (root / ".assetsignore").is_file():
+    IGNORED = [l.strip() for l in (root / ".assetsignore").read_text().splitlines()
+               if l.strip() and not l.lstrip().startswith("#")]
 outs = ["index.html", "assets/data/push_notices.json"]
 for c in changed:
     c = c.strip()
