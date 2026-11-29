@@ -87,6 +87,97 @@
       "sha256": "db5390b8c4c2c91a902d10d66806594d76d513b797355d8e3413cbe90ed1c771"
     },
     {
+      "path": "Images/Andrea-Tafi/andrea-tafi-01-zoom.jpg",
+      "width": 1470,
+      "height": 1990,
+      "bytes": 980137,
+      "sha256": "5c6ac8c00d3f34897af058f15f4f6df4195816705bea953fa68b88ed971104be"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-02-zoom.jpg",
+      "width": 2576,
+      "height": 2576,
+      "bytes": 1928654,
+      "sha256": "6350bfebf9290e4f5a3acad0155fbcea723ce4f26d0e2156d870bf990db5f074"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-03-zoom.jpg",
+      "width": 1340,
+      "height": 1350,
+      "bytes": 859967,
+      "sha256": "7fc179c56c0a4da3e90292a0676bb44e8ad2176587f79ead4d08c5c9d2884015"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-04-zoom.jpg",
+      "width": 2576,
+      "height": 1724,
+      "bytes": 1340882,
+      "sha256": "ec4d0d8527604a387c4f2895cd685be3994a32fd84c7ea4d3460883982a76d88"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-05-zoom.jpg",
+      "width": 2576,
+      "height": 2243,
+      "bytes": 1684173,
+      "sha256": "fde167bb273132b666decb6259b57d5945976a0a81e9709bbee27fd8a3861e6c"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-06-zoom.jpg",
+      "width": 2576,
+      "height": 1712,
+      "bytes": 1475205,
+      "sha256": "245d5c096bd5a34ad2ede7e33d7c2dd785a08633769623f910b46aa9a6945863"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-07-zoom.jpg",
+      "width": 2576,
+      "height": 1717,
+      "bytes": 1646907,
+      "sha256": "3a5be9bcc123217141da7089b946a05129cdd7c1fb35067bfe623134fd822988"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-08-zoom.jpg",
+      "width": 2576,
+      "height": 1711,
+      "bytes": 1332626,
+      "sha256": "4bce891b731aa72230343bf2b914408014e66bf31ba16aaef87c43f3e1c7cbf8"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-09-zoom.jpg",
+      "width": 2576,
+      "height": 1933,
+      "bytes": 1592514,
+      "sha256": "cbe9110c5fcd1cd33be8257ac2687425740a4fa71b1ea96f875a0d90f2cdfec9"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-10-zoom.jpg",
+      "width": 2576,
+      "height": 1932,
+      "bytes": 1442725,
+      "sha256": "c7cf795e8c1aaf98588b769aa00cd75c2fd9fbf3680e8fced4bff827d1b5080c"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-11-zoom.jpg",
+      "width": 2576,
+      "height": 1724,
+      "bytes": 975531,
+      "sha256": "9294d2802dd9c78a1a89cecc41c36548bf92e412c3aa8ddcf944a6f888515a51"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-12-zoom.jpg",
+      "width": 2576,
+      "height": 2319,
+      "bytes": 1623243,
+      "sha256": "a3a377d1864442023c55836c70d5151df11d070a31c0549bb5f3fff1a38d44a2"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-13-zoom.jpg",
+      "width": 2576,
+      "height": 1539,
+      "bytes": 1151765,
+      "sha256": "aa8b124a19ead3a2acdde367c2185b4d0dff1741a8fa16e4bd93b764b9ce44ea"
+    },
+    {
       "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-40-zoom.jpg",
       "width": 2576,
       "height": 2444,
