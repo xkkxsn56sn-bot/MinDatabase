@@ -1,306 +1,602 @@
 ---
 layout: entry
 title: "Codex Usserianus Secundus (MS 56)"
-subtitle: "The Garland of Howth and its Old Latin text of Matthew"
-dates: "c. 800 (8th–9th century); older and popular literature: 8th–10th century"
+subtitle: "The Garland of Howth: an Irish Gospel book of about 800, with the most divergent Old Latin text of Matthew among first-millennium Latin manuscripts"
+dates: "c. 800 (late 8th to early 9th century)"
 century: "IX"
 
 meta:
-  - title: "Core Data"
+  - title: "CORE DATA"
     pairs:
+      - label: "Also known as"
+        value: "Garland of Howth; Ceithre Leabhair («four books»)"
       - label: "Type"
-        value: "Illuminated Gospel Book (mixed Old Latin / Vulgate text of the four Gospels)"
+        value: "Gospel book with a mixed Old Latin and Vulgate text"
       - label: "Current location"
-        value: "Trinity College Library, Dublin"
+        value: "Dublin, Trinity College Library"
       - label: "Shelfmark"
         value: "MS 56 (formerly A.4.6)"
       - label: "Sigla"
-        value: "VL 28; siglum r² (Beuron); Gospel book register no. 85; CLA II, no. 272"
-      - label: "Probable origin"
-        value: "Ireland, c. 800; traditionally associated with the monastery on Ireland's Eye (Inis Mac Neasáin)"
-      - label: "Language"
-        value: "Latin (mixed Old Latin / Vulgate text), with one incorporated Irish-language gloss"
+        value: "r² (older system); VL 28 (Beuron); CLA II, no. 272"
+      - label: "Origin"
+        value: "Ireland, c. 800; traditionally associated with the monastery on Ireland's Eye"
+      - label: "Extent and size"
+        value: "86 surviving leaves, about 241 × 192 mm; written area about 200 × 150 mm"
       - label: "Script"
-        value: "Insular hand of mixed grade, described variously as Irish majuscule and insular minuscule, by at least four scribes"
+        value: "Insular hand of mixed grade, by at least four scribes; one column of 26 lines"
 
-  - title: "Physical Description"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "86 surviving folios of parchment, approximately 241 × 192 mm, with a written area of roughly 20 × 15 cm"
-      - "Single column of twenty-six lines per page, using the Insular device of diminuendo"
-      - "Extensive abbreviation beyond the standard nomina sacra; no marginalia and no Eusebian canon apparatus"
-      - "Substantial lacunae across all four Gospels; John is the most severely damaged, with only about one-fifth of the text surviving"
-      - "Conserved and fully digitised by Trinity College Dublin in 2014–2017"
+      - "Not the Book of Howth, a sixteenth-century compilation of Anglo-Irish history among the Carew manuscripts at Lambeth Palace Library"
+      - "Not the Codex Usserianus Primus (MS 55; r¹, VL 14, CLA II, no. 271), an older Old Latin Gospel book with which it is shelved"
+      - "The name «Garland» is a corruption of the Irish Ceithre Leabhair, «four books», not a description of the decoration"
+      - "The Ussher name does not prove that Archbishop Ussher owned the book; it records its place in the collections he helped to form"
+      - "Large parts of all four Gospels are lost; John survives only from 5:12 to 10:3"
 
-  - title: "Names and Nomenclature"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "c. 800"
+        value: "The book is written in Ireland by at least four scribes"
+      - label: "Early 16th century"
+        value: "Visitation of Archbishop John Alen: the book is recorded at Howth under a form of its Irish name, «Kerlower»"
+      - label: "17th century"
+        value: "Enters the collections of Trinity College Dublin with the library of Archbishop James Ussher"
+      - label: "1884"
+        value: "T. K. Abbott publishes the first collation, appended to his edition of the Codex Usserianus Primus"
+      - label: "1897"
+        value: "H. J. Lawlor identifies the start of the Old Latin text in Matthew and transcribes the Old Latin portions"
+      - label: "1919"
+        value: "H. C. Hoskier publishes the full edition"
+      - label: "1935"
+        value: "E. A. Lowe catalogues the book as CLA II, no. 272, dated saec. viii/ix"
+      - label: "1949"
+        value: "Registered by the Vetus Latina Institute as VL 28"
+      - label: "2014–2017"
+        value: "Conserved, analysed and digitised at Trinity College; the digital Garland of Howth is launched in 2016"
+      - label: "2019"
+        value: "H. A. G. Houghton publishes a new analysis of the text of Matthew"
+
+  - title: "KEY WORKS"
     list:
-      - "Known as the Garland of Howth, a corruption of the Irish Ceithre Leabhair ('four books')"
-      - "Not to be confused with the unrelated Book of Howth, a 16th-century secular compilation among the Carew manuscripts at Lambeth Palace Library"
-      - "Named Codex Usserianus Secundus for Archbishop James Ussher, distinguishing it from the older Codex Usserianus Primus (MS 55)"
+      - "Fol. 1r: the opening of Matthew 1:18, with a cross-shaped frame, four figures and interlace laid over the written text"
+      - "Fol. 22r: the opening of Mark, with the ligatured IN of «Initium euangelii» and a frontal figure holding a book"
+      - "The text of Matthew from about chapter 16: the most divergent Old Latin text of any first-millennium Latin Gospel manuscript in one test passage"
 
-  - title: "Dating Debate"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "E. A. Lowe's Codices Latini Antiquiores dates the script to saec. viii/ix (CLA II, no. 272)"
-      - "Current scholarly consensus favours c. 800, the late 8th to early 9th century"
-      - "Older and popular sources give a looser 8th–10th century bracket; a widely repeated claim of an 11th-century redating rests on an uncontrolled tertiary source and should be treated as unreliable"
+      - "Written on Ireland's Eye: a local tradition, supported by later custody, not proved by the book"
+      - "Identity of the figures on fol. 1r: Matthew is likely at lower left; Abraham, David, Isaiah and an angel is a hypothesis"
+      - "Figure on fol. 22r: Mark or Christ; undecided"
+      - "Script: «Irish majuscule» or «insular minuscule»; the hand is of mixed grade"
+      - "Date: c. 800 is the consensus; a late 9th- to 10th-century date in older literature is looser than the evidence"
+      - "Redating to the eleventh century: unsupported and rejected"
 
-  - title: "The Two Surviving Decorated Openings"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Folio 1r: the Matthew incipit, with ornament laid over the written text, a cross-shaped framework, four unidentified figures, and interlace with zoomorphic terminals"
-      - "Folio 22r: the Mark incipit, dominated by a monumental ligatured IN initial (Initium euangelii) with interlace, zoomorphic ornament, and a frontal book-bearing figure of uncertain identity"
-      - "The corresponding decorated openings for Luke and John are lost"
-      - "Pigment analysis (XRF and Raman spectroscopy) identified the white as gypsum, alongside red lead and other pigments consistent with the Insular palette established for the Book of Kells"
+      - "Two decorated Gospel openings survive, for Matthew and Mark; those for Luke and John are lost"
+      - "Interlace, zoomorphic terminals, panelled display capitals and frontal figures in the Insular manner"
+      - "White identified as gypsum on fol. 22r by X-ray fluorescence and Raman spectroscopy, the white of the Book of Kells"
+      - "Diminuendo after enlarged initials; extensive Insular abbreviation; no Eusebian canon apparatus"
+      - "Makers drawing on exemplars of varied type and date"
 
-  - title: "Textual Affiliations"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Block-mixed text: Matthew is substantially Old Latin from about chapter 16 onward; Mark, Luke, and John are close to the Vulgate"
-      - "Overall agreement with the Stuttgart Vulgate is 78.9 per cent, falling to 56.5 per cent in one test passage of Matthew 26–27 — the greatest divergence from the Vulgate of any first-millennium Latin Gospel manuscript"
-      - "Closest textual relatives are the Codex Usserianus Primus (VL 14) and the Codex Claromontanus (VL 12), together forming a 'Gallo-Irish' Old Latin group"
-      - "Excluded from the Vetus Latina edition of Mark and omitted from the Itala; re-edited from fresh digital collation by H. A. G. Houghton (2019)"
+      - "The monastic settlement on Ireland's Eye (Inis Mac Neasáin), with its church of the Three Sons of Nessan"
+      - "The church of Howth, where the book was kept as a relic"
+      - "Trinity College Dublin, within the collections linked to Archbishop James Ussher"
 
-  - title: "Provenance and Conservation"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "First systematically collated by T. K. Abbott (1884) and fully edited by H. C. Hoskier (1919)"
-      - "Traditionally associated with the monastery on Ireland's Eye and later kept as a venerated relic in the parish church at Howth"
-      - "Entered the Trinity College Dublin collections via the library of Archbishop James Ussher, catalogued as MS 56 (A.4.6)"
-      - "Conserved and digitised alongside the Codex Usserianus Primus, the Book of Dimma, and the Book of Mulling under the Bank of America Merrill Lynch Gospel Books conservation project, directed by Susie Bioletti and Rachel Moss"
-
-  - title: "Related Entries"
-    links:
-      - title: "Codex Usserianus Primus"
-        url: "/Content/Codex/Codex-Usserianus-Primus.html"
-      - title: "Book of Kells"
-        url: "/Content/Codex/Book-of-Kells.html"
-      - title: "Book of Durrow"
-        url: "/Content/Codex/Book-of-Durrow.html"
-
-  - title: "Keywords"
-    list:
-      - "Codex Usserianus Secundus"
-      - "Garland of Howth"
-      - "Vetus Latina"
-      - "Old Latin Gospels"
-      - "Insular manuscript"
-      - "Block mixture"
-      - "Ireland's Eye"
-      - "Trinity College Dublin"
+      - "Venerated as a relic at Howth and remembered as a swearing-book"
+      - "Cited in Wordsworth and White's Oxford Vulgate from Abbott's collation"
+      - "Excluded from the Itala and from the Vetus Latina edition of Mark; recovered through digital collation"
+      - "Conserved with the Codex Usserianus Primus, the Book of Dimma and the Book of Mulling, 2014–2017"
+      - "Related pages on the site: Codex Usserianus Primus, Book of Kells, Book of Durrow, Book of Armagh, Book of Dimma, Book of Mulling"
 
 scholars:
   - title: "Abbott, Thomas Kingsmill"
     url: "/scholars.html#abbott-thomas-kingsmill"
+  - title: "Bioletti, Susie"
+    url: "/scholars.html#bioletti-susie"
   - title: "Hoskier, Herman Charles"
     url: "/scholars.html#hoskier-herman-charles"
-  - title: "Lowe, Elias Avery"
-    url: "/scholars.html#lowe-elias-avery"
   - title: "Houghton, Hugh A. G."
     url: "/scholars.html#houghton-hugh"
+  - title: "Lawlor, Hugh Jackson"
+    url: "/scholars.html#lawlor-hugh-jackson"
+  - title: "Lowe, Elias Avery"
+    url: "/scholars.html#lowe-elias-avery"
   - title: "Moss, Rachel"
     url: "/scholars.html#moss-rachel"
+  - title: "Ussher, James"
+    url: "/scholars.html#ussher-james"
+  - title: "Wordsworth, John"
+    url: "/scholars.html#wordsworth-john"
 ---
 
-## Introduction and Scope
+## Introduction
 
-Among the seven early medieval Gospel books preserved in the Library of Trinity College Dublin, the manuscript catalogued as MS 56 (A.4.6) and known variously as the *Codex Usserianus Secundus*, the *Garland of Howth*, and the *Ceathair-Leabhair* occupies a peculiar and instructive position. It is at once one of the most textually significant and one of the least art-historically studied of the group. Overshadowed by the Book of Kells and the Book of Durrow, and long treated as a poor relation even of its near-namesake the Codex Usserianus Primus, the Garland of Howth has attracted sustained attention chiefly from biblical textual critics, who prize it as a witness to the Old Latin (Vetus Latina) tradition of the Gospels, and only recently from the codicologists and art historians who conserved and digitised it. This essay, conceived as a companion to an earlier dossier on the Codex Usserianus Primus, attempts a synthetic account of what is securely known, what is scholarly consensus, what remains debated, and what is mere speculation or repeated error concerning this manuscript.
+The *Codex Usserianus Secundus*, Dublin, Trinity College Library, MS 56, is a Gospel book written in Ireland around the year 800. It is also known as the Garland of Howth, from its Irish name and from the place where it was kept for centuries.
 
-The methodological posture adopted throughout is deliberately cautious. Every assertion is layered epistemically: the reader is told, so far as the sources allow, whether a claim rests on the physical object itself, on the near-unanimous judgement of specialists, on live scholarly disagreement, or on tradition and conjecture. Where popular and even semi-scholarly accounts have propagated errors — confusions with the Codex Usserianus Primus, confusions with the entirely unrelated Book of Howth, misattributed dates, and over-confident statements about the manuscript's origin — these are identified and corrected rather than silently reproduced. Because the requester has stipulated that no more than five named scholars appear in the finished essay, the discussion foregrounds a small number of figures whose work is genuinely load-bearing: [T. K. Abbott](/scholars.html#abbott-thomas-kingsmill) and [H. C. Hoskier](/scholars.html#hoskier-herman-charles), the manuscript's principal editors; [E. A. Lowe](/scholars.html#lowe-elias-avery), whose Codices Latini Antiquiores fixed its palaeographical place; [H. A. G. Houghton](/scholars.html#houghton-hugh), its most recent textual analyst; and [Rachel Moss](/scholars.html#moss-rachel), who led the art-historical reassessment. Other scholars whose contributions are relevant are referred to by their role rather than by name.
+It is one of the seven early Gospel books of the Library of Trinity College. Beside the Book of Kells and the Book of Durrow it is modest in size and decoration, and for a long time it received little attention from art historians.
 
-## Names and Nomenclature: Untangling a Tangle of Titles
+Its importance lies first in its text. In the second half of the Gospel of Matthew it preserves the Old Latin translation that circulated before Jerome's revision, and in one test passage it departs from the Vulgate more than any other Latin Gospel manuscript of the first millennium.
 
-Few manuscripts of comparable importance carry so many names, and the multiplicity has itself been a source of confusion. The volume is most romantically called the Garland of Howth. This English title is not, as it might appear, a reference to any physical garland or to the decorative luxuriance of the book; it is a corruption. The consensus of scholarship holds that "Garland" is an anglicisation of the Irish phrase Ceithre Leabhair (variously Ceathair-Leabhair), meaning "four books" — that is, the four Gospels — a common Irish way of designating a Gospel book. The phonetic slippage from the Irish, pronounced roughly "keire lower," into an English "garland" is the sort of folk-etymological reshaping that frequently attends objects passing between linguistic communities. The association with Howth, the peninsula and village on the northern arm of Dublin Bay, reflects the manuscript's later medieval and early modern home rather than necessarily its place of origin.
+The other Gospels are close to the Vulgate. The book joins sections copied from different kinds of exemplar, and shows how Irish scribes assembled the text of the Gospels from the sources they had.
 
-The learned Latin name Codex Usserianus Secundus — "the second book of Ussher" — derives from the seventeenth-century Archbishop James Ussher (1581–1656), the great Church of Ireland scholar, biblical chronologist, and collector whose library ultimately passed to Trinity College. The "Secundus" distinguishes it from the Codex Usserianus Primus (MS 55), the older and textually purer Old Latin Gospel book with which it has always been paired in the collection. It should be stated plainly, because the point is frequently muddled: the two Usserian codices are distinct manuscripts of markedly different date, appearance, and textual character, united chiefly by their shelving history and by the Ussher name.
+Two decorated pages survive, at the openings of Matthew and Mark. They combine interlace, animal heads, display letters and frontal figures, and their figures have not been securely identified.
 
-A recurring and more serious confusion — one this essay actively debunks — is that between the Garland of Howth and the so-called Book of Howth. The two have nothing to do with one another. The Book of Howth is a sixteenth-century compilation of historical and literary material, part of the Carew manuscripts preserved in Lambeth Palace Library, associated with the St Lawrence family of Howth and calendared among the Carew Papers by nineteenth-century editors. It is a late secular codex of Anglo-Irish history; the Garland of Howth is an early medieval Latin Gospel book. Their shared toponym and their common connection to the Howth locality have led careless writers to conflate them, but no bibliographical relationship exists.
+The book is a fragment: 86 leaves remain, with large losses in all four Gospels. The leaves are torn, stained and repaired, and the openings of Luke and John are lost.
 
-Finally, in the technical apparatus of biblical textual criticism the manuscript carries sigla of its own. In the older system inherited from the Latin New Testament scholars it is designated r2 (with the Codex Usserianus Primus as r or r1); in the Beuron numbering maintained by the Vetus Latina Institute it is Vetus Latina 28 (VL 28). In the register of Latin Gospel books compiled in the mid-twentieth century it appears as number 85, and in Lowe's Codices Latini Antiquiores it is CLA II.272. These sigla matter because they are the coordinates by which the manuscript is located in the scholarly literature, and because a further common error — the misassignment of the Primus and Secundus sigla — has occasionally crept into reference works. To be precise: the Codex Usserianus Primus is r1 / VL 14 / CLA II.271; the Garland of Howth is r2 / VL 28 / CLA II.272.
+Tradition places its making on Ireland's Eye, a small island off Howth, and records its later use as a relic and a swearing-book in the church of Howth. It entered the collections of Trinity College in the seventeenth century, with the library of Archbishop James Ussher.
 
-## The Naming History in Detail: From "Kerlower" to Ussher
+Between 2014 and 2017 the book was conserved, analysed and digitised at Trinity. The new images made a fresh reading of the text possible and brought the decoration within reach of art historians for the first time.
 
-The documentary history of the manuscript's name repays closer attention, because it also constitutes part of the evidence for its provenance. According to the tradition reported in the scholarly and antiquarian literature, an early sixteenth-century ecclesiastical record — a visitation of the church on Ireland's Eye by Archbishop John Alen of Dublin — refers to the book under a form such as "Kerlower," itself evidently a phonetic rendering of Ceithre Leabhair. This detail, if accurate, is valuable: it indicates that the book was already known by its Irish "four books" designation, and that it was physically present in the Howth locality, by the early 1500s. It was subsequently, in the seventeenth century, that Ussher's association gave rise to the alternative learned name. The claim that Ussher personally examined the book at Howth and that the English "Garland" title crystallised around this period is repeated in tertiary accounts; the reader should treat the precise sequence with some caution, since the tertiary sources that state it most confidently (for example, the AI-generated compendium Grokipedia) do not cite a controllable primary reference, whereas the underlying facts — the Alen visitation record and the Ussher connection — are grounded in older antiquarian scholarship.
+## Names and Nomenclature
 
-It is worth registering here a parallel with the Codex Usserianus Primus, whose name likewise honours Ussher. In the case of the Primus, it has been observed that despite the "Ussher" title it is actually doubtful whether Ussher ever owned the manuscript in a strict sense; the name was fixed by later cataloguers, above all by Abbott in 1884. A similar caution applies to any assumption that the Secundus was in a strong sense Ussher's personal property. The Ussher name is a cataloguing convenience and a nod to the archbishop's central place in the formation of the Trinity collections, not necessarily a statement of documented ownership.
+The book carries several names, and the confusion among them has produced errors in the literature. The most familiar, the Garland of Howth, does not refer to a garland or to the decoration.
 
-## Codicological Description: Support, Dimensions, Layout, and Script
+«Garland» is an English corruption of the Irish *Ceithre Leabhair*, «the four books», a common Irish name for a Gospel book. The Irish phrase, heard by English speakers, became a familiar English word.
 
-The physical description of the manuscript can be given with a good degree of security, since it rests on direct examination recorded in the standard catalogues and, most recently, on the conservation campaign and digitisation of the mid-2010s.
+The name appears in an early sixteenth-century record. In the visitation of the church on Ireland's Eye by Archbishop John Alen of Dublin, the book is recorded under a form such as «Kerlower», a rendering of the Irish name.
 
-The Garland of Howth is written on parchment (vellum), the prepared animal skin standard for Insular book production. In its present, much-reduced state it consists of 86 folios. The leaves measure approximately 241 × 192 mm — the figure most often cited, rounded, is about 24.3 by 17.5 cm — with a written area, or text block, of roughly 20 × 15 cm. This is a substantial but not grand format: considerably smaller than the great display Gospels such as Kells, but far larger than the Irish "pocket gospels" such as the Books of Dimma and Mulling. The proportions place it among ordinary, working Gospel books rather than among the deluxe altar books.
+The record shows that the book was known by its Irish name and was in the Howth area by the early 1500s. The later account that Ussher examined it at Howth, and that the English title took shape in his time, is not documented.
 
-The text is laid out in a single column, normally of twenty-six lines to the page, ruled for a modest and functional presentation. The script is Insular, and here a point of some delicacy arises which will be addressed more fully below: the catalogues variously describe the hand as "Irish minuscule" and as "Irish majuscule," and the most recent detailed textual study characterises it specifically as insular minuscule. This apparent inconsistency in the literature is not merely clerical — Houghton's own catalogue entry for the manuscript in the standard Oxford guide describes the script as "Irish majuscule" while his fuller 2019 study calls it "insular minuscule" — and it reflects both the genuinely mixed grade of the writing and the differing conventions of the describers. The writing employs the characteristic device of diminuendo — the gradual diminution in the size of letters following an enlarged initial, so that the eye is led from a large opening letter down through progressively smaller forms into the body of the text. This is a hallmark of the Insular scribal tradition, found already in the earliest witnesses such as the Cathach attributed to the circle of Columba, and its presence in the Garland of Howth aligns the book firmly with that tradition.
+The Latin name *Codex Usserianus Secundus*, «the second book of Ussher», honours [James Ussher](/scholars.html#ussher-james) (1581–1656), archbishop of Armagh and collector, whose library passed to Trinity College. «Secundus» distinguishes it from the Codex Usserianus Primus, MS 55.
 
-The scribal execution is, by common assessment, workmanlike rather than distinguished. The manuscript has repeatedly been described as the work of several scribes, none of them of the first rank; the most recent study concludes that at least four copyists were involved. The text is divided into sense units by enlarged letters, punctuation is used only minimally, and words are separated by blank space, with prepositions often attached to the following word and with occasional unusual word-division across line ends. There is extensive abbreviation beyond the standard nomina sacra: the Insular symbols for autem, enim, and eius are used, together with a symbol for est, and two different abbreviations for quae. Corrections are few, and — a detail of some interest for the book's later reception — there are no marginalia and no marginal apparatus such as the Eusebian canon references that structure many contemporary Gospel books.
+The two Usserian codices are distinct books. The Primus is about two centuries older, has a purer Old Latin text and is decorated with a single cross; the two are linked by their shelving and their name, and by a partial kinship of text.
 
-The orthography, examined closely in the most recent textual study, presents a coherent if idiosyncratic system of Insular spellings — the interchange of long i and e, simplification of double consonants, erroneous duplications (nissi for nisi, occulos for oculos), interchange of o and u, and various treatments of the diphthong ae. Some features appear to be peculiar to this manuscript, such as the frequent writing of the third-person plural perfect ending -erunt as -iarunt. Alongside this systematic orthography there are frequent outright scribal errors: omissions through homoeoteleuton, dittography, and mistaken expansions of abbreviations. The cumulative impression is of scribes working from an Insular exemplar (a conclusion supported by tell-tale misreadings that only make sense if the source was in Insular script) but working without the highest care, so that readings unique to this book must be weighed critically before being accepted as genuine ancient variants rather than copying slips.
+The Garland of Howth is also unrelated to the Book of Howth, a sixteenth-century compilation of Anglo-Irish history associated with the St Lawrence family of Howth and preserved among the Carew manuscripts at Lambeth Palace Library. The shared place-name has led to confusion between them.
 
-## The State of Preservation and Conservation History
+In the apparatus of biblical scholarship the book is r² (with the Primus as r or r¹), Vetus Latina 28 in the Beuron numbering, and CLA II, no. 272 in Lowe's catalogue. The Primus is r¹, VL 14 and CLA II, no. 271; the two sets of sigla have sometimes been exchanged in reference works.
 
-The manuscript survives only as a fragment of its original self. Its 86 leaves preserve portions of all four Gospels but with substantial lacunae, and the losses are unevenly distributed. The gaps span, among others, Matthew 27:59–28:20, Mark 5:31–6:13, and, in Luke, both 1:1–13 and 23:15–24:53; Mark is otherwise comparatively well preserved, while John is the most severely damaged of all, with only John 5:12 to 10:3 — roughly one-fifth of the Gospel — remaining extant. A number of leaves have suffered tears, holes, loss of margins, and discoloration. A telling codicological observation is that the back of the leaf on which the text of Matthew breaks off mid-verse is blank, which raises the possibility that the conclusion of that Gospel was never in fact copied — a hint of an incomplete or interrupted production.
+## The Book and Its Script
 
-For most of its modern scholarly life the manuscript was accessible only with difficulty and in a physically unsatisfactory condition. This changed decisively with the Early Irish Manuscripts Project undertaken at Trinity College Dublin — the Bank of America Merrill Lynch–funded Gospel Books conservation campaign, directed jointly by the Library's Keeper of Preservation and Conservation, Susie Bioletti, and by the head of the College's Department of History of Art and Architecture, Rachel Moss. Between roughly 2014 and 2017 four of Trinity's early Gospel books — the Codex Usserianus Primus, the Garland of Howth, the Book of Dimma, and the Book of Mulling — were comprehensively conserved, technically examined, digitised, and studied art-historically. The four were publicly displayed together and made available online in high-resolution images for the first time; the digital Garland of Howth was launched in 2016. The conservation work included non-destructive scientific analysis of the pigments, and the digitisation had a direct textual benefit: portions that had been illegible to the manuscript's early-twentieth-century editor could subsequently be read more clearly, enabling a fresh transcription.
+The book is written on parchment. It now has 86 leaves, measuring about 241 × 192 mm, with a written area of about 200 × 150 mm.
 
-The pigment analysis deserves specific notice because it is among the most concrete recent additions to knowledge of the book. Using X-ray fluorescence (XRF) supported by Raman spectroscopy, the conservation team examined the illuminated pages directly. On folio 22r, the opening page of Mark, the white pigment yielded a very strong calcium peak, and Raman analysis confirmed it as gypsum (calcium sulphate) — identified by a characteristic peak at 1005 cm⁻¹ — rather than chalk or lead white, the same white extensively used in the Book of Kells, particularly for hands and faces and mixed with indigo. This finding aligns with the broader Insular palette established by the same conservation tradition — the micro-Raman study of the Book of Kells identified blue as indigo, red-orange as red lead, yellow as orpiment, green as a vergaut mixture, black as carbon and iron-gall ink, and white as gypsum. Popular accounts describing the surviving illumination as "highly colourful," with orange, yellow, white, and blue, are thus broadly corroborated by the scientific analysis, though the precise folio-by-folio distribution of pigments has not been exhaustively published.
+The format is that of an ordinary Gospel book for use. It is much smaller than the Book of Kells, but much larger than the Irish pocket Gospel books such as the Book of Dimma and the Book of Mulling.
 
-## The Decoration and Its Place in Insular Art
+The text is written in a single column, normally of twenty-six lines. Sense units begin with enlarged letters, followed by letters of diminishing size until the normal script is reached, the device known as diminuendo.
 
-The Garland of Howth is, by the standards of the great Insular Gospel books, sparingly decorated, and its ornament survives only in part. Of an original programme that would presumably have furnished a decorated opening for each of the four Gospels, only two illuminated pages remain: folio 1r, the opening of Matthew, and folio 22r, the opening of Mark. The corresponding decorated openings for Luke and John are lost. This partial survival is itself an important qualification on any art-historical judgement: we are assessing a fraction of the original decorative scheme.
+The script is Insular. It has been called «Irish majuscule» in some catalogues and «insular minuscule» in the most recent study; [H. A. G. Houghton](/scholars.html#houghton-hugh) used both terms in different publications. The hand is of mixed grade and does not fit either category cleanly.
 
-### The Chi‑Rho Page of the Garland of Howth
+At least four scribes took part, none of them of the first rank. Words are separated by spaces, prepositions are often joined to the following word, and punctuation is sparse.
 
-The opening leaf of the Garland of Howth presents one of the most unusual solutions to the decorated Gospel incipit in the Insular repertoire, and one of the most difficult to read in its present condition. Unlike the great display pages of Kells or Lindisfarne, where ornament occupies a field cleared for it, here the decorative armature has been laid *over* an already written page: the lines of Insular script remain visible beneath and between the painted forms, so that letters and ornament share the same surface and compete for it. Whether this reflects a deliberate design or a decorative campaign superimposed on a text block already ruled and written is not established, and the abraded state of the leaf makes the question difficult to resolve from a reproduction alone.
+Abbreviation goes well beyond the usual *nomina sacra*. The scribes used Insular signs for *autem*, *enim*, *eius* and *est*, and two different abbreviations for *quae*. There are few corrections, no marginal notes and no Eusebian canon references.
 
-The composition is organised around a cross-shaped framework that divides the lower two-thirds of the page into rectangular compartments. Along the top runs a broad horizontal band of interlace terminating in zoomorphic heads with elongated jaws and spiralled snouts, from which ribbon-bodies descend to form the left border; a second, denser knot of interlace occupies the upper left corner, its crossing strands describing a saltire that is generally understood as the *chi* of the Chi-Rho monogram opening Matthew 1:18,
+The spelling follows Insular habits: *i* and *e* interchange, double consonants are simplified or wrongly doubled (*nissi* for *nisi*, *occulos* for *oculos*), and *o* and *u* interchange. The perfect ending *-erunt* is often written *-iarunt*, a feature peculiar to this book.
 
-> Christi autem generatio.
+Omissions, repetitions and wrongly expanded abbreviations are frequent. Some errors can be explained only by misreading of an Insular script, so the exemplar was itself an Insular book; readings found only here must be tested before they are accepted as ancient variants.
 
-Down the right-hand edge, a vertical column of panelled display capitals — set in white and pale ochre against red-brown grounds, their forms rectilinear and articulated with lozenges and triangular voids — carries the continuation of the incipit. The reading of individual letters is uncertain at this resolution, but the arrangement is the familiar Insular device of running display script vertically down the margin when the ornament has consumed the horizontal space.
+## Preservation and Conservation
 
-Within the cross-framed field, four figures are disposed in the quadrants. In the upper right compartment a winged figure inclines forward, its wing rendered as a lattice of small squared cells and its feathers as banded strips; a hand is extended toward the centre. The upper left compartment holds a corresponding form, largely reduced to an arched silhouette filled with vertical striations, which may once have been a second winged figure. Below, two seated frontal figures dominate. The one at lower left has patterned hair or a headdress worked in tight scrolls, a body clothed in obliquely striped drapery, and holds a long diagonal object; the one at lower right, with a smooth rounded head, grasps across its chest an object rendered with a hatched, blade-like shaft. The remaining ground is filled with further interlace, spirals, and beast heads, especially at the lower edge, where a serpentine body coils back on itself beneath the frame.
+The book survives as a fragment. Its 86 leaves contain parts of all four Gospels, but the losses are large and unevenly distributed.
 
-The identification of these figures remains genuinely open. There is broad agreement that the seated figure at lower left is likely to be Matthew; the figure holding the elongated object has resisted secure identification, and mid-twentieth-century specialists of Irish art frankly described the page as disconcerting. The most attractive proposal — that the four represent Abraham and David below with Isaiah and an angel above, thus supplying pictorially the genealogy of Christ that the ornamented page interrupts — should be presented as a hypothesis rather than as an established reading.
+Matthew lacks 27:59–28:20; Mark lacks 5:31–6:13; Luke lacks 1:1–13 and 23:15–24:53. Mark is otherwise well preserved, while John survives only from 5:12 to 10:3, about a fifth of the Gospel.
 
-The surviving palette is consistent with what the non-destructive analysis carried out during the Trinity conservation campaign found elsewhere in the book: an opaque white identified as gypsum, a warm red-brown consistent with red lead, and traces of a darker blue-green in the compartment grounds and in the wing lattice. Much of what now reads as olive or grey is the product of abrasion and darkening rather than of original intention, and the page must have been considerably brighter and more legible in its contrasts.
+The back of the leaf on which Matthew breaks off in mid-verse is blank. The end of the Gospel may never have been copied, and the production of the book may have been interrupted.
 
-The physical condition of the leaf is, finally, part of the record. The leaf has lost its outer margins and is now inlaid within a paper or tissue support, visible as a lighter border at the gutter and along the lower edge. The vellum is heavily discoloured, browned at the fore-edge and stained across the lower left. Small holes interrupt the painted surface, and a long tear running diagonally through the lower right quadrant has been closed with coarse thread in a line of crossed stitches that remains conspicuous. Text from adjacent leaves shows through in places, adding to the visual congestion.
+Many leaves are torn, holed, stained or reduced at the margins. The two decorated pages have been inlaid in modern supports, and a long tear in the first page has been closed with stitches.
 
-For an object that survived not as a working book but as a venerated relic — handled, carried, sworn upon — this cumulative damage is itself historical evidence, and it explains why the page was so long neglected by art historians before high-resolution imaging made its structure legible again.
+From 2014 to 2017 the book was conserved at Trinity College together with the Codex Usserianus Primus, the Book of Dimma and the Book of Mulling. The project was directed by [Susie Bioletti](/scholars.html#bioletti-susie), Keeper of Preservation and Conservation, and [Rachel Moss](/scholars.html#moss-rachel), of the Department of History of Art and Architecture.
 
-### The Initium Page of the Garland of Howth
+The four books were examined, digitised, displayed together and published online in high-resolution images. The digital Garland of Howth was launched in 2016.
+
+The new images had a direct effect on the text. Passages that the editor of 1919 could not read became legible, and a fresh transcription of Matthew was made from them.
+
+The pigments of fol. 22r were analysed without sampling, by X-ray fluorescence and Raman spectroscopy. The white gave a strong calcium signal and was identified as gypsum, calcium sulphate, the white used in the Book of Kells; a warm red-brown is consistent with red lead, but the analyses of the other colours have not been fully published.
+
+## The Decoration
+
+The decoration is sparing and only partly preserved. Of a programme that presumably gave each Gospel a decorated opening, two pages survive: fol. 1r, the opening of Matthew, and fol. 22r, the opening of Mark.
+
+The openings of Luke and John are lost with the leaves that carried them. Any judgement on the decoration rests on half of the original scheme.
+
+The two pages follow different solutions. On fol. 1r the ornament is laid over a page already written, and figures fill the compartments of a cross-shaped frame; on fol. 22r a monumental initial organises the whole page.
+
+Both pages use the repertory of Insular art: ribbon interlace, animal heads with long jaws and spiral eyes, panelled display capitals, and figures drawn frontally with large eyes. The display script runs vertically down the right margin when the ornament fills the width of the page.
+
+Until the conservation project the book was almost unknown to art historians. One of the aims of the project was to study the decoration for the first time.
+
+Rachel Moss's study concluded that the scribes and artists drew on many exemplars, of varied type and varied date. The book combines models from different periods rather than following a single source.
+
+This conclusion concerns the sources of the makers, not the date of the book. It has been misreported as a redating of the manuscript to the eleventh century, a claim with no basis in the published work.
+
+The value of the decoration lies in its ordinary character. The Garland of Howth shows what a Gospel book below the first rank looked like, and how widely the forms of Insular art circulated among Irish scriptoria.
+
+## The Old Latin Text
+
+The book contains the four Gospels in the Vulgate order: Matthew, Mark, Luke, John. Its text is mixed: different parts descend from different kinds of exemplar, a phenomenon known as block mixture.
+
+The text of Matthew from about chapter 16 is Old Latin, the translation used before [Jerome](/endnotes.html#fn-jerome)'s revision of the late fourth century. The earlier chapters of Matthew and the other three Gospels are close to the Vulgate.
+
+Measured against the Stuttgart Vulgate, the overall agreement of the book is 78.9%. This places it among the twenty Latin Gospel manuscripts that differ most from the standard text.
+
+In individual passages the figures are more striking. Agreement ranges from 85.8% in a passage of Luke to 56.5% in a passage of Matthew 26–27, the greatest divergence from the Vulgate of any Latin Gospel manuscript copied in the first millennium.
+
+The figure must be read with care. Two of the oldest and most divergent Old Latin witnesses do not survive for that passage, so the comparison is incomplete; even so, the divergence exceeds that of well-known Old Latin codices.
+
+In the Old Latin part of Matthew the closest relatives are the Codex Usserianus Primus (VL 14) and the Codex Claromontanus (VL 12). Many readings are shared with one or both of them and with no other surviving Old Latin manuscript; together they form a «Gallo-Irish» group whose text may go back to fourth-century Italy.
+
+The book also preserves Old Latin additions known from other witnesses. At Matthew 27:49 it adds a long passage from John's account of the piercing of Christ's side; the addition is not found in the directly transmitted Old Latin tradition, but appears in Greek majuscule manuscripts.
+
+The book is therefore an Old Latin witness mainly for Matthew. In John it is essentially Vulgate, and the editors of the Vetus Latina edition of Mark excluded it as a Vulgate text; its overall character is that of a mixed Irish Gospel text in which Old Latin readings survived later than elsewhere in the Latin West.
+
+## The Editors
+
+The first study of the text was the collation published by [T. K. Abbott](/scholars.html#abbott-thomas-kingsmill) in 1884, as an appendix to his edition of the Codex Usserianus Primus. The title announced the edition of the pre-Hieronymian version of the Usserian codex «adiecta collatione codicis Usseriani alterius».
+
+Abbott collated the book against the Codex Amiatinus and marked its agreements with the Primus and the Book of Kells. His collation brought the manuscript into biblical scholarship, and it was used to cite the book in the Oxford Vulgate of [John Wordsworth](/scholars.html#wordsworth-john) and H. J. White.
+
+In 1897 [H. J. Lawlor](/scholars.html#lawlor-hugh-jackson) refined Abbott's conclusions. In *Chapters on the Book of Mulling* he identified the point at which the Old Latin text of Matthew begins and published a transcription of the Old Latin portions.
+
+Lawlor placed the Garland of Howth within the wider phenomenon of block mixture in Irish Gospel books. His work on the Book of Mulling showed the same practice of combining exemplars.
+
+In 1919 [H. C. Hoskier](/scholars.html#hoskier-herman-charles) published the full edition, *The Text of Codex Usserianus 2. r². («Garland of Howth»)*. His transcription follows the layout of the manuscript and reproduces with special characters the letter forms and abbreviation signs of the Insular script.
+
+The edition is a typographical facsimile of the text. It remains useful for damaged passages, but the preserved abbreviations make it difficult for readers who are not specialists.
+
+Hoskier judged Abbott's collation severely, listing about a thousand errors of omission and commission and more than two thousand unreported spellings. His own transcription is generally accurate, though he missed the opening words of Matthew 1:18 on the first surviving page.
+
+His introduction listed a dozen readings of interest for each Gospel, several of them used to support his theory that the Latin version derived from a bilingual manuscript. He did not discuss the place of the book in the Latin tradition or its block mixture.
+
+## Neglect and Recovery
+
+After 1919 the book was little studied. In 1949 the Vetus Latina Institute included it in its first register of Old Latin manuscripts with the number 28.
+
+Unlike the manuscripts numbered on either side of it, it was not excerpted for the index cards that became the Vetus Latina Database. It was also left out of the Itala, the edition of the Old Latin Gospels.
+
+As a result, a significant witness was missing from the standard tools. Its readings were not available to those who used the editions and the database.
+
+In the 1980s Bonifatius Fischer collated test passages in more than 450 Latin Gospel manuscripts by computer. His statistical tables showed for the first time how far the text of Matthew in the Garland of Howth departs from the Vulgate.
+
+In 2019 H. A. G. Houghton published a new analysis. He combined the data of the computer collations with a full electronic transcription of Matthew made from the images of the Trinity project.
+
+The study confirmed the Old Latin character of the second half of Matthew and measured it. It also confirmed the close relationship with the Codex Usserianus Primus and the Codex Claromontanus.
+
+Houghton described the Garland of Howth as a neglected Old Latin witness, and identified readings of real value for the history of the Latin Gospels. His study is the starting point for any work on the text.
+
+A further transcription of Matthew has been made by a related project on the Irish Gospel books. The book has thus passed from neglect to full digital availability within a few years.
+
+## The Date
+
+The date of the book cannot be fixed precisely, and the literature gives dates from the eighth to the tenth century. The evidence is the script and the decoration; there is no colophon.
+
+[E. A. Lowe](/scholars.html#lowe-elias-avery) catalogued the book in the *Codices Latini Antiquiores* as CLA II, no. 272, and dated it saec. viii/ix, the eighth or ninth century. His entry is the reference point for later dating.
+
+Houghton describes the book as copied in Ireland around the year 800, a ninth-century Gospel book. The Trinity conservation team also dated it to the ninth century, or more cautiously to the eighth to ninth century.
+
+This placement, centred on about 800, is the scholarly consensus. It agrees with the script, with the decoration and with the textual character of the book.
+
+Older reference works give a looser bracket of the eighth to tenth century. Some accessible sources date it to the late ninth or early tenth century.
+
+These later dates reflect the old-fashioned character of the script and ornament, made by scribes of moderate skill. They are less well supported than the date around 800.
+
+A claim that the book has been redated to the eleventh century circulates in tertiary sources, attributed to Rachel Moss. It has no basis in her published work, which concerns the varied date of the exemplars used by the makers, not the date of the book.
+
+The book is therefore best dated to about 800, the late eighth or early ninth century. It was written by scribes who used exemplars of different dates.
+
+## Ireland's Eye and the Question of Origin
+
+Tradition connects the book with the monastery on Ireland's Eye, a small island just north of Howth harbour. The book was later kept in the church of Howth, on the mainland.
+
+The Irish name of the island, *Inis Mac Neasáin*, means «the island of the sons of Nessan». The ruined church on the island is dedicated to the Three Sons of Nessan.
+
+The name appears in Latin as *Insula Filiorum Nessani* in a papal document of the twelfth century. The association of the island with the family of Nessan is therefore old.
+
+The foundation is placed in different periods. One account attributes it to the sons of a Nessan in the early eighth century; others place a foundation by St Nessan in the late sixth century.
+
+The identity of this Nessan is uncertain. Later study showed that the tradition confused two men of that name, one of them a saint from another part of Ireland with no connection to the island, and the antiquarians who studied the site disagreed about the founders.
+
+The book has no colophon or note naming its place of origin. Its making on Ireland's Eye is a reasonable inference from its later custody, but cannot be demonstrated.
+
+The evidence does establish an Irish origin. The Insular script, the Insular exemplar behind the text and an incorporated Irish-language gloss all point to an Irish scriptorium.
+
+In Matthew a copyist wrote a garbled form of an Irish rendering of «the money that was taken», *airgid gabtha*, in place of the Latin. The error shows both the Irish-speaking setting of the scribe and the Insular character of the exemplar he was copying.
+
+## Relic and Swearing-Book
+
+The later history of the book belongs to the history of devotion. Like other early Irish Gospel books, it survived as a relic rather than as a text for reading.
+
+The great Irish Gospel books, Durrow and Kells among them, owe their survival largely to their status as relics of founding saints, often kept in metal book-shrines. The Garland of Howth followed the same path.
+
+Kept in the church of Howth, it was valued as an heirloom of the sanctity of the island monastery. Its worn and damaged leaves are a record of this use.
+
+Legends gathered around it. Nineteenth-century collections of local lore tell that one of the sons of Nessan, or Nessan himself, threw the holy book at the devil during a temptation on Ireland's Eye.
+
+According to the story, the force of the blow hurled the devil against a cliff on the mainland, splitting the rock and creating Puck's Rock. In Irish hagiographical folklore the saint's book often becomes a weapon against the demons.
+
+The book is also remembered as a swearing-book, on which oaths were taken. Swearing on Gospel books and other relics is well documented in medieval and early modern Ireland.
+
+The evidence for this use of the Garland of Howth comes mainly from antiquarian reports, not from medieval records. The details should be treated as tradition.
+
+What is certain is that the book was preserved for centuries as a holy object of Howth. Its survival is owed to this veneration, not to any interest in its text.
+
+## From Howth to Trinity College
+
+The passage of the book from Howth to Trinity College is poorly documented. The outline is clear, but intermediate stages are missing.
+
+The book was at Howth in the later Middle Ages and the early sixteenth century, when it was recorded under its Irish name. It then entered the Trinity collections, where it received its Latin name and was shelved with the Codex Usserianus Primus.
+
+The most likely route is the library of James Ussher. As a young man Ussher bought books for the newly founded university, and he later formed one of the finest libraries in the British Isles.
+
+After his death in 1656 Cromwell prevented the export of the library. It was bought with money subscribed by the army in Ireland and intended for Trinity College.
+
+For a time the books were kept in Dublin Castle, where some were lost. After the Restoration the remainder was transferred to the College Library.
+
+The two Usserian codices are understood to have reached Trinity with this collection. As with the Primus, the Ussher name does not prove that Ussher owned the book in a strict sense.
+
+When and how the book left Howth, and who held it in the seventeenth century, are not recorded. The surviving documents do not answer these questions.
+
+The book has been at Trinity since the seventeenth century, catalogued as MS 56, formerly A.4.6. It belongs there to the group of early Irish Gospel books that includes Kells, Durrow, Armagh, Dimma, Mulling and the Codex Usserianus Primus.
+
+## The Two Usserian Codices
+
+The [Codex Usserianus Primus](/Content/Codex/Codex-Usserianus-Primus.html), MS 55 (r¹, VL 14, CLA II, no. 271), is the older of the two. It is generally dated to the early seventh century, and some scholars place it in the late sixth.
+
+Its origin has been debated between Ireland and the Columban foundation of Bobbio in northern Italy. The current view favours Ireland and regards it as possibly the earliest surviving Irish book.
+
+The Primus is an Old Latin Gospel book of the European type, with the Gospels in the Western order: Matthew, John, Luke, Mark. Among its readings is the name of one of the thieves crucified with Christ.
+
+Its only surviving decoration is a cross outlined in dots, between alpha and omega, placed between the end of Luke and the beginning of Mark. It is the earliest Insular copy of a Mediterranean decorative form; about 180 damaged leaves survive, remounted on paper.
+
+The Garland of Howth is about two centuries later. Its text is mixed rather than Old Latin throughout, and its Gospels are in the Vulgate order.
+
+Its decoration, though also fragmentary, is more ambitious: two Gospel openings with figures, interlace and display script. Where the Primus stands at the beginning of the Insular tradition, the Garland works within its mature forms.
+
+The two books are related in their text. In the Old Latin part of Matthew the Garland agrees more closely with the Primus than with any other witness, and some readings are found in these two manuscripts alone.
+
+The relationship is partial. The two codices are kin in the Old Latin of Matthew, but differ in date, in the extent of their Old Latin text, in the order of the Gospels and in their decoration; treating them as interchangeable loses what makes each of them valuable.
+
+## Significance
+
+The importance of the Garland of Howth can be stated under two heads, corresponding to the two disciplines that have studied it. For the history of the Latin Bible it is a witness to the survival of Old Latin readings in Ireland after the Vulgate had become standard elsewhere.
+
+Its block mixture, an Old Latin Matthew joined to a largely Vulgate Mark, Luke and John, shows how Irish scriptoria assembled the Gospels from different exemplars. Its text of Matthew preserves ancient readings that would otherwise be lost or known only from Greek.
+
+Its kinship with the Codex Usserianus Primus and the Codex Claromontanus helps to define the «Gallo-Irish» text. Specialists trace this line of transmission from fourth-century Italy through Gaul to Ireland.
+
+The book's history shows how a witness can be lost to scholarship. Between 1919 and the twenty-first century it was left out of the Vetus Latina Database, the Itala and the edition of Mark, and it was recovered only through digital methods.
+
+For the history of Insular art the book is valuable because it is not a masterpiece. The attention given to Kells, Durrow and Lindisfarne can reduce Insular book culture to a series of exceptional works.
+
+The Garland of Howth represents the ordinary Gospel book, made by scribes of moderate skill using varied models. Books of this kind must have been far more numerous than the survivors suggest.
+
+Its irregularities, the puzzling figures of the first page, the mixed script, the blank leaf after Matthew and the persistence of Old Latin readings, document the common practice of Insular scriptoria. The study of its decoration has shown how widely scripts, materials and techniques circulated in the Insular world.
+
+The conservation, digitisation and new study of the book have recovered both its text and its decoration. The Garland of Howth now stands beside the great Irish Gospel books as evidence for the broad base of the tradition that produced them.
+
+## The Pages
+
+### The Opening of Matthew (Fol. 1r)
+
+The first surviving page of the book carries the opening of Matthew 1:18, *Christi autem generatio*, the account of the birth of Christ that follows the genealogy. Irish Gospel books gave this verse a decorated page of its own, as in the Chi-Rho page of the Book of Kells.
+
+The page is one of the most unusual Gospel openings in Insular art. The decoration is not set on a cleared field: it is laid over a page already written, and the lines of script remain visible beneath and between the painted forms.
+
+Whether this was planned, or a decorative campaign added to a text already ruled and written, is not established. The worn state of the leaf makes the question difficult to resolve.
+
+A cross-shaped frame divides the lower two-thirds of the page into rectangular compartments. Along the top runs a broad band of interlace ending in animal heads with long jaws and spiral snouts, whose ribbon bodies descend to form the left border.
+
+A denser knot of interlace in the upper left corner forms a saltire, generally read as the *chi* of the monogram of Christ. Down the right edge, a column of panelled display capitals, in white and pale ochre on red-brown grounds, carries the continuation of the opening words.
+
+Four figures occupy the compartments. At upper right a winged figure leans forward, its wing drawn as a lattice of small squares and its feathers as banded strips; at upper left a corresponding shape, worn to an arched silhouette with vertical lines, may once have been a second winged figure.
+
+Below sit two frontal figures. The one at lower left has hair or a headdress worked in tight scrolls, striped drapery and a long diagonal object; the one at lower right, with a smooth rounded head, holds across its chest an object with a hatched, blade-like shaft.
+
+The identity of the figures is open. The figure at lower left is probably Matthew; one proposal reads the four as Abraham and David below, Isaiah and an angel above, giving in images the genealogy of Christ that the page interrupts, but the reading remains a hypothesis.
+
+The colours include an opaque white, a warm red-brown and traces of a dark blue-green in the grounds and in the lattice of the wing. Much of what now looks olive or grey is the result of wear and darkening, and the page was once brighter and clearer.
+
+The leaf has lost its outer margins and is inlaid in a modern support. It is browned and stained, holes interrupt the painting, and a long diagonal tear in the lower right has been closed with coarse thread in a line of crossed stitches; this damage, the mark of centuries of use as a relic, kept the page from the attention of art historians until high-resolution images made its structure legible.
+
+### The Opening of Mark (Fol. 22r): History
+
+The page opens the Gospel of Mark with the words *Initium euangelii Iesu Christi*. It is the second of the two decorated pages that survive in the book.
+
+It is the more legible and the more coherent of the two. Where fol. 1r covers the written page with figures, fol. 22r is organised by a single monumental initial, the usual Insular solution for a Gospel opening.
+
+The page is the one analysed during the conservation campaign at Trinity College. Its white was identified as gypsum, the same white found in the Book of Kells.
+
+Later hands have written at the head and foot of the leaf. At the top a post-medieval reader wrote *Cap. I:* with a further partly illegible note; at the foot are the folio number 22, the figure 43 and another notation.
+
+These marks belong to the later custody of the book, when it was foliated and renumbered long after it had ceased to be used for reading. They record the stages of its cataloguing.
+
+The page has served as the main evidence for the artistic ambitions of a book long regarded as merely workmanlike.
+
+### The Opening of Mark
 
 <figure>
   <img src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-f022r.jpg" data-zoom-src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-f022r-zoom.jpg" alt="A darkened, worn manuscript page filled by a monumental initial: two tall pale shafts joined by a diagonal stroke form the letters IN, topped by large knots of interlace and a beast's head at the upper right. In an arched niche between the shafts stands a small frontal haloed figure with large staring eyes, hands crossed over a book. Down the right side, stacked panels of display letters on red-brown and pale grounds; interlace runs down the left margin.">
-  <figcaption>Initium euangelii: the decorated incipit to the Gospel of Mark, Garland of Howth (TCD MS 56, fol. 22r), Ireland, c. 800. Public domain, via Wikipedia.</figcaption>
+  <figcaption>Initium euangelii: the opening of Mark, Garland of Howth, fol. 22r, Ireland, c. 800. Dublin, Trinity College Library, MS 56. Image: <a href="https://en.wikipedia.org/wiki/File:Garland_of_Howth,_folio_22r.jpg">Garland of Howth, fol. 22r</a>, public domain, via Wikipedia.</figcaption>
 </figure>
 
-The second of the two surviving decorated openings in the Garland of Howth introduces the Gospel of Mark, and it is by some margin the more legible and the more architecturally coherent of the pair. Where fol. 1r overwhelms its page with figures and interlace superimposed on the written text, fol. 22r deploys a monumental initial as the organising structure of the whole leaf, and the result is a design closer to the mainstream Insular solution for a Gospel incipit.
+Two tall vertical shafts rise through almost the whole height of the page, each drawn as a broad band with a pale core between dark outlines. At mid-height a bold diagonal joins them: together they form the ligatured IN of *Initium*, the first shaft the I, the diagonal and the second shaft the N.
 
-The composition is dominated by two immense vertical shafts rising through nearly the full height of the page, each drawn as a broad band with a pale core — the whitened inner strip is still clearly visible — flanked by darker outlines. Between them, at mid-height, runs a bold diagonal stroke. Taken together, these elements constitute the ligatured **IN** of *Initium euangelii Iesu Christi*, the opening words of Mark: the first shaft supplies the *I*, the diagonal and second shaft the *N*. This treatment of a Gospel opening as a single vast letter-frame, whose shafts function simultaneously as script and as architecture, is characteristic of Insular display pages, and the Garland here shows its makers working confidently within that idiom.
+The upper ends of both shafts open into large knots of ribbon interlace on red-brown grounds, the strands drawn in light ochre outlined in dark brown. At the head of the right shaft a beast with a long open jaw and a spiral eye bites downward, and at the upper right corner a smaller creature with a hooked beak turns back on itself.
 
-The upper terminals of both shafts expand into massive knots of ribbon interlace, symmetrically disposed and set against grounds of red-brown, with the strands drawn in a light ochre outlined in dark brown. Between and around these knots the ornament turns zoomorphic: at the head of the right shaft a beast with a long, open jaw and a prominent spiralled eye bites downward, its body dissolving into further ribbonwork, while at the upper right corner of the frame a second, smaller creature with a hooked beak turns back on itself. A comparable beast-head, with an elongated snout and lentoid eye, projects into the space between the shafts at roughly the level of the diagonal. At the foot of the page the ornament resolves into two large circular bosses of tightly wound spiral and interlace, the left one nearly free-standing, the right one caught in a broad band of knotwork that closes the design along the lower edge; from this band a further elongated beast, its jaw open and its neck extended, emerges towards the centre.
+At the foot of the page the ornament ends in two large circular bosses of spiral and interlace. The right one is caught in a broad band of knotwork that closes the design along the lower edge, from which a long-necked beast with open jaws reaches toward the centre.
 
-Set within the field enclosed by the letter, in a shallow arched niche formed by the interlace itself, is a small frontal figure. The head is drawn with disproportionately large, staring eyes, a long nose, and a small mouth, and is surrounded by an arched nimbus or head-covering; the shoulders and arms are indicated schematically, and the hands are brought together at the chest to hold a rectangular object, almost certainly a book or codex. Below the figure the drapery gives way to interlace terminals and a triangular panel of stepped ornament that reads as a stylised throne or lectern base. The identity of the figure is not securely established. A frontal, haloed, book-bearing figure at the head of Mark's Gospel would most naturally be read either as the evangelist himself or as Christ; the schematic drawing offers no attribute that decides the question, and no lion symbol is discernible. Prudence suggests describing it as a frontal book-bearing figure of uncertain identity rather than asserting an evangelist portrait.
+In an arched niche between the shafts stands a small frontal figure. The head has large staring eyes, a long nose and a small mouth, within an arched nimbus; the hands are crossed at the chest over a rectangular object, almost certainly a book.
 
-Down the right-hand side of the page runs a vertical register of panelled display letters, arranged in stacked compartments against red-brown and pale grounds, carrying the continuation of the incipit. Their forms are rectilinear, blocky, and heavily abraded; individual readings cannot be recovered with confidence from a reproduction alone, though the disposition is the familiar Insular practice of running the remainder of the opening words vertically once the initial has consumed the page. The outer margin is closed by a narrow band filled with a dense, finely drawn fret or interlace, and a small square panel of lattice ornament terminates it at the lower right.
+Below the figure the drapery gives way to interlace and a triangular panel of stepped ornament, like the base of a throne or lectern. A frontal figure with a halo and a book at the head of Mark may be the evangelist or Christ; no attribute decides the question, and no lion is visible.
 
-The palette is of particular documentary interest, since it is this folio that was subjected to non-destructive analysis during the Trinity College conservation campaign. X-ray fluorescence indicated a strong calcium signal in the white, and Raman spectroscopy identified it as gypsum — calcium sulphate — rather than chalk or lead white, the same white used extensively in the Book of Kells. The white survives most visibly in the cores of the two shafts and in the panels of the right-hand register. Alongside it the page preserves a warm red-brown, consistent with red lead, in the grounds behind the interlace, a muted blue-grey in several compartments, and a yellow-ochre for the ribbon strands themselves. Much of the present olive tonality is the product of abrasion, darkening, and the migration of the parchment's own colour rather than of original design.
+Down the right side runs a column of panelled display letters in stacked compartments, on red-brown and pale grounds, continuing the opening words. Their forms are blocky and worn, and the outer margin is closed by a narrow band of dense fret ending in a small square panel of lattice.
 
-Later hands have left their traces at the head and foot of the leaf. At the top, above the ornament, a post-medieval annotator has written *Cap. I:* together with a further, partly illegible inscription; at the bottom appear the modern folio number 22, a separate figure 43, and an additional pencil or ink notation. These interventions belong to the manuscript's early modern and modern custodial history and are a reminder that the book was catalogued, foliated, and repeatedly renumbered long after it had ceased to function as a working Gospel book.
+The white survives most clearly in the cores of the two shafts and in the panels of the right-hand column. Beside it are the red-brown of the grounds, a muted blue-grey in some compartments and the yellow-ochre of the ribbons; much of the present olive tone is due to wear and darkening.
 
-The physical condition, finally, is markedly better than that of fol. 1r but still compromised. The leaf has been inlaid, and the join is visible as a lighter strip along the gutter and the lower edge; the outer margins are irregular and torn, with losses along the bottom left; the parchment is browned and stained, particularly towards the fore-edge; and faint show-through of text from the verso and from adjacent leaves is discernible within the shafts. On the facing leaf, at the left of the image, a hole in the parchment is plainly visible. That so much of the ornamental structure remains legible despite these losses is what has allowed the page to serve as the principal evidence for the artistic ambitions of a book long dismissed as merely workmanlike.
+The leaf is inlaid, with the join visible as a lighter strip at the gutter and along the lower edge. The margins are irregular and torn, the parchment is browned toward the fore-edge, and the text on the verso shows faintly through the shafts.
 
-The art-historical significance of the manuscript lies precisely in its ordinariness and its idiosyncrasy. It was, until the recent conservation project, "almost unknown to art historians," and one of the project's stated aims was to reassess it from an art-historical point of view for the first time. What the reassessment suggests — on the securely sourced reading of the specialist chapter that resulted from it — is that the scribes and artists of the Garland of Howth drew on a considerable array of exemplars, of varied type and varied date. In other words, the book is a compilation of models: its makers had access to, and combined, sources of different periods and characters. This is a valuable insight into the working conditions of an Insular scriptorium beyond the first rank, and it repositions the Garland of Howth not as a failed attempt at Kells-like grandeur but as evidence for the wide circulation of scripts, materials, and techniques within the Insular world.
+### The Chi-Rho of the Book of Kells: History
 
-## The Old Latin Text and Its Textual Affiliations
+The Chi-Rho page of the Book of Kells, Dublin, Trinity College Library, MS 58, fol. 34r, is the most celebrated treatment of Matthew 1:18 in Insular art. It is reproduced here for comparison with the opening of Matthew in the Garland of Howth.
 
-If the decoration of the Garland of Howth is modest, its text is of the first importance, and it is as a textual witness that the manuscript has earned its place in the scholarly literature. The book contains the four Gospels in the standard Vulgate order (Matthew, Mark, Luke, John), but its text is emphatically not a pure Vulgate. It is a "mixed" text, and the nature of the mixture is precisely what makes it valuable.
+The two pages answer the same need. Irish Gospel books marked the account of the birth of Christ with a decorated page built on the monogram of his name.
 
-The foundational observation, established by Abbott in his 1884 collation and refined by subsequent scholars, is that the manuscript exhibits what textual critics call "block mixture": different parts of the book descend from different kinds of exemplar. The text of Matthew is substantially Old Latin — that is, it preserves readings from the pre-Vulgate Latin translation of the Gospels that circulated before Jerome's late-fourth-century revision — whereas the texts of Mark, Luke, and John are close to the Vulgate. Early study located the Old Latin element in Matthew, and a refinement soon established that the Old Latin section of Matthew does not begin at the start of the Gospel but only partway through, from about chapter 16 onward, with the earlier chapters closer to the Vulgate. This phenomenon of block mixture — the joining within a single manuscript of textually distinct sections copied from distinct sources — is itself an important datum for understanding how Gospel texts were transmitted and assembled in early medieval Ireland.
+In Kells the monogram fills the page on a cleared field. In the Garland of Howth the decoration is laid over written text, and figures in compartments take the place of a single monumental letter.
 
-The significance of the Matthew text can be quantified, thanks to the computer collations of the late twentieth century and their re-analysis in the most recent study. Measured against the editorial text of the modern critical Stuttgart Vulgate, the Garland of Howth's overall agreement across all its collated passages is 78.9%, which — in Houghton's words — **places it among the twenty witnesses which differ most from this standard form.**
+The Book of Kells is usually dated around 800, near the date of the Garland of Howth. The comparison shows two levels of production within the same tradition and period.
 
-But the figures for individual passages of Matthew are more dramatic still. Across the collated test passages the agreement ranges from 85.8% in a passage of Luke down to just 56.5% in a test passage drawn from Matthew 26 and 27 — where, in the words of the most recent study, the manuscript **exhibits the greatest difference from the Vulgate of all Latin gospel manuscripts copied in the first millennium.**
+The pigment analyses carried out at Trinity identified gypsum as the white of Kells. The same white was found on fol. 22r of the Garland of Howth.
 
-This is a striking statistic, and it must be handled with the care the recent analysis itself urges: the "competition" in that passage is reduced by the fact that two of the oldest and most divergent Old Latin witnesses do not survive for it. Even so, the divergence exceeds that of celebrated Old Latin codices, and it establishes the Garland of Howth as a genuinely important, if long neglected, Old Latin witness in Matthew.
+The page is discussed in full in the entry on the [Book of Kells](/Content/Codex/Book-of-Kells.html).
 
-The manuscript's closest textual relatives, on the evidence of the collations, are also instructive. In the Old Latin portion of Matthew its readings align most closely with the Codex Usserianus Primus (VL 14) and with the Codex Claromontanus (VL 12), two manuscripts often characterised as sharing a "Gallo-Irish" text whose ultimate origins may lie in fourth-century Italy. The overlap with these two witnesses is marked: a substantial number of readings are shared with one or both of them and with no other surviving Old Latin manuscript.
+### The Chi-Rho of the Book of Kells
 
-There are also cases in which a reading of the Garland of Howth is shared, among all surviving first-millennium Latin manuscripts, only with the Codex Usserianus Primus, underlining the special relationship between the two Usserian codices at the level of text as well as of shelving. The manuscript also preserves Old Latin interpolations known from other witnesses — for example at several points in Matthew — and even a long interpolation at the end of Matthew 27:49, drawn from John's account of the piercing of Christ's side, which, though unparalleled in the directly transmitted Old Latin tradition, appears in Greek majuscules and thus testifies to the antiquity of the reading.
-
-It should be emphasised, to correct another loose statement sometimes met with, that the Garland of Howth is not uniformly an "Old Latin manuscript." Its Old Latin character is concentrated in the latter half of Matthew. In Mark and much of Luke it is a mixed text with a higher proportion of Vulgate readings, and in John it is essentially Vulgate — so much so that the editors of the modern critical Vetus Latina edition of John assigned it to a group whose affiliation is with the Vulgate (with a few non-standard readings shared with other Irish witnesses), while the editors of the Vetus Latina edition of Mark decided to exclude it altogether on the grounds that its text there is Vulgate. The phrase "Vetus Latina" as applied to this book therefore requires qualification: it is a legitimate and valuable Old Latin witness, but principally for Matthew, and its overall complexion is that of a mixed Irish Gospel text in which Old Latin survivals persist — as they characteristically did in Ireland — later than in most of Latin Christendom.
-
-## The History of Textual Scholarship on the Manuscript
-
-The modern study of the manuscript's text has a well-defined lineage that is worth setting out, both for its intrinsic interest and because it illustrates how a witness can be at once repeatedly edited and persistently neglected. The first systematic engagement was the collation published by T. K. Abbott in 1884 as an appendix to his edition of the Codex Usserianus Primus, a volume whose full Latin title (Evangeliorum versio antehieronymiana ex codice Usseriano … adiecta collatione codicis Usseriani alterius) announces its programme of presenting the pre-Hieronymian (pre-Jerome) Gospel version of the Usserian codex with a collation of the "other" Usserian codex appended, using the Codex Amiatinus as the base text and marking agreements with the Codex Usserianus Primus and the Book of Kells. It was Abbott, in effect, who introduced the manuscript into the mainstream of biblical scholarship and whose collation was used to cite it in the Oxford Vulgate.
-
-A few years later, in 1897, a further contribution refined Abbott's conclusions by observing the precise point at which the Old Latin section of Matthew begins, and published a full transcription of the Old Latin portions as an appendix to a study of the Book of Mulling — situating the Garland of Howth within the broader phenomenon of block mixture in Insular Gospel books.
-
-The most substantial edition came in 1919, when H. C. Hoskier published his edition of the surviving portions of the manuscript, The Text of Codex Usserianus 2. R2. ("Garland of Howth"). Hoskier's work is what has been described as a "textual facsimile": the transcription matches the layout of the manuscript and reproduces, through special characters, the appearance of the Insular script, the abbreviation symbols, and the forms of particular letters.
-
-It is typographically impressive and remains genuinely useful for reading damaged passages, but the wholesale preservation of the abbreviations makes it a difficult instrument for the non-specialist. Hoskier was scathing about his predecessor's accuracy, characterising Abbott's collation as "deplorable" and cataloguing what he claimed were a thousand errors of omission and commission and a failure to report over two thousand varieties of spelling.
-
-His own transcription is generally very accurate, though it too has been shown to be improvable in places — famously, he missed the opening words of Matthew 1:18 on the first surviving page, an oversight later noticed. Hoskier's introduction, however, confined itself to listing a dozen or so readings of interest per Gospel, several of them marshalled in support of his own theory that the Latin version originated in a bilingual manuscript; he offered no analysis of the book's position within the Latin textual tradition or of its block mixture.
-
-After Hoskier the manuscript entered a long period of relative neglect. It was included in the inaugural register of Old Latin manuscripts issued by the Vetus Latina Institute in 1949 and assigned the number 28, but — unlike the manuscripts on either side of it in the numbering — it was not excerpted onto the index cards that formed the basis of the Vetus Latina Database, and it was not included in the volumes of the Itala edition of the Old Latin Gospels. The result was that a genuinely important witness fell through the cracks of the standard reference tools. Its text was not seriously re-examined until the computer collations of substantial test passages across more than 450 Latin Gospel manuscripts undertaken in the 1980s, whose statistical tables — published only posthumously — first revealed just how divergent the Garland of Howth's Matthew text is.
-
-The most recent and most thorough analysis, published in 2019 by H. A. G. Houghton, brought the manuscript into the digital age. Drawing on the unpublished data from the earlier computer collations together with a fresh full-text electronic transcription of Matthew — made from the new high-resolution images produced by the Trinity conservation project — Houghton's study offered a "born-digital" reassessment that confirmed and quantified the manuscript's Old Latin affiliation in the latter half of Matthew, its close relationship to the Codex Usserianus Primus and the Codex Claromontanus, and the presence within it of readings of real text-critical value. This study is the essential modern point of departure for anyone approaching the manuscript's text, and it explicitly frames the Garland of Howth as a "neglected Old Latin witness" deserving of the attention it had for so long been denied. A complementary fresh transcription of Matthew, produced by a related Irish Gospel books project, is also available.
-
-## Palaeography and the Dating Debate
-
-The dating of the Garland of Howth is a matter on which precision is impossible and on which the sources display a genuine, and instructive, spread. The range of dates encountered in the literature runs from the eighth century to the tenth. Several strands must be distinguished.
-
-The palaeographical placement rests above all on Lowe's "Codices Latini Antiquiores", where the manuscript is catalogued as CLA II.272 and dated to the eighth or ninth century (saec. viii/ix). This is the anchor point for scholarly dating. Building on this, the most recent textual study describes the book as copied in Ireland "around the year 800" and as a "ninth-century" Gospel book, and this — the late eighth to early ninth century, centring on circa 800 — represents the current scholarly consensus and is the dating that should be preferred. The Trinity conservation and art-history team likewise consistently described the manuscript as of the ninth century (or, more cautiously, the eighth-to-ninth century).
-
-A wider range is met with in older and in popular literature. The encyclopaedic tradition frequently gives "8th to 10th century" as a bracket, and a number of accessible sources state that the book is "believed to date from the late ninth to early tenth centuries." These later datings are not baseless — they reflect the workmanlike and in some respects retardataire character of the script and ornament — but they are looser than the palaeographical evidence strictly warrants, and the "around 800" / ninth-century placement is better supported.
-
-One claim in particular must be addressed and firmly qualified, because it has begun to circulate. Some tertiary accounts assert that the art-historical reassessment by Rachel Moss "refines the dating to the eleventh century" and describes the manuscript as "polytemporal." This assertion should be treated as unreliable as stated. It appears in an AI-generated compendium without a controllable citation to Moss's actual chapter, and it is internally contradicted even within that same source, which elsewhere dates the manuscript to the late eighth or early ninth century.
-
-What the securely documented version of Moss's argument actually maintains — on the evidence of a peer-reviewed review of the volume in which her chapter appeared — is quite different and more subtle: that the scribes and artists of the Garland of Howth drew on exemplars of varied type and varied date, so that the book must be understood as combining models of different periods. This is a statement about the mixed chronological character of the sources the makers used, not a claim that the manuscript itself was produced in the eleventh century.
-
-The distinction matters, and conflating the two produces exactly the kind of misattributed date this dossier is meant to correct. Until Moss's chapter can be consulted directly, the responsible position is that the manuscript was made around 800, in the ninth century, by scribes drawing on a chronologically heterogeneous body of exemplars.
-
-A further, subtler point of palaeographical description also deserves airing. The catalogues disagree, at least verbally, over whether the script is "majuscule" or "minuscule": some descriptions (including the entry in the standard Oxford catalogue of Latin New Testament manuscripts, which calls it "Irish majuscule," and various database records) use majuscule, while the most recent close study calls it insular minuscule.
-
-This is not merely a clerical discrepancy; it reflects the mixed grade of the writing and the difficulty of forcing an Insular hand of the second rank into the tidy categories devised for the calligraphic masterpieces. The honest summary is that the book is written in an Insular hand of mixed grade, employing diminuendo and the full apparatus of Insular abbreviation, executed by several scribes of moderate competence.
-
-## Association with St Nessan, Ireland's Eye, and the Question of Origin
-
-The traditional account of the manuscript's origin ties it to the small monastic settlement on Ireland's Eye (Inis Mac Neasáin), the rocky islet immediately north of Howth Harbour. According to this tradition, a monastery was founded there — the standard account attributes it to the sons of a certain Nessan around the early eighth century, or, in some tellings, places St Nessan's foundation in the later sixth century — and it was in the scriptorium of this island monastery that the Garland of Howth was written. The book was subsequently kept in the parish church on the mainland at Howth. The island's Irish name, Inis Mac Neasáin ("island of the sons of Nessan"), and the dedication of its ruined church to the "Three Sons of Nessan" preserve the association, which also appears in a Latin form (Insula Filiorum Nessani) in a papal document of the twelfth century.
-
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-irelands-eye.jpg" alt="Ireland's Eye from the sky">
-  <figcaption>Aerial view of Ireland's Eye. Photo: 瑞丽江的河水, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+<figure>
+  <img src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-kells-f034r.jpg" alt="A manuscript page almost entirely filled by a huge Greek letter chi, its arms outlined in violet and filled with panels of interlace and spirals, with a rho and a small human head below it. Spiral roundels in yellow, orange and blue fill the spaces, small angels flank the left arm, and at the foot two cats and mice and an otter with a fish appear among the ornament. At the bottom right, the word generatio in Insular script.">
+  <figcaption>The Chi-Rho monogram, Book of Kells, fol. 34r, c. 800. Dublin, Trinity College Library, MS 58. Image: <a href="https://commons.wikimedia.org/wiki/File:KellsFol034rChiRhoMonogram.jpg">Book of Kells, fol. 34r</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-This origin story is traditional and plausible but not strictly proven, and several layers of caution are required. First, and most importantly, the identity of the "St Nessan" involved is itself contested. Later scholarship showed that the attribution of the foundation to a "St Nessan" rests in part on misinterpretation and on the confusion of two men bearing that name — one of them a saint from another part of Ireland with no genuine connection to Ireland's Eye. The nineteenth- and early-twentieth-century antiquarians who worked on the site disagreed about the genealogy and floruit of the founder or founders, some placing the "sons of Nessan" in the late seventh century, others reasoning from supposed associations with known saints. The upshot is that the hagiographical framework of the origin tradition is insecure.
+The page is dominated by the Greek letter chi, whose long left arm curves from the top of the page to the lower left. Its arms are outlined in violet and filled with panels of interlace, spirals and small geometric motifs.
 
-Second, the specific claim that the manuscript was physically written on Ireland's Eye is a reasonable inference from its later custody there, but it is not demonstrable from the book itself, which contains no colophon or scribal note naming a place of origin. The most that the physical evidence supports is that the book was made in Ireland — the Insular script, the Insular exemplar behind it, and the incorporation of an Irish-language gloss all confirm an Irish milieu — and the most cautious recent framing describes it simply as copied in Ireland around 800, associated with (rather than certainly produced at) the monastery on Ireland's Eye. The local tradition remains the best available account of where the book was made and kept, but it should be presented as tradition supported by circumstantial evidence, not as an established fact.
+At the crossing of the arms a lozenge-shaped panel holds a small diamond of colour. The right arm sweeps up and out to the edge of the page, ending in spiral roundels.
 
-The Irish-language gloss just mentioned is itself a small but telling piece of evidence for the Irish origin. At one point in Matthew the copyist, evidently misunderstanding his exemplar, wrote a garbled form of an Irish translation of the phrase "the money that was taken" (airgid gabtha) in place of the Latin — an incorporated gloss that betrays both the Irish linguistic environment of the scriptorium and the fact that the exemplar was itself an Insular book.
+Below and to the right stands the rho, its bowl framing a small human head with curled hair. Beside it a stepped cross and a rectangular panel complete the monogram.
 
-## The Later History: Relic, Legend, and Swearing-Book
+The spaces between the letters are filled with spiral roundels, trumpet patterns and knots, in yellow, orange, blue and green. Small winged figures, angels, cling to the left arm of the chi.
 
-The post-medieval history of the Garland of Howth belongs as much to the study of popular devotion and local custom as to codicology, and it exemplifies a phenomenon well established for early Irish Gospel books: their survival not primarily as texts to be read but as sacred objects, relics venerated for their association with a founding saint. It has been observed of the great Irish Gospel books generally — Durrow and Kells among them — that they owe their survival to precisely this special status as relics, often enshrined in decorated metal book-shrines (cumdachs). The Garland of Howth fits this pattern: kept in the parish church at Howth, it functioned less as a working Gospel book than as a venerated heirloom of the island monastery's sanctity.
+At the foot of the page, among the ornament, small animals appear: two cats, with mice at a round object between them, and an otter holding a fish. Such scenes from nature are hidden in the decoration throughout the Book of Kells.
 
-Around it accreted legend. The most colourful is the story, reported in nineteenth-century antiquarian collections of local lore, that one of the sons of Nessan (or St Nessan himself) hurled the holy book at the devil during a temptation on Ireland's Eye, and that the force of the throw flung the devil against the mainland cliff, splitting the rock and creating the feature known as Puck's Rock. Such stories, in which a saint's book becomes a weapon against demonic assault, are a recognisable type in Irish hagiographical folklore, and they attest to the manuscript's standing as a numinous object charged with protective power.
+At the lower right the word *generatio* is written in Insular script, preceded by the abbreviation for *autem*. These are the only words of the verse written out in full.
 
-Connected to this sacral status is the tradition that the book served as a "swearing-book" — an object upon which oaths were sworn, its sanctity guaranteeing the truth of the swearer. Oath-taking on venerated Gospel books and other relics is amply documented in medieval and early modern Ireland, and the reputation of the Garland of Howth as such an object is part of the local memory attached to it. The reader should note, however, that the detailed testimony for this use comes largely from antiquarian report rather than from contemporary medieval record, and the specifics should be treated as tradition. What is secure is the general point: the manuscript was preserved and prized for centuries as a holy relic of the Howth locality, and it is to that veneration, not to any scholarly interest, that we owe its survival at all.
+The page has the density of ornament that the Garland of Howth lacks. Every surface is filled, and the letters themselves become fields for decoration.
 
-## Provenance and Arrival at Trinity College Dublin
+Placed beside fol. 1r of the Garland, the page shows the range of Irish book production around 800, from the most elaborate masterpiece to the ordinary Gospel book.
 
-The manuscript's journey from the church at Howth into the Library of Trinity College Dublin is less well documented than one would wish, and the gaps should be acknowledged rather than papered over. The broad outline is clear: having been kept at Howth through the later Middle Ages and into the early modern period — where, as noted, it was recorded under a form of its Irish name in the early sixteenth century — it eventually entered the Trinity collections, where it received its "Usserianus Secundus" name in honour of Archbishop Ussher and was shelved alongside the Codex Usserianus Primus.
+### Ireland's Eye: History
 
-The Ussher connection provides the most likely mechanism. Ussher was the greatest Irish book collector of his age, dispatched in his youth to purchase books for the newly founded university and thereafter assembling one of the finest libraries in the British Isles. After his death in 1656 his library had a complicated fate: Cromwell prevented its export, and it was eventually acquired — through a sum subscribed by the army in Ireland — as a donation intended for Trinity College.
+Ireland's Eye is a small island in the Irish Sea, a short distance north of the harbour of Howth, on the northern side of Dublin Bay. It is uninhabited and reached by boat from Howth.
 
-The books were for a time held at Dublin Castle, exposed to loss, and only after the Restoration was the surviving remnant transferred to the College Library. It is within this general movement of Ussher's collection into Trinity that the two Usserian codices are understood to have arrived, though — as with the Primus — one should be wary of assuming that the "Ussher" name proves personal ownership in a strict legal sense.
+Its Irish name, *Inis Mac Neasáin*, «the island of the sons of Nessan», links it to the monastic family to whom tradition attributes its church. In the twelfth century the name appears in Latin as *Insula Filiorum Nessani*.
 
-The precise details of when and how the Garland of Howth passed from Howth to Ussher (or to Trinity), and the identity of any intermediate custodians in the seventeenth and eighteenth centuries, are not documented in the surviving records, and honest accounts admit as much. What can be said securely is that the manuscript has been a Trinity manuscript since the seventeenth century, catalogued as MS 56 with the older shelfmark A.4.6, and that it takes its place there within the pre-eminent collection of early Irish Gospel books that includes Kells, Durrow, Armagh, Dimma, Mulling, and the Codex Usserianus Primus.
+According to local tradition, the Garland of Howth was written in the scriptorium of the monastery on the island. The book carries no note of its origin, and the tradition rests on its later custody at Howth.
 
-## Comparison with the Codex Usserianus Primus
+The island is also the setting of the legend of the book thrown at the devil. The rock split by the impact, Puck's Rock, is on the mainland opposite.
 
-Because this essay is conceived as a companion to a dossier on the Codex Usserianus Primus, an explicit comparison of the two is in order, and it is illuminating precisely because the two books are so often confused and yet are so different.
+The monastic remains on the island are limited to a small ruined church. The other buildings visible today are later.
 
-The Codex Usserianus Primus (MS 55; r1 / VL 14 / CLA II.271) is the older and, textually, the purer of the two. It is generally dated to around the early seventh century — some scholars would place it as early as the late sixth century, and its origin has been debated between Ireland and the Columban foundation of Bobbio in northern Italy, with the current view favouring Irish manufacture and holding it possibly the earliest surviving Irish codex.
+The photograph shows the island from the air, with the sea toward the north.
 
-It is a thoroughgoing Old Latin Gospel book of the European type, with the Western order of Gospels (Matthew, John, Luke, Mark), textually notable for such features as its naming of one of the thieves crucified with Christ. Its decoration consists of a single surviving ornamented leaf: a cross outlined in dots, flanked by the Greek letters alpha and omega, standing between the explicit of Luke and the incipit of Mark within a framed field — the earliest surviving instance of an Insular artist copying a Mediterranean decorative form, and thus a document of the very beginning of the Insular illuminated tradition. Physically it survives as fragments of roughly 180 leaves, discoloured and remounted on paper.
+### Ireland's Eye
 
-The Garland of Howth (MS 56; r2 / VL 28 / CLA II.272) is, by contrast, some two centuries later — around 800 — and its text is mixed rather than purely Old Latin, with its Old Latin character concentrated in the latter half of Matthew and its remaining Gospels close to the Vulgate. Its order of Gospels is the standard Vulgate order. Its decoration, though also fragmentary, is more ambitious in conception than the Primus's single dotted cross: it retains two figured and ornamented Gospel openings with display lettering, interlace, and enigmatic figural imagery. Where the Primus stands at the threshold of the Insular tradition, copying an eastern cross with dotted outlines, the Garland stands within a mature Insular idiom, deploying diminuendo, interlace initials, and a coloured palette.
+<figure>
+  <img src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-irelands-eye.jpg" data-zoom-src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-irelands-eye-zoom.jpg" alt="Aerial view of a green island in a blue sea under a lightly clouded sky. At the left end stands a round stone tower; a curved white beach runs along the south shore. The grassy interior rises to a rocky ridge, and at the right end tall white rock stacks stand at the water's edge. Below, dark reefs and a smaller rocky islet. A distant island and a low coastline lie on the horizon; a small sailing boat is in the foreground.">
+  <figcaption>Ireland's Eye, aerial view. Photo: <a href="https://commons.wikimedia.org/wiki/File:Irelands_Eye_-_aerial_-_2025-08-02_03.jpg">瑞丽江的河水</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Yet the two are genuinely linked, and not only by their shared shelf and their common Ussher name. At the level of text they are relatives: in the Old Latin portion of Matthew the Garland of Howth agrees more closely with the Codex Usserianus Primus than with any other surviving witness, and certain readings are shared, among all first-millennium Latin manuscripts, by these two alone. Both belong, in that portion, to the "Gallo-Irish" strand of the Old Latin tradition. The relationship is thus real but partial: the two Usserian codices are cousins in the Old Latin Matthew, but they diverge sharply in date, in the purity and extent of their Old Latin text, in their order of Gospels, and in their decoration. To treat them as interchangeable — as careless accounts sometimes do — is to lose exactly the information that makes each valuable.
+The island lies low in the water, a long green body with a rocky ridge along its north side. It is seen from the south, with the open sea beyond.
 
-## Significance for Insular Book Production and the Transmission of the Old Latin Gospels in Ireland
+At the western end, at the left, stands a round stone tower. It is a Martello tower, built in the early nineteenth century for the defence of the coast against a French invasion.
 
-The broader importance of the Garland of Howth can be summarised under two heads, corresponding to the two disciplines that have claimed it.
+A curved white beach runs along the southern shore, facing Howth. It is the landing place for boats from the harbour.
 
-For the textual history of the Latin Bible, the manuscript is a witness of the first importance to the survival of Old Latin readings in Ireland long after the Vulgate had become standard elsewhere. Its block mixture — Old Latin Matthew grafted onto largely Vulgate Mark, Luke, and John — is a concrete illustration of how Insular scriptoria assembled their Gospel texts from heterogeneous exemplars, and its extraordinarily divergent Matthew text, the most non-Vulgate of any first-millennium Latin Gospel manuscript in certain passages, preserves ancient readings that would otherwise be lost or attested only in Greek.
+The interior is grassland, rising toward the rocky outcrops of the ridge. Near the middle, a small grey rectangle in the grass marks the ruined church of the Three Sons of Nessan.
 
-Its close kinship with the Codex Usserianus Primus and the Codex Claromontanus helps to define the "Gallo-Irish" text-type and to trace a line of transmission running, in the view of the specialists, from fourth-century Italy through Gaul into Ireland. That such a witness could remain effectively unstudied between 1919 and the twenty-first century — omitted from the Vetus Latina Database and the Itala, excluded from the critical edition of Mark, and only belatedly reincorporated through digital methods — is itself a cautionary tale about the fortunes of manuscripts, and its recent recovery is a model of how conservation, digitisation, and textual scholarship can combine to rehabilitate a neglected source.
+At the eastern end, at the right, cliffs and tall white stacks of rock stand at the water's edge. The stacks are home to colonies of seabirds.
 
-For the history of Insular art and book production, the manuscript is valuable precisely because it is not a masterpiece. The overwhelming attention lavished on Kells, Durrow, and Lindisfarne can distort our picture of Insular book culture into a gallery of supreme achievements. The Garland of Howth restores balance: it is the kind of workmanlike, second-rank Gospel book that must have been far more numerous than the survivors suggest, produced by several moderately skilled scribes drawing on a miscellany of exemplars of varied date and type.
+Below the island stretch dark reefs, exposed at low tide, and a smaller rocky islet covered with a little grass. The water around them shades from deep blue to turquoise over the sand.
 
-Its very idiosyncrasies — the puzzling figural page, the mixed grade of script, the incomplete production hinted at by the blank leaf after Matthew, the retardataire clinging to Old Latin readings — make it a rich document of ordinary Insular practice. The recent art-historical reassessment, which rescued it from being "almost unknown to art historians," suggests that its makers had access to a considerable range of models, and thereby uses this modest book as evidence for the wide circulation of scripts, materials, and techniques across the Insular world. In this sense the Garland of Howth is significant not despite its obscurity but because of it: it lets us glimpse the broad base of the pyramid whose apex is the Book of Kells.
+On the horizon lie a low coastline and a further island. A small sailing boat crosses the foreground.
 
-## Conclusion: What Is Known, Debated, and Unknown
+The view shows how small and exposed the site of the monastery was. A community living here depended on the mainland and on the sea for supplies.
 
-The Garland of Howth can be characterised, in closing, according to the epistemic layering that has structured this essay. Securely established are the physical facts: a parchment Gospel book of 86 surviving leaves, about 241 × 192 mm, one column of some twenty-six lines, written in an Insular hand of mixed grade by at least four scribes, with two surviving decorated Gospel openings, catalogued at Trinity College Dublin as MS 56 (A.4.6), designated r2 / VL 28 / CLA II.272, conserved and digitised in the mid-2010s, and analysed pigmentwise (gypsum white on the Mark page, and a palette including indigo, red lead, and orpiment). Securely established, too, is the textual profile: a mixed text with a strongly Old Latin Matthew (from about chapter 16), close to the Codex Usserianus Primus and the Codex Claromontanus, and otherwise close to the Vulgate, edited by Abbott (1884) and Hoskier (1919) and re-analysed by Houghton (2019).
+### The Church of the Three Sons of Nessan: History
 
-Scholarly consensus, slightly less secure but well founded, holds that the book was made in Ireland around 800 (eighth-to-ninth century), that its name "Garland" derives from the Irish Ceithre Leabhair ("four books"), and that it survived because of its status as a venerated relic. Genuinely debated, or at least imprecise, are the exact date within the eighth-to-tenth-century bracket, the correct verbal classification of its script (majuscule versus minuscule), and the identification of the figures on its Matthew page. Matters that remain unknown or merely traditional include the precise place of writing (Ireland's Eye is tradition, not proof), the identity and historicity of the "St Nessan" of the foundation legend, the detailed custodial history between Howth and Trinity, and the specifics of its use as a swearing-book. Firmly to be rejected are several repeated errors: the conflation of the Garland of Howth with the Book of Howth; the treatment of the two Usserian codices as interchangeable; the misassignment of their sigla; and the confidently stated but unsupported claim that the manuscript has been re-dated to the eleventh century.
+The church on Ireland's Eye is dedicated to the Three Sons of Nessan. It is the only building on the island associated with the monastery to which tradition attributes the Garland of Howth.
 
-The Garland of Howth thus rewards exactly the kind of layered, source-critical attention that its long neglect denied it. It is a modest book with an immodest textual importance, a relic that outlived the community that made it, and a witness whose recovery in our own time — through conservation, digitisation, and patient collation — demonstrates that even the most overlooked survivors of the Insular world still have a great deal to teach.
+The dedication preserves the tradition of the founding family, which the Irish name of the island also records. The identity of the Nessan concerned is uncertain, and the tradition confused two men of that name.
+
+The church is a small rectangular building of rubble stone. It has been ruined and partly restored, and its present form is not entirely medieval.
+
+In the thirteenth century, according to the usual account, the church on the island was united with the church of Howth on the mainland. The book would have followed the community to Howth.
+
+The church stands alone in the grassland of the island, away from the harbour and the later buildings.
+
+The photograph shows the church from the side, with the rocky ridge of the island behind it.
+
+### The Church of the Three Sons of Nessan
+
+<figure>
+  <img src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-nessan-church.jpg" data-zoom-src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-nessan-church-zoom.jpg" alt="A small roofless rectangular church of rough grey stone covered with yellow and white lichen, standing in a field of bright green leafy plants under a deep blue sky. One end rises in a broken gable; in the long side wall is a round-arched opening with a stone arch. Behind, a grassy slope and a rocky hill.">
+  <figcaption>The church of the Three Sons of Nessan, Ireland's Eye. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_the_Three_Sons_of_Nessan_(41190470815).jpg">Sonse</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The church is a small rectangular building without a roof. Its walls are built of rough, irregular stones of varied size, laid in rough courses.
+
+The stones are grey and buff, and much of their surface is covered with yellow and white lichen. Tufts of grass grow along the tops of the walls.
+
+At the left end the wall rises in a broken gable. Its upper part has fallen, leaving a jagged profile against the sky.
+
+In the long side wall, near the gable, is a round-headed opening. Its arch is built of narrow stones set on edge, and its jambs are of larger blocks.
+
+The side wall runs to the right at an even height, without other openings on this side. The far end of the building is lost from view.
+
+The church stands in a field of bright green plants with broad leaves, which reach up to the base of the walls. Beyond, a grassy slope rises to a rocky hill.
+
+The building is small: a single room, suited to a little community. Its scale agrees with the modest monastic settlement described by tradition.
+
+The image shows the setting in which, according to tradition, the Garland of Howth was written and first used.
+
+### St Mary's Church, Howth: History
+
+St Mary's Church stands in the village of Howth, above the harbour. It is the medieval church of the parish, now a ruin within its graveyard.
+
+According to the usual account, the church on Ireland's Eye was united with Howth in the thirteenth century. The church of Howth then became the centre of the cult once based on the island.
+
+The Garland of Howth was kept in the church of Howth as a relic. It was there that the book was recorded under its Irish name in the early sixteenth century.
+
+The church was associated with the St Lawrence family, lords of Howth, whose tomb it contains. The same family is linked to the Book of Howth, the unrelated compilation with which the Garland is sometimes confused.
+
+The church shows building phases of the later Middle Ages. Its graveyard is still in use.
+
+The photograph shows the ruin from the graveyard.
+
+### St Mary's Church, Howth
+
+<figure>
+  <img src="/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-howth-st-marys.jpg" alt="A graveyard with rows of dark and pale headstones and crosses on mown grass, behind a low rubble wall in the foreground. At the right rises the grey stone ruin of a church, with a tall gable topped by a stepped bellcote pierced by openings. Behind the graveyard, a high wall, a house with a red chimney and a tree, under a cloudy sky.">
+  <figcaption>St Mary's Church and its graveyard, Howth. Photo: <a href="https://commons.wikimedia.org/wiki/File:Graveyard,_St_Mary%27s_Church,_Howth,_Ireland_-_geograph.org.uk_-_2551327.jpg">Christine Matthews</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The ruin of the church stands at the right, built of grey rubble stone. Its western gable rises high above the side walls.
+
+The gable is crowned by a bellcote, a wall pierced with openings for bells. Its sides are stepped, and a flight of steps climbs along the edge of the gable toward it.
+
+Below the bellcote a pointed opening pierces the gable. Through it and through the gaps in the walls the light of the sky shows that the church has no roof.
+
+In front of the gable, low walls and a small arched structure mark the remains of further parts of the building and of burial enclosures.
+
+The graveyard fills the middle of the view, with rows of headstones on mown grass. Most are modern, in black and white stone, with crosses among them and flowers placed at their feet.
+
+In the foreground runs a low wall of rubble, its top uneven, with shrubs and flowers growing against it. A high wall closes the graveyard at the back.
+
+Beyond the wall stand a house with a red brick chimney and a tree. Overhead wires cross the sky.
+
+The church is the setting in which the Garland of Howth was kept and venerated for centuries, before it passed to Trinity College.
+
+## Catalogue Entry
+
+**Shelfmark:** Dublin, Trinity College Library, MS 56 (formerly A.4.6).
+
+**Contents:** The four Gospels in the Vulgate order, incomplete. Main losses: Matthew 27:59–28:20; Mark 5:31–6:13; Luke 1:1–13 and 23:15–24:53; John survives only from 5:12 to 10:3.
+
+**Text:** Mixed: Old Latin in Matthew from about chapter 16; elsewhere close to the Vulgate. Closest relatives in the Old Latin of Matthew: Codex Usserianus Primus (VL 14) and Codex Claromontanus (VL 12).
+
+**Sigla:** r²; VL 28; CLA II, no. 272.
+
+**Date and origin:** Ireland, c. 800 (saec. viii/ix); traditionally associated with the monastery on Ireland's Eye.
+
+**Scribes:** At least four.
+
+**Material and format:** Parchment, 86 leaves, about 241 × 192 mm; written area about 200 × 150 mm; one column of 26 lines.
+
+**Script:** Insular hand of mixed grade, described as Irish majuscule and as insular minuscule; diminuendo; extensive Insular abbreviation.
+
+**Decoration:** Decorated openings of Matthew 1:18 (fol. 1r) and Mark (fol. 22r); the openings of Luke and John lost. Pigments: gypsum white on fol. 22r; red-brown consistent with red lead.
+
+**Provenance:** Church of Howth, where the book was kept as a relic; recorded in the visitation of Archbishop John Alen (early 16th century); Trinity College Dublin, with the library of Archbishop James Ussher, 17th century.
+
+**Conservation:** Trinity College Dublin, 2014–2017, directed by Susie Bioletti and Rachel Moss; digitised, online since 2016.
+
+**Bibliography:** T. K. Abbott, *Evangeliorum versio antehieronymiana ex codice Usseriano (Dublinensi), adiecta collatione codicis Usseriani alterius*, Dublin, 1884; H. J. Lawlor, *Chapters on the Book of Mulling*, Edinburgh, 1897; H. C. Hoskier, *The Text of Codex Usserianus 2. r². («Garland of Howth»)*, London, 1919; E. A. Lowe, *Codices Latini Antiquiores*, II, Oxford, 1935, no. 272; H. A. G. Houghton, *The Latin New Testament: A Guide to Its Early History, Texts, and Manuscripts*, Oxford, 2016.

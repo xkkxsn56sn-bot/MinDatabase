@@ -1053,6 +1053,20 @@
       "sha256": "3bdfaecd7e6cbae0be9ddda49759171cfc67f7b156b4d70c1774a23b1afe1426"
     },
     {
+      "path": "Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-irelands-eye-zoom.jpg",
+      "width": 2576,
+      "height": 1449,
+      "bytes": 686664,
+      "sha256": "b43f7b4f3cdfdf8b90fd7f603fa5771ddebc6213e4f9d5971602e941b2f5b354"
+    },
+    {
+      "path": "Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-nessan-church-zoom.jpg",
+      "width": 2576,
+      "height": 1717,
+      "bytes": 1193357,
+      "sha256": "7205e8a97c502c268572385fc38b5b9af36482c0fb959ad409b72d82ef6276f2"
+    },
+    {
       "path": "Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-f022r-zoom.jpg",
       "width": 1945,
       "height": 2576,

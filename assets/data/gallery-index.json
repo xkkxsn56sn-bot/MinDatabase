@@ -21917,7 +21917,16 @@
  {
   "src": "/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-f022r.jpg",
   "alt": "A darkened, worn manuscript page filled by a monumental initial: two tall pale shafts joined by a diagonal stroke form the letters IN, topped by large knots of interlace and a beast's head at the upper right. In an arched niche between the shafts stands a small frontal haloed figure with large staring eyes, hands crossed over a book. Down the right side, stacked panels of display letters on red-brown and pale grounds; interlace runs down the left margin.",
-  "caption": "Initium euangelii: the decorated incipit to the Gospel of Mark, Garland of Howth (TCD MS 56, fol. 22r), Ireland, c. 800. Public domain, via Wikipedia.",
+  "caption": "Initium euangelii: the opening of Mark, Garland of Howth, fol. 22r, Ireland, c. 800. Dublin, Trinity College Library, MS 56. Image: Garland of Howth, fol. 22r, public domain, via Wikipedia.",
+  "entry": "Codex Usserianus Secundus (MS 56)",
+  "section": "Codex",
+  "century": "IX",
+  "url": "/Content/Codex/Codex-Usserianus-Secundus.html"
+ },
+ {
+  "src": "/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-kells-f034r.jpg",
+  "alt": "A manuscript page almost entirely filled by a huge Greek letter chi, its arms outlined in violet and filled with panels of interlace and spirals, with a rho and a small human head below it. Spiral roundels in yellow, orange and blue fill the spaces, small angels flank the left arm, and at the foot two cats and mice and an otter with a fish appear among the ornament. At the bottom right, the word generatio in Insular script.",
+  "caption": "The Chi-Rho monogram, Book of Kells, fol. 34r, c. 800. Dublin, Trinity College Library, MS 58. Image: Book of Kells, fol. 34r, public domain, via Wikimedia Commons.",
   "entry": "Codex Usserianus Secundus (MS 56)",
   "section": "Codex",
   "century": "IX",
@@ -21925,8 +21934,26 @@
  },
  {
   "src": "/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-irelands-eye.jpg",
-  "alt": "Ireland's Eye from the sky",
-  "caption": "Aerial view of Ireland's Eye. Photo: 瑞丽江的河水, CC BY-SA 4.0, via Wikimedia Commons.",
+  "alt": "Aerial view of a green island in a blue sea under a lightly clouded sky. At the left end stands a round stone tower; a curved white beach runs along the south shore. The grassy interior rises to a rocky ridge, and at the right end tall white rock stacks stand at the water's edge. Below, dark reefs and a smaller rocky islet. A distant island and a low coastline lie on the horizon; a small sailing boat is in the foreground.",
+  "caption": "Ireland's Eye, aerial view. Photo: 瑞丽江的河水, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Codex Usserianus Secundus (MS 56)",
+  "section": "Codex",
+  "century": "IX",
+  "url": "/Content/Codex/Codex-Usserianus-Secundus.html"
+ },
+ {
+  "src": "/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-nessan-church.jpg",
+  "alt": "A small roofless rectangular church of rough grey stone covered with yellow and white lichen, standing in a field of bright green leafy plants under a deep blue sky. One end rises in a broken gable; in the long side wall is a round-arched opening with a stone arch. Behind, a grassy slope and a rocky hill.",
+  "caption": "The church of the Three Sons of Nessan, Ireland's Eye. Photo: Sonse, CC BY 2.0, via Wikimedia Commons.",
+  "entry": "Codex Usserianus Secundus (MS 56)",
+  "section": "Codex",
+  "century": "IX",
+  "url": "/Content/Codex/Codex-Usserianus-Secundus.html"
+ },
+ {
+  "src": "/Images/Codex-Usserianus-Secundus/codex-usserianus-secundus-context-howth-st-marys.jpg",
+  "alt": "A graveyard with rows of dark and pale headstones and crosses on mown grass, behind a low rubble wall in the foreground. At the right rises the grey stone ruin of a church, with a tall gable topped by a stepped bellcote pierced by openings. Behind the graveyard, a high wall, a house with a red chimney and a tree, under a cloudy sky.",
+  "caption": "St Mary's Church and its graveyard, Howth. Photo: Christine Matthews, CC BY-SA 2.0, via Wikimedia Commons.",
   "entry": "Codex Usserianus Secundus (MS 56)",
   "section": "Codex",
   "century": "IX",
