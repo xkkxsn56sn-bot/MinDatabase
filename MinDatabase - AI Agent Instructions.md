@@ -1,6 +1,6 @@
 # MinDatabase - AI Agent Instructions
 
-**Version**: 4.14.0 | **Last Updated**: 14 November 2026
+**Version**: 4.15.0 | **Last Updated**: 29 November 2026
 
 ## Project Scope
 
@@ -8,9 +8,11 @@ MinDatabase is a scholarly, content-only repository of long-form art historical 
 
 - Primary focus: medieval Italian art and related institutional contexts
 - Output type: narrative academic prose in Markdown
-- Publishing a scheda does touch the toolchain: regenerate the gallery index
-  locally (`python3 scripts/build_gallery_index.py`) and commit it with the
-  scheda; six GitHub Actions workflows then run on the push (see Automazioni)
+- Publishing a scheda is done locally, on the Mac mini, with
+  `scripts/publish.sh` (see Automazioni, «La pubblicazione locale»): checks,
+  gallery index, zoom upload, build, push, one Cloudflare deploy, push
+  notices and newsletter. GitHub Actions no longer take part: the six
+  workflows are kept, disabled, in `.github/workflows-disabled/`
 
 ## Canonical Repository Structure
 
@@ -214,7 +216,7 @@ Parte da sola, in background e in silenzio, dagli hook locali `post-commit`, `po
 
 ## Tooling Note: validate_content_indexes.py
 
-`scripts/validate_content_indexes.py` runs the twelve content checks listed in its own docstring: matching entries, resolvable hrefs, valid front matter, alphabetical ordering, basename rules, Saints reachability, inter-page links, anchors into the two containers, case-exact image references (check 9; check 9b covers the zoom files against `assets/data/zoom-manifest.json`, see «Gli zoom ad alta risoluzione»), slug ordering inside the sections of `endnotes.html`, display-name ordering inside the sections of `scholars.html`, and the leaf-based names of the images in `Content/Codex/`. It runs read-only and is executed both by the `validate-content-indexes.yml` workflow on every push touching `Content/**`, `assets/data/*.json`, or the script itself, and by `validate.yml` alongside the other three validators.
+`scripts/validate_content_indexes.py` runs the twelve content checks listed in its own docstring: matching entries, resolvable hrefs, valid front matter, alphabetical ordering, basename rules, Saints reachability, inter-page links, anchors into the two containers, case-exact image references (check 9; check 9b covers the zoom files against `assets/data/zoom-manifest.json`, see «Gli zoom ad alta risoluzione»), slug ordering inside the sections of `endnotes.html`, display-name ordering inside the sections of `scholars.html`, and the leaf-based names of the images in `Content/Codex/`. It runs read-only and is executed by `scripts/publish.sh` (step 3) alongside the other validators before every publication; until 29 November 2026 it ran in the `validate-content-indexes.yml` and `validate.yml` workflows, now disabled.
 
 `Content/Saints/` is, by editorial choice, an unindexed section: saint entries are reachable only via links from other entries, not from a listing page. The script excludes `Saints/` from the "has a JSON entry" check, but flags any Saints entry that isn't linked from any other entry, since such an entry would otherwise be unreachable.
 
@@ -230,8 +232,79 @@ Parte da sola, in background e in silenzio, dagli hook locali `post-commit`, `po
 
 ## Automazioni
 
-Il repository si mantiene da solo attraverso sei workflow GitHub Actions.
-Conoscerne l'ordine evita di inseguire problemi che hanno una causa nota.
+### La pubblicazione locale (dal 29 novembre 2026)
+
+Ogni pubblicazione la fa il Mac mini con **`scripts/publish.sh`**, con UN SOLO
+deploy. GitHub resta l'archivio del codice: push normale, nessun workflow. I
+sei workflow descritti piu' sotto sono stati spostati, non cancellati, in
+`.github/workflows-disabled/` (GitHub non esegue quella cartella); i secrets
+del repository restano dove sono. Le sezioni che seguono descrivono la logica
+delle notizie, della newsletter e dei controlli, che lo script riproduce
+identica: dove parlano di workflow, di payload dell'evento o di
+`GITHUB_TOKEN`, vanno lette come storia.
+
+Uso:
+
+- `scripts/publish.sh --check` — toolchain (Jekyll di `Gemfile.lock`, Node,
+  wrangler), sessione di `wrangler login`, lista iscritti, credenziali SMTP
+  nel Portachiavi, volume di backup. Dice solo se le cose ci sono: non stampa
+  valori.
+- `scripts/publish.sh --dry-run` — tutto tranne commit, push, deploy,
+  caricamento degli zoom e newsletter (della newsletter mostra l'anteprima);
+  alla fine i file generati tornano com'erano.
+- `scripts/publish.sh` — pubblica i commit non ancora su GitHub.
+- `scripts/publish.sh -m "messaggio"` — prima committa le modifiche in sospeso
+  con quel messaggio.
+
+I passi, in quest'ordine; il primo errore ferma tutto e alla fine c'e' un
+riepilogo:
+
+1. **Zoom nuovi su R2**: gli zoom citati da un `data-zoom-src` e assenti dal
+   manifest si caricano con `sync_zoom_r2.sh --apply --only`. Sta prima dei
+   controlli perche' il check 9b vuole ogni zoom gia' nel manifest.
+2. **Indice della galleria** (`build_gallery_index.py`), prima dei controlli
+   perche' il check 13 lo legge.
+3. **Controlli**: i quattro validatori, `check_zoom_r2.py` (deve dare N/N),
+   le due batterie Python, `npm ci` e `npm test`.
+4. **Commit** dei contenuti e dei file generati. Lo script rifiuta i commit
+   con trailer `Co-Authored-By` o `Claude-Session`, e quelli che
+   includerebbero `drafts/`, `Autorizzazioni/`, `My-Site-Docs/`,
+   `.claude/settings.local.json` o liste di iscritti.
+5. **Notizie**: `update_push_notices.py` gira su un evento sintetico con
+   `before` = `origin/main` e `after` = `HEAD`, quindi sullo stesso range del
+   push e con la stessa logica di prima (`[skip notices]` nell'oggetto di un
+   commit, New contro modified). Sta prima della build perche' la homepage
+   legge `/assets/data/push_notices.json` dal sito: dopo, servirebbe un
+   secondo deploy.
+6. **Build** Jekyll con `_config.yml,_config.production.yml` in `_site`.
+7. **Push** su GitHub.
+8. **Deploy**: `wrangler deploy --config wrangler.site.toml` con la sessione
+   di `wrangler login`; il token `cloudflare-mindatabase-r2` del Portachiavi
+   solo se la sessione manca o e' scaduta (lo script lo dice, non lo stampa).
+9. **Verifica**: la homepage deve rispondere 200 e le pagine toccate dal push
+   devono coincidere byte per byte con `_site` (fino a un minuto di attesa).
+10. **Newsletter**, solo se il deploy e' riuscito: `send_newsletter_updates.py`
+    con la lista iscritti copiata in un file temporaneo, cancellato sempre;
+    poi commit «chore: record newsletter send» e push.
+11. **Copie locali**: zoom in `~/Desktop/Zoom`, backup su `/Volumes/Prog`.
+
+Se il deploy o la newsletter falliscono dopo il push, il range resta in
+`.git/publish-state`: rilanciando lo script si riparte da li'.
+
+Fuori dal repository:
+
+- lista iscritti: `~/.config/medievalvisions/subscribers.csv` (permessi 600,
+  colonne `email,consent,source,created_at,notes`);
+- credenziali SMTP nel Portachiavi, servizio `medievalvisions-smtp`, account
+  `host`, `port`, `username`, `password`, `from`. Lo username e' l'indirizzo
+  dell'Apple ID, la password una password specifica per app;
+- ambiente della build: lo script imposta da se' `GEM_PATH` (le gem stanno in
+  `~/.gem/ruby/3.4.1`) e la locale UTF-8 (senza, SCSS fallisce con «Invalid
+  US-ASCII character»), e preferisce Node 22 se installato con
+  Homebrew (`node@22`).
+
+Prima del 29 novembre 2026 il repository si manteneva attraverso sei workflow
+GitHub Actions, descritti qui sotto.
 
 ### La catena di pubblicazione
 
@@ -559,10 +632,14 @@ Conseguenza: in locale i comandi Jekyll vanno sempre preceduti da
 troverebbe il template di esempio con data segnaposto, che fa fallire la
 build.
 
-**Dove va il sito.** Il sito e' servito soltanto da Cloudflare Workers, tramite
-il job `deploy-cloudflare` di `.github/workflows/deploy-pages.yml` (build con
-`--config _config.yml,_config.production.yml`, i quattro validatori, poi
-`npx wrangler@4 deploy --config wrangler.site.toml`). `www.medievalvisions.com`
+**Dove va il sito.** Il sito e' servito soltanto da Cloudflare Workers. Dal 29
+novembre 2026 il deploy lo fa `scripts/publish.sh` dal Mac (build con
+`--config _config.yml,_config.production.yml`, controlli, poi `wrangler deploy
+--config wrangler.site.toml` con il wrangler fissato in `package.json`);
+prima lo faceva il job `deploy-cloudflare` di `deploy-pages.yml`, ora in
+`.github/workflows-disabled/`. Ruby: sul Mac 3.4.1, nel vecchio workflow 3.3;
+Jekyll e' lo stesso (`Gemfile.lock`). `node_modules/` e' escluso in
+`_config.yml`, altrimenti la build locale lo copierebbe in `_site`. `www.medievalvisions.com`
 e' il Custom Domain del Worker; l'apex rimanda a www da Cloudflare. GitHub
 Pages e' spento dal 20 novembre 2026 (commit 926ba70) e il file `CNAME` e'
 stato ritirato dal repository il 21 novembre. Il `wrangler.toml` della radice
@@ -573,8 +650,12 @@ zoom non passano dal Worker: li serve R2 su `zoom.medievalvisions.com`, vedi
 ### Passi manuali rimasti
 
 **L'iscrizione alla newsletter.** Formspree raccoglie gli indirizzi nella sua
-interfaccia; vanno copiati a mano nel Secret `NEWSLETTER_SUBSCRIBERS` e in
-`newsletter_subscribers.csv` (fuori dal repo, escluso anche dalla build).
+interfaccia; vanno copiati a mano nella lista locale
+`~/.config/medievalvisions/subscribers.csv`, l'unica che la pubblicazione
+legge. Il Secret `NEWSLETTER_SUBSCRIBERS` non serve piu' a nulla dal 29
+novembre 2026, ma resta su GitHub e `Aggiungi-iscritto.command` continua ad
+aggiornarlo come copia. `newsletter_subscribers.csv` nella radice e' la
+vecchia lista, non piu' letta.
 Il sistema regge fino a una trentina di iscritti: oltre, il limite non e'
 GitHub ma iCloud Mail, che non e' un servizio di invio in massa.
 
@@ -583,10 +664,10 @@ GitHub ma iCloud Mail, che non e' un servizio di invio in massa.
 un iscritto da Formspree»); la procedura manuale resta qui sotto.
 
 1. Formspree: controllare che l'email sia davvero una richiesta di iscrizione.
-2. CSV locale: aggiungere una riga a `newsletter_subscribers.csv` con le
-   colonne `email,consent,source,created_at,notes`. Il file non e' tracciato
-   da git.
-3. Secret GitHub: ricreare `NEWSLETTER_SUBSCRIBERS` con lo stesso contenuto
+2. Lista locale: aggiungere una riga a
+   `~/.config/medievalvisions/subscribers.csv` con le colonne
+   `email,consent,source,created_at,notes`.
+3. Secret GitHub (copia, facoltativa): ricreare `NEWSLETTER_SUBSCRIBERS` con lo stesso contenuto
    del CSV, intestazione compresa. Il campo Update sostituisce l'intero
    valore, quindi non basta incollare la riga nuova. Da terminale:
    `gh secret set NEWSLETTER_SUBSCRIBERS < newsletter_subscribers.csv`;
@@ -594,18 +675,17 @@ un iscritto da Formspree»); la procedura manuale resta qui sotto.
    Actions), incollando il contenuto del file (`pbcopy < newsletter_subscribers.csv`
    lo copia negli appunti). Cancellare il secret invece di aggiornarlo fa
    saltare la newsletter finche' non viene ricreato con lo stesso nome.
-4. Dry-run: `python3 scripts/send_newsletter_updates.py --dry-run` e
-   controllare che `Recipients` sia salito di uno. Gli indirizzi non vengono
-   mai stampati.
-5. Al primo push con notizie: lo step «Write subscribers file» deve riportare
-   il numero di righe atteso: righe non vuote = iscritti + 1 (l'intestazione).
+4. Controllo: `scripts/publish.sh --check` deve riportare un indirizzo in
+   piu'. Gli indirizzi non vengono mai stampati.
+5. Al primo push con notizie: il passo 10 di `publish.sh` riporta i
+   destinatari raggiunti.
 6. Regola: nessun indirizzo in file tracciati, commit, log o report.
 
 **L'indice della galleria.** Si rigenera in locale con
 `python3 scripts/build_gallery_index.py` e si committa insieme alla scheda che
-lo cambia, cosi' indice e contenuto restano allineati nello stesso commit. Il
-workflow **Update Gallery Index** in CI resta attivo e fa da controprova:
-trovando l'indice gia' aggiornato esce con «unchanged, nothing to commit».
+lo cambia, cosi' indice e contenuto restano allineati nello stesso commit. Se
+lo si dimentica, `publish.sh` lo rigenera comunque al passo 2 e lo committa
+(«chore: update gallery index»).
 
 ### I dodici controlli
 

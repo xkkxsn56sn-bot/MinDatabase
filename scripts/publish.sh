@@ -50,9 +50,11 @@
 #   Portachiavi, servizio cloudflare-mindatabase-r2: token di riserva, usato
 #   solo se la sessione di `wrangler login` manca o e' scaduta
 #
-# Finche' .github/workflows/update-push-notices.yml esiste (Actions ancora
-# attive) lo script pubblica solo push con [skip notices] nell'oggetto di un
-# commit: altrimenti la newsletter partirebbe due volte.
+# I workflow di GitHub Actions sono in .github/workflows-disabled/ dal 29
+# novembre 2026. Se update-push-notices.yml tornasse in .github/workflows/
+# (Actions di nuovo attive) lo script pubblicherebbe solo push con
+# [skip notices] nell'oggetto di un commit: altrimenti la newsletter
+# partirebbe due volte.
 
 set -uo pipefail
 unset GIT_DIR GIT_WORK_TREE GIT_INDEX_FILE

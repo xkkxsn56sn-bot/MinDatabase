@@ -1,8 +1,8 @@
 # Sito pubblicato con Cloudflare Workers Static Assets.
 # Il wrangler.toml accanto e' del Worker subscriber-webhook: e' un'altra cosa
 # e questa configurazione non lo tocca. Si usa con
-#   npx wrangler@4 deploy --config wrangler.site.toml
-# dal job deploy-cloudflare di .github/workflows/deploy-pages.yml.
+#   wrangler deploy --config wrangler.site.toml
+# da scripts/publish.sh (passo 8), con il wrangler fissato in package.json.
 #
 # Tappa 2: www.medievalvisions.com e' un Custom Domain di questo Worker.
 # Va dichiarato qui: la configurazione di Wrangler prevale sul pannello, e un

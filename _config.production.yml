@@ -1,7 +1,7 @@
-# Sovrascritture di produzione, aggiunte a _config.yml dalle build di
-# .github/workflows/deploy-pages.yml (GitHub Pages e Cloudflare):
+# Sovrascritture di produzione, aggiunte a _config.yml dalla build di
+# scripts/publish.sh (prima dal workflow deploy-pages, ora disattivato):
 #   bundle exec jekyll build --config _config.yml,_config.production.yml
-# In locale non serve: _config.yml ha gia' gli stessi valori.
+# Per l'anteprima locale non serve: _config.yml ha gia' gli stessi valori.
 
 # Gli zoom vivono su R2 (bucket mindatabase-zoom), pubblicati su questo dominio.
 # Stesso valore di _config.yml: se uno dei due cambia, va cambiato anche l'altro.

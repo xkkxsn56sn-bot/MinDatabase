@@ -93,13 +93,22 @@ python scripts/visitor_count_deltas.py --history-file scripts/.visitor_count_his
 
 Se vuoi cambiare il contatore usato dal sito, modifica le costanti `COUNTER_NAMESPACE` e `COUNTER_KEY` in `assets/js/visitor-counter.js`.
 
-## Push notices
+## Pubblicazione
 
-Il workflow `.github/workflows/update-push-notices.yml` gira a ogni push che tocca `Content/**/*.md` (e anche manualmente via `workflow_dispatch`) ed esegue:
+Si pubblica dal Mac mini con un solo comando, senza GitHub Actions:
 
-- `scripts/update_push_notices.py`
+```bash
+scripts/publish.sh --check      # toolchain, wrangler, lista iscritti, SMTP (solo presenza)
+scripts/publish.sh --dry-run    # tutto tranne commit, push, deploy, zoom e newsletter
+scripts/publish.sh              # pubblica i commit non ancora su GitHub
+scripts/publish.sh -m "..."     # committa prima le modifiche in sospeso
+```
 
-che rigenera `assets/data/push_notices.json` con l'elenco delle modifiche recenti ai contenuti, usato dal sito per mostrare gli aggiornamenti più recenti. Il workflow committa automaticamente solo se il file cambia. Non invia notifiche e-mail: non richiede secret SMTP.
+Lo script carica su R2 gli zoom nuovi, rigenera l'indice della galleria, fa girare tutti i controlli (validatori, `check_zoom_r2.py`, batterie Python, `npm test`), committa senza trailer, aggiorna `assets/data/push_notices.json` sul range del push, costruisce il sito con `_config.yml,_config.production.yml`, fa il push su GitHub e UN SOLO deploy su Cloudflare (`wrangler deploy --config wrangler.site.toml`), verifica il sito live e, solo se il deploy è riuscito, invia la newsletter. `[skip notices]` nell'oggetto di un commit sopprime notizie e newsletter. Alla fine copia gli zoom in `~/Desktop/Zoom` e fa il backup su `/Volumes/Prog`. Dettagli in «MinDatabase - AI Agent Instructions.md», sezione «La pubblicazione locale».
+
+Fuori dal repository: la lista iscritti in `~/.config/medievalvisions/subscribers.csv` e le credenziali SMTP nel Portachiavi (servizio `medievalvisions-smtp`, account `host`, `port`, `username`, `password`, `from`).
+
+I sei workflow di GitHub Actions usati fino al 29 novembre 2026 sono in `.github/workflows-disabled/`, non attivi.
 
 ## Aggiungere un iscritto da Formspree
 
@@ -108,7 +117,7 @@ che rigenera `assets/data/push_notices.json` con l'elenco delle modifiche recent
 3. Finestra «Nuovo iscritto — Email»: incollare l'indirizzo (viene messo in minuscolo, senza spazi).
 4. Finestra «Data di iscrizione (UTC)»: è precompilata con l'ora UTC attuale; sostituirla con quella dell'email di Formspree. Valgono `AAAA-MM-GGTHH:MM:SS+00:00`, `AAAA-MM-GG HH:MM`, `AAAA-MM-GGTHH:MM`, anche con `Z`; non sono ammesse date future.
 5. Conferma riassuntiva (email, data, nuovo totale) → «Aggiungi».
-6. Lo script fa il backup del CSV in `drafts/_backup/`, aggiunge la riga a `newsletter_subscribers.csv` (non tracciato), aggiorna il secret `NEWSLETTER_SUBSCRIBERS` con `gh secret set` e lancia il dry run.
+6. Lo script fa il backup del CSV in `drafts/_backup/`, aggiunge la riga alla lista `~/.config/medievalvisions/subscribers.csv`, aggiorna come copia il secret `NEWSLETTER_SUBSCRIBERS` con `gh secret set` (la pubblicazione non lo usa più) e lancia il dry run.
 7. Controllare la notifica finale «Iscritto aggiunto — Recipients N»: N deve essere salito di uno.
 
 Se l'indirizzo è già presente lo script si ferma senza modifiche; se `gh` non è autenticato si ferma prima di toccare il CSV; se l'aggiornamento del secret fallisce ripristina il CSV dal backup. In ogni errore compare un avviso con il codice d'uscita. Nel terminale gli indirizzi compaiono solo mascherati (`a•••@dominio.it`).
