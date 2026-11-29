@@ -1,179 +1,655 @@
 ---
 layout: entry
 title: "Lichfield Gospels"
-subtitle: "Also known as the St Chad Gospels · Book of Chad · Llandeilo Gospels · St Teilo Gospels"
-dates: "c. 720s–730s (second quarter of the 8th century; probable range c. 698–800)"
+subtitle: "The Gospel book of St Chad: an Insular manuscript of the eighth century, preserving Matthew, Mark and the opening of Luke, with two evangelist portraits, a cross-carpet page and the earliest Old Welsh written in its margins"
+dates: "First half or middle of the 8th century, after the Lindisfarne Gospels and before the Book of Kells; place of origin unresolved, Lichfield the most argued"
 century: "VIII"
-thematic_keywords:
-  - "Insular manuscript illumination and ornament"
-  - "Cult of St Chad and Mercian Christianity"
-  - "Book as liturgical, devotional and political object"
-  - "Old Welsh prose and Celtic philology"
-  - "Cross-cultural synthesis: Irish, Northumbrian, Mercian and Welsh traditions"
-  - "Women's participation in early medieval scribal culture"
-  - "Provenance and manuscript migration"
 
 meta:
-  - title: "Core data"
+  - title: "CORE DATA"
     pairs:
       - label: "Also known as"
-        value: "St Chad Gospels; Book of Chad; Llandeilo Gospels; St Teilo Gospels"
-      - label: "Date"
-        value: "c. 720s–730s (second quarter of the 8th century; probable range c. 698–800)"
+        value: "St Chad Gospels; Book of St Chad; Llandeilo Gospels; St Teilo Gospels"
       - label: "Type"
-        value: "Insular illuminated Gospel book"
-      - label: "Script"
-        value: "Insular majuscule (semi-uncial); one master scribe proposed; up to four hands possible"
-      - label: "Language"
-        value: "Latin; Old Welsh marginal inscriptions (9th century)"
-      - label: "Folios"
-        value: "236 extant"
-      - label: "Dimensions"
-        value: "308 × 235 mm"
+        value: "Illuminated Gospel book with a Latin text of mixed Vulgate and Old Latin character"
+      - label: "Current location"
+        value: "Lichfield Cathedral, Chapter House"
       - label: "Shelfmark"
-        value: "MS Lich 1"
+        value: "Lichfield, Cathedral Library, MS 1"
+      - label: "Sigla"
+        value: "CLA II, no. 159; Alexander no. 21"
+      - label: "Script"
+        value: "Insular majuscule; twenty lines to the page, ruled with a stylus"
+      - label: "Extent and size"
+        value: "236 pages, cited by page and not by folio; about 308 × 235 mm"
+      - label: "Contents"
+        value: "Matthew, Mark, and Luke from 1:1 to 3:9"
 
-  - title: "Place of origin"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Most probable: Lichfield Cathedral scriptorium, kingdom of Mercia"
-      - "Also proposed: Northumbria, Ireland, Wales"
-      - "Key evidence: pigment correspondence with the Lichfield Angel (Rodwell, Hawkes, Howe & Cramp, 2003)"
-      - "Supporting evidence: decorative parallels with Staffordshire Hoard goldwork (Robert Sharp, 2016)"
+      - "No colophon, no date and no name of a scribe or a place"
+      - "Only the first volume survives: John and the rest of Luke were probably in a second volume, recorded in the fourteenth century and later lost"
+      - "Every date and every place of origin rests on comparison of script, text, materials and ornament"
+      - "The eight marginal entries in Latin and Old Welsh document Welsh ownership in the ninth century, not the place of production"
+      - "The colours have suffered from water, abrasion and flaking; p. 1 is worn from long use as the outer leaf"
 
-  - title: "Current location"
-    list:
-      - "Chapter House, Lichfield Cathedral, Staffordshire, England"
-      - "Shelfmark: MS Lich 1"
-      - "On public display since 1982"
-
-  - title: "Illuminated programme"
-    list:
-      - "Cross-carpet page (page 216) — interlaced bird ornament"
-      - "Evangelist portrait: Saint Mark"
-      - "Evangelist portrait: Saint Luke (folio 21v)"
-      - "Four Evangelist Symbols page (Man, Lion, Ox, Eagle)"
-      - "Chi Rho monogram page"
-      - "Incipit page: Matthew (*Lib*)"
-      - "Incipit page: Mark"
-      - "Incipit page: Luke"
-      - "Three framed Genealogy pages (Matthew)"
-      - "One framed closing page (Matthew)"
-
-  - title: "Textual character"
+  - title: "CHRONOLOGY"
     pairs:
-      - label: "Vulgate variants"
-        value: "c. 2,000"
-      - label: "Textual tradition"
-        value: "Insular mixed text (blend of Old Latin and Hieronymian/Vulgate traditions)"
-      - label: "Closest parallel"
-        value: "Hereford Gospels (Mercia, 8th c.) — c. one-third of variants shared"
-      - label: "Agreements with Book of Kells"
-        value: "370 variants"
-      - label: "Agreements with Lindisfarne Gospels"
-        value: "62 variants"
-      - label: "Scribal features"
-        value: "Nomina Sacra; Insular symbols; Tironian notae"
+      - label: "c. 669–672"
+        value: "Chad, bishop of the Mercians, has his see at Lichfield; he dies on 2 March 672"
+      - label: "Early 8th century"
+        value: "A new church is built at Lichfield and Chad's relics are translated into it"
+      - label: "First half or middle of the 8th century"
+        value: "Probable date of writing and decoration"
+      - label: "Before c. 814"
+        value: "Gelhi son of Arihtiud buys the book from Cingal for his best horse and gives it to the altar of St Teilo (p. 141)"
+      - label: "9th century"
+        value: "Latin and Old Welsh records added to the book, among them the Surexit memorandum on p. 141"
+      - label: "c. 963–975"
+        value: "«+ Wynsige presul», the name of a bishop of Lichfield, written at the top of p. 1"
+      - label: "1020–1026"
+        value: "Record of charges brought by Leofgar, bishop of Lichfield, at the foot of p. 4"
+      - label: "14th century"
+        value: "A sacrist's roll of Lichfield lists «two ancient books which are called the books of St Chad»"
+      - label: "1640s"
+        value: "During the Civil War sieges of Lichfield the book is saved by the precentor William Higgins"
+      - label: "c. 1672–1673"
+        value: "Returned to the cathedral through Frances, Duchess of Somerset"
+      - label: "1961–1962"
+        value: "Repaired and rebound by Roger Powell"
+      - label: "2010"
+        value: "Multispectral photography by the University of Kentucky, under Brent Seales"
 
-  - title: "Provenance"
+  - title: "KEY WORKS"
     list:
-      - "c. 720s–730s: Probable original production at Lichfield for the Mercian church/royal court"
-      - "9th century: Church of St Teilo, Llandeilo Fawr, Carmarthenshire, Wales — gift of Gelhi son of Arthudd (purchased from Cingal for the price of his best horse)"
-      - "c. 960s: Returned to Lichfield Cathedral; signed by Bishop Wynsige (r. c. 963–972/5)"
-      - "c. 1020–1026: Referenced by Bishop Leofric of Lichfield (folio 4)"
-      - "14th century: Listed in the Cathedral sacrist's roll as 'two ancient books called the books of St Chad'"
-      - "1646: Concealed by Precentor William Higgins during Parliamentary sack of the Cathedral"
-      - "c. 1646–1672/73: Custodianship of Frances, Duchess of Somerset"
-      - "c. 1672/73: Returned to Lichfield Cathedral, accompanied by c. 1,000 volumes donated by Duchess Frances"
+      - "P. 1: opening of Matthew, «Lib(er generationis)», badly worn"
+      - "Pp. 2–4: genealogy of Christ in framed pages"
+      - "P. 5: the Chi-Rho page, «XPI autem generatio» (Matthew 1:18)"
+      - "P. 141: end of Matthew in a framed page, with the Gelhi record and the Surexit memorandum above the text"
+      - "P. 142: portrait of Mark with the lion"
+      - "P. 143: opening of Mark, «Initium»"
+      - "P. 218: portrait of Luke with the calf"
+      - "P. 219: the four evangelist symbols"
+      - "P. 220: cross-carpet page"
+      - "P. 221: opening of Luke, «Quoniam quidem»"
 
-  - title: "Binding history"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Original binding: lost"
-      - "17th century: Rebound"
-      - "1707: Rebound; pages trimmed"
-      - "1862: Cut into single leaves"
-      - "1962: Conserved and rebound by Roger Powell"
+      - "Lichfield or the Welsh-Mercian border: argued by Wendy Stein (1980) and Pamela James (1996), and strengthened by the discovery of the Lichfield Angel (2003)"
+      - "Northumbria or a Lindisfarne-trained artist: the traditional explanation of the ornament"
+      - "Ireland or Iona: proposed for the script and the Irish elements of the text"
+      - "Wales: proposed from the Welsh marginalia, which show ownership in Wales rather than production there"
+      - "Attribution of the carpet page to Eadfrith of Lindisfarne: without support in the literature consulted"
 
-  - title: "Digital history"
+  - title: "STYLE AND FORMATION"
     list:
-      - "2010: Full digitisation in thirteen light bands — University of Kentucky, directed by Dr Bill Endres"
-      - "2014: Reflectance Transformation Imaging (RTI) — University of Oklahoma, directed by Bill Endres"
-      - "RTI revealed dry-point names of Anglo-Saxon women: Berhtfled, Elfled, Wulfild (page 226)"
-      - "Further dry-point entries with Anglo-Saxon personal names on pages 217 and 221"
+      - "Programme of the great Insular Gospel books: evangelist portraits, symbols page, carpet page and decorated openings"
+      - "Ornament close to the Lindisfarne Gospels, but looser and heavier in execution"
+      - "A palette dominated by violet and mauve, without the bright imported blues of Lindisfarne and Kells"
+      - "Text with many Old Latin readings, closest to the Hereford Gospels"
 
-  - title: "Artistic attribution"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Scribe(s): anonymous; one master scribe widely proposed; up to four hands identified by some palaeographers"
-      - "Illuminator(s): anonymous; probable Lindisfarne-trained artist"
-      - "Carpet page attributed by some scholars to Eadfrith of Lindisfarne, or to a direct pupil"
-      - "Decorative parallels with cross shaft, Aberlady, Lothian (mid-8th century)"
+      - "The church of Lichfield and the cult of St Chad, its first bishop with a see in the town"
+      - "The kingdom of Mercia in the age of Æthelbald (716–757)"
+      - "The church of St Teilo, probably Llandeilo Fawr in Carmarthenshire, in the ninth century"
+      - "The bishops and chapter of Lichfield from the tenth century to the present"
 
-  - title: "Related manuscripts"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Lindisfarne Gospels (Northumbria, c. 715–720) — closest stylistic parallel; possible model"
-      - "Book of Kells (Ireland/Iona, c. 800) — 370 textual variants shared; Lichfield may have served as model"
-      - "Hereford Gospels (Mercia, 8th century) — strongest textual parallel; c. one-third of variants shared"
-      - "MacRegol Gospels (Ireland)"
-      - "Book of Armagh (Ireland)"
+      - "The Old Welsh marginalia, edited by Evans and Rhŷs (1893) and by Jenkins and Owen (1983–1984), are a foundation of Welsh philology"
+      - "Text studied by Lemuel Hopkin-James in The Celtic Gospels (1934)"
+      - "Catalogued by Lowe (CLA II, 1935) and by Alexander (1978)"
+      - "Multispectral photographs of 2010 published with a Creative Commons licence (CC BY-NC-SA) and on the Internet Archive"
+      - "Related pages on the site: Book of Kells, Lindisfarne Gospels, Book of Durrow, Eadfrith of Lindisfarne"
 
-  - title: "Cultural significance"
-    list:
-      - "Earliest surviving example of continuous Old Welsh prose (second marginal inscription)"
-      - "Foundational document for Celtic philology"
-      - "Active legal oath-text since the 9th century; bishops of Lichfield still swear allegiance to the Crown upon it"
-      - "Evidence of female scribal participation in an Insular scriptorium (dry-point names)"
-      - "Material witness to Mercian cultural ambition and transcultural artistic synthesis"
-
-  - title: "Related entries"
-    links:
-      - title: "Lindisfarne Gospels"
-        url: "/Content/Codex/Lindisfarne-Gospels.html"
-      - title: "Book of Kells"
-        url: "/Content/Codex/Book-of-Kells.html"
-      - title: "Eadfrith of Lindisfarne"
-        url: "/Content/Artists/VII-c/Eadfrith-Lindisfarne.html"
+scholars:
+  - title: "Alexander, Jonathan James Graham"
+    url: "/scholars.html#alexander-jonathan-james-graham"
+  - title: "Brown, Michelle P."
+    url: "/scholars.html#brown-michelle-p"
+  - title: "Henderson, George David Smith"
+    url: "/scholars.html#henderson-george-david-smith"
+  - title: "Lindsay, Wallace Martin"
+    url: "/scholars.html#lindsay-wallace-martin"
+  - title: "Lowe, Elias Avery"
+    url: "/scholars.html#lowe-elias-avery"
+  - title: "Nordenfalk, Carl"
+    url: "/scholars.html#nordenfalk-carl"
+  - title: "Powell, Roger"
+    url: "/scholars.html#powell-roger"
 ---
 
-The Lichfield Gospels, also known in scholarly discourse alternatively as the *St Chad Gospels*, the *Book of Chad*, the *Llandeilo Gospels*, and the *St Teilo Gospels*, stands as one of the most intellectually provocative illuminated manuscripts surviving from the early medieval period. Housed today in the Chapter House of Lichfield Cathedral, Staffordshire, England (catalogued as MS Lich 1), the manuscript is an *Insular Gospel Book* of extraordinary visual and textual complexity. It currently preserves 236 folios, of which eight carry full-page illuminations and four additional pages contain framed text, while the remainder present the sacred Gospels in a measured and elegant script. Each folio measures 30.8 centimetres by 23.5 centimetres, representing a codex of considerable physical presence, clearly conceived as a luxury object intended for ceremonial use and theological reflection. The extant manuscript contains the complete Gospels of Matthew and Mark, together with the early sections of the Gospel of Luke, indicating that a second volume, most likely containing the remaining portions of Luke and the entire Gospel of John, once existed alongside the surviving tome. A fourteenth-century sacrist's roll at Lichfield Cathedral explicitly references "two ancient books which are called the books of St Chad," corroborating the hypothesis that the original manuscript was a complete four-Gospel codex bound in two parts. The art historian Peter Lord places the date of the manuscript's production at approximately 730 CE, situating it chronologically after the Lindisfarne Gospels but before the Book of Kells, both of which share undeniable stylistic and textual affinities with it. More broadly, scholarly consensus places the date of execution somewhere within the second quarter of the eighth century, with the range typically cited as spanning from circa 698 to 800, a window determined primarily through comparative stylistic and palaeographic analysis. The question of the precise place of execution remains one of the most debated issues in the scholarship of early medieval manuscripts, with credible arguments having been advanced for Ireland, Northumbria, Wales, and Mercia,  specifically the city of Lichfield itself. Despite more than a century of dedicated inquiry, no definitive consensus has been reached, and the manuscript continues to resist resolution, sustaining its position as one of the great scholarly mysteries of Insular book production.
+## Introduction
+
+The *Lichfield Gospels*, also called the Gospels of St Chad, is an Insular Gospel book of the eighth century kept in the Chapter House of Lichfield Cathedral, where it is catalogued as MS 1. It is one of the great decorated books of early medieval Britain and Ireland, with the Book of Durrow, the Lindisfarne Gospels and the Book of Kells.
+
+The book is incomplete. It contains the Gospels of Matthew and Mark and the beginning of Luke, which breaks off at 3:9. A sacrist's roll of the fourteenth century lists at Lichfield «two ancient books which are called the books of St Chad», and it is generally held that the Gospels were bound in two volumes, of which only the first survives.
+
+The manuscript is cited by pages, not by folios, a convention fixed in the literature before the rebinding of 1961–1962. The 236 pages measure about 308 by 235 millimetres. The text is written in Insular majuscule, twenty lines to the page.
+
+The decoration that survives comprises two evangelist portraits, Mark and Luke, a page with the four evangelist symbols, a cross-carpet page, the Chi-Rho page of Matthew and the decorated openings of the three Gospels. The genealogy of Christ in Matthew is written in framed pages.
+
+No colophon records where or when the book was made. It is usually placed after the Lindisfarne Gospels and before the Book of Kells, in the first half or the middle of the eighth century. Its place of origin has been sought in Northumbria, Ireland, Wales and Mercia.
+
+The earliest evidence of its history is a Latin entry written on p. 141, above the last verses of Matthew. It records that a man named Gelhi bought the book from Cingal for his best horse and gave it to the altar of St Teilo. The book was in Wales in the ninth century, and its margins received further records in Latin and Old Welsh.
+
+By the second half of the tenth century the book was at Lichfield, where the name of a bishop, Wynsige, was written at the head of the first page. It has remained there since, apart from the years of the Civil War, when it was taken from the cathedral and later returned.
+
+The questions that the book raises, its date, its origin and the route by which it came to Wales and then to Lichfield, depend on one another. Each answer rests on a different body of evidence: the script and text, the materials, the ornament and the marginal entries.
+
+## The Book: Text and Script
+
+The Lichfield Gospels contains the text of the Gospels in Latin, written in a single column. The surviving volume opens with Matthew; there are no canon tables and no prefatory matter, which, if they existed, may have been lost with the first leaves or never been part of the book.
+
+The script is Insular majuscule, the formal book hand of the Insular world. It is large and regular, and its letter forms place the manuscript in the same family as the Lindisfarne Gospels and the Book of Kells. Most scholars have seen the work of one principal scribe, though more than one hand has been proposed.
+
+The pages are ruled with a stylus for twenty lines, and the ruling is guided by prickings at both sides of the page. Roger Powell, who rebound the book, observed that the ruled lines are of uneven length and often run into the margins, whereas in the Lindisfarne Gospels they end exactly at the edge of the text.
+
+The text was studied in detail by Lemuel Hopkin-James in *The Celtic Gospels* (1934). He counted 1,920 places in Matthew where the Lichfield text departs from the Vulgate as edited by Wordsworth and White, and 1,354 departures in Mark from the Clementine Vulgate.
+
+Many of these readings are Old Latin. In the Lord's Prayer (Matthew 6:9–13) and in «Come unto me, all ye that labour» (Matthew 11:28–30), the Lichfield text is entirely Old Latin but for a single word in each passage. These are passages a scribe knew by heart, and his own usage is likely to have entered the copy.
+
+No other manuscript agrees closely with Lichfield in the choice and number of its variants. The nearest is the Hereford Gospels (Hereford Cathedral Library, MS P.I.2), which matches 774 of the 1,920 variants in Matthew. Hopkin-James grouped the two books together as «British» texts, meaning native British, or Welsh.
+
+The scribe used abbreviations that W. M. Lindsay, in *Early Welsh Script* (1912), found in no other book he examined, for *nostri* and *qui*. The other abbreviations of the main text also occur in the Welsh marginalia of the same manuscript, in the Hereford Gospels and in other Welsh books.
+
+The text therefore links Lichfield with Wales and the Welsh border rather than with Northumbria or Ireland. A Pater noster added on p. 217, at the end of Mark, shows that the book was read and supplemented in later use.
+
+## The Marginalia and the Welsh Sojourn
+
+The Lichfield Gospels carries eight entries in Latin and Old Welsh, written in its margins and in the free spaces of its pages, written in Wales in the ninth century and in the following decades. They were edited by J. Gwenogvryn Evans and John Rhŷs in *The Text of the Book of Llan Dâv* (1893), and again by Dafydd Jenkins and Morfydd E. Owen (1983–1984).
+
+The first entry, written at the top of p. 141 inside the frame that encloses the last verses of Matthew, records the purchase of the book: «Ostenditur hic quod emit Gelhi filius Arihtiud hoc euangelium de Cingal, et dedit illi pro illo equum optimum, et dedit pro anima sua istum euangelium deo et sancti Teliaui super altare». Gelhi, son of Arihtiud, gave a horse for the book and offered it to God on the altar of St Teilo.
+
+The entry ends with the names of witnesses, among them «Cincenn filius Gripiud». This Cincenn is taken to be the son of the prince Griffri son of Cyngen, whose death in 814 is recorded in the *Annales Cambriae* and in the *Brut y Tywysogion*. The entry is therefore dated to the late eighth or early ninth century.
+
+The church of St Teilo was identified in older scholarship with Llandaff, which claimed Teilo as one of its founders. The later entries, which name lands in Carmarthenshire, point instead to Llandeilo Fawr, and the book is often called the Llandeilo Gospels.
+
+The second entry, written immediately below the first on the same page, is the memorandum that begins «Surexit tutbulc filius liuit». It concerns a dispute over a piece of land called Tir Telih. The parties reached a settlement, confirmed with gifts and closed with formulas of blessing and curse. Its Welsh sentences are the earliest substantial specimen of written Welsh prose.
+
+The other entries record gifts of land to the church, the witnesses to them and a list of names. Rhŷs dated the third to fifth entries before about 840. They show the book in use as a register: grants and agreements were written in a Gospel book kept on the altar, so that the sacred text guaranteed the record.
+
+The price paid by Gelhi has been read in two ways. Some have seen in it the great value of the book, worth the best horse of its buyer. Pamela James argued the opposite: a horse was worth about four cows, a low price for such a book, and the sale suggests that the manuscript had been stolen.
+
+If it was stolen, it was taken from its first owner before it reached Gelhi. James pointed to the Viking raids on Ireland and Northumbria and to the Welsh raids on Mercia recorded in the *Brut y Tywysogion* in the same years. The marginalia prove where the book was in the ninth century; they do not say where it was made.
+
+## Lichfield, Chad and the Question of Origin
+
+Chad, a Northumbrian trained in the Irish tradition of Lindisfarne, became bishop of the Mercians in 669 and fixed his see at Lichfield. He died on 2 March 672. Diuma, the first bishop of the Mercians from 656, had no fixed see that the sources name.
+
+Chad's tomb became the centre of a cult. According to Bede, a new church was built at Lichfield in the early eighth century and Chad's relics were translated into it. Pamela James proposed that the making of a Gospel book could have marked either this translation or the centenary of Chad's death in 772.
+
+For a long time the ornament of the book, close to that of the Lindisfarne Gospels, led scholars to place it in Northumbria or to attribute it to an artist trained there. The script and the Irish elements of the text suggested Ireland or Iona, and the marginalia suggested Wales to some.
+
+Wendy Stein, in a dissertation of 1980, argued for Lichfield. Pamela James, in «The Lichfield Gospels: the question of provenance» (*Parergon*, 1996), examined the vellum, the pigments and the text, and concluded that the Welsh-Mercian border was the most likely area of origin, and Lichfield itself the most likely scriptorium within it.
+
+James observed that the cathedral was dedicated to Chad only when the present building was erected, whereas the book was already there. Its association with Chad is therefore older than the dedication, and may go back to its making.
+
+In 2003 excavations in the nave of Lichfield Cathedral uncovered the Lichfield Angel, a carved and painted limestone panel of about 800 from a shrine chest, probably that of Chad. Its publication by Warwick Rodwell, Jane Hawkes, Emily Howe and Rosemary Cramp (2008) gave Lichfield a work of the highest quality in the decades around 800.
+
+The Angel shows that the church of Lichfield could command painters and sculptors of great skill. Comparisons between its colours and those of the Gospels have been drawn, and they have strengthened the case for Lichfield; they remain comparisons between works in different media, not proof of a single workshop.
+
+The balance of recent opinion has moved towards Mercia and towards Lichfield. The question is not closed: the case for Lichfield rests on the convergence of several kinds of evidence, none of them decisive by itself.
+
+## Vellum, Pigments and Technique
+
+The surviving volume is made from the skins of between fifty and sixty animals, probably calves. In its complete form, according to Roger Powell, the manuscript would have used more than a hundred skins. On most pages the spine of the animal runs across the page, so that each skin gave a single bifolium.
+
+The vellum varies in thickness from 0.005 to 0.034 of an inch and in quality from leather-like to fine. The original quiring was irregular, with gatherings of eight to thirteen leaves. Powell contrasted these features with the uniform vellum and quiring of the Northumbrian books.
+
+There are three places where the vellum was patched before writing. Pamela James observed that the Lichfield vellum lacks the small round holes found in the Lindisfarne Gospels and the Book of Kells, which she attributed to an insect or disease of the animals. Their absence would point to a different region of origin.
+
+The pigments have suffered badly from water, abrasion and flaking. Powell suggested that the binding medium of the colours was poor, so that they did not adhere well to the vellum; the black ink of the text is not damaged in the same way.
+
+The colour scheme is the most distinctive feature of the decoration. The dominant colours are a strong violet of dark reddish hue and lighter mauves; with them appear a dark blue-green, a pale blue, brown, orange and yellow. No other Insular manuscript has a closely similar palette.
+
+The Lindisfarne Gospels and the Book of Kells use more colours and brighter ones, including a strong blue that was probably imported. The colours of Lichfield could have been made from materials available in the region, from lichens and plants; the absence of a strong blue suggests that the scriptorium did not use imported pigments.
+
+Robert Stevick observed that the colours now visible were only part of a layered process, building up colour and texture in successive applications. The painters of Lichfield were skilled in the use of colour even where they had fewer materials than the scriptoria of Lindisfarne and Iona.
+
+Stevick also studied the geometry of the cross-carpet page, comparing its construction with that of the cross-carpet pages of the Lindisfarne Gospels («The 4 × 3 Crosses in the Lindisfarne and Lichfield Gospels», *Gesta*, 1986). Both pages are built on measured grids, but the Lichfield page is drawn with less precision.
+
+## Survival, Binding and Imaging
+
+By the second half of the tenth century the book was at Lichfield. The inscription «+ Wynsige presul» at the head of p. 1 names Wynsige, bishop of Lichfield in the 960s and 970s. At the foot of p. 4 a record concerns charges brought by Leofgar, bishop of Lichfield from 1020 to 1026, and at the foot of p. 141 is a long list of Mercian names.
+
+How the book came back from Wales is not known. It may have been given or sold to Lichfield, or taken in war. Whatever the route, it was in the hands of the bishops of Lichfield by the time of the Benedictine reform, and it stayed with the cathedral through the Middle Ages.
+
+The fourteenth-century sacrist's roll describes the book as one of «two ancient books which are called the books of St Chad». The second volume, which probably contained the end of Luke and the Gospel of John, is not mentioned again. When and how it was lost is unknown.
+
+In the Civil War the Close of Lichfield was besieged several times, and the cathedral was damaged and its library dispersed. The precentor William Higgins removed the Gospels and saved them. The book came back to the cathedral about 1672–1673 through Frances, Duchess of Somerset, who also gave a large collection of books to rebuild the library.
+
+The book was rebound more than once in the following centuries, and the margins were trimmed, cutting into some of the marginal entries. In 1961–1962 Roger Powell repaired and rebound it, and published an account of the work in *The Library* (1965), with his observations on the vellum, the quiring and the pigments.
+
+Bishops of Lichfield still take their oath of obedience upon the book at their installation. The manuscript has been shown to the public in the cathedral since the late twentieth century.
+
+The book was photographed in 1912, 1929 and 1962, and these campaigns record the condition of the pages before later damage. In 2010 a team from the University of Kentucky, led by Brent Seales, photographed every page under multispectral light; the images were released by the Chapter of Lichfield Cathedral under a Creative Commons licence for non-commercial use.
+
+Later work by Bill Endres, with Reflectance Transformation Imaging, made visible the dry-point writing scratched into the vellum without ink, including personal names in Old English. The imaging has turned the book into one of the best documented manuscripts of its period.
+
+## The Illuminated Pages
+
+### The Opening of Matthew (p. 1): History
+
+The first page of the manuscript opens the Gospel of Matthew with the words «Liber generationis Iesu Christi». The first letters, *Lib*, were enlarged into a great decorated initial, and the following words were written in display capitals.
+
+The page is the most damaged in the book. For a long period it was the outer leaf of the volume, exposed to handling, damp and dirt, and its colours have almost entirely gone. The decoration can now be read only in outline.
+
+At the head of the page is the inscription «+ Wynsige presul», the name of a bishop of Lichfield of the 960s and 970s. Pamela James cited it, with the record of Bishop Leofgar at the foot of p. 4, as evidence that the book was at Lichfield in the tenth and eleventh centuries.
+
+Pages 2 to 4 contain the genealogy of Christ from Matthew 1:2–17, written in framed pages. The list of names, each introduced by the same verb, is set within decorated borders, a treatment shared with other Insular Gospel books.
+
+The opening page and the genealogy prepare the Chi-Rho page on p. 5, where the narrative of the birth of Christ begins. The first five pages thus form a decorated sequence that introduces Matthew.
+
+The photograph reproduced here comes from the multispectral campaign of 2010, whose colour composites were published by the Chapter of Lichfield Cathedral with a Creative Commons licence.
+
+### The Opening of Matthew
 
 <figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-f021v.jpg" alt="Saint Luke the Evangelist - St Chad Gospels">
-  <figcaption>Portrait of Saint Luke the Evangelist - folio 21v, St Chad Gospels, c. 730, mineral and vegetal pigments mixed with egg white on parchment, 308 x 235 mm, Chapter House of Lichfield Cathedral, MS Lich 1. This portrait may also represent the High King of Ireland Flaithbertach mac Loingsig, contemporary king (ruled 728-734, died 765)</figcaption>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p001.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p001-zoom.jpg" alt="A manuscript page so worn and stained that its surface is mottled dark brown, with pale blotches and streaks. In the upper half, faint traces of ornament: several small roundels and discs with spiral and cross patterns scattered across the page. At the left, the outline of a tall rectangular letter drawn in greenish lines. In the lower half, three rows of large display capitals in faded red and brown, set in framed bands. A line of small later writing runs across the top margin.">
+  <figcaption>Lichfield Gospels, p. 1, opening of Matthew, «Lib(er generationis)», first half or middle of the 8th century, with the inscription «+ Wynsige presul» at the top. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
 </figure>
 
-The manuscript's physical survival is itself a remarkable chapter in the history of medieval art, having navigated centuries of displacement, geopolitical turbulence, liturgical change, and outright military conflict. A series of marginal inscriptions composed in Latin and Old Welsh provides documentary evidence that the manuscript passed through the hands of the church of St Teilo in Wales at some point during the ninth century, before finding its way to Lichfield Cathedral by the end of the tenth. The earliest of these marginal inscriptions records in Latin the gift of the manuscript "to God on the altar of St Teilo" by a man named Gelhi, who purchased it from a figure named Cingal for the price of his best horse, a transaction that, however modest in monetary terms, underscores the manuscript's perceived spiritual and aesthetic worth. A further marginal record, recognised as the earliest surviving example of continuous Old Welsh prose, describes the resolution of a land dispute, embedding within the margins of a sacred text a vivid record of secular legal practice in early medieval Wales. During the English Civil War of 1646, Lichfield Cathedral was sacked by Parliamentary forces, and the manuscript's library was plundered; only the intervention of Precentor William Higgins, who concealed the surviving volume, prevented its permanent loss. Frances, Duchess of Somerset, subsequently served as the manuscript's custodian, returning it to the Cathedral around 1672–73, together with approximately one thousand volumes from her household collection intended to help restore the Cathedral's devastated library. The second volume of the Gospels was almost certainly lost during this period, most probably in the conflagration or looting that accompanied the Parliamentary siege, though its fate remains definitively unresolved. Over subsequent centuries, the manuscript underwent multiple rebinding campaigns, in the seventeenth century, in 1707 (when its pages were trimmed), in 1862 (when they were cut into single leaves), and finally in 1962, when the distinguished bookbinder Roger Powell reunited and flattened the folios. In 2010, Dr Bill Endres, then at the University of Kentucky, led a pioneering digitisation project that made high-resolution images of the manuscript accessible to international scholarship, using thirteen bands of light to capture details invisible to the naked eye. Four years later, in 2014, Endres returned to Lichfield and employed Reflectance Transformation Imaging (RTI) to reveal dry-point writing (text scratched into the parchment without ink) including a remarkable entry on page 226 recording the names of three Anglo-Saxon women, suggesting their active participation in the scriptorium.
+The page is dark and mottled, its surface stained by damp and darkened by long exposure. Pale blotches and streaks run across it, and in many places the vellum has lost its finish.
 
-The textual constitution of the Lichfield Gospels presents a landscape of considerable critical interest, combining formal adherence to the Vulgate tradition with a significant body of variant readings that align the manuscript with a distinct sub-tradition of the Insular Gospel text. The Latin text is laid out in a single column per page, a layout consistent with the conventions of Insular Gospel production and reflecting a clear preference for legibility and ceremonial gravity over the more compact double-column arrangements common in Continental manuscripts. Scholars have counted almost two thousand variances from the standard Vulgate text, a figure that immediately distinguishes the Lichfield Gospels from strictly orthodox Vulgate copies and positions it within the complex textual landscape of Insular biblical transmission. Approximately one-third of these variants are shared with the Hereford Gospels, an eighth-century Mercian manuscript, a degree of textual agreement that constitutes one of the strongest arguments for a Mercian provenance. The manuscript shares 370 variant readings with the Book of Kells and 62 with the Lindisfarne Gospels, percentages that indicate a family resemblance within the Insular tradition without implying direct textual dependence. Fewer agreements are recorded with the MacRegol Gospels and the Book of Armagh, suggesting that the Lichfield text reflects a particular scribal sub-tradition that circulated within a specific geographical and institutional network. The script itself is designated Insular majuscule with some uncial characteristics, a combination referred to in the literature as "semi-uncial" or "Insular half-uncial," and its regularity over the surviving folios is remarkable even when compared to the finest products of contemporary Insular scriptoria. This consistency has led many scholars to propose a single master scribe as the manuscript's author, although palaeographic evidence also admits the possibility that as many as four hands may have contributed to the text, perhaps representing different stages of production or different specialists within the same scriptorium. The manuscript employs a variety of scribal efficiencies characteristic of Insular book production, including Insular symbols, Nomina Sacra contractions,  the abbreviated forms of sacred names central to Christian manuscript culture,  and Tironian notae, a system of shorthand of Roman origin that was widely adopted in early medieval scriptoria. These technical features collectively situate the Lichfield Gospels firmly within the sophisticated literary culture of eighth-century Insular Britain, at a moment when the production of elaborately decorated Gospel books had become one of the highest expressions of Christian piety and political legitimacy.
+In the upper half of the page, small roundels with spiral and cross patterns are scattered across the surface. They are the surviving terminals and ornaments of the great initial, whose body has faded.
 
-The illuminated programme of the Lichfield Gospels, eight full-page miniatures of breathtaking visual complexity,  represents one of the most concentrated ensembles of Insular decorative art to survive from the eighth century. The programme includes two evangelist portraits, depicting Saint Mark and Saint Luke respectively, a cross-carpet page of extraordinary intricacy, incipit pages for the Gospels of Matthew, Mark, and Luke, a Chi Rho monogram page, and a page displaying the four symbols of the Evangelists, the Man, the Lion, the Ox, and the Eagle, in a composition of profound theological symbolism. The Matthew incipit page, which renders the opening word of that gospel as *Lib* (the abbreviation of *Liber generationis*), has suffered severe surface deterioration, apparently having functioned for a period as the manuscript's front cover, subjected to the wear of repeated handling and environmental exposure. The Gospel of Matthew further contains four framed pages: three dedicated to the Genealogy of Christ and one closing page, all executed with the same controlled precision characteristic of the finest Insular book production. Natural pigments derived from plants and minerals were employed throughout the illuminations, producing a colour palette that remains astonishingly vivid nearly thirteen centuries after its application. The vellum support, prepared from carefully scraped calf skin, provided the ideal surface for the dense layering of colour and the crisp incision of pen-drawn ornament that gives the Lichfield illuminations their characteristic quality. The cross-carpet page (page 216) is of particular scholarly significance, as its interlaced bird ornament bears striking comparison to the decorative scheme of a cross shaft from Aberlady, Lothian, a Northumbrian site dating to the mid-eighth century, suggesting that the gospel book's artist and the cross-shaft sculptor drew upon related or common design sources. The manuscript also incorporates dry-point drawings, images scratched into the vellum, and a series of marginal notations that testify to the manuscript's active use as a living liturgical and legal document across successive generations of custodians. Reflecting on the overall decorative conception of the manuscript, scholars have emphasised the degree to which its illuminated pages function not merely as aesthetic embellishments but as theological arguments, encoding in visual form the divine order and the mystery of the Incarnation that the text proclaims. The Lichfield Gospels thus represents a fully integrated artefact, in which textual, calligraphic, and pictorial components work in concert to produce an object of devotional, intellectual, and political significance that exceeds the sum of its material parts.
+At the left, the tall shaft of the initial is still visible as an outline drawn in greenish lines. It rose along the side of the page, like the shafts of the openings of Mark and Luke.
 
-In the broader context of eighth-century Insular manuscript culture, the Lichfield Gospels occupies a position of considerable importance that has nevertheless been partially obscured by the international prestige of the Lindisfarne Gospels and the Book of Kells. The latter two manuscripts have attracted the majority of popular and scholarly attention, leaving the Lichfield Gospels in a curious position, broadly recognised as a masterwork of Insular illumination yet significantly underrepresented in the monographic literature relative to its artistic and historical significance. This imbalance is all the more striking given that the Lichfield Gospels shares with both manuscripts not only a family of stylistic and textual connections but also, according to some scholars, may have served as a direct model for the Book of Kells, whose artists appear to have built upon the accomplishments of the Lichfield programme. The manuscript's importance for the history of the Welsh language alone would be sufficient to justify its prominence in any account of early medieval culture: the Old Welsh marginal inscriptions are among the earliest continuous specimens of the Welsh language committed to writing, making the manuscript a foundational document for Celtic philology. The legal content of the second marginal inscription, a record of a property settlement expressed in early Welsh prose, offers an exceptional window into the intersection of ecclesiastical property management and vernacular literacy in ninth-century Wales. Beyond its linguistic significance, the manuscript serves as an indispensable material witness to the processes of cultural hybridity and transculturation that characterised the religious and artistic landscape of eighth-century Britain, where Irish, Northumbrian, Welsh, and Mercian influences were in constant and productive dialogue. It is also, in the most direct sense, a document of institutional continuity: since its return to Lichfield Cathedral in the late seventeenth century, the manuscript has been used ceremonially by the bishops of Lichfield to swear oaths of allegiance to the Crown, and it continues to play a role in the Cathedral's liturgical life. When it was first placed on public display in 1982, after centuries of restricted access, its appearance before a broader audience confirmed what specialists had long argued: that the Lichfield Gospels is one of the preeminent artistic and intellectual achievements of early medieval Britain. The manuscript's subsequent digitisation has opened new channels of investigation, enabling researchers worldwide to examine pigments, script, and marginalia at levels of resolution previously unattainable without physical access to the original. It remains, in the fullest sense, a living document, still legally active in episcopal oaths, still visually arresting after thirteen centuries, and still generating new knowledge for scholars of art, palaeography, textual criticism, and Celtic studies.
+In the lower half of the page, three rows of display capitals continue the text. The letters are set in framed bands, as on p. 5, and traces of red and brown remain in their strokes.
 
-The question of when and where precisely the Lichfield Gospels was executed has generated a rich and at times contentious body of scholarship that draws upon evidence from palaeography, pigment analysis, textual criticism, architectural archaeology, and comparative art history. The stylistic parallels with the Lindisfarne Gospels and the Book of Kells, manuscripts produced respectively on the island of Lindisfarne off the Northumbrian coast and, in the majority scholarly view, in a monastery with Irish and Iona connections, have historically led scholars to place the Lichfield Gospels within the orbit of Northumbrian and Iona artistic production. The Welsh scholars' argument for a Welsh place of production has rested primarily on the Old Welsh marginalia, though mainstream palaeographic opinion has tended to treat these inscriptions as evidence of the manuscript's sojourn in Wales rather than of its Welsh origin. In 1980, Wendy Stein offered an extended argument in favour of Lichfield itself as the place of production, ruling out Wales as unlikely while maintaining Ireland and Northumbria as viable alternatives. In 1996, Pamela James produced what remains the most technically rigorous argument for Lichfield as the place of origin, applying systematic analysis of paper type, pigmentation, and script style to conclude that the manuscript was most likely produced in the Mercian cathedral city. The critical turning point in this debate came in 2003 with the discovery of the Lichfield Angel, an Anglo-Saxon painted stone carving of an angel that had been buried beneath the nave of Lichfield Cathedral. Analysis of the pigments used in the Lichfield Angel revealed a unique colour palette that corresponds precisely to that of the Lichfield Gospels, a correspondence that is, in the judgement of Rodwell, Hawkes, Howe, and Cramp, too specific to be coincidental and that strongly implies production within the same Lichfield workshop. More recently, Robert Sharp (2016) has identified parallels between certain decorative motifs in the Gospels and goldwork from the Staffordshire Hoard, the largest hoard of Anglo-Saxon gold and silver metalwork ever discovered, found in 2009 near Lichfield. On the basis of this cumulative material evidence, the scholarly balance has shifted decisively, though not unanimously, towards Lichfield/Mercia as the most probable place of production, with the manuscript dating to approximately the second quarter of the eighth century, most plausibly in the decade of the 720s or 730s. The transcultural landscape of early Mercia, where the diocese's first bishop, Diuma, was a Northumbrian-trained Irish monk, and where St Chad himself was a Northumbrian shaped by the Irish monastic tradition of Aidan and Lindisfarne, makes Lichfield a site fully capable of producing a manuscript that synthesises Irish, Northumbrian, and Mercian artistic and textual traditions.
+The arrangement follows the pattern of the other openings of the book: a large initial at the left and at the top, and the following words in bands of capitals that fill the rest of the page.
 
-## Patronage
+At the top of the page runs a line of later writing, among which the inscription of Wynsige stands at the left. The bishop's name was placed on the first page as a mark of ownership.
 
-The question of who commissioned and sustained the production of the Lichfield Gospels is inseparable from the religious, political, and cultural dynamics of eighth-century Mercia, one of the most powerful Anglo-Saxon kingdoms of the period. Although no explicit documentary record of the manuscript's original commission survives, a lacuna characteristic of early medieval book production, in which the names of patrons and donors were rarely inscribed as they would be in later centuries, the circumstantial evidence for institutional and royal sponsorship is substantial and convergent. The most compelling framework for understanding the manuscript's original patronage is that offered by analogy with the Lindisfarne Gospels: just as that manuscript was produced in honour of Saint Cuthbert and used to affirm the spiritual prestige of the Lindisfarne community, the Lichfield Gospels appears to have been created in connection with the cult of Saint Chad, the founding bishop of the Mercian diocese. Saint Chad, who died in 672, had by the early eighth century become the focus of an intensely active pilgrimage cult centred on his shrine at Lichfield, which by the high medieval period would become one of the three most important pilgrimage destinations in England. The Cathedral at Lichfield, founded on the site of Chad's burial by his successor Bishop Hedda, who consecrated the first cathedral building in 700, less than three decades before the Gospels' likely date of production, would thus have been the natural institutional home for such a luxury Gospel Book. The production of an elaborate Gospel codex in honour of a founding saint was a well-established practice in early medieval ecclesiastical culture: it served simultaneously as an act of devotion, an affirmation of the saint's patronal power, and a demonstration of the institution's wealth and cultural sophistication. The Mercian church, having recently achieved its first independent bishopric under Chad's leadership, would have had powerful motivations to commission a manuscript that articulated its theological authority and commemorated its saintly origins in a form as durable and beautiful as the finest productions of Northumbrian or Irish scriptoria. The political dimension of such patronage cannot be separated from its spiritual expression: in eighth-century Mercia, under rulers such as Æthelbald and later Offa, whose court was among the most culturally ambitious in contemporary Europe, the production of prestigious religious artefacts was a form of political legitimation as much as devotional practice. The Mercian royal dynasty, seeking to consolidate its hegemony over a fragmented polity that had absorbed formerly Welsh territories as recently as 655 CE, had strong incentives to anchor its authority in the spiritual prestige of a magnificent shrine and the liturgical objects associated with it. It is within this compound matrix of devotional, institutional, and political imperatives that the original patronage of the Lichfield Gospels must be understood, even in the absence of a named commissioner.
+The damage shows that the book was long kept without the protection of a binding that covered its first leaf. The other decorated pages, inside the volume, have kept much more of their colour.
 
-The figure most readily identifiable in the surviving documentary record as an early patron of the manuscript, though in a secondary rather than originating capacity, is the man named Gelhi, son of Arthudd, whose transaction is commemorated in the first of the manuscript's eight marginal inscriptions. The inscription records in Latin that Gelhi purchased the manuscript from a man called Cingal for the price of his best horse, and subsequently donated it "to God on the altar of St Teilo," a dedicatory formula indicating both the manuscript's new ecclesiastical home and Gelhi's intent to accrue spiritual merit through his donation. The equivalence of a luxury Gospel codex and a horse, the most valuable moveable asset in an early medieval agrarian economy, provides a striking index of the manuscript's perceived worth in ninth-century Wales, confirming that it had retained its status as a prestige object even after its removal from its place of original use. The church associated with "the altar of St Teilo" has long been the subject of debate: early scholarship identified it with the monastery at Llandaff, while more recent analysis of the geographical content of subsequent marginalia, which refer to lands within fifteen miles of Llandeilo Fawr in Carmarthenshire, has shifted the scholarly consensus towards that site in South Wales. This Welsh phase of the manuscript's custodial history, extending from some point in the ninth century to its return to Lichfield by the 960s at the latest, represents a period of secondary patronage in which the manuscript was integrated into the liturgical and administrative life of a Welsh ecclesiastical community. The second marginal inscription, a unique specimen of early Welsh prose recording the settlement of a land dispute, suggests that the manuscript served not only liturgical but also legal and civic functions during its Welsh sojourn, being employed as the sacred object upon which oaths and agreements were sworn. This functional breadth is itself indicative of the manuscript's perceived authority: it was treated by its Welsh custodians not as a passive relic but as a living instrument of divine power, its physical presence guaranteeing the binding character of legal transactions. The practice of using the Gospels as a legal oath-text continues to the present day in Lichfield, where the bishops of the diocese still swear their allegiance to the Crown upon the manuscript, a tradition that links the contemporary Church of England directly to the manuscript's ninth-century Welsh role. Gelhi's donation, however spontaneous and individually motivated it may have been, thus inaugurated a pattern of institutional patronage that has characterised the manuscript's history for more than a millennium. Whether or not Gelhi was aware of the manuscript's probable Mercian origins, his act of translation, carrying the book from one ecclesiastical culture to another across a cultural and linguistic frontier, contributed decisively to the manuscript's identity as an object of hybrid provenance and plural significance.
+Even in its present state, the page shows the scale of the original programme. Each Gospel opened with a page of monumental letters, prepared by the preceding pages and followed by the text in the normal script.
 
-The institutional patronage of the diocese of Lichfield plays a central role in any account of the manuscript's subsequent history, and the evidence for active episcopal engagement with the Gospels begins to solidify from the late tenth century onwards. The first folio of the surviving manuscript contains a faded signature reading *Wynsige presul*, which is almost certainly a reference to Wynsige, Bishop of Lichfield from approximately 963 to 972–5, whose signature confirms that the manuscript was back in Lichfield and in active episcopal use by the middle of the tenth century. The use of the term *presul*, an elevated Latin designation for a bishop, and the placement of the signature on a prominent folio suggests that Wynsige was asserting institutional ownership and ecclesiastical authority over the manuscript, incorporating it formally into the Cathedral's symbolic and liturgical patrimony. A further reference, on folio 4, to Leofric, Bishop of Lichfield from 1020 to 1026, confirms that the episcopal connection with the manuscript was maintained through successive Lichfield administrations into the early eleventh century, and almost certainly beyond, into the fully developed medieval diocesan structure. The cult of Saint Chad, which had by this period achieved regional and national significance, provided the overarching spiritual framework within which the manuscript's ownership was understood: to possess the Gospels of St Chad was to participate in and affirm the founding narrative of the Mercian church. The fourteenth-century sacrist's roll that explicitly names the manuscript among the Cathedral's treasures confirms that by the high medieval period it had been formally integrated into the Cathedral's inventory of sacred objects, managed alongside relics, vestments, and liturgical vessels. The manuscript's history during the later medieval period is less fully documented, but its survival into the early modern era in recognisably prestigious condition indicates continuous institutional stewardship. The crisis of the English Civil War in 1646 brought the most acute threat to the manuscript's survival, with the sack of Lichfield Cathedral exposing its collections to looting by Parliamentary forces who had little regard for the religious and cultural value of medieval manuscripts. In this context, the figure of Precentor William Higgins emerges as a patron in the fullest sense, an individual who, at personal risk, exercised care and foresight to preserve the manuscript from destruction. Higgins's entrusting of the manuscript to Frances, Duchess of Somerset, extended the circle of guardianship beyond the Cathedral clergy to include aristocratic lay patronage, anticipating the pattern of institutional and private collaboration that would characterise the manuscript's conservation in subsequent centuries.
+### The Chi-Rho Page (p. 5): History
 
-Frances, Duchess of Somerset, represents one of the most consequential figures in the manuscript's post-medieval patronage history, having served as its custodian during the most dangerous period of its post-medieval existence. Her decision to maintain the manuscript in her household collection for approximately a quarter century, from its concealment around 1646 to its return to the Cathedral around 1672–73, preserved it from the destruction that overtook much of Lichfield's medieval library. Her accompanying gift of approximately one thousand volumes from her own collection to help reconstitute the Cathedral library transforms her role from mere custodian to active cultural patron, making her one of the most generous lay benefactors in the Cathedral's history. The return of the manuscript to the Cathedral under Frances's auspices marked the beginning of a new phase of institutional custodianship in which the Gospels were treated with growing awareness of their historical as well as sacred significance. The rebinding campaigns of the seventeenth century and 1707 reflect this dual awareness, indicating that resources were invested in the manuscript's physical preservation even if the technical methods employed, particularly the trimming of pages in 1707 and the cutting into single leaves in 1862, caused considerable material damage by modern conservation standards. The rebinding executed by Roger Powell in 1962 represents the most professionally informed intervention in the manuscript's physical history, drawing on mid-twentieth-century principles of conservation science to flatten pages that had been distorted in earlier bindings and to preserve the manuscript in a form suitable for long-term survival. Powell's work effectively inaugurated the contemporary phase of the manuscript's custodial history, in which responsibility for its care has been assumed not only by the Cathedral but by an international community of scholars, conservators, and digital humanists. The ongoing stewardship of the manuscript by Lichfield Cathedral, in partnership with institutions such as the University of Kentucky and the University of Oklahoma, reflects a modern form of collaborative patronage in which the resources and expertise of academic institutions complement the spiritual authority of the Cathedral community. This partnership has enabled the digitisation project of 2010 and the RTI imaging of 2014, transforming the manuscript from an object accessible only to a small circle of specialists into one of the most thoroughly documented early medieval manuscripts in the world. The continuity between Gelhi's ninth-century donation and the University of Oklahoma's twenty-first-century digitisation project is, in the most meaningful sense, a continuity of patronage, successive acts of investment in the preservation and transmission of an artefact recognised in each era as a treasure of exceptional cultural and spiritual significance.
+The Chi-Rho page is the fifth page of the manuscript. It follows the opening of Matthew on p. 1 and the genealogy of Christ on pp. 2–4, and introduces the narrative of the birth of Christ at Matthew 1:18.
 
-The role of the Mercian kingdom as the probable primary patron of the manuscript's original production demands careful consideration of the political circumstances of early eighth-century Mercia, a period marked by rapid territorial expansion and growing cultural ambition. The reign of Æthelbald of Mercia, who came to power in 716 and would eventually dominate much of southern England, falls squarely within the most probable period of the manuscript's production and provides the most plausible royal context for the commissioning of a luxury Gospel book of this scale. Æthelbald's political programme involved not only military expansion but also a sustained effort to cultivate ecclesiastical alliances and to present the Mercian kingdom as a Christian polity of the first rank, comparable in cultural refinement to the Northumbrian kingdoms that had preceded it in English cultural prestige. The production of a manuscript that could rival the Lindisfarne Gospels, the supreme achievement of Northumbrian book production, completed in the early years of the eighth century, would have served Æthelbald's ambitions both symbolically and diplomatically, demonstrating that Mercian craftsmanship was equal to that of its northern rivals. The Lichfield Cathedral itself, as the episcopal seat of the Mercian church and the custodian of Chad's shrine, was the natural institutional mediator between royal patronage and monastic production, channelling the political intentions of the ruling dynasty into the spiritual vocabulary of illuminated manuscript art. The transcultural character of early Lichfield, a formerly Welsh territory absorbed into Mercia less than a century before the manuscript's probable production date, under the administration of a Northumbrian bishop shaped by Irish monastic tradition, gave the scriptorium a uniquely hybrid cultural identity that is directly visible in the manuscript's stylistic synthesis. This institutional hybridity was not an accident of geography but a deliberate cultivation of cultural breadth, as the Mercian church sought to position itself as the heir of both the Northumbrian and the Irish Christian traditions while simultaneously developing a distinctive Mercian artistic identity. The Staffordshire Hoard, discovered in 2009 within the boundaries of the ancient Mercian kingdom, provides powerful contextual evidence for the level of metalworking craftsmanship and artistic sophistication that characterised Mercian elite culture in the same period, confirming that the material resources and aesthetic ambitions required to produce the Lichfield Gospels were demonstrably present in the region. The intersection of royal patronage, episcopal administration, and monastic craftsmanship that produced the Lichfield Gospels was thus characteristic of a broader pattern of Mercian cultural investment in the eighth century, one in which the decorated Gospel book served simultaneously as a liturgical instrument, a political statement, and an act of devotional commemoration for the diocese's founding saint. Understanding this patronage matrix is essential to appreciating why the Lichfield Gospels looks the way it does: its ambitions, its stylistic sources, its textual choices, and its physical grandeur are all expressions of the institutional and political imperatives of the Mercian church at the height of its early medieval power.
+In the Insular Gospel books this verse was treated as a second beginning of Matthew. After the genealogy, the text turns to the incarnation itself: «Christi autem generatio sic erat». The name of Christ, abbreviated in Greek letters as XPI, was given a page of its own.
 
-The analogy between the Lichfield Gospels and the Lindisfarne Gospels as shrine-books, Gospel codices produced to honour a founding episcopal saint and used liturgically in the context of pilgrimage and relic veneration, provides a powerful framework for understanding the patronage logic of both manuscripts. At Lindisfarne, the Gospels were produced in honour of Saint Cuthbert, whose remains lay enshrined in the community's possession and whose cult attracted pilgrims from across the English-speaking world. At Lichfield, the parallel with Saint Chad is almost exact: Chad had died in 672, was venerated as a healer and intercessor, and had a growing pilgrimage cult centred on the Cathedral that bore his name. The shrine of Saint Chad at Lichfield was, by the later eighth century, already drawing visitors seeking miraculous healing, a function that required the Cathedral community to possess and display objects of sacred authority capable of communicating the saint's continued presence and intercession. A decorated Gospel book associated with the saint, whether produced in his memory, donated to his altar, or simply kept in proximity to his relics, would have performed precisely this function, serving as a visible materialisation of the divine authority that the saint was believed to command. The term "shrine-book" captures this dual function well: the manuscript was simultaneously a text for liturgical reading and a holy object in its own right, its physical beauty and its association with the saint making it a focus of devotion independent of its textual content. The Welsh phase of the manuscript's history, during which it was associated with the altar of Saint Teilo, another early Welsh bishop and patron saint, demonstrates the remarkable mobility of such objects across ecclesiastical cultures: the manuscript was capable of functioning as a shrine-book for different saints in different communities because the authority of a decorated Gospel was understood to derive ultimately from the divine text it contained, rather than from any single local cult. The legal function of the manuscript in Wales, its use as an oath-text in property settlements, further illustrates the overlapping domains of sacred and secular authority that such objects commanded in early medieval society. The continuation of this oath-function at Lichfield into the present day, where the bishops swear allegiance to the Crown upon the manuscript, is a direct institutional memory of the manuscript's original patronal context. In this sense, the patronage of the Lichfield Gospels is not a historical episode but a living tradition, an unbroken chain of institutional investment and ceremonial use that connects the political imperatives of eighth-century Mercia to the constitutional rituals of twenty-first-century England.
+The same arrangement appears in the Lindisfarne Gospels and, on the largest scale, in the Book of Kells. The Lichfield page belongs to the stage between them, with a monogram that fills the upper part of the page and the following words set below it.
 
-The involvement of women in the production and patronage of the Lichfield Gospels, though largely invisible in the conventional documentary record, has recently been brought to light through technological innovation in manuscript analysis. The RTI imaging conducted by Bill Endres in 2014 revealed a dry-point entry on page 226 listing three Anglo-Saxon female names, Berhtfled, Elfled, and Wulfild, in what appears to be a listing of workers or contributors associated with the manuscript's production environment. This discovery has profound implications for the history of early medieval book production, suggesting that the scriptorium at Lichfield, if that is indeed where the manuscript was made, may have included female scribes or illuminators alongside their male counterparts. The evidence of women's participation in Insular scriptoria is rare and precious: while female religious communities in early medieval Britain are well-attested, the direct involvement of women in luxury manuscript production has been difficult to document from surviving records. The three names on page 226 raise the possibility that the manuscript's creation was, at least in part, a collaborative enterprise involving women, a possibility that significantly enriches the social history of early medieval art production. Additional pages, including 217 and 221, preserve further dry-point entries with Anglo-Saxon personal names, some of which may also be female, though their interpretation remains contested. Whether these women were scribes, illuminators, supervisors, or simply individuals who had handled the manuscript during its use in the scriptorium, their names constitute a form of authorial or patronal inscription, a record of presence that the RTI technology has rescued from the parchment surface after more than a thousand years. The implications extend beyond the Lichfield Gospels specifically to illuminate the broader question of women's roles in early medieval cultural production: if women worked in the Lichfield scriptorium, it is plausible that they contributed to other Insular manuscripts whose records of production are equally incomplete. The feminist dimension of this evidence sits alongside the manuscript's significance for Celtic philology and political history as a reminder that the Lichfield Gospels speaks to multiple communities of inquiry simultaneously, revealing different layers of its meaning as new analytical methods are brought to bear upon it. The patronage of these women, whether as active creators or as dedicated custodians, forms part of the manuscript's full social biography, a biography that official episcopal records and monastic chronicles were neither designed nor inclined to preserve.
+The page was photographed in the campaigns of 1912, 1929 and 1962, and again in 2010. The successive photographs record the condition of its pigments over the twentieth century.
 
-## Authorship
+The page does not carry any of the marginal entries that fill the margins of pp. 1, 141 and 218. Its margins have been trimmed in the successive rebindings.
 
-The authorship of the Lichfield Gospels, understood here to encompass both the scribal hand(s) responsible for the text and the artist(s) responsible for the illuminations, is perhaps the most vexed question in the manuscript's scholarly history, a problem compounded by the inherent difficulty of attributing individual artistic identity within a tradition of anonymous communal production. Unlike the Lindisfarne Gospels, which is associated by a later colophon with the monk Eadfrith of Lindisfarne as its primary scribe and illuminator, the Lichfield Gospels carries no comparable record of its maker, leaving scholars to work entirely from internal palaeographic and art-historical evidence. The regularity and consistency of the script across the surviving folios initially suggested to many scholars that a single master scribe was responsible for the entire textual corpus, an interpretation that would make the manuscript comparable in its production to the apparently single-scribe Lindisfarne Gospels. However, more recent and technically refined palaeographic analysis has identified subtle variations in letter formation and scribal rhythm that have led some specialists to argue for the contributions of as many as four distinct hands, each contributing to the text at different stages of a coordinated production process. If the four-scribe theory is correct, it implies a scriptorium of some institutional size and organisation, capable of dividing a complex scribal project among multiple trained specialists while maintaining the remarkable degree of visual consistency visible in the surviving folios. The script itself, designated Insular majuscule or semi-uncial, combining features of both uncial and Insular half-uncial traditions, places the manuscript firmly within the palaeographic continuum of Northumbrian, Irish, and Iona manuscripts, but does not permit the kind of specific regional attribution that would resolve the provenance question. The employment of Nomina Sacra contractions, Insular symbols, and Tironian notae reflects a scriptorium culture of considerable technical sophistication, one that had absorbed multiple traditions of scribal efficiency and adapted them to the requirements of a luxury codex. Comparisons with the script of the Book of Kells and the Lindisfarne Gospels reveal strong family resemblances that attest to the shared training and shared sources of the Insular scribal tradition, without providing the kind of fingerprint-level specificity needed to identify a particular scriptorium as the manuscript's home. The question of whether the scribe(s) and the illuminator(s) were the same individuals or different specialists is equally unresolved: in some Insular manuscripts, such as the Lindisfarne Gospels, there is strong reason to believe that a single individual, Eadfrith, was responsible for both text and decoration, while in others, such as the Book of Kells, the evidence points to a collaborative production involving multiple hands. The Lichfield Gospels, with its balance between textual consistency and decorative complexity, is compatible with either production model, and the current state of scholarship does not permit a definitive resolution of this question.
+The photograph reproduced here is a colour image of the whole page, published on Wikimedia Commons.
 
-The connection between the Lichfield Gospels and the figure of Eadfrith of Lindisfarne deserves particular attention, as it raises the possibility, carefully advanced by some scholars and cautiously resisted by others, that the master illuminator responsible for the Lindisfarne Gospels may have had a direct hand in the Lichfield manuscript as well. The cross-carpet page of the Lichfield Gospels has attracted the most intense discussion in this regard: according to the Wikipedia article on the manuscript, the carpet page "so closely resembles the working technique of Eadfrith that it should be attributed to him", a remarkable attribution that, if accepted, would connect the two most celebrated Insular illuminated manuscripts through a single artistic personality. Eadfrith became Bishop of Lindisfarne in 698 and died in 721, a career trajectory that places him within the most probable range of dates for the Lichfield Gospels' production. If the attribution of the carpet page to Eadfrith is sustained, it implies either that Eadfrith worked on the Lichfield manuscript during a visit to or extended residence at the Lichfield scriptorium, or that the Lichfield illuminator was trained directly under Eadfrith's supervision at Lindisfarne and had so thoroughly absorbed his master's method that the resulting work is effectively indistinguishable from the original. The latter scenario, a direct pupil relationship, is more consistent with the known patterns of scribal education in early medieval monastic culture, in which expertise was transmitted through close personal apprenticeship rather than through the kind of manual or stylistic codification that might permit independent derivation of a highly specific technique. The geometrical precision of the Lindisfarne carpet pages, their use of compasses and measured grids to generate the interlace patterns that appear, to the unaided eye, as the product of spontaneous fluency, has been extensively documented by modern scholars, and the degree to which the Lichfield carpet page replicates this constructional logic, rather than merely imitating its visual outcome, is the strongest argument for a direct rather than derivative connection between the two manuscripts. The Lichfield Gospels' carpet page ornament is, in the judgement of the Wikipedia entry on the Lindisfarne Gospels, executed at a level that does not achieve "the same perfection" as Eadfrith's work, the designs appearing "looser and heavier" by comparison, a characterisation consistent with the work of a highly trained follower rather than the master himself. This comparative assessment, however, should be understood within its proper art-historical framework: the Lichfield carpet page is not inferior work in any absolute sense, but represents a different artistic temperament applied to shared formal conventions. The possibility that a Lindisfarne-trained artist, perhaps a direct pupil of Eadfrith, whether named or not, brought the techniques and conventions of the Lindisfarne scriptorium to the Mercian kingdom, where they were adapted to local materials and local aesthetic preferences, offers the most coherent model of the manuscript's artistic authorship currently available to scholarship. This model is consistent with the broader pattern of artistic transmission in eighth-century Britain, where skilled craftsmen, scribes, goldsmiths, stonecutters, moved between courts and monasteries, carrying their expertise across the cultural and political boundaries that divided the Anglo-Saxon kingdoms.
+### The Chi-Rho Page
 
-The palaeographic identity of the Lichfield scriptorium, the institutional environment within which the manuscript's scribe(s) were trained and worked, can be partially reconstructed through careful comparison with other manuscripts that share the Lichfield Gospels' script characteristics. The strong palaeographic links between the Lichfield manuscript and Northumbrian and Iona manuscripts on the one hand, and with the Hereford Gospels, a demonstrably Mercian product, on the other, suggest that the Lichfield scriptorium occupied a culturally intermediate position, absorbing and synthesising influences from multiple Insular scribal traditions. The Hereford Gospels, which shares not only palaeographic features but also a significant body of textual variants with the Lichfield Gospels, may represent the closest surviving parallel to the Lichfield scribal tradition, and its Mercian provenance has accordingly strengthened the case for a Mercian origin of the Lichfield Gospels as well. The cultural biography of the diocese of Lichfield, whose first bishop Diuma was a Northumbrian-trained monk of Irish formation, and whose most celebrated bishop Chad was himself a Northumbrian shaped by the Irish monastery of Lindisfarne, ensured that the Lichfield scriptorium was permeated from its earliest years by the traditions of both the Northumbrian and the Irish scribal schools. This institutional hybridity is directly visible in the manuscript's script: the Insular semi-uncial employed throughout the Lichfield Gospels is itself a product of the encounter between Irish half-uncial and the more formal uncial scripts used in late antique and early medieval Continental manuscripts. The Lichfield scriptorium's scribes, trained within this tradition, would have been equipped to write in a hand recognisably related to that of Irish, Northumbrian, and Iona manuscripts, even if they were themselves resident in the Midlands of England, explaining the palaeographic family resemblances that have led scholars to propose those regions as alternative places of origin. The employment of Tironian notae, a system of shorthand originally devised for the Latin administrative culture of Republican Rome and transmitted to medieval scriptoria through the writings of Boethius and other late antique authors, further illustrates the breadth of learning available in the Lichfield scriptorium. These notae required specialised training and would have been familiar only to scribes educated within a literate culture that maintained connections to classical as well as biblical scholarship. Their presence in the Lichfield Gospels is thus not merely a technical detail but an index of the intellectual environment within which the manuscript's authors worked, a scriptorium in contact with the full range of late antique and early medieval literate tradition. The manuscript's integration of diverse scribal resources, Insular script, Nomina Sacra, Tironian notae, and the specific textual tradition of the Vulgate as mediated through the Irish mixed-text tradition, constitutes, in the most precise sense, a document of the Lichfield scriptorium's intellectual formation.
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p005.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p005-zoom.jpg" alt="A manuscript page on stained, brownish vellum. In the upper half, a huge monogram: a tall letter X whose left stroke sweeps down the full height of the page, and beside it the letters P and I, all filled with yellow and dark spiral and interlace ornament. Below, inside a rectangular frame of red bands open at the left, three lines of large display capitals in black, the first with yellowish letters, the second with letters filled with pale blue, the third smaller. A narrow border with blue interlace runs down the right side. At the foot, a line of later writing.">
+  <figcaption>Lichfield Gospels, p. 5, the Chi-Rho page, «XPI autem generatio» (Matthew 1:18), first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lichfield_monog_Christ.jpg">Michel Claveyrolas (French Wikipedia)</a>, <a href="http://creativecommons.org/licenses/sa/1.0/">CC SA 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The illuminated pages of the Lichfield Gospels, considered as documents of individual artistic identity, display characteristics that are simultaneously expressive of a shared Insular tradition and distinguishable from the work of other major Insular scriptoria through specific choices of form, proportion, and colour. The colour palette employed in the Lichfield illuminations, a distinctive combination of pigments derived from natural sources including plants and minerals, has been identified by Pamela James and others as one of the most reliable markers of the manuscript's place of production. The correspondence between the pigment profile of the Lichfield Gospels and that of the Lichfield Angel, established by Rodwell, Hawkes, Howe, and Cramp following the Angel's discovery in 2003, constitutes the strongest currently available piece of material evidence linking the manuscript to the Lichfield workshop specifically rather than to any of the other proposed sites of production. The natural pigments used in the illuminations, identifiable in principle through techniques such as X-ray fluorescence spectrometry and micro-Raman spectroscopy, included verdigris (a copper-based green), red lead (minium), orpiment (a yellow arsenic sulphide), indigo or woad (blue), and lamp black, a range consistent with what was available in a well-equipped eighth-century Insular scriptorium. The artist's application of these pigments, building up colour in layers over the vellum surface and using the natural ground of the parchment as a luminous underlayer, reflects a technical sophistication that presupposes extensive training and practical experience. The two evangelist portraits, depicting Saint Mark and Saint Luke in postures that combine Mediterranean iconographic conventions with Insular decorative sensibility, demonstrate the illuminator's ability to integrate figural representation with the abstract ornamental vocabulary that dominates the carpet and incipit pages. The figures are rendered with the hieratic frontality characteristic of Insular evangelist portraits, their bodies subordinated to the expressive power of drapery folds and symbolic attributes rather than organised according to the naturalistic conventions of classical figure painting. This hieratic approach, rooted ultimately in the Byzantine imperial and ecclesiastical imagery that reached Insular scriptoria through Continental intermediaries, distinguishes the Lichfield evangelist portraits from the more fluid figural style of some Irish manuscripts while placing them within the broader tradition of Insular sacred portraiture. The Chi Rho monogram page, one of the most theologically charged images in any Gospel book, marking the point in Matthew's Gospel where Christ's name first appears, displays the capacity of the Lichfield illuminator to transform a single pair of Greek letters into an encyclopaedia of Insular decorative forms. In the skilled hands of the Lichfield artist, as in those of the Lindisfarne and Kells illuminators, the Chi Rho functions as a kind of visual theology: an image that simultaneously announces the mystery of the Incarnation and demonstrates the power of Christian art to render the divine visible and apprehensible in material form.
+The page is dominated by the monogram of Christ. The X rises from the lower left corner to the top of the page; its left stroke is a long, tapering band that curves at its lower end, and its right stroke is shorter and turns back upon itself. The P and the I stand beside it, linked to the X.
 
-The question of the scribal authorship of the Lichfield Gospels must be further considered in relation to the textual choices made by the manuscript's scribe(s), choices that reveal not only the text-critical resources available in the scriptorium but also the intellectual priorities and ecclesiastical connections of the individuals responsible for the manuscript's production. The almost two thousand variances from the standard Vulgate text are not random errors but systematic departures that reflect the use of a specific textual tradition, sometimes designated the "Irish mixed text", that circulated in Insular scriptoria and represented a blend of the Old Latin and Hieronymian textual traditions. The degree of agreement between the Lichfield Gospels and the Hereford Gospels, approximately one-third of all variants, implies that both manuscripts drew upon a common textual exemplar circulating in the Mercian ecclesiastical network, or that one was directly copied from the other. The significantly smaller number of agreements with the Lindisfarne Gospels (62 variants) and the Book of Kells (370 variants) indicates that while the Lichfield scribe was working within the same broad textual tradition as those manuscripts, he was not copying directly from either of them. The use of the MacRegol Gospels and the Book of Armagh as comparative texts, both products of the Irish monastic tradition, further situates the Lichfield textual tradition within the complex network of Irish biblical scholarship that permeated the Insular world through the mission activities of Irish monks in Britain and on the Continent. This textual complexity confirms that the Lichfield scribe was not a mechanical copyist working from a single exemplar but a trained scholar capable of drawing upon and selecting among multiple textual resources, a capacity that implies access to a scriptorium library of some depth and diversity. The employment of dry-point writing, text and drawings executed by scratching into the parchment surface with a stylus rather than applying ink, adds a further dimension to the manuscript's authorial history, introducing voices and hands beyond those responsible for the main text and illuminations. These dry-point additions, invisible to the naked eye and detectable only through oblique lighting or RTI imaging, include personal names, annotations, and marginal glosses that were added by individuals who used the manuscript over successive generations, a palimpsest of authorial interventions that makes the manuscript a social document as much as an individual creation. The identification of G. Charles-Edwards and H. McKee of letter forms in the dry-point glosses that appear to reflect a late-ninth-century development in response to Carolingian minuscule suggests that at least some of these additions were made after the manuscript had been moved from Lichfield to Wales, adding a Welsh scribal layer to the manuscript's textual biography.
+The strokes of the letters are filled with dense ornament: trumpet spirals, peltas and fine interlace, drawn in black on a yellow ground. At the top of the page the X ends in a cluster of spiral terminals.
+
+Small animal heads appear among the terminals. At the top right, where the P meets the frame, a bird's head with a round eye looks into the page, a motif shared with the Lindisfarne Gospels.
+
+Below the monogram, the text continues in display capitals set in three framed bands. The letters are tall and angular, drawn in black, and in the second band they are filled with pale blue. The bands are outlined in red and close at the right in a vertical border.
+
+The vertical border at the right is decorated with interlace in pale blue on the vellum ground. It ties the text panel to the monogram and closes the composition on the side of the fore-edge.
+
+The vellum has darkened unevenly, and the colours have lost much of their surface. Patches of loss are visible in the yellow of the letters and in the frame. The violet and red of the frame have faded to brownish tones.
+
+The page shows the principle of the Insular decorated opening: the first letters of the text are enlarged until they become ornament, and the size of the letters diminishes as the text continues, from the monogram to the display capitals and then to the normal script.
+
+Compared with the Chi-Rho page of the Book of Kells, the Lichfield page is simpler and less crowded. The monogram leaves areas of vellum free, and the text below is still legible as a line of writing.
+
+### The End of Matthew (p. 141): History
+
+Page 141 is the last page of Matthew. Its text, the final verses of the Gospel (Matthew 28:19–20), is written in an enlarged script within a frame of interlace, like the framed pages of the genealogy at the beginning of the Gospel.
+
+The page is also the most important document of the history of the book. Above the text, inside the frame, are written the record of Gelhi's purchase and gift of the book and, immediately below it, the Old Welsh memorandum that begins «Surexit».
+
+At the foot of the page, below the text, a long list of names was added. Pamela James described it as a list of Mercian names, which includes once again the name of Wynsige, the bishop whose inscription stands on p. 1.
+
+The empty space of the framed page, left around the closing words of the Gospel, was used by successive owners for their records. The page gathers the Welsh and the Mercian phases of the history of the book in a single opening.
+
+The entries at the top have been read and edited since the nineteenth century, from the edition of Evans and Rhŷs (1893) to that of Jenkins and Owen (1983–1984). The 2010 imaging has made the faded parts of the writing more legible.
+
+The photograph reproduced here comes from the multispectral campaign of 2010.
+
+### The End of Matthew
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p141.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p141-zoom.jpg" alt="A manuscript page on brownish vellum with a rectangular frame of black and red interlace. Inside the frame, at the top, ten lines of small, dense handwriting in brown ink; below them nine lines of large rounded Insular script ending with the word FINIT followed by a flourish; below again, about ten lines of small, crowded later writing, some in capitals. In the margins outside the frame, short entries marked with crosses at the top left and top right and a few words at the right.">
+  <figcaption>Lichfield Gospels, p. 141, end of Matthew (28:19–20), with the record of Gelhi's purchase and the «Surexit» memorandum above the text and a list of names below it. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
+</figure>
+
+The page is framed by a band of black and red interlace, like the framed pages of the genealogy. The frame encloses the whole written area, and all the entries, original and added, stand within it.
+
+The text of the Gospel occupies the middle of the page, in nine lines of large, rounded Insular majuscule: «…docete omnes gentes baptizantes eos in nomine Patris et Filii et Spiritus Sancti…». It ends with the words «usque ad consummationem saeculi» and «Finit», followed by a flourish.
+
+The script of these closing lines is larger than that of the normal text pages. The scribe enlarged the last words of the Gospel, as he enlarged the first words of each Gospel, to mark the end of the book of Matthew.
+
+Above the text, in ten lines of small, dense writing, stand the two oldest entries. The first four lines are the Latin record of Gelhi's purchase; the next six are the memorandum «Surexit», in Latin and Old Welsh.
+
+Below the text, about ten lines of crowded writing record a list of names, some in capitals. The hands are different from those of the Welsh entries, and the names are English.
+
+In the margins outside the frame are short entries marked with crosses, at the top left and at the top right, and a few words in the right margin. They were added by other users of the book.
+
+The vellum is stained along the left edge, where it meets the binding, and at the right. The frame and the main text are in good condition.
+
+The page shows how a Gospel book could serve as an archive. The space within the frame, reserved for the end of the sacred text, became the record of the purchase of the book and of the rights and names of those who owned it.
+
+### The End of Matthew: the Gelhi and Surexit Entries
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p141-d01.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p141-d01-zoom.jpg" alt="Detail of a manuscript page: inside a frame of black and red interlace, ten lines of small brown handwriting in an Insular minuscule, the first four beginning with the words «Ostenditur hic quod emit» and the fifth with «Surexit»; crosses mark names within the lines. Below, the first line of a larger rounded script. Above the frame, a short entry between crosses at the left and another at the right.">
+  <figcaption>Lichfield Gospels, p. 141, the record of Gelhi's purchase and the «Surexit» memorandum, 9th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010); detail.</figcaption>
+</figure>
+
+The detail shows the upper part of the framed page. The first entry begins «Ostenditur hic quod emit + Gelhi + filius Arihtiud hoc euangelium de Cingal», with the name of the buyer marked by crosses.
+
+The entry continues over four lines: Gelhi gave a horse for the book and offered it «deo et sancti Teliaui super altare». The last line repeats the name of Gelhi and gives that of the witness Cincenn son of Gripiud.
+
+The fifth line begins «Surexit tutbulc filius liuit». The memorandum, in Latin and Old Welsh, records the settlement of the dispute over the land of Tir Telih, and runs to the last line above the Gospel text.
+
+The two entries are written in a small Insular minuscule, compressed into the space between the frame and the text. The scribes used every line available, and the last line of the memorandum touches the first line of the Gospel.
+
+Above the frame are shorter entries, introduced by crosses. They belong to the same practice of recording names in the margins of the book.
+
+### Saint Mark (p. 142): History
+
+The portrait of Mark faces the opening of his Gospel on p. 143. It stands after the end of Matthew on p. 141, the page that carries the Latin record of Gelhi's purchase.
+
+Evangelist portraits came to the Insular books from Mediterranean models, in which the author of each Gospel was shown at the beginning of his text. The Lindisfarne Gospels shows the evangelists seated and writing, after an Italian model; Lichfield follows a different and more abstract scheme.
+
+Only two evangelist portraits survive in the Lichfield Gospels, Mark and Luke. A portrait of Matthew would have stood before p. 1 and one of John in the lost second volume. Whether a portrait of Matthew ever existed is not known.
+
+The portrait shows Mark with his symbol, the lion. The lion was assigned to Mark following Jerome, the order used in the Vulgate prefaces, and not the older order of Irenaeus, used in the Book of Durrow, which gives the lion to John.
+
+The page was photographed in the twentieth-century campaigns and in 2010. Its colours have survived better than those of the Chi-Rho page.
+
+The photograph reproduced here shows the whole page.
+
+### Saint Mark
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p142.jpg" alt="A full-page miniature on brownish vellum, inside a border of yellow and red interlace with black interstices. In the centre a standing figure seen frontally, with a round halo, short hair and a small beard, wrapped in a mantle of pink, red and dark red folds that fall in curved layers to his feet; he holds a book against his chest. Above his head a red winged lion flies to the right, holding a book. On each side of the figure a structure of pink bands forms arches and semicircles, ending at the top in round animal heads seen from above, and at the bottom in feet; interlace knots fill the spaces under the arches.">
+  <figcaption>Lichfield Gospels, p. 142, Saint Mark with the lion, first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_St_Mark,_Chad-Gospels.jpg">Unknown author</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The evangelist stands in the centre of the page, frontal and symmetrical. He has a round halo, short hair cut straight across the forehead and a small beard. His eyes are large and wide open, and he looks straight out of the page.
+
+He holds a closed book against his chest with both hands. The book is the Gospel he has written, and the gesture presents it to the reader on the page before the text begins.
+
+The mantle is drawn as a series of curved bands in pink, red and dark red, folding over one another from the shoulders to the feet. The folds do not describe a body beneath them; they form an ornamental pattern of overlapping curves, ending in a spiral at the level of the knee.
+
+Above the evangelist flies the lion, his symbol. It is red, with long wings, a mane drawn in streaming bands and clawed feet, and it carries a book. The lion fills the whole width of the frame above the halo.
+
+On each side of the figure stands a structure of pink bands. The bands rise vertically, curve into arches and semicircles, and end above in round animal heads seen from above, which hold the lines in their jaws. At the bottom they end in feet.
+
+The structure has been read as a throne or as an architectural setting, a reduction of the arcade or canopy under which evangelists sit in Mediterranean books. Here it has become a symmetrical pattern of lines framing the figure.
+
+The border is a broad band of interlace in yellow and red on a dark ground, enclosed by red lines. In the corners the interlace turns without a break.
+
+The colours have survived in large areas: the pink and red of the mantle, the red of the lion and the yellow of the border. The vellum is stained along the margins and in the lower part of the page.
+
+### Saint Mark: the Lion
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p142-d01.jpg" alt="Detail of a manuscript miniature: a red winged lion flying to the right across the top of the frame, with a large round head, a round eye and small ears, a mane drawn in long yellow and red bands, wings with yellow streaks, and clawed feet; in its front claws it carries a closed rectangular book. Below, the haloed head of a man with short fringed hair and wide eyes, and at the sides two round animal heads seen from above, ending pink bands that curve into arches.">
+  <figcaption>Lichfield Gospels, p. 142, Saint Mark with the lion, upper part of the page. Lichfield, Cathedral Library, MS 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_St_Mark,_Chad-Gospels.jpg">Unknown author</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The detail shows the lion above the head of the evangelist. Its body is stretched horizontally, as if in flight, with the hind legs trailing behind and the front legs reaching forward.
+
+The head is large and round, with a single round eye and a small ear. The mane is drawn as a sheaf of long bands in red and yellow that flow back over the shoulders.
+
+The lion has wings, as the symbols of the evangelists have in the vision of Ezekiel and in the Apocalypse. They lie along its back, streaked with yellow.
+
+In its front claws the lion carries a closed book, like the evangelist below it. The symbol and the man hold the same Gospel, one above the other.
+
+The animal heads at the sides, seen from above with round eyes and snouts, hold in their jaws the bands of the structure around the figure. Such heads are common in Insular metalwork and in the ornament of the Lindisfarne Gospels.
+
+### The Opening of Mark (p. 143): History
+
+The opening of Mark stands on p. 143, facing the portrait of the evangelist. It begins with the words «Initium evangelii Iesu Christi filii Dei» (Mark 1:1).
+
+The page follows the same principle as the opening of Matthew and the Chi-Rho page: the first letters are enlarged into a great initial, and the following words are written in display capitals of diminishing size.
+
+The first letters, *INI*, are combined into a single monumental form at the left of the page. Such ligatures, in which several letters share their strokes, are characteristic of the Insular openings and appear in the Lindisfarne Gospels and the Book of Kells.
+
+The page number 143 is written in a modern hand in the upper right corner. In the right margin are short entries in a later hand.
+
+The colours of the page have survived better than those of the opening of Matthew. The deep reds and violets of the letter fillings remain, with the yellow and black of the ornament.
+
+The photograph reproduced here comes from the multispectral campaign of 2010.
+
+### The Opening of Mark
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p143.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p143-zoom.jpg" alt="A manuscript page on pale brown vellum. At the left, a tall initial formed of vertical shafts filled with panels of interlace and animal ornament in yellow, red and black, ending at top and bottom in clusters of spiral terminals; a diagonal stroke links the shafts to a large rounded terminal with spirals at mid-height. To the right, inside a frame of fine interlace, four rows of large display capitals: the first row with tall letters filled with dark red, the next rows with black angular letters on bands of red and violet. The number 143 in the upper right corner and a few words of later writing in the right margin.">
+  <figcaption>Lichfield Gospels, p. 143, opening of Mark, «Initium evangelii», first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
+</figure>
+
+The initial occupies the left third of the page. It is built of vertical shafts, filled with panels of interlace and animal ornament, and linked by a diagonal stroke that forms the N of *INI*.
+
+At the top and at the bottom the shafts end in clusters of spiral terminals, drawn in black and yellow. At mid-height the diagonal ends in a large rounded terminal filled with spirals, from which the text panel begins.
+
+The panels of the shafts are filled with different patterns: interlace, step patterns and small animals with interlaced limbs. The variety of the fillings recalls the panels of the cross-carpet page.
+
+To the right, the text is set in four rows of display capitals inside a frame of fine interlace. In the first row the letters are tall and filled with dark red; in the following rows they are angular, drawn in black on bands of red and violet.
+
+The letters diminish from row to row, and the last row is the most compact. The text continues on the following page in the normal script.
+
+The frame of the text panel is a narrow band of interlace in red and yellow. At its corners and at the junction with the initial, small animal heads and knots mark the turns.
+
+A bird or beast, drawn in fine lines, rises within the upper part of the initial, beside the first shaft. Its body is interlaced with the ornament around it.
+
+The page is the best preserved of the decorated openings of the book. Its reds and violets show the palette of the Lichfield painters, darker and less brilliant than the colours of the Lindisfarne Gospels.
+
+### Saint Luke (p. 218): History
+
+The portrait of Luke stands on p. 218, at the end of Mark and before the four-symbols page, the cross-carpet page and the opening of Luke. The four pages form the most richly decorated sequence of the surviving volume.
+
+The page bears the number 218 in the upper left corner, written in the modern pagination. Its margins are filled with writing: around the frame and below it run Latin entries added in Wales, among them a list of names that includes «Nobis episcopus Teiliau», Nobis, bishop of Teilo's church.
+
+The portrait has been compared with the portrait of Mark. Both are frontal, both are set within a frame of interlace and both show the evangelist with his symbol above. The Luke page is more firmly symmetrical, with the evangelist enthroned and holding two staffs.
+
+The symbol of Luke, the calf, is drawn above the halo. Pamela James noted that the calf on this page and the calf on the four-symbols page have on the body, above the hind leg, a circle surrounding a spot, a mark found in no other manuscript, which she suggested might be a brand.
+
+The portrait has sometimes been read as an image of a ruler, from the two sceptres in the hands of the figure. The interpretation is not required by the page: crossed rods appear in Insular art as signs of the Cross and of spiritual authority.
+
+The photograph reproduced here shows the whole page with its marginal entries.
+
+### Saint Luke
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p218.jpg" alt="A full-page miniature on stained vellum, inside a rectangular frame of fine interlace between red bands, with interlace knots in the corners. In the centre a seated frontal figure with a large pink halo, curly fair hair, wide eyes and a small beard, wearing a pink and red mantle with a V-shaped neckline; his body below the waist is formed of symmetrical red and dark green loops ending in two bare feet. He holds two crossed staffs: on the left a green rod branching into spiral tendrils ending in spear-shaped leaves, on the right a yellow staff ending in a ring-headed cross with a red flower at its centre. Above the halo a winged calf seen in profile. At shoulder height, two bird-like heads on thin necks rise from the sides of the throne. The left margin and the space below the frame are filled with lines of later script.">
+  <figcaption>Lichfield Gospels, p. 218, Saint Luke with the calf, first half or middle of the 8th century, with Latin entries of the 9th century in the margins. Lichfield, Cathedral Library, MS 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_St_Luke,_St_Chad_Gospels.jpg">Unknown author</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The evangelist is seated frontally on a throne, filling the height of the frame. His head is large, with a broad pink halo, curling fair hair, staring eyes, a long straight nose and a small beard.
+
+He holds two staffs, crossed in front of his chest. The staff in his right hand, on the left of the page, is green and branches into spiral tendrils that end in spear-shaped leaves. The staff in his left hand is yellow and ends in a ring-headed cross with a red flower at its centre.
+
+The two staffs have been read as the flowering rod and the cross: the rod of Aaron that blossomed, a type of Christ, and the Cross itself. The calf, sacrificial animal, refers to the priesthood with which Luke's Gospel opens, in the story of Zachariah.
+
+The mantle falls from the shoulders in a broad pink band with a V-shaped neck. Below the waist the body dissolves into a pattern of symmetrical loops in red and dark green, which curl around a circle and a vertical bar and end in two bare feet.
+
+The throne is indicated only by its outline and by two heads at shoulder height, bird-like, on long thin necks, rising at the sides of the figure. The seat itself is drawn in fine lines on the vellum ground.
+
+Above the halo is the calf, Luke's symbol, drawn in profile with wings, a scaly body and a frontal head with horns and round eyes. It is drawn in outline with little colour, and the vellum shows through it.
+
+The frame is a band of fine interlace between red lines, with knots in the four corners. It is narrower and lighter than the frame of the Mark portrait.
+
+The marginal entries surround the frame on the left and below. They show how the book was used in Wales: the empty space around the most solemn image of the book was chosen for records of witnesses and grants.
+
+### Saint Luke: the Head and the Calf
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p218-d01.jpg" alt="Detail of a manuscript miniature: the head of a man with curly fair hair, wide almond eyes, a long straight nose and a short beard, inside a large pink halo. Above the halo, a winged calf drawn in outline in profile, with a scaly body, a feathered wing and a frontal head with short horns and round eyes; on its haunch a small circle with a dot in the centre. At the left a green staff branching into spiral tendrils with spear-shaped leaves; at the right a yellow staff ending in a ring-headed cross with a red rosette; at the lower corners two bird-like heads on thin necks.">
+  <figcaption>Lichfield Gospels, p. 218, Saint Luke with the calf, upper part of the page. Lichfield, Cathedral Library, MS 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_St_Luke,_St_Chad_Gospels.jpg">Unknown author</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The detail shows the head of Luke, the calf above it and the upper ends of the two staffs. The face is built from symmetrical lines: arched brows, almond eyes with large pupils, a long nose and a mouth set in the beard.
+
+The hair is drawn as a cap of tight curls, interlaced at the crown. The halo is a flat disc of pink, outlined in red.
+
+The calf is drawn in outline over the halo. Its body is covered with small scales, and a feathered wing rises from its back. The head is turned to face the viewer, with short horns and round eyes.
+
+On the haunch of the calf is the small circle with a central dot that Pamela James noted on both calves of the manuscript. She suggested that it might be a brand mark, a detail drawn from the cattle of the region where the book was made.
+
+At the sides, the green rod with its spiral tendrils and the yellow cross with its red rosette rise above the shoulders. Below them appear the two heads on long necks that mark the sides of the throne.
+
+### The Four Evangelist Symbols (p. 219): History
+
+The page of the four evangelist symbols stands on p. 219, between the portrait of Luke and the cross-carpet page. It belongs to the sequence of decorated pages that introduces the Gospel of Luke.
+
+Pages showing the four symbols together appear in several Insular Gospel books. The Book of Durrow opens with one, where the symbols surround a cross; the Book of Kells has several, each placed before a Gospel.
+
+At Lichfield the page stands not at the beginning of the book but before Luke. Its place in the original programme is uncertain: it may have been one of a series, or a single page placed at the centre of the four Gospels, which were divided between two volumes.
+
+The symbols follow the attribution of Jerome: the man for Matthew, the lion for Mark, the calf for Luke and the eagle for John. The calf bears the small circle with a dot that appears on the calf of the Luke portrait.
+
+The page is drawn largely in outline, with little colour. Its restraint contrasts with the dense ornament of the carpet page that follows it.
+
+The photograph reproduced here comes from the multispectral campaign of 2010.
+
+### The Four Evangelist Symbols
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p219.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p219-zoom.jpg" alt="A manuscript page on grey-brown vellum. A rectangular frame of fine interlace between red bands encloses a field divided into four equal compartments by a cross of broad red bands. In each compartment a winged figure drawn in brown outline on the bare vellum: at top left a winged man seen frontally, with fair hair and a short red garment; at top right an upright winged lion with a spotted body; at bottom left a winged calf with a spotted body, leaping, its horned head turned to face the viewer; at bottom right a winged eagle seen frontally, its body dotted, its head turned to the side. The number 219 in the upper right corner.">
+  <figcaption>Lichfield Gospels, p. 219, the four evangelist symbols, first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
+</figure>
+
+The page is divided by a cross of broad red bands into four equal compartments. The cross reaches the frame on all four sides, so that the symbols are set in the four quarters of the Cross.
+
+In the upper left compartment is the man, symbol of Matthew. He stands frontally, with fair hair, open wings and a short red garment, the only area of strong colour among the four figures.
+
+In the upper right compartment is the lion of Mark, standing upright on its hind legs, winged, its body covered with small circles. Its head is raised and turned to the side.
+
+In the lower left compartment is the calf of Luke, leaping, with wings, a body covered with small circles and a horned head turned to face the viewer. Its legs stretch out behind it as if in motion.
+
+In the lower right compartment is the eagle of John, seen frontally with spread wings, its body dotted and its head turned in profile. Its talons grip the lower edge of the compartment.
+
+The figures are drawn in brown outline on the bare vellum, with dots and circles marking feathers and hair. Apart from the red of the man's garment, the colour is given by the cross and the frame.
+
+The frame is a band of fine interlace between red lines, like the frame of the Luke portrait on the facing page. The two pages were designed as a pair.
+
+The emptiness of the compartments, where the figures stand on the bare vellum, contrasts with the crowded ornament of the next page. The sequence passes from the symbols of the evangelists to the Cross filled with ornament.
+
+### The Cross-Carpet Page (p. 220): History
+
+The cross-carpet page stands on p. 220, between the four-symbols page on p. 219 and the opening of Luke on p. 221. It is the only carpet page in the surviving volume.
+
+Carpet pages, pages filled entirely with ornament, often with a cross, precede the Gospels in the Book of Durrow and the Lindisfarne Gospels. In the Lindisfarne Gospels each Gospel has a carpet page; at Lichfield only the page before Luke survives, and the original programme cannot be reconstructed.
+
+The page has been compared with the cross-carpet pages of the Lindisfarne Gospels. Robert Stevick showed that both are constructed on a geometric grid, and the shapes of the Lichfield cross and its panels follow the same principles of measurement.
+
+The ornament of the Lichfield page is close to that of the Lindisfarne Gospels, but it is executed with less precision: the interlace is looser and the forms heavier. The page has been taken as the work of an artist trained in the Lindisfarne tradition, or of a later follower of it.
+
+The decorative motifs, interlaced birds and quadrupeds, have been compared with the ornament of a cross shaft from Aberlady in East Lothian, in the Northumbrian sphere. Such comparisons place the page within the shared repertory of Insular art in the eighth century.
+
+The photograph reproduced here comes from the multispectral campaign of 2010.
+
+### The Cross-Carpet Page
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p220.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p220-zoom.jpg" alt="A manuscript page almost entirely covered with ornament. Within a rectangular frame of red bands, a large cross with stepped outlines: a vertical shaft running nearly the full height and a horizontal arm across the upper middle, with a square at the crossing; red bands outline the cross and divide the field around it into panels. Every area, inside and outside the cross, is filled with dense interlace of long-necked birds and ribbon-like animals in cream, pink and red on a dark ground; in the upper corners the birds stand in rows with their necks interlaced. Outside the frame, stepped ornaments at the four corners, two interlace knots above and two below, and on the right side two knots and a lozenge.">
+  <figcaption>Lichfield Gospels, p. 220, the cross-carpet page, first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
+</figure>
+
+The whole field within the frame is covered with ornament. At its centre is a large cross, outlined in red bands, with a vertical shaft running almost the full height of the field and a horizontal arm crossing it in the upper part. The outlines of the cross are stepped at every turn.
+
+The cross is not set off from the ornament around it by a different colour or by an empty ground. It is formed by the red frames, and its interior is filled with the same kind of interlace as the panels around it.
+
+The red bands also divide the field around the cross into panels of different shapes. In the upper corners, long-necked birds stand in rows, their necks and legs interlaced; in the lower panels, birds and ribbon-like quadrupeds knot into one another.
+
+The animals are arranged in pairs and in mirrored groups across the axes of the panels. The symmetry is not exact: the forms vary from one panel to the next, and the density of the interlace changes over the field.
+
+The interlace is drawn in cream and pink on a dark ground, with red in the bodies of some animals. Each creature can be followed from head to tail through the knots, although the eye is led first to the larger pattern of the cross.
+
+Outside the frame, small ornaments project into the margins: stepped pieces at the four corners, two interlace knots above and two below, and on the right side two knots and a lozenge filled with interlace. They give the page the outline of a carpet with tassels.
+
+The colours are dominated by dark violet and reddish tones, with cream and pink for the animals and red for the frames. The palette is the one that distinguishes the decoration of the Lichfield Gospels from that of the other great Insular books.
+
+The carpet page, without text, offered a meditation on the Cross before the reading of the Gospel. The animals entangled in the interlace have been read as an image of creation bound by the Cross, though the page carries no inscription that fixes a meaning.
+
+### The Opening of Luke (p. 221): History
+
+The opening of Luke stands on p. 221, after the carpet page. It begins with the preface of the Gospel, «Quoniam quidem multi conati sunt ordinare narrationem» (Luke 1:1).
+
+The page completes the sequence of pp. 218–221: the evangelist, the four symbols, the Cross and the opening words. It is the only sequence in the volume that survives complete, and it shows the order in which the decorated pages were arranged before a Gospel.
+
+The initial Q is the largest single letter of the book. Its bowl is a framed rectangle filled with spiral ornament, and its tail descends along the side of the page as a band that ends in spirals and animal forms.
+
+The text of Luke continues on the following pages and stops at 3:9 on p. 236, the last page of the surviving volume. The rest of Luke and the whole of John, with whatever decoration they had, were in the second volume recorded in the fourteenth century.
+
+Below the frame of the page runs a line of later writing, one of the entries added to the book in the course of its use.
+
+The photograph reproduced here comes from the multispectral campaign of 2010.
+
+### The Opening of Luke
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p221.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p221-zoom.jpg" alt="A manuscript page on pale brown vellum. At the upper left, a large initial Q: its bowl is a rectangular panel framed in black and yellow, filled with four roundels of spiral ornament, with interlace panels on its sides; its tail descends as a diagonal and vertical band filled with ornament, ending at the bottom in a large terminal filled with spirals. A border of interlaced animals in red and yellow runs around the text area. To the right, four rows of large display capitals in black, the letters filled with dark red and violet. Below the frame, a line of later writing.">
+  <figcaption>Lichfield Gospels, p. 221, opening of Luke, «Quoniam quidem», first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
+</figure>
+
+The initial Q occupies the upper left of the page. Its bowl is a rectangular panel, framed in black and yellow, filled with four roundels of spiral ornament arranged around a central knot.
+
+Narrow panels of interlace and step patterns frame the bowl on its sides. At the outer corners, small knots and a cluster of terminals project into the margin.
+
+The tail of the Q descends from the bowl as a band that turns diagonally and then runs down the side of the text. It ends at the bottom in a large terminal filled with spiral ornament.
+
+The text is set in four rows of display capitals to the right of the initial. The letters are angular and drawn in black, and their spaces are filled with dark red and violet.
+
+Around the text runs a border of small interlaced animals, in red and yellow on the vellum ground. At the junctions with the rows of text, animal heads with open jaws mark the divisions.
+
+The letters of the first row are the tallest; those of the following rows diminish, as in the openings of Matthew and Mark. The text then continues in the normal script on the following page.
+
+The colours of the page are well preserved: the reds and violets of the letters, the yellow and black of the initial and the red of the border.
+
+Compared with the opening of Mark, the opening of Luke is more compact. The initial is a single framed form rather than a group of shafts, and the border of animals encloses the whole text panel.
+
+## Historiography
+
+The marginalia were the first part of the book to attract scholarly attention. Their edition by J. Gwenogvryn Evans and John Rhŷs in *The Text of the Book of Llan Dâv* (1893) made the Old Welsh entries available to philologists, and W. M. Lindsay discussed the script and abbreviations in *Early Welsh Script* (1912).
+
+Henry Savage published «The Story of the St Chad Gospels» in the *Transactions of the Birmingham Archaeological Society* (1915), the first account of the history of the book from the marginal entries and the cathedral records.
+
+Lemuel Hopkin-James's *The Celtic Gospels* (1934) is still the principal study of the text. His collation established the number of non-Vulgate readings and the relation with the Hereford Gospels.
+
+E. A. Lowe described the manuscript in the second volume of *Codices Latini Antiquiores* (1935). Jonathan Alexander included it as no. 21 of *Insular Manuscripts, 6th to the 9th Century* (1978), and Carl Nordenfalk reproduced its pages in *Celtic and Anglo-Saxon Painting* (1977).
+
+Roger Powell's account of the rebinding (1965) added the evidence of the vellum and the quiring. George Henderson discussed the decoration in *From Durrow to Kells* (1987), and Michelle Brown placed it in relation to the Lindisfarne Gospels in her study of 2003.
+
+The question of origin was taken up by Wendy Stein (1980) and Pamela James (1996), both of whom argued for Lichfield. Dafydd Jenkins and Morfydd E. Owen published a new edition and study of the Welsh marginalia in *Cambridge Medieval Celtic Studies* (1983–1984).
+
+The discovery of the Lichfield Angel in 2003 and its publication in the *Antiquaries Journal* (2008) gave new weight to the case for Lichfield. The digital imaging of 2010 and the later RTI work have opened the book to study beyond the cathedral.
+
+On this site, the Lichfield Gospels can be read with the [Book of Durrow](/Content/Codex/Book-of-Durrow.html), the [Lindisfarne Gospels](/Content/Codex/Lindisfarne-Gospels.html) and the [Book of Kells](/Content/Codex/Book-of-Kells.html), and with the entry on [Eadfrith of Lindisfarne](/Content/Artists/VII-c/Eadfrith-Lindisfarne.html).
+
+## Catalogue Entry
+
+**Shelfmark:** Lichfield, Cathedral Library, MS 1.
+
+**Sigla:** CLA II, no. 159; Alexander no. 21.
+
+**Contents:** Matthew; Mark; Luke 1:1–3:9. Added Pater noster (p. 217); eight marginal entries in Latin and Old Welsh, ninth century; tenth- and eleventh-century entries of Lichfield (pp. 1, 4, 141).
+
+**Date and origin:** First half or middle of the eighth century. Place of origin unresolved: Lichfield or the Welsh-Mercian border (Stein, James); Northumbria; Ireland or Iona.
+
+**Material and format:** Vellum, from about fifty to sixty calves; 236 pages, about 308 × 235 mm, trimmed; irregular quires of eight to thirteen leaves; twenty lines to the page, single column.
+
+**Script:** Insular majuscule.
+
+**Decoration:** Opening of Matthew, p. 1; framed genealogy, pp. 2–4; Chi-Rho, p. 5; Mark, p. 142; opening of Mark, p. 143; Luke, p. 218; four symbols, p. 219; cross-carpet page, p. 220; opening of Luke, p. 221. Palette of violet and mauve with blue-green, pale blue, brown, orange and yellow.
+
+**Provenance:** Bought by Gelhi son of Arihtiud from Cingal and given to the altar of St Teilo, probably Llandeilo Fawr, before about 814; at Lichfield by the time of Bishop Wynsige (c. 963–975); removed during the Civil War by William Higgins and returned through Frances, Duchess of Somerset, about 1672–1673.
+
+**Binding:** Roger Powell, 1961–1962.
+
+**Bibliography:** J. G. Evans and J. Rhŷs, *The Text of the Book of Llan Dâv*, Oxford, 1893; W. M. Lindsay, *Early Welsh Script*, Oxford, 1912; H. Savage, «The Story of the St Chad Gospels», *Transactions of the Birmingham Archaeological Society* 41, 1915, pp. 5–21; L. Hopkin-James, *The Celtic Gospels: their story and their text*, Oxford, 1934; E. A. Lowe, *Codices Latini Antiquiores*, II, 1935, no. 159; R. Powell, «The Lichfield St Chad's Gospels: Repair and Rebinding, 1961–1962», *The Library* 20, 1965, pp. 259–265; C. Nordenfalk, *Celtic and Anglo-Saxon Painting*, New York, 1977; J. J. G. Alexander, *Insular Manuscripts, 6th to the 9th Century*, London, 1978, no. 21; W. Stein, *The Lichfield Gospels*, PhD dissertation, University of California, Berkeley, 1980; D. Brown, *The Lichfield Gospels*, London, 1982; D. Jenkins and M. E. Owen, «The Welsh Marginalia in the Lichfield Gospels», *Cambridge Medieval Celtic Studies* 5, 1983, and 7, 1984; R. D. Stevick, «The 4 × 3 Crosses in the Lindisfarne and Lichfield Gospels», *Gesta* 25.2, 1986, pp. 171–184; G. Henderson, *From Durrow to Kells*, London, 1987; P. James, «The Lichfield Gospels: the question of provenance», *Parergon* n.s. 13.2, 1996, pp. 51–61; M. P. Brown, *The Lindisfarne Gospels: Society, Spirituality and the Scribe*, London, 2003; W. Rodwell, J. Hawkes, E. Howe and R. Cramp, «The Lichfield Angel: a spectacular Anglo-Saxon painted sculpture», *Antiquaries Journal* 88, 2008, pp. 48–108.

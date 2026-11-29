@@ -2229,6 +2229,62 @@
       "sha256": "796cd27264ca210e75e87711bc9b7f70fefe15eb8734d9f76a528ae59aa21051"
     },
     {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p001-zoom.jpg",
+      "width": 1350,
+      "height": 1755,
+      "bytes": 323454,
+      "sha256": "6f431e323bd58a9bb11a39448eed03fadabfb24960e81e33b7b445dcac8d68f2"
+    },
+    {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p005-zoom.jpg",
+      "width": 1239,
+      "height": 1638,
+      "bytes": 1090054,
+      "sha256": "0101becaeb75342b57513d42e32b33ec85a232fbb9abc0b35838485b8c4420bf"
+    },
+    {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p141-d01-zoom.jpg",
+      "width": 1230,
+      "height": 500,
+      "bytes": 142207,
+      "sha256": "cf1d7699a73f17713c128163381739857be7229839fc322156180a69ca21fad7"
+    },
+    {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p141-zoom.jpg",
+      "width": 1335,
+      "height": 1770,
+      "bytes": 477262,
+      "sha256": "4e5fbd015ab127e236218cf10c69f5a45c4b28d7fae44133b1421d2beb3900a1"
+    },
+    {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p143-zoom.jpg",
+      "width": 1416,
+      "height": 1746,
+      "bytes": 515220,
+      "sha256": "86eb39791336a252f215888fcee5a18ea9b9c49a2bfa174b5f58412aef6e3695"
+    },
+    {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p219-zoom.jpg",
+      "width": 1335,
+      "height": 1767,
+      "bytes": 401899,
+      "sha256": "be142cedf4a239eb44739678670c0a4da03bc6675b6a106809d3072e8c60bf9c"
+    },
+    {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p220-zoom.jpg",
+      "width": 1365,
+      "height": 1730,
+      "bytes": 577233,
+      "sha256": "7f43e5a671b5c3273309e45876cf0b5377b7a570a85bfe949ed0230cc065d9e2"
+    },
+    {
+      "path": "Images/Lichfield-Gospels/lichfield-gospels-p221-zoom.jpg",
+      "width": 1404,
+      "height": 1755,
+      "bytes": 473169,
+      "sha256": "a51d5660d2f3f759c59d756b8904afceb4d6523464ab877c0bb45600b506e435"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f010r-zoom.jpg",
       "width": 1250,
       "height": 1765,
