@@ -1,96 +1,106 @@
 ---
 layout: entry
 title: "Book of Dimma (Trinity College Dublin MS 59)"
-subtitle: "A forged colophon, a scribe's true name recovered from an erasure, and a gospel book sealed shut by the shrine built to honour it"
-dates: "Script and decoration, late 8th century; colophons altered and the name Dimma substituted, late 10th – early 11th century; enshrined 12th century; shrine restored c. 1380–1407"
+subtitle: "An Irish pocket Gospel book of the late eighth century, renamed after a legendary scribe and sealed inside its shrine"
+dates: "Late 8th century; the name Dimma written over erasures, late 10th–early 11th century; enshrined 12th century; shrine regilded c. 1380–1407"
 century: "VIII"
 
 meta:
-  - title: "Core Data"
+  - title: "CORE DATA"
     pairs:
       - label: "Type"
-        value: "Irish pocket gospel book (four gospels, plus a later liturgical addition)"
+        value: "Irish pocket Gospel book, with a later office for the sick"
       - label: "Current location"
-        value: "Trinity College Library, Dublin"
+        value: "Dublin, Trinity College Library, with its shrine"
       - label: "Shelfmark"
-        value: "MS 59 (formerly A.4.23 / A.IV.23)"
+        value: "MS 59 (formerly A.4.23)"
       - label: "Origin"
-        value: "Associated with the monastery of Roscrea, County Tipperary, founded by Saint Crónán"
-      - label: "Scribe"
-        value: "Five hands identified; the intact Luke colophon names Dianchride, not Dimma"
-      - label: "Language"
-        value: "Latin, with an Old Irish verse following the John colophon"
+        value: "Ireland, late 8th century; associated with the monastery of Roscrea, Co. Tipperary"
+      - label: "Extent and size"
+        value: "74 leaves (148 pages), about 175 × 142 mm"
       - label: "Script"
-        value: "Insular minuscule — rapid cursive in Matthew, Mark and Luke, a neat bookhand in John"
+        value: "Insular minuscule by five hands: a rapid cursive in Matthew, Mark and Luke, a neat bookhand in John"
+      - label: "Languages"
+        value: "Latin; Old Irish subscriptions and an Old Irish quatrain"
+      - label: "Shrine"
+        value: "Bronze and silver cumdach of the 12th century, altered c. 1380–1407 and in the 19th century; 19 × 16.1 × 5 cm"
 
-  - title: "Physical Description"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "74 folios (148 pages), approximately 175 × 142 mm — the largest of the surviving Irish pocket gospel books"
-      - "Text laid out in two columns, in a small, heavily abbreviated hand; parchment in places ill-prepared and unruled"
-      - "Six irregular quires; each gospel occupies its own set of quires, suggesting the gospels may once have circulated as separate booklets carried in a satchel"
+      - "The book takes its name from the scribe of the legend of Saint Crónán, not from its original makers"
+      - "The Luke subscription asks a prayer for Dianchride, «for whom this book was written», and for the scribe Dimma"
+      - "R. I. Best (1926) showed that the name Dimma in the subscriptions is written over erasures"
+      - "Not the work of a seventh-century scribe or of a bishop of Connor named Dimma; the script is of the late eighth century"
+      - "Not in the National Museum of Ireland: the book and its shrine are at Trinity College Dublin"
 
-  - title: "Binding and Shrine"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "c. 619 or 640"
+        value: "Death of Saint Crónán, founder of Roscrea"
+      - label: "Late 8th century"
+        value: "The Gospels are written by five scribes"
+      - label: "9th–11th century"
+        value: "The office for the sick is added between Luke and John (dated variously)"
+      - label: "Late 10th–early 11th century"
+        value: "The name Dimma is written over erasures in the subscriptions"
+      - label: "12th century"
+        value: "The book is enshrined, probably while Roscrea was an episcopal see"
+      - label: "c. 1380–1407"
+        value: "The shrine is regilded for Tadhg Ó Cearbhaill, king of Éile, and restored by the coarb Domnall Ua Cuanáin"
+      - label: "Before 1816"
+        value: "Sold by Dr Thomas Harrison of Nenagh to Henry Monck Mason"
+      - label: "24 May 1819"
+        value: "Shown to the Royal Irish Academy with a paper by Monck Mason"
+      - label: "1830"
+        value: "Offered at auction by Sir William Betham, 4 July, lot 444"
+      - label: "29 March 1836"
+        value: "Bought by Trinity College Dublin from Betham"
+      - label: "1926"
+        value: "R. I. Best publishes the subscriptions and the erasures"
+      - label: "1957"
+        value: "Rebound by Roger Powell"
+      - label: "2016"
+        value: "Conserved and rebound by John Gillis; digitised"
+
+  - title: "KEY WORKS"
     list:
-      - "Rebound in 1957 by Roger Powell, in the same campaign that rebound Kells, Durrow and Armagh"
-      - "Disbound, conserved and rebound again in 2016 by John Gillis, as part of Trinity's early Irish manuscripts project, which also digitised the book"
-      - "Enclosed by the twelfth century in a bronze-and-silver cumdach set with blue stone cabochons and glass beads, 19 × 16.1 × 5 cm"
-      - "Shrine inscription records gilding under Tadhg Ó Cearbhaill, king of Éile (d. 1407), and restoration by the coarb Domnall Ua Cuanáin"
-      - "The shrine's nails were driven directly through the manuscript's pages, sealing it permanently shut and marking the evangelist portraits with corrosion"
+      - "Pp. 2–3: portrait of Matthew and the opening of Matthew, with the Chi-Rho of Matthew 1:18"
+      - "P. 30: Mark seated on a throne with bird-headed posts"
+      - "Pp. 54–55: portrait of Luke and the opening of Luke, the most elaborate text page"
+      - "Pp. 99–103: the office for the visitation of the sick"
+      - "Pp. 104–105: the eagle of John holding a book in its satchel, and the opening of John"
+      - "The shrine, with the inscription naming Tadhg Ó Cearbhaill, Domnall Ua Cuanáin and the craftsman Tomás"
 
-  - title: "The Colophons and the Name of Dimma"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Three of the four gospel colophons (Matthew, Mark, John) name the scribe Dimma, but in each case the name is written over an erasure"
-      - "The intact Luke colophon (p. 103) preserves the original name, Dianchride, in the dative Dianchridiu"
-      - "R. I. Best (1926) demonstrated the tampering and dated the substitution to the late tenth or early eleventh century"
-      - "The traditional identification of 'Dimma mac Nathi' with a seventh-century bishop of Connor collapses once the eighth-century date and the forged colophons are recognised"
-      - "Bart Jaski (2021) has challenged aspects of the Dianchride/Múscraige consensus, though the erasure and substitution themselves are not in doubt"
+      - "Written in a single day miraculously extended to forty days: legend"
+      - "Written by Dimma mac Nathi in the time of Saint Crónán: rejected"
+      - "Dimma identified with a bishop of Connor of the 640s: rejected"
+      - "Dianchride and the Múscraige; the motive of the substitution; the date at which John was joined to the other Gospels: debated (Jaski, 2021)"
+      - "Found in 1789 among the rocks of the Devil's Bit Mountain: local legend, incompatible with the condition of the book"
 
-  - title: "Contents"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Gospel of Matthew (pp. 2–29), Mark (pp. 30–52), Luke (pp. 54–98), John (pp. 104–148)"
-      - "An order for the Unction and Communion of the Sick (missa de infirmis), a later liturgical addition inserted between Luke and John (pp. 99–103)"
-      - "Full-page evangelist portraits at the head of Matthew (p. 2), Mark (p. 30) and Luke (p. 54); the eagle symbol, not a portrait, at the head of John (p. 104)"
-      - "The largest of a corpus of some eight surviving Irish pocket gospel books, a class first defined by Patrick McGurk in 1956"
+      - "Three evangelist portraits and an eagle, built from flat colour, line and dots"
+      - "Frames of interlace, fret and lozenges; zoomorphic initials and Insular diminuendo"
+      - "Blue of indigo mixed with gypsum; yellow of orpiment; red lead; no gold"
+      - "Each Gospel on its own quires; John written by the most accomplished scribe"
+      - "The eagle comparable to the eagle among the evangelist symbols of the Book of Armagh"
 
-  - title: "The Question of Hands"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Kathleen Hughes's classic study already distinguished a rapid cursive hand for the synoptic gospels from a neat bookhand for John"
-      - "John Gillis and Bernard Meehan (2017) identified five distinct hands: one largely responsible for Matthew and Mark, another for Luke, and the most accomplished reserved for John"
-      - "Each gospel occupies its own quires, raising the possibility that John circulated as a separate unit before being joined to the other three"
-      - "E. A. Lowe dated the script, on palaeographic grounds, to the late eighth century, displacing an earlier tradition that assigned the book to Saint Crónán's own seventh-century lifetime"
+      - "The monastery of Roscrea, founded by Saint Crónán on the Slighe Dála"
+      - "Dianchride, for whom the book was written"
+      - "The Ua Cuanáin coarbs of Roscrea, keepers of the enshrined book"
+      - "Tadhg Ó Cearbhaill, king of Éile (d. 1407), who had the shrine gilded"
 
-  - title: "Legend and Provenance"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Legend holds that the scribe Dimma wrote the four gospels for Saint Crónán in a single day, miraculously extended to forty days and nights — almost certainly the motive, rather than the consequence, of the colophon forgery"
-      - "Probably enshrined during Roscrea's brief tenure as an episcopal see in the twelfth century"
-      - "Purchased by Trinity College Dublin from Sir William Betham on 29 March 1836; the popular tale of its 1789 rediscovery on the Devil's Bit Mountain is incompatible with the manuscript's surviving condition"
-
-  - title: "Related Entries"
-    links:
-      - title: "Book of Armagh"
-        url: "/Content/Codex/Book-of-Armagh.html"
-      - title: "Book of Kells"
-        url: "/Content/Codex/Book-of-Kells.html"
-      - title: "Book of Mulling"
-        url: "/Content/Codex/Book-of-Mulling.html"
-
-  - title: "Reference Links"
-    links:
-      - title: "Pope John IV"
-        url: "/endnotes.html#fn-pope-john-iv"
-
-  - title: "Keywords"
-    list:
-      - "Book of Dimma"
-      - "Trinity College Dublin MS 59"
-      - "Dianchride"
-      - "Roscrea"
-      - "Saint Crónán"
-      - "Irish pocket gospel book"
-      - "colophon forgery"
-      - "cumdach"
-      - "Insular minuscule"
-      - "Roger Powell"
+      - "Venerated as the miraculous Gospel book of Saint Crónán"
+      - "The office for the sick printed by F. E. Warren (1881); the Irish notes by Stokes and Strachan (1903)"
+      - "A central example of the Irish pocket Gospel book defined by Patrick McGurk (1956)"
+      - "Conserved, analysed and digitised at Trinity College in the 2010s"
+      - "Related pages on the site: Book of Armagh, Book of Kells, Book of Mulling, Book of Durrow, Codex Usserianus Primus, Codex Usserianus Secundus"
 
 scholars:
   - title: "Alexander, Jonathan James Graham"
@@ -147,310 +157,574 @@ scholars:
     url: "/scholars.html#warren-frederick-edward"
 ---
 
-## Introduction: A Pocket in the Hand of the Church
+## Introduction
 
-Among the manuscripts held in the Library of Trinity College Dublin, the *Book of Dimma* occupies a curious and instructive position. It is neither the largest nor the most sumptuous of the early Irish gospel books preserved there — it is, in fact, decisively the opposite of the Book of Kells, which sits a few cases away in the popular imagination and in the exhibition halls. And yet the Book of Dimma has something the great display books cannot offer so readily: a legible, almost tactile record of how an ordinary sacred book was made, used, doctored, venerated and, in a sense, killed by the very reverence lavished upon it. Catalogued today as Trinity College Dublin MS 59 (and, in the older Trinity classification still frequently cited, MS A.4.23 or A.IV.23), it is an eighth-century Irish "pocket" gospel book associated with the monastery of Roscrea in County Tipperary, a foundation of Saint Crónán.
+The *Book of Dimma*, Dublin, Trinity College Library, MS 59, is a small Gospel book written in Ireland at the end of the eighth century. It is associated with the monastery of Roscrea in County Tipperary, founded by Saint Crónán.
 
-This essay sets out to describe the manuscript on its own terms — its parchment, its script, its decoration, its colophons — and then to situate it within the wider culture of Insular manuscript production and within the long afterlife that transformed it from a working book into an enshrined relic. Throughout, the aim is to distinguish carefully between what is documented in the manuscript and reliable scholarship, what is reasonably inferred, and what is legendary accretion. The Book of Dimma has attracted more than its share of the last category. The story that a scribe named Dimma copied the four gospels in a single day — a day miraculously prolonged for forty days and forty nights so that the sun never set — is one of the best-known tales in Irish hagiographic tradition, and it is almost certainly the reason the book bears the name it does. It is also, in its literal sense, false, and one of the tasks of a responsible account is to explain how a demonstrable forgery in the manuscript's own colophons came to be enshrined, quite literally, as sacred history.
+It belongs to the group of Irish «pocket» Gospel books, small volumes containing the four Gospels with modest decoration. It is the largest of the group, but it can still be held in one hand.
 
-## Codicological Description: The Body of the Book
+The decoration consists of three evangelist portraits, an eagle for John, decorated opening pages and initials. The images are built from flat colour, line and rows of dots, in a language quite different from that of the Book of Kells.
 
-The Book of Dimma is a small book. It comprises 74 folios (148 pages) of parchment and measures approximately 175 by 142 millimetres — that is, roughly 17.5 by 14.2 centimetres. These dimensions matter, because size is the defining feature of the class of manuscript to which Dimma belongs. It is, notably, the largest of the surviving Irish pocket gospel books, and even so it fits comfortably in one hand. The text is written in Latin, in an Insular minuscule script, heavily abbreviated, and laid out for the most part in two columns.
+The book takes its name from a scribe called Dimma. According to the Life of Saint Crónán, Dimma wrote a copy of the Gospels for the saint in a single day, which the saint miraculously prolonged to forty days and nights.
 
-The contents, as reconstructed from the digitised manuscript and the Trinity College catalogue, run as follows: the Gospel of Matthew (pages 2–29), the Gospel of Mark (pages 30–52), the Gospel of Luke (pages 54–98), a later-inserted liturgical text — an order for the Unction and Communion of the Sick, sometimes styled the *missa de infirmis* — occupying pages 99–103, and the Gospel of John (pages 104–148). The four evangelist images stand at the head of their respective gospels: full-page portraits of Matthew (p. 2), Mark (p. 30) and Luke (p. 54), and, for John, not a portrait but his symbol, the eagle (p. 104).
+The name Dimma in the book's subscriptions is written over erasures. The subscription at the end of Luke also names Dianchride, for whom the book was written, and the script dates the book more than a century after Crónán.
 
-The manuscript is bound, or was originally structured, in six irregular quires, and here a codicological observation of some importance emerges. Each gospel occupies its own set of quires. This is characteristic of Irish gospel books and has fed a long-running scholarly suggestion — associated above all with [Patrick McGurk](/scholars.html#mcgurk-patrick)'s foundational study of the pocket gospel book — that such volumes were not necessarily bound as single codices from the outset, and that the individual gospels may have circulated as separate booklets, carried in a satchel, before being gathered into one binding. The blank first and last pages of Matthew's gospel, which may have served as a protective cover, lend some support to the idea that the units had independent lives.
+Between Luke and John a later hand added an office for the visitation of the sick. The Gospel book became a book for the pastoral care of the dying.
 
-The parchment itself tells a story of economy rather than luxury. Scholars who have examined the manuscript closely describe the membrane as, in places, ill-prepared and even unruled, with the text crammed onto the page in a small, uneven, abbreviated hand. This is not the calf-skin extravagance of Kells, with its hundreds of hides and its ruled grandeur; it is a serviceable book, made to be used. The impression of haste and practicality is reinforced by the decoration, to which we will come, where linework is sometimes wobbly and mistakes were drawn over rather than erased.
+In the twelfth century the book was enclosed in a metal shrine, and nails were driven through its leaves. It became a relic that could no longer be opened.
 
-The modern physical history of the book should be noted here for completeness, since it bears on what a reader sees today. The manuscript was rebound in 1957 by the celebrated conservator [Roger Powell](/scholars.html#powell-roger), with wooden boards and modern vellum, and it was then disbound, conserved and rebound again in 2016 by [John Gillis](/scholars.html#gillis-john) as part of Trinity's early Irish manuscripts project. That project, which ran in the mid-2010s, digitised the book and made it freely available online, and it generated much of the technical scholarship — on pigments, hands and structure — on which any current account must rely.
+The book and its shrine reappeared in Tipperary at the end of the eighteenth century and were bought by Trinity College in 1836. Book and shrine are preserved there together.
 
-## The Pocket Gospel Book: A Genre and Its Discontents
+## The Book
 
-To understand what the Book of Dimma is, one must understand the category to which it is conventionally assigned. The term "pocket gospel book" was coined by Patrick McGurk in his 1956 article "The Irish Pocket Gospel Book," published in the journal *Sacris Erudiri* (volume 8, pages 249–270). McGurk observed that a number of small-format gospel books produced in Ireland (and by Irish hands abroad) between roughly the seventh and ninth centuries shared a cluster of distinctive features, and he argued that they should be considered together as a group. His article rapidly became a standard reference and his characterisation of the group has been repeated, often uncritically, ever since.
+The Book of Dimma has 74 leaves, or 148 pages, of parchment, measuring about 175 × 142 mm. It is the largest of the surviving Irish pocket Gospel books.
 
-The features McGurk identified included: small size; texts confined to the four gospels, generally without the fuller apparatus of prefaces, canon tables and chapter lists found in grander gospel books; gospels belonging to an "Irish mixed-text" family; each gospel occupying its own quires; a compact minuscule script; a certain "scribal indiscipline"; and a modest decorative scheme, often limited to evangelist images and enlarged initials. McGurk suggested that these were personal books, used for private study or preaching, carried by travelling monks in satchels, and perhaps serving the same purpose as the small Bibles or portable breviaries of later friars.
+The text is in Latin, written in a small, heavily abbreviated Insular minuscule, mostly in two columns. The parchment is in places poorly prepared, and parts of the text are unruled.
 
-The corpus is small. In his foundational article McGurk discussed eight examples, all from Ireland, dating from the seventh through the ninth centuries; roughly eight manuscripts are still conventionally counted as pocket gospel books, though the exact membership varies with the criteria applied. Alongside the Book of Dimma, the group typically includes the [Book of Mulling](/Content/Codex/Book-of-Mulling.html) (Trinity College Dublin MS 60), the Cadmug Gospels (Fulda, Landesbibliothek, Codex Bonifatianus 3), the gospels within the New Testament portion of the Book of Armagh (Trinity College Dublin MS 52), the MacDurnan Gospels (Lambeth Palace Library MS 1370), the Book of Deer (Cambridge University Library MS Ii.6.32), the Stowe St John (in the Stowe Missal manuscript, Royal Irish Academy MS D II 3), the British Library manuscript Additional 40618, and Bern, Burgerbibliothek, Cod. 671. Within this company the Book of Dimma is the largest at 175 by 142 mm; the smallest, the Cadmug Gospels, measures only 125 by 112 mm across some 65 folios.
+The contents are the Gospel of Matthew (pp. 2–29), Mark (pp. 30–52), Luke (pp. 54–98), the office for the sick (pp. 99–103) and John (pp. 104–148).
 
-It is worth registering that the tidy category McGurk created has been questioned by more recent scholarship. A doctoral thesis by [Eleanor Jackson](/scholars.html#jackson-eleanor), completed at the University of York in 2017 and provocatively titled *To Hold Infinity in the Palm of Your Hand: The Insular Pocket Gospel Books Re-evaluated*, points out that the name is something of a misnomer — the books have no demonstrable connection with actual "pockets" in the modern sense, and the term was retrofitted from much later bibliographic usage. Jackson notes that many of the features McGurk listed are in fact shared by other Insular manuscripts, while some are exhibited only inconsistently within the group itself, so that "the pocket-gospel group remains hazily defined." This is a healthy corrective. It reminds us that "pocket gospel book" is a modern scholarly convenience, not a category the makers of the Book of Dimma would have recognised, and that the assumed uses of these books — as personal copies conveyed on the body — have often been "assumed rather than rigorously argued." The Book of Dimma is nonetheless a genuine and central example of the small-format Irish gospel book, however we choose to label the class.
+Each Gospel opens with a full-page image: portraits of Matthew (p. 2), Mark (p. 30) and Luke (p. 54), and the eagle of John (p. 104). The facing pages carry the decorated openings of the Gospels.
 
-## Script, Hands and Palaeography
+The book is made of six irregular quires, and each Gospel occupies its own quires. The Gospels may therefore have existed as separate units before they were bound together.
 
-The palaeography of the Book of Dimma is where documented fact, careful inference and older error meet most productively. The manuscript is written in Insular minuscule, and it was long celebrated as a specimen of pure Irish calligraphy. The great palaeographer [E. A. Lowe](/scholars.html#lowe-elias-avery), in his monumental survey of the oldest Latin manuscripts, treated the script as a characteristic example of late eighth-century Irish minuscule; this palaeographic dating, corroborated by the style of the decoration, underpins the consensus that the book was written towards the end of the eighth century.
+The first and last pages of Matthew are blank and may have served as a protective cover. This supports the view that the Gospel circulated on its own for a time.
 
-That dating displaced a much older and more romantic belief. Because the colophons name a scribe, Dimma, who was traditionally identified with a monk of Saint Crónán's time, the book was for centuries assigned to the seventh century — indeed to the very lifetime of Crónán, who died around 619 or, in some accounts, 640. The nineteenth-century antiquarian tradition, exemplified by writers such as [Eugene O'Curry](/scholars.html#ocurry-eugene) and the account published by [James Halpin](/scholars.html#halpin-james) in the *Irish Ecclesiastical Record* in 1890, still treated the book as a seventh-century production written for Crónán by his scribe. The palaeographic evidence is decisive against this: the script is a century or more too late. The seventh-century date is a legendary accretion, and it should be set aside.
+The book was rebound in 1957 by [Roger Powell](/scholars.html#powell-roger), with wooden boards. In 2016 it was taken apart, conserved and rebound by [John Gillis](/scholars.html#gillis-john) during the early Irish manuscripts project of Trinity College.
 
-More interesting still is the question of how many hands wrote the book. Older scholarship already recognised that the volume was not the work of a single scribe. The traditional distinction, drawing on [Kathleen Hughes](/scholars.html#hughes-kathleen)'s classic study of the early Irish church, is that the gospels other than John are "written for the most part in a rapid cursive script," while John is "by a different scribe, in neat minuscule bookhand." This is an observation anyone can confirm by looking at the digitised pages: John's gospel is markedly more even, more disciplined, more "bookish" than the hurried hands of the synoptic gospels.
+The project digitised the book and made it available online. It also produced the studies of hands, structure and pigments on which current knowledge of the book rests.
 
-The most authoritative recent analysis is that of John Gillis and [Bernard Meehan](/scholars.html#meehan-bernard), whose chapter "Examining the Book of Dimma, the Scribe Dianchride and the Gospel of John" appeared in the 2017 volume *An Insular Odyssey: Manuscript Culture in Early Christian Ireland and Beyond*. Their study of the text identified five distinct hands responsible for the manuscript as a whole. The scripts of Matthew and Mark were largely the work of one scribe; Luke was mostly the effort of another; and the gospel of John — treated, in the medieval understanding, as separate and special, the gospel of the disciple whom Jesus loved — appears to have been allotted to the most accomplished scribe available, whose confident, even hand and carefully executed decoration set it apart from the rest of the book. The finding that each gospel occupies its own quires, combined with the distinctiveness of the John material, has led to the suggestion that John may have been a physically separate unit, and that the date at which it was joined to the other three gospels is genuinely uncertain.
+## The Pocket Gospel Book
 
-The claim of collaborative, multi-hand production is well supported and should be presented as documented fact. It also quietly demolishes the central premise of the legend: a book written by five hands cannot have been copied by one monk in a single miraculous day.
+The term «pocket Gospel book» was introduced by [Patrick McGurk](/scholars.html#mcgurk-patrick) in his article «The Irish Pocket Gospel Book», published in *Sacris Erudiri* 8 (1956). He grouped together a number of small Gospel books made in Ireland or by Irish scribes between the seventh and the ninth century.
 
-## The Colophons and the Name of Dimma
+The features he listed were small size; the four Gospels without most of the usual prefaces and tables; an Irish mixed text; each Gospel on its own quires; a compact minuscule; a certain scribal irregularity; and decoration limited to evangelist images and initials.
 
-Here we reach the heart of the matter, and the point at which the Book of Dimma becomes not merely a manuscript but a case study in medieval forgery and modern detection.
+McGurk suggested that these were personal books, for study or preaching, carried by monks in satchels. The group has since become a standard category in the study of Insular manuscripts.
 
-Each of the four gospels ends with a subscription — a scribal note, partly in Latin, partly in Old Irish, asking for prayers for the scribe. In the surviving state of the book, three of these — at the end of Matthew (p. 29), Mark (p. 52) and John (p. 148) — contain the name Dimma. The best-known is the subscription at the end of John, which reads: "Finit. Amen. Dimma mac Nathi." The end of Matthew carries a prayer "for Dimma who wrote it for God, and a blessing." These are the inscriptions that gave the book its name and its fame.
+Besides the Book of Dimma, the group usually includes the [Book of Mulling](/Content/Codex/Book-of-Mulling.html) (Trinity College Dublin MS 60), the Cadmug Gospels (Fulda, Landesbibliothek, Codex Bonifatianus 3), the MacDurnan Gospels (London, Lambeth Palace Library, MS 1370), the Book of Deer (Cambridge University Library, MS Ii.6.32), the Gospel of John of the Stowe Missal (Royal Irish Academy, MS D II 3), London, British Library, Add. MS 40618, and Bern, Burgerbibliothek, Cod. 671.
 
-The decisive observation, however — and it can be verified on the manuscript — is that in each of these three cases the name Dimma is written over an erasure. The parchment beneath has been scraped and a new name inserted. Only one colophon escaped the doctoring: the subscription at the end of Luke (p. 103), which was left intact. And that intact colophon preserves a different name altogether. The standard scholarly transcription, in [Whitley Stokes](/scholars.html#stokes-whitley) and [John Strachan](/scholars.html#strachan-john)'s *Thesaurus Palaeohibernicus* (Volume II, 1903, page 291), reads the crucial passage as a prayer "for Dianchride for whom this book (*hic liber*) has been written, and for Dimma writing (*Dimmae scribenti*)." The name preserved unaltered in the Luke colophon is Dianchride (in the dative form, Dianchridiu).
+The membership varies with the criteria applied. McGurk also considered the Gospels of the [Book of Armagh](/Content/Codex/Book-of-Armagh.html), which are laid out on separate quires, though the book is a complete New Testament.
 
-The scholar who established the significance of this was [Richard Irvine Best](/scholars.html#best-richard-irvine), whose article "On the Subscriptiones in the 'Book of Dimma'" appeared in the journal *Hermathena* (volume 44) in 1926. Best demonstrated that the colophons had been tampered with — that the original scribe's name (or names) had been erased and "Dimma" substituted, in a deliberate attempt to pass the book off as the miraculous gospel book of the Dimma of Saint Crónán's Life. Best dated the substituting hand, and the related insertion of the office for the sick, to the late tenth or early eleventh century. His conclusions have become the scholarly consensus, and they are summarised crisply in the Dictionary of Irish Biography, which states that the book "was written towards the end of the eighth century for Dianchride" and that "in the inscriptions signed by the original scribes, the names have been erased and Dímma's substituted."
+The smallest of the group, the Cadmug Gospels, measures only about 125 × 112 mm. The Book of Dimma, at 175 × 142 mm, is the largest.
 
-The motive is not hard to reconstruct. By the tenth or eleventh century, Roscrea possessed a hagiographic tradition in which Saint Crónán had commissioned a gospel book from a scribe named Dimma, completed under miraculous circumstances. A community that wished to claim it possessed *that* book — a contact relic of its founder — had an obvious incentive to make its oldest gospel book bear the right name. The forger was, however, either careless or reverent enough to leave the Luke colophon alone, and so the original name Dianchride survives to convict the alteration. It is a rare and valuable thing: a medieval forgery caught in the act by the very evidence it failed to suppress.
+The category has been questioned. In a doctoral thesis completed at the University of York in 2017, [Eleanor Jackson](/scholars.html#jackson-eleanor) noted that many of McGurk's features are shared by other Insular books, while others occur only inconsistently within the group.
 
-Who, then, was Dianchride? Here documented fact gives way to scholarly argument. Gillis and Meehan, and the Trinity College Library's own account, connect the name to a local kindred: the name Dianchride occurs in the genealogies of a Tipperary family (variously given as the Uí Chorcráin or associated with the Múscraige near Roscrea), which would locate the book's original patron or scribe firmly in the book's own region. A different reading has been advanced by [Bart Jaski](/scholars.html#jaski-bart), whose article "Dianchride and the Book of Dimma" appeared in *Peritia* (volume 32) in 2021. Jaski explicitly challenges the recent consensus — the view that the first three gospels were commissioned by, or written by, Dianchride of the Múscraige; the view that the substitution of the name Dimma was a fraud inspired by the hagiographic tale; and the view that the date at which John was added is unknown — and proposes alternative explanations. The details of Jaski's alternatives lie behind a paywall and cannot be stated here with confidence; what can be said is that the identity of Dianchride, and the precise circumstances of the alteration, remain genuinely debated. What is not in serious doubt is the core fact: the name Dimma in three of the four colophons is a later insertion over an erasure, and the original book was not "Dimma's" at all.
+Jackson also pointed out that the use of these books as personal copies carried on the body has often been assumed rather than shown. «Pocket Gospel book» is a modern name; the Book of Dimma is nonetheless a clear example of the small Irish Gospel book.
 
-One further error deserves debunking. The scribe named in the colophons, "Dimma mac Nathi," was traditionally identified with a certain Dimma who is said to have become bishop of Connor and who is mentioned, alongside Crónán, in a letter sent by Pope John IV<a href="/endnotes.html#fn-pope-john-iv" class="footnote"><sup>1</sup></a> concerning Pelagianism in Ireland around 640. This identification, repeated in older reference works such as the *Catholic Encyclopedia*, cannot be sustained; it collapses entirely once the eighth-century date of the book and the fraudulent character of the "Dimma" colophons are recognised. The Dimma of the colophons is not a historical scribe of the book at all, let alone a seventh-century bishop.
+## Script and Hands
 
-Finally, a note on the Old Irish verse. Following the John colophon there stands a short passage of Old Irish verse in which the scribe asks that he not be harshly criticised and that he receive, as the reward of his labour, a dwelling in heaven. Eugene O'Curry famously described these lines as among the oldest specimens of pure Irish writing then known. The verse is a small human touch — a scribe's prayer for a fair reading and for salvation — and it survives, like the Luke colophon, as a trace of the book's original makers beneath the later overwriting.
+The book is written in Insular minuscule. [E. A. Lowe](/scholars.html#lowe-elias-avery) placed the script in the late eighth century in his *Codices Latini Antiquiores*, and the style of the decoration agrees.
 
-## The Decoration: Evangelists, Eagle and Initials
+This date replaced an older belief. Because the subscriptions name Dimma, the book was long assigned to the seventh century and to the lifetime of Saint Crónán, who died around 619 or 640.
 
-The decorative programme of the Book of Dimma is, by the standards of Insular gospel books, modest. It consists of illuminated initials and four full-page illuminations, one at the head of each gospel: evangelist portraits of Matthew, Mark and Luke, and, for John, the eagle symbol. There are no carpet pages, no canon tables, no elaborate cross-carpet compositions of the kind that dazzle in Lindisfarne or Kells. This restraint is entirely consistent with the pocket format; small books of this class rarely carried the full display apparatus.
+The antiquarian tradition of the nineteenth century, represented by [Eugene O'Curry](/scholars.html#ocurry-eugene) and by the account of [James Halpin](/scholars.html#halpin-james) in the *Irish Ecclesiastical Record* (1890), still treated the book as written for Crónán by his scribe. The script is more than a century too late for this.
 
-### Man of Ink and Pattern: The Evangelist Portrait at the Opening of Matthew
+The book is the work of several scribes. [Kathleen Hughes](/scholars.html#hughes-kathleen) described the Gospels other than John as written mostly in a rapid cursive script, and John as written by a different scribe in a neat minuscule bookhand.
 
-The page presents a single full-length figure held within an architecture of ornament that occupies almost the whole of the written space. The composition is conceived as a grid: a broad outer border, coloured in a warm orange-red, is crossed by horizontal and vertical bars that divide the field into nine compartments, of which the central one — considerably the largest — contains the figure. Corner panels and the intervening rectangles are filled with a repertory of Insular pattern types kept strictly separate from one another: knotwork in the four corners and along the lower bar, angular key or fret patterns down the two lateral panels, and, along the upper bar, a running band of interlace punctuated by small spiral and lentoid motifs. The lower bar carries a looser interlace interrupted by a lozenge-shaped ornament at the centre. The ordering principle is one of containment. Each species of ornament is given its own cell, and no motif is permitted to migrate across the ruled divisions, so that the frame reads less as a border than as a set of compartments assembled around the figure.
+The difference can be seen on the pages. John is more even and disciplined than the hurried hands of Matthew, Mark and Luke.
 
-The evangelist himself is rendered frontally and with almost complete disregard for anatomical articulation. The head is disproportionately large. The eyes, wide and lidded, with pupils set high, look directly outward; the nose is drawn as a narrow vertical with flaring nostrils; the mouth is small and reddish, all but submerged in a broad, dark, semicircular beard that sweeps from ear to ear and constitutes the visual centre of the upper body. The hair is treated as a series of scalloped, ochre-yellow lobes fanning symmetrically around the crown, and is bounded in turn by a nimbus formed not of a continuous disc but of a ring of small red dots — a solution that reduces a theological attribute to a rhythm of pigment. Rows of dotted contour follow every edge of the drapery, and the same dotting reappears in the border of the collar and along the hem, so that the figure is essentially constructed out of line, dot and flat colour rather than out of modelled volume.
+John Gillis and [Bernard Meehan](/scholars.html#meehan-bernard), in their chapter «Examining the Book of Dimma, the Scribe Dianchride and the Gospel of John» (2017), identified five hands. Matthew and Mark are largely by one scribe, Luke mostly by another, and John by the most accomplished.
 
-The garment resolves into a series of interlocking shapes. A triangular pectoral panel, filled with a triquetra-like knot and small circled discs in red and pink, occupies the chest. Beneath it the evangelist holds a rectangular object — pink-red, plainly the codex of his own gospel — clasped against the body with two small, splayed hands whose fingers are drawn as separate strokes. Below the waist, two long teardrop or leaf-shaped forms sweep outward and downward to left and right, each filled with pink and studded with rows of small ringed dots, terminating in tight volutes at their lower ends. These almost certainly represent the falling ends of the mantle, though the artist has abstracted them so far from cloth that they function chiefly as a pair of balancing curves; the visual analogy with wings is a modern impression rather than an iconographic statement, and should be resisted. Between and below them a rectangular panel, ruled with vertical rows of dots, gives the lower garment, from beneath which emerge two disproportionately small legs and a pair of dark, pointed feet turned outward — a device that hovers the figure above the lower frame rather than settling it on any ground line.
+John was regarded as a Gospel apart, the Gospel of the disciple whom Jesus loved, and was given the best scribe. Its separate quires and distinct hand suggest that it may once have been a separate unit, joined to the other three at an uncertain date.
 
-The palette is limited and earth-bound: ochre-yellow, orange-red, pale pink, a muted olive-green, and the brown of the drawing ink. There is no gold, and no blue is deployed on this page. This restraint is consistent with what technical analysis of the manuscript has indicated more generally — an economy of locally available materials handled with considerable skill, rather than an outlay on imported luxury pigments.
+The five hands also contradict the legend. A book written by several scribes cannot be the work of one monk in a single miraculous day.
 
-The physical condition of the leaf forms part of its historical evidence. The parchment is discoloured and cockled, darkened along the outer edge; the upper margin and the lower right of the frame carry visible stitched repairs, the thread of the larger tear running diagonally across the border and into the field of the portrait itself. Small dark perforations are visible within the ruled frame and adjacent to the figure's hands; these have been connected in the scholarly literature with the nails driven through the manuscript when it was sealed inside its shrine, though a photograph alone cannot establish that identification. Faint traces of writing show through from the other side of the leaf, and a modern pencilled page number appears at the foot.
+## The Subscriptions
 
-It is worth noting that the figure bears no inscription identifying him on this page, so that the attribution to Matthew rests on position — the portrait stands at the head of the first gospel — rather than on a titulus. And the older habit of describing such images as crude or unskilled misreads their intention. The precision of the fretwork, the control of the interlace and the consistency of the dotted contour indicate a draughtsman entirely capable of what he set out to do; the aim was an emblem for contemplation, not a description of a man.
+Each of the four Gospels ends with a short subscription in Irish asking for a prayer for the scribe. The texts were printed by [Whitley Stokes](/scholars.html#stokes-whitley) and [John Strachan](/scholars.html#strachan-john) in the *Thesaurus Palaeohibernicus* (II, 1903, p. 257).
 
-### Liber and Chi-Rho: The Opening of Matthew and the Genealogy of Christ
+At the end of Matthew: *Oróit do Dimmu rodscríb pro Deo et benedictione*, «a prayer for Dimma, who wrote it for God, and a blessing». At the end of Mark: *Oróit do Dimmu*, «a prayer for Dimma».
 
-Facing the evangelist portrait, this page carries the opening of the first gospel and constitutes the most elaborately organised text page in the manuscript. It is unusual in that it stages not one beginning but two: the incipit of Matthew proper at the upper left, and, roughly at the midpoint of the page, the sacred monogram introducing the account of the Nativity at Matthew 1:18. The decorative energy of the page is concentrated in these two moments, and the intervening genealogy — the long chain of begettings that opens the gospel — is treated as a compact, almost tabular field between them.
+At the end of Luke: *Oróit do Dianchridiu diaroscribad hic liber et do Dimmu scribenti*, «a prayer for Dianchride, for whom this book was written, and for Dimma, writing». At the end of John: *Finit. Amen. Dimma macc Nathi*.
 
-The whole is enclosed within a rectangular frame of restrained but carefully differentiated ornament. Along the upper edge runs a band of pinkish-red interlace, terminating in a small square knotwork panel at the right corner; the corresponding band at the foot repeats the device in a slightly denser weave, closed at the right by a further ornamented corner square. The left border is filled with a long vertical strip of running interlace, while the right border is composed of two parallel elements: an outer band of angular fret and a narrow inner file of red dots, which continues along the lower edge as a single row of evenly spaced points. The effect is one of measured containment, less exuberant than the portrait page opposite, and evidently intended to frame writing rather than to compete with it.
+An Old Irish quatrain stands at the end of the book. In it the scribe asks for a reward for his labour and a dwelling in heaven; O'Curry counted these lines among the oldest specimens of Irish writing then known.
 
-The initial at the upper left is the letter L of *Liber*, drawn on a large scale and given zoomorphic life. Its vertical stroke swells into a broad pear-shaped bowl washed in pink, and the head of the letter dissolves into a knot of interlaced bands from which emerge, at the top, two elongated bird or beast heads with beak-like snouts and small round eyes; a third head, similarly drawn, terminates the lower curve of the letter and turns back into the field. The following letter, an I, is set immediately beside it, so that the two form the customary *Li* ligature that opens the genealogy:
+The name Dimma appears in all four subscriptions. It is these notes that gave the book its name and its reputation as the miraculous book of Crónán.
 
-> Liber generationis Iesu Christi filii David filii Abraham
+In 1926 [R. I. Best](/scholars.html#best-richard-irvine) published the subscriptions in *Hermathena* 44, «On the Subscriptiones in the "Book of Dimma"». He showed that the name Dimma had been written over erasures, in place of the names of the original scribes.
 
-The words are begun in slightly enlarged script and then diminish quickly into the ordinary minuscule of the text — the graded diminuendo characteristic of Insular incipit pages, here handled with economy rather than display.
+Best dated the substituting hand to the late tenth or early eleventh century. The Luke subscription kept the name of Dianchride, for whom the book had been written.
 
-The genealogy occupies two narrow columns and is set out with striking regularity. Each line names a father and a son, linked by a heavily abbreviated formula — the *autem genuit* of the Vulgate compressed to a pair of contracted signs — so that the reader sees, in effect, a vertical ladder of names punctuated by identical marks. The scribe has exploited the abbreviation system to fit a genealogy of some forty generations into a small compass, a solution entirely in keeping with the manuscript's pocket format, where space is at a premium and legibility is subordinated to compactness. Nomina sacra appear in their usual contracted forms throughout.
+The *Dictionary of Irish Biography* summarises the consensus: the book was written towards the end of the eighth century for Dianchride, and in the subscriptions signed by the original scribes the names were erased and Dimma's substituted.
 
-The second focus of the page is the monogram XPI, placed at the head of the right-hand text block, where Matthew turns from genealogy to narrative:
+## Dianchride and Dimma
 
-> Christi autem generatio sic erat
+The motive of the substitution can be reconstructed. By the tenth or eleventh century the Life of Crónán told of a Gospel book written for the saint by a scribe called Dimma.
 
-The Chi is drawn as a great pink-tinted diagonal cross whose arms are filled with fine interlace, one limb sweeping down and terminating in a foliate or fan-shaped flourish; the Rho rises beside it with a rounded bowl enclosing further knotwork and a scatter of red dots; the I follows in a slender ornamented shaft. This is the Chi-Rho of the Insular tradition in its reduced, portable register — recognisably the same theological gesture that reaches its monumental form in the Book of Kells, but scaled to a book meant to be carried rather than displayed on an altar. It should be stressed that its prominence here is conventional, not idiosyncratic: the ornamentation of the Name of Christ at this precise verse is one of the defining features of Insular gospel decoration.
+A community that wished to possess that book, a relic of its founder, had a reason to give its oldest Gospel book the right name. The substitution made the book of the legend visible in the book of the monastery.
 
-To the right of and below the monogram the text continues in continuous lines rather than columns, running through the account of Joseph's dream and the naming of Emmanuel to the arrival of the magi. Several sentence-openings within this block are marked by modestly enlarged letters touched with red — a low-key hierarchy of initials that guides the eye without interrupting the flow.
+The name of Dianchride, left in the Luke subscription, shows that the book was made for someone else. The alteration is thus recorded by the evidence it failed to remove.
 
-The condition of the leaf is conspicuous and historically informative. The upper margin has been repaired with a coarse stitched seam running nearly the full width of the page, and a second, finer line of stitching is visible descending through the lower text column; the parchment there has been drawn together and the writing distorted. The outer left edge is torn and holed, with two large perforations near the margin. Scattered across the text field are small dark green spots, most likely the corrosion products of a copper-based pigment; several coincide with points where the facing page would have rested, and the transfer of colour between adjacent leaves is a recurrent phenomenon in this manuscript. The parchment is unevenly discoloured, darkened at the edges and translucent in places, with show-through from the verso legible in the margins. A modern pencilled numeral 3 stands at the foot of the page.
+Gillis and Meehan, and the Library of Trinity College, connect Dianchride with a family of the region of Roscrea. The name occurs in the genealogies of the Múscraige, which would place the book's patron in its own district.
 
-Two observations by way of caution. The ornament here is drawn and washed rather than painted in body colour: the palette is confined to pink-red, ochre and the brown of the ink, and there is neither gold nor blue. And while the page is often reproduced as a specimen of the manuscript's finest work, its interest lies less in luxury than in the intelligence of its planning — the way a small leaf accommodates a monumental initial, a dense genealogical table and a decorated monogram without any of the three crowding the others.
+[Bart Jaski](/scholars.html#jaski-bart), in «Dianchride and the Book of Dimma» (*Peritia* 32, 2021), challenged three parts of this consensus. He questioned that Matthew, Mark and Luke were made for Dianchride of the Múscraige, that the substitution was a fraud inspired by the legend, and that the date at which John was added is unknown.
 
-### Marcus Enthroned: The Evangelist Portrait at the Opening of the Second Gospel
+Jaski proposed other explanations for each point. The identity of Dianchride and the circumstances of the alteration therefore remain debated.
+
+The scribe «Dimma mac Nathi» was also identified with a Dimma said to have become bishop of Connor. A Dimma is named with Crónán among the Irish clergy addressed in a letter of the future Pope John IV<a href="/endnotes.html#fn-pope-john-iv" class="footnote"><sup>1</sup></a> on the Easter question and Pelagianism, about 640.
+
+The identification is repeated in older reference works such as the *Catholic Encyclopedia*. It cannot be sustained for a book written in the late eighth century, and the Dimma of the subscriptions cannot be the bishop of the 640s.
+
+## The Evangelist Portraits
+
+The decoration is modest by the standards of Insular Gospel books. There are no carpet pages and no canon tables; the programme consists of four full-page images, decorated opening pages and initials.
+
+The portrait of Matthew on p. 2 is set in a frame divided into compartments, filled with knotwork, fret and interlace. The evangelist is frontal, with a large head, wide eyes, a broad dark beard and a halo formed by a ring of red dots.
+
+He holds a red book against his chest. His mantle ends in two long leaf-shaped forms filled with dots, and small dark feet project below the robe, without a ground line.
+
+The portrait of Mark on p. 30 has a plain frame and a throne with posts ending in birds' heads. It is identified by the word *marcus* written above it, and is discussed below.
+
+The portrait of Luke on p. 54 is the most damaged of the three. The frame is a plain red band; the figure has a headdress with spiral lappets and a mantle of broad curving bands that spread toward the margins.
+
+The book held by Luke is a large red rectangle. Below the figure, the hem is drawn with wavy red lines on green, the same device used for Mark's hem, a sign that the portraits come from a single artist.
+
+The pigments of the Luke page are heavily rubbed, and dark stains in the lower frame partly cover a short inscription. Faint letters suggest that this portrait, like Mark's, once carried a written name.
+
+The portraits are not failed attempts at naturalism. They are emblems built from line, dot and flat colour, and the precision of their ornament shows a draughtsman in full command of his means.
+
+## The Opening Pages
+
+Each Gospel portrait faces the decorated opening of its Gospel. The opening pages show how the book combines display script, ornament and text within a small format.
+
+On p. 3 the opening of Matthew begins with a large zoomorphic L of *Liber generationis*, its head dissolving into interlace and animal heads. The genealogy of Christ follows in two narrow columns, compressed by abbreviation.
+
+In the middle of the page the monogram of Christ marks Matthew 1:18, *Christi autem generatio*. The Chi is a large diagonal cross filled with interlace, the same verse that receives a full page in the Book of Kells.
+
+On p. 55 the opening of Luke is the most elaborate text page in the book. A double frame encloses bands of knotwork above and below and lozenge lattices at the sides, with small designs in the corners.
+
+The initial Q of *Quoniam* fills the upper left, its bowl washed in red and filled with interlace, its tail ending in a trumpet-like terminal. The following letters descend in a narrow column and diminish gradually into the text of Luke's prologue to Theophilus.
+
+On p. 105 the opening of John has no frame. A tall IN of *In principio* runs down the left margin, the I ending in an animal head and the N filled with a maze of stepped bands in yellow, blue and red.
+
+The rest of the first word runs across the top in display capitals, and the text of the prologue follows in the neat hand of the John scribe. Enlarged initials mark *Fuit homo missus a Deo* and *Et verbum caro factum est*.
+
+The eagle on p. 104 and the opening on p. 105 share their palette, their animal head and their dotted contours. They form the only designed opening of two facing pages in the book.
+
+## Colours and Materials
+
+The palette of the portraits is limited: ochre-yellow, orange-red, pink, olive-green and the brown of the ink. There is no gold anywhere in the book.
+
+Blue appears in quantity only in the eagle of John and in the opening of John. The two pages are the most richly coloured in the book.
+
+During the Trinity project the conservators [Susie Bioletti](/scholars.html#bioletti-susie) and [Allyson Smith](/scholars.html#smith-allyson) analysed the pigments of the early Irish books without sampling. Their results appeared in *An Insular Odyssey* (2017) as «Shining a Light on the Pigments of Early Irish Manuscripts».
+
+It had long been assumed that the intense blue of these books was lapis lazuli, a costly stone imported from Afghanistan. The analysis showed that the illuminators used indigo mixed with gypsum, aiming for an effect like lapis.
+
+The bright yellow is orpiment, an arsenic sulphide that can imitate gold. The red is red lead; both pigments are toxic.
+
+Bioletti summarised the result as local materials used with expertise rather than exotic imports. The visual force of the book comes from skill, not from expensive raw materials.
+
+Earlier writers sometimes called the images crude. The precision of the frames and the control of the interlace show real ability, and the book has a personal, handwritten quality that the display script of Kells does not have.
+
+[Rachel Moss](/scholars.html#moss-rachel) and Susie Bioletti have described Dimma and Mulling as having a spare aesthetic, with fine linework, an interest in surface effects and a play of opacity and translucency.
+
+## Related Manuscripts
+
+The Book of Mulling, Trinity College Dublin MS 60, is the closest comparison. It is also an Irish pocket Gospel book of the late eighth or early ninth century, also at Trinity, and also enshrined in a cumdach.
+
+Mulling takes its name from a subscription at the end of John, *Nomen scriptoris Mulling dicitur*, long taken to name Saint Moling (d. 697), founder of St Mullins in County Carlow. In both books a Gospel book came to be linked by name with the founder of a monastery.
+
+Mulling contains evangelist portraits, a drawing of concentric circles at the end interpreted as a plan of the monastery, and Eusebian canon tables added later. [Elizabeth Mullins](/scholars.html#mullins-elizabeth) has studied the Eusebian apparatus in the pocket Gospel books.
+
+The Cadmug Gospels at Fulda represent the small end of the group. Preserved among the relics of Saint Boniface and written by a scribe named Cadmug, they have been called Boniface's «pocket copy» of the Gospels since [W. M. Lindsay](/scholars.html#lindsay-wallace-martin)'s description of 1910.
+
+The Book of Armagh, Trinity College Dublin MS 52, is a complete New Testament with the documents on Patrick. Its scribe Ferdomnach finished Matthew on 21 September 807, under the abbot Torbach, and the book provides a fixed point for Irish minuscule of the period.
+
+The eagle among the four evangelist symbols on fol. 32v of the Book of Armagh has often been compared with the eagle of Dimma. The two belong to the same tradition of drawing, and the comparison supports a date for Dimma late in the eighth century.
+
+Armagh preserves genuine subscriptions naming a datable scribe; Dimma's were altered to claim a legendary one. The contrast shows two different uses of the scribe's note.
+
+The Stowe Missal, Royal Irish Academy MS D II 3, contains a small Gospel of John bound with a missal, written by more than one scribe. Like Dimma it combines Gospel text and liturgy, and its John has been compared with Dimma's John in the current debate, including Jaski's study.
+
+## Saint Crónán and Roscrea
+
+Roscrea, in County Tipperary, was founded by Saint Crónán in the late sixth or early seventh century. Little is known of him, and he is often confused with other saints of the same name.
+
+His Latin Life survives in late recensions of the eleventh or twelfth century. According to the Life, his father Odrán was a Munsterman of Éile and his mother came from Connacht.
+
+Crónán made early foundations in Connacht and then returned to his own district. He first settled at a remote place near Monaincha, and later built a larger monastery at Roscrea, on the road, because travellers could not find the first site.
+
+He died around 619, or in some calendars 640, and his feast is on 28 April. A Dimma is named with him in the papal letter of about 640.
+
+Roscrea stood on the Slighe Dála, one of the main roads of early Ireland. It became an important monastic settlement, with a town growing around it.
+
+In the twelfth century Roscrea briefly became an episcopal see. It is named at the Synod of Kells in 1152 and was absorbed into the diocese of Killaloe within a few decades.
+
+Two bishops of Roscrea are known: Ísác Ua Cuanáin (d. 1161) and a bishop Ua Cerbaill (d. 1168). The Ua Cuanáin family later held the office of coarb, heir of the founder, and with it the custody of the book.
+
+A Romanesque church dedicated to Crónán was built at Roscrea in the same century, to receive pilgrims. Its west front survives.
+
+## The Legend of the Book
+
+The legend of the book's making belongs to the hagiography of Crónán. It was published by [John Colgan](/scholars.html#colgan-john) in his *Acta Sanctorum Hiberniae* (1645), and in English by [William Betham](/scholars.html#betham-william) in his *Irish Antiquarian Researches* (1826).
+
+Crónán asked a scribe named Dimma to write a copy of the Gospels for him. The scribe said that he could give only a single day to the work.
+
+Crónán, by divine power, made the sun shine without setting for forty days and forty nights. Dimma wrote without ceasing, feeling neither weariness nor hunger nor the need for sleep.
+
+When he brought the finished Gospels to the saint, he learned that forty days had passed. He had believed it was a single day.
+
+The story is a hagiographic theme: the suspension of the natural order for the making of a sacred text, to the glory of the saint whose merits work the miracle.
+
+It is legend, not history. The book was written more than a century after Crónán, by five scribes, and the name Dimma in its subscriptions is a later insertion.
+
+The direction of cause and effect is significant. The legend did not grow around a book signed by Dimma; an existing legend about Crónán and Dimma led to the alteration of the subscriptions.
+
+The legend made the alteration, and the altered book then seemed to confirm the legend. The relic and its story supported each other.
+
+## The Office for the Sick
+
+On pp. 99–103, between Luke and John, the book contains an order for the anointing and communion of the sick. It is not part of the original Gospel book.
+
+The office is written in a single column across the full width of the page, in a larger and less dense script than the Gospels. It was added by a later hand.
+
+The layout suits its use. A priest reading at a sickbed, perhaps in poor light, needed a clear, large text.
+
+The addition records a change in the book's use. A Gospel book for study or devotion became a book for pastoral care, carried to the homes of the sick and dying.
+
+[F. E. Warren](/scholars.html#warren-frederick-edward) printed the text in *The Liturgy and Ritual of the Celtic Church* (Oxford, 1881). It is an important witness to early Irish liturgy.
+
+In this rite the anointing comes before the viaticum, the reverse of the later Roman order. The sequence reflects an early practice before the Western church standardised the opposite order.
+
+Best associated the hand of the office with the late tenth- or early eleventh-century activity that altered the subscriptions. Others date the addition earlier, to the ninth century.
+
+The office is certainly later than the Gospels. How much later, and whether it belongs to the same campaign as the alteration of the subscriptions, is not settled.
+
+## The Shrine
+
+By the twelfth century the Book of Dimma had become a relic. It was enclosed in a cumdach, an Irish book shrine, a decorated metal box made to hold and honour a venerated book.
+
+Book shrines are usually much later than the books they contain. They were made to preserve the sanctity of their contents, not to be opened; other examples hold the Book of Mulling, the Cathach of Saint Columba and the Stowe Missal.
+
+The shrine of Dimma survives at Trinity College with the book. It is of bronze and silver, set with blue stone cabochons and blue glass beads, with remains of niello, and measures 19 × 16.1 × 5 cm.
+
+Its core is of the twelfth century, and the openwork animal interlace of the back is in a style that began in the early twelfth century. The shrine was altered in the late fourteenth or early fifteenth century, and again in the nineteenth, when much of the framing, the cross, the settings and the backing of the interlace were added or renewed.
+
+The inscription on the border of the front reads: TATHEVS O KEARBVILL REI DE ELV MEIPSVM DEAVRAVIT · DOMINVS DOMNALDVS O CVANAIN CONVERBIVS VLTIMO MEIPSVM RESTAVRAVIT · TOMAS CEARD DACHORIG INMINDSA.
+
+In translation: «Tadhg Ó Cearbhaill, king of Éile, had me gilded; the lord Domnall Ua Cuanáin, coarb, was the last to restore me; Tomás the craftsman made this shrine.» The object speaks in the first person and names a king, a churchman and its maker.
+
+Older accounts placed the enshrining under an O'Carroll of the mid-twelfth century and dated a restoration by Domnall Ua Cuanáin to 1230. [Raghnall Ó Floinn](/scholars.html#o-floinn-raghnall), in «The Shrine of the Book of Dimma» (*Éile* 1, 1983), identified the king as Tadhg Ailbhe Ó Cearbhaill, king of Éile (d. 1407), patron of the arts and protector of poets.
+
+On this reading the gilding belongs to a campaign of about 1380–1407. The shrine was first made in the twelfth century, but its inscription records a later restoration.
+
+## The Sealed Book
+
+The first enshrining coincides with the brief period when Roscrea was an episcopal see. A community seeking the status of a diocese and of a place of pilgrimage needed relics of its founder.
+
+The book was already identified, through its altered subscriptions, as the miraculous book of Crónán and Dimma. Its enshrining asserted the antiquity and prestige of the church of Roscrea.
+
+The *Dictionary of Irish Biography* makes the same connection, noting that the book was enshrined in the twelfth century, probably during the short period when Roscrea was a see.
+
+To close the shrine, nails were driven through the leaves of the book. Bernard Meehan observed that considerable force was needed to pierce the parchment, a deliberate act to nail the book shut.
+
+The nail holes, some tinged green by corrosion from the metal, are visible in the evangelist portraits. The object made to protect the book damaged it.
+
+The shrine also made the book unusable. It could no longer be opened or read, and its value lay entirely in its status as a relic.
+
+A relic acts without being seen. The sealed book was believed to work through its presence, not through its text.
+
+The enshrining completes the history of the book: a Gospel book for study, then a pastoral manual, then a named relic, and finally a sacred object sealed in metal.
+
+## From Roscrea to Trinity College
+
+The book and its shrine are presumed to have stayed at Roscrea through the Middle Ages, in the custody of the Ua Cuanáin coarbs. By the fourteenth century the enshrined book was in their hands.
+
+What happened at the dissolution of the monasteries in the sixteenth century is not recorded. The book then disappears from view for a long period.
+
+It reappears in north Tipperary at the end of the eighteenth century. It belonged to William Meagher, a Roman Catholic priest of Roscrea, and passed by descent to the Rev. Philip Meagher, parish priest of Nenagh.
+
+It was lent to Dr Thomas Harrison of Nenagh, who sold it without permission to [Henry Monck Mason](/scholars.html#monck-mason-henry), librarian of the King's Inns in Dublin, before 1816.
+
+Monck Mason showed it to the Society of Antiquaries of London and to the Royal Irish Academy, where it was presented on 24 May 1819 with his paper on «a rich and ancient Box, containing a Latin copy of the Gospels».
+
+The antiquary Sir William Betham acquired it before 1826 and offered it at auction on 4 July 1830, as lot 444. Trinity College Dublin bought it from him on 29 March 1836, for a sum recorded as £150 or £200.
+
+Some accounts credit the purchase to [James Henthorn Todd](/scholars.html#todd-james-henthorn), later Librarian of Trinity; the College's record states simply that it bought the book from Betham.
+
+Book and shrine travelled together through this history and remain together at Trinity. Some tourist sources place the book in the National Museum of Ireland, which holds many Irish shrines; it has been at Trinity since 1836.
+
+## The Legend of the Rediscovery
+
+A popular story tells that the book was found in 1789 among the rocks of the Devil's Bit Mountain in County Tipperary. In some versions it was found by boys hunting rabbits.
+
+The book was said to have been carefully hidden and perfectly preserved. It then passed through the hands of a priest and of Dr Harrison before reaching the antiquarian market.
+
+The story bridges the gap between the dissolution of the monasteries and the reappearance of the book in the eighteenth century. It has been repeated in many accounts since the nineteenth century.
+
+A parchment book could not have survived undamaged for two centuries hidden in the open in the Irish climate. The condition of the book does not agree with the story.
+
+The rediscovery is best regarded as local folklore. Stories of concealment and recovery often attach to venerated objects.
+
+The Devil's Bit is itself a place of legend. A gap in its ridge is explained by a story of the devil biting a piece out of the mountain.
+
+The choice of the mountain gives the book's recovery the colour of the landscape around Roscrea. The legend links the relic to a landmark of its region.
+
+The documented history begins with the Meagher family and Dr Harrison. The finding on the mountain belongs to the stories told about the book, not to its record.
+
+## Historiography
+
+For much of the nineteenth and early twentieth centuries the book was known through antiquarian and liturgical writing: Betham, O'Curry and Warren. It was read through the legend of Crónán and the story of the Devil's Bit.
+
+Best's study of 1926 changed this. The supposed seventh-century relic became an eighth-century book with a history of alteration.
+
+McGurk's article of 1956 placed the book within the Irish pocket Gospel books and brought it into the comparative study of Insular manuscripts. Lowe catalogued its script in the *Codices Latini Antiquiores*.
+
+[J. J. G. Alexander](/scholars.html#alexander-jonathan-james-graham) included it in *Insular Manuscripts, 6th to the 9th Century* (1978), the first volume of the *Survey of Manuscripts Illuminated in the British Isles*. [George Henderson](/scholars.html#henderson-george-david-smith) discussed it in *From Durrow to Kells* (1987).
+
+Bernard Meehan wrote the entry on the manuscript in the *Art and Architecture of Ireland*. Ó Floinn's study of 1983 established the dating of the shrine's inscription.
+
+The most productive recent work came from the Trinity project of the 2010s: the digitisation, Gillis's conservation, the pigment analysis of Bioletti and Smith, and the study of hands and structure by Gillis and Meehan in *An Insular Odyssey* (2017).
+
+The debate over Dianchride, between Gillis and Meehan and Jaski (2021), shows that a small and much-studied book still raises open questions. Studies of the changing lives of objects have made the book a model case.
+
+If the Book of Kells represents the Insular Gospel book as a work of display, the Book of Dimma represents the ordinary book: made economically by several hands, adapted for pastoral use, altered for an institution and sealed as a relic. On this site it can be compared with the [Book of Kells](/Content/Codex/Book-of-Kells.html), the [Book of Durrow](/Content/Codex/Book-of-Durrow.html), the [Codex Usserianus Primus](/Content/Codex/Codex-Usserianus-Primus.html) and the [Codex Usserianus Secundus](/Content/Codex/Codex-Usserianus-Secundus.html).
+
+## The Pages
+
+### Mark Enthroned (P. 30): History
+
+The portrait of Mark stands at the opening of the second Gospel. It is the second of the three evangelist portraits in the book.
+
+It is the only portrait identified in writing. Above the frame the word *marcus* is written in minuscule, in the ink of the text hand.
+
+The portrait of Matthew has a frame of compartments filled with ornament; here the frame is a plain red rectangle. The ornament is concentrated in the figure and the throne.
+
+The seated, frontal evangelist holding a book on a throne is a formula of Mediterranean origin. It reached Ireland through late antique Gospel books and was transformed there into a language of flat colour and pattern.
+
+The page is better preserved than the other portraits. Its drawing is steadier and its colour more even than in the Matthew portrait.
+
+The hem of Mark's garment, drawn with wavy red lines, recurs in the portrait of Luke.
+
+### Mark Enthroned
 
 <figure>
   <img src="/Images/Book-of-Dimma/book-of-dimma-p030.jpg" data-zoom-src="/Images/Book-of-Dimma/book-of-dimma-p030-zoom.jpg" alt="An evangelist seated frontally in a plain red frame, with curly yellow hair, large eyes and a downturned mouth, holding a red book in both hands against his chest. His robe is divided into flat panels of yellow, pink and olive green. The uprights of his throne end above his shoulders in two bird heads with hooked beaks. Two black feet show below the frame, and the word marcus is written above.">
-  <figcaption>The Beast-Headed Throne: Mark and His Chair, Dublin, Trinity College MS 59, p. 30. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Mark the Evangelist, Book of Dimma, p. 30, Ireland, late 8th century. Dublin, Trinity College Library, MS 59. Image: <a href="https://commons.wikimedia.org/wiki/File:BookDimmaEvangelistPortrait.jpg">Book of Dimma, p. 30</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-This is the second of the manuscript's three evangelist portraits, and it differs from the Matthew of p. 2 in almost every respect except its underlying conception. Where that image was set within a nine-compartment grid of ornament, here the frame has been reduced to a single plain rectangle in orange-red, drawn in two parallel lines and left entirely unfilled. The whole decorative burden has been transferred to the figure and to the structure that supports him, with the result that the composition breathes in a way the earlier page does not: broad areas of bare parchment surround the evangelist on three sides, and the eye is given nothing to rest on but the man himself.
+The frame is a single plain rectangle in orange-red, drawn in two parallel lines and left unfilled. Broad areas of bare parchment surround the evangelist on three sides.
 
-The page is identified. Above the upper border, in the outer margin, a small inscription in minuscule reads *marcus* — a titulus of a kind absent from the Matthew page, and the only textual confirmation on any of these images of whom we are looking at. It appears to have been written in the ordinary ink of the text hand rather than added later, though a photograph alone cannot settle that point.
+Mark sits frontally on a throne. Two posts rise at either side, banded in yellow and edged with fine dots; each is crossed by an arm at shoulder height and ends above in a large bird's head in profile, turned inward, with a long beak, a round eye and a curling crest.
 
-The evangelist is shown frontally, seated, and framed by what is unmistakably a throne or chair. Two vertical posts rise at either side, banded in yellow and edged with rows of fine dots; each is crossed by a horizontal arm at roughly the height of the figure's shoulders; and each terminates above in a large, elegantly drawn bird's head, in profile, turned inward toward the evangelist. The heads are given long tapering beaks, small round eyes and a curling crest that ends in a tight volute. The device is a familiar one in Insular art, where furniture terminals are routinely animated in this fashion, and it should be read as ornamental zoomorphism rather than as an iconographic reference to any particular creature; there is no basis for identifying these heads with the lion that is Mark's own symbol.
+Such animated furniture is common in Insular art. The heads are ornament; they are not the lion that is Mark's symbol.
 
-The figure himself is far more fully painted than the Matthew, and constructed from an interlocking system of curved bands. The head is oval and comparatively naturalistic in proportion, with large almond eyes set beneath continuous arching brows, a narrow nose and a small, downturned mouth that gives the face its characteristic gravity. The hair is rendered as a compact mass of yellow ringlets, each drawn as a small spiral, framing the face and curling behind the ears. There is no nimbus, and no dotted ring of the kind that served that purpose on p. 2.
+The head is oval, with large almond eyes under arched brows, a narrow nose and a small downturned mouth. The hair is a mass of yellow ringlets, each drawn as a small spiral, and there is no halo.
 
-Below the neck the body dissolves into pattern. Two great teardrop-shaped bands sweep down from the shoulders and meet at the waist, enclosing the torso within a pointed oval; the space between and within them is filled with alternating blocks of orange-red, yellow, and a muted olive-green, separated by narrow reserved lines and edged with rows of red dots. Two small triangular panels flanking the chest each contain a triquetra knot — the only true interlace within the figure, and a deliberate accent at the point where the eye naturally settles. Held against the body, in both hands, is a rectangular red codex; the hands are small, pale, and drawn with the fingers indicated as separate strokes, in the same manner as the Matthew portrait.
+Below the neck the body becomes pattern. Two teardrop-shaped bands sweep down from the shoulders and meet at the waist, filled with blocks of orange-red, yellow and olive-green and edged with red dots; two small triangles on the chest hold triquetra knots.
 
-The lower half of the body repeats the logic of the upper. Two long leaf-shaped forms, banded in yellow, red and green, descend to left and right and taper to points near the base of the frame; between them the hem of the garment appears as a rectangular panel filled with vertical stripes and a series of small wavy red lines, a curiously calligraphic passage that reads almost as an abstraction of pleated cloth. Beneath the lower border, and outside the frame altogether, a small dark form suggests the evangelist's feet, drawn in the dark brown of the ink and, as on p. 2, unsupported by any ground line. The effect is again one of a figure suspended rather than seated in any physical sense, despite the presence of a chair.
+Mark holds a red book against his body with both hands, the fingers drawn as separate strokes. Below, two long leaf-shaped bands descend to left and right, and the hem appears as a panel of vertical stripes and small wavy red lines.
 
-The palette is limited but handled with evident confidence: ochre-yellow, orange-red, an olive-green, and the brown of the drawing ink, applied as flat washes with no modelling and no gold. The green in particular is used structurally, alternating with the red to articulate the bands of drapery. Compared with the Matthew page, the drawing here is steadier, the fills are more even, and the design is more coherently resolved — an observation worth registering, since the manuscript was the work of several hands and its decoration is not of uniform quality throughout.
+Beneath the lower border, outside the frame, small dark feet hang without any ground line. The figure seems suspended rather than seated, despite the throne.
 
-The condition of the leaf is relatively good. The upper margin carries a stitched repair running across the full width, and a further line of stitching secures the outer edge along much of its length; the outer margin is worn and slightly ragged, with small losses near the lower right. A brown stain spreads across the upper left of the page and a lighter one at the lower left. A small dark perforation is visible in the right margin, level with the figure's book, and another within the lower part of the drapery. Faint show-through from the verso is legible in places. A modern pencilled numeral 30 stands at the foot.
+The palette is ochre-yellow, orange-red, olive-green and the brown of the ink, laid flat without modelling. A stitched repair crosses the upper margin, brown stains mark the upper and lower left, and small perforations appear in the right margin and in the drapery.
 
-Interestingly, the seated, frontal, book-holding evangelist framed by a throne is a formula of considerable antiquity, ultimately Mediterranean in origin, transmitted to Ireland through late antique gospel books and there thoroughly transformed. What the Book of Dimma offers is not a failed imitation of that model but its deliberate reworking into a language of flat colour, symmetry and pattern — an image intended to be recognised and contemplated rather than looked into.
+### The Eagle of John (P. 104): History
 
-### A Figure Dissolving into Drapery: The Evangelist Portrait Preceding Luke
+The fourth Gospel opens not with a portrait but with a symbol, the eagle of John. The change marks John as a Gospel apart.
 
-The third of the manuscript's evangelist portraits stands at the head of the third gospel, and it is at once the most damaged and, in certain respects, the most formally daring of the series. The frame has been simplified even further than on the Mark page: a single broad band of orange-red, drawn as a plain rectangle with a thin reserved line inside it, encloses the whole composition, with no interlace, no fret, and no corner panels. Whatever ornamental ambition the artist possessed has been spent entirely on the figure.
+In this book the distinction runs through every level. John has its own quires, the best scribe of the book and an emblem instead of a figure.
 
-The evangelist is shown frontally and seated, though the seat itself is barely indicated — a low horizontal ledge at the base of the design, edged with a row of red dots, from which two slender legs and a pair of small dark feet descend. The head is small in relation to the body and set high within the frame. The face is drawn with sparse means: two large round eyes with clearly marked pupils, a long narrow nose, a small closed mouth, and a chin that tapers to a point. Framing it is a striking headdress or coiffure, rendered as two pale curving lappets that fall on either side of the face and terminate in tight spirals at the level of the shoulders, each outlined by a trail of small red dots. The same dotted line continues around the crown, so that hair and nimbus are effectively fused into a single decorative contour — a solution comparable to the dotted halo of the Matthew portrait, but here integrated into the hairstyle rather than set behind it.
+The page is the most richly coloured of the book. Blue, made of indigo with gypsum, appears here in quantity for the first time.
 
-Below the neck the figure becomes almost pure pattern. A large triangular pectoral panel, pale yellow and sprinkled with red dots, hangs from the collar over the chest; from the shoulders two broad bands sweep outward and downward in long, symmetrical curves, banded alternately in orange-red, cream-yellow and a dark olive-green, and edged throughout with fine reserved lines. These bands cross, double back and taper to points at either side of the lower frame, producing a silhouette that is markedly wider than it is tall and that reads more as a system of interlocking ribbons than as clothing. It is here that the artist departs most decisively from the Mark portrait: where that figure was constructed from closed teardrop compartments, this one is built from open, sweeping curves that spill toward the margins.
+The eagle holds a book in its satchel. A leather satchel of about 800 survives with the Faddan More Psalter, found in a bog in County Tipperary in 2006, and shows that the painter drew an object he knew.
 
-The gospel book is held to the right of centre, a plain rectangle of solid orange-red, larger and more assertive than in either of the companion portraits. A single hand grasps its lower edge, the fingers indicated as four parallel strokes; the corresponding left hand is not visible, absorbed into the drapery. Beneath the book, at the base of the figure, a rectangular panel filled with vertical wavy red lines against a green ground represents the hem of the garment — precisely the same calligraphic device used for Mark's hem on p. 30, and one of the clearest indications that the three portraits are the work of a single artist despite their differences of design.
+The eagle among the evangelist symbols of the Book of Armagh, written in 807–808, has often been compared with this one.
 
-The palette is again limited to orange-red, cream-yellow, olive-green and the brown of the ink, applied flat and without modelling. No gold is present, and no blue.
+The eagle faces the opening of John on p. 105, with which it forms a designed pair.
 
-The condition of the leaf must be given real weight in any reading of this page, because it conditions everything we see. The surface of the parchment is heavily abraded across the whole of the painted area: the pigments are rubbed, patchy and in places reduced to a ghost of their original density, and the fine drawn contours survive better than the washes they were meant to contain. The upper margin carries a long stitched repair running the full width of the leaf, above a broad band of dark discolouration; the outer edge is worn, with further stitching visible along its length; brown stains disfigure the lower right corner and, more damagingly, two large dark blots sit within the lower frame itself.
-
-Those blots are of particular consequence, because they partly obscure an inscription. Written beneath the figure, within the frame and divided by the evangelist's feet, are two short groups of letters in minuscule. They are legible only in part and any transcription from a photograph would be conjectural; what can be said with confidence is that this page, like the Mark portrait, once carried some form of written identification, and that the evidence for it is now compromised by staining. A modern pencilled numeral 54 stands at the foot of the leaf.
-
-Again, the attribution of the portrait to Luke rests on its position at the head of the third gospel rather than on any surviving legible titulus, and the damaged inscription cannot at present be made to bear that weight. Second, the abraded state of the page has often led to its being passed over in favour of the better-preserved Mark; but the design here is the most inventive of the three, and its wide, radiating drapery represents a genuine formal experiment — the moment at which the Book of Dimma's artist pushed furthest toward turning the human body into ornament.
-
-### Quoniam quidem multi: The Incipit Page of Luke
-
-Facing the abraded evangelist portrait of p. 54, this page carries the opening of the third gospel and is, on any reckoning, the most fully realised decorated text page in the manuscript. Where the incipit of Matthew on p. 3 had to accommodate a genealogy and a monogram within a single leaf, here the designer worked with a simpler text and a freer hand, and the result is a page of unusual coherence: a monumental initial, a densely written block of gospel text, and a frame that for once is treated as a serious ornamental undertaking in its own right.
-
-The frame is the most elaborate in the book. It consists of a double rectangle in orange-red enclosing four bands of ornament, with square panels at the corners in the manner of a carpet page reduced to its border. The upper and lower bands are filled with a continuous knotwork ribbon reserved in pale yellow against a dark ground, executed with a regularity of over-and-under that shows real command of the idiom. The two lateral bands, by contrast, carry a different pattern: a lattice of lozenges alternately filled with orange-red, ochre-yellow and olive-green against dark hatching, producing a chequered, almost textile effect. That the vertical and horizontal bands should be given contrasting motifs is a deliberate compositional decision, not an inconsistency — it keeps the frame from becoming monotonous and marks the corners as junctions between two systems. Each of the four corner squares holds an independent small design: knotwork at the upper left and upper right, fret and step patterns below.
-
-The initial Q of *Quoniam* dominates the upper left of the written area. Its bowl is drawn as a great rounded form in heavy black outline, the interior washed in orange-red and containing a knot of interlaced bands in cream and olive that terminates in what appear to be stylised animal or foliate heads. The tail of the letter descends well below the bowl and ends in a second, smaller ornamental flourish — a trumpet-like or foliate terminal picked out in yellow with a black contour. The letter is thus given two decorative foci, one enclosed and one pendant, and it occupies roughly a third of the height of the text block.
-
-The remaining letters of the first word are set to the right of the initial and run down the page in a narrow column of enlarged script
-
-> uoniam quidem multi conati sunt ordinare narrationem
-
-after which the letters diminish steadily into the ordinary minuscule of the text. This is the classic Insular diminuendo, and it is handled here more gradually and more elegantly than on the Matthew page. The text is Luke's prologue, addressed to Theophilus, whose name is legible in the line beginning *optime Theophile*; the narrative then moves into the opening of the gospel proper, with the days of Herod king of Judaea, the priest Zacharias and his wife Elizabeth, and their childlessness. The layout shifts partway down the page from the narrow column beside the initial to full-width lines running the whole breadth of the frame — a practical accommodation to the space left once the initial is passed, and a common feature of Insular incipit pages.
-
-The script is a compact Insular minuscule with the heavy abbreviation characteristic of the manuscript throughout: nomina sacra contracted, *-orum* and *-us* suspended, and the ampersand-like *et* ligature used freely. A few sentence-openings are marked by slightly enlarged letters touched with red.
-
-Three marginal additions deserve notice, and they are of different dates and characters. Across the upper margin, above the frame and now largely obscured by a broad brown stain, runs a line of writing in a considerably later hand — larger, more angular, and clearly not the work of the original scribe. A second, small annotation in a fine hand appears in the outer margin at mid-height. A third, in the lower margin beneath the frame, is likewise partly submerged in staining.
-
-The physical condition is comparable to the other leaves of this quire. A stitched repair runs across the upper margin, where the parchment has darkened and the edge is ragged; further stitching is visible along the gutter. Brown staining affects the upper margin heavily and reappears in a broad blot below the frame. The parchment is cockled and shows through from the verso in places. A modern pencilled numeral 55 stands at the foot.
-
-The frame here is executed with a precision that bears comparison with far grander books, and the relationship between initial, diminuendo and frame has been carefully planned rather than improvised. The manuscript was written by several hands of unequal accomplishment; its decoration, on this evidence, was not.
-
-### The Eagle and the Book: The Symbol of John
+### The Eagle of John
 
 <figure>
   <img src="/Images/Book-of-Dimma/book-of-dimma-p104.jpg" data-zoom-src="/Images/Book-of-Dimma/book-of-dimma-p104-zoom.jpg" alt="An eagle displayed frontally with raised wings and a haloed head turned in profile, its body and wings divided into bands of blue, brown and yellow with dots, its talons resting on a round satchel. The frame is a red-brown band with yellow dots enclosing panels of white interlace on black, with small square panels of fret and a cross in the corners.">
-  <figcaption>Aquila with Satchel: The Emblem Page Preceding the Fourth Gospel, Dublin, Trinity College MS 59, p. 104. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The eagle of John, Book of Dimma, p. 104, Ireland, late 8th century. Dublin, Trinity College Library, MS 59. Image: <a href="https://commons.wikimedia.org/wiki/File:BookDimmaJohnSymbol.jpg">Book of Dimma, p. 104</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-This page marks a deliberate departure from the three that precede it. Where Matthew, Mark and Luke are introduced by human portraits, the fourth gospel is prefaced not by a figure but by a symbol: the eagle of John, displayed frontally with wings raised and body filled with pattern. The substitution is not accidental, and it is not a shortcut. The gospel of John was treated throughout Insular manuscript culture as a book apart — the gospel of the beloved disciple, the one whose opening words rise to the eternal Word — and in this manuscript that distinction is registered at every level: a separate quire, the finest scribal hand in the book, and here, an emblem rather than a man.
+The frame is the most complete in the book. A broad orange-red band dotted with yellow encloses four bands of ornament: wide interlace above and below, a denser plait at the sides, interrupted by red and yellow lozenges.
 
-The page is also the most richly coloured in the manuscript, and the difference is immediately visible. For the first time a substantial blue enters the palette, deployed across the eagle's head, breast and the inner fields of the wings, and set against the familiar orange-red and a yellow used with unusual density and body. Technical analysis of the manuscript's pigments has indicated that the blues of these Irish books were achieved not with imported lapis lazuli but with indigo mixed with gypsum, and that certain of the bright yellows derive from orpiment, an arsenic sulphide capable of imitating gold convincingly. The yellow here — laid on thickly in the frame interlace and in the ribs of the wings — is precisely the kind of passage that has misled viewers into speaking of gilding where none exists.
+Each corner holds its own small panel: a grid or step pattern at the upper left, knotwork at the upper and lower right, and a small stepped cross at the lower left.
 
-The frame is the most complete in the book, and considerably more ambitious than that of the Luke incipit. A broad orange-red band, punctuated along its whole length by evenly spaced yellow dots, encloses four panels of ornament. The upper and lower bands carry a bold, wide-gauge interlace in yellow against a dark ground, reserved with real assurance. The lateral bands are filled with a narrower, denser plait interrupted at intervals by lozenges in red and yellow. Four corner squares each hold an independent motif — a grid or step pattern at the upper left, knotwork at the upper right and lower right, and a small stepped cross at the lower left. The whole reads as a border in the true sense: an ordered enclosure that gives the emblem its ceremonial setting.
+The eagle is built on a vertical axis. Its head, blue with a red eye and a hooked yellow beak, turns slightly to the left, the only departure from symmetry in the design.
 
-The eagle itself is constructed on a strict vertical axis. The head, in blue with a red eye and a strong hooked yellow beak, is turned slightly to the left — the single asymmetry in an otherwise symmetrical design, and the element that gives the creature its watchfulness. Behind it rises a circular nimbus formed of two concentric red rings enclosing a ring of red dots, the same dotted device used for the haloes of the human evangelists but here given a full circular frame. Two great wings sweep upward and outward, each drawn as a long curved sheath in yellow and red that tapers to a point near the upper corners of the field, and each doubled by a second, lower pinion descending to left and right, banded in blue and red and studded with rows of yellow and red dots. The upper wing-coverts are filled with scale patterns in blue and red, giving the plumage a heraldic regularity.
+Behind the head is a halo of two red rings enclosing a ring of red dots, the device used for the halos of the evangelists. Two great wings rise to the upper corners in yellow and red, and a second pair descends to left and right, banded in blue and red and studded with dots.
 
-The body is treated as a series of enclosed compartments outlined in yellow: two large lobes flanking a central pointed field, all filled with blue and red and scattered with dots, below which a triangular panel of fine cross-hatching represents the lower breast. The legs emerge in blue, with pale spurred feet.
+The upper feathers are drawn as scales in blue and red. The body is divided into lobes outlined in yellow and filled with blue and red, above a triangle of fine hatching; the legs are blue, with pale spurred feet.
 
-The detail that has attracted most comment lies at the base of the composition. The eagle's talons grasp a rectangular object, red with yellow studs, whose upper edge is closed by a flap secured with a row of small fastenings. This is the gospel book, and it is shown not bare but in its cover or satchel. The observation matters, because such a cover survives. The leather cover found with the Faddan More Psalter in a bog in north County Tipperary in 2006, and assigned like the psalter to around the year 800, is a wallet-shaped piece of folded leather, dyed black on the outside and lined with papyrus as a stiffener; three horn buttons on its flap may have held straps wrapped around it. It confirms that what the illuminator drew was an object he knew rather than a decorative invention. The eagle of John does not merely hold scripture; it holds a book equipped for travel — an apt emblem, in a manuscript that was itself made to be carried.
+The talons grasp a red object with yellow studs, closed at the top by a flap with small fastenings. It is the Gospel book in its satchel.
 
-A further comparison is worth registering. The ink-drawn eagle of John in the Book of Armagh, a manuscript securely dated to 807–808, has repeatedly been noted as resembling this one. The two are not copies of a single model, but they belong recognisably to the same workshop tradition, and the Armagh parallel is among the firmer grounds for placing the Book of Dimma late in the eighth century.
+The eagle does not simply hold scripture; it holds a book prepared for travel. The image suits a book that was itself made to be carried.
 
-The condition of the leaf is markedly better than that of the earlier illuminated pages. A stitched repair crosses the upper margin, and traces of red offset from the facing page are visible along that edge and within the upper field of the frame — the consequence of the closed book pressing pigment against pigment over centuries. A small perforation appears in the outer margin at mid-height. Otherwise the pigments retain much of their density, and the drawing is largely unrubbed. A modern pencilled numeral 104 stands at the foot.
+The page is better preserved than the earlier illuminations. A stitched repair crosses the upper margin, red offset from the facing page appears along the upper edge, and the pigments keep much of their density.
 
-The prominence of this page is sometimes taken as evidence that the eagle page was the manuscript's original frontispiece, or that John's section was the book's finest because it was made first. Neither follows. What the evidence supports is narrower and more interesting: that John's gospel occupied its own quires, that it was assigned to a different and more accomplished scribe, and that the moment at which it was joined to the other three gospels remains genuinely open.
+### The Shrine: History
 
-### In principio erat verbum: The Incipit of John
+The shrine of the Book of Dimma is preserved with the book at Trinity College Dublin. The object reproduced here is a reproduction of it in the Metropolitan Museum of Art, New York.
 
-Facing the eagle, this is the page toward which the whole manuscript may be said to lean. It carries the opening of John's gospel, and everything about it — the script, the initial, the layout — declares that the maker considered this beginning different in kind from the three that came before.
+Reproductions of Irish metalwork were made in the late nineteenth and early twentieth centuries for museums and collectors. They record the appearance of the originals as they then were.
 
-The most immediate difference is the absence of a frame. Where the incipits of Matthew and Luke were enclosed within ruled and ornamented borders, here the text runs free on the page, and the decorative energy is concentrated entirely in a single monumental initial occupying the whole of the left margin from the top of the leaf almost to its lower third. In place of a border, a trail of small red dots follows the contour of the initial and then runs down the page beside it — a device that outlines the letter rather than boxing the text, and that gives the page its characteristic openness.
+The original shrine has a twelfth-century core, a refurbishment of about 1380–1407 and nineteenth-century additions. The reproduction shows the front with the alterations of these campaigns.
 
-The initial is the letters *IN* of *In principio*, drawn in ligature as a single towering monogram. The tall shaft of the I descends the full height of the design, filled with orange-red and studded with yellow dots, its foot curling outward into a slender animal head with a long yellow beak and a small dark eye — a quiet echo of the eagle on the facing page, and the only zoomorphic element on the leaf. The N beside it is treated quite differently: its interior is filled not with interlace but with a rectilinear labyrinth of stepped bands in yellow, blue and red, folding in on itself in a maze-like key pattern of great precision. This is the same blue that appears in the eagle — indigo-based rather than lapis, on the evidence of technical analysis of the manuscript's pigments — and its use here binds the two facing pages into a single decorative unit. The right-hand stroke of the N swells into a broad red panel, again dotted with yellow.
+The inscription around the border names Tadhg Ó Cearbhaill, king of Éile, Domnall Ua Cuanáin, coarb of Roscrea, and the craftsman Tomás.
 
-The remaining letters of the first word run across the top of the text area in a line of display capitals:
+When the book was enclosed, nails were driven through its leaves. The shrine thus sealed the book permanently.
 
-> RINCIPIO,
+The reproduction makes the design of the front legible in detail.
 
-drawn tall, angular and confidently spaced. Beneath them the script drops immediately into the text hand and continues without further hierarchy — a diminuendo executed in one abrupt step rather than the gradual tapering used on the Luke page.
+### The Shrine
 
-The layout below the initial is governed by the shape of the letter. For the first fifteen lines or so the text is confined to a narrow column at the right, squeezed beside the descending shaft of the I; once the initial ends, the lines expand to the full width of the page and continue so to the foot. The passage covered is the whole of the Johannine prologue: the Word with God at the beginning, all things made through him, the light shining in darkness and the darkness not comprehending it, the man sent from God whose name was John, the Word made flesh dwelling among us, and the closing distinction between the law given through Moses and the grace and truth that came through Jesus Christ. Two secondary initials mark the internal divisions of the prologue — an enlarged *F* at
+<figure>
+  <img src="/Images/Book-of-Dimma/book-of-dimma-context-shrine-reproduction.jpg" data-zoom-src="/Images/Book-of-Dimma/book-of-dimma-context-shrine-reproduction-zoom.jpg" alt="The silver-coloured front of a rectangular metal book shrine. A broad cross divides it into four panels: two of openwork interlace and two of openwork patterns of small crosses and squares. At the centre a small crucified Christ with two standing figures below the arms; blue stone settings on the arms of the cross. A border carries an inscription in capital letters, with round bosses at the four corners.">
+  <figcaption>Reproduction of the shrine of the Book of Dimma. New York, Metropolitan Museum of Art. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Book_of_Dimma%22_Shrine_MET_tem08233s1.jpg">Metropolitan Museum of Art</a>, CC0, via Wikimedia Commons.</figcaption>
+</figure>
 
-> Fuit homo missus a Deo
+The front is a rectangle of silver-coloured metal, framed by a broad border with rounded edges. Round bosses with beaded settings stand at the four corners.
 
-and an ornamented *E* at
+The border carries the inscription in capital letters, running around all four sides. At the top the name of Tadhg Ó Cearbhaill can be read; at the left, upside down in relation to the top, the name of the craftsman Tomás.
 
-> Et verbum caro factum est
+A broad cross divides the field into four panels. Its arms are engraved with fine interlace, and blue stone settings are placed on the upper, lower and side arms.
 
-providing a discreet articulation of the text without interrupting its flow.
+The upper left and lower right panels are filled with openwork interlace, a dense basketwork of crossing bands. Through the openings a darker ground shows.
 
-The script itself is the point most worth dwelling on. It is markedly finer, more regular and more disciplined than the hands of the synoptic gospels: the letters are evenly formed, the spacing is controlled, the lines are straight without visible ruling, and the abbreviation system is deployed with an economy that never sacrifices legibility. This is the observation, long registered in the literature, that the gospels other than John are written for the most part in a rapid cursive while John is the work of a different scribe in a neat minuscule bookhand. Recent codicological analysis has identified five hands in the manuscript overall and has argued that the finest of them was reserved for John — a conclusion this page makes visible at a glance.
+The upper right and lower left panels are pierced with rows of small crosses and squares. The two patterns alternate diagonally across the front.
 
-In the upper margin, above the text and in a slightly different aspect from the body script, stands the word *Iohannis*, identifying the gospel. It corresponds to the *marcus* written above the Mark portrait on p. 30, and belongs to the same practice of marginal titling.
+At the centre is a small cast figure of the crucified Christ, his arms stretched along a thin cross. Beneath the arms stand two figures in long robes, the Virgin and Saint John, one with hands joined and one with a hand raised.
 
-The physical condition is good by the standards of this manuscript. A stitched repair runs across the upper left of the leaf, passing behind the head of the initial. Faint red offset from the facing eagle page is visible along the upper edge and around the initial, the pigment having transferred while the closed book lay under the pressure of its shrine. Small dark specks appear in the gutter and at the outer margin. The parchment is otherwise clean and the ink strong. A modern pencilled numeral 105 stands at the foot.
+The cross and its figures belong to the later campaigns of the shrine, in part to the nineteenth century. The interlace panels continue the Irish ornament of the twelfth century.
 
-A closing observation, offered as interpretation rather than fact. The two facing pages, 104 and 105, form the manuscript's only true opening in the full sense — a designed pair, sharing a palette, echoing each other in the animal head and the dotted contour, and together doing for John what neither the portrait nor the incipit alone does for the other evangelists. Whatever the history of the book's assembly, and the moment at which John's quires joined the rest remains an open question, this pair was conceived as a unit.
+The front combines work of several periods in a single design. The reproduction preserves the appearance of the shrine of a book that could no longer be opened.
 
-The eagle of the Book of Dimma has a recognised relative. The eagle of John on folio 32v of the Book of Armagh, drawn in ink, is repeatedly noted by scholars as resembling that of the Book of Dimma — a genuine visual link between two roughly contemporary manuscripts of the pocket-gospel tradition, the Armagh gospels being securely datable to around 807–808.
+### St Cronan's Church, Roscrea: History
 
-The materials of the decoration have themselves been the subject of recent, revealing analysis. As part of the Trinity project, conservators [Susie Bioletti](/scholars.html#bioletti-susie) and [Allyson Smith](/scholars.html#smith-allyson) carried out non-destructive pigment analysis, published in *An Insular Odyssey* under the title "Shining a Light on the Pigments of Early Irish Manuscripts." Their work overturned an old assumption.
+Roscrea was the monastery of Saint Crónán and the home of the book for centuries. In the twelfth century, the age in which Roscrea briefly became an episcopal see, a Romanesque church was built there.
 
-It had long been supposed that the intense blue in these Irish manuscripts derived from lapis lazuli, the costly stone whose only known medieval source lay in Afghanistan — an assumption that implied a long-distance trade in a luxury import. In fact, as Bioletti put it, the illuminators "used an indigo blue mixed with gypsum, aiming for a lapis-like effect," and more generally relied on "more local materials used with expertise than exotic imports." Some of these materials were toxic — red lead, and a bright yellow derived from orpiment, an arsenic sulphide that could pass convincingly for gold. This is a significant corrective: the Book of Dimma and its relatives achieved their visual impact through ingenuity and skill rather than through expensive raw materials, a finding entirely in keeping with the book's character as a serviceable rather than a lavish production.
+The church was dedicated to Crónán and served the cult of the founder. Pilgrims came to his foundation, and relics such as the enshrined book supported its prestige.
 
-A word on aesthetic judgement is in order, because older descriptions of the book have sometimes been condescending. It is tempting to call the images "crude," and nineteenth-century writers were not always kind. But the decorative interlace and the assured patterning of the frames reveal genuine artistic capability, and the book has a handwritten, personal, almost intimate quality that the impeccable, print-like majuscule of Kells does not possess. [Rachel Moss](/scholars.html#moss-rachel) and Susie Bioletti, reflecting on the Trinity project, have noted that Dimma and Mulling have a more spare, even "modern" aesthetic, with exquisite linework, a delight in surface effects, and a play on opacity and translucency. The book should be judged for what it is: an intimate devotional object, not a failed attempt at a display masterpiece.
+Only the west front of the church survives. It stands beside the road through the town, with the later church and graveyard behind it.
 
-## Related Manuscripts: Dimma in Company
+The round tower of the monastery survives nearby. Together with the church front it marks the site of the early monastery.
 
-The Book of Dimma is best understood in relation to its siblings, and the comparisons illuminate both what is typical and what is particular about it.
+The enshrining of the book and the building of the church belong to the same period of ambition at Roscrea.
 
-The closest comparison is the Book of Mulling (Trinity College Dublin MS 60), also an eighth-century (or late eighth- to early ninth-century) Irish pocket gospel book, also preserved at Trinity, and also — significantly — later enshrined in a cumdach. Mulling takes its name from a colophon at the end of John reading "Nomen scriptoris Mulling dicitur," which was long taken to mean that the scribe was the Leinster saint Moling (died 697), founder of Tech-Moling (St Mullins, County Carlow). The parallel with Dimma is striking and instructive: in both books a gospel manuscript came to be associated by name with a monastery's holy founder-figure, and in both cases modern scholarship treats the attribution with caution. Mulling contains evangelist portraits, illuminated initials, and — famously — a colophon drawing of concentric circles interpreted as a symbolic plan of Moling's monastery. Mulling also, unlike the original core of Dimma, contains a set of Eusebian canon tables (added, rather than original), a point studied by [Elizabeth Mullins](/scholars.html#mullins-elizabeth) in her work on the Eusebian apparatus in Irish pocket gospels.
+The photograph shows the west front from the road.
 
-The Cadmug Gospels at Fulda (Codex Bonifatianus 3) represent the small end of the spectrum. Preserved among the relics of Saint Boniface and possibly the work of an Irish-speaking scribe named Cadmug, the book is tiny — about 125 by 112 mm — and has been called, since [Wallace Lindsay](/scholars.html#lindsay-wallace-martin)'s description of 1910, Boniface's "pocket-copy" of the gospels. It shares Dimma's compact minuscule and its "scribal indiscipline," but it is even more reduced in decoration.
+### St Cronan's Church, Roscrea
 
-The Book of Armagh (Trinity College Dublin MS 52) offers a different kind of comparison. It is not a pure pocket gospel book — it is a New Testament combined with Patrician documents — but its gospels are laid out on separate quires and share features that led McGurk to consider them alongside the pocket gospels. Crucially, Armagh is precisely datable in a way Dimma is not: its principal scribe, Ferdomnach, worked at the dictation of Torbach, heir of Patrick and briefly abbot of Armagh, and completed the gospel of Matthew on 21 September 807 (Torbach held office only in 807 and died in 808). Armagh thus provides a fixed palaeographic anchor for late eighth- and early ninth-century Irish minuscule, against which Dimma's undated script can be measured — and, as noted, its eagle of John visually resembles Dimma's. The contrast in documentation is itself worth pondering: Armagh preserves genuine, decipherable scribal colophons naming a real, datable scribe; Dimma's colophons were doctored to fabricate an association with a legendary one.
+<figure>
+  <img src="/Images/Book-of-Dimma/book-of-dimma-context-roscrea-st-cronan.jpg" data-zoom-src="/Images/Book-of-Dimma/book-of-dimma-context-roscrea-st-cronan-zoom.jpg" alt="The tall stone west front of a ruined church rising from a pavement, with a steep gable topped by a bellcote with a pointed opening. At its centre a round-arched doorway with several mouldings under a steep stone gable, flanked on each side by two blind round arches with small gables above them. Through the open iron gate of the doorway a path leads to a graveyard and a later church with pointed windows. Plants grow from the masonry; the sky is overcast.">
+  <figcaption>The west front of St Cronan's Romanesque church, Roscrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:01_St._Cronan%27s_Romanesque_Church,_Roscrea.png">NateBergin</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Stowe Missal (Royal Irish Academy MS D II 3) supplies the last important comparison. It contains a pocket-sized gospel of John bound with a missal, and it is directly relevant to Dimma in two respects. First, it too carries a liturgical text alongside gospel material, illuminating the way small Irish books blurred the line between gospel book and service book. Second, the palaeography of the Stowe John has been compared directly with the John of the Book of Dimma in the recent scholarly debate — Bart Jaski's work engages both — so the two manuscripts are bound together in the current discussion of Irish scribal practice. The Stowe John, like Dimma's, appears to have been the work of more than one scribe.
+The front is a tall wall of grey stone ending in a steep gable. At the apex stands a bellcote with a pointed opening, probably a later addition.
 
-Set against all of these, the Book of Dimma emerges as the largest of the pocket gospels, distinguished by its full set of three evangelist portraits plus an eagle symbol, its five hands, its later liturgical insertion, its doctored colophons and its surviving shrine. It is, in short, an unusually complete witness to the whole life cycle of an Irish gospel book.
+At the corners, broad projecting pilasters frame the front from the ground to the base of the gable. The masonry is of regular blocks below and rougher stone above.
 
-## Saint Crónán, Roscrea and the Legend of the Book's Making
+At the centre is a round-arched doorway of several receding orders, with carved mouldings around the arch. Above it rises a steep stone gable that reaches almost to the base of the main gable.
 
-The monastery at the centre of this story is Roscrea, in what is now County Tipperary, founded by Saint Crónán in the late sixth or early seventh century. Crónán of Roscrea is a genuinely obscure figure, and it is important to say so plainly. The Dictionary of Irish Biography observes that "very little is known of this seventh-century saint," that he is frequently confused with other saints of the same common name, and that the surviving recensions of his Latin Life are relatively late — of the eleventh or twelfth century. According to those Lives, Crónán's father was Odrán, a Munsterman of Éile (Ely O'Carroll), and his mother came from Connacht; he made early foundations in Connacht, then returned to his native district, first settling at a remote spot near Monaincha before building a larger monastery on the highway at Roscrea, a site chosen precisely because the earlier one was too isolated for travellers to find. His death is placed around 619, or in some calendars 640, and his feast is kept on 28 April.
+On each side of the doorway stand two blind round arches on short columns. Each pair is crowned by small triangular gables, repeating the form of the central one.
 
-The location of Roscrea is not incidental. The monastery stood at a crossroads on the Slighe Dála, one of the principal ancient routeways of Ireland, and it grew into a place of some importance, with a town developing around it. This was not a remote hermitage but a working monastic settlement integrated into the secular life of its region — a plausible setting for a scriptorium producing serviceable books, and, later, for an institution with the ambition and resources to enshrine a relic.
+The arrangement of arches and gables gives the front a rhythm of round forms below and pointed forms above. It is a characteristic design of Irish Romanesque.
 
-The legend of the book's making belongs to Crónán's hagiographic tradition. In its familiar form — the version recounted in the Life and popularised through [John Colgan](/scholars.html#colgan-john)'s *Acta Sanctorum Hiberniae* of 1645 and, in English, through [William Betham](/scholars.html#betham-william)'s *Irish Antiquarian Researches* of 1826 — Crónán asked a scribe named Dimma to write a copy of the gospels for him. The scribe protested that he could give only a single day to the task. But Crónán, "by divine grace and power," caused the rays of the sun to shine without ceasing for forty days and forty nights, during which Dimma wrote on continuously, feeling neither weariness nor hunger nor the need for sleep, believing the whole time that only a single day had passed. When he finished and brought the completed gospels to the saint, he learned that forty days had elapsed.
+Through the open iron gate of the doorway a path leads to a graveyard and to a later church with pointed windows. The Romanesque front now serves as an entrance to the churchyard.
 
-The narrative is a classic hagiographic topos: the miraculous suspension of the natural order to enable the production of a sacred text, glorifying the saint through whose merits the miracle is worked. It must be treated as legend, not history. The palaeography dates the manuscript to a century or more after Crónán's death; the book was written by five hands, not one; and its "Dimma" colophons are demonstrable later insertions. There is, moreover, a specific and revealing chain of cause and effect here that deserves emphasis: the legend did not grow up around a book that happened to be signed by Dimma. Rather, the evidence strongly suggests the reverse — that a pre-existing legend about Crónán and a scribe called Dimma motivated the deliberate alteration of the manuscript's colophons in the tenth or eleventh century, so that the community's oldest gospel book could be identified as the miraculous book of the story. The legend made the forgery, and the forgery then seemed to confirm the legend. It is a small, self-reinforcing circle of the kind that hagiographic culture readily produced.
+Plants grow from the joints of the masonry, especially around the gables. A small information plaque is fixed at the right.
 
-## The Liturgical Addition: An Office for the Sick
+The front stands directly on the pavement of the road, with yellow lines along its foot. The church of Crónán's cult remains part of the street of the town.
 
-Between the gospels of Luke and John, on pages 99 to 103, the Book of Dimma contains a text that has nothing to do with the gospels: an order for the Unction and Communion of the Sick, the rite for the visitation of the sick and dying, sometimes referred to as the *missa de infirmis*. This is not part of the original book. On palaeographic grounds it is generally regarded as a later addition, most often dated to the ninth century, and it is written in a strikingly different format from the gospels — in a single column spanning the full width of the page, rather than the two columns of the gospel text, and in a larger, less dense script.
+### Monaincha: History
 
-The layout is functional. A single-column, larger, more legible script is exactly what a priest would want in a text meant to be read aloud, at a sickbed, perhaps in poor light. The addition thus records a change in the book's use. A gospel book, perhaps first intended for private study or personal devotion, was adapted for pastoral service — carried out from the monastery to the homes of the sick and the dying to administer prayers, unction and viaticum. This is, incidentally, the context that most literally justifies the term "pocket book": a small volume that could be carried on the person to where it was needed.
+Monaincha lies a short distance east of Roscrea. It was an island in a lake, now drained, and an early monastic site.
 
-The Latin text of the office was transcribed and printed by [F. E. Warren](/scholars.html#warren-frederick-edward) in his *Liturgy and Ritual of the Celtic Church* (Oxford, 1881), and it is of considerable interest to liturgical historians as a witness to early Irish practice. The nineteenth-century commentators already noticed one striking feature: the rite gives extreme unction before the viaticum, the reverse of the later Roman order. This reflects genuinely archaic usage — the anointing of the sick preceding the final communion — before the sequence was standardised the other way in the Western church. The office in the Book of Dimma is therefore a valuable fragment of the liturgy of the early Irish church, and its presence transformed the manuscript from a gospel book into something closer to a priest's working manual.
+The Life of Crónán tells that the saint first settled at a remote place near Monaincha before founding Roscrea. The region is thus linked to the beginnings of his foundation.
 
-R. I. Best, in his 1926 study, associated the hand that added the office with the same late tenth- or early eleventh-century activity that produced the colophon alterations, though the more common view dates the liturgical addition earlier, to the ninth century. This is a point of genuine uncertainty in the scholarship and should be flagged as such: the addition is later than the original gospels, but exactly how much later, and whether it was contemporary with the colophon forgery, is not settled.
+Monaincha was later famous as a place of pilgrimage and of strict religious life. A community of canons regular was later established there.
 
-## The Cumdach: Enshrining the Book
+The surviving church is Romanesque, built in the late twelfth century. Its decoration belongs to the same period as the church of Roscrea and the first enshrining of the book.
 
-By the twelfth century, the Book of Dimma had ceased to be, in any ordinary sense, a book. It had become a relic, and it was enclosed in a cumdach — an Irish book shrine, a decorated metal box designed to hold and protect a venerated manuscript. The cumdach is a distinctively Irish form; such shrines are typically much later than the books they contain, often by several centuries, and they were made not to be opened but to preserve and display the sanctity of their contents. Other famous examples enclose the Book of Mulling, the Cathach of Saint Columba and the Stowe Missal.
+The site shows the landscape of islands and bogs from which the monastery of Roscrea moved to the road.
 
-The shrine of the Book of Dimma survives, and it too has had many lives. It is made of bronze and silver, set with blue stone cabochons (possibly, but not certainly, lapis lazuli) and blue glass beads, with the remains of niello inlay, and it measures 19 by 16.1 by 5 centimetres. Its construction and decoration span centuries. The core of the shrine dates to the twelfth century; the interlaced animal openwork on the back is in a style that originated in the early twelfth century. But the shrine was significantly altered later — in particular in the late fourteenth or early fifteenth century — and again in the nineteenth century, when much of the framing, the cross, the settings and the bronze backing of the interlace were added or renewed. It is, in other words, a composite object, and any description must layer its dating accordingly rather than treating it as a single twelfth-century artefact.
+The photograph shows the chancel arch from the east.
 
-The most important documentary feature of the shrine is its inscription, which runs along the border of the front. It reads: TATHEVS O KEARBVILL REI DE ELV MEIPSVM DEAVRAVIT: DOMINVS DOMNALDVS O CVANAIN CONVERBIVS VLTIMO MEIPSVM RESTAVRAVIT; TOMAS CEARD DACHORIG INMINDSA. Translated, this states, in the voice of the shrine itself: "Thadeus Ua Cearbaill, king of Éile, had me gilt; the lord Domnall Ua Cuanáin, coarb, was the last to restore me; Tomás the craftsman fashioned this shrine." The inscription is remarkable in several respects. It personifies the object, which speaks in the first person ("me"), and — as scholars have noted — it grants that personhood to the manuscript rather than to the shrine, treating the book as an agent in its own right. It names a royal patron, a religious restorer and, unusually, the craftsman who made it.
+### Monaincha
 
-The identification of these figures is itself instructive, and it corrects a long-standing confusion in the older literature. The nineteenth-century antiquarian tradition (and works following it) placed the enshrining in the mid-twelfth century, under an O'Carroll, Lord of Ely, and dated a restoration by "Donald O'Cuanain, Coadjutor Bishop of Killaloe" to 1230. Modern scholarship, above all the detailed study of the shrine by [Raghnall Ó Floinn](/scholars.html#o-floinn-raghnall) ("The Shrine of the Book of Dimma," in *Éile: Journal of the Roscrea Heritage Society*, volume i, 1983, pages 25–39), reads the inscription as referring to the later refurbishment: the Tadhg Ó Cearbhaill (Thaddeus O'Carroll) named as patron is most plausibly Tadhg Ailbhe Ó Cearbhaill, king of Éile (died 1407), described in the Dictionary of Irish Biography as probably the most powerful and well-known king of Éile in the middle ages, and remembered as a patron of the arts and protector of the poets of Ireland and Scotland. On this reading, the gilding recorded in the inscription belongs to a campaign of about 1380–1407, not to the original twelfth-century enshrining. The distinction matters: the shrine was first made in the twelfth century, but the surviving inscription commemorates a much later restoration. Domnall Ua Cuanáin, styled coarb (comarba, the hereditary successor or heir of the founder), belonged to the Ua Cuanáin family who held the hereditary custodianship of Roscrea's ecclesiastical inheritance — the same coarbal family in whose hands, according to the Dictionary of Irish Biography, the enshrined book lay by the fourteenth century.
+<figure>
+  <img src="/Images/Book-of-Dimma/book-of-dimma-context-monaincha.jpg" data-zoom-src="/Images/Book-of-Dimma/book-of-dimma-context-monaincha-zoom.jpg" alt="A view through a round stone arch of reddish sandstone, its voussoirs carved with zigzag patterns, set in a gable wall of rough stone. Through the arch, the roofless nave and the far gable of the church with a round-headed window, against green trees. At the lower left, small arches on columns.">
+  <figcaption>Monaincha, the church, chancel arch seen from the east. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monaincha_Church_interior_chancel_arch_from_east.jpg">A.-K. D.</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The timing of the original twelfth-century enshrining is not accidental. This was precisely the period when Roscrea briefly achieved the status of an independent episcopal see. The diocese of Roscrea was recognised, if fleetingly, in the great reorganisation of the Irish church in the twelfth century — it is referred to at the Synod of Kells in 1152 — before being absorbed into the diocese of Killaloe within a couple of decades; there were only two known bishops of Roscrea, Ísác Ua Cuanáin (died 1161) and a bishop Ua Cerbaill (died 1168). A community pressing its claim to diocesan and pilgrimage status needed relics associated with its founder, and a Romanesque church dedicated to Crónán was built to draw pilgrims. In this context the enshrining of the gospel book — already, thanks to the doctored colophons, identified as the miraculous book of Crónán and Dimma — makes perfect sense as an assertion of institutional prestige and antiquity. The Dictionary of Irish Biography makes exactly this connection, noting that the book was enshrined in the twelfth century "probably during the short period when Roscrea was an episcopal see."
+The view looks west through the chancel arch toward the nave. The arch spans almost the whole width of the image.
 
-There is a poignant irony in the enshrining, and recent scholarship has drawn it out. To seal the book inside its cumdach, the shrine was, quite literally, nailed shut, and the nails were driven through the pages of the manuscript itself. Bernard Meehan, examining the book, observed that considerable force was required to pierce the nails through the parchment, indicating a deliberate effort to nail the manuscript closed; the nail holes, some tinged green with corrosion from the metal, are visible in the evangelist portraits. The object made to protect the book damaged it, and rendered it permanently unusable as a book. The manuscript's spiritual value as a relic had entirely superseded its practical value as a text: a book that could no longer be opened or read, but which was believed to act, as relics do, without being seen. This is the final transformation in the life of the Book of Dimma — from working gospel book, to pastoral manual, to named relic, to sealed sacred object.
+The arch is built of reddish sandstone voussoirs. Their faces are carved with zigzag patterns, worn but still clear, in the manner of Irish Romanesque.
 
-## Provenance: From Roscrea to Trinity College
+The arch rests on blocks projecting from the side walls. The walls are of large irregular stones, with patches of lichen.
 
-The later history of the Book of Dimma is a mixture of documented transactions and legendary embellishment, and the two must be kept apart.
+Above the arch the gable wall rises to a point. A raking line of projecting stones follows the slope of the gable, perhaps the trace of a roof.
 
-The documented outline is as follows. The manuscript and its shrine are presumed to have remained at Roscrea through the medieval period, in the custody of the coarbal Ua Cuanáin family. What happened at the dissolution of the monasteries in the sixteenth century is not clearly recorded, and the book then vanishes from view for a considerable period. It resurfaces in north Tipperary at the end of the eighteenth century. The Trinity College catalogue traces a chain of ownership from that point: it belonged to William Meagher, a Roman Catholic priest of Roscrea; passed by descent to the Reverend Philip Meagher, Roman Catholic vicar of Nenagh; was lent to a Dr Thomas Harrison of Nenagh; and was then unlawfully sold by Harrison, without permission, to [Henry Monck Mason](/scholars.html#monck-mason-henry), a librarian at the King's Inns in Dublin, sometime before 1816. Mason exhibited it — to the Society of Antiquaries of London and to the Royal Irish Academy, to which it was presented on 24 May 1819, accompanied by a paper Mason wrote describing "a rich and ancient Box, containing a Latin copy of the Gospels." The manuscript was then acquired by the antiquary Sir William Betham, sometime before 1826; Betham attempted to sell it at auction on 4 July 1830 (as lot 444); and it was finally purchased from him by Trinity College Dublin on 29 March 1836, for a sum recorded in the college's own catalogue as either £150 or £200. It has remained at Trinity ever since.
+Within the gable a band of stones set vertically or at an angle breaks the horizontal courses. The rest of the wall is laid in rough courses of flat stones.
 
-Around this documented spine there grew a legend of rediscovery that is worth examining critically. The popular story, repeated in many nineteenth-century and later accounts, holds that the book was discovered in 1789, hidden among the rocks of the Devil's Bit Mountain in County Tipperary — in some versions by boys hunting rabbits — carefully concealed and perfectly preserved, and then passed through the hands of a priest and Dr Harrison before entering the antiquarian market. This tale has an appealing romance to it, and it neatly bridges the gap between the dissolution and the book's eighteenth-century reappearance. But it should be treated with real caution. There is, as several commentators have noted, a serious problem with the claim: a parchment manuscript could not plausibly have survived, undamaged, hidden outdoors in the Irish climate for over two centuries. The condition of the book is inconsistent with the story of its finding. The Devil's Bit rediscovery is best regarded as a piece of local folklore — a legend of concealment and recovery of the kind that frequently attaches to venerated objects — rather than as documented fact. (A related persistent error, found in some tourist and secondary sources, states that the book now resides in the National Museum of Ireland; it does not — it is, and has been since 1836, in Trinity College Dublin. The confusion probably arises because so many Irish cumdachs and reliquaries are held in the National Museum.)
+Through the arch the nave is roofless. The far gable rises at the end, pierced by a round-headed window and spotted with white lichen.
 
-It is also worth correcting the frequently muddled account of the transfer to Trinity. Some sources credit the purchase to [James Henthorn Todd](/scholars.html#todd-james-henthorn), later a celebrated Trinity librarian; the institutional record is clearest simply in stating that the college bought the book from Betham in 1836. And the tradition that the book "was found, with its shrine," reminds us that manuscript and cumdach travelled together through this whole later history and remain together at Trinity today — an unusually complete survival of book and shrine as a single object.
+At the lower left, small round arches on columns with carved capitals belong to the inner faces of the chancel walls. Green trees fill the space behind the far gable.
 
-## The Book of Dimma in the Scholarship of Insular Art
+The church shows the quality of Romanesque building in the district of Roscrea in the age when the book was enshrined.
 
-The Book of Dimma occupies a particular niche in the historiography of Insular art, and its changing scholarly fortunes are themselves illuminating. For much of the nineteenth and early twentieth centuries it was known chiefly through the antiquarian and liturgical literature — through Betham, O'Curry, and the liturgical studies of Warren — and through the romantic frame of the Crónán legend and the Devil's Bit rediscovery. The decisive turn towards critical study came with Best's 1926 exposure of the colophon alterations, which shifted the manuscript from being a supposed seventh-century relic to being an eighth-century book with a fascinating history of tampering.
+### The Devil's Bit: History
 
-McGurk's 1956 article gave the book its place within a defined class, the Irish pocket gospel book, and thereby integrated it into the comparative study of Insular manuscripts. It was catalogued authoritatively in the standard surveys — in E. A. Lowe's *Codices Latini Antiquiores* for its script, and in [J. J. G. Alexander](/scholars.html#alexander-jonathan-james-graham)'s *Insular Manuscripts, 6th to the 9th Century* (1978), the first volume of the *Survey of Manuscripts Illuminated in the British Isles*, for its decoration. It features in the broad narratives of Insular gospel-book art, such as [George Henderson](/scholars.html#henderson-george-david-smith)'s *From Durrow to Kells*, and in the treatment of Irish art in the *Art and Architecture of Ireland* volumes, where Bernard Meehan contributed the entry on the manuscript.
+The Devil's Bit is a mountain near Templemore in County Tipperary, south-west of Roscrea. A gap in its ridge gives it its name.
 
-The most productive recent scholarship, however, has come from the technical and codicological turn associated with the Trinity College early Irish manuscripts project of the 2010s. The digitisation of the book, the conservation work of John Gillis, the pigment analysis of Bioletti and Smith, and the detailed reassessment of hands and structure by Gillis and Meehan in *An Insular Odyssey* (2017) together transformed what could be said about the physical object. The renewed debate over the scribe Dianchride — Gillis and Meehan's argument set against Bart Jaski's counter-argument in *Peritia* (2021) — shows that even a small, much-studied book can generate genuinely open questions. And the interpretive work of scholars interested in the "social life" of objects has made the Book of Dimma something of a model case for thinking about how medieval books changed function and meaning over their long lives.
+According to legend, the devil bit a piece out of the mountain. In some versions he spat it out on the plain, where it became the Rock of Cashel.
 
-If the Book of Kells is the supreme example of the Insular gospel book as a work of display and theological grandeur, the Book of Dimma is, in a sense, its necessary complement: the ordinary, working, human book, made economically by several hands, adapted for pastoral use, doctored to serve institutional ambition, and finally sealed away as a relic. It is precisely because it is not a masterpiece in the Kells mould that it tells us so much. It is a window onto the practical world of the early Irish scriptorium and onto the ways in which such a community used, altered and venerated its books.
+The mountain is also the setting of the story of the finding of the Book of Dimma in 1789. The book was said to have been hidden among its rocks.
 
-## Conclusion: What the Small Book Teaches
+The story cannot be reconciled with the condition of the book. It belongs to the local legends of the region.
 
-The Book of Dimma is a manuscript whose importance is inversely proportional to its size. In 74 small leaves it contains the four gospels, a rite for the dying, the names of its makers both genuine and forged, the traces of five hands, and the physical scars of the shrine that both honoured and destroyed it. Read carefully, and with the legends set aside, it offers an unusually complete account of the life of an early Irish gospel book.
+The summit commands wide views over the plain of north Tipperary.
 
-The documented core is secure: an eighth-century Irish pocket gospel book, written at or for Roscrea by several scribes, one of whom — preserved in the intact Luke colophon — was named Dianchride; a book later fitted with an office for the sick, then doctored in the tenth or eleventh century to bear the name Dimma and thereby claim identity with the miraculous gospel book of Saint Crónán's Life; a book enshrined in the twelfth century as Roscrea pressed its claims to episcopal status, its cumdach later restored under Tadhg Ó Cearbhaill around 1400; and a book that resurfaced in Tipperary in the eighteenth century and was bought by Trinity College Dublin in 1836, where it remains with its shrine.
+The photograph shows the summit, with the triangulation pillar of the Ordnance Survey.
 
-The legends are equally instructive, precisely as legends: the forty-day miracle, the single-day copying, the seventh-century date, the identification of the scribe with a bishop of Connor, the Devil's Bit rediscovery. Each of these has been repeated as fact, and each dissolves under scrutiny into folklore, hagiographic topos, or antiquarian error. That they attached so firmly to this particular book is not an accident: the doctoring of the colophons was a deliberate act designed to make the legend stick, and it succeeded so well that it took a twentieth-century palaeographer to peel it back. The Book of Dimma is, in the end, a lesson in reading — in distinguishing the book from the story told about the book, and in recognising that the two, though they must be separated, are also inseparably part of the same history.
+### The Devil's Bit
+
+<figure>
+  <img src="/Images/Book-of-Dimma/book-of-dimma-context-devils-bit.jpg" data-zoom-src="/Images/Book-of-Dimma/book-of-dimma-context-devils-bit-zoom.jpg" alt="A tapering concrete survey pillar, mottled with lichen, on a rocky outcrop at the top of a heather-covered mountain. Beyond, green slopes and forest fall away to a wide flat plain of fields stretching to distant hills, under a blue sky with long white clouds.">
+  <figcaption>The summit of the Devil's Bit Mountain, Co. Tipperary. Photo: <a href="https://commons.wikimedia.org/wiki/File:Trig_point_on_Devil%27s_Bit_Mountain_-_geograph.org.uk_-_6009041.jpg">Colin Park</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the foreground a low outcrop of grey rock, patched with lichen and dry grass, forms the summit. On it stands a tapering pillar of concrete.
+
+The pillar is a triangulation point of the Ordnance Survey. Its surface is mottled with lichen, and a small opening appears at its base.
+
+Around the outcrop the mountain is covered with heather, with patches of purple flowers. A track crosses the slope to the right.
+
+To the left, green slopes and dark forest fall away from the ridge. Fields with hedges cover the lower ground.
+
+Beyond, the plain of north Tipperary stretches to the horizon in a pattern of small fields. Distant hills close the view at the left.
+
+The sky is blue, with long bands of white cloud. The light is that of a clear summer day.
+
+The view shows the open, exposed character of the mountain. Rocks and heather offer no shelter for a parchment book over two centuries.
+
+The landscape is the setting of the legend, not of the history of the book.
+
+## Catalogue Entry
+
+**Shelfmark:** Dublin, Trinity College Library, MS 59 (formerly A.4.23).
+
+**Contents:** Matthew (pp. 2–29), Mark (pp. 30–52), Luke (pp. 54–98), office for the visitation of the sick (pp. 99–103), John (pp. 104–148). Irish subscriptions at the end of each Gospel; Old Irish quatrain at the end of the book.
+
+**Date and origin:** Ireland, late eighth century; associated with Roscrea. The name Dimma written over erasures, late tenth or early eleventh century.
+
+**Scribes:** Five hands (Gillis and Meehan); the Luke subscription names Dianchride, for whom the book was written.
+
+**Material and format:** Parchment, 74 leaves (148 pages), about 175 × 142 mm; six irregular quires; mostly two columns.
+
+**Script:** Insular minuscule; rapid cursive in Matthew, Mark and Luke; neat bookhand in John.
+
+**Decoration:** Portraits of Matthew (p. 2), Mark (p. 30) and Luke (p. 54); eagle of John (p. 104); decorated openings (pp. 3, 55, 105). Pigments: indigo with gypsum, orpiment, red lead; no gold.
+
+**Shrine:** Bronze and silver, 12th century; regilded c. 1380–1407 for Tadhg Ó Cearbhaill, king of Éile, restored by Domnall Ua Cuanáin, made by Tomás; 19th-century additions; 19 × 16.1 × 5 cm. Trinity College Dublin.
+
+**Provenance:** Roscrea, Ua Cuanáin coarbs; William Meagher, Roscrea; Rev. Philip Meagher, Nenagh; Dr Thomas Harrison, Nenagh; Henry Monck Mason, before 1816; shown to the Royal Irish Academy, 24 May 1819; Sir William Betham, before 1826 (auction, 4 July 1830, lot 444); Trinity College Dublin, 29 March 1836.
+
+**Binding:** Roger Powell, 1957; John Gillis, 2016.
+
+**Bibliography:** J. Colgan, *Acta Sanctorum Hiberniae*, Louvain, 1645; W. Betham, *Irish Antiquarian Researches*, Dublin, 1826; F. E. Warren, *The Liturgy and Ritual of the Celtic Church*, Oxford, 1881; W. Stokes and J. Strachan, *Thesaurus Palaeohibernicus*, II, Cambridge, 1903, p. 257; R. I. Best, «On the Subscriptiones in the "Book of Dimma"», *Hermathena* 44, 1926; E. A. Lowe, *Codices Latini Antiquiores*, II, Oxford, 1935; P. McGurk, «The Irish Pocket Gospel Book», *Sacris Erudiri* 8, 1956, pp. 249–270; J. J. G. Alexander, *Insular Manuscripts, 6th to the 9th Century*, London, 1978; R. Ó Floinn, «The Shrine of the Book of Dimma», *Éile* 1, 1983, pp. 25–39; G. Henderson, *From Durrow to Kells*, London, 1987; J. Gillis and B. Meehan, «Examining the Book of Dimma, the Scribe Dianchride and the Gospel of John», and S. Bioletti and A. Smith, «Shining a Light on the Pigments of Early Irish Manuscripts», in R. Moss, F. O'Mahony and J. Maxwell (eds), *An Insular Odyssey: Manuscript Culture in Early Christian Ireland and Beyond*, Dublin, 2017; E. Jackson, *To Hold Infinity in the Palm of Your Hand: The Insular Pocket Gospel Books Re-evaluated*, PhD thesis, University of York, 2017; B. Jaski, «Dianchride and the Book of Dimma», *Peritia* 32, 2021.

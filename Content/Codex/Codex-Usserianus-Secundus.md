@@ -106,6 +106,8 @@ scholars:
     url: "/scholars.html#lawlor-hugh-jackson"
   - title: "Lowe, Elias Avery"
     url: "/scholars.html#lowe-elias-avery"
+  - title: "McGurk, Patrick"
+    url: "/scholars.html#mcgurk-patrick"
   - title: "Moss, Rachel"
     url: "/scholars.html#moss-rachel"
   - title: "Ussher, James"
@@ -236,7 +238,7 @@ In 1919 [H. C. Hoskier](/scholars.html#hoskier-herman-charles) published the ful
 
 The edition is a typographical facsimile of the text. It remains useful for damaged passages, but the preserved abbreviations make it difficult for readers who are not specialists.
 
-Hoskier judged Abbott's collation severely, listing about a thousand errors of omission and commission and more than two thousand unreported spellings. His own transcription is generally accurate, though Patrick McGurk later observed that he had missed the text of Matthew 1:18 on the first surviving page.
+Hoskier judged Abbott's collation severely, listing about a thousand errors of omission and commission and more than two thousand unreported spellings. His own transcription is generally accurate, though [Patrick McGurk](/scholars.html#mcgurk-patrick) later observed that he had missed the text of Matthew 1:18 on the first surviving page.
 
 His introduction listed a dozen readings of interest for each Gospel, several of them used to support his theory that the Latin version derived from a bilingual manuscript. He did not discuss the place of the book in the Latin tradition or its block mixture.
 

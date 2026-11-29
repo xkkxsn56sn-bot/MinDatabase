@@ -528,6 +528,34 @@
       "sha256": "1e7d55147700e1d4d489dcccc47672e88b7f54fe5eb3604695e4ed074a69e28d"
     },
     {
+      "path": "Images/Book-of-Dimma/book-of-dimma-context-devils-bit-zoom.jpg",
+      "width": 2576,
+      "height": 1451,
+      "bytes": 674638,
+      "sha256": "874e342262df011d40cd8cd64701143ee46962af913892ea9950e8c90268cd7c"
+    },
+    {
+      "path": "Images/Book-of-Dimma/book-of-dimma-context-monaincha-zoom.jpg",
+      "width": 2576,
+      "height": 1706,
+      "bytes": 1191618,
+      "sha256": "a2dffeb23bbcd602b2fe12faf2b3d3861a7b8124ba7e3794c9c653792ac5c235"
+    },
+    {
+      "path": "Images/Book-of-Dimma/book-of-dimma-context-roscrea-st-cronan-zoom.jpg",
+      "width": 2158,
+      "height": 2592,
+      "bytes": 1911526,
+      "sha256": "9181e63f0ed14e70933dc238d4368e32e86adf6b88e18cd4019a8a9a7af424f1"
+    },
+    {
+      "path": "Images/Book-of-Dimma/book-of-dimma-context-shrine-reproduction-zoom.jpg",
+      "width": 1409,
+      "height": 1553,
+      "bytes": 831819,
+      "sha256": "60a5755ca7dc55de776a9dbc6312b63b351d9ef59377180854218a7f70a796d4"
+    },
+    {
       "path": "Images/Book-of-Dimma/book-of-dimma-p030-zoom.jpg",
       "width": 1500,
       "height": 1946,
