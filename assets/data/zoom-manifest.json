@@ -3909,6 +3909,83 @@
       "sha256": "4227cd3ca7c26102426553cc319aea7ec19c006b4b2e7ec1486582fb1f9e1ab4"
     },
     {
+      "path": "Images/Meo-da-Siena/meo-da-siena-10-zoom.jpg",
+      "width": 2576,
+      "height": 2482,
+      "bytes": 952440,
+      "sha256": "8d794c04e94fa9176b013279a539390f7e31cb74c3fdfb553a6f98caabae08f4"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-11-zoom.jpg",
+      "width": 1489,
+      "height": 2576,
+      "bytes": 647964,
+      "sha256": "2c8c9922c97d837da25df848a46250537580c72eaec98bd7e778a78662af8c08"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-12-zoom.jpg",
+      "width": 1449,
+      "height": 2576,
+      "bytes": 791324,
+      "sha256": "bd487b7d18e5f6a5ae22f279a4f3cd1156f83788c8f85555057e7efcb9d4b781"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-13-zoom.jpg",
+      "width": 1388,
+      "height": 2576,
+      "bytes": 753403,
+      "sha256": "c3e0b1d0ccf4f7ad60672a387ca9595f43fea172e67f2809decefd4e74d2eab7"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-14-zoom.jpg",
+      "width": 1438,
+      "height": 2576,
+      "bytes": 744915,
+      "sha256": "2bb56e2f838353e2fb71dafd16e889a46a304fe9316ada3b1b9f2aa5267aea53"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-15-zoom.jpg",
+      "width": 1553,
+      "height": 2576,
+      "bytes": 648745,
+      "sha256": "31315c61e6e4f699435ed40a80c25ab445f6571b95420a7aecab354b2103496d"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-16-zoom.jpg",
+      "width": 1625,
+      "height": 2576,
+      "bytes": 677179,
+      "sha256": "99ce0024a3a125c1b22ed31e7d833bd3af67090d3dc4351348f8b6f30b3ac6a7"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-17-zoom.jpg",
+      "width": 2009,
+      "height": 2576,
+      "bytes": 866665,
+      "sha256": "72aa27ac00806dafbcaab5fb40033c60466f0dd1c8031c8617a583e297558721"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-18-zoom.jpg",
+      "width": 2576,
+      "height": 1186,
+      "bytes": 547035,
+      "sha256": "4319d94ba8f98fac8331c3d184bd0b786bfd33f9511b6f84c868707a1eca3efd"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-19-zoom.jpg",
+      "width": 2505,
+      "height": 520,
+      "bytes": 301916,
+      "sha256": "8859aa47485be09679e23a0a177461660ed4655a57c20e36b97354a848703af7"
+    },
+    {
+      "path": "Images/Meo-da-Siena/meo-da-siena-20-zoom.jpg",
+      "width": 2535,
+      "height": 560,
+      "bytes": 270560,
+      "sha256": "7afc892d1fa73e6e52fd8fb82811ee8c4ee11e2cd340fe81a9283e0a8abd7ffd"
+    },
+    {
       "path": "Images/Michele-di-Baldovino/michele-di-baldovino-01-zoom.jpg",
       "width": 1929,
       "height": 2576,
