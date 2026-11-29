@@ -3510,6 +3510,20 @@
       "sha256": "3957dd02badddd7dad7e83a48a77683ac5ac4dfd28411c4fcbf735d2278582ae"
     },
     {
+      "path": "Images/Marino-di-Elemosina/marino-di-elemosina-01-zoom.jpg",
+      "width": 1871,
+      "height": 2576,
+      "bytes": 769199,
+      "sha256": "d84a3f760c43998395fa364cde171e29e098b9c3d1374b05b0a9f4a37e020583"
+    },
+    {
+      "path": "Images/Marino-di-Elemosina/marino-di-elemosina-03-zoom.jpg",
+      "width": 1570,
+      "height": 620,
+      "bytes": 220761,
+      "sha256": "0414c0ccf09e26dbf88a18defaaf9102c5bff231435c225973e6229fbd28dc5f"
+    },
+    {
       "path": "Images/Marino-di-Elemosina/marino-di-elemosina-06-zoom.jpg",
       "width": 1576,
       "height": 2412,

@@ -171,25 +171,94 @@ The bibliography recorded by the national catalogue includes Boskovits (1973), S
 
 ### The Maestà of Valdiponte
 
-The panel has the shape of a house with a gabled top, the usual form of the great Marian panels of central Italy around 1300. Its gold ground fills the whole field, and the figures are arranged symmetrically around the Virgin, who occupies the centre and most of the height. The lower edge has been cut, so that the throne and the full figures of the saints are lost.
+<figure>
+  <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-01.jpg" data-zoom-src="/Images/Marino-di-Elemosina/marino-di-elemosina-01-zoom.jpg" alt="A tall gabled panel on a gold ground, cut at the bottom. At the centre the Virgin, seated and turned slightly to the right, wears a dark green mantle with dense gold striations over a violet dress; she holds the Child, in a pink tunic, on her left knee, and he reaches up to touch the edge of her veil. Behind her, two angels in red and violet hold up a red cloth patterned with small gold flowers. Below them, at each side, an angel in pale blue with hands crossed on the breast. At the lower left Saint Paul, bald and bearded, in a pink mantle, holds a large sword; at the lower right a monk saint in a dark habit holds a red book, his figure much damaged.">
+  <figcaption>Marino (Marino d'Elemosina), Madonna and Child enthroned with Saint Paul, a monk saint and four angels, signed, c. 1313 (Boskovits) or c. 1295. Tempera and gold on panel, 233.5 × 151 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 14, from San Paolo di Valdiponte. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission.</figcaption>
+</figure>
 
-The Virgin sits turned slightly to her left, her head inclined towards the Child. She wears a dark green mantle, almost black, covering her head and body and worked with dense striations of gold that follow its folds, a technique derived from Byzantine chrysography; the national catalogue records that the green is a lake glazed over silver leaf. A gold border edges the mantle, and beneath it she wears a violet dress.
+The panel has the shape of a house with a gabled top, the usual form of the great Marian panels of central Italy around 1300. Its gold ground fills the whole field, and the figures are arranged symmetrically around the Virgin, who occupies the centre and most of the height.
 
-Her face is long and pale, with a long straight nose, heavy-lidded eyes and a small mouth, the flesh modelled over a greenish underpaint with pink on the cheeks. Her expression is grave, and she looks out of the panel towards the viewer rather than at the Child. A pale gold veil frames the face, and her large halo is incised with a pattern now worn.
+The Virgin sits turned slightly to her left, her head inclined towards the Child. She wears a dark green mantle covering her head and body, worked with dense striations of gold that follow its folds, over a violet dress; a gold border edges the mantle and the neckline.
 
-The Child sits upright on her left knee in a pink tunic edged with gold. He reaches up with one hand to grasp the edge of his mother's veil, a gesture of intimacy that recalls the Madonnas of Duccio, and lays the other on her breast; his bare foot rests in the Virgin's hand. His face is round, with red hair and large eyes raised towards her, and his halo is decorated with rays in relief.
+Her face is long and pale, with a long nose, large eyes and a small mouth; her expression is grave and direct, and she looks out of the panel rather than at the Child. Her large gold halo is incised with a pattern that is now worn.
 
-Behind the Virgin two angels, at the upper corners beneath the gable, hold up a cloth of honour, raising it above their heads so that it falls behind her like the back of a throne. The cloth is red, patterned in a regular grid with small gold and blue flowers, imitating the precious silks imported from the East or woven in Italy in the period. The arrangement presents the Virgin as a queen enthroned beneath a canopy.
+The Child sits on her left knee in a pink tunic with gold borders. He turns towards his mother and reaches up with one hand to grasp the edge of her veil, while the other rests on her breast. His bare foot is held by the Virgin's right hand.
 
-The upper angels have broad faces framed by thick red hair, with large eyes and straight noses; they wear red and violet, and fragments of green and blue wings appear behind them against the gold. Below them, on each side, a second angel in a pale blue robe stands with hands crossed on the breast in adoration, gazing up at the Virgin. The four angels give the panel its vertical rhythm, and their seriousness is related by the national catalogue to the expressive tradition of Assisi.
+Behind the Virgin two angels, at the upper corners, hold up a cloth of honour, a red fabric patterned with small gold and blue flowers, which hangs behind her like the back of a throne. Their faces, framed by red hair and gold haloes, look out towards the viewer.
 
-At the lower left, at the Virgin's right hand, stands Saint Paul, the titular saint of the abbey, with a bald forehead, a fringe of red hair, a long red-brown beard and a lean, intense face modelled with strong shadows. He wears a red tunic and a pink mantle, holds a book under his arm and raises the sword of his martyrdom against his shoulder, its broad blade crossing his body. His is the most vigorous head of the panel.
+Below them, on each side, a second angel in a pale blue robe stands with hands crossed on the breast in adoration, gazing up at the Virgin. The four angels give the panel its vertical rhythm, two above and two below on each side.
 
-On the blade of the sword the painter wrote his name in brush-painted capitals, MARINUS P, discovered in the restoration of 1921. Placing the signature on the attribute of the patron saint joined the painter's name to the saint of the house for which he worked, and set it at the height of the eyes of those who stood before the altar.
+At the lower left Saint Paul, bald and bearded, holds a large sword against his shoulder and a book; his mantle is pink over a red tunic. The signature is painted on the blade of the sword. At the lower right the monk saint, in a dark habit, holds a red book; his figure has suffered large losses, especially in the lower part.
 
-At the lower right, at the Virgin's left hand, stands the monk saint: old, tonsured, with a lined face and deep-set eyes, in a dark habit, holding a red book against his breast. Much of the surface around him is lost, and the lower part of his figure survives only in patches of dark paint and bare preparation. Without an inscription or a distinctive attribute, he remains unnamed.
+The panel combines the solemn type of the Maestà with an intimate exchange between mother and child, and a rich surface of gold, red and green. Its cut lower edge shows that it was once taller, with the throne and the full figures of the saints now lost.
 
-His identity is the key to the date of the panel. Boskovits recognised in him Peter Celestine, the hermit pope canonised in 1313; the black Benedictine habit, rather than the white of the Celestines, and the late origin of the name "Badia Celestina", given to the abbey only after 1585, point instead to a Benedictine saint, a natural companion for Paul in a Benedictine house, and to an earlier date around 1295.
+### The Maestà of Valdiponte: the Virgin and Child
+
+<figure>
+  <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-02.jpg" alt="Detail of a panel. The Virgin in a dark green mantle with gold striations and gold borders, her long pale face inclined, holds the Child in a pink tunic on her left knee; he reaches up to touch her veil and rests his other hand on her breast; she holds his bare foot in her hand. Behind, a red cloth with small gold flowers and parts of two angels.">
+  <figcaption>Marino, the Virgin and Child, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+</figure>
+
+The detail shows the central group. The Virgin's mantle, dark green and almost black, is covered with fine striations of gold that radiate along its folds, a technique derived from Byzantine chrysography; the national catalogue records that the green is a lake glazed over silver leaf.
+
+Her face is long and oval, with a long straight nose, heavy-lidded eyes and a small mouth. The flesh is pale, with a greenish underpaint and pink on the cheeks, and the veil beneath the mantle is pale gold, framing the face in soft folds.
+
+The Child, in a pink tunic edged with gold, sits upright on her knee. He reaches up with his right hand to grasp the edge of his mother's veil, a gesture of intimacy that recalls Duccio's Madonnas, and lays his left hand on her breast.
+
+His face is round, with red hair and large eyes looking up towards his mother. His halo is decorated with a pattern of rays in relief, and his bare foot rests in the Virgin's hand, which supports him from below.
+
+The contrast between the dark mantle and the pink tunic, both enriched with gold, gives the group its strength. The gesture of the Child, and the Virgin's gaze towards the viewer, join the devotional image to the tender exchange of the Sienese Madonnas.
+
+### The Maestà of Valdiponte: the Angels and the Cloth of Honour
+
+<figure>
+  <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-03.jpg" data-zoom-src="/Images/Marino-di-Elemosina/marino-di-elemosina-03-zoom.jpg" alt="Detail of the upper part of a gabled panel on a gold ground. At the centre the head of the Virgin with a dark green and gold mantle and a large halo; the Child in pink reaches up to her veil. At the left and right two angels with red hair and haloes, in red and violet robes, hold up a red cloth patterned with small gold and blue flowers that hangs behind the Virgin. Fragments of green wings appear behind them.">
+  <figcaption>Marino, the upper angels holding the cloth of honour, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+</figure>
+
+The detail shows the upper part of the panel, beneath the gable. At each side an angel holds up one end of the cloth of honour, raising it with one hand above his head and supporting it with the other, so that it falls behind the Virgin.
+
+The cloth is red, patterned with small gold and blue flowers in a regular grid, imitating the precious silks imported from the East or woven in Italy in the period. It replaces the back of the throne, which is not represented.
+
+The angels have broad faces, framed by thick red hair, with large eyes and straight noses. They look out at the viewer rather than at the Virgin, with a seriousness that the national catalogue relates to the expressive tradition of Assisi.
+
+Their robes are red and violet, and behind them fragments of green and blue wings can be seen against the gold. Their haloes are incised with circles and overlap the edges of the cloth.
+
+The Virgin's head, at the centre, rises above the angels, framed by her great halo. The arrangement, with the angels raising the cloth behind her, presents her as a queen enthroned beneath a canopy.
+
+### The Maestà of Valdiponte: Saint Paul and the Signature
+
+<figure>
+  <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-04.jpg" alt="Detail of a panel. Saint Paul at half length on a gold ground, bald with a fringe of red hair, a red beard and a halo, wearing a red tunic and a pink mantle; he holds a large sword upright against his shoulder with one hand and a book under his arm. Above him the hem of a pale blue angel's robe.">
+  <figcaption>Marino, Saint Paul with the signed sword, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+</figure>
+
+Saint Paul, the titular saint of the abbey, stands at the lower left at the Virgin's right hand. He is shown with his traditional features: a bald forehead with a fringe of hair, a long beard and a lean, intense face.
+
+He holds the sword of his martyrdom upright against his shoulder, its broad blade rising across his body. On this blade the painter wrote his name in brush-painted capitals, MARINUS P, discovered in the restoration of 1921.
+
+He wears a red tunic and a pink mantle that falls in broad folds to the cut edge of the panel. Under his arm he holds a book, the Epistles, the second of his traditional attributes.
+
+His face is modelled with strong shadows and highlights, the eyes deep-set under heavy brows, the beard painted in red-brown strands. It is the most vigorous head of the panel, and the national catalogue's description of its expressive character applies to it especially.
+
+Placing the signature on the sword of the patron saint associated the painter's name with the saint of the house for which he worked. The choice of Paul's attribute, at eye level for those who stood before the altar, also made the name visible.
+
+### The Maestà of Valdiponte: the Monk Saint
+
+<figure>
+  <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-05.jpg" alt="Detail of a panel. A monk saint with a tonsure and a halo, an old lined face and a dark habit, holds a red book; the lower part of his figure is largely lost, with patches of bare preparation and dark paint. At the left the dark green mantle of the Virgin.">
+  <figcaption>Marino, the monk saint (Peter Celestine for Boskovits), detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+</figure>
+
+The monk saint stands at the lower right, at the Virgin's left hand. He is old, with a tonsured head, a lined face and deep-set eyes, and he looks out at the viewer with a stern expression.
+
+He wears a dark habit, black in its original colour, and holds a red book against his breast. His halo is gold, but much of the surface around him is lost, and the lower part of his figure survives only in patches of dark paint and bare preparation.
+
+Boskovits identified him as Saint Peter Celestine, the hermit pope canonised in 1313, and dated the panel accordingly. The black habit is that of the Benedictines, not the white of the Celestines, and this observation has led to the proposal of an earlier date.
+
+The abbey of Valdiponte was a Benedictine house, and a Benedictine saint would be a natural companion for its patron Paul. The name "Badia Celestina", which seemed to support the Celestine identification, was given to the abbey only after 1585.
+
+Without an inscription or a distinctive attribute, the monk remains unnamed. His identity is the key to the date of the panel, and his damaged figure is the point at which the history of Marino's art remains most uncertain.
 
 ### Duccio's Madonna for San Domenico: History
 
