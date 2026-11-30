@@ -325,7 +325,7 @@ The Book of Mulling, Trinity College Dublin MS 60, is the closest comparison. It
 
 Mulling takes its name from a subscription at the end of John, *Nomen scriptoris Mulling dicitur*, long taken to name Saint Moling (d. 697), founder of St Mullins in County Carlow. In both books a Gospel book came to be linked by name with the founder of a monastery.
 
-Mulling contains evangelist portraits, a drawing of concentric circles at the end interpreted as a plan of the monastery, and Eusebian canon tables added later. [Elizabeth Mullins](/scholars.html#mullins-elizabeth) has studied the Eusebian apparatus in the pocket Gospel books.
+Mulling contains evangelist portraits, a drawing of concentric circles on its last leaf, once read as a plan of the monastery and now more often as a colophon drawing, and Eusebian canon tables added later. [Elizabeth Mullins](/scholars.html#mullins-elizabeth) has studied the Eusebian apparatus in the pocket Gospel books.
 
 The Cadmug Gospels at Fulda represent the small end of the group. Preserved among the relics of Saint Boniface and written by a scribe named Cadmug, they have been called Boniface's «pocket copy» of the Gospels since [W. M. Lindsay](/scholars.html#lindsay-wallace-martin)'s description of 1910.
 

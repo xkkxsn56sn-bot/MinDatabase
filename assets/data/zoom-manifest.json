@@ -738,6 +738,34 @@
       "sha256": "8a756a08731c282f56c436514dd2c46739762440ce26f3b3f392eea089ac6470"
     },
     {
+      "path": "Images/Book-of-Mulling/book-of-mulling-context-charter-horn-zoom.jpg",
+      "width": 2179,
+      "height": 2576,
+      "bytes": 1299756,
+      "sha256": "11212bd4bb7e05c922e0f511525aac5f040deef13262b4e3f861d130d0aa6ebd"
+    },
+    {
+      "path": "Images/Book-of-Mulling/book-of-mulling-context-lawlor-diagram-zoom.jpg",
+      "width": 1306,
+      "height": 1070,
+      "bytes": 120544,
+      "sha256": "d4966915face89a18278f8227e24291ddb555d4e7ed70cf84090bf83964d18f9"
+    },
+    {
+      "path": "Images/Book-of-Mulling/book-of-mulling-context-lawlor-f048r-zoom.jpg",
+      "width": 1730,
+      "height": 2611,
+      "bytes": 1042289,
+      "sha256": "2827066f498818d9b04e969841e36d537716c1e0fdc911b9795be0d23efbc40c"
+    },
+    {
+      "path": "Images/Book-of-Mulling/book-of-mulling-context-st-mullins-cross-zoom.jpg",
+      "width": 2576,
+      "height": 1932,
+      "bytes": 1676397,
+      "sha256": "68571539aeaa867a16088b146a1d3b921a2da273e3d7c1c0e7b367031f230880"
+    },
+    {
       "path": "Images/Book-of-Mulling/book-of-mulling-shrine-zoom.jpg",
       "width": 2192,
       "height": 2576,
