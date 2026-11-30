@@ -5008,6 +5008,139 @@
       "sha256": "8ba4b9d03ab2a752a9f38dbe13a45a9ed3520a5a65b61def95f1befa0ba50b22"
     },
     {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-10-zoom.jpg",
+      "width": 2576,
+      "height": 1951,
+      "bytes": 647924,
+      "sha256": "1833235420ff25c89d12ed0f9f9fba8b088076adcc909cbce704fd6ae4dba636"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-11-zoom.jpg",
+      "width": 1848,
+      "height": 2576,
+      "bytes": 828442,
+      "sha256": "ca66d9329516999b5d824f9339c31644ab1d6a8a4b0b7463e94e0402f693f2bd"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-12-zoom.jpg",
+      "width": 2576,
+      "height": 1283,
+      "bytes": 586170,
+      "sha256": "39d2151dbf08bea1c947a1764d725d1c2e1adac166b660ef0b9290515d243c1c"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-13-zoom.jpg",
+      "width": 2400,
+      "height": 1678,
+      "bytes": 1277641,
+      "sha256": "2a65a6c11c6cb79271e5ae931f35a92494dc9521351afd5d65132fff976c1a65"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-14-zoom.jpg",
+      "width": 1703,
+      "height": 2576,
+      "bytes": 302434,
+      "sha256": "e505f426d784889a0fdf664771ecbdcd4866c893924294c8b4fd743baeb17153"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-15-zoom.jpg",
+      "width": 1822,
+      "height": 2576,
+      "bytes": 310833,
+      "sha256": "eafd733b31c684c65b519551d16db0966cdef3c19b90565b7c51ac71a7a515e6"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-16-zoom.jpg",
+      "width": 1821,
+      "height": 2576,
+      "bytes": 351180,
+      "sha256": "c52b77b27f8cca37ffd19a4e412fff3c6832ff2648bde8c51742202a7860d620"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-17-zoom.jpg",
+      "width": 1696,
+      "height": 2576,
+      "bytes": 735243,
+      "sha256": "7d09284893bb5b2566167f10fef46f7d8f2a86590bea5eb270864d6fe547083a"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-18-zoom.jpg",
+      "width": 1485,
+      "height": 2576,
+      "bytes": 1020047,
+      "sha256": "02685721cced21aecbdedfc0a7f772164a8d1f7f6af450e82fba0d2dfd4f480c"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-19-zoom.jpg",
+      "width": 2576,
+      "height": 1351,
+      "bytes": 578577,
+      "sha256": "dffcfdcd382b492f19700e208c98e30e5662d9560518789fb5810276a1f0778d"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-20-zoom.jpg",
+      "width": 1208,
+      "height": 1861,
+      "bytes": 704455,
+      "sha256": "0ef5c43b4c9019aff7bb917d17a386af7f186845b8b3f6cdf07b0eb68b76771f"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-21-zoom.jpg",
+      "width": 1226,
+      "height": 1861,
+      "bytes": 716936,
+      "sha256": "9813515e1c76d9e90777d5cc5bcd1e9f89432604d6284f394fa8b9a3ba29e509"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-22-zoom.jpg",
+      "width": 2576,
+      "height": 1796,
+      "bytes": 1436748,
+      "sha256": "0fbf6da4d55d524b948a54caf2ce4074281f040093f23ec5cd7266be1466a393"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-23-zoom.jpg",
+      "width": 2324,
+      "height": 2000,
+      "bytes": 1086692,
+      "sha256": "a9e2f67d93779604633aea26afa5c15088f0db497c03c3a447708e8d50dc8dde"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-24-zoom.jpg",
+      "width": 2576,
+      "height": 1933,
+      "bytes": 865822,
+      "sha256": "33110c46ff9266406a8b1956ea050572831a246bebb30c2b9dad887e84f86d65"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-25-zoom.jpg",
+      "width": 1464,
+      "height": 1855,
+      "bytes": 599304,
+      "sha256": "20bc1db953a469a621a776e371e870d7ff203b705deb2eadbcd8a40dd6409e91"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-29-zoom.jpg",
+      "width": 2576,
+      "height": 2354,
+      "bytes": 1834265,
+      "sha256": "739ed06fbaa39c2599581ca176030d04c65d5b880685061efd939f0f66f435db"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-30-zoom.jpg",
+      "width": 1881,
+      "height": 2576,
+      "bytes": 1479965,
+      "sha256": "895cdcc6b8e3f6b7e4594e33e139edd16ba93f57f10c92b9788479f13e10c1a8"
+    },
+    {
+      "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-31-zoom.jpg",
+      "width": 2576,
+      "height": 2389,
+      "bytes": 1065063,
+      "sha256": "622f192327f90bc49cba655cd2114e7c0d180cddfebbe04a9291200362ff478d"
+    },
+    {
       "path": "Images/Pantaleone/pantaleone-02-zoom.jpg",
       "width": 2576,
       "height": 1973,
