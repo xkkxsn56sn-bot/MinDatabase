@@ -6044,6 +6044,83 @@
       "sha256": "13e79f274860233f077e2f3baa2cfc333fd4200d96f6045e3b1656e613c64b76"
     },
     {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-10-zoom.jpg",
+      "width": 3000,
+      "height": 1178,
+      "bytes": 745475,
+      "sha256": "30e0fad11fea8493712dabdb625243a5269e4340f554bb665c98a5aad579dfa8"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-11-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1431160,
+      "sha256": "6f6f7e6e6f2f504e587e30dec65cf3c2d77df31f6ef4e7d1e303164d3881689b"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-12-zoom.jpg",
+      "width": 3000,
+      "height": 2294,
+      "bytes": 2495189,
+      "sha256": "335c0dac25f264d34aac4d2b61631842ff083f70f0317d775021171b18e9d4c9"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-13-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1301476,
+      "sha256": "92ef5cca8687b4c43e2abf9f2207d7f56efcf1c0dc3da47eccdc4f4ed3d21b5c"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-14-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1383680,
+      "sha256": "1f3120475fa0abe0727fceceaeed8f9fd47359734fd66d5aa81576c04575af4a"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-15-zoom.jpg",
+      "width": 2439,
+      "height": 3000,
+      "bytes": 2433290,
+      "sha256": "2da30d5c1def6e022d3f06ca9145c13284b00f9b6169db091157fb9cbbc8d3b6"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-16-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1180844,
+      "sha256": "92150c7dfd19083df15b7321a62d9af1230996a24eee49566b24a0d76081610d"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-17-zoom.jpg",
+      "width": 1906,
+      "height": 3000,
+      "bytes": 1320335,
+      "sha256": "6f07f67e63500c54927f231723477052b9d86e20758a93d2279818d2a989d7b9"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-18-zoom.jpg",
+      "width": 1806,
+      "height": 2826,
+      "bytes": 1063117,
+      "sha256": "f229820376f8a69ceaa50b62ddb1e034857d80cc37772e524ccdec31709c2fc4"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-19-zoom.jpg",
+      "width": 3000,
+      "height": 2113,
+      "bytes": 1075604,
+      "sha256": "2406f852f4fecd972a952018f2a563b3d91b8a8fb3841a32e39ff690219b8d41"
+    },
+    {
+      "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-20-zoom.jpg",
+      "width": 3000,
+      "height": 2423,
+      "bytes": 1687523,
+      "sha256": "e2c1c2674c4e4e0ed5d13f92d027584d89060c98514dea9e2ddb1f1480351f78"
+    },
+    {
       "path": "Images/Primo-Maestro-della-Beata-Chiara-da-Montefalco/primo-maestro-della-beata-chiara-da-montefalco-01-zoom.jpg",
       "width": 1243,
       "height": 1752,
