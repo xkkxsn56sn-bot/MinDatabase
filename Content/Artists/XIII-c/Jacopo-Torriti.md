@@ -1,249 +1,772 @@
 ---
 layout: entry
 title: "Jacopo Torriti"
-subtitle: "Roman painter and mosaicist active in papal Rome between Byzantine legacy and proto-Gothic innovation"
-dates: "Floruit c. 1270s - c. 1296 (possibly into early 1300s)"
+subtitle: "Roman painter and mosaicist of the late Duecento, author of the apse mosaics of San Giovanni in Laterano and Santa Maria Maggiore"
+dates: "Active c. 1285 – c. 1300"
+century: "XIII"
 
 meta:
-  - title: "PERIOD"
-    list:
-      - "XIII century"
-      - "Late Duecento"
-      - "Roman school"
-
-  - title: "ROLE"
-    list:
-      - "Painter"
-      - "Mosaicist"
-      - "Master of monumental apsidal decoration"
-      - "Possible architectural supervisor (magister parietarius, debated)"
-
-  - title: "LOCATION"
-    list:
-      - "Rome: San Giovanni in Laterano (apse mosaic, 1291)"
-      - "Rome: Santa Maria Maggiore (apse and triumphal arch mosaics, c. 1295-1296)"
-      - "Assisi: Basilica of San Francesco (fresco cycle and vault decorations, attributed)"
-      - "Formerly Rome, Old St Peter's: mosaic for tomb of Boniface VIII (fragments now in Moscow and New York)"
-
-  - title: "BIRTH & DEATH"
+  - title: "CORE DATA"
     pairs:
+      - label: "Name"
+        value: "Iacobus Torriti, as he signs; Jacopo Torriti in modern usage"
       - label: "Birth"
-        value: "Unknown date and place; often placed in the middle decades of the XIII century (c. 1240-1260, hypothetical)."
+        value: "Unknown; place and date are not documented"
       - label: "Death"
-        value: "Undocumented; probably after the Boniface VIII commission (c. 1295-1296), possibly between c. 1296 and c. 1305."
-      - label: "Origin hypothesis"
-        value: "Traditional Sienese attribution from Torrita di Siena is unproven; Roman or Central Italian origin is considered more plausible by much modern scholarship."
+        value: "Unknown; no work can be dated securely after about 1296"
+      - label: "Activity"
+        value: "Rome and Assisi"
+      - label: "Media"
+        value: "Mosaic, fresco"
+      - label: "Signed works"
+        value: "Apse mosaic of San Giovanni in Laterano, Rome; apse mosaic of Santa Maria Maggiore, Rome"
+      - label: "Patrons"
+        value: "Pope Nicholas IV; Cardinal Giacomo Colonna"
 
-  - title: "IDENTITY AND DOCUMENTATION"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Known almost entirely through major commissions and inscriptions, not through archival biographical records."
-      - "Signed in the Boniface VIII monument context as Iacobus Tor(r)iti pictor."
-      - "Frequently associated with a possible self-portrait in Franciscan habit in the Lateran apse mosaic (identification debated)."
-      - "No secure evidence for family lineage, workshop dynasty, marriage, or descendants."
-
-  - title: "PATRONAGE"
-    list:
-      - "Pope Nicholas IV: principal early patron; commissioned the Lateran and initiated Santa Maria Maggiore programs."
-      - "Cardinal Giacomo Colonna: key patron-supervisor for Santa Maria Maggiore after Nicholas IV's death."
-      - "Pope Boniface VIII: commissioned mosaic panel for his funerary monument in Old St Peter's."
-      - "Franciscan institutional context likely shaped his access to high-level curial commissions."
-
-  - title: "ARTISTIC PROFILE"
-    list:
-      - "Synthesizes Roman Early Christian monumental memory, Byzantine pictorial conventions, and emerging late-Duecento naturalism."
-      - "Distinguished by refined chromatic modulation, silvery tonal harmonies, and controlled expressivity."
-      - "Combines theological programming, liturgical inscription, and architectural integration at large scale."
-      - "Balances hieratic composure with selective narrative warmth, especially in Marian and apostolic scenes."
-
-  - title: "STYLE"
-    list:
-      - "Gold-ground monumental compositions with strong Byzantine inheritance in frontality and iconic emphasis."
-      - "Subtle spatial suggestion through color and tonal depth rather than linear perspective."
-      - "Elegant linear drapery rhythms and elongated figures moderated by Roman classicizing gravity."
-      - "Sophisticated ornamental registers (acanthus scrolls, fauna, vegetal motifs) integrated with doctrinal narrative."
-
-  - title: "ARTISTIC INFLUENCES"
-    list:
-      - "Roman Early Christian mosaics (especially Santa Maria Maggiore's fifth-century cycles)."
-      - "Byzantine pictorial language transmitted through Roman and broader Mediterranean channels."
-      - "Dialogue with contemporary Roman painting, including proximity to Pietro Cavallini's naturalistic turn."
-      - "Contacts with Cimabuesque and Gothicizing currents in the Assisi environment."
-      - "Classical and late antique ornamental and figural models visible in Rome's built fabric."
-
-  - title: "KEY WORKS"
-    list:
-      - "Apse mosaic, San Giovanni in Laterano, Rome (1291; largely reassembled after nineteenth-century reconstruction)."
-      - "Apse and triumphal arch mosaics, Santa Maria Maggiore, Rome (c. 1295-1296)."
-      - "Frescoes in the Upper Basilica of San Francesco, Assisi (attributed; including scenes from Genesis cycle)."
-      - "Mosaic for tomb monument of Boniface VIII in Old St Peter's (destroyed; surviving fragments in Pushkin Museum and Brooklyn Museum)."
-      - "Saint Lucia panel, attributed to Torriti or close workshop (Musee de Grenoble)."
+      - "Known only from two signed mosaics and from works attributed by style"
+      - "Not the friar Jacopo who worked on the mosaics of the Florence Baptistery in 1225"
+      - "Membership of the Franciscan order is not documented"
+      - "Origin from Torrita di Siena is a hypothesis of the nineteenth century"
+      - "No document records his family, workshop or death"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 1270s-1280s"
-        value: "Probable formative and early activity in Rome; possible early work in Sancta Sanctorum proposed by later scholarship."
-      - label: "c. 1280s-1290"
-        value: "Assisi phase (attributed frescoes in Upper Basilica of San Francesco)."
-      - label: "1291"
-        value: "San Giovanni in Laterano apse mosaic completed under Nicholas IV."
-      - label: "1292-1296"
-        value: "Santa Maria Maggiore mosaic program completed under Colonna oversight after Nicholas IV's death."
-      - label: "c. 1295-1296"
-        value: "Mosaic contribution to tomb monument of Boniface VIII with Arnolfo di Cambio."
-      - label: "After c. 1296"
-        value: "No securely documented activity; death date unknown."
+      - label: "c. 1278–1280"
+        value: "Frescoes of the Sancta Sanctorum, Rome; his share is a hypothesis"
+      - label: "c. 1288–1290"
+        value: "Frescoes in the upper register of the nave, Upper Basilica of San Francesco, Assisi, attributed"
+      - label: "c. 1291"
+        value: "Apse mosaic of San Giovanni in Laterano, for Nicholas IV"
+      - label: "4 April 1292"
+        value: "Death of Nicholas IV; Cardinal Giacomo Colonna continues the work at Santa Maria Maggiore"
+      - label: "c. 1296"
+        value: "Apse mosaic of Santa Maria Maggiore completed"
+      - label: "c. 1296–1300"
+        value: "Mosaic of the funerary chapel of Boniface VIII in Old St Peter's, attributed; destroyed in 1605"
 
-  - title: "THEMATIC KEYWORDS"
+  - title: "KEY WORKS"
     list:
-      - "Jacopo Torriti"
-      - "Roman Duecento"
-      - "Santa Maria Maggiore mosaics"
-      - "San Giovanni in Laterano"
-      - "Nicholas IV"
-      - "Giacomo Colonna"
-      - "Boniface VIII"
-      - "Franciscan patronage"
-      - "Byzantine tradition in Rome"
-      - "Proto-Gothic transition"
-      - "Assisi frescoes"
-      - "Coronation of the Virgin"
+      - "Apse mosaic, San Giovanni in Laterano, Rome, c. 1291, signed; remounted 1876–1886"
+      - "Apse mosaic with the Coronation of the Virgin, Santa Maria Maggiore, Rome, c. 1296, signed"
+      - "Scenes of the life of the Virgin in the lower register of the same apse"
+      - "Genesis scenes, Upper Basilica of San Francesco, Assisi, attributed"
+      - "Sinopia of the head of Christ from the Creation of the World, Assisi, attributed"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Mosaics of the scarsella of the Florence Baptistery (1225): rejected; the work of an earlier friar Jacopo"
+      - "Frescoes of the Sancta Sanctorum: his participation is debated"
+      - "Marriage at Cana and other New Testament scenes at Assisi: assigned to his circle by some scholars"
+      - "Mosaic of the chapel of Boniface VIII: attributed, not signed"
+      - "Saint Lucy from Santa Lucia in Selci, Grenoble: attribution debated"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Formed in Rome, in front of the Early Christian mosaics of its basilicas"
+      - "Byzantine figure types, drapery and gold grounds"
+      - "Contact with Cimabue and with the painters of Assisi"
+      - "Close to the Gothic sculpture of Arnolfo di Cambio"
+      - "Rich colour, ornamental scrolls and calm, elongated figures"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Nicholas IV, the first Franciscan pope (1288–1292)"
+      - "Cardinal Giacomo Colonna and the Colonna family"
+      - "The chapters of the Lateran and of Santa Maria Maggiore"
+      - "The Franciscan basilica of Assisi"
+      - "Boniface VIII, for the chapel attributed to him"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Vasari merged him with the friar Jacopo of the Florence Baptistery"
+      - "Luigi de Angelis wrote the first monograph in 1821"
+      - "Alessandro Tomei's monograph (1990) is the modern reference"
+      - "Related pages on the site: Cimabue, Arnolfo di Cambio, Pietro Cavallini, Filippo Rusuti, Maestro delle Storie di Isacco"
 
 scholars:
-  - title: "de Angelis, Luigi"
-    url: "/scholars.html#de-angelis-luigi"
-  - title: "Pace, Valentino"
-    url: "/scholars.html#pace-valentino"
-  - title: "Toesca, Pietro"
-    url: "/scholars.html#toesca-pietro"
+  - title: "Andaloro, Maria"
+    url: "/scholars.html#andaloro-maria"
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
+  - title: "de Angelis, Luigi"
+    url: "/scholars.html#de-angelis-luigi"
+  - title: "Gardner, Julian"
+    url: "/scholars.html#gardner-julian"
+  - title: "Pace, Valentino"
+    url: "/scholars.html#pace-valentino"
+  - title: "Romanini, Angiola Maria"
+    url: "/scholars.html#romanini-angiola-maria"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
+  - title: "Tomei, Alessandro"
+    url: "/scholars.html#tomei-alessandro"
 ---
 
-## Family and Origins
+## Introduction
 
-Neither the date nor the place of *Jacopo Torriti*'s birth is recorded in any surviving document, and the same silence surrounds the circumstances of his death. Scholars have traditionally placed his birth in the middle decades of the thirteenth century, probably between 1240 and 1260, in order to accommodate both his presumed artistic formation and the chronology of his documented commissions. The question of his geographic origins has generated considerable debate over the centuries, most of it shaped less by evidence than by local scholarly enthusiasm. Giulio Mancini, writing in the early seventeenth century, proposed that the artist derived his surname from the Sienese town of Torrita di Siena, and this hypothesis, however unsupported by documentary foundation, sparked what the Treccani entry aptly characterizes as a persistently "campanilistico" tradition of Sienese erudition claiming the artist for their own cultural patrimony.
+*Jacopo Torriti* was a Roman painter and mosaicist of the last decades of the thirteenth century. He is the author of the two great apse mosaics made in Rome under Pope Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>1</sup></a>.
 
-The hypothesis of Sienese origin was carried forward by [Luigi de Angelis](/scholars.html#de-angelis-luigi) in his *Notizie istorico-critiche di Fra Giacomo da Torrita* (Siena, 1821), but it has never been confirmed by archival research and most modern specialists treat it with justifiable skepticism. Given that all of Torriti's securely documented activity unfolds within the Roman artistic milieu, and that his training appears to have been conducted entirely within the cultural orbit of the papal city, a Roman or Central Italian origin has seemed more plausible to many scholars, though it too remains undemonstrated. The question of whether Torriti came from a family of artisans, from an ecclesiastical community, or from some other social stratum is entirely unknown.
+Both mosaics carry his name. The first is in the apse of San Giovanni in Laterano, the cathedral of Rome; the second is in the apse of Santa Maria Maggiore.
 
-The one possible clue to his personal identity survives in the apse mosaic of San Giovanni in Laterano, where a small kneeling figure wearing a Franciscan habit and bearing a compass and set square has been traditionally identified as a self-portrait of the artist. If that identification is correct, it would indicate that Torriti was a member of the Franciscan order, though the absence of the term *frater* before his name in the accompanying inscription has complicated this reading, leading some scholars to propose that he may have been a Franciscan tertiary rather than a professed friar.
+Almost nothing else is documented. His birth, his family, his training and his death are unknown.
 
-Some researchers, including [Valentino Pace](/scholars.html#pace-valentino) (1996), have further argued that the tools depicted alongside the presumed self-portrait, the compass and set square, suggest that Torriti performed not merely the role of painter and mosaicist but also that of architect or *magister parietarius*, overseeing the structural design of the apse. No information whatsoever survives about any other members of his family, about a workshop lineage connecting him to a father or an uncle, or about any progeny or disciples who bore his name. The very absence of family data is itself historically significant, and speaks to the degree to which Torriti operated as an individual artist-craftsman whose identity was defined entirely by his professional signature rather than by dynastic continuity.
+His other works are attributed by comparison with the two mosaics. The most important of them are frescoes in the Upper Basilica of San Francesco at Assisi.
 
-## Patronage
+Torriti worked for the most powerful patrons of his time: Nicholas IV, the first Franciscan pope, and Cardinal Giacomo Colonna<a href="/endnotes.html#fn-giacomo-colonna" class="footnote"><sup>2</sup></a>. His mosaics stand in two of the four papal basilicas of the city.
 
-The central figure in Jacopo Torriti's career, and the patron without whose commission the artist might scarcely be known to history, was Pope Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>1</sup></a>, the first Franciscan to ascend to the throne of Saint Peter. Nicholas, who had previously served as Minister General of the Franciscan order, brought to the papacy a distinctive theological and aesthetic program oriented around the promotion of Marian devotion and the glorification of Rome's ancient basilicas, and he found in Torriti an artist whose stylistic sensibility precisely matched his requirements. The pope's documented confidence in Torriti's abilities appears in two successive commissions of exceptional prestige: the apse mosaic of San Giovanni in Laterano, executed in 1291, and the even more ambitious apse and triumphal arch decorations of Santa Maria Maggiore, substantially completed by 1295 or 1296. Nicholas IV appears as a donor figure in both commissions, kneeling at the feet of the Virgin in the Lateran mosaic and similarly prostrate in the Santa Maria Maggiore composition, following a well-established papal tradition of self-representation as humble supplicant before the sacred. The pope's decision to entrust Torriti with these commissions, rather than *Pietro Cavallini*, who was also active in Rome at the same time, reflects a specific artistic choice and perhaps a personal rapport facilitated by their shared Franciscan connections.
+His art joins the memory of Early Christian Rome to Byzantine models and to the new painting of his own decades. The scrolls, the gold and the solemn figures recall the fifth-century mosaics, while the faces and the movement show the influence of Cimabue and of the sculpture of Arnolfo di Cambio.
 
-The second most important patron associated with Torriti's career is Cardinal Giacomo Colonna<a href="/endnotes.html#fn-giacomo-colonna" class="footnote"><sup>2</sup></a>, a scion of the powerful Roman aristocratic family that exercised enormous cultural and political influence during the closing years of the thirteenth century. Colonna's patronage role at Santa Maria Maggiore became determinant following the death of Nicholas IV in 1292, when the cardinal effectively assumed the role of supervising the completion of the mosaic program that the pope had initiated. The cardinal is represented kneeling on the right side of the central composition at Santa Maria Maggiore, directly opposite the kneeling Pope Nicholas, flanked by Saints John the Evangelist and John the Baptist, a deliberate visual equivalence between papal and aristocratic patronage that speaks to the delicate balance of power in late thirteenth-century Rome. The Colonna family's interest in Torriti's work was not merely devotional but also deeply political, since the decoration of Rome's titular basilicas was understood as a direct assertion of Roman ecclesiastical primacy at a moment when the papacy was increasingly challenged by competing power centers. Torriti's relationship with the Colonna patronage network was thus inseparable from the broader dynamics of curial politics.
+The Lateran mosaic was taken down and remounted in the nineteenth century. Santa Maria Maggiore therefore offers the best view of his art.
 
-A further dimension of Torriti's patronal world was provided by Pope Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>3</sup></a>, who, shortly after his election, commissioned a mosaic panel to adorn the funerary monument that the celebrated sculptor Arnolfo di Cambio was constructing for him in the old basilica of Saint Peter's in the Vatican. This collaboration between Torriti and *Arnolfo di Cambio*,the leading architectural sculptor of the age,is particularly instructive, since it indicates that Torriti was perceived at the highest levels of curial patronage as the natural choice for mosaic work when the most prestigious architectural monument of the decade was being planned. The Boniface mosaic, executed around 1295–96, depicted the pope being presented to the Virgin and Child by Saints Peter and Paul, and was signed by Torriti with the formula *Iacobus Tor(r)iti pictor*, confirming his active engagement with the Bonifacian court. The Franciscan order itself must be considered as a collective patron of Torriti's work, since the hypothesis that he was a member or associate of the order implies that his acceptance of specific commissions was mediated by the institutional interests of the friars. Nicholas IV, as an ex-Franciscan General, used his papacy to promote the order's visual presence in Rome's most prestigious churches, and Torriti was the instrument through which this agenda was realized in mosaic. The unprecedented inclusion of Saints Francis and Anthony of Padua in the apse compositions of both the Lateran and Santa Maria Maggiore basilicas,churches that had previously reserved their monumental decoration for apostolic and papal figures,represents a direct expression of Franciscan patronal ambition translated into visual form by Torriti's hand.
+Modern research has removed many errors from his biography. He was long confused with an earlier friar of the same name, and his Franciscan habit and Sienese origin have no support in the documents.
 
-## Painting Style
+## Name and Origins
 
-Jacopo Torriti occupies a position of fascinating ambiguity within the history of late medieval Italian art, straddling as he does the Byzantine tradition in which he was evidently trained and the new naturalistic currents that were transforming Italian painting in the final decades of the thirteenth century. His style is fundamentally rooted in the Roman pictorial tradition that had absorbed and adapted Byzantine formal conventions across several centuries, but it is never reducible to mere Byzantinism, and its most distinguished passages display a chromatic sensibility and a feeling for spatial depth that point unmistakably toward the proto-Gothic innovations of his contemporaries. The Treccani *Enciclopedia dell'Arte Medievale* characterizes his work as achieving "risultati personalissimi di grande eleganza formale ravvivata da un'espressività delle figure affatto cimabuesca," while simultaneously softening the strong chiaroscural contrasts that characterize Cimabue's manner through a quieter, more linear rhythm. This particular calibration of tradition and innovation is Torriti's most distinctive contribution to the history of medieval painting, and it accounts both for the particular prestige he enjoyed with papal patrons and for the relative neglect he has suffered at the hands of later art historians who preferred the more dramatic novelties of Giotto.
+The painter signs as IACOBUS TORRITI or, in abbreviated form, IACOB TORRITI. *Torriti* is probably a family name, but it may also derive from a place.
 
-The color palette employed by Torriti in his surviving mosaics is among the most refined of the period, characterized by delicate, silvery harmonies that recall the luminous tonalities of fifth-century Early Christian mosaics while simultaneously displaying a capacity for subtle chromatic gradation that belongs to Torriti's own inventive sensibility. The Treccani entry notes the artist's "straordinarie variazioni di colore volte a creare l'impressione di spazio e profondità," observing that his coloristic technique is closely aligned with the refined practices of Byzantine painting while transforming them in the direction of greater pictorial illusionism. This commitment to creating spatial depth through chromatic means rather than through strict linear perspective is a hallmark of the Roman school at the end of the Duecento and distinguishes Torriti's work from the more architectural spatial constructions that would characterize Giotto's subsequent revolution. The treatment of drapery in Torriti's mosaics combines Byzantine hieratic rigidity in the broadly schematic arrangement of folds with a naturalistic sensitivity to the weight and fall of fabric that occasionally approaches the plastic solidity associated with the sculptural current radiating from Arnolfo di Cambio's workshop.
+No document names his father or his city. The signatures call him only *pictor*, painter.
 
-Torriti's figures possess a distinctive formal dignity rooted in the conventions of Byzantine iconic representation, but they are animated by a gentle expressivity,particularly visible in the treatment of faces,that softens the geometric severity of the older tradition. The faces in the Santa Maria Maggiore apse, especially those of the angels surrounding the central throne, display a delicacy of modeling and a warmth of human presence that have led scholars to invoke comparisons with the contemporary workshop of Pietro Cavallini. The decorative vocabulary deployed in Torriti's backgrounds, the elaborate acanthus scroll populated with birds, animals, and flowers in the lower zone of the Santa Maria Maggiore apse, draws on late antique ornamental traditions while simultaneously reflecting the naturalistic attention to flora and fauna that characterizes thirteenth-century manuscript illumination in both Italian and northern European workshops. The integration of purely ornamental registers with the main figurative program is handled with exceptional compositional intelligence: the organic vegetal scroll in the Santa Maria Maggiore apse has been understood as a deliberate evocation of the Garden of Paradise, harmonizing the theological content of the Coronation above with a vision of eschatological abundance below.
+Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>3</sup></a> did not know him as a separate person. In the life of Andrea Tafi he wrote of a friar Jacopo of the Franciscan order who worked on the mosaics of the Florence Baptistery, and he credited this friar with the mosaics of Santa Maria Maggiore as well.
 
-The architectural framing devices employed by Torriti, the elaborate throne structure in the Santa Maria Maggiore apse, the clipeus held by angels, the careful spatial calibration of the lower narrative register, reveal an artist who thought about the total iconographic program with the coherence of a theologian as much as the skill of a craftsman. The inscription at Santa Maria Maggiore, placed below the central sphere enclosing Christ and the Virgin, reads in part *Maria virgo assumpta est ad ethereum thalamum in quo rex regum stellato sedet solio*, directly linking the liturgical texts of the Marian feast of the Assumption to the visual program above and creating a multilayered unity of image, text, and ritual function characteristic of the most ambitious monumental programs of the age. The sun and moon placed beneath the step of the throne in the central clipeus, in a reversal of the cosmic hierarchy they normally occupy, constitute a subtle theological statement about the Virgin's elevation above the natural order, a detail that reveals Torriti's capacity to encode precise doctrinal content within apparently decorative choices.
+The friar of the Baptistery left an inscription dated 1225. He belongs to an earlier generation, and no scholar now identifies him with the painter of the Roman apses.
 
-## Artistic Influences
+From Vasari's confusion came two traditions: that Torriti was a Franciscan friar and that he came from Torrita, near Siena. [Luigi de Angelis](/scholars.html#de-angelis-luigi) gave them their fullest form in his *Notizie istorico-critiche di fra Giacomo da Turrita*, published at Siena in 1821.
 
-The single most pervasive influence on Torriti's artistic formation was the Roman tradition of late antique and Early Christian monumental painting and mosaic, which surrounded him in the basilicas and churches of the Eternal City and provided him with a continuously available repertoire of compositional models, iconographic types, and chromatic strategies. [Pietro Toesca](/scholars.html#toesca-pietro), one of the most important Italian art historians of the twentieth century, observed as early as 1927 that Torriti drew extensively upon the fifth-century mosaics visible in Rome's ancient churches, particularly the triumphal arch mosaics of Santa Maria Maggiore itself, whose "pale delicate harmonies and silvery lights" he absorbed and reinterpreted. This relationship with the Early Christian past was not merely formal borrowing but reflected a broader papal cultural program that sought to present the renewed Rome of Nicholas IV as the legitimate heir to Constantinian grandeur, a continuity visibly enacted in Torriti's deliberate reuse of the ancient fifth-century bust of Christ as the central icon of the San Giovanni in Laterano apse composition.
+Neither tradition rests on a document. In his signatures Torriti never calls himself *frater*.
 
-Byzantine painting constitutes the second major pole of Torriti's artistic formation, and it is present in his work at every level, from the hieratic frontality of his principal figures to the specific conventions governing the rendering of drapery, facial types, and gold-ground backgrounds. The precise mechanism through which Torriti acquired his knowledge of Byzantine art remains uncertain, but scholars have proposed that the Franciscan order's extensive contacts with the Christian communities of the Eastern Mediterranean, including the Crusader states and the Byzantine territories, may have provided important channels for the transmission of Byzantine artistic models to the Italian West. The influence of *Cimabue* is another critical factor in understanding Torriti's style: the great Florentine painter was in Rome in 1272, and Italian Wikipedia records that Torriti had direct contact with him, subsequently working alongside him in the decoration of the Upper Basilica of San Francesco in Assisi. The Cimabuesque expressivity that Treccani's medievale entry identifies in Torriti's figures, particularly visible in the intense, slightly melancholic faces of some of the apostolic figures, points to this formative encounter, while Torriti's lighter palette and more measured use of chiaroscuro distinguish his sensibility from Cimabue's more dramatic intensity.
+The small figure in a Franciscan habit, holding a compass and a square, in the lower register of the Lateran apse has been read as his portrait. The identification is traditional and cannot be proved.
 
-The influence of French Gothic art, transmitted to Rome in part through the architectural sculpture of *Arnolfo di Cambio*, represents a fourth key element in the synthesis Torriti achieved. Arnolfo had spent time at the court of Charles I of Anjou<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>4</sup></a> and had absorbed aspects of the elegant linearity and subtle naturalism of French Gothic figurative art, and his presence in Rome as the most important sculptor of the age meant that his new formal vocabulary was continuously available as a stimulus and a challenge for painters working in the same curial milieu. The refined linear rhythm that characterizes Torriti's drapery and the slender, elongated proportions of some of his figures reflect an awareness of Gothic formal ideals that he integrated with his Byzantine and classical heritage to produce the distinctive idiom visible in the Santa Maria Maggiore mosaics. The frescoes at Assisi, which predate the Roman mosaics, reveal a slightly more archaic spatial sensibility, suggesting that Torriti's engagement with Gothic innovation intensified during his Roman years rather than preceding them.
+All his certain works are in Rome, and his art grows from Roman models. A Roman origin is therefore likely, though it is not documented either.
 
-The classical sculptural tradition constitutes a fifth strand of Torriti's formative inheritance that has received comparatively less systematic attention in the critical literature. Rome in the second half of the thirteenth century was saturated with the material remains of the ancient world: sarcophagi reliefs bearing narratives of mythological and funerary subjects, architectural friezes with processional figures, portrait busts and votive reliefs accumulated across the city's churches and civic spaces in various states of reuse and reinscription. For an artist trained within this environment, the figures of the ancient sculptural tradition were not the remote academic models they would later become for Renaissance painters but an immediate visual reality embedded in the very fabric of the sacred spaces where he worked. The treatment of the apostles in the lower narrative zone of the Santa Maria Maggiore apse, their compact, serious dignity, the way they gather around the *Dormitio* bier with a gravity that recalls antique funerary reliefs, suggests that Torriti was attentive to these sculptural sources as models for the rendering of collective human emotion, even as the overarching decorative program remained firmly anchored in the Byzantine pictorial tradition. The formal vocabulary of the acanthus scroll similarly invites comparison not only with Early Christian mosaic precedents but with the Corinthian capitals, sarcophagus borders, and architectural ornament of antiquity that remained physically present in Rome's church interiors and cemeteries.
+## Patrons
 
-The relationship between Torriti and his great Roman contemporary Pietro Cavallini requires particular attention, since the two artists were working simultaneously in Rome during precisely the years that produced Torriti's most significant commissions, and the question of mutual influences between them has never been satisfactorily resolved. Cavallini, whose surviving mosaics in Santa Maria in Trastevere (c. 1291) and whose frescoes in Santa Cecilia in Trastevere (c. 1293) place him in direct chronological proximity to Torriti's major works, pursued a parallel but distinct path toward the renewal of the Byzantine pictorial tradition: where Torriti's renovation proceeded primarily through chromatic refinement and the elegant integration of classical ornamental elements, Cavallini's broke more decisively with Byzantine conventions through a sculptural solidity of form and a more explicitly illusionistic treatment of three-dimensional space. Modern scholars including Valentino Pace have suggested that the two artists must have been aware of each other's work, and that the delicacy of facial modeling noted in Torriti's angels at Santa Maria Maggiore reflects a degree of responsiveness to the newer spatial idiom being developed in Cavallini's workshop. Whether Torriti absorbed these lessons directly through personal contact, through the study of Cavallini's completed works, or through their shared engagement with the same antique and Byzantine sources remains uncertain, but the proximity of their achievements argues against treating either artist in isolation from the other.
+Nicholas IV, born Girolamo Masci, was pope from 1288 to 1292. He had been minister general of the Franciscan order, and he was the first Franciscan to become pope.
 
-A further and distinctly underappreciated strand of Torriti's formation is provided by the tradition of Italian manuscript illumination as it was practiced in Rome and central Italy during the decades of his artistic activity. The papal court maintained a continuous demand for elaborately illuminated liturgical books, missals, graduals, antiphonaries, decorated by professional miniaturists working in close proximity to the same curial patrons who commissioned monumental fresco and mosaic programs. The visual models developed by these illuminators for the articulation of narrative cycles, the ornamental framing of sacred figures, and the integration of vegetal decoration with theological imagery were continuously available to a mosaicist working within the same institutional milieu, and in several respects the intricate decorative borders of the Santa Maria Maggiore apse display a sensibility for small-scale pattern-making and the interweaving of figural and ornamental elements that is more naturally at home in the manuscript page than in the monumental tradition. The naturalistic fauna, the herons, peacocks, fish, and deer, distributed through the acanthus scroll of the lower zone show a specificity of observation comparable to the finest Italian illumination of the Duecento, and several zoological types find close parallels in the decorated margins of Roman liturgical manuscripts produced in the same decades. This connection between Torriti's monumental work and the miniaturist tradition is not a matter of simple borrowing but of the underlying unity of the visual culture within which he was formed: the same trained eye that could render a seraph's wing with mosaic tesserae calibrated to millimetric precision was equally conversant with the conventions of the small-scale decorative arts that surrounded him throughout his career.
+He renewed the apses of the Lateran and of Santa Maria Maggiore and entrusted both to Torriti. In both mosaics he appears as a small kneeling donor.
 
-## Travels and Displacements
+The pope brought the saints of his order into these programmes. Francis of Assisi<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>4</sup></a> and Anthony of Padua stand beside the apostles at the Lateran and at Santa Maria Maggiore.
 
-The reconstruction of Torriti's movements across the Italian peninsula is necessarily speculative, given the near-total absence of biographical documentation, but the sequence of his commissions and the stylistic evidence of the surviving works allows scholars to sketch a tentative itinerary. The earliest phase of his career was certainly conducted in Rome, where he appears to have been formed as an artist in close contact with the ongoing renovation of the city's ancient basilicas under a succession of reforming popes. A probable early commission in the Sancta Sanctorum chapel at the Lateran, the private oratory of the popes, has been proposed by [Luciano Bellosi](/scholars.html#bellosi-luciano), who recognized the hand of a young Torriti in some of the fresco decorations of this highly restricted space, suggesting that his access to the innermost circles of papal patronage predated his documented commissions by some years.
+Nicholas IV died on 4 April 1292, before the work at Santa Maria Maggiore was finished. Cardinal Giacomo Colonna took over the patronage of the apse.
 
-The journey to Assisi represents the most significant displacement of Torriti's career, bringing him into contact with one of the most artistically stimulating environments in late thirteenth-century Italy. The Upper Basilica of San Francesco had become, by the 1280s, the site of an extraordinarily ambitious decorative program drawing together artists from across the Italian peninsula and beyond, and the Web Gallery of Art records that the frescoes above the gallery in the nave of the Upper Church "show the unmistakable style of Jacopo Torriti," executed before his return to Rome for the Lateran commission. The Sacred Architecture Institute confirms that it was precisely his success at Assisi, particularly the execution of the *Deësis* vault and the first scenes of the Genesis cycle, that prompted Nicholas IV to recall him to Rome for the more prestigious apse mosaics. At Assisi, Torriti would have encountered not only the work of Italian contemporaries but also the influence of the so-called *Maestro Oltremontano*, a northern European artist whose Gothicizing manner left traces in the decorative language of the transept frescoes, and whose impact may partly explain the Gothic elements that become more pronounced in Torriti's subsequent Roman work.
+Giacomo Colonna kneels in the mosaic opposite the pope. The two donors balance each other on either side of the Coronation.
 
-The possibility of travel beyond Italy has been raised, if cautiously, in connection with the extraordinary quality of Torriti's Byzantine knowledge. The Franciscan order's missions to the Levant, to Constantinople, and to the Armenian Christian communities created regular channels of artistic exchange, and a friar-artist of Torriti's skill and institutional connections would have been a natural candidate for inclusion in such embassies. Whether Torriti ever visited Constantinople or other centers of Byzantine culture directly remains entirely speculative, but the sophistication of his command of Byzantine pictorial conventions has consistently impressed scholars as exceeding what could plausibly be absorbed through the study of imported objects and the work of Greek-trained artists in Rome alone. Vasari, whose authority is now regarded with considerable critical reserve in matters concerning Torriti, further claimed that the artist was responsible for the mosaic decoration of the *scarsella* in the Baptistery of Florence, a commission dateable to between 1225 and 1228. However, some modern scholars reject this identification as stylistically untenable and chronologically problematic, but the fact that Vasari found it plausible reflects at minimum the tradition of associating Torriti with a range of Italian cities.
+The Colonna were the leading family of Roman aristocracy and close allies of Nicholas IV. Their patronage extended to the façade mosaics of Santa Maria Maggiore, signed by [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html).
 
-## Death
+The work at Assisi was also linked to Nicholas IV. As pope he granted the basilica funds for its decoration, and the painters active there in his years came largely from Rome.
 
-The date and cause of Jacopo Torriti's death are entirely unknown, as no contemporary document records either. The Treccani *Dizionario Biografico* states with careful precision that his last documented work is the mosaic for the funerary monument of Pope Boniface VIII, executed in collaboration with Arnolfo di Cambio around 1295–96, and suggests that his death may be placed "ipoteticamente intorno alla metà degli anni Novanta del Duecento", that is, around the mid-1290s. Italian Wikipedia places his death at the beginning of the fourteenth century, and a more cautious estimate holds that he may have lived into the first years of the 1300s, though he had in any case ceased to be artistically active well before that date. The cause of death is entirely unknown. Given the complete silence of the sources after the Boniface monument, and the absence of any further signed or securely attributed work, it is most probable that Torriti died sometime between 1296 and 1305, likely in Rome.
+Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>5</sup></a>, pope from 1294, broke violently with the Colonna in 1297. The mosaic of his funerary chapel, attributed to Torriti, is the last work associated with the painter.
+
+## Formation
+
+Torriti's training is not documented, and it must be deduced from his works. Their first source is the Early Christian art of Rome.
+
+In Santa Maria Maggiore he worked beside the fifth-century mosaics of the nave and of the triumphal arch. At the Lateran he preserved and reused elements of the earlier apse.
+
+The great acanthus scrolls of his apses imitate late antique models. Similar scrolls fill the apses of San Clemente and of the Lateran Baptistery.
+
+From Byzantine art he took the types of his faces, the long folds of his draperies and the gold ground. These forms had long been part of the Roman tradition of painting and mosaic.
+
+His figures also show contact with [Cimabue](/Content/Artists/XIII-c/Cimabue.html). The Florentine painter is documented in Rome in 1272 and later worked at Assisi, where Torriti's frescoes are close to his manner.
+
+The sculpture of [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), active in Rome from the 1280s, brought Gothic forms into the city. The slender proportions and the calm gestures of Torriti's late figures are close to it.
+
+In the same years [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html) made the mosaics of Santa Maria in Trastevere and the frescoes of Santa Cecilia. Torriti and Cavallini drew on the same Roman sources, but Cavallini gave his figures greater solidity and depth.
+
+Torriti's art is therefore a synthesis. He renewed the old forms of the Roman apse without abandoning them.
+
+## Assisi
+
+The Upper Basilica of San Francesco was decorated in several campaigns from the 1260s to about 1300. The painters of the nave came from Rome, Florence and beyond the Alps.
+
+The upper register of the nave carries two cycles: the Old Testament on the right wall and the New Testament on the left. They were painted in the years of Nicholas IV, probably about 1288–1292.
+
+Torriti is generally credited with the first scenes of Genesis on the right wall. They include the Creation of the World, the Creation of Eve and the Construction of the Ark.
+
+Many scholars also give him the vault with four tondi of Christ, the Virgin, John the Baptist and Francis. The composition repeats the theme of intercession that dominates his Roman apses.
+
+These frescoes are badly damaged. Large areas of plaster have fallen, and the colours have darkened.
+
+A sinopia of the head of Christ from the Creation of the World was detached from the wall. It shows the painter's drawing beneath the fresco.
+
+Other scenes of the New Testament cycle, such as the Marriage at Cana, are assigned by some scholars to Torriti's circle. The division of hands in the nave remains debated.
+
+Assisi brought Torriti into contact with Cimabue and with the painter known as the [Maestro delle Storie di Isacco](/Content/Artists/XIII-c/Maestro-delle-Storie-di-Isacco.html). The experience prepared his great Roman commissions.
+
+## The Lateran Apse
+
+The apse of San Giovanni in Laterano was decorated anew for Nicholas IV about 1291. The mosaic bears Torriti's name.
+
+An inscription also names Jacopo da Camerino, a Franciscan, as his companion in the work. His exact role is unclear.
+
+The programme preserved the bust of Christ above the cross. Tradition held that this image had appeared miraculously at the consecration of the basilica.
+
+Torriti set the bust in a band of blue sky with angels and seraphim. Below it the cross rises from a mountain from which the four rivers of Paradise flow.
+
+The Virgin, the apostles and the Baptist stand on either side of the cross. Francis and Anthony of Padua, smaller in scale, appear among them.
+
+Nicholas IV kneels at the feet of the Virgin. His name is written beside him.
+
+Between 1876 and 1886 Pope Leo XIII had the apse rebuilt and enlarged by the architect Francesco Vespignani. The mosaic was taken down and remounted on the new surface.
+
+Much of the present surface is therefore nineteenth-century work. The composition is Torriti's, but the texture and the colour are largely modern.
+
+## Santa Maria Maggiore
+
+The apse of Santa Maria Maggiore is Torriti's masterpiece. It was begun under Nicholas IV and completed under Giacomo Colonna about 1296.
+
+At its centre Christ crowns the Virgin within a great circle of stars. Sun and moon lie beneath their feet.
+
+Choirs of angels surround the circle. On either side stand saints: Francis, Paul and Peter on the left, John the Baptist, John the Evangelist and Anthony of Padua on the right.
+
+Nicholas IV kneels at the left and Giacomo Colonna at the right. Torriti's signature, IACOB TORRITI PICTOR H OP MOSIAC FEC, runs in the lower left corner.
+
+Two lines of inscription run below the circle. The first reads *Maria virgo assumpta est ad ethereum thalamum in quo rex regum stellato sedet solio*, «The Virgin Mary has been taken up into the heavenly chamber in which the King of kings sits on a starry throne».
+
+The second reads *Exaltata est sancta Dei genitrix super choros angelorum ad celestia regna*, «The holy Mother of God has been exalted above the choirs of angels to the heavenly kingdoms». Both texts come from the liturgy of the Assumption.
+
+In the lower register, between the windows, five scenes tell the life of the Virgin: the Annunciation, the Nativity, the Dormition, the Adoration of the Magi and the Presentation in the Temple. The Dormition stands at the centre, under the Coronation.
+
+The whole apse is held together by acanthus scrolls full of birds. The river at the base, with boats, fishermen and swimmers, recalls late antique mosaics.
+
+## The Monument of Boniface VIII
+
+Boniface VIII, elected in 1294, prepared a funerary chapel for himself in Old St Peter's. It stood against the inner façade of the basilica.
+
+The tomb and the architecture of the chapel were the work of Arnolfo di Cambio. The effigy of the pope survives in the Vatican Grottoes.
+
+The wall above the tomb carried a mosaic. It showed the Virgin and Child, with Saints Peter and Paul presenting the kneeling pope.
+
+The mosaic was not signed. It is attributed to Torriti on grounds of style and date.
+
+The chapel was destroyed in 1605 during the demolition of the old basilica. Its appearance is known from drawings made before the destruction.
+
+The drawings show a composition close to the Roman apses. The kneeling donor and the presenting saints repeat the formula used at the Lateran and at Santa Maria Maggiore.
+
+The chapel was probably completed by the end of the 1290s. It would be Torriti's last known work.
+
+[Angiola Maria Romanini](/scholars.html#romanini-angiola-maria) studied the chapel within the work of Arnolfo. Her research placed sculpture and mosaic in a single project.
+
+Fragments of Roman mosaic in several museums have been connected with the chapel. Their provenance is often uncertain, and none can be assigned to it without doubt.
+
+The monument shows Torriti still working at the summit of papal patronage. After it his name disappears from the record.
+
+## Critical Fortune
+
+Vasari merged Torriti with the friar Jacopo of the Florence Baptistery. His account shaped the image of the painter for three centuries.
+
+Luigi de Angelis wrote the first monograph in 1821. He made Torriti a Sienese friar from Torrita.
+
+[Pietro Toesca](/scholars.html#toesca-pietro) placed Torriti within the Roman school in his history of Italian medieval art. He stressed his debt to the Early Christian mosaics.
+
+[Julian Gardner](/scholars.html#gardner-julian) studied the patronage of Nicholas IV and the programme of Santa Maria Maggiore. His work clarified the roles of the pope and of the Colonna.
+
+[Luciano Bellosi](/scholars.html#bellosi-luciano) discussed the frescoes of the Sancta Sanctorum, painted about 1278–1280. Some scholars see in them an early stage of Torriti's career; others reject this view.
+
+[Alessandro Tomei](/scholars.html#tomei-alessandro) published the modern monograph, *Iacobus Torriti pictor*, in 1990. He reconstructed the painter's career from Assisi to the Roman apses.
+
+[Valentino Pace](/scholars.html#pace-valentino) and [Maria Andaloro](/scholars.html#andaloro-maria) set Torriti in the wider history of Roman painting and mosaic. Their studies compare him with Cavallini and Rusuti.
+
+Today Torriti is seen as the last great master of the Roman apse. His mosaics close a tradition that began in the fifth century.
+
+## Death and Legacy
+
+No document records Torriti's death. His last dated work is the apse of Santa Maria Maggiore, completed about 1296.
+
+If the mosaic of Boniface VIII's chapel is his, he was still active at the end of the 1290s. After that nothing is known.
+
+He probably died in Rome, but even this is a conjecture. No tomb or epitaph survives.
+
+His workshop is not documented. The quality of the Roman mosaics suggests a large team of specialists.
+
+Filippo Rusuti continued the mosaic tradition at Santa Maria Maggiore. His façade mosaics are close to Torriti's apse.
+
+The departure of the papacy for Avignon in 1309 ended the great Roman commissions. Torriti's apses were the last of their kind.
+
+His forms survived in Roman painting of the early fourteenth century. They are visible in the work of masters trained in the city's workshops.
+
+The apse of Santa Maria Maggiore remains in place. It is the fullest testimony of Roman art at the end of the thirteenth century.
 
 ## Works
 
-### Apse decorations
+### The Apse of San Giovanni in Laterano: History
+
+The mosaic was made for Nicholas IV about 1291. It decorates the apse of the cathedral of Rome.
+
+It bears the names of Torriti and of his Franciscan companion Jacopo da Camerino. The mosaic replaced an older decoration, of which the bust of Christ was kept.
+
+The programme celebrates the cross and the salvation it brings. The four rivers of Paradise flow from its base.
+
+Nicholas IV introduced Francis and Anthony of Padua among the apostles. Their presence in the apse of the cathedral of Rome was a striking novelty.
+
+Between 1876 and 1886 Leo XIII had the apse enlarged by Francesco Vespignani. The mosaic was taken down, copied and set again on the new surface.
+
+The present work is therefore a nineteenth-century remounting. It follows Torriti's composition but replaces much of his surface.
+
+### The Apse of San Giovanni in Laterano
 
 <figure>
-  <img src="/Images/Jacopo-Torriti/jacopo-torriti-01.jpg" alt="Mosaici abside della Basilica di San Giovanni in Laterano">
-  <figcaption>Apse decorations, 1291, mosaic (glass paste tiles (enamel) and gilded tiles (glass with gold leaf)), Basilica di San Giovanni in Laterano, Rome.</figcaption>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-10.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-10-zoom.jpg" alt="The semi-dome of an apse covered with mosaic. At the top, in a band of dark blue sky with red clouds, is the bust of Christ in a gold halo, surrounded by angels and a seraph. Below, on a gold ground, a tall jewelled cross stands at the centre, flanked by deer. To the left stand the Virgin, a small kneeling pope, Saint Peter and Saint Paul; to the right Saint John the Baptist, Saint John the Evangelist and Saint Andrew. Two smaller saints in brown habits stand among them.">
+  <figcaption>Apse mosaic, c. 1291, remounted 1876–1886. Rome, San Giovanni in Laterano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Detail,_Apse_Mosaic,_St._John_Lateran,_Rome,_Italy_(46020766322).jpg">Deb Nystrom from Ann Arbor, Michigan, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Pope Nicholas IV (r. 1288–1292) commissioned Jacopo Torriti to redesign the apse decoration of the Lateran Basilica, a project that both incorporated and transformed an earlier fifth-century mosaic. Torriti worked alongside Jacopo da Camerino, likely also a Franciscan friar, and commemorated the completion in a dedicatory inscription: IACOBUS TORRITI PICT(OR) H(OC) OP(US) FEC(IT) / ANNO D(OMI)NI M CC NONAGES(IMO) II. Both artists left a personal mark on the work itself, appearing as small figures dressed in Franciscan habit among the apostles depicted in the lower register.
+The mosaic fills the semi-dome of the apse. A band of dark blue sky crosses its upper part.
 
-At the center of the apse basin, a large gemmed cross commands the composition, flanked by the Virgin Mary and Saint John the Baptist, with the face of Christ rising above, an image that tradition holds appeared miraculously in the apse. The surrounding figures include Saints Peter, Paul, John the Evangelist, and Andrew. Prominently featured are Saint Francis of Assisi<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>5</sup></a> and Saint Anthony of Padua, Franciscan saints explicitly requested by the commissioning pope, whose own portrait appears as a small prostrate figure at the Virgin's feet. The iconography consciously evokes early Christian art, deliberately recalling the fifth-century mosaics the new work was designed to replace.
+In the sky appears the bust of Christ in a gold halo. Angels and a red seraph fly around him among red clouds.
 
-The mosaic was executed in glass paste (enamel) and gilded tesserae — glass set with gold leaf — following the medieval Roman-Byzantine tradition. Torriti is notably identified in the inscription as incisor vitri, "glass cutter," a title that underscores his technical command of cutting and setting tesserae. Nineteenth-century documents confirm that the golden background was composed of exceptionally high-quality gold tiles, while the original tesserae were small, dense, and tonally rich.
+Below, on a gold ground, a tall jewelled cross rises at the centre. The dove of the Holy Spirit descends on it.
 
-What visitors see today is not the mosaic as Torriti conceived it. When Pope Leo XIII ordered an enlargement of the choir, a project directed by architect Francesco Vespignani between 1876 and 1886, the medieval apse was demolished and the mosaic entirely dismantled and then reassembled within a new neo-Gothic structure. The nineteenth-century mosaicists preserved the original iconographic program and reused the gilded background tiles, but much of the original stylistic character and chromatic subtlety was inevitably lost in the process. Before dismantling, 1:1 scale casts were made by pressing dampened paper sheets directly onto the tiles; these invaluable impressions are now held in the Vatican Museums.
+At its foot two deer drink from the rivers of Paradise. Below them lies a small walled city.
 
-Because Vespignani's neo-Gothic apse is structurally larger than its medieval predecessor, the mosaic was adapted to a surface different from the one for which Torriti designed it. Academic sources consistently describe the composition as occupying the full apse basin, but precise metric measurements remain undocumented — a gap that is, unfortunately, common for medieval mosaics that have undergone remounting.
+On the left the Virgin, in a dark blue mantle, lays her hand on the head of Nicholas IV, who kneels at her feet. Behind her stand the small figure of Francis and the apostles Peter and Paul.
 
-### Apse and Triumphal Arch
+On the right stand John the Baptist, the small figure of Anthony of Padua, John the Evangelist and Andrew. Their names run vertically beside them.
+
+At the base a strip of water with small figures and animals closes the composition. The pope's name runs along the lower edge.
+
+The figures are large and calm, set apart on the gold. The regular surface reveals the nineteenth-century remounting.
+
+### The Apse of Santa Maria Maggiore: History
+
+The apse was renewed by Nicholas IV, who had rebuilt the end of the basilica. The mosaic was finished under Cardinal Giacomo Colonna about 1296.
+
+The programme celebrates the Virgin, to whom the basilica is dedicated. The Coronation in the semi-dome is the first in a Roman apse.
+
+The two inscriptions below the circle come from the liturgy of the Assumption. They link the image to the feast of 15 August.
+
+The donors kneel on either side: the pope at the left, the cardinal at the right. Torriti's signature runs in the lower left corner.
+
+In the eighteenth century Benedict XIV restored the basilica. His name was added under the lower register.
+
+The mosaic remains in place and keeps much of its original surface. It is Torriti's best-preserved work.
+
+### The Apse of Santa Maria Maggiore
 
 <figure>
-  <img src="/Images/Jacopo-Torriti/jacopo-torriti-03.jpg" alt="Apse and Triumphal Arch Mosaics, Chiesa di Santa Maria Maggiore, Rome">
-  <figcaption>Apse and Triumphal Arch, 1295-96, mosaic, Chiesa di Santa Maria Maggiore, Rome.</figcaption>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-11.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-11-zoom.jpg" alt="An apse semi-dome covered with mosaic. In a large blue circle at the centre, Christ and the Virgin sit side by side on a wide throne; Christ places a crown on her head. Winged angels crowd around the circle. Standing saints line the sides on a gold ground. Green and gold acanthus scrolls with birds fill the upper part, under a fan-shaped canopy. Two lines of inscription run below the circle, and narrative scenes appear between the windows at the bottom.">
+  <figcaption>Apse mosaic, c. 1296. Rome, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Apse_mosaic_SM_Maggiore.jpg">Jastrow</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-The most important surviving work by Jacopo Torriti, and one of the supreme achievements of late medieval mosaic art in Europe, is the vast decorative program he executed for the apse and triumphal arch of the Patriarchal Basilica of Santa Maria Maggiore in Rome, substantially completed by 1295 or 1296. The commission was initiated by Nicholas IV and completed under the patronage of Cardinal Giacomo Colonna following the pope's death in 1292, and the two donors are represented kneeling within the composition on either side of the central throne, Nicholas on the left beneath Saints Peter, Paul, and Francis, and Giacomo Colonna on the right beneath Saints John the Baptist, John the Evangelist, and Anthony of Padua.
+The whole semi-dome is covered with mosaic. A broad ornamental border frames its edge.
 
-The central image of the apsidal calotte presents the Coronation of the Virgin: Christ and Mary are seated together on a single throne of exceptional dignity, enclosed within a star-studded celestial sphere in which the sun and moon are placed iconographically beneath the throne's step, visually subordinated to the sacred protagonists. Christ reaches toward his mother with a gesture of crowning tenderness while the Virgin receives the act with composed, regal dignity, their relationship rendered with a warmth of human emotion that distinguishes Torriti's vision from the more rigidly hierarchical formulations of earlier Byzantine-influenced art.
+At the centre a great blue circle holds Christ and the Virgin. They sit together on a wide throne.
 
-Eight angels and a six-winged seraph flank the central pair on each side, their forms elegant and elongated, their faces animated by an otherworldly calm that represents some of Torriti's finest characterization. Below the central sphere runs a Latin inscription drawn from the Marian liturgy, *Maria virgo assumpta est ad ethereum thalamum in quo rex regum stellato sedet solio*, which binds the visual image to its liturgical and theological context. In the lower zone of the apse, five narrative scenes unfold in a continuous register: the Annunciation and the Nativity on the left, the Adoration of the Magi and the Presentation in the Temple on the right, and at the center, in the position of greatest visual and theological emphasis, the *Dormitio Virginis*, the Death of the Virgin, shown with the apostles gathered around Mary's bier while Christ receives her soul in the form of a swaddled child.
+Around the circle crowd choirs of angels with many-coloured wings. They rise in tiers on both sides.
 
-The deliberate axial alignment of the *Dormitio* below with the Coronation above creates a powerful visual theology of the Marian mystery, linking death and heavenly glory in a programmatic unity that reflects both Franciscan mariological devotion and the ancient Roman liturgical tradition of the Assumption feast. The sprawling acanthus scroll populated with birds, fish, deer, and other animals that fills the decorative border between the figurative registers draws directly on late antique ornamental conventions visible in the fourth- and fifth-century mosaics of the same basilica, creating a deliberately retrospective evocation of Christian Rome's golden age. The mosaic is still visible in situ in the apse of the Basilica of Santa Maria Maggiore, Rome, though a nineteenth-century restoration affected the lower narrative scenes.
+At the left stand Francis, Paul and Peter, with Nicholas IV kneeling before them. At the right stand John the Baptist, John the Evangelist and Anthony, with Giacomo Colonna.
 
-### Sinopia del Cristo Pantocratore
+Above the circle spreads a fan-shaped canopy. Green and gold acanthus scrolls, full of birds, cover the rest of the vault.
+
+Two lines of white letters run below the circle. They name the Assumption and the exaltation of the Virgin.
+
+Lower still, between the windows, appear the scenes of the life of the Virgin. The Dormition stands at the centre.
+
+The composition is clear and ordered. Its symmetry and its rich ornament give the apse a festive solemnity.
+
+### The Coronation of the Virgin: History
+
+The Coronation occupies the centre of the apse of Santa Maria Maggiore. It was completed about 1296.
+
+The subject was new for a Roman apse. Older apses showed Christ and the Virgin enthroned together, but not the act of crowning.
+
+The image presents the Virgin as queen of heaven. It answers the Marian devotion of Nicholas IV and of the Franciscans.
+
+Christ's open book carries the words *Veni electa mea et ponam in te thronum meum*, «Come, my chosen one, and I will set my throne in you». The text comes from the liturgy of the Virgin.
+
+The sun and moon beneath the throne show the Virgin raised above the created world. The stars fill the circle around her.
+
+The figures are among the best preserved in the apse. They show Torriti's art at its height.
+
+### The Coronation of the Virgin
 
 <figure>
-  <img src="/Images/Jacopo-Torriti/jacopo-torriti-04.jpg" alt="Sinopia del Cristo Pantocratore - Basilica Superiore di San Francesco d'Assisi">
-  <figcaption>Pantocrator (sinopia from the Creation of the World), c. 1290, Basilica Superiore di San Francesco d'Assisi, Assisi.</figcaption>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-12.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-12-zoom.jpg" alt="Detail of a mosaic in a blue starry circle. The Virgin, in a blue-green mantle, sits at the left on a broad cushioned throne, raising her hands as Christ, seated at the right in a gold mantle over a red tunic, places a jewelled crown on her head. Christ holds an open book with Latin words. Beneath their feet, in the starry sky, are a pale moon and a golden sun. Angels' faces and wings appear at the edges.">
+  <figcaption>The Coronation of the Virgin, c. 1296. Rome, Santa Maria Maggiore, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Christ_crowning_the_virgin_Santa_Maria_di_Maggiore_(16983863425).jpg">Mark Morgan from Trinidad</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
+
+Christ and the Virgin sit side by side on one wide throne. Its back is covered with a patterned cloth and red cushions.
+
+The Virgin sits at the left. She wears a blue-green mantle over a dark dress and raises both hands toward her son.
+
+Christ sits at the right. With his right hand he places a jewelled crown on her head.
+
+He wears a gold mantle over a red tunic. In his left hand he holds an open book with the words of the invitation.
+
+Their feet rest on blue footstools. The throne stands on a red platform edged with gems.
+
+Beneath it lie the moon, a pale grey disc, and the sun, a gold disc with rays. Stars cover the deep blue of the circle.
+
+At the edges the faces and wings of angels appear. They frame the central pair.
+
+The figures are tall and grave. Their draperies fall in long, soft folds, and the faces are modelled with fine gradations of colour.
+
+### Saints and the Signature: History
+
+The left side of the apse holds three saints and the kneeling pope. It also carries Torriti's signature.
+
+The saints are Francis, Paul and Peter. Their names run vertically beside them.
+
+Francis stands beside the apostles as their equal. His presence reflects the wish of Nicholas IV, a Franciscan pope.
+
+The pope kneels in red vestments and a tiara. His name begins at the lower edge.
+
+The signature reads IACOB TORRITI PICTOR H OP MOSIAC FEC. It means «Jacopo Torriti, painter, made this work in mosaic».
+
+The river at the base of the apse runs below the figures. Its boats and swimmers echo late antique river scenes.
+
+### Saints and the Signature
+
+<figure>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-13.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-13-zoom.jpg" alt="Detail of a gold-ground mosaic. Three saints walk to the right: Saint Francis in a brown habit, Saint Paul with a dark beard and a scroll, and Saint Peter with white hair and a scroll. Their names run vertically beside them. At lower right a pope in a red cope and white tiara kneels with joined hands. At lower left an inscription in white letters on a dark ground gives the artist's name. Below runs a strip of blue water with a boat, a swan and swimming figures.">
+  <figcaption>Saints Francis, Paul and Peter, with Pope Nicholas IV and the artist's signature, c. 1296. Rome, Santa Maria Maggiore, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti,_Santi_e_papa_Niccol%C3%B2_IV,_mosaici_dell%27abside_di_Santa_Maria_Maggiore_a_Roma,_datati_1296_-FG.jpg">Fabrizio Garrisi</a>, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), via Wikimedia Commons.</figcaption>
+</figure>
+
+Three saints walk toward the centre of the apse. They raise their hands toward the Coronation.
+
+Francis comes first from the left. He wears a brown habit tied with a cord.
+
+Paul follows, with a dark beard and a high forehead. He holds a scroll in his left hand.
+
+Peter, with white hair and beard, holds a scroll. His mantle is pale grey over a blue tunic.
+
+At the lower right Nicholas IV kneels in a red cope and white tiara. He joins his hands in prayer.
+
+At the lower left the signature stands in white letters on a dark ground. It is set above the river.
+
+In the water swim fish and a swan, and a small boat sails. A reclining figure sits on the bank at the left.
+
+The draperies are long and heavy, with gold highlights. The faces are individual and grave.
+
+### The Annunciation: History
+
+The Annunciation is the first scene in the lower register of the apse. It stands at the left, between the windows.
+
+It opens the sequence of the life of the Virgin. The cycle ends with the Presentation in the Temple at the right.
+
+The scenes of the lower register are generally given to Torriti and his workshop. Some scholars see in them a slightly later phase of the work.
+
+The composition follows Byzantine models. The angel approaches from the left and the Virgin stands before an architectural throne.
+
+At the top God sends the dove of the Holy Spirit on a ray of light. The motif marks the moment of the Incarnation.
+
+The scene is partly hidden today by modern lamps. Its colours remain fresh.
+
+### The Annunciation
+
+<figure>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-14.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-14-zoom.jpg" alt="A gold-ground mosaic panel. At the left the archangel Gabriel, with large red and brown wings, steps forward in a pale mantle and raises his right hand. At the right the Virgin, in a dark blue mantle over a red dress, stands before a tall white architectural throne with a dome. At the top a half-figure of God in a circle sends down a ray toward her. A window with a lattice appears at the far right.">
+  <figcaption>The Annunciation, c. 1296. Rome, Santa Maria Maggiore, apse, lower register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti,_Annunciazione,_mosaici_dell%27abside_di_Santa_Maria_Maggiore_a_Roma,_datati_1296_-FG.jpg">Fabrizio Garrisi</a>, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), via Wikimedia Commons.</figcaption>
+</figure>
+
+The angel Gabriel enters from the left. His large wings are red, brown and green.
+
+He wears a pale mantle over a light tunic. He raises his right hand in greeting and blessing.
+
+The Virgin stands at the right. She wears a dark blue mantle over a red dress.
+
+She raises her right hand toward the angel. Her gesture expresses surprise and acceptance.
+
+Behind her rises a tall white throne. Its structure, with columns and a small dome, resembles a building.
+
+At the top a half-figure of God appears in a circle of sky. A ray descends from him toward the Virgin.
+
+The background is gold, framed by a red and blue border. A window with a lattice cuts the panel at the right.
+
+The figures are tall and slender. The architecture gives them a measured space.
+
+### The Dormition of the Virgin: History
+
+The Dormition stands at the centre of the lower register. It lies directly below the Coronation.
+
+The two scenes form one statement. The Virgin's death on earth leads to her glory in heaven.
+
+The composition follows the Byzantine type of the Koimesis. The apostles surround the bier, and Christ receives his mother's soul.
+
+The two lines of inscription about the Assumption run immediately above the scene. They join it to the Coronation.
+
+Below the scene stands an inscription with the name of Benedict XIV. It records the eighteenth-century restoration of the basilica.
+
+The Dormition is the largest scene of the lower register. It is the visual centre of the cycle of the Virgin.
+
+### The Dormition of the Virgin
+
+<figure>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-15.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-15-zoom.jpg" alt="A wide gold-ground mosaic panel. The Virgin lies on a bier covered with a white cloth. Behind her stands Christ in a gold mandorla, holding her soul as a small child in white. Angels hover above, and haloed apostles crowd on both sides, bending toward the bier. Buildings appear at the far left and right. Two lines of Latin inscription run above the scene, and below it a stone cornice bears the name of Benedict XIV.">
+  <figcaption>The Dormition of the Virgin, c. 1296. Rome, Santa Maria Maggiore, apse, lower register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti,_Dormitio,_mosaici_dell%27abside_di_Santa_Maria_Maggiore_a_Roma,_datati_1296_-FG.jpg">Fabrizio Garrisi</a>, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin lies on a bier covered with a white cloth. She wears a dark blue mantle.
+
+Behind her stands Christ in a gold mandorla. He holds her soul in his arms as a small child wrapped in white.
+
+Angels with spread wings hover above. Some carry candles or bend toward the scene.
+
+The apostles stand on both sides of the bier. Peter bends over the head of the Virgin, and Paul bows at her feet.
+
+Their faces show grief in many forms. Some raise their hands, others lower their heads.
+
+At the far left and right rise small buildings, the houses of Jerusalem. Rocks and trees fill the spaces between them.
+
+Above the scene run the two lines of inscription. Above them a frieze shows a river with animals.
+
+The crowd is arranged in a calm rhythm around the horizontal bier. The scene joins Byzantine order to new depth of feeling.
+
+### The Creation of the World: History
+
+The Creation of the World is the first scene of the Old Testament cycle in the Upper Basilica of Assisi. It stands in the upper register of the nave, at the right.
+
+It is generally attributed to Torriti. Its date is about 1288–1290.
+
+The fresco is badly damaged. A large part of the plaster at the right has fallen.
+
+The scene condenses several days of Creation into one image. The heavens, the waters, the land and the animals appear together.
+
+A sinopia of the head of Christ survives from this scene. It shows the first drawing beneath the painted surface.
+
+The fresco is still in place. Its ornamental border follows the arch of the vault.
 
 ### The Creation of the World
 
 <figure>
-  <img src="/Images/Jacopo-Torriti/jacopo-torriti-05.jpg" alt="The Creation of the World, Basilica Superiore di San Francesco d'Assisi, Assisi">
-  <figcaption>The Creation of the World, c. 1290, fresco, Basilica Superiore di San Francesco d'Assisi, Assisi.</figcaption>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-16.jpg" alt="A damaged fresco under the curve of a decorated arch. In a large circle at the upper right, the bust of Christ with a gold halo stretches out his right hand. Below, a nude figure stands in a pink almond-shaped glory. To the right a white dove flies above a sea full of fish. At the lower left are trees, a lion, sheep and other animals. A large area of plaster at the upper right is missing.">
+  <figcaption>The Creation of the World, c. 1288–1290. Assisi, Basilica of San Francesco, Upper Basilica, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti_-_Creation_of_the_World_-_WGA23028.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-### Construction of the Ark
+The fresco fills a lunette shape under the arch of the vault. A band of geometric ornament runs along the curve.
+
+At the upper right a great circle contains the bust of Christ, the Creator. He stretches out his right hand to create.
+
+Small heads of angels fill the rim of the circle. Much of its right side has fallen.
+
+Below the circle a nude figure stands in a pink almond-shaped glory. A small disc nearby may represent one of the lights of the sky.
+
+To the right a white dove flies over the sea. It recalls the Spirit moving over the waters.
+
+The sea is full of fish of many kinds. At the lower left are trees, a lion, sheep and other beasts.
+
+Small clouds float across the dark sky. They mark the separation of the heavens.
+
+The figure of Christ is solemn and frontal. The animals and plants are lively and closely observed.
+
+### The Creation of Eve: History
+
+The Creation of Eve belongs to the Old Testament cycle at Assisi. It is attributed to Torriti.
+
+Its date is about 1288–1290. The fresco occupies the upper register of the nave.
+
+The scene shows God drawing Eve from the side of the sleeping Adam. The subject follows Genesis 2.
+
+God is seated on a globe, as in Byzantine images of the Creator. He has the features of Christ.
+
+The fresco has lost much of its colour. The trees and figures remain legible.
+
+The scene shows Torriti's care for nature and for the human figure. It anticipates the calm forms of his mosaics.
+
+### The Creation of Eve
 
 <figure>
-  <img src="/Images/Jacopo-Torriti/jacopo-torriti-06.jpg" alt=" Construction of the Ark, Basilica Superiore di San Francesco d'Assisi, Assisi">
-  <figcaption> Construction of the Ark, c. 1290, fresco, Basilica Superiore di San Francesco d'Assisi, Assisi.</figcaption>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-17.jpg" alt="A fresco under the curve of a decorated arch. At the left, Christ as Creator, with a gold halo and a red mantle over a white tunic, sits on a large pale globe, holding a scroll and raising his right hand. At the right, under two tall trees, Eve rises from the side of the sleeping Adam, who lies on the ground. White lilies grow between them.">
+  <figcaption>The Creation of Eve, c. 1288–1290. Assisi, Basilica of San Francesco, Upper Basilica, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti_-_The_Creation_of_Eve_-_WGA23029.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-Among the works attributed to Torriti on the basis of stylistic analysis rather than documentary signature, the frescoes in the upper nave of the Basilica of San Francesco in Assisi represent the most debated and yet the most instructive body of evidence for understanding the artist's formation. The vault of the second bay of the nave, the *Volta degli Intercessori* or *Volta dei Santi*, preserves four tondi within a decorative framework of angels, depicting Christ, the Virgin, John the Baptist, and Francis of Assisi as celestial intercessors, and this composition is among the passages most consistently assigned to Torriti by modern scholars. The frescoes in the clerestory zone of the north wall of the nave, depicting scenes from the Old Testament beginning with the Creation of the World, are also widely attributed to Torriti and his workshop, with the *Creazione del Mondo* (Creation of the World) and the *Costruzione dell'Arca* (Construction of the Ark, 1290) standing among the most stylistically coherent passages. A preparatory drawing, a *sinopia*, preserving the face of the Creator from the Creation scene survives in the Museo del Tesoro at Assisi and is considered one of the finest examples of Torriti's draftsmanship, displaying a monumentality and expressive depth that directly prefigures the Christ figure in the Santa Maria Maggiore apse. The Assisi frescoes are visually more archaic in their spatial handling than the subsequent Roman mosaics, suggesting that Torriti's encounter with the innovative currents circulating at Assisi, including the Gothicizing manner of the *Maestro Oltremontano* and the early activity of Giotto, stimulated a stylistic evolution that would come to full fruition in the Roman works. The frescoes remain in situ in the Upper Basilica of San Francesco, Assisi.
+The scene fills the space under the arch. A broad ornamental band runs along the curve.
 
-### Head of the Madonna
+At the left God sits on a large pale globe. He wears a red mantle over a white tunic and has a gold halo.
+
+He holds a scroll in his left hand. With his right he gestures toward the new creature.
+
+At the right Adam lies asleep on the ground. His head rests on his arm.
+
+Eve rises from his side. She turns toward the Creator with raised hands.
+
+Two tall trees stand behind them. Their round crowns fill the upper part of the scene.
+
+White lilies grow between the figures. The ground is green and dark.
+
+The figures are soft and rounded. The gestures are simple and clear.
+
+### The Construction of the Ark: History
+
+The Construction of the Ark belongs to the Old Testament cycle at Assisi. It is attributed to Torriti.
+
+Its date is about 1288–1290. The scene follows Genesis 6.
+
+It shows two moments. At the left God speaks to Noah; at the centre Noah directs the work.
+
+The workmen build the Ark with saws and hammers. Their tools and gestures are rendered with care.
+
+The fresco is damaged at the right. The figures remain clear.
+
+The scene is one of the best preserved of the cycle. Its lively narrative is close to the scenes of the New Testament.
+
+### The Construction of the Ark
 
 <figure>
-  <img src="/Images/Jacopo-Torriti/jacopo-torriti-07.jpg" alt=" Head of the Madonna - Brooklyn Museum, New York">
-  <figcaption> Head of the Virgin, 1296, mosaic, 67.9 × 56.8 × 7.1 cm, Brooklyn Museum, New York. </figcaption>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-18.jpg" alt="A fresco scene. At the left an old man with white hair and beard, in a pink mantle, looks up as a hand from heaven sends rays toward him. At the centre the same old man sits on a stool and points. At the right workmen in short tunics saw and cut large beams of wood. Trees and a rocky hill stand behind them.">
+  <figcaption>The Construction of the Ark, c. 1288–1290. Assisi, Basilica of San Francesco, Upper Basilica, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti_-_The_Construction_of_the_Ark_-_WGA23030.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-The third securely documented commission of Jacopo Torriti was the mosaic panel created for the funerary monument of Pope Boniface VIII, executed in collaboration with Arnolfo di Cambio and originally positioned against the inner façade wall of the ancient Constantinian basilica of Saint Peter's in the Vatican. The monument, an elaborate Gothic tabernacle combining sculpture and mosaic in a synthesis characteristic of Arnolfo's mature Roman work, presented in its upper mosaic zone a composition depicting Saints Peter and Paul presenting the kneeling Boniface VIII to the enthroned Virgin and Child, enclosed within a medallion and surmounted by an *etimasia*, the empty throne symbolizing the divine presence, a compositional format closely related to that employed by Torriti at the Lateran. The mosaic was signed with the formula *Iacob[us] Tor(r)iti pictor*, establishing beyond doubt Torriti's personal involvement in its execution. The monument was destroyed in the seventeenth-century rebuilding of Saint Peter's, but two fragments of the original mosaic survive: a portion of the Christ Child's bust, now in the Pushkin Museum of Fine Arts in Moscow, and a fragment of the Virgin's face, preserved in the Brooklyn Museum in New York. These fragments, though small, confirm the high quality of Torriti's execution and display the same refined coloristic sensibility and delicate facial modeling visible in his surviving Roman works. The destruction of the monument represents one of the most significant losses in the history of medieval art in Rome.
+The scene is framed by an ornamental border. A column stands at the left edge.
 
-### Saint Lucia
+At the left Noah stands with white hair and beard. He looks up toward the hand of God, which sends rays from the sky.
+
+At the centre Noah sits on a stool. He points and directs the work.
+
+At the right two workmen saw a great beam. One stands above it, the other below.
+
+A third workman lifts a beam on his shoulder. At the lower right another bends over the wood.
+
+Behind them rise a rocky hill and trees. The sky is grey-blue.
+
+Noah's mantle is pink over a white tunic. The workmen wear short tunics.
+
+The figures are solid and active. The scene shows the narrative energy of the Assisi cycles.
+
+### The Marriage at Cana: History
+
+The Marriage at Cana belongs to the New Testament cycle in the upper register of the nave at Assisi. It stands on the left wall.
+
+Some scholars assign it to Torriti's circle. Others give it to different Roman painters active in the nave.
+
+Its date is close to that of the Genesis scenes, about 1288–1292. The cycles of the two walls were painted in the same campaign.
+
+The scene follows John 2. At a wedding Christ changes water into wine.
+
+The fresco is damaged, especially at the left. The faces of the Virgin and of Christ are partly lost.
+
+The large jars and the laid table show a strong interest in everyday objects. They anticipate the realism of later painting.
+
+### The Marriage at Cana
 
 <figure>
-  <img src="/Images/Jacopo-Torriti/jacopo-torriti-02.jpg" alt="Saint Lucia - Musée de Grenoble">
-  <figcaption>Saint Lucia (central panel in a triptych of Roman origin), tempera on wood, 170 x 64 cm, Musée de Grenoble.</figcaption>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-19.jpg" alt="A damaged fresco of a banquet. Behind a long table covered with a dark cloth sit a crowned bride, a young man and other guests; the Virgin sits at the left with a halo. Plates, cups, bread and fish lie on the table. In the foreground servants fill large striped jars from pitchers. A colonnade with a cornice runs above. Large areas of plaster are missing at the left.">
+  <figcaption>The Marriage at Cana, c. 1288–1292. Assisi, Basilica of San Francesco, Upper Basilica, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_torriti,_le_nozze_di_cana,_basilica_superiore_di_San_francesco.jpg">Sailko</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-A panel painting depicting Saint Lucia, now housed in the Musée de Grenoble in France, has been attributed to Torriti or to his immediate workshop in the critical literature, constituting the only painting on panel associated with his name outside the Italian peninsula. The panel depicts the saint in frontal position against a gold ground, in a format closely related to the Byzantine iconic tradition, and displays the refined linear elegance and delicate colorism associated with the Roman school at the end of the thirteenth century. The attribution to Torriti himself remains debated, with some scholars preferring to assign it to a close collaborator or follower working within his stylistic orbit, while others, including those cited in the Treccani entry, include it among the works associated with the broader circle of artists active in Torriti's environment. The painting is today exhibited in the permanent medieval collection of the Musée de Grenoble, France, where it constitutes a rare example of the portable painting tradition associated with the late thirteenth-century Roman school. An inscription reads as follows: INSC.H.G. : "SCA"; INSC.H.DR. : "LUCIA"; INSC.B.G. : "ANGILA / UXOR ODONIS / CER / RO / NIS"; INSC.R. : on a label : "Qesta imagine marca nella / Chiesola antica di Sa Lucia / in Selci done fece mir [...] /coli nell tempo che fasachegiara / Roma dalli visigotti e attesta / in era, che sono anni quasi 400 / e da imagine la fece fare / Angela Cerrone" (“It is documented that this image was in the ancient church of Santa Lucia in Selci, where it performed many miracles at the time Rome was sacked by the Visigoths. It was there nearly 400 years ago and was commissioned by Angela Cerrone.”)
+The scene takes place under a colonnade. A cornice with brackets runs above it.
+
+Behind a long table sit the guests. The bride, at the centre, wears a crown.
+
+Beside her sits a young man, probably the bridegroom. Other guests follow at the right.
+
+At the left sits the Virgin, with a halo. The figure of Christ, at the far left, is largely lost.
+
+The table is covered with a dark cloth. Plates, cups, bread and fish are spread on it.
+
+In the foreground large jars stand on the floor. Their striped bodies are painted in yellow and brown.
+
+Servants pour water into them from pitchers. One lifts a jar on his shoulder, another offers a cup.
+
+The objects are rendered with care and variety. The scene is lively and full of detail.
+
+### Sinopia of the Head of Christ: History
+
+A sinopia is the preparatory drawing on the plaster beneath a fresco. It was drawn in red earth.
+
+This sinopia comes from the Creation of the World in the Upper Basilica of Assisi. It was detached from the wall during conservation.
+
+It shows the head of Christ the Creator. It is attributed to Torriti.
+
+The drawing reveals the artist's first idea. Its lines are free and sure.
+
+Its face is close to that of Christ in the apses of Rome. The comparison supports the attribution of the Genesis scenes to Torriti.
+
+The sinopia is now kept in Assisi.
+
+### Sinopia of the Head of Christ
+
+<figure>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-20.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-20-zoom.jpg" alt="A drawing in red earth on pale plaster showing the head of Christ, bearded, with long hair parted in the middle. Large almond eyes look slightly to the side. A wide halo with radiating lines surrounds the head. The surface is cracked and worn.">
+  <figcaption>Sinopia of the head of Christ, from the Creation of the World, c. 1288–1290. Assisi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti_Pancreator.png">Helena</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The drawing shows the head of Christ seen from the front. It is drawn in red earth on pale plaster.
+
+His hair is long and parted in the middle. It falls on both sides of the face.
+
+The eyes are large and almond-shaped. They look slightly to the side.
+
+The nose is long and straight. The mouth is small and closed.
+
+A full beard covers the chin. Its strands are drawn with short strokes.
+
+Around the head runs a wide halo. Lines radiate from it.
+
+The surface is cracked and worn. Some areas of plaster are missing.
+
+The drawing is firm and expressive. It shows the hand of a master.
+
+### Christ Child, Mosaic Fragment: History
+
+The fragment shows the bust of the Christ Child. It is made of glass and gold tesserae.
+
+It comes from a lost Roman mosaic of the late thirteenth century. Its original setting is not known.
+
+Fragments of this kind survived when old buildings were destroyed. Many entered private and museum collections.
+
+The style is close to Torriti's Roman mosaics. The fragment shows how such figures were built tessera by tessera.
+
+Its attribution to Torriti or his workshop is a hypothesis. No document links it to a specific monument.
+
+The fragment allows a close view of medieval mosaic technique. The size and arrangement of the tesserae are clearly visible.
+
+### Christ Child, Mosaic Fragment
+
+<figure>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-21.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-21-zoom.jpg" alt="A framed mosaic fragment on a gold ground. The bust of the Christ Child, with a round face and short dark hair, wears a red tunic striped with gold and a blue-green mantle. A gold halo outlined in dark tesserae surrounds his head. At the lower left he extends a hand. The individual glass tesserae are clearly visible.">
+  <figcaption>Christ Child, mosaic fragment, late thirteenth century. Moscow, Pushkin Museum of Fine Arts. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_torriti,_cristo_bambino,_frammento,_XIII_sec.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The fragment shows the Christ Child in half-length. He turns slightly to the left.
+
+His face is round, with large dark eyes. His short hair is dark grey.
+
+A gold halo surrounds his head. It is outlined by a dark ring of tesserae.
+
+He wears a red tunic with gold stripes. A blue-green mantle covers his shoulders.
+
+At the lower left he extends a hand. The gesture may originally have reached toward another figure.
+
+The background is gold. The tesserae are laid in curving rows around the head.
+
+At the lower left a blue area remains from the original composition.
+
+The tesserae are clearly visible. Their variety of colour gives life to the face.
+
+### Saint Lucy: History
+
+The panel shows Saint Lucy. According to an old label, it comes from the church of Santa Lucia in Selci in Rome.
+
+An inscription at the lower left names the donor: ANGILA UXOR ODONIS CERRONIS, «Angela, wife of Oddone Cerroni». She kneels at the saint's feet.
+
+The panel is now in the Musée de Grenoble. It is painted in tempera on wood.
+
+Its attribution is debated. It has been given to Torriti, to his circle and to other Roman painters of the late thirteenth century.
+
+Its strong Byzantine forms suggest a date at the end of the century. The jewelled crown and the dress follow the models of Byzantine icons.
+
+The panel is one of the few Roman panel paintings of its time. It shows the kind of devotional image produced in the city.
+
+### Saint Lucy
+
+<figure>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-22.jpg" alt="A tall gold-ground panel showing Saint Lucy standing, frontal, in a jewelled crown, a dark dress with pearl borders and a large red mantle. She holds a cup with a flame in her right hand. Two small angels appear in the upper corners. Her name is written beside her head. At the lower left a small kneeling woman in black raises her hands, beside a painted inscription.">
+  <figcaption>Saint Lucy, late thirteenth century. Grenoble, Musée de Grenoble. Photo: <a href="https://commons.wikimedia.org/wiki/File:At_Mus%C3%A9e_de_Grenoble_2025_279.jpg">Mike Peel (www.mikepeel.net)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The saint stands upright and frontal. She fills almost the entire height of the panel.
+
+She wears a tall jewelled crown with pendants. Her face is long and pale, with large eyes.
+
+Her dark dress is edged with rows of pearls. A jewelled belt crosses her waist.
+
+A large red mantle covers her shoulders and falls in heavy folds. She gathers it with her left hand.
+
+In her right hand she holds a gold cup with a flame. The flame alludes to her name, Lucy, «light».
+
+Her name, SCA LUCIA, is written in white beside her head. Two small angels appear in the upper corners.
+
+At the lower left the donor kneels in black. She raises her hands toward the saint.
+
+The figure is monumental and calm. The panel joins Byzantine solemnity to Roman taste for rich colour.

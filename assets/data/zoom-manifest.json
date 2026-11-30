@@ -2236,6 +2236,62 @@
       "sha256": "ff8894370446d50d6defef4a6d411acd4c27ff91475ec36206662c850e613017"
     },
     {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-10-zoom.jpg",
+      "width": 2576,
+      "height": 1570,
+      "bytes": 1198520,
+      "sha256": "a79d08b796de99fdaa9cfc113b1dff4954e40a4c3853b24f874b565ce6062b1c"
+    },
+    {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-11-zoom.jpg",
+      "width": 2576,
+      "height": 1713,
+      "bytes": 1473526,
+      "sha256": "b7b0bcb1d3a024ce04fee8efba7259689a3e3bf901136cce2bd0b0dfcd3b6524"
+    },
+    {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-12-zoom.jpg",
+      "width": 2576,
+      "height": 2576,
+      "bytes": 3487660,
+      "sha256": "8127f521db5a20d64520108d8101c081f7211b467ddc058498434f5a67a1e64e"
+    },
+    {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-13-zoom.jpg",
+      "width": 2576,
+      "height": 2049,
+      "bytes": 1666269,
+      "sha256": "75953de40cc2a05e20b04a2a11dd61a858c67200ab90a194e914e864e4c502cd"
+    },
+    {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-14-zoom.jpg",
+      "width": 2576,
+      "height": 1887,
+      "bytes": 1350874,
+      "sha256": "a36e0d2fc943b6edf5f4e14cac2bcf642feb60c481129fcca3a0f93c930d23de"
+    },
+    {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-15-zoom.jpg",
+      "width": 2576,
+      "height": 1717,
+      "bytes": 1604612,
+      "sha256": "b24569928d0befd3a2b47846908c57b50b4f2f585174921728aed65d13bac6c5"
+    },
+    {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-20-zoom.jpg",
+      "width": 2176,
+      "height": 2391,
+      "bytes": 1366207,
+      "sha256": "cfb9186fcc2d7962279684bc8833e73fe2a13bb7b34edb56c3aa873f6495d264"
+    },
+    {
+      "path": "Images/Jacopo-Torriti/jacopo-torriti-21-zoom.jpg",
+      "width": 1420,
+      "height": 1674,
+      "bytes": 688663,
+      "sha256": "fdaec7b5384c432d813e9aba6639acbba7a498534a2008259ae3ebdcd634bb12"
+    },
+    {
       "path": "Images/Liber-Divinorum-Operum/liber-divinorum-operum-f001v-zoom.jpg",
       "width": 1091,
       "height": 1590,
