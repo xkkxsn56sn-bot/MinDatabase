@@ -701,7 +701,7 @@ The drawing is firm and expressive. It shows the hand of an experienced master. 
 
 The fragment shows the bust of the Christ Child. It is made of glass tesserae and gold tesserae set in mortar. The fragment is now in the Pushkin Museum of Fine Arts in Moscow. It is attributed to Torriti. Its date is the late thirteenth century.
 
-The fragment comes from a lost Roman mosaic. It has been connected with the mosaics of Old St Peter's, destroyed when the basilica was rebuilt. Some scholars have linked it with the chapel of Boniface VIII. This connection, however, is not proven. The original setting of the fragment remains uncertain.
+The fragment comes from a lost Roman mosaic. It has been connected with the mosaics of Old St Peter's, destroyed when the basilica was rebuilt in the sixteenth and seventeenth centuries. Its precise position within the old basilica is not recorded. No surviving document names the monument it decorated. The original setting of the fragment therefore remains uncertain.
 
 Fragments of this kind survived when old buildings were demolished. Some were saved by collectors, others by clergy who valued them as relics of the old basilica. Many entered private collections and later museums. Their provenance was often recorded only vaguely. Their history must therefore be reconstructed with caution.
 
