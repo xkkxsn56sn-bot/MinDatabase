@@ -383,7 +383,7 @@ The panels show Pacino's early manner, close to the Master of Saint Cecilia.
 
 <figure>
   <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-12.jpg" data-zoom-src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-12-zoom.jpg" alt="Three arched gold-ground panels with half-length saints. Left, a bearded bishop in a mitre and a dark patterned chasuble, holding a crozier and a red book. Centre, a young saint with long reddish hair in a grey-violet mantle, holding a red book. Right, a bishop with a dark beard in a red cope with a patterned border, holding a crozier.">
-  <figcaption>Saints Nicholas of Bari, John the Evangelist and a bishop saint, probably Proculus, from San Procolo, c. 1305–1310. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_bonaguida,_ss._nicola_di_bari,_giovanni_evangelista_e_forse_procolo,_1305-10_ca.,_da_s._procolo,_fi_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Saints Nicholas of Bari, John the Evangelist and a bishop saint, probably Proculus, from San Procolo, c. 1305–1310. Florence, Galleria dell'Accademia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_bonaguida,_ss._nicola_di_bari,_giovanni_evangelista_e_forse_procolo,_1305-10_ca.,_da_s._procolo,_fi_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The three panels are pointed arches with gold grounds. The saints are shown half-length, as in the upper register of a polyptych.
