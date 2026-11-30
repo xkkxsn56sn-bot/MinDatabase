@@ -3146,6 +3146,76 @@
       "sha256": "674bc8a33dbefde2a9651028d98a9b3112e8dc2333c7199b50c22ee5c28185d3"
     },
     {
+      "path": "Images/Maestro-Consolo/maestro-consolo-10-zoom.jpg",
+      "width": 3000,
+      "height": 2163,
+      "bytes": 1774550,
+      "sha256": "31be81613e5926fd2d1043366ec43fee194f9b4ffad67a4053287454673aac3c"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-12-zoom.jpg",
+      "width": 2455,
+      "height": 3000,
+      "bytes": 1394778,
+      "sha256": "cf532c6649aba05b6cc099f0b6326245852a131cf5ae6180cd72f7f9bd4638c5"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-13-zoom.jpg",
+      "width": 1635,
+      "height": 1635,
+      "bytes": 299168,
+      "sha256": "2cba6b3a10cac01715402d0f5884e405433ed414e93077d2b3297ea828d65575"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-14-zoom.jpg",
+      "width": 3000,
+      "height": 2404,
+      "bytes": 1384707,
+      "sha256": "6c31bcfd8f0ec4b363d364eb3eaef8411171e150abfd49bdb198982ea5aaaad3"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-15-zoom.jpg",
+      "width": 3000,
+      "height": 2163,
+      "bytes": 1094331,
+      "sha256": "c36b2e2588263c875d7c8c1f13531bc36c0c839ec74a56f10b0d8599b6f31b02"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-16-zoom.jpg",
+      "width": 2120,
+      "height": 2484,
+      "bytes": 1433899,
+      "sha256": "3436821d6a1dc8df57ae8161bdddae740ea3497a2e9fac0001be7d76c763e483"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-17-zoom.jpg",
+      "width": 2576,
+      "height": 1932,
+      "bytes": 1765651,
+      "sha256": "45029cf053bb6ddc204b2dd986ada3f7cd77ccc1a717f1775c40af821eb91b55"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-19-zoom.jpg",
+      "width": 3000,
+      "height": 1941,
+      "bytes": 1455722,
+      "sha256": "196255d51350b6f27aa59fef604caed8c131c3c41069979a09e9b054bb79084b"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-20-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2003913,
+      "sha256": "e773965c8474950a6fb231eae27ee68573b53b5a0e22c96c10e2e1545214972d"
+    },
+    {
+      "path": "Images/Maestro-Consolo/maestro-consolo-21-zoom.jpg",
+      "width": 1600,
+      "height": 738,
+      "bytes": 370325,
+      "sha256": "f03fba01a703b0532086e25f57f45c31dcfa3b7b61fa6c56b2dcfe0d1cf85eff"
+    },
+    {
       "path": "Images/Maestro-Croce-432/maestro-croce-432-02-zoom.jpg",
       "width": 2147,
       "height": 2576,
