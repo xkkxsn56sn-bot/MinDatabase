@@ -461,7 +461,7 @@ The structure expresses the passage from death to salvation. The cardinal lies o
 
 The de Braye monument became a model for Italian wall tombs. The motif of attendants drawing curtains recurs in later tombs. Tino di Camaino and other sculptors adopted it in Siena, Florence and Naples. The combination of effigy, curtains and Virgin became standard. Arnolfo's invention shaped funerary art for a century.
 
-The Virgin of the monument is a reworked ancient Roman statue. Studies made during a restoration in the early 1990s revealed this reuse. Arnolfo adapted a classical figure to a Christian subject. The other figures, including the deacons and the cardinal, are carved by him and his workshop. Romanini thought that a second master carved the group of the kneeling cardinal with his patron saint.
+Some scholars have identified the Virgin of the monument as a reworked ancient Roman statue. If so, Arnolfo adapted a classical figure to a Christian subject. Her high headdress, earrings and necklace with a crescent pendant recall Roman female portraits. The other figures, including the deacons and the cardinal, are carved by him and his workshop. Romanini thought that a second master carved the group of the kneeling cardinal with his patron saint.
 
 ### The de Braye Monument
 
@@ -527,9 +527,9 @@ The image shows Arnolfo's art of contrast. The white figures stand out against t
 
 At the top of the de Braye monument the Virgin sits enthroned with the Child. She receives the cardinal, who kneels at her side, presented by his patron saint. The image shows the hope of the dead man for intercession and salvation. It places the Virgin at the summit of the monument, above the inscription. The whole tomb leads the eye upward to her.
 
-The Virgin is a reworked ancient Roman statue. Studies made during a restoration in the early 1990s showed that Arnolfo adapted a seated female figure of the imperial period. He gave her a crown, a veil and the Child on her knee. The reuse of an ancient statue was a deliberate choice. It joined Christian devotion with the dignity of antiquity.
+Some scholars have identified the Virgin as a reworked ancient Roman statue. In this reading, Arnolfo adapted a seated female figure of the imperial period. He would have given her a crown, a veil and the Child on her knee. Her jewellery, with acorn-shaped earrings and a necklace with a crescent pendant, is of Roman type. The reuse of an ancient statue would have joined Christian devotion with the dignity of antiquity.
 
-Romanini, writing before the discovery, admired the Virgin for her silky drapery. She compared it with the flying angels of the San Paolo ciborium. The discovery later explained part of the classical character of the figure. Arnolfo's work lay in the adaptation and in the setting. The result is a figure both ancient and new.
+Romanini, in 1969, admired the Virgin for her silky drapery. She compared it with the flying angels of the San Paolo ciborium. The identification with a Roman statue would explain part of the classical character of the figure. Arnolfo's work lay in the adaptation and in the setting. The result is a figure both ancient and new.
 
 The niche around the Virgin is richly decorated. Twisted colonnettes inlaid with mosaic frame it. Above her head runs an arch decorated with discs and panels. The panels carry golden fleurs-de-lis on a blue ground. The lilies recall the arms of France and of the Angevin house.
 
@@ -541,7 +541,7 @@ The Virgin addresses the kneeling cardinal and the viewer below. Her calm face a
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-16.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-16-zoom.jpg" alt="A marble Virgin seated in a niche with the Child on her left knee. She wears a crown and a veil and holds a round object in her right hand. A large halo inlaid with mosaic surrounds her head. The niche is framed by twisted columns with mosaic inlay and an arch decorated with red discs and blue panels with golden fleurs-de-lis.">
-  <figcaption>Arnolfo di Cambio, Virgin and Child from the monument of Cardinal Guillaume de Braye, after 1282, marble (reworked Roman statue) and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_11_madonna.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio, Virgin and Child from the monument of Cardinal Guillaume de Braye, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_11_madonna.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the niche of the Virgin from the front. The light falls from the left. The marble is white, the mosaic bright and colourful. The pointed niche fills the upper part of the image. A plain white wall surrounds it.
