@@ -1,428 +1,1080 @@
 ---
 layout: entry
 title: "Maestro dei Mesi"
-subtitle: "Anonymous Padana Romanesque sculptor; master of the Ferrara calendar cycle and the Forlì Magi lunette"
+subtitle: "Anonymous sculptor of the Months of the Porta dei Pellegrini at Ferrara Cathedral, active in the second quarter of the thirteenth century in Ferrara, Forlì and Venice"
 dates: "Active c. 1220–1240"
+century: "XIII"
 
 meta:
-  - title: "PERIOD"
-    list:
-      - "XIII century"
-      - "Padana Romanesque, transitional toward Italian Gothic"
-      - "Floruit c. 1220–1240"
-
-  - title: "ROLE"
-    list:
-      - "Stone sculptor (relief and free-standing)"
-      - "Workshop master active in Emilia-Romagna and possibly the Veneto"
-      - "Designer of monumental portal programs"
-
-  - title: "LOCATION"
-    list:
-      - "Ferrara — primary site; Porta dei Pellegrini (Porta dei Mesi) of the Cathedral of San Giorgio"
-      - "Forlì — portal lunette of the Abbey of San Mercuriale"
-      - "Venice — possible workshop activity (debated)"
-      - "Po Valley and Veneto — supply routes for red Verona marble"
-
-  - title: "BIRTH & DEATH"
+  - title: "CORE DATA"
     pairs:
-      - label: "Birth"
-        value: "Unknown; Italian, probably northern Po Valley, precise date and place undocumented"
-      - label: "Death"
-        value: "Unknown; probably mid-XIII century; no archival record survives"
       - label: "Name"
-        value: "Anonymous; the conventional name derives from the calendar cycle on the Ferrara Porta dei Mesi"
+        value: "Maestro dei Mesi di Ferrara, a modern name taken from the cycle of the Months of the Porta dei Mesi"
+      - label: "Birth and death"
+        value: "Unknown; no document names him"
+      - label: "Activity"
+        value: "Ferrara (c. 1225–1230), Forlì, Venice (probably from about 1230)"
+      - label: "Media"
+        value: "Marble sculpture in relief and almost in the round; red Verona marble from the Lessini hills"
+      - label: "Eponymous work"
+        value: "Thirteen slabs from the Porta dei Pellegrini (Porta dei Mesi), Ferrara, Museo della Cattedrale"
 
-  - title: "IDENTITY AND BIOGRAPHICAL LIMITS"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "No archival documentation identifies this sculptor by name"
-      - "Modern name ('Master of the Months') is a scholarly convenience coined from his most celebrated work"
-      - "Floruit placed c. 1220–1230 on stylistic and architectural-historical grounds"
-      - "Reconstruction of career relies entirely on stylistic analysis and monument context"
-      - "Emblematic case of anonymous medieval genius operating within a collective workshop structure"
-
-  - title: "KEY WORKS"
-    list:
-      - "Cycle of the Months (12 panels), c. 1225–1230, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara (originally on the Porta dei Pellegrini/Porta dei Mesi of Ferrara Cathedral); measures given only for January, 94 × 48 cm, and July, 90 × 48.5 cm"
-      - "Janus / Allegory of January — Janus bifrons, classical quotation reintegrated into Christian time theology"
-      - "Pruning / Allegory of February — vine-pruning, moral allegory of purification"
-      - "Reawakening of Nature and King of the Months / Allegory of March–April — courtly personifications of spring"
-      - "Knight with Shield / Allegory of May — armored figure, Church Militant iconography"
-      - "Boy Picking Fruit (Gemini and Cancer) / Allegory of June — zodiacal double panel, pear tree and crab"
-      - "Wheat Threshing / Allegory of July — intense agricultural naturalism"
-      - "Preparing the Barrel / Allegory of August — cooper under a fig tree, Eucharistic overtones"
-      - "Grape Harvest / Allegory of September — virtuosic wicker basket carving, prime demonstration of his style"
-      - "Harvesting Turnips / Allegory of November — partially damaged; documenting physical effort of rural labor"
-      - "Goat Nursing a Child / Allegory of December — Capricorn allegory, myth of Jupiter and the goat"
-      - "Three Kings Lunette (Dream and Adoration of the Magi), c. 1220–1240, marble, c. 180–220 × 100–130 cm, Abbazia di San Mercuriale, Forlì"
+      - "Known only through works attributed to him on grounds of style"
+      - "Trained in the circle of Benedetto Antelami, according to most scholars, and open to French Gothic sculpture"
+      - "His corpus was defined by Cesare Gnudi and later by Guido Tigler"
+      - "The order and identification of the Ferrara slabs remain partly uncertain"
+      - "No document confirms his name, his origin or his move to Venice"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Ferrara Cathedral cycle"
-        value: "c. 1225–1230; commissioned for the south portal (Porta dei Pellegrini, also called Porta dei Mesi)"
-      - label: "Forlì lunette"
-        value: "c. 1220–1240; widely accepted attribution; probably within the same active decade as Ferrara"
-      - label: "Venice attributions"
-        value: "Proposed but debated; possibly workshop output rather than autograph"
-      - label: "Historical framework"
-        value: "Commune era, Emilia-Romagna; overlap with the post-Antelami Padana sculptural generation"
+      - label: "After 1135"
+        value: "Nicholaus builds the Porta dei Pellegrini on the south flank of Ferrara Cathedral"
+      - label: "c. 1225–1230"
+        value: "The Master carves the Months and the signs of the zodiac for the vault of the portal (dating of Guido Tigler; De Francovich proposed 1230–1235)"
+      - label: "First half of the 13th century"
+        value: "Lunette with the Dream and the Adoration of the Magi, San Mercuriale, Forlì"
+      - label: "From c. 1230"
+        value: "Probable activity in Venice, linked to the central portal of San Marco"
+      - label: "1717"
+        value: "The Porta dei Mesi is walled up during the rebuilding of the cathedral interior"
+      - label: "1720–1737"
+        value: "The portal is demolished in stages; six reliefs are walled over the Loggia dei Merciai"
+      - label: "1931–1932"
+        value: "Six more slabs are found reused as paving in the atrium of the cathedral"
+      - label: "2002"
+        value: "The slabs are restored and shown in the new Museo della Cattedrale in the former church of San Romano"
 
-  - title: "ARTISTIC PROFILE"
+  - title: "KEY WORKS"
     list:
-      - "Synthesis of Padana Romanesque, French Île-de-France Gothic, and controlled classical quotation"
-      - "Exceptional naturalism — unprecedented observation of agricultural tools, gestures, crops, and bodily effort"
-      - "Tight compositional intelligence: horizontal/oblique zone subdivision, staggered figures, low relief preserving architectural surface"
-      - "Technical virtuosity in red Verona stone: differential carving depth, near-illusionistic wicker and vegetal texturing, selective undercutting"
-      - "Psychological expressiveness: individualized peasants, differentiated social strata, emotional nuance in sacred scenes"
-      - "Narrative compression: two temporal episodes (adoration and dream of the Magi) fused into one lunette field"
-      - "Dual orientation toward naturalistic description and allegorical/theological significance"
+      - "Thirteen slabs from the Porta dei Mesi: January (Janus), February (pruning), March and April, May (horseman), July (threshing), August (cooper), September (vintage), November (turnips), Capricorn, Gemini (two slabs), Sagittarius, Lily; Ferrara, Museo della Cattedrale"
+      - "Lunette with the Dream and the Adoration of the Magi, San Mercuriale, Forlì"
+      - "Adoration of the Magi, fragments, Venice, now in the Museo Diocesano (formerly Pinacoteca Manfrediniana)"
+      - "Dream of Saint Joseph, central portal of San Marco, Venice"
 
-  - title: "STYLE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Padana Romanesque base: solid volumetric forms, robust proportions, regional ornamental vocabulary"
-      - "Gothic transalpine influence: attenuated figures, flowing drapery, individualized faces, emotional subtlety"
-      - "Classical echo: Janus bifrons quotation; balanced contrapposto; antique compositional strategies"
-      - "Oscillation between symbolic condensation (allegorical personifications) and observational specificity (tools, crops, garments)"
-      - "Surpasses the Antelami model in narrative complexity, density of observation, and psychological nuance"
+      - "Wooden Crucifix in Forlì Cathedral: proposed by Vera Cutolo (2023)"
+      - "Capital with stories of Saint John the Baptist, Ferrara: often given to a collaborator"
+      - "The Months of the Pieve of Arezzo: a copy of the Ferrara cycle by another workshop"
+      - "The design of the Porta dei Mesi itself: by Nicholaus, a century earlier"
+      - "The identification of the horseman with Saint George or a member of the Adelardi or Este families: not convincing"
 
-  - title: "ARTISTIC INFLUENCES"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Benedetto Antelami (Parma Baptistery months cycle) — primary pictorial and iconographic precedent"
-      - "Padana Romanesque tradition: Wiligelmo, Campionesi masters, sculptural culture of Piacenza and Fidenza"
-      - "Gothic sculpture of the Île-de-France: Chartres and possibly Reims portals, known via traveling craftsmen and pilgrims"
-      - "Classical Roman art: sarcophagi and relief fragments reused in northern Italian churches"
-      - "Medieval exegetical and moralizing literature on the dignity of labor, agricultural allegory, and salvific time"
+      - "Formation in the Po valley after Benedetto Antelami, whose Months in the Baptistery of Parma (1210–1215) are the main model"
+      - "Knowledge of the frieze of Cremona Cathedral and perhaps of the lost Porta dei Leoni of Bologna (1220–1223)"
+      - "Affinities with the Gothic sculpture of the Île-de-France"
+      - "Figures almost in the round, standing on ledges in front of a back slab"
+      - "Close observation of tools, clothes, plants and animals; original colour now largely lost"
 
-  - title: "PATRONAGE CONTEXT"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Ferrara Cathedral chapter, bishop, and commune — high-prestige commission at a major pilgrimage portal"
-      - "Abbey of San Mercuriale, Forlì — Benedictine institutional patron; portal program as spiritual and regional self-assertion"
-      - "Diffuse civic patronage in commune-era Ferrara: the months cycle functions as a communal mirror of the social order"
-      - "Possible Venetian ecclesiastical commissions (patriarchal or San Marco-related institutions)"
-      - "Complex patronal configuration: piety, prestige, didactics, civic allegory, and pastoral responsibility interwoven"
+      - "The cathedral of San Giorgio in Ferrara, its chapter and the city"
+      - "Pilgrims leaving Ferrara for Rome through the Porta dei Pellegrini"
+      - "The Vallombrosan abbey of San Mercuriale in Forlì"
+      - "The basilica of San Marco in Venice"
 
-  - title: "ICONOGRAPHIC PROFILE"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Calendar cycle integrating agricultural months and zodiacal signs within an eschatological theological vision"
-      - "Labors of the Months tradition: from Antelami precedent to heightened naturalistic and social complexity"
-      - "Janus bifrons — pagan classical model Christianized as threshold metaphor for time and redemption"
-      - "Magi narrative: adoration and dream compressed in a single lunette; interplay of external ritual and interior revelation"
-      - "Child-emperor Christology in the Forlì Infant Jesus — imperial Christological typology of Po Valley Romanesque"
-      - "Reused antique bas-relief (six-pointed star) as spolia inscribing the Forlì lunette within the church's sacred history"
+      - "The Months of the Pieve of Arezzo copy the Ferrara cycle and its arrangement in the vault"
+      - "The cycle influenced the Months of San Marco in Venice and the portal of Radovan at Trogir (1240)"
+      - "Adolfo Venturi (1904) first linked him with Antelami; Géza de Francovich (1952) placed him among Antelami's best followers"
+      - "Cesare Gnudi (1976) and Guido Tigler (2007, 2010) defined his corpus"
+      - "Related pages on the site: Porta dei Pellegrini, Benedetto Antelami, Nicholaus, Anselmo da Campione, Nicola Pisano, Arnolfo di Cambio"
 
-  - title: "GEOGRAPHY AND MOBILITY"
-    pairs:
-      - label: "Primary production center"
-        value: "Ferrara (Porta dei Pellegrini, Cathedral of San Giorgio)"
-      - label: "Secondary documented site"
-        value: "Forlì (Abbey of San Mercuriale)"
-      - label: "Possible extension"
-        value: "Venice (debated attributions to Patriarchal Seminary or San Marco-related contexts)"
-      - label: "Material supply routes"
-        value: "Verona stone quarrying zone, Veneto; supply chains mediated by workshop or intermediaries"
-      - label: "Mobility model"
-        value: "Peripatetic workshop moving between major centers with a core of trusted assistants and local labor"
-
-  - title: "HISTORICAL SIGNIFICANCE"
-    list:
-      - "One of the most original interpreters of time, labor, and salvation in medieval sculpture"
-      - "Key figure in the history of the Labors of the Months as a monumental genre in Italian art"
-      - "Pivotal transitional position between high Padana Romanesque and the emerging Italian Gothic"
-      - "Demonstrates the permeability of Italian and transalpine artistic frontiers in the early XIII century"
-      - "Canonical case study for the problem of anonymous medieval authorship and workshop identity"
-      - "His calendar panels rank among the finest examples of naturalistic stone carving in pre-Nicola Pisano Italy"
-
-  - title: "THEMATIC KEYWORDS"
-    list:
-      - "Maestro dei Mesi"
-      - "Master of the Months"
-      - "Ferrara Cathedral"
-      - "Porta dei Pellegrini"
-      - "Porta dei Mesi"
-      - "Cycle of the Months"
-      - "Labors of the Months"
-      - "San Mercuriale Forlì"
-      - "Padana Romanesque"
-      - "Benedetto Antelami"
-      - "Red Verona marble"
-      - "Gothic sculpture"
-      - "Medieval calendar iconography"
-      - "Agricultural allegory"
-      - "Anonymous medieval sculptor"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Benedetto Antelami"
-        url: "/Content/Artists/XII-c/Benedetto-Antelami.html"
-      - title: "Anselmo da Campione"
-        url: "/Content/Artists/XII-c/Anselmo-da-Campione.html"
-      - title: "Nicola Pisano"
-        url: "/Content/Artists/XIII-c/Nicola-Pisano.html"
-      - title: "Arnolfo di Cambio"
-        url: "/Content/Artists/XIII-c/Arnolfo-di-Cambio.html"
-      - title: "Maestro di Naumburg"
-        url: "/Content/Artists/XIII-c/Maestro-di-Naumburg.html"
+scholars:
+  - title: "De Francovich, Géza"
+    url: "/scholars.html#de-francovich-geza"
+  - title: "Gnudi, Cesare"
+    url: "/scholars.html#gnudi-cesare"
+  - title: "Quintavalle, Arturo Carlo"
+    url: "/scholars.html#quintavalle-arturo-carlo"
+  - title: "Salmi, Mario"
+    url: "/scholars.html#salmi-mario"
+  - title: "Schmarsow, August"
+    url: "/scholars.html#schmarsow-august"
+  - title: "Tigler, Guido"
+    url: "/scholars.html#tigler-guido"
+  - title: "Venturi, Adolfo"
+    url: "/scholars.html#venturi-adolfo"
 ---
 
-The figure conventionally known as the *Master of the Months* is an anonymous Italian sculptor active during the first half of the thirteenth century, primarily in Ferrara, Forlì and probably Venice. He owes his modern name to the celebrated cycle of reliefs representing the calendar months that once adorned the so‑called Porta dei Pellegrini, or Porta dei Mesi, on the south side of Ferrara Cathedral and are now preserved in the Museo della Cattedrale. Archival documentation about his person has not survived, so neither his precise date nor his place of birth is known, and modern scholarship can only situate his floruit around 1220–1230 on the basis of style and architectural history. 
+## Introduction
 
-## Family background
+The *Maestro dei Mesi*, or Master of the Months, is an anonymous sculptor who takes his name from a cycle of the Months carved for a portal of Ferrara Cathedral in the second quarter of the thirteenth century. His real name, his place of birth and the dates of his life are unknown, and everything we know about him has been deduced from the works themselves.
 
-On similarly fragmentary grounds, no date or place of death can be established, and the cause of his death remains entirely undocumented, a reminder of how often even major medieval sculptors disappear into anonymity. The artist is nevertheless consistently identified as Italian, formed within the Padana Romanesque milieu that radiated from masters such as *Benedetto Antelami* in Parma, yet markedly open to transalpine innovations, especially those associated with the emerging Gothic of the Île‑de‑France. Through his surviving works he emerges as one of the most original interpreters of the themes of time, labor and salvation in medieval sculpture, capable of reconciling narrative clarity with acute observation of the natural world. His reliefs demonstrate an exceptional capacity to translate the agricultural year, biblical narrative and courtly ceremony into compressed yet legible sculptural scenes. At the same time, the refined plastic treatment of drapery, anatomy and vegetal forms reveals an artist who studied both local Romanesque traditions and more advanced northern Gothic trends. Modern scholarship also associates with him the marble lunette of the “Dream and Adoration of the Wise Men” on the portal of San Mercuriale in Forlì, a work now widely accepted as a cornerstone of his corpus. Other sculptures in Venice and elsewhere in northern Italy have been discussed as possible products of his workshop or circle, suggesting a career of considerable geographical and stylistic breadth.
+The portal for which he worked, called the Porta dei Pellegrini or Porta dei Mesi, opened on the south side of the cathedral and was demolished in the eighteenth century. Thirteen of its marble slabs, with labours of the months and signs of the zodiac, survive today in the Museo della Cattedrale of Ferrara.
 
-Although nothing concrete is known about the Master of the Months’ biological family, his work allows historians to reconstruct aspects of the social milieu in which he must have grown up and received his training. In the thirteenth century, major sculptors in northern Italy generally emerged from artisanal dynasties in which stoneworking skills, contacts and workshop capital passed from one generation to the next, so it is plausible that he belonged to such a lineage even if no document names his relatives. The sophistication of the Ferrara reliefs suggests early exposure to a highly professional environment, one in which drawing, design and carving were learned in dialogue with architects and theologians rather than in purely rural contexts. 
+On the strength of these slabs, scholars have given him the lunette with the Dream and the Adoration of the Magi over the portal of San Mercuriale in Forlì. They have also connected him with sculptures in Venice, where he probably moved around 1230.
 
-Within that sort of milieu, “family” would have meant not only blood kin but also a dense network of kinsmen, in‑laws, apprentices and journeymen who shared tools, models and commissions across several cities of the Po valley. Stylistic proximity to the Antelami school has led some scholars to posit that the sculptor may have apprenticed, or at least sojourned, in Parma, perhaps under a master who himself had worked with Antelami, but such reconstructions remain hypothetical. Nonetheless, the continuity of motifs and technical solutions between Parma and Ferrara allows one to speak of a broader “family” of sculptors among whom the Master of the Months occupies a distinctive, innovative position. 
+His art grew out of the tradition of Benedetto Antelami, whose Months in the Baptistery of Parma were his principal model. Yet his figures are freer, more solid and more closely observed, and they reveal a familiarity with the new Gothic sculpture of northern France.
 
-His pronounced interest in everyday gestures and in the material reality of tools, garments and crops suggests a personal familiarity with agrarian life, which may reflect rural family origins later transposed into an urban, cathedral‑centered practice. The warmth and empathy that animate his peasants and pilgrims, far from being generic, give the impression of an artist who observed closely the men and women who formed his own extended community. In this sense the Ferrara cycle constitutes a kind of sculpted family album for the lay society that gathered around the cathedral, even if the hands that carved it remain unnamed. The very anonymity of the Master of the Months has thus encouraged modern interpreters to think of him less as a solitary genius and more as the visible summit of a complex familial and workshop structure embedded in the social fabric of the thirteenth‑century city.
+What strikes every visitor to the museum is the way he treats the work of ordinary people. A cooper preparing his barrel, a vintner cutting grapes and a peasant pulling up turnips are carved almost in the round, with an attention to tools, clothes and plants that has few parallels in Italian sculpture of his time.
 
-From another perspective, the “family” of the Master of the Months can be understood as an artistic kinship group, defined more by style and shared models than by blood. The cycle of the months on the Ferrara Porta dei Pellegrini deliberately dialogues with Benedetto Antelami’s earlier calendrical reliefs in Parma, suggesting a filial relationship at the level of artistic genealogy. Antelami’s solutions for framing the labors of the months with architectural arcades, balancing figural density with legibility, provide an obvious starting point for the younger sculptor, who responds by increasing the narrative complexity and observational precision of his scenes. 
+The Months were also painted, and small traces of colour still survive on several slabs. The cycle once formed a bright and lively calendar above the heads of the pilgrims who left the city through this door.
 
-In this sense, Antelami functions as a symbolic father, whose language is respectfully reworked and occasionally exceeded by his “son.” Around these two poles, scholars have identified a cluster of lesser masters whose works in Piacenza, Fidenza and other centers show intermediate features, forming a stylistic “family tree” in which the Master of the Months occupies a pivotal branch. Such an extended family encompasses not only sculptors but also masons and architects, since the integration of relief cycles into portals presupposes close collaboration at the design stage. 
+The fortunes of the cycle were dramatic. The portal was walled up, dismantled and partly destroyed, and some slabs were turned face down and used to pave the atrium of the cathedral.
 
-The reliefs’ careful fit into the architectural moldings of the Ferrara doorway, and the subtle dialogue between figural fields and archivolt, suggest that the sculptor belonged to a professional clan accustomed to thinking portal sculpture and structure together. This artistic family likely shared design drawings, proportional canons and perhaps even templates for recurrent motifs, allowing motifs such as vine tendrils, wicker baskets and tool types to migrate from one chantier to another. Within this web of formal affinities, the Master of the Months nonetheless emerges as a particularly inventive “offspring,” whose individuality prevents his absorption into any single lineage. The notion of family thereby becomes a heuristic device that helps situate his achievement within a dense ecosystem of related makers, without erasing the singularity of his contribution.
+Rediscovered and restored in the twentieth century, the Months are now among the most admired works of Romanesque sculpture in northern Italy. They also stand at the beginning of a tradition of sculpted calendars that spread from Ferrara to Arezzo, Venice and the Dalmatian coast.
 
-In the absence of direct records, historians have also reflected on the probable domestic life of a master sculptor of his standing, extrapolating from contemporary contracts and notarial acts involving other artists. Large commissions such as the Ferrara portal normally presupposed a workshop large enough to sustain several simultaneous tasks, from quarrying to roughing out to finishing, and this in turn required a stable household economy often organized around the master, his spouse, their children and a varying number of apprentices and servants. 
+## The Name and the Problem
 
-Wives of sculptors frequently managed food provisioning, lodging and the quasi‑parental care of young apprentices, whose integration into the household blurred the boundary between family and labor. In such a context, the training of sons in the father’s craft was both an economic necessity and a central element of familial identity, so it is plausible that the Master of the Months envisioned descendants who would carry on his practice, even if their names are lost. 
+The name *Maestro dei Mesi* is a modern convention, created by art historians who needed a way to refer to the author of the Ferrara cycle. It is sometimes made more precise as *Maestro dei Mesi di Ferrara*, to distinguish him from other anonymous sculptors of calendars.
 
-The geographic dispersion of works associated with his hand or circle, from Ferrara to Forlì and Venice, hints at a network of kin or in‑laws capable of mediating local contacts and providing logistical support in these different centers. Even the choice of durable Verona stone for the Ferrara reliefs points to supply chains and contractual arrangements that would have implicated a broader familial and quasi‑familial group. Medieval artists’ households were also spiritual families, linked to confraternities and parochial structures that framed their participation in feasts and processions, and which may have modulated the sculptor’s sensitivity to liturgical time, so crucial in his calendrical imagery. 
+No inscription, signature or document connects any surviving work with him. His personality has been reconstructed by comparing the Ferrara slabs with other sculptures in which the same hand or the same way of thinking seems to appear.
 
-Thus, while his immediate relatives remain unidentifiable, the Master of the Months must be imagined as embedded in overlapping familial, devotional and professional communities that shaped his daily life. The tenderness with which he depicts shared meals, cooperative labor and intergenerational transmission of skills in the monthly labors can be read as a sculptural echo of this lived familial experience. His artistic personality is therefore inseparable from the invisible yet pervasive presence of a family, however conjectural its individual members may be.
+In the late nineteenth century the Porta dei Mesi was still believed to be a work of Nicholaus, the master who signed the main portal of the cathedral in 1135. Only in 1904 did [Adolfo Venturi](/scholars.html#venturi-adolfo) separate the Months from Nicholaus and link them with the circle of [Benedetto Antelami](/Content/Artists/XII-c/Benedetto-Antelami.html).
 
-A further dimension of family that illuminates the Master of the Months’ position is the institutional “family” formed by cathedral chapters, monastic houses and lay confraternities that commissioned and maintained his works. In Ferrara, the chapter of the cathedral of San Giorgio, together with the bishop and the municipal authorities, constituted a stable corporate body that, in legal terms, acted much like a family vis‑à‑vis its artistic dependents. 
+Venturi thought that the sculptor might have been a Veronese assistant of Antelami who had worked on the frieze of animals of the Parma Baptistery. The idea of a Veronese origin was suggested in part by the red marble from the hills north of Verona in which the Months are carved.
 
-The Porta dei Pellegrini*, through which travelers approached the shrine, was both a threshold and a face of this institutional family, and the sculptor’s labor served to visualize its care for the souls and bodies that passed beneath. His relationship with the Ferrara chapter likely extended over several years, establishing bonds of trust, mutual obligation and patronal protection analogous to those formed between a head of household and his retainers. In Forlì, the abbey of San Mercuriale played a similar familial role, integrating the sculptor into its spiritual and economic orbit when it entrusted him with the ambitious lunette of the “Dream and Adoration of the Wise Men.” 
+In 1952 [Géza de Francovich](/scholars.html#de-francovich-geza) included the Master among the best followers of Antelami and dated the Ferrara cycle to 1230–1235. [Cesare Gnudi](/scholars.html#gnudi-cesare), in 1976, gathered the works now attributed to him and set him at the heart of the early Gothic moment in northern Italy.
 
-If, as later sources suggest, he also worked in Venice, perhaps for institutions linked to the patriarchal seminary or to the basilica of San Marco, this would further expand the circle of ecclesiastical “relatives” who recognized and valued his idiom. These institutional families provided not only patronage but also liturgical frameworks, iconographic programs and theological oversight that deeply conditioned the sculptor’s choices. The Master of the Months’ ability to articulate complex themes such as time, work and revelation within the constraints set by these communities testifies to his skill at inhabiting and enriching their corporate identities. In this way, his life was shaped as much by the artificial families of chapter and abbey as by any undocumented kin network, and his sculptures may be read as durable embodiments of those enduring, quasi‑familial bonds.
+More recently [Guido Tigler](/scholars.html#tigler-guido) has studied the Ferrara portal and the sculptures of San Marco in Venice. He has dated the Months to about 1225–1230 and has argued that the Master moved to Venice around 1230.
 
-## Patronage 
+The boundaries of his work are still debated. Some scholars give him a small group of masterpieces, others a larger set of works shared with assistants and followers.
 
-Turning from familial structures to patronage, the Master of the Months’ career appears anchored above all in the *Ferrara Cathedral and its circle of ecclesiastical and civic patrons*. The Porta dei Pellegrini, for which he conceived the cycle of the months, was not a minor doorway but a major point of access for pilgrims and townspeople, suggesting that the commission was of high prestige and closely monitored by the cathedral chapter. While the names of the individual canons or bishops directly involved are not preserved, the sophistication of the iconographic program, which combined the agricultural year with zodiacal and theological motifs, presupposes consultation with learned clerics. 
+What is certain is the quality of the Ferrara cycle and its place in the history of Italian sculpture. It is on these slabs that any discussion of the Master must begin.
 
-The patrons’ aims were multifold, uniting didactic concerns about instructing an illiterate but visually literate public, moral reflections on the dignity and toil of work, and eschatological messages about the passage of time and the approach of judgment. Within this framework, the sculptor enjoyed a certain latitude to develop vivid and concrete scenes, yet he remained bound to the exigencies of orthodoxy and to the architectural constraints imposed by the existing portal. The choice of a master clearly influenced by Antelami and by northern Gothic sculpture indicates that Ferrara’s patrons sought an up‑to‑date language capable of signaling the cathedral’s cultural ambitions within the competitive network of Emilia‑Romagna cities. 
+## The Porta dei Mesi
 
-At the same time, the financing of such an elaborate sculptural program would have required significant resources, likely drawn from a combination of episcopal funds, confraternal contributions and perhaps donations by local aristocratic families eager to associate themselves with the main ecclesiastical monument of the commune. The resulting ensemble is thus the fruit of a complex patronal configuration in which power, piety and prestige intersected. For the Master of the Months, this network of patrons offered not only remuneration but also visibility, guaranteeing that his work would be seen and admired by generations of worshippers and visitors.
+Ferrara Cathedral, dedicated to Saint George, was begun in 1135 and decorated by the sculptor [Nicholaus](/Content/Artists/XII-c/Nicholaus.html), who signed its main portal. On the south flank, facing the market square, a second portal opened toward the road that led pilgrims south to Rome.
 
-In Forlì, the sculptor encountered a somewhat different patronal configuration, even if the abbey of San Mercuriale shared many structural features with a cathedral chapter. The marble lunette of the “Dream and Adoration of the Wise Men” occupies the principal portal of the abbey church, a position that underscores its importance within the monastic community’s visual and devotional program. The patrons here were almost certainly the abbot and convent, possibly supported by lay benefactors attached to the abbey through confraternities or burial rights. 
+This portal was called the [Porta dei Pellegrini](/Content/Churches/Porta-dei-Pellegrini.html), the Pilgrims' Door, because travellers bound for Rome passed through it. It later took the name of Porta dei Mesi, the Door of the Months, from the sculptures that decorated its vault.
 
-The iconographic choice of the Magi, emphasizing both their adoration and their divinely inspired dream, aligns closely with Benedictine interests in themes of pilgrimage, obedience to revelation and the tension between courtly splendor and humble worship. By entrusting such charged themes to the Master of the Months, the patrons signaled their confidence in his capacity to integrate narrative, symbolism and architectural setting. The sculptor, in turn, responded with a composition that compressed two distinct temporal moments into a single lunette, inviting meditative contemplation of the mystery of Epiphany. Patrons and sculptor therefore collaborated, implicitly if not through preserved documents, in forging an image that would greet the faithful at every liturgical celebration. The sponsorship of this work likely reinforced the abbey’s regional stature and its ties to the urban elites of Forlì, positioning the monastic community as a center of artistic as well as spiritual excellence. The Forlì commission thus complements the Ferrara portal, revealing the sculptor’s capacity to adapt to different but related patronal cultures within the same broad ecclesiastical world.
+Nicholaus and his workshop built the original portal after 1135. It had a deep porch on two levels, supported by columns resting on lions and griffins, and its architrave and jambs carried scenes from the Old Testament.
 
-The Master of the Months’ patrons were also attentive to the didactic and social functions of art, and this is especially apparent in the Ferrara calendar reliefs. The decision to represent the labors of the months with such precision in terms of tools, gestures and crops speaks to a patronal desire to affirm the dignity of rural work and its integration into a Christian vision of time. The cycle shows not only peasants but also more affluent figures, such as the mounted nobleman for May or the craftsman preparing a wine barrel, indicating that the commissioners wished to present a comprehensive image of the social order. 
+About a century later, around 1225–1230, the portal was enriched with the cycle of the Months. The new sculptures were set inside the arch of the lower porch, where they formed a calendar over the heads of those who passed through.
 
-In this sense, the patrons appear to conceive of the cathedral’s south portal as a mirror in which all strata of Ferrara’s society might recognize their place within the divinely ordered year. The sculptor’s fine observation of details, such as the intricate wicker basket in September or the realistically rendered vines and leaves, reinforces this didactic thrust by making the scenes legible and convincing. At the same time, the inclusion of classical personifications, most notably the Janus figure for January, reveals a patronal openness to controlled classicizing quotation, harnessed to Christian meanings rather than merely antiquarian curiosity. The patrons thus positioned themselves as custodians of both Christian and classical heritage, and the Master of the Months translated this self‑image into stone. The resulting reliefs served as visual sermons on the harmony between labor, festivity and salvation history, preached silently to every passer‑by. In this respect, the sculptor’s work functioned as an extension of his patrons’ pastoral and civic responsibilities, and his success in embodying their ideals ensured his continued esteem.
+The arrangement can be reconstructed from eighteenth-century descriptions and from the portal of the Pieve of Arezzo, which copied the Ferrara cycle. In both cases the Months stood in rows along the inside of the vault, probably in two pairs of rows at different heights.
 
-Beyond individual institutions, the Master of the Months depended on broader *urban communities that acted as collective patrons*, shaping both the conditions and the reception of his work. In commune‑era Ferrara, civic pride in the cathedral as a symbol of communal identity was strong, and the embellishment of its portals would have been perceived as a public enterprise even when formally directed by ecclesiastical authorities. The sophisticated treatment of agricultural labor in the months reliefs can thus be read as a civic allegory, projecting an idealized image of the contado that sustained the city with grain, wine and vegetables. 
+In the gable above, a relief showed Christ blessing between two kneeling citizens, a young man and an old one. They may represent the lay patrons who paid for the new decoration of the portal.
 
-The sculptor’s careful differentiation of clothing, tools and bodily types implicitly maps the sociological diversity of the commune, and this nuanced representation must have resonated with lay spectators whose taxes and offerings contributed indirectly to the cathedral’s fabric. Similarly, in Forlì the abbey of San Mercuriale occupied a central place in the urban fabric, and the choice to place an ambitious lunette on its façade corresponded to the commune’s desire to assert its standing within the network of Emilia‑Romagna cities. To this diffuse civic patronage one may add the informal but significant role of itinerant merchants, pilgrims and clergy, who carried visual memories and verbal reports of the sculptor’s works to other centers, thereby generating new commissions. The Master of the Months thus operated within an ecosystem of patrons ranging from canons and abbots to municipal councils and transregional networks of travelers, all of whom contributed to his professional trajectory. His capacity to respond to these diverse expectations without sacrificing the coherence of his own idiom testifies to a finely calibrated understanding of patronage as a dialogic rather than one‑sided process.
+The signs of the zodiac formed a second series beside the Months, creating what the museum describes as a double calendar. Where these slabs were placed is less certain than for the labours.
 
-## Artistic style
+The whole portal was a meeting point of city and church. Merchants, peasants and pilgrims who walked under it could recognise in the vault their own work and their own seasons, set within the frame of sacred time.
 
-The sculptural style of the Master of the Months, though forged within the Romanesque tradition of northern Italy, already anticipates several key features of Italian Gothic. His reliefs are marked first of all by a remarkable naturalism, seen in the careful rendition of bodily postures, facial expressions and the tactile qualities of garments, baskets and plants. In the September grape harvest, for example, the vine leaves curl realistically, their veins delicately incised, while the wicker basket achieves a virtuosic illusion of woven strands in stone. This concentration on minute detail does not, however, fragment the composition, because the sculptor organizes his scenes around clear, legible actions that anchor the viewer’s gaze. The labors are set within shallow architectural or vegetal frames that both contain and rhythmically articulate the narrative. A second hallmark of his style is the fusion of this descriptive realism with a measured classicism, evident in the robust yet balanced proportions of his figures and in certain iconographic choices, such as the Janus bifrons used to personify January. Here the sculptor revives a Roman model not as an antiquarian quotation but as an apt emblem of temporal transition, reinterpreted within a Christian context. The resulting idiom is neither rigidly hieratic nor purely anecdotal; rather, it oscillates between symbolic condensation and observational specificity. Such a synthesis of classical and medieval elements aligns the Master of the Months with broader trends in Italian sculpture, yet the fineness of his carving and the psychological nuance of his scenes set him apart.
+## Destruction and Recovery
 
-Compositionally, the Master of the Months demonstrates an impressive ability to organize complex narratives within the confined field of a relief tile or a portal lunette. In the Ferrara months, he often divides the field into horizontal or oblique zones, using ground lines, fences or architectural elements to separate different planes of action without clutter. The figures are carefully staggered to suggest depth, with overlapping bodies and receding objects, yet the overall relief remains relatively low, preserving the surface’s coherence with the portal architecture. Tools and produce are distributed not only where they would naturally occur but also in ways that enhance the visual rhythm of the composition, leading the eye from one activity to another. 
+In 1717 the interior of the cathedral was rebuilt, and the Porta dei Mesi was walled up. The canon Giuseppe Antenore Scalabrini recorded that the porch had been devastated and its upper gallery thrown down.
 
-In the Forlì lunette, he compresses two distinct episodes—the adoration and the dream of the Magi—into a single semicircular field, differentiating them through spatial disposition and changes in posture. The awake kings move toward the Christ Child in a dignified procession, while in the adjacent dream scene they recline in symmetrical repose beneath a shared blanket, heads resting on hands, visited by a hovering angel. Such orchestrated contrasts of vertical and horizontal, active and passive, conscious and visionary states demonstrate the sculptor’s control of narrative pacing. He also exploits the curvature of the lunette to frame and crown key figures, such as the enthroned Virgin, whose forward‑projecting seat breaks the plane and asserts her centrality. Across his oeuvre, the sculptor’s compositional intelligence balances narrative richness with architectural clarity, ensuring that the viewer can grasp both the overall program and its individual scenes.
+The demolition went on in stages over the following decades. The sources give the years 1720, 1728 and 1736–1737, when a row of shops along the south flank was also closed.
 
-Technically, the Master of the Months shows a sophisticated command of stone carving, particularly in Verona stone and marble, which allows him to vary relief depth and texture with considerable subtlety. In the Ferrara tiles, he employs a predominantly low relief, reserving higher carving and undercutting for critical elements such as limbs, baskets or projecting folds of drapery, thereby creating a play of light and shadow that enlivens the surface. The realistic rendering of the grape harvest basket, with its deeply drilled interstices between strands, exemplifies his willingness to push the medium toward near illusionism. 
+Scalabrini saved six of the reliefs and had them walled above the Loggia dei Merciai, near the west façade, at the request of Cardinal Ruffo. The horseman was taken to the stores of the archbishop's palace.
 
-At the same time, the faces of his figures, though individualized, retain a certain stylization in their almond‑shaped eyes and carefully incised hair, linking them to the broader Romanesque vocabulary. In the Forlì lunette, the use of high relief and undercutting is even more pronounced, especially around the angel and the projecting throne of the Virgin, whose mass almost detaches from the background plane. Here the sculptor experiments with making figures appear quasi in the round while still subordinating them to the architectural frame. His treatment of drapery reveals an awareness of weight and movement, with folds that respond to underlying anatomy rather than merely tracing schematic patterns. The surfaces oscillate between smooth planes, suitable for catching light, and areas of dense texturing, such as hair, beards or vegetal motifs, which generate local visual interest. This technical versatility underpins his stylistic synthesis, enabling him to articulate different densities of meaning within a single stone field.
+Other slabs disappeared. Some were taken by prelates, others were reused in the building, and several were laid face down to pave the atrium created between the old and the new façades.
 
-The expressive dimension of the Master of the Months’ style deserves particular emphasis, since it reflects a subtle understanding of human psychology and social interaction. In the calendar cycle, peasants are not anonymous cogs in an agricultural machine but individuals caught at specific instants of effort, concentration or momentary rest. Their faces, though often small, convey attentiveness, fatigue or satisfaction, and their bodies bend and twist in ways that suggest real physical strain or dexterity. The noble figures, such as the mounted rider in May or the more richly dressed personages in certain months, are characterized by straighter postures and more controlled gestures, signaling their different social status while still participating in the overall rhythm of work and festivity. In the Forlì lunette, the Virgin’s distant, contemplative gaze contrasts with the focused devotion of the kneeling Magus immediately before her, while Joseph’s diminutive, slightly withdrawn figure encapsulates his marginal yet indispensable role. The sleeping Magi, with hands propped under their heads on a shared cushion, express an almost tender vulnerability, heightened by the protective gesture of the angel leaning toward them. Such emotional nuances demonstrate that the sculptor is not content with generic formulae but seeks to capture the specific affective tenor of each scene. His ability to do so within the formal constraints of thirteenth‑century monumental sculpture points to an exceptional sensibility, one that justifies his placement among the foremost sculptors of his generation.
+In 1931–1932, during works for the eight hundredth anniversary of the cathedral, six slabs were found in this pavement. One of them, the November, had been laid upside down.
 
-The Master of the Months’ style also mediates between symbolic abstraction and concrete observation in his handling of nature and objects. Plants, animals and inanimate things are never mere accessories; rather, they play active roles in structuring the viewer’s understanding of time, labor and meaning. The carefully rendered vines of September, the bundled sheaves of July, and the vegetables of November all serve as visual shorthand for seasonal cycles, but they also evoke the tangible realities of rural subsistence. Tools such as pruning knives, scythes and barrels appear with enough specificity to anchor the scenes in recognizable practices, suggesting that the sculptor had closely studied contemporary agriculture, possibly in the very contado surrounding Ferrara. 
+The recovered slabs joined those from the Loggia dei Merciai in the cathedral museum, which had opened in 1929. The descriptions of Scalabrini and Girolamo Baruffaldi show that the cycle once included many more scenes, now lost.
 
-In the Forlì lunette, the patterned blanket of the sleeping Magi and the ornamental details of the throne contribute to a sense of heightened materiality that contrasts with the immateriality of the angel and the guiding star. At the same time, certain elements are deliberately idealized or symbolic, such as the six‑pointed star above the scene, which reuses an older relief and thereby inscribes the work within a broader sacred history of the church building itself. The sculptor’s style is thus capable of accommodating both immediate naturalistic description and layers of allegorical significance. This dual orientation reflects a medieval mentality in which the visible world was read as a book of signs, and the Master of the Months proves himself a skilled “writer” in stone of that layered text.
+In 2002 the slabs were restored and displayed in the new Museo della Cattedrale, in the former church of San Romano. They stand in a row on modern supports, without any attempt to reconstruct their original order.
 
-## Artistic influences
+Of the portal itself, a large blind arch on the south flank and some sculptures of Nicholaus survive. The lions and griffins that once carried the columns of the porch stand today in front of the cathedral.
 
-The question of influences on the Master of the Months has been central to modern scholarship, which has tended to frame his work in relation to *Benedetto Antelami* and the sculptural programs of the Parma Baptistery. Antelami’s cycle of the months and seasonal labors provided an obvious visual and iconographic precedent, and many compositional devices in the Ferrara tiles can be read as creative responses to that model. For instance, the structuring of reliefs around a dominant central action, the use of architectural framing devices and the alternation of allegorical figures with laborers all echo Antelami’s solutions. 
+## The Cycle of the Months
 
-Yet the younger master intensifies the naturalistic dimension and introduces a greater variety of bodily postures, suggesting that he not only absorbed but also selectively transformed his predecessor’s language. Beyond Antelami, the Master of the Months appears to have been influenced by the broader Padana Romanesque sculpture, especially in his fondness for dense vegetal ornament and his integration of figural and decorative carving along portal archivolts. The persistence of certain regional traits, such as the treatment of eyes and hair, confirms his rootedness in this milieu. However, his work also departs from purely local models, indicating that his artistic horizon extended beyond the immediate Antelami school.
+The thirteen surviving slabs measure about ninety by fifty centimetres and are carved in red marble from the Lessini hills, called Verona marble. On each, a figure stands on a ledge in front of a back slab, carved so deeply that it is almost free of its ground.
 
-A second cluster of influences derives from the monumental Gothic sculpture of the Île‑de‑France, especially the portals of cathedrals such as Chartres and possibly Reims, which were known in Italy through traveling artisans, pilgrims and imported objects. Contemporary observers have long noted the affinities between the Master of the Months’ style and French Gothic in his attenuated proportions, gently flowing draperies and increased interest in individualized faces. 
+Eight slabs show labours or personifications of the months. They are January as two-faced Janus, February pruning, March and April together, May as a horseman, July threshing, August preparing a barrel, September gathering grapes and November pulling turnips.
 
-The Ferrara Cathedral Museum explicitly underlines his “highly personal language close to the Gothic sculpture of the Île‑de‑France,” situating him within a moment when Italian sculptors were selectively appropriating transalpine innovations. This does not imply direct copying of specific French portals but rather a shared sensibility toward the expressive potential of elongated figures and the dynamic interplay of body and fold. The sculptor’s ability to render emotion with relative subtlety, particularly in the Forlì lunette, also resonates with the emerging Gothic concern for psychological nuance. At the same time, he retains a certain compactness of volume and a structural clarity that differentiate his work from the more vertically accentuated French statues. The result is a hybrid idiom that bears witness to the permeability of artistic frontiers in the thirteenth century.
+The other five slabs show signs of the zodiac and related subjects. They are Capricorn as a goat suckling a child, two slabs with the Gemini picking fruit, Sagittarius as an archer and a tall lily.
 
-Classical art, both in its surviving ancient monuments and in its reinterpreted medieval forms, constitutes another important layer of influence on the Master of the Months. The Janus bifrons of January, explicitly described in modern accounts as a “true quotation of classical works,” demonstrates that the sculptor or his designers were aware of antique personifications of time and capable of integrating them into Christian iconographic programs. Other elements, such as the balanced contrapposto of certain standing figures or the calm dignity of the Virgin’s enthroned posture in the Forlì lunette, also betray a classical taste filtered through Romanesque conventions. 
+Ute Dercks has shown that the slabs fall into groups according to their form. In the first group the base slopes back gently, in the second it slopes forward, and in the zodiacal slabs the back plate is thinner and the frames are set at right angles.
 
-It is possible that the sculptor had seen Roman sarcophagi or relief fragments reused in churches and cloisters, as was common in northern Italy, and that he internalized some of their compositional strategies and anatomical types. The use of drapery to both reveal and conceal the body, creating a play of curves and diagonals across the surface, may also owe something to antique prototypes. Yet these classical echoes are never antiquarian in the modern sense; they are always subordinated to medieval theological and narrative purposes. The Master of the Months thus exemplifies the characteristic medieval capacity to absorb and Christianize classical forms, using them to articulate a vision of time, labor and salvation rather than to revive a lost pagan world.
+These differences probably reflect the curve of the vault in which the slabs were set. They also suggest that the cycle was read from right to left, at least in its first part, since Janus turns his younger face toward February.
 
-Iconographic and theological influences further shaped the sculptor’s work, particularly in relation to the conceptualization of labor and time. Medieval sermons and didactic texts increasingly emphasized the salvific potential of honest work, counterbalancing the negative connotations inherited from the Genesis curse with a more positive valuation of labor as discipline and service. The atmosphere of solemn concentration that pervades the Ferrara reliefs, especially in scenes such as the grape harvest or the preparation of barrels, reflects this theological shift, presenting work as dignified, orderly and integrated into a providential calendar. 
+Many months are missing, among them June, October and December. Some may never have been represented by a labour, others were certainly lost when the portal was destroyed.
 
-The sculptor’s choices cannot be separated from the intellectual and spiritual climate fostered by his clerical patrons, who likely drew upon contemporary exegesis and moralizing literature to determine the portal’s iconographic program. In the Forlì lunette, the interplay of adoration and dream resonates with monastic traditions regarding visionary experience, obedience to divine warning and the interplay between external ritual and interior revelation. Here again, the sculptor translates abstract theological themes into concrete visual situations, showing his sensitivity to the spiritual currents of his time. The overarching influence is thus not a single text or author but a diffuse culture of preaching, exegesis and liturgy that provided the conceptual framework within which his art took shape.
+The identification of several slabs is still discussed. Eighteenth-century writers described scenes that do not match the surviving reliefs, and modern scholars have sometimes assigned a figure to whatever month happened to be missing.
 
-## Travels
+What survives, however, is enough to show the extraordinary richness of the cycle. Each slab is a small world of gestures, tools and plants, observed with a freshness that later sculptors would copy but rarely equal.
 
-When considering the Master of the Months’ travels, one must proceed with caution, since no documentary itinerary survives, yet stylistic and geographic evidence point to significant mobility. His presence in Ferrara is certain, given the origin of the calendar reliefs on the Porta dei Pellegrini and their continued preservation in the city’s Cathedral Museum. To have conceived such a program, he must have spent a substantial period in Ferrara, collaborating with local masons, clergy and possibly civic authorities. The refinement and unity of the cycle suggest that this was not a hurried intervention but a carefully planned campaign, perhaps carried out in stages over several years. During this time, the sculptor would have moved between the cathedral chantier, local stone yards and surrounding quarries or supply points for Verona stone. His daily movements within and around the city, though unrecorded, formed the immediate spatial context of his art. Ferrara thus represents both a fixed point in his life and a hub from which further travels were undertaken.
+## Sources and Models
 
-Evidence for the Master of the Months’ presence in Forlì comes primarily from stylistic analysis and the long‑standing attribution of the San Mercuriale lunette to his hand. The strong affinities between the carving of figures, drapery and facial types in Forlì and in the Ferrara months reliefs have convinced many scholars that they are products of the same master or of a workshop under his direct supervision. If this attribution is accepted, it implies substantial travel from the Po valley to Romagna, a route well frequented by merchants, pilgrims and craftsmen in the thirteenth century. 
+The Months of the Baptistery of Parma, carved by Benedetto Antelami and his workshop in 1210–1215, are the most important precedent for the Ferrara cycle. Like them, the Ferrara Months are large figures almost in the round, rather than small reliefs on an archivolt.
 
-The abbey of San Mercuriale, located along important communication lines, would have been a logical node in such an itinerary. The transfer of a major sculptor between Ferrara and Forlì testifies to the circulation of artistic expertise across regional boundaries, facilitated by ecclesiastical networks and communal rivalries. It is plausible that the commission in Forlì either preceded or followed the Ferrara cycle, perhaps taking advantage of the reputation established by that major work. In any case, the sculptor’s experience of different urban fabrics and liturgical contexts would have enriched his imagination and broadened his sense of how portal sculpture could function.
+The frieze of the Months on the porch of Cremona Cathedral offered another model. Several motifs, such as the horses treading the sheaves in July, appear in Parma, Cremona and Ferrara alike.
 
-Some sources extend the Master of the Months’ sphere of activity to Venice, suggesting that he or his workshop produced works for ecclesiastical institutions there, possibly including elements now preserved in the Patriarchal Seminary Museum. While specific attributions remain debated, the idea of a Ferrara‑Forlì‑Venice axis of activity is consistent with the documented mobility of other thirteenth‑century sculptors and with the trade routes connecting the Po valley to the Adriatic. 
+Another precedent may have been the lost Porta dei Leoni of Bologna Cathedral, built by Maestro Ventura between 1220 and 1223. It also carried a cycle of the Months, and it may have suggested the unusual idea of placing them in the vault.
 
-Travel to Venice would have exposed the sculptor to a different artistic environment, marked by strong Byzantine influences, a wealth of imported marbles and a dense layering of classical and medieval spolia. Such encounters might help explain certain ornamental and compositional choices in his work, although direct borrowings are difficult to pin down. The presence of reliefs attributed to the Master of the Months in multiple centers also suggests that he may have maintained a peripatetic workshop model, moving with a core group of trusted assistants while relying on local labor for more routine tasks. Journeys between these cities, accomplished by river and land routes, would have further integrated him into the economic and artistic circuits of northern Italy. Even if the exact sequence and duration of these travels remain uncertain, their cumulative effect would have been to situate the sculptor at the crossroads of several regional traditions.
+The Master also looked to France, where calendars had been carved on portals since the early twelfth century. His figures share with those of the Île-de-France a new softness of drapery and a new attention to individual faces.
 
-Within this mobile life, the Master of the Months would also have undertaken shorter journeys to quarries, smaller churches and lay residences, either to inspect stone quality, negotiate contracts or execute minor commissions. The use of Verona stone in the Ferrara reliefs points to connections with quarrying zones in the Veneto, whether mediated directly by the sculptor or through intermediaries. Such logistical travel blurred the line between artistic and economic activity, underscoring the extent to which medieval sculptors were entrepreneurs as well as craftsmen. 
+Ancient art provided him with Janus and with the type of the March horn-blower, a figure known from Roman calendars. The idea of April as a young prince crowned with flowers goes back to Roman festivals of spring.
 
-Short‑range mobility also fostered micro‑networks of influence, as motifs first elaborated for a major portal might be adapted in humbler contexts, spreading the master’s idiom beyond the monuments that have come down to us. While these minor works are largely lost or unattributed, their probable existence reminds us that the surviving Ferrara and Forlì ensembles represent only the visible peaks of a broader landscape of activity. In this sense, the sculptor’s travels, both grand and modest, shaped not only his own stylistic development but also the diffusion of his language across a swath of northern and northeastern Italy.
+Medieval treatises on the months, such as that of Bonvesin da la Riva, describe March with wild hair and a stormy face. The Ferrara March, with his flame-like hair, follows this tradition.
 
-## Death
+Yet the Master never simply copied his models. He chose details from daily life in Ferrara, such as the local way of threshing wheat with horses, which the eighteenth-century chroniclers still recognised.
 
-Because no documentary evidence records the Master of the Months’ final years, nothing precise can be said about the date, place or circumstances of his death, beyond the reasonable surmise that he died sometime after the completion of his known works, perhaps in the mid‑thirteenth century. The absence of such information is not unusual for medieval sculptors, many of whom left no wills, epitaphs or archival traces sufficient to reconstruct the end of their lives. 
+The result is a calendar in which ancient myth, Christian time and the work of the Po valley meet. Each slab joins these levels in a single, clear image.
 
-In this silence, his oeuvre becomes the primary biography, speaking of a craftsman‑artist deeply engaged with the theological, social and material worlds of his time. His calendar reliefs and narrative lunette, in their exploration of time, labor and revelation, have outlived the patrons who commissioned them and the institutions that first framed them. Through them, he exerts a posthumous presence that belies the anonymity of his name and the obscurity of his personal fate. 
+## Forlì and Venice
 
-The lack of a recorded cause of death prevents any romantic speculation about martyrdom, accident or illness, and invites instead a sober appreciation of the ordinary mortality that his works so eloquently dignify in their depictions of daily toil and domestic vulnerability. In the end, the Master of the Months emerges as a paradigmatic medieval creator whose biography is written not in dates and anecdotes but in carved stone. His anonymity, far from diminishing his stature, underscores the collective and institutional dimensions of medieval art, in which individual genius operated within—and for—the larger bodies of family, chapter, abbey and city.
+The lunette over the main portal of San Mercuriale in Forlì shows the Dream and the Adoration of the Magi. It has been attributed to the Master of the Months since Gnudi's study of 1976.
 
-## Important works
+The abbey church was rebuilt after a fire of 1173 and given to the Vallombrosan monks in 1176. The portal and its lunette were added in the thirteenth century, and the catalogue of Italian heritage dates them to the first half of that century.
 
-### Janus, the two-faced god (Allegory of January)
+In the lunette, the three Magi sleep together in one bed while an angel warns them not to return to Herod. Beside them the Magi remove their crowns and kneel before the Virgin and Child, with Saint Joseph at the right.
+
+The figures share with the Ferrara Months their large heads, deep-set eyes and solid bodies. Vera Cutolo has also noted in them the same marked features, wide-open eyes and thin, overhanging upper lips.
+
+In 2023 Cutolo proposed attributing to the Master the large wooden Crucifix of Forlì Cathedral, which keeps much of its original colour. If accepted, it would be his only known work in wood.
+
+According to Guido Tigler, the Master moved to Venice around 1230. There his art influenced the sculptors of the central portal of San Marco, whose arches carry another cycle of the Months.
+
+Two works in Venice have been given to him: the remains of an Adoration of the Magi, now in the Museo Diocesano, and the Dream of Saint Joseph on the central portal of San Marco. The Adoration may come from the Porta da Mar, a lost entrance of the basilica.
+
+Through Venice his influence reached the Dalmatian coast. The portal of the cathedral of Trogir, signed by Radovan in 1240, combines motifs from San Marco with motifs from the Ferrara cycle.
+
+## The Workshop and the Wider Corpus
+
+The Master did not work alone. The thirteen Ferrara slabs show differences of finish and of form that suggest the presence of assistants, working under his direction.
+
+A capital in the Museo della Cattedrale, with stories of Saint John the Baptist, is often given to a collaborator of the Master. It shows the same taste for compact figures and lively narrative.
+
+The Months of the Pieve of Arezzo are a close copy of the Ferrara cycle. Their sculptor reproduced not only the figures but also their arrangement in the vault, and he made at least one mistake, reversing the two faces of Janus.
+
+The Arezzo Months keep much of their original colour. They help us imagine how the Ferrara slabs looked before their paint was lost.
+
+The Months of Fidenza Cathedral, carved by a follower of Antelami, are also closer to Ferrara and Arezzo than to Parma and Cremona. This suggests that the Ferrara cycle was known and admired well beyond the city.
+
+In Venice, the Months on the arches of the central portal of San Marco were carved by other masters. Yet several of their solutions recall the Ferrara cycle.
+
+The diffusion of these motifs shows how quickly a successful model could travel among the workshops of northern Italy. It also shows the importance of the Ferrara portal in its own time.
+
+The Master stands at a turning point between Romanesque and Gothic sculpture in Italy. His work prepared the way for the generation of Nicola Pisano.
+
+## Critical Fortune
+
+The Months of Ferrara were known to local historians long before they attracted the attention of art historians. Baruffaldi and Scalabrini described them in the eighteenth century, though not always accurately.
+
+[August Schmarsow](/scholars.html#schmarsow-august), in 1890, first compared the Ferrara Months with those of Arezzo. His observation became the basis for all later reconstructions of the portal.
+
+Venturi's link with Antelami in 1904 and the discovery of six slabs in 1931–1932 transformed the study of the cycle. De Francovich's monograph on Antelami, in 1952, gave the Master a clear place among Antelami's followers.
+
+[Mario Salmi](/scholars.html#salmi-mario) studied the Pieve of Arezzo and its Months. Gnudi's essay of 1976 defined the Master's corpus around Ferrara, Forlì and Venice.
+
+[Arturo Carlo Quintavalle](/scholars.html#quintavalle-arturo-carlo) catalogued the Months in the Antelami exhibition of Parma in 1990. Angelo Andreotti devoted a monograph to the Master in 1987.
+
+The restoration of 2002 and the new museum renewed interest in the cycle. Ute Dercks studied the iconography of each slab, and Guido Tigler reconstructed the portal and the Master's move to Venice.
+
+In 2023 Vera Cutolo proposed adding the Crucifix of Forlì Cathedral to his work. Her study shows that the Master's corpus is still open to new discoveries.
+
+Today the Master of the Months is regarded as one of the most original sculptors of thirteenth-century Italy. His Ferrara cycle is admired above all for its loving attention to ordinary work and to the natural world.
+
+## Works
+
+### January: Janus: History
+
+The slab of January shows Janus, the Roman god of doors and beginnings, with two faces turned in opposite directions. It was one of the six reliefs that Scalabrini saved from the ruins of the portal and had walled above the Loggia dei Merciai, where he described it as a two-faced Janus warming himself at the fire. The god gave his name to the month of January, and medieval calendars borrowed him from ancient tradition as a natural image for the turn of the year. The older face, with a long beard and hollow cheeks, looks back to the year that has ended, while the younger face looks forward to the year that is beginning. Ute Dercks has noted that the lower part of the body also turns toward the new year, which suggests that the next slab, February, stood on that side.
+
+Janus is not common in Italian calendars, which usually represent January by an old man warming himself by the fire. The Master combined the two traditions, because his Janus sits indoors, dressed against the cold, and holds a jug while raising a cup to his lips. According to Dercks, the jug also recalls Aquarius, the water carrier, whose sign governs January in the zodiac. In other cycles, such as those of Cremona and Trogir, Aquarius appears as a small cupbearer beside the seated figure. In Ferrara these meanings are fused in a single image, which makes the slab one of the richest in the whole cycle.
+
+The type of the two-faced Janus is first found in medieval calendars in a French manuscript of about the year 1000. The Master may have known it from manuscripts or from other sculptures, but he gave it a new physical presence. Janus is no longer a sign but a man of flesh, sitting heavily on his bench in a thick cloak. The two heads emerge from one neck with a naturalness that makes the strange idea almost believable. His solid body and heavy drapery show how far the Master had moved from the more abstract figures of earlier calendars.
+
+The Months of the Pieve of Arezzo copy this figure, but their sculptor made a revealing mistake. He reversed the two heads, so that the old face looks toward February and the young one toward the past. This error confirms that the Arezzo sculptor was copying a model he did not fully understand. It also shows how carefully the Ferrara Master had thought through the meaning of his image. The difference between the two cycles helps us to read the Ferrara slab correctly.
+
+Behind Janus, on the back slab, the sculptor carved a small lid fixed to the wall. Dercks suggested that a cauldron may once have stood in front of the younger face, which would explain the lid. The descriptions of the eighteenth century mention a fire, which would fit with this suggestion. The slab may therefore have shown not only the god of the year but also the warmth and food of the winter house. The surviving figure keeps enough to suggest this domestic setting.
+
+Like the other slabs, January was once painted, and its present white surface gives only part of the original effect. The marble has suffered from its long exposure above the Loggia dei Merciai. Some details, such as the hands and the rim of the jug, are worn or broken. Yet the figure remains one of the most impressive of the cycle, thanks to its compact mass and its strong outline. It opens the calendar with a meditation on time that would have been clear to every passer-by.
+
+### January: Janus
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-01.jpg" alt="Janus, the two-faced god (January)">
-  <figcaption>Janus, the two-faced god (Allegory of January), 1225-30, red Verona marble, 94 × 48 cm, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-12.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-12-zoom.jpg" alt="A marble relief of a seated man with two bearded heads facing in opposite directions, one older at the left and one younger at the right. He wears a heavy cloak fastened at the neck and a belted robe, holds a large jug on his knee and raises his other hand toward his mouth. A small lid is carved on the back slab at the left. A plain cornice runs along the top.">
+  <figcaption>Maestro dei Mesi, January: Janus, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_01_giano_bifronte_(anno_vecchio_e_anno_nuovo)_gennaio,_1225-1230_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The work is a panel of red Verona marble attributed to the so-called Master of the Months, created between 1225 and 1230 and now housed in the Museum of the Cathedral of San Giorgio in Ferrara. It is one of the twelve months of a cycle originally placed on the lintel of the “Porta dei Mesi” (or Porta dei Pellegrini) of the Cathedral, conceived as a large, unified iconographic program.
+The photograph shows the slab from the front, in the soft light of the museum, so that the pale marble stands out clearly against the dark wall behind it. The relief is framed above by a thick cornice and below by a projecting ledge on which the figure sits. The back slab is plain and slightly concave, and its surface is marked by small stains and abrasions. At the left a curved object, a small lid or bowl, is carved on the wall at the level of the shoulders. The whole composition is tall and narrow, like all the slabs of the cycle.
 
-The panel personifies the month of January through the figure of the Roman god Janus, depicted with two facing faces: one turned toward the past, with mature features marked by time, and the other turned toward the future, with a younger appearance and a gaze directed toward the new year. The double face serves as a metaphor for the passage of time and the transition between the old year and the new, consciously reviving a classical image already present in ancient tradition and revived in the late Middle Ages.
+Janus sits on a low bench, turned slightly to the left, with his legs set firmly apart on the ledge. His body is broad and heavy, and its weight seems to press down on the seat beneath him. From his shoulders rise two heads joined at the back, each with its own beard and hair. The older head looks to the left, the younger to the right, and both stare into the distance with a calm, grave expression. The double head is carved with such ease that the figure seems entirely natural.
 
-The style of the Master of the Months combines a strong realism in the human features, inherited from the Romanesque tradition of the Po Valley (particularly from the teachings of Benedetto Antelami), with an emphasis on classicism in the rendering of the volumes and lines of the face. The sculpture is in relief, with a very pronounced plastic articulation that clearly distinguishes the two profiles while maintaining a strong connection to the marble slab; the faces are rendered with careful modeling of the skin folds, eyebrows, and beard, which contribute to a sense of psychological depth and an almost portraiture-like “presence.”
+The older face is long and lean, with hollow cheeks and a long, pointed beard that falls in parallel strands. His hair is thick and swept back from the forehead in heavy locks. The younger face is fuller, with a shorter beard and smoother features. Between the two, the hair merges into a single mass that covers the back of the double head. The contrast between the two faces is subtle but clear, and it carries the meaning of the image.
 
-Within the cycle of the months, January serves as a symbolic boundary: it marks the beginning of a sequence that unfolds through personifications of agricultural work and seasonal activities (such as the September grape harvest, the July threshing, and the February pruning), thus integrating the liturgical and agricultural calendars into a single theological and didactic vision. The presence of the two-faced Janus in the context of an episcopal portal stages Christian time as redemption, where the guilty past turns toward a future of grace, and where human labor throughout the year becomes participation in a divine order.
+Janus wears a heavy cloak fastened at the neck, which falls over his shoulders and arms in thick folds. Under it he wears a long robe gathered at the waist by a belt with a rectangular buckle. The cloak covers his chest in broad curves, while the robe falls over his knees in long, fine folds. His feet are wrapped in shoes with thick soles, which project slightly over the edge of the ledge. Everything about his clothing speaks of the cold of winter.
 
-### Pruning (Allegory of February)
+On his right knee rests a large jug with a round body, a narrow neck and a handle. His left hand holds it by the neck, as if he has just poured from it. The jug is carved with great care, and its smooth, swelling form contrasts with the folds of the cloak. It is one of the most striking objects in the slab, and its size draws the eye. It links the figure to the feast of winter and to the sign of Aquarius.
+
+His right arm is raised toward his mouth, as if he were lifting a cup to drink. The hand is partly broken, and the object it held is no longer clear. The gesture, however, gives movement to a figure that would otherwise be entirely still. It also adds a note of everyday life to the solemn image of the god. Janus is not only a symbol but also a man enjoying his drink in the warmth of his house.
+
+The bench on which Janus sits is plain and solid, with a thick seat and straight sides. At the right, under the younger face, part of a support or a piece of furniture projects from the back slab. The ledge below is wide and rough, and the figure's feet rest on it with assurance. The space around the figure is narrow, and the bench seems to grow out of the slab itself. The sculptor has created a small, enclosed room with very few elements.
+
+The slab shows how the Master could join learning and observation in a single image. The ancient god is transformed into a solid, believable man, and the abstract idea of time becomes a seated figure with a jug and a cup. The carving is bold and simple, but the details of hair, beard and clothing are rendered with care. The result is both monumental and intimate. January opens the cycle with a figure that every viewer could understand at once.
+
+### February: Pruning: History
+
+The second slab shows a young man standing beside a tree, holding a large curved knife and resting a cut branch against his shoulder. Its history after the demolition of the portal is not recorded in detail, but it is now one of the best preserved of the cycle. On Wikimedia Commons it is described as the winter kitchen of January and the pruning of February, because the background shows a cauldron over a fire and sausages hanging from a rod. The museum identifies it as February, the month of pruning, and Ute Dercks has explained why this reading is correct. The large, slightly curved knife is the tool used for pruning trees and vines in the calendars of Parma, Cremona and Arezzo.
+
+Some scholars had interpreted the figure as a butcher, linking it with the slaughter of pigs that often appears in December. Dercks pointed out that pigs were always killed with a smaller, straight knife, as the examples in Arezzo, Verona and Venice show. The branch that the young man rests against his shoulder also has the same structure as the tree beside him, which confirms that he has just cut it. The sausages and the cauldron, on the other hand, recall the feast that followed the slaughter of pigs in winter. The slab thus combines the work of February with the comforts of the winter season.
+
+The background is full of carefully observed details. A cauldron hangs over a fire, and beneath it the logs are stacked in a neat pile. Above, sausages and smoked meats hang from a rod suspended by two loops from the cornice. This motif appears in the January scenes of Fidenza, Arezzo and the Parma Baptistery. The Master placed it in a February scene, perhaps to show the passage from winter rest to the first work in the fields.
+
+The tree at the left rises behind the young man and spreads its branches under the cornice. Its trunk is straight and its branches thin, as if it had already been partly pruned. The young man stands between the tree and the hearth, as if moving from the house to the orchard. The composition thus suggests a small story, in which the warmth of the kitchen is left behind for the work outdoors. This sense of passage is typical of the Master's way of thinking.
+
+The figure of the young man is one of the most graceful of the cycle. He stands upright, with one foot slightly forward, and turns his head to the left. His face is young and smooth, framed by thick curly hair. His expression is calm and attentive, as if he were considering his next cut. The Master gave this ordinary labourer the dignity of an ancient statue.
+
+Its marble shows the warm colour of the Verona stone, with darker veins and stains, and the carving has kept much of its original sharpness. The knife and parts of the hands are damaged, but the main forms remain perfectly clear. The sausages and the stacked logs, in particular, are still crisp in every detail, as if they had just been carved. The slab is one of the best examples of the Master's narrative skill. It shows how a single figure could evoke an entire season of work and life.
+
+### February: Pruning
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-02.jpg" alt="Pruning (Allegory of February)">
-  <figcaption>Pruning (Allegory of February), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-13.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-13-zoom.jpg" alt="A marble relief of a young man with curly hair standing in a short tunic, a cloak and boots. He holds a large curved knife upright in one hand and clasps his hands at his waist, with a cut branch resting against his shoulder. A thin tree rises at the left. At the right, sausages hang from a rod under the cornice, and below them a cauldron stands over a stack of logs.">
+  <figcaption>Maestro dei Mesi, February: Pruning, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_02_cucina_di_gennaio_e_potatura_di_febbraio,_1225-1230_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Pruning* fits into this didactic-symbolic system, where agricultural time is not merely chronological but also pedagogical, linked to an idea of cosmic and moral order, suited to a largely illiterate audience.
+The photograph shows the slab from the front, against the dark background of the museum display. The light falls evenly on the marble, which has a warm, slightly creamy tone. A thick cornice closes the composition at the top, and a broad ledge supports the figure at the bottom. The back slab is crowded with objects, so that the young man seems to stand in a small, busy room. The composition is dense but perfectly clear.
 
-The panel is made of red Verona stone, with a bold three-dimensional rendering and a strong contrast between polished surfaces and engraved details, which accentuates the figure’s sculptural presence. The choice of red stone, typical of Romanesque-Emilian construction sites, gives the work a warm and solid tone that stands out effectively in its original architectural context, while the depth of the carving creates an almost “pictorial” chiaroscuro that foreshadows certain effects of Gothic sculpture.
+The young man stands at the centre, his body turned slightly to the right and his head to the left. His face is round and youthful, with large eyes, a straight nose and a small, closed mouth. His hair is a mass of tight curls that frame his forehead and cover his ears. His expression is calm and thoughtful, as if he were pausing for a moment before returning to work. He is one of the most attractive figures of the whole cycle.
 
-In the panel, the month of February is represented through pruning, a vital operation in the management of vineyards and other fruit-bearing trees, which prepares the vegetation for spring renewal. The figure of the farmer is generally depicted in the act of cutting branches, with a decisive and focused gesture, in which the hand holding the blade or pruning knife is rendered with an almost obsessive realism, as if to suggest the moral virtue of a job well done and the order imposed on nature.
+He wears a short tunic that reaches just above his knees, with long sleeves gathered at the wrists. Over his shoulders hangs a short cloak, fastened at the neck and falling behind his back. His legs are covered by close-fitting hose, and his feet by boots folded down at the top. The tunic falls in straight, fine folds that follow the movement of his body. His clothes are those of a peasant prepared for the cold days of late winter.
 
-The cycle of the months embodies an idea of the “economy” of sacred and profane time: pruning is not merely an agricultural task, but an image of purification, of the removal of the superfluous, and of preparation for the new cycle of life, in harmony with the liturgical and cosmological climate of the medieval summer. In this sense, February’s Pruning engages in dialogue with the other panels of the cycle (such as September with the grape harvest or July with threshing), constructing a unified discourse on the goodness of work, responsibility toward the earth, and trust in a divine order inscribed in the seasonal rhythm.
+In his right hand he holds a large knife with a curved blade, which rises vertically beside his face. The blade is broad and pointed, and its shape is that of a pruning knife used in the vineyards and orchards. His two hands meet in front of his waist, one holding the knife and the other resting on it. Against his left shoulder leans a long branch, freshly cut, which rises diagonally behind his head. The branch and the knife together tell us what he has been doing.
 
-### Reawakening of Nature and the King of the Months (Allegory of March and April)
+At the left a thin tree rises from the ledge to the cornice. Its trunk is straight and smooth, and its branches spread under the cornice in small, parallel twigs. The tree seems to have been recently pruned, with only a few branches left. It frames the young man on one side and gives depth to the composition. Its slender forms contrast with the solid body of the figure.
+
+At the right, under the cornice, a rod hangs from two loops carved in the stone. From it hang sausages and pieces of smoked meat, rendered with remarkable precision. Some sausages are long and straight, others are tied in curves, and a twisted cord hangs among them. These details give the scene a strong sense of everyday life. They show the provisions of the winter house, prepared after the slaughter of the pigs.
+
+Below the sausages a cauldron stands on a tripod or support over a fire. The cauldron is round and deep, with a thick rim, and seems to be made of metal. Beneath it the firewood is stacked in neat layers, with the ends of the logs clearly visible. A pair of crossed sticks lies on the ground in front of the fire. The whole hearth is carved with the same care as the figure.
+
+The slab shows the Master's ability to combine a figure and its setting in a single, coherent image. The young man is the centre of the composition, but the objects around him are just as important for its meaning. The tree, the knife, the branch, the sausages and the fire tell the story of a season. Each element is carved with the clarity of a still life. The result is a vivid picture of rural life in thirteenth-century Ferrara.
+
+### March and April: History
+
+The third slab brings together two months, March and April, in a pair of standing figures. Dercks has observed that no eighteenth-century description seems to match it exactly, even on the most generous reading of the sources. The two figures stand side by side without touching or interacting, each turned in a slightly different direction. Ute Dercks has explained that they are not labourers but personifications of the months in the ancient manner. Their meaning lies in their appearance rather than in any work they perform.
+
+March is represented by a bearded man with wild, flame-like hair, who holds a horn to his mouth. This type, known as *Marcius cornator*, the horn-blowing March, goes back to Roman tradition and appears in half of all Italian calendars of the period. It is found in Arezzo, Fidenza, Cremona and the Baptistery of Parma, while on the porch of San Zeno in Verona March holds two horns. Medieval writers such as Bonvesin da la Riva described March with an angry face and scattered hair, blowing like a stormy wind. The Ferrara figure, with his upward-blowing hair and raised horn, embodies the wild weather of the month.
+
+April is represented by a young man crowned with flowers, holding a small bunch of blossoms in one hand and a stem or staff in the other. This figure of a spring prince was as common in Italian calendars as the horn-blower for March. It combines the memory of ancient festivals in honour of Venus and Ceres with the medieval custom of electing a king of spring. In the Roman calendar of 354, April is a young man dancing before a small image of Venus. The Ferrara April, with one foot raised and resting on its toes, seems to echo this dancing movement.
+
+Dercks observed that the Ferrara April is the only dancing April among all the comparable examples. His body turns outward with the step, while his chest remains frontal and his head turns the other way. This subtle movement gives the figure an elegance that sets him apart from the other months. His face is also the most noble of the cycle, with fine features and a calm, distant expression. The Master seems to have wanted to give the spring month the grace of a young courtier.
+
+The pairing of March and April on one slab is unusual and raises questions about the arrangement of the portal. The base of this slab slopes back like those of January and February, which suggests that the three stood in the same section of the vault. Dercks has argued that this section was read from right to left, following the direction in which Janus turns his younger face. The single slab with two months may have been needed to fit the cycle into the available space. It shows that the Master adapted his compositions to the shape of the architecture.
+
+The slab also shows how the Master could vary the character of his figures. March is rough and agitated, April refined and composed, and the contrast between them expresses the change from late winter to full spring. Their clothes differ as well, with March wrapped in a cloak and April in a lighter tunic. Even their hair contrasts, wild and flaming in one case, neatly crowned in the other. Few sculptors of the time could express such differences with so few means.
+
+### March and April
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-03.jpg" alt="Reawakening of Nature and the King of the Months (Allegory of March and April)">
-  <figcaption>Reawakening of Nature and the King of the Months (Allegory of March and April), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-14.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-14-zoom.jpg" alt="A marble relief with two standing male figures side by side under a cornice. At the left a young man crowned with a wreath of flowers holds a small bunch of blossoms at his shoulder and a stem in his other hand, wearing a belted tunic and boots. At the right a bearded man with wild, upswept hair raises a horn to his mouth with one hand and lays the other on his chest, wearing a tunic and a cloak.">
+  <figcaption>Maestro dei Mesi, March and April, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_03-04_marzo_e_aprile,_1225-1230,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-In the Ferrara cycle, March is the first month of the year (according to the “Ferrara-style” calendar, which begins on March 25 with the Annunciation), and April is the month of Easter, associated with the holiday and spiritual rebirth. For this reason, both often appear in the form of allegorical figures or nobles, rather than as farmers engaged in agricultural work: March is traditionally associated with the reawakening of nature, while April is sometimes depicted as a “king” of the months, with a crown and scepter, symbolizing the full bloom of spring.
+The photograph shows the slab from the front, with the two figures filling almost the whole width of the relief. The light is soft and falls from above, so that the faces and the raised arms catch the brightest light. A rough, broken cornice runs along the top, and a broad ledge supports the figures at the bottom. The back slab is plain and warm in colour, with small stains and patches. The two figures stand so close that their shoulders almost touch.
 
-Unlike panels such as July (wheat threshing) or September (grape harvest), where work on the land is explicit and deliberately documentary, March and April are closer to a personification of the spring season itself, with a courtly and symbolic emphasis rather than a realistic depiction of an agricultural task. In this sense, the sculpture does not depict a distinct and recognizable agricultural task such as sowing, plowing, or harvesting, but rather conveys the idea of rebirth, blossoming, and an allegory of time, in accordance with the late-antique and medieval tradition of the Mesi as a metaphor for the labors of the year and Christian life.
+At the left stands April, a young man with a smooth, oval face and large eyes. On his head he wears a wreath of flowers, carved as a row of small blossoms that circle his hair. His hair falls in short curls over his ears and the back of his neck. His head turns slightly to the right, while his body faces forward. His expression is calm and composed, with the faint suggestion of a smile.
 
-### Knight with shield (Allegory of May)
+April wears a long-sleeved tunic that reaches to his knees, gathered at the waist by a belt. The tunic falls in long, fine folds that follow the line of his body. His legs are covered by hose and his feet by soft boots, one of which seems to be unlaced at the ankle. His right foot is raised slightly, resting on its toes as if he were stepping into a dance. This small detail gives the whole figure a gentle, rhythmic movement.
+
+In his right hand, raised to his shoulder, April holds a small bunch of flowers with leaves. His left hand, lowered in front of his waist, holds a long stem or staff that rises diagonally across his body. The flowers are carved with delicate petals, and the stem is thin and straight. These attributes mark him as the prince of spring, the month of flowers. His gestures are refined and almost courtly.
+
+At the right stands March, a bearded man with a long face and a fierce expression. His hair rises from his head in thick, wavy locks, like flames blown upward by the wind. His beard is long and divided into separate strands, which add to the impression of wildness. His eyes look forward with a hard, intense gaze. He is the opposite of April in every respect.
+
+March raises his left hand to his mouth, holding a curved horn that he seems about to blow. The horn rises upward in the same direction as his hair, so that the whole upper part of the figure seems to surge toward the sky. His right hand lies flat against his chest, as if he were drawing breath. The horn is partly broken, but its curve is still clear. The gesture recalls the wild winds and storms of the month.
+
+March wears a long-sleeved tunic and a cloak that falls over his shoulders and back. His legs are covered by hose and his feet by strong shoes, suited to the still cold weather. His tunic falls in heavy folds that are more agitated than those of April. The figure stands firmly on both feet, with his weight evenly distributed. His solid stance contrasts with the light step of his companion.
+
+The slab shows the Master's skill in creating two different characters within a single relief. April is graceful, young and calm, while March is rough, mature and agitated. The flowers and the horn, the crown and the flaming hair, express the contrast between the two months. Yet the two figures are bound together by the common frame and the same careful carving. Together they announce the arrival of spring after the long winter.
+
+### May: The Horseman: History
+
+The horseman is the only figure of the cycle carved entirely in the round, without a back slab, standing on its own base. It is about ten centimetres shorter and a third wider than the other slabs, which has led some scholars to wonder whether it belonged to the same series. After the demolition of the portal it was taken to the stores of the archbishop's palace, and it later joined the other slabs in the museum. Scalabrini described a scene in which someone «went to war», which may refer to this figure. The museum identifies it as May, the month of knights.
+
+In almost all Italian cycles of the period, May is represented by a horseman. He can be a knight going to war, a rider at a tournament or a nobleman riding out to hunt with a falcon. In Verona, Fidenza, Arezzo, Argenta and on the portal of Parma Cathedral, the rider of May carries a breastplate, a helmet, a shield, a lance or a banner. The Fontana Maggiore of Perugia shows May as a riding couple, the lord with flowers and the lady with a falcon. The Ferrara horseman belongs to this widespread tradition.
+
+Some scholars proposed that the horseman represents a historical person, such as Saint George, the patron of the cathedral, or a member of the Adelardi or Este families. Ute Dercks found these readings unconvincing, because the horseman does not differ in style from the other slabs. The sculptor of Arezzo also included a horseman in his copy of the cycle, placing him in the vault with the other months. The difference in form may simply reflect a different position in the portal. The horseman therefore most likely represents May.
+
+The object that the rider once held in his right fist is lost, and with it the clue to his exact role. The museum calls him a knight with a shield, and Dercks argued that the shield, the saddle and the harness suggest a travelling knight. A falcon could have perched on his hand, but a knight armed with a shield would be going to war rather than to the hunt. The figure wears no armour, only a simple tunic, which makes his status less clear. He may represent the young noble who sets out in spring for war or adventure.
+
+The horse is carved with great care and remarkable naturalism. Its head is turned slightly, its mane falls in thick locks and its legs are set in a calm, walking pace. A small plant or shrub grows beneath it, filling the space between its legs. The harness, with its straps and ornaments, is rendered in detail. Few equestrian sculptures of the time in Italy show such attention to the anatomy and movement of the animal.
+
+The horseman is one of the most admired works of the cycle. Its rider has the calm elegance of the new Gothic sculpture of northern France, which the Master seems to have known. The figure shows how far he had moved beyond the heavier forms of earlier Romanesque sculpture. Yet the figure keeps the compact, solid forms of the Po valley tradition. It is a small masterpiece that joins elegance and strength.
+
+### May: The Horseman
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-04.jpg" alt="Knight with shield (Allegory of May)">
-  <figcaption>Knight with shield (Allegory of May), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-15.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-15-zoom.jpg" alt="A free-standing marble statue of a young man on horseback, seen from the side against a black background. He wears a belted tunic and rides with one fist raised, holding the reins; his hair is short and his face turned forward. The horse walks to the right with a bridle and a saddle cloth, and a small leafy plant grows between its legs. The group stands on a rough rectangular base.">
+  <figcaption>Maestro dei Mesi, May: The Horseman, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_cavaliere_(maggio),_1225-30_ca._(ferrara,_museo_della_cattedrale)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The statue depicts a knight in full armor, of slender build, wearing a helmet, breastplate, and a large shield, in a solemn, frontal pose typical of the monthly panels by the Master of the Months. The figure is carved from Verona red marble, with a style that combines strict Romanesque symmetry with an emerging Gothic naturalism in the folds of the garments and the posture of the body. This sculpture was originally placed in the surrounding frame of the southern portal of the Duomo (the so-called “Porta dei mesi”), where the twelve representations, arranged in two bands, cyclically marked the rhythm of the liturgical and agricultural year.
+The photograph shows the horseman from the side, against a completely black background that isolates the sculpture. A strong light falls from the left, picking out the rider's face, the horse's head and the folds of the tunic. The marble is pale and slightly creamy, with a smooth surface. The group stands on a rough, rectangular base, supported by modern metal brackets. In the background, slightly out of focus, another slab of the cycle can be seen.
 
-In the cycle of the Months, May is associated with the knight because the month falls at the height of spring, a time when weather conditions and the terrain allow for all activities requiring travel and intense exertion: hunting, war, pilgrimages, crusades, and other chivalric endeavors. The allegory thus suggests that May is the time of armed expeditions, of journeys and acts of force, but also—in an ecclesial sense—the favorable period for pilgrimage, which is a “journey” that is both physical and spiritual.
+The rider sits upright on the horse, his body turned toward the viewer and his head in profile. His face is young, with a straight nose and a calm, attentive expression. His hair is short and combed in fine strands, curling slightly at the back of his neck. He looks straight ahead, in the direction of the horse's movement. His posture is relaxed but alert.
 
-In this sense, the Knight of May is not merely an image of the warrior, but a symbol of the Church Militant marching through time, aligning the agricultural calendar with the liturgy and the social-chivalric dimension of the city-commune. The material, red Verona marble, evokes the monumentality and sacredness of the Cathedral, while the warrior’s imposing presence resonates with the iconographic tradition of Christ as “milite Christi” and, more distantly, with the figure of St. George himself, the city’s chivalric patron saint.
+The rider wears a simple tunic with long sleeves, gathered at the waist and falling over his thighs. The tunic forms long, vertical folds that hang down over the side of the horse. His leg hangs beside the horse's flank, with his foot in a stirrup. He wears no armour and no helmet. His clothing is that of a young man of good family rather than a warrior.
 
-### Boy picking tree fruit (Allegory of June)
+His right arm is bent and raised in front of him, with the hand closed in a fist. In this fist he once held an object, now lost, which probably rose above his head. A long, straight element runs from his hand to the horse's neck, perhaps the remains of the reins or of a staff. The museum calls him a knight with a shield, but the shield is not visible from this side. The gesture of the raised fist gives energy to the figure.
+
+The horse walks to the right, with one foreleg raised and the other planted on the base. Its body is broad and solid, its neck arched and its head turned slightly forward. Its mane falls in thick locks along the neck, and its ears are pricked. Its eye is large and alert, and its mouth is closed on the bit. The animal is carved with a sure knowledge of its anatomy.
+
+The horse wears a bridle with straps across its forehead and nose, and a rein that runs back to the rider's hand. Under the saddle a cloth covers its back and falls over its flanks. Small round ornaments hang from a strap across its chest. The details of the harness are carved with precision and add to the realism of the group. They show the rich equipment of a noble horse.
+
+Beneath the horse, between its legs, grows a small plant with broad, curling leaves. The plant fills the empty space under the animal's belly and helps support the sculpture. It also suggests the green fields of spring through which the rider is passing. The base below is roughly cut and partly broken at the front. The marble shows small holes and stains from its long history.
+
+The horseman is a remarkable example of free-standing sculpture in thirteenth-century Italy. The rider and the horse form a compact, balanced group, full of quiet movement. The careful rendering of the animal and its harness shows the Master's love of observed detail. At the same time, the calm figure of the rider has the dignity of a monument. May appears here as the season of youth, travel and noble pursuits.
+
+### Gemini: The Twin Climbing the Pear Tree: History
+
+Two slabs of the cycle show young men gathering fruit, and the museum identifies them as the Gemini, the twins of the zodiac. In this slab a boy climbs a tree heavy with fruit, while a large crayfish or crab appears in the lower left corner. The crab is the sign of Cancer, which follows Gemini in the zodiac, so the slab seems to mark the passage from one sign to the next, in late June. On Wikimedia Commons the slab is described as a twin gathering fruit with Cancer, for the month of June. A recent exhibition catalogue speaks of the pear tree of the Gemini, a detail that shows the Master's care in distinguishing different kinds of trees.
+
+The zodiacal slabs differ in form from the labours of the months. Their back plates are thinner and their frames are set at right angles, which suggests that they occupied a different place in the portal. Ute Dercks has noted that these slabs often have symbolic, mythological or Christian meanings that go beyond the agricultural calendar. The Gemini as fruit-pickers, however, also refer to the work of the season. In June the first fruits ripen on the trees, and boys climb to gather them.
+
+The tree in this slab is carved with extraordinary richness. Its trunk rises from the ground, divides into branches and spreads under the cornice in a dense crown of leaves and fruit. The fruits hang among the leaves, each carved separately and rounded. The leaves are broad and veined, and they curl at the edges. Few sculptors of the period represented a tree with such attention to its natural form.
+
+The boy climbs the trunk with one foot pressed against it and one hand reaching up toward a branch. His body is turned toward the tree, and his head is raised to look at the fruit above. His face is round and young, with large eyes and a short nose. He wears a short tunic and his legs are bare. His pose captures the effort and agility of a child climbing a tree.
+
+The crab at the lower left is carved in high relief, with its claws extended and its body seen from above. Traces of red paint still survive on it, showing that the slab was once coloured. The crab's segmented body and long antennae are rendered with care. It is one of the most naturalistic animals in the cycle. Its presence turns a scene of daily life into an image of the turning heavens.
+
+The slab is one of the best preserved of the cycle, and its colours are still faintly visible. The red of the crab and touches of blue on the background give an idea of the original painting. The whole portal must once have been bright with such colours, like the Months of Arezzo today. The Master clearly intended his sculptures to be seen as vivid, painted images. The surviving traces help us to imagine their original effect.
+
+### Gemini: The Twin Climbing the Pear Tree
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-05.jpg" alt="Boy picking tree fruit (Allegory of June)">
-  <figcaption>Boy picking tree fruit (Allegory of June), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-16.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-16-zoom.jpg" alt="A marble relief of a boy climbing a tree heavy with round fruit. He grips the trunk with one hand, presses one foot against it and looks up at the fruit in the dense crown of leaves above. He wears a short tunic and his legs are bare. At the lower left a large crayfish with long claws is carved in relief, with traces of red paint.">
+  <figcaption>Maestro dei Mesi, Gemini: the twin climbing the pear tree, with Cancer, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:2016_ferrara_234.jpg">Sansa55</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The image shows a panel by the Master of the Months of Ferrara (c. 1225–1230, red Verona stone, Museum of the Cathedral of San Giorgio, Ferrara) depicting one of the Twins (Gemini) climbing a pear tree to pick its fruit, with Cancer carved at the base of the tree. This is one of the zodiacal panels from the original cycle of the Porta dei Mesi, alongside those of the months: here it is not the allegory of the month of June itself (which is a farmer at work), but the personification of the zodiacal sign Cancer, associated with June.This panel forms a pair with another headless panel depicting the other Gemini picking cherries, together forming the constellation of Gemini.
+The photograph shows the slab from the front, with warm light falling from the left. The marble has a golden tone, with patches of white, grey and faint blue on the back slab. The relief is tall and narrow, and the tree fills almost its entire height. The frame at the top is broken and irregular. The image is full of movement and texture.
 
-The crab/cancer at the bottom symbolizes the zodiac sign of June (from around June 21), linked to the beginning of summer, heat, and water (the crab, as an amphibious creature, evokes seas, rivers, and summer humidity). In the context of the cathedral, it integrates the dual calendar: agricultural months (earthly labor) and the zodiac (cosmic/astrological time), to teach the faithful how the natural cycle reflects the divine order. The boy climbing the pear tree represents Gemini (late May–June), in a gesture of youth, agility, and the harvest of early fruits, while the crab “anchored” at the base contrasts with the upward movement, evoking stability and emotional depth attributed to the sign.
+The tree rises from the bottom of the slab, its trunk straight and smooth in the lower part. Halfway up, the trunk divides into several branches that spread outward and upward. The branches carry a dense crown of leaves that fills the top of the relief under the cornice. Among the leaves hang many round fruits, each carved separately. The crown seems to press against the frame, as if the tree were too large for its space.
 
-### Wheat threshing (Allegory of July)
+The boy clings to the trunk at the right, about halfway up the tree. His right hand grips the trunk above his head, and his left hand reaches toward a branch. His right foot is pressed against the trunk, while his left leg hangs below, bent at the knee. His body leans toward the tree, and his weight seems to hang from his arms. The pose conveys the effort of climbing very convincingly.
+
+His head is raised and turned toward the fruit above him. His face is round, with large eyes, a short nose and a small mouth. His hair is short and covers his head like a cap. His expression is one of eager attention, as if he had just spotted a ripe fruit. He is clearly a child, small and agile.
+
+He wears a short tunic that reaches to his thighs, gathered at the waist. The tunic forms a few folds over his hips and falls loosely around his body. His legs are bare, and his feet are bare or lightly shod. His clothing suits the warm weather of early summer. Its simplicity contrasts with the rich detail of the tree.
+
+At the lower left, beside the trunk, a large crayfish or crab is carved in high relief. Its body is long and segmented, its two large claws extend upward and its legs spread on either side. Its surface still shows traces of red paint, the strongest remnant of colour in the slab. The crab is carved with great precision, and its form is easily recognisable. It represents the sign of Cancer.
+
+The lower part of the slab is plain and slightly worn. The trunk of the tree rises from a small mound or base at the bottom. Faint touches of blue are visible on the back slab beside the boy. The cornice at the top is broken at the left. Despite the damage, the slab is one of the best preserved of the cycle.
+
+The slab combines a scene of daily life with the image of a zodiac sign. The boy gathering fruit evokes the work and pleasure of summer, while the crab marks the movement of the heavens. The tree, with its abundant fruit, is a joyful image of nature's gifts. The Master's eye for living things is evident in every leaf and every claw. The slab shows the delight in creation that runs through the whole cycle.
+
+### Gemini: The Twin Picking Cherries: History
+
+The second slab with the Gemini shows a young man gathering fruit, but it is much more damaged than the first. The head and the upper part of the body are lost, and only the torso, the arms and the legs survive. On Wikimedia Commons it is described as a twin gathering cherries, for the month of May. The museum identifies it as the twin collecting cherries, one of the two slabs representing the sign of Gemini. The two slabs together would have shown the twins of the zodiac as two young fruit-pickers.
+
+The cherries ripen in Italy in May and June, at the time of the sign of Gemini. The choice of this fruit is thus appropriate for the season. The Master represented the twins not as a mythological pair but as boys engaged in a familiar summer task. This transformation of a zodiac sign into a scene of daily life is typical of his approach. It brings the heavens down to the level of the orchards around Ferrara.
+
+The slab shows well-preserved traces of colour on the tunic. The folds of the garment are painted in alternating stripes of red and blue, which give an idea of the original appearance of the figures. These traces confirm that the whole cycle was once brightly coloured. They also show that the colours were used to emphasise the forms of the drapery. The painted folds create a lively rhythm on the surface of the slab.
+
+The figure holds a round fruit in one hand, raised to the level of his chest. The other arm is partly lost, and it is not clear what it held. The fruit is too worn to be identified with certainty as a cherry. The museum's identification relies on the general scheme of the cycle and on comparison with other calendars. The slab remains one of the more difficult to read.
+
+The figure wears a tunic gathered at the waist by a belt, falling in many fine pleats to the knees. The pleats are carved with great regularity and give the garment a rich texture. The tunic is the best-preserved part of the slab. It shows the Master's skill in rendering fabric. Its painted stripes make it one of the most colourful details of the cycle.
+
+Its history after the destruction of the portal is not recorded in detail. Its damaged state may be due to the demolition itself, or to later reuse of the stone. Despite the losses, it adds an important element to our knowledge of the cycle. It shows the presence of a second Gemini slab and the importance of the zodiac in the programme. It also preserves the most vivid traces of the original colours.
+
+### Gemini: The Twin Picking Cherries
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-06.jpg" alt="Wheat threshing (Allegory of July)">
-  <figcaption>Wheat threshing (Allegory of July), 1225-30, red Verona marble, 90 × 48.5 cm, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-17.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-17-zoom.jpg" alt="A damaged marble relief of a headless standing figure in a belted tunic with many fine pleats painted in alternating red and blue stripes. One hand, raised at chest height, holds a small round fruit. The upper part of the slab is broken away, and patches of blue paint remain on the background.">
+  <figcaption>Maestro dei Mesi, Gemini: the twin picking cherries, c. 1225–1230, red Verona marble with traces of paint. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_05_gemello_che_raccoglie_la_le_ciliegie_(maggio),_1225-1230_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel depicts the threshing of wheat, a task typical of the month of July in medieval agriculture. The central figure is a young farmer threshing wheat on a stone path, his dynamic gestures and well-defined musculature strained by the effort of seasonal labor. The scene is rendered with particular attention to the weight of the sheaves of wheat, the tension in the limbs, and the materiality of the vegetation, reflecting a direct observation of nature and peasant labor.
+The photograph shows the slab from the front, mounted on the metal frame of the museum display. The light is soft and even, and the marble appears pale and chalky. The slab is broken at the top, where the head and shoulders of the figure are missing. The broken edges are irregular and rough. The surviving part is still large and impressive.
 
-The style is Romanesque-Gothic, with figures strongly modeled and deeply carved into the space, standing out from the background with a powerful sense of volume. The red Verona marble is worked with great mastery: the folds of the garments, the smooth surfaces of the skin, and the plant masses are rendered with a virtuosity that brings the sculpture close to an almost painterly “illusion” of space. The Master of the Months surpasses the Antelami model in some respects, internalizing and reinforcing realism, especially in the details of the hands, feet, and plant surfaces.
+The figure stands upright at the centre of the slab, facing slightly to the left. The upper part of the body is broken off at the level of the shoulders. What remains shows a broad chest, two arms and a long tunic. The legs are partly hidden by the tunic and partly broken. The figure must once have been as tall as the others of the cycle.
 
-### Preparing the barrel (Allegory of August)
+At the upper left, a hand emerges from the broken surface, holding a small round object. The object may be a fruit, perhaps a cherry, though its surface is too worn to be certain. A small patch of white surrounds it, perhaps the remains of a branch or a leaf. Above the hand the slab is broken, and the arm that held it is lost. The gesture seems to show the figure picking or offering a fruit.
+
+The tunic is the best-preserved part of the figure. It is gathered at the waist by a belt with a dangling end, and it falls to the knees in many narrow pleats. The pleats are regular and deep, like the folds of a finely woven cloth. Their vertical lines give the figure a strong sense of height. The tunic seems to swing slightly to one side.
+
+The pleats are painted in alternating stripes of red and blue-grey. The red is warm and still quite vivid, the blue paler and more faded. These colours follow the folds exactly, so that the paint emphasises the carving. The effect is lively and rhythmical. It gives us a rare glimpse of the original colours of the cycle.
+
+The background of the slab is plain, with patches of blue paint at the upper right. The blue may once have covered the whole background, like a summer sky. Some areas show the bare stone, with its pink and cream tones. The edges of the slab are chipped and broken. Small holes mark the surface here and there.
+
+The lower part of the figure is damaged, and the feet are not clearly visible. The tunic ends above the knees, and the legs below are partly lost. A broken element at the right may be the remains of a tree trunk or a basket. The base of the slab is rough and irregular. The figure seems to stand on uneven ground.
+
+Although badly damaged, the slab preserves important evidence about the cycle. The painted pleats show how colour was used to enhance the sculpture. The raised hand with its fruit recalls the work of summer in the orchards. The figure's tall, upright stance links it to the other standing figures of the cycle. Even in its fragmentary state, it bears witness to the Master's care for detail and colour.
+
+### July: Threshing: History
+
+The slab of July shows a peasant leading two horses whose front legs sink into a heap of sheaves of wheat, while he raises a stick to urge them on. Threshing with horses, which trample the ears to separate the grain from the straw, was a common practice in the plain of the Po. The eighteenth-century chroniclers of Ferrara described this way of threshing as a typical and traditional custom of their city, and they recognised it in the sculptures of the Porta dei Mesi. The same subject appears for July in the Baptistery of Parma, in the frieze of Cremona and in the vault of the Pieve of Arezzo, so the Master was following a well-established tradition. Yet he gave the scene a liveliness and a concreteness that make it one of the most memorable images of the cycle.
+
+According to Ute Dercks, this slab belongs to a second group, in which the base slopes forward and is deeper than in the winter and spring slabs. In this group, which includes July, August, September and November, all the figures turn in the same direction and concentrate on a single task. The difference in form probably reflects the curve of the vault in which the slabs were set. It also gives these summer and autumn scenes a more dynamic character, as the figures lean into their work. July opens this series of labours of the harvest.
+
+The figure of the peasant is turned almost in profile, as he walks beside the horses and holds their reins. His summer clothing, a light tunic with rolled sleeves, contrasts with the heavy cloaks of the winter months. His legs and feet are bare, as are those of all the figures of the hottest season. His face is calm and concentrated, and his hair is combed back from his forehead. He is an ordinary labourer, but the Master gave him the presence of a classical statue.
+
+The two horses are seen from the front, their heads close together and their eyes wide open. Their manes fall over their foreheads in thick locks, and their bridles are rendered with all their straps. Their legs disappear into the heap of sheaves, which is carved as a dense mass of stalks tied with bands. The ears of wheat are rendered one by one, in a texture that recalls a woven basket. This combination of animals, man and harvest creates a dense, crowded image of summer work.
+
+The stick that the peasant raises in his right hand is a simple, straight rod, used to drive the horses. The reins pass from his left hand to the horses' mouths, forming a taut line across the slab. These details show the Master's interest in the practical gestures of work. They also give the composition its structure, binding the man and the animals together. Nothing in the scene is decorative or superfluous.
+
+The slab is one of the best preserved of the cycle, and its surface keeps much of its original carving. Its composition, with the figure on the left and the horses on the right, is clear and balanced despite the density of detail. The sheaves at the bottom form a solid base for the whole scene. The slab shows how the Master could make a familiar agricultural task into a powerful image. It is a vivid document of life in the countryside around Ferrara in the thirteenth century.
+
+### July: Threshing
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-07.jpg" alt="Preparing the barrel (Allegory of August)">
-  <figcaption>Preparing the barrel (Allegory of August), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-18.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-18-zoom.jpg" alt="A marble relief of a young man in a short tunic walking to the left and turning his head, holding a stick raised in one hand and reins in the other. Beside him two horses with bridles stand close together, their front legs sunk into a large sheaf of wheat bound with bands at the bottom right. A heavy cornice closes the slab at the top.">
+  <figcaption>Maestro dei Mesi, July: Threshing, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_07_trebbiatura_del_grano_(luglio),_1225-1230_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The scene depicts a cooper (or a winegrower) who, in the shade of a fig tree laden with leaves and fruit, is busy building or preparing a barrel—that is, a wooden container for storing wine. The fig tree is depicted as a quintessentially summery element, linked to agrarian-rural traditions and the circulation of fruit during the hot months, while the barrel visually connects August to the impending grape harvest and the management of the harvest. The figure is set within a compact, taut, and almost “architectural” space, with volumes sculpted to reveal the natural virtuosity of the Master of the Months in rendering the interplay of masses and subtle recesses in the stone.
+The photograph shows the slab from the front, mounted on the dark metal frame of the museum display, with a warm light that brings out the creamy tone of the marble. A heavy cornice closes the relief at the top, its edges broken and worn by time. The back slab is plain, and the figures project from it so strongly that they seem almost free of their ground. The composition is divided between the man at the left and the horses at the right. The whole relief is dense with forms, but each element remains easy to read.
 
-The style is typically Po Valley Romanesque, with an interpretive framework linking Ferrara to the tradition of Benedetto Antelami and the sculptural languages of the cathedrals of Île-de-France, yet filtered through a local sensibility deeply attuned to naturalism and the variety of vegetation. Verona red marble, with its density and warm color, is used to create a strong luminous contrast between the smooth surfaces (faces, hands, body parts) and the more deeply carved areas (leaves, details of the barrel’s wood, folds of the garment).
+The peasant stands at the left, his body turned toward the horses and his head turned back toward the viewer. His face is broad and calm, with large eyes, a straight nose and a small mouth. His hair is combed back from the forehead and gathered in a short tuft at the back of his head. His expression is attentive but relaxed, as if he were used to this work and knew his animals well. He seems to pause for a moment in the middle of his task.
 
-Within the context of the Cycle of the Months on the Pilgrims’ Door, the “Allegory of August” serves both as a calendrical icon and as a didactic image of time—both agricultural and liturgical—linking the passing of the months to the work of the land and the Christian life of the Ferrara community. The barrel, as a vessel intended to hold wine, metaphorically introduces the theme of the blood of Christ and the Eucharistic table, placing this scene within both a domestic and a sacrificially symbolic framework, consistent with the theological and liturgical culture of the early 13th century.
+He wears a short tunic that reaches above his knees, with long sleeves gathered at the wrists and a slit at the side. The tunic falls in a few broad folds over his thighs, leaving his legs bare. His feet are bare as well, and they rest firmly on the ledge at the bottom of the slab. His clothing is light and practical, suited to the heat of the threshing floor in summer. Its simplicity gives his figure a clear, strong outline.
 
-### The Grape Harvest (Allegory of September)
+In his right hand, held in front of his chest, he grips a stick that rises diagonally toward the upper left. The stick is straight and slightly thick, and its upper end reaches almost to the cornice. His left hand holds the reins, which run across the slab to the horses' heads. The two lines of the stick and the reins cross in front of his body. They give the composition a sense of tension and movement.
+
+The two horses stand close together, one behind the other, with their heads turned toward the viewer. Their faces are long and gentle, with large, round eyes and small, pricked ears. Their manes fall over their foreheads and necks in thick, wavy locks. Each wears a bridle with straps across the nose and cheeks, carved with great precision. The horses seem patient and obedient, waiting for the next command.
+
+The horses' front legs disappear into a large sheaf of wheat that fills the lower right corner of the slab. The sheaf is made of countless stalks, carved in parallel lines that create a rich texture. Near the bottom, the stalks are tied together with a broad band. The ends of the stalks spread out at the base like a fan. The sheaf is one of the most remarkable pieces of naturalistic carving in the cycle.
+
+Between the man and the horses, the back slab is partly visible, and it is plain and smooth. A dark shadow falls behind the horses' bodies, adding depth to the scene. The ledge at the bottom is broad and slightly rough. The figures and the sheaf rest on it as if on the floor of a threshing yard. The space is shallow, but the sculptor has created a convincing sense of volume.
+
+The slab combines a simple subject with a sophisticated composition. The diagonal of the stick, the curve of the horses' necks and the mass of the sheaf balance each other perfectly. The man, the animals and the harvest are bound together in a single action. The Master has turned a scene of hard labour into an image of order and dignity. July is one of the finest examples of his art of observation.
+
+### August: The Cooper: History
+
+The slab of August shows a barefoot man in a work tunic standing beside a wooden tub, under the branches of a fig tree. His hands are broken off, and with them the tool he once held, but comparison with other calendars shows that he was a cooper. In the Months of Arezzo, Cremona, Verona and Parma, August is represented by a man who prepares barrels for the coming vintage, striking the hoops with a hammer to tighten them. Ute Dercks has confirmed this reading and rejected the older idea that the figure was pressing grapes. Gianluigi Viscione, in a recent catalogue entry, describes the craftsman about to strike the hoops and staves with a mallet, now lost, to bend them into shape.
+
+The eighteenth-century witnesses took the scene for a vintage, but none of the activities they describe fits this slab exactly. Dercks noted that only a complete misunderstanding of the gesture and the objects could make the cooper into a grape-presser. The confusion shows how difficult it was, even in the eighteenth century, to read the Months correctly. It also shows that the descriptions of Scalabrini and Baruffaldi cannot always be trusted. The slab must be interpreted by comparison with other cycles.
+
+Viscione has drawn attention to the way the tub stands on small wedges above a step, rather than directly on the ground as in the frieze of Cremona. The hoops of the tub are tightly bound and knotted, perhaps with bayonet joints, and they are rendered with great precision. The man's slightly forward-leaning body, adapted to the curve of the vault, conveys the provisional nature of an action not yet completed. In this, Viscione compares the slab with the April, whose boot is still unlaced. The Master liked to capture moments of transition, when work is in progress.
+
+The fig tree above the cooper is one of the Master's finest pieces of vegetal carving. Its broad leaves, with their characteristic lobes, spread under the cornice and shade the worker from the summer heat. Among the leaves hang round figs, ready to be picked. Viscione notes that the Master, unlike the sculptors of Parma, consistently distinguished the species of trees and plants in his cycle. The fig of August, the pear of the Gemini, the rose of Capricorn and the lily all have their own recognisable forms.
+
+The slab is carved in the red marble of the Lessini hills, known as Verona marble, and it measures about 92 by 48.5 by 40 centimetres. It is kept in the Museo del Capitolo della Cattedrale of Ferrara. Its surface preserves very few traces of the original colour, which must once have been bright. Viscione imagines an effect similar to that of the Arezzo cycle, where the colours have survived almost intact. The original painting would have made the details of the tub and the tree even more vivid.
+
+Viscione has also suggested a spiritual affinity between the Master's love of the natural world and the Canticle of the Creatures of Francis of Assisi, written in the same years. Both the sculptor and the saint linger with delight on the elements of nature, on the fruits, the flowers and the grass. The comparison does not imply a direct influence, but a common sensibility of the time. It helps to explain the warmth and freshness of the Ferrara Months. They belong to a moment when Italian culture rediscovered the beauty of creation.
+
+### August: The Cooper
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-08.jpg" alt="The Grape Harvest (Allegory of September)">
-  <figcaption>The Grape Harvest (Allegory of September), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-19.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-19-zoom.jpg" alt="A marble relief of a barefoot man in a belted knee-length tunic standing beside a large wooden tub bound with thick hoops, which rests on small wedges above a step. His hands are broken. Behind the tub rises a fig tree with broad lobed leaves and round fruit spreading under the cornice.">
+  <figcaption>Maestro dei Mesi, August: The Cooper, c. 1225–1230, red Verona marble, 92 × 48.5 × 40 cm. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_08_preparazione_della_botte_(agosto),_1225-1230_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-In the panel, a farmer is depicted picking grapes from a densely intertwined vine, with the branches arranged in a dense and regular pattern that highlights the plant’s structure and the texture of the leaves and clusters. The figure wears a cap or head covering to protect his hair, while his robe is gathered and tied around his thigh, ready for the next pressing, in a careful depiction of the body and the toil of labor.
+The photograph shows the slab from the front, mounted on the dark frame of the museum, in a soft light that brings out the creamy whiteness of the marble. A heavy cornice runs along the top, its front edge worn and slightly broken. The composition is divided between the man at the left and the tub and the tree at the right. The ledge at the bottom is broad, and the tub rests on a separate step carved on it. The whole slab has a calm, balanced appearance despite its many details.
 
-The style is characterized by a sincere naturalism: the folds of the dress, the contours of the body, and the farmer’s hands and fingers are rendered with anatomical detail and a certain plastic softness that transcends the classical rigidity of Romanesque sculpture from the Po Valley. The virtuosic rendering of the wicker basket, the vine shoots, and the leaves, together with the deep relief of the bas-relief, brings the Master closer to the Gothic sculpture of the cathedrals of Île-de-France, while maintaining roots in the Antelami tradition of Emilia.
+The cooper stands upright at the left, with his body turned slightly toward the tub and his head turned toward the viewer. His face is broad and smooth, with large eyes under straight brows and a small, closed mouth. His hair is combed forward over his forehead in a straight fringe and falls in short locks over his ears. His expression is calm and slightly absent, as if he were concentrating on the task ahead. He has the simple, sturdy features of a working man.
 
-Allegorically speaking, the month of September is not merely an image of agricultural labor but also expresses the passage of time and the cosmic order, in which the autumn season and the grape harvest evoke themes of abundance, as well as preparation and transition toward the year’s decline. Within this pedagogical-moral framework, the cycle of the months served as a visual “calendar” that united daily life, human labor, and the sacred dimension, linking the agricultural cycle to the rhythm of Christian life and redemption.
+He wears a short tunic that reaches to his knees, gathered at the waist by a belt with a dangling end. The sleeves are long and close-fitting, and the tunic falls in narrow, vertical pleats over his thighs. His legs and feet are bare, as befits the summer heat. His feet rest flat on the ledge, one slightly in front of the other. His clothing is that of a craftsman at work.
 
-### Harvesting turnips (Allegory of November)
+His arms are raised in front of his chest, but both hands are broken off at the wrists. The broken surfaces show where the hands once held a tool, probably a mallet, raised to strike the tub. The right forearm is bent upward, the left extended toward the tub. Even without the hands, the gesture suggests an action about to begin. The figure seems to be preparing to strike.
+
+The tub stands at the right, on a set of small wedges that raise it above a low step. It is a large, round vessel made of wooden staves, with a slightly tapering shape. Five thick hoops bind the staves together, each carved as a twisted band with a knot or joint. The top of the tub is open, and its rim is visible from above. The tub is carved with the precision of a real object.
+
+Behind the tub rises a fig tree, whose trunk grows from behind the vessel and bends toward the upper right. Its branches spread under the cornice, carrying broad leaves with deep lobes and prominent veins. Among the leaves hang several round figs, carved in high relief. The leaves curl at their edges and overlap one another, creating a lively pattern of light and shadow. The tree forms a natural canopy over the scene.
+
+The back slab is plain and slightly concave, following the curve of the vault for which the slab was made. A faint shadow falls behind the cooper and the tub, adding depth to the composition. The step under the tub is a simple rectangular block, with two small wedges visible at the front. These small details show how carefully the Master observed the way a cooper set up his work. Nothing in the scene is arbitrary.
+
+The slab is a masterpiece of quiet observation. The figure of the cooper, the tub and the fig tree are bound together in a simple, harmonious composition. The careful rendering of the hoops and the leaves shows the Master's delight in the textures of real things. The unfinished action, suspended at the moment before the blow, gives the scene a sense of life. August is one of the most beloved slabs of the cycle.
+
+### September: The Vintage: History
+
+The slab of September shows a vintner cutting bunches of grapes from a vine and laying them in a large wicker basket. It is without doubt the September, since in most Italian calendars this month is represented by the grape harvest. The vintage appears in Cremona, Parma, Verona, Arezzo, Venice and on the capitals of the Broletto of Brescia, dated about 1220–1230. In France and Italy alike, September and October were the months of the grape harvest and the pressing of the wine. The Ferrara slab is one of the finest images of this subject in medieval sculpture.
+
+The basket in this slab is famous for its extraordinary carving. The interlaced strands of wicker are rendered one by one, with deep holes drilled between them, so that the stone looks almost like real basketwork. Viscione writes that the cooper of August, for all its qualities, does not reach the heights of the basket of September. The basket is filled with bunches of grapes, and its rim is carved as a thick, twisted band. It has become a symbol of the Master's virtuosity.
+
+The vintner wears a close-fitting cap tied under his chin, a detail that recurs in the figures of the two citizens kneeling beside Christ in the gable of the portal. Guido Tigler has suggested that these citizens may represent the lay patrons of the portal, perhaps members of a guild or a confraternity. If so, the cap may have been a sign of a particular social group. The vintner's dress thus links the labours of the months with the people who paid for the portal. It reminds us that the cycle was made for a city of merchants and craftsmen.
+
+The vine is carved with the same care as the basket. Its trunk is twisted and its branches carry broad leaves with deep lobes. Bunches of grapes hang among the leaves, each grape carved separately. The vintner holds a small knife to cut the bunches from the stem. His gesture is precise and delicate, as if he were careful not to damage the fruit.
+
+The slab belongs to the second group of labours, whose bases slope forward. The vintner, like the threshing peasant and the cooper, turns toward his work and concentrates on a single task. His body leans slightly forward, following the curve of the vault. The composition is dense, with the figure, the vine and the basket filling the whole slab. Yet every element is clearly legible.
+
+The vintage had a strong religious meaning in medieval thought. The vine was an image of Christ, and the wine an image of his blood, offered in the Eucharist. The grape harvest could also recall the parable of the labourers in the vineyard and the final judgement. The September slab, placed in a church portal, could thus speak both of daily work and of salvation. Its beauty invited the viewer to see the hand of God in the fruits of the earth.
+
+### September: The Vintage
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-09.jpg" alt="Harvesting turnips (Allegory of November)">
-  <figcaption>Harvesting turnips (Allegory of November), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-20.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-20-zoom.jpg" alt="A marble relief of a man in a close-fitting cap and a short tunic, bending toward a vine and cutting a bunch of grapes with both hands. Heavy bunches of grapes and broad lobed leaves hang from the vine above. At the right a large round wicker basket on a short foot is filled with grapes, its woven strands carved in deep relief.">
+  <figcaption>Maestro dei Mesi, September: The Vintage, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:2016_ferrara_236.jpg">Sansa55</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The scene depicts the harvest of turnips, one of the typical agricultural tasks of November, when the earth yields its winter roots. The relief shows figures of farmers busy digging up turnips, with gestures that evoke the strenuous work in the fields: hands grasping the leaves, hunched shoulders, and postures that suggest physical exertion. The iconography belongs to the tradition of allegories of the months that link the liturgical and agricultural calendars, celebrating the cycle of the seasons and work as a form of participation in divine providence.
+The photograph shows the slab from the front, mounted on the museum's metal frame, in a warm light that gives the marble a pinkish tone. The cornice at the top is thick and partly worn, and the ledge at the bottom is broad and solid. The relief is crowded with forms, but the figure, the vine and the basket are clearly separated. The back slab is visible only in small areas between them. The composition has a rich, abundant character, like the season it represents.
 
-The style is bold and naturalistic, with an almost obsessive attention to anatomical and textural details: the texture of the stone is “brought to life” by a depth of shading that reveals muscles, tendons, and folds of clothing cinched at the waist to facilitate the work. The Master of the Months is known for a perspectival and narrative tension unusual for early 14th-century Italian Romanesque art, with drapery lines and movements that anticipate later Gothic sensibilities, approaching, in some respects, the sculptural language of the great cathedrals of Île-de-France.
+The vintner stands at the left, his body bent forward toward the vine and his head in profile. His face is round, with a short nose, full cheeks and a small chin. His head is covered by a close-fitting cap that hides his hair and is tied under his chin with a narrow band. His expression is concentrated, as if he were absorbed in the delicate task of cutting the grapes. He seems to bend gently toward the fruit.
 
-Unfortunately, the sculpture shows evident damage and alterations due to centuries of outdoor exposure, removals, and likely war or environmental events. The main figure appears mutilated: the lower part of the body (legs and feet) is missing, with a clean, irregular cut at the base, in addition to fractures and abrasions on the surface, especially on the torso, right arm, and face, where the light patina suggests cleaning or chemical degradation of the red Verona stone.
+He wears a short tunic that reaches to his thighs, with long sleeves and a belt at the waist. From the belt hangs a small pouch or bag, carved with folds and a drawstring. His legs are bare, and his feet are bare as well, firmly planted on the ledge. His body is sturdy and compact, with broad shoulders. His clothing is simple and practical, suited to work in the vineyard.
 
-This damage stems primarily from its original location on the Porta dei Mesi of Ferrara Cathedral, where it was exposed to the elements for eight centuries, causing erosion, chipping, and the loss of fine details such as turnip leaves or folds in the drapery. Further damage may stem from dismantling and transfers to the Cathedral Museum (between the late 20th century and 2001), during which fragile parts broke off, and from possible restoration interventions documented in specific studies on the cycle, which address conservation issues related to biological and mechanical degradation. Verona red stone, which is porous and sensitive to moisture, exacerbates these phenomena, making the sculpture more vulnerable than others in the cycle.
+His arms are raised toward the vine, and his two hands hold a bunch of grapes and a small knife. The bunch hangs from a branch, and he seems to be cutting its stem. His fingers are carefully carved, though partly worn. The gesture is precise and controlled. It shows the skill of a man who knows his work well.
 
-### Goat who suckles a child  (Allegory of December)
+The vine rises behind the vintner and spreads its branches under the cornice. Its leaves are broad, with deep lobes and clear veins, and they curl at the edges. Several heavy bunches of grapes hang from the branches, each grape carved as a small, round berry. The bunches are full and ripe, ready for the harvest. The vine fills the upper part of the slab with its abundance.
+
+The basket stands at the right, on a short foot, and is filled to the brim with grapes. Its body is round and wide, made of interlaced strands of wicker carved one by one. The strands cross each other in a regular pattern, with small holes drilled between them. Its rim is a thick, twisted band that frames the mound of grapes. The basket is one of the most extraordinary pieces of carving in the cycle.
+
+Behind the basket, part of the vine's trunk rises from the ground, bound with a band near its base. The trunk is twisted and gnarled, like that of an old vine. Between the vintner and the basket, the back slab is plain and smooth. A shadow falls behind the basket, adding depth to the composition. The ledge below is plain and slightly rough.
+
+The slab is a celebration of the harvest and of the skill of human hands. The vintner, the vine and the basket are bound together in a single action, the gathering of the grapes. The rich textures of the leaves, the fruit and the wicker show the Master's love of material reality. The scene is both a faithful image of rural work and an evocation of abundance. September is rightly regarded as the masterpiece of the cycle.
+
+### November: Pulling Turnips: History
+
+The slab of November shows a man bending over to pull turnips from the ground, among their broad leaves. It was found in 1931 in the atrium of the cathedral, where it had been used as paving, and the museum notes that it had been laid upside down. This reuse explains its damaged condition, especially the loss of the face and part of the head. Neither Baruffaldi nor Scalabrini mentioned this scene in their descriptions of the portal. Ute Dercks has identified it as November by comparison with other calendars.
+
+The turnip harvest appears as the labour of November in Arezzo, in the Baptistery of Parma and on the Broletto of Brescia. Dercks noted that it was never used in French calendars, which makes it an Italian speciality. Turnips were an important food in the winter diet of the Po valley, both for people and for animals. Their harvest in late autumn prepared the stores for the cold months. The Master chose a humble subject and treated it with the same care as the more prestigious labours.
+
+The figure bends forward so deeply that his body forms a curve, with his head near the level of his knees. This pose, adapted to the curve of the vault, conveys very well the effort of pulling roots from the ground. His tunic falls in long folds that follow the line of his back. His arms reach down toward the turnips, and one hand grips a plant by its leaves. The gesture is natural and convincing.
+
+The turnips grow in a dense cluster in front of the figure, reaching up to his knees. Their leaves are broad and veined, and their roots are round and swollen. Dercks praised the naturalistic rendering of the vegetables, which are set closely together like a real crop. Each leaf is carved separately, with its own curve and its own veins. The vegetables fill the lower part of the slab with their rich forms.
+
+The slab belongs to the group of labours with forward-sloping bases, like July, August and September. Its composition, with the bent figure and the cluster of plants, follows the same principles. The figure turns toward his work and concentrates on a single task. The slab shows the Master's ability to give dignity to the most modest labours. It is one of the most moving images of the cycle, despite its damage.
+
+The damage to the face is a reminder of the hard history of the Months. Laid face down or upside down in a pavement, the slabs were trodden underfoot for two centuries. Their rediscovery in the 1930s was a moment of great importance for the study of the cycle. The November, with its missing face, bears the marks of this history. Yet the strength of its pose and the beauty of its turnips still speak clearly.
+
+### November: Pulling Turnips
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-10.jpg" alt="Goat who suckles a child  (Allegory of December)">
-  <figcaption>Goat who suckles a child  (Allegory of December), 1225-30, red Verona marble, Museo della Cattedrale di San Giorgio, Ferrara. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-21.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-21-zoom.jpg" alt="A damaged marble relief of a man bending deeply forward, his head bowed and his face broken away, wearing a long hooded garment with many folds. His arms reach down to a cluster of turnips with broad, veined leaves growing in front of him. The background is plain and the lower part of the slab is rough and broken.">
+  <figcaption>Maestro dei Mesi, November: Pulling Turnips, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_11_raccolta_delle_rape_(novembre),_1225-1230_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel depicts an allegory of December, identified with the zodiac sign of Capricorn, in which a goat (male or female) nurses or suckles a child. The theme combines astrological tradition with medieval symbolism of the season: Capricorn is a water sign associated with the winter month, while the image of the goat nursing a child refers both to classical myths (such as the myth of Jupiter hidden and nursed by goats) and to an idea of abundance and “nourishment” during a time of scarcity. In some interpretive commentaries, the scene is read as a transition between the old and the new year, in which Capricorn, the goat-child, embodies the seasonal cycle and annual rebirth.
+The photograph shows the slab from the front, mounted on the museum's frame, in a warm light that brings out the golden tone of the marble. The surface is worn and stained, with patches of pink and grey and many small holes. The top of the slab is broken, and the cornice is missing. The figure fills the left part of the relief, while the turnips occupy the lower right. The composition is simple but powerful.
 
-The composition is in relief, with marked volumes and well-modelled surfaces, typical of the post-Antelamic Ferrara school: the figure of the child is positioned frontally against the body of the goat, with limbs and clothing rendered in a concise yet expressive manner, while the animal’s head is rendered with great anatomical and symbolic attention. The joints and shaping of the slab suggest that the work was conceived as part of a broader architectural program, likely set within a frame or a series of monthly panels.
+The figure bends forward so deeply that his back forms a rounded curve. His head is bowed almost to the level of his chest, turned toward the plants below. His face has been broken away, leaving only a rough surface where the features once were. A hood or the edge of a cloak frames the head, falling in heavy folds over the shoulders. The loss of the face makes the figure even more anonymous and universal.
 
-The allegory of December serves as the “closing” of the annual cycle, with a strongly symbolic tone in which the Capricorn-goat and the child evoke both the end of the year and the promise of a new rebirth.
+He wears a long garment with many folds, gathered at the waist and falling to the knees. The folds run diagonally across the back, following the curve of the body. At the sides they hang in long, straight lines toward the ground. The garment is thick and heavy, suited to the cold of late autumn. Its rich folds contrast with the plain background.
 
-### Three Kings lunette (Dream and Adoration of the Kings)
+His arms reach down in front of him toward the turnips. One hand grips a plant near the top of its leaves, as if about to pull it from the soil. The other arm is partly hidden by the folds of the garment. The hands are worn but still recognisable. The gesture conveys the physical effort of the harvest.
+
+The turnips grow in a dense cluster in front of the figure, rising from the bottom of the slab. Their leaves are broad and long, with clear central veins and wavy edges. Some leaves stand upright, others curl outward, creating a lively pattern. The roots are hidden in the ground, but the plants seem full and healthy. They are carved with the same precision as the vine and the fig tree of the other slabs.
+
+The lower part of the slab is rough and broken, with large chips missing from the base. The figure's legs are partly hidden by the turnips and partly damaged. His feet are no longer clearly visible. The ledge on which he stood is irregular and worn. The damage reflects the slab's long reuse as paving.
+
+The back slab is plain and slightly concave, with a few stains and small holes. At the upper right, the surface rises toward the missing cornice. A faint shadow falls behind the figure, adding depth to the composition. The empty space above the turnips balances the mass of the bent figure. The composition remains clear despite the damage.
+
+The slab is one of the most expressive of the cycle, despite its poor condition. The deep curve of the body conveys the weariness of work at the end of the agricultural year. The turnips, carved with loving care, recall the humble foods that sustained the people through the winter. The missing face gives the figure a strange, haunting quality. November is a moving image of labour and endurance.
+
+### Sagittarius: History
+
+The slab of Sagittarius shows an archer drawing a large bow, but only the lower part of the figure and the bow survive. Sagittarius, the archer of the zodiac, governs the period from late November to late December. On Wikimedia Commons the slab is described as Sagittarius for November and December, while the museum identifies it simply as the Archer. It belongs to the group of zodiacal slabs, which differ in form from the labours of the months. Ute Dercks listed it among the slabs with thinner back plates and frames set at right angles.
+
+In ancient and medieval art, Sagittarius was usually represented as a centaur, half man and half horse, drawing a bow. The Ferrara slab is too fragmentary to show whether the archer was a centaur or a man. What survives is the drawn bow, the arm and the hands of the archer, and the lower part of his body. The bow is large and curved, and its string is pulled back. The figure seems to aim upward, toward the sky.
+
+The slab is notable for the colour of its stone, which is clearly visible on the back slab. The red marble of the Lessini hills, called Verona marble, shows its characteristic pink and white mottling. On the other slabs, this colour is often hidden by the whitish surface of the carving. Here, the plain background reveals the natural beauty of the stone. It reminds us that the whole cycle was carved in this warm, coloured material.
+
+The zodiacal slabs were placed in a second series beside or above the labours of the months. Together, the two series formed what the museum calls a double calendar, joining the cycle of human work with the movement of the stars. The signs of the zodiac recalled the order of the heavens, created by God. The labours showed the human response to this order, in work adapted to each season. The combination expressed a vision of the world in which earth and heaven were in harmony.
+
+The Sagittarius is one of the most damaged slabs of the cycle. Its upper part, with the head and shoulders of the archer, is lost. The surviving part is nevertheless impressive, thanks to the strong curve of the bow. The figure must once have been one of the most dynamic of the cycle. Its loss is one of the many gaps in our knowledge of the portal.
+
+The archer's garment is carved with deep, vertical folds, gathered at the waist. These folds are similar to those of the Gemini picking cherries. The arm drawing the bow is bent sharply, and its muscles seem tense. The hands grip the bow and the string with force. Even in its fragmentary state, the figure conveys energy and movement.
+
+### Sagittarius
 
 <figure>
-  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-11.jpg" alt="Three Kings lunette">
-  <figcaption>Three Kings lunette (Dream and Adoration of the Kings), 1220-40, marble, approx. 180–220 cm in width and 100–130 cm in height, Abbazia di San Mercuriale, Forlì. </figcaption>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-22.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-22-zoom.jpg" alt="A fragmentary marble relief under a plain cornice. Only the lower part of an archer survives: a large curved bow drawn back with its string, the bent arm and hands of the archer, and his body in a garment with deep vertical folds gathered at the waist. The background shows the mottled pink and white of red Verona marble.">
+  <figcaption>Maestro dei Mesi, Sagittarius, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_12_sagittario_(novembre-dicembre),_1225-1230_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The lunette is a marble relief divided into two distinct narrative sections within a single frame:
+The photograph shows the slab from the front, mounted on the museum's frame, in a soft light that brings out the colours of the stone. The cornice at the top is intact, thick and plain, with a slight projection. The back slab is large and mottled, with patches of pink, red and cream. The figure occupies only the lower part of the relief, as the upper part is lost. The empty background above gives the slab an unusual appearance.
 
-On the left, in a more marginal position, is depicted the Dream of the Magi, with the three kings asleep side by side, covered by a single blanket, their crowned heads resting on a pillow and their left hands resting on their faces, in a pose that very effectively conveys the appearance of sleep.
+The bow is the most striking element of the slab. It rises in a large curve from the left, crossing the middle of the relief diagonally. Its upper end is bent outward, like the tip of a horn. The string runs straight from one end of the bow to the archer's hand. The bow seems to be fully drawn, ready to shoot.
 
-On the right, in the main part of the composition, is depicted the Adoration of the Magi: the Virgin Queen, seated on a projecting throne, holds the Infant Jesus on her lap, while the first king is already kneeling, with his cloak and crown resting on a side shelf, ready to present his gift; the other two kings are still removing their regalia, taking off their crowns.
+The archer's arms are visible in the middle of the slab. One arm extends forward to hold the bow, while the other is bent sharply to draw the string. The hands are clenched around the bow and the string. The arms are covered by long sleeves with folds. Their position conveys tension and strength.
 
-At the center of the scene stands out the Child, dressed almost like a little emperor, a sign of the full adoption of the imperial Christological typology in Po Valley Romanesque sculpture. Beside him, in the upper left corner, is the Angel, of whom only one wing emerging from the block is visible, as he extends his hand toward the sleepers to indicate the dream that urges them not to return to Herod. 
+The archer's body is visible below the arms, covered by a garment with deep vertical folds. The garment is gathered at the waist, and the folds spread out below in a fan-like pattern. The folds are deep and regular, casting strong shadows. The body seems to be turned toward the left. Its lower part ends in a broken edge.
 
-The six-pointed star, which appears above the scene, is recognizable as a reused ancient bas-relief, likely salvaged from the remains of the previous church destroyed in the fire of 1173. 
+Above the arms, the slab is broken where the head and shoulders of the archer once were. The broken surface is rough and irregular. A few remaining forms suggest the outline of the upper body. The loss makes it impossible to know whether the archer was a man or a centaur. The surviving part, however, is clearly an archer drawing a bow.
 
-The Forlì relief demonstrates a strong command of spatial organization, significant attention to anatomical and sartorial detail, and a skillful use of light and shadow—both pictorially and sculpturally—placing it halfway between the still solemn and schematic approach of early Romanesque sculpture and the first seeds of naturalism that would take hold in the early 14th century.
+The back slab shows the natural colours of the red Verona marble. Its surface is mottled with pink and red spots on a cream ground, like a speckled egg. In the upper part, the colours are especially vivid. The stone's natural beauty is visible here as nowhere else in the cycle. It shows why the sculptors chose this marble for the portal.
+
+The lower part of the slab is broken and irregular. The figure's legs are lost, and the base is partly missing. The slab is mounted on a metal support that holds it securely. The edges are chipped and worn. The damage reflects the violence of the portal's destruction.
+
+The slab is a precious fragment of the zodiacal series. The drawn bow and the tense arms convey a strong sense of action. The mottled stone reveals the original material of the cycle. Even in its damaged state, the slab shows the Master's skill in rendering movement. It reminds us of the richness of the lost portal.
+
+### Capricorn: History
+
+The slab of Capricorn shows a goat suckling a small child who kneels beneath it, under the branches of a rose bush. On Wikimedia Commons it is described as Capricorn suckling a boy, for December and January, while the museum calls it the child suckled by a goat. Capricorn, the goat of the zodiac, governs the period from late December to late January. Ute Dercks has interpreted the scene as Amalthea, the goat who nursed the infant Jupiter in Greek mythology. The Master thus gave the zodiac sign a mythological meaning, drawn from ancient sources.
+
+According to the myth, the infant Jupiter was hidden on the island of Crete to protect him from his father Saturn, who devoured his children. There he was nursed by the goat Amalthea, whose horn became the horn of plenty. After her death, Jupiter placed her among the stars as the constellation of Capricorn. The story was known in the Middle Ages through Latin authors such as Ovid and Hyginus. The Ferrara slab is one of the rare medieval images of this myth.
+
+Dercks noted that the goat and the child, like the lily, refer indirectly to the agricultural year and to work in the fields. The goat was a familiar animal of the countryside, and its milk was an important food. The image of the goat nursing a child could thus also evoke the nourishment of the winter months. In a Christian context, it might even suggest the care of God for his creatures. The slab joins myth, nature and faith in a single image.
+
+The rose bush above the goat is one of the most delicate pieces of vegetal carving in the cycle. Viscione describes it as a delicate winter rose, a detail that shows the Master's love of recognisable plants. Its thin, thorny branches spread under the cornice, carrying small leaves and buds. The rose blooms in winter in this image, perhaps as a sign of hope in the cold season. The bush gives the scene a gentle, poetic character.
+
+The goat is carved with great naturalism, its body seen in profile and its head turned toward the viewer. Its coat is rendered with small, curly locks, and its legs are thin and strong. The child kneels beneath its belly, with his hands on the ground and his face raised to the udder. His body is small and plump, like that of a real infant. The scene is tender and intimate.
+
+The slab belongs to the zodiacal series, with a thinner back plate and frames at right angles. Its surface shows traces of red paint on the background and on the rose bush. These traces give an idea of the original colours of the slab. The whole scene was once painted, with a red background against which the white goat and the green rose would have stood out. The surviving colours help us to imagine this effect.
+
+### Capricorn
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-23.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-23-zoom.jpg" alt="A marble relief of a goat standing in profile with its head turned outward, while a small child kneels beneath its belly and drinks from its udder, his hands resting on the ground. Above the goat, the thin thorny branches of a rose bush with small leaves spread under the cornice. Patches of red paint remain on the background.">
+  <figcaption>Maestro dei Mesi, Capricorn: the goat suckling a child, c. 1225–1230, red Verona marble with traces of paint. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_01_capricorno_che_allatta_un_fanciullo_(dicembre-gennaio),_1225-1230_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows the slab from a slight angle, mounted on the museum's frame, in a warm light that brings out the pink tones of the marble. The cornice at the top is broken, and the back slab rises in a tall, narrow panel. The goat and the child occupy the lower half of the relief, while the rose bush fills the upper half. The composition is simple and balanced. Patches of red colour are visible on the background.
+
+The goat stands in profile, facing right, with its four legs firmly planted on the ledge. Its body is long and slender, with a slightly arched back. Its head is turned toward the viewer, with long ears and a short muzzle. Its eyes are large and gentle. The goat seems calm and patient, as if used to nursing.
+
+The goat's coat is carved with small, curly locks that cover its body. Its tail is short and raised. Its legs are thin, with clearly marked joints and small hooves. The texture of the coat contrasts with the smooth back slab. The animal is rendered with a keen eye for natural detail.
+
+Beneath the goat's belly kneels a small child, his body seen from the side. His hands rest on the ground in front of him, and his knees are bent beneath him. His head is raised toward the goat's udder, from which he drinks. His hair is short and curly, and his face is round and plump. He seems entirely absorbed in feeding.
+
+The child's body is small and chubby, like that of a real infant. His back is rounded and his limbs are short. His position under the goat's belly is natural and convincing. The scene recalls the way children in the countryside might have drunk milk directly from the animals. It is both mythological and familiar.
+
+Above the goat, a rose bush rises from behind its body and spreads under the cornice. Its branches are thin and thorny, with small leaves arranged along them. The branches curve and intertwine, creating a delicate pattern. Traces of red paint survive on the branches and on the background around them. The bush gives the upper part of the slab a light, airy quality.
+
+The back slab is mottled with pink and red spots, the natural colours of the Verona marble. In some areas, red paint has been added, perhaps to create a uniform background. The ledge at the bottom is broad and slightly rough. The edges of the slab are chipped and worn. The overall condition is good, despite some damage.
+
+The slab is one of the most charming of the cycle. The tender scene of the goat and the child contrasts with the hard labours of the months. The rose bush adds a note of grace and hope. The mythological subject is treated with a natural simplicity that makes it accessible to all. Capricorn shows the Master's ability to blend learning and observation.
+
+### The Lily: History
+
+Among the thirteen slabs of Ferrara, one shows no human figure at all, but only a tall lily rising from a clump of leaves. The museum lists it simply as the Lily, and it belongs to the group of zodiacal and symbolic slabs, with their thinner back plates and frames set at right angles. Gianluigi Viscione speaks of the «towering lily of the Zodiac», which suggests that the plant had a place in the astronomical series of the portal. Its exact meaning, however, is still uncertain, and no other medieval calendar offers a close parallel. It is one of the most mysterious pieces of the whole cycle.
+
+Ute Dercks has noted that the Lily, like the goat suckling the child, refers indirectly to the agricultural year and to work in the fields. The lily blooms in early summer, and it may have marked a season or a sign of the zodiac. It could also have carried a religious meaning, since the white lily was the flower of the Virgin and a symbol of purity. In a cathedral portal, such a symbol would have been easily understood by the faithful. The slab may thus have joined the order of nature with the language of devotion.
+
+The plant is carved with remarkable care and elegance. Its stem rises straight from the bottom of the slab almost to the cornice, and its long, narrow leaves curve outward on both sides in a regular rhythm. At the top, several trumpet-shaped flowers open on short stalks, together with closed buds. At the bottom, a clump of short leaves spreads out like a fan from the root. The composition is almost symmetrical, but small variations in the leaves keep it alive.
+
+Viscione has pointed out that the Master, unlike Antelami in Parma, consistently distinguished the species of trees and plants in his cycle. The fig of August, the pear of the Gemini, the rose of Capricorn and this lily each have their own recognisable form. This attention to botanical detail is one of the most original features of the Master's art. It reflects a new curiosity about the natural world that was spreading in Italian culture in the early thirteenth century. The Lily is perhaps the purest expression of this curiosity.
+
+The date given to this slab on Wikimedia Commons, 1220–1240, is slightly wider than that of the other slabs. The difference reflects the uncertainty about the chronology of the zodiacal series. Some scholars have thought that these slabs might have been made a little later than the labours of the months. Others consider them part of the same campaign, carved by the Master and his workshop together. The style of the Lily, with its precise and elegant forms, fits well with the rest of the cycle.
+
+The slab is in good condition, though its surface is worn and stained in places. The upper part of the cornice is rough, and some leaves are chipped at their tips. The marble shows the pale, slightly pink tone of the Verona stone. Traces of colour may once have made the flowers white against a darker background. Even without its paint, the Lily remains one of the most beautiful images of the cycle.
+
+### The Lily
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-24.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-24-zoom.jpg" alt="A tall marble relief with a single lily plant carved on a plain background. A straight stem rises from a fan-shaped clump of short leaves at the bottom, with long narrow leaves curving outward on both sides in regular rows. At the top, trumpet-shaped flowers and closed buds open on short stalks. A thick cornice closes the slab at the top.">
+  <figcaption>Maestro dei Mesi, The Lily, c. 1225–1230, red Verona marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_giglio,_1220-1240_ca._0.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows the slab from the front, against a pale wall, in an even light that lets every leaf of the plant stand out clearly against the background. The slab is tall and narrow, with a thick cornice at the top and a low ledge at the bottom. Its surface has the pale, creamy tone of the Verona marble, with grey stains and small patches of darker colour near the edges. The plant occupies the centre of the slab, leaving a wide margin of plain stone on both sides. The composition has the clarity and simplicity of a botanical drawing.
+
+At the bottom of the slab, a clump of short leaves spreads out from the root like an open fan. The leaves are broad at the base and pointed at the tips, and they curve outward in a regular pattern. Some of them bend down toward the ledge, others rise upward beside the stem. They are carved in deep relief, with clear outlines and smooth surfaces. Together they form a solid base from which the whole plant seems to grow.
+
+From the centre of this clump rises a single straight stem, which climbs almost to the top of the slab. The stem is thin and smooth, and its line is perfectly vertical. On both sides of it, long narrow leaves curve outward and upward, arranged in pairs at regular intervals. Each leaf bends gracefully, its tip turning slightly toward the edge of the slab. The rhythm of the leaves gives the plant a sense of upward growth.
+
+In the upper part of the slab, the stem divides into several short stalks that carry the flowers. The flowers are shaped like trumpets, with flared petals that open outward at the tips. Some are fully open, others are still closed as long, narrow buds. They turn in different directions, some upward and some to the sides. Their delicate forms contrast with the heavier leaves below.
+
+The leaves and flowers are carved with great precision, and each one has its own slightly different curve. The sculptor avoided strict symmetry, so that the plant seems alive rather than ornamental. The edges of the leaves are sharp, and their surfaces are slightly hollowed, catching the light. Small chips here and there show the damage of time, but the forms remain clear. The carving reveals a close study of a real plant.
+
+The background of the slab is plain and smooth, without any other figures or objects. Its pale surface makes the lily stand out like a drawing on paper. Near the top, under the cornice, the stone is slightly rougher and darker. The edges of the slab are worn and chipped in several places. A faint grey staining runs down the right side.
+
+The cornice at the top is thick and projecting, with a rough upper surface. It frames the plant from above and gives the slab its architectural character. The ledge at the bottom is low and simple, barely projecting from the slab. These frames are set at right angles to the back plate, as in the other zodiacal slabs. Their form distinguishes the Lily from the labours of the months.
+
+The Lily is one of the quietest and most beautiful slabs of the cycle. Its single plant, rising straight and slender, has the purity of a symbol. Yet the careful rendering of its leaves and flowers shows the Master's love of observed nature. Whether it marked a season, a sign or a devotion, it speaks of growth and renewal. It is a fitting emblem for a cycle that celebrates the life of the earth.
+
+### The Museum Display: History
+
+The Months of Ferrara are displayed today in the Museo della Cattedrale, which occupies the former church of San Romano, opposite the south flank of the cathedral. The museum was first opened in 1929, in a gallery above the west front of the cathedral, and moved to its present home in 2002. The move was accompanied by the restoration of the Months and by a study day whose proceedings were published in the same year. The slabs were cleaned and their remaining traces of colour were documented. Their present arrangement is purely museographic and makes no attempt to reconstruct the order of the lost portal.
+
+The slabs stand in a long row on metal supports, at about the height of a viewer's eyes. This position allows visitors to examine them closely, but it differs completely from their original setting. On the portal, the Months were set in the curve of the vault, high above the heads of passers-by. They were seen from below, at an angle, and in the shadow of the porch. The museum display reveals details that could never have been seen in their original position.
+
+The display brings together the labours of the months and the zodiacal slabs in a single sequence. The museum explains that the two series formed a kind of double calendar on the portal. The horseman, carved in the round, stands on its own pedestal, separate from the other slabs. Other sculptures from the portal, such as the Eve spinning by Nicholaus, are also kept in the museum. Together they give an idea of the richness of the lost Porta dei Mesi.
+
+The order of the slabs in the museum follows the calendar from January to December, as far as the surviving pieces allow. The gaps in the sequence, where months are missing, are clearly visible. Some slabs whose identification is uncertain are placed according to the most widely accepted reading. The museum's labels give the title of each slab and its subject. Visitors can thus follow the cycle of the year from slab to slab.
+
+The museum also holds other sculptures connected with the Master and his circle. The capital with stories of Saint John the Baptist, often attributed to a collaborator of the Master, is displayed in the same rooms. Fragments of the original portal, such as the telamon and the Eve spinning, show the earlier work of Nicholaus. The comparison between the twelfth-century fragments and the thirteenth-century Months is instructive. It shows the transformation of sculpture in Ferrara over a century.
+
+The display has made the Months better known to the public and to scholars. They have been published in exhibitions and catalogues, and their images circulate widely. Their fame now rivals that of Antelami's Months in Parma. Yet their original setting is lost, and only the descriptions of the eighteenth century and the copy of Arezzo help us to imagine it. The museum keeps the fragments of a work that was conceived as part of a living building.
+
+### The Museum Display
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-25.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-25-zoom.jpg" alt="A row of marble slabs with standing and seated figures mounted on dark metal supports in a museum room, seen at an angle. In the foreground, a slab with two standing figures, one crowned with flowers and one with wild hair holding a horn; behind it, slabs with a young man beside a tree and a cauldron, a seated two-faced figure with a jug, a man with horses and further slabs receding along the wall. Small labels are fixed to the supports.">
+  <figcaption>Ferrara, Museo della Cattedrale, the Months of the Porta dei Mesi in their present display. Photo: <a href="https://commons.wikimedia.org/wiki/File:Museo_del_Duomo.jpg">Federico Lugli</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows a row of slabs seen at an angle along a museum wall, so that they recede into the distance from the left foreground to the right. Each slab is mounted on a dark metal support, consisting of vertical posts and horizontal bars. The light comes from above, and it falls warmly on the creamy marble of the figures. The wall behind is pale, with faint traces of old frescoes visible in the upper part. The floor is covered with terracotta tiles.
+
+In the foreground, at the left, stands the slab with March and April. The young April, crowned with flowers, holds a small bunch of blossoms at his shoulder. Beside him, the bearded March raises his horn, his hair rising like flames. The two figures are seen almost in full, and their details are clearly visible. They dominate the left side of the photograph.
+
+Next in the row stands the slab of February, with the young man holding his pruning knife. Behind him, the tree and the hanging sausages are visible, together with the cauldron over the fire. The slab is seen at an angle, so that its depth can be appreciated. The figure stands out strongly from its back plate. The arrangement shows how deeply the slabs were carved.
+
+Beyond February stands the slab of January, with the seated Janus and his large jug. His two heads are seen from the side, one facing the viewer and one turned away. Further along, the slab of July shows the peasant and the two horses. Other slabs follow, gradually reduced in size by the perspective. The row seems to stretch into the distance.
+
+Small white labels are fixed to the metal supports below each slab. They give the title and the subject of each sculpture. The supports hold the slabs at a height that allows visitors to look them in the face. The spacing between the slabs is regular. The display is sober and unobtrusive.
+
+The back wall of the room shows traces of old painting, with faint figures and decorative bands. These are remains of the decoration of the former church of San Romano. The ceiling is not visible in the photograph. A spotlight shines from the upper right. The atmosphere is quiet and focused.
+
+The photograph shows the slabs in a way that was never possible on the portal. Visitors can walk along them, look at them from the side and examine every detail. On the portal, they were seen from below and from a distance, set in the curve of the vault. The museum has gained in clarity what it has lost in context. The two ways of seeing are very different.
+
+The display allows a comparison between the different slabs of the cycle. Their common style, their varied subjects and their different states of preservation can be appreciated together. The figures form a kind of procession, like the months of the year. Their sequence gives an idea of the rhythm of the original cycle. The museum has turned the fragments into a coherent experience.
+
+### The South Flank of the Cathedral: History
+
+The Porta dei Mesi opened on the south flank of Ferrara Cathedral, which faces the main square of the city, today Piazza Trento e Trieste. This side of the cathedral was the most public, looking onto the market and the life of the town. In the fifteenth century a row of shops, the Loggia dei Merciai, was built along the flank, between the buttresses of the church. The shops still exist today, and their arcades run along the whole length of the cathedral. The Porta dei Mesi stood in the middle of this side, opening onto the square.
+
+The portal was built by Nicholaus and his workshop after 1135, as part of the original decoration of the cathedral. It was a deep porch on two levels, with columns resting on lions and griffins, and an upper gallery. Its architrave and jambs carried scenes from the Old Testament, such as the Eve spinning that survives in the museum. About a century later, the Master of the Months added his cycle in the vault of the lower porch. The portal thus combined the work of two great sculptors.
+
+In 1717 the portal was walled up during the rebuilding of the cathedral interior. Scalabrini described how the marble vault was destroyed, the upper gallery thrown down and the columns on the lions removed. The demolition went on in stages until 1736–1737, when the shops along the flank were also rebuilt. The portal disappeared almost completely, leaving only traces in the wall. Its sculptures were dispersed, reused or lost.
+
+Today a large blind arch on the south flank marks the place where the portal stood. The arch is built in brick, with a stone frame and remains of capitals and mouldings. Its outline shows the size of the original opening, which was considerably larger than an ordinary door. Above it, the upper galleries of the flank continue without interruption. The arch is the only visible trace of the portal on the building.
+
+The blind arch helps us imagine the original appearance of the portal. The porch would have projected from the wall, with its columns standing on the lions and griffins. Under its vault, the Months and the signs of the zodiac would have formed a double calendar. Above, the upper gallery would have crowned the structure. Pilgrims leaving the city for Rome passed under this porch.
+
+The south flank of the cathedral is still one of the liveliest places in Ferrara. Its shops, arcades and galleries create a busy, colourful scene. Visitors walking along the flank can see the blind arch above the shops. Few of them realise that it once framed one of the most beautiful portals of medieval Italy. The arch is a silent reminder of a lost masterpiece.
+
+### The South Flank of the Cathedral
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-26.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-26-zoom.jpg" alt="A section of a brick church wall with a large blind arch in the centre, framed by stone jambs with remains of capitals and a broken stone archivolt above. Small square holes pierce the bricked-up surface. On both sides, smaller arches and columns of arcaded galleries continue along the wall. At the top runs a gallery of slender columns, and at the bottom a row of tiled roofs.">
+  <figcaption>Ferrara, Cathedral, south flank: the blind arch of the former Porta dei Mesi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_dei_Mesi_detail_Cattedrale_Ferrara.jpg">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows a section of the south flank of the cathedral, seen from the front, in a strong daylight that brings out the warm colours of the brick. In the centre, a large blind arch occupies most of the image, its opening filled with brickwork. The arch is framed by stone jambs and topped by a broken stone archivolt. On both sides, smaller arches and columns continue along the wall. At the bottom, the tiled roofs of the shops of the Loggia dei Merciai are visible.
+
+The blind arch is broad and tall, with a rounded top. Its opening is filled with brick, laid in regular courses. Small square holes pierce the brickwork at regular intervals, probably the holes for scaffolding. Near the bottom, a rectangular patch of different brickwork may mark an old opening. The surface is uneven and weathered.
+
+The arch is framed by stone jambs on both sides, rising from the bottom of the image. The jambs carry the remains of capitals, carved with leaves and mouldings. Above the capitals, the stone archivolt follows the curve of the arch. Its outer edge is broken and irregular, with projecting fragments. The stone is pale and worn.
+
+Above the archivolt, a band of brick and stone forms a kind of gable, partly ruined. Its edges are broken and covered with small plants. This structure may be the remains of the upper part of the porch. It shows how the portal projected from the wall. Its ruined state reflects the violence of the demolition.
+
+On the left and right of the blind arch, smaller arches open in the wall. They are part of the arcaded galleries that run along the whole flank. Their columns are slender, with carved capitals. Some arches are open, others blind. They create a regular rhythm along the wall.
+
+At the top of the image runs an upper gallery, with a row of slender columns. Some columns are smooth, others twisted. They support a series of small arches under the roof. The gallery gives the flank a light, elegant appearance. It continues without interruption above the blind arch.
+
+At the bottom, the roofs of the shops of the Loggia dei Merciai run along the base of the wall. Their tiles are red and old, with a regular pattern. The shops were built in the fifteenth century between the buttresses of the cathedral. They hide the lower part of the wall from view. Their presence explains why the portal was closed.
+
+The photograph shows the only visible trace of the Porta dei Mesi on the cathedral. The blind arch reveals the size and shape of the lost portal. Its broken edges and bricked-up opening speak of its destruction. Yet the arch still frames a space that once held one of the great cycles of medieval sculpture. It invites the viewer to imagine what has been lost.
+
+### A Griffin from the Porta dei Mesi: History
+
+The porch of the Porta dei Mesi rested on columns supported by lions and griffins, as was common in the portals of the Po valley. Scalabrini described the columns of the upper gallery resting on the backs of lions, and he mentioned two griffins that were then placed at the façade of the cathedral. These animals belonged to the original portal of Nicholaus, built after 1135. They were saved when the portal was demolished in the eighteenth century. Today they stand on the square in front of the cathedral.
+
+The griffin was a fabulous creature with the body of a lion and the head and wings of an eagle. In medieval thought it could have both positive and negative meanings, symbolising Christ, the guardian of sacred places or the forces of evil. On church portals, griffins and lions often held prey in their claws, as images of the struggle between good and evil. They also served as guardians of the entrance, protecting the holy space. Their fierce appearance warned those who entered.
+
+The griffin in this photograph holds a small animal under its claws, perhaps a lamb or a ram. Its head is raised, with a curved beak and staring eyes. Its wings are folded along its body, and its feathers are carved in regular rows. Its body is long and powerful, resting on a base. The sculpture is carved in red Verona marble, like the Months.
+
+The griffins and lions of the Porta dei Mesi are among the most important surviving pieces of the original portal. They show the style of Nicholaus and his workshop, a century before the Months. Their massive forms and stylised details contrast with the more naturalistic figures of the Master. Yet they share the same red marble and the same delight in animal forms. Together they formed the architecture of the portal.
+
+The ICCD catalogue records that the lions and griffins now stand on the sagrato, the paved area in front of the cathedral. Their exposure to the weather has worn their surfaces and darkened their colours. They have become part of the everyday landscape of the square. Few people know that they once supported the porch of the Porta dei Mesi. They are a living link between the lost portal and the city.
+
+The griffin is a reminder that the Months were part of a larger architectural whole. The vault in which they were set rested on columns, and the columns rested on animals like this one. The portal was a complex structure, combining architecture, sculpture and colour. Its destruction scattered its parts across the city and the museum. The griffin on the square is one of the few pieces that remain in the open air.
+
+### A Griffin from the Porta dei Mesi
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-27.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-27-zoom.jpg" alt="A weathered pinkish marble griffin with an eagle's head and a long body lying on a white stone base on a paved square. Its curved beak and round eye face left, its folded wings are carved with rows of feathers, and its claws hold a small animal beneath its chest. In the background are an arcade, a doorway and a parked bicycle.">
+  <figcaption>Nicholaus and workshop, griffin from the Porta dei Mesi, after 1135, red Verona marble. Ferrara, square in front of the cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grifone,_sagrato,_Cattedrale_di_Ferrara.jpg">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows the griffin from the front left, standing on a white stone base on the paved square. The light is soft and grey, as on a cloudy day. The marble is pinkish and weathered, with dark stains and patches of lichen. Behind the griffin, an arcade and a doorway are visible, with a bicycle parked against a post. The sculpture dominates the foreground.
+
+The griffin's head is raised and turned to the left, with a curved, hooked beak. Its eye is round and staring, with a small hole for the pupil. The feathers of its head and neck are carved as small, overlapping scales. The head is powerful and alert. It gives the creature a fierce, watchful expression.
+
+The griffin's body is long and heavy, lying on the base with its legs folded. Its back is broad and slightly arched. Its folded wings run along its sides, carved with rows of long feathers. The feathers are arranged in regular bands, creating a strong pattern. The body seems ready to rise.
+
+Under the griffin's chest, its claws grip a small animal. The animal's head is visible at the front, turned to the left. Its body is partly hidden by the griffin's claws and wings. It may be a lamb or a ram, held as prey. The motif shows the griffin as a hunter.
+
+At the back of the griffin, a curved element rises from its body. It may be the remains of a column base or a support. Its surface is broken and weathered. It shows that the griffin once carried a column on its back. This was its function in the porch of the portal.
+
+The base on which the griffin rests is a rectangular block of white stone. Its surface is smooth but stained, with some cracks. It is a modern support, placed on the steps of the square. Its whiteness contrasts with the pink of the marble. It raises the griffin slightly above the ground.
+
+The square around the griffin is paved with grey stone slabs. In the background, the arcades of the surrounding buildings are visible. A shop window shows a sign in the upper left. The scene is ordinary and urban. The griffin seems a stranger from another time.
+
+The photograph shows a surviving piece of the original Porta dei Mesi in its present setting. The griffin's fierce head and powerful body recall the art of Nicholaus. Its worn surface shows the effects of centuries outdoors. Yet it still keeps its strength and presence. It is a guardian of the cathedral, as it was when it supported the portal.
+
+### The Capital of Saint John the Baptist: History
+
+In the Museo della Cattedrale of Ferrara stands a large capital carved with stories of Saint John the Baptist. Its sculptor is known as the Master of the Capital of the Baptist, from this single work. The museum dates it to about 1200–1210 and notes that it is often attributed to a collaborator of the Master of the Months. Its provenance is not known with certainty, but it probably comes from the cathedral or one of its dependent buildings. It is one of the most important works of sculpture in Ferrara from the early thirteenth century.
+
+The capital is carved on all four sides with scenes and figures. Among them are the banquet of Herod and the beheading of the Baptist, the culminating episodes of his story. The figures stand close together, under a projecting abacus that forms the top of the capital. At one corner, a building with towers and arcades represents a city or a palace. The capital tells its story in a continuous band around its sides.
+
+The figures of the capital have large heads, solid bodies and simple drapery. Their faces have marked features, with large eyes and prominent noses. Their gestures are restrained but expressive. These qualities recall the style of the Master of the Months, which explains the attribution to a collaborator. The capital shows that the Master's language was shared by other sculptors in Ferrara.
+
+If the capital dates from about 1200–1210, it would be earlier than the Months. This raises interesting questions about the formation of the Master and his workshop. The capital might show an earlier phase of the same tradition, from which the Master developed. Or it might be later than the museum's date suggests, and contemporary with the Months. The question is still open.
+
+Saint John the Baptist was the patron of baptism and of many churches in northern Italy. His story was often represented on capitals, fonts and portals. The banquet of Herod, with the dance of Salome and the presentation of the head, was a dramatic subject that allowed sculptors to show many figures. The Ferrara capital follows this tradition with energy and clarity. It shows the importance of the Baptist in the religious life of the city.
+
+The capital is in good condition, though its surface is worn and cracked in places. Its marble is pale, with darker veins. The figures project strongly from the core of the capital. The abacus at the top is broad and plain. The capital is displayed on a pedestal, allowing visitors to walk around it.
+
+### The Capital of Saint John the Baptist
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-28.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-28-zoom.jpg" alt="A large marble capital seen at an angle under a broad projecting abacus. At the left corner a building with towers, arcades and windows rises in several storeys. Beside it stand two figures close together: a man in a short tunic with curly hair holding an object, and a woman with long hair and a long robe turning toward him. More figures continue around the sides of the capital.">
+  <figcaption>Master of the Capital of the Baptist, capital with stories of Saint John the Baptist, c. 1200–1210, marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_capitello_del_Battista,_dettaglio,_museo_Cattedrale_Ferrara.jpg">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows the capital at an angle, in the light of the museum, with a white information panel in the background. The marble is pale and slightly grey, with a network of fine cracks. A broad abacus projects at the top, its edges worn and broken. The figures and the building fill the visible sides of the capital. The image shows one corner and parts of two sides.
+
+At the left corner, a building with several storeys rises from the base to the abacus. It has towers with crenellations at the top, and rows of small arches and windows below. In some of the windows, small figures or heads appear. The building is carved in low relief, with careful detail. It represents a palace or a city, perhaps the palace of Herod.
+
+Beside the building stands a man in a short tunic, turned to the right. His head is large, with curly hair and a broad face. His eyes are large and his nose prominent. He holds an object in his hands, perhaps a vessel or a dish. His figure is compact and solid.
+
+Behind and beside him stands a woman with long hair falling over her shoulders. She wears a long robe that falls to her feet in straight folds. Her face is turned toward the man, in profile. Her hand is raised to her face or her chest. Her figure is slender and graceful.
+
+The two figures stand very close together, almost overlapping. Their bodies are carved in high relief, projecting strongly from the core of the capital. Their heads touch the underside of the abacus. The space between them is filled with folds of drapery. The composition is dense and crowded.
+
+On the right side of the capital, more figures continue the story. They are partly visible in the photograph, turned away from the viewer. Their forms are similar to those of the figures in front. The scenes continue around the capital in a continuous band. The narrative must be read by walking around the capital.
+
+The abacus at the top is broad and flat, with a rough upper surface. Its edges are chipped and broken. Its underside casts a shadow over the heads of the figures. It gives the capital a strong architectural frame. The capital once supported an arch or a beam.
+
+The capital is a remarkable work of narrative sculpture. Its figures are compact, expressive and full of life. The building at the corner shows a love of architectural detail. Its style recalls that of the Master of the Months, with whom its sculptor may have worked. It is one of the treasures of the cathedral museum.
+
+### The Lunette of San Mercuriale: History
+
+The abbey church of San Mercuriale stands on the main square of Forlì, beside one of the tallest bell towers in Italy. The earlier church was destroyed by a fire in 1173, and the rebuilt abbey was given to the Vallombrosan monks in 1176. In the thirteenth century a large marble portal was added to the brick façade, and above its door was set a lunette with the Dream and the Adoration of the Magi. The national catalogue of Italian heritage describes it as a very fine work, carved in the round in white marble, about 130 by 260 centimetres, and dates it to the first half of the thirteenth century. The monastery's archive keeps no documents earlier than the sixteenth century, so the commission is not recorded.
+
+The catalogue record notes that the lunette is stylistically foreign to the art of Romagna and close to the circle of Benedetto Antelami. It suggests a comparison with the unknown master of the Ferrara Months, without making a firm attribution. Cesare Gnudi, in his essay of 1976, placed the lunette at the heart of the Master's work, together with the Months of Ferrara and the sculptures of Venice. Vera Cutolo has recently confirmed the close resemblance between the Forlì figures and those of Ferrara. Their marked features, deep-set eyes, prominent cheekbones and thin upper lips are the same.
+
+The lunette tells two episodes of the story of the Magi in one continuous scene. At the left, the three kings sleep together in one bed, while an angel descends to warn them not to return to Herod. In the centre and at the right, the kings appear again, removing their crowns and kneeling before the Virgin and Child. Saint Joseph stands at the far right, leaning on his staff. The two episodes are joined by the movement of the figures from left to right.
+
+The story of the Magi had a special meaning for a church on a main square, at the heart of civic life. The kings who came from afar to worship the Child were models of humility for the powerful. Their dream showed how God guides those who seek him. The lunette placed this teaching above the door through which the citizens entered the church. It reminded them that every journey should lead to Christ.
+
+The figures are carved almost in the round, and they stand on a narrow ledge above the architrave of the door. They are of different sizes, with the Virgin and Child larger than the kings. The angel at the left swoops down diagonally from the top of the lunette. Above the scene, a small six-pointed star is carved on the background, recalling the star that guided the Magi. The arms of one of the kings are missing, as the catalogue record notes.
+
+The lunette is protected today by a net against pigeons, which can be seen in most photographs. Its marble is pale and slightly weathered, with some stains. The portal around it is framed by twisted columns and archivolts carved with cables and leaves. The whole ensemble is one of the most important works of thirteenth-century sculpture in Romagna. It shows the Master's art outside Ferrara, in a new and very different setting.
+
+### The Lunette of San Mercuriale
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-29.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-29-zoom.jpg" alt="A marble lunette above a church door, framed by several round archivolts carved with twisted cables and pink and white stone, set in a brick wall. Inside the lunette, figures in high relief stand on a narrow ledge: at the left an angel swooping down over three sleeping kings in a bed; in the centre crowned kings, one raising his hands to his crown and one kneeling; at the right the Virgin enthroned with the Child and Joseph standing with a staff. A small six-pointed star is carved above.">
+  <figcaption>Maestro dei Mesi, the Dream and the Adoration of the Magi, first half of the 13th century, marble. Forlì, San Mercuriale, lunette of the main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_Mesi,_sogno_e_adorazione_dei_magi,_1200-10_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows the lunette and the upper part of the portal from the front, in the clear light of a sunny day, with the warm red brick of the façade visible all around. The lunette is framed by several concentric archivolts, which rise in semicircles above the door. The archivolts are carved with twisted cables and plain mouldings, alternating pink and white stone. Below the lunette runs a broad white architrave, and below it the top of the dark wooden door can be seen. The figures inside the lunette stand out clearly against the pale background.
+
+At the left end of the lunette, an angel swoops down from the top, his body tilted diagonally and his wings spread behind him. His head is turned toward the sleeping kings below, and one arm is extended toward them. Beneath him, at the bottom left, the three kings lie together in one bed. Their heads, crowned, rest side by side on a pillow, and a blanket covers their bodies. Only part of this group is visible from this distance.
+
+In the centre of the lunette stand two crowned kings, turned to the right. The first raises both hands to his crown, as if about to remove it in reverence. The second stands beside him, holding a gift and looking toward the Virgin. Their robes fall in long folds to their feet. Their gestures suggest that they have just arrived before the Child.
+
+In front of them, the third king kneels on one knee before the Virgin. His body bends forward, and his crown seems to have been taken off. His arms, now missing, once reached toward the Child with his gift. His figure forms a strong diagonal that leads the eye to the Virgin. The kneeling king is the centre of the action.
+
+At the right, the Virgin sits enthroned, holding the Child on her lap. She wears a crown and a veil, and her robe falls in heavy folds over her knees. The Child sits upright and turns toward the kneeling king. Their figures are larger than those of the kings, marking their importance. A small cup or vessel stands beside them.
+
+At the far right stands Saint Joseph, leaning on a staff. He is bearded and wears a long mantle. His head is bowed slightly, and he seems to watch the scene in silence. His figure closes the composition at the right. He stands apart from the main action, as in many images of the Adoration.
+
+Above the figures, on the plain background of the lunette, a small six-pointed star is carved within a circle. It recalls the star that guided the Magi to Bethlehem. Its simple form stands out against the smooth stone. To the left of the star, a reddish slab of marble is set into the background. These elements break the uniformity of the background and give it variety.
+
+The lunette is a masterpiece of narrative sculpture. Its figures move from left to right, from the dream to the adoration, in a clear and continuous story. The kings, the Virgin and Joseph each have their own character and gesture. The framing archivolts give the scene a solemn setting. The lunette shows the Master's ability to tell a sacred story with simplicity and force.
+
+### The Dream of the Magi: History
+
+The left part of the Forlì lunette shows the dream of the Magi, an episode described in the Gospel of Matthew. After worshipping the Child, the Magi were warned in a dream not to return to Herod, and they went back to their country by another way. Medieval artists represented this scene with the three kings asleep in one bed, under one blanket, while an angel woke them. The motif was widespread in Romanesque sculpture and painting, from Autun in Burgundy to the portals of northern Italy. The Forlì lunette gives it a remarkable liveliness.
+
+The catalogue record describes the kings asleep in one bed, with an angel warning them. In the photograph shown here, one of the kings seems to be waking, raising his hands to his crowned head. His face is turned upward, with an expression of surprise or listening. The gesture can be read as the moment of awakening, when the king hears the angel's warning. The Master captured the transition between sleep and waking with great skill.
+
+Vera Cutolo has drawn attention to the faces of the Forlì figures, with their strong features and their large, staring eyes sunk in deep sockets. These faces recall those of the Ferrara Months and of the wooden Crucifix of Forlì Cathedral. The high cheekbones, the thin upper lips and the large, fleshy ears recur in all these works. Such details, repeated with consistency, are the basis for attributing the works to a single sculptor. They form the signature of the Master's hand.
+
+The figures of the kings in this detail wear crowns of a distinctive shape, tall and slightly flared. Their robes are decorated with borders and fall in heavy folds. Their hands are large and expressive. Their beards are long and carefully carved. The richness of their dress contrasts with the simplicity of the bed.
+
+The angel's wings and the kings' heads overlap in a complex composition. The sculptor has carved the figures at different depths, so that some project more than others. This creates a sense of space within the shallow lunette. The light falling on the figures accentuates their volumes. The scene seems to come alive in the changing light of the day.
+
+The photograph, taken in black and white, emphasises the contrasts of light and shadow. The protective net against pigeons is visible across the figures, like a fine veil. Despite this obstacle, the details of the faces and the drapery are clear. The image shows the lunette at close range, as it can rarely be seen from the ground. It reveals the quality of the carving in all its detail.
+
+### The Dream of the Magi
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-30.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-30-zoom.jpg" alt="A black and white close-up of marble figures in high relief seen through a fine protective net. At the left the wing and arm of a swooping angel. In the centre a bearded king in a tall crown raises both hands to his head and looks upward, beside the head of another sleeping figure. At the right a second crowned figure in a robe with a decorated border stands turned to the right.">
+  <figcaption>Maestro dei Mesi, the Dream of the Magi, detail of the lunette, first half of the 13th century, marble. Forlì, San Mercuriale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_Mesi_sogno_e_adorazione_dei_magi_particolare_abbazia_di_San_Mercuriale.jpg">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The photograph is a black and white close-up of the left part of the lunette, taken from below at a slight angle. The marble appears pale grey, with strong shadows in the deeper parts of the carving. A fine net, stretched in front of the sculpture to keep pigeons away, crosses the whole image like a grid. The figures are seen at close range, filling the frame. The contrast of light and shadow gives the image a dramatic character.
+
+At the upper left, the wing and part of the body of the angel appear, swooping down diagonally. The wing is carved with long, overlapping feathers. The angel's arm extends toward the kings below. His head is partly hidden by the angle of the photograph. His movement gives energy to the whole composition.
+
+In the centre stands a bearded king wearing a tall crown with a flared top. He raises both hands to his head, as if holding his crown or covering his ears. His face is turned upward, with large eyes and a straight nose. His beard is long and divided into wavy strands. His expression is intense, as if he were listening to a voice from above.
+
+Below and in front of this king, the head of another figure appears, resting on a pillow. This figure seems to be asleep, with closed eyes and a calm face. His crown is partly visible. His body is covered by a blanket, carved with folds. He belongs to the group of sleeping kings.
+
+At the right stands another crowned figure, turned toward the right. He wears a long robe with a decorated border at the hem and the sleeves. His crown is tall and decorated with small ornaments. His body is slender and upright. He seems to belong to the next episode, the journey toward the Virgin.
+
+The drapery of the figures is carved with deep folds that catch the light. The robes fall in long, vertical lines, broken by belts and borders. The blanket over the sleeping king forms broader, softer folds. The variety of the drapery adds richness to the scene. The carving is confident and expressive.
+
+The background of the lunette is plain and smooth, visible between the figures. Its pale surface makes the figures stand out clearly. The edge of the lunette's frame appears at the lower left. The net casts a faint pattern of shadows on the stone. The image has the quality of a document.
+
+The detail reveals the expressive power of the Master's figures. The waking king, with his raised hands and upward gaze, embodies the moment of divine revelation. The sleeping figure below suggests the calm of rest before the warning. The angel's swoop links the earthly scene with the heavenly message. The Master has turned a brief Gospel episode into a vivid drama.
+
+### The Months of the Pieve of Arezzo: History
+
+The main portal of the Pieve of Santa Maria Assunta in Arezzo carries a cycle of the Months in the vault of its arch, arranged in two rows of small figures. August Schmarsow, in 1890, first recognised that these Months were copied from those of the Porta dei Mesi in Ferrara. His observation has been accepted by all later scholars and has become the main basis for reconstructing the lost Ferrara portal. Ute Dercks has argued that the Arezzo sculptor copied not only the figures but also their arrangement in the vault. Mario Salmi studied the Pieve in 1972, and Anna Maria Maetzke published the restoration of its portal in 2002.
+
+The Arezzo Months are smaller than those of Ferrara and simpler in their execution. Their sculptor, often described as an artist influenced by Antelami, followed his model closely but without fully understanding it. Dercks noted that he reversed the two faces of Janus, so that the old face looks toward February and the young one toward the past. He also left out the symbolic and zodiacal slabs of Ferrara, such as the goat and the lily. His cycle concentrates on the labours of the months.
+
+The Arezzo Months have kept much of their original colour, which was revealed by recent restoration. Their bright reds, blues and ochres give an idea of how the Ferrara slabs must once have looked. Gianluigi Viscione has suggested that the colouring of the Ferrara cycle may have been similar in its overall effect. The surviving traces of paint on the Ferrara slabs, such as the red of the crab and the stripes of the cherry-picker's tunic, support this view. The Arezzo cycle thus helps us to imagine the lost colours of Ferrara.
+
+In the Arezzo vault, each month is accompanied by an inscription with its name, carved on a band above the figures. The inscriptions help to identify the scenes and to reconstruct the sequence. They show months such as July, August and September, with their typical labours. The figures stand in small compartments, divided by narrow bands. The arrangement is clear and orderly.
+
+The Arezzo copy dates from the thirteenth century, probably not long after the Ferrara cycle. It shows how quickly the Ferrara model became known and admired. The sculptor of Arezzo may have seen the Ferrara portal himself, or worked from drawings. His work spread the Master's inventions to Tuscany. It is one of the clearest examples of the influence of the Ferrara Months.
+
+The Arezzo portal is protected today by a net, which can be seen in photographs. The figures are high above the ground, in the shadow of the arch. Visitors must look up to see them, as they once looked up at the Ferrara Months. In this respect, the Arezzo vault preserves the original viewing conditions of the cycle. It allows us to experience something of the effect of the lost Porta dei Mesi.
+
+### The Months of the Pieve of Arezzo
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-31.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-31-zoom.jpg" alt="The underside of a stone portal arch seen from below, with two rows of small painted figures standing in compartments behind a protective net. In the upper row, figures work beside a barrel, a vine and baskets under an inscribed band; in the lower row, a man leads a horse with a rider and other figures stand beside it. Carved heads and foliage decorate the archivolt at the right.">
+  <figcaption>Sculptor influenced by Antelami, Months in the vault of the main portal, 13th century, stone with traces of paint. Arezzo, Pieve di Santa Maria Assunta. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_influenzato_dall'antelami,_mesi,_xiii_secolo_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows part of the vault of the portal, seen from below and from the side. The stone is grey and brown, with traces of colour on the figures. A fine net covers the whole surface, stretched in front of the sculptures to keep birds away. The light is dim, as the vault is in the shadow of the arch. The figures are arranged in two rows, one above the other.
+
+In the upper row, three figures stand in a compartment under an inscribed band. The inscription carries the names of the months in Latin capitals. One figure holds a basket or a sack, another stands beside a barrel, and a third works at a vine. Their gestures recall those of the Ferrara August and September. Their colours are faded but still visible.
+
+The barrel in the upper row is carved with hoops, like the tub of the Ferrara cooper. Beside it, a vine with leaves and grapes rises toward the band above. A basket stands at the right. These objects show that the Arezzo sculptor followed his Ferrara model closely. They are simpler and smaller than their Ferrara counterparts.
+
+In the lower row, a man stands at the left, holding something in his hands. Beside him, a rider sits on a horse, led by its bridle. The horse is small and dark, with traces of paint. At the right, another figure stands in a long robe. This group may correspond to May, the month of the horseman.
+
+The compartments are separated by narrow horizontal bands, which carry inscriptions. The bands run across the vault, following its curve. They give the cycle a clear structure. The figures stand on small ledges, like the slabs of Ferrara. The arrangement recalls the reconstructed scheme of the Porta dei Mesi.
+
+At the right, the archivolt of the portal is carved with heads and foliage. The heads appear in small medallions, framed by leaves. They belong to the outer decoration of the portal. Their style is different from that of the Months. They show the richness of the Arezzo portal as a whole.
+
+The net in front of the sculptures creates a pattern of fine lines across the image. It slightly blurs the details of the figures. Behind it, the stone is darkened by dust and age. The colours have faded but survive in places. The overall impression is of a crowded, lively surface.
+
+The photograph shows how the Arezzo Months were seen from below, as the Ferrara Months once were. The small figures, set in their compartments, form a calendar above the heads of those who pass. Their copying of the Ferrara cycle is clear in many details. Yet their smaller size and simpler carving distinguish them from the original. The vault of Arezzo is a precious echo of the lost Ferrara portal.
+
+### The Central Portal of San Marco: History
+
+The central portal of the basilica of San Marco in Venice is framed by three great arches, carved in the thirteenth century with a rich programme of sculpture. The inner arch carries animals and scenes of life, the middle arch the Months and the Virtues, and the outer arch the trades of Venice. On the intrados of the middle arch, the Months are combined with the signs of the zodiac and the names of the months. Otto Demus, Guido Tigler and others have studied these sculptures in detail. Tigler devoted a monograph to the central portal in 1995.
+
+According to Tigler, the Master of the Months moved from Ferrara to Venice around 1230. His activity there influenced the sculptors of the central portal of San Marco. Some scholars attribute to him the Dream of Saint Joseph, set in the central portal, and the remains of an Adoration of the Magi, now in the Museo Diocesano of Venice. The Adoration may come from the Porta da Mar, a lost entrance of the basilica facing the lagoon. These works would show the Master in his late phase.
+
+The Months of San Marco were carved by other sculptors, but several of their solutions recall the Ferrara cycle. Ute Dercks has cited the Venetian cycle among the closest parallels for several Ferrara scenes, such as the vintage and the slaughter of the pig with a small, straight knife. The trades of Venice on the outer arch also show the same interest in the details of work and tools. This shared interest suggests a common origin in the Master's art. It also shows how his influence spread in the lagoon.
+
+From Venice, the Master's influence reached the Dalmatian coast. The portal of the cathedral of Trogir, signed by the sculptor Radovan in 1240, combines motifs from San Marco with motifs from the Ferrara cycle. Its Months, set on the inner profile of the portal, show the same scenes of agricultural work. The connection between Ferrara, Venice and Trogir reveals a network of workshops linked by the movement of artists. The Master of the Months stands at its origin.
+
+The central portal of San Marco is one of the greatest works of thirteenth-century sculpture in Italy. Its arches carry hundreds of figures, carved in high relief and arranged in complex patterns. The Months and the trades form a vast image of the world of work. They place the daily life of Venice within the frame of the basilica. Their richness reflects the wealth and confidence of the city.
+
+The portal is set under a mosaic of the Last Judgement in the lunette above. The arches frame the entrance through which the faithful entered the basilica. The images of work and of the seasons accompany them as they cross the threshold. Like the Porta dei Mesi of Ferrara, the portal joins sacred and secular themes. It shows the continuation of the Master's ideas on a grander scale.
+
+### The Central Portal of San Marco
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-32.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-32-zoom.jpg" alt="Three great carved arches framing a doorway, seen from below. Each arch is covered with dense figurative relief in pale stone, with small figures, animals and foliage. Inside the arches, a lunette with a gilded relief and two grilles sits above the door. At the top, the edge of a colourful mosaic is visible. Clustered marble columns with capitals support the arches.">
+  <figcaption>Venice, San Marco, central portal: the carved arches with the cycle of the Months, 13th century, marble. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arconi_portale_Maggiore_Basilica_di_San_Marco_a_Venezia.jpg">Mallika Sottana</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows the central portal of San Marco from below, in the soft light of the basilica's atrium. Three great arches rise one inside the other, framing the doorway. Each arch is covered with dense carved relief in pale stone. At the top of the image, the edge of a colourful mosaic is visible. The composition is rich and complex.
+
+The outer arch is the widest, and its surface is carved with small figures and foliage. The figures are too small to identify in detail at this distance. They are arranged in a continuous band that follows the curve of the arch. Between the figures, leaves and branches fill the spaces. The arch seems alive with movement.
+
+The middle arch is narrower, and its carving is equally dense. Its intrados, the underside of the arch, carries the cycle of the Months. The figures are arranged in small compartments, following the curve. The signs of the zodiac and the names of the months accompany them. The details are visible only in close-up photographs.
+
+The inner arch frames the lunette directly above the door. Its carving shows animals and figures among foliage. The animals seem to climb and twist along the arch. The figures are small and lively. The arch forms a vigorous frame for the lunette.
+
+Inside the arches, the lunette above the door holds a gilded relief in its centre. Two grilles flank the relief, letting light into the atrium. The lunette is framed by a decorative band. Its gold catches the light. It forms the focal point of the portal.
+
+The arches rest on clustered columns of marble, with carved capitals. The columns are of different colours, red, grey and white. Their capitals are decorated with leaves and small figures. They give the portal a rich, polychrome base. They show the Venetian love of precious materials.
+
+At the top of the image, the mosaic of the upper lunette is partly visible. Its figures are set on a gold ground, with bright colours. The mosaic represents the Last Judgement. Its colours contrast with the pale stone of the arches. Together, mosaic and sculpture form a single programme.
+
+The photograph shows the scale and richness of the central portal. The three arches, with their hundreds of figures, form one of the most ambitious sculptural programmes of the Middle Ages. The cycle of the Months, set in the middle arch, links Venice with Ferrara. The portal shows the influence of the Master of the Months on the greatest workshop of the lagoon. It is a fitting conclusion to his story.
+
+### The Crucifix of Forlì Cathedral: History
+
+In the cathedral of Santa Croce in Forlì hangs a large wooden Crucifix, which keeps much of its original medieval colouring. The cathedral was entirely rebuilt from 1841, and little is known about the history of the earlier church. The Crucifix was recorded in 1777 by Marcello Oretti in the fifteenth-century sacristy known as the sacristy of the Mansionari. It remained there at least until 1935 and was later placed high above an entrance in the left aisle. Recently it has been raised on a metal structure behind the high altar.
+
+The Crucifix first appeared in scholarly literature after it was shown at the exhibition of Romanesque art of the middle Po valley in 1977. In the catalogue, published in 1983, Giuseppa Zanichelli dated it to the second half of the twelfth century. In 1990, after an important restoration, Anna Colombi Ferretti studied it again, keeping the early date. Fulvio Cervini later stressed its strong naturalism and moved its date to about 1200. These scholars compared it with Crucifixes in the Marche, at Casale Monferrato and at Mirabella Eclano.
+
+In 2023 Vera Cutolo proposed attributing the Crucifix to the Master of the Months of Ferrara. She noted the close resemblance between the face of Christ and those of the figures in the lunette of San Mercuriale, a few hundred metres away. The marked features, the large staring eyes sunk in deep sockets, the high cheekbones and the thin upper lip are the same. The ears, large and fleshy, also recur in both works. If her proposal is accepted, the Crucifix would be the Master's only known work in wood.
+
+The Crucifix is remarkable for its preserved colour. The loincloth is bright red, with darker highlights, scattered with cream-coloured dots and edged with a border of coloured stones. The same motif renders the knot that ties the cloth at the waist. The cross is painted blue with azurite, now darkened by oxidation, with a row of white pearls near the inscription. The inscription at the top is written in both Latin and Greek.
+
+Christ wears a crown, as was common in Romanesque Crucifixes, where he appears as a king triumphant over death. His body is upright and his arms are stretched horizontally along the cross. His eyes are open, with black lines framing white corneas and brown pupils, as revealed by the last restoration. His face is calm and majestic. The image is that of the *Christus triumphans*, the living Christ on the cross.
+
+The Crucifix is a major addition to our knowledge of the Master, if Cutolo's attribution is accepted. It shows that he worked in wood as well as in marble. It also strengthens the link between the Master and Forlì, where he carved the lunette of San Mercuriale. The Crucifix and the lunette, standing a short distance apart, would form a small group of works in the same city. Cutolo's study shows that the Master's corpus is still open to new discoveries.
+
+### The Crucifix of Forlì Cathedral
+
+<figure>
+  <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-33.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-33-zoom.jpg" alt="A large wooden crucifix with a crowned Christ, arms stretched horizontally, hanging against an orange-painted wall. Christ has a beard, open eyes and a gilded crown, and wears a red knee-length loincloth. The dark cross has an inscribed panel at the top and a small support under the feet. The crucifix stands on a dark base.">
+  <figcaption>Maestro dei Mesi (attributed by Vera Cutolo), Crucifix, painted wood. Forlì, Cathedral of Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Forl%C3%AC,_duomo,_interno,_crocifisso_romanico_del_XII_secolo_circa.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The photograph shows the Crucifix from the front, against a wall painted in warm orange tones. The light falls from above, casting a soft shadow of the cross on the wall behind. The cross is dark brown, almost black, and the figure of Christ is pale and golden. A dark rectangular base supports the cross at the bottom. The image is calm and symmetrical.
+
+Christ hangs upright on the cross, his body straight and frontal. His arms are stretched horizontally along the crossbar, with the hands open at the ends. His legs hang side by side, with the feet resting on a small support. His body is long and slender, with a narrow chest and thin limbs. He seems to stand on the cross rather than hang from it.
+
+His head is upright, turned slightly toward the viewer. He wears a gilded crown with points, set on his long hair. His face is long and bearded, with a straight nose and a small mouth. His eyes are open, with dark outlines. His expression is calm and majestic.
+
+His body is painted in a pale, golden tone, with few traces of the original flesh colour. The ribs and the muscles are lightly modelled. The arms are thin and straight. The hands are open, with long fingers. The feet are side by side, without overlapping.
+
+He wears a red loincloth that reaches to his knees. The cloth falls in vertical folds, gathered at the waist with a knot. Its red colour is bright and well preserved. Small light dots and a decorated border can be seen at close range. The loincloth is the most colourful part of the figure.
+
+The cross is made of dark wood, with broad, flat arms. Its surface shows traces of the original blue paint, now darkened. At the top, a rectangular panel carries an inscription in dark letters. The letters are written in Latin and Greek. Under the feet of Christ, a small support projects from the cross.
+
+The cross stands on a dark base, set on the floor of the church. A small electronic device is visible at the bottom right, perhaps part of the lighting. The orange wall behind the cross is plain, with faint patterns. The shadow of the cross falls on the wall at the right. The setting is modern and simple.
+
+The photograph shows the Crucifix in its present setting. The crowned, open-eyed Christ embodies the triumph of life over death. The preserved colours of the loincloth and the cross give an idea of its original splendour. The face, with its marked features, recalls the figures of the Forlì lunette. If Vera Cutolo's attribution is correct, it shows the Master working in wood with the same power as in marble.

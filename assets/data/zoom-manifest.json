@@ -3783,6 +3783,160 @@
       "sha256": "ce6eb4a0bfe8c580e2c98d97c28647ef24b4e73897604b3db85960ebbea09108"
     },
     {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-12-zoom.jpg",
+      "width": 1690,
+      "height": 3000,
+      "bytes": 1102532,
+      "sha256": "54b0f4a580f58f91b60e2047af56d33b5fee4ec2a7ac3aafbbc972884aad4471"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-13-zoom.jpg",
+      "width": 1665,
+      "height": 3000,
+      "bytes": 1009241,
+      "sha256": "4086f88c9075469e35aec45d47f3062b9fbda2125369dd586ecccde84208f6d5"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-14-zoom.jpg",
+      "width": 1842,
+      "height": 3000,
+      "bytes": 1014430,
+      "sha256": "e809d3a6009bbeaaba2e373ab4ddffee923ecae1bc3746641352cd2b0b952987"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-15-zoom.jpg",
+      "width": 2423,
+      "height": 3000,
+      "bytes": 951097,
+      "sha256": "0e9fcc637a1282c25b5a14bddf981762616f636314500396704ee3486b30b71a"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-16-zoom.jpg",
+      "width": 1993,
+      "height": 3000,
+      "bytes": 1143211,
+      "sha256": "39540cfbde257f0c563e5a3efd2c5ef53b53cd355f0bdc116129add531ec2416"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-17-zoom.jpg",
+      "width": 1572,
+      "height": 2844,
+      "bytes": 941773,
+      "sha256": "2d1db4b4e18d6d7a0bf2cd44715f1b51d6c98694eb8b9d9245e57023c8956d1c"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-18-zoom.jpg",
+      "width": 1906,
+      "height": 3000,
+      "bytes": 1231708,
+      "sha256": "abc3ff22323815b12aeb4ccfc68b74e144cc1ecdcb73fe5ae3f38fcc1ca1e50f"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-19-zoom.jpg",
+      "width": 1753,
+      "height": 3000,
+      "bytes": 1076182,
+      "sha256": "5844f72c5e4c1aac57d7d0abdd142a3497dc6da18a7b18da2f086f1a40b86d12"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-20-zoom.jpg",
+      "width": 1913,
+      "height": 3000,
+      "bytes": 1171799,
+      "sha256": "0a3135cc4f9edac422fef7bfe1b11b2698fc50760cd1a54d335c1639f3c30f69"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-21-zoom.jpg",
+      "width": 1959,
+      "height": 3000,
+      "bytes": 1242809,
+      "sha256": "a3cc33092776b719125f60d5349c3455c6150d5d2b59c3638218374c319f00a1"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-22-zoom.jpg",
+      "width": 1888,
+      "height": 3000,
+      "bytes": 1033464,
+      "sha256": "732d08d263fb27c43fb228b356cc967eb2014811b9a7ba090d74c7b6ab6d35c9"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-23-zoom.jpg",
+      "width": 1755,
+      "height": 3000,
+      "bytes": 1196170,
+      "sha256": "21da5c047dd8e4c1e61f4fd5f31b10fa6d15d7df32b221dc418152b9ce0a6134"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-24-zoom.jpg",
+      "width": 1638,
+      "height": 3000,
+      "bytes": 982566,
+      "sha256": "a00dede2e1cde9f9d9960098ed77dc58c50ee50ccd8ede96eb0d73b5e69b8d6d"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-25-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2005899,
+      "sha256": "52aed648e3ca09c0cd2d0833cc24ccf43e540e90155c838bcbe66e7f0e4be3dc"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-26-zoom.jpg",
+      "width": 3000,
+      "height": 2294,
+      "bytes": 2495189,
+      "sha256": "335c0dac25f264d34aac4d2b61631842ff083f70f0317d775021171b18e9d4c9"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-27-zoom.jpg",
+      "width": 2439,
+      "height": 3000,
+      "bytes": 2433290,
+      "sha256": "2da30d5c1def6e022d3f06ca9145c13284b00f9b6169db091157fb9cbbc8d3b6"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-28-zoom.jpg",
+      "width": 3000,
+      "height": 2523,
+      "bytes": 1572819,
+      "sha256": "a6cc3dbc650b36b2cf55316d7e15ff7d512dda1520f3dc47b9f627a312e51d26"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-29-zoom.jpg",
+      "width": 3000,
+      "height": 2384,
+      "bytes": 1742730,
+      "sha256": "128d3c9ec850e411fd6e10080148123a82591fc9519314623d9daf3ba7eed44e"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-30-zoom.jpg",
+      "width": 2383,
+      "height": 2403,
+      "bytes": 748979,
+      "sha256": "18a90d0cc351ba38c12234ebb3b8a39f5e5796817dd8579f22e49889abdf3701"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-31-zoom.jpg",
+      "width": 3000,
+      "height": 2255,
+      "bytes": 1837479,
+      "sha256": "6beca41367ae3837f6c8b59909eb87de27bbaf7975bf3e42aed14c27ce8a59fe"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-32-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1657844,
+      "sha256": "197ffa84684b0209c7b8e13eb7a99f96eb132aa90d578f99202f3c5a2609b966"
+    },
+    {
+      "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-33-zoom.jpg",
+      "width": 2142,
+      "height": 3000,
+      "bytes": 1054048,
+      "sha256": "0f9e9268a9cc24aecdf43646ee6552dd70f7d0dc35e28e2907d37421940a6802"
+    },
+    {
       "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-10-zoom.jpg",
       "width": 2657,
       "height": 1752,
