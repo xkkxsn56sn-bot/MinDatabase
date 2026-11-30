@@ -2278,6 +2278,125 @@
       "sha256": "431f404d002daf34e5109904bb6944d1ad78c25286f155482c30e504082478b6"
     },
     {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-10-zoom.jpg",
+      "width": 3000,
+      "height": 2499,
+      "bytes": 1630798,
+      "sha256": "9dcb3f43dafdf75cb9293d436c76bcbc213e79560f295e58839d68325412bf15"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-11-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1507470,
+      "sha256": "352c82e7d954240c9b428ef04e23af0e4fd6e114473c27d2c426e279eddc3e82"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-12-zoom.jpg",
+      "width": 1936,
+      "height": 2400,
+      "bytes": 552645,
+      "sha256": "907112786d54baa6c499b987a5fc061e46a73807a5778634b09a964685c51ea4"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-14-zoom.jpg",
+      "width": 2024,
+      "height": 2724,
+      "bytes": 1124533,
+      "sha256": "77d17062c5c35f825b9fb2cfd6b48788673e42a4876752d9ee227ae0989a9d41"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-16-zoom.jpg",
+      "width": 1576,
+      "height": 2398,
+      "bytes": 388363,
+      "sha256": "a2a4ec43b2ddad6ac61d650ed898aab5aec6f634c2d035106e0ea85c3f8b712b"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-17-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 1238976,
+      "sha256": "9d49d9bb76cc7f5c162494a00451c777a05bce84b520bac6c74724d3e884f18d"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-18-zoom.jpg",
+      "width": 3000,
+      "height": 2636,
+      "bytes": 1248603,
+      "sha256": "e40912fd10e888240a9372801b0e32a92b0e95b65038cc28ec9d34eb90f651de"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-19-zoom.jpg",
+      "width": 1600,
+      "height": 2704,
+      "bytes": 911422,
+      "sha256": "b40956d65cc997c65d455187273e96d996b2c3d4ec6b3b1524d6031ea33d777f"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-20-zoom.jpg",
+      "width": 3000,
+      "height": 2523,
+      "bytes": 1598237,
+      "sha256": "7193b5e4d9d3faf482e317ab6b8109ad3f4efb954da4254bc98b8263d19d7fdd"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-21-zoom.jpg",
+      "width": 1914,
+      "height": 3000,
+      "bytes": 2160509,
+      "sha256": "40ec4174791e9b0d24159416dffcd21d40e3ffcc092255a68aeba345dbe74c7a"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-22-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1214300,
+      "sha256": "69f84f4c53c447c280e9a9107f70152b007059341451e86d0b496a1e1904e5d1"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-24-zoom.jpg",
+      "width": 1757,
+      "height": 3000,
+      "bytes": 1967815,
+      "sha256": "d045031b75d9f2a9b1da332dcd14691b7088e2dc797fe645cf38debbde5f2336"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-25-zoom.jpg",
+      "width": 1328,
+      "height": 2432,
+      "bytes": 683961,
+      "sha256": "33674a091c96f612961f162420d08bc031adf1004bf437a22474835f82039b19"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-26-zoom.jpg",
+      "width": 1704,
+      "height": 3000,
+      "bytes": 1967929,
+      "sha256": "3ef3d41656baffd45820c5a4d9aa24ab82b846f2f2f85fa7ca0b51a2ce300361"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-27-zoom.jpg",
+      "width": 1860,
+      "height": 2675,
+      "bytes": 1471539,
+      "sha256": "97144598edabff643b74f885e0b4d9a8390def383fcd69f035ad577c71f4a467"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-28-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1687263,
+      "sha256": "78405b1f689e4485c1b92f3f4c89765208dcdda05124395318d7e82635c7681d"
+    },
+    {
+      "path": "Images/Guariento-di-Arpo/guariento-di-arpo-29-zoom.jpg",
+      "width": 3000,
+      "height": 2198,
+      "bytes": 1255852,
+      "sha256": "1bec733e5900047ce5b69088e20f354348ce872d494c25c937c315b416e1eaa5"
+    },
+    {
       "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-01-zoom.jpg",
       "width": 1011,
       "height": 1200,
