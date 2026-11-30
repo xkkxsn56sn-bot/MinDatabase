@@ -500,6 +500,125 @@
       "sha256": "cdd7e73f629ba4f8f5bef44b9438b68fb08003972e7200ccfb7e311c7051feb3"
     },
     {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-10-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1991992,
+      "sha256": "b67f2df1a70a2cf6fcfe05532fd2b2f1e934261c14d4e7c1898ebdc0b8ff49b4"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-11-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1193425,
+      "sha256": "58e7865a944cd740bfdbb2154d4d3fb88b3ba7b11ad5cff5a481bd5dacd063aa"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-12-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1113095,
+      "sha256": "e14ca3843bf7ba78c3b1cf054c7db99926df1c40251277e3fe419955e6c58788"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-13-zoom.jpg",
+      "width": 3000,
+      "height": 2031,
+      "bytes": 1297326,
+      "sha256": "33603f8db10e21c67187e3fba272f2b85e72e66ba69907e2c52785d5e5f700fb"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-14-zoom.jpg",
+      "width": 3000,
+      "height": 468,
+      "bytes": 430733,
+      "sha256": "cc7e8e836a70081d36f7508e604b71731b9ceb0034736406204091a0d7967649"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-15-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 969500,
+      "sha256": "416f35fd52af01ca6d792064c99924fd0299f2f990efe50882fd9cce215e9dd2"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-16-zoom.jpg",
+      "width": 3000,
+      "height": 2266,
+      "bytes": 1283199,
+      "sha256": "0e7b73eef6c935eb3c1fb36bdb431428b2bb58ea27f607a023607cf1ad18ae72"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-17-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 851540,
+      "sha256": "b7b12cf0e26fe13cc1025e01248880c024b9d733d0db194efde80586d34ac785"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-18-zoom.jpg",
+      "width": 3000,
+      "height": 2349,
+      "bytes": 1516226,
+      "sha256": "73c7be7bff49b92efa9386b82d6eb8be891af0c58bb422761bef7b590206788a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-19-zoom.jpg",
+      "width": 3000,
+      "height": 1936,
+      "bytes": 1909417,
+      "sha256": "45a63359b9e742a88f9ec976d4b3c69180a24f1482dce7e215ebd6f570d0a54a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-20-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 893638,
+      "sha256": "77e5874e9e016e4df3afa3d6472bfd081d535900f2dd79f748858018aa816ad2"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-21-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 879318,
+      "sha256": "d96edc1c511f39e7410245fbfd5446aef731d7a55acc358a394609e5b5a0610f"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-22-zoom.jpg",
+      "width": 3000,
+      "height": 1796,
+      "bytes": 1509738,
+      "sha256": "6b442d6279afbc4bfddd5117b24b5bdd7cce98eb9b46337e4f7e7c62f01498b8"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-23-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 837136,
+      "sha256": "bb58f2dfa34c910f5391d00259427288b75f589b85587d26915e7848bd298c15"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-24-zoom.jpg",
+      "width": 1680,
+      "height": 3000,
+      "bytes": 975747,
+      "sha256": "d1480d44bd426126cd888b413c1e4a38ef2e5fa69b0f72a8e8cd2034c54601fd"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-25-zoom.jpg",
+      "width": 2521,
+      "height": 1643,
+      "bytes": 747020,
+      "sha256": "38d03bc998f8bfe7e5d79255175d1838e38eea9425a7281548d74e4dc2344077"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-26-zoom.jpg",
+      "width": 1680,
+      "height": 3000,
+      "bytes": 751611,
+      "sha256": "9d117c727ce95a68e1217e204df18aaa828eafc2b386065ae1bffa2cd7b178b8"
+    },
+    {
       "path": "Images/Berlinghiero-di-Melanese/berlinghiero-di-melanese-01-zoom.jpg",
       "width": 2090,
       "height": 2576,
