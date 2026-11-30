@@ -353,6 +353,139 @@
       "sha256": "01a20f410bc75f58ae424f58f5322ae65a12526e8b53975ec4113dd98eb04489"
     },
     {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-10-zoom.jpg",
+      "width": 2352,
+      "height": 3000,
+      "bytes": 585733,
+      "sha256": "f87fb973efc1c698065f5830c3c094c85e130441129565ec2cf9a6cdab3ca39a"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-11-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 942891,
+      "sha256": "e7b51266699f2281781994444d73af28fa66aa3bf75d275d247dfd42899540d7"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-12-zoom.jpg",
+      "width": 3000,
+      "height": 1368,
+      "bytes": 1016526,
+      "sha256": "edf59a0bfd5723330c6662e39e18e5a3b5732a41c29584a46fdb55a9a39ade42"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-13-zoom.jpg",
+      "width": 3000,
+      "height": 2041,
+      "bytes": 794754,
+      "sha256": "02d81fcc286be5c9c43967661a43e75cfa0f406cc346df062efa767f31d9fb6d"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-14-zoom.jpg",
+      "width": 1837,
+      "height": 3000,
+      "bytes": 1331846,
+      "sha256": "a228e0a0a06bb76369e56a468d681f4a5f8e7df1e90f8a951f0d904a41034571"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15-zoom.jpg",
+      "width": 3000,
+      "height": 2305,
+      "bytes": 1448541,
+      "sha256": "8d82a39ebe4267d3db27cace432d3269b03df59971b49dd35e383e32efa6d24c"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-16-zoom.jpg",
+      "width": 2028,
+      "height": 2628,
+      "bytes": 1153821,
+      "sha256": "8ba9fa4231b85a0311d5c1bf547c9f33f79f6c6e9647440237ea557621251a5f"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-17-zoom.jpg",
+      "width": 2370,
+      "height": 2142,
+      "bytes": 1188978,
+      "sha256": "6bc412eab7cd13dbef77889800142b0e694e40db6d0e6576d57a423fe8a0cf69"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-18-zoom.jpg",
+      "width": 1781,
+      "height": 3000,
+      "bytes": 1400239,
+      "sha256": "737f27dcee6512681c16ec2e96b25697bca0e76875230249251e425865a3ba66"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-19-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2151596,
+      "sha256": "a7e4723fa42cbfec7d328e67101a7a6f090c464e20d5bea6edda54805097c6a0"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-20-zoom.jpg",
+      "width": 2896,
+      "height": 2896,
+      "bytes": 975773,
+      "sha256": "8ecd7fd47812879f719b4edf7bbcb4d4a89dc31adb5e25f46944a63fd0970087"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-21-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 843576,
+      "sha256": "05cceb7d84e91300f401604b5eb0540562cb1581ed8c0b7e064d2760266988a7"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-22-zoom.jpg",
+      "width": 2296,
+      "height": 3000,
+      "bytes": 1029612,
+      "sha256": "44c4588b6f14268975a4a5eaba526039a3e4a8a0061555dfd20bda4d640a8bce"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-23-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1440825,
+      "sha256": "6fd52ad8ee7fd3e0337524b1e4185756beddca0368d474e05205b9880555f34e"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-24-zoom.jpg",
+      "width": 1317,
+      "height": 1663,
+      "bytes": 428112,
+      "sha256": "d2dc5610fc25325abf56ddb124be5f21d84d03be03c30d4abf7e2532e123e415"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-25-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 905541,
+      "sha256": "e1f6d4fdb065ff59e3479390a2e157e7570f998d211e189feae3619bca199f8e"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-26-zoom.jpg",
+      "width": 2904,
+      "height": 1473,
+      "bytes": 643875,
+      "sha256": "709f744eafa760969ecaad3fc4b808256ed7d5c037cbbef4956d74c6e2ec3a45"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-28-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 696780,
+      "sha256": "e78fe84a5a7c84d7bde37549cdb6ca918047ad5c621551d33dc09d7525b0c338"
+    },
+    {
+      "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-29-zoom.jpg",
+      "width": 2112,
+      "height": 3000,
+      "bytes": 1606892,
+      "sha256": "21c37f36c03640d1d9d80270bfd1436df133a965798caeb37a86bfaefd6be396"
+    },
+    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-01-zoom.jpg",
       "width": 1720,
       "height": 2450,
