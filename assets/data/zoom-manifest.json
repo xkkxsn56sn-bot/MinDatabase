@@ -7696,6 +7696,41 @@
       "sha256": "578f75db3b83e520938c055b0f00062441cc47a90bdd912e4aea562f7da0a99c"
     },
     {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-11-zoom.jpg",
+      "width": 2320,
+      "height": 1440,
+      "bytes": 606876,
+      "sha256": "4f16dab6b1a934cacd472c7cdf44c364444f8301eef03bec9b721077db274884"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-12-zoom.jpg",
+      "width": 3000,
+      "height": 1680,
+      "bytes": 902852,
+      "sha256": "f0fdffd2e17e238e0f89188f06208f99aabfa244911d0a0118bf2b7a933833af"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-13-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1171281,
+      "sha256": "5ea74a6953f8aa4890248307f64d9e709199ee5049318b5f5bdf65fa6d5d4c49"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-14-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1161537,
+      "sha256": "650174aae5693954870a9a3fd787136b3cdf381f7bb61b4eb11e8687537b7729"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-16-zoom.jpg",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 1288804,
+      "sha256": "bd426027af6a50715a063fb10a7ba7e882dddc7c289cb5f6645e8cb5c2d25f5c"
+    },
+    {
       "path": "Images/The-Bandini-Crucifix/the-bandini-crucifix-01-zoom.jpg",
       "width": 1947,
       "height": 2576,
