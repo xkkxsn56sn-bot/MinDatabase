@@ -2068,6 +2068,286 @@
       "sha256": "40516a64e5d3f02232303eca92bccde5fec9b4c5330e42a7d7fcc279cf985f56"
     },
     {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-30-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 980841,
+      "sha256": "248680a64c9680578410b2d5243ab7bb8048a5b8838b4b042c24606463ce602c"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-31-zoom.jpg",
+      "width": 3000,
+      "height": 1892,
+      "bytes": 1446692,
+      "sha256": "08a2950907a5af4bc8d14c0f59eeab0ff74512a5c8b1ca41cb8306fd7038723c"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-32-zoom.jpg",
+      "width": 3000,
+      "height": 1987,
+      "bytes": 1345867,
+      "sha256": "5af0b1edff9afe07f99f1ab80853c90652dcdd7e0210813475358449b3c2ed50"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-33-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 914134,
+      "sha256": "3d42f9c78dd1bbbba4caf1bbf322e68be34b5901e5b43cf111614d327802c340"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-34-zoom.jpg",
+      "width": 2003,
+      "height": 3000,
+      "bytes": 1074050,
+      "sha256": "87c9f29ec67318b5e0d6e2a9d8e4c1340782fcca0161be5d3e255f9ccd3dd3db"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-35-zoom.jpg",
+      "width": 1683,
+      "height": 3000,
+      "bytes": 604885,
+      "sha256": "42afd168ff312b5fb7e84a8b76c0449b88becac25c6e3e71a310c4a0f5b6db74"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-36-zoom.jpg",
+      "width": 2021,
+      "height": 3000,
+      "bytes": 1411972,
+      "sha256": "3c5601bc5f6e833389013b708f1c48109864212402a51775f5b92bcfae964eb6"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-37-zoom.jpg",
+      "width": 3000,
+      "height": 2232,
+      "bytes": 1167836,
+      "sha256": "a4742e582498fa6d650b4ed566a9029b71eaf64f82871d889636dc97bb57c02a"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-38-zoom.jpg",
+      "width": 1486,
+      "height": 2007,
+      "bytes": 460266,
+      "sha256": "112d177b8c94ae04761119b08167e72d8f5899f4a02b471a4901d3789d246a7e"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-39-zoom.jpg",
+      "width": 2244,
+      "height": 3000,
+      "bytes": 1442786,
+      "sha256": "c2f2cefaf6f983c5e068d2d439a8f6e1f5a387ab055f099205247006f61cffc6"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-40-zoom.jpg",
+      "width": 3000,
+      "height": 1983,
+      "bytes": 1107655,
+      "sha256": "033afbc534ac5b6b96c6f58b90e5b37dc27c2af8824d029676fc9f519d49c7ad"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-41-zoom.jpg",
+      "width": 3000,
+      "height": 1750,
+      "bytes": 1004058,
+      "sha256": "53d93de0b6ae228375f20c2ea80df0f78a7fdf4b8a86fefa704321c43c0b1309"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-42-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1167481,
+      "sha256": "4c558e482af9c819dc606365f7bc5fe363f99681a091eb022ba6ea23f27d301f"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-43-zoom.jpg",
+      "width": 3000,
+      "height": 1968,
+      "bytes": 1153966,
+      "sha256": "4bb41c6e936bd6bb713afc5cdb23770b772b1c238a6195158c64c7e0cfd5f87e"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-44-zoom.jpg",
+      "width": 3000,
+      "height": 2043,
+      "bytes": 1182314,
+      "sha256": "90dbcfc036d13b4703d4f20fb48e45065f7494a9b2e92286d948a6e699eff65d"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-45-zoom.jpg",
+      "width": 1570,
+      "height": 3000,
+      "bytes": 771748,
+      "sha256": "3f960fbc4c774c28f97a21ef944493e12fe4f1c897dee9ccbb6ea51b7d9d3d64"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-46-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1009040,
+      "sha256": "e245464bbc48c1ed7cf247ca54f4e181027b05ec2687a2e882c0394de1124ce5"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-47-zoom.jpg",
+      "width": 2362,
+      "height": 3000,
+      "bytes": 531196,
+      "sha256": "1da192fed6d65eb964c8e1c86420dd980c0c48fcd452f672b41704efe9b07bfa"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-48-zoom.jpg",
+      "width": 3000,
+      "height": 2759,
+      "bytes": 791453,
+      "sha256": "c69597ccef9a5972534f882fc74e31962b392c4896118b40f7f87695b907e441"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-49-zoom.jpg",
+      "width": 2097,
+      "height": 3000,
+      "bytes": 1734857,
+      "sha256": "c7221d25a73f4dc7585bf19977e0b7c3ec30d64fd344ab850f7bd7bac2f66f18"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-50-zoom.jpg",
+      "width": 3000,
+      "height": 2233,
+      "bytes": 1685056,
+      "sha256": "22de9d0701abd8da0666d33b528c0ca2526bb1a5f94bfd2ec179639e6ba41699"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-51-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1587003,
+      "sha256": "cc978575a83ab715feb71516a6d23ffc009fbd9cb4dba797f63badd7eec81399"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-52-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1441433,
+      "sha256": "31e90dde07efb7cca08ee4869658da802b37b513c9fa6a46d849d21c835999dc"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-53-zoom.jpg",
+      "width": 2776,
+      "height": 2304,
+      "bytes": 1487184,
+      "sha256": "37af213b544cce97d492abed96e0762f50386f52083770669cab62b6e9352f5b"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-54-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1426854,
+      "sha256": "24f2578239a5463be08e68ca1c707c3468c84623536c46caca5d9a10abf03a6f"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-55-zoom.jpg",
+      "width": 1674,
+      "height": 3000,
+      "bytes": 1111154,
+      "sha256": "8a6b32a784b7ef7aac2aa4046d43071ec00c7bd1a05b443e5f54d734c6d40dfb"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-56-zoom.jpg",
+      "width": 1966,
+      "height": 3000,
+      "bytes": 347055,
+      "sha256": "8e1cb9605e389e3f373ef9ba7ea344834a07784c9243294cbefb8d158dedaf25"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-57-zoom.jpg",
+      "width": 3000,
+      "height": 2002,
+      "bytes": 1528023,
+      "sha256": "92d7628457a6685ab69d5eddf0f7ac36717bf58f485090b867237d5d21c2937f"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-58-zoom.jpg",
+      "width": 1753,
+      "height": 3000,
+      "bytes": 1160806,
+      "sha256": "af4da107c453f27c1aeb9ad43798b282151c97ed04ba784b0f6b543526243efc"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-59-zoom.jpg",
+      "width": 1701,
+      "height": 2174,
+      "bytes": 473369,
+      "sha256": "d781501ecc890daa376b97b4b37fc211add7d520b36a22a084dc5ae134a5df79"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-60-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 957571,
+      "sha256": "f08a0b29b520e31cf65ddb1a38833c0e839db8b6bf34f3f55baae799c70c2f1e"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-61-zoom.jpg",
+      "width": 3000,
+      "height": 2588,
+      "bytes": 918022,
+      "sha256": "0b99bf6ab2f20d5d96d5ed731f1bd944c4a60be3cd8e8029349727f8f427f98d"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-62-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 488911,
+      "sha256": "eedf43f6ef90c989f68d6b3b5d9e64e4afd9445d8f28956f44d680b81d68ba2c"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-63-zoom.jpg",
+      "width": 1439,
+      "height": 2150,
+      "bytes": 423516,
+      "sha256": "66abb461831d7572e87eed4ee46b106b5ba23a4ba24eb93d99137c7bdf62138b"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-64-zoom.jpg",
+      "width": 1993,
+      "height": 3000,
+      "bytes": 803507,
+      "sha256": "8ba79f094931df612a6250b98a2a0329ca878316010dee587fc2ab2e56093239"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-65-zoom.jpg",
+      "width": 1606,
+      "height": 3000,
+      "bytes": 528996,
+      "sha256": "75ae81042c7d2799b54f4ae40d81edb8da112660eafeda2f106df54b8722f8d9"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-66-zoom.jpg",
+      "width": 2052,
+      "height": 3000,
+      "bytes": 380977,
+      "sha256": "9cd23becf6bfeb80fc9459530fe558d459564c362680c04a9d61d27bcfc1ee80"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-67-zoom.jpg",
+      "width": 3000,
+      "height": 2659,
+      "bytes": 779506,
+      "sha256": "c96baa1b9a8efabbe73d4ef78dd5d82385b6a50499ac04211380f83871dd692c"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-68-zoom.jpg",
+      "width": 2214,
+      "height": 3000,
+      "bytes": 408736,
+      "sha256": "99954de9a6109f2606ab772a3a6e4831acb868c531bc0335e2d41a896e40a4d6"
+    },
+    {
+      "path": "Images/Giovanni-Pisano/giovanni-pisano-69-zoom.jpg",
+      "width": 2244,
+      "height": 3000,
+      "bytes": 629890,
+      "sha256": "fb22f78a8eafef61424d52c5059129b92ec5caba55a95dc548bebfccd7f7858e"
+    },
+    {
       "path": "Images/Giovanni-di-Agostino/giovanni-di-agostino-01-zoom.jpg",
       "width": 2091,
       "height": 2788,

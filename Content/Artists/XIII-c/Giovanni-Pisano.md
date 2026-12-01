@@ -1,1262 +1,1194 @@
 ---
 layout: entry
 title: "Giovanni Pisano"
-subtitle: "Sculptor and architect, supreme exponent of the Gothic in Italian sculpture"
-dates: "c. 1248 – between 1314 and 1319"
+subtitle: "Sculptor and architect from Pisa, son of Nicola Pisano, author of the façade statues of Siena Cathedral and of the pulpits of Pistoia and Pisa"
+dates: "Pisa, about 1248 – Siena, end of 1318"
+century: "XIII"
 
 meta:
-  - title: "PERIOD"
-    list:
-      - "XIII century"
-      - "Transition to the Trecento in Tuscan sculpture"
-
-  - title: "ROLE"
-    list:
-      - "Sculptor and architect"
-      - "Capomaestro of Siena Cathedral (documented 1287) and of the Opera del Duomo, Pisa"
-      - "Workshop master active in Pisa, Siena, Pistoia, Perugia, Padua and Genoa"
-
-  - title: "LOCATION"
-    list:
-      - "Pisa (birth and principal workshop)"
-      - "Siena (citizenship c. 1284–1285; death and burial)"
-      - "Pistoia, Perugia, Prato, Padua, Genoa (major commissions)"
-
-  - title: "BIRTH & DEATH"
+  - title: "CORE DATA"
     pairs:
+      - label: "Name"
+        value: "Giovanni Pisano, Giovanni di Nicola; in his inscriptions «Iohannes», son of Nicola, born in Pisa"
       - label: "Birth"
-        value: "Pisa, c. 1248 (inferred, not documented; sources range c. 1245–1250)"
+        value: "Pisa, about 1248; his Pisan birth is stated in the inscriptions of the Pistoia and Pisa pulpits"
       - label: "Death"
-        value: "Siena, after 1314 and before 1318; burial in Siena attested, exact date unresolved"
+        value: "Siena, end of 1318; his name was struck from the city's tax registers in 1319"
+      - label: "Burial"
+        value: "At the foot of the façade of Siena Cathedral"
+      - label: "Activity"
+        value: "Siena, Pisa, Perugia, Massa Marittima, San Quirico d'Orcia, Pistoia, Prato and Genoa; a Madonna sent to Padua"
+      - label: "Media"
+        value: "Marble, wood and ivory; architecture"
+      - label: "Signed works"
+        value: "Pulpit of Sant'Andrea, Pistoia, finished 1301; pulpit of Pisa Cathedral, finished December 1310; name on a panel of the Fontana Maggiore, Perugia; a Madonna for the Pisa Baptistery; a lost inscription on the Madonna of Henry VII"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "The son and pupil of Nicola Pisano, first recorded as his assistant in the contract for the Siena pulpit of 1265"
+      - "His share in the works made with his father, above all the Siena pulpit and the Fontana Maggiore, is still debated"
+      - "Many works are known only from fragments: the façade of Siena, the tomb of Margaret of Brabant and the Madonna of Henry VII"
+      - "The Pisa pulpit was taken apart in the seventeenth century and rebuilt in 1926 with errors in the position of the supports"
+      - "Several crucifixes, heads and small sculptures are attributed to him or to his workshop on grounds of style alone"
+
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1265"
+        value: "Named with Arnolfo di Cambio and Lapo among Nicola's assistants in the contract for the Siena pulpit; his father is to receive his pay"
+      - label: "1268"
+        value: "Completion of the Siena pulpit"
+      - label: "1268–1278"
+        value: "Probable first campaign on the upper gallery and gables of the Pisa Baptistery, with Nicola"
+      - label: "1277–1278"
+        value: "Fontana Maggiore, Perugia, with Nicola"
+      - label: "About 1280"
+        value: "Madonna del Colloquio for the south transept of Pisa Cathedral"
+      - label: "1284"
+        value: "Nicola is referred to as dead by 13 March"
+      - label: "About 1285"
+        value: "In Siena; citizenship and exemption from taxes and military service"
+      - label: "1287"
+        value: "Begins the upper gallery of the façade and the choir of Massa Marittima Cathedral"
+      - label: "1290"
+        value: "First named as capomaestro of Siena Cathedral; a sentence against him is commuted to a fine"
+      - label: "1297"
+        value: "Investigation into the cathedral works; leaves Siena with the façade unfinished"
+      - label: "1298–1301"
+        value: "Pulpit of Sant'Andrea, Pistoia"
+      - label: "1302–1310"
+        value: "Pulpit of Pisa Cathedral, finished in December 1310 (1311 in the Pisan calendar)"
+      - label: "About 1308"
+        value: "Madonna for the altar of the Scrovegni Chapel, Padua"
+      - label: "1312–1314"
+        value: "Tomb of Margaret of Brabant, San Francesco di Castelletto, Genoa"
+      - label: "1314"
+        value: "Documented in Siena"
+      - label: "End of 1318"
+        value: "Dies in Siena"
 
   - title: "KEY WORKS"
     list:
-      - "Fontana Maggiore, Perugia (with Nicola Pisano, 1278)"
-      - "Upper storeys and gabled crown of the Pisa Baptistery, with monumental figures (c. 1270s–1284)"
-      - "Façade statuary of Siena Cathedral (c. 1285–1297)"
-      - "Pulpit of Sant'Andrea, Pistoia (signed, completed 1301)"
-      - "Pulpit of Pisa Cathedral (signed, 1302–1310/11)"
-      - "Madonna and Child for the Scrovegni Chapel altar, Padua (c. 1305–1306)"
-      - "Tomb of Margaret of Brabant, Genoa (1312–1313, fragmentary)"
-      - "Madonna della Cintola, Prato Cathedral (dating disputed)"
+      - "Fontana Maggiore, Perugia, with Nicola Pisano, 1277–1278"
+      - "Busts from the gables of the Pisa Baptistery, Pisa, Museo dell'Opera del Duomo"
+      - "Madonna del Colloquio, about 1280, Pisa, Museo dell'Opera del Duomo"
+      - "Statues from the lower façade of Siena Cathedral, about 1285–1297, Siena, Museo dell'Opera"
+      - "Pulpit of Sant'Andrea, Pistoia, 1298–1301"
+      - "Pulpit of Pisa Cathedral, 1302–1310"
+      - "Ivory Madonna and Child, Pisa, Museo dell'Opera del Duomo"
+      - "Madonna and Child with two deacons, Padua, Scrovegni Chapel"
+      - "Madonna della Cintola, Prato Cathedral"
+      - "Fragments of the tomb of Margaret of Brabant, Genoa, Museo di Sant'Agostino"
+      - "Wooden crucifixes in Siena, Pisa, Massa Marittima, Pistoia and Berlin"
 
-  - title: "ARTISTIC PROFILE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Fusion of the paternal classicism with the linear dynamism of mature French Gothic"
-      - "Figures in torsion, leaning and stepping forward, freed from the architectural wall"
-      - "Drapery and hair resolved into linear energy; faces of grief, tenderness and prophetic urgency"
-      - "Conception of pulpit and façade as architectural-sculptural wholes"
-      - "Self-assertive signed inscriptions, exceptional evidence of the artist's changing status"
+      - "Siena pulpit: the Christ on a pilaster and the Annunciate Angel in Berlin are widely given to him; his share in the Massacre of the Innocents is debated"
+      - "Fontana Maggiore: the Months and some statues, such as Theology, have been given to him, but the two hands are hard to separate"
+      - "Empoli tondo: attributed to him on grounds of style and dated to the 1260s; no document names its author"
+      - "Siena façade: the upper part with the rose window is not his; whether it follows his plan is disputed"
+      - "Head of a Prophet in Cleveland: given by the museum to his workshop"
+      - "Tino di Camaino and Giovanni di Balduccio are no longer considered his direct pupils"
 
-  - title: "PATRONS"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Commune of Perugia (Fontana Maggiore)"
-      - "Opera del Duomo of Siena"
-      - "Opera del Duomo of Pisa, with the Dominican convent of Santa Caterina (pulpit programme)"
-      - "The canon Arnoldus of Sant'Andrea, Pistoia"
+      - "Trained in his father's workshop, beside Arnolfo di Cambio"
+      - "Knew northern French Gothic sculpture, directly or through drawings and small portable works"
+      - "Figures turn, lean and step forward, free from the architecture behind them"
+      - "Deep undercutting and rough surfaces in the narrative reliefs; softer modelling in the late works"
+      - "Classical motifs, such as the Hercules and the Venus-like Virtue of the Pisa pulpit, beside Gothic forms"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Opera del Duomo of Pisa and the Opera del Duomo of Siena"
+      - "The commune of Perugia"
+      - "The parish church of Sant'Andrea, Pistoia"
       - "Enrico Scrovegni, Padua"
-      - "Emperor Henry VII (tomb of Margaret of Brabant)"
+      - "Emperor Henry VII and the Franciscans of Genoa"
 
-  - title: "KEY PHASES"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Formation in the workshop of his father Nicola; assistant on the Siena pulpit (1265–1268)"
-      - "Independent emergence at the Perugia fountain (1278)"
-      - "Pisa Baptistery campaign and first monumental figures (1270s–1284)"
-      - "Sienese years: capomaestro and façade statuary (c. 1285–1297)"
-      - "Return to Pisa; the two signed pulpits (1298–1310/11)"
-      - "Late commissions: Padua, Genoa, Prato (1305–1313)"
-
-  - title: "THEMATIC KEYWORDS"
-    list:
-      - "Italian Gothic sculpture"
-      - "Pulpits and liturgical furnishings"
-      - "Monumental façade statuary"
-      - "Reception of French Gothic in Italy"
-      - "Signed works and artistic self-consciousness"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Nicola Pisano"
-        url: "/Content/Artists/XIII-c/Nicola-Pisano.html"
-      - title: "Arnolfo di Cambio"
-        url: "/Content/Artists/XIII-c/Arnolfo-di-Cambio.html"
-
-  - title: "Reference Links"
-    links:
-      - title: "Giorgio Vasari"
-        url: "/endnotes.html#fn-giorgio-vasari"
-      - title: "Lorenzo Ghiberti"
-        url: "/endnotes.html#fn-lorenzo-ghiberti"
-
-thematic_keywords:
-  - "Italian Gothic sculpture"
-  - "Pulpits and liturgical furnishings"
-  - "Monumental façade statuary"
-  - "Reception of French Gothic in Italy"
-  - "Signed works and artistic self-consciousness"
+      - "Praised in his own inscriptions; criticized by Vasari for the Pisa pulpit"
+      - "The Pisa pulpit was dismantled after the fire of 1595 and rebuilt by Peleo Bacci in 1926"
+      - "Scattered fragments entered museums in New York, Berlin, London, Cleveland and Paris"
+      - "Now regarded as the leading Gothic sculptor of Italy"
 
 scholars:
   - title: "Ascani, Valerio"
     url: "/scholars.html#ascani-valerio"
-  - title: "Seidel, Max"
-    url: "/scholars.html#max-seidel"
-  - title: "Venturi, Adolfo"
-    url: "/scholars.html#venturi-adolfo"
   - title: "Moskowitz, Anita Fiderer"
     url: "/scholars.html#moskowitz-anita-fiderer"
-  - title: "Pope-Hennessy, John"
-    url: "/scholars.html#pope-hennessy-john"
-  - title: "Previtali, Giovanni"
-    url: "/scholars.html#previtali-giovanni"
-  - title: "Sauerländer, Willibald"
-    url: "/scholars.html#sauerlander-willibald"
-  - title: "Kurmann, Peter"
-    url: "/scholars.html#kurmann-peter"
-  - title: "Bacci, Michele"
-    url: "/scholars.html#bacci-michele"
+  - title: "Seidel, Max"
+    url: "/scholars.html#max-seidel"
   - title: "Bacci, Peleo"
     url: "/scholars.html#bacci-peleo"
-  - title: "Gnudi, Cesare"
-    url: "/scholars.html#gnudi-cesare"
-  - title: "Novello, Roberto Paolo"
-    url: "/scholars.html#novello-roberto-paolo"
-  - title: "Gnoni Mavarelli, Cristina"
-    url: "/scholars.html#gnoni-mavarelli-cristina"
-  - title: "Girelli, Francesca"
-    url: "/scholars.html#girelli-francesca"
-  - title: "Dufour Bozzo, Colette"
-    url: "/scholars.html#dufour-bozzo-colette"
-  - title: "Cole, Bruce"
-    url: "/scholars.html#cole-bruce"
-  - title: "Della Valle, Guglielmo"
-    url: "/scholars.html#della-valle-guglielmo"
-  - title: "Toesca, Pietro"
-    url: "/scholars.html#toesca-pietro"
-  - title: "Valentiner, Wilhelm"
-    url: "/scholars.html#valentiner-wilhelm-r"
-  - title: "Kreytenberg, Gert"
-    url: "/scholars.html#kreytenberg-gert"
   - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
-  - title: "Meyer, Alfred Gotthold"
-    url: "/scholars.html#meyer-alfred-gotthold"
-  - title: "Baroni, Costantino Nicola"
-    url: "/scholars.html#baroni-costantino-nicola"
-  - title: "Castelnuovo, Enrico"
-    url: "/scholars.html#castelnuovo-enrico"
-  - title: "Cavalcaselle, Giovanni Battista"
-    url: "/scholars.html#cavalcaselle-giovanni-battista"
-  - title: "Crowe, Joseph Archer"
-    url: "/scholars.html#crowe-joseph-archer"
-  - title: "Ruskin, John"
-    url: "/scholars.html#ruskin-john"
+  - title: "Middeldorf Kosegarten, Antje"
+    url: "/scholars.html#middeldorf-kosegarten-antje"
+  - title: "Pope-Hennessy, John"
+    url: "/scholars.html#pope-hennessy-john"
 ---
 
-## Introduction and Historiographical Framing
+## Introduction
 
-*Giovanni Pisano* stands among the small number of medieval Italian artists whose personality is so forceful that it seems to press through the marble toward us, refusing the anonymity that shrouds most of his contemporaries. Son and pupil of Nicola Pisano, he inherited a workshop that had already reoriented Italian sculpture toward the study of antiquity, and he transformed that inheritance into something new: an art of pathos, torsion, and psychological immediacy that his own generation found astonishing and that the twentieth century would recognise as one of the summits of European Gothic. The English sculptor Michael Ayrton, whose 1969 monograph carried an introduction by Henry Moore, gave voice to this modern enthusiasm, and Moore, referring specifically to the statues for the façade of Siena Cathedral, called Giovanni "the first modern sculptor" — a phrase recorded in the modern literature and now inseparable from the artist's reputation.
+*Giovanni Pisano* was the son of the sculptor [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html) and one of the most inventive Italian sculptors of the decades around 1300. His career is documented from 1265, when he was still a youth, to the end of 1318, when he died in Siena.
 
-Yet the very intensity of Giovanni's art has made him a difficult subject for the historian. He signed his major works with proud, sometimes combative Latin verses; he moved restlessly between Pisa, Siena, Perugia, Pistoia, Padua, Prato, and Genoa; and he left behind an oeuvre in which autograph passages of the highest quality stand beside workshop production of uneven merit. The documentary record, though richer than for most thirteenth-century artists, is punctuated by long silences. The result is that almost every major question about Giovanni — the date of his birth, the extent of his hand in his father's works, the nature of his contact with France, the reconstruction of his dismembered monuments, even the year of his death — remains to some degree open.
+He worked in marble, wood and ivory, and he also designed buildings. His two great pulpits, at Pistoia and at Pisa, carry long inscriptions in which he praises his own skill.
 
-This essay attempts a synthesis grounded in primary sources and in the scholarship that has proven most durable. The authoritative modern biographical account is that by [Valerio Ascani](/scholars.html#ascani-valerio) in the *Dizionario Biografico degli Italiani* (vol. 56, 2001), which supersedes much earlier writing and provides the documentary spine followed here. The interpretive frame owes much to the summation offered by [Max Seidel](/scholars.html#max-seidel), whose two-volume *Father and Son: Nicola and Giovanni Pisano* (Hirmer, 2012) is the culmination of a lifetime's research and is organised around a single thesis: that between father and son there was not the "abyss" that [Adolfo Venturi](/scholars.html#venturi-adolfo) and much subsequent writing had posited, but an essential continuity of art and outlook. That contrast between Venturi's rupture and Seidel's continuity is the central historiographical axis of Giovanni studies, and it will recur throughout what follows. For the survey framework of Italian Gothic sculpture as an art with its own visual language — neither a provincial offshoot of France nor a mere prelude to the Renaissance — the standard reference is the work of [Anita Fiderer Moskowitz](/scholars.html#moskowitz-anita-fiderer), while the English-language tradition of connoisseurship descends from [John Pope-Hennessy](/scholars.html#pope-hennessy-john). For the history of reception itself, the indispensable model is [Giovanni Previtali](/scholars.html#previtali-giovanni)'s *La fortuna dei primitivi*.
+In Siena he led the works of the cathedral and created its façade, with life-size prophets, sibyls and philosophers that lean out toward the square. No earlier façade in Italy had given its statues such freedom.
 
-## Pisa and Siena c. 1250–1315: The Political and Religious Context
+Much of his work survives only in pieces. The Pisa pulpit was taken apart after a fire and rebuilt in 1926, the tomb he made in Genoa was dismantled, and many fragments are now in museums far from their original setting.
 
-Giovanni's career cannot be separated from the two cities that shaped it. Pisa, where he was born and where he would ultimately die a citizen of Siena, was in the mid-thirteenth century still one of the great maritime republics of the Mediterranean, Ghibelline in allegiance, proud of a cathedral complex — the Duomo, the Baptistery, the Campanile, and later the Camposanto — that constituted one of the most ambitious architectural ensembles in Christendom. The institution that governed this complex, the Opera del Duomo (the Opera della Primaziale Pisana), was a permanent civic-ecclesiastical fabric authority, and it was within its orbit that both Nicola and Giovanni found their most sustained employment.
+This scheda follows the documents of his life and the history of his reputation. It then describes his works in the order of his career, from the years in his father's workshop to the late statues for Pisa, Padua, Prato and Genoa.
 
-The pivotal event of Giovanni's lifetime for Pisa was the naval catastrophe of the battle of Meloria, fought on 6 August 1284 off the Tuscan coast near Livorno, in which the Genoese fleet under Oberto Doria annihilated the Pisan navy. The defeat, described by historians as one of the largest naval engagements of the Middle Ages, cost Pisa roughly 5,000 killed and some 9,000–11,000 taken prisoner to Genoa; a measure of the human catastrophe is that, of the approximately ten thousand prisoners carried to Genoa, only about a thousand ever returned home. The battle inaugurated the long decline of Pisan sea power. It also emboldened the Guelph cities of the interior — Florence and Lucca — and left Pisa politically convulsed, a context that helps explain why so much artistic energy in these decades was invested in the monuments of the cathedral square, which functioned as assertions of civic and religious identity precisely as the republic's fortunes on the water waned. There is a grim historical symmetry in the fact that Giovanni's last great commission would be a tomb in Genoa, the city of Pisa's undoing, for the wife of an emperor.
+The images show the range of his art: narrative reliefs crowded with figures, monumental statues meant to be seen from below, intimate Madonnas and small crucifixes in wood and ivory.
 
-Siena, by contrast, was a Guelph<a href="/endnotes.html#fn-guelphs" class="footnote"><sup>1</sup></a> banking city governed for much of Giovanni's active life by the regime known as the Nine (il Governo dei Nove), and it was bound up in a fierce and productive rivalry with Florence. Siena had placed itself formally under the protection of the Virgin, and the Marian civic cult found its supreme expression in the cathedral of Santa Maria Assunta, administered by its own Opera del Duomo. It was into this environment, saturated with Marian devotion and civic pride, that Giovanni was drawn as capomaestro, and it was for the façade of this cathedral that he conceived the most revolutionary of his architectural-sculptural programmes. The Dominican<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>2</sup></a> and Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a> orders were powerful presences in both cities — the Dominicans of Santa Caterina in Pisa, the mendicant preaching culture that shaped the iconography of pulpits everywhere — and the demand for elaborate pulpits (pergami) from which the friars preached is itself a symptom of this religious ferment. Indeed, the iconographic programme of the earlier Pisa Baptistery pulpit has been related by scholarship to the *Sermones* of the Pisan archbishop Federico Visconti, and the choice of Christological scenes on the pulpits to the Franciscan devotion to the infancy and Passion of Christ — a reminder that these monuments were instruments of preaching before they were objects of aesthetic contemplation.
+## Life and documents
 
-## The Documentary Skeleton of a Life
+Giovanni was born in Pisa, probably around 1248. His birth in Pisa is stated twice in his own words, in the inscriptions of the pulpits of Pistoia and Pisa. His father Nicola had come to Tuscany from elsewhere, and the family was known by the name of the city where it settled. No document records Giovanni's mother or his early childhood. Everything we know about his training points to his father's workshop.
 
-The bones of Giovanni's biography can be assembled from a scatter of documents, inscriptions, and the testimony of [Vasari](/endnotes.html#fn-giorgio-vasari) and, more sparingly, [Ghiberti](/endnotes.html#fn-lorenzo-ghiberti). He declared in the signature-inscriptions of both the Pistoia and Pisa pulpits that he was born in Pisa, which requires that Nicola's family — perhaps of Apulian origin — had settled in the city before the mid-century; Ascani places Giovanni's birth around 1248. No documents survive from his formative years. According to the customs of medieval sculptural workshops, a boy might begin to work regularly alongside his father from about the age of fourteen, though it is more than likely that Giovanni had watched and studied Nicola from early childhood.
+The first document that names him is the contract of 29 September 1265 for the marble pulpit of Siena Cathedral. In this contract Nicola is the master, and three assistants are named: [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), Lapo and Giovanni. For Giovanni the father was to receive the payment, which strongly suggests that he was still a minor. The pulpit was finished in 1268. Nothing secure is known of Giovanni's activity in the following ten years.
 
-The first firm mention of Giovanni comes in the documents surrounding the pulpit of Siena Cathedral: the contract of allocation of 29 September 1265, which bound Nicola, his collaborators, and his son Giovanni to begin work, and the final quittance of the completed work, with Nicola's last payment recorded on 6 November 1268. Thereafter he appears at Perugia (the Fontana Maggiore, inscribed 1278), obtains Sienese citizenship in 1284, and is named in a Sienese document of 3 April 1287 in connection with the cathedral works. He left Siena abruptly in 1297; undertook the Pistoia pulpit (1298–1301) and the Pisa Cathedral pulpit (1302–1310/11); carved the Scrovegni Madonna in Padua (c. 1305–1306); and produced the tomb of Margaret of Brabant in Genoa (1312–1313). The last secure documentary reference places him in Siena in 1314; he died there within the range c. 1315–1319, with the strongest scholarly reconstruction pointing to late 1318, his name being struck from the city's tax registers in 1319. This bare chronology conceals as much as it reveals: between the fixed points lie undocumented years, contested attributions, and works of uncertain date, so that the biography must be built as much from the monuments and their inscriptions as from the archive.
+In 1278 his name appears, together with his father's, in the rhymed inscription of the Fontana Maggiore in Perugia. Around the same years the two Pisani worked on the upper parts of the Baptistery of Pisa, adding a crown of Gothic gables filled with colossal busts. Around 1280 Giovanni carved the *Madonna del Colloquio* for a door of Pisa Cathedral. Nicola was referred to as dead in a document of 13 March 1284. From that moment Giovanni was the head of the family workshop.
 
-### The Empoli Tondo: Giovanni Pisano's Earliest Independent Work, c. 1265–1270
+From about 1285 Giovanni was in Siena, where he directed the works of the cathedral for some twelve years. The city granted him citizenship and freed him from taxes and military service, a rare privilege that was never withdrawn. In 1287 he also began work at the cathedral of Massa Marittima, and around 1288 he made a portal for the collegiate church of San Quirico d'Orcia. In 1290 he is first named as capomaestro of Siena Cathedral. In the same year he was sentenced to a punishment for reasons that are not recorded, and the government commuted it to a fine.
 
-<figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-06.jpg" alt="Circular marble relief within a plain raised rim, showing a crowned and veiled Virgin seated at the left with the Christ Child at the right; both figures are polished and fully carved while the ground behind them remains rough, and their feet project at the lower edge of the disc.">
-  <figcaption>Madonna and Child, marble tondo, c. 1265–1270. Originally destined for the sacristy wall of the pieve di Sant'Andrea, Empoli; transferred to the Museo della Collegiata at the end of the nineteenth century. Empoli, Museo della Collegiata di Sant'Andrea.</figcaption>
-</figure>
+In 1297 the cathedral authorities opened an inquiry into waste of money, loss of materials and abandoned carved stones. Giovanni is not named, but he left Siena that year, leaving the façade unfinished. In 1298 he received the commission for the pulpit of Sant'Andrea in Pistoia, which was finished in 1301. Immediately afterwards the Opera of Pisa Cathedral gave him the commission for a much larger pulpit. He worked on it until December 1310, not without quarrels with the officials of the Opera.
 
-This is the earliest work in his corpus, and everything that follows — the Siena façade prophets, the Pistoia and Pisa pulpits, the Pisan Madonnas — must be read as departure from it.
+His last years took him to Padua, Prato and Genoa. Around 1308 he sent a Madonna to [Enrico Scrovegni](/endnotes.html#fn-scrovegni-enrico) for the altar of his chapel in Padua. Between 1312 and 1314 he made the tomb of [Margaret of Brabant](/endnotes.html#fn-margaret-of-brabant), wife of the emperor [Henry VII](/endnotes.html#fn-henry-vii), in Genoa. A document of 1314 places him in Siena, and he died there at the end of 1318. In 1319 his name was struck from the city's tax registers, and he was buried at the foot of the cathedral façade.
 
-The relief is a marble roundel bounded by a plain raised moulding. Within it, a seated Virgin and Child are compressed into the circular field with considerable ingenuity: the group is not a bust but a full seated figure, foreshortened and gathered so that the Virgin's sandalled feet and the Child's bare ones appear at the lower edge of the disc.
+## Pisa, Siena and the cities of the pulpits
 
-The Virgin occupies the left of the field, crowned over a veil that falls in heavy folds to her shoulder. The crown is a low circlet of foliate fleurons. Her mantle is drawn across the breast in a broad diagonal sweep, the sleeve of the undergarment finished with a fine pleated border at the wrist. Her right hand rises toward the Child's shoulder; her left, open and cupped, rests across her body.
+Giovanni was born in Pisa at the height of its power. The city was a sea republic with trade across the Mediterranean, and its cathedral square was one of the grandest building sites in Europe. The cathedral, the Baptistery and the bell tower were built of white marble, and the Opera del Duomo employed sculptors for generations. Nicola had made his first pulpit for the Baptistery, finished in 1260. Giovanni grew up in this world of marble workshops, building yards and civic pride.
 
-The Child sits to the right, frontally disposed and turned slightly outward. He wears a mantle secured at the chest by a large circular clasp, a detail of some weight: the brooch is an attribute of rank, not of infancy, and it declares the seated child a sovereign. His hair is carved in tight, deeply drilled curls of a distinctly antique cut. His left hand closes around a small object, and the whole body has the compact solidity of a Roman *putto* rather than the mobile softness of Gothic infancy.
+In the following decades Pisa lost part of its power at sea to Genoa. The city remained rich, however, and its cathedral works continued. When Giovanni returned from Siena in 1297, the Opera was ready to spend lavishly on a new pulpit. The old pulpit by Guglielmo was removed and later given to the cathedral of Cagliari, in Sardinia, then a Pisan possession. Giovanni's pulpit was meant to outdo every earlier one.
 
-The state of preservation is perfect, and allows the two figures to be seen emerging from a recess left in the roughed-out state. This is worth dwelling on. The ground behind the figures was never finished; the tool marks of the initial blocking-out remain visible, and the polished figures rise out of an unresolved matrix. Whether this was intended or simply left is not established, but the effect — smooth flesh and drapery detaching themselves from raw stone — is one Giovanni never repeated at this scale.
+Siena was Pisa's rival for prestige, though not at sea. After the victory over Florence at [Montaperti](/endnotes.html#fn-montaperti) in 1260, the Sienese had placed their city under the protection of the Virgin. Their cathedral, dedicated to the Assumption, became the image of this bond. When Giovanni designed the façade, he gave it a programme of prophets and sibyls who foretold the birth of Christ from Mary. The façade spoke to the citizens in the square below.
 
-The tondo is a work poised between two worlds: on one side the reinterpretation of the antique that Giovanni had inherited from his father Nicola, on the other the opening toward a naturalism of Gothic derivation, of which Giovanni was an early interpreter.
+Pistoia was a smaller city, but it stood at the meeting of important roads, and it was a goal of pilgrims who came to venerate a relic of Saint James. According to [Anita Fiderer Moskowitz](/scholars.html#moskowitz-anita-fiderer), the city already possessed several sculptured pulpits, including those by Guido da Como and Fra Guglielmo. In 1298 it was proposed that the pulpit of Sant'Andrea should not be inferior to the one Guglielmo had made for San Giovanni Fuorcivitas. Giovanni's commission thus arose from a rivalry between parish churches. The result was the most admired of all his works.
 
-The antique element is not only stylistic but formal. The type of a half-length or seated figure set within a circular field is the *imago clipeata* of Roman funerary and honorific sculpture, familiar from sarcophagi of exactly the kind Nicola had studied in the Camposanto at Pisa. To adopt it for a Marian image is to place the Virgin in the position occupied on a Roman tomb by the commemorated dead — a transposition that would have been legible to the patrons and is consistent with everything the Pisani were doing with antique models in these years. This reading should be presented as an interpretation, since no source consulted advances it explicitly.
+The last years of his career were shaped by the arrival in Italy of Henry VII of Luxembourg. The emperor came to be crowned in Rome and was greeted with hope by the Ghibelline cities, Pisa above all. His wife Margaret of Brabant died in Genoa at the end of 1311, and Henry commissioned Giovanni to make her tomb. In Pisa, a group with the Madonna and the kneeling emperor was placed over a door of the cathedral. Henry's death in 1313 ended these hopes.
 
-What is absent is as telling as what is present. Mother and child do not look at one another; her gaze goes out and to the side, his outward and forward. The reciprocal exchange that would later define the *Madonna del Colloquio* has not yet been invented. The Empoli tondo shows Giovanni working within a hieratic, frontally addressed scheme; the colloquy is a discovery still some two or three decades away, and the distance between the two works measures the whole trajectory of his development.
+Throughout his life Giovanni worked for the Opere, the boards that ran the building of the great churches. These boards were controlled by the communes, and they kept accounts, contracts and records of payment. Many of the facts of Giovanni's life come from such records. They also show the tensions between an ambitious artist and the officials who paid him. In Siena in 1297 and in Pisa around 1310, these tensions left traces in documents and inscriptions.
 
-The small tondo is the oldest surviving evidence of the sculptural furnishing of the pieve of Sant'Andrea, transferred to the Museo della Collegiata at the end of the nineteenth century under a generic ascription to the "Pisan school". It was originally intended to be set into the wall of the sacristy of the Collegiata di Sant'Andrea. The recessed setting matters: the roundel was conceived to be seen frontally at close range, embedded in a wall, in a room used by clergy rather than by the congregation — conditions of intimacy quite unlike the *di sotto in su* calculation Giovanni would later deploy at Siena.
+## The history of his reputation
 
-The autograph status has been the object of differing opinions, oscillating between [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) and Giovanni Pisano; scholars now refer it unanimously to Giovanni. The Tino alternative is instructive rather than merely wrong: it reflects the difficulty of separating the Pisano workshop's products in a period for which few secure benchmarks exist, and it should be reported as a stage in the historiography, not dismissed.
+Giovanni's first critic was himself. On the Pistoia pulpit he called himself the sculptor «who performed no empty works», born of Nicola but «blessed with higher skill». On the Pisa pulpit he wrote that he had carved in stone, wood and gold, and that he could not have carved ugly things even if he had wanted to. A second inscription at Pisa complains that the more he achieved, the more hostile injuries he suffered. No other Italian artist of his time speaks about himself with such pride and such bitterness.
 
-The tondo travelled to London for "Donatello: Sculpting the Renaissance" at the Victoria and Albert Museum, 11 February – 11 June 2023, an exhibition largely devoted to Donatello's masters, part of a three-venue collaboration between the Staatliche Museen zu Berlin, the V&A, the Fondazione Palazzo Strozzi, and the Musei del Bargello. The curatorial placement is itself an argument: the marble roundel with a compressed seated Virgin, ground left rough, figures rising from it, is the ancestor of the Quattrocento marble tondo and of Donatello's *rilievo schiacciato*. A work made around 1270 was exhibited as a precondition of the Renaissance, and the claim is defensible.
+[Giorgio Vasari](/endnotes.html#fn-giorgio-vasari) wrote the lives of Nicola and Giovanni together in his *Lives* of 1550. He admired the father more than the son. Of the Pisa pulpit he wrote that it was a pity that so much cost, diligence and labour had not been accompanied by good design. For Vasari, Gothic art was a barbarous manner that the Renaissance had overcome. His judgement shaped the fate of the pulpit for more than three centuries.
 
-### The Siena Cathedral Pulpit, 1265–1268: Nicola Pisano's Workshop and the Formation of Giovanni
+On 25 October 1595 a great fire damaged Pisa Cathedral. The pulpit, which stood under the dome, was not badly harmed, but the authorities decided to take it apart during the rebuilding of the roofs. Some pieces were stored, others were reused or dispersed. In the nineteenth century the fragments began to be studied again, and some reached museums abroad. In 1926, after long debate, the pulpit was rebuilt under the direction of [Peleo Bacci](/scholars.html#bacci-peleo).
 
-<figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-07.jpg" alt="Octagonal marble pulpit raised on nine columns, four of them standing on lions devouring their prey; trilobed arches span the intervals and the parapet above is carved with densely populated relief panels separated by standing figures, with an eagle lectern projecting at the right.">
-  <figcaption>Siena, Cattedrale di Santa Maria Assunta. Nicola Pisano with Arnolfo di Cambio, Lapo, Giovanni Pisano and workshop, Pulpit, contracted 29 September 1265, final payment 6 November 1268. Carrara marble with granite and porphyry columns. Originally beneath the dome to the right of the choir; dismantled in the early sixteenth century and re-erected in the present position by 1543, with Renaissance stair and bridge carved by Bernardino di Giacomo, 1536–1539, probably to a design by Baldassarre Peruzzi.</figcaption>
-</figure>
+The modern study of Giovanni began in the late nineteenth and early twentieth centuries, when German and Italian scholars started to separate his works from those of his father and his followers. In the second half of the twentieth century the documents of Siena and Pisa were studied in detail. [Max Seidel](/scholars.html#max-seidel) published studies on the fragment of the Siena pulpit in Berlin and on the crucifix of Massa Marittima. [Antje Middeldorf Kosegarten](/scholars.html#middeldorf-kosegarten-antje) studied the Sienese sculptors and argued that the façade of Siena reflects Giovanni's original plan. [Enzo Carli](/scholars.html#carli-enzo) wrote on the Siena pulpit and on the part of the young Giovanni in it.
 
-The Siena pulpit is among the best-documented sculptural enterprises of the Italian Duecento, and its chronology rests on archival record rather than on stylistic inference.
+[John Pope-Hennessy](/scholars.html#pope-hennessy-john) discussed him at length in *Italian Gothic Sculpture*, first published in 1955. In 2001 Anita Fiderer Moskowitz published *Italian Gothic Sculpture c. 1250–c. 1400*, which treats Giovanni's works in their architectural and liturgical setting. In the same year [Valerio Ascani](/scholars.html#ascani-valerio) wrote the entry on Giovanni in the *Dizionario Biografico degli Italiani*. These two texts are the main sources of this scheda. They agree on the outline of the career but differ on some dates and attributions.
 
-The contract of *allogagione*, in which the Opera del Duomo of Siena and Nicola Pisano established the content, materials, and terms of work and payment, is dated 29 September 1265; a series of payments follows through 1267 and 1268, the last on 6 November 1268. These two dates may accordingly be taken as the official dates of the work's beginning and completion. The contract is preserved in the Archivio di Stato di Siena (Diplomatico Opera Metropolitana, 1265 September 29).
+The fortune of the scattered fragments has been shaped by museums. The Metropolitan Museum in New York acquired an eagle lectern from Pistoia and two pilasters from the Pisa pulpit in the early twentieth century. The Victoria and Albert Museum bought a bust of the prophet Haggai from the Siena façade, and in 2023 the Musée de Cluny in Paris acquired an ivory Christ. Each acquisition brought new studies and new debates. Today Giovanni is regarded as the greatest Italian sculptor of the Gothic age.
 
-The document is unusually specific about labour. Nicola had until November of that year to procure the necessary marble; he undertook to take up residence in Siena from 1 March 1266 and to bring with him from Pisa his *famuli*, Arnolfo and Lapo; he was further permitted to avail himself of a third assistant and of his son Giovanni. The instrument, drawn up in duplicate, was solemnly subscribed in the Baptistery of Pisa, where the operaio Fra Melano had before his eyes the pulpit Nicola had completed five years earlier, and where he proposed to obtain for Siena one considerably richer and more beautiful.
+## The years with Nicola
 
-That last circumstance deserves emphasis. The Siena commission was signed in the presence of its own prototype, with the explicit intention of surpassing it. The competitive relation between the two pulpits is not a modern art-historical construction; it was written into the transaction.
+Giovanni's first twenty years as a sculptor were spent beside his father. Nicola signed the great works and received the payments, while the son worked as one of several assistants. Separating the hands in these works is one of the oldest problems in the study of Italian sculpture. The sections that follow describe a tondo attributed to the young Giovanni, a relief from the Siena pulpit and the fountain of Perugia. In each of them his hand has been sought in the parts that show more movement, more tension and a more Gothic line.
 
-The pulpit is an octagonal structure with seven narrative panels and nine columns, carved in Carrara marble, executed between the autumn of 1265 and the autumn of 1268. The documentation permits attribution to Nicola and his young assistants — his son Giovanni, Arnolfo di Cambio, [Goro](/Content/Artists/XIV-c/Goro-di-Gregorio.html#a-family-of-carvers), Lapo, and Donato.
-
-Nicola's great pulpit for the Pisa Baptistery, completed in 1259–60 and carved almost entirely by his own hand, was finished when Giovanni was a boy, and it is unlikely to have offered him more than the menial workshop tasks of polishing.
-
-Its inscription:
-
-> ANNO MILLENO BIS CENTUM BISQUE TRICENO HOC OPUS INSINGNE SCULPSIT NICOLA PISANUS LAUDETUR DINGNE TAM BENE DOCTA MANUS
-
-"In the year 1260 Nicola Pisano carved this noble work; may so gifted a hand be praised as it deserves" — set a precedent for the proud signature that Giovanni would later make his own. Ascani suggests that the demons and the damned of the Baptistery pulpit's *Last Judgement*, athletic and classicising but sometimes caricaturally distorted, with serpentine hair and beards, formed an important object of study for the young Giovanni in the crucial years of his stylistic formation.
-
-Relative to the earlier Pisa Baptistery pulpit, completed by the same artist in 1260, the Siena pulpit presents important architectural, structural, and stylistic differences, while remaining a clear derivation from it.
-
-The plan is octagonal rather than hexagonal, and the consequences are considerable. Eight sides yield seven narrative fields plus the opening for the stair, against the six of Pisa; the wider register admits both an expansion of the programme and a denser figural population. Nine columns carry the body — eight at the perimeter, one at the centre — of which four rest on stylophore lions with their prey, while the central shaft rises from a base ringed with figures. The columns alternate granite and porphyry shafts with white marble, a chromatic play absent from the Pisa scheme.
-
-Above the capitals, trilobed arches spring across the intervals, their spandrels filled with seated figures; the narrative panels are separated not by colonnettes, as at Pisa, but by figures set at the angles, so that the sculpted body begins to take over the articulating function that had belonged to the architectural member. This is the step that Giovanni would carry to its conclusion four decades later at Pisa Cathedral, where columns become caryatids outright.
-
-An eagle lectern projects from the parapet, and the corner figures — prophets, evangelists, angels — form a continuous chorus around the narrative.
-
-The Siena Cathedral pulpit (1265–1268) is the first work in which Giovanni's hand can be sought, for here Nicola relied on a workshop of increasingly autonomous personalities — beside the less clearly distinguishable Lapo and Donato, an already formed Arnolfo di Cambio, and Giovanni himself. The unresolved difficulty that twentieth-century criticism faced in attributing individual figures derives, as Ascani observes, from the very working method of the shop: even where individual pupils executed particular figures, they followed the master's overall compositional and iconographic design, probably fixed beforehand through drawings and cartoons, and their work was then reabsorbed into the whole by Nicola's finishing interventions. This is why one finds figures in which the drapery reveals Arnolfesque or Giovannesque idioms while the faces betray the master's hand, as in the group of Magi in the *Adoration*.
-
-The encyclopedic tradition draws the sceptical conclusion directly: on the whole the pulpit is distinguished by a unity of style and execution that does not permit a division between master and workshop collaborators. This is a position, not a neutral summary, and it should be reported as one pole of the debate.
-
-The passages most securely given to the young Giovanni are the lean and intense *Mystic Christ* on one of the little pillars between the narrative panels and the fragmentary *Annunciate Angel* now in Berlin. A special case is the relief of the *Massacre of the Innocents*, where the dramatic subject and the crush of figures anticipate Giovanni's later tragic compositions; the central group of women, with their bold movements turned inward and their fluid linear energy, the rapid passage of planes, and the very high relief with passages worked *à jour*, points, in Ascani's judgement, to an energetic and youthful hand.
-
-Compared with his father's sculpture, Giovanni's early work already shows a greater adherence to formal and psychological realism and to the linearism of the mature Gothic sculpture of northern France. Seidel, whose doctoral research concerned the relations between central-Italian and north-French art in the thirteenth century, has argued forcefully — against the tradition of rupture — for reading the Siena pulpit as the very crucible in which Giovanni's style emerged under his father's guidance, so that continuity, not break, is the governing category.
-
-It should be noted that the attribution of specific figures on the Siena pulpit to Giovanni remains genuinely contested: some specialists have treated the ensemble as a mature and self-contained work of Nicola alone, while others detect Giovanni's style explicitly in the tibicine angels, in the *Last Judgement*, and in the Berlin *Annunciate Angel*. The debate is unlikely ever to be fully resolved, precisely because the shop's method was designed to submerge individual authorship in a unified whole.
-
-The pulpit does not stand where it was built, and the difference matters for any reading of its programme.
-
-The monumental structure was set in the right-hand zone of the space beneath the dome — as may be seen, draped in cloths, in the Biccherna panel of the *Offering of the Keys of the City to the Virgin* (Biccherna ex Gabella, no. 41). It originally stood beneath the hexagon of the dome, to the right as one looks toward the choir from the central nave. It was moved in 1506, when it was entirely dismantled and remained in abeyance pending its present placement, completed in 1543. A Renaissance staircase and bridge were added, carved by Bernardino di Giacomo in 1536–1539, probably to a design by Baldassarre Peruzzi.
-
-The recent restoration recovered something the monument had lost to view: beneath the dust and the smoke of votive candles, both the general patina and the remains of the colouring and gilding were retrieved. The pulpit was never the white marble object that photography and museum convention have made of it, and any account of its original effect must reckon with polychromy and gold.
-
-*For a more specific treatment of the seven panels*, see [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html)
-
-### Perugia, Fontana Maggiore (Nicola and Giovanni Pisano, 1278) and the Palazzo dei Priori
+### *Madonna and Child*: the tondo of Empoli
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-01.jpg" alt="Two-tiered polygonal marble fountain with carved reliefs, dusted with snow, standing before the crenellated Gothic façade of the Palazzo dei Priori in Perugia.">
-  <figcaption>Perugia, Piazza IV Novembre. Nicola and Giovanni Pisano, Fontana Maggiore, 1275–1278 (inscription dated 1278; bronze crown signed by Rubeus, 1277), seen from the south-east, with the flank and main portal of the Palazzo dei Priori (begun 1293) and, above the portal, the bronze griffin of Perugia and the Guelph lion.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-30.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-30-zoom.jpg" alt="A round marble relief on a black background. The crowned and veiled Virgin turns her head to the left; the curly-haired Child sits at her side in a cloak fastened with a round clasp, reaching up to her veil, his sandalled feet crossing the frame.">
+  <figcaption>Giovanni Pisano, Madonna and Child, tondo, 1260s, marble. Empoli, Museo della Collegiata di Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_madonna_incoronata_col_bambino_in_un_tondo,_1270_ca.,_dalla_sagrestia_della_collegiata_di_empoli,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons; background darkened.</figcaption>
 </figure>
 
-Raised at the meeting-point of the ecclesiastical and civic poles of Perugia — the Cathedral of San Lorenzo on one side, the Palazzo dei Priori on the other — the Fontana Maggiore was built to celebrate the completion of the aqueduct that brought water from Monte Pacciano to the summit of the city. It is the last work of Nicola Pisano documented by an inscription and the first in which Giovanni appears as an independent artist. The Latin epigraph names all the protagonists of the enterprise: Fra Bevignate, the Silvestrine monk who directed the works on behalf of the commune; Nicola and Giovanni as sculptors; and Boninsegna of Venice, the hydraulic engineer responsible for the audacious feat of carrying water uphill without pumps. The epigraph is dated 1278, while the bronze basin crowning the fountain is signed by the metalworker Rubeus and dated 1277. Since the project was still under discussion in the autumn of 1277, the sculptural campaign must have been executed with remarkable speed — within roughly a year — which in turn implies a large and tightly organised workshop.
+The *Madonna and Child* of Empoli is a round marble relief now kept in the museum of the collegiate church of Sant'Andrea. It comes from the sacristy of the same church, in the small town of Empoli between Florence and Pisa. No document records who carved it or when it was made. Its attribution to Giovanni rests entirely on style. Valerio Ascani, in the *Dizionario Biografico degli Italiani*, dates it to the 1260s and compares it with the parts of the Siena pulpit most likely to be Giovanni's.
 
-The monument consists of two superimposed polygonal basins of slightly unequal facetting, set on a circular stepped base; the discrepancy in the number of faces produces a subtle rotational effect, a sensation of movement as the eye passes from one register to the next. The whole is surmounted by a smaller bronze cup with caryatid figures, from which the water springs. The stone is the white and pink limestone of the Assisi quarries, whose alternation reinforces the horizontal articulation of the two basins.
+The relief is framed by a heavy round moulding that projects strongly from the background. Inside this ring the two figures are shown at half length, pressed against the frame. The Virgin occupies the left half and the Child the right half of the circle. Their bodies overlap the inner edge of the frame in several places. The figures seem too large for the space that holds them, and this gives the relief its sense of power.
 
-- Lower basin
+The Virgin wears a crown with tall, leaf-like points over a veil that falls to her shoulders. Her face is broad and calm, with a straight nose and full cheeks, and she turns it sharply to her right. She does not look at her son, nor at the viewer, but at something outside the circle. Her mantle is gathered in thick folds across her chest and her right arm. The sleeve of her dress ends in a fine pleated cuff at the wrist.
 
-Fifty reliefs — two to each of the twenty-five faces — carry the encyclopaedic programme. The twelve months, each paired with its zodiacal sign and its characteristic labour, run alongside cycles of biblical and Roman history: Adam and Eve, Samson, David, Romulus and Remus. To these are joined the Liberal Arts and a series of animal groups, several of them drawn from the Aesopic tradition, which articulate the political and moral references of the ensemble. The programme is thus neither purely sacred nor purely civic but deliberately universal, a chronicle in which sacred history, Roman origins, the ordering of knowledge and the ordering of the agricultural year converge.
+The Child sits at her left, dressed in a tunic and a short cloak held at the chest by a round clasp. His head is covered with thick, round curls, and his face is that of a real small child, with plump cheeks. With his right hand he reaches up and takes hold of the edge of his mother's veil. In his left hand he holds a small object, perhaps a scroll, against his knee. His bare feet in sandals stretch out to the lower right, across the inner ring of the frame.
 
-- Upper basin
+The gestures of the two figures are linked across the centre of the relief. The Virgin's right hand rests on the Child's body, while his hand pulls at her veil near her face. This small, familiar gesture is drawn from life rather than from the solemn tradition of the enthroned Virgin. Yet the two heads turn in the same direction, away from each other's gaze. The image combines tenderness of touch with a grave and distant expression.
 
-Twenty-four statues alternate with plain panels, arranged around four cardinal figures: Solomon to the east, Rome to the west, the mythic founder Euliste to the north, and the personified Augusta Perusia to the south. Around these cluster saints, personifications and contemporary officials — the podestà Matteo da Correggio, the capitano del popolo Ermanno da Sassoferrato, the local patrons St Herculanus and St Lawrence. The living magistrates of 1278 are placed on the same plane as biblical kings and legendary founders: the fountain becomes a figured universal chronicle centred on the city itself, an encyclopaedic monument of civic self-representation, and its water the visible sign of the commune's capacity to govern nature as well as men.
+The carving is deep, and the figures are almost freed from the background in places. The folds of the mantle are cut with sharp edges that catch the light and leave dark hollows. The hair of the Child is drilled and undercut, so that each curl stands out. The lower left part of the frame is broken away, and the surface shows signs of wear. The photograph shows the relief in strong light against a darkened background.
 
-Because of the vast quantity of work executed in so short a time by a large workshop, the individual hands of the two masters are here especially difficult to isolate; they must, however, have supplied the overall scheme and the models for the individual scenes. The unity of the whole is itself a product of the medieval shop's practice of setting several craftsmen successively to a single piece, so preserving the coherence of the ensemble at the expense of individual signature. Criticism has consistently assigned to Giovanni alone the Months — especially the later ones, updated on French prototypes — some of the statues, and above all the diptych of the two eagles, where the expressive violence and palpitating vitality of the plumage are matched by the signature he inscribed there.
+The style of the tondo recalls the Siena pulpit, finished in 1268, where Nicola worked with Giovanni, Arnolfo and other assistants. The broad faces and heavy drapery come from Nicola's study of Roman sculpture. The sharp turn of the Virgin's head and the restless movement of the Child are closer to the parts of the pulpit given to Giovanni. For this reason Ascani places the tondo among his earliest independent works. Other scholars have dated it a little later, around 1270.
 
-- The diptych of the two eagles
+The original use of the tondo is not known. A round relief of this size could have been set into a wall, perhaps above a door or in the sacristy where it was later found. Its scale and its deep carving suggest that it was meant to be seen from below and at some distance. Whatever its first setting, it shows a young sculptor already able to make a familiar subject new. The gesture of the Child pulling the veil would return in Giovanni's later Madonnas.
 
-The pair sits at a hinge point in the iconographic sequence. One account places it at the close of the Liberal Arts cycle, following the reliefs of the Perugian griffin and the Guelph lion; another locates it precisely at the juncture between the Liberal Arts and the Expulsion of Adam and Eve. These are compatible: the eagles mark the seam between the cycle of the sciences and the cycle of sacred history.
-
-The image is doubled: an eagle with wings spread, claws firmly gripping a rock, head turned back in the act of uttering its cry.
-
-The signature is the decisive point. It is on this panel that Giovanni Pisano placed his signature. The expressive force of the figure and the meticulous study of detail are read as justifying the pride with which he signed here, asserting his own individuality against the overwhelming reputation of his father.
-
-#### Why the eagle, and why here
-
-Three readings circulate, and they are not mutually exclusive:
-
-1. Imperial eagle: the traditional identification, but difficult to sustain given Perugia's alignment with the papacy. Some popular guides still repeat it uncritically; one lists the fountain's animal emblems as griffin for the city, lion for the Guelph party, and eagle for the Empire. In a monument that celebrates a Guelph commune, an imperial emblem placed beside the Guelph lion would be incoherent.
-
-2. Pisan heraldry: the eagle is the heraldic emblem of Pisa, which is why the signature falls on this panel. The sculptor marks his own city within a programme otherwise devoted to Perugia's.
-
-3. The Evangelist: the eagle is the symbol of Giovanni's namesake evangelist, making the panel an act of self-celebration and an assertion of individuality. This reading is now the one favoured by the Perugia municipal museum service.
-
-The second and third together explain the doubling: two eagles, two claims — *Pisanus* and *Iohannes*.
-
-The eagles carry more argumentative load than any other relief on the fountain. Carli (1977, pp. 22–23) held that the eagle diptych alone, being signed by Giovanni, can be recognised as direct Pisano work, the inferior quality of the remaining forty-eight reliefs betraying execution by a team following Nicola's compositions and drawings. Cavallucci's distribution is less severe but points the same way: he assigns to Giovanni the statuettes of the Roman Church, Theology, the Liberal Arts, the Eagles, and the labours of October and December.
-
-## The French Question
-
-No problem in Pisano studies has generated more inconclusive debate than the question of Giovanni's relation to French Gothic. That his mature style is deeply marked by the formal and psychological realism and the linearism of mature northern French sculpture is not in doubt; the question is how that knowledge reached him. Ascani frames the possibilities judiciously: such knowledge came not only through the importation of portable objects — illuminated manuscripts and goldsmiths' work — but also, very possibly, through the direct observation of monumental sculpture beyond the Alps, "as cannot have been difficult for a Tuscan of his generation," or through drawings and sketchbooks carried by itinerant artists, a practice common since the first half of the thirteenth century but one that has left, for these decades, no explicit written trace in the areas Giovanni frequented. A journey to France, sometimes proposed on stylistic grounds, cannot be documented and is not accepted by all scholars; it must be flagged as a hypothesis, not a fact.
-
-What can be said with confidence is that the ivory *Madonna and Child* now in the Museo dell'Opera del Duomo in Pisa, plausibly carved on Giovanni's return from Siena, exploits the curve of the tusk to produce the *hanchement* of the most recent French Gothic statuettes — objects he certainly knew at first hand — and that the openwork gabled crown of the Baptistery presupposes intimate familiarity with the vocabulary of French Rayonnant architecture. The foundational modern authority for the French Gothic background against which this question must be posed is [Willibald Sauerländer](/scholars.html#sauerlander-willibald), whose *Gotische Skulptur in Frankreich, 1140–1270* (1970; English edition *Gothic Sculpture in France, 1140–1270*, 1971) broke the Chartres-centred account of the genesis of medieval sculpture and is credited with having rewritten the history of early French Gothic sculpture.
-
-Sauerländer's contextual, transnational method — which emphasises continuous artistic exchange across regions rather than isolated national traditions — provides the framework within which the current consensus situates Giovanni, in preference to the older model of a single formative "trip to France." The specialist literature on the sculpted façades of the French cathedrals, above all the studies of the west front of Reims by [Peter Kurmann](/scholars.html#kurmann-peter), furnishes the comparative material for understanding what Giovanni did at Siena, though the comparison must be handled with care and without overclaiming: Giovanni did not transplant a French façade to Tuscany but radically rethought its premises, as the next section shows. Seidel's contribution has been to insist that the French component in both Pisani be treated in depth and as integral to their development rather than as an external veneer, and his 2012 monograph accordingly devotes sustained attention to the Pisani's relation to France and Rome.
-
-### The *Madonna del Colloquio*: Giovanni Pisano and the Invention of the Exchanged Glance
+### The *Massacre of the Innocents* on the Siena pulpit
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-04.jpg" alt="Marble sculpture of a crowned, veiled Virgin holding the Christ Child on her left arm; mother and child turn their heads toward one another, their faces meeting at close range, the drapery falling in long diagonal folds. Photographed in studio light against a dark ground.">
-  <figcaption>Madonna and Child, known as the Madonna del Colloquio, marble, c. 1290–1302. Originally on the external lunette of the western portal of the south transept, Pisa Cathedral; removed to the Camposanto in 1829, now Pisa, Museo dell'Opera del Duomo. Ministry of Culture catalogue image, ICCD 0900235648.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-31.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-31-zoom.jpg" alt="A corner of the marble pulpit of Siena Cathedral. A crowded relief shows soldiers killing children and mothers struggling to protect them, with Herod at the upper right; standing figures mark the corners and smaller figures fill the spandrels below.">
+  <figcaption>Nicola Pisano with Giovanni Pisano, Arnolfo di Cambio and assistants, Pulpit, 1265–1268, marble; the Massacre of the Innocents. Siena, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nicola,_giovanni_pisano_e_altri,_pulpito_del_duomo_di_siena,_1265-68,_strage_degli_innocenti.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-Among the marble Madonnas that Giovanni Pisano produced for the Pisan cathedral fabric, the group conventionally known as the *Madonna del Colloquio* is the one on which the sculptor's mature achievement in the intimate mode rests most securely. It is a marble sculpture, attributed to Giovanni Pisano, catalogued by the Ministry with a date-range of 1290–1299, and now displayed in the Museo dell'Opera del Duomo in Pisa. The museum arranges it in the sixth room alongside two further Madonnas by the same hand; it presents a half-figure format rare in medieval sculpture, and its particular effect lies in the emotional charge generated by the exchange of looks and the disposition of the two bodies.
+The *Massacre of the Innocents* is one of the seven narrative reliefs of the octagonal pulpit of Siena Cathedral. The pulpit was commissioned from Nicola Pisano by a contract of 29 September 1265 and finished in 1268. The contract names three assistants: Arnolfo di Cambio, Lapo and Giovanni, Nicola's son. The pulpit is therefore the first work in which Giovanni's hand can be sought. It is also one of the works where the question of the different hands has been most debated.
 
-The image reproduced here is the Ministry's own catalogue image (ICCD 0900235648), which records the work in raking studio light against a dark ground — a lighting convention of the twentieth-century soprintendenza photo campaigns that flattens the marble's surface warmth but renders the carving of the drapery folds with exceptional clarity.
+The relief shows the episode told in the Gospel of Matthew, when King Herod ordered the killing of all the children of Bethlehem. Herod sits at the upper right, raising his arm to give the order. Below and around him the field is filled with soldiers, mothers and children, piled one above the other almost to the top edge. Some soldiers hold children by the leg or the arm, ready to strike. The mothers pull at the soldiers, hold their children to their breasts or weep over their dead bodies.
 
-The Virgin is shown crowned and veiled, the crown a light open circlet of foliate fleurons set over a veil that falls in a broad, heavy sweep across the right shoulder and down the back. She carries the Child on her left arm, her right hand raised to support him at the chest, her left gathering the drapery beneath his weight. Her head inclines slightly forward and downward; his turns up and back toward her. The two faces meet at close range, and it is this meeting — not the frontal address to a worshipper conventional in Duecento Madonnas — that governs the whole composition.
+In the photograph the relief is seen from below and at an angle, as it appears to a visitor standing in the cathedral. To the left of the relief stands a female figure at the corner of the parapet. To the right, at the next corner, stands another figure. Below the relief runs the cornice of the pulpit, and under it small figures of prophets and Virtues sit in the spandrels of the arches. The colours of the cathedral, with its striped columns, are visible in the background.
 
-The drapery is organised in long, unbroken diagonals: the mantle descends from the right shoulder across the torso in a single dominant fold, countered by the vertical cascade of the veil on the opposite side. The linear treatment is fine and highly controlled, yet it never dissolves the underlying mass; the figure retains an imposing volumetric presence beneath the surface incision. A horizontal joint is visible across the lower body in the image, below which the block continues in plain vertical folds.
+Valerio Ascani, in the *Dizionario Biografico degli Italiani*, discusses this relief at length. He notes that the drama of the subject and the crowding of the figures anticipate Giovanni's later works more than the style itself. Many of the figures, including those at the top of the relief, seem to him close to Nicola's own manner. Others are weaker and must be the work of assistants. In his view the hand of Giovanni appears clearly in only one part.
 
-The name derives from the iconographic novelty: mother and son are joined in a wordless conversation of glances. Giovanni founds his image on the motif of the divine colloquy between adult and child, dear to art north of the Alps but not unknown to classical antiquity either — the comparison offered is with the Hermes and Dionysos of Praxiteles at Olympia, of which Giovanni may have seen some derivation.
+This part is the group of women at the centre of the relief. Their bold poses turn inward toward the heart of the composition, and their bodies are carved in very high relief, with parts completely freed from the background. Ascani notes the fluid line, the quick passage from one plane to another and the faster rhythm of the whole group. These features suggest an energetic and youthful hand. They also recall figures that Giovanni carved in the following decades.
 
-The formal mechanism is one Giovanni had developed at scale elsewhere. The technique of correspondence at a distance — of counterpoint between separated elements, of gestures and lines of force carried across intervals — which he had used to coordinate the individually unbalanced Prophets and Sibyls of the Siena Cathedral façade, is here converted into a correspondence of looks, hints, and smiles. What results is the gentle variant of the dramatic capacities revealed in the Sant'Andrea pulpit at Pistoia: a fresh lightness attentive to the nuances of amorous, maternal, and filial sentiment as they emerge through minimal expressive variations in the features of the face.
+Enzo Carli had attributed to the young Giovanni the figures that break out of the upper frame of the relief. He explained them as the mistakes of an inexperienced sculptor working without his father's control. Ascani does not accept this view, because the upper figures seem to him largely by Nicola. The debate shows how difficult it is to separate hands in a workshop that followed a single plan. In such a workshop the master designed the whole and finished the surfaces, and the assistants followed his drawings.
 
-That such effects were legible to a cultivated contemporary is not a modern inference. Dante, describing the reliefs of humility rewarded and pride punished on the terrace of the proud in *Purgatorio*, demonstrates that an educated observer of the period expected precisely this order of effect from sculpture.
+The Siena *Massacre* was Giovanni's first experience of a subject he would return to twice. On the pulpits of Pistoia and Pisa he carved the same episode with even more violence and movement. In both later reliefs the composition is built around the gesture of Herod and the struggle of mothers and soldiers. The Siena relief shows where this vision began. It also shows how much the son learned from the father's crowded and powerful compositions.
 
-The displacement history is unusually well documented and materially affects how the work should be read.
+Ascani also attributes to the young Giovanni two other parts of the Siena pulpit. One is the thin and intense Christ on one of the small pilasters between the reliefs. The other is a fragmentary Annunciate Angel now in the Bode-Museum in Berlin, studied by Max Seidel in 1970. These figures share a slender body, a tense expression and a sharper, more Gothic line. Together with the group of women in the *Massacre*, they form the core of what can be given to Giovanni at Siena.
 
-The group remained for a long period — from the beginning, perhaps — on the external lunette of the small western portal in the south transept of Pisa Cathedral. Lasinio removed it to the Camposanto in 1829, during the cathedral restorations, replacing it with a statue of a saint. In the Camposanto it was placed beneath the *Vintage of Noah*, mounted on a fifteenth-century frieze with two putti bearing a festoon; after 1909 it was moved beneath the *Departure of Abraham and Lot for Palestine*, still in the north corridor. It entered the first Museo dell'Opera in 1935; after exhibition at the Mostra della Scultura Pisana del Trecento it passed into the Opera's storerooms, and from 1960 into the hall adjoining the Camposanto, from which it moved in 1986 to the new Museo dell'Opera.
-
-Two consequences follow. First, the work was conceived for exterior placement in a lunette, seen from below and at a distance, and its present eye-level museum display reverses the intended viewing conditions. Second, its long exposure on the cathedral's flank accounts for the weathering of the surface, which the studio lighting of the catalogue image partly conceals.
-
-The attribution to Giovanni has never been seriously contested. Quality and style impose the name of Giovanni for this Madonna; the question of dating, however, remains highly intriguing, and the most diverse solutions have been proposed. The sequence of the debate runs as follows.
-
-| Stage | Position |
-| --- | --- |
-| From the nineteenth century | Beginning with Milanesi's notes to Vasari, the group was identified with the Madonna of Henry VII, which Vasari indeed places on a lunette of the cathedral transept. All datings resting on this identification point to 1313. |
-| 1930 | Weinberger's intervention, confirming the identification of the *Pisa* figure as the surviving element of the Henry VII group, disposed of this unjustified tradition. |
-| 1957 | Barsotti proposed identifying it with the Madonna for whose execution the Opera del Duomo of Pisa purchased a block of marble in 1302. |
-| Current range | Setting aside the older solutions based on the Henry VII identification, opinion oscillates between Giovanni's first independent works and the date suggested by the 1302 document, with numerous intermediate hypotheses. |
-
-The Ministry's own compiler favours the later end: on balance the most probable hypothesis appears to be a dating to the early period of the Pisan sojourn at the head of the cathedral workshop, after the contract concluded with Borgogno di Tado, since the Madonna in its triumphal equilibrium appears almost as the culmination of the cycle of variations on the coordination at a distance of intrinsically unbalanced figures that Giovanni achieved with the Siena Prophets and Sibyls.
-
-However, this reasoning sits in tension with the same record's own date-field of 1290–1299, since the contract with Borgogno di Tado belongs to 1302. The record is internally inconsistent, and the inconsistency should be reported rather than resolved by choosing one field over the other. It also matters that a dating of "around 1280", which circulates widely, represents the early extreme of the range and not a settled position. Popular sources compound the confusion: at least one widely consulted guide dates the work to the mid-thirteenth century, which is impossible, Giovanni not yet having been born.
-
-### The Façade of Siena Cathedral: Giovanni Pisano and the First Monumental Statuary Front in Italy
+### The Fontana Maggiore in Perugia
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-05.jpg" alt="Polychrome marble Gothic cathedral façade with three deeply splayed portals below and, above, a large circular window flanked by loggias, crowned by three gabled cusps filled with gold-ground mosaics; free-standing statues project from the wall at the level of the upper cornice and along the flanking turrets.">
-  <figcaption>Siena, Cattedrale di Santa Maria Assunta. West façade. Lower register by Giovanni Pisano, 1284–c. 1297, with the three splayed portals, lateral turrets, and the statue programme of prophets, patriarchs, sibyls, and philosophers (originals in the Museo dell'Opera della Metropolitana; the figures in situ are copies). Upper register attributed either to Camaino di Crescentino, c. 1299–1317, or to Giovanni di Cecco, after 1376. Cusp mosaics executed in Venice, 1878. White marble with red Siena marble and green serpentine of Prato.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-32.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-32-zoom.jpg" alt="A large polygonal fountain in a sunny paved square, with two marble basins one above the other and a small bronze basin at the top, surrounded by a railing; behind it rise the steps and the side wall of Perugia Cathedral with its red and white diamond pattern.">
+  <figcaption>Nicola and Giovanni Pisano, Fontana Maggiore, 1277–1278, marble with a bronze upper basin. Perugia, Piazza IV Novembre. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fontana_Maggiore_(panoramica).jpg">Fabio Tiberi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The front of Santa Maria Assunta in Siena is not one design but two, imperfectly joined. The lower half belongs to Giovanni Pisano and to the last two decades of the thirteenth century; the upper half, with its rose window, its two orders of loggette and its three gilded cusps, belongs to a later and separate campaign whose authorship and date remain genuinely disputed. The junction is not concealed: the two halves follow different formal rules, as is visible in the failure of the piers flanking the rose window to align with those below. Any reading of the façade must begin from this disjunction, because the coherence of Giovanni's conception is legible only in the lower register, and the celebrated statuary belongs entirely to it.
+The *Fontana Maggiore* stands in the main square of Perugia, between the cathedral and the palace of the commune. It was made in 1277 and 1278 by Nicola and Giovanni Pisano, with many assistants. A rhymed inscription around the basin records the date of completion and the names of the people responsible for the project. The fountain was the climax of a new aqueduct that brought water to the top of the hill. It was a civic monument, paid for by the commune and meant to show the city's wealth and order.
 
-From 1285, following Nicola's death (probably in the preceding year), Giovanni took over the enterprise of the Siena cathedral façade, whose walls had been carried nearly down to the level of the front. In 1284 the commune had granted him Sienese citizenship, specifying — as the *Costituto* records — that for his whole life he should be exempt from all communal burdens, taxes (*dazi* and *colte*), exactions, and military service; the privilege appears to have stood until his death, his name being cancelled from the relevant registers only in 1319. He is named capomaestro of the cathedral works in a document of 3 April 1287.
+The fountain is built of two polygonal basins set one above the other on a circle of steps. The lower basin has twenty-five sides, each divided into two carved panels by small columns. The upper basin has twelve sides, with plain panels of pink marble separated by statuettes at the corners. Above these rises a small bronze basin with figures from which the water flows. Ascani describes the design as a double polygon turning on a circular base, which gives the whole a sense of movement.
 
-Here a genuine scholarly divergence should be recorded: while the Italian encyclopedic tradition treats the 1287 document as already naming him capomaestro, other scholarship regards a document of 17 July 1290 — which calls him *magister Operis beate Virginis Marie et caput magistrorum dicte opere,* adding that the work could not be well completed without him — as the first fully secure attestation of the title. The distinction does not affect the substance of his responsibility for the façade, but it is a useful caution against precision where the documents do not support it.
+In the photograph the fountain is seen from above, in the early morning light. The shadows of the buildings fall across the square and the steps. Behind the fountain rise the steps and the side of the cathedral, faced with a pattern of red and white diamonds. A loggia with an arch and a statue on a column stands at the left. A modern iron railing surrounds the base of the fountain and protects it from the traffic of the square.
 
-However, an anonymous fourteenth-century chronicle gives 1284 as the year of the laying of the first stone of the façade, and government documents attest Giovanni at work as capomaestro on the lower part from 1284 to about 1297. His departure was abrupt. He left Siena suddenly, probably on account of criticisms levelled at him by the commune for waste and disorganisation — a characterisation that circulates widely in the literature and should be reported as the traditional explanation rather than as documented fact, since it belongs to the same fund of anecdote as the Pistoia and Pisa disputes.
+The panels of the lower basin form a kind of encyclopedia in stone. They show the labours of the months with the signs of the zodiac, the liberal arts, philosophy, scenes from Genesis, fables and episodes from the history of Rome. Each panel is framed by mouldings and separated from the next by a small column. Ascani describes the programme as a refined text of medieval encyclopedic learning. It drew on local history and legend as well as on Christian and ancient history.
 
-At Siena, Giovanni made the façade his masterpiece, conceiving the whole front as a great "speaking" polyptych. Less interested than French sculptors in concentrating the figurative message around the portals, he devised, with the patrons, a bold iconographic plan that treated the entire façade as a field within which, around the Virgin and Child, prophets, patriarchs, philosophers, and sibyls announce — willingly or unwillingly — the coming of Christ and the virginal conception. The architectural scheme derives from late-Romanesque and proto-Gothic Tuscan and French prototypes: the triple portal recalls the west front of Chartres, while the lateral towers simplify and revise the model of the French "harmonic" façades, reducing the towers and shifting them off the axis of the lateral portals.
+The statuettes of the upper basin represent saints, prophets, Old Testament figures and personifications. Some refer to Perugia itself, such as the city enthroned and its patron saints, and others to the officials who ruled it. Together with the panels below, they place the commune within the order of the world and of history. The fountain was thus both a water supply and a statement of civic identity. It is one of the most complex sculptural programmes of thirteenth-century Italy.
 
-To this phase belong the three splayed portals with their lunettes and gables and the two lateral turrets. The central portal carries a round arch, the lateral ones slightly pointed; the jambs are articulated by slender twisted colonnettes with foliate capitals, which carry archivolts likewise twisted, their keystones cut as satyr heads. That last detail is worth pausing over: the satyr masks at the crown of a cathedral portal declare, at the threshold, the same confidence in the usable antique that will justify the presence of Plato and Aristotle above.
+The division of the work between Nicola and Giovanni is uncertain. Ascani writes that it is harder here than anywhere else to find the hand of each master. The two must have prepared the overall design and the models for the scenes, while assistants did much of the carving. The Months, especially the last ones, follow French models and have often been given to Giovanni. Some of the statuettes, such as the figure of Theology, have also been attributed to him.
 
-The truly revolutionary stroke was in the placement of the statues. Instead of ranging his figures within the splays of the portals or confining them within galleries as at the northern cathedrals — where sculpture is strongly subordinated to the architecture, treated almost as column or niche-bound — Giovanni set them at the structural nodes of the façade, free-standing before the marble wall, definitively detached from the architecture behind them, including the now-empty pedimented aedicules from which they seem to be walking out, and thus free to rotate, advance, and twist according to the emotional tension of each personage. With the Siena statues Giovanni effectively liberated sculpture from architecture, and made the cathedral front the first monumental statuary façade in Italy.
+Moskowitz points to one image that is almost certainly by the younger sculptor. This is a pair of panels on the lower basin, each with an eagle carved in high relief and twisting in space. Giovanni's name appears on the upper frame of one of these panels, although he is also named in the inscription of the basin. Moskowitz suggests that the eagle, symbol of Saint John, may have been chosen as an image of Giovanni's own name saint. In these birds she sees a personal language distinct from his father's.
 
-The prophets and patriarchs — Isaiah, Habakkuk, Moses, David, Solomon — are joined by Miriam (Mary sister of Moses), Balaam, the Erythraean Sibyl, and, most surprisingly, Plato and Aristotle, who by the exercise of reason are imagined to have sensed the approaching divine maternity of Mary; other figures include Simeon, Daniel, Jesus son of Sirach, and Ezekiel. The human figures number fourteen, of which eight stand on the front, three on the left flank and three on the right.
+The Fontana Maggiore marks the end of Nicola's public career, and the beginning of Giovanni's. Within a few years the father would be dead, and the son would be the head of the workshop. The fountain shows them working side by side, with a shared design and a large team. It also shows a taste for complex programmes that Giovanni would carry to Siena and to his pulpits. The fountain has been restored several times over the centuries.
 
-The reconstruction of the original arrangement, dependent in large part on inscriptions preserved by the niches, was worked out in the earlier twentieth century (by Lusini and by Keller) and places David and Solomon above the central portal, each with a lion, with the remaining prophets and philosophers distributed across the flanks and buttress faces, animals beneath them — a bull beneath the Erythraean Sibyl, a griffin beneath Moses, horses symbolising the Church beneath certain of the prophet pairs.
-
-### Seen from the Wrong Place: Giovanni Pisano's Façade Statues for Siena Cathedral
+### Statuettes of the upper basin of the Fontana Maggiore
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-09.jpg" alt="Eight over-lifesize weathered marble figures standing in a receding rank against a dark ground, lit obliquely from above: bearded and youthful men in heavy classical drapery, their necks long and heads thrust forward, several leaning markedly out from the hips.">
-  <figcaption>Giovanni Pisano, prophets, patriarchs, sibyls and philosophers from the lower façade of Siena Cathedral, marble, c. 1285–1297. Siena, Museo dell'Opera della Metropolitana, installation view from the head of the rank. The originals were withdrawn from the exterior and replaced by copies.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-33.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-33-zoom.jpg" alt="The upper basin of the Fontana Maggiore seen from below, with pink marble panels separated by small standing statues at the corners; water falls from the bronze basin above, and behind rises the crenellated stone palace of the commune.">
+  <figcaption>Nicola and Giovanni Pisano and assistants, statuettes of the upper basin of the Fontana Maggiore, 1277–1278, marble. Perugia, Piazza IV Novembre. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia_-_Fontana_Maggiore_(sec._XIII)_-_Foto_G._Dall%27Orto_5_ago_2006_-_03.jpg">G. Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-The originals of the façade figures were removed from the exterior and replaced by copies; eight of the fourteen now stand in a single receding rank in the Museo dell'Opera della Metropolitana, on a low continuous plinth against a dark wall. The two images reproduced here record that rank from its opposite ends, and read together they give the full sequence.
+The *statuettes of the upper basin* of the Fontana Maggiore stand at the corners of its twelve sides. There are twenty-four of them, one at each corner and one at the centre of each side. They represent saints, prophets, figures of the Old Testament and personifications connected with Perugia. Each figure stands on a small base and leans against a pilaster, under the projecting cornice of the basin. Seen from the square, they form a ring of small sculptures around the water.
 
-The display conditions are themselves part of the subject. These figures were conceived to be seen from the piazza, from perhaps fifteen metres below, at oblique angles, against the sky and the polychrome marble of the façade. Here they are seen at close range, at nearly eye level, in raking artificial light, in a dark room. Nearly every judgement the modern beholder forms about them is formed under conditions the sculptor did not anticipate and would not have accepted.
+The photograph is taken from below, close to the basin. At the left, a beardless figure in a long robe holds a staff in front of his body. Next to him a young figure in a short tunic holds a sword or a sceptre close to his chest. Further to the right stand a figure in a long mantle and a bearded figure wrapped in a cloak, followed by others in the shadow. Between the statuettes the panels of pink marble are left plain, framed by mouldings.
 
-- The optical corrections
+Along the lower edge of the basin runs a band of inscriptions, partly legible in the photograph. The fountain carries several inscriptions, including the rhymed verses that record its makers and its date. Below the band, small animal heads project from the edge of the basin. The carving of these details is fine, although they are hardly visible from the square. They show how carefully the fountain was planned to be read from close at hand.
 
-The problem of viewing *di sotto in su* is fundamental to their design. Giovanni calculated the elongations, the forward inclinations of the heads, and the turns of the bodies precisely so that, seen from below, the figures would appear to lean out and speak. This calculation for a specific viewpoint is among the most sophisticated aspects of his art, and it is the principal reason why the statues, examined at eye level, can appear disconcertingly distorted.
+Behind the basin rises the Palazzo dei Priori, the seat of the government of Perugia. Its stone wall is crowned with battlements and decorated with a row of small arches below them. The palace was begun in 1293, some years after the fountain was finished. The photograph thus shows the fountain in the setting it acquired later, in the heart of the city's government. The water falling from the bronze basin above shines against the grey stone.
 
-The distortions should be described rather than apologised for. The necks are long and thrust forward; the heads are proportionally large; the torsos are compressed and the legs correspondingly extended; the shoulders are drawn back so that the chest reads as a broad surface catching light from above. Several figures lean so far forward from the hips that at eye level they appear to be pitching off the plinth. From below, each of these corrections resolves.
+The statuettes are small, and they were meant to be seen from the ground at a short distance. Their poses are simple, with the weight on one leg and the drapery falling in long vertical folds. Some figures turn their heads slightly, as if speaking to their neighbours. Several of them have been weathered by centuries of water and rain. Several of them have been restored.
 
-The profile view offered by the second image is in one respect more informative than a frontal one, since it shows that the forward lean is not a matter of the head alone but of the whole body, articulated from the ankles upward. Giovanni was not adjusting a face for legibility; he was designing a figure for a line of sight.
+The attribution of the statuettes is as uncertain as that of the reliefs below. Ascani notes that some of them, such as Theology, have long been given to Giovanni. Moskowitz writes that the figures with greater «spiritual tension» suggest the son, while those with more restraint suggest the father. This criterion is useful, but it cannot be applied with precision to works so worn and so much restored. The statuettes are best seen as the product of a shared design and a large workshop.
 
-Seen in the round, the figures are also complete sculptures, with backs, with shoulders that carry the turn of the torso, and with drapery that continues behind. Nothing about them is relief, and nothing depends on the wall — which is the museum's one genuine advantage over the façade, and the clearest confirmation of what the placement at the structural nodes had achieved.
+The ring of standing figures around a basin was itself a new idea. Moskowitz compares the triad of bronze nymphs at the top of the fountain with the central supports of Nicola's pulpits. In both cases figures arranged in a circle invite the viewer to walk around the monument. Giovanni would develop this idea in the supports of the Pisa pulpit, many years later. The fountain thus prepared the way for his later experiments with figures in the round.
 
-### A Chorus in a Row: Eight Façade Statues of Siena Cathedral in the Museo dell'Opera
+The Fontana Maggiore was not only a work of art but a working monument. It was cleaned, repaired and restored many times, and its basins were partly rebuilt. The modern visitor sees a fountain that combines original carvings, restorations and copies. Even so, the design of the upper basin, with its ring of statuettes, survives as Nicola and Giovanni conceived it. It remains one of the great public monuments of thirteenth-century Italy.
+
+## Pisa and Siena: the great statues
+
+After the Fontana Maggiore Giovanni worked again in Pisa, at the Baptistery and the cathedral, and then for twelve years in Siena. In these years he became a maker of monumental statues. His figures for the gables of the Baptistery, for the doors of the cathedral and for the façade of Siena were meant to be seen from below and from far away. They turn, lean and look out toward the viewer. The sections that follow describe these works and some fragments that have left their original setting.
+
+### Bust of the Madonna and Child from the Pisa Baptistery
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-08.jpg" alt="Eight over-lifesize marble figures standing in a receding rank on a low plinth against a dark wall, lit from the right: the two nearest are pale and comparatively well preserved, while those behind are discoloured, deeply pitted and abraded. All lean forward from the hips with necks extended and heads carried in advance of the chest.">
-  <figcaption>Giovanni Pisano, eight prophets, patriarchs, sibyls and philosophers from the lower façade of Siena Cathedral, marble, c. 1284–1297. Siena, Museo dell'Opera della Metropolitana, installation view. The originals were removed from the façade and replaced by copies.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-34.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-34-zoom.jpg" alt="A colossal weathered marble half-figure of the veiled Virgin holding the Child on her lap, shown in a museum niche with a trefoil arch; the Child holds a round object in his right hand.">
+  <figcaption>Giovanni Pisano and workshop, Madonna and Child, bust from the gables of the Baptistery, about 1280, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano_e_bottega,_grandi_busti_dal_coronamento_esterno_del_battistero_di_pisa,_1280_ca.,_05_madonna_col_bambino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The second image carries information that is material rather than iconographic. The rank falls into two visibly distinct groups. The two figures nearest the camera are pale, close-grained, and comparatively even in surface: the drapery folds retain their edges, the modelling of chest and shoulder is legible, and the marble reads as marble. Behind them, from the third figure back, the surface changes abruptly — discoloured to a mottled ochre and grey, deeply pitted, and in places scaled away, with heads abraded to the point where features survive only as masses, and hands and forearms broken or lost. Six centuries in the open air preceded the transfer indoors.
+The *bust of the Madonna and Child* comes from the upper part of the Baptistery of Pisa. The Baptistery had been begun by the architect Diotisalvi in the mid-twelfth century and left unfinished. Nicola and Giovanni Pisano took up the work and added a second gallery and a crown of Gothic gables. Ascani suggests that the first phase of this work may date from the decade between 1268 and 1278. The gables were filled with colossal busts of Christ, the Virgin, saints and prophets.
 
-Three explanations are possible, and all three may be operating together:
+Ascani explains that the model for the gables was the Porte-Rouge of Notre-Dame in Paris, completed around 1260. The Pisani did not simply copy the French model, but transformed it into an open crown of gables around the whole building. This was one of the first appearances in Italy of the forms of the mature French Gothic. The busts formed a *Deesis*, with Christ between the Virgin and Saint John, and a Madonna and Child among saints and prophets. Most of them have been removed and are now in the Museo dell'Opera del Duomo.
 
-1. Differential exposure according to position on the façade, figures on the sheltered flanks weathering less than those on the front and buttress faces
-2. Differential cleaning and consolidation in successive restoration campaigns
-3. Differences in the marble itself, the blocks being drawn from more than one quarry or bed
+In the photograph the bust is displayed in the museum, set against a niche with a trefoil arch. It shows the Virgin from the waist up, much larger than life. Her head is covered by a veil that falls over her shoulders and down both sides of her body. The Child sits on her lap, facing the viewer, and his head comes to the level of her chest. With her left hand she supports him, and her right hand rests near his.
 
-Which of these predominates cannot be settled from the images I gathered, but what is certain is that the modern beholder's impression of individual figures is heavily conditioned by conservation history: a statue that reads as vigorous and one that reads as ruined may have been carved to the same standard by the same hand.
+The faces were carved to be seen from far below. The Virgin's eyes are large and wide open, her nose straight and her mouth small and firm. Her face is long, with a high forehead under the veil. The Child has round cheeks and a mass of curls, and he looks straight ahead. In his right hand he holds a round object, perhaps an apple or an orb.
 
-- The rank as an accident and as evidence
+The surface of the marble is badly worn by centuries of exposure on the outside of the building. Rain and wind have eroded the folds of the veil and the edges of the faces. The base of the bust is rough and uneven, where it was once fixed into the gable. Yet the volumes of the figures are still clear and powerful. Ascani notes that the busts, seen close up, reveal a solid sense of volume and a strong expressive tension.
 
-Set in a row, the figures make visible something the façade dispersed across its width: they were designed to relate to one another. The heads turn at different angles, some to the left and some to the right; the gestures are not repeated — a hand raised to the breast, an arm extended and open, a fist closed on a lost attribute. Conceived for viewing from below and at a distance yet carefully finished in their visible parts, they form a chorus of unified expressive intensity, a continuous exchange of glances and words designed to lead the eye toward the central Marian group.
+The figures were meant to project out of their gables, as if leaning toward the square. Ascani writes that their gestures and turns give movement to the figures and make them seem to come out of their frames. This is the same idea that Giovanni would develop on the façade of Siena. The Baptistery busts are thus a first step toward his monumental statues. They were seen from a great height, against the sky, and their carving was adapted to this view.
 
-The museum rank is of course not the original disposition, and the correspondences it appears to reveal are accidents of display. But the capacity for correspondence is not accidental: it is what the technique of coordination at a distance was designed to produce.
+Not all the busts are by Giovanni's own hand. Ascani writes that many of the small figures on the gables were probably carved by pupils, and that the work went on for many years. Giovanni had not yet finished the upper parts of the Baptistery when he returned from Siena in 1297. Moskowitz dates the full-length figures from the Baptistery to the 1290s. The decoration of the building thus spans much of his career.
 
-Among the individual figures, the Miriam has been especially admired for the slender uplift and lightness of its body and drapery, distinct from the more massive, earthbound solidity of the others.
+The crown of the Baptistery changed the appearance of the whole cathedral square of Pisa. The Romanesque building received a Gothic top, with pinnacles and gables that broke the circular outline. Ascani writes that this architecture introduced into Italy new motifs that would be taken up for more than a century. The busts, now in the museum, allow the visitor to see at eye level what was once seen only from far below. They show the scale of Giovanni's ambition before Siena.
 
-- Reception
-
-It is before these figures that the twentieth century's estimate of Giovanni as a modern master was formed. The prophets of Siena are the works usually associated with Henry Moore's celebrated tribute — a claim that circulates widely and should be verified against Moore's own text before it is quoted. The circumstance is worth registering with some irony in any case, since that estimate was formed precisely in the museum, under the conditions that misrepresent them. What the twentieth century admired as expressive distortion, and read as an anticipation of modern sculpture, was in large part a set of optical corrections functioning exactly as designed, seen from the wrong place. The reception history and the original intention are not the same thing, and both belong in the account.
-
-What stands on the façade today is a modern replacement set. The image therefore documents the intended optical effect — the figures read correctly from the piazza — while the sculptural quality survives only in the museum, under conditions that defeat it.
-
-#### The upper façade: an unresolved attribution
-
-The completion of the front is the point at which the literature divides, and the division is not a matter of nuance.
-
-- The traditional account
-
-Construction of the upper part began in 1376 under the direction of Giovanni di Cecco, who worked to a new and elaborate design inspired by the cathedral of Orvieto. This is placed in the aftermath of the abandoned "Duomo Nuovo" of 1339, begun under Lando di Pietro, which the economic collapse following the plague of 1348, political upheaval, and above all grave structural miscalculations obliged the Sienese to abandon; the old building was then brought to completion, and in the years after 1376 Giovanni di Cecco finished the upper façade on the Orvietan model.
-
-- The revision
-
-The upper part is now associated with [Camaino di Crescentino](/Content/Artists/XIV-c/Camaino-di-Crescentino.html), father of the sculptor Tino di Camaino and senior master of the Opera in the years in which it was built, between about 1299 and 1317; no document names him as its designer. The earlier attribution to Giovanni di Cecco rested on a document referring to works "at the Façade in the piazza del Duomo, loggia of the bishop," which was taken to concern the cathedral front but in fact refers to the façade of the Bishop's Palace, standing on the same square and likewise the bishop's residence. The discovery of a document of 1310 urging the execution of a mosaic for the central cusp, together with three previously overlooked fourteenth-century chronicles dating the completion of the façade to 1317, clarified the question; it was under Camaino di Crescentino's seniority in the workshop that the façade received its present tricuspidate form.
-
-The consequence deserves emphasis, because it inverts a familiar line of transmission. If the Sienese upper façade was substantially complete by 1317, Orvieto — whose façade Lorenzo Maitani directed from about 1310 — cannot have been its model; the dependence runs the other way, and at least one account states plainly that Maitani took the Siena front as the model for Orvieto. The two positions cannot both stand. The English-language literature has not generally absorbed the revision: reference works still describe the work as stalled by 1317, taken over by Giovanni di Cecco at an uncertain date in the mid-fourteenth century, completed around 1370, and modified by him toward a more Gothic appearance with high gables and pinnacles under the influence of Orvieto.
-
-The façade is faced in white marble, the red marble of Siena, and the green serpentine of Prato. The chromatic banding, carried around the whole building, refers to the *balzana*, the black-and-white arms of the city.
-
-Several conspicuous elements postdate both medieval campaigns:
-
-- The three gilded mosaics of the cusps — from left to right the Presentation of Mary in the Temple, the Coronation of the Virgin, and the Nativity — were executed in Venice in 1878. They occupy fields that had awaited decoration since the fourteenth century; the 1310 document urging a mosaic for the central cusp shows how long the intention outlived its fulfilment.
-- The busts at the centres of the three gables over the portal arches were added only in the seventeenth century.
-- The oculus carries a stained-glass Last Supper, visible from within.
-- The bronze central door is a twentieth-century addition; the wooden lateral doors are likewise not medieval.
-
-At the summit stand statues of angels and a figure of the Virgin, for which the great oculus appears to serve as a halo — a placement that reconciles the two campaigns retrospectively, since it completes the Marian ascent Giovanni had begun below.
-
-## The Break with Siena and the Return to Pisa (1297)
-
-In 1297 Giovanni left Siena abruptly, following grave disputes with the cathedral overseers. The archival scholar [Peleo Bacci](/scholars.html#bacci-peleo) (not to be confused with the Fribourg medievalist [Michele Bacci](/scholars.html#bacci-michele), discussed below) was the first to establish, in his documentary studies later gathered in *Documenti e commenti per la storia dell'arte* (1944), the circumstances of the rupture: Giovanni was accused of delays, serious defaults, and poor organisation of the works. (A charge sometimes repeated, that he removed marble or materials, is not confirmed by the documents as reported and should not be asserted without direct consultation of Bacci's archival findings.) He returned to Pisa, where he had evidently kept a residence and where he had not yet finished his work on the upper registers of the Baptistery loggias. The façade at Siena was left with its statues awaiting installation, and it was completed after Giovanni's departure by Sienese sculptors who worked to a partly autonomous programme; the upper façade would later be rebuilt, from 1376 under Giovanni di Cecco, to a wholly different design inspired by Orvieto, so that the division of the upper front no longer corresponds to Giovanni's lower one.
-
-By 14 December 1297 Giovanni had relocated to Pisa, in all likelihood already as master-builder of the cathedral; in March 1298 he appears among the experts consulted in an inquiry into the leaning campanile. His standing had by now been formalised in the very titles the documents give him — he had been "caput magistrorum" at Siena — and the pattern of his last two decades was set: a return to his native city, a great new pulpit, and a series of prestigious commissions that carried his art across Italy.
-
-### Qui res non egit inanes": Giovanni Pisano and the Pulpit of Sant'Andrea, Pistoia
+### *Madonna del Colloquio*
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-03.jpg" alt="Hexagonal white marble pulpit on slender columns, its parapet carved with five deeply undercut relief panels of crowded figures; lions and a crouching male figure support the columns at the base.">
-  <figcaption>Pistoia, Pieve di Sant'Andrea. Pulpit, 1298–1301 (dated by inscription "sub primo mille trigentis"). Marble. Hexagonal parapet with five narrative reliefs of the life of Christ, carried on seven columns resting on stylophore lions, a telamon, and a base of eagle, griffin, and winged lion.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-35.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-35-zoom.jpg" alt="A marble half-length Virgin in front of a grey museum wall, crowned and veiled, holding the Child high on her right arm; mother and Child look into each other's eyes, and the lower part of her robe falls in long folds.">
+  <figcaption>Giovanni Pisano, Madonna and Child known as the Madonna del Colloquio, about 1280, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_madonna_col_bambino_detta_madonna_del_colloquio,_dalla_lunetta_esterna_della_porta_ovest_del_transett_dx_del_duomo_di_pisa,_1280-85_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Commissioned around 1298 and completed in 1301, the pulpit for the parish church (*pieve*) of Sant'Andrea in Pistoia is, in the near-unanimous judgement of criticism, Giovanni's most fully achieved masterpiece and one of the highest moments of Italian medieval art — carved in the years around 1300 that saw elsewhere the mature activity of Arnolfo di Cambio, Giotto, and Duccio. Hexagonal like Nicola's first pulpit and of relatively contained dimensions to suit the narrow Romanesque church, it is of almost exclusively autograph execution.
+The *Madonna del Colloquio* is a marble half-figure of the Virgin holding the Child. It was made for the lunette above the west door of the south transept of Pisa Cathedral. Its name, «of the conversation», comes from the exchange of glances between mother and son. Ascani dates it to around 1280, while Moskowitz places it on grounds of style in the mid-1270s. It was later removed from the door and is now in the Museo dell'Opera del Duomo.
 
-The commissioning circumstances are known only through the monument itself. Giovanni appears to have visited Pistoia in person during 1297 or 1298, when he inspected Sant'Andrea, took its measurements, and signed a written contract with the patron — a document that has not survived. Vasari places the commission in 1297, while the inscription records completion in 1301; Vasari also states that the work took four years, owing to the exacting nature of the carving.
+The Virgin is shown to just below the waist, wearing a crown over a veil that falls on her shoulders. She holds the Child high on her right arm, with her left hand under his body. The Child sits upright, his face at the level of hers. He wears a short tunic and cloak, and his curly head is turned toward his mother. Mother and son look into each other's eyes across a short space.
 
-Giovanni set beneath the panels a proud signature-inscription that reads in part: *"Sculpsit Ioh(ann)es qui res no(n) egit inanes. Nicol(a)i nat(us) sensia meliore beatus. Que(m) genuit Pisa doctu(m) sup(er) omnia visa"* — "Giovanni carved it, who wrought no empty works, son of Nicola and blessed with higher skill, whom Pisa bore, learned above all things seen." The inscription also records the patron, the canon Arnoldo, and the two treasurers, Andrea Vitelli and Tino di Vitale. There is no false modesty here; the verses convey both Giovanni's character and his consciousness of his own worth, and they testify to the social and cultural elevation that the greatest artists could attain in the late-medieval Italian city.
+This exchange of glances was new in Tuscan sculpture. Moskowitz writes that here, for the first time, the closeness of mother and child is expressed by their reciprocal gaze. The connection is strengthened by the curve of the Virgin's veil, which continues in the line of the Child's arm and mantle. In earlier Madonnas, including Nicola's, the Child usually looks out or blesses the viewer. Here the subject becomes a private dialogue between two people.
 
-The text runs along the cornice between the pointed arches and the parapets. The Ministry catalogue transcribes the whole in capitals, incised *a sgraffio*: it opens with praise of the Trinity and joins the work begun to its completion *sub primo mille trigentis*; names the *plebanus* Arnoldus as principal of the work and provider of funds; identifies Andrea Vitelli and Tino, son of Vitale, as the best of dispensers; and closes with the sculptor's own verses. Two points follow. First, the date 1301 is embedded in the epigraph itself and is therefore documentary rather than inferential. Second, the patron is designated *plebanus* — parish priest of the pieve — which is not quite the same office as "canon"; the two designations circulate interchangeably in the literature and should be reconciled.
+The Virgin's face is seen in profile in the photograph. Her nose is straight, her chin firm and her cheek full, in the manner of a Roman matron. Moskowitz contrasts this classical face with the more delicate features of Giovanni's later Madonnas. The Child's face is round and lively, with parted lips, as if he were about to speak. His hair is carved in thick curls, deeply drilled.
 
-The metrical scheme is leonine hexameter throughout, and the rhetorical structure is worth noting for its own sake: Trinity, patron, treasurers, sculptor. Giovanni's claim occupies the final and climactic position, the place the epigraphic convention reserved for the most weighty name.
+The lower part of the figure, below the Child, is covered by the Virgin's robe. The folds fall in long vertical lines, with a few curving folds at the bottom. A band of the robe crosses her waist, where her left hand supports the Child's weight. The marble is weathered and worn, especially on the lower part of the figure. The surface shows the effects of long exposure on the outside of the cathedral.
 
-The structure develops the schemes of Nicola's pulpits, especially the Sienese one, to which it makes more than one iconographic reference. Seven columns support the hexagonal body: two rest on stylophore lions with their prey, one on a bowed telamon (an Atlas-Adam of self-portrait-like realism), while the central column rises from a base of three winged creatures — an eagle, a griffin, and a winged lion — in springing, opposed, rotating tension. These three creatures, as the medieval interpretation had it, allude to the twofold nature of Christ: the eagle as queen of the sky and the lion as king of the earth united in the griffin, symbol of Christ as God and man.
+The figure was carved to be seen from below, in the lunette over the door. From that position the viewer would see the Virgin and Child above him, turned toward each other. Their dialogue would have been visible from the square, framed by the arch of the lunette. The half-figure format suited the shape of the space. It also concentrated attention on the faces and the gesture of the arms.
 
-The columns carry trilobed arches, more sharply vertical than at Siena in keeping with the greater Gothic tension of the whole and the narrower proportions. In the spandrels stand prophets, Saints Peter and Paul, and the kings David and Solomon; on the little pillars are sibyls; between the panels stand the *Mystic Christ*, Saint Andrew, Saint Stephen, and groups of angels and apostles, with the tetramorph originally beneath the lecterns.
+Ascani describes the work as one of extreme classical balance, with a fine linear quality that does not diminish the grandeur of the figures. This combination of classical weight and Gothic line runs through Giovanni's whole career. The *Madonna del Colloquio* shows it at an early date, before the great works of Siena. It also shows Giovanni's interest in new ways of expressing human feeling. The theme of the exchanged glance would return in his Madonnas for Padua and Prato.
 
-The proportional logic deserves emphasis, since it is easily lost when the pulpit is reproduced in isolation. Sant'Andrea is a narrow twelfth-century *pieve* with a low nave; the pulpit had to be legible from close quarters and from below, in a confined space. The contraction of scale relative to Siena, and the compensating verticality of the arcade, are responses to that setting, not merely stylistic preferences.
+The photograph shows the statue in the museum, against a plain grey wall. The statue is broken at the bottom, and the edge of the robe is chipped in several places. The Virgin's crown is carved with a ring of small leaves, partly broken. The strong light from above emphasizes the volume of the heads and the depth of the carving. The statue, removed from the cathedral door, can now be studied at close range.
 
-#### The five narrative panels
-
-The five narrative panels of the parapet unfold the story of salvation. The first combines the *Annunciation*, the *Nativity* with the *Bath of the Child*, and the *Annunciation to the Shepherds*, concentrating in a single field three episodes of the mystery of the Incarnation. There follow the *Dream* and the *Adoration of the Magi*; the *Massacre of the Innocents*; the *Crucifixion*; and the *Last Judgement*.
-
-### The Reaching Hand: Giovanni Pisano's *Nativity* at Sant'Andrea, Pistoia
+### The lower façade of Siena Cathedral
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-10.jpg" alt="Deeply undercut marble relief: at the upper left a winged angel addresses a standing veiled woman, with a bearded man seated in thought below; across the centre a veiled Virgin reclines and reaches toward a swaddled infant in a manger, the heads of an ox and an ass leaning above; at the right angels and shepherds stand among trees with sheep and goats below; at the lower centre a woman pours water into a large footed basin while a seated woman holds a naked infant.">
-  <figcaption>Annunciation, Nativity and Annunciation to the Shepherds, first relief of the parapet of the pulpit of Sant'Andrea, Pistoia. Marble, 1298–1301. The Annunciation at the upper left with Joseph seated below; the reclining Virgin at the centre reaching toward the swaddled Child in the manger, with the ox and ass above; the Annunciation to the Shepherds and the flock at the right; the preparation of the Child's bath at the lower centre. The signature inscription is visible along the cornice at the lower right, beginning LAUDE DE TRI[NI].</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-36.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-36-zoom.jpg" alt="The left corner of the façade of Siena Cathedral seen from below: statues of prophets and philosophers stand on projecting platforms, a horse and a bull lean out from the cornice, a lion gargoyle juts into the sky, and Gothic gables and twisted columns frame the scene.">
+  <figcaption>Giovanni Pisano, lower façade of Siena Cathedral, about 1285–1297, marble; the left corner with copies of his statues. Siena, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Siena_Cattedrale_di_Santa_Maria_Assunta_Esterno_Facciata_5.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-The *Nativity* is the first of the five narrative slabs of the hexagonal parapet of the pulpit of Sant'Andrea in Pistoia, commissioned around 1298 and completed in 1301. It opens a cycle that continues with the Dream and Adoration of the Magi, the Massacre of the Innocents, the Crucifixion, and the Last Judgement.
+The *lower façade* of Siena Cathedral was Giovanni's great work as architect and sculptor. He was in Siena from about 1285, after his father's death, and he directed the cathedral works until 1297. In those years he built the lower part of the façade, with its three portals, its gables and its corner towers. On platforms in front of the façade he placed fourteen life-size statues of prophets, sibyls and philosophers. When he left Siena in 1297, only the portal section had been completed.
 
-The image is unusually valuable for documentary reasons: the incised inscription band is visible running along the cornice beneath the relief at the lower right, beginning with a cross and the words **LAUDE DE TRI[NI]** — the opening of the leonine hexameters that praise the Trinity, name the *plebanus* Arnoldus and the treasurers Andrea Vitelli and Tino di Vitale, date the work *sub primo mille trigentis*, and close with Giovanni's own famous claim. The image therefore records both the panel and the epigraphic evidence for its date in a single frame, and it confirms the identification of the pulpit beyond question.
+The photograph shows the left corner of the façade, seen from below. At the bottom, a horse and a bull lean out from the cornice, as if bursting from the wall. Above them, on projecting platforms, stand three statues: a bearded prophet holding a scroll, a second figure in a long robe and, at the right, a third figure turning toward the central portal. Higher up, another statue stands on a bracket of the corner pier. A great lion projects into the sky as a gargoyle.
 
-The panel is bounded at each angle by standing figures rather than by colonnettes: at the left a full-length draped figure with a book, at the right the corner group with the beginning of the following relief beyond. Where the Pistoia parapet is separated into discrete panels by corner figures, the Pisa Cathedral reliefs of a few years later would press toward a continuous, teeming narrative frieze curving around the whole structure.
+The statues on the façade today are copies. The originals were removed from the façade and are now in the Museo dell'Opera, inside the cathedral complex. The copies allow the visitor to see the statues in their original positions. Moskowitz describes the half figures of horses, lions, a griffin and a bull above the cornice of the portals. Above them, on platforms in front of shallow niches, stand the single figures.
 
-The first panel combines the *Annunciation*, the *Nativity* with the *Bath of the Child*, and the *Annunciation to the Shepherds*, concentrating in a single field three episodes of the mystery of the Incarnation.
+Moskowitz stresses that these figures are not placed in a band along the portals, as on French cathedrals. They stand free in front of the architecture, like actors on a stage. The niches behind them are too shallow to hold the statues, and the figures seem to step forward out of them. Their gestures reach across space toward one another and toward the square below. Moskowitz calls this conception of the façade as a stage for active figures absolutely novel, and Giovanni's own invention.
 
-- Upper left: the Annunciation
+The programme of the façade was devoted to the Virgin, the patron of Siena. In the lunette of the central portal stood a Madonna and Child, now lost. The prophets, sibyls and philosophers on the façade were those who had foretold or foreseen the birth of Christ from Mary. Ascani lists among them Isaiah, Habakkuk, Moses, Joshua, David, Solomon, Miriam the sister of Moses, Balaam, the Erythraean Sibyl, Plato and Aristotle. The two philosophers were thought to have foreseen the divine motherhood of Mary by reason alone.
 
-The angel leans in from the left, wings folded back, one hand raised; the Virgin stands before a slender fluted architectural member, her head inclined and her hand brought up to her breast in the gesture of startled acceptance. The pair occupies its own recessed zone at the top of the field.
+The architecture of the façade combines Tuscan and French elements. Ascani traces the triple portal to the west front of Chartres, and the corner turrets to a simplified version of the towers of French cathedrals. Moskowitz points to the alternation of dark and light marble, which belongs to the Tuscan tradition, and to the classical columns with vine scrolls that once flanked the central portal. She also notes French tracery and the influence of the statues of Strasbourg Cathedral. The façade is, in her words, a creative synthesis of local tradition and northern Gothic influence.
 
-- Lower left: Joseph
+The upper part of the façade, with the great rose window, was built after Giovanni left Siena. Whether it follows his original plan is a matter of debate. Antje Middeldorf Kosegarten has argued that it does, while Harald Keller, followed by Enzo Carli and John White, dated the upper design to around 1370. Moskowitz notes that the coherent Marian programme of the whole façade suggests early planning. The photograph shows only the lower part, which is certainly Giovanni's.
 
-A bearded man sits below the Annunciation, his cheek propped on his hand, in the posture of meditative withdrawal that the Byzantine tradition assigns him. His placement directly beneath the Annunciation is pointed: he broods below the event he did not witness.
+Giovanni's years in Siena were not always peaceful. Moskowitz records conflicts with another sculptor, Ramo di Paganello, who was eventually removed from the project. In 1290 Giovanni was sentenced to a punishment for unrecorded reasons, and the government commuted it to a fine. In 1297 an inquiry into the cathedral works revealed serious negligence and waste. Giovanni left Siena that year, and the façade remained unfinished for decades.
 
-- Centre: the Nativity
-
-The Virgin reclines diagonally across the field, veiled, raised on one elbow, her body turned inward. Her free arm reaches across to the swaddled Child in the manger, the hand extended toward his face. Behind and above, the ox and the ass lean their heads down over the crib; further back, angels crowd the upper register.
-
-- Right: the Annunciation to the Shepherds
-
-Angels occupy the upper right; below, shepherds in short tunics stand among trees, one with a pipe raised to his lips, another turning upward. The lower right corner is filled with sheep, goats and a ram, deeply undercut and closely observed.
-
-- Lower centre: the Bath of the Child
-
-Two women attend a large footed basin. One bends over it and pours from a jug, testing the water; the other, seated, holds the naked infant on her lap, waiting. The Child is not yet in the water.
-
-#### Three departures from Nicola
-
-The panel is best read against the two treatments of the same subject by Giovanni's father, at the Pisa Baptistery in 1259 and at Siena in 1265–68. Giovanni retains the multi-episode syntax entirely; what he changes is the emotional logic within it.
-
-1. The Virgin turns toward the Child: at Pisa the reclining Virgin gazes upward and away, her scene juxtaposed with the manger but not connected to it. At Siena she inclines her head downward toward the bathing group, and the episodes begin to be linked. Here she turns her whole body inward and reaches out to touch the swaddled infant. The maternal relation has become the panel's subject rather than one of its components — the same discovery that governs the *Madonna del Colloquio* and that Giovanni would spend the rest of his career developing.
-
-2. The Bath is shown as preparation, not as event: Nicola places the Child standing in the basin, the act already under way. Giovanni shows the moment before: the water being poured, the naked body held ready. The choice converts a narrative episode into a passage of ordinary domestic attention, and it is characteristic of his interest in what surrounds an event rather than the event itself.
-
-3. The relief is deeper: The reliefs are strongly differentiated, the figures carved at varying depths, some standing almost free of the ground and even breaking beyond the upper frame, so that the scenes are violently contrasted and the light plays across them in intense chiaroscuro. In this panel the shepherds' flock at the right, the ox and ass, and the bending woman at the basin are all cut nearly clear of the block, and the shadows they cast are part of the design.
-
-Among the innovations of the Pistoia style is a more supple plasticity, joined to the customary descriptive power and linear concentration, that lends the figures mobile and even questioning expressions, virtuosically varied according to the angle of view; and a recovered classicising sweetness quite unlike that of his father.
-
-Both qualities are present here. The Virgin's face is broad, calm and classical in cast, yet the head is set at an angle that changes markedly as the beholder moves along the pulpit. The bending woman at the basin is a passage of pure supple plasticity: a single continuous curve from the shoulder through the back to the trailing hem, with no linear incident to interrupt it.
-
-### Warned in Sleep: Giovanni Pisano's *Dream and Adoration of the Magi* at Pistoia
-
-The *Adoration of the Magi* is the second of the five narrative slabs of the hexagonal parapet of the pulpit of Sant'Andrea in Pistoia, commissioned around 1298 and completed in 1301. It follows the *Nativity* and precedes the *Massacre of the Innocents*. The panel presents the *Dream* and the *Adoration of the Magi* together in a single field.
-
-The field divides into two unequal halves along a diagonal, and the division corresponds to the two episodes.
-
-1. Left: the Dream: three Magi lie asleep side by side along the lower left, fully clothed and crowned, their heads on a single long bolster, a heavy coverlet drawn across them; the foremost lies with his face turned upward and his hands resting on the cloth. Above and behind them an angel bends forward from the waist, one arm extended over the sleepers in the gesture of warning — the dream of Matthew 2:12, in which the Magi are told not to return to Herod. Above the angel three horses' heads crowd the upper left corner, their bridles and manes deeply cut, one seen almost frontally.
-
-2. Right: the Adoration: the three Magi appear again, awake and standing. The eldest kneels at the centre-right, bearded, his crown removed and held low, his hands raised toward the Child; behind him stand the other two, one crowned and bearded in profile, the other younger and beardless, both holding covered vessels. At the extreme right the Virgin sits enthroned, veiled, the Child on her knee reaching forward toward the kneeling king. A female figure stands between the standing Magi and the throne. Behind the throne, at the right edge, further heads appear in shallow relief.
-
-The two episodes are separated by nothing except the angel's body, which serves as the hinge: the arm that warns the sleeping Magi points back across the field toward the encounter that has already occurred.
-
-This is the panel's most consequential decision, and it should be stated plainly.
-
-The Dream follows the Adoration in Matthew's account: the Magi come, they offer, they are warned in sleep, they depart by another way. Giovanni places the Dream at the left and the Adoration at the right, so that the field is read against the chronology. The beholder moving along the parapet from the *Nativity* encounters the consequence before the cause.
-
-Two explanations are available:
-
-1. The first is compositional: the sleeping bodies are horizontal and low, the Adoration group vertical and high, and the arrangement fills the field more effectively than the reverse would.
-
-2. The second is theological: the panel's terminal position is the throne, and every reading of the field, in whichever direction, resolves upon the Virgin and Child. Giovanni has subordinated sequence to destination.
-
-The group of the three kings asleep is among the most remarkable passages of the pulpit, and it has no equivalent in Nicola's treatments of the subject at Pisa or Siena, where the Dream is either absent or reduced.
-
-Three bodies are laid parallel under one cover, distinguished only by the angles of their heads and the disposition of their hands. The drapery of the coverlet is carved as a single broad expanse of shallow, sweeping folds — a passage of the supple plasticity that marks the Pistoia style, with no linear incident to interrupt the surface. Against it the angel's body is cut deeply and at a sharp diagonal, so that the contrast between the inert horizontal and the intervening diagonal carries the whole meaning of the episode without any gesture of alarm on the part of the sleepers.
-
-That restraint is characteristic. Giovanni is representing the moment at which the warning is delivered but not yet received.
-
-The reliefs are strongly differentiated, the figures carved at varying depths, some standing almost free of the ground and even breaking beyond the upper frame, so that the scenes are violently contrasted and the light plays across them in intense chiaroscuro. Here the horses' heads, the angel's shoulders, and the kneeling Magus are cut nearly clear of the block, while the attendant heads behind the throne are barely raised — five or six planes are legible across the field.
-
-Among the innovations of the Pistoia style is a more supple plasticity, joined to the customary descriptive power and linear concentration, that lends the figures mobile and even questioning expressions, virtuosically varied according to the angle of view; and a recovered classicising sweetness quite unlike that of his father. The heads of the standing Magi exemplify the first quality — the bearded king in profile has a face that reads differently from every position along the parapet — and the young Magus and the female figure beside the throne the second.
-
-### The Field Without a Centre: Giovanni Pisano's Massacre of the Innocents at Pistoia
+### Statues from the façade in the Museo dell'Opera, Siena
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-12.jpg" alt="Marble relief packed edge to edge with violently contorted figures: a crowned man leans forward from a throne at the upper right; young soldiers in short tunics raise their arms to strike and wrench infants from women's grasp; mothers clutch living children or bend double over dead ones; small nude bodies lie heaped along the lower edge; at the upper centre one veiled woman has drawn her hands across her eyes.">
-  <figcaption>Massacre of the Innocents, third relief of the parapet of the pulpit of Sant'Andrea, Pistoia. Marble, 1298–1301. Herod enthroned at the upper right, the sole seated figure; the executioners in short tunics moving through the centre and left; the mothers filling the greater part of the field, shown simultaneously at every stage from seizure to bereavement; the slaughtered children heaped along the lower edge.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-37.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-37-zoom.jpg" alt="A row of six weathered marble statues of prophets and philosophers in a dark museum hall, lit from above; the nearest, at the right, is a bearded figure in a heavy mantle stretching out his right arm, and the others recede into the shadow.">
+  <figcaption>Giovanni Pisano, statues of prophets, sibyls and philosophers from the lower façade of Siena Cathedral, about 1285–1297, marble. Siena, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Escultures_dels_Pisano_al_Museo_dell%27Opera_del_Duomo_de_Siena.JPG">Joanbanjo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The *Massacre of the Innocents* is the third of the five narrative slabs of the hexagonal parapet of the pulpit of Sant'Andrea in Pistoia, commissioned around 1298 and completed in 1301. It stands at the centre of the cycle, between the *Adoration of the Magi* and the *Crucifixion*, and it is by common consent the most harrowing narrative relief of the Italian Middle Ages.
+The *statues from the façade* of Siena Cathedral are now displayed in a long hall of the Museo dell'Opera del Duomo. They were removed from the façade to protect them from further weathering and replaced by copies. In the museum they stand in a row on low bases, lit from above in a darkened room. The visitor can walk along them and see them at close range. This is very different from the way they were meant to be seen, high on the façade and against the sky.
 
-The inscription band running beneath the relief along the cornice (not visible here), shows the words **PRINCEPS EST OPERIS PLEBANUS VEL DATOR ERIS / ARNOLDUS DICTUS QUI SEMPER SIT BENEDICTUS**: the verses naming the parish priest Arnoldus as principal of the work and provider of the funds. The panel that records the most violent act in the Infancy narrative is thus set directly above the name of the patron who paid for it.
+The photograph shows six statues in a diagonal line. The nearest, at the right, is a bearded figure in a heavy mantle, with long hair and a lowered head. He stretches out his right arm, while his left hand holds a fold of his mantle. Next to him stands an old man with a long beard and a bald head, turning slightly to the right. Further back are a young figure with long hair, two bearded figures and a last figure almost lost in the shadow.
 
-The relief abandons every organising device Giovanni had used in the two preceding panels. There is no division into episodes, no architectural framing, no reading direction. The field is filled edge to edge with a single continuous mass of struggling bodies, and no ground surface remains visible anywhere.
+Ascani describes the statues as larger than life, conceived to be seen from far below, but carefully finished in their visible parts. Their gestures and faces have a constant and penetrating power. The movement of the drapery, the locks of hair and the beards create a dynamic sense of volume. Ascani calls the façade statues one of the finest achievements of European Gothic. In the museum this power can be felt even in their damaged state.
 
-- Upper right: Herod
+Moskowitz describes a development within the series. Some figures, such as the Kings, have block-like forms with closed outlines and restrained expressions. Others, such as Miriam and Simeon, have more open gestures and deeper undercutting of the drapery. She notes the low-set knees and the exaggerated forward thrust of the neck and head of several figures. These features show the sculptor's concern for how the statues would look from a distance and from below.
 
-The king sits enthroned in the upper right corner, crowned, bearded, leaning far forward with one arm thrust out and downward in the gesture of command. Behind and beside him stand counsellors, one bearded and hooded, one shown in profile with a hand raised. He is the only figure in the panel who is seated, and the only one at rest.
+The statues were damaged by centuries of exposure to rain and wind. The surface of the marble is pitted, and many details of the faces and hands are worn away. Some figures have lost their arms, their noses or parts of their drapery. Yet Moskowitz writes that the power of Giovanni's forms has hardly been diminished by this weathering. The broad modelling and deep carving still carry the force of each figure.
 
-- Upper centre and left: the executioners
+The museum display places the statues side by side, close to one another. On the façade they stood apart, on separate platforms, and turned toward each other across wide spaces. Moskowitz notes that the niches on the corner piers opened onto the dark interior of the towers. Miriam, open-mouthed and leaning to her right, and Isaiah, stretching forward in response, seemed to emerge from deep shadow. In the museum, this dialogue across the façade can only be imagined.
 
-Young soldiers in short belted tunics move through the middle of the field, their bodies twisted into violent diagonals. At the upper left one raises both arms above his head, gripping an infant by the leg to swing it downward; at the centre another, in a mail sleeve and turban-like headcloth, seizes a child from a mother's arms with one hand while raising a blade with the other; at the right a third pulls a naked infant away from a woman who grips its other side. Their poses are athletic and classicising, and the exposure of their bare limbs distinguishes them sharply from the enveloping drapery of everyone else in the panel.
+The statues have been compared with French Gothic sculpture, especially with the figures of the south transept portal of Strasbourg. Moskowitz notes that at Strasbourg each figure is closely framed by its console and canopy. At Siena, by contrast, the figures move freely in front of the architecture. The Strasbourg figures turn gently, while the Sienese figures are aggressive and declamatory. Giovanni may have known French examples, but he transformed them in his own way.
 
-- Centre and lower left: the mothers
+The light in the photograph falls from the left and from above, as it does in the museum. It leaves deep shadows on the right side of each figure and on the wall behind. This lighting gives the statues a dramatic presence that recalls their original setting. The row of figures also allows a comparison of their heads, their poses and their drapery. It shows a population of figures, each with its own character, made by one master and his workshop.
 
-The largest part of the field is given to them. They are shown at every stage of the action: one at the centre still holding her living child against her cheek, her face lifted; another clutching an infant while a soldier's hand closes on it; others in the lower register bent double over small bodies already dead, their faces pressed to them. A woman at the lower left crouches with her hands over a child's head. Behind them, at the upper centre, a row of older women stand with hands raised to their faces, one covering her eyes entirely.
-
-- Lower edge
-
-Along the base lie the slaughtered children, small nude bodies heaped and overlapping, several with limbs projecting beyond the frame.
-
-The panel is bordered on the left by a standing full-length figure, draped in heavy draperies, holding a child upside down in his left hand. He is depicted in the act of killing him.
-
-#### The composition of an atrocity
-
-The relief's achievement is a compositional one, and it can be stated precisely.
-
-1. Herod's isolation: the single seated figure occupies the corner from which the command issues, and everything else in the field is its consequence. His stillness is not dignity but detachment: he is the one person present who is not touching anyone.
-
-2. The absence of a focal point: unlike the *Nativity* and the *Adoration*, which resolve upon the Virgin and Child, this panel offers nothing to which the eye can settle. Incidents multiply without hierarchy; every quadrant contains an act of violence carried out in full. The beholder cannot organise the scene, and that inability is the representational point.
-
-3. Grief in every register at once: Giovanni does not sequence the emotions. Within a single field he shows anticipation, the moment of seizure, the act itself, and the aftermath of bodies already cold, disposed not in narrative order but simultaneously and adjacently. The mother still holding her living child and the mother bent over her dead one are separated by a hand's breadth.
-
-4. The withheld face: among the standing women in the upper register one has drawn her veil across her eyes with both hands. In a panel where every other face is turned toward some part of the horror, the one figure who refuses to look is given the highest position. It is the relief's single moment of restraint, and it functions as a direction to the beholder.
-
-In each of the reliefs Giovanni pursues an expressive intensity that is only occasionally softened, as observers have noted, by accents of aching melancholy. This panel contains no such softening.
-
-The reliefs are strongly differentiated, the figures carved at varying depths, some standing almost free of the ground and even breaking beyond the upper frame, so that the scenes are violently contrasted and the light plays across them in intense chiaroscuro. Here the undercutting is at its most extreme: the executioner at the upper left is detached from the ground across the whole width of his raised arms; heads in the middle register project their own shadows onto figures behind them; the dead children along the base are carved fully in the round and simply laid against the block.
-
-Among the innovations of the Pistoia style is a more supple plasticity, joined to the customary descriptive power and linear concentration, that lends the figures mobile and even questioning expressions, virtuosically varied according to the angle of view. The mothers' faces demonstrate it: each is caught at a different point in the passage from disbelief to knowledge, and each alters as the beholder moves along the parapet.
-
-#### Genealogy
-
-The panel has a direct ancestor and a direct descendant.
-
-Nicola had introduced the subject at Siena in 1265–68, in a field likewise filled edge to edge with executioners, mothers and slaughtered children — a subject absent from the Pisa Baptistery cycle and admitted at Siena only because the octagonal plan afforded two additional panels. It has been argued that the central group of women there, with their bold movements turned inward, their fluid linear energy, the rapid passage of planes, and the very high relief with passages worked *à jour*, points to an energetic and youthful hand, that is, to Giovanni himself.
-
-Whether or not that attribution stands, the compositional problem was posed at Siena and solved here. And it was here, in the view of the critic whose formulation the standard account preserves ([Cesare Gnudi](/scholars.html#gnudi-cesare)), that the opposed tensions of Giovanni's art suddenly fused into a unity of moved interior grandeur, the pulpit representing the stylistic apex of his production.
-
-Giovanni would return to the subject a decade later at Pisa Cathedral, where the *Massacre* occupies its own panel within a nine-relief cycle. That treatment is more crowded and more architecturally continuous; it is not more terrible.
-
-### The Wound Given and the Wound Felt: Giovanni Pisano's *Crucifixion* at Pistoia
+### Bust of the prophet *Haggai*
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-13.jpg" alt="Deeply undercut marble relief: the emaciated body of the crucified Christ at the centre, head fallen forward, feet set one above the other on a small ledge with a skull beneath; at the left a veiled woman collapses backward into the arms of her companions while a draped figure stands with bowed head beside the cross; below, a soldier drives a lance upward with both hands; at the right a dense crowd of bearded and youthful faces looks up, and an angel at the upper corner pushes a small nude figure downward.">
-  <figcaption>Crucifixion, fourth relief of the parapet of the pulpit of Sant'Andrea, Pistoia. Marble, 1298–1301. The dead Christ at the centre, feet crossed on a suppedaneum above the skull of Adam; at the left the Virgin collapses into the arms of the holy women with St John standing apart; below the cross Longinus drives the lance upward; at the right a crowd of individuated witnesses, and at the upper right an angel thrusting a small figure downward.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-38.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-38-zoom.jpg" alt="A marble bust of an old bearded prophet with thick, wind-blown hair and beard, his head turned sharply to the right; his hands hold a scroll across his chest under a heavy cloak, and letters are carved along the edge of the scroll.">
+  <figcaption>Giovanni Pisano, the prophet Haggai, upper part of a statue from the façade of Siena Cathedral, about 1285–1297, marble, 63.8 × 48.2 × 36.2 cm. London, Victoria and Albert Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_il_profeta_haggai,_frammento_da_facciata_duomo_siena,_1285-97_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The *Crucifixion* is the fourth of the five narrative slabs of the hexagonal parapet of the pulpit of Sant'Andrea in Pistoia, commissioned around 1298 and completed in 1301. It follows the *Massacre of the Innocents* and precedes the *Last Judgement*.
+The *prophet Haggai* is the upper part of a full-length statue that Giovanni carved for the façade of Siena Cathedral. It is now in the Victoria and Albert Museum in London. The museum describes it as the only work firmly attributed to Giovanni outside Italy. The letters on the scroll match a verse from the Book of Haggai, chapter 2, verse 8, and this supports the identification. The bust is 63.8 centimetres high and weighs 152 kilograms.
 
-Its place in the cycle is not merely sequential. The *Massacre* had shown a field without a centre, an atrocity in which no figure could organise the beholder's attention. Here Giovanni restores an axis — a single vertical body around which everything else is disposed — and the recovery of order after the preceding panel is part of the meaning.
+The prophet is an old man with a long beard and a mass of thick hair. His head is turned sharply in three-quarter view, toward his right shoulder. His eyes are deep under heavy brows, and his mouth is half open, as if he were speaking. The hair and beard are carved in large, twisting locks, deeply undercut and drilled. They seem to move in the wind, giving the head a restless energy.
 
-Christ occupies the centre, arms stretched wide along a cross whose members are cut with deliberate plainness. The head has fallen forward and to his right, the eyes closed, the mouth slightly open; the beard and hair are drilled into separate locks. The body is emaciated and explicitly dead: the ribs stand out in a hard arc, the abdomen is drawn in, the pelvis twists, and the legs descend to feet set one above the other on a small suppedaneum — the three-nail Gothic type, not the four-nail arrangement of the older tradition. The loincloth is knotted at the hip and falls in a single diagonal sweep. Beneath the foot of the cross, at the base of the field, lies the skull of Adam.
+Below the head, a heavy cloak is wrapped around the shoulders and falls across the chest. The prophet holds a scroll across his body with both hands, the right hand resting over the left. The scroll is carved with letters along its edge, partly visible in the photograph. The folds of the cloak are broad and simple, with deep shadows between them. The statue is broken off just below the hands.
 
-The two thieves occupy the extreme upper corners of the field, one at each edge, their crosses set obliquely and partly cut by the framing moulding. Both are shown nude to the waist, the torsos twisted, the arms stretched along their cross-arms at angles that break the vertical discipline of Christ's body at the centre. The consequence is a composition spanning the full width of the slab: three crosses, the central one frontal and stable, the flanking two canted inward and pressed against the boundaries of the relief.
+The bold carving of the head was meant for a figure seen high up on the façade. From below, the deep shadows of the hair and beard would have made the head clearly visible. The sharp turn of the head would have directed the prophet's gaze toward the other figures or toward the square. The Victoria and Albert Museum notes that the work is often compared with Michelangelo. The comparison reflects the energy and the expressive force of the head.
 
-Giovanni has used the frame itself as a compositional instrument, letting the lateral crosses run out of the field so that the beholder infers a scene larger than the panel can contain. The device also solves a practical problem peculiar to a hexagonal parapet, where each slab is narrow: a symmetrical three-cross Calvary of the conventional kind would have required either shrinking Christ or omitting the crowd, and Giovanni has refused both.
+According to the museum, the statues of the façade were restored in the nineteenth century. This bust was probably removed from the façade after 1836, which would explain the better preservation of its surface. A label numbered 125, of a type used by the Opera del Duomo in the nineteenth century, was found on its back. This suggests that it spent some time in the storerooms of the cathedral. Its history between that time and its sale is not known.
 
-The contrast in bodily treatment carries the theological distinction that the iconography requires. Christ hangs dead and still, the head fallen forward, the limbs composed; the thieves are alive and writhing, their bodies wrenched into sharp diagonals, shoulders dislocated by their own weight, heads thrown to one side.
+The bust was offered to the Cleveland Museum of Art, which declined it. The Victoria and Albert Museum bought it in 1963 from the London dealers Colnaghi. The purchase was supported by the Art Fund and by a special grant from the Exchequer. It is one of the very few works of Giovanni outside Italy. It allows visitors far from Siena to see the carving of the façade statues at close range.
 
-This is not merely a difference of narrative moment — Christ has died and they have not — but the standard means by which medieval sculpture distinguished a sacrificial death from a punitive one. Crucifixion as an execution deforms; crucifixion as an offering does not. The thieves also serve a formal function that the *Massacre* panel had made necessary: after a field in which no figure could organise the eye, Giovanni restores an axis, and the two contorted flanking bodies exist partly to measure the stillness of the one between them.
+The photograph shows the bust in the museum, lit from above and from the left. The light falls on the forehead, the nose and the locks of the beard, leaving the eyes in shadow. The wall behind is grey-green, and the edge of a display case is visible at the left. The bust is set on a low support, at about the height of the viewer's eyes. This view is very different from the original one, from the square far below.
 
-The traditional distribution places the penitent thief, Dismas, at Christ's right, and the impenitent, Gestas, at his left, following the same right-hand-of-grace convention that governs every Last Judgement of the period. The confirmation comes from face expression: Dismas is portrayed as turning his head towards the cross, while gazing directly at Longinus; conversely, Gestas' expression is a mixture of rage and hopelessness.
+The head of Haggai can be compared with the other prophets of the façade, now in Siena. Its long beard, its deep-set eyes and its turning head recall the figures that Moskowitz describes as the most open and expressive of the series. Like them, it shows Giovanni's concern with the effect of statues seen from a distance. Its better surface allows us to see details that are worn away on the figures left on the façade. It is a precious witness of the original quality of the whole series.
 
-Now, to the winged figure at the upper right: the figure bends, with head bowed. The wing behind is large and feathered rather than membranous. This reads as Synagoga expelled by an angel — the aged figure, resembling a woman, with the tablets of the Law, driven from the scene at the moment the Old Covenant is superseded.
-
-Two things support it:
-
-1. Every attribute fits: gender, age, the tablets, the lateral expulsion, the position at Christ's left, opposite the corner where Ecclesia would stand.
-
-2. This is exactly the motif reported for Nicola's Siena Crucifixion, where the sources describe an angel at the upper right driving away an aged woman.
-
-At the right of the cross, the Virgin collapses backward into the arms of the holy women, her body given over entirely to their support, her head fallen and her face upturned — the swoon that Giovanni's father had introduced at Pisa from Franciscan meditative writing, and that here becomes the organising event of the whole left half. Two women bear her weight while a third grips her hand. Immediately left of the cross stands a solitary draped figure with the head bowed and turned inward, a full vertical column of the composition given to him alone: St John. Behind and above, further mourners press upward, one raising a vessel, others with arms extended toward the cross. Angels lean in from the upper left corner.
-
-The right half is a dense press of individuated heads at every angle — bearded and clean-shaven, young and aged, hooded and bare. At the centre-right a soldier in a short belted tunic and boots turns his back to the beholder and looks up toward Christ, one arm raised; beside him a beardless youth in a short tunic stands with hands loose at his sides. Further right the heads crowd four and five deep, several with mouths open, one shouting, one turning away.
-
-Below the cross, at the centre, a soldier drives the lance upward into Christ's side, his head thrown back and his mouth open, both hands on the shaft: Longinus, and the panel's second focal incident after the swoon.
-
-Giovanni has placed two acts at the same height on either side of the shaft, and the pairing is the composition's argument.
-
-On the left the Virgin falls, and the women who catch her convert grief into a physical burden borne by three bodies. On the right Longinus drives the lance, and the act converts violence into an equally physical exertion of two arms and a braced back. Both are labour; both are directed at the same body; both occur at the moment of death. The panel sets the wound that is inflicted against the wound that is felt, and gives them equal weight and equal space.
-
-That symmetry is Giovanni's own. Neither of Nicola's Crucifixions, at Pisa or at Siena, isolates Longinus as an actor, and neither gives the swoon a group of this scale.
-
-The reliefs are strongly differentiated, the figures carved at varying depths, some standing almost free of the ground and even breaking beyond the upper frame, so that the scenes are violently contrasted and the light plays across them in intense chiaroscuro. Here Longinus, the standing soldier, and the swooning group are cut nearly clear of the block; the heads at the right recede through five distinct planes; the ground has been annulled entirely.
-
-Among the innovations of the Pistoia style is a more supple plasticity, joined to the customary descriptive power and linear concentration, that lends the figures mobile and even questioning expressions, virtuosically varied according to the angle of view; and a recovered classicising sweetness quite unlike that of his father. The classicising sweetness is present in the body of Christ, which for all its emaciation retains an anatomical coherence and a smoothness of surface drawn from the antique. The mobile and questioning expressions belong to the right-hand crowd, where no two faces register the event alike.
-
-In each of the reliefs Giovanni pursues an expressive intensity that is only occasionally softened by accents of aching melancholy. The Virgin's upturned face is one of those accents.
-
-### The Cross at the Hinge: Giovanni Pisano's *Last Judgement* at Pistoia
+### *Head of a Prophet* in Cleveland
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-14.jpg" alt="Densely carved marble relief: a bearded Christ sits enthroned at the upper centre with arms opened and chest bared; directly below his feet two bowed figures raise a cross; at the left clothed figures stand in tiered ranks with half-nude figures rising along the lower edge; at the right nude bodies are seized and inverted by horned demons, a coiled serpent and a snouted beast filling the corner.">
-  <figcaption>Last Judgement, fifth relief of the parapet of the pulpit of Sant'Andrea, Pistoia. Marble, 1298–1301. Christ enthroned at the upper centre displaying the wounds; beneath his feet angels raise the Cross at the exact axis of the field; the Elect in ordered ranks at his right with the resurrecting dead below; the Damned seized by demons and beasts at his left, a serpent coiling among them.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-69.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-69-zoom.jpg" alt="A marble head of a bearded man on a dark grey background, seen from the front; the hair falls in waves around the face, the eyes are wide open, the mouth is open, and the beard is carved in curling locks pierced by deep drill holes.">
+  <figcaption>Workshop of Giovanni Pisano, Head of a Prophet, about 1300–1325, marble, 31.8 × 18.6 × 13.4 cm. Cleveland, The Cleveland Museum of Art. Photo: <a href="https://www.clevelandart.org/art/1977.181">The Cleveland Museum of Art</a>, CC0.</figcaption>
 </figure>
 
-The *Last Judgement* is the fifth and final narrative slab of the hexagonal parapet of the pulpit of Sant'Andrea in Pistoia, commissioned around 1298 and completed in 1301. It closes a cycle that runs from the *Nativity* through the *Dream and Adoration of the Magi*, the *Massacre of the Innocents*, and the *Crucifixion*.
+The *Head of a Prophet* in Cleveland is a marble head of a bearded man, broken from a larger statue. It was bought by the Cleveland Museum of Art in 1977. The museum attributes it to the workshop of Giovanni Pisano and dates it between about 1300 and 1325. It is 31.8 centimetres high, which suggests that it belonged to a statue larger than life. According to the museum, recent research suggests that it may have belonged to a full-length Old Testament prophet on the exterior of Siena Cathedral.
 
-The compression is the panel's governing condition and its clearest point of difference from the family precedents. Nicola had compressed the entire eschatological drama into a single slab at the Pisa Baptistery, then separated the Elect from the Damned into two full fields at Siena. Giovanni here returns to the single field, but with a population and a violence that the Pisan panel of 1259 had no room for. The hexagon offers five slabs; the Judgement gets one, and it is made to carry everything.
+The head is seen from the front in the photograph. The face is long, with a high forehead and a straight nose, partly broken at the tip. The eyes are large and wide open, with strongly marked lids and brows. The mouth is open, showing the upper teeth, as if the prophet were crying out or speaking. The expression is intense and almost anguished.
 
-#### Composition
+The hair falls around the face in heavy waves, covering the ears and reaching the cheeks. It is carved in broad masses, separated by deep grooves. The beard is long and divided into curling locks that end in spirals. Each lock is pierced by a series of drill holes, which create small points of deep shadow. The museum describes this beard as «strikingly drilled».
 
-- Upper centre showing Christ the Judge: He sits enthroned, bearded, the chest bared and the arms opened wide in the *ostentatio vulnerum* — the display of the wounds by which the sentence is justified. The feet rest on a projecting ledge. He is the only figure in the field granted space around him, and the only one at rest.
+The use of the drill to create dark points in the hair and beard was a technique of Roman sculpture. Giovanni and his workshop used it widely, especially in figures meant to be seen from a distance. On a statue high on a building, the drilled holes would have given the beard strong contrasts of light and shade. In the museum, at close range, they give the head a rough and vivid texture. The technique can be compared with the beards of the prophets of Siena and of the Pistoia pulpit.
 
-- Upper register, flanking: Apostles and the company of heaven range on both sides in three superimposed tiers, bearded and hooded, several with hands extended toward the throne or gesturing outward. The background surface has been almost entirely annulled behind them.
+The provenance of the head goes back to the royal collections of Württemberg, in Germany. According to the museum, it was said to have been given by King William I to the Württembergisches Landesmuseum in Stuttgart. It later passed through the Mertz Bank of Hamburg, a private collector in Hamburg and the Heim Gallery in London. How it left Italy is not known. Its history is typical of the many fragments of Italian Gothic sculpture dispersed in the nineteenth century.
 
-- Centre, below the throne with the Instruments of the Passion: directly beneath Christ's feet, at the exact vertical axis of the panel, angels display the Cross. Two figures support it — one at each side, heads bowed, the arms of the cross laid across their shoulders — while further angels stand behind. The *arma Christi* thus occupy the physical centre of the composition, interposed between the Judge and the judged.
+The museum compares the head with the sculpture made while Giovanni was master of the works of Siena Cathedral, between 1285 and 1297. The wide-open eyes, the open mouth and the energetic carving of the hair all recall the façade statues. The museum's date, between 1300 and 1325, is later than the façade itself. This leaves open the possibility that the head belonged to a statue made by the workshop after Giovanni's departure. Its exact origin remains uncertain.
 
-- Left half showing the Elect: The figures remain clothed and upright. Toward the upper left they stand in ordered ranks, one crowned figure with a hand raised in prayer, others in mitres and caps, faces lifted toward the throne. Toward the lower left the ranks give way to the resurrecting dead: half-draped and nude figures rising from below the frame, torsos bare, arms braced, heads turned upward.
+In 2006 and 2007 the head was shown in the exhibition *Set in Stone: The Face in Medieval Sculpture* at the Metropolitan Museum of Art. The exhibition brought together heads from many medieval buildings, now detached from their statues. In such a setting the head of Cleveland could be compared with French and German works. Its expression, between suffering and prophecy, recalls the prophets of Siena. The museum photograph shows it against a dark grey background.
 
-- Right half showing the Damned: the order collapses entirely. Nude bodies are seized, inverted, and dragged; demons intervene among them with grotesque physiognomies, horned and shaggy heads, and hair drilled into serpentine masses. A great serpent coils through the group at the centre-right. At the far right a monstrous beaked or snouted creature and a broad-muzzled demon with bared teeth occupy the corner. Along the lower right the damned crouch and crawl, some gripped by the hair, one with hands pressed to the face.
+The head illustrates a problem that runs through the study of Giovanni Pisano. Many works survive only as fragments, removed from their buildings and scattered among museums. Their attribution depends on comparisons of style, which can separate the master from his workshop only up to a point. The Cleveland head is clearly close to Giovanni's art, but the museum prudently gives it to his workshop. It shows how widely his manner was shared by the sculptors who worked with him.
 
-#### The Cross at the centre
+## The pulpit of Sant'Andrea, Pistoia
 
-The Cross stands at the exact axis on which the field divides between salvation and damnation, and it is displayed by angels rather than merely present. Everything that happens to the right — the seizure, the serpent, the beasts — happens on one side of it; everything on the left, the ordered ranks and the rising dead, on the other. The instrument of the sacrifice is thus made the physical hinge of the sentence, and the composition states the theological argument spatially: the Judgement is executed by reference to the Crucifixion, which the beholder has just seen in the adjacent panel.
+In 1298, after leaving Siena, Giovanni received the commission for a marble pulpit for the parish church of Sant'Andrea in Pistoia. He finished it in 1301 and signed it with a proud inscription. Ascani calls it his most complete masterpiece, and almost entirely by his own hand. Moskowitz writes that in this first pulpit Giovanni shows both his debt to his father's two pulpits and his complete independence. The sections that follow describe the pulpit as a whole, its five reliefs, two of its figures and two lecterns now in New York and Berlin.
 
-The relation between the two reliefs is the point. Walking the hexagon, one passes from the Cross erected on Golgotha to the Cross held up as evidence, from a body dying to a body enthroned displaying the same wounds. Giovanni has designed the fourth and fifth panels as a single argument delivered in two stages.
-
-The field constructs its meaning through a contrast that is formal before it is iconographic.
-
-- Salvation is legible as verticality and clothing
-
-The Elect stand upright, their bodies enclosed in continuous drapery, their heads aligned in ranks. Even the resurrecting dead at the lower left, though nude, rise along a vertical axis.
-
-- Damnation is legible as horizontality and nakedness
-
-The Damned are inverted, splayed, dragged sideways; no figure among them holds an upright posture; every one is stripped.
-
-This is the same device Nicola used at Pisa and developed across two panels at Siena, and Giovanni compresses it back into one — but with a marked intensification of the bestial. The demons here are not merely distorted men. The serpent, the snouted beast, and the broad-muzzled creature at the right introduce a zoological register that has no counterpart in his father's work, and the right margin of the panel edges toward the monstrous rather than the caricatural.
-
-The reliefs are strongly differentiated, the figures carved at varying depths, some standing almost free of the ground and even breaking beyond the upper frame, so that the scenes are violently contrasted and the light plays across them in intense chiaroscuro. In this panel the angels bearing the Cross and the demons at the right are cut nearly clear of the block, while the ranks behind Christ recede through four or five planes to a surface barely raised.
-
-In each of the reliefs Giovanni pursues an expressive intensity that is only occasionally softened by accents of aching melancholy. The bowed heads of the two angels supporting the Cross are such an accent — the one moment of quiet in a field otherwise given over to acclamation and violence.
-
-All in all, in each panel Giovanni pursues an expressive intensity that is only occasionally softened, as observers have noted, by accents of aching melancholy. The reliefs are strongly differentiated, the figures carved at varying depths, some standing almost free of the ground and even breaking beyond the upper frame, so that the scenes are violently contrasted and the light plays across them in intense chiaroscuro. The *Massacre of the Innocents*, with its tangle of soldiers, mothers, and slaughtered children, is among the most harrowing narrative reliefs of the Middle Ages.
-
-It was here, in the view of the critic whose formulation the standard account preserves ([Cesare Gnudi](/scholars.html#gnudi-cesare)), that the opposed tensions of Giovanni's art suddenly fused into a unity of moved interior grandeur — the pulpit representing the stylistic apex of his production. Among the innovations of the Pistoia style is a more supple plasticity, joined to the customary descriptive power and linear concentration, that lends the figures mobile and even questioning expressions, virtuosically varied according to the angle of view; and a recovered classicising sweetness quite unlike that of his father.
-
-Set within the sequence of the four great Tuscan pulpits, Pistoia occupies a position of particular evidential value. It shares much with Nicola's Pisa Baptistery pulpit of 1260 and with the Siena Cathedral pulpit of 1268, on which Giovanni had assisted; these works draw on Roman sarcophagi and other sources to form a style representing an early revival of classical sculpture while remaining Gothic, and drawing also on such sources as French ivory carving, though Giovanni's manner moves away from his father's strong classicism toward one more marked by northern Gothic art.
-
-Its evidential importance lies in its condition. Where the Pisa Cathedral pergamo of 1302–1310 survives only as a twentieth-century reconstruction assembled from fragments dispersed for three centuries, the Pistoia pulpit has come down substantially as Giovanni left it. Any argument about the master's own hand, about the intended sequence of a salvation narrative, or about the relation of sculptural to architectural form in his work must therefore begin here and reason outward. Pistoia is the control against which the reconstructed Pisan monument is read.
-
-### The Eagle That Left Pistoia: Giovanni Pisano's Gospel Lectern in New York
+### The pulpit of Sant'Andrea
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-15.jpg" alt="White marble eagle standing with wings raised and spread, head erect and turned to one side, talons grasping a book; a hexagonal bookrest with a projecting lower ledge rests across the raised wings. The plumage is carved in overlapping scale-like feathers on the breast and long striated flight feathers at the wing edges.">
-  <figcaption>Eagle lectern from the pulpit of Sant'Andrea, Pistoia, c. 1301, marble, Overall 70.5 × 61.5 × 40.6 cm; 93 kg. New York, The Metropolitan Museum of Art, New York.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-39.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-39-zoom.jpg" alt="A hexagonal marble pulpit in the nave of a Romanesque church, raised on red columns; two columns rest on marble lions, pointed trefoil arches carry the parapet with crowded reliefs, and a marble eagle stands on one corner of the parapet.">
+  <figcaption>Giovanni Pisano, Pulpit, 1298–1301, marble with red stone columns, height 455 cm. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pistoia_Pieve_di_Sant%27Andrea_Interno_Navata_Pulpito_01.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The dating aligns the piece exactly with the completion of the pulpit of Sant'Andrea at Pistoia, recorded by the inscription on the parapet cornice: a Latin inscription along the bottom band of panels gives 1301 as the date of completion and the names of the artist, the patron Canon Arnoldo, and the treasurers Andrea Vitelli and Tino di Vitale.
+The *pulpit of Sant'Andrea* stands in the nave of a small Romanesque church in the centre of Pistoia. It is hexagonal in plan, like Nicola's first pulpit in the Baptistery of Pisa. It rests on seven columns: six at the corners and one at the centre. Above the columns, pointed trefoil arches carry a parapet with five narrative reliefs. The pulpit is about four and a half metres high.
 
-The lectern takes the form of an imposing full-size eagle grasping a book in its talons, standing with head erect, facing to its left, wings held poised as if ready for flight. A marble bookrest, hexagonal in form with a protruding ledge at the bottom, meant to hold the Gospels for liturgical reading, rests on the bird's wings.
+Moskowitz explains why a parish church commissioned such a work. Pistoia was a rich city at the meeting of important roads, and a goal of pilgrims who came to venerate a relic of Saint James. Several of its churches already had sculptured pulpits, including one by Fra Guglielmo, a pupil of Nicola, in San Giovanni Fuorcivitas. In 1298 it was proposed that the pulpit of Sant'Andrea should not be inferior to Guglielmo's. The commission thus arose from a rivalry between the parish churches of the city.
 
-The plumage is organised in three distinct registers of treatment: broad overlapping scale-like feathers across the breast and shoulders; longer lanceolate coverts descending the wings; and, at the outer edges, flight feathers rendered as fine parallel striations cut almost as incision rather than relief. The legs and feet are worked with a rougher, shaggier texture, the talons splayed wide across the volume of the book. The bird stands on a shallow hexagonal plinth whose geometry answers that of the bookrest above.
+The inscription on the pulpit gives the date of completion, 1301, and the names of the donor and of the official who supervised the expense. It continues with Giovanni's own signature, which Ascani quotes in Latin. In English it reads: «Giovanni carved it, who performed no empty works, born of Nicola but blessed with higher skill, whom Pisa bore, learned above all that has been seen». The inscription runs along the cornice below the reliefs. It is one of the proudest artists' inscriptions of the Middle Ages.
 
-The pose is a considered compromise between two demands. As an image the eagle must appear on the point of flight, wings raised and beak lifted; as a piece of furniture it must remain absolutely stable and present a level surface at the correct angle for a deacon reading aloud. Giovanni resolves this by canting the wings back and outward so that they read as spread while functioning as a cradle, and by anchoring the whole on the mass of the book beneath the talons.
+In the photograph the pulpit is seen from the side, against the stone walls and round arches of the nave. Two of the columns rest on marble lions, each holding a prey between its paws. Another column rests on the bent back of a crouching old man, a telamon. The central column rises from a group of an eagle, a griffin and a winged lion. These supports alternate with plain bases, so that the base of the pulpit is varied and full of movement.
 
-#### A caution the Met itself supplies
+The columns are of a dark red stone and carry capitals with open, curling leaves. Above them, the pointed arches have trefoil openings and are richly moulded. In the spandrels between the arches sit prophets, the apostles Peter and Paul and the kings David and Solomon. On the corner pilasters above the capitals stand figures of sibyls. Each sibyl turns sharply, as if pulled toward one of the reliefs.
 
-The head is a later replacement. This is the single most consequential fact about the object and it should govern any stylistic argument built upon it. The eyes, the beak, the crest, the treatment of the feathers around the face are not his.
+The parapet carries five narrative reliefs, separated at the corners by standing figures. Ascani lists among these the Mystical Christ, Saint Andrew and Saint Stephen, groups of angels and apostles, and the symbols of the four Evangelists. The reliefs show the Annunciation and Nativity, the Dream and Adoration of the Magi, the Massacre of the Innocents, the Crucifixion and the Last Judgement. Above the parapet, an eagle stands on one corner as a lectern. The original eagle lectern is now in the Metropolitan Museum of Art in New York.
 
-What remains original is the body, the wings, and the plumage, and it is there that the comparison with the documented Pistoia carving must be made.
+Moskowitz notes that the pulpit no longer stands in its original position. It once stood in full view in front of the choir, toward the right side of the nave. Today it stands between the nave and the left aisle, partly hidden from the entrance by the arcade. The sequence of the figures and reliefs has also been altered. Originally the Massacre of the Innocents and the Crucifixion, with the Mystical Christ between them, faced the nave.
 
-The eagle served as the crowning element of a tetramorph, a sculptural composite of the symbols of the four Evangelists. The Met's records for two related pilasters in its own collection make the arrangement explicit: the pilaster supported an eagle lectern for the reading of the Gospels, and the eagle of John thus completed a representation known as a tetramorph.
+Moskowitz contrasts the elegance of the whole, seen from a distance, with the rough, unpolished surfaces of the reliefs. She compares the pointed Gothic arches with the round arches of Nicola's pulpits. She also notes that the capitals, the lions and the central support burst out into space with a new energy. Ascani writes that the slender proportions of the pulpit suited the narrow nave of the Romanesque church. The structure is clear, but every part of it is alive with movement.
 
-The logic is liturgical before it is decorative. The Gospel book physically rests on the symbol of the Evangelist whose vision reaches highest; the eagle, which alone among creatures was held to look directly into the sun, carries the text of the Word. In the Pistoia pulpit's original disposition the tetramorph stood beneath the lecterns, and the eagle crowned it — so that the four symbols ascended from the parapet to terminate in the object from which the Gospel was actually read.
-
-#### Dispersal
-
-The lectern is not in New York by accident of collecting but as a consequence of a documented liturgical reordering. Originally the pulpit stood in front of the presbytery. It was removed from there, probably around 1619 under the parish priest Bartolomeo Cellesi, in order to adapt the church to the liturgical guidelines issued by the Council of Trent. The new placement required modifications to various parts: some corner groups of the parapet had to be moved and the two lecterns were removed. The lectern with the Eagle of Saint John the Evangelist is now in the Metropolitan Museum of Art in New York; the other lectern, the Angel Pietà, is in the Gemäldegalerie of the Staatliche Museen, Berlin.
-
-Two points follow:
-
-- first, the Pistoia pulpit — which I have described in the preceding entries as substantially intact, and which is indeed far better preserved than the Pisa Cathedral pergamo — is not wholly intact. It lost both its lecterns and had elements of its parapet rearranged. The claim of integrity needs qualifying, and the two entries on the pulpit should be corrected accordingly.
-
-- second, the loss was caused by the same force that dismantled and reordered so much Italian church furniture in the decades after Trent: not iconoclasm, not neglect, but liturgical reform. The pulpit was moved because it stood where the reformed rite required clear sightlines to the altar, and the lecterns were casualties of the move.
-
-### Held Up for Reading: Giovanni Pisano's Angel Pietà Lectern from Pistoia
+### *Annunciation, Nativity and Annunciation to the Shepherds*
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-16.jpg" alt="Squared marble block carved on its face with a shallow recess: at the centre the dead Christ rises half-length from the tomb, head fallen forward on the chest, arms crossed at the wrists; two winged angels in short tunics stand at either side, each raising one arm to hold a cloth arched above his head, the right-hand angel steadying his forearm. The upper surface of the block is flat and framed by a narrow lip.">
-  <figcaption>Angel Pietà lectern from the pulpit of Sant'Andrea, Pistoia, c. 1300, marble, 44 × 45 × 36 cm; kg. 70, Berlin, Skulpturensammlung, Staatliche Museen zu Berlin.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-40.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-40-zoom.jpg" alt="A marble relief crowded with figures: at the upper left the angel and the Virgin of the Annunciation; at the centre the Virgin lies under a rocky cave and reaches toward the swaddled Child; below, two women bathe the Child in a basin; at the right are shepherds and a flock of sheep.">
+  <figcaption>Giovanni Pisano, Annunciation, Nativity and Annunciation to the Shepherds, relief of the pulpit, 1298–1301, marble. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_di_sant%27andrea,_1298-1301,_annunciazione,_nativit%C3%A0_e_annuncio_ai_pastori_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-It is the companion to the eagle lectern now in New York. The pulpit of Sant'Andrea carried two: the lectern for the reading of the Gospels, with the Eagle of Saint John the Evangelist, now in the Metropolitan Museum of Art, and the other lectern, the Angel Pietà, in Berlin. Both were removed around 1619, when the pulpit was moved from its position before the presbytery to meet the liturgical requirements of the Council of Trent, a relocation that also displaced some corner groups of the parapet.
+The *Annunciation, Nativity and Annunciation to the Shepherds* is the first of the five reliefs of the Pistoia pulpit. It brings together several episodes in a single field, as was the custom in the Pisani pulpits. At the upper left is the Annunciation, at the centre the Nativity, and at the right the angel's message to the shepherds. Below, two women prepare the bath of the newborn Child. Joseph sits apart at the lower left.
 
-The block is essentially a shaped bracket. Its upper surface is flat, framed by a narrow raised lip, and forms the rest on which the book was laid. The sides taper inward toward the bottom, and the lower edge is cut into a pair of concave curves that spring from a central point — a profile that allowed the block to be seated on a supporting pilaster while presenting a broad, stable reading surface above.
+The Annunciation is placed in the upper left corner. The angel Gabriel approaches from the left, and the Virgin turns toward him with a gesture of surprise. Moskowitz notes that the two figures form a compact group linked by a zigzag movement between their right hands. Above them the relief opens onto a building. The scene is small in scale, but it is the first moment of the story that the whole relief tells.
 
-Everything sculptural is therefore contained within a field of some 45 centimetres square. The comparison with the eagle is instructive: that lectern converts the whole support into an image, so that the book rests on a bird. Here the support remains an architectural block and the image is set into its face. Two entirely different solutions to the same problem, made for the same pulpit, probably within a year of one another.
+At the centre of the relief the Virgin lies on a mattress in front of a rocky cave. She turns and reaches out toward the Child, who lies swaddled in the manger above her. The ox and the ass bend their heads over the manger, and angels lean down from the rocks at the top. The Virgin's body forms a long diagonal across the middle of the relief. Her gesture of reaching toward the Child is the emotional centre of the scene.
 
-The subject is the **Man of Sorrows** — *Imago Pietatis*, the Byzantine *Akra Tapeinosis* — supported and displayed by two angels.
+At the lower centre two women bathe the Child in a basin. One pours water from a jug, while the other holds the Child and tests the water. Moskowitz notes the naturalism of these gestures, and even more the figure of the infant held by the midwife. She writes that this Child is not a miniature adult but a realistic, almost newborn baby, with a large head, puffy cheeks, a swollen belly and flailing legs. In her view, no sculptor of antiquity had reproduced the proportions and movements of an infant with such fidelity.
 
-Christ occupies a shallow rectangular recess at the centre. He is shown half-length, rising from the tomb, the body nude to the waist and the lower part concealed by a drapery drawn across the block. The head has fallen forward onto the chest, the eyes closed, the long hair falling to either side of the face and the beard divided. The arms are crossed at the wrists over the abdomen in the standard gesture of the type, the hands hanging slack. The body is neither living nor laid out for burial: it is dead and upright, sustained rather than resting.
+Joseph sits at the lower left, wrapped in his cloak, his head resting on his hand. Moskowitz describes him as a closed form, physically isolated and turned inward. Yet he looks toward the scene of the bath, as if watching it from his own thoughts. His position, apart from the rest, follows a long tradition in images of the Nativity. In Giovanni's relief it becomes a small study of human feeling.
 
-The two angels stand at either side, each in a short belted tunic, wings raised behind. Each lifts one arm high above Christ's head, and between them they hold a cloth that arcs over him in a shallow canopy. The angel at the right reaches down with his free hand to touch or support Christ's forearm; the angel at the left holds his free hand closed at his waist, though damage makes the gesture hard to read.
+At the right the shepherds receive the message of the angel, who appears from the rocks above. Their flock of sheep and goats fills the lower right corner, carved one behind the other. The shepherds turn their heads upward toward the voice from above. The animals are carved with the same care as the human figures. The whole right side of the relief seems to move upward toward the angel.
 
-The image belongs to a devotional type that entered Italy from Byzantium in the later thirteenth century and spread rapidly under Franciscan and Dominican promotion. Its sculptural monumentalisation in the years around 1300 is comparatively rare, and this may be among the earliest such treatments in Italian marble. That claim should be verified before publication.
+Moskowitz analyses the space of the relief. Nicola, at Siena, had layered his figures in sloping planes, but the density of the surface limited the illusion of depth. Giovanni reduced the number of figures and allowed more of the background to show through. In this relief she distinguishes a foreground with Joseph, the bath and the flock, a middle ground with the Annunciation and the Nativity, and a distant zone with the building and the angels. The groups are linked both by the story and by the composition.
 
-The eagle lectern carried the Gospel; this one, by the ordinary arrangement of a two-lectern pulpit, would have carried the Epistle. If so, the pairing of image and text is exact: the reader of Paul, whose letters are sustained by the argument from the sacrifice, stood at a desk supported by the image of the dead Christ displayed for contemplation. The Man of Sorrows is not a narrative image but a devotional one — it shows no moment in the Passion, but the fact of the Passion made permanently present — and that is precisely the mode of an epistle rather than of a Gospel narrative.
+To the left of the relief stands a young figure holding a book, one of the standing figures that separate the reliefs. The cornice below the relief carries part of the inscription of the pulpit. The photograph shows the relief from below and slightly from the left, as it appears to a visitor in the church. The surface of the marble is darkened in places by dust and age. Even so, the depth of the carving and the clarity of the groups are fully visible.
 
-The angels' function reinforces the reading. They do not mourn; they **present**. The cloth held above Christ's head is a canopy of honour, the gesture with which a relic or the Host is displayed, and the angel who touches his arm steadies rather than grieves. The image asserts an offering made available for veneration at the moment the text was read aloud.
-
-The carving shows the qualities of the Pistoia campaign. The angels' drapery falls in the supple, continuous folds that mark the pulpit's reliefs, with no linear incident to break the surface; the raised arms are deeply undercut and cast their own shadow across the recess. Both angelic faces are broad and calm, in the recovered classicising sweetness quite unlike his father's that characterises Giovanni's Pistoia manner. Against this, the head of Christ is worked with a different intensity — the hair drilled into separate strands, the features slackened, the neck given over entirely to the weight of the fallen head.
-
-The surface has suffered. The block is chipped along all four edges and across the upper lip; the marble is discoloured to a mottled ochre in the recess and along the lower drapery; the left angel's face is abraded and both angels' hands are damaged or broken. The losses are consistent with an object detached from its mounting, stored, and moved more than once between 1619 and its acquisition in Berlin.
-
-### Pergamo of Pisa Cathedral, 1302–1310 (reassembled 1926)
+### *Dream and Adoration of the Magi*
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-02.jpg" alt="Circular marble pulpit on porphyry columns and carved figure-supports, its curved parapet densely carved with crowded relief scenes, an eagle lectern projecting at the upper right.">
-  <figcaption>Pisa, Cattedrale di Santa Maria Assunta. Pergamo, 1302–1310/11. Carrara marble, porphyry and marmo africano, h. 4.61 m. Dismantled after the fire of 1596 and reassembled in 1926; original location in the presbytery. View from the south-west, showing the convex narrative panels, the caryatid and telamon supports, the stylophorous lions and the eagle lectern.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-41.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-41-zoom.jpg" alt="A marble relief in which the three Magi kneel before the Virgin seated at the right with the Child; heads of horses appear at the upper left, and in the lower half the Magi sleep under a blanket while an angel stands over them; tall standing figures frame the corners.">
+  <figcaption>Giovanni Pisano, Dream and Adoration of the Magi, relief of the pulpit, 1298–1301, marble. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_di_sant%27andrea,_1298-1301,_sogno_e_adorazione_dei_magi,_sogno_di_giuseppe_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-Soon after finishing at Pistoia, Giovanni was charged by the Chapter of Pisa Cathedral with a new and far grander pulpit, carved between 1302 and 1310 and dated, in the Pisan calendar, to December 1311. A contemporary vernacular inscription on the third pillar of the outer south side records: *"In nomine Domini Amen Borghogno di Tado fece fare lo perbio nuovo lo quale è in duomo cominciosi corente ani Domini MCCCII: fu finito in ani Domini corente MCCCXI del mese diiciembre"* — naming Burgundio di Tado (Borgognone di Tado), the works-director (Operaio) under whom the pulpit was made, and giving the dates of beginning and completion. The pulpit replaced the twelfth-century pulpit of Guglielmo, judged inadequate and obsolete and sent to Cagliari Cathedral, a see then dependent on the archbishop of Pisa; in 1312 the older monument was dismantled, carried by sea and reassembled in its new setting, a rare and technically demanding operation for the period.
+The *Dream and Adoration of the Magi* is the second relief of the Pistoia pulpit. It combines two episodes from the Gospel of Matthew. In the upper part the three Magi kneel before the Virgin and Child to offer their gifts. In the lower part the Magi lie asleep, and an angel warns them in a dream not to return to Herod. The relief thus tells the visit of the Magi and its sequel in one field.
 
-The date requires a word of caution that bears on the whole bibliography. The *stile pisano* anticipated the common era by one year from 25 March, so an inscription reading December MCCCXI in Pisan reckoning corresponds to December 1310 in modern style.
+The Virgin sits at the upper right, holding the Child on her knee. She leans forward toward the kneeling Magi, and the Child reaches out toward their gifts. One of the kings kneels before her, while the others press forward behind him. Their crowns and long robes distinguish them from the other figures. The heads of several figures are turned toward the Child, who is the focus of the upper scene.
 
-A second, metrical inscription in Latin, in leonine hexameters, runs in two parts — the first beneath the narrative reliefs, the second along the step below the pulpit. It opens:
+At the upper left, the heads of the Magi's horses rise above the crowd. They recall the long journey of the kings, which earlier pulpits often showed in a separate scene. Here the horses are reduced to their heads and necks, carved in high relief. Their presence fills the corner of the relief and adds a note of movement. Giovanni uses them to suggest the setting without breaking the unity of the scene.
 
-> LAUDO DEUM VERUM PER QUEM SUNT OPTIMA RERUM / QUI DEDIT HAS PURAS HOMINEM FORMARE FIGURAS
+The lower half of the relief shows the three Magi asleep under a single blanket. They lie side by side, their crowned heads resting on a long pillow. An angel stands over them, bending down to speak to them. The folds of the blanket fall in long curves across the bodies of the sleepers. The scene is calm and quiet, in contrast with the crowd above.
 
-Vasari transcribed the opening lines and declined to reproduce the remaining thirteen verses, judging them tedious; he read the completion date as 1320, an error compounded by a variant in the numeral verse (*undenis* for *ventenis*), and offered the epigraph less as evidence of the pulpit's beauty than as a specimen of what he took to be the general crudity of the age. His testimony is valuable as a sixteenth-century reading of the monument, and useless as a chronology.
+The relief also includes the dream of Joseph, in which an angel tells him to flee into Egypt. The two dreams, of the Magi and of Joseph, were often paired in medieval art. They show divine messages received in sleep and leading to action. On the Pistoia pulpit they prepare the next relief, the Massacre of the Innocents. The story moves from the adoration of the kings to the violence of Herod.
 
-The pergamo stands 4.61 metres high and combines Carrara marble with porphyry and *marmo africano*; its original location was in the presbytery, not the nave arcade it now occupies. The plan is circular, or very nearly so, and this governs everything else. Where the Pistoia parapet is separated into discrete panels by corner figures, the Pisa reliefs press toward a continuous, teeming narrative frieze curving around the whole structure; the enrichment of form, as the scholarship notes, here reaches dimensions never equalled.
+At the left corner of the relief stands a tall figure in a long robe, one of the figures that separate the reliefs. At the right corner stands a bearded figure in a heavy mantle, his head turned toward the scene. Behind him, at the far right edge, a winged figure can be seen. These corner figures are carved almost in the round and stand out against the frame. Moskowitz writes that such figures are active presences, detached from the background.
 
-Two structural innovations follow from the change of plan. The first is the presence of true caryatids and telamones — figures carved in place of plain columns — carrying various symbolic meanings; the second is the adoption of volute corbels in place of small arches to support the raised floor. To these must be added the extraordinary sense of movement produced by the sheer number of figures filling every void. The supporting apparatus is correspondingly dense: stylophore lions and telamons at the base, columns (some of porphyry) symbolising the sacraments, statues of the theological and cardinal virtues, sibyls, prophets, evangelists, and personifications of the liberal arts, together with figures of Saint Michael and Hercules. Among the caryatids the most celebrated is the group of Pisa–Ecclesia–Caritas, nursing two infants at her breast — city, Church and Charity condensed into a single body that physically bears the weight of the Word preached above.
+The cornice below the relief carries a part of the inscription in Gothic capitals. The letters are deeply cut, and they can be read from the floor of the church. Below the cornice, the tops of the trefoil arches and the figures in the spandrels are visible. The photograph shows the relief from below and slightly from the right. The upper figures, which project strongly, are clearly visible from this angle.
 
-The effect is a building that has become sculpture. The human figure no longer decorates the architecture; it performs the architecture's work.
+Moskowitz notes that in several reliefs of the pulpit the upper figures project more strongly than the lower ones. This arrangement was meant to make the scenes legible from below. In this relief, too, the figures of the upper scene stand out boldly against the shadows. Some forms stand out as much as two inches from the frame and are carved six inches deep into the block. Moskowitz concludes that the best view is from the ground, not the head-on view of most photographs.
 
-#### Narrative programme
-
-The Pisa pulpit is the most complex of the whole Pisano series. Its iconographic richness is unmatched: the nine reliefs of the parapet narrate the history of salvation in some twenty-four scenes, from the *Annunciation of the Birth of the Baptist* to the infernal *Last Judgement*. The panels, slightly curved to follow the roughly circular plan, present the *Annunciation, Visitation and Birth of the Baptist*; the *Nativity and Annunciation to the Shepherds*; the *Journey, Adoration and Dream of the Magi*; the *Presentation in the Temple, the Magi before Herod, and the Flight into Egypt*; the *Massacre of the Innocents*; the *Passion of Christ*; the *Crucifixion*; and the *Last Judgement*, divided between the saved and the damned — the last subject occupying two fields rather than one, which is what brings the count of eight subjects to nine reliefs.
-
-Compression of time within a single field is systematic here, following medieval convention: the three Magi appear simultaneously roused by the angel, searching for the newborn Messiah, and already arrived at the hut of the Holy Family. The beholder cannot read these as a series of discrete tableaux; the ring must be walked, and the narrative delivers itself in a continuous unrolling rather than in framed instalments.
-
-Against the disruptive dynamism of the Pistoia pergamo the language of the Pisa reliefs is somewhat more measured, while the architectural novelties are the more consequential; the dynamic character of the work emerges instead from the great variety of poses among figures and animals and from the typically Gothic presence of elegant curvilinear rhythms. The pathos nonetheless reaches its extremity in the Crucifixion, with the swooning Virgin, an image drawn from Franciscan literary sources.
-
-The monograph on the Pisa pulpit by [Roberto Paolo Novello](/scholars.html#novello-roberto-paolo) — a member of the research group on the signed works of the Italian Middle Ages, and directly concerned with the signature-inscriptions of the Pistoia and Pisa pulpits — is the standard modern study of this work.
-
-#### The dispute of 1304 and the self-defensive inscription
-
-During execution a dispute arose in 1304 between Giovanni and the Operaio Burgundio di Tado, occasioned by payment that did not conform to Giovanni's contract; in July 1307 the supervision of the works passed to Nello Falconi (Nello di Falcone). This friction is traditionally connected with a second, self-defensive inscription on the pulpit, in which Giovanni complained of the hostility and unjust treatment he had suffered — a text whose exact reading has been debated but which is consistent with the proud, aggrieved temper of the man revealed at Pistoia.
-
-It is worth stressing, methodologically, that the modern arrangement of the Pisa pulpit is a reconstruction, and that the sculptor's own words about his sufferings survive on a monument that was for centuries a heap of dispersed fragments. Even so, the projecting head of the Christ Child in the *Nativity*, so vivid as to occur only in Giovanni's best work, has been treated by the scholarship as a principal argument for the master's own hand in the reliefs.
-
-#### Fire, dispersal, reconstruction
-
-The pergamo survived the great fire of 25 October 1596, but during the restoration campaign of 1599–1601 it was dismantled and its pieces distributed to various locations. The dispersal was prolonged, and the monument's members entered the ordinary furniture of the cathedral: in 1626 two stylophorous columns, four statuettes (the Genealogy of Christ and three prophets), the Ecclesia and several corbels were reused in the new cathedral pulpit by Chiarissimo Fancelli, the corbels serving as steps; in 1689 the group of the Evangelists, stripped of its Christ, was pressed into service as the support of a holy-water stoup in the south transept; in 1707 the eagle lectern was placed on the left side of the choir on a base by Giuseppe Bambi. Between the late eighteenth and early nineteenth centuries further pieces were transferred to the Camposanto, by then understood as a museum of Pisan artistic memory; in 1828–30 the Ecclesia was removed from Fancelli's pulpit, along with the narrative reliefs, for a project of two symmetrical ambones flanking the choir that was subsequently abandoned.
-
-The work was recomposed in the cathedral only in 1926, in its present configuration, which is perhaps not wholly faithful to the original. Because it was taken apart in 1599 and reassembled in 1926, there is no absolute certainty that the carved slabs occupy their correct positions. The sequence of the salvation narrative given above must therefore be presented as the reconstructed order, not as a documented original arrangement — a distinction that matters precisely because the programme's meaning depends on its sequence. Certain elements never returned; some fragments are today in the Metropolitan Museum of Art, New York.
-
-### Marble Beside Fresco: Giovanni Pisano's *Madonna* in the Scrovegni Chapel
+### *Massacre of the Innocents*
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-18.jpg" alt="Marble statue of a crowned and veiled Virgin standing frontally, the Christ Child on her left arm turning his head back toward her and raising a hand to her shoulder; her mantle falls in long vertical folds gathered by a knotted cord, with traces of blue on the lining and gold on the hem and veil. The base is inscribed in Gothic letters. Behind rises a carved tomb with a recumbent effigy.">
-  <figcaption>Madonna and Child, c. 1305, marble with polychromy and gilding, 129 x 24 cm, Padua, Cappella degli Scrovegni.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-42.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-42-zoom.jpg" alt="A crowded marble relief: Herod, crowned, sits at the upper right and points; soldiers seize and stab children; mothers clutch their babies, struggle with the soldiers and mourn over small dead bodies at the bottom; at the right edge a winged lion projects from the corner.">
+  <figcaption>Giovanni Pisano, Massacre of the Innocents, relief of the pulpit, 1298–1301, marble. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_di_sant%27andrea,_1298-1301,_strage_degli_innocenti_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-In the years of the Pisa Cathedral pulpit campaign, Giovanni supplied for the Scrovegni (Arena) Chapel in Padua a marble group that constitutes a *unicum* in his oeuvre: a *Madonna and Child* flanked symmetrically by two candle-bearing figures, carved in fine-grained Apuan marble, probably from Carrara, and still preserving conspicuous traces of polychromy and gilding that compose motifs of great refinement on the garments.
+The *Massacre of the Innocents* is the third relief of the Pistoia pulpit, and for many viewers its most powerful scene. It shows King Herod's order to kill the children of Bethlehem. Moskowitz writes that Giovanni's powers of composition and expression are nowhere more evident than here. At first sight and from a distance, the relief seems chaotic. Closer study reveals a carefully built structure.
 
-Enrico Scrovegni<a href="/endnotes.html#fn-scrovegni-enrico" class="footnote"><sup>4</sup></a>, the wealthy Paduan banker who had commissioned Giotto to fresco the chapel between about 1303 and 1305, summoned Giovanni to furnish the sculpture for the presbytery — the liturgical heart of the space, which also held Scrovegni's tomb and Giotto's painted Crucifix (now in the Musei Civici agli Eremitani). The group stands today crowning the high altar.
+Herod sits at the upper right, the only seated figure in the relief. He wears a crown and a long robe, and he leans forward with his right arm stretched out. Moskowitz shows that the whole composition is generated by the forward movement of his upper body and arm. Behind him, two advisers seem to discourage the king, while a third may be urging him on. Herod's gesture sets off the violence that fills the rest of the field.
 
-The convergence is exceptional. In the [Scrovegni Chapel](/Content/Churches/Cappella-degli-Scrovegni.html) the painting of Giotto is in dialogue with a sculptural work of equal extraordinariness. Two of the supreme artists of the age worked, if not side by side, then in the same small space and under the same patron.
+Moskowitz reads the relief as an almost cinematic sequence, in which every stage of the event and every response is shown. Moving diagonally to the left from Herod, three women plead with the king before the order is carried out. Below and at the lower left, several mothers clutch their infants and shield them with their own bodies. At the bottom, three grieving mothers bend over their dead children. Each group shows a different moment of the same tragedy.
 
-The Virgin stands frontally, crowned over a veil whose edges retain their gilded borders, the Child carried on her left arm. The mantle is fastened at the breast by a circular clasp and falls in long unbroken vertical folds to the ground, gathered at the waist by a cord that descends in a knotted tassel to the knee — a passage of virtuoso undercutting, the cord standing entirely free of the drapery behind it. The hem is bordered with a wide gilded band, and the mantle's lining preserves extensive traces of the original **blue**, clearly visible down the right side of the figure and along the fall of the drapery.
+At the centre of the relief, a mother and a soldier fight over the body of a screaming child. Moskowitz compares this struggle with an angel and a devil fighting for a soul in a Last Judgement. The child has already received the death blow, and the mother tries to tear him from the soldier's hands. This group leads the eye upward from the mourning mothers toward Herod again. It is the dramatic core of the composition.
 
-Her right hand extends forward and open at waist height. The Child, robed and with hair carved in tight curls, turns his head sharply back toward his mother and raises his right hand to her shoulder.
+The soldiers wear short tunics and move with violent energy. One at the upper left raises a child by the leg, ready to strike. Others grasp children by the arms, or pull them from their mothers' laps. The mothers' faces show fear, grief and fury. The small dead bodies of the children lie piled along the lower edge of the relief.
 
-The base of the Virgin carries the inscription in Gothic characters:
+Moskowitz describes the carving technique in detail. To find a precedent for the handling of the chisel, she writes, one must go back to late antiquity. The chisel almost hacks at the stone, leaving rough surfaces that suit the brutality and tragedy of the scene. This roughness contrasts with the smoother drapery and higher finish of the figures at the corners. The contrast makes the violence of the relief even more striking.
 
-> DEO GRATIAS + OPUS / JOH[ANN]IS MAGISTRI NICOLI / DE PISIS,
+At the right edge of the relief, a winged lion projects from the corner. It belongs to a group of the symbols of the four Evangelists that stands between the Massacre and the Crucifixion. At the left edge, part of another standing figure is visible. Moskowitz notes that the relief is flanked by the group of the Evangelists' symbols and by the apostle Andrew. These figures, carved almost in the round, frame the crowded scene.
 
-which attests Giovanni's authorship and, by extension, that of the flanking figures.
+The Pistoia Massacre takes up a subject that Giovanni had first carved, with his father, on the Siena pulpit. The group of mothers at the centre of the Siena relief is the part most often given to him. At Pistoia the same theme is treated with fewer figures and stronger contrasts of light and shadow. The deep undercutting creates dark pockets between the figures, which flash with highlights. Giovanni would carve the scene a third time on the pulpit of Pisa Cathedral.
 
-The Padua Madonna is among the most tender of Giovanni's realisations of the theme. The head inclines slightly, as if to focus on the child, who returns the gaze with a lively, almost restless joy; it is a dialogue rather than a pose, and in that quality of the gesture caught in an instant, sculpture and painting spoke to one another across the chapel — Giovanni doing in marble what Giotto was doing in colour, restoring a human face to the sacred.
-
-The formulation is worth pressing. The motif is the same one Giovanni had developed in the *Madonna del Colloquio* at Pisa and would carry into the Prato *Madonna della Cintola*, but here it operates within a figure of exceptional stillness. Where the Prato Madonna generates a compressed spiral that discharges in the exchanged glance, the Padua figure is almost columnar: the drapery falls straight, the pose is frontal and static, and all the movement in the group is confined to the two heads. The tenderness is achieved against the grain of the body rather than through it.
-
-The survival of the colour makes this group a rare document of how Giovanni's marbles were meant to be seen — coloured, gilded, and integrated into a total decorative environment.
-
-This is the most transferable point. The Pisano sculptures throughout Tuscany are habitually described, photographed, and reproduced as white marble; the Siena pulpit's recent cleaning recovered colour and gilding beneath centuries of candle smoke, and the Prato Madonna retains substantial gilding on its hem. The Padua group, protected indoors and never dismantled, preserves more than any of them. Any account of the Pisa or Pistoia pulpits' original appearance should be written with this figure in view.
-
-The 2022 ICR campaign studied the sculptures above the altar and assessed their conservation condition, extending its assessment to the Scrovegni funerary monument in the apse and to the statue of the patron in the adjacent sacristy. Recent conservation campaigns, conducted with multispectral and non-destructive investigation and three-dimensional photomodelling, have begun to clarify Giovanni's technique both in the carving of the stone and in the subsequent painting of its surfaces.
-
-### Ministers at the Altar: Giovanni Pisano's Scrovegni Group and Its Two Deacons
+### *Crucifixion*
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-19.jpg" alt="Three marble figures standing on a ledge above an altar: at the centre a crowned Virgin holding the Christ Child, who turns his head toward her; at either side a wingless young man in a long tunic with a vertical orphrey band, holding a tall candlestick. Behind and above, a recumbent effigy lies beneath a canopy whose curtains are drawn back by winged figures at the corners.">
-  <figcaption>Th entire group, c. 1305, marble with polychromy and gilding, Madonna: 129 x 24 cm; left candle-bearing deacon: 124 x 24 cm; right candle-bearing deacon: 126 x 24 cm, Cappella degli Scrovegni, Padua.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-43.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-43-zoom.jpg" alt="A marble relief with Christ on a Y-shaped cross at the centre, his thin body hanging from oblique arms; small angels fly around the cross; at the left the fainting Virgin is supported by women, at the right a crowd of men looks on; an angel and an ox stand at the left corner, two bearded men at the right.">
+  <figcaption>Giovanni Pisano, Crucifixion, relief of the pulpit, 1298–1301, marble. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_di_sant%27andrea,_1298-1301,_crocifissione_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-The two candle-bearing deacons (angeli cerofori) are young men with tightly curled hair, bare-headed, standing frontally. Each wears a long tunic with a broad vertical orphrey running from shoulder to hem, and each holds a tall candlestick upright in one hand at chest height, the fingers of the other steadying the shaft. Gilded shoes appear beneath the hems. Nothing rises behind the shoulders; the backs are clear against the marble.
+The *Crucifixion* is the fourth relief of the Pistoia pulpit. Christ hangs on the cross at the centre, raised above the crowd. At the left, the Virgin faints among the holy women, and at the right a crowd of soldiers and onlookers watches. Small angels fly around the cross, some of them with their hands raised in grief. Ascani writes that a touching emotion comes from this relief.
 
-The vestment is the **dalmatic**, and the office is that of the deacon serving at the altar. The Padua Museums' designation is correct, and the ICR's should be treated as loose usage. The distinction is not pedantic: it moves the group from a celestial register to a liturgical one. These are not angels attending the Queen of Heaven but ministers attending Mass, and their candles are the ones actually lit at the altar over which they stand.
+The cross has the form of a Y, with arms that rise obliquely from the trunk. Ascani notes that this knotty cross with oblique arms had already appeared in the Siena pulpit. It represents the cross as a living tree, an image of the tree of life. Giovanni used this form in his wooden crucifixes too, throughout his career. Here it raises Christ's arms above the crowd, and his body hangs in a tense curve.
 
-One observation from this image deserves recording, because it is counter-conventional.
+Christ's body is thin and stretched, with the ribs clearly marked. His head falls forward onto his chest, and his long hair hangs down. Ascani describes the thin and tense figure of the dying Christ, with a noble and very fine face. He contrasts it with the large, simplified hands and feet, fixed in a rigid spasm. The figure is the focus of the composition and the dramatic summit of the whole pulpit.
 
-The deacons are **not** subordinated in scale. Their heads rise to approximately the height of the Virgin's crown, and they stand on the same level. Medieval convention would normally diminish attendant figures relative to the sacred image; here they are her equals in height, and the Madonna's prominence is secured only by her forward position and central placement.
+At the left, the Virgin collapses into the arms of the holy women. Her body bends backward, and the women hold her up. Other mourners stand nearby, their heads bowed in grief. The group of women forms a dense mass of drapery and gestures. Their sorrow contrasts with the indifference or hostility of the crowd on the other side.
 
-Two explanations suggest themselves. The first is functional: figures serving as candle-bearers at a real altar must reach a usable height, and their scale answers a liturgical requirement rather than a hierarchical one. The second is that the three statues may not have been conceived for their present positions, and that the equality of height is an accident of a later arrangement. The Padua Museums' phrase — the group is *today* crowning the high altar — leaves this open.
+At the right, a crowd of men looks up at the cross or turns away. Some wear turbans or hats, and some are soldiers. One figure lifts his hand toward the cross, as if pointing at Christ. Moskowitz notes the confrontation between the still living Christ and the centurion with the rod and the sponge. In her view, everything in the relief is calculated to provoke an intense physical and emotional response in the viewer.
 
-The disposition itself, however, is deliberate at least in its symmetry: the two deacons mirror one another almost exactly, differing only in the hand that holds the candlestick, so that the group reads as a stable triangle with the Virgin at its apex.
+Moskowitz describes the Pistoia Crucifixion as a turning point in the history of the theme in Italy. The relative calm of Nicola's crucifixions is replaced by an aching pathos. This pathos recalls some northern Gothic images, but it never shows the extreme suffering seen in many works beyond the Alps. Giovanni conveys grief through the tension of the body and the gestures of the witnesses. He does not dwell on wounds and blood.
 
-The deacons are carved with a broad simplicity quite unlike the nervous surface of the Pistoia reliefs. The drapery falls in long unbroken verticals with minimal incident; the faces are calm, full, and classicising; the hair is the one passage of drilled elaboration. This restraint is consistent with figures designed to be read at a distance in a small, brilliantly frescoed chapel, where fussy carving would compete with Giotto's colour rather than complement it.
+At the left corner of the relief stands an angel holding a book, above a kneeling ox. These are the symbols of the evangelists Matthew and Luke, part of the group of the four symbols. At the right corner, two bearded figures in heavy mantles stand together, turned toward the scene. These figures are carved almost in the round and project strongly from the corners. They frame the Crucifixion as witnesses outside the narrative.
 
-Whether the deacons are autograph or workshop remains open. The signature is on the Madonna's base and attests the Madonna; nothing extends it to the flanking figures, and the difference in handling between the Virgin's drapery — with its free-standing knotted cord and its deep folds — and the deacons' plainer surfaces is at least consistent with different hands.
+The photograph shows the relief from below and from the left, in the light of the church. The marble is lighter in tone than in the other reliefs, and the details of the carving are clearly visible. The angels around the cross are carved in very high relief, almost free from the background. The deep shadows between the figures give the relief a strong contrast of light and dark. The cornice below carries part of the inscription.
 
-### The Sign Above the Relic: Giovanni Pisano's *Madonna della Cintola* at Prato
+### *Last Judgement*
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-17.jpg" alt="Small marble statue of a crowned and veiled Virgin standing with the Christ Child held high on her left arm; her mantle is drawn across the body in a long diagonal ending in a broad gilded and fringed hem. The Child turns his head back toward her and reaches one arm up toward her crown.">
-  <figcaption>Madonna and Child, known as the Madonna della Cintola, marble with gilding, dated variously between c. 1300 and c. 1315, h. 69 cm. Prato, Cattedrale di Santo Stefano, Cappella del Sacro Cingolo, on the altar containing the relic of the Virgin's Girdle. The Child reaches toward his mother's crown, a gesture read as prefiguring the Coronation. Photographed before the statue's removal to the Opificio delle Pietre Dure, Florence, for restoration; its return to Prato is anticipated for 2027.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-44.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-44-zoom.jpg" alt="A marble relief with Christ enthroned at the top centre showing his wounds; below him angels hold up the cross; the saved stand in rows at the left, while at the right demons and monsters drag the damned downward; a bearded apostle stands at the left corner and the cornice below carries an inscription in Gothic letters.">
+  <figcaption>Giovanni Pisano, Last Judgement, relief of the pulpit, 1298–1301, marble. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_di_sant%27andrea,_1298-1301,_giudizio_universale_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-To Giovanni's late maturity belongs the small and elegant marble *Madonna and Child* long venerated in the Cathedral of Santo Stefano at Prato, set on the altar of the Chapel of the Holy Belt (the Sacra Cintola). The work is bound up with the most important civic-religious cult of Prato: the relic of the Virgin's girdle, which according to tradition Mary let fall to the doubting apostle Thomas at her Assumption, and which was the religious and civic symbol of the city.
+The *Last Judgement* is the fifth and last relief of the Pistoia pulpit. It shows Christ coming at the end of time to judge the living and the dead. Christ sits enthroned at the top centre, raising his hands to show his wounds. Below him, the dead rise from their tombs, and the saved and the damned are separated. The relief closes the story that begins with the Annunciation in the first relief.
 
-The relic was given, by tradition, to the pieve of Prato around 1172, and became — attestedly from at least the second half of the thirteenth century — the fulcrum of Prato's religious life and the ground of the city's claims to political independence from neighbouring Florence and Pistoia. The statue therefore stands at the meeting point of devotion and civic self-assertion, and it should be read in that double register.
+Christ sits in the upper centre, bare to the waist, his mantle falling over his knees. His raised hands show the wounds of the nails. Around him, angels and apostles form a court in the upper zone. Beneath his feet, angels hold up the cross, which rises in the exact centre of the relief. The cross links the figure of the judge to the crowd below.
 
-The scholarship on the cult and its artistic consequences — assembled most fully in the exhibition and catalogue dedicated to the Prato relic curated by [Cristina Gnoni Mavarelli](/scholars.html#gnoni-mavarelli-cristina) — provides the devotional context for the statue's function as the crowning image of the altar where the relic was displayed.
+At the left, under Christ's right hand, the saved stand in orderly rows. They raise their hands in prayer or look up toward the judge. Below them, the dead rise from their graves, some still half wrapped in their shrouds. Their bodies are naked and slender, carved in high relief. The ordered groups on this side convey calm and hope.
 
-The Virgin stands, crowned over a veil, the Child carried high on her left arm. The crown is an open circlet of foliate fleurons, and the veil falls in a broad mass behind the shoulder. The mantle is gathered across the body in a single sweeping diagonal that passes beneath the Child and descends to the left, its hem finished with a wide band of gilded ornament — bordered, punched, and fringed — which survives in remarkably good condition and runs the full length of the visible edge.
+At the right, under Christ's left hand, the damned are seized by demons. Monsters with animal heads and claws drag them downward. The damned twist and struggle, their faces distorted with fear. The carving on this side is especially deep, and the forms are tangled together. The contrast between the two halves of the relief is very strong.
 
-Her right hand hangs low at her side, holding a small object now hard to identify. The Child, robed and with hair carved into tight drilled curls, turns his body outward while his head turns sharply back toward his mother; his left arm reaches up and behind, toward her crown.
+Ascani notes that, on the Siena pulpit, the Last Judgement is the scene closest to Giovanni's certain works. The Pistoia relief continues this tradition but concentrates it in a single field. Nicola, at Siena, had divided the scene between two reliefs, separated by a figure of Christ. At Pistoia, Giovanni gathered the whole scene into one relief, centred on the cross. He would return to the two-part division on the Pisa pulpit.
 
-The Virgin is enveloped in an ample mantle whose dense and nervous folds withdraw substance from the figure, creating an ascending motion, almost a compressed spiral, which finds its release and conclusion in the colloquy of glances between Mother and Child — a motif dear to Giovanni Pisano.
+At the left corner of the relief stands a bearded apostle in a heavy mantle, his head bowed. Behind him, another figure is partly visible. At the right corner, other figures turn toward the scene. These corner figures are carved almost in the round, like those of the other reliefs. They frame the Judgement and link it to the rest of the pulpit.
 
-That formulation identifies the statue's structural principle exactly. The drapery does not describe a body; it generates a torsion that rises through the figure and is discharged at the top in the meeting of two faces. The *Madonna del Colloquio* in Pisa had discovered the exchanged gaze; here Giovanni makes the whole standing figure a mechanism for delivering it.
+The cornice below the relief carries the inscription with Giovanni's signature. The Latin words *sculpsit Iohannes qui res non egit inanes*, «Giovanni carved it, who performed no empty works», can be read in the photograph. The inscription runs around several sides of the pulpit. Its place below the Last Judgement may not be accidental. The sculptor's pride is set beneath the image of the final judgement of all works.
 
-The statuette may suggest a *Coronation of the Virgin*. The reading rests on the Child's gesture: held in Mary's arms, he performs the childlike and curious action of touching her crown, prefiguring the future coronation.
+Moskowitz reminds us that the pulpit was once seen in very different light. Only the hems and linings of the drapery were gilded or coloured, but traces of the original coloured and glazed background survive. Against this dark and shining ground, the creamy marble figures would have stood out strongly. In the dim light of the church, with candles and changing daylight, the effect was always changing. Worshippers saw the reliefs during Mass and sermons, over long periods, not under the steady light of modern photographs.
 
-The statuette was made around 1300 for the earlier altar of the Cintola, and was conceived perhaps for an isolated position, as the innumerable diversified and dynamic views that characterise it suggest. The point is important and consistent with the treatment of the drapery: a compressed spiral is a form designed to be walked around, not addressed frontally.
-
-The present setting reverses that. The concave silver step creates a space converging on the figure; beyond the Renaissance grille by Maso di Bartolomeo one glimpses, isolated, the rich eighteenth-century altar in precious marbles, with its imposing silver step that seems to form a guard of honour to give prominence at the centre to a marble statue of the Madonna and Child, of contained dimensions but a great masterpiece of Giovanni Pisano. The altar frontal is a bronze relief of the *Dormitio Virginis* by Emilio Greco, executed in 1983. The chapel is entirely frescoed by Agnolo Gaddi with the Stories of the Virgin and of the Girdle.
-
-The consequence is that a figure conceived for multiple viewpoints is now framed, centred, and seen from one. The sculpture is not attached to any prodigious event, unlike other venerated Marian images around which sanctuaries arose, but is nonetheless very dear to the people of Prato, because from the beginning it has constituted the visible element signalling the presence of the relic of the Sacred Girdle, enclosed in the altar below and shown only a few times a year. It is, in the strictest sense, a marker: the sign above the reliquary.
-
-There is no secure documentation for the date of the Prato Madonna, which is ascribable to Giovanni's late activity, probably after the second decade of the fourteenth century and within his lifetime (by about 1315); the movements of the statue within the cathedral, however, attest its association with the altar of the Holy Belt from the outset.
-
-| Proposal | Source |
-| --- | --- |
-| c. 1300, for the earlier altar of the Cintola | Diocese of Prato |
-| 1301 | Italian encyclopedic tradition |
-| After 1312 | Vatican News, following the current scholarly designation *posteriore al 1312* |
-| Second decade, by c. 1315 | The position given above |
-
-These are not variants of one dating but three distinct placements within Giovanni's career: contemporary with Pistoia, contemporary with the Pisa Cathedral pergamo, or later than both.
-
-The work exercised a wide influence and was taken as a model by leading Italian sculptors for decades.
-
-Its recent removal for conservation and study — the Madonna della Cintola was transferred to the laboratories of the Opificio delle Pietre Dure in Florence, as announced by the institute itself, for restoration under a team led by Tommaso Castaldi, with its return to Prato anticipated for 2027 — was the first time in seven centuries that the statue had left Prato, and it is a reminder that the material study of Giovanni's sculpture is still very much a live enterprise.
-
-The gilded hem visible in the image makes the point concretely. Traces of original polychromy and gilding survive on this figure to a degree unusual among Giovanni's works, and a modern campaign with current analytical methods may establish how much of the surviving gold is medieval, how much is later regilding, and what colour accompanied it. Since the recent cleaning of the Siena pulpit recovered patina, colour and gilding that had been invisible beneath centuries of candle smoke, the Prato campaign may prove similarly consequential — and any account of the statue's original appearance written before its results are published should be marked as provisional.
-
-### Raised, Not Laid Out: Giovanni Pisano's Monument to Margaret of Brabant
+### Sibyl with an angel
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-20.jpg" alt="Black-and-white photograph of three marble figures on a metal display mount: at the centre a woman in a pierced coif and wimple, head tilted back and eyes lifted, rising from a mass of drapery; at either side a figure bent steeply forward, face hidden within a deep hood, arms extended toward her.">
-  <figcaption>Elevatio of Margaret of Brabant, white Carrara marble, c. 1313. From the funerary monument commissioned by Henry VII for San Francesco di Castelletto, Genoa; dismembered before 1602, dispersed at the demolition of the church in the early nineteenth century, the "Elevatio corporis" rediscovered in 1874. Genoa, Museo di Sant'Agostino. H. c. 150 cm. Photographed on a modern metal mount by Paolo Monti (BEIC 6356347), before the restoration completed at the Opificio delle Pietre Dure in 2024.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-45.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-45-zoom.jpg" alt="A marble statuette of a seated sibyl on a corner pilaster of the pulpit; she turns her head sharply over her shoulder while a winged angel behind her leans close to her ear; at the left a curly-haired figure is partly visible in the spandrel.">
+  <figcaption>Giovanni Pisano, Sibyl with an angel, from the pulpit, 1298–1301, marble. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_di_sant%27andrea,_1298-1301,_sibilla_con_angelo_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-Giovanni's last great commission was a funerary monument, the only essay in tomb sculpture to survive from his hand. Margaret of Brabant<a href="/endnotes.html#fn-margaret-of-brabant" class="footnote"><sup>5</sup></a>, wife of the Holy Roman Emperor Henry VII, died in Genoa on the night of 13 December 1311, aged thirty-six. Her grieving husband commissioned from Giovanni, the most important sculptor of the day, a monument for the Franciscan church of San Francesco di Castelletto, executed in white Carrara marble between 1312 and 1313 and originally installed in the apse. Later, toward the end of the sixteenth century, the tomb was dismembered and reused within the same church; with the demolition of the building between 1798 and 1810 the monument was reduced to the fragmentary state in which it survives.
+The *sibyl with an angel* is one of the figures that stand on the corner pilasters of the Pistoia pulpit, above the capitals of the columns. The sibyls were the pagan prophetesses who, according to medieval tradition, foretold the coming of Christ. Giovanni had already placed a sibyl among the statues of the Siena façade. At Pistoia, Ascani writes, the sibyls stand on the small pilasters between the arches. Each of them turns sharply, as if pulled toward one of the reliefs above.
 
-What remains — now held in the Museo di Sant'Agostino in Genoa — includes a celebrated group representing the empress raised toward heaven by two attendant figures (the *elevatio*, the raising of the queen's body or soul), together with a Madonna and personifications of Justice and Temperance (the latter surviving only as a head). The fragments pose acute problems of reconstruction and interpretation, and no contemporary description of the original appearance is known.
+The sibyl sits on a low seat, her body turned to the right and her head twisted back over her left shoulder. She wears a long dress and a mantle that covers her head and falls over her knees. Her left hand rests on her knee, gathering the folds of the mantle. Her face is young and round, with large eyes that look up and to the side. Her expression is one of sudden attention.
 
-The image, a Paolo Monti studio negative, records the three figures mounted on separate pins on a hexagonal metal table — a modern conjecture about their relation, not a documented disposition.
+Behind her, a winged angel leans over her shoulder and brings his face close to her ear. His curly head almost touches the sibyl's veil, and his wings rise behind him. He seems to whisper the divine message that the sibyl will announce. The angel's body is pressed against the pilaster, and only his head, shoulders and wings are visible. The two figures form a single group bound by their gestures.
 
-Margaret rises at the centre, half-length, in a pierced openwork coif over a wimple, the head tilted back, the lips parted, the eyes lifted. Below the waist the body dissolves into drapery: she is not standing but being lifted. The two attendants bend steeply inward from either side, faces entirely lost within deep hoods, arms extended to grasp her. The composition is built as a rising diagonal across three separate blocks — two downward pressures converging on a single upward axis.
+The motif of the angel whispering into the ear of a prophet or sibyl was a way of showing divine inspiration. In this group it becomes a moment of intense psychological drama. The sibyl turns as if startled by the voice, but she listens. Her twisting body expresses both surprise and concentration. Giovanni turns a traditional image into a scene of inner life.
 
-From these fragments emerges a new and moving conception of the sepulchre, in which the queen turns to heaven an intense gaze full of hope, without precedent in art except in the verses of Dante's *Commedia*. The comparison is the museum's own and it is exact: what is represented is not the body's condition but its expectation.
+Moskowitz notes that the angle figures of the Pistoia pulpit offer strong directions linking the reliefs. With their sharply turning axes, she writes, the sibyls and saints pull the viewer to left and right. The viewer is caught in the emotional intensity of each relief, and then led on to the next by these figures. This sibyl, turning back over her shoulder, links the relief on one side with the one on the other. The figure thus has a function in the design of the whole pulpit.
 
-#### Reconstruction: the historiographical sequence
+The carving of the sibyl is smooth and soft, in contrast with the rough surfaces of the narrative reliefs. The folds of her mantle fall in broad, flowing curves. Ascani notes a new softness in the modelling of Giovanni's figures at Pistoia. He also notes a classical sweetness in some female and youthful figures, combined with a Gothic line. The sibyl is one of the clearest examples of this new manner.
 
-| Stage | Position |
-| --- | --- |
-| 1874 | Rediscovery of the *Elevatio corporis*. |
-| 1960 | The *Justice* found in a garden on the heights of Genoa; reported by Torriti (1960) and Marcenaro (1961). |
-| 1987 | Max Seidel proposed an influential reconstruction on the occasion of the Genoa exhibition, working back from the tombs of Giovanni's two closest pupils, [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) and Giovanni di Balduccio. Held definitive on iconological grounds. |
-| 1999 | A different reconstruction was advanced by Clario Di Fabio, positing, on the basis of an early-seventeenth-century drawing, a lost series of cardinal virtues carved in relief on the front of the sarcophagus and a group representing the moment of Margaret's death. |
-| Recent | Maria Falcone has argued against the double series of virtues, proposing a different reading of the vestiges and of the legible figures in the drawing, and reaffirming the essential validity of Seidel's reconstruction while refining points of detail. |
-| 2024 | Return from the Opificio delle Pietre Dure and reunion with the *Justice*. |
+At the left edge of the photograph, a curly-haired head appears in the spandrel of the next arch. It belongs to one of the prophets that fill the spaces between the arches. The capital below the sibyl and the cornice above are also visible. The photograph shows the group from below, as it is seen in the church. The marble is darkened in some places and polished in others by age.
 
-The tomb has been read as a unified programme illustrating the ascent of Margaret's soul immediately after death, and it introduced an innovative, multi-level, wall-mounted design that marked a decisive step toward greater monumentality in Italian Gothic funerary sculpture — a type whose development would run through the tombs of Tino di Camaino and beyond.
+The sibyls of Pistoia are among the most admired figures of the pulpit. Their small scale allows close study of Giovanni's carving, which is less easy in the crowded reliefs. Each sibyl has a different pose and a different expression. Together they form a ring of prophetic figures around the pulpit, between the arches and the parapet. Their message of the coming of Christ prepares the stories carved above them.
 
-The scholarly reinstallation of related Genoese medieval sculpture, and the partial reopening of the Museo di Sant'Agostino where the Margaret fragments are held, have been served in recent years by the work of [Francesca Girelli](/scholars.html#girelli-francesca), co-author of a 2020 monograph on Giovanni Pisano and a specialist in the reuse, reworking, and re-display of medieval sculpture; the older authority on medieval art in Genoa is [Colette Dufour Bozzo](/scholars.html#dufour-bozzo-colette). The funerary and devotional dimensions of such patronage have been illuminated more broadly by the work of Michele Bacci on artistic patronage and the medieval theology of the afterlife.
-
-In this late work the violent plasticism characteristic of Giovanni's earlier sculpture gives way to a broader, calmer modelling; the *elevatio* group of Margaret of Brabant is today among the most famous of all medieval sculptures, and it is a fitting final statement of Giovanni's art — grief, transcendence, and formal daring fused in fragments.
-
-### *Sub Petri Cura*: Giovanni Pisano's Lunette Group for the Pisa Baptistery
+### Telamon
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-21.jpg" alt="Three weathered marble figures standing in a shallow vaulted niche: at the left a gaunt bearded man in a shaggy fleece garment rests his hand on the head of a small kneeling figure with joined hands; at the centre a crowned and veiled woman on an inscribed plinth holds a headless child on her left arm; at the right a youthful figure holds a book against his chest.">
-  <figcaption>Madonna and Child between St John the Baptist and St John the Evangelist, with the donor Pietro, marble, 1300-06. From the lunette of the main portal of the Baptistery of San Giovanni, Pisa; now Museo dell'Opera del Duomo. The Baptist presents the kneeling donor at the left; the Evangelist holds his book at the right; the Madonna's base carries the inscription naming Peter as supervisor and Giovanni, son of Nicola, as sculptor.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-46.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-46-zoom.jpg" alt="The head and upper body of a crouching old man carved in marble, supporting a red stone column on his back; his hair and beard are thick and curly, his brow furrowed, his chest bare, and a cloth falls over one shoulder.">
+  <figcaption>Giovanni Pisano, Telamon, from the base of the pulpit, 1298–1301, marble. Pistoia, Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_di_sant%27andrea,_1298-1301,_telamone_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-While he was engaged on the pulpit for the cathedral, Giovanni Pisano returned to work for the Baptistery. The Madonna and Child originally stood high in the lunette of the main door of the Pisan Baptistery, in the company of three further figures: the two Saint Johns — the Baptist and the Evangelist — and the smaller kneeling donor, Peter.
+The *telamon* of the Pistoia pulpit is a crouching old man who supports one of the columns on his back. Ascani calls him an Atlas-Adam and notes his realism, which has suggested a self-portrait. He crouches at the base of the pulpit, among the lions and the plain bases of the other columns. He bears the weight of the column with his shoulders and his bent back. The photograph shows his head and upper body from close at hand.
 
-The group therefore stood on the exterior of the building, above the principal entrance, and formed the sculptural climax of the west portal. It is the third distinct campaign the Pisani conducted on that building: Nicola's pulpit within, completed in 1259; the crowning of the upper exterior zone with pierced gabled tabernacles and colossal half-figures in the 1270s and 1280s; and this lunette group, executed while Giovanni was simultaneously directing the cathedral pergamo of 1302–1310.
+The old man's head is turned down and to the side, under the weight of the column. His hair is a mass of thick, swirling curls, carved deeply and drilled. His beard falls in long, wavy locks over his chest. His brow is furrowed, and his eyes are half closed. His mouth is slightly open, as if he were breathing hard.
 
-The base of the Madonna carries an incised inscription in two lines, legible in the image. It records both the supervisor of the work and the sculptor, and names the kneeling donor whose figure appears at the Baptist's feet.
+His chest is bare, and the muscles and ribs are clearly marked under the skin. A cloth or cloak falls over his left shoulder and arm. His right arm reaches down, perhaps to rest on his knee. The marble of his body is polished and catches the light. The red stone base of the column rests directly on his back.
 
-The text reads:
+Ascani notes that a similar figure of a telamon had appeared at Massa Marittima, where Giovanni built the upper gallery of the cathedral façade from 1287. There one of the small columns rests on an Atlas shown in an attitude of painful effort. The motif of a human figure bearing a weight was common in Romanesque sculpture. Giovanni gave it a new intensity and a new realism. At Pistoia the telamon is no longer a decorative element but a person.
 
-> SVB PETRI CVRA FVIT HEC PIA [SCVLPTA FIGVRA] / NICOLI NAT[O] SCVLTORE IOHA[N]E VOCAT[O]
+The name of Adam may refer to the first man, condemned to labour after the Fall. Ascani's phrase, «Atlas-Adam», brings together the classical figure who bore the sky and the biblical figure. Ascani's words also suggest that the figure may be a self-portrait of the sculptor. No document supports this idea, and it remains a suggestion. Whatever its meaning, the figure is one of the most human images on the pulpit.
 
-— "Under Peter's supervision this pious figure was carved, the sculptor being called Giovanni, son of Nicola."
+In the photograph, the background shows the stone wall of the church and the red column above. The telamon is seen from the front and slightly from below. The light falls on his forehead, his nose and the locks of his hair and beard. The deep shadows in the hair and beard give the head a powerful texture. The contrast between the dark column and the white marble of the figure is strong.
 
-The formula is characteristic. Giovanni names himself, as at Pistoia and Pisa, in the possessive relation to his father — *Nicoli nato*, son of Nicola — and simultaneously as an independent master. The rhyme scheme is leonine, as in all his signatures.
+The telamon can be compared with the prophets of the Siena façade and with the head of Haggai. All share the deeply carved, wind-blown hair and the intense expression of old age. At Pistoia, however, the figure is placed at the bottom of the pulpit, close to the viewer. The visitor can see the old man at eye level, as he crouches under his burden. This closeness makes his effort and his suffering all the more vivid.
 
-#### The figures
+Moskowitz notes that the supports of the Pistoia pulpit include, besides the lions, an atlas. On the Pisa pulpit Giovanni would go further, replacing several columns with complex figural supports. The Pistoia telamon is thus a first step toward the figure-columns of Pisa. It shows Giovanni's interest in the human body as a bearer of weight and meaning. It is one of the most memorable figures of his art.
 
-- St John the Baptist stands at the left, bearded and gaunt, wearing the camel-hair garment rendered as a dense mass of drilled tufts over a short mantle. His right hand rests on the head of the kneeling donor beside him — the gesture of presentation, by which the patron is commended to the Virgin. The Baptist is the Baptistery's titular saint, and his primacy in the group is proper to the building.
-
-- The donor, Pietro, kneels at the Baptist's feet, hands joined, at markedly reduced scale. He is presumably the *operaio* or supervisor named in the inscription. His inclusion at this date is notable: a named lay figure kneeling within a monumental portal group is not yet common in Italian sculpture, and the group belongs to the early history of the donor portrait in that setting.
-
-- The Virgin stands at the centre, crowned over a veil, on a separate inscribed plinth. The Child, now headless and heavily damaged, is carried on her left arm. Her mantle is gathered high across the body and falls in a broad cascade to the left, the drapery deeply cut but the whole figure comparatively flat in section.
-
-- St John the Evangelist stands at the right, youthful, holding a book against his chest with both hands. The surface here is the most eroded of the four.
-
-The Madonna, the most monumental of those created by Giovanni, having to find a place within a lunette of limited depth, is in reality little more than a high relief, and its plastic and constructive events unfold almost exclusively according to a frontal view.
-
-This is the most important formal point, and it inverts what one might expect from the same years. At Siena, Giovanni had detached his figures entirely from the wall, so that they stand free and rotate; at Prato, the Madonna is a compressed spiral designed to be walked around. Here the architecture imposes the opposite constraint. A lunette is shallow, and the figures had to be legible from directly in front and from below.
-
-The figure accordingly takes on a movement full of energy from the relation between the decisive — the passage breaks off, but the direction is clear: the vitality is generated within the frontal plane rather than through it, by opposition of masses rather than by torsion of the body.
-
-The four figures are consequently designed as a frontal frieze, not as a group in the round. What the museum's present arrangement in a shallow vaulted niche preserves is at least the frontality; what it cannot preserve is the height and the outdoor light.
-
-Six centuries in the open air have taken a heavy toll. The Child has lost his head and much of his body; the Evangelist's surface is pitted and eroded across the drapery; the Virgin's face survives comparatively well but the hands are damaged. The Baptist has fared best, his fleece garment retaining its drilled texture.
-
-### Twenty Centimetres of Agony: Giovanni Pisano's Ivory Christ at the Musée de Cluny
+### Eagle lectern from the Pistoia pulpit
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-22.jpg" alt="Small ivory figure of the crucified Christ, gold in colour with the head falling onto the right shoulder with eyes open beneath contracted brows, long striated hair framing a curled beard; the torso is attenuated with the ribcage sharply articulated, and a knotted loincloth falls in deep folds. The arms are broken away at the shoulders and the legs below the calf.">
-  <figcaption>Christ crucifié, elephant ivory with traces of gilding, Tuscany, 1270–1280, 20.5 x 6.3 cm. Made for a cross now lost; arms and lower legs missing. Paris, Musée de Cluny – Musée national du Moyen Âge, acquired 2023 as a work of major heritage interest, the first sculpture by Giovanni Pisano to enter a French public collection.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-47.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-47-zoom.jpg" alt="A marble eagle on a black background, standing upright with its wings half raised and its head turned to the side; its feathers are carved in rows, and its talons grip a block at its feet.">
+  <figcaption>Giovanni Pisano, Lectern with the eagle of Saint John the Evangelist, from the pulpit of Sant'Andrea, Pistoia, about 1301, with later additions, marble, 70.5 × 61.5 × 40.6 cm. New York, The Metropolitan Museum of Art. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lectern_for_the_Reading_of_the_Gospels_with_the_Eagle_of_Saint_John_the_Evangelist_MET_DP167328.jpg">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons; background darkened.</figcaption>
 </figure>
 
-The figure survives from the crown of the head to just below the knees; the arms are lost at the shoulders, the legs below the calf, and the cross itself entirely.
+The *eagle lectern* in the Metropolitan Museum of Art was once part of the pulpit of Sant'Andrea in Pistoia. The museum dates it to about 1301, the year in which the pulpit was finished. It was bought by the Metropolitan Museum in 1918 with the Rogers Fund. It is 70.5 centimetres high and weighs 93 kilograms. The museum attributes it to Giovanni himself.
 
-The Christ is shown in agony, the eyes still open beneath brows contracted with suffering; in an attitude of resignation and abandonment, the head inclines onto his right shoulder. This detail is the iconographic key. A dead Christ has closed eyes; a triumphant Christ stands upright and open-eyed. Here the eyes are open and the body has already given way — the figure is caught at the moment of dying rather than after it, and the ambiguity is deliberate.
+The eagle is the symbol of Saint John the Evangelist, whose Gospel was read from the pulpit. According to the museum, the eagle served as the crowning element of a tetramorph, a group of the symbols of the four Evangelists. Ascani notes that the Pistoia pulpit had a tetramorph originally placed under the lecterns. The eagle stood on top of this group, and the book of the Gospels rested on its wings. The reading of the Gospel thus took place on the image of the Evangelist himself.
 
-The hair falls in a heavy mass of long parallel striations to the shoulders, framing the face; the beard is worked in tight drilled curls. The torso is markedly attenuated, the ribcage articulated in a hard arc, the abdomen drawn in beneath a taut diaphragm, the flank showing the wound. The loincloth is knotted at the hip and falls in deep, agitated folds, its lower edge breaking into pointed cascades.
+The bird stands upright, with its wings held up and partly spread, as if ready to fly. Its head is turned to its left, with the beak half open. The museum describes it as grasping a book in its talons. A marble bookrest of hexagonal form, with a ledge at the bottom, rested on the bird's wings. The bookrest held the Gospels for the liturgical reading.
 
-The surface bears a network of fine vertical striations across the chest and torso. These are the natural cracks of aged ivory following the grain of the tusk, not tooling, and should not be described as carved detail.
+The feathers of the eagle are carved in careful rows. On the wings they are long and narrow, laid one over the other in overlapping layers. On the breast they are shorter and rounded, like scales. The legs are covered with long feathers down to the talons. The carving is precise and strong, with deep cuts that create shadows between the feathers.
 
-The Cluny record notes traces of gilding, and the V&A's comparable figure gives a fuller picture: that figure was originally partly painted on the loincloth and gilded on the hair and beard. If the same scheme applied here — and the surviving traces suggest it may — the object as first seen was a gilded head and beard above a coloured cloth, against the wood or metal of a cross. The present monochrome ivory is not what a thirteenth-century beholder saw.
+The museum notes that the head of the eagle is a later replacement. The original head was lost at an unknown date, and a new one was carved. The museum's title also mentions later additions, which include the head. The photograph shows the eagle with the background darkened, as a single sculpture. In the church, it would have been seen against the crowded reliefs and figures of the pulpit.
 
-It's worth noticing that the attribution to Giovanni Pisano rests on quality and style, not on documents. The power of expression in the face, the delicacy of the anatomical rendering, and the virtuoso treatment of the ivory are the qualities that invite the attribution.
+The eagle now on the pulpit in Pistoia replaces the original that left the church. How and when the eagle was removed is not recorded in the museum's account. Its history before it reached New York remains obscure. The eagle reached New York in the early twentieth century, at a time when American museums were collecting medieval art. It is one of the few works by Giovanni in a museum outside Italy.
 
-This small statuette is rightly considered a major milestone in the history of medieval art, with this Crucified Christ bearing witness to the influence of French Gothic art on Italian artists. It testifies to the way in which French Gothic art was received in Tuscany.
+The eagle can be compared with the eagles of the Fontana Maggiore in Perugia, which Moskowitz attributes to Giovanni. There, too, the birds twist in space and grip their supports with powerful claws. Moskowitz suggests that the eagle, symbol of Saint John, had a personal meaning for Giovanni, whose name was John. On the Pistoia pulpit the eagle again appears in the central support, beside the griffin and the lion. The motif runs through his work from Perugia to Pisa.
 
-Moreover, what is French about the figure is the pathos: the *Christus patiens*, the sagging body, the head fallen to the shoulder, the loincloth broken into restless folds. What is not French is the anatomical seriousness — the ribcage and abdomen are constructed with an understanding of the body's mechanics that derives from the antique, and that Giovanni had from his father and from the Camposanto sarcophagi. The ivory is the meeting point of the two currents that define his art, compressed into twenty centimetres.
+The Metropolitan Museum also owns two pilasters from the pulpit of Pisa Cathedral, one with the symbols of the Evangelists and one with angels sounding trumpets. These pieces, together with the eagle, allow visitors in New York to see Giovanni's work at close range. Carmen Gómez-Moreno studied them in an article of 1972, «Giovanni Pisano at the Metropolitan Museum Revisited». The eagle remains the most complete of the three. It shows the care with which Giovanni carved even the liturgical furnishings of his pulpits.
 
-Its interest for the corpus is also material. Giovanni worked throughout his career on numerous commissions in marble, wood, stone, gold and ivory for prestigious patrons, and several wooden crucifixes by his hand are today preserved in the cathedral museums of Pisa and Siena. The Cluny Christ therefore belongs beside the wooden crucifixes rather than beside the pulpits: a class of small and portable devotional objects that is systematically underrepresented in accounts of his work, and that this acquisition brings back into view.
-
-### Fifteen Centimetres of Passion: Giovanni Pisano's Ivory Christ in London
+### Lectern with the dead Christ and two angels
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-23.jpg" alt="Small ivory figure of the crucified Christ photographed against a grey ground: the head falls forward and to one side with eyes closed, long waved hair and a divided beard retaining traces of gilding; the torso is carved with sharply defined clavicles, ribs and abdominal channel; a loincloth knotted at the hip falls in broad planes broken by angular projecting folds. The arms are broken away at the shoulders and the legs below the knee.">
-  <figcaption>The Crucified Christ, carved elephant ivory with traces of gilding, 1290–1310. 15.3 x 6 x 5 cm. London, Victoria and Albert Museum.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-48.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-48-zoom.jpg" alt="A marble block on a black background carved with the half-figure of the dead Christ rising from a tomb, his arms crossed, supported on each side by a standing angel; the top of the block is flat.">
+  <figcaption>Giovanni Pisano, Lectern with the dead Christ supported by two angels, from the pulpit of Sant'Andrea, Pistoia, about 1300, marble. Berlin, Staatliche Museen, Skulpturensammlung, Bode-Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_piet%C3%A0_con_angeli,_toscana_1300_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; background darkened.</figcaption>
 </figure>
 
-This is a celebrated small masterpiece of sublime quality. The attribution is one of association rather than of document, and the museum sets out its reasoning with unusual candour.
+The *lectern with the dead Christ and two angels* is a marble block carved in relief on its front. It is now in the Bode-Museum in Berlin. It is connected with the pulpit of Sant'Andrea in Pistoia, which originally had more than one lectern. The block has a flat top, on which a book could rest. The front shows the dead Christ, half-length, supported by two angels.
 
-Giovanni Pisano is known to have carved a great ivory Virgin and Child in 1298, now in the Museo dell'Opera del Duomo in Pisa, and scenes depicting the Passion of Christ belonged to the ensemble of which it formed a part. Although it is unlikely that this crucifix figure was made for that Pisan commission, its style and superb quality strongly suggest that the same sculptor made it. It is also closely comparable to figures on the pulpit that Giovanni Pisano made for Pisa Cathedral, which dates from the years 1302–1310.
+Christ is shown from the waist up, rising from a tomb or sarcophagus. His head falls forward and to the side, and his long hair hangs over his shoulders. His eyes are closed, and his face is thin and drawn. His arms are crossed in front of his body, with the hands resting one over the other. His chest is bare, and the ribs are visible under the skin.
 
-The argument therefore runs: a documented ivory Passion ensemble by Giovanni existed; this figure is not from it; but its quality and its resemblance to the Pisa pergamo figures point to the same hand. The dating of 1290–1310 follows from that comparison, not from any independent evidence.
+At each side an angel stands and holds Christ up. The angel at the left presses close to Christ's shoulder and raises one arm toward the top of the block. The angel at the right takes Christ's hands and turns his head toward the viewer. Both angels wear long robes, and their wings rise behind them to the top of the block. Their faces are young, with curly hair.
 
-#### The relation to the Cluny ivory
+The theme of the dead Christ in the tomb, supported by angels, was known as the Man of Sorrows. It was an image of devotion, meant to inspire compassion and prayer. On a pulpit, it would have been placed close to the reading of the Gospel. The reader would rest the book on the image of the dead Christ. The image linked the word of the Gospel to the body of Christ.
 
-The two ivories must now be treated together, and the entry on either is incomplete without the other.
+The block is shaped like a capital or a corbel, wider at the top than at the bottom. The angels' bodies follow this shape, leaning outward as they rise. The lower part of the block narrows to a base, which would have been fixed to the parapet or to a column. The tomb from which Christ rises forms a dark cavity at the centre. The whole composition fits the form of the support.
 
-| | Musée de Cluny | Victoria and Albert Museum |
-| --- | --- | --- |
-| Height | 20.5–21.5 cm | 15.3 cm |
-| Date given | c. 1270–1280 | 1290–1310 |
-| Material | Elephant ivory, traces of gilding | Elephant ivory, traces of gilding |
-| Condition | Arms and lower legs lost, cross lost | Arms lost, cross lost; assembled from three parts |
-| Acquired | 2023, by private treaty | Long in the collection |
+The carving is deep, and the figures are almost free from the background. The surface of the marble is stained in places, especially in the cavity behind Christ. The faces of the angels and of Christ are worn but still expressive. The folds of the angels' robes fall in long curves that follow the shape of the block. The photograph shows the lectern with the background darkened.
 
-The divergence in dating is a generation, and it cannot both be right if the two figures are by the same hand at the same moment. Three possibilities: the Cluny date is too early; the V&A date is too late; or the two ivories are genuinely separated by twenty years, which would mean Giovanni returned to the type across his career.
+The lectern was separated from the pulpit at an unknown date and reached Berlin. Ascani notes that the Pistoia pulpit had groups of angels and the symbols of the Evangelists, originally placed under the lecterns. The eagle now in New York crowned the group of the Evangelists' symbols. The Berlin lectern may have stood at another point of the parapet. Its precise position on the pulpit is not known.
 
-The difference in scale is also worth noting. At 15.3 cm the V&A figure is markedly smaller, which affects the plausible size of the lost cross and thus the kind of object each belonged to — a portable devotional crucifix in one case, possibly an altar cross in the other.
+The Berlin lectern shows Giovanni's ability to adapt a devotional image to a functional object. The figures of Christ and the angels are carved with the same intensity as the narrative reliefs. The grief of the angels and the stillness of the dead Christ create a quiet drama. The lectern also shows how the pulpit combined narrative, devotion and liturgy. Each part of the structure carried an image and a meaning.
 
-The figure survives from the crown of the head to just below the knees, the arms broken at the shoulders and the legs at the calf.
+## The pulpit of Pisa Cathedral
 
-The head falls forward and to Christ's right, the chin nearly touching the collarbone, the eyes closed. The hair falls in long, deeply cut waves that sweep back from the brow and descend in heavy locks across both shoulders; the beard is divided and worked in the same continuous rippling strands. The gilding survives most conspicuously here — the darker warm tone across the hair and beard is the residue of the original gold.
+In 1302, as soon as the Pistoia pulpit was finished, Giovanni received from the Opera of Pisa Cathedral the commission for a much larger pulpit. He worked on it until December 1310, with many assistants. The pulpit was dismantled after the fire of 1595 and rebuilt in 1926, with some new parts and some errors. Moskowitz calls it a recapitulation, a synthesis and an amplification of the major ideas of Giovanni and his father. The sections that follow describe the pulpit as a whole, four of its reliefs, two of its figural supports and a pilaster now in New York.
 
-The torso is treated with an anatomical seriousness that repays close attention. The clavicles are sharply cut; the ribcage is indicated by shallow parallel ridges beneath the pectorals; the sternum and the linea alba are traced as a continuous vertical channel down the abdomen; the navel is deeply drilled. The flanks are drawn in and the iliac crests project. This is not a schematic body but an observed one, and the observation is of a body under load — the ribs raised by the arms' suspension, the abdomen hollowed.
-
-The loincloth is knotted at the right hip and swathes the pelvis in broad planes broken by sharp angular folds, several of which project as free-standing wedges. The lower edge falls into pointed cascades on both sides. The contrast between the smooth continuous surfaces of the flesh and the faceted, crystalline treatment of the cloth is the figure's principal formal effect.
-
-A fine network of vertical cracks runs through the torso and drapery. These follow the grain of the tusk and are the natural ageing of the material, not tooling.
-
-The figure is a *Christus patiens* of the developed Gothic type: dead rather than dying, the eyes closed, the head fallen, the body sagging from the arms. This distinguishes it from the Cluny ivory, where the eyes are still open beneath brows contracted with suffering — a difference of moment within the Passion, and one that may bear on the dating question, since the movement of the iconography across the later thirteenth century runs broadly from the dying to the dead Christ. It was originally partially painted on the loincloth and gilded on the hair and beard. The original appearance was therefore a gilded head above a coloured cloth, with the flesh left as polished ivory — a deliberate chromatic hierarchy, and one entirely lost in the present monochrome state.
-
-Giovanni worked throughout his career in marble, wood, stone, gold and ivory, and several wooden crucifixes by his hand survive in the cathedral museums of Pisa and Siena. The two ivory Christs belong with those rather than with the pulpits: small, portable, made for private or chapel devotion rather than for public liturgy.
-
-This class of work is systematically underweighted in accounts of Giovanni, which are organised around the four great commissions. Yet the ivories show him solving a different problem — how to carry the full pathos of a monumental Crucifixion at fifteen centimetres, in a material whose curvature dictates the pose and whose scale forbids undercutting. The answer here is concentration: everything the Pistoia *Crucifixion* achieves through a field of forty figures is compressed into one body and one fall of cloth.
-
-### Behind the Grille: The Crocifisso d'Elci and Two Centuries of Invisibility
+### The pulpit of Pisa Cathedral
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-25.jpg" alt="Polychrome wooden crucifix on a white wall: the emaciated body of Christ hangs with arms stretched steeply upward, head fallen forward and to one side with eyes closed, dark waved hair and divided beard; the loincloth is gilded with a green border, and the cream flesh shows extensive paint loss exposing a brown ground. The plain cross carries a red tablet lettered INRI, and the shaft ends in a metal socket.">
-  <figcaption>Crocifisso d'Elci, 1290–1299, polychrome wood, 87 x 47,5 cm, Pisa, Museo dell'Opera del Duomo.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-49.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-49-zoom.jpg" alt="A large round marble pulpit in a cathedral with striped black and white arches; its curved parapet is covered with crowded reliefs and standing figures, and it rests on red columns and on statues used as supports; a marble lion with its prey stands at the front, on a circular stepped base.">
+  <figcaption>Giovanni Pisano, Pulpit, 1302–1310, rebuilt in 1926, marble, height 461 cm. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_herausragendes_Beispiel_mittelalterlicher_Sakralbildhauerei%22._01.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Crocifisso d'Elci is among the least studied objects in Giovanni's corpus, and the reason is documented rather than art-historical. The crucifix has always been scantly considered by the historiography — and the displacement history explains why.
+The *pulpit of Pisa Cathedral* was the last and largest of the four pulpits made by Nicola and Giovanni Pisano. Moskowitz writes that it was to stand under the dome of the cathedral, at the entrance to the choir and near the right transept. Because of the vast space of the church, it had to be much larger than the pulpit of Pistoia. Like the Siena pulpit, it is octagonal in plan. The old pulpit by Guglielmo was removed and later given to the cathedral of Cagliari.
 
-The sources attest that it was kept first on the pulpit; subsequently, between 1569 and 1678, on the altar of the Santissimo Sacramento; and finally it is documented for more than two centuries, from 1742 until 1986, within a niche above the tomb of Archbishop Francesco Pannocchieschi d'Elci, where a dense grille precluded any view of it. It is precisely from this placement that the name "Crocifisso d'Elci" derives.
+The pulpit rests on a circular base of several steps. Around this base stand eight supports: some are columns, free or resting on lions, and others are statues. Ascani lists the statues as the Church supported by the Cardinal Virtues, Christ supported by the Evangelists, the Archangel Michael and Hercules. At the centre, the three Theological Virtues stand above figures of Philosophy and the Liberal Arts. No earlier pulpit had used so many human figures as supports.
 
-The object was therefore effectively invisible for two hundred and forty-four years. Scholars could not see it, and the literature developed without it. Since 1986 the work has been exhibited in the Museo dell'Opera del Duomo at Pisa, in the Sala del Tesoro, having been restored for the occasion by the Soprintendenza di Pisa.
+Above the capitals, the arches are replaced by large curling consoles with leaves and rosettes. Between them, prophets, apostles and evangelists sit in the spandrels, and sibyls stand on small pilasters. The parapet is octagonal, but its sides are curved outward. Its reliefs tell the life of Christ and are separated by standing figures. Two more reliefs are set on the parapets of the bridge that leads from the stair, so that the pulpit has nine narrative scenes in all.
 
-This is a case where the state of the scholarship is a function of physical access rather than of the object's quality, and the entry should say so plainly. Any assessment of the Crocifisso d'Elci written before 1986 is an assessment of something the writer had not examined.
+The reliefs show the Annunciation, the Visitation and the Birth of the Baptist; the Nativity; the Magi; the Presentation in the Temple and the Flight into Egypt; and the Massacre of the Innocents. These are followed by the Arrest and the Passion of Christ, the Crucifixion and the Last Judgement. The Judgement is divided into two panels, with Christ the Judge in the middle. Moskowitz notes that, because the parapet is curved, the viewer can see the first two reliefs together at a glance. The same is true of the two halves of the Judgement.
 
-The corpus is carved in wood and polychromed. The head has fallen forward and to Christ's right, the eyes closed, the mouth slightly open beneath a divided beard; the hair falls in dark waves to the shoulders. The body is markedly attenuated: the ribcage is articulated in shallow ridges, the abdomen drawn in, the flanks hollowed, the arms stretched to a steep angle by the suspension of the weight.
+In the photograph the pulpit is seen from the front, in the striped interior of the cathedral. A marble lion with its prey stands at the front, carrying a red stone column. At the left, a statue-column rises from the base, and at the centre the figure of the Theological Virtues can be glimpsed between the columns. Above, the curved parapet is crowded with reliefs and standing figures. A wooden stair at the back leads up to the pulpit.
 
-The loincloth is knotted at the left hip and swathes the pelvis, its lower edge falling in an angular cascade; it is gilded with a green-blue border. The legs descend nearly parallel with the feet set one above the other.
+The pulpit carries two inscriptions. The first, along the cornice below the reliefs, gives the date of completion and the names of the officials of the Opera, among them Nello Falconi. It states that Giovanni was born in Pisa and praises his art in proud words. The second inscription, at the base of the pulpit, complains that the more the sculptor achieved, the more hostile injuries he suffered. Ascani reads these words as a defence of the dignity of artistic work against critics who could not understand it.
 
-The flesh reads as a flat cream-white over which extensive losses expose a warm brown ground; the gilded loincloth with its coloured border has the character of a later campaign rather than a Duecento one. The ICCD's technique field describes the work as *legno intagliato con resa policroma* without specifying date.
+On 25 October 1595 a fire destroyed much of the cathedral, but it spared the dome under which the pulpit stood. Moskowitz writes that the authorities nevertheless decided to take the pulpit apart. They stored most of its pieces and used some fragments in a new pulpit or elsewhere in the church. Ascani adds that the dismantling took place in the early seventeenth century, during the rebuilding of the roofs. Some parts were dispersed, and a few are now in museums in New York and Berlin.
 
-The cross and mount are not original: the plain squared members, the painted INRI tablet, and the modern metal socket at the foot of the shaft belong to the museum installation or to an earlier remounting. The corpus alone is the medieval object.
+A proposal to rebuild the pulpit was made in the late nineteenth century, but it was not carried out. Only in 1926, after much debate, was the pulpit reassembled under the direction of Peleo Bacci. Ascani notes that the rebuilding added new capitals, bases and cornices, and placed some of the supports in the wrong positions. Moskowitz also notes that the position of some parts may be incorrect, so that the theological connections of the programme are partly lost. The pulpit we see today is therefore a reconstruction, though made largely of original pieces.
 
-The Crocifisso d'Elci belongs to a class of Giovanni's work that the standard accounts systematically underweight. He worked throughout his career in marble, wood, stone, gold and ivory, and several wooden crucifixes by his hand are preserved in the cathedral museums of Pisa and Siena. Alongside the ivory Christs in Paris and London, these wooden corpora constitute a body of Passion sculpture in soft and small-scale materials running in parallel to the four great pulpit and façade commissions.
-
-The comparison with the ivories is instructive. At 87 cm this is roughly four times the height of the Cluny figure and nearly six times the London one, but the iconographic and formal choices are the same: the dead or dying Christ with head fallen to the right, the attenuated torso, the knotted loincloth breaking into angular folds. Giovanni appears to have carried a single conception of the crucified body across three materials and at least three scales.
-
-### The Cross That Lives: Giovanni Pisano's Wooden Crucifix at Siena
+### *Nativity* on the Pisa pulpit
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-26.jpg" alt="Polychromed wooden crucifix against a pale ground: the body of Christ hangs with arms stretched steeply upward, head fallen onto the right shoulder with eyes closed, long dark hair and a divided beard; the loincloth is reddish-brown with gilded edges. The cross is carved as a dark tree trunk with the stubs of cut branches, rising from a rocky mound at whose foot lies a skull, with a red titulus lettered in gold above the head.">
-  <figcaption>Crucifix, c. 1285, polychromed and gilded wood, h.: 114 cm (Cross); 71 cm (Christ), Siena, Museo dell'Opera del Duomo.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-50.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-50-zoom.jpg" alt="A curved marble relief: the Virgin reclines at the centre under a rocky arch, the swaddled Child above her; below, women bathe the Child in a basin; at the right, sheep crowd among trees and shepherds look up at an angel; a standing prophet frames the left corner, and an inscription runs along the cornice below.">
+  <figcaption>Giovanni Pisano, Nativity and Annunciation to the Shepherds, relief of the pulpit, 1302–1310, marble. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_del_duomo_di_pisa,_1302-11,_nativit%C3%A0.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-The dating of c. 1285 places this crucifix precisely at the opening of Giovanni's Sienese decade. In 1284 the commune had granted him citizenship with lifelong exemption from communal burdens, taxes, exactions and military service; from 1285, following Nicola's death, he took over the enterprise of the cathedral façade; and he is named capomaestro in a document of 3 April 1287.
+The *Nativity* is the second relief of the Pisa pulpit, after the scene with the Annunciation, the Visitation and the Birth of the Baptist. Ascani describes it as the Nativity with the Annunciation to the Shepherds. Its composition follows the relief of the same subject at Pistoia, but with a curved surface and more figures. Moskowitz notes that the sense of continuity between foreground and background is greater and more fluid here. Overlapping figures and the rising ground suggest depth.
 
-The crucifix therefore belongs to the same years as the earliest work on the façade statues, and it now stands in the same museum as those figures. The juxtaposition is instructive: the prophets were carved over-lifesize for viewing from the piazza far below, with every proportion adjusted for that sightline; this corpus is seventy-one centimetres high and was made to be looked at closely. Giovanni was working at both extremes of scale simultaneously.
+At the centre, the Virgin reclines on a mattress under a rocky arch. She turns toward the Child, who lies swaddled in the manger behind her. The ox and the ass lean their heads over the manger. Angels appear at the top of the relief, among the rocks. The Virgin's long body forms a diagonal across the centre, as at Pistoia.
 
-Christ hangs with the arms stretched to a steep angle, the shoulders drawn up by the suspension of the weight. The head has fallen forward and onto the right shoulder, the eyes closed, the mouth slightly open; long dark hair falls in heavy strands across both shoulders and the beard is divided. The torso is markedly attenuated — the ribcage articulated, the abdomen hollowed beneath a taut diaphragm, the flanks drawn in.
+At the lower centre, women bathe the Child in a basin. Their bodies bend toward the water, and their gestures are careful and gentle. The basin is a round bowl on a foot, carved in high relief. This group repeats the motif of the Pistoia Nativity, with small changes. It brings a familiar, domestic note into the sacred scene.
 
-The loincloth is knotted at the left hip and wraps the pelvis in a broad diagonal sweep, its lower hem falling at an angle across the thighs; it is painted in a deep reddish-brown with gilding at the edges, and the gold is the only chromatic accent against otherwise pale flesh and a dark cross.
+At the right, a flock of sheep fills the lower corner, carved one behind the other. Trees with dense leaves rise behind them. Shepherds stand among the trees and look up toward an angel. The flock and the trees create a landscape that extends the scene toward the right. The relief continues around the curve of the parapet.
 
-The legs descend with the knees slightly flexed and the feet placed one above the other on the shaft — the three-nail Gothic arrangement rather than the four-nail type of the older tradition. This should be verified from the object, since the angle of the photograph makes the reading probable rather than certain.
+At the left corner stands a tall figure in a long robe, holding a book or a scroll. This is one of the prophets and apostles that separate the reliefs. Behind him, at the far left, are other figures from the neighbouring relief. The corner figure is carved almost in the round and stands out from the frame. His calm presence contrasts with the crowded scene beside him.
 
-The hands are broken or eroded at the fingers; losses are visible on the right knee and along the shins.
+The cornice below the relief carries part of the long inscription of the pulpit. The Gothic capitals are large and clear, and part of the words naming Giovanni can be read in the photograph. Below the cornice, the top of a console and a head in a spandrel are visible. The inscription continues around the parapet, beneath all the reliefs. It was meant to be read by those who walked around the pulpit.
 
-The cross is not a squared beam but a tree: a dark trunk with the stubs of lopped branches projecting at intervals along the shaft and the arms, rising from a rocky mound at the foot of which lies a skull. A red titulus with gilded letters is fixed above the head.
+Compared with the Pistoia Nativity, the Pisa relief has a smoother surface and a more even finish. Ascani notes that in the Pisa pulpit Giovanni's style moves toward a softer and fuller modelling. He also notes that the figures are generally smaller in relation to the reliefs, and that many hands took part in the carving. The impression of the whole often prevails over the expression of single figures. In the Nativity this can be seen in the many small figures of shepherds and animals.
 
-This is the *lignum vitae*, the cross as the living Tree of Life — an image of considerable currency in the Franciscan milieu of the later thirteenth century, and one given systematic form by Bonaventure<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>6</sup></a>'s *Lignum vitae* of the 1260s. The theology is compressed: the instrument of death is shown as a tree that lives, and it stands over the skull of Adam, whose fall the second tree undoes.
+The photograph shows the relief from below and from the left, in warm light. The curved surface of the parapet makes the relief bend away at the right. The deep shadows under the rocks and between the figures give the scene depth. The surface of the marble is darkened in places by age. The relief, seen at this angle, suggests the view of a worshipper standing near the pulpit.
 
-- Two cautions
-
-1. The branch-cross type is genuine to the period, but the glossy dark finish, the naturalistic bark, and the rocky Golgotha base at the foot all have the character of a later campaign; the corpus may be Giovanni's and the cross a subsequent replacement.
-
-2. The given dimensions imply an unusually tall cross relative to the corpus, and the excess is largely in the shaft below the feet. That is consistent with a processional or altar mounting, and possibly with a later extension.
-
-In describing the Siena Cathedral pulpit *Crucifixion*, one source states that the cross there is formed of tree branches. If that is correct, and if the present cross is original, then the *lignum vitae* appears twice in the Sienese work of the Pisano workshop within twenty years — once in Nicola's marble relief of 1265–68 and once in this wooden crucifix of c. 1285.
-
-Giovanni worked throughout his career in marble, wood, stone, gold and ivory, and several wooden crucifixes by his hand survive in the cathedral museums of Pisa and Siena. This example and the Crocifisso d'Elci at Pisa are two of them, and the entries should be read together.
-
-| | Siena | Pisa (Crocifisso d'Elci) |
-| --- | --- | --- |
-| Date | c. 1285 | 1290–1299 |
-| Height of corpus | 71 cm | 87 cm |
-| Cross | Branch-form, with skull | Plain, later |
-| Polychromy | Painted and gilded; reddish loincloth | Cream flesh, gilded loincloth; date uncertain |
-
-Set beside the ivory Christs in Paris and London, these four objects show Giovanni returning to the crucified body across some four decades, in three materials and at scales from fifteen to eighty-seven centimetres, with a consistent conception: head fallen to the right, attenuated torso, knotted loincloth breaking into angular folds. The pulpits are where the reputation rests; the crucifixes are where the idea was worked out repeatedly and privately.
-
-### The Twisting Body: Giovanni Pisano's Crucifix from San Cerbone
+### *Massacre of the Innocents* on the Pisa pulpit
 
 <figure>
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-27.jpg" alt="Painted wooden crucifix set in a shallow white niche on a modern conical base: the body of Christ hangs with arms stretched taut, head fallen forward, the chest pulled upward and the abdomen hollowed; blood runs from the wound in the right side; the knees bend sharply so that the legs swing to one side, the feet set one above the other. The cross is a dark stripped trunk with evenly spaced branch-stubs along shaft and arms.">
-  <figcaption>Crucifix, carved and painted wood, c. 1300. H. 88 cm. From the Cathedral of San Cerbone; Massa Marittima, Museo di Arte Sacra.</figcaption>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-51.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-51-zoom.jpg" alt="A curved marble relief densely packed with small figures: Herod sits enthroned at the top centre and gives the order; below him soldiers kill children and mothers struggle and mourn; bearded prophets stand at both corners, and an inscription with the name Falconi runs along the cornice.">
+  <figcaption>Giovanni Pisano and workshop, Massacre of the Innocents, relief of the pulpit, 1302–1310, marble. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_del_duomo_di_pisa,_1302-11,_strage_degli_innocenti_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-The crucifix comes from the cathedral of San Cerbone at Massa Marittima and is now displayed in the town's Museo di Arte Sacra, mounted on a modern conical base within a shallow arched niche.
+The *Massacre of the Innocents* on the Pisa pulpit is Giovanni's third version of this subject. He had first carved it with his father on the Siena pulpit, and then on his own at Pistoia. At Pisa the relief is set on a curved panel, and it is filled with many small figures. Moskowitz notes that in the preceding reliefs the Virgin and her companions lead the eye toward the next scene, the Massacre. The story moves from the infancy of Christ to the violence of Herod.
 
-Massa Marittima lies in the Maremma, within the Sienese sphere of influence, and a commission there around 1300 falls between Giovanni's departure from Siena in about 1296–97 and the Pistoia pulpit of 1298–1301. The work therefore belongs to a moment when he was moving between centres, and it raises a question the entry should pose rather than answer: whether the crucifix was carved in Siena or Pisa and sent, or whether Giovanni was present in Massa Marittima. The cathedral of San Cerbone had an active thirteenth-century sculptural programme, and the question is not idle.
+Herod sits enthroned at the top centre of the relief, wearing a crown. He leans forward and stretches out his arm to give the order. Around him stand advisers and soldiers. Below the king, the whole field is filled with soldiers, mothers and children. The composition is less centred on a single diagonal than at Pistoia, and more evenly spread.
 
-At 88 cm the figure stands close in scale to the Crocifisso d'Elci at Pisa and well above the Siena crucifix of c. 1285. It is the most anatomically explicit of the three.
+Soldiers raise their swords or seize children by the arms and legs. Mothers try to protect their babies, holding them close or pulling them away. Some mothers sit on the ground with their dead children in their laps. Small bodies lie at the bottom of the relief. The scene is a dense tangle of struggle and grief.
 
-Christ hangs with the arms stretched taut and nearly straight, the shoulders drawn high by the load. The head has fallen forward and to his right, the face largely lost to abrasion, the hair carved in long parallel waves that sweep back from the crown and fall across the shoulders. The chest and abdomen are worked with an insistence on the mechanics of suspension: the pectorals are pulled upward and outward, the ribcage rises in a hard arc, the abdomen is drawn into a deep hollow beneath the diaphragm, and the flanks are sharply indented above the hips.
+The figures are smaller than at Pistoia, and there are more of them. Ascani notes that this makes it harder to isolate and study single figures in the Pisa reliefs. He sees the pulpit as a continuous circular narrative, «seething with forms and figures». This choice reflects the larger scale of the pulpit and the wish to fill every surface. It also reflects the participation of many assistants.
 
-The wound in the right side is carved and painted, with a stream of red running down the flank toward the loincloth — one of the few passages where the original narrative polychromy survives legibly. Traces of red also appear at the feet.
+At the left corner stands a bearded prophet holding a scroll, his head turned toward the scene. At the right corner stands another bearded figure, holding a book or tablet. These figures project from the corners and frame the crowded relief. Their calm contrasts with the violence beside them. Behind the right-hand figure, a part of the next relief can be seen.
 
-The legs are the panel's most striking departure. They do not descend in parallel but bend sharply at the knees and swing to Christ's right, the body twisting so that the hips turn away from the plane of the shoulders. The feet are set one above the other on the shaft — the three-nail Gothic type. The result is a figure in torsion rather than in suspension alone, and it distinguishes this crucifix decisively from the more frontal and columnar corpora at Siena and Pisa.
+The cornice below the relief carries part of the dedicatory inscription. In the photograph the name Falconi can be read at the left. Ascani notes that the inscription names the officials of the Opera, and among them stands out Nello Falconi. According to many scholars, Falconi replaced the earlier official Burgundio Tadi, who had been hostile to the sculptor. Ascani considers this reading too narrow, and gives the inscriptions a more general meaning.
 
-The loincloth is short, knotted at the right hip with a loose end falling free, and its lower hem cuts across the upper thighs at a sharp diagonal. It is painted white with a blue-grey band at the upper edge and traces of rose and gilding in the folds — a scheme quite unlike the reddish-brown of the Siena loincloth or the gold of the Pisan one.
+Moskowitz suggests that the sheer size of the Pisa pulpit, its complex programme and the large number of figures required many assistants. In contrast to Pistoia, where virtually every passage is by Giovanni's hand, the quality of the carving at Pisa is uneven. She also notes that the need to produce a second pulpit so soon after the first must have taxed Giovanni's powers of invention. The Massacre shows both the richness and the unevenness of the work. Its composition is lively, but some figures are weaker than those of Pistoia.
 
-The surface has suffered severely. The flesh reads as a mottled ochre where the original paint survives, interrupted by extensive losses that expose the darker ground and bare wood; the face is heavily abraded and the features barely legible; the fingers of both hands are damaged.
+The photograph shows the relief from below, in the light of the cathedral. The curve of the parapet makes the relief bend away at both ends. The deep cutting creates dark shadows between the many small figures. The top of the console below and the cornice above are visible. The relief must be read slowly, from Herod down to the mothers at the bottom.
 
-The visible polychromy appears to be substantially original rather than a later campaign — the blood, the flesh tones, and the loincloth are of a piece, and the pattern of loss is that of a single aged layer rather than of overpaint flaking from an earlier surface. This should be confirmed against a conservation report before being asserted; but if it holds, the Massa Marittima crucifix is the best surviving witness among Giovanni's wooden Christs to what such an object originally looked like.
+### *Crucifixion* on the Pisa pulpit
 
-The cross is rendered as a **stripped trunk with the stubs of lopped branches** projecting in regular pairs along both the shaft and the arms, painted a uniform dark brown-black. The ends of the arms are cut square and the shaft continues well below the feet into the modern socket.
-
-This is the same *lignum vitae* type as the Siena crucifix — the cross as living tree — but treated with a marked difference of handling. At Siena the trunk is naturalistic, irregular, with a rocky Golgotha and the skull of Adam at its foot; here the branch-stubs are regularised into an almost decorative rhythm, evenly spaced and uniform in size, and there is no mound and no skull.
-
-Three now stand together in these entries, and the comparison begins to be productive:
-
-| | Siena | Massa Marittima | Pisa (d'Elci) |
-| --- | --- | --- | --- |
-| Date | c. 1285 | c. 1300 | 1290–1299 |
-| Height of corpus | 71 cm | 88 cm | 87 cm |
-| Cross | Branch-form, naturalistic, with skull | Branch-form, regularised | Plain, later |
-| Loincloth | Reddish-brown, gilt edges | White with blue band | Gilded, green border |
-| Legs | Near-parallel | Sharply bent and twisted | Near-parallel |
-
-The Massa Marittima figure is the outlier in pose, and it is also the latest. The torsion of the lower body corresponds to what Giovanni was doing at Pistoia in exactly these years, where figures are carved at varying depths and break beyond their frames. It may be that the wooden crucifixes track the same development as the marbles, and that this one belongs with the Pistoia campaign in conception as well as in date.
-
-## The Uncertain End (c. 1314 – c. 1318/1319)
-
-The circumstances of Giovanni's death are among the many uncertainties of his biography. The last secure documentary reference places him in Siena in 1314; the precise content of that record has not been fully clarified in the accessible literature and should be treated with caution. Encyclopedic tradition variously gives his death as "c. 1314," "after 1314," or "c. 1315," while the most precise scholarly reconstruction — that of Ascani — holds that he died in Siena at the end of 1318 and that in 1319 his name was struck from the city's revenue registers, and that he was buried at the base of the cathedral façade whose statues had been his greatest civic achievement. The place of death (Siena) is secure; the range c. 1315–1319 given in the present title reflects this well-supported uncertainty, and the reader should understand any single date as provisional.
-
-One further work must be mentioned here only to be set aside. The tomb of the Dominican Pope Benedict XI<a href="/endnotes.html#fn-benedict-xi" class="footnote"><sup>7</sup></a> (died in Perugia, 7 July 1304) in San Domenico, Perugia, was long attributed to Giovanni Pisano on the authority of Vasari. This attribution is now largely rejected. Current scholarship favours a later dating, into the late 1320s, and an attribution to the circle of Lorenzo Maitani (Lorenzo or his relation Ambrogio, documented in Perugia in these years), the monument being modelled on Arnolfo di Cambio's De Braye tomb in San Domenico at Orvieto; the Fondazione Zeri now files it under Lorenzo Maitani. It is an instructive case of a Vasarian tradition dissolved by modern documentary and stylistic study, and a caution against accepting the older attributions uncritically. Some specialists retain an earlier dating, so that the question cannot be regarded as entirely closed.
-
-## Style, Workshop, and the Problem of the Autograph
-
-Any account of Giovanni's art must reckon with the fact that much of it was produced by a workshop, and that the "autograph" is as much a critical construction as an observable fact. The method of Nicola's shop, described above, in which pupils executed figures to the master's design and the master then unified the whole, was carried over by Giovanni, and it accounts for the difficulty of attribution that has bedevilled criticism from [Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) and [Crowe](/scholars.html#crowe-joseph-archer) onward. At Perugia the hands are nearly impossible to separate; at Siena the façade statuary includes work of collaborators; at Pisa the vast pulpit necessarily involved assistants. The Pistoia pulpit and the Padua and Genoa works are those in which Giovanni's own hand is most fully present, and it is on these that judgements of his personal style must principally rest.
-
-The study of how such workshops were organised — how artists learned their craft, how they related to their guilds and patrons, and where their work was displayed — has been advanced for the Italian tradition by the work of [Bruce Cole](/scholars.html#cole-bruce), whose account of the artist at work from the Pisani onward provides the general frame for understanding Giovanni's practice; while the interpretation of Italian Gothic sculpture as possessing its own coherent visual language, rather than being measured against French or Renaissance yardsticks, is the contribution of Anita Fiderer Moskowitz.
-
-Within this frame, the recurring diagnostic signs of Giovanni's own hand can be specified: the vividly projecting heads, especially of the Christ Child, whose liveliness the standard account treats as a principal argument for autograph status; the rapid passage of planes and the very high relief with pierced, à jour passages; the fluid linearism serving a strong expressivity; and the calculation of figures for a specific, often low, viewpoint.
-
-The signatures themselves — proud, defensive, insistent on his Pisan birth and his superiority even to his father — are a further, documentary, sign of the personality behind the marble, and they distinguish Giovanni sharply from the anonymity of most of his contemporaries. Seidel's continuity thesis bears directly on the autograph question: if father and son are understood as engaged in a lifelong artistic dialogue rather than divided by a stylistic abyss, then the search for a sharp line between "Nicola" and "Giovanni" passages in the shared works is itself partly misconceived, and the emphasis falls instead on a developing, shared language within which Giovanni's distinct voice gradually emerges.
-
-## Reception and Critical Fortune, from Vasari to the Present
-
-The history of Giovanni's reputation is a subject in its own right, and it is best approached through the framework that Giovanni Previtali established in *La fortuna dei primitivi* for thinking about the reception of medieval art as itself a historical phenomenon shaped by the taste and ideology of successive ages. Giovanni's fortune is a textbook case of eclipse and rediscovery.
-
-The earliest witness is Lorenzo Ghiberti, whose *Commentarii* (c. 1450), the first autobiography by an artist, mention Giovanni only briefly. Ghiberti names him as "figliuolo di maestro Nichola" and records, in a compressed notice, that "Maestro Giovanni fece il pergamo di Pisa di sua mano, il pergamo di Siena, e 'l pergamo di Pistoja" together with the fountain of Perugia. The notice is genuine but slight; Ghiberti's real interest lay in the Florentine painters descending from Giotto and in the Sienese masters, and Giovanni is little more than a name to him.
-
-The decisive early-modern source is Giorgio Vasari, whose Life of Giovanni in the *Vite* (1550; 1568) must be used with great caution. Vasari is notoriously careless with dates and places and partial to Florence; in the first edition he even introduced Giovanni as a pupil of the much younger Andrea Pisano, and he attached to Giovanni's name works and dates that modern scholarship treats with reserve or rejects — the Benedict XI tomb among them. Yet Vasari also preserves genuinely useful information: the substance of inscriptions he reports, the date of 1297 for the Pistoia commission, and the memory of the original placement of the Pisa pulpit near the choir, testimony that proved valuable when the pulpit came to be reconstructed. Vasari's fundamental limitation was ideological: sharing his age's contempt for the "barbarous" Middle Ages, he could value Nicola for his supposed dependence on antique sarcophagi but had no framework within which Giovanni's Gothic pathos could be understood as anything but a stage on the road to better things.
-
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Giovanni-Pisano/giovanni-pisano-24.jpg" alt="First page of Vasari Vite related to Nicola and Giovanni Pisano.">
-  <figcaption>First page of Vasari's "Vite" related to Nicola and Giovanni Pisano.</figcaption>
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-52.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-52-zoom.jpg" alt="A curved marble relief: Christ is crucified at the centre between the two thieves on their crosses; small angels fly around him; below, the mourning women gather at the left and soldiers on horseback crowd at the right; bearded prophets stand at both corners above a cornice with an inscription.">
+  <figcaption>Giovanni Pisano and workshop, Crucifixion, relief of the pulpit, 1302–1310, marble. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_del_duomo_di_pisa,_1302-11,_crocifissione_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-An important and often-overlooked figure in the recovery of the Pisani is the eighteenth-century Franciscan friar and art writer [Guglielmo Della Valle](/scholars.html#della-valle-guglielmo), whose *Lettere sanesi sopra le belle arti* (1782–1786) advanced the controversial thesis that the Sienese school was older and more autonomous than the Florentine, and several of whose insights proved remarkably prescient. Della Valle recognised the influence of Giunta Pisano on Cimabue and, crucially for the present subject, the influence of Nicola and Giovanni Pisano on Giotto, emphasising too the Roman component in Giotto's formation. This recognition — that the sculptural revolution of the Pisani stood behind the pictorial revolution of Giotto — anticipated a central theme of modern scholarship, and it deserves explicit acknowledgement in any reception history.
+The *Crucifixion* of the Pisa pulpit shows Christ on the cross between the two thieves. Moskowitz writes that this relief shows the emaciated and tortured body of Christ with unflinching candour. It follows the reliefs with the Arrest and the Passion of Christ. Ascani counts some figures of the Crucifixion among the best parts of the pulpit. The scene is more crowded and wider than the Crucifixion of Pistoia.
 
-The most consequential rediscovery, however, came from outside Italy and from artists rather than scholars. Through the seventeenth and eighteenth centuries the Pisa Cathedral pulpit lay dismembered, its fragments collected in the Camposanto by its conservator Carlo Lasinio in the early nineteenth century and awaiting a decision on their fate. It was foreign travellers, amateurs, and artists who first grasped their modernity. Jean-Auguste-Dominique Ingres<a href="/endnotes.html#fn-ingres-jean-auguste-dominique" class="footnote"><sup>8</sup></a> drew elements of the pulpit; Paul Delaroche<a href="/endnotes.html#fn-delaroche-paul" class="footnote"><sup>9</sup></a> included the sculptor — Giovanni, not his father — in the hemicycle mural of the École des Beaux-Arts in Paris (1836–1841); and the English critic [John Ruskin](/scholars.html#ruskin-john) recognised in Giovanni's sculpture an expressive force ahead of its time.
+Christ hangs at the centre, his arms stretched on the cross and his head bowed. His body is thin, with the ribs and muscles clearly marked. Small angels fly around him, some covering their faces in grief. The two thieves hang on their crosses at the left and right, their bodies twisted. The three crosses rise above the crowd and divide the upper part of the relief.
 
-Ruskin's estimate was extraordinary: he called Giovanni the "Canova of the thirteenth century," the sculptor to whom we owe "the grace of Ghiberti, the tenderness of Raphael, the majesty of Michelangelo." It is a striking fact, symptomatic of how the rediscovery ran ahead of scholarship, that three fragments of the pulpit acquired in this milieu — a tetramorph lectern-support and two little pillars with playing angels, now in the Metropolitan Museum of Art in New York — were purchased before they had even been recognised as Giovanni's work or as belonging to the Pisa pulpit. In 1875 a monument to Giovanni by Salvino Salvini was erected in the Camposanto.
+At the left, below the cross, the Virgin and the holy women form a mourning group. The Virgin bends forward, supported by the women around her. Their heads are close together, and their mantles fall in long folds. The group expresses grief through the closeness of the bodies. It recalls the group of the fainting Virgin at Pistoia.
 
-Against this rising nineteenth-century appreciation stands the ambivalence of the great positivist surveys. Adolfo Venturi, in his monumental *Storia dell'arte italiana*, is credited with the influential image of an "abyss" separating Giovanni from Nicola — a rupture between the classicism of the father and the Gothic pathos of the son. It was precisely this image that Max Seidel's 2012 monograph was written to refute, arguing instead, on the basis of extensive new archival research, for unbroken continuity between the two artists and for their relationship as a unique cultural phenomenon: a dialogue between a genius father and an equally gifted son.
+At the right, soldiers and onlookers crowd beneath the cross. Some ride horses, whose heads and necks rise above the crowd. Others stand and look up at Christ or turn to one another. The horses add movement and depth to the right side of the scene. Their presence also recalls the large crowd described in the Gospels.
 
-[Pietro Toesca](/scholars.html#toesca-pietro)'s *Storia dell'arte italiana* provided a more measured foundational treatment. The twentieth-century rehabilitation was carried forward by a series of scholars and, importantly, by artists: the enthusiasm of Henry Moore and Marino Marini, and the monograph by Michael Ayrton (with Moore's introduction) of 1969, completed the transformation of Giovanni from Nicola's shadowy son into an autonomous master and, in the modernist imagination, a precursor. The 2025–2026 exhibition at the Palazzo dell'Opera del Duomo in Pisa, "Giovanni Pisano. Memoria di uno scultore" (13 December 2025 – 8 March 2026, Pacini editore, 2025), staged for the centenary of the 1926 reassembly and bringing back to Pisa the three fragments held by the Metropolitan Museum, took precisely this reception history as its theme, tracing the nineteenth-century birth of the artist's myth up to his rediscovery by Moore and Marini; its scientific committee included the allowlisted scholars Roberto Paolo Novello and Max Seidel.
+At the right corner stand two bearded figures, side by side. One holds a book, and the other turns his head toward the cross. They are prophets or apostles, part of the series of figures that separate the reliefs. At the left corner stands another bearded figure, holding a scroll. These figures, almost in the round, frame the scene of the Crucifixion.
 
-## The Dismantling, Dispersal, and 1926 Reassembly of the Pisa Pulpit
+The cornice below the relief carries a part of the inscription. In the photograph, the Latin words *in petra, ligno, auro splendida* can be read. They come from the passage in which Giovanni says that he carved splendid things in stone, wood and gold. The inscription continues: he could not have carved ugly or base things even if he had wanted to. These words, set below the Crucifixion, assert the sculptor's skill in every material.
 
-The fate of the Pisa Cathedral pulpit deserves separate and detailed treatment, both for its own sake and for the methodological lessons it carries. The pulpit does not preserve either its original placement or its original state. When first made it stood, according to canonical usage, between the altar and the assembly on the south side of the presbytery, near the first column of the south-eastern arm beneath the dome, facing the right side of the choir stalls — a location confirmed by Vasari's testimony. After the fire that struck the cathedral on the night of 25 October 1595, the pulpit was dismantled and removed during the reconstruction, an operation carried out between December 1599 and May 1601 under Archbishop Carlo Antonio Dal Pozzo, partly to meet the new liturgical requirements of the Council of Trent and partly to repair fire damage in the presbytery.
+The Pisa Crucifixion can be compared with the Pistoia relief of the same subject. At Pistoia, Christ hangs alone on the Y-shaped cross, and the composition is concentrated around him. At Pisa, the presence of the thieves and the horsemen widens the scene into a vast drama. The figures are smaller and more numerous, and the relief is more evenly filled. The pathos is spread across the whole crowd rather than concentrated on Christ alone.
 
-The consequences for the monument were drastic. Its elements were dispersed: some were placed in the Camposanto, some walled up within the cathedral, and some reused in the Baroque pulpit of the Fancelli workshop of 1630. Further losses followed in the early nineteenth century. When at last, in the earlier twentieth century, the decision was taken to reconstruct the pulpit, the enterprise fell to Peleo Bacci, who directed the reassembly completed and installed in the cathedral in 1926, on the basis of documentary research — including manuscript sources — and of the surviving fragments. Bacci's reconstruction — a monument of its own moment, produced under the Fascist regime and presented in a lavish photographic volume, a copy of which was inscribed to Mussolini — restored the circular base, the basin's floor slab, and all the cornices, and set the pulpit at the end of the central nave.
+The photograph shows the relief from below, in strong light. The curved surface of the parapet causes the figures at the edges to turn away. The deep shadows between the figures make the composition hard to read at first. The light falls on the bodies of Christ and the thieves, which stand out against the dark background. The angels around the cross are carved almost free from the stone.
 
-The methodological significance of this history is considerable, and it must be stated frankly. The present arrangement of the Pisa pulpit is a modern reconstruction, and it is generally acknowledged to contain errors that disrupt the original narrative continuity of the reliefs; documentation of the pulpit's original form was lacking, so that the sequence of scenes and the disposition of the figures cannot be regarded as certainly Giovanni's own. Elements were left out or replaced, and three of the finest surviving fragments — the tetramorph lectern and the two pillars with music-making angels — are not in Pisa at all but in New York. Any stylistic argument about the Pisa pulpit as a total composition must therefore be advanced with the caveat that the whole we see is a twentieth-century assemblage of a work destroyed as a coherent object four centuries ago. The 2025–2026 exhibition, and the temporary return of the Metropolitan fragments, were conceived precisely to make this history visible and to mark the centenary of Bacci's labour — a labour that, whatever its imperfections, rescued one of the supreme monuments of medieval sculpture from oblivion.
+### *Last Judgement* on the Pisa pulpit
 
-## Legacy and Diffusion
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-53.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-53-zoom.jpg" alt="A curved marble relief crowded with small figures in rows: Christ sits in judgement near the centre, with the saved on one side and the damned on the other, at the corner where two parts of the parapet meet; a modern wooden handrail crosses the foreground.">
+  <figcaption>Giovanni Pisano and workshop, Last Judgement, relief of the pulpit, 1302–1310, marble. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_del_duomo_di_pisa,_1302-11,_giudizio_universale.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
 
-Giovanni's influence radiated across Italy through his pupils, his collaborators, and the sheer authority of his works. The most direct heir was [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html), the Sienese sculptor long described as his pupil during the years of the Siena façade, a pupilage that is not documented and that the 2019 Dizionario Biografico entry doubts, reading Tino's formation as received beside his father Camaino in the cathedral yard. A share in the Pistoia pulpit, notably in the relief of the Magi, remains a hypothesis of [Gert Kreytenberg](/scholars.html#kreytenberg-gert), grounded in style. Tino was already capomaestro of Pisa Cathedral in February 1315, when he contracted the tomb of the Emperor Henry VII (the date of his appointment is unknown) — the husband of the very empress whose Genoese tomb Giovanni had carved. Tino carried the multi-level wall tomb type forward through a distinguished career as a funerary sculptor in Pisa, Siena, Florence, and, from the 1320s, Naples. The reconstruction of Tino's oeuvre is the achievement of a connoisseurial tradition running from the early studies of [Wilhelm (William R.) Valentiner](/scholars.html#valentiner-wilhelm-r) — whose grand, Bode-school attributions have since been narrowed or rejected and should be treated as foundational but dated — through the more disciplined work of [Gert Kreytenberg](/scholars.html#kreytenberg-gert) and [Enzo Carli](/scholars.html#carli-enzo), the latter of whom devoted his degree thesis to Tino and became the leading authority on medieval Sienese and Pisan art.
+The *Last Judgement* of the Pisa pulpit is divided between two panels, with Christ the Judge between them. Moskowitz notes that this division follows Nicola's pulpit in Siena. Unlike Siena, however, the curved surface of the parapet allows the viewer to see the Elect and the Damned at the same time. The two panels are set at an angle on either side of the figure of Christ. The photograph shows the meeting point of the two panels, with Christ at the centre.
 
-A second channel of diffusion ran northward. Giovanni di Balduccio, an expatriate Pisan, carried the Tuscan Gothic to Bologna and above all to Milan, where his shrine of St Peter Martyr in Sant'Eustorgio (signed 1339), modelled on the Bolognese Arca di San Domenico but enriched with Gothic improvements including a fine tabernacle on the lid, became the fountainhead of a Lombard school. The classic study of this transplantation of Pisan Gothic into Lombardy is the late-nineteenth-century monograph of [Alfred Gotthold Meyer](/scholars.html#meyer-alfred-gotthold) on Giovanni di Balduccio and the Campionesi (1893), complemented by the mid-twentieth-century survey of Lombard Gothic sculpture by [Costantino Baroni](/scholars.html#baroni-costantino-nicola) (1944); the Genoese dimension of the diffusion, and the reworking and re-display of these sculptures in later centuries, are the subject of recent work by Francesca Girelli. A third line leads to Orvieto, where Lorenzo Maitani directed the façade whose sculptural programme extends and transforms the conception Giovanni had pioneered at Siena; the Orvieto façade reliefs are treated in the scholarship of Anita Fiderer Moskowitz.
+Christ sits in judgement at the meeting of the two panels, raised above the crowd. His figure is larger than those around him. Around him stand angels, and below him are figures connected with the Judgement. Moskowitz describes the contrast between the orderly rows of the saved and the chaotic turmoil of the damned. This contrast is especially effective here.
 
-It is important, finally, to frame this diffusion correctly. The migration of Pisan sculptors and forms from the Tuscan centres to Lombardy, Umbria, the Veneto, and the Angevin south is a paradigmatic case of the artistic geography that [Enrico Castelnuovo](/scholars.html#castelnuovo-enrico), with Carlo Ginzburg, reconceived under the rubric of "centre and periphery" — not a simple radiation of quality from a superior core to passive provinces, but a structured field of relations in which forms are received, adapted, and transformed according to local conditions and demands. Giovanni's art was not merely copied; it was reworked, and the history of its diffusion is the history of those reworkings. The relation of the Pisani to the beginnings of Giotto — first glimpsed by Della Valle — belongs to this larger story of how the sculptural revolution of the late Duecento fed the pictorial revolution that followed, and it is the reason Giovanni Pisano occupies a pivotal place not only in the history of sculpture but in the whole trajectory of Italian art toward the Renaissance.
+At the left, the saved are arranged in rows, one above the other. They stand or sit quietly, with their hands joined or raised. Some look up toward Christ, and others turn to their neighbours. Their faces are calm, and their poses are restrained. The regular rows suggest the order of heaven.
 
-## Concluding Assessment
+At the right, the damned are seized by demons and pulled downward. Their bodies twist and struggle, and their faces show despair. The figures are crowded together without order. Demons with animal features grasp them and drag them toward hell. The movement of this side is the opposite of the calm on the left.
 
-What emerges from this survey is an artist whose achievement is inseparable from a set of problems the surviving evidence never fully resolves, and it is worth stating at the outset that this is not a deficiency of the present account but a condition of the material itself. No birth date, no single death date, no undisputed autograph passage in any collaborative work of his early years, no certainty as to how the knowledge of French Gothic sculpture reached him, no confidence that the reconstructed sequence of the Pisa pergamo reflects Giovanni's own ordering: the documentary skeleton assembled above is real and, for a thirteenth-century artist, unusually rich, but it is a skeleton, and the flesh has had to be supplied, work by work, from stylistic argument, inscriptional evidence, and the testimony of later and often unreliable witnesses. A synthesis that suppressed this condition in favour of a smoother narrative would be easier to read and would misrepresent the state of knowledge.
+In the foreground of the photograph, a wooden handrail crosses the relief diagonally. It belongs to the modern stair that leads up to the pulpit. The photograph was taken from close to the stair, looking up at the parapet. The handrail hides part of the right panel. It shows how the pulpit stands among the furnishings of the cathedral today.
 
-The historiographical axis identified at the outset — Venturi's abyss against Seidel's continuity — has proved, on the evidence gathered here, more of a lens than a verdict. The two pulpits at Siena and Pistoia, read side by side, show both things at once: a workshop method inherited intact from Nicola, in which the master's compositional and iconographic design absorbed and unified the contributions of pupils, and, within that inherited method, an unmistakable shift in what the finished work asks of the beholder — from the *Massacre of the Innocents* at Siena, energetic and youthful but still organised as incident, to the same subject at Pistoia, where incident is abolished and the field becomes, deliberately, illegible as narrative. Continuity of method, discontinuity of address: the formula is not elegant, but it is what the objects themselves support, and it explains why the debate has proved so durable rather than settling in either scholar's favour.
+The cornice below the relief carries another part of the inscription. In the photograph the words *sculptores* and *laudis honores* can be read. They come from the passage which says that many sculptors remain, but the honours of praise belong to Giovanni. The inscription thus continues the sculptor's claim to excellence below the Judgement. As at Pistoia, the image of the final judgement and the sculptor's pride are placed side by side.
 
-The French question resists closure for a structurally similar reason. Every material trace Giovanni left — the ivory Christs, the Baptistery's Rayonnant tracery, the *hanchement* of the Pisan Madonnas — attests a working knowledge of mature northern Gothic so intimate that it is difficult to credit to secondhand transmission alone, and yet no document places Giovanni north of the Alps, and Sauerländer's transnational model of continuous exchange, rather than a single formative journey, remains the more defensible frame precisely because it does not require the missing document. The right conclusion is not that the question has been answered but that it has been correctly reframed: from "did he go?" to "by what channels, of the several available to a well-connected Tuscan of his generation, did this knowledge travel?" — a question the evidence can address without needing to settle the first.
+Moskowitz writes that the more closely one examines the narratives, the more one becomes aware of the range of emotions and gestures. She admits that the theological connections of the programme are partly lost, because of missing figures and possibly incorrect arrangement. Even so, she concludes that the Pisa pulpit is an intellectual and artistic achievement of tremendous proportions. The Last Judgement, with its crowded rows and its turbulent damned, shows this ambition. It brings the story of the pulpit to its end.
 
-The Siena façade statuary supplies the clearest instance in the whole corpus of a further, recurring difficulty: the near-total substitution, in modern reception, of viewing conditions for the object itself. Figures calculated with extraordinary sophistication for a single, distant, upward sightline were transferred to eye level in artificial light, and it was under those altered conditions — not the ones Giovanni designed for — that the twentieth century, through Moore and Ayrton, arrived at its estimate of him as "the first modern sculptor." That the judgment may still be right does not make the route to it sound, and the entry has tried throughout to keep the two apart: what a work was built to do, and what a later century, looking at it wrongly, decided it did. The same caution applies, in a quieter register, to the polychromy recovered at Siena and preserved almost intact at Padua, which should unsettle any reading of Giovanni's sculpture as an art of pure form realised in white marble; it was, in its own time, a coloured and gilded art, and the monochrome record that dominates photography and museum display is a modern artifact of survival, not the sculptor's intention.
+The Metropolitan Museum owns a pilaster with angels sounding trumpets that once belonged to this part of the pulpit. According to the museum, such angels flanked a relief of Christ as Judge, now in Berlin. They announced the Last Judgement with their trumpets. The dispersal of these pieces shows how much of the original arrangement has been lost. The reconstruction of 1926 could not bring them back.
 
-A further pattern, visible only once the entries on the ivories and the wooden crucifixes are read together, concerns the shape of the corpus itself rather than any single work. The literature Giovanni has generated is organised, almost without exception, around four public commissions — the two pulpits, the Siena façade, the Pisa Cathedral programme — because these are the works that carry signatures, documents, and civic weight. But the same conception of the suffering body recurs, with only minor variation, across the Cluny and London ivories and the three surviving wooden corpora at Siena, Pisa, and Massa Marittima, worked in three materials and at scales from fifteen to eighty-eight centimetres over perhaps four decades. This is not a minor addendum to the public oeuvre; it is evidence of a private, repeated, and evidently unresolved formal problem that Giovanni carried alongside his commissioned monuments, and an account of his art that omits it, as most surveys still do, is incomplete in a way that has nothing to do with the objects' comparative fame.
+### Ecclesia with the Cardinal Virtues
 
-The physical fate of the two great pulpits offers a final, cautionary frame for everything said above about Giovanni's style. The Pistoia pulpit's comparative intactness has made it, rightly, the control against which the Pisa pergamo's twentieth-century reconstruction is measured — but even Pistoia, it must be recalled from the account of its dispersed lecterns, is not wholly as Giovanni left it, only far closer than Pisa. Any stylistic claim resting on the Pisa pulpit as a unified composition — on the sequence of its nine reliefs, on the relation of one scene to its neighbour around the ring — is therefore a claim about Peleo Bacci's 1926 assemblage as much as about Giovanni's design, a distinction the entry has tried to keep visible rather than let the seams of restoration disappear into a seamless narrative of "the pulpit."
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-54.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-54-zoom.jpg" alt="A marble statue of a crowned woman used as a support of the pulpit, holding two infants at her breasts; she stands on a base surrounded by smaller figures, among them a nude woman covering her breast with her hand; other statue-columns stand behind.">
+  <figcaption>Giovanni Pisano, Ecclesia nursing two children, supported by the Cardinal Virtues, support of the pulpit, 1302–1310, marble. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_del_duomo_di_pisa,_1302-11,_carit%C3%A0_e_virt%C3%B9_cardinali_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
 
-None of this uncertainty diminishes the case, made repeatedly across the individual entries above, for Giovanni's centrality to the sculpture of his age. It is, if anything, sharpened by it. The *Massacre of the Innocents* at Pistoia remains a field organised around the deliberate refusal of a focal point; the Siena statuary remains the first monumental façade statuary in Italy, whatever the conditions under which it is now seen; the Scrovegni Madonna remains a marble object standing in genuine dialogue with Giotto's fresco cycle in the same small room; and the *elevatio* of Margaret of Brabant remains, in its fragmentary state, one of the most affecting inventions in medieval funerary sculpture. These judgments do not depend on resolving the birth date, the French journey, or the original sequence of the Pisa reliefs. They depend on the surviving stone, wood, and ivory, examined as carefully as the documentary record allows and reported, where that record runs out, as uncertain rather than as settled.
+The *Ecclesia with the Cardinal Virtues* is one of the figural supports of the Pisa pulpit. A crowned woman stands in place of a column, holding up the capital on her head. She nurses two infants, one at each breast. Ascani and Moskowitz identify her as Ecclesia, the Church, supported by the four Cardinal Virtues. The figure has also been called Charity, because of the nursing infants.
 
-The durable achievement, finally, is the one Giovanni himself asserted in his signatures and that the historiography, for all its disagreements, has never seriously contested: the liberation of the sculpted figure from its subordination to the architectural frame, first accomplished at Siena and carried, by different means, through Pistoia, Pisa, and Padua to the fragmentary tomb at Genoa. Whatever remains unresolved about the man — and a great deal does — the figures he freed from the wall continue to lean out, turn, and address the viewer exactly as he calculated they should, and it is on that calculation, verifiable in the marble itself, that his historical importance ultimately and securely rests.
+The woman stands upright and still, with her weight on one leg. She wears a long dress and a mantle that falls in straight folds to her feet. Her crown sits on a veil that frames her face. Her head carries the capital, which rests on a cushion above the crown. Her face is calm and grave, and she looks straight ahead.
+
+She holds the two infants in her arms, one on each side. The infants are naked and drink from her breasts. Their small bodies are carved with care, with plump arms and legs. The image of a mother nursing two children was used for Charity and for the Church. Here it shows the Church as the mother who nourishes the faithful.
+
+At her feet, around the base, stand the four Cardinal Virtues: Fortitude, Prudence, Justice and Temperance. In the photograph, a nude woman stands at the lower right, covering her breast with her hand. Moskowitz identifies her as Prudence, while Ascani calls her Temperance. Both see in her a reworking of the classical type of the Venus Pudica, the modest Venus. At the lower left, other figures of the base can be seen.
+
+Moskowitz stresses the novelty of this nude female figure. Nicola had carved on the Baptistery pulpit a nude male Fortitude in the pose of an ancient Hercules. On the Duomo pulpit, Giovanni added a female nude in the pose of the Venus Pudica, together with a nude Hercules. The Virtue is almost freestanding, and her flesh is modelled with great softness. She is one of the most surprising figures of the whole pulpit.
+
+Ascani considers the group of the Church and the Cardinal Virtues as one of the parts where Giovanni's hand is most clearly recognizable. In his view, the soft and smooth modelling of the mature Giovanni is joined here with an intense inner life. Moskowitz notes that the Church and the figure of Christ stand on cubic bases surrounded by the Virtues and the Evangelists. The viewer moves around each support as well as around the whole pulpit. Each support becomes a small monument in itself.
+
+Behind the figure of Ecclesia, other supports of the pulpit are visible. At the right, a second statue-column rises, and between them a column and capitals can be seen. The photograph shows the dense forest of figures and columns beneath the pulpit. Moskowitz notes that the supports of the Pisa pulpit are modelled completely in the round. She calls this virtually unprecedented for supporting figures since the caryatids of antiquity.
+
+The statue of Ecclesia shows the classical side of Giovanni's late art. Her upright pose, her calm face and her straight drapery recall ancient statues more than Gothic figures. Moskowitz compares the Theological Virtues of the central support with the caryatids of the Erechtheum in Athens. The same comparison suits the Ecclesia, who carries the capital like a caryatid. Giovanni's late style combines the classical heritage of his father with his own Gothic intensity.
+
+### Hercules
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-55.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-55-zoom.jpg" alt="A nude bearded man carved as a column of the pulpit, with a lion skin over his shoulder and back, its head hanging between his legs; he holds a club against his side and carries a leafy capital on his head.">
+  <figcaption>Giovanni Pisano, Hercules, support of the pulpit, 1302–1310, marble. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_pulpito_del_duomo_di_pisa,_1302-11,_ercole_05.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+</figure>
+
+The *Hercules* is one of the figural supports of the Pisa pulpit. A nude bearded man stands in place of a column and carries a capital on his head. A lion skin hangs over his shoulder and down his back, and its head falls between his legs. He holds a club against his side. These attributes identify him as Hercules, the hero of ancient myth.
+
+Ascani notes that the figure has also been identified with Samson, the biblical hero who killed a lion. Moskowitz calls it Hercules-Samson. Medieval writers sometimes compared the two heroes, both strong men who defeated a lion. On a Christian pulpit he could be read as an image of fortitude. The double identity reflects the meeting of classical and Christian traditions in Giovanni's art.
+
+The man's body is lean and muscular, with long legs and a narrow waist. His head is turned to the side, and his face, with its curly beard, looks down. His hair is thick and curly, carved deeply. His right arm bends to hold the club, while his left arm is partly hidden by the lion skin. The weight of his body rests on one leg, in a gentle curve.
+
+The lion skin is carved with care. Its mane falls over the man's shoulder, and its paws hang down his back. The lion's head hangs between the man's legs, with its mouth open. The texture of the fur contrasts with the smooth skin of the man. The skin is both an attribute and a part of the support's structure.
+
+Above the man's head rises a capital with leaves and volutes. The capital rests on a cushion on his head, and the whole figure works like a column. Moskowitz notes that the Hercules, the Michael, the Christ and the Ecclesia are modelled completely in the round. They can be seen from every side as the viewer walks around the pulpit. In the photograph the figure is seen from the front and slightly from the left.
+
+Ascani notes that Giovanni's Hercules has a newer and more complex classical inspiration than the Hercules carved by his father. Nicola had carved a nude male Fortitude on the Baptistery pulpit, in a classical pose. Giovanni's figure is slimmer and more elegant, with a Gothic curve in the body. Its pose recalls ancient statues, but its proportions are those of Giovanni's own time. The figure shows how freely he used the classical past.
+
+Behind the figure, the photograph shows part of the pulpit and the cathedral. At the right, a modern wooden stair leads up to the pulpit. At the left, other reliefs and capitals of the pulpit are visible. At the foot of the Hercules, small figures of other supports appear. The view gives a sense of the crowded space beneath the pulpit.
+
+The placement of the Hercules in the rebuilt pulpit may not be the original one. Ascani notes that the reconstruction of 1926 made errors in the positions of the supports. The original order of the figures, and thus their theological meaning, is uncertain. Even so, the Hercules remains one of the most striking figures of the pulpit. With the nude Virtue beside the Ecclesia, it is one of the boldest classical figures of Italian Gothic sculpture.
+
+### Pilaster with the symbols of the Evangelists
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-56.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-56-zoom.jpg" alt="A tall marble pilaster on a black background: a young winged angel in a long robe holds a closed book at the centre, flanked low down by a lion's head at the left and an ox's head at the right; a small winged creature appears at the top behind the angel.">
+  <figcaption>Workshop of Giovanni Pisano, Pilaster with the symbols of the Evangelists, from the parapet of the pulpit of Pisa Cathedral, about 1302–1310, marble with traces of paint, 85.7 × 34.9 × 22.9 cm. New York, The Metropolitan Museum of Art. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pilaster_(Tetramorph)_from_the_Parapet_of_a_Pulpit_with_Symbol_of_the_Evangelists_MET_DP169524.jpg">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons; background darkened.</figcaption>
+</figure>
+
+The *pilaster with the symbols of the Evangelists* comes from the parapet of the pulpit of Pisa Cathedral. It is now in the Metropolitan Museum of Art in New York, which bought it in 1921 with the Rogers Fund. The museum gives it to the workshop of Giovanni Pisano and dates it between about 1302 and 1310. It is 85.7 centimetres high and weighs about 60 kilograms. It is made of Lunense marble from Carrara and shows traces of paint.
+
+The pilaster shows a compact group of three of the four symbols of the Evangelists. At the centre stands the angel of Matthew, a young figure with wings, holding a closed book. At his left is the ox of Luke, and at his right the lion of Mark. According to the museum, the pilaster supported an eagle lectern, the symbol of John. The eagle completed the group of the four symbols, known as a tetramorph.
+
+The angel stands upright, in a long robe that falls in straight folds to his feet. His face is calm, with wavy hair falling to his neck. He holds the book with both hands against his chest. His wings rise behind him, along the edges of the pilaster. His figure is slender and elegant, in the manner of the Pisa pulpit.
+
+The ox and the lion are placed low, at the sides of the angel. The lion's head, with its thick mane, projects at the left. The ox, with its horns and its curly forehead, appears at the right. Each animal holds a book, the attribute of the Evangelists. The animals are smaller than the angel and seem to press against him.
+
+The Metropolitan Museum also owns a pilaster with angels sounding trumpets from the same pulpit. According to the museum, the trumpeting angels once flanked a relief of Christ as Judge, now in Berlin. The tetramorph pilaster supported a lectern for the reading of the Gospels. The museum's account adds that the pulpit was finished in 1310, dismantled in 1603 and reconstructed in 1926. The two pilasters in New York were evidently among the pieces not replaced in the reconstruction.
+
+The museum describes the pilaster as probably executed by assistants after designs by Giovanni. This attribution agrees with what both Ascani and Moskowitz say about the Pisa pulpit. The design of the pulpit was Giovanni's, but many hands took part in the carving. The calm and regular forms of the angel suggest a capable workshop sculptor. They lack the tension of Giovanni's own figures at Pistoia.
+
+The pilaster can be compared with the eagle lectern from Pistoia, also in the Metropolitan Museum. At Pistoia, the eagle crowned a similar group of the Evangelists' symbols. The Pisa pilaster shows how the same idea was used on the second pulpit. In both cases, the Gospel was read from a lectern resting on the image of the four Evangelists. The two works allow a comparison of Giovanni's own carving with that of his workshop.
+
+The photograph shows the pilaster with the background darkened, as a single object. In the pulpit, it would have stood between two reliefs, at a corner of the parapet. The traces of paint on the marble show that the figures were once partly coloured. The museum photograph is lit evenly, without strong shadows. It allows the carving to be studied in detail.
+
+## Madonnas and monuments
+
+Moskowitz traces in Giovanni's Madonnas a quieter and more intimate side of his art. Across his career the image of the Virgin and Child changed from an austere icon to a scene of human closeness. Mother and son look at each other, touch each other and lean toward each other. In his last years he also made monuments for great patrons, such as the emperor Henry VII and Enrico Scrovegni. The sections that follow describe these works, from the Baptistery of Pisa to the tomb of Margaret of Brabant in Genoa.
+
+### Madonna and Child with Saints John the Baptist and John the Evangelist
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-61.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-61-zoom.jpg" alt="Three weathered marble statues in a museum niche: at the centre the crowned Virgin holds the Child on her arm and turns her head; at the left John the Baptist in a hairy garment rests his hand on a small kneeling donor; at the right a young John the Evangelist holds a book.">
+  <figcaption>Giovanni Pisano, Madonna and Child between Saint John the Baptist with a donor and Saint John the Evangelist, from the lunette of the main portal of the Baptistery, about 1295–1300, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_madonna_col_bambino_tra_i_ss._g._evangelista,_battista_e_un_donatore,_1300_ca.,_dalla_lunetta_esterna_del_portale_maggiore_del_battistero_di_pisa,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Madonna and Child with the two Saints John* once stood in the lunette above the main portal of the Baptistery of Pisa. The group has been removed from the portal and is now in the Museo dell'Opera del Duomo. It consists of three standing statues: the Virgin and Child at the centre, John the Baptist at the left and John the Evangelist at the right. A small kneeling donor accompanies the Baptist. The two Johns are natural companions in a building dedicated to the Baptist.
+
+Moskowitz calls the Madonna the most influential of all Giovanni's Madonnas. She notes that the statue is signed and plausibly dated around 1295. It would thus belong to the last years of Giovanni's Sienese period or to the time of his return to Pisa. Ascani writes that when Giovanni left Siena in 1297, he had not yet finished the upper parts of the Baptistery. The portal group may belong to the same campaign of work.
+
+The Virgin stands upright, wearing a crown over her veil, and holds the Child on her left arm. She turns her head sharply to her left, toward the Child. Moskowitz notes that the Child has been disfigured by clumsy restorations of his upper body, and that his original head is lost. Given the turn of the Virgin's head, she argues that the Child's head was also turned toward his mother. The surface of the Virgin's robe is damaged, but the long folds of her mantle are still clear.
+
+John the Baptist stands at the left, a tall, bearded figure with long hair. He wears his garment of camel's hair, carved in rough, flame-like locks. His right hand rests on the head of a small donor who kneels beside him, his hands joined in prayer. The Baptist thus presents the donor to the Virgin. His small size shows his humility before the sacred figures.
+
+John the Evangelist stands at the right, young and beardless, with curly hair. He wears a long mantle and holds a book against his chest. His head turns slightly toward the Virgin. His figure is slimmer than the Baptist's, and his drapery falls in long vertical folds. The two Johns, one old and one young, frame the Virgin symmetrically.
+
+The photograph shows the group in the museum, in a niche with a rounded top that recalls the original lunette. The figures stand on separate bases, with spaces between them. The light falls from above and from the left, leaving deep shadows behind the statues. The marble is weathered by long exposure on the outside of the Baptistery. Many details of the faces and hands are worn.
+
+The group shows how Giovanni adapted the tradition of portal sculpture. In a lunette, the figures had to be seen from below and at a distance. Their gestures and the turn of their heads had to be legible from the square. The Virgin's sharp turn toward her Child and the Baptist's gesture toward the donor carry the meaning of the group. The figures form a sacred conversation in stone.
+
+The Madonna of the Baptistery prepares the later Madonnas of Padua and Prato. Moskowitz traces a development from the reciprocal glances of the *Madonna del Colloquio* to the turning head of this Virgin. In Padua the Child leans toward his mother and rests his arm on her shoulder. In Prato he reaches up to touch her crown. Each step brings mother and son closer together.
+
+### Ivory *Madonna and Child*
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-62.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-62-zoom.jpg" alt="An ivory statuette against a dark background: the crowned Virgin, her body curving gently backward, holds up the Child, who holds a round fruit; she smiles and points toward him; fine cracks run along the ivory.">
+  <figcaption>Giovanni Pisano, Madonna and Child, about 1297–1299, ivory. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_madonna_col_bambino,_in_avorio,_dal_duomo_di_pisa,_1299,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *ivory Madonna and Child* in the Museo dell'Opera del Duomo of Pisa is one of Giovanni's few works in ivory. Moskowitz describes it as «ravishing». She writes that it belonged originally to a gilded wooden tabernacle and was flanked by two ivory angels, now lost. The whole group was made for the high altar of Pisa Cathedral. Ascani suggests that it may have been carved when Giovanni returned from Siena to Pisa, around 1297 or shortly after.
+
+The Virgin stands with her body curved, her hips pushed to one side and her shoulders leaning back. She holds the Child high on her left arm. With her right hand she points toward him, or perhaps holds out a gesture of offering. Her face turns up toward the Child, with a gentle smile. She wears a crown over a veil that falls to her shoulders.
+
+Ascani explains the curve of the Virgin's body in an elegant way. The statuette is carved from an elephant's tusk, which is naturally curved. Giovanni used this curve to give the Virgin the *hanchement*, the swaying pose of the latest French Gothic ivory statuettes. The pose also seems a natural gesture of a woman balancing the weight of a child on her hip. In Ascani's view, Giovanni knew such French ivories at first hand.
+
+The Child sits upright on his mother's arm, dressed in a long tunic. He holds a round object, a fruit or an orb, in his right hand. His face is round and childlike, with curly hair. He looks out toward the viewer. The two faces, one above the other, form a vertical line at the top of the statuette.
+
+The Virgin's mantle falls in long folds from her shoulders to her feet. At the front, it is gathered across her body in curving folds that follow the curve of the tusk. The edges of the mantle are carved with fine, wavy hems. The ivory has developed fine cracks that run along its length, following the grain of the tusk. These cracks are visible in the photograph as thin dark lines.
+
+The ivory has a warm, creamy colour. Its smooth surface contrasts with the marble of Giovanni's statues. The small scale allowed very fine carving of the faces and hands. The photograph shows the statuette against the dark background of its display. A strong light from the left casts shadows across the Virgin's body.
+
+The statuette marks a new stage in Giovanni's Madonnas. Its curving pose and smiling face are closer to French Gothic art than any of his earlier works. Yet the weight of the Child and the gesture of the Virgin are expressed with a natural directness. The combination of elegance and realism is typical of Giovanni. It also prepares the later Madonnas of Padua and Prato, with their swaying bodies.
+
+The ivory Madonna is one of the rare works of Giovanni that can be linked to a liturgical setting. On the high altar of Pisa Cathedral, it would have been seen by the clergy during the Mass. The gilded tabernacle and the two angels would have framed it as a precious object. Its loss of context makes it harder to imagine its original effect. Even alone, it shows Giovanni's mastery of a precious material.
+
+### Madonna and Child with two deacons, Scrovegni Chapel
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-57.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-57-zoom.jpg" alt="The altar of the Scrovegni Chapel in Padua with three marble statues: the crowned Virgin holding the Child at the centre, between two young deacons holding candlesticks; behind them a tomb with a recumbent effigy under a canopy with curtains, and stained-glass windows at the sides.">
+  <figcaption>Giovanni Pisano, Madonna and Child between two deacons, about 1305–1308, marble. Padua, Scrovegni Chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Capella_degli_Scrovegni_(Padova)_jm56775.jpg">joergens.mi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Madonna and Child with two deacons* stands on the altar of the Scrovegni Chapel in Padua. The chapel, also called the [Arena Chapel](/endnotes.html#fn-arena-chapel), was built by Enrico Scrovegni and painted by [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) in the first years of the fourteenth century. Ascani writes that Giovanni sent the Madonna to Padua, or less probably carved it there, around 1308. Moskowitz dates it to about 1305. The base of the Madonna carries the inscription IOHS MAGISTRI NICOLI, «Giovanni, son of master Nicola».
+
+The Virgin stands at the centre, crowned and veiled, holding the Child on her left arm. Moskowitz describes the Child as having lost all rigidity: he leans toward his mother and rests his arm on her shoulder. The Virgin turns her head toward him, and their faces come close together. Her body sways gently, and her mantle falls in long folds. Her right hand gathers a fold of the mantle at her waist.
+
+On each side of the Virgin stands a young deacon holding a candlestick. They wear the long liturgical vestments of deacons. Their poses are calm and symmetrical, framing the central figure. The candlesticks they hold recall the candles that burned on the altar during the Mass. The three figures together form an altar group, with the Madonna as the object of devotion.
+
+Behind the altar, the photograph shows the tomb of Enrico Scrovegni in the apse of the chapel. The founder's effigy lies on the sarcophagus under a canopy, with carved curtains drawn back at the sides. The sarcophagus is faced with panels of red marble. The tomb itself is not by Giovanni. The Madonna was placed in relation to the founder's burial, as a protector of his soul.
+
+The walls of the apse are painted with imitation marble and decorative patterns. Stained-glass windows with round panes open at the sides. The photograph shows the statues against this colourful background, lit by daylight. The Madonna and the deacons are carved in white marble. They stand out clearly against the darker tomb behind them.
+
+The Madonna can be compared with the Madonna of the Pisa Baptistery and with the later Madonna of Prato. In Pisa, the Virgin turns her head sharply toward the Child, while the Child's original pose is lost. In Padua, the Child turns toward his mother and touches her shoulder. In Prato, he reaches up to her crown, and she smiles at him. Moskowitz sees in this series a growing intimacy between mother and son.
+
+The Padua Madonna also shows the softer style of Giovanni's late years. The forms are smooth and rounded, and the folds of the drapery fall in gentle curves. The faces are calm and delicate, without the tension of the Siena prophets. This softer manner appears also in the figures of the Pisa pulpit, carved in the same years. It reflects Giovanni's mature interest in classical balance.
+
+The presence of Giovanni's statues in the chapel painted by Giotto brings together two of the leading artists of their generation in Italy. The Madonna on the altar and the frescoes on the walls were made within a few years of each other. Both artists sought to express human feeling through the gestures and the glances of their figures. The chapel thus shows sculpture and painting side by side, at a turning point in Italian art. Giovanni's statues were sent to Padua at the height of his fame.
+
+### *Madonna della Cintola* in Prato
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-58.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-58-zoom.jpg" alt="A small marble statue of the crowned Virgin holding the Child high on her left arm; the Child reaches toward her crown and she turns her face to him; her mantle, edged with a gilded fringe, falls in diagonal folds; the statue stands on a marble base on a gilded altar.">
+  <figcaption>Giovanni Pisano, Madonna and Child known as the Madonna della Cintola, about 1312–1315, marble with gilding. Prato, Cathedral, Chapel of the Holy Girdle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_madonna_col_bambino,_1300-10_ca._03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Madonna della Cintola* stands on the altar of the Chapel of the Holy Girdle in Prato Cathedral. The chapel keeps the relic of the girdle that, according to tradition, the Virgin gave to Saint Thomas at her Assumption. The statue takes its name from this relic. Ascani writes that Giovanni came to Prato after 1313 to make it, and perhaps also to give advice on the enlargement of the choir. Moskowitz dates it to about 1312, and she notes that it is universally attributed to Giovanni.
+
+The Virgin stands upright, with her body swaying slightly. She holds the Child high on her left arm, close to her face. The Child stretches out his hand and touches his mother's crown. The Virgin bends her head toward him and smiles. Moskowitz writes that in this statue the relationship between mother and son reaches its highest pitch.
+
+The Virgin's face is refined and delicate, with soft transitions between the planes. Moskowitz contrasts it with the face of the *Madonna del Colloquio*, which she describes as that of a Roman matron. Here the features are gentler and more youthful. The Virgin's crown is tall and decorated, and a veil falls from it over her shoulders. The face combines tenderness with dignity.
+
+The Child sits on his mother's arm, his body turned toward her. He wears a long tunic, and his curly head is raised. His gesture of touching the crown has been read as a reference to the Coronation of the Virgin. In this reading, the Child already crowns his mother as queen of heaven. The gesture is both playful and solemn.
+
+The Virgin's mantle is drawn across her body in a broad diagonal. Its edge is decorated with a fringe and a border, gilded and still bright. The folds fall in long curves to the base. Below the mantle, the hem of her dress is visible above her feet. The gilding of the hems shows how the statue was once partly coloured.
+
+The statue is small, made to stand on the altar of the chapel. It is set on a stepped marble base, placed on a gilded altar frame. Behind it, the frescoes of the chapel walls are visible in the photograph. The photograph shows the statue from the front and slightly from the left. The warm light gives the marble a creamy tone.
+
+Moskowitz notes that Giovanni's followers often imitated the pose and attitude of his Madonnas. She compares the Prato statue with a Madonna by a follower, from the church of San Michele in Borgo in Pisa and now in the Museo Nazionale di San Matteo. In her view, the radiant gravity of Giovanni's figures was hard to imitate. The followers copied the pose, but they could not reproduce the inner life of the figures. The Prato Madonna shows this inner life at its most intense.
+
+The Madonna della Cintola was made at the end of Giovanni's career, when he was over sixty. It shows that his art had not lost its power of invention. In a small figure meant for a chapel, he created one of his most moving images of the Virgin. The statue combines the elegance of French Gothic with a direct human feeling. It closes the series of his Madonnas that began, some forty years earlier, with the *Madonna del Colloquio*.
+
+### Madonna of Henry VII and the personification of Pisa
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-67.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-67-zoom.jpg" alt="Two damaged marble seated figures in a museum niche: at the left a large headless woman in a long dress holds a child on her lap; at the right a smaller crowned woman holds a child at her breast.">
+  <figcaption>Giovanni Pisano, Madonna and Child with the personification of Pisa, fragments of a group from the lunette of the Porta di San Ranieri of the Cathedral, about 1312–1313, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_madonna_col_bambino_detta_d%27arrigo_e_personificazione_della_citt%C3%A0_di_pisa,_1313,_dalla_lunetta_esterna_della_porta_di_s._ranieri,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Madonna of Henry VII* is a group that Giovanni carved for Pisa Cathedral in the last years of his career. It showed the Madonna and Child venerated by the emperor Henry VII and by the city of Pisa. Ascani describes the city as a woman nursing children, and dates the group perhaps to 1312. Only parts of the group survive, and they are now in the Museo dell'Opera del Duomo. The figure of the emperor is lost.
+
+The group was placed in the lunette above the Porta di San Ranieri, the door of the south transept facing the bell tower. Its lunette offered a wide field for a group of several figures. The group thus greeted the citizens with an image of their loyalty to the emperor. Henry VII had come to Italy to be crowned in Rome, and Pisa, a Ghibelline city, supported him strongly. The group was a political statement as well as a religious image.
+
+Ascani reports that the group carried an inscription with Giovanni's signature. Its text, known from the sources, read: «Nobilis arte manus sculpsit Iohannes Pisanus», «Giovanni Pisano, a hand noble in art, carved this». This proud formula recalls the inscriptions of the pulpits. The inscription itself does not survive. It is known only from the writers who recorded it.
+
+The photograph shows the two figures in the museum, in a niche with a rounded top. The larger figure, at the left, is a headless seated woman in a long dress and mantle, holding a child on her lap. The smaller figure, at the right, is a seated woman who wears a crown and holds a child at her breast. The larger figure is the Virgin with the Child. The smaller one is the personification of Pisa, shown as a nursing mother, as Ascani describes her.
+
+The Virgin sits upright, her body turned slightly to the right. The Child stands or sits on her lap, held by her hands, but his head and upper body are lost. The Virgin's mantle falls over her knees in heavy folds, with a fine border at the edge. The base under her feet is carved as a rough, rocky ground. The figure is broken at the neck, and the arms are damaged.
+
+The figure of Pisa is smaller and better preserved, with her head and her crown. Her face is calm, and her body bends slightly over the child she nurses. The image of a city as a nursing mother expressed its role as protector of its citizens. Her seated pose and her crown show her as a queen paying homage to the Virgin. The emperor, now lost, would have knelt on the other side.
+
+The group was made in the years of Henry's stay in Italy, between his arrival in 1310 and his death near Siena in 1313. His death ended the hopes of the Ghibelline cities, and the group lost its political meaning. The group was later removed from the door, and only fragments survive. They are now gathered in the museum. Their state of preservation makes them hard to judge.
+
+Even in their damaged state, the figures show the soft and full modelling of Giovanni's late style. The drapery falls in broad curves, as in the figures of the Pisa pulpit. The seated pose of the Virgin, with her knees turned to the side, gives the figure a sense of movement. The group belongs to the same years as the tomb of Margaret of Brabant, Henry's wife. Both works were made for the emperor and his family, at the height of Giovanni's fame.
+
+### *Elevatio* of Margaret of Brabant
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-59.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-59-zoom.jpg" alt="A marble group in a museum: a veiled woman with closed eyes is lifted upward by two figures whose bodies are mostly lost; the long folds of their garments curve around her, and the group rests on a metal mount in front of windows.">
+  <figcaption>Giovanni Pisano, Margaret of Brabant raised to heaven by two angels, from her tomb in San Francesco di Castelletto, 1312–1314, marble. Genoa, Museo di Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_regina_margherita_di_brabante_sollevata_al_cielo_da_due_angeli,_1313_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Elevatio of Margaret of Brabant* is the main surviving fragment of the tomb that Giovanni made for the wife of the emperor Henry VII. Margaret of Brabant died young in Genoa at the end of 1311, before her husband's imperial coronation in Rome. Ascani writes that Giovanni made the tomb in Genoa in the years 1312–1314. It stood in the apse of the Franciscan church of San Francesco di Castelletto. The fragments are now in the Museo di Sant'Agostino in Genoa.
+
+According to Moskowitz, a cult grew up around Margaret's remains after her death. It was promoted both by the imperial court and by the Franciscans of Genoa, in whose church the new tomb was to stand. Reports of miracles led to a process of beatification, concluded in 1313. Moskowitz takes this as the probable date for the beginning of the new tomb. The monument was thus the tomb of a woman already venerated as holy.
+
+The fragment shows Margaret lifted upward by two angels. Her body is wrapped in a long garment that falls in smooth folds. Her face, framed by a veil, is calm, with closed eyes. The angels, whose upper bodies are almost entirely lost, hold her from both sides. Their long robes curve around her and fall to the ground in heavy folds.
+
+Ascani describes the extraordinary upward and rotating movement of the figure. Margaret's face is turned toward heavenly presences placed higher up, and her body turns on its own axis. She seems to move in mid-air, rising out of the tomb. The smooth drapery follows the spiral movement without hindering it. Ascani calls the work one of Giovanni's most moving creations.
+
+Moskowitz raises a question about the meaning of the scene. It could represent the *elevatio animae*, the soul raised to heaven, as wished for in the prayers for the dead. Or it could show Margaret's body being raised, as in a bodily resurrection. Moskowitz notes that Margaret seems heavy enough to require the physical effort of the two angels. She concludes that the visual evidence suggests a bodily elevation, like the Assumption of the Virgin.
+
+Moskowitz also notes two details of Margaret's dress with a symbolic meaning. Her headgear resembles that of the figure of Justice, which supported the sarcophagus. Her stole is crossed on her breast, as worn by the Virgin, by the emperor at his coronation and by priests at Mass. These details suggest that the tomb was meant to promote Margaret's cult and her future canonization. Moskowitz sees the tomb as a kind of public statement about her holiness.
+
+The tomb was moved in 1600 and later dismantled, and much of it was lost. Ascani notes that the surviving fragments are kept in the Museo di Sant'Agostino. Some scholars have argued that the tomb was a wall monument. Moskowitz believes it was freestanding, like Nicola's Arca di San Domenico in Bologna. The original form of the monument remains a matter of debate.
+
+The photograph shows the fragment in the museum, mounted on metal supports in front of large windows. The light falls from behind and from the side, creating soft shadows on the marble. The surface is smooth and well preserved, in contrast with the weathered statues of Siena and Pisa. The loss of the angels' upper bodies makes the group hard to read at first. Yet the spiral movement of the whole is still clear.
+
+### Head of a Virtue from the tomb of Margaret of Brabant
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-60.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-60-zoom.jpg" alt="A marble head of a young woman on a dark stand, seen from the front; she wears a headband decorated with large rosettes, her hair is gathered in curls at the sides, and her face is calm, with half-closed eyes.">
+  <figcaption>Giovanni Pisano, Head of a Virtue known as Fortitude, from the tomb of Margaret of Brabant, 1312–1314, marble. Genoa, Museo di Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_Pisano,_Testa_della_Fortezza,_dal_monumento_funebre_di_Margherita_di_Brabante.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *head of a Virtue* is one of the fragments of the tomb of Margaret of Brabant, kept in the Museo di Sant'Agostino in Genoa. It is known as the head of Fortitude, one of the Cardinal Virtues. Moskowitz notes that a figure of Justice, which supported the sarcophagus, also survives from the same tomb. The head is the only surviving part of its statue. It shows the quality of the carving of the whole monument.
+
+The head is that of a young woman, seen from the front. Her face is oval, with a smooth forehead, a straight nose and a small mouth. Her eyes are half closed under curved lids, giving her a calm and inward expression. Her cheeks are full and softly modelled. The chin is round and firm.
+
+She wears a broad headband decorated with large rosettes, carved in high relief. The rosettes are set at regular intervals around the band. Her hair is gathered in curls at the sides of the head, above the ears. A part of the hair is visible above the headband. The headband gives the head a festive and dignified character.
+
+The identification of the head as Fortitude is traditional, but it is not certain. The headband does not clearly correspond to the usual attributes of Fortitude, such as a helmet or a lion skin. Moskowitz notes that Margaret's own headgear resembles that of the figure of Justice. This suggests that the Virtues of the tomb wore similar headdresses. The identification of each head must therefore remain open.
+
+The carving of the face is smooth and soft, with delicate transitions between the planes. This softness is typical of Giovanni's late style, as seen in the Madonnas of Padua and Prato. The face is calm and gentle, without the tension of his earlier figures. The rosettes of the headband are carved with crisp precision. The contrast between the smooth face and the decorated band is striking.
+
+The photograph shows the head on a dark stand, in front of a pale background. The light falls from the left and from above. The head is seen at eye level, as in the museum. In the background, other fragments are partly visible, out of focus. The photograph allows the details of the carving to be studied closely.
+
+The head can be compared with the heads of the Virtues of the Pisa pulpit, carved in the preceding years. In both, Giovanni gave the Virtues young, calm faces with a classical beauty. The head of Genoa shows the same ideal of feminine beauty as the Prato Madonna. It belongs to the last phase of Giovanni's art, when the expressive tension of his earlier works gave way to a quieter grace. Moskowitz writes that this was his last major work.
+
+The tomb of Margaret of Brabant was the most important commission of Giovanni's last years. It was made for the emperor, in a city far from Pisa and Siena. The surviving fragments, the *Elevatio*, the Justice and this head, give only a partial idea of the whole. Yet they show that Giovanni's art remained inventive to the end. Within a few years he died in Siena, the city of his façade.
+
+## Crucifixes in wood and ivory
+
+Ascani writes that the theme of the Crucifixion was especially congenial to Giovanni. Throughout his career he made a series of crucifixes in wood, all marked by a strong sense of pathos and set on crosses shaped like tree branches. Ascani lists examples in the Museo dell'Opera del Duomo in Siena, the earliest of the series, in the cathedral of Massa Marittima, in Sant'Andrea in Pistoia, in the Museo dell'Opera del Duomo in Pisa and in Prato Cathedral. A Christ detached from its cross is in Berlin, and small ivory figures of the crucified Christ are in London and Paris. Moskowitz notes that none of these crucifixes is documented or dated, but that they are so close to his pulpits that they must be by Giovanni or by the best members of his workshop.
+
+### Ivory *Christ on the Cross* in Paris
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-63.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-63-zoom.jpg" alt="A small ivory figure of Christ on a metal rod in front of a grey display case, without arms and lower legs; the head with long hair and beard falls onto the right shoulder, the thin body curves to the side, and a loincloth is knotted at the hip; the ivory has a warm golden tone with fine cracks.">
+  <figcaption>Giovanni Pisano, Christ on the Cross, about 1270–1280, ivory, 20.5 × 6.3 cm. Paris, Musée de Cluny – Musée national du Moyen Âge. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_Pisano,_Christ_crucifi%C3%A9,_vers_1270-1280,_ivoire,_20,5_cm_%C3%97_6,3_cm,_Paris,_mus%C3%A9e_de_Cluny.jpg">Erlisitz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *ivory Christ on the Cross* in Paris is a small figure of Christ carved from elephant ivory. It is 20.5 centimetres high and 6.3 centimetres wide. The French Ministry of Culture announced its acquisition by the Musée de Cluny, the national museum of the Middle Ages, in March 2023. The price was 2,450,000 euros, paid partly by the state and partly by private sponsors. The work was recognized as an object of major heritage interest for France.
+
+The figure shows Christ dying on the cross, according to the description published by the ministry. His head falls onto his right shoulder, and his long hair and beard frame a thin face. The ministry's description says that his eyes are open, so that Christ is still alive. His body curves to the side, as if sagging under its own weight. The cross itself is lost, as are the arms and the lower legs.
+
+The chest and abdomen are carved with great precision. The ribs are visible under the skin, and the belly is drawn in. The muscles of the shoulders show the strain of the hanging body. The loincloth is knotted at the hip and falls in deep folds to the knees. Its edges curl and twist, creating a lively pattern of light and shadow.
+
+The ivory has a warm, golden tone, darker than the white of fresh ivory. Fine cracks run along the length of the figure, following the grain of the tusk. These cracks are visible in the photograph as thin dark lines. The surface is smooth and polished, especially on the face and the chest. The photograph shows the figure on a thin metal rod, in front of the grey glass of its case.
+
+According to the ministry, the attribution to Giovanni rests on the quality of the carving and on comparisons with his wooden crucifixes in Pisa and Siena. These crucifixes show the same thin body, the same falling head and the same expression of suffering. The ivory is much smaller than the wooden figures, but it shares their intensity. The date given with the work, about 1270–1280, would place it early in Giovanni's career. If this date is right, the ivory would be one of the first of his crucifixes.
+
+Small ivory crucifixes were made for private devotion or for use on altars. A figure of this size could have been attached to a cross of wood or of precious metal. It would have been seen at close range, perhaps held in the hand. The fine carving of the face and the loincloth was made for such close viewing. The work shows that Giovanni was as skilled in small precious objects as in monumental statues.
+
+The acquisition was made possible by a broad group of sponsors. The ministry names the Friends of the museum, who raised 130,000 euros by public subscription. The Fonds du Patrimoine of the Ministry of Culture, the Selz Foundation, the Ruddock Foundation for the Arts and other patrons also contributed. A company also took part under a French law that encourages gifts to national collections. The acquisition shows the high value given to Giovanni's work today.
+
+The Paris ivory can be compared with the ivory Christ in the Victoria and Albert Museum in London. Both figures have lost their arms and lower legs, and both show a dying Christ with a falling head. The Paris Christ is larger and has a more curving body. The London figure is smaller and more slender. Together they show the range of Giovanni's work in ivory.
+
+### Ivory *Christ on the Cross* in London
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-64.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-64-zoom.jpg" alt="A small white ivory torso of the crucified Christ on a dark blue background, without arms and lower legs; the head, crowned with a twisted band, falls forward to one side with long locks of hair; the ribs are marked and a loincloth falls in deep folds.">
+  <figcaption>Giovanni Pisano, Christ on the Cross, about 1285–1300, ivory, height 15.3 cm. London, Victoria and Albert Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crucified_Christ_VandA_212-1867.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *ivory Christ on the Cross* in London is a small figure of the crucified Christ in the Victoria and Albert Museum. It is 15.3 centimetres high. Its museum number, 212-1867, shows that it entered the collection in 1867. Ascani includes it in his list of Giovanni's crucifixes. It is one of the few works by Giovanni in British collections.
+
+The figure has lost its arms and its legs below the knees. What remains is the head, the torso and the upper legs, with the loincloth. The head falls forward and to the side, with long locks of hair hanging down. A twisted band encircles the head, probably the crown of thorns. The face is half hidden by the hair, and its features are worn.
+
+The torso is thin and stretched, with the ribs and the breastbone clearly marked. The abdomen is drawn in, and the chest is raised. The surface of the ivory is smooth and white, with a soft polish. Fine cracks run through it, following the grain of the tusk. The torso is carved with great precision, despite its small size.
+
+The loincloth is wrapped around the hips and falls in deep folds to the knees. Its folds are cut sharply, with strong contrasts between light and shadow. One end of the cloth seems to hang at the side. The loincloth is the most complex part of the carving. It frames the slender body above it.
+
+The hair and the crown show traces of colour, darker than the white ivory. The ivory may once have been partly coloured or gilded. Such details would have made the figure more vivid when seen on its cross. Today, the contrast between the darker hair and the white body draws attention to the head. The photograph shows the figure on a thin mount, against a dark blue background.
+
+The London Christ belongs to the same series as Giovanni's wooden crucifixes. The thin body, the falling head and the long hair recall the Christ of the Pistoia pulpit. Moskowitz notes that Giovanni's crucifixes express an aching pathos, but never the extreme suffering seen in many works beyond the Alps. The London figure shows this restraint. The suffering is expressed in the tension of the body, not in wounds and blood.
+
+The date of the figure is uncertain. The museum's record gives a date between about 1285 and 1300. The figure is thus later than the date proposed for the ivory in Paris. Its date therefore rests on comparisons of style. Like all of Giovanni's crucifixes, it is not documented.
+
+The London and Paris ivories show the same subject at different scales and with different expressions. The Paris Christ is still alive, with open eyes, while the London figure seems closer to death. Both were made for close viewing, as objects of private devotion or for an altar. They show that Giovanni's art reached the most precious materials as well as stone and wood. They also show how much his images of the Crucified were valued, then and now.
+
+### *Crocifisso d'Elci*
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-65.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-65-zoom.jpg" alt="A painted wooden crucifix against a dark red wall: Christ hangs on a cross shaped like a forked tree branch, under a board with the letters INRI; his head with dark hair falls forward, his thin body is pale, and his loincloth is gilded and blue.">
+  <figcaption>Giovanni Pisano, Crucifix known as the Crocifisso d'Elci, painted wood. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_crocifisso_detto_d%27elci,_1270-80_ca,_dal_duomo_di_pisa,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Crocifisso d'Elci* is a painted wooden crucifix from Pisa Cathedral, now in the Museo dell'Opera del Duomo. It is one of the series of wooden crucifixes that Ascani attributes to Giovanni. Christ hangs on a cross shaped like a forked branch, with the arms rising obliquely from the trunk. Above his head, a board carries the letters INRI, the title placed on the cross. The figure and the cross are painted.
+
+Christ's head falls forward onto his chest, with long dark hair framing the face. His arms are raised along the branches of the cross, and his hands are nailed to their ends. The body is thin, with the ribs and the breastbone clearly marked. The legs are bent at the knees and turned slightly to one side. The whole body hangs in a curve, pulled down by its weight.
+
+The flesh is painted in a pale colour, with darker shadows on the ribs and the face. The loincloth is gilded and decorated with blue, and it falls in deep folds to the knees. Its edges curve and twist, catching the light. The gilding of the loincloth contrasts with the pale body. The painting gives the figure a vivid presence.
+
+The cross is carved as a tree with stumps of cut branches along its arms and trunk. Ascani notes that all of Giovanni's wooden crucifixes stand on crosses of tree branches joined in a Y-shape. This form is usually read as the cross seen as the tree of life, which gives salvation through Christ's death. It links the crucifix to the tree of Paradise. The same form appears in the Crucifixion of the Pistoia pulpit.
+
+The date of the crucifix is not documented. Like all the crucifixes of the series, it is attributed to Giovanni on grounds of style alone. Its thin body and its falling head can be compared with the figure of Christ in the Pistoia Crucifixion. The French Ministry of Culture supported the attribution of the Paris ivory by comparing it with the wooden crucifixes in Pisa and Siena. The crucifixes of the Pisa museum thus serve as a reference for other attributions.
+
+The photograph shows the crucifix hanging against a dark red wall. The pale arms stretch along the branches and cast shadows on the wall behind. The light falls from the front, showing the colours of the painted surface. The cross and the figure stand out against the warm red ground. The board with the title rests at the top of the trunk.
+
+Moskowitz describes the effect of Giovanni's crucifixes on his contemporaries. The secure modelling of the body in three dimensions, effective from every view, must have astonished people used to the flat painted crosses of the time. In Tuscany, crosses painted on panel had long been the usual image of the Crucified in churches. Giovanni's sculpted crucifixes offered a new and more physical presence. They brought the suffering body of Christ into the space of the viewer.
+
+The crucifix was kept in Pisa Cathedral, and later moved to the museum. Its name, «d'Elci», distinguishes it from the other crucifixes of the cathedral. The museum of the Opera del Duomo holds several works by Giovanni, among them the ivory Madonna and the busts of the Baptistery. The crucifix belongs to this group of works made for the cathedral square of Pisa. It shows Giovanni's work in wood beside his work in marble and ivory.
+
+### Crucifix from Massa Marittima
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-66.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-66-zoom.jpg" alt="A painted wooden figure of Christ on a dark cross whose arms are carved as branches with cut stumps; the head with long brown hair falls to one side, the pale body is streaked with red blood from the side wound, and a white and blue loincloth is knotted at the hip.">
+  <figcaption>Giovanni Pisano, Crucifix, painted wood. From the Cathedral of San Cerbone, Massa Marittima. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_pisano,_crocifisso_ligneo,_dal_duomo_di_massa_marittima,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons; background darkened.</figcaption>
+</figure>
+
+The *crucifix from Massa Marittima* is a painted wooden crucifix from the cathedral of San Cerbone in Massa Marittima. Giovanni worked at this cathedral as an architect from 1287, when he built the upper gallery of its façade and a polygonal choir. Ascani notes that the crucifix was in the cathedral where Giovanni had worked as an architect. Moskowitz writes that it was displayed on the high altar. She adds that it was probably sometimes carried in processions.
+
+Max Seidel published the crucifix as a work of Giovanni in 1991, in the journal *Prospettiva*. Moskowitz discusses it together with the Crucifixion of the Pistoia pulpit. She sees in both a similar conception: Christ turned sharply to a three-quarter view, with the body set along opposing diagonal axes. The head no longer rests on the chest but is thrust forward. The muscles are stretched into tense lines, and the bones press against the thin flesh.
+
+Christ hangs on a cross whose arms are carved as branches, with cut stumps along their length. His arms are stretched upward and outward, following the branches. His head, with long brown hair, falls to one side. His body is pale and thin, with the ribs marked. A wound in his side is painted with red streams of blood.
+
+The legs are bent at the knees and turned to one side, and the feet are crossed. Blood is painted on the feet as well. The loincloth is white and blue, knotted at the hip and falling in folds to the knees. Its edges twist and curve, creating a lively outline. The colours of the loincloth contrast with the pale skin.
+
+Moskowitz stresses that the crucifix was made to be seen from every side. The secure modelling of the form in three dimensions, she writes, makes every view effective and affecting. This must have astonished Giovanni's contemporaries, who were used to frontal and rigid processional crucifixes. A crucifix carried in procession would have been seen from many angles. Giovanni designed it for this mobile and changing view.
+
+The paint on the figure is worn in many places. The surface shows cracks and losses, especially on the legs and the loincloth. Yet the strong colours of the blood and the loincloth are still vivid. The painting of the flesh gives the body a pale, deathly tone. The colour was an essential part of the image.
+
+The photograph shows the crucifix with the background darkened. The upper end of the trunk rises above the crossbar, carved with the same stumps. The cross is dark, almost black, so that the pale figure stands out strongly. The light falls from the front and the left. The figure is seen from slightly below, as from the floor of a church.
+
+The Massa crucifix shows how Giovanni brought the drama of his pulpit reliefs into a devotional image. The twisting body, the falling head and the tense muscles all recall the Christ of Pistoia. In painted wood, however, the figure has the colours of a living body. It would have been seen by the faithful during the Mass and in processions through the town. It is one of the most powerful of Giovanni's crucifixes.
+
+### Christ from a crucifix, Berlin
+
+<figure>
+  <img src="/Images/Giovanni-Pisano/giovanni-pisano-68.jpg" data-zoom-src="/Images/Giovanni-Pisano/giovanni-pisano-68-zoom.jpg" alt="A wooden figure of Christ without a cross on a black background, brown in colour, without arms; the head with long hair falls forward onto the chest, the ribs and abdomen are sharply carved, a loincloth is knotted at the hip, and the legs are bent with the feet missing.">
+  <figcaption>Giovanni Pisano, Christ from a crucifix, about 1305, wood. Berlin, Staatliche Museen, Skulpturensammlung, Bode-Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifisso_ligneo_di_Giovanni_Pisano,_circa_1305.jpg">Gennadii Saus i Segura</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons; background darkened.</figcaption>
+</figure>
+
+The *Christ from a crucifix* in Berlin is a wooden figure of the crucified Christ, separated from its cross. It is in the Bode-Museum, part of the Staatliche Museen of Berlin. Ascani includes it in his list of Giovanni's crucifixes, as a Christ detached from the cross. It has been dated to about 1305. The cross, the arms and the feet are lost.
+
+Christ's head falls forward onto his chest, with long hair hanging on both sides of the face. The face is thin and bearded, almost hidden by the hair. The neck is stretched, and the shoulders are raised, as if the arms were still pulled upward. The body hangs from the shoulders in a long curve. The weight of the body seems to pull it downward.
+
+The torso is carved with great precision. The ribs stand out sharply, and the abdomen is drawn in, with a deep hollow under the ribs. The muscles of the chest and the sides are marked with clear lines. Moskowitz describes the bones of Giovanni's crucified figures as pressing against thin, emaciated flesh. The Berlin Christ shows this feature clearly.
+
+The loincloth is wrapped around the hips and knotted at one side. It falls in deep folds to the knees, with edges that curl outward. The folds are cut sharply, with deep shadows between them. At the side, a long end of the cloth hangs down. The loincloth is the most richly carved part of the figure.
+
+The legs are bent at the knees and turned to one side. The feet are lost, broken off at the ankles. The wood is now brown, without the paint that once covered it. Cracks run through the wood, especially on the legs and the torso. The loss of the paint reveals the carving in its bare state.
+
+The original paint would have given the figure a very different appearance. The flesh would have been pale, with red blood at the wounds, as in the Massa crucifix. The loincloth would have been gilded or coloured. Without its paint, the Berlin Christ looks almost like a work in bronze. The photograph shows it with the background darkened.
+
+The figure can be compared with the Christ of the Pisa pulpit's Crucifixion, carved in the same years. Both show a thin body, a falling head and a sharply carved loincloth. Ascani notes that a late crucifix in Pisa is even thinner than the others of the series. The Berlin Christ shares this extreme thinness. It suggests that the late crucifixes moved toward ever more emaciated forms.
+
+The Berlin Christ is one of several works by Giovanni in the city's museums. Berlin also holds the lectern with the dead Christ from the Pistoia pulpit and the Annunciate Angel from the Siena pulpit. Together these works make Berlin one of the main places to study Giovanni outside Italy. Max Seidel published the Siena angel in 1970. The crucifix completes this group with an image of private or liturgical devotion.
+
+## Style and formation
+
+Giovanni learned his craft in his father's workshop, beside Arnolfo di Cambio and other assistants. Nicola Pisano had built his art on the study of Roman sculpture, especially the sarcophagi that he could see in Pisa. From him Giovanni learned the carving of marble in deep relief, the crowded narrative composition and the weight of classical forms. Yet from his earliest works his figures show a different temperament. They move more quickly, turn more sharply and express their feelings more openly.
+
+Ascani explains this difference by Giovanni's closer adherence to the realism and the linear style of mature Gothic sculpture in northern France. He suggests that Giovanni knew French art not only through portable objects, such as illuminated books and goldsmith's work, but also through the great sculptural programmes themselves. A Tuscan of his generation could have seen them on a journey beyond the Alps. He might also have studied them through drawings and sketchbooks carried by travelling artists. No written record of such a journey survives, and the question remains open.
+
+Moskowitz warns against a simple contrast between a classical father and a Gothic son. Both sculptors, she writes, mixed classical and Gothic elements in unpredictable ways. Gothic capitals stand on classical columns, classical cornices sit above Gothic clustered columns, and Gothic arches have rounded classical profiles. The façade of Siena is full of classical motifs, such as bead-and-reel patterns, dentils, masks and acanthus leaves. It is in her words a creative synthesis of local tradition and northern Gothic influence.
+
+The most original feature of Giovanni's art is the freedom of his figures from the architecture. On the Siena façade the statues stand in front of the wall, step out of their niches and speak to one another across wide spaces. Moskowitz calls this conception absolutely novel and Giovanni's own invention. At Pistoia the corner figures of the pulpit turn sharply and pull the viewer from one relief to the next. At Pisa, statues replace the columns and can be seen from every side.
+
+In his narrative reliefs Giovanni reduced the number of figures, compared with his father, and let more of the background show. He grouped the figures in small units linked by gesture and glance. He carved very deeply, so that some forms project several centimetres from the frame and are freed from the background. The surfaces of the Pistoia reliefs are left rough, as if hacked by the chisel, in contrast with the smooth corner figures. This roughness serves the drama of scenes such as the Massacre of the Innocents.
+
+Giovanni always thought of the viewer. His façade statues lean forward and stretch their necks, so that they can be read from the square below. In his pulpits the upper figures project more than the lower ones, to remain legible from the floor of the church. His crucifixes are carved to be effective from every side, as they would be seen in procession. Moskowitz stresses that the best view of his reliefs is from below, not the head-on view of photographs.
+
+Ascani describes a development in Giovanni's late works toward softer and fuller modelling. The harsh and expressive Gothic forms of the Siena years give way, at Pisa, to smooth surfaces and classical details. The spandrels of the Pisa pulpit are of Ionic inspiration, and its supports include a nude Hercules and a Virtue in the pose of the modest Venus. The Madonnas of Padua and Prato, and the head of a Virtue from Genoa, show the same softness. Yet the inner intensity of the figures, which Ascani calls Giovanni's most characteristic quality, remains.
+
+Giovanni worked in marble, wood and ivory, and he also designed architecture. He planned the Gothic crown of the Pisa Baptistery with his father and the lower façade of Siena Cathedral on his own. At Massa Marittima he built the upper gallery of the cathedral façade and a polygonal choir with Gothic gables. Around 1288 he made a portal for the collegiate church of San Quirico d'Orcia. In the Pisa pulpit inscription he claims skill in stone, wood and gold, and his surviving works confirm this range.
+
+## Workshop and followers
+
+Giovanni, like his father, directed a large workshop. Ascani writes that many of the small figures on the gables of the Pisa Baptistery were probably carved by pupils. At Pisa Cathedral the size of the pulpit and the complexity of its programme required many assistants, whose work is of uneven quality. Moskowitz contrasts this pulpit with that of Pistoia, where almost every passage is by Giovanni's own hand. The study of Giovanni is therefore also the study of his workshop.
+
+The workshop also left traces far from Pisa. Ascani suggests that the Pisani left a team of sculptors in Umbria after the Fontana Maggiore. He points to the capitals of the cathedral of Todi, rebuilt a few years later, which show the training of the Pisan workshop. In Siena, the cathedral works employed many sculptors during Giovanni's years as capomaestro. Moskowitz records his conflicts with one of them, Ramo di Paganello, who was eventually removed from the project.
+
+The identity of Giovanni's pupils is debated. Ascani doubts that [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) and [Giovanni di Balduccio](/Content/Artists/XIV-c/Giovanni-di-Balduccio.html) were his direct pupils. He prefers to name Lupo di Francesco and the anonymous master of the pulpit of San Michele in Borgo in Pisa. Moskowitz, on the other hand, considers it likely that Tino was a member of Giovanni's workshop early in his career. Moskowitz describes Tino's early work as caught between the Sienese tradition and the influence of Giovanni.
+
+Moskowitz describes how Tino gradually distanced himself from Giovanni. In place of Giovanni's crowded figures, deep undercutting and abrupt contours, Tino restricted his scenes to two or three figures on a flat plane. Yet Tino received the commission for the tomb of Henry VII in Pisa, the husband of Margaret of Brabant, whose tomb Giovanni had designed. He later worked for the Angevin court in Naples. Through him, Giovanni's example reached southern Italy.
+
+Giovanni's Madonnas were widely imitated. Moskowitz compares the Prato Madonna with a Madonna by a follower from the church of San Michele in Borgo in Pisa. The follower adopted the pose and attitude of Giovanni's Virgin, but not its inner life. Moskowitz uses the phrase «radiant gravity» for the quality that his followers could not reproduce. The many Madonnas in Giovanni's manner show how strong his influence was in Tuscany.
+
+The architecture of the Pisa Baptistery also had a long influence. Ascani writes that the Gothic gables of its crown introduced into Italy motifs that would remain a reference for more than a century. He notes that they were immediately taken up in Arnolfo's ciboria in Rome. They also shaped the type of tomb with a sarcophagus and canopy that spread in Tuscany, Umbria and Lazio. Giovanni's architecture thus had a wider influence than his sculpture alone.
+
+Ascani also sees the reliefs of the Pisa pulpit as forerunners of later works. The thin, frayed borders of landscape in some scenes, such as the Adoration of the Magi, anticipate the reliefs of the façade of Orvieto Cathedral. The way the figures are layered on several planes, with different degrees of detail, suggests the space of the scene without a fixed framework. Ascani links the spatial power of the Baptistery busts with the later achievements of Giotto. Giovanni's art thus prepared the ground for the great changes of the early fourteenth century.
+
+The crucifixes form a group of their own. Moskowitz writes that the wooden and ivory crucifixes are so close to Giovanni's pulpit images that they must be by him or by the most gifted members of his workshop. None is documented or dated, and the boundary between master and workshop remains uncertain. Their grouping and their dates are still a matter of study. They remain among the most moving images of the Crucified in Italian Gothic art.
+
+## Patronage and setting
+
+Giovanni's main patrons were the Opere del Duomo, the boards that ran the building of the cathedrals of Pisa and Siena. These boards were controlled by the communes and spent public money. They kept accounts, signed contracts and named the capomaestro who directed the works. Giovanni served both Opere, and his career moved between them. His relations with their officials were often difficult.
+
+In Siena, the city granted him citizenship and freed him from taxes and military service. Ascani notes that this privilege was never withdrawn, and that his name remained on the tax rolls as exempt until 1319. Moskowitz suggests that the government's leniency in 1290, when it commuted his sentence to a fine, reflected his value to the cathedral works. In 1297, however, an inquiry into waste and negligence ended his Sienese career. Giovanni left the city, but he returned there at the end of his life.
+
+In Pisa, the Opera gave him the commission for the cathedral pulpit as soon as he finished the one in Pistoia. The pulpit inscription names the officials of the Opera, among them Nello Falconi. Ascani reports the view that the complaints in the second inscription refer to an earlier official, Burgundio Tadi, who was hostile to the sculptor. Moskowitz, however, identifies among the supports a kneeling figure that may represent Burgundio, together with another that may be Giovanni himself. The relations between the sculptor and the Opera remain hard to reconstruct.
+
+Other patrons were smaller institutions or private individuals. The pulpit of Sant'Andrea was commissioned by a parish church in competition with other churches of Pistoia. Its inscription names a donor and the official who supervised the expense. The Fontana Maggiore was a commission of the commune of Perugia, with a civic programme. Enrico Scrovegni, a rich banker of Padua, received a Madonna for the altar of his chapel.
+
+The last great patron was the emperor Henry VII. Giovanni made the tomb of his wife Margaret in Genoa and the group with the Madonna and the emperor for the door of Pisa Cathedral. Moskowitz notes that the tomb was promoted both by the imperial court and by the Franciscans of Genoa. It served the cult of Margaret, who was venerated as holy soon after her death. Giovanni's art was thus used to support a political and religious cause.
+
+Most of Giovanni's works were made for the liturgy. The pulpits were used for the reading of the Gospel and for preaching, and their lecterns rested on the symbols of the Evangelists. The crucifixes stood on altars or were carried in procession. The ivory Madonna stood in a tabernacle on the high altar of Pisa Cathedral. Each work had a place and a function in the life of the church.
+
+Moskowitz reminds us that worshippers saw these works in changing light and over long periods of time. They listened to the Scriptures and sermons while they looked at the pulpits, in the light of candles and of the sun. The glazed and coloured background of the reliefs would have shone in this light. The statues of the façades were seen from the square, at different hours and seasons. The modern photograph, with its steady light and frontal view, gives only part of this experience.
+
+The inscriptions of the pulpits show the changing status of the artist. Giovanni signed his works with his name and his father's, and he praised his own skill in proud verses. He called himself superior to his father and complained of the envy of his critics. Earlier Italian sculptors, such as Wiligelmo at Modena, had also praised themselves in inscriptions, but Giovanni added rivalry and bitterness to pride. His inscriptions are an early sign of the new self-awareness of artists in late medieval Italy.
+
+## Conclusion
+
+Giovanni Pisano began his career as an assistant in his father's workshop and ended it as one of the most famous sculptors of Italy. In about fifty years he worked in Pisa, Siena, Perugia, Pistoia, Prato and Genoa, and his statues reached Padua. He made pulpits, façades, fountains, tombs, Madonnas and crucifixes, in marble, wood and ivory.
+
+His figures broke free from the architecture and turned toward one another and toward the viewer. His reliefs told the Gospel stories with a violence and a tenderness that were new in Italian sculpture.
+
+Much of his work survives only in fragments. The pulpit of Pisa was taken apart and rebuilt, the statues of Siena were removed from the façade, and the tomb of Genoa was dispersed.
+
+Yet the fragments, scattered between Italy, New York, London, Berlin, Cleveland and Paris, still carry the force of his art. They allow us to follow, piece by piece, the career of one of the great sculptors of the Middle Ages.
