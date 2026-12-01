@@ -832,6 +832,11 @@ The location of the panel is not published. Its inclusion in the painter's work 
 
 ### Madonna Enthroned with Seventeen Stories of the Virgin, Moscow
 
+<figure data-no-download>
+  <img src="/Images/Maestro-Croce-434/maestro-croce-434-38.jpg" alt="A tall gold-ground panel with a red border. At the centre the Virgin, in a dark blue mantle over a red dress, sits on a throne with a large red cushion and holds the Child, dressed in orange, who presses his cheek against hers. Her halo is ringed with small round inserts, and two angels fly above it. Two columns of small scenes of the life of the Virgin run down the sides, and a row of scenes fills the bottom.">
+  <figcaption>Circle of Coppo di Marcovaldo, according to the museum, or Maestro della Croce 434, according to part of the literature, Madonna and Child Enthroned with Seventeen Stories of the Virgin, 1275–1280 (museum dating), tempera and gold on panel, 246 × 138 cm. Moscow, Pushkin State Museum of Fine Arts, inv. 2700. Photo: <a href="https://italian-art.pushkinmuseum.art/canvas/8-14_century/c/coppo_di_marcovaldo/madonna_and_child_enthroned/index.php?lang=en">Pushkin State Museum of Fine Arts</a>.</figcaption>
+</figure>
+
 The large panel in the Pushkin Museum in Moscow shows the Virgin enthroned with the Child at the centre and seventeen small scenes of her life around her. It measures 246 × 138 cm and is painted in tempera and gold on wood. The museum catalogues it under inv. 2700, as the work of the circle of Coppo di Marcovaldo, and dates it 1275–1280.
 
 Part of the literature gives the panel to the Maestro della Croce 434 and dates it around 1255–1260. The difference of twenty years between the two dates, and of attribution between the two painters, reflects the close relation between the Maestro della Croce 434 and Coppo, which some scholars have resolved by identifying them.
