@@ -667,6 +667,27 @@ with tempfile.TemporaryDirectory(dir=v.REPO_ROOT) as tmp:
           "Galleria: src inesistente" in gi(["/Images/Nessuna/nessuna-01.jpg"]))
     check("n. galleria: maiuscole sbagliate: rosso",
           "Galleria: src inesistente" in gi([real_src.replace("/Images/", "/images/")]))
+# Dal 1 dicembre 2026 le figure data-no-download restano fuori dalla
+# galleria: il permesso del museo (es. MiC prot. 8429, Rainaldetto 15-16)
+# vale solo per la scheda monografica.
+NODL = ('<figure data-no-download>\n  <img src="/Images/A/a-02.jpg" alt="y">\n'
+        '  <figcaption>Photo: su concessione del Ministero.</figcaption>\n</figure>\n')
+LIBERA = '<figure class="x">\n  <img src="/Images/A/a-03.jpg" alt="z">\n</figure>\n'
+blocks, excl = gbi.gallery_blocks(FIG + "\n" + NODL + LIBERA)
+check("n. build: figura data-no-download esclusa, le altre restano",
+      excl == 1 and [gbi.IMG_SRC_RE.search(b).group(1) for b in blocks]
+      == ["/Images/A/a-01.jpg", "/Images/A/a-03.jpg"], repr((blocks, excl)))
+check("n. build: data-no-download-x non e' il marcatore",
+      gbi.gallery_blocks(NODL.replace("data-no-download", "data-no-download-x"))[1] == 0)
+indexed = {f["src"] for f in json.loads(v.GALLERY_INDEX.read_text(encoding="utf-8"))}
+nodl_srcs = {gbi.IMG_SRC_RE.search(m.group(2)).group(1)
+             for md in sorted(v.CONTENT_DIR.rglob("*.md"))
+             for m in gbi.FIGURE_RE.finditer(md.read_text(encoding="utf-8"))
+             if gbi.NO_DOWNLOAD_ATTR_RE.search(m.group(1)) and gbi.IMG_SRC_RE.search(m.group(2))}
+check("n. galleria: nessuna figura data-no-download nell'indice del repository",
+      nodl_srcs and not (indexed & nodl_srcs), sorted(indexed & nodl_srcs)[:5])
+check("n. galleria: rainaldetto-15 e -16 fuori dall'indice",
+      not any(s.endswith(("/rainaldetto-15.jpg", "/rainaldetto-16.jpg")) for s in indexed))
 an = defaultdict(list)
 v.check_gallery_index(an)
 check("n. galleria: indice del repository pulito",

@@ -21,6 +21,10 @@
   the last "©").
   <figure data-no-download>: image reproduced with a museum's permission (not a
   free licence); the viewer hides the Download button and keeps the credit.
+  On those figures, in the page and in the viewer, the context menu (right
+  click, "Save image as…") and dragging the image out are blocked, and the
+  iOS long-press callout is off. A deterrent, not a lock: the file is still
+  served to the browser. Other figures are not touched.
   Self-contained: no external libraries, no cookies, no third-party calls.
 {%- endcomment -%}
 <style>
@@ -88,6 +92,13 @@
   }
   .iz-dl-credit:empty { display: none; }
   .iz-dl-credit a { color: #e8c87a; }
+  /* data-no-download: no drag, no selection, no iOS "Save image" callout */
+  .entry__content figure[data-no-download] img,
+  .iz-overlay.iz-nodl .iz-stage img {
+    -webkit-user-drag: none; -webkit-user-select: none; user-select: none;
+    -webkit-touch-callout: none;
+  }
+  .iz-overlay.iz-nodl .iz-stage { -webkit-touch-callout: none; }
 </style>
 
 <div class="iz-overlay" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
@@ -251,6 +262,7 @@
     dlUrl = noDl ? "" : src; dlPending = null; dlReset();
     dlBtn.hidden = noDl; dlOpen.hidden = true; dlOpen.href = "#";
     dlBtn.title = noDl ? "" : "Download " + fileName(src);
+    overlay.classList.toggle("iz-nodl", noDl);
     credit(fc);
     var ready = function () { layout(); fit(false); };
     img.onload = ready; img.src = src;
@@ -261,6 +273,7 @@
     overlay.classList.remove("iz-open"); overlay.hidden = true;
     document.documentElement.style.overflow = "";
     img.removeAttribute("src");
+    overlay.classList.remove("iz-nodl");
     dlUrl = ""; dlPending = null;
     if (opener) opener.focus();
   }
@@ -277,6 +290,19 @@
     var zoom = t.getAttribute("data-zoom-src");
     if (zoom && ZOOM_BASE && zoom.charAt(0) === "/") zoom = ZOOM_BASE.replace(/\/+$/, "") + zoom;
     open(zoom || t.currentSrc || t.src, t.alt, fc ? fc.textContent.trim() : "", t, fc);
+  });
+  // data-no-download: block the context menu and dragging on those images in
+  // the page, and on the viewer's image while it shows one of them (the
+  // viewer's <img> has pointer-events: none, so the events land on the stage)
+  function noDlTarget(t) {
+    if (!t || !t.closest) return false;
+    if (t.tagName === "IMG" && t.closest("figure[data-no-download]")) return true;
+    return overlay.classList.contains("iz-nodl") && !!t.closest(".iz-stage");
+  }
+  ["contextmenu", "dragstart"].forEach(function (type) {
+    document.addEventListener(type, function (e) {
+      if (noDlTarget(e.target)) e.preventDefault();
+    }, true);
   });
   // Keyboard access to the images in the page
   content.querySelectorAll("figure img, p > img").forEach(function (im) {

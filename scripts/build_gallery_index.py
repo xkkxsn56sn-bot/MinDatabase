@@ -20,6 +20,12 @@ CAMPI EMESSI PER OGNI FIGURA
     century   solo per gli artisti, ricavato dalla cartella
     url       percorso della scheda pubblicata
 
+FIGURE ESCLUSE
+    Le <figure data-no-download> (immagini concesse da un museo, non con
+    licenza libera) restano fuori dalla galleria: l'autorizzazione vale solo
+    per la scheda monografica (per esempio MiC prot. 8429 per Rainaldetto
+    15-16). Lo script stampa quante ne ha escluse.
+
 USO
     python3 scripts/build_gallery_index.py
 
@@ -38,9 +44,11 @@ OUTPUT = REPO / "assets" / "data" / "gallery-index.json"
 
 EXCLUDED_TOP_DIRS = {"prompts"}
 
-# <figure> con eventuali classi, fino alla chiusura. re.S perche' il blocco
-# si estende su piu' righe.
-FIGURE_RE = re.compile(r"<figure\b[^>]*>(.*?)</figure>", re.S | re.I)
+# <figure> con eventuali attributi, fino alla chiusura. re.S perche' il
+# blocco si estende su piu' righe. Gruppo 1: attributi; gruppo 2: contenuto.
+FIGURE_RE = re.compile(r"<figure\b([^>]*)>(.*?)</figure>", re.S | re.I)
+# Stesso marcatore del check 14 di validate_content_indexes.py.
+NO_DOWNLOAD_ATTR_RE = re.compile(r"(?:^|\s)data-no-download(?:\s|=|$)", re.I)
 IMG_SRC_RE = re.compile(r'<img\b[^>]*?(?<![\w-])src="([^"]+)"', re.S | re.I)
 IMG_ALT_RE = re.compile(r'<img\b[^>]*?(?<![\w-])alt="([^"]*)"', re.S | re.I)
 CAPTION_RE = re.compile(r"<figcaption\b[^>]*>(.*?)</figcaption>", re.S | re.I)
@@ -94,6 +102,20 @@ def declared_century(text):
     return m.group(1).strip() if m else ""
 
 
+def gallery_blocks(text):
+    """Contenuto delle figure da indicizzare e numero di figure escluse.
+
+    Le figure con data-no-download non entrano in galleria.
+    """
+    blocks, excluded = [], 0
+    for attrs, block in FIGURE_RE.findall(text):
+        if NO_DOWNLOAD_ATTR_RE.search(attrs):
+            excluded += 1
+        else:
+            blocks.append(block)
+    return blocks, excluded
+
+
 def page_url(md_path):
     rel = md_path.relative_to(REPO).as_posix()
     return "/" + rel[:-3] + ".html"
@@ -105,6 +127,7 @@ def main():
 
     figures = []
     files_with_figures = 0
+    excluded_no_download = 0
 
     md_files = [
         p
@@ -118,7 +141,8 @@ def main():
         except (UnicodeDecodeError, OSError):
             continue
 
-        blocks = FIGURE_RE.findall(text)
+        blocks, excluded = gallery_blocks(text)
+        excluded_no_download += excluded
         if not blocks:
             continue
         files_with_figures += 1
@@ -177,6 +201,7 @@ def main():
     print(f"Schede esaminate: {len(md_files)}")
     print(f"Schede con figure: {files_with_figures}")
     print(f"Figure indicizzate: {len(figures)}")
+    print(f"Figure escluse (data-no-download): {excluded_no_download}")
 
     missing = [f["src"] for f in figures if not (REPO / f["src"].lstrip("/")).exists()]
     if missing:
