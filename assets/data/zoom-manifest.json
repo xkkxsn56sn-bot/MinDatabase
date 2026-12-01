@@ -3335,6 +3335,223 @@
       "sha256": "61e23bc6457451c29251101a0c396110e571b436c6e03188cb705251af8c3382"
     },
     {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-30-zoom.jpg",
+      "width": 2554,
+      "height": 1650,
+      "bytes": 760001,
+      "sha256": "0a4a52d6518e7a7f34da1bd54fc1709c47f0877f2bd3a592684eae54cf63e353"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-31-zoom.jpg",
+      "width": 3000,
+      "height": 1759,
+      "bytes": 1292035,
+      "sha256": "6f205c23c74ca8404c583ae237b349cb2dbe591cbb2b4c3e47be3c23f9b6bc6c"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-36-zoom.jpg",
+      "width": 1409,
+      "height": 3000,
+      "bytes": 715485,
+      "sha256": "2d91d651157f0086cb79a9edad10122ce6c0a5892c616e09e08066ad9e0a2405"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-37-zoom.jpg",
+      "width": 2401,
+      "height": 2037,
+      "bytes": 947545,
+      "sha256": "f7071d72e9a71e025b22469a90b79c94571ebde0f7b7f0e9b75c5d68ddc2bb68"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-38-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 906078,
+      "sha256": "6c1713f24010a4e49aab85fae4883820450aaf0530b492b7f00cbb8844f71b77"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-39-zoom.jpg",
+      "width": 1087,
+      "height": 3000,
+      "bytes": 527566,
+      "sha256": "2826682c61978db0e7e8fb4170cb53e5c41503aacdc52b3a93ea835112e0d3f8"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-40-zoom.jpg",
+      "width": 3000,
+      "height": 2312,
+      "bytes": 1096816,
+      "sha256": "08c5769a1860df32a83d4d09b80d014fcbd8f02c87237f3f8ae6dfc657e27c34"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-41-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1480004,
+      "sha256": "b257898e178022f07f6f15f17bc8a32b621f78fb19d359173518a5cf344de835"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-42-zoom.jpg",
+      "width": 1964,
+      "height": 3000,
+      "bytes": 1082161,
+      "sha256": "c309d677e828afbac99722c2a002163ad53ea7eeaadf89888cbeaeb0b91493f7"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-43-zoom.jpg",
+      "width": 1731,
+      "height": 3000,
+      "bytes": 1132928,
+      "sha256": "5a7f8e53c2c96d84c5954230ea98e9eb981a9533a86af99be1f24dfb21622fd2"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-44-zoom.jpg",
+      "width": 3000,
+      "height": 685,
+      "bytes": 390133,
+      "sha256": "e854c983b7fc6125e4e6f6e025d9d06fed910f78ec1d59ac6baad3e5946137f7"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-45-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1877039,
+      "sha256": "a5348a7242daa381eb9cc3dc9e44b9d35083f3756099f0c0dd790df9473dda4d"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-46-zoom.jpg",
+      "width": 1473,
+      "height": 3000,
+      "bytes": 850192,
+      "sha256": "257b8417eec4218111fd77783ebc740be4b21fa407688da2279598d586ba83d2"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-47-zoom.jpg",
+      "width": 2625,
+      "height": 3000,
+      "bytes": 1913880,
+      "sha256": "e74f9b895ea0e2d7143c44e14ff69ceb9276422e8cad898075bde23204997571"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-48-zoom.jpg",
+      "width": 1488,
+      "height": 3000,
+      "bytes": 1467225,
+      "sha256": "a4547422a754455e62b208cbe184c9d3177e01032984c6c662736b4731f71012"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-49-zoom.jpg",
+      "width": 1938,
+      "height": 3000,
+      "bytes": 1786888,
+      "sha256": "b407658d4e353059bc9fb13e871939f61f791771324dc5293ad6750cbc3bec3d"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-50-zoom.jpg",
+      "width": 2384,
+      "height": 3000,
+      "bytes": 2192026,
+      "sha256": "18dddf2c746c3aa33ba7a89c40dcfebe319cb491d087b86452af2c5953f9848a"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-51-zoom.jpg",
+      "width": 2214,
+      "height": 3000,
+      "bytes": 1874674,
+      "sha256": "5065b8adeacc9252379983e2c1f18810d4f375035deac81a9df86152669e58aa"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-52-zoom.jpg",
+      "width": 3000,
+      "height": 2922,
+      "bytes": 1790387,
+      "sha256": "8600782a4361a5d8b4abc6bb22a8800a350a4cec5098fe7c8b22fc875eedf736"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-53-zoom.jpg",
+      "width": 3000,
+      "height": 2112,
+      "bytes": 1425918,
+      "sha256": "1d0b15fc3591019b4b1af3e2ebd9674e2730baf5189bc8864695a18c36557ab1"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-54-zoom.jpg",
+      "width": 2640,
+      "height": 2276,
+      "bytes": 1535867,
+      "sha256": "4806a2b4616c7e40353b8ba9d6d33e312d0ec8165546fd4a44674a0d2ee76fa5"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-55-zoom.jpg",
+      "width": 1792,
+      "height": 2227,
+      "bytes": 1021919,
+      "sha256": "8d1c3a0a74ead9461498a1f884cc134c5df03804176792c1160fd45765693624"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-56-zoom.jpg",
+      "width": 2614,
+      "height": 1065,
+      "bytes": 566928,
+      "sha256": "768f1cde280e5d7b238337cf8b78df88c2c61bd43cc5c00aad7ad518385440a3"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-57-zoom.jpg",
+      "width": 3000,
+      "height": 2329,
+      "bytes": 1605658,
+      "sha256": "2be6b0295d46097e1a3baf008f6307fa49a2052c717c0a4de29e0108de1ab66e"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-58-zoom.jpg",
+      "width": 1872,
+      "height": 2704,
+      "bytes": 1453091,
+      "sha256": "c2f945b439cf28f437a16c665e1007d885518586e4b80a7545eb2eae28ae7b3e"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-59-zoom.jpg",
+      "width": 3000,
+      "height": 2212,
+      "bytes": 1900664,
+      "sha256": "6b6ee9cbf4b0d7207b8bb80badd2a78b8e56d38f3629351aaa4af92850910529"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-60-zoom.jpg",
+      "width": 2663,
+      "height": 3000,
+      "bytes": 845763,
+      "sha256": "4620fd60f3c5be7832a21abf106697247fd75f2f5c8aa39690b8097a3d27cc71"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-61-zoom.jpg",
+      "width": 2047,
+      "height": 3000,
+      "bytes": 1062680,
+      "sha256": "d5edfdb45cb63f17d92bd5c283d56f31edd178c895d35660f7be55b3321039e8"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-62-zoom.jpg",
+      "width": 3000,
+      "height": 2710,
+      "bytes": 1627212,
+      "sha256": "80007d1b56431e80d65b9934599b9c43a980187a431767a9e42bb6e13fd6ff25"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-63-zoom.jpg",
+      "width": 1516,
+      "height": 2707,
+      "bytes": 953094,
+      "sha256": "7f7f177f4c9e746464fd443c3519fe8ec3d8b03dd434bb566cc50ab7fcd7444a"
+    },
+    {
+      "path": "Images/Luca-di-Tomme/luca-di-tomme-64-zoom.jpg",
+      "width": 1734,
+      "height": 3000,
+      "bytes": 1787460,
+      "sha256": "fb34f84e56c0750800d375c46ae80203d646fbedb1286b11d99a7265351c000f"
+    },
+    {
       "path": "Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-03-zoom.jpg",
       "width": 2576,
       "height": 1717,

@@ -281,8 +281,8 @@ ok(
   "la verticale peggiore (211x800) e' nell'indice"
 );
 ok(
-  index.some((f) => f.src.includes("luca-di-tomme-16")),
-  "l'orizzontale peggiore (800x124) e' nell'indice"
+  index.some((f) => f.src.includes("solsternus-06")),
+  "l'orizzontale peggiore (800x111) e' nell'indice"
 );
 
 console.log(`\n=== ${pass} passati, ${fail} falliti ===`);
