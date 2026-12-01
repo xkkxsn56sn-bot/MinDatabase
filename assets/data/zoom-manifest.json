@@ -5372,6 +5372,181 @@
       "sha256": "8ea3f92e714172c1573aa427a3aca5d46f8c1c60304c805750f78ff963c8d6f5"
     },
     {
+      "path": "Images/Nicola-Pisano/nicola-pisano-20-zoom.jpg",
+      "width": 2247,
+      "height": 3000,
+      "bytes": 1840520,
+      "sha256": "4438b4a830ed769f68496feb65555938209f6474a95f1491014389056ee8200c"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-21-zoom.jpg",
+      "width": 3000,
+      "height": 2209,
+      "bytes": 1922363,
+      "sha256": "645fe2cc3b5f6264bc29e9a504ab683c3e8434ed638c2db3b4f39978dc6f95b3"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-22-zoom.jpg",
+      "width": 3000,
+      "height": 1999,
+      "bytes": 1664095,
+      "sha256": "6fbfa8380f08d1a38a2f41cbc04bc9c591d11ac0185c987c3d9705a185898d17"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-23-zoom.jpg",
+      "width": 2915,
+      "height": 1922,
+      "bytes": 1089402,
+      "sha256": "5cf9938c6ec0699d1b03283dd829d6e0741b9ae5aeef6e581f067a45c341e57d"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-24-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1179912,
+      "sha256": "446fa657fda02e6334fe87afad44d6ef8b3617d3ba4374f5a160eb1589ddd7ea"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-25-zoom.jpg",
+      "width": 2687,
+      "height": 2388,
+      "bytes": 1659240,
+      "sha256": "5ca939e515bbdcccd57cde9086fda35ffbdc0ca1d373d18a6ddd04b5bd1ebe81"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-26-zoom.jpg",
+      "width": 1567,
+      "height": 3000,
+      "bytes": 1605221,
+      "sha256": "dfeb72e7d996d2c1188c3e966ad8c8a3587e0db00e322b64a309763d9cef225a"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-27-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 912843,
+      "sha256": "c2fbb52b1aa35b0215434242feef64b6c1a9cfb47d258ebd34aad012fa3d6d11"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-28-zoom.jpg",
+      "width": 2143,
+      "height": 3000,
+      "bytes": 1753068,
+      "sha256": "56e1c5e4ff7ba099ec46d2df198e2f5f11c2c676eb99f5e1356423abdf9b867a"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-29-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1327486,
+      "sha256": "a8e3f5f1f885db3dc902bd82f0baadebe7b80a3878bf018759d35b0f829e9b68"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-30-zoom.jpg",
+      "width": 3000,
+      "height": 1813,
+      "bytes": 1357449,
+      "sha256": "0dbb10ca6d7d95f7d263feb855484b1d2437a9ae4949528e84660e394c164f6e"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-31-zoom.jpg",
+      "width": 3000,
+      "height": 1892,
+      "bytes": 1357769,
+      "sha256": "64b44f3911240be2cc0ad169367b9c6ce8d6d1bca4e6c6cb21e914220eb7231b"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-32-zoom.jpg",
+      "width": 3000,
+      "height": 2247,
+      "bytes": 1522467,
+      "sha256": "3e5f7eba73a4b69a4ff0c2ff7d3355d5fdf9d0cc84273e5921be24ae58aece36"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-33-zoom.jpg",
+      "width": 3000,
+      "height": 1889,
+      "bytes": 1470918,
+      "sha256": "1ba35154446b327243745b4c176e817aa3997025a9cf0ad9955ed0dea463e5d8"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-34-zoom.jpg",
+      "width": 3000,
+      "height": 2261,
+      "bytes": 1558290,
+      "sha256": "543757578c771bbe3c2ea48831484443eb84d5e7a78b22ed23a7df963bfeb22f"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-35-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1328488,
+      "sha256": "bf71570f42f4ce45a65712574e54e20052762e61200d874de1799253fcfcf80d"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-36-zoom.jpg",
+      "width": 3000,
+      "height": 1625,
+      "bytes": 947959,
+      "sha256": "9a4ae9ee1ec27b42dbd0dd760927437ac8886a3ea551b555c7ce0c7132d6b3b8"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-37-zoom.jpg",
+      "width": 3000,
+      "height": 1928,
+      "bytes": 1216973,
+      "sha256": "522a1d2d3fb974955b3c36cf8e3de7a7f7736d5c5e6500a0472f11c23ac990b0"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-38-zoom.jpg",
+      "width": 3000,
+      "height": 2074,
+      "bytes": 1285503,
+      "sha256": "dbf47d5fc8365eea3120a91266e45862611213b6dd361767bffe84c439a1f995"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-39-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1827654,
+      "sha256": "5ad181710f99e8518c57ab1d0fecaf3e5d3390e013adbef891bfbf28c4110f8d"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-40-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1380494,
+      "sha256": "1abe8a9b2a600eadc63ed7f166b8d4b0680758fcd70f011aa119e2e9a44254ba"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-41-zoom.jpg",
+      "width": 2760,
+      "height": 1072,
+      "bytes": 828201,
+      "sha256": "9434b89eec21ba2a19c05c0f6595f024619e70cca7861d72f7c1fbd14c2e6369"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-42-zoom.jpg",
+      "width": 3000,
+      "height": 1949,
+      "bytes": 1210829,
+      "sha256": "76930f0e1bbfc07383d763a69bce0b6848214c2a792ef09a8476f3c33d56be56"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-43-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 709712,
+      "sha256": "064795a821a1e626c634bc5f5864e5469a14a82133d41d182b95ed533c569e56"
+    },
+    {
+      "path": "Images/Nicola-Pisano/nicola-pisano-44-zoom.jpg",
+      "width": 2212,
+      "height": 3000,
+      "bytes": 1395539,
+      "sha256": "c8c16f0ea3fb6aaa566490f120a2ba04fa1d6ae01e60dcb3d1410090746b4e83"
+    },
+    {
       "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-01-zoom.jpg",
       "width": 1764,
       "height": 3000,
