@@ -48,3 +48,7 @@ Zoom/
 # Biblioteca locale di PDF e materiali di studio (copia di /Volumes/Prog/My-Site-Docs):
 # testi protetti da diritti, mai nel repository (pubblico) e mai nella build.
 My-Site-Docs/
+
+# Telegram (bozze e regole locali)
+TELEGRAM.md
+telegram-drafts/
