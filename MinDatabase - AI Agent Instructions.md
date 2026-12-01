@@ -890,6 +890,9 @@ leggera' da `Zoom/Images/` o con `npx wrangler@4 r2 object get --remote`.
    verifica completa, `check_zoom_r2.py --sha` senza `--only` (scarica tutti
    gli zoom), non si fa a ogni lotto ma a mano ogni tanto, per esempio una
    volta al mese.
+   La verifica completa mensile si fa con `scripts/monthly_r2_check.sh` (solo
+   verifica: `check_zoom_r2.py --sha` su tutti gli zoom piu' la prova a vuoto di
+   `sync_zoom_r2.sh`; log in `logs/r2/`, ignorati da git).
 4. Nella scheda si aggiunge il `data-zoom-src` all'`<img>` della base.
 5. Nel commit vanno **solo la scheda e il manifest**: mai il file zoom, che
    `.gitignore` comunque esclude.
