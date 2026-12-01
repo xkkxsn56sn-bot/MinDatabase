@@ -5834,6 +5834,146 @@
       "sha256": "8ba4b9d03ab2a752a9f38dbe13a45a9ed3520a5a65b61def95f1befa0ba50b22"
     },
     {
+      "path": "Images/Orcagna/orcagna-20-zoom.jpg",
+      "width": 3000,
+      "height": 2095,
+      "bytes": 1194691,
+      "sha256": "6e3e59dcf64cbbb34cd9bac1ba744d0973e85f2cd3e57366199cf4783c7f6b7d"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1422986,
+      "sha256": "3a3bacc9b98b3f725f59b81b87140383af9ef678179c3855a087151c61ad3540"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-22-zoom.jpg",
+      "width": 2940,
+      "height": 2304,
+      "bytes": 1983691,
+      "sha256": "1f0b5f726da5bc62985e3cfb1ad40a943331a27e0b72fe00c294bae73fe5ffec"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-23-zoom.jpg",
+      "width": 2528,
+      "height": 2636,
+      "bytes": 1229343,
+      "sha256": "4b5e0bad5c6c4aedd9cdb9da896665f5b1c136b4ba8660db0230d415148b9e1c"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-24-zoom.jpg",
+      "width": 2512,
+      "height": 3000,
+      "bytes": 1665248,
+      "sha256": "eaa9fb5c214636c451afba529f7c3d69ab9c0d5ea012ea24d600981a6acbe70d"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-25-zoom.jpg",
+      "width": 1253,
+      "height": 1500,
+      "bytes": 534197,
+      "sha256": "ea32959cc03566acf9a653a6a18a4bec9ff95b6011c5a078b5aff7de7127f824"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-26-zoom.jpg",
+      "width": 3000,
+      "height": 1779,
+      "bytes": 918988,
+      "sha256": "2f482f718925acc5b7bafd112bbefb42cd3e1587dff15e8e491062d779681c4e"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-27-zoom.jpg",
+      "width": 3000,
+      "height": 2246,
+      "bytes": 1078830,
+      "sha256": "20dc8feb8d61f29dd6ca75b4d833b0cadccb3dd2e14aa5e0bd213f448a86c4f3"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-28-zoom.jpg",
+      "width": 2024,
+      "height": 1612,
+      "bytes": 619622,
+      "sha256": "d795746e448731f09746ffd7d09f2caafb5ea73f684f905ccd5b9dd28f520c95"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-29-zoom.jpg",
+      "width": 1860,
+      "height": 954,
+      "bytes": 370031,
+      "sha256": "6c76a79b4c3b6aac6e0abdb38f52e765da43270866117c25e94cbc8abaabd017"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-30-zoom.jpg",
+      "width": 3000,
+      "height": 2002,
+      "bytes": 1174988,
+      "sha256": "54c7ffdadd29942d7739fc62dcb87dcce532020fdf6112a8206a703293c54cf0"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-31-zoom.jpg",
+      "width": 3000,
+      "height": 2199,
+      "bytes": 2782610,
+      "sha256": "8cace40aab6ec2afda6aeeabbff4836ee4b5ca5659ae6a1f08b53acfe45de40e"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-33-zoom.jpg",
+      "width": 1923,
+      "height": 3000,
+      "bytes": 1397571,
+      "sha256": "3347205d1b1abb8022a400d22fe3b9b9ff8e14881679d0d295dcc86afa6f1619"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-34-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1248699,
+      "sha256": "442452b47d24d4e53ce100d1fc4604ac37dc5e21bf6a3223020dd3d3f9db8eed"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-35-zoom.jpg",
+      "width": 3000,
+      "height": 2160,
+      "bytes": 1076416,
+      "sha256": "c823320117b8904780f3b1f5e40e61689f2ca974fb8197698984c0d051bae53b"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-36-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1125223,
+      "sha256": "f5a89f10f3db8d9be79251753df4f12fdba171c256e45fca3a88e90cf5867af1"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-37-zoom.jpg",
+      "width": 2153,
+      "height": 3000,
+      "bytes": 2065862,
+      "sha256": "572737fcb99e9d4fe8aa6e88d9156010f5fad57a0c3fec8e86692b3e21e2916e"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-38-zoom.jpg",
+      "width": 1976,
+      "height": 2392,
+      "bytes": 913115,
+      "sha256": "7ae839a29d8f12e6802cbd0e99cb27cb896dcfb640023d8d9751b35282bfaf8d"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-39-zoom.jpg",
+      "width": 2009,
+      "height": 3000,
+      "bytes": 1982436,
+      "sha256": "4c7c4539dc13306202f2866cba7460523e56a3a3574f690fa81bda4a923dfe55"
+    },
+    {
+      "path": "Images/Orcagna/orcagna-40-zoom.jpg",
+      "width": 1503,
+      "height": 3000,
+      "bytes": 732505,
+      "sha256": "ef30af3f8fc2c02d6620e7380bfe116d960da621ce45029a79d76d093a8e826e"
+    },
+    {
       "path": "Images/Pacino-di-Bonaguida/pacino-di-bonaguida-10-zoom.jpg",
       "width": 2576,
       "height": 1951,
