@@ -4483,6 +4483,209 @@
       "sha256": "ce6eb4a0bfe8c580e2c98d97c28647ef24b4e73897604b3db85960ebbea09108"
     },
     {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-10-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1274105,
+      "sha256": "cc212a567a8ba22376104e0f101a81e7365fc0206580bf1041c9bca99b3e286a"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-11-zoom.jpg",
+      "width": 3000,
+      "height": 1923,
+      "bytes": 1323783,
+      "sha256": "7f2adf7aca64c8c75320db1681c784030a02c4562d514dc252476b7412e257d2"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-12-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1145812,
+      "sha256": "0563e276ee65581fc665817431d211b3fcd464c3c2cf6fb1d1c7c55dac838309"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-13-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1573211,
+      "sha256": "05e4beef1af15fe0dcb8bc5b79100ab9e73203caa73f44a4fbcd70898e62cf71"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-14-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1698033,
+      "sha256": "fc2fdddbec5e96284d1db9bf429f3ac05e64d429c45db69bab1e8637fa4568ba"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-15-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1752669,
+      "sha256": "e9cdbf3c52c189e31fe40dd678c8f9e94f9447a5ee1ef4c12afe5c4a0336e052"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-16-zoom.jpg",
+      "width": 1653,
+      "height": 3000,
+      "bytes": 1049103,
+      "sha256": "aba9f8bd000f053d907e9c917bd3f43a89c1c55b68c03bc53cfa2518707406a8"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-17-zoom.jpg",
+      "width": 1968,
+      "height": 3000,
+      "bytes": 1918751,
+      "sha256": "b2cef53c0ef07ca223fb6e3037e966e02e28b16955fdcc352866529b70e400a7"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-18-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1850919,
+      "sha256": "dc714aa0e3dc3a70cb605a0e4f6b9933123bbf375930d4f9a9b3843c69b64fe4"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-19-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1839687,
+      "sha256": "0cb72c0a2d9f9aa77596f3aa5c27dd914a28e2f658bc4f853aa48919eb02010d"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-20-zoom.jpg",
+      "width": 2003,
+      "height": 3000,
+      "bytes": 1641921,
+      "sha256": "e5ea19890c46362a3c85e723f2005c336d28a8b37fd3139ddb3c0a88730cdbcc"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-21-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1923659,
+      "sha256": "1ae30823ae054717c3ed3860ff2f2cff24b6e2820be81bc44709c57d7c2b7f97"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-22-zoom.jpg",
+      "width": 1546,
+      "height": 3000,
+      "bytes": 1252700,
+      "sha256": "a89f1b67286740c45e6b781eb6880376bff3b759d61973687fb76bd24dce026a"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-23-zoom.jpg",
+      "width": 2003,
+      "height": 3000,
+      "bytes": 1776285,
+      "sha256": "33c601b16d89463196048ebc2b9452f1b6e33f66cabcb153ccd5320298b69666"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-24-zoom.jpg",
+      "width": 3000,
+      "height": 2131,
+      "bytes": 1525847,
+      "sha256": "8e4e164e9a91aec219d1bba62e6e4010f9cdc7fd32bbdaa3f870937973c60484"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-25-zoom.jpg",
+      "width": 1923,
+      "height": 3000,
+      "bytes": 1086587,
+      "sha256": "6ec78a4cc7372d3a400649c6093e8ec2afaef9491f6a73e1370f27550c813244"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-26-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1267299,
+      "sha256": "59e5f8678b508990fe43ea15163e53e15562f203d75d39b30c9d6f822f5235d7"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-27-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1563102,
+      "sha256": "e49515578bc6e2312e327faa27e23ccbc594c2aac76a56b0b51b6bee29ad163f"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-28-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1551475,
+      "sha256": "d17d6f526a90f404c53aafb9827b0c60724017281f50c138155cef105e38bbbf"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-29-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1579810,
+      "sha256": "e876abb9b8d64622475a405cb3abd2133bf6c421386fd3c7f4582d084ab06406"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-30-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1492971,
+      "sha256": "f8ee8c4216c9c328cda1c0a72cfa30a78cc496517c1e6e7d17bd5e12f2a031a5"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-31-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1568095,
+      "sha256": "0f2e3b2ba2aa30b4d6194e9b9e2d1a0006f0a4958dedc16093a9b03606c8199a"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-32-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1555494,
+      "sha256": "c0bfe3acf451cb29f61b1abc9481b8b31b4d57ca6a8f92408d62c85fca00d426"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-33-zoom.jpg",
+      "width": 3000,
+      "height": 1987,
+      "bytes": 1589305,
+      "sha256": "6df99582245453cba32bd56ecdeb1a951d11eac3946ba3accfc9542c8d07425d"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-34-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1488111,
+      "sha256": "6a7d1c37c1fbefb30eac5562eff7c38da9afcde8410fa480150596c09cef7412"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-35-zoom.jpg",
+      "width": 2026,
+      "height": 1969,
+      "bytes": 1135477,
+      "sha256": "f533a3b1fb8be3791b9dd6acc585a55fa0aaa536463f2fe580c03c37e0dccbdf"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-36-zoom.jpg",
+      "width": 2213,
+      "height": 3000,
+      "bytes": 1367604,
+      "sha256": "65e5756b954aa8eba4caf76b8984993b7e1fa213157d9b406c48d2c5435be38d"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-37-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 996070,
+      "sha256": "4e646ce4e1f099bdfb625ecb0c26aaa9cbafbe006d490deb3ff80b02e56b8ee6"
+    },
+    {
+      "path": "Images/Maestro-Naumburg/maestro-naumburg-38-zoom.jpg",
+      "width": 1920,
+      "height": 2636,
+      "bytes": 1708351,
+      "sha256": "3a20e27ce2f6415b6afae6a71c8ff9cda5a9e6fdd63b3479488674ef57266bd8"
+    },
+    {
       "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-12-zoom.jpg",
       "width": 1690,
       "height": 3000,
