@@ -5085,6 +5085,76 @@
       "sha256": "bcb67f259b0fb0dc82f8aa3d4208ff8ba655ffdcdf3e30b882043b62e6dbcca6"
     },
     {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-10-zoom.jpg",
+      "width": 1800,
+      "height": 1600,
+      "bytes": 559431,
+      "sha256": "9099b27b968450343a8c6ed21d4a986c0e0299b85298890d730416d66cc56248"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-11-zoom.jpg",
+      "width": 2484,
+      "height": 3000,
+      "bytes": 1865444,
+      "sha256": "4cd20ce119c24a22bbc9c0e3609898cc88e1e36502db38518e43d56e93f3de1f"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-12-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1534426,
+      "sha256": "3f32106ad6bfc5447bd20aece377e10e45a11b3ca71f0077ec87e1e289db4ecb"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-13-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1625096,
+      "sha256": "ea2e2ad39da9606fce120c04352803633ce0e49c69de4405af21a658472db8cd"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-14-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 856481,
+      "sha256": "5a28d9bc613df69ed6639333e74e2fd88304d620636df5eb4aaeee73634b75cf"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-15-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 997991,
+      "sha256": "6c2e555db5f71e9f9efe63eb8782b6fd29afd0ddf724075dfb5ce192d2ee59f9"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-19-zoom.jpg",
+      "width": 848,
+      "height": 1234,
+      "bytes": 424770,
+      "sha256": "0513ec731023f485a086424c1367c463e44f7459fecb5f295c4f244d47490e5d"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-21-zoom.jpg",
+      "width": 1415,
+      "height": 734,
+      "bytes": 318238,
+      "sha256": "49738604571a61bc0e946d65a2036f072442ab9d7774f9dd8cf3e8a7471d559e"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-24-zoom.jpg",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 448845,
+      "sha256": "86cb4ea970d9c13ff12b98e26e95cb41480e2e2b1ea6ab4f76f4bfb1d864f93f"
+    },
+    {
+      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-25-zoom.jpg",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 440735,
+      "sha256": "0e70ed7867d978004a47f1e25caad9355795f38e6cf93645b0fd91de65e81c5b"
+    },
+    {
       "path": "Images/Maestro-di-Santa-Cecilia/maestro-di-santa-cecilia-10-zoom.jpg",
       "width": 2262,
       "height": 3000,
