@@ -3,7 +3,7 @@ layout: entry
 title: "Rhabanus Maurus"
 subtitle: "Carolingian monk, abbot of Fulda and archbishop of Mainz, author of the figure poems In honorem sanctae crucis and of the encyclopedia De rerum naturis"
 dates: "Mainz, c. 780 – Mainz, 4 February 856"
-century: "VIII"
+century: "IX"
 
 meta:
   - title: "CORE DATA"

@@ -13,10 +13,6 @@
     {
       "name": "Godescalc",
       "href": "Content/Artists/VIII-c/Godescalc.html"
-    },
-    {
-      "name": "Rhabanus Maurus",
-      "href": "Content/Artists/VIII-c/Rhabanus-Maurus.html"
     }
   ],
   "IX Century": [
@@ -31,6 +27,10 @@
     {
       "name": "Maestro di Castelseprio",
       "href": "Content/Artists/IX-c/Maestro-di-Castelseprio.html"
+    },
+    {
+      "name": "Rhabanus Maurus",
+      "href": "Content/Artists/IX-c/Rhabanus-Maurus.html"
     }
   ],
   "X Century": [

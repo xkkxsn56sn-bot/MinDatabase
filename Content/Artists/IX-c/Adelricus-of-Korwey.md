@@ -101,7 +101,7 @@ meta:
       - title: "Brun Candidus of Fulda"
         url: "/Content/Artists/IX-c/Candidus-of-Fulda.html"
       - title: "Rhabanus Maurus"
-        url: "/Content/Artists/VIII-c/Rhabanus-Maurus.html"
+        url: "/Content/Artists/IX-c/Rhabanus-Maurus.html"
       - title: "Fulda Abbey"
         url: "/Content/Churches/Fulda-Abbey.html"
 

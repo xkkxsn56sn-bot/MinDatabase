@@ -97,7 +97,7 @@ meta:
       - title: "Dagulf"
         url: "/Content/Artists/VIII-c/Dagulf.html"
       - title: "Rhabanus Maurus"
-        url: "/Content/Artists/VIII-c/Rhabanus-Maurus.html"
+        url: "/Content/Artists/IX-c/Rhabanus-Maurus.html"
       - title: "Godescalc Evangelistary"
         url: "/Content/Codex/Godescalc-Evangelistary.html"
 
