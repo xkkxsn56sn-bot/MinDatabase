@@ -707,7 +707,7 @@ The photograph shows the bust against a pale wall, in even light. The colours ar
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-30.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-30-zoom.jpg" alt="A painting of a wooden wayside shrine in a wood: a carved wooden figure of the crucified Christ with a crown of thorns bends down from the cross and embraces a kneeling knight in full armour, kissing him; the knight's helmet and sword lie on the wooden floor; a horseman rides away at the right; flowers grow below the shrine.">
-  <figcaption>Edward Burne-Jones, The Merciful Knight, 1863, watercolour and bodycolour on paper, 100.3 × 69.2 cm. Birmingham Museum and Art Gallery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Merciful_Knight.jpg">Edward Burne-Jones</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Edward Burne-Jones, The Merciful Knight, 1863, watercolour and bodycolour on paper, 100.3 × 69.2 cm. Birmingham Museum and Art Gallery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Merciful_Knight.jpg">Nationalmuseum, Stockholm</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Merciful Knight* was painted by Edward Burne-Jones in 1863. It is in the Birmingham Museum and Art Gallery. The picture retells the legend of John Gualbert eight centuries after his death. A knight in armour kneels before a wooden crucifix in a wayside shrine. The figure of Christ bends down from the cross to embrace and kiss him.
