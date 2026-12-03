@@ -62,7 +62,7 @@ meta:
   - title: "PATRONAGE AND SETTING"
     pairs:
       - label: "Patron"
-        value: "Probably the Tedaldi family (Opera di Santa Croce); a Tedaldi memorandum of 1624 links the panel to a Bartolo Tedaldi"
+        value: "Possibly the Tedaldi family (Opera di Santa Croce); a Tedaldi memorandum of 1624 links the panel to a Bartolo Tedaldi"
       - label: "First setting"
         value: "Possibly the «column of the Tedaldi» in the left aisle of Santa Croce, where the family had its burial place"
       - label: "Later setting"
@@ -174,7 +174,7 @@ This page describes the panel, its history and its twenty stories. It follows th
 
 The panel is painted in tempera and gold on wood. It measures about 230 × 123 cm according to the Opera di Santa Croce. The Fondazione Zeri and [Angelo Tartuferi](/scholars.html#tartuferi-angelo) give 234 × 127 cm, perhaps including the frame. The national catalogue gives a width of 202 cm, which is clearly an error. Its own record of the central figure measures 190 × 48 cm.
 
-The panel was probably made for the Tedaldi, a Florentine family. In 1906 Mario Bori published a memorandum of 1624 from the family archive. It records a story that a Bartolo Tedaldi lived with Saint Francis and had his portrait painted. The memorandum says the panel was taken from the «column of the Tedaldi» and moved to the Bardi chapel. This was a column in the left aisle of Santa Croce, near the family tombs.
+The panel was possibly made for the Tedaldi, a Florentine family. In 1906 Mario Bori published a memorandum of 1624 from the family archive. It records a story that a Bartolo Tedaldi lived with Saint Francis and had his portrait painted. The memorandum says the panel was taken from the «column of the Tedaldi» and moved to the Bardi chapel. This was a column in the left aisle of Santa Croce, near the family tombs.
 
 The move took place in 1595. A sixteenth-century register of the tombs of Santa Croce records it. It says that the image of Saint Francis «from life, made by Cimabue» was carried into the chapel «with very great solemnity». The chapel then belonged to Ridolfo de' Bardi and was dedicated to Saint Francis. The choir in front of the main altar had been demolished in 1567, with the family altars around it.
 
@@ -287,7 +287,7 @@ The colours are bright after the restoration of 1958–1960. Red, pink, blue and
 
 The panel belongs to a type made for the cult of Saint Francis soon after his death. A large image of the saint is surrounded by scenes of his life and miracles. Other examples are the panel of Pescia, dated 1235, and the panel of Pistoia, with eight stories. The Bardi panel has far more scenes than any of them. The Opera di Santa Croce calls it the fullest account of the saint's life before the frescoes of Assisi.
 
-The panel was probably made for the Tedaldi family. It stood near their tombs in the left aisle of Santa Croce. In 1595 it was moved to the altar of the Bardi chapel. There it faced Giotto's frescoes of the life of Francis, painted about seventy-five years later. In recent years it has stood in the transept during the restoration of the frescoes.
+The panel was possibly made for the Tedaldi family. It stood near their tombs in the left aisle of Santa Croce. In 1595 it was moved to the altar of the Bardi chapel. There it faced Giotto's frescoes of the life of Francis, painted about seventy-five years later. In recent years it has stood in the transept during the restoration of the frescoes.
 
 The photograph was taken in the church, with the panel standing free. Parts of the stained-glass windows and of the walls appear behind it. The light is even, and the colours are clear. The zoom allows each scene to be examined in detail. The details that follow come from another series of photographs, taken in 2021.
 
@@ -780,7 +780,7 @@ The photograph shows the top right corner of the panel. Because the scene lies u
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-20.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-20-zoom.jpg" alt="A small gold-ground panel in its original frame with metal studs: Saint Francis, with a halo, kneels on a rocky ground in a dark brown habit and raises both hands, looking up; three gold rays come down to him from a six-winged seraph fixed to a cross in a dark blue segment of heaven at the upper right; behind him rise a tall pink chapel with a green roof and a steep ochre mountain with a tree of blue tufts at the top; the letters S FRANCISC appear on the gold at the right.">
-  <figcaption>Maestro della Croce 434 (formerly Maestro del San Francesco Bardi), the Stigmata of Saint Francis, c. 1240–1250, tempera and gold on panel, 81 × 51 cm. Florence, Gallerie degli Uffizi, inv. 1890 no. 8574. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 (formerly Maestro del San Francesco Bardi), the Stigmata of Saint Francis, c. 1240–1250, tempera and gold on panel, 81 × 51 cm. Florence, Gallerie degli Uffizi, inv. 1890 no. 8574. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_stimmate_di_s._francesco,_1240-50_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Stigmata of the Uffizi* is the work most closely linked with the Bardi panel. It is a small panel, 81 × 51 cm, still in its original frame with metal studs. Francis kneels on rocky ground and raises both hands. A six-winged seraph fixed to a cross appears in the sky. Three gold rays come down from it to Francis.
