@@ -117,12 +117,12 @@ I sei workflow di GitHub Actions usati fino al 29 novembre 2026 sono in `.github
 3. Finestra «Nuovo iscritto — Email»: incollare l'indirizzo (viene messo in minuscolo, senza spazi).
 4. Finestra «Data di iscrizione (UTC)»: è precompilata con l'ora UTC attuale; sostituirla con quella dell'email di Formspree. Valgono `AAAA-MM-GGTHH:MM:SS+00:00`, `AAAA-MM-GG HH:MM`, `AAAA-MM-GGTHH:MM`, anche con `Z`; non sono ammesse date future.
 5. Conferma riassuntiva (email, data, nuovo totale) → «Aggiungi».
-6. Lo script fa il backup del CSV in `drafts/_backup/`, aggiunge la riga alla lista `~/.config/medievalvisions/subscribers.csv`, aggiorna come copia il secret `NEWSLETTER_SUBSCRIBERS` con `gh secret set` (la pubblicazione non lo usa più) e lancia il dry run.
+6. Lo script fa il backup del CSV in `~/.config/medievalvisions/_backup/` (cartella 700, file 600, fuori dal repository), aggiunge la riga alla lista `~/.config/medievalvisions/subscribers.csv` e lancia il dry run. Il secret `NEWSLETTER_SUBSCRIBERS` non si aggiorna più (la pubblicazione non lo usa): per aggiornarlo come copia, lanciare lo script da terminale con `--secret`.
 7. Controllare la notifica finale «Iscritto aggiunto — Recipients N»: N deve essere salito di uno.
 
-Se l'indirizzo è già presente lo script si ferma senza modifiche; se `gh` non è autenticato si ferma prima di toccare il CSV; se l'aggiornamento del secret fallisce ripristina il CSV dal backup. In ogni errore compare un avviso con il codice d'uscita. Nel terminale gli indirizzi compaiono solo mascherati (`a•••@dominio.it`).
+Se l'indirizzo è già presente lo script si ferma senza modifiche. Con `--secret`: se `gh` non è autenticato si ferma prima di toccare il CSV; se l'aggiornamento del secret fallisce ripristina il CSV. In ogni errore compare un avviso con il codice d'uscita. Nel terminale gli indirizzi compaiono solo mascherati (`a•••@dominio.it`).
 
-Per le prove: `python3 scripts/add_subscriber.py --csv copia.csv --no-secret --no-dry-run` (il backup va in `_backup/` accanto alla copia).
+Per le prove: `python3 scripts/add_subscriber.py --csv copia.csv --no-dry-run` (il backup va in `_backup/` accanto alla copia, con gli stessi permessi).
 
 **Alias nel Dock o sul Desktop.** Nel Finder, tasto Opzione+Comando mentre si trascina `Aggiungi-iscritto.command` sul Desktop crea un alias (oppure clic destro → «Crea alias» e spostarlo). Per il Dock, trascinare il file (o l'alias) nella parte destra del Dock, accanto al Cestino: i documenti stanno lì, non tra le app.
 

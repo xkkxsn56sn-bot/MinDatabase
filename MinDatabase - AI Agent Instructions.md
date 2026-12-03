@@ -653,8 +653,12 @@ zoom non passano dal Worker: li serve R2 su `zoom.medievalvisions.com`, vedi
 interfaccia; vanno copiati a mano nella lista locale
 `~/.config/medievalvisions/subscribers.csv`, l'unica che la pubblicazione
 legge. Il Secret `NEWSLETTER_SUBSCRIBERS` non serve piu' a nulla dal 29
-novembre 2026, ma resta su GitHub e `Aggiungi-iscritto.command` continua ad
-aggiornarlo come copia. `newsletter_subscribers.csv` nella radice e' la
+novembre 2026 e resta su GitHub come copia: `Aggiungi-iscritto.command` non
+lo aggiorna piu', salvo con l'opzione `--secret` (da terminale:
+`python3 scripts/add_subscriber.py --secret`). I backup della lista che lo
+script fa prima di ogni aggiunta vanno in `~/.config/medievalvisions/_backup/`
+(cartella 700, file 600), non piu' in `drafts/_backup/`.
+`newsletter_subscribers.csv` nella radice e' la
 vecchia lista, non piu' letta.
 Il sistema regge fino a una trentina di iscritti: oltre, il limite non e'
 GitHub ma iCloud Mail, che non e' un servizio di invio in massa.
@@ -667,14 +671,16 @@ un iscritto da Formspree»); la procedura manuale resta qui sotto.
 2. Lista locale: aggiungere una riga a
    `~/.config/medievalvisions/subscribers.csv` con le colonne
    `email,consent,source,created_at,notes`.
-3. Secret GitHub (copia, facoltativa): ricreare `NEWSLETTER_SUBSCRIBERS` con lo stesso contenuto
-   del CSV, intestazione compresa. Il campo Update sostituisce l'intero
-   valore, quindi non basta incollare la riga nuova. Da terminale:
-   `gh secret set NEWSLETTER_SUBSCRIBERS < newsletter_subscribers.csv`;
+3. Secret GitHub (copia, facoltativa; lo script lo fa solo con `--secret`):
+   ricreare `NEWSLETTER_SUBSCRIBERS` con lo stesso contenuto del CSV,
+   intestazione compresa. Il campo Update sostituisce l'intero valore, quindi
+   non basta incollare la riga nuova. Da terminale:
+   `gh secret set NEWSLETTER_SUBSCRIBERS < ~/.config/medievalvisions/subscribers.csv`;
    oppure dalle impostazioni del repository (Settings, Secrets and variables,
-   Actions), incollando il contenuto del file (`pbcopy < newsletter_subscribers.csv`
-   lo copia negli appunti). Cancellare il secret invece di aggiornarlo fa
-   saltare la newsletter finche' non viene ricreato con lo stesso nome.
+   Actions), incollando il contenuto del file
+   (`pbcopy < ~/.config/medievalvisions/subscribers.csv` lo copia negli
+   appunti). La pubblicazione non legge il secret: saltare questo passo non
+   ha effetti sulla newsletter.
 4. Controllo: `scripts/publish.sh --check` deve riportare un indirizzo in
    piu'. Gli indirizzi non vengono mai stampati.
 5. Al primo push con notizie: il passo 10 di `publish.sh` riporta i

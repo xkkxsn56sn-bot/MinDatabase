@@ -7,20 +7,29 @@ Flusso:
   3. controllo doppioni (senza distinzione maiuscole/minuscole);
   4. conferma riassuntiva;
   5. backup del CSV, aggiunta della riga;
-  6. `gh secret set NEWSLETTER_SUBSCRIBERS` (se fallisce, il CSV torna com'era);
+  6. solo con --secret: `gh secret set NEWSLETTER_SUBSCRIBERS` (se fallisce,
+     il CSV torna com'era). La pubblicazione locale non legge il secret dal
+     29 novembre 2026, quindi per impostazione predefinita non si aggiorna;
   7. dry run della newsletter e notifica «Iscritto aggiunto — Recipients N».
+
+Backup: ~/.config/medievalvisions/_backup/ (cartella 700, file 600), fuori
+dal repository. Con --csv il backup va in FILE.parent/_backup, con gli
+stessi permessi.
 
 Regola: nessun indirizzo email su stdout/stderr. L'indirizzo in chiaro compare
 solo dentro la finestra di conferma; altrove si usa la forma mascherata.
 
-Opzioni di test:
-  --csv FILE       lavora su un CSV diverso (il backup va in FILE.parent/_backup)
-  --no-secret      salta l'aggiornamento del secret
-  --no-dry-run     salta il dry run della newsletter
+Opzioni:
+  --secret         aggiorna anche il secret GitHub (copia, facoltativa)
+  --csv FILE       lavora su un CSV diverso (prove)
+  --no-dry-run     salta il dry run della newsletter (prove)
+  --no-secret      accettata e ignorata (era l'opzione per saltare il secret,
+                   ora gia' saltato per impostazione predefinita)
 
 Codici d'uscita: 0 aggiunto o annullato dall'utente; 3 doppione;
-4 gh non disponibile/non autenticato; 5 aggiornamento del secret fallito
-(CSV ripristinato); 6 dry run fallito; 1 altri errori.
+4 gh non disponibile/non autenticato (solo con --secret); 5 aggiornamento
+del secret fallito, CSV ripristinato (solo con --secret); 6 dry run fallito
+o Recipients inatteso; 1 altri errori.
 """
 
 from __future__ import annotations
@@ -42,7 +51,11 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 # repository; finche' quel file non c'e' vale ancora quello nella radice.
 LOCAL_LIST = Path.home() / ".config" / "medievalvisions" / "subscribers.csv"
 DEFAULT_CSV = LOCAL_LIST if LOCAL_LIST.exists() else REPO_ROOT / "newsletter_subscribers.csv"
-DEFAULT_BACKUP_DIR = REPO_ROOT / "drafts" / "_backup"
+# Fuori dal repository: drafts/ non e' tracciato, ma finisce nel backup su
+# volume e la lista iscritti non deve stare dentro la cartella del progetto.
+DEFAULT_BACKUP_DIR = LOCAL_LIST.parent / "_backup"
+BACKUP_DIR_MODE = 0o700
+BACKUP_FILE_MODE = 0o600
 SECRET_NAME = "NEWSLETTER_SUBSCRIBERS"
 DRY_RUN_SCRIPT = REPO_ROOT / "scripts" / "send_newsletter_updates.py"
 
@@ -245,11 +258,26 @@ def append_row(path: Path, original: bytes, row: str, newline: str) -> None:
         handle.write((prefix + row).encode("utf-8"))
 
 
-def backup_csv(path: Path, backup_dir: Path, stamp: str) -> Path:
-    backup_dir.mkdir(parents=True, exist_ok=True)
+def backup_csv(path: Path, data: bytes, backup_dir: Path, stamp: str) -> Path:
+    """Scrive il backup con permessi 600 in una cartella 700.
+
+    Il file nasce gia' con 0o600 (os.open con O_EXCL): nessun istante in cui
+    sia leggibile da altri, e nessun backup precedente viene sovrascritto.
+    """
+    backup_dir.mkdir(mode=BACKUP_DIR_MODE, parents=True, exist_ok=True)
+    os.chmod(backup_dir, BACKUP_DIR_MODE)
     target = backup_dir / f"{path.stem}-{stamp}{path.suffix}"
-    shutil.copy2(path, target)
+    fd = os.open(target, os.O_WRONLY | os.O_CREAT | os.O_EXCL, BACKUP_FILE_MODE)
+    with os.fdopen(fd, "wb") as handle:
+        handle.write(data)
+    os.chmod(target, BACKUP_FILE_MODE)
     return target
+
+
+def restore_csv(path: Path, data: bytes) -> None:
+    """Riporta il CSV al contenuto originale senza cambiarne i permessi."""
+    with path.open("wb") as handle:
+        handle.write(data)
 
 
 # --------------------------------------------------------------------------
@@ -342,7 +370,7 @@ def run(args: argparse.Namespace, ui: UI) -> int:
     header, rows, newline, original = read_csv(csv_path)
 
     repo = None
-    if not args.no_secret:
+    if args.secret:
         repo = check_gh()  # prima di toccare qualsiasi cosa
 
     email = ask_email(ui)
@@ -359,21 +387,21 @@ def run(args: argparse.Namespace, ui: UI) -> int:
     )
 
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
-    backup = backup_csv(csv_path, backup_dir, stamp)
+    backup = backup_csv(csv_path, original, backup_dir, stamp)
     try:
         append_row(csv_path, original, build_row(header, email, created_at, newline), newline)
     except OSError as exc:
-        shutil.copy2(backup, csv_path)
+        restore_csv(csv_path, original)
         raise Stop(EXIT_ERROR, f"scrittura del CSV fallita ({exc.__class__.__name__}); CSV ripristinato")
     print(f"Aggiunto {mask_email(email)} ({created_at}). Backup: {backup.name}")
 
     if repo:
         if not set_secret(csv_path, repo):
-            shutil.copy2(backup, csv_path)
-            raise Stop(EXIT_SECRET, "aggiornamento del secret fallito; CSV ripristinato dal backup")
+            restore_csv(csv_path, original)
+            raise Stop(EXIT_SECRET, "aggiornamento del secret fallito; CSV ripristinato")
         print(f"Secret {SECRET_NAME} aggiornato su {repo}.")
     else:
-        print("Secret non aggiornato (--no-secret).")
+        print(f"Secret {SECRET_NAME} non aggiornato (serve --secret).")
 
     after = count_recipients(csv_path)
     recipients = after
@@ -395,7 +423,8 @@ def run(args: argparse.Namespace, ui: UI) -> int:
 def parse_args(argv: list[str] | None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Aggiunge un iscritto alla newsletter.")
     parser.add_argument("--csv", help="CSV da modificare (default: ~/.config/medievalvisions/subscribers.csv se esiste, altrimenti newsletter_subscribers.csv)")
-    parser.add_argument("--no-secret", action="store_true", help="non aggiornare il secret GitHub")
+    parser.add_argument("--secret", action="store_true", help="aggiorna anche il secret GitHub NEWSLETTER_SUBSCRIBERS (copia, non usata dalla pubblicazione)")
+    parser.add_argument("--no-secret", action="store_true", help=argparse.SUPPRESS)  # vecchia opzione, ora predefinita
     parser.add_argument("--no-dry-run", action="store_true", help="non lanciare il dry run della newsletter")
     parser.add_argument("--script-answers", help=argparse.SUPPRESS)  # solo test: JSON con le risposte
     return parser.parse_args(argv)
