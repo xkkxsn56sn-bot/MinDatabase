@@ -9831,6 +9831,90 @@
       "sha256": "a27938ca584e95de0c530074a811f44cb4656fc0b02ef1b6cb82a0438005a2b8"
     },
     {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-10-zoom.jpg",
+      "width": 3000,
+      "height": 1987,
+      "bytes": 1132089,
+      "sha256": "e7eee8b7f0bc817bbea84898a22197ee021e71f382efb98e2827ec205aa67eac"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-11-zoom.jpg",
+      "width": 3000,
+      "height": 2842,
+      "bytes": 1984988,
+      "sha256": "32247af6476147bd61b9f76a081e87ee934a984bf30209f31972223266940a74"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-12-zoom.jpg",
+      "width": 2004,
+      "height": 3000,
+      "bytes": 1397824,
+      "sha256": "14437e06413893a02587be6ba9d7b5e90b33c68cb13a393a0783e57bfdb49975"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-13-zoom.jpg",
+      "width": 1931,
+      "height": 3000,
+      "bytes": 1576143,
+      "sha256": "5c3239e3858c60c9aed0afc3df3ac59a7f04866a1f62381b9457e549d8b56fee"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-14-zoom.jpg",
+      "width": 1832,
+      "height": 3000,
+      "bytes": 1363524,
+      "sha256": "bd2cd1253b79b7acf442756ed48a8380e70d4447313cc78a1c92208cf98bd339"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-15-zoom.jpg",
+      "width": 1851,
+      "height": 3000,
+      "bytes": 1382632,
+      "sha256": "46b1f1cca6b9782e2a2b2415346ba4ebf2d25a5b11317f52980f467fb6c815bf"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-16-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1597669,
+      "sha256": "025232b90c81f963182d5256b1e6368df9ff330b3c6e3099a47e05902003b74d"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-17-zoom.jpg",
+      "width": 1973,
+      "height": 3000,
+      "bytes": 1491236,
+      "sha256": "f2d0c80eac891e7b0529bc07b23940786f503a4d77f87e34ef2ba98ef648ee42"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-19-zoom.jpg",
+      "width": 2136,
+      "height": 3000,
+      "bytes": 1239385,
+      "sha256": "5ae784e979e6971bb4bcb222928cac2a6a07fa2abc0a4dad8447f9b0890f9768"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-20-zoom.jpg",
+      "width": 2339,
+      "height": 3000,
+      "bytes": 996040,
+      "sha256": "c09df5b3055a34f67b8b2a19f7fa50d1c487c1edba113f37ee03e60022f16bc6"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-21-zoom.jpg",
+      "width": 1989,
+      "height": 3000,
+      "bytes": 2048365,
+      "sha256": "ceecefd4c0a90e02dba3576900868f03b07c4cf282b8df18ba17e3b1e2b78cbf"
+    },
+    {
+      "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-22-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 875902,
+      "sha256": "ac01ef12a7f5dc3b625a329ecee521dd889dca4cffb0588b9f660aacffa3891b"
+    },
+    {
       "path": "Images/Vitale-da-Bologna/vitale-da-bologna-20-zoom.jpg",
       "width": 1925,
       "height": 3000,
