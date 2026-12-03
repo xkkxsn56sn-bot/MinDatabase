@@ -4994,6 +4994,153 @@
       "sha256": "f8d98effa22ecb4cf196bce87e0f979b4c47ce265e1074a2591286d7e6204af6"
     },
     {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-10-zoom.jpg",
+      "width": 1756,
+      "height": 3000,
+      "bytes": 953770,
+      "sha256": "b1c4b5bcd4b8b8aa974450a567effb83ef887c0935ce3e9aa18dc1f1b72672b6"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-11-zoom.jpg",
+      "width": 2292,
+      "height": 1541,
+      "bytes": 525794,
+      "sha256": "d5f6298c64ddf6ad51acf9ffe3cb227b787fe6206bcfd6fdf2f90976a7054a24"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-12-zoom.jpg",
+      "width": 2292,
+      "height": 1374,
+      "bytes": 524796,
+      "sha256": "d433d1bdeb2e64a1530013c28694c3de97975ef4ce18ca283949fd929ce3c949"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-13-zoom.jpg",
+      "width": 2552,
+      "height": 1411,
+      "bytes": 551945,
+      "sha256": "663722eccafe8105b752a0f9bc4fbf21128ba566988f6f7618c1f097360b01b7"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-14-zoom.jpg",
+      "width": 2552,
+      "height": 1483,
+      "bytes": 597588,
+      "sha256": "5d3e309066c46b684bfffadd299dbd7ad0d0d40a5e4bbd5d6fea564d1719885e"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-15-zoom.jpg",
+      "width": 2616,
+      "height": 1692,
+      "bytes": 748400,
+      "sha256": "1be77a75e83f2a3c76473b9f14e03c93fb069ddccd3c9bdd0ffc753ee0d80265"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-16-zoom.jpg",
+      "width": 2616,
+      "height": 1692,
+      "bytes": 801542,
+      "sha256": "ec3ba381f7b692f7ed5f137c11fc56cc74dfea85e418ac884bd3855dafc4edf7"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-17-zoom.jpg",
+      "width": 3000,
+      "height": 1722,
+      "bytes": 959568,
+      "sha256": "88eff8f9388b78d2d6dd27dcdd0aba71b8278fe9b360651f9973742e4f180089"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-18-zoom.jpg",
+      "width": 3000,
+      "height": 1682,
+      "bytes": 933333,
+      "sha256": "18989d480103f89b8636a7aa9fb185d59d9a163c8b3a75c45717bd86ec9f9054"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-19-zoom.jpg",
+      "width": 2672,
+      "height": 1679,
+      "bytes": 725350,
+      "sha256": "ac958c1bfe03d7cc40108bc667cb7422a5b0ef2ab29de5c36eda243bf9056dd6"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-20-zoom.jpg",
+      "width": 2672,
+      "height": 1640,
+      "bytes": 747269,
+      "sha256": "ee09d997e15420c05700179523f4e5a7fbd633a16cd7ee64aaeaa7b1506ad86c"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-21-zoom.jpg",
+      "width": 2576,
+      "height": 1665,
+      "bytes": 747117,
+      "sha256": "82c1e7945291560fe1dcb0f4d7ca4bb50a598c641e5a74dced20d1bb23f3ca9f"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-22-zoom.jpg",
+      "width": 2576,
+      "height": 1702,
+      "bytes": 816412,
+      "sha256": "1c9eb17604da0554bba20a341cf2980122efb413fd103cbe6179fe3e75fb0bb6"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-23-zoom.jpg",
+      "width": 3000,
+      "height": 1828,
+      "bytes": 860466,
+      "sha256": "f2f81f2f6c1d8aaee611d3dde757ab3cd19f4dd715cb7835fe5273ca29da1e17"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-24-zoom.jpg",
+      "width": 3000,
+      "height": 1786,
+      "bytes": 868208,
+      "sha256": "3b1ef3ab06ce8757ca2a5b7e43db3450e4b3deeab617be7437464573f34b9e36"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-25-zoom.jpg",
+      "width": 3000,
+      "height": 1865,
+      "bytes": 907938,
+      "sha256": "7dc3117298302e05f55b171e17c749309097554a5fca3223a9ca3a3807b056af"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-26-zoom.jpg",
+      "width": 3000,
+      "height": 1822,
+      "bytes": 997807,
+      "sha256": "6620102980199d560f098ba4499b727a517a8f5a6596aa867b63c1007f9a13a6"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-27-zoom.jpg",
+      "width": 2776,
+      "height": 1655,
+      "bytes": 912365,
+      "sha256": "3da649800666293985d4d1128e5738b50e31aa473b94eb55eee601482e6fe6c0"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-28-zoom.jpg",
+      "width": 2776,
+      "height": 1539,
+      "bytes": 679585,
+      "sha256": "36b8cdba090715787ceaf2c2a9d663ebfad1cf981e4c98f3e99fedf4f4b3cb2f"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-29-zoom.jpg",
+      "width": 2528,
+      "height": 1634,
+      "bytes": 714232,
+      "sha256": "934726801ec3e96032a033d3eff1327d30974f258a37734f4da6998a423ae618"
+    },
+    {
+      "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-30-zoom.jpg",
+      "width": 2528,
+      "height": 1634,
+      "bytes": 664485,
+      "sha256": "996149643d03089c5cb091fc62c2e3a50cf9346fbedbbd8fd37c0f6cfd654e7d"
+    },
+    {
       "path": "Images/Maestro-della-Croce-di-Castelfiorentino/maestro-della-croce-di-castelfiorentino-06-zoom.jpg",
       "width": 1467,
       "height": 1922,
