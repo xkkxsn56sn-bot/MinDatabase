@@ -1,53 +1,91 @@
 ---
 layout: entry
 title: "Ranieri di Ugolino"
-subtitle: "Pisan panel painter; last known master of the Tedice workshop dynasty"
-dates: "active c. 1287–1310, Pisa"
+subtitle: "Pisan painter of the late thirteenth century, son of Ugolino di Tedice and last known member of the Tedice family of painters, author of the signed painted cross from the hospital of Santa Chiara in Pisa"
+dates: "Active in Pisa in the last quarter of the thirteenth century"
+century: "XIII"
+
 meta:
-  - title: "Biographical data"
+  - title: "CORE DATA"
     pairs:
-      - label: "Born"
-        value: "Date and place unknown (Pisa, presumed)"
-      - label: "Died"
-        value: "Date and place unknown (after 1310)"
-      - label: "Father"
-        value: "Ugolino di Tedice (panel painter, documented Pisa 1273 and 1277)"
-      - label: "Uncle"
-        value: "Enrico di Tedice (panel painter, active mid-thirteenth century, Pisa)"
-
-  - title: "Artistic profile"
-    pairs:
+      - label: "Name"
+        value: "Ranieri di Ugolino; «Rainerius quondam Ugolini Pisanus» in the signature of his cross; «Raniero di Ugolino» in Garrison"
+      - label: "Origin"
+        value: "Pisa; dates of birth and death unknown"
+      - label: "Family"
+        value: "Son of the painter Ugolino di Tedice (documented 1273 and 1277); nephew, very probably, of Enrico di Tedice (documented 1254)"
       - label: "Activity"
-        value: "Panel painter"
-      - label: "Active period"
-        value: "c. 1287–1310 (Late Duecento)"
-      - label: "Century"
-        value: "XIII"
-      - label: "Medium"
-        value: "Tempera and gold on panel"
-      - label: "Style"
-        value: "Late Duecento Pisan school; Giuntesque structure overlaid with Cimabuesque volumetry; popular-expressive inflection inherited from the Tedice bottega"
+        value: "Painter of panel crosses"
+      - label: "Signed work"
+        value: "Painted cross from the hospital of Santa Chiara, Pisa, Museo Nazionale di San Matteo, inv. 4895, tempera and gold on panel, 240 × 180 cm"
 
-  - title: "Training and influences"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Ugolino di Tedice (father and primary master): the Hermitage cross signed 'Ugolinus' provided a direct model of vigorous Giuntesque realism"
-      - "Enrico di Tedice (uncle): mid-century signed cross in San Martino, Pisa, offered the family's expressive, caricatural idiom and narrative schema"
-      - "Giunta Pisano: dominant influence on all Pisan crucifix painting; Ranieri preserves 'forme giuntesche' including the arched Christus patiens, sagging torso, and emphatic Passion wounds"
-      - "Cimabue: secondary influence detected by Treccani, interpreted with a more realist and popular accent — heavier bodies, deeper chiaroscuro, intensified pathos"
-      - "Byzantine tradition: sustained through Pisa's commercial exchanges with the eastern Mediterranean; gold grounds, hieratic frontality, and Christus patiens iconography all derive from this source"
-      - "Franciscan spirituality: indirect influence on the choice of the suffering Christ type, aimed at affective lay piety"
+      - "Known only from the signature on one painted cross; no document names him"
+      - "The word «quondam» in the signature shows that his father was dead when the cross was painted; Ugolino was alive on 26 July 1277"
+      - "No other work is securely attributed to him"
+      - "The identification with the Master of San Martino, proposed by Offner, Garrison and Cuppini, is rejected by most scholars"
+      - "The double-sided cross in Luxembourg is given to him by the museum only as an attribution"
 
-  - title: "Patronage"
-    list:
-      - "Spedali di Santa Chiara, Pisa — Christus patiens cross, c. 1270–90 (now Museo Nazionale di San Matteo, Pisa)"
-      - "Unidentified religious community — double-sided processional crucifix, c. 1290–1310 (now Musée national d'archéologie, d'histoire et d'art, Luxembourg)"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1254"
+        value: "Enrico di Tedice witness to a document in Pisa"
+      - label: "1273 and 26 July 1277"
+        value: "Ugolino di Tedice, Ranieri's father, documented as a painter in Pisa"
+      - label: "After 1277"
+        value: "The cross of Santa Chiara: about 1280–1285 (Garrison, Lazarev); about 1290 (Caleca, national catalogue)"
+      - label: "1888 and later"
+        value: "The cross leaves the hospital of Santa Chiara; in the Museo Civico of Pisa from 1894"
+      - label: "1905"
+        value: "Clemente Lupi publishes his reading of the signature; Adolfo Venturi gives the cross to Ranieri in 1907"
 
-  - title: "Major works"
+  - title: "KEY WORKS"
     list:
-      - "Christus patiens between the Virgin and St. John the Evangelist, c. 1270–90 — tempera and gold on panel, 90 × 82 cm, Museo Nazionale di San Matteo, Pisa (from Spedali di Santa Chiara)"
-      - "Crucifix painted on both sides (Christus patiens / Christus triumphans with saints), c. 1290–1310 — tempera and gold on panel, 56.5 × 43.7 cm, Musée national d'archéologie, d'histoire et d'art, Luxembourg"
+      - "Painted cross (Christus patiens with the Virgin, Saint John and the blessing Redeemer), signed, from the hospital of Santa Chiara, Pisa, Museo Nazionale di San Matteo, inv. 4895"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Madonna and Child with Stories of Joachim and Anna (the San Martino Madonna) and Saint Anne with the Child Mary, Pisa, Museo Nazionale di San Matteo: given to Ranieri by Offner, Garrison (1949) and Cuppini (1952); rejected by Lazarev (1955), Bologna, Caleca and most later scholars"
+      - "Madonna of San Biagio in Cisanello, Pisa, heavily repainted (Cuppini 1952): rejected by Lazarev"
+      - "Head of the Virgin, on the art market in 1946 (Garrison 1949, no. 636)"
+      - "Double-sided processional cross, Luxembourg, Musée national d'archéologie, d'histoire et d'art, inv. 1942-074/009: «attributed to» Ranieri by the museum; its forms suggest a much later date"
+      - "Master of San Martino identified with Ranieri's father, Ugolino di Tedice (Bellosi 1998)"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Trained, very probably, in the workshop of his father (Ascani)"
+      - "The scheme of the cross follows Giunta Pisano, with the mourners at half length in the terminals (Sandberg Vavalà)"
+      - "Bent fingers of Christ, a trait shared with Enrico and Ugolino di Tedice (Sandberg Vavalà; Lazarev)"
+      - "Crossed legs fixed with a single nail, a Gothic feature (Sandberg Vavalà; Lazarev)"
+      - "A reflection of Cimabue, and for Caleca of the early Giotto, in the modelling of the body"
+
+  - title: "PATRONAGE AND SETTING"
+    pairs:
+      - label: "Hospital of Santa Chiara"
+        value: "The great hospital of Pisa, founded in the mid-thirteenth century; the cross hung in the men's ward, later in the men's infirmary"
+      - label: "Workshop"
+        value: "The family workshop of the Tedice, active in Pisa from about the middle of the century"
+      - label: "City"
+        value: "Pisa, where the crosses of Giunta Pisano and the work of Cimabue set the standards for panel painting"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Until the early twentieth century the cross was given to Giunta Pisano or to his style"
+      - "Evelyn Sandberg Vavalà (1929) called the Christ «almost Gothic, almost of the Trecento»"
+      - "The debate over the Master of San Martino made Ranieri's name better known than his single work"
+      - "Shown in 2005 in the exhibition «Cimabue a Pisa» at the Museo Nazionale di San Matteo"
+      - "Related pages on the site: Enrico di Tedice, Ugolino di Tedice, Giunta Pisano, Maestro di San Martino, Cimabue"
 
 scholars:
+  - title: "Ascani, Valerio"
+    url: "/scholars.html#ascani-valerio"
+  - title: "Bellosi, Luciano"
+    url: "/scholars.html#bellosi-luciano"
+  - title: "Bologna, Ferdinando"
+    url: "/scholars.html#bologna-ferdinando"
+  - title: "Burresi, Mariagiulia"
+    url: "/scholars.html#burresi-mariagiulia"
   - title: "Caleca, Antonino"
     url: "/scholars.html#caleca-antonino"
   - title: "Carli, Enzo"
@@ -56,165 +94,402 @@ scholars:
     url: "/scholars.html#cuppini-luciano"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
+  - title: "Lazarev, Viktor Nikitich"
+    url: "/scholars.html#lazarev-viktor-nikitich"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Offner, Richard"
+    url: "/scholars.html#offner-richard"
+  - title: "Ragghianti, Carlo Ludovico"
+    url: "/scholars.html#ragghianti-carlo-ludovico"
+  - title: "Sandberg Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
+  - title: "Sirén, Osvald"
+    url: "/scholars.html#siren-osvald"
+  - title: "Venturi, Adolfo"
+    url: "/scholars.html#venturi-adolfo"
+  - title: "Vigni, Giorgio"
+    url: "/scholars.html#vigni-giorgio"
+
+bibliography:
+  sources:
+    - "Signature on the cross of Santa Chiara: «RANIERIUS QUO(ndam) UGOLINI PISANUS ME PINXIT», now largely obliterated."
+    - "Lupi, Clemente, reading of the signature, in *Miscellanea di erudizione*, ed. by P. Pecchiai, Pisa, 1905, p. 180."
+    - "Catalogo generale dei Beni Culturali, record 0900528905 (cross of Ranieri di Ugolino, Pisa, Museo Nazionale di San Matteo)."
+    - "Fondazione Federico Zeri, Catalogo, schede opera 506 (cross of Ranieri), 517 (San Martino Madonna), 655 (cross of Ugolino di Tedice)."
+    - "Luxembourg, Musée national d'archéologie, d'histoire et d'art, online catalogue, record mnha14620 (double-sided cross, inv. 1942-074/009)."
+  studies:
+    - "Da Morrona, Alessandro, *Pisa illustrata nelle arti del disegno*, II, Pisa, 1787–1793, p. 134."
+    - "Bellini Pietri, Augusto, *Catalogo del Museo civico di Pisa*, Pisa, 1906, pp. 65–66, no. 17."
+    - "Venturi, Adolfo, *Storia dell'arte italiana*, V, Milan, 1907, pp. 20–22."
+    - "Sandberg Vavalà, Evelyn, *La croce dipinta italiana e l'iconografia della Passione*, Verona, 1929, pp. 705–706."
+    - "Lasareff (Lazarev), Viktor, 'New Light on the Problem of the Pisan School', *The Burlington Magazine*, 68, 1936, pp. 61–73."
+    - "Coletti, Luigi, *I Primitivi*, I, Novara, 1941, p. XXV."
+    - "Longhi, Roberto, 'Giudizio sul Duecento', *Proporzioni*, 2, 1948, pp. 5–54."
+    - "Garrison, Edward B., *Italian Romanesque Panel Painting: An Illustrated Index*, Florence, 1949, p. 26, nos. 196, 392, 575, 636."
+    - "Vigni, Giorgio, *Pittura del Due e Trecento nel Museo di Pisa*, Palermo, 1950, p. 40."
+    - "Cuppini, Luciano, 'Ranieri di Ugolino', *Commentari*, 3, 1952, pp. 7–13."
+    - "Lasareff (Lazarev), Viktor, 'Un crocifisso firmato di Ugolino di Tedice', *Paragone*, 6, 1955, no. 67, pp. 3–13."
+    - "Ragghianti, Carlo Ludovico, *Pittura del Dugento a Firenze*, Florence, 1955, pp. 122–127."
+    - "Carli, Enzo, *Pittura medievale pisana*, Milan, 1958, pp. 38–39."
+    - "Bologna, Ferdinando, *La pittura italiana delle origini*, Rome and Dresden, 1962, pp. 110–113."
+    - "*Peintures anciennes: catalogue*, Luxembourg, Musée d'histoire et d'art, 1976, pp. 6, 18–19."
+    - "Caleca, Antonino, 'Pittura del Duecento e del Trecento a Pisa e a Lucca', in *La pittura in Italia. Il Duecento e il Trecento*, ed. by E. Castelnuovo, Milan, 1986, I, pp. 233–264 (p. 244); II, p. 655."
+    - "Ascani, Valerio, 'Enrico di Tedice', *Dizionario Biografico degli Italiani*, 42, Rome, 1993."
+    - "Bianchi, A., 'Maestro di S. Martino', *Enciclopedia dell'Arte Medievale*, Rome, 1997."
+    - "Bellosi, Luciano, *Cimabue*, Milan, 1998."
+    - "Burresi, Mariagiulia, and Caleca, Antonino (eds.), *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, exhibition catalogue, Pisa, 2005, pp. 170–171."
 ---
 
-*Ranieri di Ugolino* was a late thirteenth‑century Pisan painter, known almost exclusively through a single signed painted cross and through his membership in the Tedice workshop family. No secure documents record his exact date or place of birth, nor the date or cause of his death, so his career must be reconstructed from stylistic analysis and a few museum attributions.
+## A Name on a Cross
 
-## Family background
+*Ranieri di Ugolino* was a painter of Pisa in the last decades of the thirteenth century. He is known from a single work: a large painted cross that bears his signature. The cross comes from the [hospital of Santa Chiara](/endnotes.html#fn-ospedale-santa-chiara-pisa) in Pisa. It is now in the Museo Nazionale di San Matteo. No document records his life.
 
-Ranieri belonged to one of the best-documented dynasties of Duecento panel painters in Pisa, being the son of *Ugolino di Tedice* and the nephew of *[Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html)*. The Treccani biography of Enrico specifies that Ranieri was the “last member of the family of whom there is news as a painter,” which suggests a multigenerational bottega active from the early to the late thirteenth century. Within this lineage, he represents a third generation that absorbed and then transformed the pictorial vocabulary elaborated by his uncle Enrico and his father Ugolino. The family’s repeated specialization in monumental painted crosses situates Ranieri firmly within the Pisan tradition of crucifix painting that formed one of the city’s visual emblems. Although no baptismal record survives, the concentration of his relatives in Pisa and the Pisan character of his known work make it highly probable that he was born and trained in that city.
+The signature tells almost everything that is known about him. It reads «Rainerius quondam Ugolini Pisanus me pinxit», Ranieri, son of the late Ugolino, of Pisa, painted me. His father was the painter [Ugolino di Tedice](/Content/Artists/XIII-c/Ugolino-di-Tedice.html). His uncle was, very probably, the painter [Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html). [Evelyn Sandberg Vavalà](/scholars.html#sandberg-vavala-evelyn) spoke of a family workshop that lasted at least three generations.
 
-The figure of Enrico di Tedice, whose signed cross in the church of San Martino in Pisa marks the mid‑century phase of the family style, provides a useful point of comparison for understanding Ranieri’s artistic inheritance. Enrico’s painting negotiates between the still largely idealized Christus triumphans and the emerging Christus patiens, combining a straight, erect body with a more tormented facial expression indebted to [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). His narrative scenes, crowded but rhythmically organized and framed by schematic architecture, already display a popular and sometimes caricatural expressiveness that later critics also recognized in Ranieri’s more advanced manner. The Enrico‑Ugolino‑Ranieri sequence thus traces an internal evolution of the family workshop from a relatively conservative Byzantine‑Pisan idiom towards a bolder treatment of emotion and corporeality. Even if Ranieri’s own biography is barely documented, his familial context is unusually clear by thirteenth‑century standards thanks to this chain of signed and stylistically linked works.
+[Valerio Ascani](/scholars.html#ascani-valerio), in the *Dizionario Biografico degli Italiani* (1993), calls Ranieri the last member of the family known as a painter. His cross keeps forms learned from [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html), probably in his father's workshop. It also shows a reflection of [Cimabue](/Content/Artists/XIII-c/Cimabue.html). Ascani dates it about 1290. Other scholars place it a little earlier, in the 1280s.
 
-Ugolino di Tedice, documented as a painter in Pisa in 1273 and 1277, forms the immediate generational bridge between Enrico and Ranieri. He has been identified with the author of a painted cross in the Hermitage at Saint Petersburg signed “Ugolinus,” which shows a more vigorous realism derived from Giunta’s models, and this work is generally dated shortly after the mid‑Duecento. Ranieri’s San Matteo cross is said to preserve “forms giuntesche learned very likely in his father’s workshop,” confirming that his primary apprenticeship took place under Ugolino’s supervision rather than under his uncle’s. The stylistic continuity across these three artists justifies speaking of a coherent “bottega Tedice” whose practices Ranieri both inherited and updated. Through this familial lens, Ranieri appears less as an isolated master and more as the late representative of a workshop tradition gradually adapting to broader Tuscan innovations.
+Ranieri's name is better known than his work. In the middle of the twentieth century some scholars made him the author of two famous panels in Pisa: the Madonna of San Martino and the Saint Anne with the Child Mary. They are the works of the anonymous [Master of San Martino](/Content/Artists/XIII-c/Maestro-di-San-Martino.html). Most scholars rejected this idea. The debate is part of Ranieri's history.
 
-The Tedice family must also be situated within the broader social fabric of Pisa, a maritime republic whose economic power underwrote a vibrant demand for religious imagery. Enrico, Ugolino, and Ranieri supplied panel paintings—above all crucifixes—that served both the liturgical needs and the didactic ambitions of mendicant churches, parish communities, and charitable institutions. Although documents rarely name specific commissioners in connection with their crosses, the original locations of these works in city churches and hospitals imply close ties with Pisan ecclesiastical and civic elites. Ranieri’s position as the last known painter of the family probably reflects both generational change and the rapid transformation of local taste at the turn of the century, when external masters began to dominate the Pisan scene. The family’s trajectory thus mirrors the rise and partial eclipse of the native Pisan school itself.
+This page first describes the Tedice family and its documents. It then describes the cross of Santa Chiara, its signature, its date and its state. It discusses its style between Giunta, Cimabue and the new Gothic image of Christ. It sets out the debate over the Master of San Martino. It then examines a small cross in Luxembourg that bears his name, and ends with the history of his rediscovery.
 
-Modern scholarship has played a crucial role in reconstructing this genealogy and in assigning to Ranieri the few works now linked with his name. The Dizionario Biografico reminds us that he has sometimes, and without proof, been identified with the so‑called [Maestro di San Martino](/Content/Artists/XIII-c/Maestro-di-San-Martino.html), but emphasizes that this conflation remains hypothetical. Authors such as [Garrison](/scholars.html#garrison-edward), [Carli](/scholars.html#carli-enzo), [Caleca](/scholars.html#caleca-antonino), and [Cuppini](/scholars.html#cuppini-luciano) have traced stylistic correspondences among the crosses and discussed how Enrico’s expressive idiom and Ugolino’s realism converge in Ranieri’s more advanced treatment of the suffering Christ. The result is a biographical outline in which archival silence is partially compensated by the dense scholarly conversation around the Tedice atelier. Within that construction, Ranieri emerges as a transitional figure whose identity is defined as much by family and style as by individual documents.
+The catalogue shows the cross of Santa Chiara as a whole and in three details. It shows the cross of his father Ugolino, the cross of Enrico di Tedice and the cross of Giunta Pisano in San Ranierino. It shows the two panels of the Master of San Martino. It ends with the two faces of the cross in Luxembourg. No free images exist of the Madonna of San Biagio in Cisanello or of the head of the Virgin that Garrison gave to Ranieri.
 
-## Patrons and Commissions
+## The Tedice Workshop
 
-The only securely documented context of patronage for Ranieri di Ugolino is the signed painted cross now in the Museo Nazionale di San Matteo in Pisa, which originally came from the Spedali di Santa Chiara. The Finestre sull’Arte study of the San Matteo crosses notes that the left side of the dedicated gallery is completed by this cross “firmata di Ranieri di Ugolino” from the late thirteenth century, specifying its provenance from the hospital complex of Santa Chiara. This attribution implies that the institutional patrons were the governors of the Spedali, a charitable and medical foundation closely linked to the city’s civic and ecclesiastical authorities. In commissioning such a monumental crucifix, the hospital aligned itself with the broader use of painted crosses as didactic and devotional foci in public spaces. Ranieri thus appears as a painter capable of satisfying an important communal client at the end of the Duecento.
+The Tedice were a family of painters in thirteenth-century Pisa. The oldest known member is Enrico di Tedice. A document of 12 October 1254 names him as a witness. He signed a large cross for the church of San Martino in Pisa. The signature is now lost, but it was recorded as «Enricus quondam Tedici me pinxit».
 
-Beyond Santa Chiara, no surviving contract explicitly ties Ranieri to named patrons, but the pattern of Pisan crucifix commissions allows reasonable inferences about his clientele. Monumental crosses in the San Matteo collection once stood on the screens of parish churches, mendicant convents, and other urban institutions, so that painters specializing in this format typically worked for a mix of monastic, confraternal, and communal commissioners. Given that his family is documented in Pisa and that his own San Matteo cross was executed for a major local institution, it is highly likely that Ranieri served primarily Pisan corporate patrons rather than individual lay households. In this environment, the painter functioned as a craftsman responding to institutional liturgical and ideological needs rather than as an autonomous “artist” in the modern sense. The centrality of public religious spaces in Pisan civic life made such commissions both prestigious and the main economic basis of a crucifix‑painter’s activity.
+Ugolino di Tedice is documented as a painter in Pisa in 1273 and on 26 July 1277. [Viktor Lazarev](/scholars.html#lazarev-viktor-nikitich) thought that Enrico was his elder brother. Ascani also calls them brothers, «with every likelihood». The two were sons of a man named Tedice. Nothing is known about him.
 
-The presence of a crucifix attributed to Ranieri in the collections of the Musée National d’Histoire et d’Art in Luxembourg hints at more complex patterns of patronage and circulation. The MNHA catalog describes this object as a “Crucifix painted on both sides” attributed to Ranieri di Ugolino, active 1287–1310, and dated between 1290 and 1310. Although its original destination is not recorded in the museum metadata, the work’s format as a double‑sided cross suggests a processional function, perhaps for a religious house or confraternity. Its eventual presence far from Pisa illustrates how such objects could leave their original patrons through later collecting rather than necessarily implying that Ranieri himself worked abroad. From the point of view of patronage history, however, the attribution confirms that at least two significant institutions—Santa Chiara in Pisa and an as-yet unidentified religious community elsewhere—valued works associated with his name.
+A painted cross in the Hermitage in Saint Petersburg bears the signature of an «Ugolinus». Lazarev published it in 1936 and again in 1955. He identified its author with Ugolino di Tedice. The cross derives from the crosses of Giunta Pisano, with a stronger realism. Its date is debated: soon after the middle of the century for Garrison, about 1260–1265 for Lazarev.
 
-Within Pisa, ecclesiastical patrons in the late Duecento were deeply engaged in shaping the visual rhetoric of the crucifix, and Ranieri’s Santa Chiara cross must be read within this programmatic framework. The crosses were “Bibles of the poor,” as Finestre puts it, narrating sacred history for largely illiterate congregations and instructing them in correct Christian conduct. Commissioners, therefore, sought painters able not only to execute a central Crucifixion but also to organize complex narrative cycles in the flanking panels, harmonizing doctrinal content with legible storytelling. Ranieri’s ability to integrate a Christus patiens with a dense frame of Passion episodes, while still preserving a popular, accessible expressivity inherited from his family, made him a suitable partner for such didactic projects. In this respect, his patrons were co‑authors of the iconographic programs he realized.
+Ranieri's signature links him to this family. He calls himself the son of Ugolino. The word «quondam» means that his father was already dead. Ugolino was still alive in July 1277. The cross of Santa Chiara must therefore be later than that date.
 
-The Pisan Republic’s commercial ties to the eastern Mediterranean also shaped the expectations of those who commissioned crosses from painters like Ranieri. The Finestre essay stresses that exchanges with the Byzantine Empire brought not only precious goods but also artistic models that enriched local traditions and elevated the Pisan school to a leading position in the Italian peninsula. Patrons were thus familiar with Byzantine types of the crucified Christ and with richly ornamented crosses, and they expected their painters to negotiate between this cosmopolitan idiom and more localized devotional concerns. Ranieri’s work, which conserves Giuntesque structures while incorporating [Cimabue](/Content/Artists/XIII-c/Cimabue.html)’s innovations, can be understood as an answer to these sophisticated expectations on the part of institutional buyers. Through patronage, the broader dynamics of Mediterranean exchange entered the microcosm of his panel paintings.
+Lazarev also warned against easy attributions. In his view the family was known from very few facts: three documents and a few signed crosses. These facts, he wrote, call for great caution. He criticised [Osvald Sirén](/scholars.html#siren-osvald), who had even reconstructed the work of the father, a «Master Tedice» known from no document. Apart from the signed cross, he judged that no surviving work could be given to Ugolino with full certainty.
 
-Finally, later collectors and museum curators have, in effect, become new “patrons” of Ranieri’s oeuvre by selecting and preserving his works as representative of the Pisan thirteenth‑century tradition. The Museo Nazionale di San Matteo deliberately organizes its crucifix room to show the evolution from early Romanesque‑Byzantine crosses to the more dramatic works of Giunta Pisano and his followers, including the signed cross by Ranieri. The MNHA in Luxembourg highlights the double‑sided crucifix attributed to him within a European narrative of medieval panel painting. Such institutional framing confers on Ranieri a canonical status that far exceeds the modest documentation of his actual commissions. In this sense, modern cultural institutions have retroactively completed the history of his patronage by assigning his surviving works an exemplary role in national and regional collections.
+The family shared some traits. Evelyn Sandberg Vavalà noted that the Christ of all three painters has bent fingers. Lazarev added the slight turn of the palm towards the viewer. He saw in Ranieri a closer link to Ugolino than to Enrico. For him the two brothers belonged to different currents of Pisan painting.
 
-## Painting style
+## The Cross of Santa Chiara
 
-The Treccani biography characterizes Ranieri’s known cross, dated around 1290, as preserving “forms giuntesche” while already showing the “reflection of Cimabue’s lesson,” interpreted with a stronger realist and popular sense. This succinct formulation underlines the double allegiance of his style: on the one hand, to the Pisan tradition stemming from *Giunta Pisano*, on the other, to the more volumetric and pathos‑laden tendencies emerging in central Italy. In practical terms, this means that Ranieri’s crucified Christ probably retains the elongated proportions and taut linear rhythms of Giunta’s figures while thickening the body and intensifying the facial expression. The result is a Christus patiens that appears more weighty, more humanly vulnerable, and more immediately accessible to lay viewers.
+The cross of Santa Chiara is a large painted panel, 240 cm high and 180 cm wide. It shows Christ dead on the cross. At the ends of the arms are the Virgin and Saint John, at half length. At the top is a roundel with the blessing Redeemer. Below it, a plaque carried the inscription «Iesus Nazarenus Rex Iudeorum».
 
-The context of the San Matteo crucifixes helps specify the formal options available to Ranieri. The museum’s collection, as described by Finestre, includes early twelfth‑century examples of Christus triumphans, where Christ stands upright, eyes open, victorious and untouched by suffering, and, by contrast, later crosses where his head sinks, his body bends, and blood flows visibly from the wounds. Ranieri’s cross from Santa Chiara belongs to this second type and must therefore show the sagging torso, inclined head, and closed eyes that mark the shift to a more empathetic representation of the Passion. Around the central figure, the usual system of cimasa, footpiece, lateral panels, and terminals would have allowed him to deploy narrative vignettes in a compact yet readable way. Through such devices, his style participates fully in the didactic ambitions of late Duecento Pisan painting.
+The cross comes from the hospital of Santa Chiara, the great hospital of Pisa. According to the national catalogue it hung in the men's ward and later in the men's infirmary. It left the hospital after 1888. It entered the Museo Civico of Pisa in 1894. It is now in the Museo Nazionale di San Matteo, inv. 4895.
 
-The catalog entry in the Fondazione Zeri database for a work by Ranieri—“Cristo crocifisso, Madonna, San Giovanni Evangelista, Cristo Redentore benedicente”—corroborates the composite structure implied by the San Matteo cross. The description suggests a central crucified Christ flanked by the Virgin and St. John, with a blessing Christ the Redeemer in the upper field, a scheme well attested in Tuscan crucifixes of the period. An Instagram caption from the Museo Nazionale di San Matteo likewise refers to a panel by Ranieri showing a Christus patiens between the Virgin and St. John, confirming his adherence to this iconographic triad. Within this canonical framework, Ranieri’s distinctive contribution would lie in the particular tension of the bodies, the modeling of the faces, and the handling of draperies. These are precisely the areas where critics have detected a more “popolaresco” inflection compared with his predecessors.
+The signature is on the footrest under Christ's feet. The national catalogue transcribes it as «RANIERIUS QUO(ndam) UGOLINI PISANUS ME PINXIT». The letters are now largely obliterated. The word «quondam» could be read in the past but is no longer fully legible. Lazarev read the verb as «depixit», painted.
 
-Color and surface handling in Pisan crosses of this period, as discussed in studies of related works, also inform the probable appearance of Ranieri’s paintings. The *Maestro di San Martino*, with whom he has sometimes been (wrongly) identified, is noted for fine “strigilature luminose,” thin luminous striations that enliven garments and settings, translating Giunta’s filamentous chiaroscuro into a distinct decorative system. Although there is no proof that Ranieri was that master, the proximity of their styles implies similar techniques of layering tempera and gold to achieve subtle yet shimmering surfaces. At the same time, the family’s inclination toward bold, almost caricatural expressions suggests that Ranieri may have used more abrupt highlights and strongly drawn features, especially in secondary figures. The combination of refined surface effects with robust, popular expressivity is a hallmark of late Duecento Pisan panel painting to which his work evidently belongs.
+The cross is badly damaged. Large areas of paint are lost, above all on the face and chest of Christ. The gold of the sides is worn, and the flesh now appears greenish. Lazarev wrote that the work had reached us «in very poor condition». The national catalogue records a restoration by Crisanti in 1986–1987, and the catalogue of 2005 mentions a restoration of 1994.
 
-The double‑sided crucifix in Luxembourg adds another dimension to his stylistic profile. As a processional cross painted on both faces, it would have required particular attention to legibility from multiple viewing distances and angles, encouraging clear silhouettes, emphatic contours, and relatively high tonal contrast. The MNHA dates it between 1290 and 1310, aligning it chronologically with the Santa Chiara cross and thus with Ranieri’s mature phase. Even though the attribution remains cautious, such a work would demonstrate his ability to adapt the expressive Christus patiens type to the practical demands of movement within liturgical space. Stylistically, it reinforces the image of a painter who merged workshop tradition with the new drama of the late thirteenth‑century crucifix.
+The date of the cross is not fixed. Garrison dated it 1280–1285, and Lazarev also placed it about 1280–1285. [Antonino Caleca](/scholars.html#caleca-antonino) dated it about 1290, and the national catalogue follows him. The Fondazione Zeri gives a wider span, from about 1270 to about 1290. The signature only proves that it is later than 1277.
 
-Within the Tedice workshop, Ranieri’s style can be understood as a synthesis rather than a rupture. From Enrico, he inherited a taste for vigorous gesture and for small narrative figures whose exaggerated features communicate emotion quickly and effectively. From Ugolino, he took over a more robust corporeality and a slightly increased volumetric sense, both of which predisposed him to receive Cimabue’s innovations. By uniting these strands around the Christus patiens, he brought the family idiom into line with the most advanced currents of Tuscan painting without abandoning its popular base. His surviving and attributed works, therefore, form an important link between mid‑century Pisan crucifixes and early Trecento developments.
+The restoration of 1994, according to the catalogue of 2005, revealed a work of high quality. The finely decorated loincloth is its finest part. It falls in soft folds over Christ's hips. The legs and feet are also well preserved. They show the most modern feature of the cross: the crossed feet fixed with a single nail.
 
-## Artistic influences
+## Giunta, Cimabue and the Gothic Christ
 
-The most immediate and pervasive influence on Ranieri di Ugolino was the art of *Giunta Pisano*, the dominant crucifix painter in Pisa around the mid‑Duecento. Giunta is credited in the Pisa entry of the Enciclopedia Italiana with introducing a new, dramatically human image of Christ, rooted in Byzantine models but intensified by Franciscan spirituality. Enrico di Tedice and Ugolino of Tedice already assimilated these forms, and Ranieri, in turn, maintained “giuntesque” structures in his own cross of about 1290. Features such as the strongly arched body of Christ, the emphatic downward turn of the head, and the flowing streams of blood from the wounds all recall Giunta’s mid‑century crucifixes, including the great cross of San Ranierino. Ranieri thus positions himself firmly within the Pisan Giuntesque current rather than seeking radically new iconographies.
+The cross follows the type created by Giunta Pisano in the middle of the century. Christ is dead, his body curved to one side, his head bowed. The mourners appear at half length in the terminals. The sides of the cross carry no stories. Sandberg Vavalà called the scheme «entirely Giuntesque».
 
-At the same time, critics emphasize the “riflesso della lezione cimabuesca” visible in Ranieri’s cross, indicating that he responded to the innovations of Cimabue, especially in the treatment of volume and pathos. Cimabue’s great Maestà and crucifixes introduced a more coherent sense of three‑dimensional form, deeper chiaroscuro, and more complex emotional states, developments that radiated quickly through central Italy. The Treccani entry specifically notes that Ranieri interprets Cimabue’s model with a more realist and popular accent, aligning high‑art innovations with the expressive, sometimes rough idiom characteristic of his family. In stylistic terms, this would mean a somewhat heavier, more weighted Christ, with fuller draperies and more plastic modeling compared to the flatter figures of earlier Pisan works. Cimabue’s influence thus encouraged Ranieri to move beyond the strictly linear Byzantine inheritance while remaining within a fundamentally devotional framework.
+Yet the figure of Christ is different from Giunta's. His legs are bent at the knees and crossed. A single nail fixes both feet. The body sags under its weight. Sandberg Vavalà called this Christ «almost Gothic, almost of the Trecento».
 
-Byzantine art more broadly formed a constant background influence on Ranieri’s work, as on the entire Pisan school. The Finestre essay underscores how commercial exchanges with the Byzantine Empire brought to Pisa not only luxury textiles and objects but also iconographic and stylistic models, especially in the domain of painted crosses. Early works in the San Matteo collection, such as the Croce n. 20 linked to the Comnenian milieu, demonstrate the strong Byzantine roots of the Christus patiens representation. Ranieri’s crosses, with their gold grounds, structured panel architecture, and hieratic yet emotionally charged figures, perpetuate this heritage while localizing it in a Tuscan idiom. His art, therefore, participates in a long‑term process whereby Byzantine models are gradually “translated” into Western narrative and naturalistic concerns.
+Lazarev also stressed the crossed feet. He called them a «purely Gothic» detail. He found Ranieri's art more full of pathos and more restless than that of his father. The strongly asymmetrical outline of the body expresses a growing emotion. For him the cross marked the next stage after Ugolino.
 
-Another crucial influence is the specifically Pisan context, which the Enciclopedia Italiana describes as a “noble painting of essentially Romanesque type with measured Byzantine influences” at the beginning of the thirteenth century, developing into a lively and high‑quality school by mid‑century. Ranieri’s activity coincides with the final flowering of this school before the influx of external masters such as [Deodato Orlandi](/Content/Artists/XIII-c/Deodato-Orlandi.html) and later Trecento painters from other Tuscan centers. Within this trajectory, his cross of circa 1290 embodies both the culmination of a Pisan crucifix tradition and the moment when that tradition begins to be overshadowed by Florentine and Sienese developments. The stylistic synthesis he achieves—Giuntesque structure, Cimabuesque volume, popular expressivity—can be read as a specifically Pisan attempt to negotiate new trends without losing local identity. In this sense, the city itself acts as an artistic influence, mediating external currents through its own institutional and devotional needs.
+Ascani sees in the cross a reflection of Cimabue. Cimabue worked for Pisan churches in the last decades of the century. Ascani adds that Ranieri interpreted Cimabue with a more realistic and popular sense, as did the whole family workshop. Caleca found in the cross Giuntesque schemes renewed by refinements of drawing in the taste of Cimabue. He saw in its modelling the influence of the early Giotto.
 
-Within his own family, Enrico and Ugolino functioned not only as teachers but also as stylistic models whose solutions Ranieri adapted and refined. The Treccani biography underscores that he shares with Enrico a “realist and popular” tendency, suggesting that elements such as exaggerated gestures and forcefully drawn features were among his inherited resources rather than mere personal idiosyncrasies. Ugolino’s Hermitage cross, with its more vigorous realism, offers a direct precedent for Ranieri’s move toward heavier bodies and more insistent corporeal presence. When combined with Cimabue’s influence, these familial traits could yield a particularly intense, almost plebeian version of the Christus patiens. The Tedice atelier thus shaped his eye at least as much as external masters did.
+The state of the cross limits these judgements. Sandberg Vavalà noted that the lines of the drawing are lost. She could not judge Ranieri as a colourist. Lazarev stressed that the damage makes any comparison difficult. Only the lower part of the body allows a close reading of the painter's style.
 
-Finally, the devotional currents of late thirteenth‑century spirituality, especially Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> emphases on Christ’s humanity and suffering, form an intangible but powerful influence on Ranieri’s iconography. The Enciclopedia Italiana credits Giunta, under Franciscan inspiration, with promoting the image of the sorrowful Christ closer to man than to the divine, and Ranieri’s cross clearly belongs to this lineage. The stress on blood, bodily weight, and grief‑stricken bystanders in the Pisan crosses was not merely an artistic fashion but a response to new modes of affective piety. Ranieri’s realistic and popular accents would have served to intensify this immediate emotional appeal among hospital patients and lay worshippers. His style is thus the visual corollary of broader shifts in late medieval religious experience.
+Ranieri stands at the end of a long tradition. The painted cross had been the main task of Pisan painters for more than a century. The Tedice family had produced such crosses for three generations. Ranieri's cross keeps the old scheme but changes the body of Christ. It shows how a family workshop adapted to the new art of the end of the century.
 
-## Travels and Geographical Context
+## Ranieri and the Master of San Martino
 
-No surviving document records any journey undertaken by Ranieri di Ugolino, and current scholarship does not attribute to him securely dated works outside the Pisan ambit that would require prolonged residence elsewhere. The Luxembourg crucifix, though now far from Tuscany, almost certainly reached northern Europe through later collecting and art‑market transfers, not through a documented commission that would testify to his physical presence abroad. This absence of travel records distinguishes him from some later Trecento painters who are explicitly documented moving between cities. For Ranieri, geographical mobility seems to have been more a matter of the peregrinations of his works than of his person. Within the limits of our evidence, he remains a character rooted in Pisa.
+The Master of San Martino is one of the most admired Pisan painters of the thirteenth century. He is named after a panel of the Madonna and Child with Stories of Joachim and Anna, from the church of San Martino in Pisa. A second panel, Saint Anne with the Child Mary, is by the same hand. Both are in the Museo Nazionale di San Matteo. [Roberto Longhi](/scholars.html#longhi-roberto) praised him in 1948 as an independent master.
 
-Pisa itself, however, was anything but provincial, and its maritime connections exposed local artists to a wide range of visual stimuli without requiring them to travel. As Finestre notes, commercial traffic with the Byzantine East brought to the city not only textiles and luxury goods but also icons and other artworks whose styles were quickly assimilated into local production. Through such imports, painters like Ranieri could study eastern models of the crucified Christ and ornamental schemes that differed markedly from those of inland Tuscany. The city’s status as a “true artistic capital” in the Duecento meant that foreign influences converged there, making it a node of stylistic exchange. Ranieri’s stylistic openness to Byzantine and Cimabuesque elements can thus be explained without positing long‑distance journeys on his part.
+[Richard Offner](/scholars.html#offner-richard) was the first to give these panels to Ranieri. He did so only orally, in his teaching. [Edward Garrison](/scholars.html#garrison-edward) published the idea in 1949. He gave Ranieri the cross, the two panels and a head of the Virgin on the art market. He dated the panels 1285–1290 and about 1290.
 
-Regionally, the Pisan school interacted with neighboring centers such as Lucca and Florence, and the Enciclopedia Italiana emphasizes how, by the late thirteenth century, artists from outside Pisa began to dominate major commissions in the city. Figures like *Deodato Orlandi* from Lucca and later *Spinello Aretino* introduced new stylistic accents that must have affected the expectations of Pisan patrons and colleagues. Ranieri’s career around 1290 falls just before this turning point, so he worked in an environment increasingly conscious of external models but not yet fully overtaken by them. His crucifix can be read as a local response to this growing regional circulation of styles. In this sense, the “travels” that mattered most for him were those of artistic forms rather than of individual painters.
+[Luciano Cuppini](/scholars.html#cuppini-luciano) took up the idea in 1952, in an article titled «Ranieri di Ugolino». He added a heavily repainted Madonna in San Biagio in Cisanello, near Pisa. He placed the start of the painter's career in the circle of Coppo di Marcovaldo. [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) followed him with doubts. Eugenio Battisti is reported to have accepted it in 1963.
 
-Given the complete lack of explicit references to a death place or burial site, one can only assume that Ranieri, like most craftsmen of his milieu, died in or near the city where he spent his working life. The activity dates “1287–1310” assigned to him in the MNHA metadata for the Luxembourg crucifix, and the circa 1290 dating of the San Matteo cross, provide only a rough window for situating his career. After the first decade of the Trecento, the family workshop disappears from records, and later sources do not preserve any tradition about the circumstances of his death. Neither the date nor the cause of Ranieri’s death is known, and any more precise claim would be speculative. Art history must therefore accept his biography as open‑ended, bounded only by the silent frame of surviving works.
+Lazarev rejected it in 1955. He found the attributions to Ranieri «so little solid», because the cross was so damaged. He called Cuppini's use of repainted works «particularly absurd». For him the passionate Christ of Ranieri did not resemble the calm Madonnas of the Master of San Martino. He saw the master as a separate personality, with no link to the Tedice family.
 
-## Major works and their iconography
+Later scholars agreed with Lazarev. [Ferdinando Bologna](/scholars.html#bologna-ferdinando) wrote that the Master of San Martino was not Ranieri di Ugolino. Caleca opposed the identification. The *Enciclopedia dell'Arte Medievale* (1997) notes that the rest of the critics did not share it. Ascani calls it «without any proof».
 
-### Christus patiens between the Virgin and St. John the Evangelist 
+In 1998 [Luciano Bellosi](/scholars.html#bellosi-luciano) proposed a different solution. He identified the Master of San Martino with Ugolino di Tedice, Ranieri's father. This would date the master's panels earlier than Garrison had. The catalogue of the exhibition «Cimabue a Pisa» (2005) reports this proposal. The question of the Master of San Martino remains open, but Ranieri is no longer its answer.
 
-<figure>
-  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-01.jpg" alt="Christus patiens between the Virgin and St. John the Evangelist">
-  <figcaption>Christus patiens between the Virgin and St. John the Evangelist, 1270-90, tempera and gold on panel, 90 x 82 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
-</figure>
+## A Cross in Luxembourg
 
-The central figure is the Crucified Christ in the style of the *Christus patiens*, or the “Suffering Christ,” depicted dead on the cross with all the marks of the Passion and agony. The body is slightly bent and sagging under its own weight; the head is tilted back onto the shoulder; the eyes are closed; and the face bears the marks of the suffering endured. This iconographic type, inspired by Byzantine art, was spread throughout Italy by the mendicant orders—particularly the Franciscans—to evoke in the faithful greater compassion and emotional involvement in the Passion of Christ, engaging them more directly than the detached and regal image of the Christus triumphans.
+The Musée national d'archéologie, d'histoire et d'art in Luxembourg owns a small cross painted on both sides. It measures 56.5 × 43.7 cm. The museum bought it in 1936. It gives it to Ranieri di Ugolino as «attributed to», with a date of 1290–1310. The only publication cited is the museum's catalogue of 1976.
 
-The perizome—the cloth covering Christ’s hips—is rendered with chiaroscuro modeling that lends softness to the fabric, a characteristic typical of the late 13th-century Pisan tradition, already evident in the work of Giunta Pisano. The wounds on his hands, feet, and side are visible, and thin rivulets of blood flow from the nails, emphasizing the human and painful dimension of the sacrifice.
+Each face shows Christ crucified on a black cross against a gold ground. Above him is a pelican on a dark ground and a scroll with the letters INRI. Below his feet is a skull, on a small rocky ground. The ends of the cross are lobed. Each holds a half-length figure.
 
-At the ends of the horizontal arms of the cross—that is, at the extremities of the two sides—are depicted the classic figures of the mourners:
+On one face the terminals hold four saints with books and scrolls, probably the Evangelists. On the other face they hold the mourning Virgin, Saint John, a Franciscan saint and Mary Magdalene with her jar. Christ wears the crown of thorns on both faces. The figures are small and finely drawn. A cross painted on both faces was usually carried in procession.
 
-- The Virgin Mary (Mater Dolorosa) is depicted in half-length, in accordance with the established tradition of 13th-century Pisan painting. Her gesture and posture express a mother’s grief at the death of her son; her head is typically bowed in a gesture of mourning, and her hands may be raised in prayer or sorrow.
-  
-- Saint John the Evangelist, also depicted in half-length at the opposite end, is traditionally identified by a book—his iconographic attribute—which he holds in his hand or supports.His young, beardless face expresses dismay and contemplation. The choice to place the Virgin and Saint John alongside the crucified Christ derives from the Gospel account of John (Jn 19:25–27), in which the dying Christ entrusts his mother to his beloved disciple.
-  
-The composition is typical of the late 13th-century Pisan shaped cross: the cimasa at the top likely houses the bust of the blessing Christ or the Redeemer in a mandorla, while the piedicroce at the bottom may contain a scene from the Passion or the Resurrection. The side panels—compared to older crosses laden with narrative scenes—tend to be simplified in Ranieri’s work, reducing the stories in favor of a visual focus on the body of Christ, in line with the approach pioneered by Giunta Pisano. The gold background, applied in leaf, creates the luminous backdrop typical of the Italo-Byzantine tradition, which transforms the space into a sacred and otherworldly dimension.
+These forms do not match the cross of Santa Chiara. The lobed terminals, the crown of thorns, the pelican and the skull on a rock belong to later painted crosses. The figures, with their proportions and soft modelling, look like the work of a later period. Nothing in this cross recalls the shaped Pisan crosses of the thirteenth century. The attribution to Ranieri rests only on the museum's catalogue.
 
-### Crucifix Painted on Both Sides (front)
+The museum's catalogue of 1976 is not available online. It is not known who proposed the attribution or on what grounds. The museum also gives Ranieri active dates of 1287–1310, which appear in no other source. The cross deserves a new study. Here it is shown as an attribution of the museum, not as a work of Ranieri.
 
-<figure>
-  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-02.jpg" alt="The Crucifixion">
-  <figcaption>The Crucifixion, 1290-1310, tempera and gold on panel, 56.5 x 43.7 x 2 cm, Musée national d'archéologie, d'histoire et d'art, Luxembourg.</figcaption>
-</figure>
+The case shows how a rare name can attract works. Ranieri is one of the few Pisan painters of his time known by name. A painted cross with a Pisan look could easily be linked with him. The cross of Santa Chiara remains his only certain work. It is the only safe basis for any future attribution.
 
-This cross, painted on both sides, is a liturgical object of extraordinary refinement, likely intended for processional or altar use, designed to be viewed from both sides during Eucharistic celebrations. The cross is shaped with lobed ends—known as a quinto di cerchio or a quattrilobo—a characteristic typical of Pisan and Lucchese production from the second half of the 13th century and the early 14th century. The background is entirely covered in gold, which in the best-preserved areas still retains an intense luminosity.
+## Rediscovering Ranieri
 
-- Crucified Christ (central panel)
+For centuries the cross of Santa Chiara was not linked with Ranieri. In the late eighteenth century Alessandro da Morrona described it as being in the same style as Giunta. Early catalogues of the museum gave it to Giunta Pisano. The signature on the footrest was worn and not deciphered. The name of the painter was forgotten.
 
-At the center of the cross stands the Christus patiens: Christ is depicted as dead, with his eyes closed, his head reclined on his right shoulder, and his body forming a slight Gothic S-curve, a sign of physical abandonment in death. The white loincloth is tied at the left hip with graphic elegance. The legs are parallel, the feet overlapping and nailed with a single nail—a detail that became widespread in the second half of the 13th century. The arms extend horizontally, with open hands pierced by visible nails. The body is pale, almost colorless, with slight hints of modeling in the ribs and abdomen, indicating physical suffering without excessive naturalism.
+In 1905 the Pisan scholar Clemente Lupi published a reading of the signature. He read «Rainerius quondam Ugolini pisanus me pinxit». [Adolfo Venturi](/scholars.html#venturi-adolfo) used this reading in 1907. He wrote that the cross, once given to Giunta, was now assigned to Rainerio d'Ugolino of Pisa. From then on the cross bore Ranieri's name.
 
-- Titulus Crucis
+Evelyn Sandberg Vavalà studied it in 1929 in her great book on the Italian painted cross. She called Ranieri the last member of a workshop that had lasted at least three generations. She saw the scheme as Giuntesque and the Christ as almost Gothic. Lazarev's study of the Hermitage cross in 1936 placed Ranieri in a family history. His article of 1955 set the limits of that history.
 
-Immediately above Christ’s head is a red scroll with an inscription—the titulus INRI (Iesus Nazarenus Rex Iudaeorum)—painted on a light background in red Gothic letters, an element of great narrative and devotional significance.
+The debate over the Master of San Martino followed. It lasted from Garrison's book of 1949 to the end of the century. It made Ranieri's name familiar to many scholars. Yet it added nothing certain to his work. In the end it confirmed that he is known only through the cross of Santa Chiara.
 
-- Dove of the Holy Spirit
-  
-In the upper vertical segment, between the scroll and the cornice, a dove with outstretched wings is painted on a dark background, identifiable as the Holy Spirit. This is an iconographic addition not always present in contemporary crosses, which visually transforms the Crucifixion into a Trinitarian manifestation.
+Later studies of Pisan painting gave the cross a stable place. [Giorgio Vigni](/scholars.html#vigni-giorgio) and [Enzo Carli](/scholars.html#carli-enzo) described it in their books on Pisan painting. Caleca placed it in his survey of painting in Pisa and Lucca. The cross was shown in the exhibition «Cimabue a Pisa» in 2005, edited by [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) and Caleca. It appears there as a late witness of the Pisan tradition.
 
-- Upper Terminal — Franciscan Saint (cimasa)
+Ranieri's place is modest but clear. He closes the history of a Pisan workshop that began with Enrico di Tedice. His cross shows the old Giuntesque scheme meeting the new Gothic image of Christ. It records the name of a painter and the death of his father. In a century with few signed works, this is already much.
 
-In the upper lobe is depicted a half-length saint, dressed in the gray-brown habit of the Franciscans, holding a closed book in his left hand. His face is set in a severe and meditative expression. This is almost certainly Saint Francis of Assisi, as suggested by the habit and the book, or another Friar Minor. The presence of a Franciscan figure in the cymatium—instead of the more common Christ the Redeemer or the eagle of John—is a rare and significant detail, pointing to a Franciscan patronage of the work.
+## Catalogue
 
-- Left panel — Our Lady of Sorrows
-
-In the left panel is a half-length portrait of the Virgin Mary, with a dark blue maphorion framing her face. Her gaze is lowered toward Christ, her hands clasped or folded in a gesture of composed grief. Her expression is characterized by a subdued sadness, still of Byzantine origin but with an emotional softness already typical of the early Gothic period.
-
-- Right end panel — Saint (probably Mary Magdalene or Saint Ursula)
-
-In the right panel is depicted a female figure with a veiled head, holding her hands clasped in prayer or bringing her fingers to her face in a gesture of mourning. The pictorial quality and the positioning mirroring that of the Virgin suggest that this is Mary Magdalene, a figure canonically present at the foot of the cross, or another saint venerated by the commissioning community.
-
-- Lower segment — The Skull of Adam
-
-Beneath Christ’s feet, at the junction between the vertical body and the lower terminal, a skull is painted—the Calvarium or skull of Adam—a fundamental theological symbol: according to medieval tradition, Christ was crucified directly above Adam’s tomb, and his blood, flowing onto the skull of the first man, redeemed him. This iconography was already well-established by the 13th century.
-
-- Lower section — Saint with a cup (probably Saint Mary Magdalene or Saint Lucy)
-In the lower section is depicted a young saint in a half-length portrait, wearing a red robe and a dark cloak, holding a cup or pyx with both hands. The presence of the cup is an attribute of several saints: Saint Mary of Egypt, Saint Lucy (with her eyes in the cup), or more likely Saint Mary Magdalene with the jar of ointments. The face is youthful, with delicate features.
-
-### Crucifix Painted on Both Sides (back)
+### The Cross of Santa Chiara
 
 <figure>
-  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-02.jpg" alt="The Living Christ and Saints">
-  <figcaption>The Living Christ and Saints, 1290-1310, tempera and gold on panel, 56.5 x 43.7 x 2 cm, Musée national d'archéologie, d'histoire et d'art, Luxembourg.</figcaption>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-10.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-10-zoom.jpg" alt="A large shaped painted cross on a black background: at the top a small roundel with the blessing Christ above a rectangular plaque; Christ hangs dead with his arms spread along a dark band; his face and chest are largely lost, and the surviving flesh is greenish; a dark purple loincloth with fine folds covers his hips; his legs bend and cross, and the feet rest on a dark footrest; at the ends of the arms are half-length figures of the Virgin at the left and Saint John at the right; the gold of the sides is worn, and studs project along the edges.">
+  <figcaption>Ranieri di Ugolino, Painted cross, signed, after 1277 (about 1280–1290), tempera and gold on panel, 240 × 180 cm. Pisa, Museo Nazionale di San Matteo, inv. 4895, from the hospital of Santa Chiara. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-- Christ Crucified (central panel)
+*The Cross of Santa Chiara* is the only work signed by Ranieri di Ugolino. It is a large shaped cross, 240 cm high and 180 cm wide. Christ hangs dead, with his arms spread along a dark band. The Virgin and Saint John appear at half length at the ends of the arms. A roundel with the blessing Redeemer crowns the top.
 
-On the reverse, Christ is still crucified, but in a significantly different manner: his eyes are open, the halo is golden, and the body appears less suffering, more upright and solemn. This side represents the Christus triumphans—Christ alive on the cross, victorious over death—in deliberate theological contrast to the Christus patiens on the front. The coexistence of the two iconographic types on the same object is a highly refined design choice: the faithful, turning the cross or seeing it pass in procession, contemplated the two aspects of the redemptive mystery.
+The cross comes from the hospital of Santa Chiara in Pisa. It hung in the men's ward of the hospital. It entered the city museum in 1894. It is now in the Museo Nazionale di San Matteo. Its inventory number is 4895.
 
-- Dove / Eagle in the upper segment
+The shape of the cross follows Pisan tradition. The upright widens behind the body of Christ into a broad panel. Short arms end in square terminals. The top carries a plaque for the inscription and the roundel above it. The foot carries a footrest and a lower panel for the signature.
 
-Also on the reverse, in the vertical segment above the scroll, a bird is depicted against a dark background. From its posture and shape, it appears to be an eagle—the symbol of Saint John the Evangelist—looking to the side, with its wings half-open.
+The paint is badly damaged. The face of Christ is almost entirely lost, and so is much of the chest. The surviving flesh looks greenish. The gold of the sides is worn down to the preparation. Studs project along the edges and around the halo.
 
-- Upper terminal—Saint John the Evangelist (cimasa)
+The best-preserved part is the lower body. The dark purple loincloth falls in fine folds. The legs bend and cross. A single nail fixes the feet. This is the most modern feature of the cross.
 
-In the upper lobe of the reverse side is a youthful half-length figure, richly dressed in green robes and a cloak, holding an open red book. The youthful, beardless face, combined with the book and the presence of the eagle in the segment below, unequivocally identify him as Saint John the Evangelist, the theological patron of contemplation and author of the Gospel and the Book of Revelation.
+The two mourners are small and dark. The Virgin stands at the left, turned towards her son. Saint John stands at the right. Both are painted on gold grounds within narrow frames. Their faces are worn but legible.
 
-- Left terminal — Apostle (Saint Peter or Saint Paul)
+The cross has no narrative scenes. In this it follows the crosses of Giunta Pisano rather than those of Enrico di Tedice, which have Passion stories on the sides. The whole attention falls on the body of Christ. The sides of the panel behind him are decorated only with gold. The effect is severe and concentrated.
 
-In the left panel is a half-length apostle, bearded, wearing dark robes and holding a scroll or book in his hand. The white hair and short beard suggest Saint Peter, while other features might refer to Saint Paul. The severity of the face is typical of Pisan apostolic portraiture of the period.
+The photograph was taken in the museum with a raking light. The background has been darkened for this page. The colours are warm, and the gold has a reddish tone. The zoom shows the condition of the surface in detail. The following images show the upper part, the body and the feet.
 
-- Right panel — Apostle or Saint
+### The Upper Part of the Cross
 
-In the right lobe is another adult male figure, bearded and dressed in dark robes, again holding a book. This could be a second apostle—perhaps Saint James or Saint Andrew—thus completing an iconographic program that, on the reverse side, emphasizes the figures of the apostles who witnessed the Resurrection, in contrast to the figures of sorrow on the front.
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-11.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-11-zoom.jpg" alt="Detail of the upper part of a painted cross: at the top a small round panel with a half-length blessing Christ; below it a rectangular plaque whose inscription is worn away; below that a large gold halo with projecting studs around the lost head of Christ; the arms of Christ stretch along a dark band to the terminals, where the Virgin, in a dark mantle, appears at the left and Saint John at the right; the paint and gold are worn and flaked.">
+  <figcaption>Ranieri di Ugolino, Painted cross, detail of the upper part with the blessing Redeemer, the Virgin and Saint John, after 1277, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, inv. 4895. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-- Lower End — Elder Apostle with Book
+*The Upper Part of the Cross* holds the images that frame the dead Christ. At the top is a small roundel with the blessing Redeemer. Below it is a rectangular plaque. It carried the inscription «Iesus Nazarenus Rex Iudeorum». Today the letters are no longer legible in the photograph.
 
-In the lower lobe of the reverse side is depicted a elderly man in half-length portrait, with a long white beard, holding an open red book. This is likely an apostle-evangelist, perhaps Saint Mark or again Saint Peter, completing the Christological and apostolic program of the reverse side.
+The roundel shows Christ alive, at half length. He blesses with his right hand. This image of the living Christ above the dead one was common in Pisan crosses. It shows Christ alive above the dead Christ. The roundel is small and darkened.
 
-The cross develops a theological dialogue between the two sides of extraordinary coherence: the front is dominated by sorrow and death (Christus patiens, the Sorrowful Virgin, Adam’s skull, saints of the Passion), while the back celebrates glory and witness (Christus triumphans, John the Evangelist, apostles with the books of preaching). This double-sided structure was typical of processional crosses, carried with the front facing the people during funeral or Passion processions, and the reverse facing the clergy or the altar during Resurrection celebrations. The whole is held together by the preciousness of the gold background, which transforms every figure into a sacred icon removed from time and historical contingency.
+The halo of Christ is large and gilded. Studs project from its edge. The same studs appear along the borders of the cross. The head of Christ inside the halo is almost entirely lost. Only traces of the hair and the outline of the face remain.
 
+The arms of Christ stretch along a dark band. They are long and thin. The hands open at the ends of the band. Sandberg Vavalà and Lazarev noted the bent fingers. This detail links Ranieri with Enrico and Ugolino di Tedice.
+
+The Virgin stands in the left terminal. She wears a dark mantle over her head. She turns towards her son. Her face is worn, but its outline can be seen. A small red accent marks her dress.
+
+Saint John stands in the right terminal. He turns his head towards Christ. He wears a dark mantle with red touches. His pose expresses grief. Both mourners are shown at half length, as in Giunta's crosses.
+
+The terminals are framed by gold borders with studs. Their original purpose is not known. The gold is cracked and partly lost. The red preparation shows through in many places. The edges of the panel are irregular.
+
+This detail is cut from the photograph of the whole cross. The mourners are small, so the zoom is useful. It shows the Virgin's veil and the face of Saint John. It also shows the craquelure of the gold. The background has been darkened.
+
+### The Body of Christ
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-12.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-12-zoom.jpg" alt="Detail of the central part of a painted cross: the lost head of Christ under a gold halo with studs; his arms and shoulders in greenish flesh tones; a broad horizontal band of loss across the chest, showing the pale preparation; below, the belly in green tones and a dark purple loincloth with many fine folds and a knot at the right hip; the upper legs beneath; the gold panel behind the body is worn and cracked, with a narrow dark band along the upright.">
+  <figcaption>Ranieri di Ugolino, Painted cross, detail of the body of Christ, after 1277, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, inv. 4895. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Body of Christ* is the core of the cross. This detail shows it from the halo to the thighs. The damage is clear. The face is lost, and a broad band of paint is missing across the chest. The pale preparation shows through.
+
+The surviving flesh is greenish. In panel painting of this period, flesh was usually built up over a green underlayer. Where the upper layers are worn, the green appears. The modelling of the shoulders and belly can still be followed. The body curves slightly to one side.
+
+The loincloth is the finest part of the painting. It is dark purple, with many fine folds. A knot gathers the cloth at the right hip. The folds fall in soft curves over the thighs. The catalogue of 2005 praised its fine decoration.
+
+Caleca saw in the modelling of the body a knowledge of the early Giotto. Ascani saw in it a reflection of Cimabue. Both read the cross as a late work of the Pisan tradition, open to the new painting of central Italy. Their judgements rest on parts like this loincloth. The loss of the face makes any judgement of expression impossible.
+
+Lazarev stressed the asymmetrical outline of the body. He found in it a «crescendo» of emotion. The body hangs more heavily than in Giunta's crosses. It turns and sags under its weight. This movement is clear even in the damaged state.
+
+The panel behind the body is gilded. The gold is worn and cracked. A narrow dark band runs along the upright of the cross. It marks the wood of the cross itself against the gold. Small studs project from the edges.
+
+The cross has been restored more than once. The national catalogue records a restoration by Crisanti in 1986–1987. The catalogue of 2005 mentions a restoration of 1994. Garrison, in 1949, described the cross as repainted throughout. The present surface is the result of these campaigns.
+
+This detail is cut from the photograph of the whole cross. The zoom shows the folds of the loincloth and the edges of the losses. The light falls from the left. The colours are affected by the museum lighting. The background has been darkened.
+
+### The Feet of Christ and the Signature
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-13.jpg" alt="Detail of the lower end of a painted cross: the crossed feet of Christ, pale green, one over the other, rest on a dark rectangular footrest framed by a red and black border; below, a dark vertical panel where faint traces of letters can be made out; at the bottom a band of red and white paint; gold borders with black frames and studs surround the panels.">
+  <figcaption>Ranieri di Ugolino, Painted cross, detail of the feet of Christ and the area of the signature, after 1277, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, inv. 4895. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Feet of Christ and the Signature* show the lower end of the cross. The feet of Christ are crossed, one over the other. A single nail fixes them to the wood. They rest on a dark rectangular footrest. A red and black border frames it.
+
+Sandberg Vavalà noted the crossed feet with a single nail. She called the Christ «almost Gothic, almost of the Trecento». Lazarev called the crossed legs a «purely Gothic» detail. In the crosses of Enrico and Ugolino di Tedice, the feet are placed side by side. Ranieri's cross follows the new type.
+
+Below the feet is a dark vertical panel. The signature of the painter was written here. The national catalogue transcribes it as «RANIERIUS QUO(ndam) UGOLINI PISANUS ME PINXIT». Today the letters are largely obliterated. Only faint traces can be made out in the photograph.
+
+The signature was not read for a long time. Writers of the eighteenth and nineteenth centuries gave the cross to Giunta or to his style. In 1905 Clemente Lupi published a reading of it. Venturi then gave the cross to Ranieri. Without these few letters, the painter's name would be lost.
+
+The word «quondam» is the key to the date. It means that Ugolino, the painter's father, was dead. Ugolino was alive in July 1277. The cross must therefore be later. Scholars date it between about 1280 and about 1290.
+
+At the bottom is a band of red and white paint. It is worn and irregular. Its original design is not clear. The gold borders of the panels are framed in black. Studs project from the edges, as elsewhere on the cross.
+
+The feet are painted with care. The toes are long and separate. The modelling is soft, with greenish tones like the rest of the flesh. The drawing is firm. This is one of the best-preserved areas of the figure.
+
+This detail is cut from the photograph of the whole cross. The area is small, so no zoom is provided. The light is dim, and the dark panel is hard to read. A strong light would be needed to see the letters. The background has been darkened.
+
+### Ugolino di Tedice's Cross in the Hermitage
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-14.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-14-zoom.jpg" alt="A painted cross with a red plaque at the top bearing the white inscription IHS NAZARENUS REX IUDEORUM; Christ hangs dead with his head bowed to the right, framed by a large halo; his body is pale green with strongly marked ribs and belly; he wears a long dark loincloth; blood flows from his hands; his feet are placed side by side on a footrest; at the ends of the arms are the Virgin, wiping her eyes, and Saint John, his head resting on his hand; the gold ground is worn; the left end of the arm is cut by the edge of the image.">
+  <figcaption>Ugolino di Tedice, Painted cross, signed, third quarter of the thirteenth century, tempera on panel, height 90 cm. Saint Petersburg, State Hermitage Museum, inv. ГЭ-4167. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Uglino_di_Tedice_crus..jpg">State Hermitage Museum</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Ugolino di Tedice's Cross in the Hermitage* is the work of Ranieri's father. It bears the signature of an «Ugolinus». Lazarev published it in 1936 and identified its author with Ugolino di Tedice. He wrote about it again in 1955. The cross has been in the Hermitage since 1926.
+
+The cross is smaller than Ranieri's. It is 90 cm high. Its width is given as 62 cm by the museum's digital collection and as 82 cm by the Fondazione Zeri. Its date is debated. Garrison placed it soon after the middle of the century, Lazarev about 1260–1265.
+
+At the top is a red plaque with the inscription «IHS Nazarenus Rex Iudeorum». The letters are white and clear. Below it is a dark band. The halo of Christ is large and gilded. It overlaps the upper arm of the cross.
+
+Christ hangs dead, with his head bowed to the right. His body is pale green, with strongly marked ribs and belly. A long dark loincloth falls to his knees. Blood flows from his hands. His feet are placed side by side on a footrest.
+
+The Virgin stands in the left terminal. She raises her hand to her eyes. Saint John stands in the right terminal. He rests his head on his hand. Both are shown at half length, as in Giunta's crosses.
+
+Ascani writes that the cross derives from Giunta's models, with a stronger realism. The anatomy of the chest is drawn with emphasis. The face of Christ is expressive. The fingers are bent, as in the crosses of Enrico and Ranieri. Lazarev found Ugolino's art more archaic than his son's.
+
+Comparison with Ranieri's cross shows the change of a generation. Ugolino's Christ has his feet side by side. Ranieri's Christ has crossed feet and a single nail. Ugolino's loincloth is long and heavy. Ranieri's loincloth falls in finer, softer folds.
+
+The image is a scan from a printed source, uploaded to Commons with a reference to the museum's digital collection. The left end of the arm is cut by the edge of the image. The colours are warm and saturated. The background has been darkened. The zoom shows the inscription and the face of Christ.
+
+### Enrico di Tedice's Cross in San Martino
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-15.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-15-zoom.jpg" alt="A large painted cross: at the top the Virgin standing among the apostles; below, a plaque with the inscription IHS NAZARENUS REX IUDEORUM; Christ hangs dead with his head bowed and long hair falling on his shoulders, his body pale with a strongly patterned chest and belly, a brown loincloth at his hips, his straight legs ending in feet placed side by side; on each side of the body four small narrative scenes from the Passion and after, with figures on gold grounds; the long arms of the cross end in plain light terminals.">
+  <figcaption>Enrico di Tedice, Painted cross with Stories of the Passion, about 1245–1260, tempera and gold on panel, 267 × 210 cm. Pisa, church of San Martino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_tedice,_crocifisso_di_san_martino,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Enrico di Tedice's Cross in San Martino* is the work of Ranieri's uncle. It still hangs in the church of San Martino in Pisa. It measures 267 × 210 cm. It once bore the signature «Enricus quondam Tedici me pinxit». The signature is now lost, but it was recorded in the past.
+
+Christ hangs dead, with his head bowed. His long hair falls on his shoulders. His body is pale, with a strongly patterned chest and belly. A brown loincloth covers his hips. His straight legs end in feet placed side by side.
+
+On each side of the body are four small scenes. They show the Passion and the events after it. According to the Fondazione Zeri they include the Kiss of Judas, the Flagellation, the Mocking of Christ and the Way to Calvary. They continue with the Crucifixion, the Deposition, the Entombment and the Holy Women at the Tomb. The Denial of Peter also appears.
+
+At the top, the Virgin stands among the apostles. The Fondazione Zeri identifies the scene as the Ascension. Below it is a plaque with the inscription «IHS Nazarenus Rex Iudeorum». The long arms of the cross end in plain terminals. Their painting is lost.
+
+Enrico's cross belongs to an older type than Ranieri's. It combines the dead Christ with narrative scenes on the sides. Ranieri's cross has no scenes and focuses on the body alone. Lazarev thought that Enrico and Ugolino belonged to different currents of Pisan painting. He saw Ranieri as closer to his father than to his uncle.
+
+Enrico's Christ is long and straight. His body hardly bends. His head falls forward, and his eyes are closed. The chest and belly are drawn as a strong pattern of curves. Ranieri's Christ, a generation later, bends and crosses his legs.
+
+The cross is the main work of the elder generation of the family. Garrison dated it 1245–1255. The national catalogue gives a wrong date, «twelfth century», which is clearly a slip for the thirteenth. The cross is central to any study of the family workshop. It shows where the family's art began.
+
+The photograph shows the cross in the church, against a white wall. The background has been darkened for this page. The light is even, and the colours are clear. The scenes are small at this scale. The zoom allows each of them to be examined.
+
+### Giunta Pisano's Cross of San Ranierino
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-16.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-16-zoom.jpg" alt="A painted cross: at the top a roundel with the blessing Christ and a red plaque with the letters INRI; Christ hangs dead, his body curved strongly to the left, his head bowed on his shoulder within a gold halo; he wears a white loincloth with a knotted belt; blood flows from his hands and feet; the panels beside his body are decorated with a red and gold lattice; at the ends of the arms are half-length figures of the Virgin, touching her face, and Saint John, resting his head on his hand; below the feet a dark panel with a white inscription.">
+  <figcaption>Giunta Pisano, Painted cross, signed, about 1240–1250, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, from the church of San Ranierino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crucifijo_de_Giunta_Pisano_(Pisa).JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Giunta Pisano's Cross of San Ranierino* is the model behind Ranieri's cross. Giunta was the leading painter of Pisa in the second quarter of the thirteenth century. Three crosses signed by him survive: at Assisi, at Bologna and in Pisa. This one stood first in the church of the monastery of Sant'Anna. It later passed to the church of Santi Ranieri e Leonardo, known as San Ranierino.
+
+Christ hangs dead. His body curves strongly to one side. His head falls on his shoulder. Blood flows from his hands and feet. He wears a white loincloth with a knotted belt.
+
+The mourners appear at half length in the terminals. The Virgin touches her face in grief. Saint John rests his head on his hand. Above is a roundel with the blessing Christ and a plaque with the letters INRI. Below the feet is a dark panel with an inscription.
+
+This is the scheme that Ranieri followed. The sides of the cross carry no stories, only decoration. The mourners stand at half length at the ends of the arms. The blessing Christ appears above. Sandberg Vavalà called Ranieri's scheme «entirely Giuntesque».
+
+The article on Pisa in the *Enciclopedia dell'Arte Medievale* calls this cross a fundamental text for the next two generations of Pisan painters. The Tedice family belonged to these generations. Alessandro Tomei places Ugolino di Tedice among the painters trained directly on Giunta. Ascani writes that Ranieri learned Giuntesque forms, probably in his father's workshop. The line from Giunta to Ranieri passes through the family.
+
+The order of Giunta's three crosses is debated. Miklós Boskovits placed the cross of San Ranierino last. Tomei notes in it a softer colour and more balanced proportions. He relates these to Greek models known in central Italy in the 1240s. Lazarev dated it about 1240–1250.
+
+Ranieri's cross keeps this model but changes the figure. Giunta's loincloth is white and full, while Ranieri's is dark and finely folded. Ranieri's Christ crosses his legs and fixes his feet with a single nail. His body hangs more heavily. Lazarev saw in this the step from the art of Giunta's generation to a new pathos.
+
+The photograph was taken in the museum, slightly from the side. A wooden statue beside the cross has been removed together with the background. The colours are warm, with deep reds. The zoom shows the faces of the mourners and the inscription. It also shows the lattice decoration beside the body.
+
+### The Madonna of San Martino
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-17.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-17-zoom.jpg" alt="A large rectangular panel: in the centre the Virgin, in a dark blue mantle over a red dress, sits enthroned holding the Child in a violet garment on her left arm; small angels appear at the top; on both sides run columns of small scenes with figures and buildings on gold grounds, telling the story of Joachim and Anna; at the bottom, under the throne, a small scene of a horseman sharing his cloak with a beggar.">
+  <figcaption>Master of San Martino, Madonna and Child enthroned with Stories of Joachim and Anna and Saint Martin sharing his cloak, second half of the thirteenth century, tempera and gold on panel, 165 × 129.5 cm. Pisa, Museo Nazionale di San Matteo, inv. 1584, from San Martino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_madonna_di_san_martino,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Madonna of San Martino* gives its name to an anonymous Pisan painter, the Master of San Martino. It comes from the church of San Martino in Pisa, where Enrico di Tedice's cross still hangs. It is now in the Museo Nazionale di San Matteo. It measures 165 × 129.5 cm. Garrison and Cuppini gave it to Ranieri di Ugolino.
+
+The Virgin sits enthroned in the centre. She wears a dark blue mantle over a red dress. She holds the Child on her left arm. The Child wears a violet garment. Small angels appear at the top of the panel.
+
+On both sides run columns of small scenes. They tell the story of Joachim and Anna, the parents of the Virgin. The story ends with the birth of the Virgin and her presentation in the Temple. Adolfo Venturi identified its source in the apocryphal Gospel of James. Under the throne is a small scene of Saint Martin sharing his cloak with a beggar.
+
+Venturi was the first to study the painter as an independent figure, in 1907. He saw him as close to the early works of Cimabue. Longhi praised him in 1948 as a master of great freedom. He placed him about 1260 and saw him as a forerunner of Cimabue. Later scholars have dated the panel from about 1260 to about 1290.
+
+Offner and Garrison gave this panel to Ranieri. Garrison dated it 1285–1290. Lazarev rejected the attribution in 1955. He found no likeness between the calm Madonnas of this master and the passionate Christ of Ranieri. He also thought that Garrison's date was too late.
+
+The panel shows a different kind of painting from Ranieri's cross. The figures are calm and monumental. The scenes are lively and full of detail. The colours are bright and varied. The painter's language owes much to Byzantine models, used with great freedom.
+
+Bellosi proposed in 1998 that the Master of San Martino was Ugolino di Tedice. In this case the panel would be by Ranieri's father, not by Ranieri. The exhibition catalogue of 2005 reported it as a recent proposal. The *Enciclopedia dell'Arte Medievale*, published a year before Bellosi's book, still treats the master as anonymous. The question remains open.
+
+The photograph shows the panel in the museum. The panel fills almost the whole image. The colours are warm, and the gold is bright. The scenes are small at this scale. The zoom allows them to be read one by one.
+
+### Saint Anne with the Child Mary
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-18.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-18-zoom.jpg" alt="A tall gabled panel: Saint Anne, in a large red mantle and a white veil, sits on a wide throne decorated with rows of small arches; she raises her right hand before her chest; on her left knee sits the Child Mary, in a dark blue dress, raising both hands; two small angels stand behind the throne, one at each side; Anne's feet rest on a green footstool; the gold ground is worn, and the panel is cracked in places.">
+  <figcaption>Master of San Martino, Saint Anne enthroned with the Child Mary and two angels, second half of the thirteenth century, tempera and gold on panel, 126 × 76.5 cm. Pisa, Museo Nazionale di San Matteo, inv. 1585. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_sant%27anna_in_trono_con_la_madonna_bambina_e_angeli,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Saint Anne with the Child Mary* is the second certain work of the Master of San Martino. It comes from the church of Sant'Anna in Pisa. It is now in the Museo Nazionale di San Matteo. It measures 126 × 76.5 cm. Garrison gave it to Ranieri di Ugolino, following Offner.
+
+Saint Anne sits on a wide throne. She wears a large red mantle and a white veil. She raises her right hand before her chest. On her left knee sits the Child Mary, in a dark blue dress. Mary raises both her hands.
+
+Two small angels stand behind the throne. One appears at each side. The throne is decorated with rows of small arches. A green cushion lies on the seat. Anne's feet rest on a green footstool.
+
+The subject is Saint Anne holding her daughter. Anne takes the place that the Virgin holds in images of the Madonna and Child. The Child Mary raises her hands like a small adult. The panel stresses the role of Anne as mother of the Virgin. It suited a church dedicated to her.
+
+The figure of Anne is monumental and calm. Lazarev called the Madonnas of this master «epically calm». He contrasted them with the passionate Christ of Ranieri's cross. The difference of mood was his main argument against the identification. The two works seem to belong to different temperaments.
+
+Garrison dated the panel about 1290. Lazarev placed it no later than the 1270s. The *Enciclopedia dell'Arte Medievale* reports dates from about 1260 to about 1290. The disagreement shows how uncertain the chronology of Pisan painting remains. It also shows why the link with Ranieri could not be proved.
+
+The panel was first linked to the Madonna of San Martino in 1912. Since then the two works have formed the core of the master's work. Other works have been added and removed over time. Garrison's union of this group with Ranieri's cross was the boldest step. It was also the one most firmly rejected.
+
+The photograph shows the panel in the museum. The panel is lit from the left, and a reflection crosses the left side. The colours are strong, with the red of the mantle dominant. The zoom shows the faces of Anne and Mary. It also shows the cracks in the paint.
+
+### The Luxembourg Cross: the Face with the Evangelists
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-19.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-19-zoom.jpg" alt="A small gilded processional cross with lobed terminals: in the centre Christ crucified on a black cross, with the crown of thorns, his head bowed, wearing a white loincloth; above him a pelican on a dark ground and a red scroll with the letters INRI; below his feet a skull on a small rocky ground; in the four lobed terminals half-length bearded and young saints with books, a pen and scrolls.">
+  <figcaption>Attributed by the museum to Ranieri di Ugolino, Double-sided processional cross, face with the Crucifixion and four Evangelists, tempera and gold on panel, 56.5 × 43.7 cm. Luxembourg, Musée national d'archéologie, d'histoire et d'art, inv. 1942-074/009. Background darkened for this page. Photo: <a href="https://collections.mnaha.lu/object/mnha14620/">Tom Lucas, MNAHA</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+*The Luxembourg Cross* is a small cross painted on both faces. It measures 56.5 × 43.7 cm. The Musée national d'archéologie, d'histoire et d'art in Luxembourg bought it in 1936. The museum gives it to Ranieri di Ugolino as «attributed to», with a date of 1290–1310. The only publication it cites is its own catalogue of 1976.
+
+This face shows Christ crucified on a black cross against a gold ground. Christ wears the crown of thorns. His head is bowed, and his body is thin and pale. He wears a white loincloth. His feet are crossed.
+
+Above Christ is a pelican on a dark ground. The pelican was believed to feed its young with its own blood. It was a symbol of Christ's sacrifice. Below it is a red scroll with the letters INRI. Below the feet of Christ is a skull on a small rocky ground, the skull of Adam on Golgotha.
+
+The ends of the cross are lobed. Each holds a half-length saint. The figures hold books, scrolls and a pen. They are probably the four Evangelists. At the top is a young saint, and the others are bearded.
+
+The cross was made to be carried. A cross painted on both faces could be seen from both sides in a procession. Its small size suits this use. Its form is that of a processional cross. The museum's record does not describe its original use.
+
+The style of this face is very different from the cross of Santa Chiara. The figures have natural proportions and soft modelling. The faces are individual and lively. The lobed terminals and the symbols belong to a later type of cross. Nothing here recalls the shaped Pisan crosses of the late thirteenth century.
+
+The attribution to Ranieri is not explained by the museum. Its catalogue of 1976 is not available online. The studies of Ranieri cited on this page do not mention it. The museum also gives Ranieri active dates of 1287–1310, found in no other source. The cross is shown here as the museum's attribution, not as a work of Ranieri.
+
+The photograph was made by the museum and is free of rights. The background has been darkened for this page. The light is even, and the colours are accurate. The gold is worn in many places. The zoom shows the small figures in detail.
+
+### The Luxembourg Cross: the Face with the Mourners
+
+<figure>
+  <img src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-20.jpg" data-zoom-src="/Images/Ranieri-di-Ugolino/ranieri-di-ugolino-20-zoom.jpg" alt="The other face of the same small gilded processional cross: Christ crucified on a black cross with the crown of thorns and a white loincloth; above him a pelican and a red scroll with INRI; below a skull on rocky ground; in the lobed terminals the Virgin in a dark mantle with clasped hands at the left, Saint John with clasped hands at the right, a friar in a grey habit with a book at the top, and Mary Magdalene with long hair and a red mantle at the bottom.">
+  <figcaption>Attributed by the museum to Ranieri di Ugolino, Double-sided processional cross, face with the Crucifixion, the Virgin, Saint John, a Franciscan saint and Mary Magdalene, tempera and gold on panel, 56.5 × 43.7 cm. Luxembourg, Musée national d'archéologie, d'histoire et d'art, inv. 1942-074/009. Background darkened for this page. Photo: <a href="https://collections.mnaha.lu/object/mnha14620/">Tom Lucas, MNAHA</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+*The Luxembourg Cross: the Face with the Mourners* shows the other side of the same cross. Christ again hangs on a black cross. He wears the crown of thorns and a white loincloth. Above him are the pelican and the scroll with INRI. Below him is the skull on its rocky ground.
+
+The terminals hold four figures. At the left is the Virgin in a dark mantle, her hands clasped. At the right is Saint John, also with clasped hands. At the top is a friar in a grey habit with a book. At the bottom is Mary Magdalene, with long hair and a red mantle.
+
+The friar wears the habit of the Franciscans. He may be Saint Francis or another saint of the order. The cross may therefore have been made for a Franciscan community. The museum does not identify the saints. Their identity must remain tentative.
+
+The Magdalene holds a small object, probably her jar of ointment. Her long hair falls over her shoulders. She stands at the foot of the cross, as in many images of the Crucifixion. Her place at the bottom terminal marks her devotion to Christ. Her red mantle is the strongest colour on this face.
+
+The two faces have the same structure but different figures. One face presents the Evangelists, who wrote the story of the Passion. The other presents those who stood by the cross. A procession would show one face in front and the other behind. Both remind the viewer of Christ's sacrifice through the pelican and the skull.
+
+The figures on this face are tender and expressive. The Virgin and John lower their heads in grief. The friar looks out with a calm face. The modelling is soft and the drawing fine. These features again point away from the art of Ranieri.
+
+The case of this cross shows the risk of attaching works to a rare name. Ranieri is one of the few Pisan painters of his time known by name. A small cross with a Pisan look could easily be given to him. His only certain work remains the cross of Santa Chiara. A new study of the Luxembourg cross would be needed to place it correctly.
+
+The photograph was made by the museum and is free of rights. The background has been darkened for this page. A crack runs across the body of Christ. The gold is worn at the edges. The zoom shows the faces of the mourners.
