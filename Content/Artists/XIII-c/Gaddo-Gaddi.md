@@ -219,7 +219,7 @@ In the absence of contrary evidence, it is therefore reasonable to infer that he
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-01.jpg" alt="Coronation of the Virgin">
-  <figcaption>Coronation of the Virgin among angels and the symbols of the Evangelists, 1296-1310, mosaic, Cattedrale di Santa Maria del Fiore, Florence.</figcaption>
+  <figcaption>Coronation of the Virgin among angels and the symbols of the Evangelists, 1296-1310, mosaic, Cattedrale di Santa Maria del Fiore, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gaddo_gaddi_o_maestro_della_santa_cecilia,_incoronazione_della_vergine_tra_angeli_e_i_simboli_degli_evangelisti,_1296,_probabilm._dalla_facciata_di_santa_reparata.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The mosaic is currently located on the counter-façade, in the large lunette above the cathedral’s main portal. Its original location may have been the façade of the ancient Basilica of Santa Reparata, the building that preceded the current cathedral. The work is executed in polychrome glass paste, silver, gold, and pigments, using the Byzantine-style mosaic technique that Gaddo Gaddi mastered with excellence, as evidenced by his work in the Basilica of Santa Maria Maggiore in Rome. The use of gold and silver lends the surface an iridescent luminosity, typical of the great medieval mosaic tradition.
@@ -238,7 +238,7 @@ The Coronation of Mary is a non-Gospel episode derived from the tradition of Chr
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-02.jpg" alt="Madonna and Child with Saint John the Baptist, Saint Peter, and Two Angels">
-  <figcaption>Madonna and Child with Saint John the Baptist, Saint Peter, and Two Angels, c. 1290, tempera and gold on panel, 36 × 26 cm, National Gallery of Art, Washington.</figcaption>
+  <figcaption>Attributed to Gaddo Gaddi (catalogued by the National Gallery of Art as Tuscan, thirteenth century), Madonna and Child with Saint John the Baptist, Saint Peter, and Two Angels, c. 1290, tempera and gold on panel, 36 × 26 cm, National Gallery of Art, Washington. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tuscan_13th_Century,_Madonna_and_Child_with_Saint_John_the_Baptist,_Saint_Peter,_and_Two_Angels,_c._1290,_NGA_41675.jpg">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This small devotional panel, housed at the National Gallery of Art in Washington, is a valuable example of late 13th-century Florentine painting, created by an anonymous master whose identity—despite the traditional attribution to Gaddo Gaddi—remains uncertain according to the museum’s most recent studies. Its very small dimensions—the original painted surface measures 34.3 × 26 cm, with the added wooden strips bringing the total to 36 × 26 cm—clearly indicate that this is a work intended for the private devotion of a patron of modest means.
@@ -258,7 +258,7 @@ The work reflects the Florentine figurative culture of the late 13th century, du
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-03.jpg" alt="Madonna and Child with Two Angels">
-  <figcaption>Madonna and Child with Two Angels, c. 1290, tempera and gold on panel, church of San Remigio, Florence.</figcaption>
+  <figcaption>Madonna and Child with Two Angels, c. 1290, tempera and gold on panel, church of San Remigio, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_remigio_o_gaddo_gaddi,_madonna_col_bambino,_xiii_sec.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The painting immediately stands out for its large size and the fully monumental treatment of the Marian figure, which occupies almost the entire pictorial surface in a compositional approach typical of the Italo-Byzantine tradition of the late 13th century. The Virgin is seated facing forward, but her body turns slightly to the left, while her head is bowed downward with a melancholic and aware expression—a psychological gesture of profound intensity that foreshadows the dramatic awareness of her Son’s destiny.
@@ -277,7 +277,7 @@ As with many works from this period, the attribution to Gaddo Gaddi remains hypo
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-04.jpg" alt="Christ Pantocrator">
-  <figcaption>Christ Pantocrator, mosaic, church of San Miniato al Monte, Florence.</figcaption>
+  <figcaption>Christ Pantocrator, mosaic, church of San Miniato al Monte, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_Basilica_di_San_Miniato_al_Monte_Interno_Coro_Abside_1.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The large apse mosaic in the Basilica of San Miniato al Monte in Florence, dated 1297, is commonly associated with the name of Gaddo Gaddi (Florence, c. 1239–1312) in some of Vasari’s sources, but modern scholarship attributes it to an anonymous master, conventionally referred to as *Master of San Miniato*, who was likely trained in the workshop of the mosaicists of the Florentine Baptistery, pupils of Andrea Tafi. The attribution to Gaddo Gaddi remains problematic: Vasari, following his biographical tradition, assigns it to him, but documentary sources do not confirm his direct authorship.
@@ -301,7 +301,7 @@ The mosaic has undergone numerous documented interventions over the centuries: i
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-05.jpg" alt="Stories of Saint John the Baptist">
-  <figcaption>Stories of Saint John the Baptist, 1280-1305, mosaic, Baptistery, Florence.</figcaption>
+  <figcaption>Stories of Saint John the Baptist, 1280-1305, mosaic, Baptistery, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_del_battista,_1250-1330_ca.,_09_battista_incarcerato,_attr._a_gaddo_gaddi.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel belongs to the sixth and final register of the great mosaic cycle on the dome of the Baptistery of St. John in Florence, dated to between approximately 1280 and 1305, and corresponds to scene No. 9 of the narrative program: “St. John the Baptist in Prison”. The scene is part of the eastern segment of the vault, which also includes the Baptism of Christ and John’s rebuke of Herod. The execution of the sixth register is attributed to Tuscan workshops, possibly under the supervision of Deodato Orlandi and, according to [Roberto Longhi](/scholars.html#longhi-roberto), to the so-called *Penultimate Master of the Baptistery,* whom critics often associate with Gaddo Gaddi.
@@ -322,7 +322,7 @@ The cycle of the Stories of John the Baptist is divided into fifteen scenes dist
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-06.jpg" alt="Genesis: Creation of the World">
-  <figcaption>Genesis: Creation of the World, 1270-95, mosaic, Baptistery, Florence.</figcaption>
+  <figcaption>Genesis: Creation of the World, 1270-95, mosaic, Baptistery, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_della_genesi_1250-1330_ca.,_01_Creazione_degli_elementi,_gaddo_gaddi_o_artista_giottesco.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel belongs to the third register of the mosaic cycle on the dome of the Baptistery of San Giovanni in Florence, dated to between approximately 1270 and 1295, and is the first of the fifteen panels depicting the Stories of Genesis: “God Gives Life to Creation”. This band is the work of Tuscan artisans trained in the style of Coppo di Marcovaldo, with techniques increasingly aligned with Giotto’s formal revolution in Assisi. The attribution to the supervision of Gaddo Gaddi is traditionally supported by Vasarian historiography, although modern criticism attributes the execution to several anonymous masters.
@@ -342,7 +342,7 @@ The entire Genesis cycle in the Baptistery follows a precise theological logic: 
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-07.jpg" alt="Genesis: the Temptation of Adam">
-  <figcaption>Genesis: the Temptation of Adam, 1270-95, mosaic, Baptistery, Florence.</figcaption>
+  <figcaption>Genesis: the Temptation of Adam, 1270-95, mosaic, Baptistery, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_della_genesi_1250-1330_ca.,_04_peccato_originale,_attr._a_gaddo_gaddi.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The scene depicted corresponds to the fourth panel of the mosaic cycle of the Stories of Genesis in the third register of the dome of the Baptistery of St. John in Florence, dated circa 1270–1295. It occupies the first position of the northeast segment, which also includes “God Questions the First Parents” and the “Expulsion from Eden”—the three episodes that narrate the sequence of sin, divine judgment, and exile. Like the other scenes from Genesis, it is attributed by Vasarian historiography to Gaddo Gaddi, while modern criticism attributes it to Tuscan artists associated with Cimabue’s circle who gradually adopted Giotto’s style.
@@ -359,7 +359,7 @@ Within the iconographic scheme of the Baptistery, this scene plays a theological
 
 <figure>
   <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-08.jpg" alt="Genesis: God’s Rebuke">
-  <figcaption>Genesis: God’s Rebuke, 1270-95, mosaic, Baptistery, Florence.</figcaption>
+  <figcaption>Genesis: God’s Rebuke, 1270-95, mosaic, Baptistery, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_della_genesi_1250-1330_ca.,_05_rimpovero_di_dio,_attr._a_gaddo_gaddi,_con_restauri.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The scene of God’s Rebuke (God Questions the First Parents) is the fifth panel of the third register of the mosaic cycle depicting the Stories of Genesis on the dome of the Baptistery of St. John in Florence, dated circa 1270–1295. It is located in the northeast segment, at the center of the tripartite sequence comprising The Sin of the First Parents (no. 4), God’s Rebuke (no. 5), and The Expulsion from Eden (no. 6), which constitutes the narrative and theological core of the Fall of Man. Like the adjacent scenes, it is traditionally attributed, following Vasari, to the circle of Gaddo Gaddi and Tuscan artists working in the style of Coppo di Marcovaldo; the title assigned to the panel by the Cultural Heritage database and Wikimedia Sailko is “God’s Rebuke, attributed to Gaddo Gaddi, with restorations”, indicating that the current surface includes later alterations.

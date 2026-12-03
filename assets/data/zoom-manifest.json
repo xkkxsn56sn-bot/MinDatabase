@@ -325,6 +325,55 @@
       "sha256": "e5cbe74dbadec1b324caf9a15a07bc355e56a319fd791ee766d56a86294a5138"
     },
     {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-65-zoom.jpg",
+      "width": 3000,
+      "height": 800,
+      "bytes": 566222,
+      "sha256": "ac82448ea2bcac35262ae7a7f2dbcd3c233750e3f2ec5e9aa14f38e6172cb3f0"
+    },
+    {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-66-zoom.jpg",
+      "width": 1913,
+      "height": 3000,
+      "bytes": 751298,
+      "sha256": "cd127848da8f8dcc180de185e9170547d02caae13a34504169fa190b7b79cba5"
+    },
+    {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-67-zoom.jpg",
+      "width": 1421,
+      "height": 3000,
+      "bytes": 764024,
+      "sha256": "265b4f756f04094866eff866edabb5fa5a57f4e6db8dae8602b045c6059d2e46"
+    },
+    {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-68-zoom.jpg",
+      "width": 1343,
+      "height": 3000,
+      "bytes": 862481,
+      "sha256": "0d5e9571d6740799870811842179b66e5ec1059cac2f256c6b0451e8800fcbee"
+    },
+    {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-69-zoom.jpg",
+      "width": 1331,
+      "height": 3000,
+      "bytes": 801939,
+      "sha256": "cc9287fa2c01f8e3ad87e4fabeee2d9b4fc3ad56fa4a847278665a7fdffe13ec"
+    },
+    {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-70-zoom.jpg",
+      "width": 3000,
+      "height": 1988,
+      "bytes": 1551211,
+      "sha256": "2e4d8707e69502a839ed3a0a7906c16f5c8a98ccd5b23bed2a2c283bc3c18b7c"
+    },
+    {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-71-zoom.jpg",
+      "width": 1224,
+      "height": 1696,
+      "bytes": 400857,
+      "sha256": "fe5b20abe2f9cb8dcaddac2d3174d07611ed9620dc1c042edac827d7b021f47c"
+    },
+    {
       "path": "Images/Anselmo/anselmo-07-zoom.jpg",
       "width": 1021,
       "height": 1611,
@@ -5183,11 +5232,18 @@
       "sha256": "0e70ed7867d978004a47f1e25caad9355795f38e6cf93645b0fd91de65e81c5b"
     },
     {
-      "path": "Images/Maestro-di-Santa-Cecilia/maestro-di-santa-cecilia-10-zoom.jpg",
-      "width": 2262,
+      "path": "Images/Maestro-di-Santa-Cecilia/maestro-di-santa-cecilia-15-zoom.jpg",
+      "width": 1591,
       "height": 3000,
-      "bytes": 2666132,
-      "sha256": "ccf74494d27036e600d968d4f0625e30e9e49462bdd0143e26b8372a4941f94a"
+      "bytes": 619757,
+      "sha256": "eefca2823ddd27268e4075e712f138b83570c1be8de69f279c51aa3ad66f0986"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Cecilia/maestro-di-santa-cecilia-16-zoom.jpg",
+      "width": 1816,
+      "height": 2598,
+      "bytes": 941265,
+      "sha256": "1bf81fd35e1ca3036bf412e1c97c9bbac3ceb9f3eebb42dc6381bf76d8ca24f9"
     },
     {
       "path": "Images/Maestro-di-Santa-Primerana/maestro-di-santa-primerana-11-zoom.jpg",
