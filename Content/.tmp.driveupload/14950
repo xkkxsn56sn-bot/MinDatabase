@@ -1,0 +1,44 @@
+---
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Moved to Guariento di Arpo</title>
+    <meta name="robots" content="noindex, follow" />
+    <link
+      rel="canonical"
+      href="https://www.medievalvisions.com/Content/Artists/XIV-c/Guariento-di-Arpo.html"
+    />
+
+    <!--
+      The entry on Guariento di Arpo was rewritten on 30 November 2026 and
+      its slug renamed from GuarientodiArpo to Guariento-di-Arpo, in the same
+      century folder: it now lives at Content/Artists/XIV-c/Guariento-di-Arpo.md.
+      The old URL would otherwise 404.
+      The script runs first and carries both the query string and the hash;
+      the meta refresh below is the no-JavaScript fallback and can only reach
+      the top of the page.
+    -->
+    <script>
+      location.replace(
+        "/Content/Artists/XIV-c/Guariento-di-Arpo.html" +
+          location.search +
+          location.hash
+      );
+    </script>
+    <meta
+      http-equiv="refresh"
+      content="0; url=/Content/Artists/XIV-c/Guariento-di-Arpo.html"
+    />
+  </head>
+  <body>
+    <p>
+      This entry now lives at
+      <a href="/Content/Artists/XIV-c/Guariento-di-Arpo.html">Guariento di Arpo</a>.
+      Redirecting…
+    </p>
+  </body>
+</html>

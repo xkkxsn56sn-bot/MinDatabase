@@ -389,7 +389,7 @@ The crypt has been restored several times. Its paintings were studied by Toesca 
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-16.jpg" alt="Fresco on a curved vault: a golden chest set with gems stands on a wooden cart with spoked wheels, drawn by two cows; on the right a walled city with towers, faces at the battlements and men in the gateway, with the inscription AZOTVM; at upper left figures hold a tablet covered in signs; a golden rosette in a circle above.">
-  <figcaption>Third Master of Anagni, The Ark of the Covenant on a cart, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7477.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), The Ark of the Covenant on a cart, from the stories of the Ark, vault XI, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7477.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Ark of the Covenant* rides on a wooden cart in this vault of the crypt of Anagni. It is a golden chest with a gabled lid, set with coloured stones. Two cows draw the cart, which rolls on large spoked wheels. On the right rises a walled city, and the inscription beside it reads AZOTVM. This is the Latin name of Ashdod, the Philistine city where the Ark was first brought.
@@ -398,13 +398,13 @@ The scene belongs to a cycle of the stories of the Ark, taken from the First Boo
 
 The painter joins several moments of the story in one curved field. The cart with the cows recalls the return of the Ark to Israel. The city with its name recalls the place of its first captivity. At the upper left, figures in long robes hold a tablet covered in signs. They may be the priests and diviners whom the Philistines asked how to send the Ark home.
 
-The Italian national catalogue gives the stories of the Ark to the Third Master of Anagni. He is the painter whom Toesca had called «Frater Romanus». The stories of Samuel in the crypt are also given to him. Together they fill several vaults with the history of Israel. Medieval writers read the Ark, which held the tablets of the Law, as a figure of the Virgin and of the Church.
+The Italian national catalogue gives this vault, the eleventh, to the Second Master of Anagni. He is the painter whom Toesca had called the Ornamental Painter. Michael Q. Smith and the Fondazione Zeri give the vaults XI and XII to the same hand. The Third Master painted the next episode, the Ark carried to the house of Abinadab, in vault X. Medieval writers read the Ark, which held the tablets of the Law, as a figure of the Virgin and of the Church.
 
 The composition follows the curve of the vault. The city bends along the edge, and the cart moves along the lower border. A golden rosette in a circle marks the centre of the vault above. Bands of green, red and white frame the scene. The narrative is pressed into a narrow, curving strip.
 
 The colours are bright and warm. Gold and yellow fill the Ark and the panels of the city gate. The ground is blue, and the cows are reddish brown. The faces at the battlements are drawn with a few quick lines. The forms are flat, with little modelling.
 
-Zappasodi describes the crypt painting of the Third Master as loose and freely linear. In the choir of San Pietro in Vineis, he writes, the line becomes harder and the outlines firmer. The compositions there are also less free and more balanced. These differences show a different hand, trained in the shadow of the Third Master. The scenes of the Ark show the starting point of that training.
+Zappasodi describes the crypt painting of the Third Master as loose and freely linear. In the choir of San Pietro in Vineis, he writes, the line becomes harder and the outlines firmer. The compositions there are also less free and more balanced. These differences show a different hand, trained in the shadow of the Third Master. The Ark vaults, painted by his companion the Second Master, show the common repertory of the crypt.
 
 The Maestro di San Pietro in Vineis took from this repertory his crowded towns and his lively narration. In his Entry into Jerusalem, a crenellated city gate opens behind the figures. In his Last Supper, buildings and a temple frame the table. Zappasodi links this taste for complex architecture to the Third Master. The pupil arranged his buildings more symmetrically than his master.
 
@@ -412,7 +412,7 @@ The Maestro di San Pietro in Vineis took from this repertory his crowded towns a
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-17.jpg" alt="Detail of a fresco: a walled city with towers and gabled roofs, many heads looking out over the battlements; below, three men stand in the gateway, one holding a club, between golden panels decorated with squares.">
-  <figcaption>Third Master of Anagni, The Philistines in their city, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7481.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), The Philistines in their city, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7481.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Philistines* crowd behind the walls of their city in this detail of the stories of the Ark. Heads look out over the battlements and from the windows of the towers. Below, three men stand in the gateway. The bearded man in front holds a club on his shoulder. Golden panels decorated with squares flank the gate.
@@ -425,7 +425,7 @@ The city is a cluster of forms, not a portrait of a real place. Walls, towers, g
 
 The men in the gateway are larger than the heads above. They stand in the dark opening of the gate, their faces turned to the right. The man with the club wears a collar of golden ornament. His companions look in the same direction. Their attention leads the eye toward the next part of the story.
 
-Zappasodi stresses the loose, flowing line of the Third Master in the crypt. It can be seen here in the quick drawing of hair, beards and eyelids. Each head is outlined with a few dark strokes. The shapes are simple and clear. The painter works fast but with sure control.
+Zappasodi stresses the loose, flowing line of the Third Master in the crypt. The Second Master, who painted this vault, shares the quick drawing of hair, beards and eyelids. Each head is outlined with a few dark strokes. The shapes are simple and clear. The painter works fast but with sure control.
 
 The Maestro di San Pietro in Vineis took up this kind of town background. In the Entry into Jerusalem, the city has crenellated walls and tall, brightly coloured towers. In the Washing of the Feet, slender twisted columns frame the figures. Zappasodi traces these elements to the repertory of the Third Master. The pupil kept the lively story but drew it with a harder line.
 
@@ -435,7 +435,7 @@ The scene also shows the narrative gifts of the crypt painters. In a small space
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-18.jpg" alt="Fresco on a curved surface: a fortified city with brick towers and a golden gate, a row of heads above the walls; in the gateway a man with a club and others behind him; the inscription MVTOZA runs along the lower border.">
-  <figcaption>Third Master of Anagni, A city of the Philistines, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7485.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), A city of the Philistines, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7485.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *A city of the Philistines* fills this curved section of the vault. It is a fortress with brick towers, grey battlements and a golden gate. Heads look out over the walls in a long row. In the gateway stands a man with a club, with two companions behind him. An inscription along the lower border reads MVTOZA.
@@ -446,11 +446,11 @@ The city bends along the curve of the vault. Its walls are patterned with red br
 
 The men in the gateway are larger than the heads on the walls. The man with the club strides forward in a short tunic and leggings. His companions follow close behind him. They may be guards or citizens of the city. The exact moment of the story is hard to identify today.
 
-The painting belongs to the same cycle as the two previous scenes. The national catalogue attributes it to the Third Master of Anagni. The stories of the Ark cover a sequence of vaults in the crypt. Cities and episodes follow each other around the curved fields. Together they tell how the Ark passed from city to city among the Philistines.
+The painting belongs to the same cycle as the two previous scenes. The national catalogue gives the vaults XI and XII to the Second Master of Anagni. The stories of the Ark cover a sequence of vaults in the crypt. Cities and episodes follow each other around the curved fields. Together they tell how the Ark passed from city to city among the Philistines.
 
 Below the city, a band of painted ornament runs along the lower edge. Its squares and lozenges imitate marble inlay. The painted surfaces continue from the vaults down to the walls. The whole crypt is covered with figures and ornament. It forms one continuous painted space.
 
-The style shows the Third Master at his most decorative. The forms are flat and linear, and the colours bright. The faces are small and repeated in rows. The architecture is a pattern rather than a structure. This is the manner that the Maestro di San Pietro in Vineis learned and later hardened.
+The style shows the Second Master, the Ornamental Painter, at his most decorative. The forms are flat and linear, and the colours bright. The faces are small and repeated in rows. The architecture is a pattern rather than a structure. The Maestro di San Pietro in Vineis worked among such models and later hardened them.
 
 The crypt was painted between 1231 and 1255. In 1231 the relics of Saint Magnus were moved to a new altar made by the Roman marble worker Cosma. In 1255 Alexander IV consecrated a side altar in the crypt. Zappasodi accepts these dates for the work of the Second and Third Masters. The Maestro di San Pietro in Vineis began his career within this busy workshop world.
 
@@ -458,7 +458,7 @@ The crypt was painted between 1231 and 1255. In 1231 the relics of Saint Magnus 
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-19.jpg" data-zoom-src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-19-zoom.jpg" alt="Fresco in a diamond-shaped vault section: a bearded man with an inscribed scroll above a walled city with towers; crowds of faces on the right and left; a man in a gateway below; the inscription ACCARON and a mask at the lower point; ornamental borders around.">
-  <figcaption>Third Master of Anagni, The Philistine city of Ekron, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_ekron.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), The Philistine city of Ekron, from the stories of the Ark, vault XII, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_ekron.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Philistine city of Ekron* fills a diamond-shaped section of a vault. Its name can be read on the lower border as ACCARON, the Latin form used in the Vulgate. A walled city with towers occupies the centre. Above it, a bearded man holds an unrolled scroll with an inscription. Crowds of faces fill the spaces on both sides.
@@ -588,7 +588,7 @@ The name of the prophet is written in the field. Short inscriptions also appear 
 
 The ascent of Elijah was read as a figure of the Ascension of Christ. It also stood for the passing of the prophetic spirit from master to disciple. In a crypt built for the relics of a saint, it could recall the ascent of the soul to heaven. The scene fits a programme that joins the Old Testament with Christian meaning. It shows the learning of those who planned the decoration.
 
-The figures are drawn with firm, fluent lines. The horses recall those of the four horsemen in their energy. The drapery of Elijah is modelled with white highlights. The colours are clear: green, white, red and ochre. The attribution of this vault among the masters of the crypt is a question for specialists.
+The figures are drawn with firm, fluent lines. The horses recall those of the four horsemen in their energy. The drapery of Elijah is modelled with white highlights. The colours are clear: green, white, red and ochre. Michael Q. Smith and the Fondazione Zeri give this vault, the twentieth, to the First Master of Anagni.
 
 The scene shows the variety of subjects in the crypt. Next to the Apocalypse and the stories of the Ark, it adds the prophets. The vault with Abraham and Melchizedek shows another Old Testament scene with Christian meaning. The Maestro di San Pietro in Vineis grew up among these images. His own work joins narrative and symbol in the same way.
 
