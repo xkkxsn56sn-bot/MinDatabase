@@ -4098,6 +4098,34 @@
       "sha256": "674bc8a33dbefde2a9651028d98a9b3112e8dc2333c7199b50c22ee5c28185d3"
     },
     {
+      "path": "Images/Maestro-Cattura/maestro-cattura-10-zoom.jpg",
+      "width": 3000,
+      "height": 1383,
+      "bytes": 1296282,
+      "sha256": "a04b9bd55da09393a1c406ec5f3a6a11042b38328f596e6dd074c0cfc8279201"
+    },
+    {
+      "path": "Images/Maestro-Cattura/maestro-cattura-15-zoom.jpg",
+      "width": 2188,
+      "height": 3000,
+      "bytes": 1665299,
+      "sha256": "0e369892234a403e8c48a62da905a9663c5a826f13f2fb60f78770f0fa7b6bc2"
+    },
+    {
+      "path": "Images/Maestro-Cattura/maestro-cattura-19-zoom.jpg",
+      "width": 1164,
+      "height": 1552,
+      "bytes": 575327,
+      "sha256": "edafa1a92761fef54f51192539dc5b1ebc43fc6795a6dbfee18ebefe47abbd93"
+    },
+    {
+      "path": "Images/Maestro-Cattura/maestro-cattura-20-zoom.jpg",
+      "width": 2188,
+      "height": 3000,
+      "bytes": 1299808,
+      "sha256": "3ca4808db8dc52619e18b29a9a125e0a504d0c2e505448019c55424421be2180"
+    },
+    {
       "path": "Images/Maestro-Consolo/maestro-consolo-10-zoom.jpg",
       "width": 3000,
       "height": 2163,
