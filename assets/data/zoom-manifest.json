@@ -7542,6 +7542,27 @@
       "sha256": "2e4d352822bdfd4783a18aa2f197aa62f452b2bdf7908c595b26ec932c5fefb3"
     },
     {
+      "path": "Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-11-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 856481,
+      "sha256": "5a28d9bc613df69ed6639333e74e2fd88304d620636df5eb4aaeee73634b75cf"
+    },
+    {
+      "path": "Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-16-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1055903,
+      "sha256": "44401038a109ccac8aa3a72e2543971be318ba820b4bb04fb9b5c91e4f4121e6"
+    },
+    {
+      "path": "Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-22-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 797578,
+      "sha256": "3b59bfce679c296585e74ca63098b2ba3b19e3a6834d289e8f85f9864103049b"
+    },
+    {
       "path": "Images/Puccio-di-Simone/puccio-di-simone-01-zoom.jpg",
       "width": 2576,
       "height": 2477,
