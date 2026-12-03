@@ -88,6 +88,9 @@ WRANGLER="$REPO/node_modules/.bin/wrangler"
 GENERATED="assets/data/gallery-index.json assets/data/zoom-manifest.json assets/data/push_notices.json assets/data/newsletter_last_notified.json"
 FORBIDDEN_RE='^(drafts/|Autorizzazioni/|My-Site-Docs/|\.claude/settings\.local\.json$|newsletter_subscribers\.csv$|.*subscribers.*\.csv$)'
 TRAILER_RE='^(Co-Authored-By|Claude-Session):'
+# File temporanei di client di sincronizzazione (Google Drive: .tmp.driveupload/,
+# .tmp.drivedownload/) comparsi fra la prova e il commit: mai in un commit.
+TEMP_RE='(^|/)\.tmp\.'
 
 # --- ambiente: Ruby della build, locale UTF-8 (SCSS), Node 22 se c'e' ------
 export LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8
@@ -326,6 +329,12 @@ commit_paths() { # $1 = messaggio, resto = percorsi (vuoto = tutto)
   if printf '%s\n' "$staged" | grep -q -E "$FORBIDDEN_RE"; then
     git reset --quiet
     fail "il commit includerebbe percorsi vietati: $(printf '%s\n' "$staged" | grep -E "$FORBIDDEN_RE" | tr '\n' ' ')"
+  fi
+  # Solo aggiunte e modifiche: la cancellazione di file temporanei gia' committati resta possibile.
+  local temp; temp="$(git diff --cached --name-only --diff-filter=ACMRT | grep -E "$TEMP_RE" || true)"
+  if [ -n "$temp" ]; then
+    git reset --quiet
+    fail "il commit includerebbe $(printf '%s\n' "$temp" | wc -l | tr -d ' ') file temporanei: $(printf '%s\n' "$temp" | head -20 | tr '\n' ' ')"
   fi
   [ -n "$staged" ] || return 1
   git -c commit.template= commit --quiet --no-verify -m "$m" || fail "git commit"
