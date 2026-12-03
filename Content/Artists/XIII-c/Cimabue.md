@@ -251,7 +251,7 @@ Painted in tempera on wood (dimensions approximately 385 x 223 cm, with slight v
 
 <figure>
   <img src="/Images/Cimabue/cimabue-02.jpg" alt="Crucifix">
-  <figcaption>Crucifix, 1286-88, tempera and gold on panel, 448 x 390 cm, Museo dell'Opera del Duomo, Florence.</figcaption>
+  <figcaption>Crucifix, 1286-88, tempera and gold on panel, 448 x 390 cm, Museo dell'Opera di Santa Croce, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_-_Crucifix_-_WGA04931.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work, executed in tempera on wood and of monumental dimensions, depicts Christ as Christus patiens—that is, a dead and suffering Christ—rendered in a far more human and dramatic manner than in the preceding Byzantine tradition.
