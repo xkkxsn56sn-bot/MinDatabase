@@ -5169,6 +5169,83 @@
       "sha256": "176ca7c88c074edc06525dd7c494c455ed834d2729769367ba42ecc2abc24d8c"
     },
     {
+      "path": "Images/MaestroHorne/maestrohorne-10-zoom.jpg",
+      "width": 3000,
+      "height": 1569,
+      "bytes": 1109146,
+      "sha256": "cc0c3f288cf26570c1d5fae23969f196028575b36b128f572ba4ee9811825495"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-11-zoom.jpg",
+      "width": 2816,
+      "height": 2040,
+      "bytes": 1299363,
+      "sha256": "3154bc34f2f85adfa0a3fc819d8093f77c5e85c20dbb0359f7c88f1fe0246a0d"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-12-zoom.jpg",
+      "width": 1974,
+      "height": 3000,
+      "bytes": 1402848,
+      "sha256": "eb68fcdbc657641fac1708c3ce46f37ddab4a32bcf660e1771034792d21c9437"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-13-zoom.jpg",
+      "width": 1000,
+      "height": 1558,
+      "bytes": 374910,
+      "sha256": "dde08daa74b328b42baaad1e941032535e7b524b62811a40696f1fe5169774f9"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-14-zoom.jpg",
+      "width": 1000,
+      "height": 1558,
+      "bytes": 399386,
+      "sha256": "30fcced546a313f6fbac6705bb519385dfca7217172f8c16129c64fe944a6473"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-15-zoom.jpg",
+      "width": 1770,
+      "height": 3000,
+      "bytes": 820323,
+      "sha256": "a41f21f421bc6cc3d73530ee6d75837096f28fc9c2018ee6c609c7337653ba68"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-16-zoom.jpg",
+      "width": 2181,
+      "height": 3000,
+      "bytes": 1256396,
+      "sha256": "d3035cca0cff8a606ac215440f8b103e88bec26019191cb5a4e0db57e5414327"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-17-zoom.jpg",
+      "width": 2119,
+      "height": 3000,
+      "bytes": 1302637,
+      "sha256": "57707ee66a91a1a35eb287e042da3449b230b2defd9917fcc3fd9db4218db698"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-18-zoom.jpg",
+      "width": 3000,
+      "height": 2631,
+      "bytes": 1056757,
+      "sha256": "934a8ada2c62039d922a556d70149f001fd65dcd430444c50bda7c6907d11408"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-19-zoom.jpg",
+      "width": 1723,
+      "height": 3000,
+      "bytes": 1044705,
+      "sha256": "72faff94e6b4c96d7c6394c99691b05ad66c6c1632b215ef02a31fd7fe6d764a"
+    },
+    {
+      "path": "Images/MaestroHorne/maestrohorne-20-zoom.jpg",
+      "width": 1699,
+      "height": 3000,
+      "bytes": 921565,
+      "sha256": "50f9da2dfb61dbf93e57c65283af855dc6c853fc754c3438ee6724e7ce0cbdaf"
+    },
+    {
       "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-01-zoom.jpg",
       "width": 1602,
       "height": 2576,
