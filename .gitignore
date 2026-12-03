@@ -52,3 +52,7 @@ My-Site-Docs/
 # Telegram (bozze e regole locali)
 TELEGRAM.md
 telegram-drafts/
+
+# Cartelle temporanee del client Google Drive
+.tmp.driveupload/
+.tmp.drivedownload/
