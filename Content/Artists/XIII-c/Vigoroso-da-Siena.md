@@ -51,7 +51,7 @@ meta:
       - "Initial M with the Twelve Apostles, Venice, Fondazione Giorgio Cini, inv. 55, and the initials of a Gradual in a private collection in Zurich (Bellosi; Giorgi); doubted by Marrone"
       - "Madonna of San Biagio at Scrofiano (Tartuferi 1990; Bartalini); given by Sandra Padovani to the young Segna di Bonaventura; unlikely after the new date of the dossal (Marrone)"
       - "Apse fresco of San Bartolomeo in Pantano, Pistoia, and Madonna of Sant'Andrea a Mosciano (Volpe; Conti 1971): now given to Manfredino d'Alberto (Donati 1972)"
-      - "Painted Cross of Santo Stefano a Paterno (Bologna 1960): catalogued by the Fondazione Zeri as by an anonymous Florentine follower of Cimabue"
+      - "Painted Cross of Santo Stefano a Paterno (Bologna 1960): given by Miklós Boskovits (1974, 1976) to Gaddo Gaddi; catalogued by the Fondazione Zeri as by an anonymous Florentine follower of Cimabue"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -544,7 +544,7 @@ The inscription on the plaque names Jesus of Nazareth, King of the Jews. It is w
 
 The Cross shows how widely Cimabue's model spread. Painters in Florence and the surrounding countryside repeated his Crucifix of Santa Croce. Their works differ in quality and in detail. Some, like this one, come close to Vigoroso's manner. This explains why scholars have connected them with him.
 
-The attribution to Vigoroso has not been accepted. A painted Cross and a dossal are hard to compare directly. The Fondazione Zeri keeps the Cross anonymous. Earlier scholars, such as Evelyn Sandberg Vavalà and Garrison, catalogued it among Tuscan crosses. Boskovits cited it in his study of Cimabue and the precursors of Giotto (1976).
+The attribution to Vigoroso has not been accepted. A painted Cross and a dossal are hard to compare directly. The Fondazione Zeri keeps the Cross anonymous. Evelyn Sandberg Vavalà grouped it in 1929 with two other Florentine crosses, now in the Accademia in Florence and the Fogg Museum at Cambridge, Massachusetts. Miklós Boskovits gave all three to [Gaddo Gaddi](/Content/Artists/XIII-c/Gaddo-Gaddi.html) in 1974 and 1976, an attribution reported by Ada Labriola in the Dizionario Biografico degli Italiani (1998).
 
 The photograph shows the Cross in the church, hanging on chains in front of the apse. The painted bands of the apse frame it. The light is warm, and the colours are clear. The gold of the frame shines against the wall. No people are visible.
 
