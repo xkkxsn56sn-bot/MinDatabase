@@ -6163,6 +6163,111 @@
       "sha256": "8db9550a9ecdb84609f13f24bab5fcb420c2d690e9b140fb93d89f73b1981103"
     },
     {
+      "path": "Images/Montano-Arezzo/montano-arezzo-10-zoom.jpg",
+      "width": 1655,
+      "height": 3000,
+      "bytes": 1142620,
+      "sha256": "7ed3ca5b03a958dd039885b1380d542417568b40d15587d05d0f1a970679bde6"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-11-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1570147,
+      "sha256": "5a8cd4b7791c15980171daba73b864f63a0bcb1467ce8dbc2145b09bf6338ce1"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-12-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1569834,
+      "sha256": "e6a86d25b9f82eb94594a86b7a567758d7609f818a5435b63b9f53005e5f0d28"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-13-zoom.jpg",
+      "width": 1205,
+      "height": 2636,
+      "bytes": 1778859,
+      "sha256": "a338198afe4d1d1b39b087913939403d8b5350b193446e9acca3f836d16ba396"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-14-zoom.jpg",
+      "width": 1995,
+      "height": 3000,
+      "bytes": 1158900,
+      "sha256": "6c4eb8f6fed1112afb647ee093c6bf11a38a3be0e2bef570d59a06ba23a3b046"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-15-zoom.jpg",
+      "width": 3000,
+      "height": 2485,
+      "bytes": 1169303,
+      "sha256": "f12ac6a3813fcb88cd55f5799f342db6d19a2de885ba1a847b4d20487323c198"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-16-zoom.jpg",
+      "width": 2481,
+      "height": 3000,
+      "bytes": 1220560,
+      "sha256": "6882751fc96ce341f28e84cadf197f31c12848703570161306c9c4aab813ef97"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-17-zoom.jpg",
+      "width": 3000,
+      "height": 1995,
+      "bytes": 1172731,
+      "sha256": "f18eaa632db6812af88dedec6cea5304b1fb4984d95c09beb9df114a4601a48e"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-18-zoom.jpg",
+      "width": 2424,
+      "height": 3000,
+      "bytes": 1795416,
+      "sha256": "1f56cf003ff40dc09ab17acc5bb2ea130d982f0930b9a33832e961935a63ff83"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-19-zoom.jpg",
+      "width": 3000,
+      "height": 2942,
+      "bytes": 2120187,
+      "sha256": "93891394712323b31d664ad7093965f850479d914b0ced74d25d1a49e3bb91d5"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-20-zoom.jpg",
+      "width": 2221,
+      "height": 3000,
+      "bytes": 1705141,
+      "sha256": "979008762fae2593295f53bbd78f831814e87b81686ee850f9da2f29bd49c6d7"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1488200,
+      "sha256": "bf47b9cf3b48a9e29065cd03f6680698b9c96813d98e1902a07cd587535fcce9"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-22-zoom.jpg",
+      "width": 3000,
+      "height": 2108,
+      "bytes": 1592437,
+      "sha256": "27ca0148f360d848cc266c0442e3f7ccc76fc9b5519b803e520600366a87eff5"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-23-zoom.jpg",
+      "width": 3000,
+      "height": 2614,
+      "bytes": 1256494,
+      "sha256": "3fa48d281b0a19aa984799a2a1a96248dc4b116dce2c14bfb3d53e5ff20b5b49"
+    },
+    {
+      "path": "Images/Montano-Arezzo/montano-arezzo-24-zoom.jpg",
+      "width": 2451,
+      "height": 3000,
+      "bytes": 1058899,
+      "sha256": "5706d8d2f3c4c733dff810756eb805de3a5d03cfcbe69c6d358c4fd2f1053e73"
+    },
+    {
       "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-01-zoom.jpg",
       "width": 1673,
       "height": 2576,
