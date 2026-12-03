@@ -614,7 +614,7 @@ The inference depends on two premises. The first is that the 1307 *Saint Peter* 
 
 A separate proposal, advanced by an American scholar in studies of 1923 and 1932, identified the [Isaac Master](/Content/Artists/XIII-c/Maestro-delle-Storie-di-Isacco.html) of Assisi with Gaddo; it is not accepted in the current literature.
 
-The proper epistemic status is therefore clear. The Saint Cecilia Master is a securely constructed artistic personality. The identification with Gaddo Gaddi is a serious hypothesis, adopted by the Uffizi with a question mark and by its leading recent student with inverted commas, but it is not documented. The traditional name is kept here, and the Gaddo hypothesis is attributed to those who hold it. The documentary and historiographical arguments are examined in the paper [The Master of Saint Cecilia and Gaddo Gaddi](/Content/Papers/MSCandGaddoGaddi.html).
+The proper epistemic status is therefore clear. The Saint Cecilia Master is a securely constructed artistic personality. The identification with Gaddo Gaddi is a serious hypothesis, adopted by the Uffizi with a question mark and by its leading recent student with inverted commas, but it is not documented. The traditional name is kept here, and the Gaddo hypothesis is attributed to those who hold it. The documentary and historiographical arguments are examined in the paper [The Master of Saint Cecilia and Gaddo Gaddi](/Content/Papers/Master-of-Saint-Cecilia-and-Gaddo-Gaddi.html).
 
 ## Errors in circulation
 

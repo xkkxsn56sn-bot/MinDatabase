@@ -5365,6 +5365,90 @@
       "sha256": "9084421595fec1f94265b449450c999edcef52a5e73492f451140d7ccb2c90a6"
     },
     {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-10-zoom.jpg",
+      "width": 3000,
+      "height": 1572,
+      "bytes": 1165733,
+      "sha256": "77b3dc922ef90c0e0f0297148e3ff725ffb324bafc1a9306c30b6b625d68926c"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-11-zoom.jpg",
+      "width": 2024,
+      "height": 2956,
+      "bytes": 1219182,
+      "sha256": "7c3dd9d524bc400caaa3dd20cabadcb2ababce374cd0b8dd4910b4d587ee8c3f"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-12-zoom.jpg",
+      "width": 2024,
+      "height": 2290,
+      "bytes": 666339,
+      "sha256": "095154a63adf8502ec491a06c26f74af1735dbf8dcbd42793e55b07c20baa207"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-13-zoom.jpg",
+      "width": 1825,
+      "height": 1929,
+      "bytes": 1126048,
+      "sha256": "9178fa3f78ea9f96e695a7dfc1e5072577f9710b57520d8fd080877b11c0c989"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-14-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1097374,
+      "sha256": "a2f3ec4254f8542e8c0109e0d194cefc21a5e7d7f9262663e5e9324ce8c40ae7"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-15-zoom.jpg",
+      "width": 1994,
+      "height": 3000,
+      "bytes": 1464743,
+      "sha256": "dc920e6e1efcd0d8f431f5cd94f38f245282f30fa1e62356296b3c9a4d66775e"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-16-zoom.jpg",
+      "width": 1800,
+      "height": 3000,
+      "bytes": 1042827,
+      "sha256": "3c25811a3b27ff483c72472208ff03983bcbc343c1cd2089641feed07562191d"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-17-zoom.jpg",
+      "width": 3000,
+      "height": 2594,
+      "bytes": 1948081,
+      "sha256": "3d8f06d91fd4ee7a62078bc59f6fa8827e46b12f195c3291c273cb80868d6c63"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-18-zoom.jpg",
+      "width": 3000,
+      "height": 1606,
+      "bytes": 1013533,
+      "sha256": "31dc8ab8a32c32173cd58f573d37a04520afa980b6e924b1c0b1eabcabb78397"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-19-zoom.jpg",
+      "width": 2669,
+      "height": 3000,
+      "bytes": 1293498,
+      "sha256": "1497954bdcbc2e833d1a54e8d152e0eac8ff8a8610aa0bbbac8d52d2661b8090"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-20-zoom.jpg",
+      "width": 3000,
+      "height": 2132,
+      "bytes": 2137272,
+      "sha256": "50eb70d2ca0d7e6a3c67622a2b084735afd1cc0e9db65c306fdd43a2846b4f7c"
+    },
+    {
+      "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-21-zoom.jpg",
+      "width": 1820,
+      "height": 3000,
+      "bytes": 904640,
+      "sha256": "47bda050a066770da0fc8145f4221b11a0935f09634d3b1915117e7fc1146036"
+    },
+    {
       "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-05-zoom.jpg",
       "width": 2576,
       "height": 1077,
