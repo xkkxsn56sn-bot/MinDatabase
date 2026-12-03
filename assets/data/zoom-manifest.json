@@ -5253,6 +5253,34 @@
       "sha256": "176ca7c88c074edc06525dd7c494c455ed834d2729769367ba42ecc2abc24d8c"
     },
     {
+      "path": "Images/Maestro-di-Vico/maestro-di-vico-10-zoom.jpg",
+      "width": 1513,
+      "height": 3000,
+      "bytes": 1923000,
+      "sha256": "77a17276f1b40d7800e4d2c1d32b7a72f9f6191e3da3bdc4d0424f9d43a2b8be"
+    },
+    {
+      "path": "Images/Maestro-di-Vico/maestro-di-vico-11-zoom.jpg",
+      "width": 1050,
+      "height": 3000,
+      "bytes": 1315892,
+      "sha256": "dfef42d9a7dfd6fdaf7024c02335357129c0581a42c224c411b3167d137fb5aa"
+    },
+    {
+      "path": "Images/Maestro-di-Vico/maestro-di-vico-12-zoom.jpg",
+      "width": 1026,
+      "height": 3000,
+      "bytes": 1298195,
+      "sha256": "69facc7850096e3d8dd6fbe4d0b5b60fd3fe3b530a5dc945cd3049d31a2ac543"
+    },
+    {
+      "path": "Images/Maestro-di-Vico/maestro-di-vico-14-zoom.jpg",
+      "width": 1709,
+      "height": 3000,
+      "bytes": 982251,
+      "sha256": "9cefb02a9e8646855cc850f3d424673a74a50f7f819bbc750e9bd012e4bdf6d6"
+    },
+    {
       "path": "Images/MaestroHorne/maestrohorne-10-zoom.jpg",
       "width": 3000,
       "height": 1569,
