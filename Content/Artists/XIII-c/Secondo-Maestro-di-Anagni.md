@@ -1,256 +1,523 @@
 ---
 layout: entry
 title: "Secondo Maestro di Anagni"
-subtitle: "Anonymous Roman-Lazian fresco painter; Maestro Ornatista of the Crypt of San Magno, Anagni Cathedral"
-dates: "active c. 1231-1255; born c. 1185-1200; died c. 1255-1265"
+subtitle: "Anonymous fresco painter of the crypt of Anagni Cathedral, called the Ornamental Painter by Pietro Toesca for his interlaced yellow stems and lily cups"
+dates: "Active between 1231 and 1255"
+century: "XIII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Secondo Maestro di Anagni (formerly Maestro Ornatista)"
-      - label: "Primary role"
-        value: "Anonymous fresco master of the Roman-Lazian school"
-      - label: "Period"
-        value: "XIII century; late Romanesque to proto-Gothic transition in central Italy"
-      - label: "Main centers"
-        value: "Anagni, Rome, and central Lazio"
-      - label: "Documentary status"
-        value: "Identity reconstructed through stylistic and workshop analysis"
+        value: "Secondo Maestro di Anagni (Second Master of Anagni), a modern name for one of the three painters of the crypt of San Magno"
+      - label: "Other names"
+        value: "Pittore Ornatista, the Ornamental Painter (Pietro Toesca, 1902); the Ornate Master (Michael Q. Smith, 1965)"
+      - label: "Birth and death"
+        value: "Unknown; no document names him"
+      - label: "Activity"
+        value: "Anagni, crypt of the cathedral, between 1231 and 1255; Toesca thought he came from Rome"
+      - label: "Medium"
+        value: "Fresco, with much painting a secco"
+      - label: "Eponymous works"
+        value: "Vaults III, IV, VII, XI and XII and the walls below vaults III and IV, crypt of San Magno, Anagni Cathedral"
 
-  - title: "IDENTITY AND ATTRIBUTION"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Principal ornamental and hagiographic hand in the Crypt of San Magno, Anagni Cathedral"
-      - "Likely headed an autonomous bottega active across ecclesiastical sites in Lazio"
-      - "Hypothesized prior activity in mosaic contexts connected to San Paolo fuori le Mura (Boskovits)"
-      - "Key figure in the tripartite workshop schema established by modern scholarship for Anagni"
+      - "Known only through works attributed to him on grounds of style"
+      - "Pietro Toesca distinguished him in 1902 and named him after his ornament of yellow stems and white lily cups"
+      - "In Toesca's text he is «the third master»; in the modern numbering, used by the Fondazione Zeri, he is the second"
+      - "The lists of Toesca, Smith and Zeri agree on the vaults of the Ark, the Tetramorphs, the angels of vault IV and the Christ among saints"
+      - "Vault VIII and the Virgin with the Child below vault VII are disputed"
+      - "No document, signature or inscription names him"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth"
-        value: "Unknown; tentatively c. 1185-1200, likely in Lazio or the broader Roman sphere"
-      - label: "Core activity"
-        value: "c. 1231-1255, centered on the Anagni crypt fresco campaign"
-      - label: "Late phase"
-        value: "Possible continuation through workshop production in the mid-XIII century"
-      - label: "Death"
-        value: "Unknown; presumed c. 1255-1265"
-
-  - title: "EARLIER NOMENCLATURE"
-    pairs:
-      - label: "Maestro Ornatista"
-        value: "Denomination introduced by Pietro Toesca (1902); refers to his lavish ornamental manner"
-      - label: "Secondo Maestro di Anagni"
-        value: "Superseded the Toesca denomination through the decisive intervention of Miklós Boskovits (1979)"
-
-  - title: "PATRONAGE"
-    pairs:
-      - label: "Primary patron"
-        value: "Bishop Alberto of Anagni, Diocese of Anagni, c. 1231–1255"
-      - label: "Institutional patron"
-        value: "Chapter of the Cathedral of Santa Maria Assunta, Anagni"
-      - label: "Probable earlier patron"
-        value: "Papal workshop of San Paolo fuori le Mura, Rome (hypothetical; Boskovits)"
-      - label: "Workshop attribution patron"
-        value: "Cardinal Stefano Conti (nephew of Innocent III, vicar of Innocent IV), Santi Quattro Coronati, Rome, c. 1246"
-      - label: "Broader context"
-        value: "Pontificates of Gregory IX (1227–1241) and Innocent IV (1243–1254); papacy as the primary engine of artistic patronage in the Lazio"
+      - label: "1231"
+        value: "On 20 April, under Pope Gregory IX and Bishop Alberto, Master Cosmas moves the altar of San Magno; the floor of the crypt is laid by Cosmas and his sons"
+      - label: "Between 1231 and 1255"
+        value: "Three painters and their assistants decorate the crypt, working side by side; recent studies prefer the years of Gregory IX (1227–1241)"
+      - label: "1246"
+        value: "Dedication of the chapel of San Silvestro at the Santi Quattro Coronati, Rome, whose frescoes Toesca and Smith compared with his"
+      - label: "1250"
+        value: "Inscription of Bishop Pandolfo in the nave, on which Smith based a date of about 1250–1255 for the frescoes"
+      - label: "1255"
+        value: "Pope Alexander IV consecrates the two side altars of the crypt"
+      - label: "1902"
+        value: "Pietro Toesca publishes the frescoes and names the Ornamental Painter"
+      - label: "1965"
+        value: "Michael Q. Smith calls him the Ornate Master and lists six vaults"
+      - label: "1979"
+        value: "Miklós Boskovits proposes the frescoes of San Nicola at Filettino as his work"
 
   - title: "KEY WORKS"
     list:
-      - "Cristo Pantocratore and hagiographic scenes of San Magno — vault and wall frescoes, Crypt of San Magno, Anagni Cathedral (in situ)"
-      - "Scenes from the Life of San Giovanni Evangelista — Crypt of San Magno, Anagni Cathedral (in situ)"
-      - "Ornamental vault programmes with pearl-bordered arches, jeweled cornices, and interlaced borders — Crypt of San Magno, Anagni Cathedral (in situ)"
-      - "Flowering meadow passages — decorative fresco sections, Crypt of San Magno, Anagni Cathedral (in situ)"
-      - "Frescoes, San Nicola, Filettino, Monti Ernici (workshop attribution; in situ)"
-      - "San Silvestro cycle — Santi Quattro Coronati, Rome, c. 1246 (workshop attribution; in situ)"
+      - "Vault XII: the Ark among the Philistine cities of Azotum, Gaza, Ekron and Ascalon, with the Virgin orans in the central medallion"
+      - "Vault XI: the return of the Ark on a cart drawn by two cows"
+      - "Vault III: Tetramorphs"
+      - "Vault IV: angels holding a medallion with a jewelled cross"
+      - "Vault VII: four prophets around the Lamb of God"
+      - "Wall below vault III: the martyrdom of Saint John at the Latin Gate and a miracle of Saint Magnus"
+      - "Wall of bay IV: Christ enthroned among four saints"
 
-  - title: "ARTISTIC PROFILE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Lavish deployment of ornamental framing: pearl-bordered arches, jeweled cornices, interlaced borders, foliate and geometric motifs"
-      - "Intense saturated palette dominated by lapis lazuli blues, gold yellows, and vivid reds recalling the luminous world of Byzantine mosaic"
-      - "Figural style governed by pronounced Byzantine linearity; drapery systems defined through rhythmic, elegantly schematic fold patterns"
-      - "Elongated, refined hands; measured gestural decorum wholly consistent with the Byzantine hieratic tradition"
-      - "Ornament and figuration fully integrated: decoration functions as the structural logic of the pictorial surface, not as addendum"
-      - "Flowering meadow passages unique within the Anagni ensemble; plausibly influenced by Southern Italian Norman manuscript illumination"
-      - "Two-dimensional spatial organization; figures in horizontal registers against flat or minimally articulated grounds"
-      - "Precise, meticulous buon fresco technique with careful preparatory sinopia underdrawing"
-      - "Expert command of the vault as pictorial field: ornamental bands defining webs and ribs; compositions adapted to curvature"
+      - "Vault VIII with six-winged angels: Ornate Master for Smith; First Master for the Fondazione Zeri; a pupil of the Painter of the Translations for Toesca"
+      - "Virgin nursing the Child among saints, below vault VII: Toesca and Zeri give it to him; Smith gives it to the Anagni Master"
+      - "Frescoes of San Nicola at Filettino: proposed by Boskovits (1979) and judged persuasive by the Enciclopedia dell'Arte Medievale; anonymous Roman painter in the Fondazione Zeri, with this master as another attribution"
+      - "Activity as a mosaicist at San Paolo fuori le Mura: a hypothesis of Boskovits, without documentary support"
+      - "Chapel of San Silvestro, Santi Quattro Coronati, Rome: compared with his work by Toesca and Smith, but by a different painter"
+      - "The peacocks on flowering meadows belong, for Toesca, to the Painter of the Translations; of the stories of Saint John, only the martyrdom at the Latin Gate is his"
 
-  - title: "INFLUENCES"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Venetian-Byzantine mosaic tradition, mediated through the San Paolo fuori le Mura workshop, Rome (c. 1210s–1220s)"
-      - "Byzantine illuminated manuscript art: jeweled canon tables, pearl-bordered headpieces, interlaced foliate ornament"
-      - "Norman-Sicilian mosaic tradition — Monreale, Cefalù, Cappella Palatina — jeweled surface ornament and gold-ground chromatics"
-      - "Roman twelfth-century fresco tradition: hieratic compositional conventions of the Lazio school (San Clemente lower church; Castel Sant'Elia)"
-      - "Cosmati marble mosaic work: architectural framing language and ornamental vocabulary of workshop contemporaries"
-      - "Byzantine enamel and goldsmith work: jeweled precision of surface treatment and chromatic organization"
+      - "Ornament of yellow stems knotted into rings, with white lily cups veined in red and blue"
+      - "Faces with a hard oval, round red spots on the cheeks and two lines on the forehead"
+      - "Crowded narrative scenes with rows of heads and piled towers, and figures that sometimes cross the frame"
+      - "Painted heads of beasts on the corbels, close to Romanesque sculpture and bronze doors"
+      - "A conservative Roman style, which Smith compared with the frescoes of Castel Sant'Elia"
+      - "Formation in a Byzantine tradition centred in Rome, according to Toesca"
 
-  - title: "COLLABORATORS AT ANAGNI"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Primo Maestro di Anagni — independent workshop; master of the hagiographic and cosmological cycles"
-      - "Terzo Maestro di Anagni — independent workshop; more naturalistically advanced; tentatively identified with Frater Romanus"
-      - "Maestro Cosma (with sons Luca and Jacopo) — cosmati pavement, Crypt of San Magno, dated 1231"
+      - "The cathedral of Anagni, whose crypt holds the relics of San Magno under the main altar"
+      - "Pope Gregory IX, a native of Anagni, who commissioned the floor of the crypt and built a palace opposite the cathedral"
+      - "Bishop Alberto, named in the inscriptions of 1231, and Bishop Pandolfo, named in an inscription of 1250"
+      - "Anagni as the birthplace of four popes of the thirteenth century: Innocent III, Gregory IX, Alexander IV and Boniface VIII"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Primo Maestro di Anagni"
-        url: "/Content/Artists/XIII-c/Primo-Maestro-di-Anagni.html"
-      - title: "Pietro Cavallini"
-        url: "/Content/Artists/XIII-c/Pietro-Cavallini.html"
-      - title: "Jacopo Torriti"
-        url: "/Content/Artists/XIII-c/Jacopo-Torriti.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-
-  - title: "THEMATIC KEYWORDS"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Byzantine ornamentalism"
-      - "Venetian-Byzantine inflection in Roman painting"
-      - "Jeweled surface decoration"
-      - "Hagiographic fresco cycle"
-      - "Vault painting"
-      - "Bottega transmission and workshop culture"
-      - "Papal-imperial conflict iconography"
-      - "Medieval Lazio fresco painting"
-      - "Crypt of San Magno, Anagni"
-      - "Itinerant medieval craftsman"
+      - "Toesca (1902) judged him a fine decorator and a poor story-teller"
+      - "Smith (1965) called him a considerable artist on a large scale, citing the Christ among four saints"
+      - "Guglielmo Matthiae discussed the crypt in his Pittura romana del Medioevo (1965–1966)"
+      - "Boskovits (1979) linked him with Filettino and with the mosaics of San Paolo fuori le Mura"
+      - "Marius Hauknes (2021) treats the three painters as a Roman team working side by side under Gregory IX"
+      - "Related pages on the site: Primo Maestro di Anagni, Terzo Maestro di Anagni, Maestro Consolo"
 
 scholars:
-  - title: "Pietro Toesca"
-    url: "/scholars.html#toesca-pietro"
-  - title: "Miklos Boskovits"
+  - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
-  - title: "Luciano Bellosi"
-    url: "/scholars.html#bellosi-luciano"
-  - title: "Roberto Longhi"
-    url: "/scholars.html#longhi-roberto"
-  - title: "Serena Romano"
-    url: "/scholars.html#romano-serena"
-  - title: "Edward B. Garrison"
+  - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
-  - title: "Richard Offner"
-    url: "/scholars.html#offner-richard"
-  - title: "Mario Salmi"
-    url: "/scholars.html#salmi-mario"
+  - title: "Matthiae, Guglielmo"
+    url: "/scholars.html#matthiae-guglielmo"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
+  - title: "Tomei, Alessandro"
+    url: "/scholars.html#tomei-alessandro"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
+
+bibliography:
+  sources:
+    - "Fondazione Federico Zeri, Catalogo, schede opera 1501, 1502, 1509, 1527, 1534, 1578 and 1623 (crypt of San Magno, Anagni) and 1782, 1784 (San Nicola, Filettino)."
+    - "Inscriptions of 1231 in the crypt of San Magno, as published by Smith (1965), pp. 5–6."
+  studies:
+    - "Toesca, Pietro, 'Gli affreschi della cattedrale di Anagni', *Le Gallerie Nazionali Italiane*, 5, 1902, pp. 116–187."
+    - "Smith, Michael Q., 'Anagni: An Example of Medieval Typological Decoration', *Papers of the British School at Rome*, 33, 1965, pp. 1–47."
+    - "Matthiae, Guglielmo, *Pittura romana del Medioevo*, Rome, 1965–1966, II, pp. 131–145."
+    - "Boskovits, Miklós, 'Gli affreschi del Duomo di Anagni: un capitolo di pittura romana', *Paragone*, 30, 357, 1979, pp. 3–41."
+    - "Hugenholtz, Frederik W. N., 'The Anagni Frescoes: A Manifesto', *Mededelingen van het Nederlands Instituut te Rome*, 41, 1979, pp. 139–172."
+    - "De Sanctis, M. L., Bianchi, A., and Lauria, A., 'Anagni', *Enciclopedia dell'Arte Medievale*, I, Rome, 1991."
+    - "Tomei, Alessandro, in *Un universo di simboli. Gli affreschi della cripta nella cattedrale di Anagni*, Rome, 2001, pp. 39–48 (cited by Hauknes 2021)."
+    - "Draghi, Andreina, in *La pittura medievale a Roma*, 5, 2012, pp. 137–176 (cited by Hauknes 2021)."
+    - "Hauknes, Marius B., 'Painting against Time: Spectatorship and Visual Entanglement in the Anagni Crypt', *The Art Bulletin*, 103, 1, 2021, pp. 7–36."
 ---
 
-## Identity and Historical Context
+## A Painter of the Crypt of San Magno
 
-The artist conventionally designated as the *Secondo Maestro di Anagni*, known in earlier scholarship as the *Maestro Ornatista*, a denomination introduced by Pietro Toesca in his foundational 1902 study, belongs to the distinguished yet anonymous tradition of medieval Italian wall painters whose identities have been irretrievably lost to history, surviving only through the evidence encoded in the material fabric of their works. The appellation "Secondo Maestro," which eventually superseded the older Toesca terminology through the decisive intervention of Miklós Boskovits in his 1979 monograph *Gli affreschi del Duomo di Anagni: un capitolo di pittura romana*, places this painter in a tripartite schema of workshops responsible for decorating one of the most extraordinary pictorial ensembles in the entirety of medieval Europe: the Crypt of San Magno beneath the Cathedral of Anagni.
+The *Secondo Maestro di Anagni*, or Second Master of Anagni, is one of the three anonymous painters who decorated the crypt of Anagni Cathedral. The crypt lies under the presbytery and is dedicated to San Magno, the patron saint of the town. Its walls and its twenty-one small vaults are covered with more than 500 square metres of painting. No document names the painters, and no date is painted beside their work. Everything we know about this master comes from the frescoes themselves.
 
-His birth date remains irrecoverable from documentary sources; on the basis of stylistic analysis and the probable chronology of his known commissions, scholars tentatively position his birth in the closing decades of the twelfth century, approximately between 1185 and 1200, most likely in the Lazio region or in the broader cultural sphere of Rome and its periphery. His death, equally unattested in surviving written records, is presumed to have occurred sometime in the third quarter of the thirteenth century, perhaps around 1255 to 1265, consistent with the completion of the great fresco campaign in Anagni and the subsequent absence of traceable works attributable to his hand or workshop. The cause of his death is, like virtually every biographical detail pertaining to this master, unknown, a silence that is itself eloquent testimony to the social invisibility of the medieval craftsman, whose art was conceived as an act of devotional service rather than an expression of individual genius.
+[Pietro Toesca](/scholars.html#toesca-pietro) was the first to separate the three hands of the crypt, in a long article of 1902. He called this painter the Pittore Ornatista, the Ornamental Painter. The name came from his ornament, above all from the yellow stems that he twisted into knots and filled with white lily cups. Toesca judged him a fine decorator but a poor story-teller. Later scholars have kept his name, his group of works and much of his judgement.
 
-## Family and Workshop Origins
+The British scholar Michael Q. Smith called him the Ornate Master in 1965. Smith gave him six vaults of the crypt and the walls below two of them. The Fondazione Zeri, whose photographic archive is now online, calls him the Second Master of Anagni. In that archive he is the author of five vaults and two wall paintings. The lists of Toesca, Smith and Zeri agree on most works but differ on a few.
 
-The Secondo Maestro di Anagni was, by every indication available to modern scholarship, a product of the complex and hierarchically organized system of medieval craft transmission in which artistic knowledge passed not primarily through formal instruction but through the intimate bonds of family lineage and the institutional structures of the workshop, or *bottega*. It is a historiographical commonplace, though no less significant for being familiar, that the overwhelming majority of medieval painters of his generation, active in the Lazio and the broader Italian peninsula during the second and third decades of the thirteenth century, remain entirely anonymous to us, their family names, places of origin, and biographical circumstances preserved only in the rarest instances, typically through contractual documents, inscriptions, or the chance survival of notarial archives.
+The vaults of this master tell part of the story of the Ark of the Covenant. The Philistines had captured the Ark in battle and carried it to their cities, where God struck them with plague. The Second Master painted the Ark among the Philistine cities and the Ark sent back on a cart drawn by two cows. In the centre of one vault he set the Virgin with raised hands, crowned and framed by a medallion. Other vaults hold the four-faced creatures of Ezekiel's vision, angels and prophets.
 
-In the case of the Secondo Maestro, no such documentary evidence has come to light; not a single charter, guild registration, or notarial act can be associated with his name or with any workshop structure that might be identified as his own. His social background must therefore be reconstructed, tentatively and with due scholarly circumspection, from the nature and quality of his technical formation, from the evidence of collaborative workshop practice visible in the Anagni frescoes themselves, and from what is known of the milieu in which artists of comparable training and aspiration operated during this period.
+On the walls he painted a large Christ enthroned among four saints. He also painted two stories side by side: the martyrdom of Saint John the Evangelist at the Latin Gate and a miracle of Saint Magnus. Smith considered the Christ among saints his best work. Toesca thought it showed the nature of the painter better than any other fresco. It is the clearest place to study his manner of drawing faces.
 
-The presence of distinct but recognizably coordinated hands within the Anagni crypt suggests that the Secondo Maestro worked with a team of assistants and collaborators who shared his decorative sensibility and technical vocabulary, even if they did not match the refinement of his most accomplished passages. This collaborative structure is entirely consistent with the family-based workshop model characteristic of medieval artistic production, in which a *capo bottega*, a master craftsman who might be the biological father, an uncle, or an adoptive master of younger practitioners, trained and supervised a small group of subordinates whose labors were essential to the completion of large-scale commissions.
+The date of the crypt is known only within limits. In 1231 the altar of San Magno was moved and the marble floor was laid. In 1255 Pope [Alexander IV](/endnotes.html#fn-alexander-iv) consecrated the two side altars of the crypt. The frescoes were probably painted between these two events, and recent studies favour the earlier years. This page presents the master's works in the crypt and the comparisons that scholars have drawn with other paintings in Rome and Lazio.
 
-The Roman painting milieu of the early thirteenth century was particularly dense with such family enterprises; the Cosmati, active in precisely the same decades and in closely overlapping geographical territories, offer the most celebrated example of how craft identity could be transmitted across generations while maintaining a recognizable stylistic continuum. It is plausible, though strictly speculative, that the Secondo Maestro was born into a family with established connections to the mosaic and fresco workshops active in Rome during the late twelfth century, workshops whose production would have provided him with both a technical foundation and a network of ecclesiastical patronage indispensable for securing the kind of major commission represented by the Anagni crypt.
+## The Ornamental Painter
 
-The hypothesis advanced by Boskovits that the Secondo Maestro may have been active as a mosaicist in the workshop of San Paolo fuori le Mura before his documented presence at Anagni lends particular weight to the notion of a family background deeply embedded in the monumental decorative arts of the Roman church. Mosaic workshops of this period typically recruited their practitioners through hereditary channels, and a young painter trained in the demanding medium of tessera-based mosaic would have acquired precisely the kind of rigorous chromatic discipline and ornamental precision that characterizes the Secondo Maestro's fresco technique at its most distinctive.
+Toesca discussed the three painters in a fixed order. He began with the painter whom he identified with a monk named Romanus, then the Painter of the Translations, and last the Ornamental Painter. In his text the Ornamental Painter is therefore «the third master». The modern numbering, in which he is the second, follows a different order. Readers of the older literature should keep this difference in mind.
 
-The intense blues and vivid gold yellows that dominate his painted surfaces at Anagni recall unmistakably the luminous chromatic world of Byzantine-inflected mosaic production, and it is entirely reasonable to suppose that his formative years were spent in direct contact with mosaicists of Venetian or Byzantine origin working in Roman ecclesiastical commissions. Such a formation would have been mediated, in the first instance, by the family environment, by a father or older relative who had himself participated in the prestigious mosaic campaigns of the Roman patriarchal basilicas and who transmitted to the younger man not merely technical skills but also the patronage relationships and artistic contacts that sustained a career in monumental religious decoration.
+For Toesca the Ornamental Painter was above all a decorator. He traced slender stems of a golden yellow across the vaults and arches, and from them grew white flowers veined with red and blue. When he painted figures, Toesca wrote, his hand could not free itself from the habits of a calligrapher. Faces and garments were marked in a fixed and conventional way. Toesca admitted that the other two masters also designed fine ornament, but he thought the name suited this painter best.
 
-The Secondo Maestro's evident mastery of both decorative organization and figural representation implies a lengthy and intellectually demanding apprenticeship, almost certainly spanning at least a decade of practical training under the supervision of an experienced master. In the workshop culture of the medieval Lazio, such apprenticeships typically began in early adolescence, when a boy of perhaps twelve or thirteen years would be placed, through family arrangement or guild agreement, in the bottega of an established painter, there to learn the grinding of pigments, the preparation of *intonaco*, the application of sinopia underdrawing, and the complex procedural sequence of buon fresco painting.
+Toesca listed his works in a footnote. They were the biblical stories of vaults XII and XIII, the frescoes of vaults III, IV and VII and the walls below these three vaults. On the wall below vault VII he named a Virgin nursing the Child among saints. In his main text, however, Toesca gave vault XIII to the Painter of the Translations. The «XIII» of the footnote should probably be read as XI, the vault that continues the story of the Ark from vault XII.
 
-The quality and range of the Secondo Maestro's surviving work suggests that he completed this apprenticeship with distinction, emerging as a practitioner capable of operating independently and of directing the collaborative labor of subordinate painters on large-scale wall decoration campaigns. His workshop identity, his capacity to train and lead others, implies that he himself subsequently became a *capo bottega*, transmitting to younger painters the techniques and iconographic traditions he had absorbed through his own formation. The diffusion of his stylistic characteristics into related but qualitatively inferior works, such as the frescoes associated with his workshop at the Santi Quattro Coronati in Rome, testifies to this teaching function and to the existence of a recognizable bottega culture organized around his distinctive ornamental sensibility
+The decorator was at his best, for Toesca, in the corbels from which the vaults spring. There he painted four heads of beasts with staring eyes. Toesca compared them with Romanesque marble lions and with the masks on bronze doors. In the arch towards vault XIII he wove his favourite stems and set small birds among the lilies, crouching as in nests. These details show a painter who drew his ideas from sculpture and metalwork as much as from painting.
 
-## Patronage and Ecclesiastical Commission
+Toesca also asked where the painter came from. He placed him in an impoverished Byzantine tradition, centred in Rome or in the monasteries of Subiaco. He found yellow stems with flower cups very like his in a vault of the Sacro Speco at Subiaco. In his conclusion he wrote that the Ornamental Painter came to Anagni from Rome. He saw him as a follower of a popular Byzantine art, like the painter of the chapel of San Silvestro at the Santi Quattro Coronati.
 
-The primary and most consequential patron associated with the career of the Secondo Maestro di Anagni was the ecclesiastical establishment of the Cathedral of Anagni, acting under the broader authority of the Anagnine bishops during one of the most politically charged and artistically productive decades in the history of the medieval papacy. The fresco campaign in the Crypt of San Magno, to which the Secondo Maestro contributed some of its most visually arresting passages, is generally dated by scholars to the period between 1231 and 1255, a chronological bracket established by Toesca through the convergence of two documentary anchors: the epigraphic evidence recording the removal of the altar of San Magno in 1231 and the formal consecration of the crypt in 1255.
+Toesca's judgement of the narrative scenes was severe. He found the faces stiff, the gestures repeated and the stories dull. He described the citizens on the walls of the Philistine cities as grotesque. Yet he praised the decorative frame of vault XII and the golden scrolls of vaults III and IV. In his view the master's merit lay in the ornament rather than in the story.
 
-Bishop Alberto of Anagni, under whose supervision the cosmati pavement was executed by Maestro Cosma and his sons Luca and Jacopo, the pavement itself dated 1231, must be regarded as the principal initiating patron of the entire decorative enterprise, even if the specific terms of his commission to the individual workshop masters remain undocumented. The bishop's decision to undertake so ambitious and expensive a pictorial program for the crypt, a space dedicated to the veneration of the relics of San Magno, must be understood within the context of the intense political and symbolic rivalry between the papacy and the Holy Roman Empire that dominated the ecclesiastical life of central Italy during the pontificate of Gregory IX (1227–1241), himself a native of Anagni.
+## Smith's Ornate Master and the Map of the Crypt
 
-The political and theological dimensions of the patronage context at Anagni have been illuminated by the important study of Hungenholtz (1979), who argued persuasively that the iconographic program of the crypt frescoes was designed in the light of the conflict between Gregory IX and the Emperor Frederick II, culminating in the imperial excommunication, and that the crypt was conceived as a kind of papal chapel in which the painted imagery would assert, through a carefully orchestrated sequence of biblical, hagiographic, and cosmological subjects, the absolute sovereignty of divine and ecclesiastical authority over secular power.
+Smith studied the crypt as a whole in his article «Anagni: An Example of Medieval Typological Decoration». He read the paintings as one programme, in which the events of the Old Testament announce those of the New. Within this programme he separated the three painters again. He kept Toesca's names for two of them, calling them the Master of the Translations and the Ornate Master. For the third he used the name Anagni Master.
 
-Within this ideologically loaded decorative program, the contribution of the Secondo Maestro occupied a strategically significant zone of the crypt, including the area surrounding the Cristo Pantocratore and the scenes of hagiographic narrative involving San Magno, imagery whose visual authority was critical to the overall symbolic structure of the ensemble. The patron who commissioned this specific section of the decoration almost certainly collaborated with a theologian or learned ecclesiastic in designing the iconographic program, while the Secondo Maestro's responsibility was to give pictorial form to specifications that had been articulated by the patron's theological advisors. This relationship between learned patron and skilled craftsman-executor is entirely typical of medieval monumental painting commissions, in which the *inventio*, the intellectual conception of the subject matter, was typically regarded as belonging to the patron's sphere, while the *dispositio* and *elocutio*, the compositional arrangement and technical execution, fell to the artist.
+Smith gave the Ornate Master vaults XII and XI, with the stories of the Ark. He gave him the Tetramorphs of vault III and the angels of vault IV, together with the walls below them. He added two vaults near the secondary entrance of the crypt: vault VIII, with what he called Half-Angels, and vault VII, with four prophets around the Lamb of God. Smith did not give him the Virgin nursing the Child below vault VII. He gave that fresco to the Anagni Master, who in the numbering of this site is the [Terzo Maestro di Anagni](/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html).
 
-It is worth considering the possibility that the Secondo Maestro's commission at Anagni was not his first association with papal or episcopal patronage in the Lazio region. Boskovits's hypothesis that he may have worked as a mosaicist in the workshop of San Paolo fuori le Mura, a commission directly controlled by the papacy and executed with the participation of Venetian craftsmen during the second and third decade of the thirteenth century, would imply that he had already demonstrated his capabilities in the context of high-profile ecclesiastical patronage before being engaged at Anagni.
+The photographic archive of [Federico Zeri](/scholars.html#zeri-federico) gives a slightly different map. It assigns to the Second Master the vaults III, IV, VII, XI and XII. It assigns to him the Christ enthroned among saints on «wall 5» and a Virgin and Child enthroned among apostles on «wall 10». It gives vault VIII to the First Master, the [Primo Maestro di Anagni](/Content/Artists/XIII-c/Primo-Maestro-di-Anagni.html). The archive dates all these works between 1231 and 1255.
 
-The network of recommendations and professional endorsements through which medieval craftsmen obtained major commissions was dense and socially complex; a painter who had worked satisfactorily on a papal mosaic project would naturally have been known to the bishops and canons of the regional churches within the papal orbit, making the transition to the Anagni commission an entirely plausible consequence of prior successful engagement in the Roman ecclesiastical world. The Anagnine bishops of the first half of the thirteenth century were, moreover, extraordinarily well connected to the highest levels of papal administration, four of them becoming popes in this period alone, and their patronage decisions would have been informed by knowledge of the best available artistic talent within the Roman milieu.
+Vault VIII is therefore disputed. Toesca gave it to a pupil of the Painter of the Translations, Smith to the Ornate Master and Zeri to the First Master. The Virgin with the Child and saints below vault VII is also disputed. Toesca and Zeri give it to this master, while Smith gives it to the Anagni Master. The wall numbers of the Zeri archive do not follow Smith's numbering of the bays, so the match between «wall 10» and the wall of bay VII still needs to be checked on a plan.
 
-The attribution to the Secondo Maestro of frescoes in the church of San Nicola at Filettino, a small settlement in the Monti Ernici southeast of Rome, opens a further dimension of his patronage profile, suggesting that his commissions were not confined exclusively to the great cathedral project at Anagni but extended to smaller, local ecclesiastical establishments whose patrons sought the services of a painter recognized within the regional artistic network. The nature of the Filettino commission remains poorly documented, but the stylistic affinity between these frescoes and the Anagni work is sufficiently compelling to place them within the same workshop tradition, if not necessarily from the master's own hand.
+Smith also studied the order of the plaster. In bay VII the Virgin below the vault was painted after the prophets of the vault. In bay II the Anagni Master painted below, and therefore after, the Master of the Translations. Smith concluded that these facts do not prove that the masters worked one after another. He thought that all three probably worked at the same time.
 
-This pattern of diffusion, in which the distinctive stylistic idiom of a workshop master appears in both major urban commissions and smaller regional decorations, is characteristic of the medieval Lazio painting milieu, where itinerant craftsmen regularly traveled between important centers and provincial destinations, bringing with them the visual languages they had developed in more prestigious contexts. The patrons of Filettino, almost certainly local ecclesiastical figures of more modest means and ambition than Bishop Alberto of Anagni, nonetheless shared with their more powerful contemporaries the fundamental aspiration to dignify the sacred space of their church with painted imagery of recognizable quality and devotional efficacy.
+The Fondazione Zeri gives the bibliography of each of its entries. For this master it cites Toesca and the second volume of [Guglielmo Matthiae](/scholars.html#matthiae-guglielmo)'s *Pittura romana del Medioevo*, published in 1965 and 1966. The older photographs in the archive show how anonymous the painter once was. A Brogi photograph of the Christ among saints is labelled as the work of an unknown Byzantine painter. Another, of vault IV, gives the vault to an unknown painter of the eleventh century.
 
-The question of the Secondo Maestro's possible involvement in the decorative program of the Santi Quattro Coronati in Rome, an attribution suggested by Toesca and subsequently nuanced by Boskovits, who associated the Roman works with the Secondo Maestro's bottega rather than with the master himself, introduces a further important layer of patronage into the analysis. The frescoes of San Silvestro at the Santi Quattro Coronati, executed around 1246 and depicting the legend of the Emperor Constantine and Pope Sylvester, were commissioned by Cardinal Stefano Conti, a nephew of Pope Innocent III and vicar of Innocent IV, in the context of the renewed conflict between the papacy and Frederick II.
+## The Question of Date
 
-This commission would place the Secondo Maestro's workshop in direct relationship with one of the most politically active and theologically sophisticated patrons of mid-thirteenth-century Rome, a figure whose program for the San Silvestro cycle was explicitly propagandistic in its assertion of papal authority over imperial power, deploying pictorial narrative as a weapon in a war of institutional legitimacy. Whether the Secondo Maestro personally directed this work or whether it was executed by workshop assistants who had absorbed his stylistic vocabulary, the association between his decorative idiom and the ideological priorities of the Conti patronage is deeply revealing of the cultural and political networks within which he operated.
+The frescoes carry no date, so their date must be deduced from other evidence. An inscription on the wall of bay IV records that on 20 April 1231, in the fifth year of Pope [Gregory IX](/endnotes.html#fn-gregory-ix), the altar of San Magno was moved. The work was done by Master Cosmas, under Bishop Alberto, and the body of Saint Hippolytus was found. The inscription stands below the Christ among saints painted by this master. Another inscription names Cosmas and his sons Luke and James as the makers of the floor.
 
-The broader context of patronage in which the Secondo Maestro functioned was shaped by the extraordinary efflorescence of ecclesiastical building and decoration that accompanied the pontificates of Innocent III, Gregory IX, and Innocent IV, a period during which the papacy deployed art on an unprecedented scale as an instrument of institutional self-assertion. The Lazio region, as the immediate geographical sphere of papal authority, was particularly rich in commissions for monumental pictorial decoration during these decades, and the artists who succeeded in obtaining major papal or episcopal commissions found themselves embedded in a network of demand that could sustain entire careers. The Secondo Maestro was evidently one of the painters who benefited from this patronage environment, his decorative skills and Byzantinizing chromatic refinement precisely suited to the aesthetic expectations of an ecclesiastical elite that associated ornamental splendor with the dignity of the sacred and the authority of the institution. His workshop's capacity to combine rigorous ornamental patterning with iconographically complex figural narratives made him an ideal collaborator for the kind of multi-subject, theologically ambitious pictorial programs that characterized the great thirteenth-century crypt and chapel decorations of the Lazio.
+The second fixed point is 1255. In that year Pope Alexander IV consecrated the two side altars of the crypt. Toesca thought that the decoration was probably already finished by then. Smith agreed that the frescoes had been completed before the dedication. Most scholars therefore place the paintings between 1231 and 1255.
 
-## Painting Style
+Within these limits opinions have changed. Toesca dated the frescoes to about 1250–1255. Smith accepted this date and linked it with the work of Bishop Pandolfo, whose inscription in the nave bears the year 1250, the eighth year of Pope [Innocent IV](/endnotes.html#fn-innocent-iv). On this view the crypt was painted at the end of the period. Smith's dating also made the chapel of San Silvestro in Rome, of 1246, a few years earlier than Anagni.
 
-The Secondo Maestro di Anagni is distinguished within the rich and complex pictorial landscape of thirteenth-century Italian fresco painting by a style of exceptional decorative intensity, organized around a distinctive repertoire of ornamental motifs that are deployed with consistent precision and evident delight throughout his surviving works. His most immediately recognizable characteristic, the one that earned him the earlier designation of *Maestro Ornatista*, or "Master of Ornament," assigned by Toesca in his 1902 study, is the lavish deployment of decorative framing elements: rows of pearls encircling cornices, pearl-bordered arches, rich interlaced borders, and a vocabulary of foliate, geometric, and jeweled ornament that suffuses every architectural division of the painted surface with chromatic splendor.
+More recent studies prefer the earlier part of the period. Marius Hauknes, writing in 2021, notes that scholars now tend to place the frescoes in the reign of Gregory IX, from 1227 to 1241. He refers to an essay of 2001 by [Alessandro Tomei](/scholars.html#tomei-alessandro). Gregory IX was a native of Anagni, built a palace opposite the cathedral and commissioned the floor of the crypt. A date in his reign would join the paintings closely to the floor of 1231.
 
-These ornamental systems are not merely decorative addenda to the figural scenes they frame; they are structurally integral to the visual logic of his compositions, establishing the hierarchical relationships between different zones of the painted surface and guiding the viewer's attention through the complex iconographic program with a directness and confidence that reveals a painter of considerable intellectual sophistication. The use of golden yellow, applied with a consistency and brilliance that suggests familiarity with mosaic technique and with the gold grounds of Byzantine icon painting, gives his surfaces a luminosity that distinguishes them sharply from the more austere chromatic palette of the Primo Maestro working in the same crypt.
+Anagni was the birthplace of four popes of the thirteenth century. They were [Innocent III](/endnotes.html#fn-innocent-iii), Gregory IX, Alexander IV and [Boniface VIII](/endnotes.html#fn-pope-boniface-viii). Gregory IX had a palace in the town, close to the cathedral. Hauknes describes the crypt as a kind of palace chapel turned towards the papal residence. This setting helps to explain the size and richness of the decoration.
 
-The figural style of the Secondo Maestro is governed by a pronounced linearity that sets him clearly apart from the naturalistic tendencies of the Terzo Maestro active in the same ensemble. His figures are defined primarily through the rhythmic articulation of drapery folds, rendered in a manner that reveals deep familiarity with the conventions of Byzantine icon painting and illuminated manuscript art, in which line carries the primary burden of formal definition rather than the modulation of light and shadow. The drapery systems of his painted figures are characterized by a elegant, somewhat schematic quality, the folds falling in regular, decoratively pleasing patterns that prioritize visual harmony over anatomical fidelity, and this quality of regulated elegance extends to the treatment of facial features, which are rendered with a calm, frontal dignity characteristic of the Byzantine hieratic tradition. The hands of his figures are invariably elongated and refined, the gestures measured and formal, the postures governed by a decorum entirely consistent with the sacred context of the imagery. There is, in the Secondo Maestro's figural work, a quality of jeweled precision that connects his practice to the world of the Byzantine enamel-worker and goldsmith, an association that is consistent with the hypothesis of his formation in a workshop environment where different media of sacred art were produced in close proximity to one another.
+Hauknes does not separate the three painters or use their names. He speaks of three Roman painters who, with their assistants, worked side by side and painted every surface of the crypt. This agrees with Smith's conclusion from the plaster. It also agrees with Toesca's view that the Ornamental Painter came from Rome. The Second Master was thus one member of a team, not an artist working alone.
 
-The chromatic organization of the Secondo Maestro's frescoes reveals a painter of exceptional sensitivity to the expressive possibilities of color as an autonomous compositional force, independently of its role in the description of natural appearances. The intense blues, lapis lazuli-derived pigments applied in deep, saturated passages that recall the midnight registers of Byzantine mosaic, are deployed in systematic counterpoint to the warm golden yellows and the vivid reds of his ornamental borders, creating a chromatic fabric of extraordinary visual energy.
+## Style and Technique
 
-These color relationships are not arbitrary but are organized according to conventions inherited from the Byzantine tradition, in which specific hues carried theological significances, the blue of celestial authority, the gold of divine light, the red of martyrial sacrifice, that a learned ecclesiastical patron would have recognized and valued. The flowering meadows depicted in several passages of the Secondo Maestro's work, dense with schematized floral forms rendered in clear, saturated colors against lighter grounds, constitute one of his most characteristic and personal contributions to the ornamental vocabulary of the Anagni cycle, combining a love of natural ornament with the organizing discipline of his decorative system. These meadow passages have no precise parallel in the work of his co-workers in the Anagni crypt and may reflect a specific regional tradition or a direct engagement with Southern Italian manuscript illumination of the Norman period.
+The faces of the Second Master are easy to recognise. Their oval is hard, and the eye sockets look as if they were carved in wood. On each cheek he set a round spot of red, which Toesca compared to rouge. Smith called these «harsh round spots of colour» and saw them as a personal habit of the painter. They appear on the Virgin of vault XII and on many smaller figures.
 
-The relationship between the Secondo Maestro's ornamental sensibility and his capacity for narrative pictorial composition is one of the most interesting and complex aspects of his artistic personality, revealing a painter who had not simply absorbed a decorative formula but had developed a coherent pictorial aesthetic in which ornament and narration were fully integrated. His hagiographic scenes, depicting episodes from the life of San Magno and the story of San Giovanni Evangelista, are characterized by a compositional clarity and an expressive control that demonstrate genuine narrative intelligence, even when the figural vocabulary employed is more hieratic and less naturalistically inflected than that of the Terzo Maestro. The spatial organization of his narrative scenes is essentially two-dimensional, the figures arranged in horizontal registers against flat or minimally articulated ground planes, in a manner consistent with the Byzantine pictorial tradition from which his formal training derived. Yet within this fundamentally non-illusionistic spatial convention, the Secondo Maestro achieves moments of surprising expressive intensity through the manipulation of gesture, the contrast of saturated colors, and the rhythmic placement of figures across the picture field. His narrative compositions function not as windows onto a represented reality but as hierarchically ordered symbolic statements, in which every visual element is subordinated to the logic of theological significance rather than the demands of naturalistic plausibility.
+Toesca noted another habit: two identical lines on the forehead of every figure. He explained them as a misunderstanding of a Byzantine model. In the great mosaics of Christ the Almighty in Sicily, at Cefalù and in the Cappella Palatina of Palermo, two locks of hair fall on the forehead. Toesca thought that the painter had copied these locks as wrinkles without understanding them. The two marks became part of his fixed formula for a face.
 
-The ornamental treatment of architectural elements in the Secondo Maestro's work, the way in which he deploys simulated marble revetment, decorative columns, carved capitals, and interlacing arches as pictorial framing devices, reveals a sophisticated awareness of the visual languages of Cosmati mosaic work and of the architectural settings in which his paintings were designed to function. The crypt of Anagni Cathedral, with its twelve columns supporting twenty-one vaults, presented the painter with an architectural environment of exceptional complexity, and the Secondo Maestro responded to this challenge by developing a decorative system flexible enough to adapt itself to the varying shapes and dimensions of different vault compartments while maintaining a recognizable visual consistency throughout his section of the ensemble. His treatment of the vault surfaces, with ornamental bands defining the webs and ribs, figural compositions adapted to the curvature of the painted field, demonstrates a technical command of the relationship between pictorial surface and architectural substrate that was evidently the product of long practical experience with the specific challenges of vault painting. This mastery of the vault as a pictorial field is one of the most technically demanding aspects of medieval fresco painting, requiring the painter to conceive his compositions in three dimensions, projecting onto a curved surface the visual effects that would be experienced by a viewer standing below and looking upward.
+Smith described the style as rather conservative. In the narrative vaults the painter liked crowds of spectators and filled every space with figures and buildings. He did not keep a coherent scale, and his scenes can look crowded and disordered. On a large scale, however, he was more sure of himself. Smith called him a considerable artist and pointed to the Christ among four saints as proof.
 
-The relationship between the figural and the ornamental registers of the Secondo Maestro's work reveals a painter who understood decoration not as an addendum to imagery but as its essential matrix. In this respect, his approach to painted surfaces differs fundamentally from that of his co-worker the Terzo Maestro, whose developing naturalism was pushing toward a conception of the painted surface as a representation of visual experience in which figural and spatial illusionism gradually assumed dominance over decorative patterning. For the Secondo Maestro, the pictorial surface remained a richly textured fabric of interwoven ornamental and figural elements, in which the figure, however expressively individualized it might be, was always part of a larger decorative whole governed by the rhythmic and chromatic laws of Byzantine artistic tradition. This is not a limitation but a positive artistic choice, reflecting a coherent aesthetic philosophy that understood sacred art as the expression of a divine order in which beauty was a function of harmony, hierarchy, and symbolic precision rather than of naturalistic fidelity. The Secondo Maestro's style, in this sense, represents the fullest and most sophisticated expression of a genuinely Byzantine-derived pictorial tradition in the context of thirteenth-century central Italian painting, a tradition that his more celebrated contemporary, the Terzo Maestro, was already beginning to transcend in the direction of the protoclassical naturalism that would reach its culmination in the art of Pietro Cavallini at the century's end.
+The technique of the crypt is fresco with much painting *a secco*, on the dry plaster. Smith observed that all three masters used the same small range of colours. There are blue, green, red, yellow and a flesh tint, with purple used rarely, and white and an almost black. The colours are kept separate and are not mixed. Much of the detail was added on the dry surface, and some of it has been lost.
 
-The technique of the Secondo Maestro, insofar as it can be analyzed through close examination of the Anagni frescoes, reveals a painter who worked with meticulous precision and systematic planning. The preparatory sinopia drawings that underlie his painted surfaces, visible in areas of later paint loss, suggest a careful preliminary articulation of both figural and ornamental elements before the application of the *intonaco*, consistent with a practitioner trained in the rigorous procedural discipline of the Byzantine workshop tradition. His pigment choices, the costly lapis lazuli for the deep blues, lead white for highlights, red and yellow ochres for the warm tones of drapery and ornament, black for outlines, reflect the material resources available to a well-funded ecclesiastical commission and demonstrate a technical competence that must have been recognized and valued by his patrons. The exceptional state of preservation of the Anagni frescoes, conserved in the controlled environment of the underground crypt and restored with painstaking care during the campaign of 1987–1994 directed by the Istituto Centrale per il Restauro di Rome, means that the chromatic original of his surfaces survives with a completeness that is rare among medieval Italian fresco cycles and that allows scholars to read his technical intentions with unusual clarity.
+All three masters shared the same kind of frame, with red borders and small dentil patterns. The Second Master, like the others, sometimes let his figures cross the green inner border. In vault XII the towers and heads of Ekron rise over the frame. In vault VII the halo of David, the hand of Daniel and the Lamb of God do the same. Smith saw this shared device as a further sign that the painters worked at the same time.
 
-## Artistic Influences
+The ornament remains the master's most personal contribution. His bands of yellow stems knot themselves into rings and send out white lily cups veined with red. The same ornament frames the vaults of the Ark and runs along the arches. Toesca praised the delicacy of his golden scrolls in vaults III and IV, which he compared to the work of a goldsmith. In this field the master showed an invention that his narrative scenes lack.
 
-The artistic formation of the Secondo Maestro di Anagni was shaped above all by the powerful current of Byzantine pictorial culture that penetrated the Roman and Lazio artistic milieu during the late twelfth and early thirteenth centuries, transforming the indigenous Roman tradition through the importation of Greek and Venetian-Byzantine stylistic idioms mediated primarily through the great mosaic campaigns of the Roman patriarchal basilicas. Pietro Toesca, in his authoritative 1902 analysis, placed the Secondo Maestro specifically in relation to the "byzantinism of Venetian type" present in Rome during the second and third decade of the thirteenth century, a phenomenon associated above all with the workshop that produced the apse mosaic of San Paolo fuori le Mura, a commission in which, according to Boskovits's later hypothesis, the Secondo Maestro himself may have participated as a mosaicist. This Venetian-Byzantine tendency was characterized by a particular handling of gold grounds, by the deployment of intense, saturated color harmonies, and by a figural canon of elongated elegance that distinguished it from the more robust and expressionistically inflected Byzantine manner associated with the late Comnenian tradition and its diffusion through the great Norman mosaic campaigns at Monreale and Cefalù in Sicily. The Secondo Maestro absorbed this specific inflection of the Byzantine tradition thoroughly and consistently, making it the foundation of his mature artistic personality rather than merely one element among several competing influences.
+## Rome, Castel Sant'Elia and the Quattro Coronati
 
-The influence of Byzantine illuminated manuscript art on the Secondo Maestro's pictorial practice is equally perceptible and equally important in understanding the specific character of his decorative sensibility. The ornamental systems deployed in Byzantine lectionaries, psalters, and evangeliaries of the twelfth and thirteenth centuries, with their jeweled canon tables, their elaborate headpieces of interlaced foliate ornament, their use of pearl borders and simulated gemstone incrustations, find remarkably close parallels in the ornamental vocabulary of the Secondo Maestro's fresco work at Anagni. The pearl-bordered arches and cornices that constitute one of his most distinctive hallmarks are a direct transposition into the medium of wall painting of ornamental conventions developed in the context of Byzantine manuscript illumination and enamel work, and their presence in the Anagni frescoes confirms the hypothesis that the Secondo Maestro's formation encompassed familiarity with the luxury arts of the Byzantine tradition as well as with its monumental painting. This cross-media fertilization was entirely typical of the medieval workshop environment, in which painters, mosaicists, goldsmiths, and illuminators worked in close proximity and frequently shared both techniques and iconographic resources.
+The closest comparison for the Second Master is the chapel of San Silvestro at the Santi Quattro Coronati in Rome. An inscription records the dedication of the chapel in 1246. Its walls show the story of Pope Silvester and the Emperor Constantine, and a Last Judgement on the end wall. Toesca found many links between the two painters. He saw the same long, lined faces and the same red spots on the cheeks.
 
-The Norman artistic tradition of Southern Italy, particularly the extraordinary mosaic programs produced in the twelfth century at Monreale, Cefalù, and the Cappella Palatina in Palermo, constitutes a further and significant layer of influence in the formation of the Secondo Maestro, even if the precise channels through which this influence reached him remain difficult to specify with certainty. The Anagni cathedral's own geographical position between Rome and the Kingdom of Naples, and the close political and cultural relationships between the papal Lazio and the Norman-Swabian south during the decades when the Secondo Maestro was active, would have provided multiple opportunities for contact with artistic objects and traditions originating in the southern kingdom. The Atlas Obscura description of the Anagni frescoes notes explicitly that their chromatic vivacity and ornamental character show "clear influence from both Rome and southern Italy (Norman Sicily)", a judgment that is consistent with the broader scholarly assessment of the Secondo Maestro's cultural identity. The Sicilian Norman mosaic tradition, which represented the most spectacular synthesis of Byzantine figural art and Islamic ornamental abstraction in medieval Europe, would have offered the Secondo Maestro a particularly rich source of decorative motifs and chromatic strategies, especially in the domain of the jeweled border and the gold ground.
+Toesca made two precise comparisons. The central part of the Baptism of Constantine resembles the martyrdom of Saint John at Anagni, with a figure standing in a vessel before a building. The apostles beside Christ the Judge resemble the saints around Christ in the crypt. He also noted bands of lilies veined with red, like the ornament of Anagni. Yet Toesca concluded that the two works were by different painters of the same tradition.
 
-The Roman pictorial tradition of the twelfth century, exemplified by the famous frescoes of San Clemente (lower church) and Castel Sant'Elia near Nepi, works that Toesca identified as points of reference for the Primo Maestro rather than for the Secondo, nonetheless provided an important contextual framework within which the Secondo Maestro's more Byzantine-inflected practice was understood and evaluated by his contemporaries and patrons. The Roman tradition, with its emphasis on hieratic compositional gravity and its preference for large-format figural presentations organized against simplified grounds, established the visual conventions of monumental ecclesiastical decoration in the Lazio region and constituted the normative backdrop against which the more specifically Byzantine qualities of the Secondo Maestro's style would have been perceived as a distinctive, and evidently desirable, chromatic and ornamental refinement.
+Smith made the same comparison more briefly. He found that the crowds and buildings of San Silvestro are not unlike those of the Ornate Master. He thought, however, that the effect is much drier and less lively. The *Enciclopedia dell'Arte Medievale* also calls the Roman paintings inferior in quality. None of these scholars gives the chapel to the Second Master or to his workshop.
 
-His ability to synthesize the inherited Roman conventions of monumental fresco painting with the more precious and ornamentally elaborate vocabulary of the Byzantine-Venetian tradition was precisely the quality that made him an attractive collaborator in the multi-workshop enterprise of the Anagni crypt decoration, where different stylistic registers were deployed in different zones of the space to create a richly variegated but coherent pictorial whole. This synthetic capacity, the ability to absorb multiple artistic traditions and integrate them into a coherent personal style, is one of the marks of genuine artistic intelligence in any period, and its presence in the work of the Secondo Maestro distinguishes him clearly from mere workshop craftsmen working in an unreflective tradition.
+Another Roman work has been linked with all three painters of the crypt. In the palace of Cardinal Stefano Conti at the Santi Quattro Coronati, a large hall now called the Aula gotica was painted in the same years. Hauknes reports the view of Andreina Draghi that Conti, a relative of Gregory IX, hired the same painters who had worked in the crypt. The hall is dated about 1244–1254. This argument concerns the team of painters as a whole, not the Second Master alone.
 
-The influence of the Secondo Maestro's own work on subsequent generations of painters in the Lazio and beyond represents the final dimension of his artistic significance, and it reveals how thoroughly his distinctive stylistic vocabulary had penetrated the regional artistic environment of the mid-thirteenth century. The frescoes of San Nicola at Filettino, attributed by Toesca and Boskovits to his workshop, demonstrate the diffusion of his ornamental repertoire into provincial contexts where the full resources of the master's personal technique were no longer available but where his decorative conventions remained legible and desirable. More significantly, the influence of his Byzantinizing decorative sensibility can be traced, albeit at a considerable distance and through multiple mediations, in the development of the Roman painting milieu during the second half of the thirteenth century, a period in which the tension between the Byzantine ornamental tradition he represented and the emerging proto-naturalism of the Terzo Maestro's current provided one of the generative polarities around which the great achievements of Cavallini and his contemporaries would eventually crystallize.
+Smith also looked further back. He compared the Ornate Master with the frescoes of the church of Sant'Elia near Nepi, at Castel Sant'Elia. [Edward B. Garrison](/scholars.html#garrison-edward) had dated these frescoes to about 1115. Smith found links in the ornament of borders and friezes and in the standing Virgins of Castel Sant'Elia. The comparison shows how much the Second Master depended on older Roman models.
 
-## Travels and Geographical Activity
+The *Enciclopedia dell'Arte Medievale* places the Ornamental Painter in the Byzantine current that was active in Rome in the 1220s and 1230s. This current is linked with the apse mosaic of San Paolo fuori le Mura, on which Venetian artists worked in those years. The encyclopaedia refers this link to Toesca, but it does not appear in his article of 1902. There Toesca compared the Venetian mosaics with the Painter of the Translations, not with the Ornamental Painter. The connection with San Paolo belongs rather to later scholarship.
 
-The reconstruction of the geographical itinerary of the Secondo Maestro's career necessarily proceeds from the evidence of his attributed works rather than from any documentary record of his movements, and the resulting picture, however tentative, suggests a painter whose professional life was organized around the gravitational centers of Roman ecclesiastical patronage while extending into the provincial territories of the broader Lazio region. The most securely attributed works place him in Anagni itself, specifically within the crypt of the cathedral, during a period that can be localized to the second quarter of the thirteenth century, with the precise years of his active involvement in the fresco campaign presumably falling somewhere within the bracket 1231–1255 established by Toesca on the basis of the epigraphic and documentary evidence. The journey from Rome to Anagni, a distance of some sixty kilometers along the ancient Via Latina, would have been the most fundamental and regularly repeated displacement of his working life, whether he was based permanently in the city of Anagni during the period of the commission or divided his time between the cathedral site and a Roman studio or workshop. Medieval painters engaged on major commissions sometimes established semi-permanent residence in the locality of their work, particularly when the scale of the project demanded sustained presence over months or years, and the complexity and extent of the Anagni fresco cycle suggests that the Secondo Maestro and his workshop spent considerable time in the town itself.
+## Boskovits, Filettino and Open Questions
 
-The hypothesis advanced by Boskovits that the Secondo Maestro was active as a mosaicist in the workshop of San Paolo fuori le Mura before his Anagni commissions implies a professional trajectory that began in Rome and moved outward to the regional periphery, a pattern of geographical mobility thoroughly consistent with what is known of comparable careers in the Roman painting milieu of the period. The great basilica of San Paolo, situated outside the Aurelian walls in the southern reaches of the city, was one of the most prestigious ecclesiastical building sites in medieval Rome, and the mosaic campaign conducted in its apse during the second and third decades of the thirteenth century, with the participation of Venetian craftsmen brought to Rome specifically for their expertise in the Byzantine tessera technique, would have attracted painters and craftsmen from across the Roman region seeking association with a high-profile commission. The Secondo Maestro's participation in this workshop, if confirmed, would testify to a period of intensive professional activity in the Roman urban milieu, during which he would have absorbed the specifically Venetian-Byzantine character of the mosaic tradition there cultivated, and established the network of patronage relationships that eventually led to his commission at Anagni. This Roman phase of his career, precisely because it is hypothetical rather than documented, must be treated with scholarly caution, but its plausibility as a framework for understanding his subsequent artistic development is considerable.
+In 1979 [Miklós Boskovits](/scholars.html#boskovits-miklos) published a new study of the crypt in the review *Paragone*. He proposed a much earlier date for the First Master, in the early twelfth century. On this view the First Master would have painted an original decoration of the crypt. The Third Master and the Ornamental Painter would later have repainted part of it. The encyclopaedia notes that almost all other scholars accept Toesca's later dating.
 
-The attribution of frescoes at San Nicola in Filettino to the Secondo Maestro's workshop introduces a further geographical dimension to his professional activity, extending his orbit southeastward from Anagni into the Monti Ernici, a mountainous zone that falls within the historical territory of the diocese of Anagni itself. The town of Filettino, remote and economically modest by comparison with the episcopal city, would have been accessible from Anagni by a journey of perhaps one to two days along mountain roads, and the commission there, if indeed it was carried out by the Secondo Maestro's workshop rather than by local painters imitating his style at secondhand, would represent either a deliberate expansion of his patronage networks into provincial territory or a commission arranged through the institutional mediation of the Anagnine diocese. It is entirely plausible that the bishop of Anagni, satisfied with the work being executed in the cathedral crypt, recommended the same workshop to the clergy of smaller churches within his diocese, a form of patronage dissemination through episcopal recommendation that would have been entirely natural within the institutional structures of the medieval church. The Filettino frescoes thus suggest a pattern of provincial itinerancy that was a normal feature of the medieval painter's professional life, in which the periods of concentrated work on a major urban commission alternated with shorter displacements to provincial clients seeking the prestige of artistic fashions originating in the great centers.
+Boskovits also proposed other works for the Ornamental Painter. He gave him the frescoes of the church of San Nicola at Filettino, a mountain village in the province of Frosinone. The *Enciclopedia dell'Arte Medievale* finds this proposal persuasive. The Fondazione Zeri catalogues two photographs from Filettino, an angel in a medallion and a Last Judgement with apostles. It gives them to an anonymous Roman painter of the first half of the thirteenth century, with the Second Master as another attribution.
 
-The question of whether the Secondo Maestro traveled beyond the Lazio region in the course of his career, to Umbria, to the Kingdom of Naples, or to the Venetian territories whose artistic traditions so profoundly marked his style, is one that cannot be resolved with the available evidence but that deserves careful consideration in the light of what is known of artistic mobility in thirteenth-century Italy. The distinctive Venetian-Byzantine character of his decorative sensibility might be explained either by direct contact with Venetian artists working in Roman commissions, specifically in the San Paolo workshop, or by a period of residence or travel in Venice or Byzantium itself, but the former explanation is sufficiently economical to render the latter hypothesis unnecessary as a first-order argument. The itinerant habits of medieval craftsmen are well attested in contemporary sources, and painters of genuine quality and ambition regularly traveled considerable distances in pursuit of prestigious commissions, the careers of Cimabue, Duccio, and Pietro Cavallini, all active in the generation following the Secondo Maestro, provide well-documented examples of extensive geographical mobility in the service of art. Whether or not the Secondo Maestro personally traveled to Venice or to the Norman south, the artistic languages he deployed in his Anagni frescoes bore testimony to the remarkable permeability of medieval Italian visual culture across regional boundaries, a permeability sustained by the movement not only of artists but of portable objects, manuscripts, and ivory carvings through the networks of trade, pilgrimage, and ecclesiastical diplomacy that connected the diverse regions of the medieval Mediterranean world.
+Boskovits went further and suggested that the master may have worked as a mosaicist. He thought he could have taken part in the work on the apse of San Paolo fuori le Mura. The encyclopaedia reports this idea as a hypothesis. No signed or documented work supports it. It remains a suggestion about the painter's training, not a fact of his career.
 
-## Principal Works
+The encyclopaedia also contrasts the Ornamental Painter with the Third Master. It describes his painting as dominated by line, while the Third Master shows a convinced naturalism. This contrast agrees with Toesca's view of a calligraphic painter. It also explains why scholars have found it easy to separate the two hands. In the crypt their works stand close together, sometimes in neighbouring bays.
 
-The most important works attributed to the Secondo Maestro di Anagni are concentrated in the Crypt of San Magno beneath the Cathedral of Anagni, a subterranean space of exceptional architectural richness divided into three transverse naves by twelve columns supporting twenty-one vaults, the entire ensemble constituting what is often described as the "Sistine Chapel of the Middle Ages" for the quantity, quality, and state of preservation of its frescoed surfaces, which cover approximately 540 square meters.
+Several questions remain open. The share of the master in vault VIII and in the Virgin below vault VII is disputed. Vaults IV and VII, which all lists give him, have no free photographs, so they cannot be shown here. His work outside the crypt rests on comparisons and on the proposal of Filettino. Nothing is known of his birth, his death or his name.
 
-<figure>
-  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-01.jpg" alt="Christ Pantocrator and Four Saints">
-  <figcaption>Christ Pantocrator and Four Saints, c. 1231-55, fresco, Crypt of San Magno, Anagni Cathedral.</figcaption>
-</figure>
+The catalogue below shows the works of the crypt in the order of the vaults and walls. It begins with vault XII and its medallion of the Virgin, continues with vault XI and vault III and then shows the two wall paintings. Vault VIII follows as a disputed work. The last three figures show the paintings of San Silvestro and Castel Sant'Elia with which scholars have compared him. These comparisons are shown to help the reader, not as works by the master.
 
-The Christ Pantocrator, depicted in the hieratic Byzantine convention of the Onnipotente, a full-frontal, enthroned Christ blessing in the Greek manner, is flanked by four saints: from left, Saint Peter the Apostle, a further saint possibly identifiable as Saint Mark the Evangelist, Saint Leonard, and Saint John the Evangelist, their figures rendered in the elongated, linearly defined style that is the Secondo Maestro's most unmistakable personal signature.
+## Catalogue
 
-The commission for this section of the crypt was arranged under the broad supervision of Bishop Alberto of Anagni, acting within the context of the larger project of crypt construction and decoration that was brought to completion with the consecration of the space in 1255, and the patron's investment in the Venetian-Byzantine decorative grandeur of the Secondo Maestro's work reflects the aspiration to create a space of overwhelming sacred magnificence worthy of the relics of San Magno housed therein.
+### Vault XII: The Ark among the Philistine Cities
 
 <figure>
-  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-02.jpg" alt="Tetramorph">
-  <figcaption>Tetramorph, c. 1231-55, fresco, Crypt of San Magno, Anagni Cathedral.</figcaption>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-10.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-10-zoom.jpg" alt="A cross vault seen from below, divided by four bands of yellow interlaced stems with white lily cups into four fields; at the centre a round medallion framed by several red, white and green rings holds the crowned Virgin with raised hands; each field shows a crowded city with towers and walls, figures leaning from windows and battlements, and in the lower right field a small white idol falls head first among the buildings; a beast head appears at the springing of the vault, and another painted vault is visible beyond the arch below.">
+  <figcaption>Secondo Maestro di Anagni, Vault XII with the Ark among the Philistine cities and the Virgin orans, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_61.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The fresco is organized according to a cross pattern that divides the vault into four irregular octagonal panels, framed by wide bands of deep blue decorated with white floral scrolls. At the center of the composition, at the intersection of the bands, is a circular medallion containing a Christogram (the Greek monogram of Christ, ☧), which serves as the theological and visual fulcrum of the entire scene. At the four corners of the composition, in small circles, are depicted radiant wheels—the so-called ofanim—which refer directly to Ezekiel's prophetic vision (Ezekiel 1:15-21), where the wheels accompany the four living creatures in their celestial motion.
+*Vault XII* is the work on which Toesca built his idea of the Ornamental Painter. Smith, Zeri and the later literature agree in giving it to this master. It continues the story of the Ark of the Covenant, begun by the Painter of the Translations in the neighbouring vault XIII. There the Philistines defeat Israel and carry the Ark away. Here the Ark has arrived among their cities.
 
-Each of the four panels houses a tetramorphic being (from the Greek tetra, four, and morphé, form), i.e., the winged creatures described by Ezekiel (Ezekiel 1:4-14) and repeated in the Apocalypse of John (Revelation 4:6-8).
+The story comes from the fifth and sixth chapters of the First Book of Samuel. The Philistines placed the Ark in the temple of their god Dagon at Ashdod. The next morning the idol lay fallen on its face before the Ark. Then the people of the Philistine cities were struck by a plague. They decided to send the Ark back with an offering of gold.
 
-The four beings, identified by patristic tradition—starting with St. Irenaeus in his Adversus Haereses—with the symbols of the four Evangelists, are depicted here as angelic figures with golden halos, literally enveloped in a whirlwind of multi-layered wings rendered in brown, reddish, and gray tones. The human faces with halos emerge from the center of the open wings, in a frontal and hieratic position, according to the purest Byzantine iconographic tradition.
+The vault is divided into four fields by broad bands of ornament. These bands carry the master's typical yellow stems, knotted into rings and opening into white lily cups. The stems are painted on a ground of blue and dark red. Narrow borders of red and white dentils run along each band. Toesca admired this frame and found a certain grandeur in it.
 
-The two figures in the upper panels have enormously dilated wings that occupy almost the entire pictorial field, with their heads overwhelmed by the swirling movement of the feathers. The two lower figures appear more clearly angelic and legible: their faces are clear, their wings unfold symmetrically on either side of their bodies, and the figures seem almost suspended in flight in the white space sprinkled with small six-pointed red stars, a recurring decorative motif in the Second Master's repertoire.
+Each field shows one of the Philistine cities. Smith named them Azotum or Ashdod, Gaza, Accaron or Ekron, and Ascalon. The names were written in red bands at the foot of the fields, and some of them can still be read. In every field the city fills almost the whole space. Towers, walls and gates are piled against a blue sky.
 
-The Second Master of Anagni is unmistakable for his marked decorative accents: the skilful use of lapis lazuli blue for architectural backgrounds, borders with racemes and white flowers, cartouches inlaid with pearls, and the virtuosic rendering of feathers with multiple parallel hatching to create effects of depth. His style owes much to the Byzantine artistic culture of southern Italy, but with a Roman-inspired ornamental sensibility, which has led some scholars to identify him with the same artist who painted the frescoes in the chapel of San Silvestro ai Santi Quattro Coronati in Rome.
+In the lower right field the idol of Dagon falls head first. It is a small white figure, like a statue, turned upside down among the buildings. Below it other figures lie or crouch, partly hidden by walls and towers. Smith identified this field as Azotum, the city of the temple of Dagon. A crowd of heads watches from the left.
+
+The other fields show the people of the cities and their troubles. Figures lean from windows and battlements, and their heads are set in rows one above another. In the lower left field a man in an orange robe bends to the ground beside a tall tower. In the upper right field a young man raises a hammer. Toesca described smiths at work on objects of gold and citizens watching from the walls.
+
+At the centre of the vault, the medallion of the Virgin interrupts the story. She appears in bust, crowned, with her hands raised in prayer. Several rings of red, white and green surround her, like the frame of a shield. The image is separate from the story of the Ark, yet it stands at its centre. The next section looks at it more closely.
+
+The photograph was taken from below and shows the whole vault, with part of the next vault beyond the arch. The light of the crypt is low, and the colours are deep and warm. At the springing of the vault on the lower right a beast's head can be seen. Such heads, painted on all four corbels, were among the parts of the decoration that Toesca most admired. The zoom allows the reader to follow the crowded details of the cities.
+
+### Vault XII: The Virgin Orans
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-11.jpg" alt="A round medallion framed by broad rings of red and brown with rows of white pearls and small red and dark triangles; inside, against a dark blue ground, the Virgin is shown in bust with both hands raised and open; she wears a tall gold crown set with coloured stones and white pearls, a large gold halo outlined with pearls, a red-brown veil and mantle fastened with an oval jewel at the breast, and sleeves of grey decorated with dots; her face is long and pale, with large dark eyes, a long straight nose and a round red spot on each cheek.">
+  <figcaption>Secondo Maestro di Anagni, The Virgin orans, medallion of vault XII, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7486.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Virgin orans* fills the medallion at the centre of vault XII. Toesca reproduced it in a plate of his article with the title «Il Pittore Ornatista: Madonna orante». It was for him the clearest example of the painter's way of drawing a face. Smith also chose this bust when he described the modelling of the Ornate Master. Zeri's archive records it with the stories of the Ark in the same vault.
+
+The Virgin is shown from the waist up. She raises both hands at the level of her shoulders, with the palms turned outwards. This is the ancient gesture of prayer, called orans from the Latin word for praying. In Christian art it often marks the Virgin as the image of the praying Church. Here she prays at the centre of a vault that tells of the punishment of idolaters.
+
+She wears a tall crown of gold, decorated with square stones of red and blue. Rows of white pearls run along the lower and upper edges of the crown. Behind her head is a large golden halo, outlined with another row of pearls. Her veil and mantle are of a deep red-brown. An oval jewel fastens the mantle at her breast.
+
+The face is long and narrow, set within the frame of the veil. The eyes are large and dark, under high arched brows. The nose is long and straight, and the mouth is small and closed. On each cheek is a round red spot. These are the spots that Toesca compared to rouge and that Smith called harsh.
+
+Toesca wrote that this painter always marked two lines on the forehead. On the forehead of the Virgin, just below the crown, a small curved mark can be seen. Toesca thought such marks came from the locks of hair on Byzantine images of Christ. The oval of the face is outlined with a firm dark line. The whole face has the fixed, regular quality that Toesca called calligraphic.
+
+The sleeves of her tunic are grey and are decorated with small white dots. Their cuffs are bands of gold with dark lines and pearls. The hands are long, with the fingers held straight and slightly apart. Each finger is outlined in dark paint, and the joints are marked with small strokes. The hands stand out against the blue ground of the medallion.
+
+The medallion is framed by several broad rings. One ring carries a row of white pearls on a dark ground. Another carries small triangles of red and black, like a band of teeth. These frames repeat the dentil borders that run along the bands of the vault. They make the medallion look like a jewelled disc set into the ceiling.
+
+The photograph comes from the Atlante dell'arte italiana and shows the medallion from directly below. Its resolution is modest, so there is no zoom. The colours are clear, and the painted surface shows only a few cracks. The image is the best free view of the face of the Virgin. It allows the reader to see the features that define the Second Master.
+
+### Vault XII: Ascalon
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-12.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-12-zoom.jpg" alt="One triangular field of a vault, framed by red bands with yellow interlaced stems and white lilies: in front of a city wall with red and yellow towers and a battlemented gate, a figure in a long red robe sits on a stool and holds a hammer and tongs over a small gold animal on an anvil; a young man in a short tunic sits beside him with another gold animal on his shoulder; at the right a young man in white raises a hammer; heads look out from the towers and walls; below, the word ASCALON is written on a red band above a yellow beast mask with staring eyes and a protruding tongue.">
+  <figcaption>Secondo Maestro di Anagni, Vault XII, the city of Ascalon, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni21_(2).jpg">Cruz.croce</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Ascalon* is one of the four Philistine cities in vault XII. Its name is written in white capitals on the red band at the foot of the field. Smith listed it last among the four cities of the vault. The photograph shows the field from close below, with the bands of ornament around it. It gives a clearer view than the photograph of the whole vault.
+
+The scene shows the making of the golden offering. In the First Book of Samuel the Philistines send back the Ark with five golden tumours and five golden mice. The mice stand for the plague that had struck their land. Here the craftsmen are making them. Toesca described this vault as showing smiths at work on objects of gold.
+
+At the centre a figure in a long red robe sits on a low stool. He holds a hammer in his right hand and a pair of tongs in his left. With the tongs he holds a small golden animal on an anvil. The face is turned towards the viewer, with large eyes and red cheeks. The robe is decorated with a gold border at the neck and hem.
+
+Beside him, to the left, sits a young man in a short pink tunic. On his shoulder he carries another golden animal, perhaps a finished mouse. He looks up towards the right, with his mouth slightly open. At the right a young man in a white tunic raises a hammer with both hands. He stands over a small anvil or vessel, ready to strike.
+
+Behind the craftsmen rises the city. A great gate tower of red and yellow, crowned with white battlements, stands in the middle. To the left and right smaller towers with pointed roofs rise above the walls. Heads look out from the windows and battlements, in rows above one another. They are the citizens who watch the work.
+
+The buildings are painted in flat bands of colour, red, yellow, grey and white. Their walls are marked with lines of brickwork and small dark windows. The towers lean and overlap, without a consistent point of view. This is the crowded, piled-up architecture that Smith found typical of the Ornate Master. It fills almost every part of the field.
+
+Below the field, at the springing of the vault, is a yellow mask of a beast. It has staring eyes, a wide nose and a protruding tongue. This is one of the four heads that Toesca praised as the master's best invention. He compared them with Romanesque lions of marble and with the masks of bronze doors. The mask joins the painted vault to the column below.
+
+The bands that frame the field are a good example of the master's ornament. Yellow stems curve into rings and open into white lily cups with red veins. The stems are painted on a dark red ground, with rows of white dots along the borders. The colours are well preserved in this part of the vault. The zoom shows the brushwork of the faces and the details of the tools.
+
+### Vault XII: Ekron
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-13.jpg" alt="One triangular field of a vault, framed by bands of interlaced stems: a tall bearded man in a turban and a dark red mantle stands behind a city wall and holds out a long white scroll with writing; at the left a group of men raise their hands towards him, and at the right another group looks on; below, a seated young man works with a tool beside the gate of the city; towers with red and grey walls rise at the left and overlap the border; at the foot of the field the word ACCARON is written on a red band above a grey beast mask.">
+  <figcaption>Secondo Maestro di Anagni, Vault XII, the city of Ekron (Accaron), 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_ekron.jpg">unknown photographer</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Ekron*, called Accaron in the Latin Bible, is another of the cities in vault XII. Its name is written on the red band at the foot of the field. In the First Book of Samuel the Ark was taken last to Ekron. The people of the city cried out that it would kill them, and they asked for it to be sent away. The scene in the vault seems to show the people of the city before their leaders.
+
+At the top of the field a tall bearded man stands behind the wall. He wears a white turban and a mantle of dark red over a lighter robe. He holds out a long white scroll with several lines of writing. The writing is partly damaged and cannot be read with certainty in the photograph. His gesture is that of a man speaking to a crowd.
+
+At the left a group of men stands close together. They raise their hands towards the man with the scroll. The front figure has curly hair and wears a pale mantle with a gold collar. Behind him the heads of the others are set in a row, each slightly higher than the last. Their faces have the large eyes and red cheeks of the master's figures.
+
+At the right another group looks on from behind the wall. Here the heads are set in a column, one above another. One man wears a blue mantle, the others robes of red and white. Their eyes are turned towards the speaker. Smith noted that the Ornate Master liked such crowds of spectators.
+
+In the lower part of the field a young man sits in front of the city gate. He holds a tool and seems to work on a small object at his feet. He may be one of the craftsmen of the golden offering, like those of Ascalon. The gate behind him is an arch of yellow stone with a dark opening. The wall above it is marked with a row of round holes.
+
+At the left of the field the towers of Ekron rise into the blue sky. They are painted in red, grey and white, with small windows and pointed roofs. One of the towers crosses the green border of the field and enters the band of ornament. Smith cited the towers and heads of Ekron as an example of figures crossing the frame. All three masters of the crypt used this device.
+
+Below the field is a grey mask of a beast, with round eyes and curly hair. It is the second of the four heads at the corners of vault XII. Its colour is cold, in contrast with the yellow mask under Ascalon. Toesca saw in these masks the painter's debt to Romanesque sculpture. They also give the vault a strong, slightly comic character.
+
+The photograph, by an unknown photographer, is published on Wikimedia Commons as a public-domain image. Its colours are stronger than in modern photographs of the crypt. The resolution does not allow a zoom. Even so, it is the clearest free view of this field. It shows the crowded composition that Toesca and Smith described.
+
+### Vault XI: The Return of the Ark
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-14.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-14-zoom.jpg" alt="A vault seen from below, without dividing bands: at the centre a large golden rosette of acanthus leaves in rings of red and green; around it, on a blue ground, cities with red, grey and yellow towers turn in different directions; at the right a golden chest with jewels stands on a two-wheeled cart pulled by two cows; in the upper right a city gate under a golden arch holds a group of men, with the word AZOTVM written in white along the edge; groups of men in red and yellow robes stand below, one holding an unrolled scroll; an old man with a white turban leans from a city at the left.">
+  <figcaption>Secondo Maestro di Anagni, Vault XI with the return of the Ark, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_58.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Vault XI* continues the story of the Ark from vault XII. All the lists give it to the Second Master, though Toesca's footnote calls it XIII by an apparent slip. The Fondazione Zeri describes its subject as the return of the Ark from Azotum. Smith noted that the vault has no dividing bands. He wrote that its general style is that of the previous vault.
+
+In the First Book of Samuel the Philistines placed the Ark on a new cart. They yoked to it two cows that had never borne a yoke, and they let the cows go where they wished. The cows went straight to Beth-Shemesh, in the land of Israel. The lords of the Philistines followed them as far as the border. Smith read the names Azotum and Besamis, for Beth-Shemesh, in the vault.
+
+At the centre of the vault is a large golden rosette. Its acanthus leaves curl around a small round centre with a net of red lines. Rings of red, green and white frame the rosette. Around it spreads a blue sky. The scenes are set along the edges of the vault and face outwards from the centre.
+
+At the right the Ark stands on its cart. It is a golden chest with a sloping roof, set with green and red stones. The cart has two large wheels with spokes. Two cows pull it, one red-brown and one grey. They stretch their necks forward as they move.
+
+In the upper right part is a city gate under a golden arch. A group of men stands in the gate, turned on its side by the curve of the vault. Along the edge the word AZOTVM is written in white letters. Above the gate other heads look out from a crenellated wall. They watch the Ark as it leaves the city.
+
+At the left an old man in a white turban leans out from a tall building. He stretches out his hand towards the Ark. Below, groups of men in red, yellow and grey robes stand among towers. One group, in the lower middle of the vault, follows a man who holds an unrolled scroll covered with writing. These may be the lords of the Philistines who follow the cart.
+
+The buildings are of the same type as in vault XII. They are tall towers and walls with small windows, pointed roofs and lines of brickwork. They are turned in every direction, following the curve of the ceiling. This gives the vault a restless appearance, as if the cities were spinning around the rosette. Toesca found the narrative weak, but the decorative effect is strong.
+
+The photograph shows the whole vault from below, with part of the next vault at the foot of the image. It is lit by the low light of the crypt, and the colours are deep. The zoom allows the reader to read the inscription AZOTVM and to see the faces in the gate. The Fondazione Zeri also records a photograph taken during a cleaning test of this vault. Such tests show that the surface has needed care in modern times.
+
+### Vault XI: The Ark on the Cart
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-15.jpg" alt="Detail of a vault: a golden chest with a sloping roof, set with green, blue and red stones, stands on a cart with two large spoked wheels; two cows, one red-brown and one grey, pull the cart towards the left; above them men in yellow and white robes hold a long scroll with lines of writing; at the right a city with yellow and red towers and heads at the windows encloses a gate under a golden arch, where several figures stand; the name of the city is written at the lower right; at the top a golden rosette in red and green rings; the dark ground below is sprinkled with small flowers.">
+  <figcaption>Secondo Maestro di Anagni, Vault XI, the Ark on the cart near Azotum, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7477.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Ark on the cart* is a detail of vault XI. The photograph comes from the Atlante dell'arte italiana and shows the part of the vault nearest the city of Azotum. The Ark has just left the city, drawn by the two cows. Above them, a group of men holds a long scroll. The detail allows the reader to study the master's narrative manner closely.
+
+The Ark is painted as a golden chest with a roof like that of a small house. Its sides are divided into panels, each with a stone of green, blue or red at the centre. A small golden structure with its own roof crowns the top. The whole looks more like a reliquary of the thirteenth century than like the Ark described in the Bible. The painter gave the sacred object the form of the precious caskets of his own time.
+
+The cart is a long curved body set on two large wheels. Each wheel has spokes and a thick rim, painted in yellow and brown. The cart is coloured a reddish brown, like wood. A pole runs from it to the yoke of the cows. The construction is simple and clear.
+
+The two cows move towards the left. The front one is red-brown, with its ribs marked by dark curved lines. The second, behind it, is grey. Both stretch their heads forward and seem to walk with a strong step. Their bodies are drawn with energy, in contrast with the stiff figures of the citizens.
+
+Above the cows stands a group of men in robes of yellow, white and pink. They hold a long scroll, which falls in a curve across the field. The scroll carries several lines of letters in dark paint. The letters are too damaged to be read in this photograph. The scroll may have recorded the words of the Philistines or a passage of the Bible.
+
+At the right is the city of Azotum, with towers of yellow and red and a gate under a golden arch. Heads look out from windows and battlements at many levels. In the gate several figures stand close together, some in rich robes. The name of the city is written in white letters at the lower right. In vault XI the inscription identifies the city as Azotum.
+
+The ground below the cart is dark and sprinkled with small white and red flowers. Smith explained the master's name partly by this habit of scattering flowers over the ground. Toesca had used the name for the yellow stems and lilies of the ornament. The flowers here are small and simple, but they enliven the dark ground. They are another sign of the master's love of decoration.
+
+The photograph was taken from close below, with even light, and the colours are well balanced. It has lower resolution than the photograph of the whole vault, so there is no zoom. It is useful for the detail of the Ark and the cows. The detail is sometimes confused with the Philistine cities of vault XII. The inscription of Azotum and the cart show that it belongs to vault XI.
+
+### Vault III: A Tetramorph
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-16.jpg" alt="One field of a vault, shaped like a diamond and framed by bands of red and brown ornament: on a green ground sprinkled with small dots stands a winged creature with a young human face at the centre; above its head is an eagle, and at its sides the heads of a lion and an ox in round golden haloes; two large wings spread outwards, and two more wings, edged with a band of small eyes, wrap around the body, which is covered with long feathers striped red, white and brown; two hands stretch out from under the wings, and bare feet appear at the bottom.">
+  <figcaption>Secondo Maestro di Anagni, A Tetramorph, vault III, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7484.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*A Tetramorph* fills one field of vault III. Toesca, Smith and Zeri all give this vault to the Second Master. A tetramorph is a creature with four faces, taken from the vision of the prophet Ezekiel. In his first chapter Ezekiel saw living creatures with the faces of a man, a lion, an ox and an eagle. Christian writers linked these four faces with the four Evangelists.
+
+The vault holds several such creatures, one in each field. Smith called them the Tetramorphs and gave them, with the angels of vault IV, to the Ornate Master. Toesca wrote that in these two vaults the painter's gifts as a decorator prevailed again. He praised the golden scrolls, which he compared to the work of a goldsmith. He also compared their complex design to that of a miniaturist.
+
+The creature stands upright at the centre of the field. Its main face is that of a young man, with dark hair and large eyes. On his cheeks are the round red spots of the master. Above his head is an eagle, turned to the front, with its wings folded. At the left and right are the heads of a lion and an ox.
+
+Each of the animal heads is set in a round golden halo. The eagle stands on top of the man's halo. The four faces thus form a cross around the centre of the figure. This arrangement allows all four faces to be seen at once. It turns a strange vision into a clear and balanced image.
+
+Two large wings spread out to the left and right. They are painted with long feathers in red, brown and white. Two other wings rise from the shoulders and wrap around the body like a cloak. Their outer edge is a broad band set with small round eyes. Ezekiel and the Apocalypse speak of creatures full of eyes.
+
+The body itself is covered with feathers arranged in long stripes. They fall from the shoulders to the feet in a pattern of red, white and brown. Two hands stretch out from under the wings at the sides, open and empty. At the bottom two bare feet stand on the edge of the field. The figure is thus both bird and man.
+
+The ground of the field is green, sprinkled with small white and red dots. Around the field run bands of ornament with lilies and stems. In the corners the green borders are edged with rows of dentils. The neighbouring fields of the vault show other creatures, partly visible at the edges of the photograph. The whole vault forms a rich pattern of wings and colours.
+
+The photograph comes from the Atlante dell'arte italiana and was taken from below. Its resolution is modest, so there is no zoom. The colours are well preserved in this field. Vault III has no better free photograph at present. The image allows the reader to see the master's decorative gifts on a single figure.
+
+### The Martyrdom of Saint John and the Miracle of Saint Magnus
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-17.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-17-zoom.jpg" alt="A wall painting under a round arch: at the left a crowned and bearded king sits on a throne with a cushion, and the name DOMITIANUS is written on the step below; two men stand behind him; one of them holds a pair of shears over the head of a young haloed saint who sits naked to the waist in a large red vessel on a high foot, in front of a city gate under red and yellow towers; logs lie beneath the vessel; at the right a haloed bishop with a mitre and crozier blesses a child who stands in a round red well; behind them a tree with white flowers and a vine with grapes, in which a woman in a pale robe stands; the name S. MAGNUS is written below.">
+  <figcaption>Secondo Maestro di Anagni, The martyrdom of Saint John the Evangelist at the Latin Gate and a miracle of Saint Magnus, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, wall below vault III. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_009.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The martyrdom of Saint John and the miracle of Saint Magnus* are painted side by side on the wall below vault III. Toesca described both stories and gave them to the Ornamental Painter. Smith called them the scenes of Saint John in oil and Saint Magnus at the well. He too gave the wall and its vault to the Ornate Master. The painting is one of the best preserved in his part of the crypt.
+
+The left scene shows the martyrdom of Saint John the Evangelist at the Latin Gate of Rome. According to legend, the Emperor Domitian had John placed in a vessel of boiling oil. The saint came out unharmed. The feast of John at the Latin Gate recalls this event. Toesca noted that the painter also showed the cutting of the saint's hair with shears.
+
+The emperor sits at the left on a throne with a cushion. He wears a crown and a white robe with a red pattern. His name, DOMITIANUS, is written on the step below his feet. He holds a sceptre and turns towards the saint. His face is bearded and stern.
+
+Behind the emperor stand two men in short tunics. One of them leans forward and holds a pair of shears over the head of the saint. John sits in a large red vessel shaped like a cup on a high foot. Toesca compared its form to an ancient cantharus. The saint is naked to the waist, with his hands joined in prayer.
+
+Behind John is the gate of a city, with a dark opening under a round arch. Towers of red and yellow rise around it, with battlements and small windows. Above the saint's head the letters «S IHO» begin his name. Logs are piled at the foot of the vessel. This is the Latin Gate of the legend, painted as a fortified entrance.
+
+The right scene shows a miracle of Saint Magnus, the patron of Anagni. The saint stands in the robes of a bishop, with a mitre, a crozier and a golden halo. His chasuble is red with a pattern of gold. He raises his right hand to bless a child who stands in a round red well. Toesca read the scene as the rescue of a boy who had fallen into a well.
+
+Behind the well grows a tree with white flowers and leaves veined with red. A vine with bunches of grapes climbs through its branches. A woman in a pale robe stands among the branches, and a basket hangs from a bough. Toesca noted that the tree and the vine are drawn like the master's ornamental stems. The name of Saint Magnus is written below the scene.
+
+The photograph shows the whole wall under its arch, with the bands of ornament around it. The light is even, and the colours are bright. The zoom allows the reader to see the faces, the shears and the inscriptions. Toesca compared the central part of this scene with the Baptism of Constantine in the chapel of San Silvestro in Rome. That painting is shown later in this catalogue.
+
+### Christ Enthroned among Four Saints
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-18.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-18-zoom.jpg" alt="A wall painting under a round arch with a dark blue ground: Christ sits at the centre in a dark mantle over a red robe, with a gold halo; he blesses with his right hand and holds an open book with the words EGO SUM LUX MUNDI on his knee; at the left stand Saint Peter, white-haired, in a yellow mantle, and a dark-haired apostle in a red mantle; at the right stand a tonsured saint in a cope fastened with a round jewel, holding a jewelled book, and the young Saint John in a red mantle holding a scroll; the lower part of the figures is faded, and a marble plaque with an inscription is set into the wall below.">
+  <figcaption>Secondo Maestro di Anagni, Christ enthroned among four saints, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, wall of bay IV. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_59.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Christ enthroned among four saints* is painted on the wall of bay IV, below the vault with angels. Toesca gave it to the Ornamental Painter and wrote that it showed his nature better than any other work. Smith wrote that both the wall and the vault were painted by the Ornate Master. The Fondazione Zeri records it on «wall 5» and cites Matthiae's discussion of it. All three sources agree on the attribution.
+
+Christ sits at the centre, larger than the saints. He wears a red robe and a dark mantle that covers his shoulders and knees. His halo is golden and decorated with fine patterns. Toesca noted that the throne and the halo were ornamented with the skill of a master of niello. Much of this ornament is now faded in the lower part of the wall.
+
+Christ raises his right hand in blessing. Toesca observed that he blesses in the Greek manner. With his left hand he holds an open book on his knee. On its pages are the words EGO SUM LUX MUNDI, «I am the light of the world». Smith identified the text as a verse from the Gospel of John.
+
+The face of Christ is long, with a straight nose and a short beard. His dark hair falls on both sides of his face. The eyes are large and look straight at the viewer. Toesca saw on his forehead the two lines that the painter gave to all his figures. Smith thought that the modelling of this face was more effective than in the narrative scenes.
+
+At the left stand two apostles. The first is Saint Peter, with white hair and beard, in a yellow mantle. Beside him is a younger apostle with dark hair and a short beard, in a red mantle. Smith wondered whether he might be Saint Paul. Both hold their hands before their breasts and turn towards Christ.
+
+At the right stands a young saint with a tonsure. He wears a cope fastened with a round jewel and holds a book with a jewelled cover. Smith described him as a tonsured saint in a cope, without naming him. Beyond him stands Saint John the Evangelist, young and beardless. He holds a scroll with the opening words of his Gospel, IN PRINCIPIO ERAT VERBUM.
+
+The saints have the hard, regular faces of the master. Their foreheads are marked with lines, and their cheeks are hollow. Smith noted a tendency to hardness in the drapery of Saint John. The haloes are outlined with rows of white dots. Toesca compared these saints with the apostles beside Christ the Judge in the chapel of San Silvestro.
+
+Below the painting a marble plaque with an inscription is set into the wall. Smith published an inscription on this wall that records the moving of the altar of San Magno on 20 April 1231. The photograph shows the painting with its lower part faded and the dark blue ground darkened. It has been cropped to the painting and the plaque. The zoom shows the open book and the faces of the saints.
+
+### Vault VIII: Angels around the Monogram of Christ
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-19.jpg" alt="A cross vault seen from below, divided by broad blue bands with small rosettes into four white fields sprinkled with red six-pointed stars; at the centre and at the ends of the bands are small round medallions with white rosettes and a monogram; in each field a winged bust of an angel with a gold halo is framed by several pairs of long dark wings, some raised and some crossed below; a thin dark line crosses the right side of the photograph.">
+  <figcaption>Secondo Maestro di Anagni (attributed by Michael Q. Smith), Vault VIII with angels, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7490.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Vault VIII* is the most disputed work in the catalogue of the Second Master. Smith gave it to the Ornate Master and called its figures «Half-Angels». The Fondazione Zeri gives it to the First Master. Toesca gave it to a pupil of the Painter of the Translations. It is shown here because Smith's attribution has been widely repeated.
+
+The vault is divided into four fields by broad blue bands. The bands are decorated with small rosettes and run from the corners to the centre. At the centre they meet in a round medallion with a monogram. Toesca mentioned a monogram in the vaults with angels. Smaller medallions with white rosettes stand at the ends of the bands.
+
+Each field has a white ground sprinkled with small red stars. The stars have six points and are spread evenly over the surface. Around each field runs a border of green with small dots. The white ground sets the angels apart from the blue skies of vaults XI and XII. It gives this vault a light and open appearance.
+
+In each field is the bust of an angel with a golden halo. The faces are small and round, set at the centre of a mass of wings. Two long wings rise above the head, two spread at the sides and two cross below. The figure has six wings, like the seraphim of the prophet Isaiah. Smith's name «Half-Angels» describes these winged busts without bodies.
+
+The wings are long and narrow and are painted with dark feathers on a lighter ground. Their tips reach almost to the corners of the fields. In the lower fields the wings curl and cross over each other. The angels turn slightly towards the centre of the vault. Together they form a circle of movement around the monogram.
+
+The faces of the angels are too small in the photograph for a close study of their features. For this reason the attribution cannot be tested from this image alone. The ornament of the bands is different from the yellow stems and lilies of vaults XII and III. This may be one reason why scholars have disagreed about the hand. The question remains open.
+
+The photograph was taken from below and shows the whole vault. Its resolution is modest, so there is no zoom. A thin dark line crosses the right side of the image; it is probably a wire in front of the vault. The colours are cool, with white, blue and dark brown. It is the best photograph of this vault found on Wikimedia Commons.
+
+The vault stands near the secondary entrance of the crypt, beside vault VII. Smith gave both vaults to the Ornate Master. Vault VII, with four prophets around the Lamb of God, has no free photograph at present. Zeri also gives vault VII to the Second Master. Vault VIII thus stands at the border between the works of the First and Second Masters.
+
+### Comparison: The Baptism of Constantine
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-20.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-20-zoom.jpg" alt="A wall painting between two vertical bands of white lilies with red veins on a dark red ground: at the centre a bearded man stands naked in a large golden font shaped like a chalice; at the left a haloed pope in a white pallium lays his hand on the man's head, followed by clerics, one holding a processional cross; at the right a figure in a tall dark cap and a long robe covered with jewelled roundels stands with two young men behind him; behind the figures rise a portico with arches and columns and several towers.">
+  <figcaption>Unknown Roman painter, The baptism of Constantine, 1246, fresco. Rome, Santi Quattro Coronati, chapel of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:SanSilvestro_frescoes_ConstantineSilvestro_Scene6_NorthWall.jpg">LeZibou</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Baptism of Constantine* is one of the scenes in the chapel of San Silvestro at the Santi Quattro Coronati in Rome. It is not a work of the Second Master. It is shown because Toesca compared it directly with the martyrdom of Saint John at Anagni. He found the central part of the two scenes very similar. An inscription records the dedication of the chapel in 1246.
+
+The story comes from the legend of Pope Silvester. According to this legend, the Emperor Constantine was cured of leprosy and baptised by the pope. The chapel tells the whole story on its walls. In this scene the emperor stands in the font. Silvester baptises him before the clergy and the court.
+
+At the centre Constantine stands naked in a large golden font. The font has the form of a chalice on a round foot, with gadroons around the bowl. The emperor holds his hand to his breast. Behind him is a dark doorway under a round arch. The arrangement is very like that of Saint John in his vessel before the Latin Gate.
+
+At the left Pope Silvester lays his right hand on the emperor's head. He wears a white pallium marked with crosses and has a golden halo. Behind him stand clerics in white, one of them holding a tall cross. Their faces are long and pale, with marked brows. Toesca saw in such faces the same type as in the crypt.
+
+At the right stands a figure in a tall dark cap and a long robe covered with jewelled roundels. Two young men stand behind him, one of them holding a small jewelled object. They belong to the court of the emperor. Their faces are long, with heavy-lidded eyes. Smith noted that the crowds and the buildings of these frescoes resemble those of the Ornate Master.
+
+The background is filled with architecture. A portico with columns and round arches runs behind the figures. Towers and roofs rise above it against a dark blue sky. The buildings are painted in pale tones of pink, white and green. They are more orderly than the crowded cities of Anagni.
+
+At the left and right edges run vertical bands of white lilies with red veins. Toesca compared these bands with the lilies of the Ornamental Painter. The lilies are set one above another on a dark red ground. Their form is close to the lily cups of the stems at Anagni. The comparison shows that both painters drew from a common stock of Roman ornament.
+
+Toesca and Smith both concluded that the painter of San Silvestro was not the Second Master. Toesca found his flesh tones earthier and his story-telling livelier. Smith found the effect drier and less lively than at Anagni. The two works nevertheless share a tradition. The photograph shows the whole scene with its border bands, and the zoom shows the faces and the font.
+
+### Comparison: Christ the Judge and the Apostles
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-21.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-21-zoom.jpg" alt="A wall painting on a dark blue ground: Christ sits at the centre on a throne with a jewelled back and a red cushion, bare to the waist, with a pale mantle over his legs; he raises his right hand; beside him are a lance, nails, a tall cross and a crown of thorns; at the top two angels roll up a white sky full of stars; at the left stand the Virgin in a purple mantle and seated apostles; at the right stand John the Baptist in a rough brown garment and seated apostles, among them Peter with a white beard.">
+  <figcaption>Unknown Roman painter, Christ the Judge with the Virgin, John the Baptist and the apostles, 1246, fresco. Rome, Santi Quattro Coronati, chapel of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:SanSilvestro_frescoes_LastJudgement_Center_WestWall.jpg">LeZibou</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Christ the Judge and the apostles* is painted on the end wall of the chapel of San Silvestro. It is the centre of a Last Judgement, the second scene from this chapel shown here. Toesca compared the apostles beside Christ with the saints around Christ in the crypt of Anagni. Smith described the scene and used it in his comparison with the Ornate Master. Neither scholar gave it to the painter of Anagni.
+
+Christ sits at the centre on a broad throne. He is bare to the waist and shows the wound in his side. A pale mantle covers his legs, and his feet rest on a red cushion. He raises his right hand, open towards the viewer. His face is long, with a short beard and dark hair.
+
+Around Christ are the instruments of his Passion. At the left a lance and nails are shown beside the throne. At the right are a tall cross and the crown of thorns. These objects show that Christ comes as judge, with the signs of his suffering. Smith listed them in his description of the wall.
+
+At the top two angels roll up the sky like a scroll. The sky is white and sprinkled with dark stars. The image comes from the Apocalypse, where the heavens depart like a scroll that is rolled together. The angels lean forward with their wings spread. They give the scene a sense of movement and of the end of time.
+
+At the left of the throne stands the Virgin in a purple mantle. She raises her hand towards Christ in a gesture of prayer. At the right stands John the Baptist, with long hair and beard, in a rough brown garment. He also turns towards Christ. The Virgin and the Baptist intercede for mankind.
+
+On each side sit the apostles on a long bench. Among them Peter can be recognised by his white beard and curly hair. The apostles turn towards Christ with gestures of attention. Their faces are long and lined, with large eyes. Toesca compared them with the saints of the Christ enthroned at Anagni.
+
+The colours are pale and dry, with pink, green, white and red on a dark blue ground. The flesh tones are light, with brown shadows. Toesca noted that the painter of San Silvestro used earthier flesh tones than the Ornamental Painter. Smith found the whole effect drier than at Anagni. The comparison shows both the common tradition and the difference of hand.
+
+The photograph shows the centre of the wall and has been taken from the front. A patch of lost plaster is visible at the lower left. The zoom shows the faces of the apostles and of Christ. Smith dated the chapel about 1246, about a decade before his date for Anagni. With the earlier dating now preferred for the crypt, the two works may be closer in time or the order may be reversed.
+
+### Comparison: The Apse of Castel Sant'Elia
+
+<figure>
+  <img src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-22.jpg" data-zoom-src="/Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-22-zoom.jpg" alt="The painted half-dome of an apse: Christ stands at the centre in a golden robe, raising his right hand, between two saints in red and brown mantles who hold scrolls with writing; two further saints walk towards the centre at the edges; palm trees rise in the blue sky above, and a green meadow with white streams lies below; a band of inscription and a frieze of blue and green scrolls run along the base of the dome, with a medallion of a white lamb at the centre; below, a saint is painted in an arched niche at the left and two windows open in the wall.">
+  <figcaption>Unknown painters, The apse of the basilica of Sant'Elia, late eleventh or early twelfth century, fresco. Castel Sant'Elia (Viterbo), basilica of Sant'Elia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sant-Elia-Abside.JPG">Stefano Suozzo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The apse of Sant'Elia* at Castel Sant'Elia, near Nepi, is painted with Christ among saints. It is much older than the crypt of Anagni. Smith compared it with the Ornate Master in his article of 1965. He found links in the ornament of borders and friezes. He also saw a stylistic link between the standing Virgins of this church and the manner of the Ornate Master.
+
+Smith reported that Garrison had dated these frescoes to about 1115. In the appendix of his article he called them eleventh-century. The date of the paintings is therefore placed around the end of the eleventh century or the beginning of the twelfth. They are thus more than a century older than the frescoes of Anagni. Smith used them to show how conservative the style of the Ornate Master was.
+
+Christ stands at the centre of the half-dome. He wears a golden robe and raises his right hand. His head is surrounded by a halo, and his face looks straight ahead. Above him, in the blue sky, rise palm trees. The figure is tall and slender, with long folds in the robe.
+
+At each side of Christ stands a saint in a red or brown mantle. Each holds an unrolled scroll with several lines of writing. Further out, two other saints walk towards the centre. Their bodies lean forward, and their mantles flutter behind them. The procession moves towards Christ from both sides.
+
+The figures stand on a green meadow. White streams flow across it, perhaps the rivers of Paradise. Below the meadow a band of inscription runs along the base of the half-dome. Under it is a frieze of scrolls in blue, green and red. At the centre of the frieze a medallion holds a white lamb.
+
+This frieze is the kind of ornament that Smith compared with Anagni. Its scrolls curl in regular rings, like the stems of the Second Master. The colours are similar, though the forms are simpler. The inscription band and the frieze frame the scene like a border. Similar borders frame the vaults and walls of the crypt.
+
+The standing Virgins that Smith mentioned are in a lower zone of the apse and are not visible in this photograph. Below the frieze one saint is painted in an arched niche at the left. Two windows open in the wall below. The photograph shows the half-dome from below, with its colours clear and fresh. The zoom shows the faces of the saints and the ornament of the frieze.
+
+The comparison shows how a painter of the thirteenth century could look back to older models. The Second Master did not copy Castel Sant'Elia, but he worked in the same Roman tradition. His ornament, his frames and his standing figures continue habits that are already present here. Smith's comparison helps to explain the conservative character of his art. It also places the crypt of Anagni within the long history of painting in Rome and Lazio.

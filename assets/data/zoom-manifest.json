@@ -9593,6 +9593,62 @@
       "sha256": "c92f2cbb5759cee766160a02285d8217277e99a75e4692346b06c10d6ce96595"
     },
     {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-10-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 991777,
+      "sha256": "ab3ab17250cc524df93e22cdc3991902923760216e442c72ec1724c6a06c526b"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-12-zoom.jpg",
+      "width": 1802,
+      "height": 2010,
+      "bytes": 475169,
+      "sha256": "c7cb90fddc5e42c00a0e8eee21020491a6736607196a324da5fb2e71f688fc39"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-14-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 998323,
+      "sha256": "8fb777ebb8817df92de35c57615b60f32dc95c141e247a1941cac28a7fa62d2d"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-17-zoom.jpg",
+      "width": 3000,
+      "height": 1994,
+      "bytes": 2491064,
+      "sha256": "44b5afe4cf608ee52727e3cb4c5a612d947b8756353ae20ce31bfd10f0dfa906"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-18-zoom.jpg",
+      "width": 2778,
+      "height": 3000,
+      "bytes": 1184040,
+      "sha256": "55a25b62ff6d2259a51b96549ba49c8383865328b277b8b67ff98809bfd5c84a"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-20-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 848785,
+      "sha256": "ddf225f90dfc7397c62534f0fddad93c31776d99cb1f4fb3052396033e8320a0"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1004477,
+      "sha256": "af25f833a1ad31c4d9e2673282eec918c8bf71e0afbc690080e44f6b75e9a5ff"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-22-zoom.jpg",
+      "width": 3000,
+      "height": 1993,
+      "bytes": 1245226,
+      "sha256": "b2553db4aa59ad12dd10a789612204cdad9f745e5bd1d2738bf4a999bea02913"
+    },
+    {
       "path": "Images/Simeone-e-Machilone/simeone-e-machilone-10-zoom.jpg",
       "width": 1616,
       "height": 2576,
