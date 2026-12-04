@@ -1,243 +1,383 @@
 ---
 layout: entry
 title: "Godescalc"
-subtitle: "Frankish court scribe and illuminator of the Godescalc Evangelistary, the founding manuscript of Charlemagne's Court School"
-dates: "Active 781-783"
+subtitle: "Frankish scribe who completed for Charlemagne and Queen Hildegard the Godescalc Evangelistary of 781–783, the earliest dated manuscript of Charlemagne's court school, and signed it in a dedicatory poem"
+dates: "Godescalc Evangelistary 781–783"
+century: "VIII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Godescalc (self-styled *ultimus famulus*, \"humble servant\", of Charlemagne)"
-      - label: "Primary role"
-        value: "Scribe and illuminator, palace scriptorium of Aachen"
-      - label: "Century"
-        value: "VIII century"
-      - label: "Main documented work"
-        value: "Godescalc Evangelistary (Bibliothèque nationale de France, Nouvelles Acquisitions Latines 1203)"
-      - label: "Historical frame"
-        value: "Carolingian Renaissance under Charlemagne"
+        value: "Godescalc; «Godesscalc» in the dedicatory poem; not to be confused with the theologian Gottschalk of Orbais (9th century)"
+      - label: "Role"
+        value: "Scribe who completed the Godescalc Evangelistary; called by the Bibliothèque nationale de France the «maître d'œuvre» of the manuscript"
+      - label: "Main work"
+        value: "Godescalc Evangelistary, Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203"
+      - label: "Self-description"
+        value: "«Ultimus famulus», the least of the king's servants"
+      - label: "Setting"
+        value: "The court of Charlemagne, then itinerant; the book may have been written at Worms"
 
-  - title: "BIOGRAPHICAL LIMITS"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Birth and death dates, birthplace, and family background entirely unknown"
-      - "Known only through his own signed dedication poem in the Godescalc Evangelistary"
-      - "Self-description as *ultimus famulus* suggests modest origin, possibly lower nobility or educated clerical class"
-      - "Almost certainly trained in a monastic or cathedral school before entering royal service"
-      - "No surviving correspondence, legal documents, or contemporary biographical accounts"
+      - "Known only from one line of the dedicatory poem at the end of his manuscript"
+      - "The poem does not call him chaplain, scribe or painter; it says only that he strove to complete the work"
+      - "Nothing is known of his birth, training, rank or death"
+      - "Éric Palazzo (2023) has proposed that he was a deacon and liturgist, possibly from Liège"
+      - "Whether he also painted the miniatures is debated; the Bibliothèque nationale de France sees two artists in the Evangelist portraits"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Documented activity"
-        value: "781-783, palace scriptorium, Aachen"
-      - label: "Commission"
-        value: "7 October 781, jointly by Charlemagne and Queen Hildegard"
-      - label: "Completion"
-        value: "30 April 783"
-      - label: "Death"
-        value: "Unknown"
+      - label: "781"
+        value: "Charlemagne spends Easter (15 April) in Rome; Pope Hadrian I baptizes his son Carloman, renamed Pippin, and anoints Pippin king of Italy and Louis king of Aquitaine"
+      - label: "781–783"
+        value: "Godescalc completes the evangelistary, after the return from Rome and before the death of Queen Hildegard"
+      - label: "30 April 783"
+        value: "Death of Hildegard at Thionville"
+      - label: "1246"
+        value: "The manuscript is recorded in the treasury of Saint-Sernin in Toulouse"
+      - label: "1811"
+        value: "The city of Toulouse gives the manuscript to Napoleon; it enters the Bibliothèque nationale in 1872"
 
-  - title: "PATRONAGE"
+  - title: "KEY WORKS"
     list:
-      - "Charlemagne and Queen Hildegard of Vinzgau, joint commissioners of the Evangelistary"
-      - "Commission commemorates Charlemagne's 781 journey to Italy, his meeting with Pope Adrian I, and the baptism of his son Pepin in Rome"
-      - "Produced within the Court School (Hofschule) at Aachen, the most prestigious workshop of the Carolingian Empire"
-      - "Educational and cultural climate shaped by Alcuin of York's reforms at Charlemagne's court"
-      - "Hildegard's death in April 783, days before completion, gives the manuscript a memorial dimension"
+      - "Godescalc Evangelistary, 127 folios, 310 × 210 mm, gold and silver uncial on purple parchment, six full-page miniatures; Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203"
 
-  - title: "ARTISTIC PRACTICE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Uncial script for the Gospel text; new Carolingian minuscule reserved for the dedication poem"
-      - "Gold and silver ink (chrysography) on purple-dyed parchment across 127 folios"
-      - "Six full-page miniatures: the four Evangelist portraits, Christ in Majesty, and the Fountain of Life"
-      - "Naturalistic modeling of volume and drapery, breaking from flat Early Christian/Byzantine conventions"
-      - "Integrated design of script, initials, and image as a single visual-theological program"
+      - "The miniatures: given to Godescalc himself as «scribe-artist» by Éric Palazzo (1996); the Bibliothèque nationale de France distinguishes two painters in the Evangelist portraits"
+      - "Identity with Gottschalk of Orbais, the ninth-century theologian, proposed by a modern catalogue record: rejected by the dates"
+      - "Title of «capellanus» (chaplain) given to him in some modern accounts: not in the poem"
+      - "Dates of 7 October 781 and 30 April 783 for the start and end of the work: not in the sources; 30 April 783 is the date of Hildegard's death"
 
-  - title: "INFLUENCES AND CULTURAL SYNTHESIS"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Byzantine models, notably the San Vitale mosaics at Ravenna and the Acheropita image, Lateran Basilica"
-      - "Late antique Roman purple codices such as the Vienna Genesis"
-      - "Insular Hiberno-Saxon interlace, tempered toward classical symmetry"
-      - "Early Christian architectural iconography (Rabula Gospels, Lateran baptistery) in the Fountain of Life"
-      - "The Egino Codex, Lombard luxury manuscript acquired by Charlemagne in 774"
+      - "Gospel text in gold and silver uncial, in two columns; the dedicatory poem in Caroline minuscule, among the earliest examples of that script at Charlemagne's court"
+      - "The scribes first wrote all the gold letters, leaving spaces for the silver ones, which they added later"
+      - "Faces of the miniatures close to a Byzantine canon known in Rome, such as the Church Fathers of Santa Maria Antiqua (Davis-Weyer)"
+      - "Large initials in a Franco-Insular style at the main feasts of the year"
 
-  - title: "MAJOR WORK"
+  - title: "PATRONAGE AND SETTING"
     pairs:
-      - label: "Title"
-        value: "Godescalc Evangelistary (also Godescalc Gospel Lectionary or Sacramentary)"
-      - label: "Extent"
-        value: "127 pages of purple-dyed parchment, gold and silver script"
-      - label: "Function"
-        value: "Lectionary of Gospel readings for the liturgical year, intended for public reading"
-      - label: "Significance"
-        value: "Earliest known product of Charlemagne's Court School scriptorium"
+      - label: "Patrons"
+        value: "Charlemagne and Queen Hildegard, who ordered the work together"
+      - label: "Occasion"
+        value: "The journey to Rome of 781 and the baptism of Pippin, recalled in the poem and in a gold note on folio 125"
+      - label: "Place"
+        value: "The court, perhaps at Worms; Aachen became the seat of the court only from 794"
+      - label: "Use"
+        value: "An evangelistary: Gospel readings for the liturgical year, beginning with the vigil of Christmas"
 
-  - title: "PROVENANCE AND LOCATION"
-    pairs:
-      - label: "Current location"
-        value: "Bibliothèque nationale de France, Paris"
-      - label: "Shelfmark"
-        value: "Nouvelles Acquisitions Latines 1203"
-
-  - title: "THEMATIC KEYWORDS"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Godescalc"
-      - "Godescalc Evangelistary"
-      - "Carolingian Renaissance"
-      - "Charlemagne"
-      - "Hildegard of Vinzgau"
-      - "Court School of Charlemagne"
-      - "Aachen"
-      - "Chrysography"
-      - "Carolingian minuscule"
-      - "Fountain of Life"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Dagulf"
-        url: "/Content/Artists/VIII-c/Dagulf.html"
-      - title: "Rhabanus Maurus"
-        url: "/Content/Artists/IX-c/Rhabanus-Maurus.html"
-      - title: "Godescalc Evangelistary"
-        url: "/Content/Codex/Godescalc-Evangelistary.html"
+      - "The earliest surviving manuscript of Charlemagne's court school, which runs from 781–783 to 814 (Mütherich)"
+      - "Followed by the Ada Gospels, the Dagulf Psalter for Pope Hadrian I and the later Gospel books of the court school"
+      - "The Fountain of Life of folio 3v returns in the Gospels of Saint-Médard of Soissons"
+      - "Kept for centuries at Saint-Sernin in Toulouse, where it was shown each year on Maundy Thursday"
+      - "Related pages on the site: Godescalc Evangelistary, Dagulf, Codex Aureus of Lorsch"
 
 scholars:
-  - title: "Florentine Mütherich"
-    url: "/scholars.html#mutherich-florentine"
-  - title: "Wilhelm Koehler"
-    url: "/scholars.html#koehler-wilhelm"
-  - title: "Bernhard Bischoff"
+  - title: "Bischoff, Bernhard"
     url: "/scholars.html#bischoff-bernhard"
+  - title: "Kessler, Herbert Leon"
+    url: "/scholars.html#kessler-herbert-leon"
+  - title: "Koehler, Wilhelm"
+    url: "/scholars.html#koehler-wilhelm"
+  - title: "Mütherich, Florentine"
+    url: "/scholars.html#mutherich-florentine"
+  - title: "Nees, Lawrence"
+    url: "/scholars.html#nees-lawrence"
+
+bibliography:
+  sources:
+    - "Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203, record in BnF Archives et manuscrits (F. Cinato, after M.-P. Laffitte and C. Denoël)."
+    - "'Godesscalci versus', ed. E. Dümmler, *Poetae Latini aevi Carolini*, I, Monumenta Germaniae Historica, Berlin, 1881, pp. 94–95."
+    - "*Annales regni Francorum*, ed. F. Kurze, Monumenta Germaniae Historica, Scriptores rerum Germanicarum, 6, Hanover, 1895, years 781 and 783."
+  studies:
+    - "Delisle, Léopold, *Le Cabinet des manuscrits de la Bibliothèque nationale*, III, Paris, 1881, pp. 232–234."
+    - "Koehler, Wilhelm, *Die karolingischen Miniaturen*, II: *Die Hofschule Karls des Großen*, Berlin, 1958."
+    - "Bischoff, Bernhard, 'Die Hofbibliothek Karls des Großen', in *Mittelalterliche Studien*, 3, Stuttgart, 1981, pp. 149–169."
+    - "Mütherich, Florentine, 'Carlo Magno, imperatore: Scuola di corte', *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana."
+    - "Davis-Weyer, Caecilia, 'Pittura altomedievale', *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana."
+    - "Palazzo, Éric, 'Libri liturgici', *Enciclopedia dell'Arte Medievale*, 7, Rome, 1996, pp. 646–653."
+    - "Kessler, Herbert L., 'Codici purpurei', *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana."
+    - "Mütherich, Florentine, 'Die Erneuerung der Buchmalerei am Hof Karls des Großen', in *799. Kunst und Kultur der Karolingerzeit*, Mainz, 1999, pp. 560–609."
+    - "Laffitte, Marie-Pierre, and Denoël, Charlotte, articles on the Godescalc Evangelistary, *Art de l'enluminure*, 20, 2007."
+    - "Roger, Patricia, 'Etude des couleurs et de la pratique picturale', *Art de l'enluminure*, 20, 2007, pp. 46–59."
+    - "Nees, Lawrence, 'Godescalc's Career and the Problems of Influence', in J. Lowden and A. Bovey (eds.), *Under the Influence: The Concept of Influence and the Study of Illuminated Manuscripts*, Turnhout, 2007, pp. 21–43."
+    - "Crivello, Fabrizio, Denoël, Charlotte, and Orth, Peter, *Das Godescalc-Evangelistar. Eine Prachthandschrift für Karl den Großen*, Darmstadt, 2011."
+    - "Denoël, Charlotte, Roger Puyo, Patricia, Brunet, Anne-Marie, and Poulain Siloe, Nathalie, 'Illuminating the Carolingian era: new discoveries as a result of scientific analyses', *Heritage Science*, 6, 2018, article 28."
+    - "Palazzo, Éric, 'Godescalc : diacre et liturgiste carolingien oublié', *Revue bénédictine*, 133, 2023, pp. 339–380."
+    - "Kitzinger, Beatrice, 'Godesscalc's Colophon and Material Craft', in *Crafting Presence*, Leiden, 2025, pp. 72–93."
 ---
 
-## Introduction
+## A Name in a Poem
 
-*Godescalc* was a Frankish scribe and illuminator active at the court of Charlemagne <a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>1</sup></a> during the late eighth century, specifically between 781 and 783. His name survives through a single major work, the [Godescalc Evangelistary](/Content/Codex/Godescalc-Evangelistary.html), which he signed in a dedication poem at the manuscript's conclusion. In this dedication, Godescalc describes himself as *ultimus famulus* or the humble servant of Charlemagne, indicating his position within the royal household. The exact dates of his birth and death remain unknown, as do the specific locations where he was born or died, reflecting the general absence of biographical documentation for craftsmen of this era. No records survive concerning his family background, parentage, siblings, or descendants, which is characteristic of the documentation practices of the Carolingian period regarding artisans and scribes.
+*Godescalc* is the name of the Frankish scribe who completed a sumptuous book of Gospel readings for [Charlemagne](/endnotes.html#fn-charlemagne) and his wife [Hildegard](/endnotes.html#fn-hildegard-queen). The book is now in Paris, in the Bibliothèque nationale de France, as nouvelles acquisitions latines 1203. It was made between 781 and 783. It is the earliest dated manuscript of the court school of Charlemagne. Modern scholars call it the Godescalc Evangelistary, after its scribe.
 
-The social status implied by his self-description as "famulus" suggests he may have been of modest origins, possibly from the lower nobility or the educated clerical class. His literacy and advanced calligraphic skills indicate he received formal education, most likely in a monastic or cathedral school before entering royal service. The training required to produce such an elaborate manuscript suggests years of apprenticeship in both scribal arts and illumination techniques. His mastery of multiple scripts, including uncial characters and the new Carolingian minuscule, demonstrates sophisticated paleographic knowledge. The lack of any surviving personal correspondence, legal documents, or biographical accounts written by contemporaries means that Godescalc remains a shadowy figure known primarily through his artistic legacy.
+Everything we know about Godescalc comes from a single line. At the end of the book, a poem in Latin verse praises the king and records the making of the volume. In one verse the writer names himself: «Ultimus hoc famulus studuit complere Godesscalc». The line means «Godescalc, the least of servants, strove to complete this work». No other document of the time mentions him with certainty.
 
-## Patronage and the Carolingian Court
+The words of the line are chosen with care. *Famulus* means a servant of a household, and *ultimus* means the last or the least. The phrase is a formula of humility, common in dedications. Adam, the scribe of another book for Charlemagne, also calls himself *famulus*. The verb *complere*, «to complete», says that Godescalc brought the work to its end.
 
-Godescalc's primary and only documented patron was Charlemagne himself, along with the king's wife Hildegard<a href="/endnotes.html#fn-hildegard-queen" class="footnote"><sup>2</sup></a>, who jointly commissioned the Godescalc Evangelistary on October 7, 781. The commission was issued to commemorate significant events in Charlemagne's reign, specifically his journey to Italy, his meeting with Pope Adrian I <a href="/endnotes.html#fn-hadrian-i" class="footnote"><sup>3</sup></a>, and the baptism of his son Pepin in Rome. This patronage placed Godescalc at the very center of Carolingian cultural and political power, working within the palace scriptorium at Aachen, Charlemagne's imperial capital.
+The poem does not say what kind of servant Godescalc was. It does not call him a priest, a chaplain or a scribe. Some modern accounts give him the title of *capellanus*, chaplain of the royal chapel, but the poem does not contain the word. Nothing is known of his birth, his training or his later life. Even his role in the book, as scribe alone or also as painter, is a matter of debate.
 
-The Court School at Aachen, where the manuscript was produced, represented the most prestigious artistic workshop in the Carolingian Empire. Charlemagne's patronage was part of his broader program of cultural renewal, known as the Carolingian Renaissance, which sought to revive classical learning and establish standardized forms of script and liturgy. The king's educational reforms, guided by scholars such as Alcuin of York <a href="/endnotes.html#fn-alcuin" class="footnote"><sup>4</sup></a>, created an environment where skilled scribes like Godescalc could flourish. The dedication poem within the manuscript reveals that Charlemagne was described as *providus et sapiens, studiosus in arte librorum* (provident and wise, devoted to the art of books), indicating the king's personal interest in manuscript production. The lavish materials employed in the manuscript—purple parchment, gold and silver ink—demonstrate the substantial financial investment Charlemagne was willing to make in this project. Unlike manuscripts intended solely for private devotion or monastic use, the Godescalc Evangelistary was designed to be read publicly, serving Charlemagne's vision of cultural renewal for his entire kingdom. Whether Godescalc produced other works for Charlemagne or received commissions from other members of the royal family remains undocumented in surviving sources.
+His name is a common Germanic one, meaning roughly «servant of God». Several men of the eighth and ninth centuries bore it. The best known is Gottschalk of Orbais, a theologian born about 808 and condemned for his views on predestination. He cannot be our scribe, who worked a quarter of a century before his birth. A modern catalogue record that links the two names has confused them.
 
-The 781 Italian journey that occasioned the manuscript's commission represented a pivotal moment in Charlemagne's relationship with the papacy and his consolidation of power over the former Lombard territories. Charlemagne had conquered the Lombard kingdom in 774, assuming the title "King of the Lombards" and dramatically extending Frankish power into the Italian peninsula. His 781 journey was undertaken partly to reaffirm his authority over these newly acquired territories and partly to strengthen his alliance with Pope Adrian I, who had appealed to Charlemagne's father Pepin the Short for protection against Lombard aggression in the 750s and had renewed this alliance with Charlemagne himself.
+This page is about Godescalc and the questions raised by his name. It reads the dedicatory poem and the events of 781–783 that it records. It discusses whether Godescalc was only a scribe or also a painter, and the recent attempts to identify him. The manuscript itself is described page by page on the site's entry for the [Godescalc Evangelistary](/Content/Codex/Godescalc-Evangelistary.html). The catalogue below shows the pages that bear most directly on his work, with three comparisons from the court school.
 
-The baptism of Charlemagne's son Pepin by Pope Adrian I carried profound political significance beyond its religious dimensions, creating a spiritual kinship between the Carolingian dynasty and the papacy that reinforced their mutual dependence. By having the pope personally baptize his son, Charlemagne secured papal recognition of his dynasty's legitimacy and his role as protector of the Roman Church. The Godescalc Evangelistary thus commemorated not merely a religious ceremony but a strategic alliance that would shape European politics for centuries, with Godescalc's manuscript serving as a permanent memorial of this crucial diplomatic achievement.
+## The Dedicatory Poem
 
-Queen Hildegard's role as co-commissioner of the manuscript deserves particular attention, as it reveals the active participation of Carolingian royal women in cultural patronage and religious devotion. Hildegard of Vinzgau (c. 758-783), Charlemagne's third wife, whom he married in 771, came from a powerful Swabian aristocratic family with extensive landholdings and political connections. Her inclusion in the dedication alongside Charlemagne reflects both her personal piety and her political importance as the mother of legitimate male heirs, including the newly baptized Pepin (later Pepin of Italy) and the future Emperor Louis the Pious.
+The poem fills the last written pages of the book, folios 126v and 127r. It follows the Gospel readings, a calendar and a table for calculating the date of Easter. Unlike the rest of the book, it is written in the new [Caroline minuscule](/endnotes.html#fn-caroline-minuscule). The Bibliothèque nationale de France counts it among the earliest examples of that script in the immediate circle of Charlemagne. Ernst Dümmler edited it in 1881 among the Latin poems of the Carolingian age.
 
-The timing of the commission in October 781, shortly after the Italian journey and baptism, suggests that Hildegard may have played an active role in conceiving the project as a thank offering for her son's spiritual protection through papal baptism. Her death in April 783, just days before the manuscript's completion, adds poignant dimension to the work—the finished Evangelistary became not only a commemoration of dynastic triumph but also a memorial to the queen who had commissioned it. The manuscript's subsequent use in royal liturgical ceremonies would have repeatedly recalled Hildegard's memory and reinforced her children's claims to legitimate succession. The tradition of female royal patronage that Hildegard exemplified continued through later Carolingian queens and princesses, several of whom commissioned manuscripts from the Ada School, suggesting that women of the royal family maintained sustained relationships with the palace scriptorium.
+The poem has two parts. The first, of sixteen lines, describes the book itself. It opens with the words «Aurea purpureis pinguntur grammata scedis», «golden letters are painted on purple pages». It then gives each material a meaning. The purple, like roses, recalls the blood of the martyrs, the gold the purity of virgins, the silver the life of married people.
 
-The economic infrastructure supporting Godescalc's work reveals the immense material resources that Charlemagne could command for his cultural program. The purple dye required for the manuscript's 127 parchment pages represented extraordinary expense, as the finest purple—Tyrian purple derived from Mediterranean mollusks—cost more than its weight in gold during the early Middle Ages. Even if a less expensive vegetable-based purple dye was employed, the process of evenly dyeing such large quantities of prepared parchment required specialized expertise and substantial investment in materials.
+The second part, of thirty-two lines, turns to the king. It praises Charles as a peaceful ruler, just, generous to the poor and «studious in the art of books». It then states that «Charles, the pious king of the Franks, with his noble wife Hildgarda», ordered the work to be written. It asks Christ, «king of kings», to protect their lives. The line with Godescalc's name follows.
 
-The gold and silver used for the manuscript's text necessitated access to precious metal supplies that only royal treasuries could provide in such quantities. Charlemagne's control of gold sources through tribute, plunder from military campaigns (particularly against the Avars in the 790s, though this postdates the Evangelistary), and mining operations in the Frankish realm provided the material foundation for luxury manuscript production. The palace at Aachen itself represented a massive investment in infrastructure, with workshops, storage facilities for precious materials, and living quarters for the community of scholars, scribes, and craftsmen that Charlemagne assembled. The royal fisc—the complex system of estates, tolls, and revenues that supported the Carolingian court—generated the surplus wealth necessary to sustain such non-productive but culturally significant activities as manuscript illumination. The Godescalc Evangelistary thus embodied not merely aesthetic preferences but the economic power of the Carolingian state, converting material resources extracted from a vast territorial empire into cultural capital that legitimized royal authority.
+The poem then links the work with a journey. It speaks of the spring in which the king crossed the Alps and went to Rome to see Saint Peter and his see. There he gave many gifts and celebrated Easter. Pope Hadrian then ruled the Church in Rome. The poem tells how the pope received from the font Carloman, the king's son, who was given the new name of Pippin at his baptism.
 
-The relationship between Godescalc and his royal patrons operated within complex frameworks of obligation, hierarchy, and gift exchange that structured Carolingian court society. Godescalc's self-description as "ultimus famulus" (humble servant) in the dedication poem reflects the rhetorical conventions of courtly humility, but also reveals his dependent status within the royal household. As a member of the palace staff, Godescalc would have received maintenance—food, clothing, and accommodation—as well as possible landed estates or money payments for his services, though no records of his specific compensation survive. The patron-client relationship in Carolingian society operated through bonds of personal loyalty and mutual obligation, with the king providing protection and material support in exchange for service and fidelity.
+The last lines give the date. The poem counts seven hundred years, then eighty, then one more, since the birth of Christ. The work is thus linked with the year 781. The poem does not say when Godescalc began or finished. It does not mention the death of the queen, who died in 783.
 
-For skilled craftsmen like Godescalc, royal patronage offered security, access to the finest materials, and opportunities to work on prestigious projects that transcended the capabilities of monastic or episcopal scriptoria. The collaborative nature of manuscript production meant that Godescalc worked within a community of specialists, possibly including other scribes like Dagulf, who produced the Dagulf Psalter for Hildegard between 783 and 795, suggesting continuity of personnel within the palace scriptorium. The workshop environment would have fostered technical exchange and stylistic consistency across multiple projects, with senior masters like Godescalc potentially training younger scribes and illuminators in the techniques and standards expected for royal commissions.
+The poem is a work of art in its own right. Its first part turns the materials of the book into a lesson about salvation. Its second part places the book in a precise political moment. It names the king, the queen, the pope and the scribe, but no painter. This silence is at the heart of the debate on Godescalc's role.
 
-The public liturgical function of the Godescalc Evangelistary distinguished it from purely devotional manuscripts and integrated it into Charlemagne's broader program of ecclesiastical standardization and reform. As a lectionary designed for public reading during Mass, the manuscript served practical liturgical needs while simultaneously making visible statements about royal piety, cultural sophistication, and political authority. When the Evangelistary was displayed during services at the palace chapel or in royal progresses throughout the realm, its golden words on purple pages would have proclaimed Charlemagne's special relationship with the divine and his role as a Christian king in the tradition of Constantine and Justinian.
+## Rome, 781
 
-The manuscript's iconographic program, particularly the Christ in Majesty miniature and the Fountain of Life image, conveyed theological messages about salvation, baptism, and divine kingship that reinforced the sacral character of Carolingian rulership. The standardization of liturgical texts represented a crucial element in Charlemagne's strategy of creating religious uniformity throughout his territories, replacing diverse local traditions with Roman liturgical practices that he promoted through councils, capitularies, and the distribution of authoritative manuscripts. The Godescalc Evangelistary, created at the beginning of this reform process, served as a model for subsequent liturgical manuscripts produced throughout the empire, disseminating standardized texts and establishing aesthetic norms that provincial scriptoria would emulate in their own productions.
+The Frankish royal annals confirm the events recalled by the poem. Charlemagne spent Christmas 780 at Pavia and went on to Rome. He celebrated Easter there on 15 April 781. Pope [Hadrian I](/endnotes.html#fn-hadrian-i) baptized his son Pippin and received him from the font as godfather. The pope also anointed Pippin as king of Italy and his brother Louis as king of Aquitaine.
 
-The commemoration of specific political events through manuscript patronage reveals how Carolingian rulers employed books as instruments of dynastic propaganda and historical memory. The Godescalc Evangelistary's dedication explicitly links its creation to Charlemagne's Italian journey, papal meeting, and son's baptism, transforming these temporal events into permanent textual and visual monuments. This commemorative function parallels contemporary architectural projects such as Charlemagne's palace complex at Aachen and the monastery of Lorsch, which similarly embodied royal power in material form. The manuscript's subsequent liturgical use ensured repeated encounter with the narrative of Carolingian achievement embedded in its dedication poem, reinforcing dynastic legitimacy through ritual repetition.
+The baptism was a political event. Pippin had been called Carloman until then. His new name was that of his grandfather, the first Carolingian king, who had been anointed by the pope in 754. The anointing made the two boys kings of Italy and of Aquitaine, under their father's authority. The poem records only the baptism and the role of the pope as godfather.
 
-The baptism of Pepin in Rome, memorialized in the manuscript, established a precedent for papal involvement in Carolingian succession that would culminate in Charlemagne's own imperial coronation by Pope Leo III on Christmas Day 800—an event that retrospectively confirmed the significance of the 781 alliance commemorated in Godescalc's work. The tradition of commissioning manuscripts to mark important political and religious events continued throughout the Carolingian period, with subsequent rulers emulating Charlemagne's example by patronizing luxury books that documented their own achievements and piety. The Godescalc Evangelistary thus inaugurated a pattern of royal manuscript patronage that integrated artistic production into the structures of political legitimation and historical commemoration that sustained Carolingian dynastic power.
+A note in gold capitals in the book itself repeats the event. It stands on folio 125, beside the Easter date of 781 in the table for calculating Easter. It says that in this year the lord king Charles went to Saint Peter, and that his son Pippin was baptized by the lord apostolic, the pope. Similar words appear in some short Frankish annals of the time. The book thus carries the memory of the Roman journey in two places.
 
-## Scholarship
+The Bibliothèque nationale de France dates the book after the return from Rome in 781 and before the death of Hildegard on 30 April 783. The annals record that the queen died at Thionville on the eve of the Ascension. Some modern accounts state that the work began on 7 October 781 and ended on 30 April 783. No source supports the first date. The second is the date of the queen's death, not of the end of the work.
 
-[Florentine Mütherich](/scholars.html#mutherich-florentine) came to the Godescalc Evangelistary by inheritance. [Wilhelm Koehler](/scholars.html#koehler-wilhelm) had published his account of the manuscript in *Die karolingischen Miniaturen*, volume II, *Die Hofschule Karls des Großen*, in 1958; when he died the following year, Mütherich assumed the continuation of the corpus and carried it forward over more than half a century, bringing out the volumes on the court school of Lothar, the court school of Charles the Bald, the school of Reims, the Franco-Saxon school and finally, in 2013, a volume of addenda and general indexes. Her contribution to the Godescalc therefore lies not in the corpus volume itself — that remained Koehler's — but in the interpretative work she built on it. The key text is her essay "Die Buchmalerei am Hofe Karls des Großen," written for the third volume of the publication accompanying the great Council of Europe exhibition *Karl der Große* at Aachen in 1965, which set the Godescalc within a synthetic account of court illumination under Charlemagne and remains a standard short treatment of the group. A broader audience encountered her reading of the manuscript through *Karolingische Buchmalerei*, written with Joachim E. Gaehde and translated into English and other languages, where the Godescalc is discussed as the earliest and in several respects the most experimental product of the Aachen workshop.
+The place of production is not certain. In 781–783 the Frankish court was itinerant. The Bibliothèque nationale de France suggests that the book may have been written at Worms. The suggestion rests on another book of the same years, written by Adam «in the city of Worms» for Charlemagne. Aachen became the seat of the court only from 794, according to [Florentine Mütherich](/scholars.html#mutherich-florentine).
 
-What distinguishes Mütherich's approach, and what makes it still worth consulting on a manuscript as heavily studied as this one, is her insistence that the illuminated book be read as a whole object rather than as a sequence of pictures. She worked in sustained collaboration with the palaeographer Bernhard Bischoff and with Bonifatius Fischer, the editor of the Vulgate text tradition, and the integration of script analysis and biblical text criticism into art-historical description is a habit that runs through everything she published. For the Godescalc this matters directly: the manuscript's archaising uncial, its chrysography on painted purple, its dedicatory poem and its recension of the Gospel text are not separable questions but a single design, and it was Mütherich's generation of scholarship that established this as the way to look. The corpus she completed remains the indispensable descriptive foundation for the Court School, and the collaborative, interdisciplinary model she took over from Koehler and extended is the direct ancestor of the material and codicological studies — Mestemacher's work on imitation marble and gems, for instance — that dominate current writing on these manuscripts.
+The date matters for the history of the court. The book is nearly twenty years older than Charlemagne's coronation as emperor by Pope [Leo III](/endnotes.html#fn-leo-iii) in Rome, at Christmas 800. In the poem Charles is king and consul, never emperor. Hildegard is queen, not empress. The book belongs to the years when the king was building ties with Rome and the papacy.
 
-## Artistic Style and Technical Characteristics
+## Scribe or Painter?
 
-The illumination style of the Godescalc Evangelistary represents the earliest example of Carolingian illumination and established fundamental characteristics that would define the Ada School or Court School of Charlemagne. The manuscript features six full-page miniatures: portraits of the four Evangelists, Christ in Majesty, and the Fountain of Life, each executed with remarkable technical sophistication. Godescalc employed naturalistic techniques to create the appearance of three-dimensional volume in his figures, using elaborate shading with light and dark tones to achieve depth. This approach marked a significant departure from the flat, two-dimensional aesthetic that characterized Early Christian and Early Byzantine art of preceding centuries.
+The poem names Godescalc as the man who completed the work. It does not say whether he also painted the miniatures. Ernst Dümmler, the first editor of the poem, described him as a scribe otherwise unknown. For the Bibliothèque nationale de France he was the «maître d'œuvre» of the manuscript, the master of the work. The same record sees two artists in the four Evangelist portraits.
 
-The artist's treatment of drapery shows an understanding of how fabric falls and drapes over the human form, creating convincing illusions of weight and substance. Facial features in the manuscript demonstrate careful attention to modeling, with rounded forms and carefully graduated tones that suggest the influence of late antique painting techniques. The use of gold and silver ink on purple-dyed parchment created a luxurious visual effect that reinforced the manuscript's status as a royal commission. Godescalc wrote the main text in uncial characters, a formal script associated with prestigious manuscripts, while employing the new Carolingian minuscule for the dedication poem. The ornamental motifs, particularly the decorated initial letters, demonstrate the fusion of different artistic traditions that characterized Carolingian art. Godescalc's technical mastery extended to the careful layout of text and image, creating harmonious page compositions that balanced visual and textual elements.
+The two artists are suggested by the style of the portraits. Matthew and John form one group, Mark and Luke another. The record does not list the features that divide the two pairs. It concludes that two artists probably shared the work. The four portraits can be compared on the site's page for the manuscript.
 
-The artistic style and technical characteristics of the Godescalc Evangelistary can be further elucidated by examining the relationship between script and image, which is unusually intimate in this codex. The alternation of gold and silver lines of script against purple parchment transforms the written word itself into a visual ornament, collapsing the boundary between textual content and pictorial decoration. In this sense, the page functions simultaneously as a surface for reading and as a luminous field of abstract pattern, in which letters participate in the same play of line and color as borders and initials. The decision to reserve Carolingian minuscule for the dedicatory poem while employing uncial for the main text reflects a conscious hierarchy of scripts, where form signals function and liturgical prestige.
+Other scholars have taken different views. Florentine Mütherich described the book as made by the scribe Godescalc on the order of Charlemagne and Hildegard. Éric Palazzo called it «sumptuously illuminated by the scribe-artist» who gave his name to the book. Caecilia Davis-Weyer wrote of the painter of the evangelistary and compared his faces with Roman painting. She suggested that the artist had gone to Rome with Charlemagne in 781.
 
-The stark legibility of the new minuscule in the poem contrasts with the more monumental uncial of the lections, suggesting that clarity and elegance were both valued but deployed strategically in different textual registers. The visual rhythm created by the dense columns of script, framed by elaborate initials and ornamental bands, orders the viewer’s gaze in a controlled progression from border to text to miniature. Such orchestrated viewing corresponds with the manuscript’s liturgical use: the eye of the celebrant and congregation moves from image to word and back again, experiencing exegesis through design. The technical sophistication required to maintain consistent ink flow of metallic pigments over many folios further underscores the high level of workshop discipline and planning underlying this apparently effortless luminosity. In effect, the Evangelistary asserts that orthography, paleography, and illumination belong to a single visual theology in which script is itself an icon of the incarnate Word.
+Davis-Weyer's argument concerns the faces of the miniatures. They follow a Byzantine canon well established in Rome, with large eyes, arched brows and green and red shadows. She compared them with the Church Fathers painted in Santa Maria Antiqua in Rome in 757–767. The bodies, by contrast, are naive and eccentric. In her view the painter took his model from Roman wall painting.
 
-The full-page Evangelist portraits display a carefully calibrated negotiation between classicizing naturalism and hieratic frontality. Each Evangelist is seated on an architecturally elaborate throne or cushioned bench, placed within an abstracted space defined by attenuated architectural elements rather than a fully coherent perspectival setting. The volumetric modeling of the bodies—visible in the rounded knees, articulated shoulders, and gently indicated clavicles—betrays knowledge of late antique figural conventions, likely mediated through Italian or Italo-Byzantine exemplars.
+Recent research has asked new questions about the man himself. In 2023 Éric Palazzo proposed that Godescalc was a deacon and liturgist, possibly from Liège. In this view he was the designer of a new kind of liturgical book, not only its copyist. [Lawrence Nees](/scholars.html#nees-lawrence) studied «Godescalc's career» in 2007, and Beatrice Kitzinger has written on the colophon and on Godescalc's material craft. These studies show how much meaning scholars now draw from a single line of verse.
 
-Yet these bodies are not fully relaxed; their poses remain taut, with angular elbows and sharply bent wrists that emphasize the act of writing as a decisive, almost visionary gesture. The draperies are constructed with broken, faceted folds that alternate between broad, flat color fields and sharply drawn highlights, revealing an interest in translating sculptural conventions into the painted medium. Facial types, though individualized, share large, deeply set eyes and small, tightly drawn mouths, features that direct attention toward the gaze and contemplative inwardness of the Evangelists. The stylus and codex or scroll held by each figure become secondary focal points, visually linking human agency to divine inscription. The overall effect is neither purely Byzantine nor purely classical but a Carolingian recalibration that tempers inherited hieratic formulas with a renewed concern for corporeal plausibility. In these images, naturalism does not aim at quotidian realism but at rendering intellectual and spiritual concentration legible through the body.
+The question cannot be settled with the sources now available. The poem names only one person, and it praises the book as a whole. The Gospel text, written in gold and silver, was the most precious part of the work. In the eyes of the patrons the scribe of such a text may have deserved the credit for the whole. The painters, like most artists of the period, remained anonymous.
 
-The Christ in Majesty miniature pushes this synthesis even further by juxtaposing a remarkably youthful and softly modeled Christ with an emphatically abstract setting. Christ is seated frontally, holding a closed book to his breast and raising his right hand in benediction, a pose rooted in long-standing iconographic traditions yet softened by subtle gradations of flesh tone and careful drawing of neck and chest. The bench on which he sits is less imposing than the elaborate thrones of the Evangelists, a reversal that paradoxically heightens his otherworldly authority by avoiding overtly imperial furniture. Around him, the background is articulated by flat, chromatic zones and attenuated architectural hints, producing an indeterminate, almost metaphysical space rather than a real environment.
+## The Book He Completed
 
-The inscription behind Christ, executed in gold against the purple ground, binds text and image into a unified field in which the spoken word of blessing and the written word of Scripture visually converge. The proportions of Christ’s body, especially the elongated torso, recall Italian and Eastern models where verticality signifies transcendence and detachment from earthly gravity. Yet the modeling of his face and hands is gentler and more rounded than in many contemporaneous Byzantine examples, signaling a Carolingian preference for moderated, humane divinity. Such stylistic decisions articulate a theology of kingship: Christ appears as a teacher and judge rather than as a militant emperor, in line with Charlemagne’s self-fashioning as Christian ruler under divine law. The miniature thereby serves not only as a devotional focus but also as an ideological image reinforcing the alliance between imperial and ecclesiastical authority.
+The Godescalc Evangelistary has 127 folios of parchment, measuring 310 × 210 mm. Its parchment is dyed purple. The text is written in two columns, in gold and silver uncial letters. Only the dedicatory poem is in minuscule. The book opens with six full-page miniatures.
 
-The Fountain of Life miniature introduces a different but equally sophisticated visual language in which architecture and animal symbolism dominate the composition. At the center stands a circular aedicule crowned by a conical roof and cross, clearly evoking both the Anastasis Rotunda of the Holy Sepulcher and the Lateran baptistery as reconstructed in Carolingian visual memory. Water flows from the central basin into four channels, a direct reference to the four rivers of paradise and, by extension, to the four Gospels as sources of salvific grace. Around this architectural core gather peacocks, waterfowl, and other birds, whose placements are not arbitrary but carefully calibrated to articulate exegetical relationships: peacocks signify immortality, while the waterfowl are read in Eastern commentaries as apostles who look back toward Old Testament “cocks” foretelling Christ.
+The miniatures show the four Evangelists, Christ in Majesty and the Fountain of Life. Matthew, Mark, Luke and John sit writing on folios 1r–2v. Christ, young and beardless, sits enthroned on folio 3r. The Fountain of Life, on folio 3v, faces the first page of the readings. Large painted initials mark the main feasts of the year.
 
-The plants and birds are rendered with a liveliness and variation that contrasts with the more rigid architecture, staging a productive tension between the organic fecundity of paradise and the ordered structure of ecclesiastical space. Chromatically, the miniature exploits the contrast between cool greens and blues of water and foliage and the warmer, metallic glint of gold, creating a synesthetic sense of freshness and luminosity. The overall composition is rigorously symmetrical, yet small asymmetries in pose and orientation of the animals prevent the image from becoming static, suggesting a living cycle of praise and participation in divine life. Because the Fountain is placed facing text concerned with the Incarnation and eternal life, the miniature becomes a visual exegesis of the pericope, rather than a mere generic symbol. In this way, the technical handling of line, color, and spatial organization serves a precise theological program that invites meditative, multi-layered viewing.
+The book is an evangelistary. It contains not the whole text of the four Gospels but the passages read at Mass through the year. The readings begin with the vigil of Christmas and follow the Roman order of the liturgy. They are followed by readings for the feasts of the saints, a calendar and a table of the dates of Easter from 779 to 816. Mütherich notes that such books already had an important role at court, as this one shows.
 
-Equally characteristic of the Evangelistary’s style are its initial pages and ornamental programs, which display a pronounced debt to Insular manuscript traditions. The incipit page for the Christmas Vigil, for example, features monumental gold initials that form a self-contained cosmos of interlace, spirals, and geometric motifs. These initials, set against the purple ground and surrounded by delicate frames, do not merely introduce the text but assert its sacred singularity by visually arresting the reader before the narrative begins. The interlace patterns, while indebted to Hiberno-Saxon prototypes, are tamed and regularized, indicating a Carolingian desire to domesticate the exuberant complexity of Insular ornament within a more geometric, classical order.
+The writing shows how the scribes worked. According to the Bibliothèque nationale de France, they first wrote the whole text in gold letters. In doing so they left blank the spaces for the letters in silver. They then added the silver letters, drawing them first with a dry point. Many of the silver titles have since darkened through oxidation.
 
-The alternation of gold and silver lines of script on the facing page further enhances the sense that the text itself participates in the ornamental logic of the initials. In some places, painted frames of interlace and geometric designs enclose the text block, creating a visual equivalence between the page and an architectural façade or liturgical object such as an altar frontal. These frames, meticulously ruled and painted, demand exceptional precision of brushwork and an acute sense of modular proportion. They also serve a practical function: by clearly bounding the textual field, they facilitate reading in liturgical performance, guiding the eye of the lector along an ordered visual path. Thus, what might appear as purely decorative margins in fact contribute to the codex’s dual identity as both object of contemplation and instrument of proclamation.
+Scientific analyses have studied the materials. Patricia Roger found Egyptian blue in the birds of the Fountain of Life, a very rare pigment in the Middle Ages. A later study by Charlotte Denoël and colleagues found that the purple came from folium, a plant dye, rather than from the costly murex purple of antiquity. [Herbert Kessler](/scholars.html#kessler-herbert-leon) saw in the opening words of the poem a clear sign of the imperial meaning of purple. The book recalled the purple codices of late antiquity.
 
-Finally, the material choices of purple parchment and metallic inks, often discussed in terms of luxury, have to be understood as intrinsic components of the Evangelistary’s visual system rather than mere embellishments. Purple-dyed parchment aligned the manuscript with late antique imperial codices such as the Vienna Genesis, thereby inscribing Carolingian kingship into a Roman genealogy of sacred rulership. The costly process of producing such parchment—likely involving fine calf or lamb skins and expensive dyes such as orchil—meant that color here is already an index of political and theological ambition before any paint is applied. Gold and silver inks, whose physical longevity and resistance to corrosion were well known, became visual metaphors for the endurance of the divine word, an association made explicit in Godescalc’s own dedicatory poem on “golden words painted on purple pages.” When illuminated by candlelight or daylight in a liturgical setting, the metallic letters would shimmer and shift, producing a kinetic experience in which reading is interwoven with changing reflections.
+The book had a long later history. It probably stayed in the Carolingian treasury after Charlemagne's death. By 1246 it was in the treasury of Saint-Sernin in Toulouse, where it was shown each year on Maundy Thursday. In 1811 the city of Toulouse gave it to Napoleon for the baptism of his son. It passed to the Louvre and in 1872 to the Bibliothèque nationale.
 
-This shimmering quality creates a perceptual threshold between visibility and legibility, at times making the text difficult to decode but all the more numinous to behold. Silver, which has now tarnished dark, would originally have contributed a cooler, complementary luminosity to the warmer gleam of gold, constructing a chromatic hierarchy within the script itself. In combination, these materials assert that sacred text is not just heard and understood but also seen and venerated as a quasi-sacramental presence on the page. The artistic style and technical practice of the Godescalc Evangelistary are thus inseparable from its function as a royal, liturgical, and theological artifact, in which every visual decision carries doctrinal and political weight.
+## The Court School after Godescalc
 
-## Artistic Influences and Cultural Synthesis
+The Godescalc Evangelistary opens the history of the court school of Charlemagne. Florentine Mütherich defined the group as running from 781–783 to 814, the year of Charlemagne's death. [Wilhelm Koehler](/scholars.html#koehler-wilhelm) published its manuscripts in 1958, in his great corpus of Carolingian painting. The Godescalc Evangelistary stands at the head of the group. Mütherich described it as marking the still uncertain beginnings of the style.
 
-The artistic program of the Godescalc Evangelistary reveals a sophisticated synthesis of multiple cultural and artistic traditions, reflecting the cosmopolitan nature of Charlemagne's court. Byzantine influence is particularly evident in the portraits of the Evangelists and Christ in Majesty, which appear to be based on Eastern models such as the mosaics of San Vitale in Ravenna. The Christ in Majesty miniature was probably influenced by the famous Acheropita image in the Lateran Basilica in Rome, which Charlemagne and his entourage would have seen during their Italian journey. The elongated proportions of Christ's figure, particularly between the shoulders and hips, suggest knowledge of Italian iconographic traditions, possibly the icon of the *Virgin as Queen of Heaven* in Santa Maria in Trastevere.
+Other books followed. Mütherich lists a manuscript now in the Bibliothèque de l'Arsenal in Paris, the first part of the Ada Gospels in Trier and the [Dagulf](/Content/Artists/VIII-c/Dagulf.html) Psalter in Vienna. The psalter was written by the scribe Dagulf for Pope Hadrian I and dedicated to him before his death in 795. Like Godescalc, Dagulf signed his book in a poem. The two poems are the main evidence that these books were made for Charlemagne.
 
-<figure class="figure--right">
-  <img src="/Images/Godescalc/godescalc-02.jpg" alt="Virgin as Queen of Heaven">
-  <figcaption>Virgin as Queen of Heaven, 6th century, tempera on panel in encaustic, height: 164 cm, Basilica di Santa Maria in Trastevere, Rome.</figcaption>
-</figure>
+The later Gospel books of the court school were larger and more richly painted. They contain the whole text of the four Gospels, with canon tables and a portrait of each Evangelist. The Ada Gospels, the Gospels of Saint-Médard of Soissons and the [Lorsch Gospels](/Content/Codex/Codex-Aureus-of-Lorsch.html) belong to this series. Their figures are fuller and their architecture more complex. Compared with them, the Godescalc Evangelistary looks like a first attempt.
 
-Insular Anglo-Saxon and Irish manuscript traditions influenced the ornamental aspects of the work, particularly the interlace patterns on the opening pages of each Gospel. The elaborate decorative borders and initial letters demonstrate familiarity with Hiberno-Saxon illumination techniques developed in monasteries of Ireland and Northumbria. Early Christian and late Classical Roman art provided models for the overall compositional approach, particularly in the architectural elements depicted in the Fountain of Life miniature. The Fountain of Life's circular shrine with conical roof references both the *Holy Sepulcher from the Rabula Gospels*<a href="/endnotes.html#fn-rabula" class="footnote"><sup>5</sup></a> and the baptistery of the Lateran church in Rome.
+Some motifs of Godescalc's book returned in these later manuscripts. The Fountain of Life reappears in the Gospels of Saint-Médard of Soissons, on a larger scale. The Ada Gospels show Evangelists seated and writing, like those of Godescalc, but with fuller bodies and deeper settings. The use of purple parchment and gold letters continued throughout the series. The court school thus developed from the experiments of 781–783.
 
-Eastern theological iconography influenced the symbolic elements, including the peacocks representing immortality and the waterfowl symbolizing the apostles as "fishers of men". The *Egino Codex*, an example of late Lombard luxury art obtained by Charlemagne in 774, may have influenced certain iconographic motifs, particularly the upward-gazing poses of the Evangelists indicating divine inspiration. Godescalc's synthesis of these diverse traditions created a new Carolingian style that would influence manuscript production throughout the empire for generations.
+The script of the poem also had a future. The Caroline minuscule became the standard book hand of the Carolingian world and of medieval Europe. [Bernhard Bischoff](/scholars.html#bischoff-bernhard) studied the library of Charlemagne and the books written at his court. The poem of Godescalc is one of its earliest dated examples at court. Its modest place at the end of the book contrasts with its later importance.
 
-The artistic influences at work in the Godescalc Evangelistary are best understood as a deliberate Carolingian reconfiguration of Roman, Byzantine, and Insular models within a consciously imperial program of renewal. Rather than passively inheriting late antique and early medieval motifs, the Court School at Charlemagne’s court selected and recombined visual languages that could articulate the ideology of a Christian empire. The late Classical legacy enters through the emphasis on volumetric bodies, articulated drapery, and architectonic framing devices that recall late antique luxury codices and monumental painting. This classicizing tendency is particularly visible in the Evangelist portraits, where seated figures in thoughtful poses evoke philosophers or rhetors from Roman visual culture.
+Godescalc's name has thus survived through a book that started a tradition. He is not known as an author, a theologian or a courtier. He is known as the servant who completed a book for a king and a queen. His single line of verse made him one of the earliest named makers of books in Carolingian Europe. The questions about his role keep his name at the centre of research on Charlemagne's court.
 
-Yet such classicism is never simply antiquarian; it is pressed into service as a means of representing inspired authors whose intellectual authority undergirds Carolingian law and worship. The early Christian heritage, transmitted through late antique Gospel books and purple codices such as the Vienna Genesis, provides models for the integration of text, color, and sacred figuration. In this context, the Evangelistary aligns itself with a prestigious continuum of imperial Christian books while simultaneously marking a new beginning. The manuscript thus functions as a hinge between the Roman and Carolingian worlds, visually negotiating continuity and innovation.
+## Catalogue
 
-### The Rabula Gospels
+### The Dedicatory Poem
 
 <figure>
-  <img src="/Images/Godescalc/godescalc-01.jpg" alt="Rabula Gospels">
-  <figcaption>Miniature painting from the Rabula Gospels depicting the Crucifixion in the upper panel and the Resurrection in the lower panel, 586, mineral and vegetal pigments on vellum parchment, 340 x 270 mm, Biblioteca Medicea Laurenziana, Cod. Plut. I, 56, fol. 13r.</figcaption>
+  <img src="/Images/Godescalc/godescalc-14.jpg" alt="Detail of a purple parchment page written in gold: the first line, in large rounded capitals, reads AUREA PURPUREIS PIN- and continues GUNTUR GRAMMATA SCEDIS; the following lines, Regna poli roseo pate sanguine facta tonantis and Fulgida stelligeri promunt, are written in a smaller rounded minuscule; a painted border with grey and white leaf ornament runs along the top and the right edge.">
+  <figcaption>Godescalc, dedicatory poem, opening lines, folio 126v (detail), 781–783, gold on purple parchment. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paris_BnF_nal_1206_fol_126va_detail.jpg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-Byzantine influence, and more broadly Eastern Christian iconography, is particularly evident in the treatment of Christ and the Evangelists, whose compositional schemes echo famous mosaics and icons of the Mediterranean basin. Scholars have long observed formal parallels between the Godescalc Christ in Majesty and the mosaics of San Vitale at Ravenna, suggesting that direct or indirect acquaintance with such imagery informed the Carolingian rendering. The frontal presentation, hieratic pose, and schematized throne structures resonate with Byzantine imperial iconography, in which the enthroned Christ mirrors earthly basileis. At the same time, the softening of facial features and the more rounded modeling of limbs indicate a Carolingian desire to mediate between austere Eastern hieratism and a gentler, pastoral representation of divine authority.
+*The Dedicatory Poem* is the only source for the name of Godescalc. It begins on folio 126v, near the end of the book, and ends on folio 127r. This detail shows its first lines. They are written in gold on purple parchment. A painted border runs along the top and the right side of the page.
 
-The use of purple grounds and metallic writing participates in a visual rhetoric of splendor that had been elaborated in Byzantine lectionaries and Gospel books, where material magnificence was itself a theological category. It is not coincidental that the Godescalc Evangelistary, a lectionary, draws upon precisely this Byzantine genre, reinterpreting it within Frankish liturgical reforms. The Court School thereby appropriates Byzantine aesthetic codes of holiness and transfers them into a western political and ecclesiological framework. This translatio of forms parallels Charlemagne’s broader appropriation of imperial titles and ceremonial forms from Byzantium and Rome.
+The first line is written in large rounded capitals. It reads «Aurea purpureis pinguntur grammata scedis», «golden letters are painted on purple pages». The words describe exactly what the reader sees. The poem thus begins by pointing to the book itself. The large letters mark the opening as a title.
 
-Insular, especially Hiberno-Saxon, manuscript traditions provide another crucial stratum of influence, most visible in the ornamental apparatus of initials and decorative pages. The elaborate interlace, spirals, and densely packed geometric motifs that animate the opening pages of the Gospels unmistakably recall masterpieces such as the Lindisfarne Gospels and Book of Kells, though with notable modulation. Carolingian artists, including Godescalc, selectively tempered the almost overwhelming complexity of Insular ornament, regularizing its patterns and subordinating them to a more classical sense of symmetry and modular proportion.
+The following lines are written in a smaller script. It is the Caroline minuscule, with rounded letters, short ascenders and clear spaces between the words. The Bibliothèque nationale de France counts this poem among the earliest examples of the script at Charlemagne's court. The rest of the book is written in uncial. The poem is the only text in minuscule.
 
-This domestication of Insular energy reflects the political and intellectual integration of Anglo-Saxon scholarship into Charlemagne’s court, epitomized by the arrival of Alcuin of York as head of the palace school after the Italian journey of 780/781. Through Alcuin and other northern clerics, both script and ornament from the North acquired a new centrality within Frankish book culture. In the Evangelistary, Insular-derived initials introduce Roman and Byzantine-inflected pictorial programs, staging on the page the cultural convergence enacted in the court itself. Such fusion is not accidental decoration but an index of the multi-ethnic composition of the Carolingian elite and its educational institutions. Insular influence thus contributes to a visual vernacular of authority that is recognizably Christian yet distinctively Carolingian.
+The second and third lines continue the image of the colours. They speak of the kingdom of heaven opened by the rosy blood of the Thunderer, that is, of Christ. Then the shining joys of the starry heaven are promised. The lines prepare the allegory of the materials. Purple, gold and silver will each receive a meaning.
 
-The Fountain of Life miniature offers a concentrated example of how these diverse influences were synthesized into a single, programmatic image. On one level, the motif is rooted in early Christian and patristic exegesis of Revelation and the Psalms, where the fons vitae or fons vivus is associated with baptismal regeneration and eucharistic life. Iconographically, the round, tholos-like structure with a conical roof supported by columns closely resembles the Lateran baptistery in Rome, long associated with the fountain of living waters. At the same time, the architectural framing and the clear articulation of the four streams correspond to late antique and Byzantine treatments of paradise imagery, in which rivers symbolize the evangelists and the diffusion of grace.
+The name of Godescalc comes later, in the second part of the poem. It stands in a single line, after the praise of the king and the record of the commission. «Ultimus hoc famulus studuit complere Godesscalc»: Godescalc, the least of servants, strove to complete this work. The line is the only one in which the scribe speaks of himself. It does not say what he did besides completing the book.
 
-## Travel and Cultural Encounters
+The poem stands after the calendar and the table of the dates of Easter. It is thus a closing text, a colophon in verse. Some modern accounts place it at the opening of the book, but the manuscript shows otherwise. The page after it, folio 127v, has a painted frame left empty. The book ends with the poem.
 
-The Godescalc Evangelistary itself explicitly anchors its origin in Charlemagne’s march to Italy, and this commemorative function provides an important framework for thinking about the artist’s cultural encounters, whether direct or mediated. The dedicatory poem recalls the king’s journey to Rome, his meeting with Pope Adrian I, and the baptism and coronation of his son Pepin at the Lateran, thereby inscribing the geography of central Italy into the manuscript’s textual memory. Even if Godescalc did not personally travel with the royal entourage, his work is shaped by detailed court knowledge of these events, which circulated through narrative, liturgy, and diplomatic correspondence.
+The script of the poem has drawn the attention of scholars. Bernhard Bischoff studied the books written at Charlemagne's court and their scripts. Beatrice Kitzinger has recently written on the colophon and on Godescalc's material craft. The contrast between the formal uncial of the Gospels and the new minuscule of the poem is clear on the page. It shows two kinds of writing for two kinds of text.
 
-The very decision to create a purple, gold‑inked lectionary in response to an Italian journey suggests that Italy functioned at court as the privileged locus of Christian antiquity and ecclesiastical authority. Through the manuscript, the spaces of Rome—the Lateran, Old Saint Peter’s, and their associated rituals—are effectively translated into visual and textual form for continued use in the northern court. Thus, whether or not Godescalc ever set foot in Rome, his artistic imagination was clearly structured by a courtly discourse saturated with Italian topography and ceremonial. The codex becomes a portable extension of those locales, allowing the experience of the Italian pilgrimage to be ritually re-enacted in Aachen.
+The photograph is a detail from the digitized manuscript of the Bibliothèque nationale de France. The name of the file on Wikimedia Commons gives the shelfmark as «nal 1206» by mistake. The purple is deep and even, and the gold is bright. The detail shows only the first lines of the poem. The full pages are available in the library's digital collection.
 
-Beyond Rome, Ravenna looms large as an indirect point of encounter, mediated by Charlemagne’s documented interest in its late antique monuments. Sources record that Charlemagne later transported columns and marbles from Rome and Ravenna to build his palace chapel at Aachen, revealing an ongoing material dialogue between the new capital and Italian cities steeped in imperial history. The stylistic affinities between the Evangelistary’s figural style and the mosaics of San Vitale and other Ravenna churches suggest that model books, drawings, or vivid descriptions of those mosaics circulated within the court milieu in which Godescalc worked.
+### Christ in Majesty
 
-Through such intermediaries, the artist could “travel” visually to Ravenna, assimilating Eastern Roman forms without leaving the north. The hybridization of Ravenna’s Byzantine‑Roman aesthetic with Insular and Frankish elements in the Evangelistary points to a court culture in which mobility of images compensated for the limited mobility of individuals. The court’s acquisition and reuse of Italian spolia in architecture mirrored a similar appropriation of Italian visual idioms in manuscripts, linking Godescalc’s work to wider patterns of Carolingian engagement with the Italian peninsula. In this sense, the artist’s “travels” are as much conceptual and iconographical as geographical.
+<figure>
+  <img src="/Images/Godescalc/godescalc-10.jpg" data-zoom-src="/Images/Godescalc/godescalc-10-zoom.jpg" alt="A full-page miniature: Christ, young and beardless, with long hair and a large gold halo with a cross, sits frontally on a throne with two large red and gold cushions; he blesses with his right hand and holds a jewelled red book in his left; he wears a dark blue tunic and a purple mantle with gold squares; the letters IHS and XPS stand in gold on either side of his head; behind him rises a crenellated wall, and above it small trees; tall plants grow at his sides; a border of interlace and leaf ornament frames the page, which is set against a black background.">
+  <figcaption>Godescalc Evangelistary, Christ in Majesty, folio 3r, 781–783, pigments, gold and silver on parchment, 310 × 210 mm. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Image digitally restored, with the background darkened, by the uploader. Photo: <a href="https://commons.wikimedia.org/wiki/File:Evangeliarium_-_%C3%A9vang%C3%A9liaire_dit_de_Charlemagne_ou_de_Godescalc_-_J%C3%A9sus-Christ_-_BNF_Gallica.jpg">Bibliothèque nationale de France, restored by Jebulon</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
 
-Equally important for understanding Godescalc’s cultural horizons is the inward mobility that brought foreign clerics, artists, and objects to Aachen rather than sending court artisans constantly abroad. The recruitment of Alcuin of York and other Anglo‑Saxon scholars to Charlemagne’s circle created an environment where Insular books and practices of script and illumination were actively present within the palace school. Through daily exposure to such imported codices and to colleagues trained in distant scriptoria, Godescalc encountered the visual and intellectual worlds of Northumbria and Ireland without leaving the court.
+*Christ in Majesty* is the fifth of the six miniatures that open the book. It follows the four Evangelists and precedes the Fountain of Life. Christ sits enthroned, facing the viewer. He is young and beardless, with long hair. The letters IHS and XPS, for Jesus Christ, stand in gold on either side of his head.
 
-The fusion of Insular interlace with classical structure in the Evangelistary’s initials can thus be read as a trace of these internal migrations of people and manuscripts. More broadly, recent scholarship on mobility in the early medieval Mediterranean has emphasized the circulation of ideas and objects across space, even when individual artisans remained attached to particular workshops. The Court School epitomizes this phenomenon: it was less a static local atelier than a nodal point in a network of long-distance exchanges linking Francia to Rome, Ravenna, the Anglo‑Saxon world, and, by extension, Byzantium. Godescalc’s artistic language registers these entanglements, suggesting that his “cultural encounters” occurred primarily through the dense cosmopolitanism of the Carolingian court.
+His halo is large and gold, with a cross. He raises his right hand in blessing. In his left hand he holds a red book with a jewelled cover. He wears a dark blue tunic and a purple mantle decorated with gold squares. His bare feet rest on a low step.
 
-Finally, the Evangelistary encodes a distinctive experience of sacred geography that reflects the broader movement patterns of the Carolingian elite, for whom travel to Rome was both a political necessity and a spiritual ideal. Charlemagne’s repeated Italian campaigns and pilgrimages, culminating in the 781 visit that underlies the manuscript, reoriented Frankish aristocratic consciousness around a north–south axis linking Aachen to the apostolic shrines.
+The throne is broad, with two large cushions in red and gold. Behind it runs a low crenellated wall. Above the wall are small trees against a dark ground. Tall flowering plants grow on either side of the throne. The setting suggests a heavenly garden or a city.
 
-The manuscript’s visual references to the Lateran baptistery, the Holy Sepulcher, and other loci sancti function as mnemonic anchors for this imagined topography, allowing users to traverse conceptually between court and holy places during liturgical reading. In this way, Godescalc’s work participates in a wider Carolingian effort to domesticate distant sacred spaces within the daily life of the realm through texts, images, and rituals. The codex becomes a vehicle of what might be termed “devotional travel,” enabling a form of interior pilgrimage structured by the sequential encounter with images and lections. For an artist embedded in such a culture, travel and cultural encounter are not episodic adventures but continuous processes of mediated engagement with distant centers of authority and sanctity, crystallized in the very fabric of the book.
+A broad border frames the picture. It is made of interlace, leaves and geometric patterns. Some panels recall the ornament of Insular manuscripts from Britain and Ireland. Others recall late antique patterns. The frame is as carefully painted as the figure.
 
-## The Godescalc Evangelistary: Content and Significance
+The face of Christ is drawn with strong lines. The eyes are large and wide open, the brows arched, the nose long. Green shadows and white highlights model the face. Caecilia Davis-Weyer saw in such faces a Byzantine canon well established in Rome. She compared them with the Church Fathers in Santa Maria Antiqua, painted in 757–767.
 
-The Godescalc Evangelistary, also known as the Godescalc Gospel Lectionary or Godescalc Sacramentary, is preserved in the Bibliothèque nationale de France in Paris under the shelf mark Nouvelles Acquisitions Latines 1203. The manuscript was commissioned on October 7, 781, and completed on April 30, 783, providing a remarkably precise dating for a medieval manuscript. The codex consists of 127 pages of parchment dyed purple, a color associated with imperial and royal authority since Roman times.
+The body, by contrast, is flat and stiff. The mantle falls in regular folds, marked with gold squares. The legs are set apart, and the feet point outwards. Davis-Weyer contrasted these naive bodies with the skilful faces. In her view the painter knew Roman faces better than Roman bodies.
 
-The text is written in gold and silver ink, materials considered gifts from God in the medieval worldview and symbolic of eternal life. The manuscript functions as a lectionary, outlining prayer services and containing Gospel selections designed to be read at Mass throughout the liturgical year. Unlike many luxury manuscripts that were kept as treasures, this Evangelistary was intended for public reading, serving Charlemagne's program of religious and educational reform. The six full-page miniatures represent the most elaborate decorative program: portraits of Matthew, Mark, Luke, and John, each depicted with their traditional symbols and shown with stylus and book, emphasizing the scholarly context of divine revelation.
+The image of Christ was the centre of the book's opening. It shows Christ as the source of the Gospel readings that follow. The poem at the end of the book calls Christ «king of kings» and asks him to protect the king and queen. The image and the poem frame the book between them. Who painted the image is not known.
 
-The Christ in Majesty miniature presents a youthful, beardless Christ holding a closed book and making a gesture of blessing, with golden words inscribed behind him that correspond to passages in the subsequent text. The Fountain of Life miniature depicts an elaborate architectural shrine topped with a cross, surrounded by symbolic animals including peacocks, waterfowl, and a hart (deer), each carrying specific theological meanings. The dedication poem, written in Carolingian minuscule, describes the manuscript's golden letters painted on purple pages and explains the spiritual significance of these precious materials. This manuscript is recognized as the earliest known product of Charlemagne's Court School scriptorium and initiated a revival of classical illumination techniques in northern Europe.
+The photograph comes from the digitized manuscript of the Bibliothèque nationale de France. A Wikimedia Commons contributor joined the scans, cleaned small stains and darkened the background around the page. The colours are natural, and the gold is bright. The zoom shows the face of Christ and the ornament of the border. The parchment edge of the page is visible around the picture.
+
+### The Evangelist Luke
+
+<figure>
+  <img src="/Images/Godescalc/godescalc-11.jpg" data-zoom-src="/Images/Godescalc/godescalc-11-zoom.jpg" alt="A full-page miniature: the Evangelist Luke, with short brown hair and a gold halo, sits on a cushioned bench in a purple tunic and a grey-blue mantle, holding a pen in his right hand and an open book in his left; a tall red and gold lectern stands at the right; above him a winged ox appears in a gold roundel; the gold letters S LUC flank his head on a dark blue band; Greek letters appear at the top left; a border with leaf ornament and red and blue panels frames the page, and a small red library stamp is visible at the bottom.">
+  <figcaption>Godescalc Evangelistary, the Evangelist Luke, folio 2r, 781–783, pigments, gold and silver on parchment, 310 × 210 mm. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vangeli_di_godescalco_(evangelista_luca),_Ms._Lat_1203_f._1r._21x31_cm,_parigi_bibliotheque_nationale,_783_circa.jpg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Evangelist Luke* is one of the four Evangelist portraits that open the book. It is on folio 2r, after Matthew and Mark and before John. Luke sits on a cushioned bench and writes. He holds a pen in his right hand and an open book in his left. His symbol, the ox, appears above him.
+
+Luke has short brown hair and a short beard. His gold halo is large and ringed with red. He wears a purple tunic and a grey-blue mantle. His eyes look to the side. The pose suggests a moment of inspiration.
+
+The ox stands in a gold roundel at the top right. Its body extends beyond the roundel onto the pale ground. It looks out at the viewer. Below it, on a dark blue band, the gold letters «S LUC» give the name of the saint. Greek letters at the top left are partly lost.
+
+A tall red and gold lectern stands at the right. It is turned like a column, with knobs and rings. The book Luke holds rests near its top. The open pages show lines of writing in gold. The bench has two large cushions, like the throne of Christ.
+
+The Bibliothèque nationale de France groups the four portraits in two pairs. Luke goes with Mark, while Matthew goes with John. The record concludes that two artists probably shared the work. Luke thus belongs to one of the two hands. Neither hand can be linked with Godescalc on present evidence.
+
+The portraits follow late antique models. The Evangelist seated and writing was a familiar image in Gospel books of late antiquity. The painter of Godescalc's book adapted it to a smaller format. The heavy body and the bold drawing of the face are typical of the book. Later manuscripts of the court school would give the Evangelists fuller bodies and deeper settings.
+
+The page is framed by a border with leaves and coloured panels. The ground behind Luke is pale blue below and dark blue above. Plants grow at the right of the lectern. The bench stands on a red base decorated with white scrolls. Every part of the page is painted with care.
+
+The photograph comes from the digitized manuscript of the Bibliothèque nationale de France. The name of the file on Wikimedia Commons gives the folio as 1r by mistake, while the description gives 2r. The colours are clear, and the gold is bright. A small red library stamp is visible at the bottom. The zoom shows the face of Luke and the writing in his book.
+
+### The Fountain of Life and the Vigil of Christmas
+
+<figure>
+  <img src="/Images/Godescalc/godescalc-12.jpg" data-zoom-src="/Images/Godescalc/godescalc-12-zoom.jpg" alt="An open manuscript showing two facing pages: at the left a round building with columns and a conical roof topped by a cross stands among birds, including cocks, peacocks, a stork, a heron and ducks, and a stag at the right, under a title in gold capitals; at the right a page with a large decorated initial in a tall panel at the left and lines of gold and silver capitals at the right, beginning CUM ESSET DESPONSATA MATER IESU MARIA IOSEPH; both pages have borders of coloured panels.">
+  <figcaption>Godescalc Evangelistary, the Fountain of Life (folio 3v) and the opening of the reading for the vigil of Christmas (folio 4r), 781–783, pigments, gold and silver on parchment, each folio 310 × 210 mm. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_Hofschule_Karls_des_Gro%C3%9Fen_002.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Fountain of Life and the Vigil of Christmas* shows two facing pages of the book. On the left, folio 3v, is the last of the six miniatures. On the right, folio 4r, begins the first reading of the year. The two pages were meant to be seen together. They mark the passage from the images to the text.
+
+The Fountain of Life is a round building with columns and a conical roof. A cross stands on top. Between the columns is the water of the fountain. Birds gather around the building: cocks, peacocks, a stork, a heron and ducks. A stag stands at the right, and plants grow below.
+
+The image recalls the baptistery and the font. Water from the fountain gives life, as baptism gives new life. The birds and the stag come to drink. The stag recalls the psalm in which the soul longs for God as the deer longs for running water. The image suits a book whose poem recalls the baptism of Pippin in 781.
+
+The Bibliothèque nationale de France notes the use of Egyptian blue in the birds. This pigment, common in antiquity, is very rare in medieval painting. Its origin and date in this book are uncertain. It may be an ancient material reused by the painter. Patricia Roger identified it in her study of the colours.
+
+The page on the right begins the readings for the vigil of Christmas. A large initial fills a tall panel at the left, with the words «In illo tempore», «at that time». The text at the right begins «Cum esset desponsata mater Iesu Maria Ioseph», from the Gospel of Matthew. The letters are gold and silver capitals. Many of the silver letters have darkened.
+
+The order of the readings follows the Roman liturgical year. The year begins with the vigil of Christmas, not with Advent. Advent comes near the end of the book, at folio 102v. The book thus followed Roman practice, in keeping with the king's ties with Rome. The Bibliothèque nationale de France describes it as following the Roman order.
+
+The Fountain of Life appears again in later manuscripts of the court school. The Gospels of Saint-Médard of Soissons show it on a full page, with a larger building and more animals. That page is shown at the end of this catalogue. The Godescalc page is the earliest known example in the group. Its simpler form shows the beginnings of the motif.
+
+The photograph was published by the Yorck Project, a German collection of reproductions of paintings, and released into the public domain. It shows the book open, with the edges of the pages and the binding. The colours are warmer than in the photographs of the Bibliothèque nationale de France. The detail is less sharp than in the other images. The zoom shows the birds and the large initial.
+
+### The Gospel Text in Gold
+
+<figure>
+  <img src="/Images/Godescalc/godescalc-13.jpg" alt="Detail of a purple parchment page with five lines of large gold uncial letters reading SIC EUM VOLO, RE DONEC VENI, QUID AD TE TU ME, RE EXIUIT ER, SERMO ISTE INTER; one initial E is outlined in red; a red ruling line and part of a painted ornament run along the right edge.">
+  <figcaption>Godescalc, Gospel text in gold uncial (John 21:22–23), folio 6v (detail), 781–783, gold on purple parchment. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Btv1b6000718s.png">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Gospel Text in Gold* shows the writing that was Godescalc's main task. The letters are large uncials, written in gold on purple parchment. They form part of a reading from the Gospel of John. The words are «Sic eum volo manere donec veniam, quid ad te? Tu me sequere». They mean «If I will that he tarry till I come, what is that to thee? Follow thou me».
+
+The passage comes from the last chapter of the Gospel of John. It speaks of the beloved disciple, traditionally identified with John himself. It was read on the feast of Saint John the Evangelist. That feast falls on 27 December, two days after Christmas. The page thus belongs to the first readings of the year.
+
+The uncial letters are round and broad. The E, the M and the U have curved forms. The letters stand on a ruled line, with even spaces between them. Punctuation is sparse, with only a few small marks. The reader had to know the text well to read it aloud.
+
+One initial is touched with red. It marks the beginning of a new sentence, «Exivit ergo sermo iste inter fratres». The red makes the letter stand out against the gold. Such small initials mark the structure of the text. Larger painted initials mark the main feasts.
+
+The gold was laid on with great skill. According to the Bibliothèque nationale de France, the scribes first wrote all the gold letters of the book. They left blank the spaces for the silver letters. They added the silver letters later, after drawing them with a dry point. This method required careful planning of every page.
+
+Uncial was the script of the great books of late antiquity. Its use in gold and silver on purple recalled the luxury books of the Roman and Byzantine emperors. Herbert Kessler saw the opening words of the poem as a sign of this imperial meaning. The script and the materials gave the book the dignity of an imperial object. The poem at the end of the book, in minuscule, belongs to a different world.
+
+The detail shows the quality of the work. The strokes are even and controlled. The gold is still bright after more than twelve centuries. The purple is deep and regular. These pages are the part of the book that most directly shows the hand of the scribe.
+
+The photograph comes from the digitized manuscript of the Bibliothèque nationale de France. It shows only a few lines from the right side of the page. A red ruling line and part of a painted ornament appear at the right edge. The image is small and has no zoom. It is enough to show the form of the letters.
+
+### Comparison: The Dagulf Psalter
+
+<figure>
+  <img src="/Images/Godescalc/godescalc-15.jpg" data-zoom-src="/Images/Godescalc/godescalc-15-zoom.jpg" alt="A manuscript page with eleven lines of large gold Roman capitals on a pale ground, reading IN XPI NOMINE INCIPIT PSALTERIUM DE TRANSLATIONE SEPTUAGINTA INTERPRETUM EMENDATUM A SCO HIERONIMO PRESBITERO IN NOVO; a broad frame of dark panels with white and red ornament surrounds the text, with gold bars in the middle of each side.">
+  <figcaption>Dagulf, Dagulf Psalter, incipit page, before 795, gold and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dagulf_4.jpg">scan from a published reproduction</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Dagulf Psalter* is the closest parallel to Godescalc's book. It was written by a scribe named Dagulf, on the order of Charlemagne, for Pope Hadrian I. It is now in Vienna, in the Österreichische Nationalbibliothek. Like Godescalc, Dagulf signed his book in a dedicatory poem. Together the two poems are the main evidence that these books were made for the king.
+
+This page is the opening of the psalter. Its text is written in large gold capitals on a pale ground. It reads «In Christ's name begins the psalter of the translation of the Seventy interpreters, emended by Saint Jerome the priest». The translation of the Seventy is the Greek Old Testament. Jerome's revision of it is known as the Gallican psalter.
+
+The letters are Roman capitals, not uncials. They are tall, square and evenly spaced. Dots separate the words. The page looks like a monumental inscription. It recalls the capitals of Roman monuments and late antique books.
+
+A broad frame surrounds the text. It is made of dark panels with white and red ornament, like fans and palmettes. Gold bars stand in the middle of each side. The frame is simpler than the borders of Godescalc's miniatures. It gives the page a solemn, architectural look.
+
+Florentine Mütherich listed the Dagulf Psalter among the first books of the court school, after the Godescalc Evangelistary. She noted that it gives a precise date, since Pope Hadrian I died in 795. The psalter was meant to be sent to Rome. It shows the court's continuing ties with the papacy after the journey of 781. Mütherich also saw it as an example of the court's care for correct texts.
+
+The comparison shows how the court presented its books. Both Godescalc and Dagulf wrote in gold, for the king and for the Church. Both named themselves in verse. Both books were linked with Pope Hadrian. The court school was born from such royal gifts.
+
+The two scribes also differ. Godescalc used uncial on purple, Dagulf capitals on a pale ground. Godescalc's book opens with full-page pictures, while this page has only ornament. The psalter was probably made about ten years later. The court school was already varying its forms.
+
+The photograph was scanned from a printed reproduction, an exhibition catalogue of 1979. The colours are those of the printed page. The folio number is not given in the source. The page shows some stains on the parchment. The zoom shows the gold letters and the ornament of the frame.
+
+### Comparison: The Ada Gospels
+
+<figure>
+  <img src="/Images/Godescalc/godescalc-16.jpg" data-zoom-src="/Images/Godescalc/godescalc-16-zoom.jpg" alt="A full-page miniature: the Evangelist Matthew, with short brown hair and a gold halo, sits on a high cushioned throne in a blue tunic and a pink mantle, writing in a book on a tall lectern at the right; above him, under a great arch with columns, a winged half-length figure holds out a long scroll; the background shows a curved wall with arched windows; two birds stand on the capitals at the top.">
+  <figcaption>Ada Gospels, the Evangelist Matthew, late eighth or early ninth century, pigments and gold on parchment. Trier, Stadtbibliothek, Hs. 22. Photo: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_Ada-Gruppe_002.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Ada Gospels* are one of the major books of Charlemagne's court school. They take their name from Ada, who gave them to the abbey of Saint Maximin in Trier. They are now in the Stadtbibliothek of Trier. Florentine Mütherich placed their first part among the books that followed the Godescalc Evangelistary. Unlike Godescalc's book, they contain the full text of the four Gospels.
+
+This page shows the Evangelist Matthew. He sits on a high throne and writes in a book resting on a lectern. His symbol, a winged man, appears above him with a long scroll. Matthew wears a blue tunic and a pink mantle. His halo is gold.
+
+The setting is a great arch, carried by columns with red capitals. Behind Matthew is a curved wall with arched windows, like a building seen from inside. Two birds stand on the capitals at the top. The throne and the lectern are painted as small buildings. The whole page is a piece of painted architecture.
+
+The figure is fuller and more animated than the Evangelists of Godescalc. The mantle falls in many folds, with light and shade. Matthew leans towards his book, and his legs move. The space around him has depth. The painters of the court school had learned much from late antique models since 781.
+
+The comparison shows the development of the court school. Godescalc's Evangelists are flat and heavy, set against simple grounds. The Ada Gospels place their figures in deep, rich architecture. Mütherich described the Godescalc Evangelistary as marking the uncertain beginnings of the style. The Ada Gospels show its maturity.
+
+The Ada Gospels also differ in purpose. They are a full Gospel book, with canon tables and a portrait before each Gospel. The Godescalc Evangelistary is a book of readings for the liturgy. The two kinds of book served different uses. Both were made at the court with the same care.
+
+The Ada Gospels were made in more than one stage, as Mütherich's reference to their first part shows. Their exact dates are debated. The caption gives a broad date for this reason. The page of Matthew shows the developed style of the court school. The site's page on the Codex Aureus of Lorsch discusses the dating of the group.
+
+The photograph was published by the Yorck Project and released into the public domain. The colours are bright, perhaps brighter than the original. The edges of the page are cropped. The detail is good. The zoom shows the face of Matthew and the architecture.
+
+### Comparison: The Fountain of Life at Soissons
+
+<figure>
+  <img src="/Images/Godescalc/godescalc-17.jpg" data-zoom-src="/Images/Godescalc/godescalc-17-zoom.jpg" alt="A full-page miniature: a round temple with a ring of columns, a dome and a conical roof topped by a gold cross stands in the centre, with blue water inside; behind it rises a wide building with towers, on which cocks, peacocks and storks stand; in the foreground stags, a heron, a swan and other animals gather around the temple on green and pale ground; a border of coloured panels and roundels frames the page.">
+  <figcaption>Gospels of Saint-Médard of Soissons, the Fountain of Life, folio 6v, c. 800, pigments, gold and silver on parchment. Paris, Bibliothèque nationale de France, lat. 8850. Photo: <a href="https://commons.wikimedia.org/wiki/File:%C3%89vang%C3%A9liaire_Saint-M%C3%A9dard_de_Soissons_-_BNF_Lat8850_f6v.jpeg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Fountain of Life at Soissons* shows how a motif of Godescalc's book developed at the court. The page comes from the Gospels of Saint-Médard of Soissons, now in the Bibliothèque nationale de France. It is one of the later Gospel books of the court school. Florentine Mütherich noted that the Fountain of Life was already present in the Godescalc Evangelistary. The Soissons page shows it on a grander scale.
+
+The fountain is again a round temple with columns and a conical roof. Here a ring of columns carries gold capitals. A gold cross stands on the roof. Inside, the water of the fountain is painted blue. The temple stands on a stepped base.
+
+Behind the temple rises a wide building with towers. Cocks, peacocks and storks stand on its walls. In the foreground stags, a heron, a swan and other animals gather around the fountain. Some drink, others look towards the water. The scene is fuller and more varied than in Godescalc's book.
+
+The painter of the Soissons page has given the building depth. The roof and the dome are seen from below. The towers and walls recede into space. The animals stand on a ground that suggests a landscape. The late antique models are now better understood.
+
+The meaning is the same as in Godescalc's book. The fountain is a symbol of baptism and of the life given by Christ. The animals represent the faithful who come to drink. The stag recalls the psalm in which the soul longs for God. In the Soissons Gospels it stands among the opening pages of the book.
+
+The comparison shows the distance between the two books. Godescalc's fountain is a small building surrounded by birds on a flat ground. The Soissons fountain is a monumental temple in a deep space. Both pages belong to the same tradition. The court school developed its images over about twenty years.
+
+The Soissons Gospels have a famous history of their own. They take their name from the abbey of Saint-Médard of Soissons, where they were kept. Their pictures include the Adoration of the Lamb as well as the Fountain of Life. Like the Godescalc Evangelistary, they are now in the Bibliothèque nationale de France. The two books can be compared there side by side.
+
+The photograph comes from the digitized manuscript of the Bibliothèque nationale de France. It is sharp and shows the colours clearly. The parchment margin and the edge of the facing page are visible. The gold of the cross and the capitals is bright. The zoom shows the animals and the details of the temple.

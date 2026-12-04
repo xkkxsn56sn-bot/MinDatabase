@@ -2600,6 +2600,48 @@
       "sha256": "566087f9af57b74665c5a463629f35d5c8793e8c4e548a7356199bc9fad0f164"
     },
     {
+      "path": "Images/Godescalc/godescalc-10-zoom.jpg",
+      "width": 2028,
+      "height": 3000,
+      "bytes": 1245053,
+      "sha256": "97130566f29f4ce46b69c208c0399fe38de52c0211d3f50422368f03a024400e"
+    },
+    {
+      "path": "Images/Godescalc/godescalc-11-zoom.jpg",
+      "width": 2029,
+      "height": 3000,
+      "bytes": 1328630,
+      "sha256": "dacfc0a4cb498d9143f23fbcc8f3c2cf7a028dd658fe1769febaa37e7e7e525a"
+    },
+    {
+      "path": "Images/Godescalc/godescalc-12-zoom.jpg",
+      "width": 2024,
+      "height": 1512,
+      "bytes": 385067,
+      "sha256": "04b4dd8b5bb1e65a64f816173dd441dc3176de5483ed7bffa5e95454dfe12f13"
+    },
+    {
+      "path": "Images/Godescalc/godescalc-15-zoom.jpg",
+      "width": 1625,
+      "height": 2544,
+      "bytes": 2070587,
+      "sha256": "59971a9c68ca02cd0929e6299bc2ba91e2daf773db95b4d640c57f2c54e4d9ba"
+    },
+    {
+      "path": "Images/Godescalc/godescalc-16-zoom.jpg",
+      "width": 1576,
+      "height": 2198,
+      "bytes": 558805,
+      "sha256": "d4fe339e4c20f1aba49250561cb462074d90c3f416ed30074b927693963e2296"
+    },
+    {
+      "path": "Images/Godescalc/godescalc-17-zoom.jpg",
+      "width": 2149,
+      "height": 3000,
+      "bytes": 1372739,
+      "sha256": "bb84f64ad3b0142c7cd55a745437dece3f2ccdcb27427669b1ccac948c07f577"
+    },
+    {
       "path": "Images/Goro-di-Gregorio/goro-di-gregorio-10-zoom.jpg",
       "width": 1862,
       "height": 3000,
