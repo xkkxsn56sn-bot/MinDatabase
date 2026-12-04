@@ -17,7 +17,7 @@ meta:
       - label: "Title"
         value: "«fidelis» of King Charles II (1308); «familiaris» of Philip of Anjou, prince of Taranto (1310)"
       - label: "Surviving work linked with the documents"
-        value: "Maestà (Madonna and Child enthroned with angels), Montevergine, abbey sanctuary, tempera on panel, 430 × 210 cm"
+        value: "Maestà (Madonna and Child enthroned with angels), Montevergine, abbey sanctuary, tempera on panel, 430 × 210 cm (Fondazione Zeri; 460 × 230 cm according to Bianco); the link is traditional and has been questioned"
 
   - title: "IDENTITY AND LIMITS"
     list:
@@ -26,6 +26,7 @@ meta:
       - "The link between the panel and the painter was first made by Giovanni Antonio Summonte in 1601"
       - "All other works are attributed to him on grounds of style, starting from the Maestà"
       - "Bruna Bianco (2019) writes his name in inverted commas and speaks of «the possible Montano»"
+      - "Bianco doubts that the Maestà of Montevergine belonged to the chapel of 1310 and suggests, with caution, that the documented Montano may be the author only of the Maestà in the Museo dell'Opera of San Lorenzo"
 
   - title: "CHRONOLOGY"
     pairs:
@@ -46,14 +47,15 @@ meta:
       - "Stories of Saint Peter and Martyrdoms of the Apostles, Crucifixion with Archbishop Filippo Minutolo, Naples Cathedral, chapel of San Pietro (Minutolo chapel) (Bologna 1969)"
       - "Nativity, Naples, San Lorenzo Maggiore, right arm of the transept (Bologna 1969)"
       - "Madonna and Child with a donor, Naples, San Lorenzo Maggiore, lunette of the portal from the cloister (Bologna 1969)"
-      - "Madonna and Child enthroned, mutilated panel, Naples, Museo dell'Opera di San Lorenzo (Leone de Castris 2005)"
+      - "Madonna and Child enthroned, mutilated panel, Naples, Museo dell'Opera di San Lorenzo (Leone de Castris 2005; for Bianco a Tuscan work of the first years of the fourteenth century)"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "Dormition of the Virgin, San Lorenzo Maggiore: given by Bologna to Montano; by Bianco to an unknown Cavallinian painter"
       - "Kneeling knights of the Minutolo family, Minutolo chapel: given to Montano in part of the national catalogue; by Bianco to a later «Master of the Minutolo knights»"
-      - "Lost Madonna and Child enthroned with Saints Marciano, Gennaro, Restituta and Patrizia, chapel of San Marciano, Naples Cathedral, known from an engraving of 1753 (Lucherini 2007)"
-      - "Two fragmentary frescoes in San Domenico, Arezzo, with saints under arches and the Sermon of the Blessed Ambrose Sansedoni (Leone de Castris)"
+      - "Lost Madonna and Child enthroned with Saints Marciano, Gennaro, Restituta and Patrizia, chapel of San Marciano, Naples Cathedral, known from an engraving of 1753 (Lucherini 2007); Bianco suspends judgement"
+      - "Two fragmentary frescoes in San Domenico, Arezzo, with saints under arches and the Sermon of the Blessed Ambrose Sansedoni (Leone de Castris); judged hard to sustain by Bianco"
+      - "Minutolo frescoes, Maestà of Montevergine and Nativity of San Lorenzo as the work of an unknown painter of Roman culture, close to Torriti, rather than of the documented Montano: a hypothesis put forward with caution by Bianco"
       - "Maestà of Montevergine as a work of Pietro Cavallini (Mongelli): abandoned"
       - "Face of the Virgin of Montevergine as an older painting of about 1265 (Garrison): disproved by the recent restoration"
 
@@ -80,7 +82,7 @@ meta:
     list:
       - "The Maestà of Montevergine, called «Mamma Schiavona», has drawn pilgrims to Montevergine for centuries"
       - "Its face, painted on a separate disc of wood, fed the legend that it was older and painted by Saint Luke"
-      - "Ferdinando Bologna (1969) reconstructed the painter's work; his catalogue is still largely accepted"
+      - "Ferdinando Bologna (1969) reconstructed the painter's work; his catalogue is still largely accepted, though Bianco (2019) questioned its link with the documented Montano"
       - "The dating of the Minutolo frescoes, about 1290 or after 1303, decides whether Montano brought the art of Assisi to Naples before or after Giotto's rise"
       - "Related pages on the site: Cimabue, Maestro della Cattura, Pietro Cavallini, Jacopo Torriti, Filippo Rusuti"
 
@@ -154,7 +156,7 @@ The title of «familiaris» has been much discussed. Some writers took it as pro
 
 The abbey of Montevergine stands on a mountain above Mercogliano, near Avellino. It was founded in the twelfth century by William of Vercelli. The Maestà is a huge panel, 430 cm high and 210 cm wide. It shows the Virgin enthroned with the Child on her lap. Two angels stand on the throne behind her, and a row of angels kneels at her feet.
 
-The panel stands in the so-called cappella antica. This is the right aisle of the old Romanesque church, made into a chapel under the Angevins in the last decade of the thirteenth century. The chapel was remade in Baroque forms after a fire in 1611 and a collapse in 1629. Montano's lost murals were probably in this chapel. The panel itself was painted on two thick planks fixed to the wall before painting.
+The panel stands in the so-called cappella antica. This is the right aisle of the old Romanesque church, made into a chapel under the Angevins in the last decade of the thirteenth century. The chapel was remade in Baroque forms after a fire in 1611 and a collapse in 1629. Montano's lost murals were probably in this chapel. Giovanni Mongelli reported that the panel was painted on two thick planks fixed into the wall before painting.
 
 In November 1960 the panel was taken down. The central parts of the planks had to be sawn to free it. It was restored in the laboratories of the Museo di Capodimonte under Raffaello Causa. In 1961 it was placed above the high altar of the new basilica, about fifteen metres above the floor. After a new restoration in 2010–2012 it returned to the cappella antica.
 
@@ -190,7 +192,7 @@ Bianco proposed a different reading. For her the two frescoes are by two painter
 
 Bianco also sets limits to the date. [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html) is documented in Naples from 1308. The frescoes already show his influence, so they must be later. They show nothing yet of Simone Martini, whose Saint Louis of Toulouse was probably placed on the high altar of San Lorenzo in 1317. The two frescoes therefore fall between these dates.
 
-Leone de Castris added a panel to the group in 2005. It is a Madonna and Child enthroned, without its upper part and badly damaged, in the Museo dell'Opera of San Lorenzo. He thought it might have completed the Angevin chapel, like the panel of Montevergine. Aceto suggested that it came from the palace of Philip of Taranto. Angelelli noted that its Child reaches towards his mother's cheek without touching it.
+Leone de Castris added a panel to the group in 2005. It is a Madonna and Child enthroned, without its upper part and badly damaged, in the Museo dell'Opera of San Lorenzo. He thought it might have completed the Angevin chapel, like the panel of Montevergine. Aceto suggested that it came from the palace of Philip of Taranto; Bianco dates it to the first years of the fourteenth century and finds it Tuscan rather than Roman in character. Angelelli noted that its Child reaches towards his mother's cheek without touching it.
 
 ## A Lost Fresco and the Fragments of Arezzo
 
@@ -198,11 +200,11 @@ In 1753 the scholar Alessio Simmaco Mazzocchi published a book on the cult of th
 
 Lucherini published the engraving in 2007 and gave the lost mural to Montano. The throne is very close to that of Montevergine. The faces resemble those of San Lorenzo, with a Cavallinian softness. She proposed that the kneeling archbishop was Giacomo da Viterbo. She therefore dated the painting after 1306, within his years as archbishop.
 
-Lucherini's proposal places Montano at the centre of the cathedral works. It also links him with a patron other than the royal family. Giacomo da Viterbo was an Augustinian friar, trained in Paris. He came to Naples only in 1300. Bianco used this patron to support her later date for the Minutolo chapel.
+Lucherini's proposal places Montano at the centre of the cathedral works. It also links him with a patron other than the royal family. Giacomo da Viterbo was an Augustinian friar, trained in Paris. He came to Naples only in 1300. Bianco used this patron to support her later date for the Minutolo chapel, but she suspends judgement on the lost fresco, which is known only from a print.
 
 Leone de Castris also looked for Montano in Arezzo. In the church of San Domenico he found two fragmentary frescoes. One shows saints under small arches. The other shows the Sermon of the Blessed Ambrose Sansedoni, a Dominican preacher of Siena. He proposed that they record the painter's activity before he went to Naples.
 
-Bianco describes the Sermon in some detail. It has painted brackets that pretend to belong to the church, a pulpit seen at an angle and a modern Gothic architecture. These features recall the art of Giotto. The listeners still have archaic faces, but solid bodies. Bianco treats the two fragments as a possible record of the painter's early years.
+Bianco describes the Sermon in some detail. It has painted brackets that pretend to belong to the church, a pulpit seen at an angle and a modern Gothic architecture. These features recall the art of Giotto. The listeners still have archaic faces, but solid bodies. Yet she finds Leone de Castris's proposal hard to sustain, because the fragments cannot be fitted into the painter's career.
 
 The crucifix of Aversa, the chapels of Castel Nuovo and the chapel of Philip's house are all lost. So are Montano's murals at Montevergine. The surviving works were all attributed to him on grounds of style. The painter of the documents and the painter of the frescoes may be one person, but this cannot be proved. This is why Bianco uses inverted commas for his name.
 
@@ -228,11 +230,11 @@ In the nineteenth century [Giovanni Battista Cavalcaselle](/scholars.html#cavalc
 
 The modern figure of Montano was built in three steps. Ottavio Morisani (1947) and Borea (1962) first pointed the way. Bologna (1969) gave the painter his catalogue: the Maestà, the San Lorenzo frescoes and the Minutolo chapel. Leone de Castris (1986, 2005) confirmed it and added the San Lorenzo panel and the Arezzo fragments. Lucherini (2007) added the lost San Marciano fresco.
 
-The order of the works is debated. Bologna and Leone de Castris placed the Minutolo frescoes first, about 1290, then the panels, then San Lorenzo. Bianco places the Minutolo frescoes in the years 1303–1308 and the Maestà near 1310. In this view Montano arrived in Naples after Giotto's first works at Assisi. He did not bring Cimabue's art to Naples before them.
+The order of the works is debated. Bologna and Leone de Castris placed the Minutolo frescoes first, about 1290, then the panels, then San Lorenzo. Bianco places the Minutolo frescoes in the years 1303–1308, the Maestà near 1310 and the Nativity after 1308. She removes the Dormition and the San Lorenzo panel from the group. In her view the painter arrived in Naples after Giotto's first works at Assisi, not before them.
 
 The restoration of the Maestà, completed in 2012, gave new material. A conference was held at the abbey of Loreto in 2013. Its papers appeared in 2014 in a volume edited by Francesco Gandolfo and Giuseppe Muollo. In 2015 Antonio Paolucci presented the panel in *L'Osservatore Romano*. He called Montano the first painter to bring the Tuscan revolution to Naples.
 
-Montano's place in history is therefore secure, but his works are not. A painter from Arezzo served the Angevin court, and a great panel at Montevergine is probably his. The frescoes of Naples Cathedral and of San Lorenzo form a coherent group around it. Their dates decide how Tuscan and Roman art reached Naples around 1300. The question is still open, and the frescoes themselves are its best evidence.
+Bianco also questions the link between the Maestà and the document of 1310. Four anchoring rings on the back show that the panel was not built into the wall. Its gilded copper ground with lilies was added, according to Aceto, in the 1340s, after the burial of Catherine of Valois in the chapel. The panel may first have stood on the screen of the abbey church and entered the Angevin chapel only later. Bianco therefore suggests, with caution, that Bologna's group may be the work of an unknown painter of Roman culture, and that the documented Montano may be the author only of the Tuscan panel of San Lorenzo.
 
 ## Catalogue
 
@@ -243,7 +245,7 @@ Montano's place in history is therefore secure, but his works are not. A painter
   <figcaption>Montano d'Arezzo, Maestà (Madonna and Child enthroned with angels), late thirteenth or early fourteenth century, tempera and gold on panel, 430 × 210 cm. Mercogliano, abbey sanctuary of Montevergine, cappella antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_of_Mercogliano,_Sanctuary_of_Montevergine,_Mercogliano,_Italy.jpg">Gianfranco Vitolo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Maestà of Montevergine* is the only surviving work that can be linked with the documents about Montano. It shows the Virgin enthroned with the Child. Two angels stand on the top of the throne. A row of angels kneels at its foot. The figures stand out against a ground of gold, tooled with a pattern of small lozenges.
+*The Maestà of Montevergine* is the only surviving work that has traditionally been linked with the documents about Montano. It shows the Virgin enthroned with the Child. Two angels stand on the top of the throne. A row of angels kneels at its foot. The figures stand out against a ground of gold, tooled with a pattern of small lozenges.
 
 The size of the panel is exceptional. It is 430 cm high and 210 cm wide. The Virgin is far larger than life. The panel was made to be seen from a distance, above an altar. When it hung in the new basilica, it was about fifteen metres above the floor.
 
@@ -546,7 +548,7 @@ The photograph shows the fresco straight on. The loss at the bottom centre inter
 
 At the upper left a friar in a dark habit preaches. The Commons title identifies the scene as a sermon of the Blessed Ambrose Sansedoni. Ambrose was a Dominican preacher of Siena, who died in 1287. He stands in a small pulpit beside a building with a red roof. Below are traces of a row of arches with figures.
 
-Leone de Castris proposed two fragments in this church as early works of Montano. One shows saints under small arches. The other is the Sermon of the Blessed Ambrose Sansedoni. He suggested that they record the painter's activity before Naples. Bianco reports the proposal as a possible key to Montano's «prehistory».
+Leone de Castris proposed two fragments in this church as early works of Montano. One shows saints under small arches. The other is the Sermon of the Blessed Ambrose Sansedoni. He suggested that they record the painter's activity before Naples. Bianco reports the proposal, which speaks of Montano's «prehistory», but does not accept it.
 
 Bianco describes the Sermon briefly. It has painted brackets that pretend to belong to the architecture of the church. The pulpit is seen at an angle. The architecture is in a modern Gothic style. These features already reflect the art of Giotto.
 
@@ -554,7 +556,7 @@ The listeners still have archaic faces. Yet their bodies are solid and full. Bia
 
 The attribution is hard to test. The fragments are small and damaged. The Commons file calls them works of the Tuscan school of the fourteenth century. Only the Sermon can be clearly seen in this photograph. The row of arches below it may belong to the second fragment, but this is not certain.
 
-The church also holds Cimabue's early Crucifix. A painter trained in Arezzo would have known it well. Pellini sees Montano's knowledge of Cimabue as a result of his origins. The fragments of San Domenico would place the young painter in the same church. This is attractive, but it remains a hypothesis.
+The church also holds Cimabue's early Crucifix. A painter trained in Arezzo would have known it well. Pellini sees Montano's knowledge of Cimabue as a result of his origins. The fragments of San Domenico would place the young painter in the same church. This is attractive, but Bianco finds the fragments hard to fit into any reconstruction of his career.
 
 The photograph shows the whole wall, with modern furniture. A confessional with a red curtain stands in the middle. Folding chairs stand in front. The fresco fragments appear small at this scale. The zoom allows the Sermon at the upper left to be examined.
 
