@@ -11,7 +11,7 @@
 # Uso:
 #   scripts/sync_zoom_r2.sh             prova (default): dice cosa farebbe
 #   scripts/sync_zoom_r2.sh --apply     carica i file nuovi o cambiati, aggiorna
-#                                       il manifest, poi copia in ~/Desktop/Zoom
+#                                       il manifest
 #   scripts/sync_zoom_r2.sh --apply --delete
 #                                       cancella anche da R2 (e dal manifest) gli
 #                                       zoom che non esistono piu' in Zoom/Images
@@ -230,9 +230,4 @@ print(f"manifest: {len(manifest)} entries -> {MANIFEST.relative_to(REPO)}; error
 sys.exit(1 if errors else 0)
 PY
 RC=$?
-
-# La copia in ~/Desktop/Zoom parte dopo la sincronizzazione, non dopo il commit.
-if [ "$APPLY" -eq 1 ] && [ "$RC" -eq 0 ]; then
-  "$REPO/scripts/copy_zoom_to_desktop.sh" || true
-fi
 exit "$RC"

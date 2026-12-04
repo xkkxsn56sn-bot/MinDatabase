@@ -286,7 +286,7 @@ riepilogo:
 10. **Newsletter**, solo se il deploy e' riuscito: `send_newsletter_updates.py`
     con la lista iscritti copiata in un file temporaneo, cancellato sempre;
     poi commit «chore: record newsletter send» e push.
-11. **Copie locali**: zoom in `~/Desktop/Zoom`, backup su `/Volumes/Prog`.
+11. **Copie locali**: backup su `/Volumes/Prog`.
 
 Se il deploy o la newsletter falliscono dopo il push, il range resta in
 `.git/publish-state`: rilanciando lo script si riparte da li'.
@@ -882,9 +882,8 @@ leggera' da `Zoom/Images/` o con `npx wrangler@4 r2 object get --remote`.
    e stesso numero della base in `Images/`).
 2. `scripts/sync_zoom_r2.sh`, prima in prova (il default: dice cosa caricherebbe),
    poi con `--apply`: carica su R2 solo i file nuovi o cambiati, al massimo
-   quattro alla volta, aggiorna il manifest con i soli caricamenti riusciti e
-   alla fine copia gli zoom in `~/Desktop/Zoom` (la copia non parte piu' dagli
-   hook di commit). Usa il wrangler fissato in `package.json`
+   quattro alla volta, e aggiorna il manifest con i soli caricamenti riusciti.
+   Usa il wrangler fissato in `package.json`
    (`node_modules/.bin/wrangler`, dopo un `npm install`); se manca ripiega su
    `npx wrangler@4`. Serve una sessione `wrangler login`. Nulla viene
    cancellato da R2 senza `--apply --delete`.
@@ -914,8 +913,7 @@ lavorazione.
 
 `--only` accetta **percorsi di file, non cartelle**: per un lotto si ripete
 una volta per file (`--only Images/X/x-01-zoom.jpg --only Images/X/x-02-zoom.jpg`
-…). E `--apply`, anche con `--only`, alla fine copia sul Desktop **tutto**
-`Zoom/Images`, non solo i file del lotto.
+…).
 
 Le schede si spostano in `Content/` solo alla pubblicazione: da quel momento
 ogni commit fa partire una notifica agli iscritti, e una email non si ritira.

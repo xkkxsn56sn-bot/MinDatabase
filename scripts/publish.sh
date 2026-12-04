@@ -36,7 +36,7 @@
 #                           per byte con _site
 #   10 newsletter           solo se il deploy e' riuscito; lista iscritti copiata
 #                           in un file temporaneo, cancellato sempre
-#   11 copie locali         zoom in ~/Desktop/Zoom, backup su /Volumes/Prog
+#   11 copie locali         backup su /Volumes/Prog
 #
 # Se il deploy o la newsletter falliscono dopo il push, il range del push
 # resta in .git/publish-state: rilanciando lo script si riparte da li' (nuovo
@@ -562,13 +562,11 @@ fi
 # --- 11 copie locali ------------------------------------------------------------------
 step "11 copie locali"
 if [ "$DRY" -eq 1 ]; then
-  scripts/copy_zoom_to_desktop.sh --dry-run 2>&1 | tail -3 | sed 's/^/     /'
   scripts/backup_to_volume.sh --dry-run 2>&1 | tail -3 | sed 's/^/     /'
   skip "dry-run: copie solo simulate"
 else
-  scripts/copy_zoom_to_desktop.sh 2>&1 | tail -3 | sed 's/^/     /'
   scripts/backup_to_volume.sh 2>&1 | tail -3 | sed 's/^/     /'
-  if [ "${PIPESTATUS[0]}" -eq 0 ]; then ok "zoom in ~/Desktop/Zoom, backup su $(head -1 .backup_path 2>/dev/null)"
+  if [ "${PIPESTATUS[0]}" -eq 0 ]; then ok "backup su $(head -1 .backup_path 2>/dev/null)"
   else skip "backup non riuscito (vedi .git/backup_to_volume.log)"; fi
 fi
 
