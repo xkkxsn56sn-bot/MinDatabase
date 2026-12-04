@@ -1,217 +1,628 @@
 ---
 layout: entry
 title: "Maestro di San Felice di Giano"
-subtitle: "Anonymous Spoletine master of the Duecento, author of the Giano paliotto"
-dates: "active c. 1240-1270 (attribution-based chronology)"
+subtitle: "Anonymous Spoletine painter of the second half of the thirteenth century, named after the dossal from the abbey of San Felice at Giano dell'Umbria"
+dates: "Active in the second half of the thirteenth century"
+century: "XIII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Maestro di San Felice di Giano (conventional notname based on the name-piece at San Felice near Giano dell'Umbria)"
-      - label: "Primary role"
-        value: "Panel painter active in the Spoletine-Umbrian Duecento"
-      - label: "Primary center"
-        value: "Spoleto orbit (Giano dell'Umbria, Spoleto, Trevi area)"
-      - label: "Period"
-        value: "XIII century, mid-Duecento"
-      - label: "Documentary status"
-        value: "Anonymous; profile reconstructed through attributed works and stylistic analysis"
+        value: "Maestro di San Felice di Giano (Master of San Felice di Giano), a modern name taken from the dossal of the abbey of San Felice at Giano dell'Umbria"
+      - label: "Other names"
+        value: "«Maestro Paescus» or «Pescius», from a supposed signature on the swords of the dossal, now rejected"
+      - label: "Birth and death"
+        value: "Unknown; no document names him"
+      - label: "Activity"
+        value: "Spoleto and its territory (Giano dell'Umbria, Trevi, Spoleto), in the second half of the thirteenth century; still active at the end of the 1270s (Delpriori)"
+      - label: "Medium"
+        value: "Tempera and gold on panel"
+      - label: "Eponymous work"
+        value: "Dossal from San Felice at Giano, Perugia, Galleria Nazionale dell'Umbria, inv. 979, 105 × 176 cm"
 
-  - title: "IDENTITY AND BIOGRAPHICAL LIMITS"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "No secure civil name, archival payment record, or biographical notice survives"
-      - "Identity is built around the name-piece paliotto from San Felice di Giano"
-      - "Likely trained in a professional workshop tradition of the Duchy of Spoleto"
-      - "Possible lay workshop master or monastic-affiliated painter; no definitive proof"
-      - "Represents a key case of connoisseurial reconstruction in Umbrian medieval painting"
+      - "Known only through works attributed to him on grounds of style"
+      - "The name appears with Filippo Todini's attributions of 1989 and in Giordana Benazzi's entry of 1994; who first coined it is not clear"
+      - "Garrison (1949) listed the dossal and the cross of the Stella as anonymous Spoletine works"
+      - "The supposed signature «Maestro Paescus» on the swords of Saint Paul and the executioner has been abandoned"
+      - "The Fondazione Zeri still records «Pescius (?)» as a possible author and dates the dossal to the 1290s"
+      - "The museum that holds the cross of the Stella still describes its painter as anonymous"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Probable birth horizon"
-        value: "Second or third decade of the XIII century (inferred)"
-      - label: "Main activity window"
-        value: "c. 1240-1270"
-      - label: "Anchor date"
-        value: "Name-piece generally dated around 1250 by the Galleria Nazionale dell'Umbria"
-      - label: "Late horizon"
-        value: "Attributional chronology extends into the later XIII century for related works"
-      - label: "Death"
-        value: "Unknown; no documentary evidence"
+      - label: "1187"
+        value: "Alberto Sozio signs the painted cross of Spoleto Cathedral, the start of the Spoletine tradition"
+      - label: "1257–1258"
+        value: "Simeone and Machilone sign the cross now in Palazzo Barberini, Rome"
+      - label: "1250–1280"
+        value: "Dossal of San Felice at Giano (Galleria Nazionale dell'Umbria); about 1250 according to the national catalogue"
+      - label: "1265"
+        value: "Rainaldetto di Ranuccio signs the cross now in Bologna"
+      - label: "About 1270–1280"
+        value: "Painted cross from the monastery of the Stella, Spoleto (exhibition of 2018)"
+      - label: "1922"
+        value: "The town of Giano deposits the dossal in the Galleria Nazionale dell'Umbria; restored in 1923 and 1993"
+      - label: "1989"
+        value: "Filippo Todini gives the dossal, the panel of Manciano and the cross of the Stella to the master"
+      - label: "2018"
+        value: "The dossal is shown in Spoleto in the exhibition «Capolavori del Trecento»"
 
-  - title: "PATRONAGE CONTEXT"
+  - title: "KEY WORKS"
     list:
-      - "Benedictine abbey of San Felice di Giano (principal commission context)"
-      - "Monastero della Stella, Spoleto (attributed painted cross context)"
-      - "Parish church of San Martino at Manciano di Trevi (attributed panel context)"
-      - "Regional ecclesiastical network in the papal Duchy of Spoleto"
-      - "Strong linkage to monastic and conventual commissioning practices"
+      - "Dossal from the abbey of San Felice at Giano dell'Umbria, with Christ in glory, the Deesis, apostles, prophets, the Lamb of God and the martyrdom of Saint Felix, Perugia, Galleria Nazionale dell'Umbria"
+      - "Virgin and Child enthroned with stories of the Passion and of Saint Martin, from San Martino at Manciano near Trevi, Spoleto, Museo Diocesano (Todini)"
+      - "Painted cross from the monastery of the Stella, Spoleto, Museo Nazionale del Ducato (Todini; Delpriori)"
 
-  - title: "ATTRIBUTED WORKS"
-    pairs:
-      - label: "Name-piece (secure)"
-        value: "Paliotto/antependium from San Felice di Giano, now Galleria Nazionale dell'Umbria, Perugia (inv. 979), tempera on poplar, 176 x 105 cm, c. 1250"
-      - label: "Additional attributed panel"
-        value: "Madonna with Child with scenes of the Passion and Life of Saint Martin, from San Martino at Manciano di Trevi, now Museo Diocesano di Spoleto"
-      - label: "Additional attributed cross"
-        value: "Painted cross associated with the Monastero della Stella, Spoleto"
-      - label: "Connoisseurial status"
-        value: "Only the Giano paliotto is universally secure; broader corpus remains attribution-based"
-
-  - title: "STYLE AND TECHNIQUE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Late Italo-Byzantine maniera greca adapted to central Italian Romanesque visual culture"
-      - "Strong chromatic contrast: saturated vermilion, gold grounds, deep ochres and blues"
-      - "Fine white-lead highlight hatching (lumeggiature) as a recurring technical signature"
-      - "Hieratic figural ordering combined with controlled narrative legibility"
-      - "Complex multi-register composition integrating Christological, apostolic, prophetic, and hagiographic cycles"
-      - "Inscription-rich program indicating close theological and textual coordination"
+      - "Virgin and Child enthroned with angels, fragment of a dismembered dossal, private collection, Spoleto: attributed to the master in the national catalogue; workshop for Todini; fourteenth century for Garrison"
+      - "Martyrdom of Saint Lucy, from the same dismembered dossal: workshop (Todini)"
+      - "Cross of the Stella: Umbrian painter of the third quarter of the thirteenth century in the national catalogue, with the master as an alternative attribution"
+      - "Authorship of a «Maestro Paescus» or «Pescius»: rejected"
 
-  - title: "ARTISTIC INFLUENCES"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Roman-Lazial monumental painting traditions"
-      - "Byzantine-Greek currents linked to Grottaferrata"
-      - "Broader Sicilian mosaic idiom as a possible indirect horizon"
-      - "Giunta Pisano and the central Italian painted-cross tradition"
-      - "Local Spoletine precedents including Alberto Sotio and subsequent regional masters"
+      - "Romanesque painting of Spoleto, updated on the crosses of Giunta Pisano (Benazzi)"
+      - "Strong contrasts of colour, elongated figures and very fine highlights"
+      - "Narrative scenes in continuous rows, without frames, a Spoletine habit noted by Garrison"
+      - "Sources proposed by Benazzi: Sicilian mosaics, Grottaferrata, Rome, Tivoli and Anagni, Sant'Angelo in Formis, the cross of Alberto and the mosaic of Solsternus"
+      - "Part of a Spoletine line from Alberto Sozio through Simeone and Machilone to Rainaldetto di Ranuccio (Delpriori)"
 
-  - title: "GEOGRAPHY AND MOBILITY"
-    pairs:
-      - label: "Documented/attributed production triangle"
-        value: "Giano dell'Umbria - Spoleto - Trevi"
-      - label: "Primary political-cultural framework"
-        value: "Duchy of Spoleto under papal orbit during the Duecento"
-      - label: "Inferred external exposure"
-        value: "Likely contact, direct or mediated, with Roman and wider central Italian artistic models"
-
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Among the highest-quality anonymous masters of the Umbrian Duecento"
-      - "Foundational figure for understanding the Spoletine school before Giottesque transformation"
-      - "Important case study in the methodology and limits of notname-based attribution"
-      - "Name-piece is a major monument of central Italian altar frontal painting"
+      - "The Benedictine abbey of San Felice at Giano dell'Umbria; the dossal stood on the altar of the Sacrament according to the national catalogue"
+      - "A small kneeling monk in white, perhaps the donor, beside the Lamb of God"
+      - "The parish church of San Martino at Manciano, near Trevi"
+      - "The convent of Augustinian nuns of the Stella in Spoleto"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Raimond van Marle (1925), Francesco Santi (1969) and Miklós Boskovits (1973) discussed the dossal as an anonymous Spoletine work"
+      - "Ferdinando Bologna (1962) saw the influence of Giunta in the cross of the Stella"
+      - "Filippo Todini (1989) assembled the master's group of works"
+      - "Alessandro Delpriori (2015) placed him in the continuous tradition of painting in Spoleto"
+      - "Vittoria Garibaldi and Alessandro Delpriori showed the dossal and the cross in the exhibition of 2018"
+      - "Related pages on the site: Alberto Sozio, Solsternus, Simeone and Machilone, Rainaldetto di Ranuccio, Maestro di San Francesco, Giunta Pisano, Maestro di Cesi"
 
 scholars:
-  - title: "Berenson, Bernard"
-    url: "/scholars.html#berenson-bernard"
-  - title: "Longhi, Roberto"
-    url: "/scholars.html#longhi-roberto"
-  - title: "Todini, Filippo"
-    url: "/scholars.html#todini-filippo"
-  - title: "Sandberg Vavala, Evelyn"
-    url: "/scholars.html#sandberg-vavala-evelyn"
-  - title: "Garrison, Edward B."
-    url: "/scholars.html#garrison-edward"
-  - title: "Garibaldi, Vittoria"
-    url: "/scholars.html#garibaldi-vittoria"
-  - title: "Delpriori, Alessandro"
-    url: "/scholars.html#delpriori-alessandro"
+  - title: "Benazzi, Giordana"
+    url: "/scholars.html#benazzi-giordana"
+  - title: "Bologna, Ferdinando"
+    url: "/scholars.html#bologna-ferdinando"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
   - title: "De Marchi, Andrea"
     url: "/scholars.html#de-marchi-andrea"
+  - title: "Delpriori, Alessandro"
+    url: "/scholars.html#delpriori-alessandro"
+  - title: "Garibaldi, Vittoria"
+    url: "/scholars.html#garibaldi-vittoria"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
+  - title: "Sandberg Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
+  - title: "Santi, Francesco"
+    url: "/scholars.html#santi-francesco"
+  - title: "Todini, Filippo"
+    url: "/scholars.html#todini-filippo"
+  - title: "Van Marle, Raimond"
+    url: "/scholars.html#van-marle-raimond"
+  - title: "Zappasodi, Emanuele"
+    url: "/scholars.html#zappasodi-emanuele"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
+
+bibliography:
+  sources:
+    - "Catalogo generale dei Beni Culturali, records 10/00017174 (dossal of Giano), 10/00044173 and 10/00147727 (cross of the Stella) and 10/00219460 (Virgin and Child, ex Gualino)."
+    - "Fondazione Federico Zeri, Catalogo, schede opera 2366 (dossal of Giano), 1459 (panel of Manciano), 2052 (cross of the Stella), 54489, 1612 and 1613 (dismembered dossal ex Gualino)."
+    - "Galleria Nazionale dell'Umbria, record of the dossal, inv. 979, via MuseiD-Italia (CulturaItalia)."
+  studies:
+    - "Van Marle, Raimond, *The Development of the Italian Schools of Painting*, V, The Hague, 1925, p. 438."
+    - "Martelli, G., 'L'abbaziale di S. Felice di Giano e un gruppo di chiese romaniche intorno a Spoleto', *Palladio*, n.s., 7, 1957, pp. 74–91."
+    - "Garrison, Edward B., *Italian Romanesque Panel Painting: An Illustrated Index*, Florence, 1949, nos. 369, 373, 584."
+    - "Bologna, Ferdinando, *La pittura italiana delle origini*, Rome, 1962, p. 78."
+    - "Santi, Francesco, *Galleria Nazionale dell'Umbria. Dipinti, sculture e oggetti d'arte di età romanica e gotica*, Rome, 1969, pp. 24–25."
+    - "Boskovits, Miklós, 1973, p. 5 (as cited in the national catalogue)."
+    - "Todini, Filippo, *La pittura umbra dal Duecento al primo Cinquecento*, Milan, 1989, I, p. 182; II, figs. 23, 26–27."
+    - "Benazzi, Giordana, 'Maestro di San Felice di Giano', in *Dipinti, sculture e ceramiche della Galleria Nazionale dell'Umbria. Studi e restauri*, ed. by C. Bon Valsassina and V. Garibaldi, Florence, 1994, pp. 66–67."
+    - "Scarpellini, P., et al., 'Umbria', *Enciclopedia dell'Arte Medievale*, XI, Rome, 2000."
+    - "Delpriori, Alessandro, in *Dal visibile all'indicibile*, 2012, pp. 197–208."
+    - "Delpriori, Alessandro, *La scuola di Spoleto. Immagini dipinte e scolpite nel Trecento tra Valle Umbra e Valnerina*, introduction by Andrea De Marchi, Perugia, 2015."
+    - "Garibaldi, Vittoria, 2015, pp. 122–124 (as cited in the national catalogue)."
+    - "Garibaldi, Vittoria, and Delpriori, Alessandro (eds.), *Capolavori del Trecento. Il cantiere di Giotto, Spoleto e l'Appennino*, exhibition catalogue, 2018, pp. 279–280."
+    - "Zappasodi, Emanuele, *Sorores reclusae*, doctoral thesis, Università di Firenze."
 ---
 
-## The Problem of the Anonymous Master: Naming, Method, and Historical Context
+## A Painter Named after a Dossal
 
-The history of medieval Italian painting is, to a considerable degree, a history of unnamed men. In an era when the authorial signature was an act of exceptional self-consciousness rather than professional routine, the craftsman who shaped wood, mixed pigments, and articulated the sacred in colour and gold was frequently absorbed into the institutional fabric of a workshop, a monastery, or a guild, his individual identity submerged beneath the collective identity of a commission. The art of recovering these personalities from the historical silence that enveloped them has been one of the central methodological challenges of the discipline since [Bernard Berenson](/scholars.html#berenson-bernard) and [Roberto Longhi](/scholars.html#longhi-roberto) established the connoisseurial tradition in the late nineteenth and early twentieth centuries. Nowhere is this challenge more acute — and nowhere has it been prosecuted with more nuanced results — than in the study of Umbrian painting of the thirteenth century, a region of extraordinary density and complexity whose anonymous masters have been patiently reconstructed by generations of Italian scholars. Among these shadowy figures, the painter known to scholarship as the *Maestro di San Felice di Giano* stands as one of the most accomplished and most intriguing: a master of the highest calibre, whose sole surviving certain work is a masterpiece of the Spoletine Duecento, and whose artistic profile, cautiously assembled from a small corpus of attributed paintings, illuminates with uncommon clarity the cultural crossroads at which Umbrian painting found itself in the mid-thirteenth century.
+The *Maestro di San Felice di Giano* is an anonymous painter of the second half of the thirteenth century who worked in the area of Spoleto. He takes his name from a painted dossal that once stood in the abbey church of San Felice at Giano dell'Umbria. The dossal is now in the Galleria Nazionale dell'Umbria in Perugia, inventory number 979. No document names the painter, and no signature survives on his works. Everything we know about him comes from the paintings themselves.
 
-The conventional name "Maestro di San Felice di Giano" is itself a document of the modern scholarly enterprise rather than a trace of medieval institutional life. Like the Maestro di Cesi, the Maestro della Croce di Trevi, the Maestro di Fossa, and the many other anonymous personalities reconstructed by the patient work of Italian connoisseurs, this painter receives his identity from his autograph name-piece: a monumental painted altar frontal, or paliotto, formerly in the abbey church of San Felice near Giano dell'Umbria, in the province of Perugia, and now preserved in the Galleria Nazionale dell'Umbria in Perugia, where it constitutes one of the foundational documents of the regional collection. It was [Filippo Todini](/scholars.html#todini-filippo), in his indispensable survey *La pittura umbra dal Duecento al primo Cinquecento* (Longanesi, Milan, 1989), who systematised the Spoletine corpus into the series of named pseudonyms that scholarship now employs. His work built upon earlier intuitions about the distinctiveness and coherence of the Spoletine school, most notably those of [Evelyn Sandberg Vavalà](/scholars.html#sandberg-vavala-evelyn), whose study of the Italian painted cross (*La Croce dipinta italiana*, Verona, 1929) had identified the specificity of the Spoletine tradition, and of [Edward B. Garrison](/scholars.html#garrison-edward), whose monumental *Italian Romanesque Panel Painting: An Illustrated Index* (Florence, 1949) catalogued the work — then under a generic Umbrian or Spoletine designation — alongside the wider corpus of Duecento panel painting. In the generation after Todini, the scholarly profile of the Maestro di San Felice di Giano was further refined by [Vittoria Garibaldi](/scholars.html#garibaldi-vittoria), whose catalogues of the Galleria Nazionale dell'Umbria (including *Dipinti e sculture dal XIII al XV secolo*, Quattroemme, 2015) provide the most authoritative technical and iconographic descriptions of the name-piece, and by [Alessandro Delpriori](/scholars.html#delpriori-alessandro), whose monograph *La scuola di Spoleto* (Quattroemme, 2015) — introduced with a methodologically rich preface by Andrea De Marchi — situates this master within the broader ecology of Spoletine art production and extends the attributed corpus to include two further panel paintings. De Marchi's introduction is itself a landmark of reflexive historiography, acknowledging the debt of the "Master" convention to Berenson's lists while insisting on the genuine art-historical utility of the pseudonymous reconstruction when it is applied to coherent, qualitatively consistent groupings of works. The present essay draws on all of these contributions to offer a comprehensive account of the Maestro di San Felice di Giano: his historical and geographical context, his patronage networks, his style and technique, his artistic formation, and the three works that constitute his reconstructed oeuvre.
+A dossal is a long, low panel placed on or behind an altar. The panel of Giano is 105 cm high and 176 cm wide, painted in tempera and gold on three horizontal planks of poplar. At the centre Christ sits in glory in a mandorla, between archangels, the Virgin, Saint John the Baptist and six apostles. Below them stand ten prophets, and lower still the Lamb of God among the symbols of the Evangelists. At the sides of the lowest register the martyrdom of Saint Felix is told in several scenes.
 
-## The World of Giano dell'Umbria: Geography, Benedictine Culture, and the Duchy of Spoleto
+The date of the dossal is debated. The Galleria Nazionale dates it between 1250 and 1280, while the national catalogue and the label of the exhibition of 2018 give about 1250. The photographic archive of [Federico Zeri](/scholars.html#zeri-federico) places it in the last decade of the century. The *Enciclopedia dell'Arte Medievale* puts it simply in the second half of the century. [Alessandro Delpriori](/scholars.html#delpriori-alessandro) notes that the master was still active at the end of the 1270s.
 
-The community of Giano dell'Umbria, situated in the hilly terrain of southern Umbria between Foligno and Spoleto in the province of Perugia, was in the thirteenth century a relatively modest settlement whose principal monument was the Benedictine abbey of San Felice, founded around 1130 on the site of a far more ancient cult. The abbey stands on a gentle promontory overlooking the Spoleto valley, and its foundation follows the logic of an earlier devotional tradition: the martyrdom at this spot, during the co-regency of the emperors Diocletian and Maximian and under the authority of the prefect Tarquinius, of Felix, a bishop of the nearby settlement of Vicus ad Martis, later known as Massa Martana. The written account of Felix's passion is preserved in four distinct Latin redactions, the oldest of which, dating to the ninth century, is transmitted in a manuscript belonging to the Benedictine abbey of Farfa, itself a major spiritual and economic power in the central Apennines — a connection that illuminates the ecclesiastical geography in which the Maestro di San Felice di Giano worked. The abbey church, consecrated around 1130 and built in the characteristic idiom of Spoletine Romanesque — a three-aisled basilica with a raised presbytery over a three-aisled crypt — follows the structural model of San Gregorio Maggiore in Spoleto. Its crypt shelters the ancient sarcophagus of Felix, a late-antique marble funerary monument of the fifth or sixth century, which served as the devotional focal point of the entire complex and before which the paliotto commissioned from the Maestro di San Felice di Giano would have been displayed as both ornament and narrative instrument for the faithful.
+A small group of other works has been given to the same hand. It includes a panel with the Virgin and Child and stories of the Passion and of Saint Martin, from Manciano near Trevi, and a painted cross from the monastery of the Stella in Spoleto. Two fragments of another dossal, now dispersed, have been given to his workshop. All these attributions rest on style. They go back to the survey of Umbrian painting published by [Filippo Todini](/scholars.html#todini-filippo) in 1989.
 
-This Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> context is essential to understanding the nature of the commission. The abbey was a community of considerable cultural pretension: a house with connections to Farfa, embedded in the wider network of Benedictine monasticism that stretched across the Duchy of Spoleto, itself a territory of exceptional artistic vitality in the twelfth and thirteenth centuries. The Duchy, administered by papal legates after 1198 and increasingly integrated into the political orbit of the papacy during the Duecento, was a zone of artistic crossroads where Roman, Apulian, Byzantine, and nascent local traditions intersected with unusual intensity. Spoleto itself was the seat of a bishop — and from 1217 an archdiocese — whose cathedral, decorated with a signed Byzantine-inflected mosaic of 1207 (the Deesis on the tympanum, executed by the *Doctor Solsternus* with three collaborators named in the inscription: Palmerius de Saso, Transericus Enrici, and Diutisalve Pingurini), and with the earliest signed panel painting of the Spoletine tradition — the Christus triumphans cross by *Alberto Sotio*, dated 1187, now in the Cathedral of Spoleto — was a centre of remarkable painterly ambition. The abbey of San Felice di Giano, in this landscape, was a house of secondary rank but sufficient wealth to attract a painter of genuine distinction; the quality of the work produced argues for a commission that did not constrain the master's gifts.
+The master belongs to a line of painters active in and around Spoleto in the thirteenth century. Before him came [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html), who signed a cross in 1187, and [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), who signed a cross in 1257 or 1258. Beside or after him worked [Rainaldetto di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), who signed a cross in 1265. Delpriori sees a direct line from Alberto to Rainaldetto, passing through Simeone and Machilone and the Master of San Felice. The *Enciclopedia dell'Arte Medievale* groups the dossal of Giano with that of Manciano among the Spoletine dossals of the second half of the century.
 
-The artist's origins are entirely undocumented: no archival record, no payment, no notarial act, no biographical notice, however indirect, preserves his name or identifies his social condition. He was almost certainly born somewhere in the broad cultural territory of the Duchy of Spoleto, probably in the second or third decade of the thirteenth century, if we accept the Galleria Nazionale dell'Umbria's dating of the name-piece to around 1250 as the most authoritative chronological anchor for his activity. The question of whether he was a lay craftsman operating from an independent bottega, or a monk-painter working within a monastic scriptorium and workshop, cannot be resolved on current evidence; the quality of his draughtsmanship and the sophistication of his iconographic program suggest a painter fully trained in a professional painterly tradition rather than a self-taught monastic decorator. The absence of any other named personality with whom he can be plausibly equated — no contemporary or near-contemporary document from the Spoletine area mentions a painter whose surviving works match this stylistic profile — confirms that the Maestro di San Felice di Giano must remain, in the current state of knowledge, a figure defined entirely by his pictures.
+This page sets out what is known of the master and his works. It replaces an older text that contained many statements not supported by the sources. The catalogue shows the dossal of Giano as a whole and in detail, the painted cross of the Stella and the abbey of Giano. It ends with four painted crosses by other Spoletine and Umbrian masters, for comparison. No free photograph of the panel of Manciano is available, so it is described in the text only.
 
-The date and cause of his death are equally unknown. The silence of the documentary record is absolute: no obituary, no testament, no chronicle records his passing. Given the stylistic dating of his works to the mid-thirteenth century, and assuming a productive career of approximately two decades, he is likely to have been active between roughly 1240 and 1270, placing his death, under any reasonable biographical hypothesis, somewhere in the final quarter of the thirteenth century. He did not live to witness the transformation of Umbrian painting by the Giottesque revolution — his art belongs entirely to the world before that rupture, to the late expression of a Byzantinizing idiom that the generation of the Maestro di Cesi and the Maestro della Croce di Trevi would begin, in the closing years of the century, to subject to the renovating pressure of the new.
+## The Name and the False Signature
 
-## Patronage: The Benedictine Commission and the Network of Spoletine Ecclesiastical Institutions
+For a long time the dossal of Giano had no author's name. [Edward B. Garrison](/scholars.html#garrison-edward), in his index of Italian Romanesque panels of 1949, listed it as an anonymous Spoletine work. He did the same for the cross of the Stella. He described the dossal of Giano among the Spoletine types, with scenes and figures arranged in continuous rows. His numbers for the two works are 369 and 584.
 
-The patronage context of the Maestro di San Felice di Giano is one of the most precisely documentable aspects of his career, at least in the case of the name-piece, where the visual evidence of the work itself constitutes a direct testimony to the nature of the commission. In the lower central section of the Giano paliotto, within one of the four tondo medallions that surround the Agnus Dei, a small kneeling figure in the dark habit of a Benedictine monk is depicted in an act of devotional prostration before the mystic Lamb. This monk-donor — too small in scale to be the patron-abbot, more likely a representative devotional figure embodying the entire community — is the visual seal of the monastic commission. He confirms that the work was made at the request of the Benedictine community of San Felice di Giano, in whose church it served as the frontal of the high altar of the crypt, the very space in which the relics of the martyr-bishop Felix were venerated. The abbey's documented abbots of the mid-thirteenth century — an Abbot Giacomo is recorded in 1255, an Abbot Pietro in 1313 — offer chronological anchors that are consistent with the museum's dating of the work to around 1250, suggesting that the commission may have been initiated under the administration of a superior in office in the decade before Giacomo. The decision to commission a monumental painted frontal for the crypt altar was a gesture of considerable institutional ambition: a statement of the community's spiritual vitality and its capacity to attract and afford an artist of the highest regional quality.
+Earlier writers had tried to give the painter a name. On the blades of the swords of Saint Paul and of the executioner of Saint Felix, some scholars read the name of a «Maestro Paescus». The record of the national catalogue says that this reading has been abandoned. Dark traces of writing can still be seen on the swords, but they cannot be read in the photographs. The Fondazione Zeri still records the name «Pescius (?)» as a possible author of the dossal.
 
-The Benedictine community's choice of a painter operating in the Spoleto orbit was not incidental. The southern Umbrian region had developed, by the mid-thirteenth century, a recognisable tradition of ecclesiastical patronage directed toward panel painting of high quality. The great monastic houses — San Benedetto di Norcia, Santa Maria della Stella in Spoleto, San Pietro in Valle near Ferentillo, and the various Benedictine and Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>2</sup></a> foundations scattered across the Duchy — were the primary institutional clients for devotional images, and their commissions sustained a local workshop tradition of genuine vitality. The Maestro di San Felice di Giano appears to have operated within this network: two of the three works attributed to him come from monastic or conventual contexts (the Giano abbey and the Monastero della Stella in Spoleto), while the third originates from a rural parish, the church of San Martino at Manciano di Trevi, whose dedication to the bishop-saint of Tours suggests an ancient devotional tradition and a community of sufficient resources and cultural aspiration to commission a significant painted panel. The church of San Martino at Manciano — a small medieval settlement in the Trevi area, now largely abandoned and rendered structurally unsafe by the earthquake of 1997 — had clearly been able, in the mid-to-late thirteenth century, to attract the services of an artist whose name-piece already hung in one of the most important Benedictine abbeys of the region.
+This old reading explains a confusion that still circulates. A file on Wikimedia Commons and a record on Wikidata give the dossal to «Pescius» and date it to the 1290s. The file is also printed in reverse, so that the inscriptions read from right to left. It was used for the earlier illustration on this page. The new photographs in the catalogue below show the dossal the right way round.
 
-The patronage of the Monastero della Stella in Spoleto — the institution from which the attributed painted cross (croce dipinta) derives — adds a further dimension to the picture. Santa Maria della Stella was a Benedictine house of some standing in the urban fabric of Spoleto, embedded in the devotional life of the city in ways that would have made it both a prestigious commission and a visible testimony to the painter's reputation within the Spoletine artistic environment. The proximity of this commission to the cultural centre of Spoleto suggests that the Maestro di San Felice di Giano was not merely a rural specialist serving the peripheral communities of the Duchy, but a painter whose work was known and sought within the orbit of the episcopal city itself — a circumstance that reinforces the impression of genuine professional distinction conveyed by the quality of the name-piece.
+The present name, Maestro di San Felice di Giano, appears in the attributions of Filippo Todini in 1989. The Fondazione Zeri and the national catalogue cite Todini for the dossal, the panel of Manciano and the cross of the Stella. In 1994 [Giordana Benazzi](/scholars.html#benazzi-giordana) wrote a catalogue entry for the dossal under this name. Who first coined the name is not clear from the sources consulted. The question can only be settled by Todini's volumes and by the earlier catalogue of [Francesco Santi](/scholars.html#santi-francesco) of 1969.
 
-The relationship between ecclesiastical patronage and artistic production in the Spoletine Duecento was, as Delpriori has argued, mediated by a specific regional tradition of workshop organisation that distinguished the Spoletine area from other Italian centres of the period. Whereas in Siena or Venice the functions of the wood-carver and the painter were typically separated between distinct professional identities and guild structures, in the Duchy of Spoleto the evidence suggests a more integrated practice in which the fabrication of the panel support and its painted decoration might be undertaken within the same workshop, or even by the same individual. This peculiarity of the Spoletine system may help to explain both the relatively modest quantity of surviving attributions to identifiable hands — workshop continuity and flexibility reduced the incentive for individual stylistic differentiation — and the high degree of technical coherence observed across the attributed works of individual masters.
+Santi had already placed the dossal in a group of Spoletine dossals divided into registers. Before him, [Raimond van Marle](/scholars.html#van-marle-raimond) had mentioned the panel in the fifth volume of his history of Italian painting, in 1925. [Miklós Boskovits](/scholars.html#boskovits-miklos) also cited it in 1973. These writers treated the dossal as an anonymous work of the Spoletine school. The idea of a distinct master with a group of works came later.
 
-## The Works of Art: Iconography, Technique, and Location
+The Galleria Nazionale calls the panel a dossal, an altarpiece placed above the altar. The exhibition of 2018 in Spoleto called it a paliotto, or altar frontal. The town of Giano also uses that word. The national catalogue describes it as a dossal and gives its original place as the altar of the Sacrament in the abbey church. The tourist portal of the town of Giano suggests instead the altar of the crypt.
 
-The painting that gives the Maestro di San Felice di Giano his scholarly name is the paliotto (antependium) now housed in the Galleria Nazionale dell'Umbria in Perugia, where it is displayed in the first gallery (Sala 1) as one of the earliest and most important items in the museum's permanent collection. The work entered the gallery in 1922, having been removed from the abbey church for reasons of conservation, and is catalogued under inventory number 979. It is executed in tempera on a poplar panel, measuring 176 by 105 centimetres — a substantial object, commanding in its physical presence as well as in the sophistication of its iconographic program. The Galleria Nazionale dell'Umbria dates it to approximately 1250 and identifies its author as active in Umbria at the middle of the thirteenth century.
+## The Abbey of San Felice at Giano
 
-### Dossale di San Felice
+The abbey of San Felice stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. It was a [Benedictine monastery](/endnotes.html#fn-benedictine-order), dedicated to Saint Felix, bishop of Martana. According to the seventeenth-century historian Ludovico Iacobilli, a first community was settled there in 950. The present church dates from the late eleventh or the early twelfth century. The sources consulted do not support the date of about 1130 given in some modern summaries.
+
+The architectural historian G. Martelli, in 1957, placed the church in a group of Romanesque churches around Spoleto. They have three naves, no transept, a raised presbytery and a crypt below it. The group includes San Gregorio Maggiore in Spoleto and San Pietro at Bovara. The *Enciclopedia dell'Arte Medievale* dates the capitals of the crypt at Giano to the eleventh century. The church is thus a monument of some importance in the Romanesque architecture of Umbria.
+
+Saint Felix was believed to have been bishop of Martana, an early Christian town in the same area. His legend, or *Passio*, survives in several versions. The oldest was copied in the ninth century in a manuscript of the abbey of Farfa. This is the only link with Farfa found in the sources consulted. No document shows that the abbey of Giano depended on Farfa.
+
+Little is known of the monks at the time of the dossal. An abbot named Giacomo is documented in 1255. In 1373 Pope Gregory XI placed the abbey under the abbey of Sassovivo near Foligno. In 1450 Pope Nicholas V gave it to the [Augustinian friars](/endnotes.html#fn-augustinian-order). The monastery was suppressed in 1798.
+
+The dossal remained in the church for more than six centuries. In 1922 the town of Giano, which owns it, deposited it in the Galleria Nazionale dell'Umbria in Perugia. It was restored in 1923 by G. Colarieti Tosti and again in 1993 by A. Landau. The inventory number 979 had been assigned in 1918. The dossal is still the property of the town of Giano.
+
+The church was restored in the 1950s in a style that removed later additions. Its interior has no free photographs at present, so the catalogue shows only its façade. The dossal was shown in Spoleto in 2018 in the exhibition «Capolavori del Trecento». It had also been shown in Perugia in 2001–2002, in an exhibition on images and stories of saints. In the Galleria Nazionale it was long shown in the first room.
+
+## The Programme of the Dossal
+
+The dossal is divided into three horizontal registers. The upper register shows the court of heaven. In the centre Christ sits on a cushioned throne inside a large mandorla, outlined in red. He blesses with his right hand and holds a book in his left. The letters IHS XC, for Jesus Christ, are written beside his head.
+
+At the sides of the mandorla stand two archangels with censers, Michael on the left and Gabriel on the right. Next to Michael stands the Virgin, and next to Gabriel stands Saint John the Baptist. Each of them leads three apostles. Behind the Virgin come Paul, Simon and Andrew; behind the Baptist come Peter, James and Philip. The Virgin and the Baptist pray to Christ on behalf of mankind, in the scheme known as the Deesis.
+
+The middle register shows ten prophets, five on each side of the mandorla. They hold long scrolls with verses that announce the coming of Christ. The national catalogue names them as Isaiah, Jeremiah, Habakkuk, Daniel, David, Solomon, Nahum, Ezekiel, Haggai and Zechariah. David and Solomon wear crowns. Their names are written in white letters on the red band below their feet.
+
+Below the throne of Christ, the Lamb of God stands in a round medallion. Four smaller medallions surround it, with the symbols of the four Evangelists. To the right of the Lamb a small monk in a white habit kneels in prayer. The national catalogue describes him as a Benedictine monk; he may be the donor, but he is not named. Earlier descriptions placed him inside one of the medallions, which is not the case.
+
+The lower register tells the martyrdom of Saint Felix in scenes on both sides of the medallions. The national catalogue lists his interrogation before the prefect, his flagellation, the cauldron, the gridiron and his beheading. In the legend the prefect is called Tarquinius. The name of the executioner, Sevibo, is given by Benazzi, but no inscription with this name can be seen on the panel. Several of these scenes are badly damaged.
+
+The registers express the theme of the Last Judgement. Christ appears as judge, with the Virgin and the Baptist as intercessors. The prophets announce his coming and the apostles bear witness to it. The martyrdom of the patron saint of the abbey ties this universal theme to the church for which the dossal was made. The frame, now worn, carried half-figures of angels at the top and six saints at the sides.
+
+## Style and Formation
+
+The style of the master is that of Romanesque painting in Spoleto, renewed by contact with the art of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). This is the judgement of Benazzi, reported in the national catalogue. She notes strong contrasts of colour, elongated figures and very fine highlights. The figures move with a certain freedom, turning and gesturing towards Christ. The narrative scenes are crowded but clear.
+
+Benazzi also described a wide range of sources. She saw in the master an heir to the Sicilian mosaics of the twelfth century and to the Greek manner of Grottaferrata, near Rome. She also mentioned the paintings of Rome, Tivoli and Anagni and those of Sant'Angelo in Formis in Campania. Closer to home, she pointed to the cross of Alberto and to the mosaic signed by [Solsternus](/Content/Artists/XIII-c/Solsternus.html) on the façade of Spoleto Cathedral in 1207. She suggested that the painter may also have been experienced in illumination.
+
+These links are proposals rather than proven facts. No document shows that the master travelled to Rome, Grottaferrata or Sicily. The Byzantine forms that reached Umbria could also have come through local works such as the cross of Alberto. The tourist portal of Giano repeats Benazzi's list in a shortened form. It is the source of several statements in the older version of this page.
+
+The link with Giunta Pisano is clearer. Giunta's crosses changed the image of the dead Christ in central Italy in the middle of the century. [Ferdinando Bologna](/scholars.html#bologna-ferdinando), in 1962, saw the influence of Giunta in the cross of the Stella. He placed it later than the cross of Simeone and Machilone. [Emanuele Zappasodi](/scholars.html#zappasodi-emanuele) agrees that the cross cannot date from the 1250s.
+
+Benazzi ranked the master with the painters of his generation. She considered him not inferior to Simeone and Machilone, to Rainaldetto and to the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html). The last of these painted a cross dated 1272 for San Francesco al Prato in Perugia. The Master of San Felice thus stands among the best Umbrian painters of the decades after 1250. His work prepares the art of the following generation in Spoleto.
+
+Delpriori stresses the continuity of the Spoletine tradition from the twelfth to the fourteenth century. In his view the painters of Spoleto were often also carvers, or worked in the same shop with carvers. [Andrea De Marchi](/scholars.html#de-marchi-andrea), in his introduction to Delpriori's book, speaks of painter-sculptors. Delpriori also notes that the shaped wooden frames of Spoletine crosses were a local speciality, following [Evelyn Sandberg Vavalà](/scholars.html#sandberg-vavala-evelyn). These ideas concern the workshops of Spoleto in general rather than the Master of San Felice alone.
+
+## The Panel of Manciano and the Cross of the Stella
+
+The panel from the church of San Martino at Manciano, near Trevi, is now in the Museo Diocesano of Spoleto. According to the Fondazione Zeri it measures 115 by 97 cm. It shows the Virgin and Child enthroned between two angels. In its corners are scenes of the Flagellation, the Crucifixion and the Charity of Saint Martin; a fourth scene is almost lost. The Fondazione Zeri records it as a work of an anonymous Spoletine painter, with Todini's attribution to the master.
+
+Local sources say that the panel was sold in the 1950s and later recovered. One of them says that it was stopped just before it left the village. No official account of this episode was found. The church of San Martino has been closed since the earthquake of 1997. The panel has no free photograph at present.
+
+The painted cross from the monastery of the Stella in Spoleto is now in the Museo Nazionale del Ducato, in the Rocca Albornoz. It measures 138 by 98 cm. The monastery was a house of Augustinian nuns, dedicated to Saints Stephen and Thomas. The same convent owned a painted cross and a triptych by the [Maestro di Cesi](/Content/Artists/XIV-c/Maestro-di-Cesi.html). The cross of the Stella was restored in Rome by the Istituto Centrale del Restauro in 1954.
+
+The national catalogue gives the cross to an Umbrian painter of the third quarter of the thirteenth century. It records Todini's attribution to the Master of San Felice. Delpriori, Zappasodi and the exhibition of 2018 accept this attribution. The museum label still calls the painter an anonymous Umbrian master. The exhibition dated the cross about 1270–1280.
+
+The cross shows Christ dead on the cross, his body bent to the side. At the top, Christ appears in glory in a mandorla held by angels. Below this an inscription reads «IHS NAZARENUS REX IUDEORUM». At the ends of the arms are the Virgin fainting among the holy women and the centurion with soldiers. Delpriori links the fainting Virgin with the female community for which the cross was made.
+
+Two fragments of another dossal are also linked with the master. One shows the Virgin and Child enthroned with angels and is in a private collection in Spoleto. It measures 65 by 61.5 cm and is dated about 1270–1280. The national catalogue gives it to the master as an attribution; Todini gave it to his workshop. Garrison had dated it to the fourteenth century.
+
+## Open Questions
+
+The name of the master is modern, and so is his catalogue. Only the dossal of Giano is the basis of the name. The other works are given to him on grounds of style, and some scholars give them to his workshop. The museum that holds the cross of the Stella still calls its painter anonymous. The size of his work is therefore uncertain.
+
+His date is also uncertain. The dates proposed for the dossal of Giano range from about 1250 to the 1290s. The cross of the Stella seems to belong to the 1270s. Delpriori notes only that the master was still active at the end of the 1270s. A date for the dossal in the decades after 1250 fits most of the sources.
+
+The kneeling monk of the dossal has not been identified. He might be an abbot of San Felice or a monk who paid for the panel. The sources consulted do not propose an identity for him. The inscriptions of the dossal have not been published in full in any source consulted. A full transcription of the scrolls of the prophets would help to study the programme.
+
+The origin of the painter is unknown. His style shows that he was trained in Spoleto, in the tradition of Alberto and of Simeone and Machilone. His knowledge of Giunta Pisano links him with the wider art of central Italy. Whether he travelled further, to Rome or elsewhere, cannot be shown. Nothing is known of his life outside his works.
+
+The study of the master depends on a few key publications. They are the catalogue of the Galleria Nazionale by Santi (1969), Todini's survey (1989), Benazzi's entry (1994) and Delpriori's book (2015). Most of these could not be consulted directly for this page. Their conclusions are known through the national catalogue, the Fondazione Zeri and later studies. The bibliography lists them with this limitation.
+
+The master nevertheless has a clear place in the history of Umbrian painting. The dossal of Giano is one of the most complete altarpieces of the thirteenth century in Umbria. Its rich programme and bright colours make it a key work for the art of Spoleto before Giotto. [Vittoria Garibaldi](/scholars.html#garibaldi-vittoria) and Delpriori showed it in the exhibition of 2018 in Spoleto. It remains the starting point for any study of the painter.
+
+## Catalogue
+
+### The Dossal of San Felice di Giano
 
 <figure>
-  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-01.jpg" alt="Dossale di San Felice">
-  <figcaption>Dossale di San Felice, c. 1250, tempera on poplar wood, 105 x 176 cm, Galleria nazionale dell'Umbria, Perugia.</figcaption>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-10.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-10-zoom.jpg" alt="A wide rectangular panel in a worn wooden frame, painted on a gold ground in three registers: at the centre Christ in red and gold robes sits on a throne inside a large red-edged mandorla with a dark blue ground; on each side of the mandorla, in the upper row, an archangel with a censer, the Virgin or John the Baptist and three apostles; in the middle row five prophets on each side with long white scrolls; below the mandorla a red medallion with a white lamb surrounded by four smaller medallions with the symbols of the Evangelists; at the lower left and right crowded scenes of a martyrdom, with a judge on a throne, a man in a cauldron and a man on a gridiron over flames; several areas of paint are lost.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from the abbey of San Felice at Giano dell'Umbria, 1250–1280, tempera and gold on poplar panel, 105 × 176 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 979 (deposited by the Comune di Giano dell'Umbria). Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The compositional architecture of the paliotto is organised in horizontal registers, a scheme characteristic of the Spoletine and more broadly central-Italian tradition of altar frontals, and employs the full width of the panel to deploy an unusually rich and complex theological program. At the compositional centre, dominating the upper half of the panel, Christ is enthroned in Majesty within a pointed mandorla of burnished gold, robed in a brilliant vermilion garment over a dark undertunic, his right hand raised in benediction according to the Greek formula, his left holding the closed book of the Word. The inscription IHS XC, rendered in elegant uncial lettering, identifies the figure. Two censing archangels, identified by red-lettered inscriptions as Michael and Gabriel, flank the mandorla, their bodies inclined in attitudes of reverent service, their wings spread in the compressed space of the register. The upper and middle zones of the panel accommodate the celestial court assembled for the Last Judgment: the Virgin and Saint John the Baptist appear as intercessors at the extremities of the archangels' register, leading two symmetrical rows of apostles — Andrew, Simon, Paul, Peter, James, and Philip, each named in the red band at his feet — toward the enthroned Christ, against the stylised arcaded backdrop of the walls of the Heavenly Jerusalem. Above and around this apostolic assembly, ten prophets and patriarchs hold scrolls inscribed with their prophecies: Isaiah, Jeremiah, Habakkuk, Daniel, David, Solomon, Ezekiel, Haggai, and Zechariah are among those identifiable by their inscriptions, their presence giving the composition a typological depth that links the New Testament revelation of the Judgment to its Old Testament prefigurations.
+*The dossal of San Felice di Giano* is the work that gives the master his name. It comes from the abbey church of San Felice at Giano dell'Umbria. The town of Giano, which owns it, deposited it in the Galleria Nazionale dell'Umbria in 1922. The national catalogue records its original place as the altar of the Sacrament. It is one of the most complete Umbrian altarpieces of the thirteenth century.
 
-The lower half of the panel accommodates two distinct but related programs. Four circular medallions (tondi), arranged around a central roundel containing the Agnus Dei, depict the symbols of the four Evangelists — the angel of Matthew, the eagle of John, the lion of Mark, and the ox of Luke — and, in the lower left tondo, the kneeling Benedictine monk-donor whose prostrated figure constitutes the sole human, historically specific element in an otherwise entirely typological and eschatological composition. Below this zone, arranged in a continuous narrative band across the full width of the panel, the hagiographic cycle of the Passio of Saint Felix unfolds in a sequence of scenes drawn directly from the Latin textual tradition of the martyr's passion: the interrogation before the prefect Tarquinius, the flagellation, the immersion in a boiling cauldron, the exposure on a burning grate, and finally the decapitation by the executioner Sevibo, whose name is given in the accompanying legend. The narrative economy of this cycle — six scenes accommodated within a single register — demands a compositional discipline that the painter demonstrates with considerable assurance, compressing the essential dramatic content of each episode into a legible sequence of clearly differentiated figure groups without sacrificing either iconographic completeness or visual coherence.
+The panel is 105 cm high and 176 cm wide. It is made of three horizontal planks of poplar, held together by two vertical crossbars at the back. The frame is also of poplar. Its inner edge was decorated with tin leaf, now largely lost. The whole panel weighs 87.5 kg.
 
-### Madonna con il Bambino, e storie della Passione di Gesù e della vita di San Martino
+The surface is divided into three registers by red bands. In the upper register Christ sits in a large mandorla, flanked by archangels, the Virgin, Saint John the Baptist and six apostles. In the middle register ten prophets stand with their scrolls. In the lower register the Lamb of God appears among the symbols of the Evangelists. At the sides of the lower register the martyrdom of Saint Felix is told in several scenes.
+
+The mandorla is the centre of the composition. It rises through the upper two registers and reaches into the lower one. Its dark blue ground makes the red and gold of Christ's robes stand out. Around it the figures stand on a gold ground, against a low wall of yellow stone. The wall runs along the bottom of each register, like a stage.
+
+The colours are bright and strongly contrasted. Red, pink, green, blue and yellow alternate in the robes of the figures. The gold ground shines between them. White highlights are drawn on the faces and garments in fine lines. These features are those that Benazzi described as typical of the master.
+
+The names of the figures are written in white capitals on the red bands under their feet. They allow the apostles and prophets to be identified with certainty. The prophets' scrolls carry verses in small letters, which are only partly legible. Dark traces of letters on the swords of Saint Paul and of an executioner were once read as the signature of a «Maestro Paescus». This reading has been abandoned.
+
+The panel has suffered losses, especially in the lower register. Large patches of paint are missing in the scenes of the martyrdom and around the Lamb. Grey areas show where the gesso has been left visible. Smaller losses affect the throne of Christ and the frame. The upper registers are better preserved.
+
+The photograph shows the whole panel with its frame, in the Galleria Nazionale. It was taken by Sailko in 2020. The light falls from above, and the edges of the frame are slightly shadowed. The zoom allows the inscriptions and the details of the scenes to be read. The following figures show the main parts of the panel in detail.
+
+### Christ in Glory
 
 <figure>
-  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-02.jpg" alt="Madonna con il Bambino, e storie della Passione di Gesù e della vita di San Martino">
-  <figcaption>Madonna con il Bambino, e storie della Passione di Gesù e della vita di San Martino, 1260s, tempera on poplar wood, Museo Diocesano, Spoleto.</figcaption>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-11.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-11-zoom.jpg" alt="Detail of a panel: Christ sits on a broad throne with a red cushion and a striped white cloth, inside a mandorla with a dark blue ground and a red border; he wears a yellow tunic and a red mantle with gold lines, blesses with his right hand and holds a closed dark book in his left; the letters IHS and XC are written beside his gold halo; at the sides two archangels swing round censers on cords; beyond them stand the Virgin in a dark mantle at the left and John the Baptist in a hairy red garment with a scroll at the right; below, the tops of prophets with scrolls.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with Christ in glory between the archangels, the Virgin and John the Baptist, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._06_cristo_in_gloria.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The second work in the attributed corpus, the Madonna panel from the church of San Martino at Manciano di Trevi, is now preserved in the Museo Diocesano di Spoleto, where it arrived after a reported near-disappearance from the village in the 1950s, when it was intercepted before export and subjected to restoration. It was exhibited publicly in 2018 as part of the important distributed exhibition *Capolavori del Trecento. Il cantiere di Giotto, Spoleto e l'Appennino*, curated by Vittoria Garibaldi and Alessandro Delpriori, which gathered together the principal surviving masterpieces of the Spoletine Trecento and Duecento across multiple venues in the Foligno–Spoleto area. This panel shows the enthroned Virgin and Child at its centre, flanked by four corner compartments accommodating scenes from both the Passion of Christ and the life of Saint Martin — a dual hagiographic and Christological program that reflects the dual dedication of the church (to the bishop-saint of Tours as well as to the narrative of salvation) and demonstrates the Maestro's capacity to coordinate complex multi-episode compositions within a single pictorial field. The attribution of this panel to the Maestro di San Felice di Giano rests on Delpriori's analysis (consolidated in the *Scuola di Spoleto* monograph) and on the consistent stylistic correspondences that link it to the Giano paliotto: the treatment of the Madonna's face, the articulation of the drapery in the Passion scenes, and the use of colour all confirm the hand of the same master.
+*Christ in glory* occupies the centre of the dossal. He sits on a broad throne inside a mandorla, an almond-shaped frame of light. The ground of the mandorla is dark blue, and its border is red with a pale inner line. The letters IHS and XC, for Jesus Christ, are written in white beside his head. The figure is much larger than any other in the panel.
 
-## Painting Style: Technique, Composition, and Visual Language
+Christ wears a yellow tunic and a red mantle. Both are covered with fine lines of gold and dark red that mark the folds. The mantle passes over his left shoulder and falls across his knees. His feet rest on a footstool, now partly lost. The throne is covered with a white cloth with red and black stripes and a red cushion.
 
-The painting style of the Maestro di San Felice di Giano is among the most distinguished expressions of the late Byzantinizing tradition in central Italy, and it rewards close technical analysis. His art belongs to the cultural moment that Italian art historians designate as the *maniera greca* — the Greek manner, so called because it derives its fundamental visual conventions from the Byzantine tradition of Constantinople and the Greek East — but it transforms those conventions through the specific filter of the central Italian Romanesque environment in which the painter was formed, producing a visual language of considerable personal distinctiveness within a shared stylistic idiom.
+His right hand is raised in blessing, with two fingers extended. In his left hand he holds a closed book with a dark cover. His face is long and grave, with a short beard and long hair falling to his shoulders. A large gold halo surrounds his head. Part of the halo and of the upper mandorla is damaged.
 
-The most immediately striking feature of the Giano paliotto is its chromatic organisation. The painter employs a palette dominated by a brilliant, saturated vermilion — the colour of Christ's robe, of the apostles' garments, of the decorative frames and inscriptional bands — contrasted against the luminous gold of the backgrounds and the deep ochres, greens, and dark blues of the subordinate figures. This chromatic drama is handled with exceptional control: the red is not the chalky, dried vermilion of a painter working from a limited technical vocabulary, but a pigment of real intensity, laid in successive transparent glazes over a prepared ground and finished with the fine white-lead highlights (lumeggiature) that are the signature mark of the master's drapery technique. These highlights — thin, nervous strokes applied with a fine brush, tracing the raised folds of fabric and the bony prominences of the figures' anatomies — constitute one of the most personal and identifiable features of this painter's hand, and their presence in the Madonna panel from Manciano di Trevi and in the Stella cross provides crucial support for the attribution of those works to the same individual.
+On each side of the mandorla stands an archangel. Michael, at the left, wears a pink robe and a yellow mantle; Gabriel, at the right, wears a pale green robe. Each swings a round censer on long white cords towards Christ. Their wings are painted with long feathers in red, white and blue. They bend slightly towards the centre.
 
-The figure types deployed in the paliotto are elongated, linear, and hieratically composed. The apostles in the celestial register are arranged in pairs, their faces turned slightly inward toward the central Christ in a movement that is less a natural gesture of devotion than a compositional formula encoding theological orientation; their robes fall in the schematised, calligraphic drapery patterns typical of the late Byzantine manner, with long, looping folds articulated by the fine highlight lines described above. The prophets of the upper register carry their scrolls in poses that vary sufficiently to avoid monotony without departing from the fixed repertory of Byzantine iconographic types; their faces, with their large, prominent eyes, arched brows, long straight noses, and small, firmly closed mouths, are recognisably the physiognomic vocabulary of the maniera greca as it was practiced in central Italy in the mid-Duecento. What distinguishes the Maestro di San Felice di Giano from many of his contemporaries in this tradition is a certain suppleness in the articulation of the figure — a slight forward lean in the torso of the enthroned Christ, a delicate turn of the head in several of the apostles — that gives the composition a quality of contained animation rare in works of this stylistic formation.
+Beyond Michael stands the Virgin, in a dark blue mantle over a red robe. She raises her hand in a gesture of prayer and turns towards Christ. Beyond Gabriel stands Saint John the Baptist, in a garment of red hair, with bare legs. He holds a long scroll with a written text. Together, the Virgin and the Baptist form the Deesis, the prayer of intercession before Christ the judge.
 
-The hagiographic narrative cycle in the lower register of the paliotto demands a different set of compositional solutions, and the painter's response to this demand reveals the range of his technical resources. In the narrative scenes, the figures are smaller in scale than in the hierarchically organised upper registers, and they interact with one another in ways that require a degree of spatial and gestural specificity that the static, frontal, devotional mode of the upper zones does not. The scene of the flagellation of Felix, for instance, requires the painter to render not only the figure of the martyr in contorted suffering but also the figures of the executioners in poses of active violence; the scene of the immersion in the cauldron requires a spatial arrangement in which the martyr is shown partially submerged. The painter negotiates these demands with notable skill, deploying a narrative shorthand that compresses without sacrificing legibility, and articulating the figures' actions through a small but clear vocabulary of gestural conventions drawn from the narrative painting tradition of Byzantine hagiographic illustration.
+The figures stand on a strip of green ground, in front of a low yellow wall with small dark windows. This wall runs across the whole upper register. It suggests the walls of the heavenly Jerusalem. The same device appears in the middle register. It gives the figures a common base and a sense of order.
 
-The inscription program of the paliotto deserves particular attention as evidence of the painter's intellectual formation and his working relationship with a learned patron. The texts inscribed on the prophets' scrolls are drawn from the biblical prophetic tradition and selected with evident theological precision to provide the Old Testament textual substratum for the New Testament revelation of the Last Judgment; the names of the apostles in the red bands at their feet are rendered in a careful Romanesque majuscule whose execution suggests a painter comfortable in the scriptorium tradition, whether or not he himself was a monk. The identification of the executioner Sevibo by name in the narrative cycle below is a further marker of textual learning: the name is not a pictorial convention but a specific detail drawn from the written Passio of Felix, and its inclusion implies either the painter's own direct knowledge of the text or — perhaps more likely — a learned patron who provided the hagiographic program in detail and expected the painter to translate it faithfully into pictorial form.
+The painting of Christ's robes shows the master's taste for line and colour. The gold lines on the red mantle are thin and regular, following the folds. The face is modelled with green shadows and pink cheeks, in the Byzantine manner. The red border of the mandorla is the strongest colour in the panel. It draws the eye at once to the figure of Christ.
 
-## Artistic Influences: Byzantium, Rome, Giunta Pisano, and the Spoletine Tradition
+The photograph was taken from the front, close to the panel. It shows the upper part of the mandorla, the archangels and the two intercessors. The tops of the prophets of the middle register are visible below. The zoom shows the gold lines of the robes and the inscriptions. The lower part of the throne is cut off.
 
-The artistic formation of the Maestro di San Felice di Giano was shaped by the intersecting currents of influence that converged in the cultural geography of the Duchy of Spoleto in the first half of the thirteenth century. His art belongs, in the first instance, to the broad tradition of the Italian maniera greca — the Italo-Byzantine idiom that constituted the dominant mode of pictorial expression across central and southern Italy from the late twelfth to the mid-thirteenth century — but his specific version of that tradition bears the clear marks of a formation in which several distinct regional and chronological layers of Byzantine influence have been assimilated and synthesised.
+### The Virgin and Three Apostles
 
-The most important of these layers is the Roman-Lazio tradition of monumental painting, which flourished in the late twelfth and early thirteenth centuries at sites such as the cathedral of Anagni (the celebrated frescoes of the crypt, c. 1255), the church of San Giovanni a Porta Latina in Rome, and the abbey of Tivoli. This Roman koinè — characterised by its large-scale spatial ambition, its systematic use of hierarchical register composition, and its sophisticated adaptation of Byzantine figure conventions to the requirements of monumental narrative — is the primary matrix from which the Maestro di San Felice di Giano's compositional intelligence is derived. The horizontal register scheme of the paliotto, the careful graduation of scales between the celestial hierarchy and the narrative zone, and the integration of inscriptional bands into the compositional design all reflect an awareness of Roman monumental practice that goes beyond the local Umbrian tradition and suggests direct contact, however mediated, with the painterly culture of the papal city.
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-12.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-12-zoom.jpg" alt="Upper left register of a panel on a gold ground: from left, a white-haired apostle in a yellow mantle holding a small scroll, a young apostle in red with a book, a bald bearded apostle in blue and red holding a long sword, the Virgin in a dark blue mantle over red raising her hand, and a winged archangel in pink and yellow holding the cords of a censer; they stand on a green ground in front of a low yellow wall; the names are written in white on the red band below; on the worn frame at the left, a small bishop with a book.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with Saints Andrew, Simon and Paul, the Virgin and the Archangel Michael, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._03_santi_e_apostoli.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-A second, and equally important, current of influence is the Greek-Byzantine manner as practiced at the monastery of Grottaferrata in the Castelli Romani, south of Rome — the great Basilian foundation whose mosaic and painted decorations preserved a strain of Constantinopolitan pictorial culture of exceptional refinement, and whose influence on central Italian painters of the Duecento has been documented in numerous cases. The fineness of the highlight technique in the Giano paliotto — the precise, calligraphic character of the white-lead strokes that define the drapery folds — recalls the aulica quality of the Greek manner as practiced in the Grottaferrata orbit, and the cultural tourism implied by the scholarship on this painter (the Giano commune's own cultural portal suggests that the master may have had experience of the "great tradition of the Sicilian mosaics" and of the "aulica koinè greca" represented at Grottaferrata) is consistent with the broader pattern of central Italian painters' exposure to these traditions through the circuits of ecclesiastical travel and patronage.
+*The Virgin and three apostles* fill the left half of the upper register. Their names are written on the red band below: Andrew, Simon, Paul, Mary and Michael. The Virgin leads the apostles towards Christ, with the archangel Michael between her and the mandorla. The figures walk in procession from left to right. Their heads and gestures all turn towards the centre.
 
-The influence of the Sicilian mosaic tradition — the magnificent programmes of Cefalù, Monreale, and the Palatine Chapel in Palermo, executed under Norman royal patronage in the twelfth century — is less directly documentable in the work of the Maestro di San Felice di Giano, but it is plausible as a background influence operating through the general diffusion of the Byzantine decorative vocabulary in the Italian south. The majestic frontality of the enthroned Christ in the paliotto's central image, the monumental scale and commanding physical presence of the mandorla composition, and the systematic deployment of gold grounds have all been compared by scholars to the aesthetic register of the great Sicilian mosaic cycles.
+At the far left stands Saint Andrew. He has white hair and a white beard and wears a yellow mantle over an orange tunic. He holds a small rolled scroll. His mantle falls in long, regular folds. He is the oldest-looking of the group.
 
-Closer to hand, and perhaps more directly influential, is the work of Giunta Pisano, the great Pisan master of the Duecento whose painted crosses, now distributed between the Museo di San Matteo in Pisa, the Pinacoteca Nazionale in Bologna, and Santa Maria degli Angeli near Assisi, constituted the most influential model for the treatment of the Christus triumphans in central Italy during the mid-thirteenth century. Giunta's crosses, with their elongated, suffering Christ figures, their delicate highlight technique, and their integration of narrative terminals into the cross-shaped format, circulated widely in the Umbrian cultural environment — one of his documented works was made for the Franciscan basilica at Assisi, a commission that brought his manner directly into the visual culture of the region. The 2018 exhibition catalogue characterises the Maestro di San Felice di Giano as "an interesting predecessor linked to the painting of Giunta Pisano," a relationship that operates primarily at the level of a shared Byzantinizing formal vocabulary rather than direct dependence, but which confirms the painter's active engagement with the most sophisticated painterly currents of his moment.
+Next to him stands Saint Simon, young and beardless. He wears a red mantle over a grey robe. He holds a book against his chest. His face is round, with large eyes. He looks towards the Virgin.
 
-The Spoletine local tradition itself must also be reckoned among the formative influences on this master. The signed cross of Alberto Sotio (Spoleto Cathedral, 1187) and the mosaic cycle of the Doctor Solsternus (1207) established in the Spoletine environment a standard of sophistication against which all subsequent local production was measured; the signed works of Petrus pictor (the cross of Campi, 1212), Simeone and Machilone (the Crucifix now in the Palazzo Barberini, Rome, signed 1258), and Rainaldo di Ranuccio (the cross in the Pinacoteca Nazionale di Bologna, signed 1265) document the continuity of a local tradition of signed or attributable panel painting that provided the immediate professional context in which the Maestro di San Felice di Giano worked. His anonymous status within this tradition is not evidence of inferior rank: it reflects rather the uneven survival of documentation than any lack of contemporary recognition.
+The third apostle is Saint Paul, with a high bald forehead and a dark beard. He wears a blue tunic and a red mantle. He holds a long sword, the instrument of his martyrdom, pointing upwards. It is on this sword that some scholars read the name «Paescus». No letters can be read in this photograph.
 
-## Travels and Geographical Exposure: Inferences from Stylistic Analysis
+The Virgin wears a dark blue mantle that covers her head and falls to her feet. Under it a red robe is visible. She raises her right hand towards Christ, in a gesture of prayer. Her face is pale and serious. She stands at the head of the apostles, as their leader and intercessor.
 
-No documentary record attests to any journey undertaken by the Maestro di San Felice di Giano, and no archival source places him at any location outside the triangle of Giano dell'Umbria, Manciano di Trevi, and Spoleto defined by his attributed works. Nevertheless, the stylistic analysis of the paliotto in particular has consistently led scholars to posit a degree of exposure to artistic traditions beyond the immediately local Umbrian environment, and the pattern of inferred travels — or at least of indirect access to distant pictorial cultures — deserves careful consideration.
+The archangel Michael stands between the Virgin and the mandorla. He wears a pink robe with a yellow mantle and has large wings. He holds the cords of a censer that swings towards Christ. His head is bent, and his long hair falls to his shoulders. The tips of his wings reach almost to the top of the register.
 
-The most insistent inference, and the one most directly supported by detailed formal analysis, is that the master had some form of contact, whether direct or mediated, with the Roman-Lazio tradition of monumental painting. The compositional ambition of the Giano paliotto — its multi-register organisation, its integration of Christological, prophetic, apostolic, and hagiographic programs within a single unified field — reflects a level of pictorial planning that goes beyond the norms of provincial Umbrian production and implies exposure to the large-scale decorative cycles of the Roman area. Whether this exposure was achieved through direct travel to Rome and the Lazio — a journey entirely plausible for a painter active in the mid-thirteenth century, when the Via Flaminia and the Salarian roads provided well-established connections between the Duchy of Spoleto and the papal city — or through the mediation of pattern-books, portable icons, and the movement of other painters through the Umbrian environment, cannot be determined with confidence.
+All the figures stand on a strip of green ground with small plants. Behind them runs a low yellow wall with small windows and towers. The gold ground fills the space above. On the worn frame at the left a small bishop with a book is painted. He is one of the saints that once decorated the sides of the frame.
 
-The possibility of contact with the Greek-Byzantine tradition as practiced at Grottaferrata, which would have required a journey of approximately two hundred kilometres from Spoleto to the Castelli Romani, is supported by the refined quality of the highlight technique in the paliotto and by the general sophistication of the painter's Byzantine idiom. The Basilian monastery of Grottaferrata was, in the thirteenth century, not merely a repository of archaic Byzantine practice but an active workshop producing paintings in the Greek manner for an aristocratic and ecclesiastical clientele that extended across Lazio and southern Umbria; a painter of ambition seeking to refine his command of the Byzantine formal vocabulary would have had excellent professional reasons to make the journey to Grottaferrata.
+The photograph shows the upper left part of the panel, including part of the frame. The colours are fresh and the inscriptions are clear. Above, the top of the frame shows half-figures of angels, now badly worn. The zoom allows the faces and the names to be studied. The right edge of the photograph cuts the mandorla.
 
-The possibility of familiarity with the Sicilian mosaic tradition, raised in the secondary Giano literature, is more speculative. Direct travel to Sicily would have required a significant commitment of time and resources; the more probable mechanism of exposure to Sicilian pictorial culture is through the dissemination of Sicilian or Sicilian-trained painters in the Italian south and centre in the wake of the Norman and Hohenstaufen courts, and through the general diffusion of Byzantine decorative formulae across the Italian peninsula by means of portable objects — icons, ivories, textiles, and manuscript miniatures — that circulated within the networks of ecclesiastical and aristocratic patronage.
+### John the Baptist and Three Apostles
 
-The hypothesis that the Maestro di San Felice di Giano may have had experience of manuscript illumination — proposed by the Giano commune's cultural portal on the basis of the minute precision of certain passages in the paliotto, particularly the inscriptional program and the careful calibration of scale in the narrative register — cannot be dismissed, though it remains unverifiable in the current state of knowledge. Manuscript illumination and panel painting shared a common technical vocabulary in the Duecento, and the movement of craftsmen between the two media, particularly in a monastic or cathedral scriptorium context, was neither unusual nor professionally incongruous. If the master did possess experience of illumination, it would help to explain both the intellectual sophistication of his iconographic programs — which presuppose familiarity with textual sources of some complexity — and the miniaturistic precision of certain passages of his panel painting.
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-13.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-13-zoom.jpg" alt="Upper right register of a panel on a gold ground: from left, a winged archangel in a pale green robe holding the cords of a censer, John the Baptist in a red hair garment with bare legs holding a long scroll, a white-haired apostle in green and orange holding keys and a scroll, an apostle in red and blue with a book, and an apostle in a dark red mantle with a book; they stand on a green ground before a low yellow wall; names in white on the red band below; half-figures of angels on the worn frame above.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the Archangel Gabriel, John the Baptist and Saints Peter, James and Philip, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._08_apostoli_e_santi.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-## The Scuola di Spoleto and the Master's Legacy
+*John the Baptist and three apostles* fill the right half of the upper register. The names on the red band read Gabriel, John the Baptist, Peter, James and Philip. This group mirrors the one on the left. The Baptist leads three apostles towards Christ, with the archangel Gabriel beside the mandorla. The two groups together form the court of heaven.
 
-The Maestro di San Felice di Giano occupies a specific and clearly defined position in the developmental sequence of Spoletine painting as it has been reconstructed by Delpriori and his predecessors. He is, in the chronological scheme proposed in *La scuola di Spoleto*, one of the last and finest representatives of the purely Byzantinizing Duecento tradition in the region — a tradition that, in the closing decades of the thirteenth century, would be subjected to the transformative pressure of the Giottesque revolution without ever entirely yielding to it. The generation of anonymous masters who follow him — the Maestro di Cesi, the Maestro della Croce di Trevi, the Maestro di San Ponziano, the Maestro della Croce di Visso, the Maestro di Fossa — represents the complex, uneven process by which Spoletine painting absorbed, resisted, and eventually accommodated the new formal language emanating from Assisi and Florence, a process that Delpriori's study traces with great subtlety across a large corpus of mostly anonymous works.
+The archangel Gabriel wears a long robe of pale green, marked with a fine lattice of darker lines. He holds the cords of a censer that swings towards Christ. His wings are painted in pink, red and white. He turns his head towards the centre. His pose answers that of Michael on the other side.
 
-The Maestro di San Felice di Giano stands, in this scheme, as an "interesting predecessor" — in the phrase used by the 2018 exhibition scholarship — who brings the Spoletine Duecento to a level of formal refinement and iconographic complexity that makes the subsequent transformation of the tradition all the more legible by contrast. His art represents the high-water mark of the Byzantine manner in the Duchy of Spoleto: technically accomplished, iconographically sophisticated, and formally disciplined to a degree that few anonymous masters of the Italian Duecento can match. The small scale of his surviving attributed corpus — three works, one of which is the uncontested name-piece, two of which rest on connoisseurship — means that the full extent of his activity will probably remain forever partially hidden, but what survives is sufficient to secure his place among the significant personalities of thirteenth-century Umbrian art.
+Saint John the Baptist wears a garment of red hair, which leaves his arms and legs bare. He is thin, with long hair and a beard. He holds a long white scroll with a written text. The scroll curves above his head. Part of his figure, at the left, is damaged.
 
-The 2018 exhibition *Capolavori del Trecento. Il cantiere di Giotto, Spoleto e l'Appennino*, curated by Garibaldi and Delpriori and organised across multiple venues in the Foligno–Spoleto corridor (with principal locations at the Basilica di Sant'Eufemia and the Museo Diocesano in Spoleto, the Complesso Museale di San Francesco in Montefalco, and the Galleria Nazionale dell'Umbria in Perugia), marked an important moment of critical recognition for the Spoletine school as a whole, bringing the attributed works of the anonymous Duecento and Trecento masters together in a synthetic exhibition context that made their individual artistic identities and their collective coherence as a regional tradition visible to a broad scholarly and public audience. The Maestro di San Felice di Giano's works figured prominently in this exhibition as foundational documents of the tradition, testifying to the vitality and sophistication of Spoletine painting in the generation before the Giottesque transformation.
+Saint Peter follows the Baptist. He has white hair and a short white beard. He wears a green mantle over an orange tunic. He holds keys and a scroll in his hands. His face is turned towards the centre.
 
-The paliotto's current installation in the Galleria Nazionale dell'Umbria, where it has been on continuous public display since 1922, ensures its accessibility to scholars and visitors interested in the early history of Umbrian painting. It occupies the first gallery of the museum — a placement that signals its role as a chronological and aesthetic point of departure for the entire collection — and is accompanied by interpretive materials that situate it within the broader context of Duecento panel painting in central Italy. The Museo Diocesano di Spoleto, which houses the Madonna panel from Manciano di Trevi, and the Museo Nazionale del Ducato di Spoleto, which preserves the attributed Stella cross, are both institutions committed to the conservation and display of the medieval heritage of the Spoleto area; their holdings constitute, together with the Galleria Nazionale dell'Umbria's paliotto, a geographically distributed but intellectually coherent memorial to one of the most distinguished anonymous masters of the Italian Middle Ages.
+Next comes Saint James, with dark hair and a beard. He wears a red mantle over a blue tunic and holds a book. The last figure is Saint Philip, young and beardless, in a dark red mantle over a white robe. He also holds a book. The two apostles close the procession at the right.
 
-## Conclusion: The Anonymous Master and the Limits of Art-Historical Knowledge
+The figures are tall and slender, with small heads and long bodies. Their mantles fall in long, curving folds, marked with white highlights. Their feet are bare, as is usual for apostles. They stand on the same green ground and before the same yellow wall as the figures on the left. The symmetry of the two halves is almost perfect.
 
-The case of the Maestro di San Felice di Giano is in many respects a paradigm of the situation that faces the historian of medieval Italian art when confronted with the anonymous genius of the Duecento: an artist of demonstrable quality and intellectual sophistication, whose surviving works speak with unmistakable individuality, but whose biographical reality — his name, his birthplace, his family, his workshop, his patrons by name, the dates of his birth and death — is irretrievably lost. The scholarly convention of the pseudonymous "Master" both acknowledges this loss and partially overcomes it, providing a stable critical identity around which the evidence can be organised, discussed, and refined. The risk of the convention, as De Marchi's methodological preface to Delpriori's volume honestly acknowledges, is that the very act of naming a master tends to reify what is in fact a hypothesis — to transform a cluster of stylistically related objects into a biography that the documents do not support. The responsible use of the convention requires constant vigilance about the distinction between what the objects themselves demonstrate and what the biographical scaffolding constructed around them projects.
+Above the register, on the worn frame, are half-figures of angels with spread wings. Only a few of them survive. At the right edge of the frame a standing figure is partly visible. The frame once carried six saints at the sides. Most of them are now badly damaged.
 
-In the case of the Maestro di San Felice di Giano, the cluster of attributed works is small enough that the connoisseurial hypothesis remains provisional in important respects. The paliotto itself is the only work whose attribution is beyond scholarly dispute; the Madonna from Manciano di Trevi and the Stella cross rest on the authority of Delpriori's analysis, which is learned and persuasive but has not yet been subjected to the extended critical scrutiny that would be required to establish those attributions as securely as the name-piece. The dating of the paliotto remains a matter of some disagreement — the museum's authoritative placement at approximately 1250 is not universally followed in the regional literature, some of which prefers a date in the 1270s or 1280s — and the chronological relationship between the three attributed works has not yet been systematically analysed in print. Future research, particularly if it involves technical examination of the paint layers and support materials, may help to resolve some of these uncertainties.
+The photograph shows the upper right part of the panel with part of the frame. The light is even and the colours are bright. The zoom shows the faces of the apostles and the text of the Baptist's scroll. The heads of the prophets of the middle register appear at the bottom. The left edge cuts the mandorla.
 
-What is not in doubt is the quality of the work that gives this master his scholarly identity. The Giano paliotto is a painting of extraordinary ambition and accomplishment, one of the finest surviving examples of Duecento panel painting in Umbria and among the most complex and iconographically rich altar frontals of its period in all of central Italy. Its Byzantine formal vocabulary is deployed with a confidence and refinement that speak of genuine artistic distinction; its iconographic program is executed with a learned coherence that testifies to an educated imagination operating within the conventions of a sophisticated tradition rather than merely repeating them. The Maestro di San Felice di Giano deserves to be known not merely as a problem in the history of Umbrian connoisseurship but as one of the major artists of the Italian Duecento — an anonymous master whose surviving work, however fragmentary, illuminates with rare intensity the artistic life of a region at the precise historical moment when the great transition from the Greek manner to the new naturalism was about to begin.
+### Five Prophets on the Left
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-14.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-14-zoom.jpg" alt="Middle left register of a panel on a gold ground: five prophets in long robes of blue, pink, purple, red and green stand in a row, each holding a long unrolled white scroll with lines of dark writing; the last at the right is a bearded king wearing a crown; they stand on a green ground before a low yellow wall; their names are written in white on the red band below; at the lower right, part of a round medallion with a winged figure holding a book; at the lower left, buildings of a city.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the prophets Isaiah, Jeremiah, Habakkuk, Daniel and David, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._04_profeti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Five prophets on the left* fill the left half of the middle register. The national catalogue names them as Isaiah, Jeremiah, Habakkuk, Daniel and David. Their names are written on the red band below, though the last is only partly legible. Each prophet holds a long scroll with a verse about the coming of Christ. They turn towards the mandorla in the centre.
+
+At the left stands Isaiah, with dark hair and a beard. He wears a pink mantle over a blue tunic. His scroll rises above his head. Its text is thought to begin with his prophecy of the virgin who will conceive. The letters are small and partly worn.
+
+Next to him is Jeremiah, white-haired, in a purple mantle over a yellow robe. He holds his scroll with both hands and looks towards the centre. The third prophet is Habakkuk, young and beardless, in a pink robe and a dark blue mantle. He raises one hand towards his scroll. His pose is lively, with one leg stepping forward.
+
+The fourth is Daniel, with grey hair and a beard, in a green robe and a red mantle. He holds his scroll at an angle across his body. The fifth is a crowned king with a short beard. He wears a red mantle over a blue robe. He is David, the ancestor of Christ.
+
+The scrolls are long and white, with lines of dark writing. They curve and fold at the top, giving movement to the row. The texts come from the tradition of the *Ordo prophetarum*, in which the prophets announce Christ in turn. No full transcription of them has been published in the sources consulted. They can be read only in part in the photographs.
+
+The figures are slender and move with more freedom than the apostles above. Their bodies turn, their heads tilt and their arms reach towards their scrolls. The folds of their mantles fall in sweeping curves, marked with white highlights. The faces are small, with large dark eyes. The master varies the poses while keeping the row orderly.
+
+Below the prophets, at the lower left, the buildings of a city appear. They belong to the scene of the interrogation of Saint Felix in the lower register. At the lower right a medallion shows a winged figure with a book. It is the angel, the symbol of Saint Matthew. A patch of loss interrupts the gold ground near the centre.
+
+The photograph shows the middle left part of the panel. The light is even and the colours are bright. The zoom allows the writing on the scrolls to be examined. The red band with the names is clearly visible. The feet of the apostles of the upper register appear at the top.
+
+### Five Prophets on the Right
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-15.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-15-zoom.jpg" alt="Middle right register of a panel on a gold ground: five prophets with long white scrolls stand in a row; the first at the left is a crowned king in a blue robe and red mantle raising his hand; the others wear robes of yellow, pink, blue and orange; they stand on a green ground before a low yellow wall; names in white on the red band below; at the lower left, part of a medallion with an eagle; the worn wooden frame at the right.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the prophets Solomon, Nahum, Ezekiel, Haggai and Zechariah, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._09_profeti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Five prophets on the right* fill the right half of the middle register. The national catalogue names them as Solomon, Nahum, Ezekiel, Haggai and Zechariah. The names of Solomon, Ezekiel, Haggai and Zechariah can be read on the red band. The second name is partly lost and has been read in different ways. Like their companions on the left, the prophets turn towards the centre.
+
+At the left stands Solomon, a crowned king. He wears a blue robe and a red mantle that billows behind him. He raises his right hand in a broad gesture and holds a scroll in his left. His pose is the most animated of the register. As son of David, he answers the crowned David on the other side of the mandorla.
+
+The second prophet is bearded and wears a yellow mantle over a grey robe. He holds his scroll with both hands. Part of his figure is damaged, especially at the left. The national catalogue names him Nahum. Some readings of the damaged name have suggested David instead.
+
+The third prophet is Ezekiel, a young man in a pink mantle over a dark blue robe. He holds his scroll above his head and looks towards the centre. The fourth is Haggai, with a dark beard, in a blue mantle over a pink robe. He raises one hand towards his scroll. The fifth is Zechariah, white-haired, in an orange mantle.
+
+The scrolls carry verses announcing Christ. Haggai's is thought to speak of the one desired by all nations. Zechariah's is thought to name the man whose name is the East. These readings are provisional, based on photographs. A full study of the inscriptions remains to be published.
+
+The figures repeat the style of the prophets on the left. They are tall and slender, with small heads and long, flowing mantles. Their poses vary, with turning bodies and lifted arms. The white highlights on their robes are drawn in fine, parallel lines. The effect is lively within a strict order.
+
+Below the prophets, at the lower left, part of a medallion shows the eagle of Saint John. Further right, the lower register shows the martyrdom of Saint Felix. At the right edge the worn wooden frame is visible, with traces of a painted saint. The feet of the apostles of the upper register appear at the top. The red bands frame the register above and below.
+
+The photograph shows the middle right part of the panel. The light is even, with a slight shadow at the right. The zoom allows the scrolls and the names to be examined. The colours of the robes are fresh and strong. The image completes the series of the prophets.
+
+### The Lamb of God and the Symbols of the Evangelists
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-16.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-16-zoom.jpg" alt="Lower centre of a panel: a large red medallion holds a white lamb with a small cross on a staff; it is surrounded by four smaller medallions on dark blue grounds, linked by curling red and pink bands: at the upper left a winged angel with a book, at the upper right an eagle with a red book, at the lower left a winged lion, at the lower right a winged ox with a book; to the right of the central medallion a tiny kneeling monk in a white habit; large grey patches of lost paint above and around the lamb.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the Lamb of God, the symbols of the Evangelists and a kneeling monk, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._07_agnus_edei_e_simboli_evangelisti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The Lamb of God and the symbols of the Evangelists* fill the centre of the lower register. They stand directly below the throne of Christ. The Lamb is painted in a large red medallion. Four smaller medallions surround it, linked by curling bands. The group forms a cross-shaped pattern under the mandorla.
+
+The Lamb is white and stands in profile, turned to the left. A small cross on a thin staff rises behind it. The Lamb is a symbol of Christ, sacrificed for the salvation of mankind. Its fleece is painted in thick, curling strokes. Part of the medallion above and around the Lamb is lost.
+
+The four smaller medallions have dark blue grounds and red borders. At the upper left is a winged angel with a book, the symbol of Saint Matthew. At the upper right is an eagle with a red book, the symbol of Saint John. At the lower left is a winged lion, the symbol of Saint Mark. At the lower right is a winged ox, the symbol of Saint Luke.
+
+The medallions are linked by bands of red and pink that curl around them. These bands join the medallions to the mandorla above. They create a continuous ornament that leads the eye from Christ to the Lamb. The motif recalls the decoration of Romanesque frescoes and manuscripts. It gives unity to the centre of the panel.
+
+To the right of the central medallion kneels a tiny figure. He is a monk with a tonsure, wearing a white habit. He joins his hands in prayer and looks up towards the Lamb. The national catalogue describes him as a Benedictine monk. He may be the donor of the dossal, but his name is not recorded.
+
+Earlier descriptions placed this monk inside one of the medallions, and described him in a dark habit. The photograph shows that he kneels outside the medallions, on the gold ground. His small size marks his humility before the sacred figures. Such small donor figures are common in Italian painting of the thirteenth century. The white habit has not been explained in the sources consulted.
+
+The losses in this area are considerable. Large grey patches cover the space between the mandorla and the Lamb. Other losses affect the medallion of the lion and the space beside the ox. The colours that survive are bright, especially the reds. The figures of the symbols are well preserved.
+
+The photograph shows the centre of the lower register. The light is even, and the losses are clearly visible. At the edges, parts of the scenes of the martyrdom appear. The zoom shows the kneeling monk in detail. The lower edge of the panel and the frame are visible at the bottom.
+
+### The Martyrdom of Saint Felix: The Left Scenes
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-17.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-17-zoom.jpg" alt="Lower left register of a panel, badly damaged: at the left a man in a red robe and dark cloak sits on a throne with a sceptre before a pink city with towers; in front of him men in short tunics; in the centre a bearded old man, naked to the waist, is tied to a column while men raise their arms to strike him; further right men stand around another figure, perhaps in a vessel; an angel flies at the top; large grey patches of lost paint cover the centre and right; the names of prophets on a red band above.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the interrogation and the tortures of Saint Felix, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._05_martirio_di_s._felice.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The martyrdom of Saint Felix* begins in the lower left part of the dossal. Felix, the patron of the abbey, was believed to have been bishop of Martana and to have died as a martyr. His legend tells how he was questioned by a Roman prefect and then tortured. The national catalogue lists the episodes as the interrogation, the flagellation, the cauldron, the gridiron and the beheading. The first scenes are shown here, on the left of the medallions.
+
+At the far left the prefect sits on a throne in front of a city. He wears a red robe and a dark cloak and holds a sceptre. The legend calls him Tarquinius. Behind him rise the pink walls and towers of the city. He raises his hand as he speaks to the saint.
+
+In front of the prefect stand men in short tunics and coloured hose. One of them turns towards the prefect, as if receiving an order. Their clothes are those of soldiers or servants of the thirteenth century. The painter did not try to show Roman dress. He set the ancient story in the world of his own time.
+
+In the centre Saint Felix stands tied to a column. He is an old man with a white beard, naked to the waist and wearing a short pink cloth. A man raises his arm above him to strike him with a whip. The national catalogue calls this scene the flagellation. The saint stands still and patient under the blows.
+
+To the right, men gather around another figure of the saint. He appears to be seated in a vessel, perhaps the cauldron of boiling liquid named in the legend. An angel flies above the scene, sent to comfort the martyr. Much of this part of the panel is lost. Only fragments of the figures and of the vessel can be seen.
+
+The losses in this area are the most serious of the whole dossal. Large grey patches cover the centre and the right of the scene. The paint survives mainly at the left, in the prefect and his men. The colours there are still bright, with red, orange and green. The story is nevertheless clear enough to be followed.
+
+The scenes are not separated by frames. They follow one another along a continuous strip of ground, in front of a gold background. Garrison noted this tendency of Spoletine painters to join scenes and figures in a continuous row. The method gives the story a lively rhythm. It also allows the painter to fill the long, low space of the register.
+
+The photograph shows the lower left part of the panel. At the top the red band with the names of the prophets is visible. At the right edge part of the medallion of the lion appears. The zoom shows the faces of the prefect and of the saint. The frame is visible at the left and at the bottom.
+
+### The Martyrdom of Saint Felix: The Gridiron
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-18.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-18-zoom.jpg" alt="Lower right register of a panel: at the top two men in short tunics hold long poles towards a fire, and red-winged angels fly towards a figure lying in a white space; below, a naked man lies on a black gridiron above tall red and orange flames, while two men crouch to feed the fire; at the right a kneeling figure in a red cloak has his head struck by a sword; at the left a medallion with an eagle and another with a winged ox.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with Saint Felix on the gridiron and his beheading, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._10_martirio_di_s._felice_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The martyrdom of Saint Felix on the gridiron* fills the lower right part of the dossal. The story continues from the left side of the panel, past the medallions. Here the saint is stretched on a gridiron over a fire. At the right the story ends with his death by the sword. This part of the panel is better preserved than the left.
+
+In the centre Saint Felix lies on a black gridiron. He is naked except for a pink cloth around his waist. His body is stretched out stiffly, his head to the right. Tall flames of red and orange rise from below. The flames are painted in long, pointed strokes.
+
+Below the gridiron two men crouch to feed the fire. One kneels at the left, in a dark tunic. The other kneels at the right, in a brown tunic, and leans towards the flames. Their poses are lively and natural. They show the master's skill in small narrative figures.
+
+At the top two men in short tunics hold long poles. They push them towards the fire or towards the saint. One wears yellow and the other orange, with grey hose. They stand on a ledge above the gridiron. The scene is arranged in two levels, one above the other.
+
+At the upper right, angels with red wings fly towards a white space. In this space a figure seems to lie, surrounded by the wings of other angels. The meaning of this group is not certain. It may show the saint comforted by angels, or a miracle of the legend. The paint here is damaged and hard to read.
+
+At the right the saint kneels in a red cloak while a sword strikes his head. Blood runs down to the ground. This is the last scene of the martyrdom, his beheading. It is shown more closely in the next figure. Benazzi gives the name of the executioner as Sevibo.
+
+At the left of the photograph two medallions appear. The upper one shows the eagle of Saint John, the lower one the winged ox of Saint Luke. They belong to the group around the Lamb. The martyrdom thus unfolds beside the symbols of the Gospels. The arrangement links the death of the saint with the sacrifice of Christ.
+
+The photograph shows the lower right part of the panel. The light is even, and the colours are bright. The zoom shows the flames, the gridiron and the men feeding the fire. At the top the red band with the names of the prophets is visible. The right edge of the frame closes the image.
+
+### The Martyrdom of Saint Felix: The Beheading
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-19.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-19-zoom.jpg" alt="Lower right corner of a panel: a grey-bearded saint with a gold halo kneels in a red cloak, his bound hands before him, while a sword held by a hand from the left cuts into the top of his head; drops of blood fall to the green ground; above, two angels with red wings and long feathered wings bend over a figure lying on a pale bed; the worn wooden frame at the right; letters of a prophet's name on the red band at the top.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the beheading of Saint Felix and angels, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._10_martirio_di_s._felice_3_scalpo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The beheading of Saint Felix* closes the story in the lower right corner of the dossal. The saint kneels in a red cloak with his hands bound before him. A sword, held by a hand that comes from the left, strikes the top of his head. Blood falls from the wound to the ground. A gold halo surrounds his head even at the moment of death.
+
+The saint is an old man with grey hair and a grey beard. His face is calm, with closed or lowered eyes. He kneels on one knee, with his body bent forward. His red cloak spreads around him on the ground. Under it a dark robe is visible.
+
+The sword cuts into the top of the saint's head rather than his neck. The title of the photograph on Wikimedia Commons describes the scene as a scalping. The national catalogue simply calls it the beheading. The image may follow a detail of the legend not recorded in the sources consulted. The red drops of blood are painted with care.
+
+The executioner is mostly lost, except for his hand and part of his legs. His grey hose and pointed shoes appear at the left. The figure must once have stood over the saint. Its loss weakens the violence of the scene. The saint now seems to kneel alone before a sword.
+
+Above the saint, two angels bend over a figure lying on a pale bed. One angel has red wings, and the other has long wings of grey and white feathers. The figure on the bed has a young face with dark hair. The group may show the soul of the saint, or his burial attended by angels. Its meaning is not explained in the sources consulted.
+
+The paint in this corner is relatively well preserved. The red of the cloak and the gold of the halo are still bright. Some losses affect the upper part, near the angels. The green ground at the bottom is scattered with small plants. The worn wooden frame closes the scene at the right.
+
+The scene shows the master's gifts as a narrator. With a few figures he tells the climax of the story clearly. The kneeling saint, the sword and the falling blood are simple and strong. The angels above announce the reward of the martyr. The dossal thus ends with a promise of heaven.
+
+The photograph is a vertical detail of the lower right corner. It was taken close to the panel, in even light. The zoom shows the face of the saint and the drops of blood. At the top a few letters of the name of Zechariah are visible on the red band. The detail completes the series of scenes from the martyrdom.
+
+### A Monk Saint on the Frame
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-20.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-20-zoom.jpg" alt="Detail of the worn left upright of a frame: a small tonsured saint with a white beard and a halo, in a black habit with a hood, holds a red book with gold studs; much of the paint around him is lost; at the right, inside the panel, the head and shoulders of a bearded prophet in a blue robe and pink mantle, looking up, below the red band with the name S. ANDREAS.">
+  <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail of the left side of the frame with a monk saint, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*A monk saint on the frame* is painted on the left upright of the dossal's frame. He is one of six saints who once stood on the sides of the frame, three on each side. Most of them are now badly worn. This figure is among the best preserved. He shows that the frame was part of the painted programme.
+
+The saint wears a black habit with a hood. He has a tonsure, a white beard and a gold halo. He holds a red book with gold studs against his body. His face is lined and serious. He looks out towards the viewer.
+
+The black habit is the dress of the Benedictine monks. A Benedictine saint would be fitting on a dossal made for a Benedictine abbey. The saint may be Saint Benedict himself, but no inscription confirms this. The sources consulted do not identify him. His presence links the dossal with the community of San Felice.
+
+The frame is made of poplar, like the panel. Its paint is worn, and large areas of bare wood are visible. Around the saint, the ground has flaked away. A knot in the wood appears below his book. The frame was clearly exposed to wear for centuries.
+
+Inside the panel, at the right, a bearded prophet looks upwards. He wears a blue robe and a pink mantle. He is Isaiah, the first of the prophets on the left. Above him the red band carries the name of Saint Andrew, the first apostle of the upper register. The photograph thus shows the meeting of frame and panel.
+
+A narrow band of blue separates the frame from the gold ground of the panel. It runs along the whole edge of the dossal. The frame also had a decoration in tin leaf on its inner side. Little of this survives. The original appearance of the frame must have been much richer.
+
+The monk of the frame differs from the small monk in white beside the Lamb. This one has a halo and is therefore a saint. The kneeling monk has no halo and may be a living member of the community. The two figures show different ways of including monks in the image. Both point to the monastic setting of the work.
+
+The photograph has been cropped to the upper part of the left upright. It was taken close to the panel, in even light. The zoom shows the face of the saint and the cracks of the paint. The colours of the prophet's robes are fresh and bright. The lower part of the upright is not included.
+
+### The Painted Cross of the Stella
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-21.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-21-zoom.jpg" alt="A painted cross on a dark display stand against a white wall: at the top a small panel with Christ in a mandorla held by angels, above a red inscription plaque; the dead Christ hangs with his body bent to the side and his head on his shoulder, against a dark blue ground with a red patterned border; at the ends of the arms small scenes with groups of figures, women at the left and soldiers at the right; the lower part of the cross is damaged; a museum label on the stand; a violet reflection at the right.">
+  <figcaption>Maestro di San Felice di Giano (attributed), Painted cross from the monastery of the Stella, about 1270–1280, tempera and gold on panel, 138 × 98 cm. Spoleto, Museo Nazionale del Ducato (Rocca Albornoz). Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifisso._Di_anonimo._Spoleto._XIII_secolo.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The painted cross of the Stella* comes from the monastery of the Stella in Spoleto, a house of Augustinian nuns. It is now in the Museo Nazionale del Ducato, in the Rocca Albornoz. Todini gave it to the Master of San Felice in 1989. Delpriori, Zappasodi and the exhibition of 2018 accepted the attribution. The museum label still describes its painter as an anonymous Umbrian master of the third quarter of the thirteenth century.
+
+The cross is 138 cm high and 98 cm wide. It is a *Christus patiens*, showing Christ dead on the cross. His body bends to the side and his head falls on his shoulder. This type of crucifix was spread in central Italy by Giunta Pisano. Bologna saw the influence of Giunta in this cross.
+
+At the top of the cross is a small panel with Christ in glory. He sits in a mandorla held by angels. Below it a plaque carries the inscription «IHS NAZARENUS REX IUDEORUM». It means: Jesus of Nazareth, King of the Jews. The plaque is painted red with white letters.
+
+Christ hangs against a dark blue ground. Behind his body the panel is decorated with a red pattern of small squares. A border with a shell motif runs along the edges of the cross. The national catalogue describes the inner part of the arms as decorated with a geometric motif derived from Roman marble work. These ornaments frame the body of Christ.
+
+At the ends of the arms are two small scenes. At the left the Virgin faints and is supported by holy women. At the right the centurion stands with soldiers. Delpriori connects the fainting Virgin with the female community of the Stella. The theme suited a convent of nuns.
+
+The cross was restored by the Istituto Centrale del Restauro in Rome in 1954. It was shown in Perugia in 1956. The lower part of the cross is damaged. The body of Christ is darkened. The decorative parts are better preserved.
+
+Delpriori sees in this cross the source of a motif used later by the Maestro di Cesi. The Christ in glory at the top was repeated in a cross by that painter from the same monastery. The two crosses were shown together in the exhibition of 2018. The comparison showed how the art of Spoleto developed between the thirteenth and fourteenth centuries. The cross of the Stella stands at the beginning of this development.
+
+The photograph was taken in the museum with a phone, slightly from the side. A violet reflection appears at the right. The cross stands on a dark stand with a label. The zoom shows the scenes at the ends of the arms and the panel at the top. The photograph is the only free image of the cross available.
+
+### The Abbey of San Felice at Giano
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-22.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-22-zoom.jpg" alt="The plain stone façade of a Romanesque church with a gabled roof: a round-arched portal with a wooden door at the top of a few steps, a triple window with small columns in the centre, a small round window above and a single arched window near the gable; low stone buildings of a monastery at the right; at the left a large modern bronze statue of a figure holding a cross on a stone base; trees and a cloudy sky.">
+  <figcaption>Abbey church of San Felice, late eleventh or early twelfth century, façade. Giano dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_san_felice.jpg">Cantalamessa</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The abbey of San Felice at Giano* is the place for which the dossal was painted. It stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. The church is dedicated to Saint Felix, bishop of Martana. It belonged to a community of Benedictine monks. The dossal stood in the church until 1922.
+
+The façade is built of regular blocks of pale stone. It has a gabled roof and a simple, flat surface. In the centre opens a round-arched portal, reached by a few steps. Above it a triple window with small columns lights the nave. Higher up are a small round window and a single arched window.
+
+The church belongs to a group of Romanesque churches around Spoleto. Martelli described their common features: three naves, no transept, a raised presbytery and a crypt. The church of Giano is one of the main examples of the group. Its crypt has capitals dated to the eleventh century. The present building dates from the late eleventh or the early twelfth century.
+
+At the right stand the low buildings of the monastery. They were used by different communities over the centuries. The Benedictines were followed by Augustinian friars in 1450. After the suppression of 1798, other religious orders lived here. Since 1937 the Missionaries of the Precious Blood have lived in the monastery.
+
+At the left of the photograph stands a large modern bronze statue. It shows a figure holding a cross. It does not belong to the medieval abbey. It stands on a base of rough stone. The statue is a recent addition to the square in front of the church.
+
+The church was restored in the 1950s. The restorers removed later additions to recover the Romanesque forms. The interior keeps the plan of three naves and the crypt. No free photograph of the interior is available at present. The façade therefore stands here for the whole building.
+
+The dossal was made for this church in the second half of the thirteenth century. It was placed, according to the national catalogue, on the altar of the Sacrament. The tourist portal of the town suggests the altar of the crypt instead. According to tradition, the relics of Saint Felix were brought to this site. The martyrdom on the dossal thus told the story of the saint who rested in the church.
+
+The photograph was taken in daylight, from the square in front of the church. The sky is cloudy, and the stone is warm in colour. The zoom shows the triple window and the portal. No people appear in the image. The trees at the right partly hide the monastery.
+
+### Comparison: Alberto Sozio, Cross of 1187
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-23.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-23-zoom.jpg" alt="A painted cross on a white wall: Christ, alive, stands upright on the cross with open eyes and a gold halo, his arms stretched straight; he wears a long blue loincloth; beside his body stand small figures of the Virgin and Saint John; a small scene with Christ in glory and angels at the top; the panel behind Christ is dark with red and blue borders; inscriptions at the foot.">
+  <figcaption>Alberto Sozio, Painted cross, signed and dated 1187, tempera and gold on panel. Spoleto, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The cross of Alberto Sozio* is one of the oldest dated painted crosses in Italy. It is signed «Alberto Sot[...]» and dated 1187. It hangs in the cathedral of Spoleto. Delpriori places Alberto at the start of the Spoletine line that leads to the Master of San Felice. Benazzi also named this cross among the sources of the master.
+
+The cross shows a living Christ, upright and calm. His eyes are open, and his arms are stretched straight along the arms of the cross. This type is called *Christus triumphans*, Christ triumphant over death. It was the usual type in Italy until the middle of the thirteenth century. The Master of San Felice painted instead the dead Christ of the later type.
+
+Christ wears a long loincloth of blue, tied at the waist. Its folds are drawn in fine, regular lines. His body is painted with soft modelling and golden tones. His face is calm, with large eyes. A gold halo surrounds his head.
+
+Beside the body of Christ stand two small figures, the Virgin and Saint John. They mourn their Lord. At the top a small scene shows Christ in glory with angels. Inscriptions on the cross record the signature and the date. The panel behind Christ is dark, with borders of red and blue.
+
+The *Enciclopedia dell'Arte Medievale* links the cross with the late Byzantine art of the Comnenian period, as seen at Monreale in Sicily. Alberto's art thus brought Byzantine forms to Spoleto at the end of the twelfth century. Benazzi saw a similar Byzantine heritage in the Master of San Felice. The cross of Alberto shows the starting point of this tradition. It also shows how much painting changed in the following century.
+
+The comparison with the dossal of Giano is instructive. Both works use fine gold lines and strong colours. Both have a calm, solemn character. The figures of the dossal, however, are more slender and more animated. Their gestures and turning poses belong to a later generation.
+
+The cross of Alberto is one of the founding works of Umbrian painting. It hangs in the cathedral for which it was probably made. Its painter is also credited with frescoes in the church of Saints John and Paul in Spoleto. The *Enciclopedia dell'Arte Medievale* calls the cross the oldest in Italy after that of Guglielmo at Sarzana. It shows the high level of painting in Spoleto at the end of the twelfth century.
+
+The photograph shows the whole cross against a white wall. The light is even and the colours are clear. The zoom shows the face of Christ and the small figures beside him. The inscriptions can be studied in the zoom. No people appear in the image.
+
+### Comparison: Simeone and Machilone, Cross of 1257–1258
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-24.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-24-zoom.jpg" alt="A painted cross hanging against a grey wall: the dead Christ hangs with his head bowed and his body curved to the side, wearing a striped pink loincloth; at the ends of the arms small figures of the Virgin and Saint John; at the top a small panel with Christ in glory and an inscription; the frame and lower part are worn and damaged.">
+  <figcaption>Simeone and Machilone, Painted cross, signed and dated 1257–1258, tempera and gold on panel. Rome, Gallerie Nazionali di Arte Antica, Palazzo Barberini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simeone_e_machilone,_croce_dipinta,_1258_(spoleto)_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The cross of Simeone and Machilone* is signed by two Spoletine painters. It is dated 1257 in the *Dizionario Biografico* and 1258 in other sources. It is now in the Galleria Nazionale di Arte Antica in Palazzo Barberini, Rome. It was formerly in the Bastianelli collection. A woman named Maria is recorded as its patron.
+
+The cross shows the dead Christ, the *Christus patiens*. His head is bowed and his body curves to the side. His eyes are closed. He wears a pink loincloth with stripes. This type reflects the influence of Giunta Pisano in central Italy.
+
+At the ends of the arms stand the Virgin and Saint John, mourning. At the top a small panel shows Christ in glory. An inscription plaque lies below it. The cross is worn, especially in its lower part. The colours are darker than in the dossal of Giano.
+
+The *Dizionario Biografico* calls Simeone and Machilone true heads of a school. They influenced Rainaldetto di Ranuccio and the Maestro di San Francesco. Benazzi ranked the Master of San Felice with them. Delpriori places them in the same line, between Alberto and the Master of San Felice. Their cross is therefore a key point of comparison.
+
+Zappasodi considers this cross an antecedent of the cross of the Stella. In his view the cross of the Stella cannot be earlier than this one. The national catalogue, following Bologna, also places the Stella cross later. The cross of 1257–1258 thus helps to date the work of the master. It suggests that the cross of the Stella belongs to the 1260s or 1270s.
+
+The comparison with the cross of the Stella shows both continuity and change. Both crosses show the dead Christ with a curved body. Both have a Christ in glory at the top. The cross of the Stella, however, has a richer ornament and a stronger bend of the body. These features fit a later date and a closer knowledge of Giunta.
+
+The two painters were also active as painters of dossals. Garrison gave them a dossal in Antwerp, with the Virgin and stories in compartments. Delpriori names this dossal as a typical Spoletine example, together with the dossals of the Master of San Felice. The type with a central figure and side scenes was characteristic of Spoleto. The Master of San Felice followed and enriched it.
+
+The photograph shows the whole cross hanging against a grey wall. The wires that hold it are visible. The light is even. The zoom shows the face and body of Christ. The title of the file on Wikimedia Commons includes the word Spoleto to recall the origin of the painters.
+
+### Comparison: Rainaldetto di Ranuccio, Cross of 1265
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-25.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-25-zoom.jpg" alt="A painted cross against a white wall: the dead Christ with a greenish body bends strongly to the side, his head on his shoulder and his legs crossed; he wears a pink loincloth; behind him the panel is dark blue with borders of red and white patterns; at the ends of the arms small figures of the Virgin and Saint John; at the top a red plaque with a white inscription and a small medallion with Christ.">
+  <figcaption>Rainaldetto di Ranuccio, Painted cross, signed and dated 1265, tempera and gold on panel, 224 × 141.5 cm. Bologna, Pinacoteca Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_di_ranuccio,_crocifisso,_1265,_01_(spoleto).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The cross of Rainaldetto di Ranuccio* is signed and dated April 1265. It is now in the Pinacoteca Nazionale of Bologna. Its inscription calls the painter «magister Rainaldo Ranucai». He also signed a cross at Fabriano, where he calls himself Rainaldictus of Spoleto. Delpriori places him at the end of the Spoletine line that includes the Master of San Felice.
+
+The cross shows the dead Christ, bent strongly to the side. His head falls on his shoulder and his legs are crossed. His body is greenish, with dark shadows. He wears a pink loincloth. The type follows the model of Giunta Pisano closely.
+
+The panel behind Christ is dark blue. It is framed by borders of red and white patterns. At the ends of the arms stand the Virgin and Saint John. At the top a red plaque carries the inscription with the date and the name. Above it a small medallion shows Christ.
+
+The *Enciclopedia dell'Arte Medievale* describes Rainaldetto's crosses as strongly Giuntesque. The cross of Bologna is a clear example. The bending body, the crossed legs and the dark ground recall Giunta's crosses. Rainaldetto was a Spoletine painter who adopted Giunta's model fully. The Master of San Felice shared the same influence.
+
+Delpriori notes that Rainaldetto and the Master of San Felice were both still active at the end of the 1270s. He sees them as part of a common style in Spoleto, almost a school. The cross of 1265 is the only firm date in this Spoletine group after 1257. It helps to place the works of the Master of San Felice. His cross of the Stella belongs to the same moment.
+
+The comparison with the cross of the Stella is close. Both crosses have the same type of dead Christ and the same dark ground. Both have rich ornamental borders. The cross of Bologna is larger and its figure more elongated. The cross of the Stella is smaller, made for a community of nuns.
+
+Benazzi placed the Master of San Felice on the same level as Rainaldetto. The two painters worked in the same region in the same years. Their works show how quickly the model of Giunta spread in Umbria. They also show how Spoletine painters adapted it to their own taste. The cross of Bologna is the clearest signed example of this process.
+
+The photograph shows the whole cross against a white wall. The light is even and the colours are clear. The zoom shows the inscription at the top and the face of Christ. The cross is shown here only for comparison. It is not a work of the Master of San Felice.
+
+### Comparison: Maestro di San Francesco, Cross of 1272
+
+<figure>
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-26.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-26-zoom.jpg" alt="A large painted cross hanging on the end wall of a museum room: the dead Christ bends to the side with his head on his shoulder; the panel behind him is dark blue with a patterned border; at the ends of the arms half-figures of the Virgin and Saint John; at the top a medallion with Christ and a panel with angels; at the foot a small kneeling figure; gold edges outline the shaped panel.">
+  <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The cross of the Maestro di San Francesco* is dated 1272. It comes from the church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria, the same museum as the dossal of Giano. The Maestro di San Francesco takes his name from his paintings in the lower church of San Francesco at Assisi. The name was coined by Henry Thode in 1885.
+
+The cross shows the dead Christ, bent to the side. His head falls on his shoulder, and his body is long and thin. The panel behind him is dark blue, with a patterned border. At the ends of the arms are half-figures of the Virgin and Saint John. At the top a medallion shows Christ, above a panel with angels.
+
+At the foot of the cross kneels a small figure. It recalls the small monk kneeling beside the Lamb on the dossal of Giano. Such small figures of donors or devotees were common in Umbrian painting of the time. They show the personal devotion of those who paid for the works. The cross is large and was made for a great Franciscan church.
+
+The Maestro di San Francesco was one of the leading painters of Umbria in the third quarter of the century. Benazzi considered the Master of San Felice not inferior to him. The *Dizionario Biografico* sees the influence of Simeone and Machilone in his work. The two painters thus belong to the same moment and to related traditions. Both worked in the wake of Giunta Pisano.
+
+The comparison shows the difference between Perugia and Spoleto. The cross of 1272 is more refined and more elegant than the Spoletine crosses. Its figure is thinner and its colours softer. The Master of San Felice remains closer to the bright colours and lively figures of Spoleto. Both painters, however, share the same model of the dead Christ.
+
+The dossal of Giano and the cross of 1272 both belong to the collections of the Galleria Nazionale. They can be compared in the same museum. The dossal represents the Benedictine tradition of the countryside. The cross represents the new art of the Franciscan friars in the city. Together they show the variety of Umbrian painting in the decades after 1250.
+
+The cross of 1272 also helps to date the dossal of Giano. It is one of the few dated works of the period in Umbria. The style of the dossal fits the same decades. This agrees with the dating of the Galleria Nazionale, between 1250 and 1280. The dossal and the cross belong to the same generation.
+
+The photograph shows the cross hanging on the end wall of a room in the Galleria Nazionale. The light comes from above, and the wall is pale. The zoom shows the face of Christ and the figures at the ends of the arms. The kneeling figure at the foot can also be seen. No people appear in the image.
