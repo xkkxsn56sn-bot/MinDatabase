@@ -4952,6 +4952,83 @@
       "sha256": "ce6eb4a0bfe8c580e2c98d97c28647ef24b4e73897604b3db85960ebbea09108"
     },
     {
+      "path": "Images/Maestro-Isacco/maestro-isacco-11-zoom.jpg",
+      "width": 1821,
+      "height": 3000,
+      "bytes": 898205,
+      "sha256": "955a5a282c91a06d855728c4d3e660129dd1095578f75940eed36ac9fc296f86"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-12-zoom.jpg",
+      "width": 2590,
+      "height": 2709,
+      "bytes": 2024853,
+      "sha256": "0f972561edd6d0d50ea13d07ab0057815450967d40e0569252e3e1d5b56a8033"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-14-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 1006737,
+      "sha256": "c30c3008d0d293bc5997bb2698fae9f49b62e29418fd216b913528ae04f972b3"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-15-zoom.jpg",
+      "width": 3000,
+      "height": 1383,
+      "bytes": 1090518,
+      "sha256": "a729c550a5dc0aba262aaa0c4b11a0279ef3c492ffa5199dc55a362368fcb04b"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-16-zoom.jpg",
+      "width": 2188,
+      "height": 3000,
+      "bytes": 1442539,
+      "sha256": "e64d0016f36bd42a32c06c853c6e9692561bc944386f690328c0bb26315600c2"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-18-zoom.jpg",
+      "width": 2112,
+      "height": 2816,
+      "bytes": 1362171,
+      "sha256": "dc24bfe16babb2d93f7dacbf26da5cf6e73751be8d219d3b3b96b365c7b1b415"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-20-zoom.jpg",
+      "width": 2059,
+      "height": 1481,
+      "bytes": 1132221,
+      "sha256": "63cf5387ad78ae8270081b653215128c544d570d16f2f5c7b906887e2fc2dbdf"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-22-zoom.jpg",
+      "width": 2249,
+      "height": 1675,
+      "bytes": 585826,
+      "sha256": "e3fc42d5fd44068d924ac2b5af5988a3db823bd697a50ea426c525e0a3c09c3c"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-23-zoom.jpg",
+      "width": 2394,
+      "height": 2430,
+      "bytes": 1560790,
+      "sha256": "c07e505b3d87dc7481bb36ce955790de3897270831ac447deebb302346302ced"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-24-zoom.jpg",
+      "width": 2024,
+      "height": 2691,
+      "bytes": 617418,
+      "sha256": "07a63ab81bf5b7b2111d7829568b6dafa1149d7ce5993f83f4035b43021698eb"
+    },
+    {
+      "path": "Images/Maestro-Isacco/maestro-isacco-25-zoom.jpg",
+      "width": 2024,
+      "height": 2720,
+      "bytes": 631386,
+      "sha256": "3a2e67e813a52aca24bdf7f68813d9d55fe9761f5adcc00e83325ed8051f611b"
+    },
+    {
       "path": "Images/Maestro-Naumburg/maestro-naumburg-10-zoom.jpg",
       "width": 3000,
       "height": 1688,
