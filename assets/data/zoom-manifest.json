@@ -6002,13 +6002,6 @@
       "sha256": "cd7e4692b19fc0d7a4736d3c7d66370e9c298194e1186d063957324f366dfe72"
     },
     {
-      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-21-zoom.jpg",
-      "width": 2250,
-      "height": 3000,
-      "bytes": 1020134,
-      "sha256": "1bd2d994a47771a52d1900e218ed3cb32bf57a3c2a393d4681ec0876daede477"
-    },
-    {
       "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-22-zoom.jpg",
       "width": 3000,
       "height": 1743,
@@ -6016,32 +6009,39 @@
       "sha256": "0eee345b59ecabbf89f1c2ebe2e6118f0067a7189d41c0e06dcfe9e4468243c6"
     },
     {
-      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-23-zoom.jpg",
-      "width": 2330,
-      "height": 3000,
-      "bytes": 919289,
-      "sha256": "e0d888ccb74d8d01814f57902298f459dda47e6ad2e2f13a0eb007be20185db6"
-    },
-    {
-      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-24-zoom.jpg",
-      "width": 1882,
-      "height": 3000,
-      "bytes": 1002879,
-      "sha256": "b877af49a4538cb271953194ba8d8d2f2487697f13fd2a45629dc7303b147398"
-    },
-    {
-      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-25-zoom.jpg",
-      "width": 1947,
-      "height": 3000,
-      "bytes": 597206,
-      "sha256": "43424158311a4c9816f1d1062f4575217b9a2df0821db02973a053e0b2bd8549"
-    },
-    {
       "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-26-zoom.jpg",
       "width": 2000,
       "height": 3000,
       "bytes": 484637,
       "sha256": "5c686d11bf06c9d4eeec5c4aa1d468d8756b060a54f215d86f76c0e28b85a882"
+    },
+    {
+      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-27-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 373874,
+      "sha256": "5e74733c67997a98208c16b7e17945bdc38f15e1c9d3b24e21e7e36039f1e7d9"
+    },
+    {
+      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-28-zoom.jpg",
+      "width": 2330,
+      "height": 3000,
+      "bytes": 485589,
+      "sha256": "89c4f0ece44fa67232c174b4e4bafd21c1bcade922ae913e36087bffc29d9c10"
+    },
+    {
+      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-29-zoom.jpg",
+      "width": 1882,
+      "height": 3000,
+      "bytes": 488668,
+      "sha256": "90c26b90804e9f4c6634bd7612057b71e6d1b95108daa8460d15e7eb1494dd6a"
+    },
+    {
+      "path": "Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-30-zoom.jpg",
+      "width": 1947,
+      "height": 3000,
+      "bytes": 447637,
+      "sha256": "a47875edbcd5c728ae217bdd4f74149016370a2724c3b9271c0b537c6ecbd56b"
     },
     {
       "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-01-zoom.jpg",
