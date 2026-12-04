@@ -2600,6 +2600,125 @@
       "sha256": "566087f9af57b74665c5a463629f35d5c8793e8c4e548a7356199bc9fad0f164"
     },
     {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-10-zoom.jpg",
+      "width": 1424,
+      "height": 2720,
+      "bytes": 781156,
+      "sha256": "7760a9aafeb3f9b0993bf2573c3d64fac80626f84c07ab5b42ad3b2a769df70e"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-11-zoom.jpg",
+      "width": 3000,
+      "height": 2165,
+      "bytes": 1260338,
+      "sha256": "1edf5682b2e495b865a0539c90c3aa6a55e5cd7c44564b273daa79482e4869fa"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-12-zoom.jpg",
+      "width": 2111,
+      "height": 3000,
+      "bytes": 1290500,
+      "sha256": "80e640b725273b28a4575e0d0febb643327ed0950753b5d317498355de93a5f9"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-13-zoom.jpg",
+      "width": 3000,
+      "height": 2259,
+      "bytes": 1191410,
+      "sha256": "c8dc01fd0c031a620c483e9d1d9dc504d7495eb73750e3f839a7a6a42ed82d99"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-14-zoom.jpg",
+      "width": 3000,
+      "height": 1962,
+      "bytes": 874052,
+      "sha256": "b13a6cb93daed986f840513359b5a77f436d4c68adcbca7cf9e2ccf7f65cdb53"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-15-zoom.jpg",
+      "width": 2888,
+      "height": 2304,
+      "bytes": 796837,
+      "sha256": "3de4355446424f12753c5942f18e983ba20d6f69775b82105a086d81e50e2462"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-16-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1341662,
+      "sha256": "5d7cefeca095ef574a9ec117f251d0fbd7d57b17faf31202c37d32a14160c9b0"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-17-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1436897,
+      "sha256": "15f3029ac9b1a3373e890f87ec065ab6dc6ab481798412a0371170f8a7083d0e"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-18-zoom.jpg",
+      "width": 1907,
+      "height": 2636,
+      "bytes": 624841,
+      "sha256": "a45edb1e61e451cff4fb5d92e823535d40bacc4d6f47246bb5f9e13b8d882ff4"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-19-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1220090,
+      "sha256": "825c351f14d27da80e5e78d5a9684d76c904c7c613e3e3ee84d58c47c2910758"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-20-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1316658,
+      "sha256": "e423654444ed2941d29effb60670a787fe09fda896246a2494e98d44d8fac538"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-21-zoom.jpg",
+      "width": 1800,
+      "height": 3000,
+      "bytes": 691321,
+      "sha256": "c1bc17651c83ecfbea00dc943a7f4858f9e52323a6381ed254255d00cf473798"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-22-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 918968,
+      "sha256": "bd62edfd0bd34fddc59da408c54922862acced7b34727d02b774c4575733d7f9"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-23-zoom.jpg",
+      "width": 2520,
+      "height": 3000,
+      "bytes": 744779,
+      "sha256": "3f406575d4525f7ba17fdca190004eda0f08d072cc83e535368ed0ecf0735966"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-24-zoom.jpg",
+      "width": 1796,
+      "height": 3000,
+      "bytes": 865786,
+      "sha256": "a1db7de396be071edeec5e17307dda344309445f2c444430248f68450f0a0eb8"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-25-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 983395,
+      "sha256": "44d01d4e0255975cba451a1fc51e758591eecd0c58ccbb60f1e4c59e9b765a92"
+    },
+    {
+      "path": "Images/Giovanni-di-Ugo-da-Campione/giovanni-di-ugo-da-campione-26-zoom.jpg",
+      "width": 1920,
+      "height": 2560,
+      "bytes": 1064101,
+      "sha256": "31347e02f9dd1f21e067360f5d296340ad7d4f22e43d760de6304a99c6f8aae9"
+    },
+    {
       "path": "Images/Godescalc-Evangelistary/godescalc-evangelistary-context-ada-gospels-zoom.jpg",
       "width": 1576,
       "height": 2198,
