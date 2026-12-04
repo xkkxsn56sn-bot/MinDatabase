@@ -2810,6 +2810,139 @@
       "sha256": "1bec733e5900047ce5b69088e20f354348ce872d494c25c937c315b416e1eaa5"
     },
     {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-10-zoom.jpg",
+      "width": 3000,
+      "height": 2005,
+      "bytes": 1544676,
+      "sha256": "b1c16b58e9d006618a49e221bf3f2de8f114dda54aa96d28b2f740cd4096876b"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-11-zoom.jpg",
+      "width": 2318,
+      "height": 2088,
+      "bytes": 1408690,
+      "sha256": "482a479ec9b94e348c20752ced75515bfb44913587e3df4d4bf4950498a3f462"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-13-zoom.jpg",
+      "width": 2298,
+      "height": 2088,
+      "bytes": 1439278,
+      "sha256": "5b90d96bfc9c03ecbe01ff170291ec9c69caa692cdfaeea7ccea18a92458492b"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-14-zoom.jpg",
+      "width": 2386,
+      "height": 2000,
+      "bytes": 1157978,
+      "sha256": "59a81675de431761b8c24b2669b4747cfbeea24e500413ddc891399ba4fa285a"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-15-zoom.jpg",
+      "width": 2158,
+      "height": 2000,
+      "bytes": 1084784,
+      "sha256": "9f974d87f2d8692d13664fab8effc353204bdec572642deb1f4f246295a2cb20"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-16-zoom.jpg",
+      "width": 2336,
+      "height": 2000,
+      "bytes": 1107351,
+      "sha256": "05f343231ddd771fac346e61230c61de5039d9f5bee2246ce932690ac1d565ac"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-17-zoom.jpg",
+      "width": 1304,
+      "height": 2512,
+      "bytes": 497248,
+      "sha256": "916fc79f146f0315215d077efcf044d80b008aa740d6971f438976f06a23daa5"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-18-zoom.jpg",
+      "width": 1380,
+      "height": 2250,
+      "bytes": 669974,
+      "sha256": "55780e2cac6bfcdb030aff1fad8e3be9af12ec0155e5869db42658b151e7a751"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-19-zoom.jpg",
+      "width": 1295,
+      "height": 2250,
+      "bytes": 768830,
+      "sha256": "d75c31f0196ab1eb77b03400e80730f380cd99d77a7b49e498cdf7ff25f874e3"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-20-zoom.jpg",
+      "width": 1323,
+      "height": 2250,
+      "bytes": 796219,
+      "sha256": "54a4c6af4b120fb3c0613a916d1fbbf3362cff8913d0af9b8d112277b4e01389"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-21-zoom.jpg",
+      "width": 1279,
+      "height": 2200,
+      "bytes": 671065,
+      "sha256": "d473cb236fa38b36045c15b25e04a227ebb645f6bc7b990c17f1e26d91ac2271"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-22-zoom.jpg",
+      "width": 1620,
+      "height": 2592,
+      "bytes": 880452,
+      "sha256": "368fc7fba4385a950f65efcc7a98da7ab7e5b6ff38ad9bc92c614b378577f16f"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-23-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1109240,
+      "sha256": "310f186542f2cb2892b788042a34ee8a78c0b6cde9e2c227c8682e3ba3480db7"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-24-zoom.jpg",
+      "width": 1800,
+      "height": 2441,
+      "bytes": 469573,
+      "sha256": "0468344d01f832152549e7ccf56a3685585479f3b3e614e0763f08038aacacf1"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-25-zoom.jpg",
+      "width": 1800,
+      "height": 2441,
+      "bytes": 345585,
+      "sha256": "8cb1e949b86fa8760a7c730a415196235cb395241086353e070fc2e79ba7ec2b"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-26-zoom.jpg",
+      "width": 1800,
+      "height": 2558,
+      "bytes": 387593,
+      "sha256": "d6d35d5ea985e546ea4551d23db87f135d1c706420bd6f2c01f53213980bd910"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-27-zoom.jpg",
+      "width": 1800,
+      "height": 2441,
+      "bytes": 395323,
+      "sha256": "f9de42568c59f301dfcd49f72eeb7a9071d9b26994b4dbcfeb8e78e18292d92a"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-28-zoom.jpg",
+      "width": 1800,
+      "height": 2434,
+      "bytes": 370288,
+      "sha256": "0328e603ae515d167af0b21fe12f52aba3a90802495c686c1557d08149ed1256"
+    },
+    {
+      "path": "Images/Guido-di-Graziano/guido-di-graziano-29-zoom.jpg",
+      "width": 1800,
+      "height": 2434,
+      "bytes": 350954,
+      "sha256": "f187cd480d25bbc52ee17ce677b0c5ec1c1140b0a235ce5d8d8b9661ea9fb3f3"
+    },
+    {
       "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-01-zoom.jpg",
       "width": 1011,
       "height": 1200,
