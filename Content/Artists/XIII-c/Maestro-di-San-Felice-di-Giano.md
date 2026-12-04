@@ -492,7 +492,7 @@ The photograph has been cropped to the upper part of the left upright. It was ta
 ### The Painted Cross of the Stella
 
 <figure>
-  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-27.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-27-zoom.jpg" alt="A painted cross on a dark display stand against a white wall: at the top a small panel with Christ in a mandorla held by angels, above a red inscription plaque; the dead Christ hangs with his body bent to the side and his head on his shoulder, against a dark blue ground with a red patterned border; at the ends of the arms small scenes with groups of figures, women at the left and soldiers at the right; the lower part of the cross is damaged; a museum label on the stand; a violet reflection at the right.">
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-27.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-27-zoom.jpg" alt="A painted cross against a black background: at the top a small panel with Christ in a mandorla held by angels, above a red inscription plaque; the dead Christ hangs with his body bent to the side and his head on his shoulder, against a dark blue ground with a red patterned border; at the ends of the arms small scenes with groups of figures, women at the left and soldiers at the right; the lower part of the cross is damaged; a violet reflection on the right arm.">
   <figcaption>Maestro di San Felice di Giano (attributed), Painted cross from the monastery of the Stella, about 1270–1280, tempera and gold on panel, 138 × 98 cm. Spoleto, Museo Nazionale del Ducato (Rocca Albornoz). Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifisso._Di_anonimo._Spoleto._XIII_secolo.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -538,7 +538,7 @@ The photograph was taken in daylight, from the square in front of the church. Th
 ### Comparison: Alberto Sozio, Cross of 1187
 
 <figure>
-  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-28.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-28-zoom.jpg" alt="A painted cross on a white wall: Christ, alive, stands upright on the cross with open eyes and a gold halo, his arms stretched straight; he wears a long blue loincloth; beside his body stand small figures of the Virgin and Saint John; a small scene with Christ in glory and angels at the top; the panel behind Christ is dark with red and blue borders; inscriptions at the foot.">
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-28.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-28-zoom.jpg" alt="A painted cross against a black background: Christ, alive, stands upright on the cross with open eyes and a gold halo, his arms stretched straight; he wears a long blue loincloth; beside his body stand small figures of the Virgin and Saint John; a small scene with Christ in glory and angels at the top; the panel behind Christ is dark with red and blue borders; inscriptions at the foot.">
   <figcaption>Alberto Sozio, Painted cross, signed and dated 1187, tempera and gold on panel. Spoleto, Cathedral. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -561,7 +561,7 @@ The photograph shows the whole cross against a white wall. The light is even and
 ### Comparison: Simeone and Machilone, Cross of 1257–1258
 
 <figure>
-  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-29.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-29-zoom.jpg" alt="A painted cross hanging against a grey wall: the dead Christ hangs with his head bowed and his body curved to the side, wearing a striped pink loincloth; at the ends of the arms small figures of the Virgin and Saint John; at the top a small panel with Christ in glory and an inscription; the frame and lower part are worn and damaged.">
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-29.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-29-zoom.jpg" alt="A painted cross against a black background: the dead Christ hangs with his head bowed and his body curved to the side, wearing a striped pink loincloth; at the ends of the arms small figures of the Virgin and Saint John; at the top a small panel with Christ in glory and an inscription; the frame and lower part are worn and damaged.">
   <figcaption>Simeone and Machilone, Painted cross, signed and dated 1257–1258, tempera and gold on panel. Rome, Gallerie Nazionali di Arte Antica, Palazzo Barberini. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simeone_e_machilone,_croce_dipinta,_1258_(spoleto)_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -584,7 +584,7 @@ The photograph shows the whole cross hanging against a grey wall. The wires that
 ### Comparison: Rainaldetto di Ranuccio, Cross of 1265
 
 <figure>
-  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-30.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-30-zoom.jpg" alt="A painted cross against a white wall: the dead Christ with a greenish body bends strongly to the side, his head on his shoulder and his legs crossed; he wears a pink loincloth; behind him the panel is dark blue with borders of red and white patterns; at the ends of the arms small figures of the Virgin and Saint John; at the top a red plaque with a white inscription and a small medallion with Christ.">
+  <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-30.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-30-zoom.jpg" alt="A painted cross against a black background: the dead Christ with a greenish body bends strongly to the side, his head on his shoulder and his legs crossed; he wears a pink loincloth; behind him the panel is dark blue with borders of red and white patterns; at the ends of the arms small figures of the Virgin and Saint John; at the top a red plaque with a white inscription and a small medallion with Christ.">
   <figcaption>Rainaldetto di Ranuccio, Painted cross, signed and dated 1265, tempera and gold on panel, 224 × 141.5 cm. Bologna, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_di_ranuccio,_crocifisso,_1265,_01_(spoleto).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
