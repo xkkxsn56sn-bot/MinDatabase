@@ -17,20 +17,20 @@ meta:
       - label: "Self-description"
         value: "«Ultimus famulus», the least of the king's servants"
       - label: "Setting"
-        value: "The court of Charlemagne, then itinerant; the book may have been written at Worms"
+        value: "The court of Charlemagne, then itinerant; probably at Worms"
 
   - title: "IDENTITY AND LIMITS"
     list:
       - "Known only from one line of the dedicatory poem at the end of his manuscript"
       - "The poem does not call him chaplain, scribe or painter; it says only that he strove to complete the work"
       - "Nothing is known of his birth, training, rank or death"
-      - "Éric Palazzo (2023) has proposed that he was a deacon and liturgist, possibly from Liège"
+      - "Identified by some scholars with a deacon Godescalc of Liège who, according to Sigebert of Gembloux, wrote a life of Saint Lambert in gold letters (Nees, followed by Denoël and McKitterick; developed by Éric Palazzo in 2023)"
       - "Whether he also painted the miniatures is debated; the Bibliothèque nationale de France sees two artists in the Evangelist portraits"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "781"
-        value: "Charlemagne spends Easter (15 April) in Rome; Pope Hadrian I baptizes his son Carloman, renamed Pippin, and anoints Pippin king of Italy and Louis king of Aquitaine"
+        value: "Charlemagne in Rome: on Holy Saturday (14 April) Pope Hadrian I baptizes his son Carloman, renamed Pippin; on Easter Day (15 April) he anoints Pippin king of Italy and Louis king of Aquitaine"
       - label: "781–783"
         value: "Godescalc completes the evangelistary, after the return from Rome and before the death of Queen Hildegard"
       - label: "30 April 783"
@@ -42,14 +42,14 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "Godescalc Evangelistary, 127 folios, 310 × 210 mm, gold and silver uncial on purple parchment, six full-page miniatures; Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203"
+      - "Godescalc Evangelistary, 127 folios, 310 × 210 mm, gold and silver uncial on parchment tinted purple within painted frames, six full-page miniatures; Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "The miniatures: given to Godescalc himself as «scribe-artist» by Éric Palazzo (1996); the Bibliothèque nationale de France distinguishes two painters in the Evangelist portraits"
       - "Identity with Gottschalk of Orbais, the ninth-century theologian, proposed by a modern catalogue record: rejected by the dates"
       - "Title of «capellanus» (chaplain) given to him in some modern accounts: not in the poem"
-      - "Dates of 7 October 781 and 30 April 783 for the start and end of the work: not in the sources; 30 April 783 is the date of Hildegard's death"
+      - "A start on 7 October 781: not attested; the poem's regnal year places the commission after 9 October 781 (Piper; Crivello and Denoël 2011), and 30 April 783, the death of Hildegard, is the latest date for its completion"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -65,7 +65,7 @@ meta:
       - label: "Occasion"
         value: "The journey to Rome of 781 and the baptism of Pippin, recalled in the poem and in a gold note on folio 125"
       - label: "Place"
-        value: "The court, perhaps at Worms; Aachen became the seat of the court only from 794"
+        value: "The court, probably at Worms; Aachen became the seat of the court only from 794"
       - label: "Use"
         value: "An evangelistary: Gospel readings for the liturgical year, beginning with the vigil of Christmas"
 
@@ -84,6 +84,8 @@ scholars:
     url: "/scholars.html#kessler-herbert-leon"
   - title: "Koehler, Wilhelm"
     url: "/scholars.html#koehler-wilhelm"
+  - title: "McKitterick, Rosamond"
+    url: "/scholars.html#mckitterick-rosamond"
   - title: "Mütherich, Florentine"
     url: "/scholars.html#mutherich-florentine"
   - title: "Nees, Lawrence"
@@ -136,21 +138,21 @@ The second part, of thirty-two lines, turns to the king. It praises Charles as a
 
 The poem then links the work with a journey. It speaks of the spring in which the king crossed the Alps and went to Rome to see Saint Peter and his see. There he gave many gifts and celebrated Easter. Pope Hadrian then ruled the Church in Rome. The poem tells how the pope received from the font Carloman, the king's son, who was given the new name of Pippin at his baptism.
 
-The last lines give the date. The poem counts seven hundred years, then eighty, then one more, since the birth of Christ. The work is thus linked with the year 781. The poem does not say when Godescalc began or finished. It does not mention the death of the queen, who died in 783.
+The last lines give a date. They state, in the pluperfect, that seven hundred years and eighty more had been completed since the birth of Christ. Ferdinand Piper and Peter Orth read them as the completed year 780, the year in which the king set out for Italy. The poem does not say when Godescalc began or finished. It does not mention the death of the queen, who died in 783.
 
 The poem is a work of art in its own right. Its first part turns the materials of the book into a lesson about salvation. Its second part places the book in a precise political moment. It names the king, the queen, the pope and the scribe, but no painter. This silence is at the heart of the debate on Godescalc's role.
 
 ## Rome, 781
 
-The Frankish royal annals confirm the events recalled by the poem. Charlemagne spent Christmas 780 at Pavia and went on to Rome. He celebrated Easter there on 15 April 781. Pope [Hadrian I](/endnotes.html#fn-hadrian-i) baptized his son Pippin and received him from the font as godfather. The pope also anointed Pippin as king of Italy and his brother Louis as king of Aquitaine.
+The Frankish royal annals confirm the events recalled by the poem. Charlemagne spent Christmas 780 at Pavia and went on to Rome, where he celebrated Easter on 15 April 781. On Holy Saturday, 14 April, Pope [Hadrian I](/endnotes.html#fn-hadrian-i) baptized his son Pippin in the Lateran baptistery and received him from the font as godfather. On Easter Day the pope anointed Pippin as king of Italy and his brother Louis as king of Aquitaine. The poem records only the baptism.
 
 The baptism was a political event. Pippin had been called Carloman until then. His new name was that of his grandfather, the first Carolingian king, who had been anointed by the pope in 754. The anointing made the two boys kings of Italy and of Aquitaine, under their father's authority. The poem records only the baptism and the role of the pope as godfather.
 
 A note in gold capitals in the book itself repeats the event. It stands on folio 125, beside the Easter date of 781 in the table for calculating Easter. It says that in this year the lord king Charles went to Saint Peter, and that his son Pippin was baptized by the lord apostolic, the pope. Similar words appear in some short Frankish annals of the time. The book thus carries the memory of the Roman journey in two places.
 
-The Bibliothèque nationale de France dates the book after the return from Rome in 781 and before the death of Hildegard on 30 April 783. The annals record that the queen died at Thionville on the eve of the Ascension. Some modern accounts state that the work began on 7 October 781 and ended on 30 April 783. No source supports the first date. The second is the date of the queen's death, not of the end of the work.
+The Bibliothèque nationale de France dates the book after the return from Rome in 781 and before the death of Hildegard on 30 April 783. The poem says that the king ordered the work when he opened his fourteenth year, and Charles had become king on 9 October 768. Ferdinand Piper concluded in 1858 that the commission came after 9 October 781, and Crivello and Denoël accept this in their monograph of 2011. Some modern accounts give 7 October 781 instead, a date that no source supports. The annals record that the queen died at Thionville on the eve of the Ascension, which gives the latest date for the end of the work.
 
-The place of production is not certain. In 781–783 the Frankish court was itinerant. The Bibliothèque nationale de France suggests that the book may have been written at Worms. The suggestion rests on another book of the same years, written by Adam «in the city of Worms» for Charlemagne. Aachen became the seat of the court only from 794, according to [Florentine Mütherich](/scholars.html#mutherich-florentine).
+The place of production is not stated. In 781–783 the Frankish court was itinerant. The Bibliothèque nationale de France suggests Worms, and Fabrizio Crivello considered it probable that Godescalc worked there. The argument rests on another book of the same years, written by Adam «in the city of Worms» for Charlemagne in 780. Aachen became the seat of the court only from 794, according to [Florentine Mütherich](/scholars.html#mutherich-florentine).
 
 The date matters for the history of the court. The book is nearly twenty years older than Charlemagne's coronation as emperor by Pope [Leo III](/endnotes.html#fn-leo-iii) in Rome, at Christmas 800. In the poem Charles is king and consul, never emperor. Hildegard is queen, not empress. The book belongs to the years when the king was building ties with Rome and the papacy.
 
@@ -164,13 +166,13 @@ Other scholars have taken different views. Florentine Mütherich described the b
 
 Davis-Weyer's argument concerns the faces of the miniatures. They follow a Byzantine canon well established in Rome, with large eyes, arched brows and green and red shadows. She compared them with the Church Fathers painted in Santa Maria Antiqua in Rome in 757–767. The bodies, by contrast, are naive and eccentric. In her view the painter took his model from Roman wall painting.
 
-Recent research has asked new questions about the man himself. In 2023 Éric Palazzo proposed that Godescalc was a deacon and liturgist, possibly from Liège. In this view he was the designer of a new kind of liturgical book, not only its copyist. [Lawrence Nees](/scholars.html#nees-lawrence) studied «Godescalc's career» in 2007, and Beatrice Kitzinger has written on the colophon and on Godescalc's material craft. These studies show how much meaning scholars now draw from a single line of verse.
+Recent research has asked new questions about the man himself. Sigebert of Gembloux reports that under Bishop Agilfrid of Liège, who died about 787, a deacon named Godescalc wrote the first life of Saint Lambert in letters of gold. [Lawrence Nees](/scholars.html#nees-lawrence) identified him with the scribe of the evangelistary in studies culminating in 2007, and Charlotte Denoël and [Rosamond McKitterick](/scholars.html#mckitterick-rosamond) followed him. In 2023 Éric Palazzo developed this view, presenting Godescalc as a deacon and liturgist who designed a new kind of liturgical book. Fabrizio Crivello, more cautiously, saw him as the head of the court scriptorium, and Beatrice Kitzinger has written on the colophon and on Godescalc's material craft.
 
 The question cannot be settled with the sources now available. The poem names only one person, and it praises the book as a whole. The Gospel text, written in gold and silver, was the most precious part of the work. In the eyes of the patrons the scribe of such a text may have deserved the credit for the whole. The painters, like most artists of the period, remained anonymous.
 
 ## The Book He Completed
 
-The Godescalc Evangelistary has 127 folios of parchment, measuring 310 × 210 mm. Its parchment is dyed purple. The text is written in two columns, in gold and silver uncial letters. Only the dedicatory poem is in minuscule. The book opens with six full-page miniatures.
+The Godescalc Evangelistary has 127 folios of parchment, measuring 310 × 210 mm. Within the painted frames the parchment is coloured purple with folium, while the margins stay bare. The text is written in two columns, in gold and silver uncial letters. Only the dedicatory poem is in minuscule. The book opens with six full-page miniatures.
 
 The miniatures show the four Evangelists, Christ in Majesty and the Fountain of Life. Matthew, Mark, Luke and John sit writing on folios 1r–2v. Christ, young and beardless, sits enthroned on folio 3r. The Fountain of Life, on folio 3v, faces the first page of the readings. Large painted initials mark the main feasts of the year.
 
@@ -202,10 +204,10 @@ Godescalc's name has thus survived through a book that started a tradition. He i
 
 <figure>
   <img src="/Images/Godescalc/godescalc-14.jpg" alt="Detail of a purple parchment page written in gold: the first line, in large rounded capitals, reads AUREA PURPUREIS PIN- and continues GUNTUR GRAMMATA SCEDIS; the following lines, Regna poli roseo pate sanguine facta tonantis and Fulgida stelligeri promunt, are written in a smaller rounded minuscule; a painted border with grey and white leaf ornament runs along the top and the right edge.">
-  <figcaption>Godescalc, dedicatory poem, opening lines, folio 126v (detail), 781–783, gold on purple parchment. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paris_BnF_nal_1206_fol_126va_detail.jpg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Godescalc, dedicatory poem, opening lines, folio 126v (detail), 781–783, gold on parchment tinted purple. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paris_BnF_nal_1206_fol_126va_detail.jpg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Dedicatory Poem* is the only source for the name of Godescalc. It begins on folio 126v, near the end of the book, and ends on folio 127r. This detail shows its first lines. They are written in gold on purple parchment. A painted border runs along the top and the right side of the page.
+*The Dedicatory Poem* is the only source for the name of Godescalc. It begins on folio 126v, near the end of the book, and ends on folio 127r. This detail shows its first lines. They are written in gold on a purple ground. A painted border runs along the top and the right side of the page.
 
 The first line is written in large rounded capitals. It reads «Aurea purpureis pinguntur grammata scedis», «golden letters are painted on purple pages». The words describe exactly what the reader sees. The poem thus begins by pointing to the book itself. The large letters mark the opening as a title.
 
@@ -247,7 +249,7 @@ The photograph comes from the digitized manuscript of the Bibliothèque national
 ### The Evangelist Luke
 
 <figure>
-  <img src="/Images/Godescalc/godescalc-11.jpg" data-zoom-src="/Images/Godescalc/godescalc-11-zoom.jpg" alt="A full-page miniature: the Evangelist Luke, with short brown hair and a gold halo, sits on a cushioned bench in a purple tunic and a grey-blue mantle, holding a pen in his right hand and an open book in his left; a tall red and gold lectern stands at the right; above him a winged ox appears in a gold roundel; the gold letters S LUC flank his head on a dark blue band; Greek letters appear at the top left; a border with leaf ornament and red and blue panels frames the page, and a small red library stamp is visible at the bottom.">
+  <img src="/Images/Godescalc/godescalc-11.jpg" data-zoom-src="/Images/Godescalc/godescalc-11-zoom.jpg" alt="A full-page miniature: the Evangelist Luke, with short brown hair and a gold halo, sits on a cushioned bench in a purple tunic and a grey-blue mantle, holding a pen in his right hand and an open book in his left; a tall red and gold lectern stands at the right; above him an ox stands on a gold roundel; the gold letters S LUC flank his head on a dark blue band; the letters of John's name, seen in reverse, show through from the back of the leaf at the top left; a border with leaf ornament and red and blue panels frames the page, and a small red library stamp is visible at the bottom.">
   <figcaption>Godescalc Evangelistary, the Evangelist Luke, folio 2r, 781–783, pigments, gold and silver on parchment, 310 × 210 mm. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vangeli_di_godescalco_(evangelista_luca),_Ms._Lat_1203_f._1r._21x31_cm,_parigi_bibliotheque_nationale,_783_circa.jpg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -294,10 +296,10 @@ The photograph was published by the Yorck Project, a German collection of reprod
 
 <figure>
   <img src="/Images/Godescalc/godescalc-13.jpg" alt="Detail of a purple parchment page with five lines of large gold uncial letters reading SIC EUM VOLO, RE DONEC VENI, QUID AD TE TU ME, RE EXIUIT ER, SERMO ISTE INTER; one initial E is outlined in red; a red ruling line and part of a painted ornament run along the right edge.">
-  <figcaption>Godescalc, Gospel text in gold uncial (John 21:22–23), folio 6v (detail), 781–783, gold on purple parchment. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Btv1b6000718s.png">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Godescalc, Gospel text in gold uncial (John 21:22–23), folio 6v (detail), 781–783, gold on parchment tinted purple. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Btv1b6000718s.png">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Gospel Text in Gold* shows the writing that was Godescalc's main task. The letters are large uncials, written in gold on purple parchment. They form part of a reading from the Gospel of John. The words are «Sic eum volo manere donec veniam, quid ad te? Tu me sequere». They mean «If I will that he tarry till I come, what is that to thee? Follow thou me».
+*The Gospel Text in Gold* shows the writing that was Godescalc's main task. The letters are large uncials, written in gold on a purple ground. They form part of a reading from the Gospel of John. The words are «Sic eum volo manere donec veniam, quid ad te? Tu me sequere». They mean «If I will that he tarry till I come, what is that to thee? Follow thou me».
 
 The passage comes from the last chapter of the Gospel of John. It speaks of the beloved disciple, traditionally identified with John himself. It was read on the feast of Saint John the Evangelist. That feast falls on 27 December, two days after Christmas. The page thus belongs to the first readings of the year.
 
