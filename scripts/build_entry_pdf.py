@@ -21,7 +21,8 @@ COSA FA
        zoom (data-zoom-src).
     5. I link relativi diventano assoluti su https://www.medievalvisions.com,
        cosi' nel PDF non puntano a localhost.
-    6. A4; nel piede di pagina solo il numero di pagina, a destra.
+    6. A4; nel piede di pagina il sito e la data di creazione a sinistra,
+       il numero di pagina a destra.
 
     Il file va in drafts/pdf/<slug>.pdf. Elenca a fine corsa le figure escluse.
     Non carica niente su R2: il caricamento e' un passo separato.
@@ -32,6 +33,7 @@ REQUISITI
     memoria sul build locale); LANG/LC_ALL UTF-8 li imposta lo script.
 """
 
+import datetime
 import functools
 import http.server
 import os
@@ -107,13 +109,23 @@ async () => {
 # Il piede di pagina di Chrome e' un documento a parte che non carica i font
 # web (neanche incorporati in base64): si usa Georgia, il primo ripiego del
 # CSS del sito.
-FOOTER_TEMPLATE = (
-    '<div style="width:100%;font-size:8pt;'
-    "font-family:Georgia,'Times New Roman',serif;"
-    'color:#555;padding:0 18mm;text-align:right;">'
-    '<span class="pageNumber"></span>'
-    "</div>"
-)
+MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+          "August", "September", "October", "November", "December"]
+
+
+def footer_template(today: datetime.date) -> str:
+    # Data di creazione del PDF, in inglese britannico («4 December 2026»):
+    # lista fissa dei mesi, non strftime("%B"), che dipende dal locale.
+    date_txt = f"{today.day} {MONTHS[today.month - 1]} {today.year}"
+    return (
+        '<div style="width:100%;font-size:8pt;'
+        "font-family:Georgia,'Times New Roman',serif;"
+        'color:#555;padding:0 18mm;display:flex;'
+        'justify-content:space-between;">'
+        f'<span>medievalvisions.com · {date_txt}</span>'
+        '<span class="pageNumber"></span>'
+        "</div>"
+    )
 
 
 def jekyll_build(dest: Path) -> None:
@@ -177,7 +189,7 @@ def main() -> int:
                     print_background=True,
                     display_header_footer=True,
                     header_template="<span></span>",
-                    footer_template=FOOTER_TEMPLATE,
+                    footer_template=footer_template(datetime.date.today()),
                     margin={"top": "18mm", "bottom": "20mm",
                             "left": "18mm", "right": "18mm"},
                 )
