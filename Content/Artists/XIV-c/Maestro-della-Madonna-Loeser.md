@@ -85,7 +85,7 @@ meta:
       - "The name is accepted by the Georgia Museum of Art and by Sanctity Pictured (2014)"
       - "The Metropolitan Museum and most Italian catalogues keep the polyptych under Pietro Lorenzetti"
       - "For Maginnis the master anticipates Sienese painting of the third quarter of the fourteenth century, especially Luca di Tommè"
-      - "Related pages on the site: Pietro Lorenzetti; Luca di Tommè; Bartolomeo Bulgarini; Duccio di Buoninsegna; Simone Martini"
+      - "Related pages on the site: Pietro Lorenzetti; Ambrogio Lorenzetti; Luca di Tommè; Bartolomeo Bulgarini; Duccio di Buoninsegna; Simone Martini"
 
 scholars:
   - title: "Berenson, Bernard"
@@ -240,7 +240,7 @@ The photograph shows the panel in its display case in Palazzo Vecchio. It has be
   <figcaption>Master of the Loeser Madonna, Saint Catherine of Alexandria, panel of the Loeser polyptych, tempera and gold on panel, 66 × 41.3 cm. New York, Metropolitan Museum of Art, Rogers Fund, 1913, 13.212. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_MET_SF_Lorenzetti.jpg">The Metropolitan Museum of Art</a>, public domain (CC0), via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Saint Catherine* is one of the side panels of the Loeser polyptych. It was bought by the Metropolitan Museum in 1913 from the Lucerne dealers Böhler and Steinmeyer. It had earlier been in the collection of G. F. Reber at Barmen, as a work of Ambrogio Lorenzetti. The museum catalogues it as a work of Pietro Lorenzetti. Maginnis published it as a work of the master.
+*This Saint Catherine* is one of the side panels of the Loeser polyptych. It was bought by the Metropolitan Museum in 1913 from the Lucerne dealers Böhler and Steinmeyer. It had earlier been in the collection of G. F. Reber at Barmen, as a work of [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html). The museum catalogues it as a work of Pietro Lorenzetti. Maginnis published it as a work of the master.
 
 The saint stands at half length under a round arch. She faces the viewer, with a pale oval face and long blond hair. A gold crown rests on her head. She holds the palm of martyrdom in her right hand. With her left she gathers a fold of her mantle.
 

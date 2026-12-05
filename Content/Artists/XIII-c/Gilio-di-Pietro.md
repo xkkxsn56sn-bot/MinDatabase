@@ -115,7 +115,7 @@ The covers were made for use. They were the outer board of a register, with stra
 
 Over the following centuries the covers became more ambitious. The painted area grew, the subjects moved from the portrait of the official to sacred scenes and to images of the city itself, and in the fifteenth century the tablets were made to hang on the wall rather than to cover a book. The series lasted until 1682.
 
-About a hundred tablets survive in the Archivio di Stato di Siena, where they are displayed in the museum of the archive; others are in museums in Europe and the United States. Among their painters are some of the best-known names of Sienese art, from Ambrogio Lorenzetti to Giovanni di Paolo, Sano di Pietro and Francesco di Giorgio.
+About a hundred tablets survive in the Archivio di Stato di Siena, where they are displayed in the museum of the archive; others are in museums in Europe and the United States. Among their painters are some of the best-known names of Sienese art, from [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html) to Giovanni di Paolo, Sano di Pietro and Francesco di Giorgio.
 
 At the head of this series stands a small panel by a painter known only from the accounts. Its importance lies less in its quality than in its date: it is the earliest surviving example of a form of civic image that Siena made its own.
 

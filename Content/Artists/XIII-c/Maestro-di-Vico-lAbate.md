@@ -162,7 +162,7 @@ The stories follow the legend of Saint Michael. Dami read them as the investitur
 
 The dossal has been restored several times. The national catalogue records restorations in 1946, 1963, 1972 and 1977–1978. The Fototeca Ragghianti records earlier work in 1937 and in 1976. [Ornella Casazza](/scholars.html#casazza-ornella) and Umberto Baldini were among the restorers of the Opificio delle Pietre Dure. Baldini published the restoration in 1980.
 
-Between 1983 and 1989 the dossal was kept in Florence, before the museum of San Casciano opened. Two entries of the *Enciclopedia dell'Arte Medievale* (1994) place it in the Uffizi, perhaps for this reason. Today it is back in the territory of its church. It hangs in the museum with other works from the churches of the area. The museum also holds Ambrogio Lorenzetti's Madonna of 1319 from the same church.
+Between 1983 and 1989 the dossal was kept in Florence, before the museum of San Casciano opened. Two entries of the *Enciclopedia dell'Arte Medievale* (1994) place it in the Uffizi, perhaps for this reason. Today it is back in the territory of its church. It hangs in the museum with other works from the churches of the area. The museum also holds [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html)'s Madonna of 1319 from the same church.
 
 ## From the Master of Saint Michael to the Master of Vico l'Abate
 

@@ -220,7 +220,7 @@ The presbytery of San Leonardo al Lago is decorated with a cycle of the life of 
 
 The young Mary, dressed in white, climbs a long flight of steps to the temple, where the high priest, in rich vestments, bends to receive her. At the foot of the stairs her mother Anne, in a dark mantle, follows her with a group of women; at the right Joachim and other bearded men watch. The temple is an open structure of slender columns crowned by a domed lantern, seen in a perspective that leads the eye to the central figure.
 
-The composition follows a Sienese model. The Presentation was one of the scenes of the life of the Virgin painted in the great cycles of the cathedral of Siena and the hospital of Santa Maria della Scala, and Lippo Vanni drew on the architectural settings and the narrative clarity developed by Pietro and Ambrogio Lorenzetti in the first half of the century.
+The composition follows a Sienese model. The Presentation was one of the scenes of the life of the Virgin painted in the great cycles of the cathedral of Siena and the hospital of Santa Maria della Scala, and Lippo Vanni drew on the architectural settings and the narrative clarity developed by Pietro and [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html) in the first half of the century.
 
 Around the lunette, the painter placed smaller figures: female saints in the frieze below, one labelled *Maria Magdalena*, others in the panels of the pilasters, and personifications of virtues in medallions on the arch. The decoration of the whole space, with its ornamental bands and painted architecture, gives the presbytery the character of a richly adorned chapel.
 
