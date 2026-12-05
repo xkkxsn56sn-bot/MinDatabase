@@ -5708,6 +5708,104 @@
       "sha256": "f639488bdf2f1dafabceccc2500fa4d5f61f7b61f3cde51e51888d750482fda2"
     },
     {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-02-zoom.jpg",
+      "width": 1218,
+      "height": 1959,
+      "bytes": 557637,
+      "sha256": "d2e46161c2d49e27660f57ecda0677f344497a1c181431f96f0dde835c980412"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-04-zoom.jpg",
+      "width": 1432,
+      "height": 2016,
+      "bytes": 293678,
+      "sha256": "a3959cdf13dd3561034ed8b66032055627bbd3eb816093a05ef50299e5dc24dc"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-05-zoom.jpg",
+      "width": 1602,
+      "height": 3000,
+      "bytes": 931815,
+      "sha256": "2c3709acbbff447200b648d7904bf4f66ff8bd71aea8d65d707c555f50757e75"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-06-zoom.jpg",
+      "width": 1538,
+      "height": 3000,
+      "bytes": 880137,
+      "sha256": "454dcd71b51e869571faddbb1d10350b6735db91ea4ceddb8086589c0ac3b4e7"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-07-zoom.jpg",
+      "width": 1860,
+      "height": 3000,
+      "bytes": 921205,
+      "sha256": "0a1949bc419f81a0598fba3d700c7e6e0d6106b4deb306aa63654ce0f7cf4478"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-08-zoom.jpg",
+      "width": 1063,
+      "height": 1800,
+      "bytes": 352742,
+      "sha256": "86a7adfd8e3094b0cf0e2c2b2b03672cb3c55959ec560e143504e57381b7da38"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-09-zoom.jpg",
+      "width": 1530,
+      "height": 3000,
+      "bytes": 704953,
+      "sha256": "7a91b6143a072ce3a5bd6135ac066bd6e5f316e4c5af29a189a2cd4b2f7dc12a"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-11-zoom.jpg",
+      "width": 1588,
+      "height": 2440,
+      "bytes": 623619,
+      "sha256": "d3b30b501da77f3a86539b054785987c09a24e108c380473da882600430ba687"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-12-zoom.jpg",
+      "width": 1700,
+      "height": 1916,
+      "bytes": 1050256,
+      "sha256": "1aaafb9188525ab534dd3f366c10ba52b6ac4be3a246c3b6d52753ae1ad1d1da"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-13-zoom.jpg",
+      "width": 1793,
+      "height": 3000,
+      "bytes": 1121699,
+      "sha256": "c67c416036cd54a985fdfaf956db2db3520419ae4d88a0062fadbdaa0c79defe"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-14-zoom.jpg",
+      "width": 2059,
+      "height": 3000,
+      "bytes": 1239490,
+      "sha256": "f7507e6b833321496dcd1b83edca3ea96f6f1470b9a78f6f98c6941ff5970270"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-15-zoom.jpg",
+      "width": 2480,
+      "height": 3000,
+      "bytes": 1208665,
+      "sha256": "3f1801469e5bf6375362420398be4fcb4fe5aa7b34aec2feacd73c1c102c1a22"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-16-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1104154,
+      "sha256": "b158c101fa17797d83279739ce6f9ca8a50beff72fde90c02717e033a542ba82"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-17-zoom.jpg",
+      "width": 1473,
+      "height": 3000,
+      "bytes": 685586,
+      "sha256": "deab80e2a196e04eeafed4976baf5fd56b69a60a34dacc6abb70fee0d1d583ee"
+    },
+    {
       "path": "Images/Maestro-di-Panzano/maestro-di-panzano-01-zoom.jpg",
       "width": 2576,
       "height": 2042,
@@ -8562,6 +8660,181 @@
       "height": 2576,
       "bytes": 1500313,
       "sha256": "525a791cdef6c37cfee25cd5d426e542fd5867cfc28f1f6ea97c48f418f8728a"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-56-zoom.jpg",
+      "width": 2820,
+      "height": 1904,
+      "bytes": 950329,
+      "sha256": "00a19c89d180e0fdbee5c5243150fde1441141e307cb2c4d71c0bee820e6fe4b"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-57-zoom.jpg",
+      "width": 1586,
+      "height": 3000,
+      "bytes": 732808,
+      "sha256": "1dc2ba891616e777a103ae51ef234d6b2eefb7339b6dcd06ac76ce423a2770cf"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-58-zoom.jpg",
+      "width": 1940,
+      "height": 3000,
+      "bytes": 639022,
+      "sha256": "04fa293420d337f0d9791e3217ab6fb90758080ebf7f2bec4d7f9b3f6bc6f0a2"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-59-zoom.jpg",
+      "width": 1897,
+      "height": 2400,
+      "bytes": 1178855,
+      "sha256": "067a51519c04e0d78988fe0d357e700d1e1397e2882dcced8d8f3dcfa005b89c"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-61-zoom.jpg",
+      "width": 1983,
+      "height": 3000,
+      "bytes": 946323,
+      "sha256": "c3d252560beac91cf5a718423f84a67b1a438a40adcd66d1ea5cdb5077bb94a0"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-62-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 970209,
+      "sha256": "135618eeb370f4f3419b34d7d933dec036056c7b1fc01f7b8732869d1f1a1113"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-67-zoom.jpg",
+      "width": 3000,
+      "height": 2021,
+      "bytes": 1234632,
+      "sha256": "16062f05496f832e267c31cdad1cfd1235fa8ca3e3e65833cfae6a59f0a4de28"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-69-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 881675,
+      "sha256": "6fc757cffa8def3636cbe3c224152ad5e4166696ff2555750d05b7bb1dc5cfb7"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-70-zoom.jpg",
+      "width": 2024,
+      "height": 2516,
+      "bytes": 861597,
+      "sha256": "150d5a7de1023447bd5c102ffa3115c29852c747dd73e231a6fe71101853eb2b"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-72-zoom.jpg",
+      "width": 3000,
+      "height": 2901,
+      "bytes": 1683660,
+      "sha256": "fa873da08cc6a3481090455d0b7ec9849cad5aa73817d2dfe0a9d7a7daaeac41"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-73-zoom.jpg",
+      "width": 1699,
+      "height": 3000,
+      "bytes": 1880460,
+      "sha256": "e89d35d1118b820974b16998d24ed309e4218365d967d0a8ec0a260cb5e9af9e"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-74-zoom.jpg",
+      "width": 2674,
+      "height": 3000,
+      "bytes": 2464858,
+      "sha256": "34786c628d9cbec6b4362db959def134ec1f135919aed67ad7c7a4bff1f41b57"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-75-zoom.jpg",
+      "width": 1470,
+      "height": 2915,
+      "bytes": 1016669,
+      "sha256": "14f3dc450f288ad651fc0e9b1e34e8387830e7d37b3785ddad6fc9d9072e9552"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-76-zoom.jpg",
+      "width": 1372,
+      "height": 2572,
+      "bytes": 456724,
+      "sha256": "c3f257638aebd813f2325d3b367389514b2b0df5e57b8a422840b1d2a53c0ffa"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-77-zoom.jpg",
+      "width": 2739,
+      "height": 3000,
+      "bytes": 1379913,
+      "sha256": "31da9c9c64d43d19c915bf5ca0798f1412b4c6ca77ba2d4996cd6fce30dc4240"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-78-zoom.jpg",
+      "width": 2383,
+      "height": 2500,
+      "bytes": 1390631,
+      "sha256": "5157e53ab44c78a6580ced97a352e8e91e936ed20675ad55f9d525e14e6608d2"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-79-zoom.jpg",
+      "width": 2509,
+      "height": 3000,
+      "bytes": 1124527,
+      "sha256": "0e1b3d65ceb77ee71acd956a5983f23ba8b6f13cf56f7370e0f37cd5b08a0f3c"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-80-zoom.jpg",
+      "width": 1920,
+      "height": 1890,
+      "bytes": 833473,
+      "sha256": "00ae73510009b3ca21bc0ac7a30a30b6e00f469a18f6b66f9e89ea2902a595ae"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-83-zoom.jpg",
+      "width": 1724,
+      "height": 3000,
+      "bytes": 589415,
+      "sha256": "cc3abad1137c2915b85b2c71954e703848a223ead95fc5d27e998791cc4c488e"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-84-zoom.jpg",
+      "width": 3000,
+      "height": 2059,
+      "bytes": 1500604,
+      "sha256": "0283c8931ab9d34b1b6d2f56a5cfd67051fed03083294809c4957a0c3912290d"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-85-zoom.jpg",
+      "width": 3000,
+      "height": 2953,
+      "bytes": 1177641,
+      "sha256": "c242a5dd282b58ee4b8c7344fff27eaf72989016a8bcc9dd394bc0682d8fc9f1"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-86-zoom.jpg",
+      "width": 1604,
+      "height": 2746,
+      "bytes": 866462,
+      "sha256": "7199dc289a53c9873599757615a95b9758a2038774eb27b333eb97fc68606043"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-87-zoom.jpg",
+      "width": 2736,
+      "height": 3000,
+      "bytes": 1474293,
+      "sha256": "986795d6f813217497d4d3fa5685dacaac1aafcd3a4460cd930e42b6a1c508d0"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-88-zoom.jpg",
+      "width": 3000,
+      "height": 2818,
+      "bytes": 1162873,
+      "sha256": "d2eb83cb9bb2c7630bedd0f24ba61c210507dc0fe80b2e3d8a0ab216c01cb0e8"
+    },
+    {
+      "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-89-zoom.jpg",
+      "width": 1600,
+      "height": 1980,
+      "bytes": 464904,
+      "sha256": "3fca464592e12858a99db9f622fce5306b7d6f83721f686c23ae11a58bb96b3e"
     },
     {
       "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-01-zoom.jpg",
