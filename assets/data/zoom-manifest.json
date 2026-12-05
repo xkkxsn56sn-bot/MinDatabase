@@ -5946,6 +5946,83 @@
       "sha256": "1bf81fd35e1ca3036bf412e1c97c9bbac3ceb9f3eebb42dc6381bf76d8ca24f9"
     },
     {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-10-zoom.jpg",
+      "width": 1861,
+      "height": 3000,
+      "bytes": 1130498,
+      "sha256": "7255838db4d6c3e61d5514fc8feb01accf3c76063404101b3932a991be30a8e1"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-11-zoom.jpg",
+      "width": 2242,
+      "height": 1867,
+      "bytes": 880411,
+      "sha256": "893dec2dd7fd79029782bf3671014379ca21fc8b51a9a76c79f696a77c6530e8"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-12-zoom.jpg",
+      "width": 2242,
+      "height": 1868,
+      "bytes": 724335,
+      "sha256": "148b5a9e9d370ee79dac874dee2e25a81a78ea5eb36ed70fa53fa31dc3d5d8e5"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-14-zoom.jpg",
+      "width": 1203,
+      "height": 1824,
+      "bytes": 289724,
+      "sha256": "84ac8c2f78b69b6d61acc05e043da5742f0d2fc8f588f7b7fa5ed2452d1614a2"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-15-zoom.jpg",
+      "width": 2673,
+      "height": 1860,
+      "bytes": 580119,
+      "sha256": "c3847546de4ee9ba075d3733e053321503cd720037a4cd711260438e3e9e063f"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-16-zoom.jpg",
+      "width": 1316,
+      "height": 2156,
+      "bytes": 279548,
+      "sha256": "45523c6dfd19be0b5806f5525da87db9fafb6a2bcf254d6d76843b83c3ede9b6"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-18-zoom.jpg",
+      "width": 2284,
+      "height": 2840,
+      "bytes": 740035,
+      "sha256": "124199283423a3e543f14bc922eb34b4ab1fdc57bc36e06a631149a44b7cd52b"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-19-zoom.jpg",
+      "width": 2038,
+      "height": 3000,
+      "bytes": 1161772,
+      "sha256": "e8aadc6fef5139561d30f7b4606162540e2a16cb7d93a1cbcb7ab9334fddbade"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-20-zoom.jpg",
+      "width": 3000,
+      "height": 2100,
+      "bytes": 1128502,
+      "sha256": "7bf7c8ee6d8afdf0e5b060208b359b3c67c9f71a1c9ba00458c9e621672c286c"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22-zoom.jpg",
+      "width": 3000,
+      "height": 2004,
+      "bytes": 1283409,
+      "sha256": "fc527bc1c6ed00384a5297974242857d51f43a5935c27a42a78ccda40b807003"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-23-zoom.jpg",
+      "width": 2204,
+      "height": 2412,
+      "bytes": 878348,
+      "sha256": "ed31ac0a2cbd6e8d8515c128b59044071126cc0af0af8d62a97d719d1b74a3c4"
+    },
+    {
       "path": "Images/Maestro-di-Santa-Primerana/maestro-di-santa-primerana-11-zoom.jpg",
       "width": 2000,
       "height": 1640,
