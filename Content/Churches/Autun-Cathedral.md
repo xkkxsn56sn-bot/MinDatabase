@@ -1,253 +1,925 @@
 ---
 layout: entry
 title: "Cathedral of Saint-Lazare, Autun"
-subtitle: "Supreme monument of Romanesque pilgrimage architecture and monumental sculpture in Burgundy"
-dates: "Commissioned c. 1120; consecrated 1132; relics translated 1146; narthex completed late 12th century; Gothic additions 15th century"
+subtitle: "Romanesque pilgrimage church built from about 1120 to house the relics of Saint Lazarus, consecrated by Innocent II in 1130 and cathedral of Autun from 1195, with the sculpture of Gislebertus"
+dates: "Begun c. 1120; consecrated 28 December 1130; relics translated 1146; porch rebuilt from 1178; co-cathedral 1195; spire after the lightning of 1468–1469"
 century: "XII"
 
 meta:
-  - title: "Core data"
+  - title: "CORE DATA"
     pairs:
+      - label: "Dedication"
+        value: "Saint Lazarus of Bethany"
+      - label: "Type"
+        value: "Church of the bishop and the secular chapter of Autun, built for the cult of Saint Lazarus; cathedral of the diocese of Autun"
       - label: "Location"
-        value: "Autun (ancient Augustodunum), Burgundy, France"
-      - label: "Dates"
-        value: "Commissioned c. 1120; consecrated 1132; relics translated 1146; Gothic additions 15th century"
-      - label: "Order"
-        value: "Secular cathedral chapter (diocese of Autun)"
-      - label: "Status"
-        value: "Monument historique (France)"
-      - label: "Architectural style"
-        value: "Romanesque pilgrimage church; Latin cross; three-storey nave elevation; banded barrel vault with ogival transverse ribs"
-      - label: "Tradition"
-        value: "Secular chapter; Cluniac reform orbit; pilgrimage church on the Via Tolosana network"
+        value: "Upper town of Autun (Saône-et-Loire), within the walls of the late antique castrum, beside the site of the cathedral of Saint-Nazaire"
+      - label: "Earlier building"
+        value: "Cathedral of Saint-Nazaire, which kept the relics of Lazarus until 1146 and was demolished in the eighteenth century"
+      - label: "Protection"
+        value: "Classé monument historique in 1840 (Mérimée PA00113073); property of the French State, managed by the Centre des monuments nationaux and used for Catholic worship"
+      - label: "Fundamental study"
+        value: "D. Grivot and G. Zarnecki, Gislebertus, Sculptor of Autun, 1961 (French edition 1960)"
 
-  - title: "Founders & patrons"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Bishop Étienne de Bâgé (initiated building campaign, c. 1120)"
-      - "Pope Eugenius III and King Louis VII of France (translation of relics, 1146)"
-      - "Bishop Jean Rolin (Gothic belfry and restorations, 1462–1469)"
-      - "Chancellor Nicolas Rolin (donor of Jan van Eyck's Madonna of Chancellor Rolin, c. 1435)"
+      - "Saint-Lazare was not built to replace Saint-Nazaire: the two churches shared the cathedral service after 1195"
+      - "The year of the consecration is given as 1130, 1131 or 1132 in the sources; the date 28 December 1130 is the best supported"
+      - "The year of the translation of the relics is given as 1146 or 1147; the date 20 October 1146 is the best supported"
+      - "The north portal, the tomb of Lazarus and the archivolt of the Elders were destroyed in 1766 and survive only in fragments"
+      - "The relics venerated at Autun are now thought to be those of an early bishop of Marseille, not of the Lazarus of the Gospel"
 
-  - title: "Key phases"
-    list:
-      - "Relics of Saint Lazarus acquired from Marseille (9th century)"
-      - "Building commissioned by Bishop Étienne de Bâgé (c. 1120)"
-      - "Consecration of the cathedral (1132)"
-      - "Sculptural campaign of Gislebertus: tympana, lintel, nave capitals (c. 1130–1140)"
-      - "Solemn translation of relics; Pope Eugenius III and King Louis VII presiding (1146)"
-      - "Tomb of Lazarus constructed in the choir (1170–1180)"
-      - "Narthex and western portal programme completed (late 12th century)"
-      - "Saint-Lazare confirmed as sole cathedral (1195)"
-      - "Gothic additions: spire, flying buttresses, new belfry by Bishop Jean Rolin (1462–1469)"
-      - "Canons plaster over the Last Judgment tympanum (1766)"
-      - "Van Eyck's Madonna of Chancellor Rolin housed in Saint-Lazare (1793–1805), then transferred to the Louvre"
-      - "Tympanum rediscovered (1837)"
-      - "Crossing-tower capitals transferred to interior chapter house (19th century)"
-      - "Long-term treasury restoration (20th–21st century)"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "c. 972"
+        value: "Bishop Gerard brings the relics of Lazarus from Marseille to Saint-Nazaire"
+      - label: "1112"
+        value: "Étienne de Bâgé becomes bishop of Autun"
+      - label: "c. 1120"
+        value: "Work begins on a site given by Duke Hugh II of Burgundy"
+      - label: "28 December 1130"
+        value: "Consecration by Pope Innocent II"
+      - label: "1132"
+        value: "Privilege of Innocent II confirming the duke's gift of the site"
+      - label: "20 October 1146"
+        value: "Translation of the relics from Saint-Nazaire under Bishop Humbert"
+      - label: "1178"
+        value: "Concession of Duke Hugh III for the porch and the steps"
+      - label: "2 July 1195"
+        value: "Rule of the legate Melior: the chapter serves Saint-Lazare from Easter to All Saints"
+      - label: "Late 13th century"
+        value: "Flying buttresses added to the nave"
+      - label: "1468–1469"
+        value: "Lightning destroys the old crossing tower; the stone spire is built for Cardinal Jean Rolin"
+      - label: "1766"
+        value: "The chapter destroys the north portal, the tomb of Lazarus and the rood screen and plasters the west tympanum"
+      - label: "1837"
+        value: "The tympanum is uncovered by the Abbé Devoucoux"
+      - label: "1840"
+        value: "Classified as a historic monument"
+      - label: "1860–1863"
+        value: "Restoration under Viollet-le-Duc; crossing capitals replaced by copies"
+      - label: "1939"
+        value: "Removal of the eighteenth-century marble casing of the apse"
+      - label: "1948"
+        value: "The head of Christ is returned to the tympanum"
+      - label: "2009"
+        value: "Restoration of the west portal"
 
-  - title: "Key artists"
+  - title: "KEY WORKS"
     list:
-      - "Gislebertus (active c. 1130–1140) — principal sculptor; tympana, Eve lintel, ~60 historiated capitals; signed *Gislebertus hoc fecit*"
-      - "Workshop assistants of Gislebertus (anonymous) — secondary and ornamental capitals"
-      - "Bishop Étienne de Bâgé — intellectual author of the iconographic programme"
+      - "West portal with the Last Judgement tympanum signed GISLEBERTVS HOC FECIT"
+      - "Historiated capitals of the nave, aisles and choir"
+      - "Capitals of the crossing, in the former chapter library"
+      - "Fragments of the north portal, including the Eve (Musée Rolin)"
+      - "Statues and fragments of the tomb of Lazarus (Musée Rolin)"
+      - "Window of the Tree of Jesse, 16th century"
 
-  - title: "Key works"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Last Judgment tympanum of the western portal, Gislebertus, c. 1130–1135 (in situ)"
-      - "Temptation of Eve, northern doorway lintel, Gislebertus, c. 1130 (Musée Rolin, Autun)"
-      - "Historiated nave and chancel capitals, Gislebertus and workshop (in situ and Musée Rolin)"
-      - "Tomb of Lazarus in the choir, 1170–1180 (in situ)"
-      - "Sacramentary of Marmoutier, c. mid-9th century (Bibliothèque Municipale d'Autun, Ms. S 19)"
-      - "Jan van Eyck, Madonna of Chancellor Rolin, c. 1435 (now Musée du Louvre, Paris)"
+      - "Consecration: 28 December 1130 (Grivot and Zarnecki, Quarré, Héliot) or 1132 (Autun archéologique, Terret)"
+      - "Translation: 1146 (Gallia Christiana, Grivot and Zarnecki) or 1147 (inscription on the lead casket, Faillon)"
+      - "Tomb of Lazarus: made under Bishop Étienne de Bâgé (before 1140) or under Bishop Étienne II (1170–1189)"
+      - "Eve: found in 1856 (Grivot and Zarnecki) or in 1866 (Terret, Joconde)"
+      - "Rejected: the presence of Pope Eugenius III and King Louis VII at the translation of 1146"
+      - "Rejected: Saint-Lazare as a church on the Via Tolosana"
 
-  - title: "Thematic keywords"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Romanesque pilgrimage church and Cluniac reform"
-      - "Monumental Romanesque stone sculpture"
-      - "Last Judgment iconography and eschatological programme"
-      - "Historiated capitals and narrative stone carving"
-      - "Individual artistic identity in the Middle Ages"
-      - "Hagiography and relic cult of Saint Lazarus"
-      - "Byzantine and Ottonian pictorial conventions in Burgundian Romanesque"
-      - "Late antique (Roman Augustodunum) substratum"
-      - "Santiago de Compostela pilgrimage network"
-      - "Conservation history: inadvertent preservation and modern restoration"
+      - "Burgundian Romanesque church modelled on the third abbey church of Cluny"
+      - "Pointed barrel vault, three-storey elevation and fluted pilasters"
+      - "Classical models in the city: the Roman gates of Autun"
+      - "Sculpture of Gislebertus and his workshop, c. 1125–1135"
+      - "Gothic additions: flying buttresses, side chapels and spire"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Bishop Étienne de Bâgé (1112–c. 1136)"
+      - "Duke Hugh II of Burgundy (gift of the site)"
+      - "Pope Innocent II (consecration, 1130)"
+      - "Bishop Humbert of Bâgé (translation of the relics, 1146)"
+      - "Duke Hugh III of Burgundy (porch, 1178)"
+      - "Cardinal Jean Rolin (spire, chapels, sacristy)"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Tympanum plastered over in 1766 and uncovered in 1837"
+      - "Restoration of Viollet-le-Duc from 1860"
+      - "Studies of Victor Terret (1919–1925) and of Denis Grivot and George Zarnecki (1960–1961)"
+      - "Linda Seidel, Legends in Limestone (1999)"
+      - "Related entry on the site: Gislebertus"
 
 scholars:
-  - title: "Barral i Altet, Xavier"
-    url: "/scholars.html#barral-i-altet-xavier"
   - title: "Grivot, Denis"
     url: "/scholars.html#grivot-denis"
-  - title: "Werckmeister, Otto Karl"
-    url: "/scholars.html#werckmeister-otto-karl"
+  - title: "Jalabert, Denise"
+    url: "/scholars.html#jalabert-denise"
+  - title: "Porter, Arthur Kingsley"
+    url: "/scholars.html#porter-arthur-kingsley"
+  - title: "Sauerländer, Willibald"
+    url: "/scholars.html#sauerlander-willibald"
+  - title: "Seidel, Linda"
+    url: "/scholars.html#seidel-linda"
   - title: "Zarnecki, George"
     url: "/scholars.html#zarnecki-george"
 ---
 
 ## Introduction
 
-The Cathedral of Saint-Lazare at Autun, known in French as the *Cathédrale Saint-Lazare d'Autun*, stands as one of the supreme monuments of Romanesque art and architecture in Western Europe, combining liturgical function, sculptural brilliance, and theological purpose within a single monumental ensemble. Situated in the ancient city of Autun in the Burgundy region of central France — a city itself founded as the Roman *Augustodunum* — the cathedral occupies the highest and most strategically commanding position within the urban topography, a placement that underscores its civic as much as its sacred significance.
+*The* cathedral of Saint-Lazare stands at the top of the upper town of Autun, in southern Burgundy. Autun was founded by Augustus as Augustodunum, and two of its Roman gates still stand. The cathedral was built in the twelfth century inside the walls of the late antique citadel. Its tall stone spire, added in the fifteenth century, dominates the town and the surrounding hills. From a distance the church looks Gothic, but its interior is one of the great Romanesque buildings of Burgundy.
 
-Its construction arose directly from the religious and social dynamics of twelfth-century pilgrimage culture, when the veneration of saintly relics drew vast numbers of faithful across the entire European continent along routes converging toward Santiago de Compostela in northwestern Spain. The cathedral was conceived and ordered by Bishop Étienne de Bâgé around 1120 in response to the overcrowding of the earlier cathedral of Saint-Nazaire, which could no longer accommodate the throngs of pilgrims arriving to venerate what were believed to be the earthly remains of Lazarus of Bethany, the man whom the Gospel of John records as having been raised from the dead by Christ. These relics had passed into the possession of the church at Autun as early as the ninth century, when they were acquired from Marseille under the belief that they were identical with the remains of Lazarus of Aix, a conflation that proved extraordinarily fruitful for the religious economy of the region.
+The church was built to house the relics of Saint Lazarus, the man raised from the dead by Christ in the Gospel of John. The relics had been kept in the older cathedral of Saint-Nazaire since the tenth century. Work on the new church began about 1120, under Bishop Étienne de Bâgé. Pope [Innocent II](/endnotes.html#fn-innocent-ii) consecrated it on 28 December 1130, when it was still unfinished. The relics were carried into it in 1146.
 
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Autun/autun-01.jpg" alt="Cathedral of Saint-Lazare at Autun">
-  <figcaption>Cathedral of Saint-Lazare, Autun.</figcaption>
+Saint-Lazare was at first a pilgrimage church, not a cathedral. For most of the twelfth century the cathedral of Autun was Saint-Nazaire, which stood a few metres to the north. Only in 1195 did the chapter begin to hold its services in Saint-Lazare for part of the year. The older church was later abandoned and finally pulled down in the eighteenth century. Saint-Lazare then became the only cathedral of the diocese.
+
+The church is famous above all for its sculpture. The great tympanum of the west portal shows the Last Judgement and bears the inscription GISLEBERTVS HOC FECIT, "Gislebertus made this". The same hand carved many of the historiated capitals of the nave and choir. The sculptor and his work have their own entry on this site, on [Gislebertus](/Content/Artists/XII-c/Gislebertus.html). This page gives only a short account of the sculpture and concentrates on the building and its history.
+
+The history of the church can be reconstructed from charters, chronicles and later descriptions. A privilege of 1132, a ducal concession of 1178 and a rule of 1195 are preserved in the cartulary of the chapter. An enquiry of 1482 into the relics of Lazarus describes the portals and the tomb before their destruction. In 1766 the canons destroyed or covered much of the medieval decoration. The rediscovery of the tympanum in 1837 began the modern study of the church.
+
+The fundamental modern study is the book of [Denis Grivot](/scholars.html#grivot-denis) and [George Zarnecki](/scholars.html#zarnecki-george), published in French in 1960 and in English in 1961. The account that follows relies on it, on the older studies of the Abbé Victor Terret and on the official records of the French State. Where the sources disagree on a date, the disagreement is stated. The fragments of the destroyed works are now in the Musée Rolin in Autun, which has been closed since October 2022. The museum is expected to reopen in 2030.
+
+## The Relics of Lazarus
+
+*Lazarus* of Bethany was the brother of Martha and Mary. According to the Gospel of John, Christ raised him from the dead four days after his burial. The Gospels say nothing about his later life. In the Middle Ages legends filled this silence. In the Greek East he was said to have become bishop of Kition in Cyprus.
+
+In the West a different legend grew up. According to it, Lazarus came to Provence by sea with his sisters and became the first bishop of Marseille. Mary was identified with Mary Magdalen, whose body was venerated at Vézelay in northern Burgundy. The two cults were connected from the beginning. Grivot and Zarnecki saw them as parallel developments, and the rivalry between Autun and Vézelay runs through the history of the church.
+
+The relics came to Autun in the second half of the tenth century. Bishop Gerard of Autun, who died in 975 or 976, brought them from Marseille. The sources place the translation about 957 or on 1 September 972. They were laid in a sarcophagus to the right of the high altar of Saint-Nazaire. The cathedral of Autun thus held the whole body of Lazarus, or what was believed to be his body.
+
+Modern research has changed the identity of the saint. The city of Autun now states that the relics are those of an early bishop of Marseille of the fifth century. The medieval faithful, however, saw in them the friend of Christ. Lazarus was also confused with the poor Lazarus of the parable, covered with sores. For this reason he became the patron of lepers.
+
+Pilgrims came to Autun in the hope of a cure. Grivot and Zarnecki record that lepers gathered at the church on 1 September, the feast of Lazarus in Burgundy. Their presence was a problem for the clergy of Saint-Nazaire. According to Grivot and Zarnecki, this may have been one reason for building a separate church. Later the chapter built a large porch where the sick could venerate the saint without entering.
+
+The cult also had a political side. Avallon, a town of the diocese, owned a gold reliquary of the head of Lazarus. In 1078 Duke Hugh I of Burgundy gave the church of Avallon to Cluny, against the rights of the bishop. The bishop and the canons of Autun recovered it only in 1116. Grivot and Zarnecki rejected the view that the canons claimed the whole body only after this date.
+
+## The Founding of the New Church
+
+*Saint-Nazaire* stood in the upper town, within the walls of the late antique castrum. Charles the Bald gave the castrum to Bishop Adalgarius about 875. Part of it later passed to the dukes of Burgundy. The new church therefore needed the consent of the duke. Duke Hugh II gave the site, just south of Saint-Nazaire.
+
+The gift is known from a privilege of Pope Innocent II. It is dated at Lyon on 26 February 1132. In it the pope confirmed to the chapter the land "in which the church of Saint Lazarus" was being built. The land had been granted to the canons by "the illustrious Hugh, duke of Burgundy". This is the oldest document that names the church.
+
+The date of the gift itself is not known. Most scholars place the beginning of the work about 1120, and Grivot and Zarnecki accept this date. Pierre Héliot and the city of Autun give the same date. Walter Berry proposed a slightly wider range, about 1110–1120. The church was certainly begun before 1130.
+
+Bishop Étienne de Bâgé was elected in 1112. Within a year he obtained from Hugh II the return of church property seized by the duke's father. The restitution was complete by 1120. He was close to Cluny, and in about 1136 he resigned and became a monk there. His episcopate gave the canons the land, the money and the good relations with the duke that the work required.
+
+Pope Calixtus II spent Christmas 1119 at Autun. His sister Ermentrude, widow of Thierry of Montbéliard, lived in the town with her son, a canon of the cathedral. She was later buried in the middle of the choir of Saint-Lazare. Some scholars have suggested that the pope's visit encouraged the project. No document confirms this.
+
+Grivot and Zarnecki noted that no consecration took place during the pope's visit of 1119. In their view, the work had therefore not yet begun. The church was built by the bishop and the canons, not by a monastery. It belonged to the chapter of Autun, a community of secular canons. Its link with Cluny lay in the bishop's sympathies and in its architecture.
+
+## Consecration and Translation
+
+*On* 28 December 1130 Pope Innocent II consecrated the new church. The pope was then travelling in France, after a disputed election in Rome. An anonymous account of the translation says that the church had been "dedicated and consecrated by the hand of the lord Innocent". The date 28 December 1130 is given by Grivot and Zarnecki, by Pierre Quarré and by Pierre Héliot. Some older authors give 1131 or 1132.
+
+The consecration did not mean that the church was finished. Such ceremonies were sometimes held over a building site. Grivot and Zarnecki thought that the eastern parts were then complete and the nave was under way. The sculptor Gislebertus was probably already at work. The west front and its portal were finished later.
+
+The relics were moved to the new church in 1146. The ceremony was led by Humbert of Bâgé, who had succeeded Étienne as bishop of Autun. The bishops of Chalon, Mâcon, Nevers, Évreux and Avranches were present. The duke of Burgundy and a count William also attended. No source places a pope or a king at the ceremony.
+
+The anonymous account dates the translation by a famous event. It says that it took place in the year when King [Louis VII](/endnotes.html#fn-louis-vii) took the cross at Vézelay, at Easter 1146. The writers of the *Gallia Christiana* fixed the day as Sunday 20 October 1146. The account also says that the porch of the church was "not yet completed". The building had taken more than a quarter of a century.
+
+The lead casket of the relics bore an inscription with the date 20 October 1147. It was seen when the casket was opened in 1727 and was lost after 1794. Some scholars followed the inscription and placed the translation in 1147. Others noted that the year seemed to be written in a different hand. It may have been added in the fourteenth century, when the head was placed in a separate reliquary.
+
+The bones were placed in a new sarcophagus behind the high altar. They lay in a church that was still being completed. In the following decades a great tomb was built over them. The tomb became the centre of the pilgrimage. It is described below with the lost north portal.
+
+## The Romanesque Building
+
+*The* church is a basilica with a nave and two aisles of seven bays. A projecting transept crosses it, and the choir has two bays with aisles. Three apses close the east end. The central apse was dedicated to Lazarus, the north apse to Mary Magdalen and the south apse to Martha. The axis of the church turns slightly south-east, perhaps because of the shape of the site.
+
+The elevation of the nave has three storeys. The lowest storey, with pointed arches on cruciform piers, is as tall as the two upper storeys together. Above it runs a triforium of three arches in each bay, of which only one is open. The clerestory has a single window in each bay. The nave, transept and choir are covered by pointed barrel vaults with transverse arches, and the aisles by groin vaults.
+
+The model of this elevation is the third abbey church of Cluny, begun in the late eleventh century. Grivot and Zarnecki and Pierre Héliot both made this comparison. At Cluny, however, the clerestory had three windows in each bay. The builders of Autun adopted the scheme on a smaller scale. Héliot thought that the main body of the church was built under two successive master masons.
+
+The arches of the triforium are framed by fluted pilasters. Cluny used such pilasters a little earlier, but the motif is classical. At Autun the builders could study it on the Roman gates of the city. The Porte d'Arroux carries a gallery of arches with fluted pilasters very like the triforium of the cathedral. Grivot and Zarnecki saw in it a direct model.
+
+The apse shows a change of plan. Its two lower storeys differ in their pilasters and string-courses. Grivot and Zarnecki concluded that the plan changed after the first two storeys were built. At the same time, in their view, a new sculptor appeared: Gislebertus. The decoration of the apse also changed between the two storeys.
+
+The crossing is covered by a dome on squinches. The original tower above it was of wood and was burnt by lightning. The present stone tower and spire belong to the fifteenth century. The vault of the nave was rebuilt in 1845 in lighter materials but in its original form. Despite later changes, the interior still shows the Romanesque church.
+
+## The Sculpture of Gislebertus
+
+*The* sculpture of Saint-Lazare is the work of a master whose name is carved on the tympanum. The inscription GISLEBERTVS HOC FECIT runs below the feet of Christ. Its meaning is discussed in the entry on Gislebertus. Grivot and Zarnecki read it as the signature of the sculptor. Other scholars have read it differently.
+
+Grivot and Zarnecki attributed to Gislebertus the west portal, the north portal and about fifty capitals of the nave. They placed all his work at Autun between about 1125 and 1135. In their view he began with the capitals of the choir and the north portal. He then carved the west tympanum, which was ready about 1135. The nave could be vaulted only after the west wall was complete.
+
+The west tympanum shows Christ in Majesty at the Last Judgement. It is made of twenty-nine pieces of stone and is 6.40 metres wide at its base. On the lintel the dead rise from their tombs, the elect on the left and the damned on the right. To the right of Christ, Saint Michael weighs souls against a devil. The scene is a famous example of the [psychostasis](/endnotes.html#fn-psychostasis), the weighing of souls.
+
+The capitals of the nave and aisles show scenes from the Old and New Testaments, the lives of saints and moral themes. Others are carved with foliage, animals and monsters. Grivot and Zarnecki counted 128 foliage capitals in the nave and aisles alone, most of them carved by assistants. Some capitals still keep traces of their original paint. An analysis published by Grivot and Zarnecki found iron oxide red, azurite, ochre and white lead.
+
+[Willibald Sauerländer](/scholars.html#sauerlander-willibald) studied the composition of the tympanum in 1966. According to a summary by Francis Salet, he thought that the image of Christ in glory took shape in Burgundy, perhaps at the portal of Cluny. Grivot and Zarnecki compared the capitals with those of Vézelay, Saulieu and other Burgundian churches. Many subjects at Autun recur, with variations, in these buildings. The workshop of Autun was part of a wider Burgundian school.
+
+The capitals of the crossing are now in the former chapter library. They were replaced by copies in the 1860s, when the piers of the crossing were rebuilt. The originals can be seen at close range, unlike those of the nave. Several of them are described in the catalogue below. The other capitals and the tympanum are discussed in the entry on Gislebertus.
+
+## The North Portal and the Tomb of Lazarus
+
+*The* north portal was for a long time the main entrance of the church. It faced Saint-Nazaire and gave the shortest way between the two churches. The west portal, by contrast, looked onto the cemetery of the clergy. The enquiry of 1482 describes the north portal. Its tympanum showed the Raising of Lazarus, and its lintel showed Adam and Eve.
+
+A statue of Lazarus as bishop, with a mitre, stood on the trumeau. Four capitals and one arch of the portal still survive in place. The capitals show the parable of Dives and Lazarus and two other scenes. Grivot and Zarnecki thought that the whole programme was planned with pilgrims and lepers in mind. The theme of compassion for the sick and the poor links the four scenes.
+
+In 1766 the chapter had the tympanum and the trumeau removed. Some fragments survive. The most famous is the Eve of the lintel, now in the Musée Rolin. It was found in the wall of a house built in 1769. Grivot and Zarnecki give the year of the discovery as 1856, while Terret and the French national records give 1866.
+
+[Denise Jalabert](/scholars.html#jalabert-denise) published a study of the Eve in 1949. She concluded that it was the work of Gislebertus and dated it soon after 1130. Other fragments in the Musée Rolin may come from the same portal. Among them are a youth in a hooded cloak, an Assumption of the Virgin and Saint Martin. An angel from the arch is in the Metropolitan Museum of Art in New York.
+
+The tomb of Lazarus stood in front of the central apse, behind the high altar. It was a large monument in the form of a small church, built of white, black and red stone. Its height was about eighteen to twenty feet, around six metres. Its inscription named the sculptor, the monk Martin, working "under the great bishop Stephen". Statues of Lazarus, his two sisters and the apostles Peter and Andrew belonged to it.
+
+The date of the tomb is disputed. Grivot and Zarnecki and other authors placed it under Bishop Étienne II, who died in 1189. Pierre Quarré identified the bishop with Étienne de Bâgé and dated the tomb before 1170. Francis Salet placed its completion about 1150. The tomb was demolished in 1766, and about five hundred fragments are now in the Musée Rolin.
+
+## From Pilgrimage Church to Cathedral
+
+*In* 1146 the porch in front of the west portal was still unfinished. At first it enclosed only the central and south entrances. In 1178 Duke Hugh III allowed the canons to build freely in the church, except for towers of war. He also allowed them to fill the place of the old steps before the doors. The porch was then enlarged to cover all three doorways.
+
+The porch has the same width as the church and two bays in depth. Above it the chapel of Saint Michael was built in imitation of the chapel above the entrance of Cluny. The ground in front of the porch was a burial place for the clergy and benefactors of the church. Access to the porch was by steps on its north side. The cemetery was suppressed in 1767.
+
+In 1195 the church received a new status. On 2 July the papal legate Melior issued a rule for the chapter. From Easter to the eve of All Saints the canons were to serve in Saint-Lazare, "in which the most holy body of Saint Lazarus rests". In winter they returned to Saint-Nazaire. Saint-Lazare thus became a cathedral, but Saint-Nazaire was not abandoned.
+
+At the end of the thirteenth century the upper walls of the nave were in danger. The thrust of the vault was pushing them outwards. Flying buttresses were added to hold them, and a building account of 1294–1295 records the work. Thanks to them the vault survived until its rebuilding in 1845. The upper walls of the nave were thus preserved.
+
+The wooden bell tower over the crossing was destroyed by lightning in 1468 or 1469. The sources disagree on the year. Cardinal Jean Rolin, bishop of Autun, built the present stone tower and spire. A bell named Marthe was cast for it in 1476. The *Gallia Christiana* praised the spire as of astonishing height and wonderful construction.
+
+Chapels were added along the aisles in the fifteenth and sixteenth centuries, one in each bay. Jean Rolin also built a sacristy on the south side of the choir. In about 1520 Bishop Jacques Hurault built a larger sacristy against the south transept. Its upper floor housed the chapter library. Today the room contains the original capitals of the crossing.
+
+## The Eighteenth Century
+
+*In* the eighteenth century the canons wished to modernise their church. In 1760 the choir received a new casing of marble and gilded wood. The work was carried out by the Lyon marble workers Jean-Marc and Henri Doret and the sculptor Jérôme Marlet of Dijon. The marble covered the central apse and damaged its capitals. It remained in place until 1939.
+
+In 1766 the chapter took more radical decisions. According to the city of Autun, the canons judged the old decoration to be "of a barbarous and primitive taste". On 24 January they first discussed the demolition of the altar and the tomb of Lazarus. The demolition was authorised on 31 May. In the same year they destroyed the rood screen of the fifteenth century.
+
+On 29 August 1766 the chapter decided to demolish the trumeau of the west portal. The statues of Lazarus and his sisters were cut away. The tympanum was walled up with bricks and plaster. The head of Christ, which projected too far, was broken off. The figures of the Elders of the Apocalypse on the inner archivolt were also cut away.
+
+The north portal suffered even more. Its tympanum, lintel and trumeau were removed, and the portal was rebuilt in a modern style. Some carved stones were reused as building material in the town. The Eve was found in such a wall, in a house built in 1769. Other fragments came to light in later centuries.
+
+The Revolution brought new losses. The lead casket of the relics, placed in the new altar in 1772, was last seen in December 1794. The treasury was dispersed, and much of its silver had already been melted down in the eighteenth century. A painting attributed to Jan van Eyck had left the cathedral for the Louvre by 1801. In compensation the State deposited other paintings in Autun.
+
+The plaster of 1766 protected the tympanum for seventy years. Hidden under the covering, the sculpture was spared from further damage. Only the head of Christ and the projecting parts had been cut away. The losses of the north portal and the tomb were much greater. They show what the west portal might have suffered.
+
+## Rediscovery and Restoration
+
+*On* 23 May 1837 the Abbé Devoucoux found the enquiry of 1482 in the archives of the bishopric. He read in it a detailed description of the west portal and its Last Judgement. He arranged for an examination of the plaster and found the sculpture intact beneath it. On 29 September the workmen began to uncover the tympanum, under the supervision of the architect Robelin. Since then the tympanum has been one of the most famous works of Romanesque art.
+
+In 1840 the cathedral was classified as a historic monument. In 1845 the vault of the nave was rebuilt. In 1848 a new approach to the church was made with steps facing the main door. In 1855 the steps were extended across the porch, and the chapels in its aisles were demolished. The turrets of the porch were rebuilt in 1873 on the model of Paray-le-Monial.
+
+The great restoration began in 1860 under the direction of Eugène Viollet-le-Duc. The trumeau of the west portal was rebuilt with new statues of Lazarus, Martha and Mary. A model of the trumeau by the sculptor Michel Pascal is dated 1859, and Terret dates the trumeau to 1863. In 1863 the architect Alphonse Durand rebuilt the piers of the crossing to support the spire. The original capitals of the crossing were replaced by copies and moved to the former chapter library.
+
+In October 1860, while the marble was removed from the piers of the choir, many fragments of the tomb of Lazarus came to light. The marble casing of the apse remained until 1939. Its removal revealed the twelfth-century masonry almost intact. The capitals of the apse, damaged in 1760, were uncovered again. Grivot and Zarnecki regarded those of the upper storey as the earliest surviving works of Gislebertus at Autun.
+
+The head of Christ from the tympanum had been kept in the Musée Rolin without being recognised. It was identified by Denis Grivot and the Abbé Berthollet. On 17 November 1948 it was put back in its place. Francis Salet reported its return in the *Bulletin monumental* in 1950. The tympanum regained its central figure after almost two centuries.
+
+In 1975 further fragments were identified in the Musée Rolin. Neil Stratford attributed some of them to the Elders of the west archivolt. The French State now lists twenty-eight fragments of the Elders, with crowned heads, musical instruments and cups, in the Musée Rolin. Ten other fragments, one with traces of red paint, are also listed. Together they give an idea of the lost archivolt.
+
+## The Cathedral Today
+
+*The* cathedral is owned by the French State and managed by the Centre des monuments nationaux. It is still used for Catholic worship. The service of heritage of the city of Autun publishes an online guide to the building. Its contributors include Brigitte Maurice-Chabard of the Musée Rolin and the archaeologists Sylvie Balcon-Berry and Walter Berry. Their work has added new documents and observations.
+
+In 1999 an enquiry of 1443 was found in the bishopric of Autun. It had been ordered by Philip the Good, duke of Burgundy, to establish the authenticity of the relics of Lazarus. It is older than the enquiry of 1482 and the description of 1646. These texts remain the main evidence for the history of the relics and the lost works. [Linda Seidel](/scholars.html#seidel-linda) studied the cult of Lazarus, the tomb and the inscription of the tympanum in her book *Legends in Limestone* (1999).
+
+The west portal was restored in 2009. During the work eight fragments of the tympanum were put back in their places. The book *Révélation, le grand portail d'Autun* (2011) is devoted to the portal and its history. The fragments of the Elders in the Musée Rolin were not put back. The inner arch of the portal, from which they were cut in 1766, is still plain.
+
+The treasury of the cathedral occupies the former chapter library. Its presentation ended thirty years of restoration. Alongside the capitals of the crossing, it shows objects connected with the cult of Lazarus. Among them are fragments of a reliquary cupboard for the head of the saint, ordered by Cardinal Rolin. A silk cloth called the shroud of Saint Lazarus, of the tenth or eleventh century, is also listed among the objects of the church.
+
+Only two windows keep old glass. The Tree of Jesse in a chapel of the north aisle dates from the sixteenth century. Fragments of a Resurrection survive at the top of the window of the Rolin chapel. All the other windows date from the nineteenth and twentieth centuries. The chapels also keep tombs and altarpieces of the fifteenth to seventeenth centuries.
+
+The church of Saint-Lazare thus combines a Romanesque body with Gothic additions and modern restorations. Its history can be followed in the stones, the documents and the fragments in the museum. Its plan and elevation preserve the church consecrated in 1130. Its sculpture, partly hidden for seventy years, is among the most important of the twelfth century. The catalogue that follows describes the building and its works in twenty-eight images.
+
+## Catalogue
+
+### The West Front and the Porch
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-01.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-01-zoom.jpg" alt="Façade of a stone church seen from directly below against a clear blue sky. Two square towers with paired round-arched openings rise at the sides, joined by a low gable with three round-headed windows. Below them a deep round arch with a moulded border opens into the porch, its inner vault lit with a warm orange glow. Fluted pilasters and small capitals frame the arch, and the masonry shows blocks of pale and dark stone.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, west front, with the towers and the great arch of the porch, seen from below. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_Cath%C3%A9drale_St._Lazare_Fassade.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The decision to erect an entirely new sacred building, rather than merely enlarging the existing structure, reflects the ambition and theological self-confidence of the Burgundian episcopal establishment of the period, shaped profoundly by the reforming spirit of the Cluniac monastic movement. Construction proceeded rapidly by medieval standards, and the building was consecrated in 1132, with the relics of Lazarus ceremonially translated from Saint-Nazaire in 1146, after which both cathedrals operated in tandem for several decades — Saint-Lazare as the summer cathedral and Saint-Nazaire as the winter cathedral — before Saint-Lazare was confirmed as the sole cathedral of Autun in 1195. The narthex or western portico, among the most sculptural and iconographically complex portions of the building, was not completed until the very end of the twelfth century, while the Tomb of Lazarus in the choir was constructed between 1170 and 1180.
+*The* west front of Saint-Lazare is seen here from the foot of the steps, looking up. The view shows the two towers, the gable between them and the great arch of the porch. The porch stands in front of the three western doorways of the church. Its arch frames the main portal with the tympanum of the Last Judgement. The square in front of the church is narrow, and the whole front can be seen only from close below.
 
-Through subsequent centuries the building underwent considerable transformation, acquiring Gothic additions in the fifteenth century including a spire, flying buttresses, and new side chapels following a fire, as well as the replacement of the original Romanesque belfry by Bishop Jean Rolin between 1462 and 1469 after the earlier structure was destroyed by lightning. Despite these accretions and alterations, the interior of the cathedral has retained an overwhelmingly Romanesque character, preserving in stone a remarkable record of twelfth-century theological imagination, artistic skill, and ecclesiastical ambition.
+The porch is not part of the first building campaign. When the relics were translated in 1146, the porch was still unfinished. At first it covered only the central and south entrances. In 1178 Duke Hugh III of Burgundy allowed the canons to build in front of the doors. The porch was then enlarged to cover all three doorways.
 
-The cathedral's fame in art-historical scholarship rests above all on the extraordinary sculptural programme executed primarily by the master sculptor known as [Gislebertus](/Content/Artists/XII-c/Gislebertus.html), whose work on the capitals, portals, and tympana of Saint-Lazare represents one of the most coherent and expressive bodies of figurative stone carving surviving from the entire Romanesque period. The signature inscription *Gislebertus hoc fecit* — "Gislebertus made this" — carved beneath the feet of the majestic figure of Christ in the western tympanum, is among the most celebrated and debated artist's signatures in the history of medieval art, distinguishing this cathedral as a rare instance where a sculptor's individual identity was prominently acknowledged within a monumental sacred context.
+The towers belong to a much later phase. Grivot and Zarnecki record that the original turrets of the porch were rebuilt in 1873. The model for the rebuilding was the church of Paray-le-Monial. The upper parts of the front are therefore largely a work of the nineteenth century. The great arch and the lower walls keep more of the medieval structure.
 
-The building plan follows a Latin cross configuration, with an aisled nave of seven bays, a transept, and a three-stage choir with a semicircular apse, all of which reflects the spatial and liturgical requirements of a major pilgrimage church designed to channel large numbers of visitors through its interior while maintaining the integrity of monastic and canonical observance. The nave elevation is organized across three levels — grand arcade, triforium, and clerestory — a sophisticated vertical articulation made possible by the use of pointed arches, whose deployment at Autun has generated significant scholarly debate concerning the possible transmission of Islamic architectural forms through intermediary contacts in Spain and Sicily.
+Above the arch, the gable has three round-headed windows. Behind the gable lies the upper storey of the porch, which housed the chapel of Saint Michael. According to Grivot and Zarnecki, this chapel imitated the chapel above the entrance of Cluny. It was also dedicated to Saint Michael. The arrangement shows once more the influence of the great abbey on Autun.
 
-The cathedral's status as a *national monument of France*, formally recognized in the modern era, has ensured sustained institutional attention to its preservation and presentation, while its scholarly significance has attracted generations of art historians, archaeologists, and conservators. The treasury of the cathedral, which has been subject to exemplary restoration work over the past three decades, brings together the major liturgical objects, reliquaries, paintings, and sculptures that have adorned the building through the centuries, constituting a secondary but complementary repository of medieval material culture alongside the architecture itself. Saint-Lazare thus functions simultaneously as a work of architecture, a programme of monumental sculpture, a reliquary vessel on the grandest scale, and a document of Burgundian ecclesiastical history stretching across nearly a millennium.
+The arch is framed by fluted pilasters with small capitals. The same motif appears in the triforium inside the church. It derives from Roman architecture, and it can still be seen on the Roman gates of Autun. The builders used it on the outside as well as the inside of the church. It gives the whole building a classical character.
 
-## Materials and Techniques
+The masonry combines pale and darker stones. Grivot and Zarnecki note that the church is built of local sandstone. A harder limestone was brought from elsewhere for the carved parts. The tympanum, for example, is carved in a whitish limestone similar to that of Tournus. The difference between the materials can be seen in many parts of the building.
 
-The construction of the Cathedral of Saint-Lazare at Autun was achieved primarily through the exploitation of the fine-grained limestone available in abundant quantities from the geological formations of the Burgundian region, a material that offered medieval builders and sculptors alike an ideal combination of structural strength and workability for both large-scale masonry and intricate figurative carving. Burgundian limestone, quarried from the surrounding countryside, could be dressed into smooth ashlar blocks for wall construction or worked with considerable delicacy into the complex profiles and undercut surfaces demanded by the sophisticated sculptural programme that constitutes the cathedral's chief artistic glory.
+The space in front of the porch had a long history. For centuries it was a burial ground for the clergy and the benefactors of the church. Access to the porch was by steps on its north side. The cemetery was suppressed in 1767, and a new flight of steps facing the main door was built in 1848. In 1855 the steps were extended across the whole width of the porch.
 
-The masonry of the nave walls and arcade piers was laid with a precision and regularity characteristic of the most accomplished Cluniac building practice of the twelfth century, reflecting the direct influence of the great abbey church of Cluny III, then the largest church in Christendom, whose constructional methods and spatial organisation served as the primary model for Saint-Lazare. The vaulting system adopted for the nave represents one of the most technically ambitious aspects of the building's construction, employing a banded barrel vault with ogival transverse ribs disposed across the seven nave bays in a manner derived directly from the vaulting solutions developed at Cluny, a system that distributes the lateral thrust of the vault across the piers without recourse to the external flying buttresses that would later become characteristic of Gothic architecture. The pointed arch, deployed throughout the nave arcades and clerestory openings as well as in the vaulting, is a technically significant feature of the Autun building that predates its canonical association with Gothic architecture, demonstrating that the pointed form was already in use within Romanesque contexts where structural efficiency rather than stylistic transformation was the primary motivation.
+Today the porch is the main entrance of the cathedral. In the Middle Ages, however, the north portal was used as the principal entrance. The west front faced the cemetery and was of secondary importance in daily use. The great portal was nevertheless the most richly decorated part of the church. Its tympanum is described in the next entry.
 
-The capitals, which constitute one of the most extensive and best-preserved ensembles of Romanesque historiated stone carving anywhere in Europe, were carved in the round from individual limestone blocks, with Gislebertus exploiting the inherited Corinthian capital form as a compositional armature for complex multi-figure narrative scenes. The sculptor's technique involved a sophisticated understanding of the relationship between the architectural function of the capital and its pictorial content, integrating the curling acanthus-derived volutes and corner leaves of the classical prototype into the compositional logic of the biblical narrative, so that vine tendrils become the rope from which Judas hangs, or the scrolling foliage frames and isolates individual figures within the story.
+### The West Portal and the Tympanum of the Last Judgement
 
-The carving of the great tympanum of the Last Judgment, which measures approximately 640 centimetres in width and required double lintels supported by a central trumeau column to bear its considerable weight, demonstrates the builders' and sculptors' ability to engineer monumental stone compositions that satisfied both structural and iconographic demands simultaneously. The deep undercutting visible in many of the tympanum figures, which creates dramatic contrasts of light and shadow across the relief surface, required exceptional technical command of the chisel, particularly given that the limestone needed to be worked in situ after the blocks were lifted and positioned, a procedure that demanded careful prior planning of the compositional scheme. The reclining figure of Eve, now preserved in the Musée Rolin at Autun, demonstrates perhaps most fully the refinement of Gislebertus's lapidary technique, with the sinuous horizontal elongation of the naked figure, her gestures of shame and desire rendered with extraordinary psychological as well as physical sensitivity within the constraints of a rectilinear architectural field.
-
-The polychrome finish that originally covered both the tympanum and the capitals represents a dimension of the cathedral's material culture that has largely been lost to time and subsequent human intervention, yet contemporary accounts and close technical examination confirm that the sculptural surfaces were painted with mineral-based pigments that would have dramatically enhanced their legibility and emotional impact for medieval viewers. The Romanesque masonry of the interior walls was similarly treated with painted decoration, integrating the sculptural and pictorial programmes into a unified chromatic environment of a kind that is difficult to reconstruct from the building's current, largely unpainted condition.
-
-The chapter house of the cathedral, constructed on the first floor of the treasury precinct under Bishop Jacques Hurault, preserves in a dedicated display space the original carved capitals that were removed from the tower crossing in the nineteenth century following fears of structural collapse, their preservation in an interior environment constituting a major act of conservation that has protected them from the atmospheric deterioration that has affected the outdoor sculptures. The Gothic additions of the fifteenth century introduced dressed limestone of a slightly different character into the building fabric, visible in the spire, the flying buttresses, and the reconstructed belfry, creating a material dialogue between the Romanesque and Gothic phases of the building's history that is legible to the trained observer both on the exterior and in the transitional zones of the choir.
-
-## Artists and Their Background
-
-The dominant artistic personality associated with the Cathedral of Saint-Lazare is the sculptor known as Gislebertus, who worked at Autun approximately between 1120 and 1135 and whose extraordinary productivity and stylistic consistency across the entire sculptural programme of the building have made him the most thoroughly studied Romanesque artist in the entire French tradition. Almost nothing is known of his personal biography in the documentary sense — no birth date, no family origin, no record of training or workshop organisation survives in the written sources — and what scholars know of him must be reconstructed almost entirely from the internal evidence of the sculptures themselves, their stylistic development, their technical characteristics, and their relationship to comparable works at other sites.
-
-Traditional reconstructions place him at Cluny by around 1115, as one of the chief assistants to the so-called Master of Cluny contributing decorative sculpture to the western doorway of what was then the most influential Romanesque monastic complex in Western Christendom; then at the nearby pilgrimage church of the Madeleine at Vézelay, another major node on the routes to Santiago de Compostela, where the early tympanum of the main doorway has at various times been attributed to his hand; and finally at Autun from around 1125. These dates are inferential rather than documented, and the identity of Gislebertus is itself contested: the debate is set out in the entry on [Gislebertus](/Content/Artists/XII-c/Gislebertus.html). On that traditional account his arrival at Autun, by which time his personal style was firmly established, inaugurated a sustained campaign of sculptural production that would extend over roughly a decade and encompass the decoration of an estimated sixty or more capitals in the nave and chancel, the great tympanum of the western portal, the lintel of the northern doorway with the Eve figure, and several other portal elements.
-
-Gislebertus's style is immediately recognizable by its combination of elongated, highly expressive figures, their anatomies distorted in the service of emotional and theological communication rather than naturalistic description, with a compositional fluency and narrative inventiveness that distinguishes his work from that of any identifiable contemporary. His treatment of the human body owes something to the Byzantine pictorial tradition's use of hierarchic scale and the spiritualisation of physical form, yet transforms these inherited conventions through a distinctly Western energy, a sense of drama and psychological intensity that reaches its peak in the terrifying demons and the anguished souls of the Last Judgment tympanum.
-
-The Christ figure at the centre of the tympanum, by contrast, displays a serene and hieratic composure, enclosed within a mandorla and presiding over the cosmic drama of judgment with an authority that is simultaneously theological and aesthetic, demonstrating the sculptor's command of tonal and expressive contrast on a monumental scale. Among the most celebrated of the narrative capitals is that depicting the Three Magi asleep, where an angel touches the outstretched hand of one of the sleeping figures with a delicacy and narrative clarity that anticipates the humanistic tendencies of Gothic sculpture, while remaining fully embedded in the formal conventions of the Romanesque. The Suicide of Judas capital, in which the traitor is shown with a grimacing face and lolling tongue while demons assist in his hanging, demonstrates Gislebertus's capacity for psychological and moral intensity, employing the architectural tendrils of the Corinthian capital as the very rope of Judas's self-destruction in a tour de force of formal integration between narrative content and architectural context.
-
-It would be a reduction of the cathedral's artistic significance to treat it as the work of a single hand, however dominant Gislebertus's role may have been. Archaeological and stylistic analysis of the sculptural programme has identified the work of assistants and collaborators whose contributions, while subordinate in quality and inventiveness to those of the master, were essential to the completion of a project of such scope within the relatively concentrated timeframe suggested by the building's known history. Bishop Étienne de Bâgé, as the initiator and principal patron of the building campaign, must be acknowledged as a shaping intellectual and theological force behind the iconographic programme, since the selection of subjects for the capitals and portals, the arrangement of scenes in a sequence with clear didactic and liturgical logic, and the calibration of theological emphases throughout the building all reflect an ecclesiastical mind fully conversant with the theology and the reform agenda of the Cluniac world.
-
-The fifteenth-century phase of patronage associated with Bishop Jean Rolin introduced a second major artistic layer into the cathedral's history, commissioning the new belfry, the restoration of damaged elements, and a range of liturgical furnishings and painted works that reflect the very different aesthetic sensibility of the late Gothic period. The connection of the Rolin family to Burgundian artistic culture more broadly — Chancellor Nicolas Rolin was the patron of Jan van Eyck's *Madonna of Chancellor Rolin*, which was housed in Saint-Lazare from 1793 to 1805 before being transferred to the Louvre — suggests the extent to which the cathedral served as a focal point for the highest levels of aristocratic and ecclesiastical patronage in the region. The treasury's collection of objects associated with the Rolin patronage, now displayed alongside the Romanesque reliquaries and liturgical instruments in the restored treasury space, bears witness to this continuity of elevated artistic ambition across the multiple centuries of the building's active life.
-
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Autun/autun-02.jpg" alt="Madonna of Chancellor Rolin, Jan van Eyck">
-  <figcaption>Jan van Eyck (c. 1390–1441), Madonna of Chancellor Rolin, c. 1435, oil on panel, 66 x 62 cm, Paris, Musée du Louvre.</figcaption>
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-02.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-02-zoom.jpg" alt="Romanesque portal in pale stone under a vaulted porch. A large semicircular tympanum shows a tall seated Christ in an oval mandorla at the centre, with smaller figures crowded on both sides in two registers. Below runs a narrow lintel carved with a row of small figures. Two outer arches carved with roundels and foliage frame the tympanum, while the innermost arch is plain. The doorway is divided by a central pillar carrying three standing figures, and closed by two dark wooden doors with carved panels. Columns with carved and twisted shafts and foliage capitals line the jambs on both sides.">
+  <figcaption>Gislebertus, west portal with the tympanum of the Last Judgement, c. 1130–1135. Limestone. Autun, Cathedral of Saint-Lazare. The trumeau with Lazarus, Martha and Mary is a nineteenth-century reconstruction. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Portail_principal_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The scholarly debate surrounding the inscription *Gislebertus hoc fecit* has generated a body of interpretive literature that extends well beyond the circumstances of a single monument and touches on fundamental questions about the status of the individual artist in medieval culture and the degree to which personal authorship was a meaningful category within the collective, anonymous framework of Romanesque building workshops.
+*The* west portal is the most famous part of the cathedral. Its tympanum shows the Last Judgement, with Christ seated in a mandorla at the centre. The inscription GISLEBERTVS HOC FECIT is carved below his feet. The tympanum is made of twenty-nine pieces of stone and is 6.40 metres wide at its base. It is described in detail in the entry on Gislebertus.
 
-The foundational modern study of the Autun sculptures, the monograph authored by [Denis Grivot](/scholars.html#grivot-denis) and [George Zarnecki](/scholars.html#zarnecki-george) and published in 1960, established the methodological principles for the attribution of the entire sculptural corpus to Gislebertus and gave authoritative form to an interpretation of the inscription as a sculptor's proud declaration of individual authorship, a reading that exercised enormous influence on subsequent art-historical writing about Romanesque figurative art. This interpretation has been challenged by scholars who argue that the placement of the inscription — beneath the feet of the enthroned Christ rather than in a marginal or subsidiary position — represents not a sculptor's signature in the modern sense but a donor's dedicatory formula, or alternatively a reflexive statement by the patron identifying the building itself and its sculptural programme as a gift of a named benefactor in the tradition established by Gallo-Roman and early Christian dedicatory inscriptions.
+The tympanum rests on a lintel 6.40 metres long and 76.5 centimetres high. Grivot and Zarnecki note that the lintel is made of two pieces joined above the trumeau. The trumeau supports the lintel in the middle and divides the doorway in two. The figures on the lintel are carved in lower relief than those of the tympanum. On it the dead rise from their tombs at the sound of the angels' trumpets.
 
-The counter-argument, most fully developed by [Xavier Barral i Altet](/scholars.html#barral-i-altet-xavier) and others working within a revisionist framework attentive to the social conditions of medieval artistic production, holds that no adequate evidence of a secular or ecclesiastical patron named Gislebertus at Autun exists in the documentary sources, and that the specificity of the inscription's placement — precisely in relationship to the figure of Christ whose work it appears to authorise — is most naturally accounted for by the hypothesis of a sculptor unusually conscious of his own creative identity and anxious to record it within the most theologically charged space available to him. The ambiguity of the inscription thus mirrors the broader historiographical tension in Romanesque studies between approaches that foreground individual artistic identity and those that insist on the fundamentally collaborative and institutional character of medieval artistic production, a tension that the evidence of the Autun sculptures does not wholly resolve in either direction.
+Two carved arches surround the tympanum. The outer arch shows the signs of the zodiac and the labours of the months in roundels. The middle arch is carved with foliage. The innermost arch is plain today. According to Grivot and Zarnecki and to the city of Autun, it once carried the Elders of the Apocalypse.
 
-The organisation of the sculptural workshop at Autun has been reconstructed by stylistic analysis as a hierarchically structured enterprise in which Gislebertus served as master designer and primary executant, responsible for laying out the compositions of the most important works — the tympanum, the Eve lintel, and the majority of the nave capitals — while a complement of trained assistants executed under his direction the less conspicuous and iconographically less demanding elements of the decorative programme. Close examination of the capitals reveals a spectrum of quality and formal invention that ranges from the masterworks unanimously attributed to Gislebertus himself — the Magi capital, the Flight into Egypt, the Apparition at Emmaus, and the great eschatological scenes — through a substantial middle register of competent works that reflect his compositional solutions but lack his characteristic expressivity and anatomical energy, to a group of purely ornamental and foliate capitals whose execution was evidently entrusted to journeymen carvers with no responsibility for the figurative programme.
+The Elders were cut away in 1766, when the chapter decided to modernise the church. In the same year the trumeau was demolished and the tympanum covered with plaster. Fragments of the Elders, with crowned heads, musical instruments and cups, are now in the Musée Rolin. The French State lists twenty-eight of them. They were attributed to the archivolt by Neil Stratford in 1976.
 
-The sequencing of the sculptural campaign, as reconstructed from both stylistic evidence and the probable building history, suggests that work on the nave capitals began in the eastern bays and proceeded westward, following the liturgical priority of the choir over the nave and the structural logic of a building that was in liturgical use in its eastern portions before the nave was complete. This progression has enabled scholars to trace a demonstrable evolution in Gislebertus's own style across the campaign, from the somewhat stiffer and more schematic treatment of drapery and figure in the earliest chancel capitals to the increasingly fluid, psychologically probing, and formally ingenious solutions of the later nave works, an evolution that itself constitutes a document of the artist's maturation under the sustained pressure of the largest and most demanding commission of his career. The transmission of compositional models within the workshop — whether through drawn cartoons, three-dimensional clay or wax models, or the direct demonstration by the master of particular technical solutions — remains a subject of inferential reconstruction rather than documentary certainty, but the consistency of certain formal conventions across works of evidently different hands argues for a systematic process of design communication at the level of the workshop rather than the improvised, empirical transmission of forms from one carver to the next.
+The trumeau seen today is a work of the nineteenth century. It carries statues of Lazarus as a bishop and of his sisters Martha and Mary. The enquiry of 1482 describes the same three figures on the medieval trumeau. A model for the new trumeau by the sculptor Michel Pascal is dated 1859. Terret records that the trumeau was restored in 1863, during the works of Viollet-le-Duc.
 
-The influence of Gislebertus's Autun manner on the subsequent development of Romanesque sculpture in Burgundy and beyond constitutes one of the most clearly legible chapters in the history of medieval artistic transmission, traceable in the work of sculptors active at the collegiate churches of Saulieu and Beaune, in certain capitals of the abbey of Saint-Philibert at Tournus, and in more dispersed echoes detectable in workshop productions across the whole of central and eastern France during the second half of the twelfth century. At Saulieu in particular, the Basilica of Saint-Andoche preserves a group of historiated capitals whose relationship to the Autun workshop has been debated at length in the scholarship, with some scholars positing a direct apprenticeship connection between the Saulieu sculptors and Gislebertus's workshop and others attributing the formal similarities to the circulation of pattern models and the shared Cluniac architectural context rather than to any direct personal transmission.
+The capital above the trumeau is also modern. Grivot and Zarnecki considered it a fairly faithful copy of the original. The original capital, broken into three pieces, was preserved. The capitals of the jambs, by contrast, are partly original. Some of them illustrate subjects from the Old Testament, such as the story of Balaam.
 
-The particular combination of features most clearly derived from Gislebertus — the elongated, drapery-wrapped figures whose anatomical structure is subordinated to the linear patterning of their garments, the use of architectural foliage as both compositional frame and narrative device, and the dramatic contrast between the serene authority of sacred figures and the grotesque physicality of demonic ones — reappears in sufficiently transformed and individually inflected form in these regional workshops to suggest neither mere copying nor complete independence, but rather the operation of a shared visual language whose rules were learned from the Autun master's example and then adapted to the different spatial, theological, and institutional contexts of each new commission.
+The head of Christ was cut off in 1766, because it projected from the surface. It later found its way into the Musée Rolin without being recognised. Denis Grivot and the Abbé Berthollet identified it. It was put back in its place on 17 November 1948. The tympanum thus regained its central figure.
 
-The diffusion of Gislebertus's influence was further facilitated by the circulation of his former workshop members and apprentices outward from Autun after the completion of the main sculptural campaign around 1135, carrying with them the technical skills and compositional conventions they had acquired under his direction and redeploying them in new settings that collectively extended the reach of the Autun manner well into the third quarter of the twelfth century. The absence of any works securely attributable to Gislebertus after 1135 has traditionally been taken to indicate either his death at approximately that date or his movement to another building campaign whose identity has not been established, and the lack of any datable work that might bridge the Autun campaign and a subsequent phase of activity in another location remains one of the most persistent and tantalising lacunae in the biography of the most significant Romanesque sculptor identifiable by name.
+The whole portal was restored in 2009. During the restoration eight fragments of the tympanum were repositioned. The work was presented in the book *Révélation, le grand portail d'Autun* (2011). The portal is now protected by the porch, as it was in the twelfth century. The photograph shows its present state after the restoration.
 
-The iconographic programme of the capitals at Saint-Lazare reflects a body of theological sources whose selection and arrangement disclose the intellectual formation of Bishop Étienne de Bâgé and his canonical advisors within the reformed Cluniac tradition of the early twelfth century, drawing primarily on the Old and New Testaments, the Apocryphal Gospels, the writings of Pope Gregory the Great, and the moral-allegorical tradition inaugurated by Prudentius's *Psychomachia* for the subjects and compositional types that Gislebertus was then charged with translating into stone.
+### The West Portal within the Porch
 
-The Old Testament narratives selected for the nave capitals — including the story of the Three Hebrews in the Fiery Furnace, the scenes from the life of Simon Magus, and the Adoration of the Magi adapted from the account in Matthew — function within a typological framework in which the events of the Hebrew scriptures are understood to prefigure and illuminate the events of the Christian dispensation, a method of interpretation codified by the Church Fathers and sustained through the Carolingian and Ottonian periods into the Romanesque in the vast commentary literature produced by monastic scholars.
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-03.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-03-zoom.jpg" alt="Wide view under a stone porch showing a Romanesque portal with a carved semicircular tympanum, a lintel and three arches, above two dark wooden doors divided by a central pillar with three statues. On each side round arches open into the side bays of the porch, carried by massive piers with attached columns. A broad flight of stone steps runs across the foreground. The stone is pale, with some darker blocks, and the light is soft.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, the west portal within the porch, with the side arches of the porch and the steps. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(71)_Cath%C3%A9drale_Saint-Lazare_-_Ext%C3%A9rieur_-_Portail_occidental_-_00.jpg">GO69</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The New Testament scenes, by contrast, are organised around the two poles of sacred history that the Cluniac reform movement considered most urgently in need of visual emphasis in a pilgrimage context — the Incarnation, with its scenes of the Annunciation, Nativity, Presentation at the Temple, and Flight into Egypt, and the Passion and its aftermath with the scenes of the Apparition at Emmaus and Pentecost — together constituting a concentrated visual lectionary of the central mysteries of the Christian faith intended to guide the meditation of pilgrims whose journey through the nave replicated in spatial and liturgical terms their spiritual journey toward salvation.
+*This* view shows the west portal in its setting. The portal stands at the back of the porch, beneath its central vault. On each side, arches open into the side bays of the porch. The steps in front of the doors run across the whole width of the porch. The photograph shows how the porch frames and protects the portal.
 
-The moral-allegorical tradition represented by the Vices and Virtues capitals participates in a long exegetical lineage descending from Prudentius through the seventh-century encyclopaedist Isidore of Seville and the Carolingian theologian Rabanus Maurus, all of whose influence on the visual culture of the Cluniac world was extensive and well documented, and whose personification conventions — the virtues as enthroned, armed women, the vices as prostrate captives — Gislebertus translates into the three-dimensional vocabulary of the capital with characteristic inventiveness. The coherence of this iconographic programme across the entire nave and chancel argues strongly for the existence of a detailed written or drawn programme prepared in advance of the sculptural campaign, specifying the subjects to be treated in each bay and their theological relationships to one another and to the portal programme, and testifying to the close collaboration between the ecclesiastical patron and the master sculptor that was the precondition for the production of so theologically sophisticated and spatially unified a monument.
+The porch is as wide as the church. Like the church, it is divided into a central space and two side aisles. Each part has two bays, corresponding to the nave and the aisles inside. The side arches in this view lead to the aisles of the porch. They are carried by massive piers with attached columns.
 
-## Religious Art and Church Furnishings
+According to Grivot and Zarnecki, the arcades of the side aisles were later blocked. Two small chapels were built in them. In 1855 the steps were extended across the porch, and these chapels were demolished. The porch thus regained its open form. The present arrangement is largely the result of this nineteenth-century work.
 
-The religious art of the Cathedral of Saint-Lazare constitutes a comprehensive programme of theological instruction and spiritual orientation that addresses every level of the medieval congregation, from the educated canon or bishop capable of reading complex iconographic allusions to the illiterate pilgrim who could apprehend the essential truths of Christian eschatology through the visual narrative of the portal sculptures.
+The porch had a special function in the life of the church. Pilgrims came to Autun to pray at the tomb of Lazarus. Many of them were lepers, who hoped for a cure. Grivot and Zarnecki suggest that the porch allowed them to venerate the saint without entering the building. It served, in their words, as a kind of external church.
 
-The primacy of the Last Judgment tympanum as the dominant iconographic statement of the entire building reflects the Cluniac movement's characteristic emphasis on the moral and eschatological dimensions of the Christian life, and its placement at the western entrance — the threshold through which every visitor passes — ensured that the cathedral's fundamental theological message was communicated at the moment of entry, framing all subsequent experience of the interior within the context of divine judgment and the possibility of either salvation or damnation.
+The steps are also a modern addition. In 1178 Duke Hugh III allowed the canons to fill the place where the old steps had been. The charter says that they could level the area with paving. For centuries the ground in front of the porch was a cemetery. The present steps date from 1848 and 1855.
 
-The inscription carved on the base of the tympanum — "May this terror terrify those whom earthly error binds, for the horror of the images here in this manner truly depicts what will be" — constitutes one of the most explicit statements of the didactic function of medieval religious art to have survived from the Romanesque period, aligning the sculptural programme with the homiletic and pastoral goals of the reform church. Christ at the centre of the tympanum is enthroned in a mandorla and flanked by the Virgin Mary and the Apostles in the upper register, while in the lower register angels and demons conduct the weighing of souls, the saved moving toward the gate of heaven guarded by Saint Peter on the left, and the damned being seized by the grotesque hands of hell's demons on the right. The two men visible on the lintel bearing a cross and a scallop shell — the symbols respectively of the pilgrimage to Jerusalem and to Santiago de Compostela — establish a direct connection between the universal drama of salvation depicted in the tympanum and the specific devotional practice of the pilgrims who would have gathered before it, collapsing the distance between cosmic eschatology and contemporary religious life.
+The portal can be seen here with its jambs and columns. Some columns have twisted or carved shafts, while others are plain. The capitals of the jambs carry figures and foliage. Grivot and Zarnecki attributed the capitals of the west doorways to Gislebertus. Some of them have been restored or replaced.
 
-The Temptation of Eve, originally the lintel of the northern doorway and now preserved in the Musée Rolin, is a work of extraordinary psychological and theological complexity within the Romanesque idiom, depicting Eve naked and horizontal, her body sinuously extended as she reaches for the forbidden fruit while simultaneously concealing her face in a gesture of shame. The positioning of the nude female body in this reclining, horizontal format was unprecedented in Romanesque monumental sculpture and reflects both the sculptor's willingness to engage with the classical tradition of the reclining figure and his ability to transform that tradition into a vehicle for specifically Christian moral meaning.
+The light under the porch is soft and even. This helps the reading of the tympanum, which is carved in high relief. When it was painted, as it probably was, the effect must have been stronger. Grivot and Zarnecki noted traces of colour on a capital of the interior. The fragments in the Musée Rolin also keep some traces of red paint.
 
-The reliquary of Saint Lazarus, housed in the choir, was the material and devotional core around which the entire architectural programme was organised, and its construction between 1170 and 1180 represents the fulfilment of the original episcopal intention that had motivated the building of the cathedral half a century earlier. The treasury of the cathedral preserves a remarkable collection of liturgical instruments, silverware, and reliquaries that span the medieval period, constituting a material history of Catholic worship at Autun from the Romanesque through the late Gothic and Renaissance periods.
+The photograph was taken in 2023. It shows the portal after the restoration of 2009. The trumeau and its statues are nineteenth-century reconstructions. The tympanum, the lintel and the outer arches are medieval. The plain inner arch marks the place of the lost Elders.
 
-The objects associated with the Rolin patronage in the fifteenth century — including painted panels and sculpted devotional works — reflect the intersection of Burgundian ducal culture with the continuing life of the cathedral, as the most powerful families of the region invested in the embellishment of a building that served as a central expression of their own spiritual and social identity. The didactic programme of the interior capitals, with their range from the tenderly human — as in the Flight into Egypt, where the Virgin sits serenely on her mount — to the morally terrifying — as in the Vices and Virtues capital, where Charity and Patience literally tread upon demonic embodiments of Greed and Wrath — reflects a comprehensive theological curriculum rendered in stone for a largely non-literate congregation whose visual engagement with these images constituted a primary form of religious education.
+### The North Transept and its Portal
 
-The liturgical calendar of the cathedral was structured around the feast of Saint Lazarus as its supreme annual occasion, an event that drew pilgrims from across Burgundy and the wider French kingdom and that organised the entire ritual life of the chapter around the veneration of the relics housed in the choir. The translation of the relics in 1146, presided over by Pope Eugenius III and attended by King Louis VII of France, was itself an act of public religious theatre on the grandest contemporary scale, investing the cathedral with an apostolic and royal authority that reinforced its position within the ecclesiastical hierarchy of the French church and validated the theological claims being made on behalf of the identity of its relics.
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-04.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-04-zoom.jpg" alt="Tall view of the end wall of a transept in pale stone against a deep blue sky, rising in several storeys. At the bottom a round-arched doorway with wooden doors is reached by a short flight of steps with iron railings. Above it a row of small round arches, then round-headed windows and a blind arcade, and at the top a gable. To the left the base of a Gothic spire with pinnacles is visible, and to the right the long side of the church with chapels, flying buttresses and a small bell turret.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, north transept with the north portal, rebuilt in the eighteenth century, and the side of the nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(71)_Cath%C3%A9drale_Saint-Lazare_144.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The construction of the Tomb of Lazarus between 1170 and 1180, intended as the permanent monumental setting for these relics, represented the fulfilment of an architectural and devotional logic that had been set in motion half a century earlier by Bishop Étienne de Bâgé's decision to erect a building commensurate with their sacral importance, and its completion effectively realised the programme of the original building campaign in both material and liturgical terms. The pilgrimage infrastructure that grew up around Saint-Lazare in the twelfth and thirteenth centuries — including hostels, hospitals, and subsidiary chapels in the town — constituted a material expression of the cathedral's religious economy, transforming the city of Autun into a node in the pan-European network of pilgrimage routes and generating the economic resources necessary to sustain the continuing embellishment of the building. The precise ceremonial itinerary followed by pilgrims within the cathedral, moving from the western portal with its terrifying Last Judgment through the nave and its capitals toward the reliquary in the choir, constituted a devotional geography that gave spatial form to the journey of the soul from sin through penitence toward the hope of resurrection, making the building simultaneously a monument, a liturgical instrument, and a surrogate for the longer pilgrimage road itself.
+*The* north transept is the part of the exterior that best keeps its original appearance. This is the judgement of Grivot and Zarnecki. The wall rises in several storeys, with a blind arcade and fluted pilasters. These correspond to the triforium of the interior. Above them, windows with carved capitals open in the wall.
 
-The furnishings of the cathedral as they existed in the high medieval period included a substantial array of liturgical metalwork — chalices, patens, reliquaries, candlesticks, processional crosses, and thuribles — whose production in the workshops of the Mosan region and of local Burgundian goldsmiths represents one of the most technically accomplished traditions of sacred object-making in twelfth-century Europe. The Mosan tradition in particular, associated with the workshops active along the Meuse valley between Liège and Maastricht and with master craftsmen such as Godefroid de Claire and his circle, produced reliquary shrines and liturgical implements characterised by their combination of champlevé enamel in vivid blue, green, red, and white with finely engraved or repoussé gilded copper, a technique that achieved an effect of luminous colour and formal refinement closely analogous in its visual impact to the polychrome stone carving of Saint-Lazare.
+At the foot of the transept is the north portal. In the Middle Ages it was the main entrance of the church. It faced the cathedral of Saint-Nazaire and gave the shortest route between the two churches. The canons used it in their passage from one church to the other. Grivot and Zarnecki connected its decoration with the pilgrims who came to Autun.
 
-Whether specific pieces from the Mosan tradition entered the treasury of Autun through purchase, gift, or commission cannot always be established from the surviving documentation, but the general character of the twelfth-century treasury as reconstructed from later inventories suggests a collection of considerable richness and technical variety that was fully consistent with the elevated ambitions of the episcopal establishment responsible for the building. The subsequent losses sustained by the treasury during the Wars of Religion, the Revolution, and the dispersals of the nineteenth-century art market have made it impossible to reconstruct with certainty the original character of the liturgical ensemble, but the objects that survive in the restored treasury space — together with comparable pieces preserved in neighbouring cathedra and diocesan collections — provide sufficient evidence to situate the Autun treasury within the broader tradition of Burgundian ecclesiastical patronage.
+The portal was richly decorated by Gislebertus. Its tympanum showed the Raising of Lazarus, and its lintel showed Adam and Eve. A statue of Lazarus as a bishop stood on the trumeau. These works are known from descriptions of 1482 and 1646. Only fragments of them survive.
 
-The iconography of the northern portal, of which the Temptation of Eve lintel is the only surviving element in anything approaching its original condition, was almost certainly organised around a narrative of the Fall and Redemption that placed the first sin and its consequences in direct dialogue with the promise of salvation proclaimed by the tympanum of the western portal, creating across the two major entrance points of the building a coherent theological statement about the human condition and its resolution in Christ. The reconstruction of the northern portal programme has been the subject of extensive scholarly speculation, since only the Eve figure and fragments of other carved elements survive to document what was by all accounts a sculptural composition of comparable ambition to the western tympanum, and the loss of its upper register to deliberate destruction and later weathering represents one of the most significant lacunae in the monument's surviving fabric. The single most influential modern reading of the surviving lintel is that of [Otto Karl Werckmeister](/scholars.html#werckmeister-otto-karl), whose 1972 essay rejected the long-standing explanation that Eve's recumbent posture was dictated merely by the narrow horizontal format, arguing instead that it carried multiple layers of meaning, among them a pointed parallel with the humiliating posture imposed on notorious sinners in the rite of public penance — a reading that recast the sculpted body at Autun as an instrument of ecclesiastical discipline as much as a vehicle of theological narrative.
+In 1766 the chapter had the tympanum and the trumeau removed. The portal was rebuilt in the taste of the eighteenth century. Grivot and Zarnecki describe it as ruthlessly altered. Only one arch and four capitals of the medieval portal remain in place. The capitals illustrate the parable of Dives and Lazarus and two other scenes.
 
-The theological logic connecting the northern portal to the western is one of typological complementarity — Eve as the agent of humanity's fall corresponding to Christ as the agent of its redemption, the serpent of Eden corresponding to the demons of hell, the shame of the naked body corresponding to the glorified bodies of the saved — a logic that would have been fully legible to the theologically educated members of the medieval congregation even as its visual expression reached beyond the boundaries of verbal literacy to address every level of the assembled community. The liturgical use of the two portals — with the northern portal serving specific processional routes associated with particular feast days while the western portal functioned as the principal ceremonial entrance for the general congregation — further articulates the theological complementarity of their iconographic programmes within the framework of the cathedral's annual ritual cycle, demonstrating the extent to which the building's decorative programme was designed not merely as a static display but as an active participant in the liturgical life of the community it served.
+Many fragments of the north portal were reused as building stone. The Eve of the lintel was found in the wall of a house built in 1769. Other reliefs were found in the town in the nineteenth and twentieth centuries. An angel from the arch is now in the Metropolitan Museum of Art in New York. The other fragments are in the Musée Rolin.
 
-## Illuminated Manuscripts and Pictorial Arts
+According to Grivot and Zarnecki, the north portal was carved before the west portal. They placed it before 1130, and certainly before 1132. The theme of the portal was the Raising of Lazarus. It was connected with the hopes of the sick who came to Autun. According to Terret, the fall of Adam and Eve on the lintel stood for the sin from which Christ delivers mankind.
 
-The pictorial culture of Autun extends beyond the monumental sculpture of Saint-Lazare to encompass a body of manuscript production associated with the ecclesiastical institutions of the diocese, of which the most celebrated surviving example is the Sacramentary of Marmoutier, preserved in the Bibliothèque Municipale of Autun under the shelfmark S 19 (19 bis) and dating to approximately the mid-ninth century. This manuscript, produced at the monastery of Marmoutier for liturgical use at Autun, represents the Carolingian pictorial heritage that formed the foundational visual vocabulary for the later Romanesque artistic production of the region, and its illuminations — which include canon tables, decorated initials, and full-page figurative miniatures — demonstrate the high level of manuscript culture that the diocese of Autun maintained across several centuries.
+To the left of the transept rises the base of the Gothic spire. It was built for Cardinal Jean Rolin after a fire caused by lightning. To the right, the side of the church shows later chapels and flying buttresses. Grivot and Zarnecki note that no corresponding doorway is known in the south transept. A sacristy built there in 1520 disturbed the original masonry.
 
-The sacramentary tradition, of which Autun possesses this significant example, is intimately connected to the liturgical life of the cathedral, since such manuscripts were the primary liturgical books used at the altar during the Mass, and their visual decoration served a function comparable in certain respects to the sculptural decoration of the church interior — framing and elevating the sacred text within an environment of symbolic imagery. The Carolingian sacramentary illuminations typically combine insular and Frankish figural conventions with late antique ornamental traditions, producing a distinctive synthesis that informed the later development of Romanesque manuscript art in Burgundy and the surrounding regions. In considering the relationship between the illuminated manuscripts associated with Autun and the monumental art of Saint-Lazare, scholars have noted formal parallels between the compositional conventions of manuscript illustration and the organisation of sculptural narrative in the capitals, suggesting that the workshops responsible for both media may have drawn on a shared repertoire of iconographic models, transmitted through pattern books or portable illustrated manuscripts.
+The photograph was taken in 2022. It shows the transept from the north, in strong sunlight. The steps and railings in front of the portal are modern. The upper parts of the transept keep their Romanesque form. Together with the nave, they give the best idea of the exterior of the twelfth-century church.
 
-The broader pictorial culture of the diocese of Autun in the Romanesque period was shaped by the close institutional and artistic relationship between the cathedral and the great Cluniac monasteries of the region, particularly Cluny itself and the abbey of Vézelay, which together constituted the principal centres of manuscript production in Burgundy during the eleventh and twelfth centuries. The illuminated manuscripts produced in Cluniac scriptoria during this period are characterised by their integration of Byzantine pictorial conventions — particularly the use of gold grounds, the stylisation of drapery into rhythmic patterns of linear fold, and the deployment of hieratic scale to express spiritual hierarchy — with the more dynamically expressive figurative tendencies of the Burgundian Romanesque. The zodiac cycle that frames the archivolts of the Last Judgment tympanum at Saint-Lazare — depicting the labours of the months and the signs of the zodiac in a sequence of small but exquisitely carved medallions — has compositional parallels in the calendar illustrations found in Romanesque manuscripts, a genre that was widely produced in monastic scriptoria throughout France and that represents a meeting point between the liturgical calendar, agricultural practice, and cosmological symbolism.
+### The North Side of the Church
 
-The use of polychromy on the tympanum and capitals of Saint-Lazare, discussed in manuscript sources and confirmed by technical analysis, functioned in much the same way as the gold and mineral pigments of manuscript illumination, transforming the carved stone surface into a luminous field of colour and symbol that engaged the viewer's eye and directed their spiritual attention. The painting that was housed in the cathedral from 1793 to 1805 — Jan van Eyck's *Madonna of Chancellor Rolin*, one of the supreme masterpieces of early Netherlandish painting — though belonging to a very different pictorial tradition from the Romanesque sculpture of the building, testifies to the ongoing centrality of Autun's cathedral as a site for the display of major pictorial art across the medieval and early modern periods. The relationship between the cathedral's institutional culture and the manuscript holdings of the Bibliothèque Municipale of Autun — which preserves not only the Marmoutier Sacramentary but a range of other medieval codices associated with the diocese — reflects the broader pattern by which French cathedral and monastic libraries constitute an indispensable complement to the architectural heritage of their associated buildings.
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-05.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-05-zoom.jpg" alt="View of the north side of a large stone church under a deep blue sky. On the left a tall Gothic spire with pinnacles rises above the crossing, and a Romanesque transept front stands below it. Along the side runs a row of Gothic chapels with large traceried windows, a pierced balustrade and pinnacles, beneath a roof of patterned glazed tiles in red and brown. A richly carved Renaissance doorway stands in one of the chapels. On the right rises one of the west towers. Paving stones fill the foreground.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, north side, with the chapels of the fifteenth and sixteenth centuries, the spire and a west tower. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_Cath%C3%A9drale_St._Lazare_2.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Among the other manuscript holdings of the Bibliothèque Municipale with direct relevance to the pictorial culture of the diocese is a group of Romanesque lectionaries, antiphonaries, and graduals produced in the twelfth century for liturgical use at Saint-Lazare and the collegiate churches of the Autun diocese, all of which demonstrate the sustained vitality of local manuscript production throughout the period of the cathedral's construction and sculptural embellishment. The decorated initials of these liturgical books — inhabited with small figures of prophets, evangelists, and narrative vignettes in the Burgundian Romanesque manner — share with the capitals of Saint-Lazare a repertoire of formal conventions, including the use of interlacing tendril work to frame figural content, the stylisation of facial features into strongly linear configurations, and the preference for deep saturated colour grounds against which gold and white highlights create the impression of luminous relief.
+*The* north side of the church shows how much the exterior changed after the twelfth century. Grivot and Zarnecki observed that the exterior gives, at first sight, the impression of a fifteenth-century building. The Romanesque structure is hidden behind later chapels, buttresses and the spire. Only the transept, on the left, keeps its Romanesque form. The roof of the nave is covered with glazed tiles in the Burgundian manner.
 
-The codicological study of these manuscripts, undertaken in systematic form only from the mid-twentieth century onward, has established that at least some of them were produced within the scriptorium of the cathedral chapter itself rather than in the Cluniac monasteries of the region, a finding that reinforces the picture of Saint-Lazare as an institution capable of sustaining high-level artistic production in multiple media simultaneously and contributes to the broader reassessment of episcopal as opposed to purely monastic centres of cultural life in twelfth-century France. The persistence of Carolingian pictorial conventions in these twelfth-century manuscripts — particularly in the layout of canon tables inspired ultimately by the late antique columns-and-arch format perfected in the Gospel books of the court school of Charlemagne — testifies to the conservatism of liturgical book production and to the prestige attached to antique models within an ecclesiastical culture that valued continuity with the foundational periods of Christian history above innovatory departure from established forms.
+The chapels along the aisles were added in the fifteenth and sixteenth centuries. There is one chapel for each of the seven bays of the aisles. They have large traceried windows in the Flamboyant style. A pierced balustrade runs along their top. Their construction gave space for the tombs and altars of noble families and canons.
 
-The pictorial culture of the diocese was further shaped in the thirteenth and fourteenth centuries by the production of illuminated psalters and books of hours for the private devotion of the Burgundian nobility and episcopate, a genre whose development in the region reflects the broader European shift from monumental and communal religious art toward more intimate, personally possessed devotional objects designed for use in private chapels and domestic oratories. These later medieval manuscripts, while falling outside the Romanesque period that is the primary focus of the cathedral's artistic significance, document the continuation of a high-level patronage network centred on Autun and its cathedral chapter, extending through the Gothic period into the fifteenth-century environment of Burgundian ducal culture and the sophisticated pictorial art of the Rolin circle.
+The city of Autun notes that these chapels largely mask the Romanesque structure. To understand the original design, the visitor must enter the nave. The chapels belong to families such as the Clugny and the Rolin. Some of them keep tombs and altarpieces of the period. The Tree of Jesse window, described below, is in one of these chapels.
 
-The borderline between the relatively large-scale institutional patronage of the twelfth century and the more individual and personalised commissions of the thirteenth and fourteenth centuries is not a sharp one, since the same chapter members who directed the liturgical life of the cathedral were often themselves patrons of private devotional manuscripts, and the iconographic programmes of these private books drew substantially on the theological and hagiographical traditions that had informed the monumental programme of Saint-Lazare itself. The representation of the life and miracles of Saint Lazarus in illustrated hagiographical manuscripts associated with the Autun diocese provided an important supplement to the visual narrative of the reliquary shrine in the choir, extending the devotional reach of the cathedral's central cult object into the hands of individual worshippers and reinforcing the identity of the diocese through the repeated visual articulation of its founding patron's story.
+One of the chapels has a richly carved Renaissance doorway. Its columns, niches and classical ornament contrast with the Gothic forms around it. It is reached by a few steps from the square. It is a sign of the work carried out in the church in the sixteenth century. The source does not give its date or its patron.
 
-The question of the relationship between the pictorial arts of Saint-Lazare and the broader tradition of Burgundian panel painting — a tradition that achieved its European apogee in the work of the court painters patronised by the Valois Dukes of Burgundy at Dijon in the late fourteenth and early fifteenth centuries — is one that art historians have addressed primarily through the transmission of iconographic types and compositional conventions rather than through any direct institutional or workshop connection.
+Above the chapels, flying buttresses support the upper walls of the nave. They were added at the very end of the thirteenth century. A building account of 1294–1295 records the work. The vault of the nave was pushing the walls outwards. The buttresses saved the vault, which survived until 1845.
 
-The arrival of Jan van Eyck's *Madonna of Chancellor Rolin* at the cathedral in 1793, even under the involuntary circumstances of Revolutionary requisition, momentarily brought together at Autun two of the most important pictorial traditions of the Western European Middle Ages — the Burgundian Romanesque of the twelfth century and the Flemish naturalism of the fifteenth — creating an accidental juxtaposition whose symbolic resonance has not been lost on subsequent scholars.
+On the left rises the spire, built in the fifteenth century over the crossing. It replaced a wooden tower burnt by lightning in 1468 or 1469. Cardinal Jean Rolin paid for the work. The spire is about eighty metres high, according to Terret. It is the most visible part of the cathedral in the town.
 
-The painting, produced around 1435 for the private devotion of Chancellor Nicolas Rolin and representing the Virgin and Child enthroned in a loggia that opens onto a panoramic Flemish townscape, belongs to a tradition of devotional painting that is centuries removed in technique, sensibility, and cultural context from the limestone carving of Gislebertus, yet both works address the same fundamental theological mystery — the Incarnation of the divine in human form — and both achieve their ends through an exceptional command of their respective media deployed in the service of a patron's devotional and social ambitions. The temporary presence of the van Eyck at Autun thus encapsulates in miniature the entire arc of Western medieval pictorial culture from its Romanesque florescence to the threshold of the Renaissance, making the cathedral — however briefly and adventitiously — a site at which that arc could be apprehended in its full historical extension.
+On the right of the photograph stands one of the towers of the west front. They were rebuilt in 1873 on the model of Paray-le-Monial. The whole north side thus combines works of the twelfth, thirteenth, fifteenth, sixteenth and nineteenth centuries. Each period left its mark on the church. The interior, by contrast, keeps the Romanesque building more clearly.
 
-## External Influences
+The photograph was taken in the summer of 2016. In the foreground is a modern sculpture and a sign, at the edge of the square. The sun lights the chapels and the transept. The flying buttresses and pinnacles cast strong shadows on the walls. The view shows the great length of the church, sixty-seven metres without the porch.
 
-The Cathedral of Saint-Lazare at Autun is comprehensible as a work of art and architecture only in the context of the multiple external influences that converged upon its conception and execution, the most fundamental of which was the overwhelming authority of the Cluniac reform movement and its architectural expression in the Abbey Church of Cluny III, begun in 1088 and largely complete by the time construction began at Autun. The direct formal debt of Saint-Lazare to Cluny III is evident in the nave vaulting system — a banded barrel vault with transverse ogival ribs — in the three-storey nave elevation of grand arcade, triforium, and clerestory, and in the general spatial proportions and material quality of the interior, all of which mark the Autun building as a work produced within the Cluniac orbit even as its institutional status as a bishop's cathedral distinguished it from the monastic context of its model.
+### The East End
 
-The influence of Paray-le-Monial, the Cluniac priory church whose design Bishop Étienne de Bâgé specifically cited as an inspiration for his new building, is also evident in the exterior composition of the east end and in certain details of the decorative programme, confirming that the bishop's intentions were shaped by a knowledge of the existing Cluniac architectural tradition in Burgundy rather than by a desire for original departure from established conventions.
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-06.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-06-zoom.jpg" alt="View of the east end of a large church above a row of bright green trees under a blue sky. A semicircular apse with tall Gothic windows and buttresses rises in the centre, with smaller chapels and pointed roofs of grey slate at its sides. Behind them rises a square crossing tower with tall pointed windows and pinnacles, the base of a spire. The roofs are partly covered with patterned glazed tiles. The masonry is pale yellow stone.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, east end, with the apse, the side chapels and the crossing tower. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_Cath%C3%A9drale_St._Lazare_8.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The pointed arch, deployed at Autun in structural contexts throughout the nave and vaulting, represents an element whose origins have been traced by various scholars to Islamic architecture, where it had been in use since at least the seventh century, and its appearance in Romanesque Burgundian buildings before its adoption in what would be identified as the first Gothic structures suggests channels of cultural transmission operating through pilgrimage contacts, diplomatic exchanges, and the direct experience of Islamic architecture in Spain by monks and pilgrims. The Crusades, which began in 1095 and which drew large numbers of pilgrims and warriors through Burgundy on their way to the eastern Mediterranean, provided another conduit through which Eastern Mediterranean artistic and architectural forms might have reached the workshops of Autun and Cluny, even if the specific mechanisms of transmission remain difficult to document.
+*The* east end of the church is seen here above the trees. The central apse rises in the middle, with tall windows and buttresses. Smaller chapels with pointed slate roofs stand at its sides. Behind them rises the square crossing tower, which carries the spire. The view shows the Gothic aspect of the exterior.
 
-The influence of Byzantine pictorial conventions on the sculptural style of Gislebertus is one of the most extensively debated questions in the scholarship on Romanesque art, and at Autun it is particularly evident in the use of hierarchic scale to express spiritual status, in the stylisation of drapery into systems of linear folds analogous to the Byzantine **maniera greca**, and in the frontal, transcendent presentation of Christ and the saints that contrasts with the more emotionally naturalistic treatment of secondary and negative figures.
+The east end was the first part of the church to be built. Grivot and Zarnecki record that the work began from the east. Inside, the central apse keeps its twelfth-century masonry. On the outside, however, its upper parts were rebuilt in Gothic forms. The tall windows of the apse are Gothic.
 
-The Santiago de Compostela pilgrimage route, which passed through Autun and Vézelay and constituted one of the principal highways of cultural exchange in twelfth-century Europe, must be considered a major vector for the transmission of artistic models between the major pilgrimage churches along its course — Conques, Toulouse, Moissac, and Saint-Jacques de Compostela itself — all of which share with Saint-Lazare a vocabulary of portal sculpture that reflects a common Romanesque koine disseminated precisely through the networks of pilgrimage and ecclesiastical communication. The formal connections between the Last Judgment tympanum at Autun and the comparable tympana at Moissac, Beaulieu, and Vézelay have been extensively charted in the art-historical literature, establishing a pattern of reciprocal influence among the major Romanesque portal programmes of southern and central France within which the Autun tympanum represents simultaneously a culmination and a highly individual transformation of inherited conventions.
+The church has three apses. The central apse was dedicated to Lazarus, the north apse to Mary Magdalen and the south apse to Martha. This dedication linked the whole family of Bethany to the church. In front of the central apse stood the tomb of Lazarus. The pilgrims came to pray there.
 
-The sculptural programme of the capitals at Saint-Lazare also reveals awareness of Italo-Byzantine models, particularly in the treatment of certain Old Testament narratives that share compositional solutions with Italo-Byzantine manuscript illustrations and ivory carvings that would have circulated within the networks of ecclesiastical gift exchange connecting French and Italian religious institutions during the eleventh and twelfth centuries. The late Gothic additions to the cathedral fabric in the fifteenth century introduce the influence of the broader Burgundian Gothic style as it had developed under the patronage of the Valois Dukes of Burgundy, connecting Saint-Lazare to one of the most sophisticated courtly artistic cultures of fifteenth-century Europe and ensuring that the building's development continued to reflect the dominant external artistic movements of each successive phase of its history.
+Grivot and Zarnecki observed a change of plan in the building of the main apse. The two lower storeys differ in their details. In their view, the apse and the choir were planned as a whole at the second level. At the same time, they believed, Gislebertus began to work on the church. The capitals of the upper storey of the apse are his earliest work at Autun.
 
-The transmission of late antique artistic forms into the Romanesque sculptural programme of Saint-Lazare constitutes a further dimension of the building's external debt that has been explored at length in the scholarship, given that Autun itself was, as the Roman *Augustodunum*, one of the most richly decorated cities of Roman Gaul and that its surviving ancient monuments — including the Porte Saint-André and the Porte d'Arroux, both of which remained standing and visible throughout the Middle Ages — provided the sculptors and architects of the twelfth century with direct access to the architectural vocabulary and decorative conventions of imperial Rome.
+The square crossing tower dates from the fifteenth century. It replaced the original tower, which was destroyed by fire after lightning in 1468 or 1469. It was built for Cardinal Jean Rolin. Its pinnacles and tracery are typical of late Gothic architecture. The base of the spire can be seen at the top of the photograph.
 
-The fluted pilasters, the acanthus-derived capitals, and the regular ashlar masonry technique of the Roman gates were not merely theoretical presences in the intellectual formation of the Autun builders but visible, physically accessible models in the immediate urban environment of the construction site, and the degree to which these ancient structures informed the proportional and decorative choices of Saint-Lazare has been the subject of sustained art-historical investigation.
+The roofs of the east end are covered with slate and glazed tiles. The coloured tiles are typical of Burgundy. They are arranged in geometric patterns. They give a lively effect to the roofs in bright light. Similar tiles cover the roof of the nave.
 
-Gislebertus's exploitation of the Corinthian capital form as the structural basis for his historiated capitals enacts at the level of individual sculptural units the same dialogue between the inherited classical vocabulary and the requirements of Christian iconographic narrative that the cathedral as a building enacts at the architectural scale, and the residual classicism detectable in certain of the more refined figurative capitals — particularly in the treatment of drapery folds that recall the calligraphic linearity of late Roman relief carving — may well owe something to the example of the Roman sculptures and architectural fragments that circulated in Burgundy as spolia and as models available for study in ecclesiastical collections. The survival of a significant quantity of Gallo-Roman sculpture and architectural decoration in the museums and churches of Autun and the surrounding region has ensured that this classical substratum of the Romanesque artistic culture of the diocese remains tangible and documentable in a way that is less easily achieved in regions where the Roman heritage has been more completely effaced.
+On the south side of the choir, Cardinal Jean Rolin built a sacristy. It was later converted into a chapel. A larger sacristy was built against the south transept in about 1520. Its upper floor housed the chapter library. Today it contains the original capitals of the crossing.
 
-The influence of the Ottonian artistic tradition — the court art of the Holy Roman Emperors in the tenth and early eleventh centuries, characterised by its synthesis of Carolingian, Byzantine, and classical late antique forms into a highly refined monumental style — on the early Romanesque art of Burgundy represents a vector of external influence that has received somewhat less attention in the Autun scholarship than the Cluniac and Byzantine strands but that is no less significant for being less immediately visible.
+The photograph was taken in the summer of 2016. The trees in the foreground hide the lower parts of the building. The colours are strong and the sky is deep blue. The upper parts of the apse and the tower are clearly visible. The east end is less often photographed than the west front.
 
-The great Gospel books, ivory diptychs, bronze doors, and monumental frescoes produced in the Ottonian imperial workshops at Aachen, Trier, Regensburg, and Hildesheim circulated beyond the immediate royal context through the mechanism of gift exchange between the imperial court and the great ecclesiastical establishments of the empire and its neighbours, and several of the most celebrated products of Ottonian artistic patronage — including the bronze doors of Hildesheim commissioned by Bishop Bernward around 1015, with their relief cycles of Old and New Testament narrative — constitute direct formal predecessors of the narrative ambitions and compositional conventions deployed at Autun a century later.
+### The Crossing Tower and the Spire
 
-The specific mechanisms by which Ottonian formal solutions reached the Autun workshop remain a matter of inference rather than documentation, but the general principle of diffusion through ecclesiastical gift exchange, the movement of portable luxury objects along the routes connecting the major monastic and episcopal centres of Western Christendom, and the direct experience of Ottonian monuments by Cluniac monks travelling on diplomatic or devotional missions to the imperial court are all well attested in the historical sources and collectively account for the presence of Ottonian compositional echoes in the Romanesque art of France more broadly and of Burgundy in particular.
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-07.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-07-zoom.jpg" alt="Tall stone spire with crockets along its edges and small pinnacles at its base, rising from a square Gothic tower with tall pointed windows and a pierced balustrade, against a clear deep blue sky. Below on the right are roofs of patterned glazed tiles in red and brown, with a balustrade and pinnacles along the edge of the chapels. A Romanesque gable is visible at the bottom left.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, crossing tower and spire, fifteenth century, built for Cardinal Jean Rolin. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_Cath%C3%A9drale_St._Lazare_Vierungsturm_1.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-## Preservation and Conservation
+*The* spire of Saint-Lazare rises above the crossing of the church. It stands on a square tower with tall pointed windows. Its edges are decorated with crockets, and small pinnacles surround its base. It is the highest point of Autun. Grivot and Zarnecki called it beautiful and graceful, and a familiar landmark of the city.
 
-The preservation history of the Cathedral of Saint-Lazare is a complex and instructive narrative that encompasses both inadvertent conservation — most famously the plastering over of the Last Judgment tympanum in 1766 by cathedral canons who considered it aesthetically unworthy — and the systematic modern campaigns of restoration and scientific analysis that have occupied scholars, architects, and conservators since the nineteenth century. The decision of the canons of Saint-Lazare in 1766 to conceal the tympanum beneath a layer of plaster in order to apply other decorative treatments to the portal represents one of the most paradoxical episodes in the history of medieval art conservation, since the very act of iconoclastic dismissal that was intended to efface Gislebertus's work in fact preserved it through a period of social and political upheaval — including the French Revolution — that might otherwise have resulted in its deliberate destruction.
+The spire replaced an earlier tower. According to *Autun archéologique*, the old tower was of wood. It was burnt by lightning in September 1468. Terret dates the lightning to September 1469, and Grivot and Zarnecki to 1469. The sources thus disagree on the year.
 
-The rediscovery of the tympanum in 1837, when a canon of the cathedral began to chip away at the plaster and gradually revealed the extraordinary sculptural composition beneath, constitutes one of the founding episodes of Romanesque art history as a scholarly discipline, initiating a reassessment of the value and significance of medieval figurative art that had long been dismissed by neoclassical taste. The head of Christ, the central and most theologically significant element of the composition, was not preserved beneath the plaster because it had been deliberately removed before the plastering to allow the new surface treatment to be applied more effectively, and its absence remained one of the most painful lacunae in the tympanum's visual programme until a carved head preserved in the local collections was identified in the twentieth century as the missing original and reunited with the composition in a carefully managed conservation intervention.
+The new tower and spire were built for Cardinal Jean Rolin, bishop of Autun. *Autun archéologique* dates the spire to about 1470. Jean Rolin was the son of Nicolas Rolin, chancellor of the duke of Burgundy. The family gave many works to the churches of Autun. Among them were chapels, statues and a reliquary for the head of Lazarus.
 
-The capitals of the crossing tower, which showed signs of structural instability in the nineteenth century that threatened their physical survival, were removed and replaced with cast replicas in situ, while the originals were transferred to the upper chapter house of the cathedral, now incorporated into the treasury complex, where they are displayed in controlled interior conditions that protect them from the atmospheric agents — freeze-thaw cycles, acid rain, biological growth — that have so severely damaged outdoor Romanesque sculpture throughout France and the rest of Europe.
+A bell named Marthe was cast for the tower in 1476. The name of the bell recalls the sister of Lazarus. The cathedral thus kept the memory of the family of Bethany even in its bells. The French State lists a bell of the late fifteenth century in the central tower. It may be the same bell.
 
-The formal classification of the cathedral as a *monument historique* under French heritage legislation has provided the institutional framework for sustained state investment in the building's maintenance and restoration throughout the twentieth and twenty-first centuries, ensuring that major interventions are subject to rigorous scholarly and technical review before implementation. The restoration of the cathedral treasury, completed after approximately thirty years of exemplary work, brought together the major portable artworks associated with the building's history — reliquaries, liturgical instruments, silverware, paintings, and sculptures — into a purpose-designed display environment that combines the requirements of physical conservation with those of scholarly presentation and public interpretation.
+The spire is about eighty metres high, according to Terret. Its weight rests on the four piers of the crossing. In the nineteenth century these piers were in danger. In 1863 the architect Alphonse Durand rebuilt them and the neighbouring bays. The capitals of the crossing were then replaced by copies.
 
-Scientific analysis of the Autun sculptures has contributed significantly to the broader understanding of medieval stone-carving techniques and the original polychrome finish of Romanesque art, with the application of analytical methods such as X-ray fluorescence spectroscopy and micro-Raman spectroscopy to trace remnants of original pigmentation on the carved surfaces and to identify the mineral composition of the binding media used to adhere the pigments to the stone. The ongoing threat posed by atmospheric pollution to the exterior limestone surfaces of the cathedral represents one of the most significant conservation challenges facing the building in the twenty-first century, since the sulphation and granular disaggregation of the limestone surface caused by acid deposition can, over time, irreversibly destroy the very surface detail that constitutes the artistic value of the carvings.
+The *Gallia Christiana* praised the spire as of astonishing height and wonderful construction. Its pierced balustrade and pinnacles show the skill of the masons of the fifteenth century. The tower has tall pointed windows on each side. They light the space inside the tower. Above them the spire tapers to a cross.
 
-Consolidation treatments using ethyl silicate and lime-based consolidants have been applied to the most vulnerable exterior surfaces as part of planned maintenance campaigns, while the systematic monitoring of environmental conditions both inside and outside the building provides the data necessary for evidence-based decisions about the timing and nature of future interventions. The Temptation of Eve, which had passed into private hands after its removal from the cathedral and whose ownership was the subject of legal disputes in the early twentieth century before the sculpture was finally secured for permanent display in the Musée Rolin at Autun, exemplifies the broader problem of the dispersal and alienation of medieval architectural sculpture that occurred across France and Europe during the upheavals of the post-Revolutionary period and the nineteenth-century art market. The current conservation philosophy applied to Saint-Lazare reflects the principles of minimal intervention, reversibility of treatments, and the primacy of scientific understanding over aesthetic reconstruction that characterise the best current practice in the conservation of monumental medieval heritage, ensuring that future generations will continue to benefit from access to one of the most extraordinary artistic achievements of the European Middle Ages.
+In the lower right of the photograph are roofs of patterned glazed tiles. They cover the chapels and the nave. A balustrade with pinnacles runs along the top of the chapels. At the bottom left a Romanesque gable can be seen. The view shows the contrast between the twelfth-century church and its Gothic crown.
+
+The photograph was taken in the summer of 2016. The roofs of the nave and chapels appear in the foreground. The convergence of the lines is due to the angle of view. The sky is clear and deep blue. The spire stands out sharply against it.
+
+### The Nave looking East
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-08.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-08-zoom.jpg" alt="Long view down the nave of a Romanesque church towards the choir. Tall pointed arches on massive piers with fluted pilasters line both sides, with carved capitals at the springing of the arches. Above them run a triforium of small arches and a row of round-headed windows, under a pointed barrel vault with transverse arches. At the far end the choir rises to an apse with three tall stained-glass windows and smaller windows below. Rows of wooden chairs fill the floor on both sides of a central aisle.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, the nave looking east towards the choir and the apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Int%C3%A9rieur_-_06.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The* nave of Saint-Lazare is seen here from the west end, looking towards the choir. The view shows the seven bays of the nave, with their tall pointed arches. Beyond them the choir leads to the central apse. The whole space is covered by a pointed barrel vault. The perspective gives an idea of the length of the church.
+
+The piers of the nave are massive and cruciform in plan. On each face they carry fluted pilasters or attached half-columns. The pilasters facing the nave rise to the springing of the vault. Their capitals carry the transverse arches of the vault. The capitals at the level of the arches carry the arcade itself.
+
+The elevation has three storeys. The lowest, with the pointed arches, is as high as the two upper storeys together. Above it runs the triforium, with a row of small arches framed by fluted pilasters. At the top, a single round-headed window opens in each bay. Grivot and Zarnecki compared this scheme with that of Cluny, where each bay had three windows.
+
+The capitals of the nave are carved with figures and foliage. Grivot and Zarnecki attributed about fifty of them to Gislebertus. They placed his work in the nave before 1135. Some capitals carry narrative scenes, while others show plants, animals or monsters. Several of them are described in the following entries.
+
+The capitals of the nave are placed high on the piers. This makes them difficult to see from the floor. Grivot and Zarnecki noted that the sculptor sometimes related the subjects of neighbouring capitals. Capitals on corresponding piers often have related subjects. The visitor needs light and patience to read them.
+
+The vault of the nave was rebuilt in 1845. The earlier vault had pushed the upper walls outwards. Flying buttresses were added at the end of the thirteenth century to hold them. The new vault was built of lighter materials. It kept the form of the original vault.
+
+The aisles are covered by groin vaults. Their outer walls were opened in the fifteenth and sixteenth centuries for the side chapels. The chapels are not visible in this view. The light comes from the clerestory windows and the windows of the apse. The interior is evenly lit.
+
+The photograph was taken in 2025. It shows the nave with pale stone and even light. The chairs and modern lighting are visible in the lower part of the image. At the far end, the stained glass of the apse catches the light. The view expresses the long, regular rhythm of the Romanesque nave.
+
+### The Triforium
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-09.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-09-zoom.jpg" alt="Section of an interior wall in pale stone. In the middle runs a row of seven small round arches, each separated from the next by a fluted pilaster with a small carved capital. One arch is lit by bright sunlight. Above them a moulded string-course runs along the wall, and higher up are two round-headed windows with leaded glass. Below the arches runs a band of carved rosettes.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, section of the triforium with fluted pilasters and the clerestory windows above. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(71)_Cath%C3%A9drale_Saint-Lazare_Int%C3%A9rieur_163.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* photograph shows a section of the triforium of the church. A row of small round arches runs along the wall. Fluted pilasters with small capitals separate the arches. Above the triforium a moulded string-course runs along the wall. Higher still are two round-headed windows of the clerestory.
+
+The triforium is the middle storey of the elevation. In the nave each bay has three small arches, and only one of them is open. In the choir and transept, according to Grivot and Zarnecki, the arches are blind. There is no passage behind them. The triforium therefore has a decorative rather than a practical function.
+
+The fluted pilasters are the most characteristic motif of the church. Grivot and Zarnecki saw in them the direct influence of the Porte d'Arroux, a Roman gate of Autun. The gate carries a gallery of arches with fluted pilasters very like this triforium. The builders of Autun could study it every day. The same motif was used at Cluny a little earlier.
+
+Pierre Héliot wrote that Cluny made the fluted pilaster fashionable in Burgundy around 1100. At Autun, however, the Roman model was close at hand. Grivot and Zarnecki also found a Roman form in the pilasters of the apse. In their view, the sculptors of Autun studied Roman models independently of Cluny. The cathedral thus looks to two sources at once.
+
+The capitals of the pilasters are carved with simple foliage. Grivot and Zarnecki noted that there is no uniformity in their treatment. On the south side of the nave one capital has an interlace and another an animal head. Most of the small capitals were carved by assistants. Grivot and Zarnecki counted fifty-six capitals in the triforium arcades.
+
+Below the triforium runs a band of carved rosettes. It marks the division between the arcade storey and the triforium. The rosettes are arranged in a continuous row. Its carving is simple and repetitive. It gives a horizontal accent to the vertical rhythm of the piers.
+
+The clerestory windows are simple and round-headed. Each bay of the nave has a single window. The glass in this photograph is modern and leaded in a lattice pattern. The windows provide most of the light of the nave. Their simple form contrasts with the decoration of the triforium.
+
+The photograph was taken in 2022. Sunlight falls on one of the arches and on the wall around it. The fine grain of the stone can be seen. The image shows the precision of the masonry. It is a good example of the classical character of the church.
+
+### The Elevation of the Nave
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-10.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-10-zoom.jpg" alt="View along one side of a tall Romanesque nave in grey stone. Massive piers with fluted pilasters and attached half-columns carry pointed arches, with carved capitals at their springing. Above runs a row of small arches and then a row of round-headed windows, beneath a pointed barrel vault crossed by transverse arches that recede into the distance. Light comes from the windows high up. Rows of chairs fill the bottom of the image, and an iron grille closes a chapel on the left.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, elevation of the nave, with the arcade, the triforium, the clerestory and the vault. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(71)_Cath%C3%A9drale_Saint-Lazare_Int%C3%A9rieur_164.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* view shows the elevation of the nave in steep perspective. The camera looks along the wall from low down. The three storeys of the nave can be seen clearly: arcade, triforium and clerestory. The pointed barrel vault and its transverse arches recede into the distance. The view emphasises the height of the nave.
+
+The piers carry fluted pilasters and attached half-columns. The pilasters rise through the triforium to the vault. They carry the transverse arches of the vault on their capitals. This continuous vertical line divides the wall into bays. The rhythm of the bays is very regular.
+
+The arches of the arcade are pointed. Pointed arches were used at Cluny and in other Burgundian churches of the period. They carry the weight of the walls more efficiently than round arches. At Autun they are combined with classical pilasters and round-headed windows. The result is a mixture of new and traditional forms.
+
+The vault is also pointed. Grivot and Zarnecki describe it as a pointed barrel vault with transverse ribs. Its thrust pushed the upper walls outwards. Flying buttresses were added in the late thirteenth century to hold them. The vault was rebuilt in 1845, in lighter materials but in the original form.
+
+The capitals at the springing of the arches are carved with figures and foliage. The capitals of the great pilasters, high up, are carved with foliage or grotesque motifs. Grivot and Zarnecki noted only two figure capitals among those of the great pilasters of the nave. They are the Annunciation to Joseph and the Ball-Players. All the other narrative capitals are placed lower down.
+
+On the left of the photograph, an iron grille closes one of the side chapels. The chapels were added in the fifteenth and sixteenth centuries. They opened the outer walls of the aisles. Their Gothic forms can be glimpsed through the arches. They do not change the elevation of the nave itself.
+
+The stone of the interior is grey and fine-grained. The light enters through the clerestory windows. The lower parts of the nave are in shadow. The contrast between light and shadow brings out the depth of the arches. The chairs in the foreground show the scale of the building.
+
+The photograph was taken in 2022. It has been cropped on the left for this page. The vertical lines converge because of the angle of view. Even so, the image shows the structure of the elevation very clearly. It complements the frontal view of the triforium in the previous entry.
+
+### The Dome of the Crossing
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-11.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-11-zoom.jpg" alt="View straight up into the crossing of a church. In the centre is an octagonal dome of brownish stone with a small round opening at its top, set within a square frame of pale stone arches. In the corners, small arched niches carry the transition from the square to the octagon. Four broad arches with pale voussoirs surround the dome, opening onto barrel vaults on each side. Spotlights shine from the upper left and right.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, dome of the crossing on squinches, seen from below. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_Cath%C3%A9drale_St._Lazare_Innen_Vierung.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* photograph looks straight up into the crossing of the church. The crossing is the space where the nave meets the transept. It is covered by a dome on an octagonal plan. Four broad arches surround it. Through them the barrel vaults of the nave, the transept arms and the choir can be seen.
+
+The dome rests on squinches. These are small arches set across the corners of the square crossing. They turn the square into an octagon on which the dome can rest. Grivot and Zarnecki describe the crossing as surmounted by a dome supported by squinches. Squinches were a common way of building a dome over a square space.
+
+In the centre of the dome is a small round opening. It opens into the space of the tower above. Above the dome rises the tower that carries the spire. The present tower dates from the fifteenth century. The dome itself belongs to the Romanesque church.
+
+The arches around the dome are built of pale stone voussoirs. They rest on the four piers of the crossing. These piers carry the whole weight of the tower and the spire. In the nineteenth century they were in danger. They were rebuilt and enlarged during the restoration of the 1860s.
+
+Grivot and Zarnecki record that the piers of the crossing were rebuilt and enlarged with additional masonry. The work began under Viollet-le-Duc in 1860. In 1863 the architect Alphonse Durand rebuilt the piers and the neighbouring bays. The capitals of these piers were replaced by copies. The originals are now in the former chapter library.
+
+The capitals of the crossing were among the most visible in the church. They stood at the meeting point of the nave, the choir and the transept. Some of them showed scenes from the Old and New Testaments. Others showed fantastic creatures or foliage. Two of them are described in the following entries.
+
+The stone of the dome is brownish and stained. The arches and the edges of the squinches are pale and clean. Spotlights at the sides light the space. The contrast of colours brings out the geometry of the crossing. The view shows how the builders solved the problem of covering a square space with a dome.
+
+The photograph was taken in the summer of 2016. It is one of the few images that show the dome from directly below. The dome cannot be seen in this way from the nave. The visitor must stand in the centre of the crossing and look up. The view gives a sense of the height of the space.
+
+### The Choir and the Apse
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-12.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-12-zoom.jpg" alt="View of the choir of a Romanesque church looking east. Tall piers with fluted pilasters and half-columns rise on both sides to pointed arches. At the end, the semicircular apse has a row of five tall stained-glass windows in bright colours, under a ribbed half-dome. Below them are two rows of smaller round-headed windows, also with stained glass. A large crucifix hangs in front of the apse above the altar area. Rows of chairs fill the foreground.">
+  <figcaption>Autun, Cathedral of Saint-Lazare, the choir and the central apse, with nineteenth- and twentieth-century stained glass. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Int%C3%A9rieur_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The* choir of Saint-Lazare has two bays with aisles. It ends in the central apse, dedicated to Lazarus. The photograph shows the choir from the nave, looking east. The tall piers and pointed arches continue the forms of the nave. The apse closes the view with its stained-glass windows.
+
+The central apse is the oldest part of the church. Grivot and Zarnecki describe a well-preserved structure of the twelfth century. It extends from the ground to the uppermost windows. The upper windows and the vault of the apse, however, are Gothic. They replaced the Romanesque forms in a later campaign.
+
+The apse is divided by string-courses into storeys. In each of the two lower storeys, five windows open between blind arcades at either end. Fluted pilasters frame the windows and the arcades. Grivot and Zarnecki observed important differences between the two lower storeys. They concluded that the plan changed while the apse was being built.
+
+In the eighteenth century the apse was covered with a casing of marble. The city of Autun dates this work to 1760. The casing was made by the Lyon marble workers Jean-Marc and Henri Doret and the Dijon sculptor Jérôme Marlet. The capitals that projected from the wall were cut back to fit it. The marble was removed in 1939, revealing the twelfth-century masonry.
+
+The capitals of the apse are damaged, but they are important. Grivot and Zarnecki regarded those of the upper storey as the earliest surviving works of Gislebertus at Autun. They combine two traditions of Burgundian sculpture. One comes from the Brionnais region, the other from Cluny. One of them shows a figure of Anger piercing itself with a sword.
+
+In front of the apse stood the tomb of Lazarus. Behind it, on the west side, stood the high altar. Pilgrims came to pray at the tomb. The tomb was demolished in 1766, and its fragments are now in the Musée Rolin. Two of its statues are described below.
+
+The stained glass of the apse is modern. The city of Autun notes that most of the windows of the cathedral date from the nineteenth and twentieth centuries. Only the Tree of Jesse and some fragments of a Resurrection are older. The colours of the windows are bright and saturated. They light the apse from the east.
+
+The photograph was taken in 2025. It shows the present arrangement of the choir, with the altar and a large crucifix. Chairs fill the floor in the foreground. The image is vertical, to show the height of the apse. It complements the view of the nave looking east.
+
+### Capital with the Presentation of the Church
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-13.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-13-zoom.jpg" alt="Carved stone capital shown against a black background. Two standing figures hold between them the model of a small church with a tower and round-arched openings. The figure on the left wears a short tunic and leans forward; the figure on the right wears a long robe and holds a staff. Above them a face looks out from a band of clouds, and other heads and a winged figure appear at the upper corners. Foliage fills the space below the model. The capital stands on a rough stone base decorated with a small rosette.">
+  <figcaption>Gislebertus, capital with the Presentation of the Church, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, former chapter library; formerly on the west pier of the crossing. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_salle_capitulaire_-_07.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital once stood on the west pier of the crossing. Grivot and Zarnecki note that it was immediately visible to anyone entering by the north portal. The original was replaced by a copy in the nineteenth century. It is now in the former chapter library, with the other capitals of the crossing. The photograph shows it at close range, which was impossible in its original position.
+
+On the main face two figures hold between them the model of a church. One is a layman in a short tunic, the other a bishop with a staff. Above them the heavens open. From the clouds emerge the head and the right arm of a young figure. The scene clearly refers to the foundation or the gift of a church.
+
+Arthur Kingsley [Porter](/scholars.html#porter-arthur-kingsley) suggested that the layman is Duke Hugh II of Burgundy. In his reading, the duke presents the cathedral to Saint Lazarus. Grivot and Zarnecki thought that Porter might be right about the duke. Hugh II gave the land on which the church was built. The canons may have wished to express their gratitude to him in this way.
+
+The identity of the other figures is less certain. Grivot and Zarnecki asked whether the bishop might be Étienne de Bâgé. If so, the figure in the clouds might be Lazarus or even Christ. Gislebertus gave no halo to any of the figures. No inscription names them, and identification is therefore difficult.
+
+The model of the church is of special interest. It shows an apse, a transept and a crossing tower, now partly broken. Grivot and Zarnecki saw in it an attempt to show the church as it looked when the capital was carved. At that time, in their view, the transept and the crossing were in progress. The nave was not yet far advanced.
+
+On one side of the capital a nude putto eats fruit on a curving branch, with a bird like a parrot. Grivot and Zarnecki thought that this figure derives from antique sculpture. Even the drilled holes in its hair imitate the antique manner. On the opposite side a youth with a diadem sleeps on a throne. Grivot and Zarnecki suggested a dream connected with the foundation, but they admitted that this is only a hypothesis.
+
+A relief on an altar at Avenas, in the Rhône, shows a similar scene. There a king offers a church to Saint Vincent. A small fragment once in a private collection in London also resembles the layman of Autun. Grivot and Zarnecki published it in an appendix to their book. Its authenticity, they wrote, could only be confirmed by comparison with the stone of Autun.
+
+The background of the photograph has been darkened for this page. The capital stands on a modern support in the chapter library. The stone is pale and slightly worn. The drapery of the bishop, with its fine folds, is close to that of the angels of the north portal. Grivot and Zarnecki concluded that both were carved within a short space of time.
+
+### Capital with a Pygmy Fighting a Crane
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-14.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-14-zoom.jpg" alt="Carved stone capital in pinkish stone shown against a black background. A small nude man with curly hair sits astride a large long-necked bird covered with scale-like feathers. He grips the bird's beak with one hand and raises a short sword with the other. The bird turns its head back towards him. A tall pine-cone-like fruit and leaves fill the left side, and acanthus leaves rise along the bottom of the block.">
+  <figcaption>Gislebertus and workshop, capital with a pygmy fighting a crane, c. 1125–1135. Stone. Autun, Cathedral of Saint-Lazare, former chapter library. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Combat_d%27un_pygm%C3%A9e_et_d%27une_grue_(salle_capitulaire,_Autun).jpg">Seudo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows a small nude man fighting a large bird. He sits astride the bird and grips its beak with one hand. With the other hand he raises a short sword. The bird turns its long neck back towards him. The title used by its photographer identifies the scene as a pygmy fighting a crane.
+
+The battle of the pygmies and the cranes is an old classical story. Homer already mentioned it in the *Iliad*. Ancient writers placed the pygmies at the edges of the known world. Every year the cranes came to attack them. Medieval writers repeated the story in their books on the marvels of the world.
+
+The capital is now in the former chapter library. Like the other capitals there, it comes from the crossing of the church. The city of Autun records that three of the capitals in the room show fantastic creatures. This is one of them. The others show biblical scenes or foliage.
+
+The bird is carved with great care. Its body is covered with scale-like feathers, and its wing is marked by long parallel lines. Its neck forms a strong curve, which fills the corner of the capital. The head of the bird is placed at the upper corner, where the volute of a classical capital would be. The sculptor thus adapted the figures to the shape of the block.
+
+The man is small and nude, with curly hair. His body is slender, and his legs grip the sides of the bird. His face is calm, even in the middle of the struggle. The contrast between the small man and the huge bird gives the scene its humour. Such subjects were common in Romanesque sculpture.
+
+On the left of the capital a tall fruit like a pine cone rises among leaves. Acanthus leaves fill the lower part of the block. The foliage links the scene to the decorative capitals of the church. Many capitals at Autun combine figures and plants in this way. The plants frame the scene and fill the empty spaces.
+
+The stone of this capital has a pinkish colour. It differs from the paler limestone of some other capitals. Grivot and Zarnecki noted that some capitals in the chapter library are made of a grained stone containing mica. The choice of stone varied within the building. The source does not say which capitals are in which stone.
+
+The background of the photograph has been darkened for this page. A small museum label and a fragment of another object have been removed. The left edge of the capital is broken. The photograph shows the capital from the front, at eye level. In the church it stood high above the floor.
+
+### Capital with the Fall of Simon Magus
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-15.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-15-zoom.jpg" alt="Carved stone capital in pale stone on a pier, under a moulded abacus. On the left, a bearded saint with a halo holds a large key, with another haloed figure behind him. In the centre a man falls head first, with his legs in the air and his hair hanging down, while large wings rise behind him. On the right a grinning horned demon with curly hair and clawed feet watches, holding the falling man. The figures are carved in high relief with fine linear folds.">
+  <figcaption>Gislebertus, capital with the Fall of Simon Magus, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_03.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows the fall of Simon Magus. Simon was a magician mentioned in the Acts of the Apostles. Later legends told how he challenged Saint Peter in Rome. To prove his power, he tried to fly through the air with the help of demons. At the prayer of Peter, he fell to the ground.
+
+The scene is arranged across the face of the capital. On the left stands Saint Peter, holding a large key. Behind him is another figure with a halo, probably Saint Paul. In the centre Simon falls head first, his legs in the air and his hair hanging down. On the right a demon with horns watches his fall.
+
+The wings behind Simon recall his attempt to fly. They probably belong to the demons who, according to the legend, carried him through the air. In the moment shown, the demons seem to have abandoned him. The demon on the right grins with open mouth and pointed teeth. His clawed feet rest on the base of the capital.
+
+Gislebertus often carved demons with great inventiveness. On the tympanum they have thin bodies, claws and monstrous heads. Here the demon has curly hair, horns and a wide grinning mouth. He is frightening and comic at the same time. The same mixture appears on other capitals of the church.
+
+Saint Peter holds the key, his usual attribute. His face is calm and serious. His robe falls in fine parallel folds. The figure behind him is partly hidden, but its halo is visible. The two apostles stand firmly, in contrast to the falling magician.
+
+The subject was popular in Romanesque sculpture. The same scene appears at the basilica of Saint-Sernin in Toulouse, for example. It showed the victory of the Church over false magic. It also warned against pride, the sin of Simon. At Autun it stands among other moral and narrative scenes.
+
+The capital is still in its place in the nave. It is well lit. The pale stone shows the fine carving of the folds and hair. The moulded abacus above and the pilaster below are visible. The block is carved on its front and on its sides.
+
+The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The identification of the subject is given in its description. It agrees with the scene represented. The fall of Simon is one of the most dramatic capitals of the church.
+
+### Capital with Noah's Ark
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-16.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-16-zoom.jpg" alt="Carved stone capital on a pier. In the centre rests a large ark in the shape of a house with a pitched roof, its planks marked by lines. Small faces look out of an opening in the roof and of an arched window in the side. The ark rests on a rounded mountain covered with rows of small leaves. Figures climb up the left and right sides of the capital, among curling leaves at the upper corners.">
+  <figcaption>Gislebertus and workshop, capital with Noah's Ark, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_04.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows Noah's Ark at the end of the Flood. The ark has come to rest on a mountain. In the Book of Genesis the mountain is Ararat. Faces look out of the windows of the ark. Figures climb up the sides of the capital, around the ark.
+
+The ark is shown as a house with a pitched roof. Its walls are marked by horizontal lines, which suggest planks. A small arched window opens in its side, and another opening appears in the roof. Small heads look out of them. These are probably Noah and his family, or the animals saved from the waters.
+
+The mountain beneath the ark is rounded and covered with rows of small leaves. It fills the lower part of the capital. The leaves may suggest the trees or plants of the earth emerging after the Flood. The ark rests at the top of the mountain, in the centre of the capital. The composition is clear and symmetrical.
+
+On the left, a figure climbs towards the ark, holding a smaller figure. Another face looks out from the leaves. On the right, a figure in a short tunic climbs up the side of the capital. The meaning of these figures is not certain. They may represent the people leaving the ark or those left outside it.
+
+The story of Noah was often represented in medieval art. The ark was seen as an image of the Church, which saves the faithful. The dove and the olive branch announced the end of the Flood. At Autun the sculptor concentrated on the ark itself. Its form as a house made it easy to recognise.
+
+The upper corners of the capital are filled with curling leaves. They replace the volutes of the classical capital. The abacus above is plain and moulded. The capital rests on a pilaster with a moulded base. Its arrangement is typical of the capitals of the nave.
+
+The carving of the ark is simple and geometric. The faces at the windows are small and round. The mountain is treated as a decorative pattern. The figures at the sides are more animated. Their movement contrasts with the stillness of the ark.
+
+The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The identification is given in its description. The capital is lit evenly, and the details are clear. The figures at the sides are partly in shadow.
+
+### Capital with Christ Appearing to Mary Magdalen
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-17.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-17-zoom.jpg" alt="Carved stone capital on a pier. In the centre a tall figure of Christ with a cross-nimbus stands frontally, raising one hand. On the left a woman with a halo kneels and stretches her hands towards him. On the right two veiled women walk away, one holding a round vessel. Large curling leaves and stems fill the background and the upper corners. The figures wear long robes with fine pleated folds.">
+  <figcaption>Gislebertus, capital with Christ appearing to Mary Magdalen, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_06.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows Christ appearing to Mary Magdalen after the Resurrection. The Gospel of John tells how Mary met him near the tomb on Easter morning. At first she took him for the gardener. When she recognised him, Christ told her not to touch him. The scene is known by his words in Latin, *Noli me tangere*.
+
+Christ stands in the centre of the capital. He wears a cross-nimbus and raises one hand. His figure is tall and frontal, and his robe falls in fine folds. His feet rest on a small mound. The foliage behind him may refer to the garden of the Gospel story.
+
+On the left, Mary Magdalen kneels before him. She has a halo and stretches her hands towards Christ. Her body leans forward, while Christ seems to draw back. The contrast between the two figures expresses the meaning of the scene. Mary wishes to hold him, but he is about to ascend to his Father.
+
+On the right are two other women, veiled and walking. One of them holds a round vessel. They may be the holy women who came to the tomb with ointments. Their presence links this scene with the story of the empty tomb. The capital thus combines two moments of the Easter story.
+
+Mary Magdalen had a special place at Autun. She was believed to be the sister of Lazarus. The north apse of the church was dedicated to her. Her relics were venerated at Vézelay, the great rival of Autun. The scene of her meeting with Christ was therefore of special interest to the clergy and the pilgrims.
+
+The capital is carved in high relief. The figures stand out against a background of large curling leaves. The upper corners are filled with stems and leaves that curl like volutes. The drapery is treated with fine parallel lines. These features are typical of Gislebertus.
+
+The faces are calm and slightly elongated. The eyes are large and almond-shaped. The proportions of the figures are long and slender. Grivot and Zarnecki noted that Gislebertus deliberately elongated his figures. He could carve correct proportions when he wished.
+
+The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The identification is given in its description. It agrees with the figures represented. The image shows the capital with clear light and sharp detail.
+
+### Capital with the Annunciation
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-18.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-18-zoom.jpg" alt="Carved stone capital on a pier, framed above by a band of carved leaves and lozenges. Two round arches on slender columns divide the face. Under the left arch the Virgin, with a halo, stands with one hand raised to her cheek. Under the right arch an angel with a large spread wing faces her and raises one hand. A twisted column rises at the left corner and a fluted column at the right.">
+  <figcaption>Gislebertus, capital with the Annunciation, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_07.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows the Annunciation. The angel Gabriel announces to the Virgin Mary that she will bear the Son of God. The story is told in the Gospel of Luke. It was one of the most frequent subjects of medieval art. At Autun it is carved under two small arches.
+
+The Virgin stands under the left arch. She has a halo and raises one hand to her cheek. The gesture may express surprise or reflection. Her robe falls in fine folds to her feet. She stands on a small round base.
+
+The angel stands under the right arch. He has a large wing, spread behind him. He raises one hand in a gesture of speech. His other hand holds a fold of his robe. His robe flutters at the hem, as if he had just arrived.
+
+The two figures are separated by a slender column. Each stands in its own space, like the figures of a shrine or an ivory. The arches and columns create a small architecture on the capital. This arrangement is common in Romanesque art. It gives order and calm to the scene.
+
+The columns at the corners of the capital are different. The one on the left is twisted, the one on the right fluted. Their variety recalls the columns of the west portal. Above them runs a band of leaves and lozenges. The upper part of the capital is treated as a frieze.
+
+The capital is easy to read. Its composition is simple and clear. Its subject belongs to the Infancy of Christ. Grivot and Zarnecki suggested that some cycles of the Infancy at Autun were inspired by church drama. In the case of the Magi they mention the plays performed at Epiphany.
+
+The carving is fine and precise. The faces are calm and slightly elongated. The folds of the robes are marked by parallel lines. The angel's wing is carved feather by feather. These details are typical of Gislebertus and his workshop.
+
+The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The identification is given in its description. It agrees with the scene represented. The capital is lit from the left, which brings out the relief.
+
+### Capital with a Man Ringing Bells
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-19.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-19-zoom.jpg" alt="Carved stone capital on a fluted pilaster. In the centre a standing man in a long robe holds a horizontal bar across his shoulders, from which hang six bells. Two men in short tunics sit on either side, one striking a bell with a hammer and the other reaching up towards the bells. A band of lattice pattern runs across the top of the capital. The stone is pale and partly broken at the upper corners.">
+  <figcaption>Gislebertus and workshop, capital with a man ringing bells, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows a man ringing bells. He stands in the centre and holds a bar across his shoulders. Six bells hang from the bar, three on each side. Two seated men strike the bells or reach towards them. The scene is full of movement.
+
+The subject has been interpreted as a representation of music. On Wikimedia Commons the capital is described simply as music. A French photographic record identifies it as the fourth tone of music. The tones were the modes of medieval plainchant. The best-known series of the tones of music is on the capitals of the choir of Cluny.
+
+The man in the centre wears a long robe. His legs are crossed, as if he were moving or dancing. His head turns to one side. The bar across his shoulders is held by both arms. A single bell hangs below his robe.
+
+The man on the left sits and holds a hammer. With it he strikes one of the bells. Another bell hangs from his hand. The man on the right sits and reaches up towards the bells. Both wear short tunics and round caps.
+
+Bells had an important place in the life of a medieval church. They called the faithful to prayer and marked the hours of the day. Sets of small bells were also used as musical instruments. They appear in manuscripts, often played with hammers. This capital shows such an instrument.
+
+A band of lattice pattern runs across the top of the capital. Below it the figures fill the whole face of the block. The upper corners are broken. The capital rests on a fluted pilaster. Its arrangement is typical of the capitals of the nave.
+
+The carving is lively but simple. The figures are small and stocky. Their faces are round, with large eyes. The folds of the robes are marked by parallel lines. The bells are carved with care.
+
+The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The capital is lit from below and from the side. The relief stands out clearly. The capital is one of the most unusual of the church.
+
+### Capital with Saint Vincent
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-20.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-20-zoom.jpg" alt="Carved stone capital on a fluted pilaster. A nude male body lies diagonally across the capital, its eyes closed and its head resting on one side. Two large birds with spread wings and scaly legs stand over it, one on each side, their wings meeting above the body. Between the wings rises a stylised plant with a fruit. Large acanthus leaves fill the lower part of the capital.">
+  <figcaption>Gislebertus, capital with the body of Saint Vincent guarded by birds, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_02.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows the body of Saint Vincent after his martyrdom. Vincent was a deacon of Saragossa, martyred in Valencia in the persecution of Diocletian. According to the legend, his body was thrown into a field to be eaten by wild beasts. A bird defended it against them. The body was later recovered and buried.
+
+The body of the saint lies diagonally across the capital. It is nude, and the eyes are closed. Grivot and Zarnecki noted that Gislebertus often showed the dead with closed eyes. They cited this capital as an example. The same convention appears in the scenes of the death of Cain and the stoning of Saint Stephen.
+
+Two large birds stand over the body. Their wings spread and meet above it, as if to shelter it. Their legs are scaly and their claws grip the ground. Wikimedia Commons describes them as angels, but a French photographic record calls them eagles. Their feathers and legs show that they are birds.
+
+Between the wings rises a stylised plant with a fruit. It occupies the centre of the upper part of the capital. Large acanthus leaves fill the lower part. They form a bed for the body of the saint. The plants frame the scene and give it a decorative unity.
+
+Saint Vincent was venerated in many places in Burgundy. Grivot and Zarnecki mention an altar at Avenas, where a king offers a church to him. His cult was also strong at Mâcon and Chalon. At Autun the capital shows the miracle of his protection. The choice of this episode stresses the care of God for his saints.
+
+The subject is unusual in Romanesque sculpture. Most images of Vincent show his trial or his torture on the gridiron. The sculptor of Autun chose the moment after his death. The scene is quiet and almost without action. Its meaning rests on the contrast between the dead body and its living guardians.
+
+The carving is bold and clear. The body is smooth and slightly elongated. The birds are carved with great detail, feather by feather. The composition fills the whole capital. The capital is well preserved.
+
+The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The capital is lit from below, which brings out the relief. The identification of the subject comes from the French records and from Grivot and Zarnecki. Their plate 41 shows the same subject.
+
+### Capital with the Three Hebrews in the Fiery Furnace
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-21.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-21-zoom.jpg" alt="Carved stone capital seen from below at an angle, in grey and pinkish light. Under a round arch, three small figures with round heads stand side by side, surrounded by tongues of flame rising from the bottom. Above them a figure with spread wings lies horizontally across the arch, stretching over the three. Foliage and small masks fill the corners, and bands of carved ornament run above and below.">
+  <figcaption>Gislebertus and workshop, capital with the Three Hebrews in the Fiery Furnace, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_saint_lazare_chapiteau_17.jpg">Gaudry daniel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* capital shows the three Hebrews in the fiery furnace. The story is told in the Book of Daniel. King Nebuchadnezzar of Babylon ordered three young Hebrews to worship a golden statue. They refused, and he had them thrown into a burning furnace. An angel protected them, and they came out unharmed.
+
+The three young men stand side by side under a round arch. Flames rise around them from the bottom of the capital. Above them an angel with spread wings stretches across the arch. He protects them from the fire. The composition is compact and symmetrical.
+
+Grivot and Zarnecki located this capital on the sixth pier of the north side of the nave. Opposite it, on the south side, is a capital with the Dream of Nebuchadnezzar. Both subjects come from the Book of Daniel. Grivot and Zarnecki noted that the capitals of corresponding piers were often carved close in time. They also often have related subjects.
+
+The Hebrews were also seen as a figure of the Resurrection. In the early Christian tradition they appear on sarcophagi and in catacombs. Their escape from the fire was read as a promise of salvation. Grivot and Zarnecki mention this capital among examples of the convention of closed eyes. The three figures thus belong to the theme of death and deliverance.
+
+The flames are carved as long tongues rising towards the arch. They surround the figures but do not touch them. The arch frames the scene like the opening of the furnace. The corners of the capital are filled with foliage and small masks. Bands of carved ornament run above and below.
+
+The capital is seen here from below and at an angle. The light is weak, and the colours are grey and pink. The relief is nevertheless clear. The angel and the three heads stand out against the background. The photograph gives an idea of the capital as seen from the floor of the nave.
+
+The photographer did not identify the subject. It was identified by comparison with another photograph on Wikimedia Commons. That photograph belongs to a category devoted to the fiery furnace at Autun. The scene corresponds to the description of Grivot and Zarnecki. Its identification is therefore very probable.
+
+The photograph was taken in 2011. It is a high-resolution image, which allows the details to be studied in the zoom. The stone shows signs of age and wear. The flames and the wings are well preserved. The capital is one of a pair of subjects from the Book of Daniel in the nave.
+
+### The Inscription GISLEBERTVS HOC FECIT
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-22.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-22-zoom.jpg" alt="Detail of a carved stone tympanum and lintel. At the top, the hem of a robe with deep folds and two bare feet rest on the edge of the mandorla. Below runs a narrow band with an inscription in Roman capitals, reading in part RNA DIEI, GISLEBERTVS and HOC FECIT, followed by the beginning of another word. Under the band, on the lintel, small nude figures rise with their hands joined or raised, and a tall angel with large wings stands among them in the centre. Thin wires for protection against birds cross the surface.">
+  <figcaption>Gislebertus, west tympanum, detail with the inscription GISLEBERTVS HOC FECIT below the feet of Christ and the rising dead on the lintel, c. 1130–1135. Limestone. Autun, Cathedral of Saint-Lazare, west portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gislebertus-Inschrift.JPG">Reinhard Dietrich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* detail shows the most famous inscription of Romanesque sculpture. It reads GISLEBERTVS HOC FECIT, "Gislebertus made this". It is carved on the band between the tympanum and the lintel. It lies directly below the feet of Christ, at the centre of the composition. The feet and the hem of Christ's robe can be seen at the top of the photograph.
+
+The band carries two other inscriptions, one on each side. On the left, under the elect, it reads QVISQVE RESVRGET ITA QVEM NON TRAHIT IMPIA VITA ET LVCEBIT EI SINE FINE LVCERNA DIEI. Grivot and Zarnecki translate: "Thus shall rise again everyone who does not lead an impious life, and endless light of day shall shine for him". The end of this text, LVCERNA DIEI, is visible on the left of the photograph. GISLEBERTVS HOC FECIT follows immediately after it.
+
+On the right, under the damned, the band reads TERREAT HIC TERROR QVOS TERREVS ALLIGAT ERROR. It continues NAM FORE SIC VERVM NOTAT HIC HORROR SPECIERVM. Grivot and Zarnecki translate: "Here let fear strike those whom earthly error binds, for their fate is shown by the horror of these figures". The beginning of TERREAT can be seen at the right edge of the photograph. The name of Gislebertus thus stands between the promise and the threat.
+
+Grivot and Zarnecki read the inscription as the signature of the sculptor. They attributed to him the whole group of sculptures discussed in their book. The inscription says *hoc fecit*, "made this", and not *me fecit*, "made me". The entry on Gislebertus on this site discusses the meaning of this formula. It also presents the views of scholars who read the name differently.
+
+Below the band, on the lintel, the dead rise from their tombs. The figures are small and nude, with their hands joined or raised. In the centre stands a tall angel with large wings. Grivot and Zarnecki describe an angel with a sword who divides the elect from the damned. The elect occupy the left side of the lintel, and the damned the right side.
+
+The figures of the lintel are carved in lower relief than those of the tympanum. Grivot and Zarnecki give a projection of about twelve centimetres. The lintel is made of two pieces of stone, joined above the trumeau. It has cracked in two or three places. The weight of the tympanum rests on it.
+
+The tympanum was plastered over in 1766 and uncovered in 1837. The inscriptions were protected by the plaster. The Abbé Devoucoux had found the description of 1482, which mentions the Last Judgement of the portal. Fine wires now protect the sculpture from birds. They can be seen crossing the surface in the photograph.
+
+The photograph was taken in 2018. It shows the inscription and the lintel at close range. The letters are carved with care and are clearly legible. Two dots separate the name from the preceding text. Part of that text is cut off by the edge of the photograph.
+
+### The Tomb of Lazarus: Statues in the Musée Rolin
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-23.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-23-zoom.jpg" alt="Corner of a museum room with beige walls and a long low platform. On the left stands a tall stone statue of a bearded man in a long cloak, holding one hand on his chest. In the background stand two slender stone statues of women: one covers her nose and mouth with a fold of her mantle, the other wears a headdress and raises her hands. On a small plinth in the centre lies a carved stone fragment. Labels are fixed to the edge of the platform.">
+  <figcaption>Monk Martin (?), statues from the tomb of Saint Lazarus: Saint Andrew, Martha and Mary Magdalen, with a fragment of the tomb, second half of the 12th century. Stone. Autun, Musée Rolin. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(Sa%C3%B4ne-et-Loire)_-_Mus%C3%A9e_Rolin_-_Mausol%C3%A9e_de_Saint-Lazare.jpg">Morio60</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* room of the Musée Rolin shows three statues from the tomb of Saint Lazarus. On the left stands Saint Andrew, bearded and wrapped in a long cloak. In the background stand Martha and Mary Magdalen, the sisters of Lazarus. On a plinth in the centre lies a carved fragment of the tomb. The statues are shown as they were displayed before the museum closed in 2022.
+
+The tomb of Lazarus stood in the choir of Saint-Lazare, in front of the central apse. It was built over the sarcophagus in which the relics were placed in 1146. According to Fontenay, it had the form of a small church. It was built of white, black and red marble. It was eighteen to twenty feet high, about six metres.
+
+An inscription named its maker. It read: MARTINVS MONACHVS LAPIDVM MIRABILIS ARTE HOC OPVS EXSCVLPSIT STEPHANO SVB PRAESVLE MAGNO. It means that the monk Martin, wonderful in the art of stone, carved this work under the great bishop Stephen. The bishop has been identified with Étienne de Bâgé or with Étienne II. The date of the tomb therefore varies between about 1150 and the 1180s.
+
+The statues formed a scene inside the tomb. Martha covers her nose with her mantle. The gesture recalls her words in the Gospel of John, when Christ asked for the tomb to be opened. She warned him that the body had already been dead four days. The statues therefore belonged to a representation of the Raising of Lazarus.
+
+The tomb was demolished in 1766. The demolition was first discussed by the chapter on 24 January and authorised on 31 May. Many fragments were built into the walls of the church. In October 1860 many of them came to light when marble was removed from the piers of the choir. Others were kept in the north tower before passing to the Musée Rolin.
+
+In 1985 the Musée Rolin devoted an exhibition to the tomb. Its catalogue, with a text by Neil Stratford, studied the fragments. According to Francis Salet, 510 fragments were counted for the exhibition. A fragment of the tomb is in the Louvre, published by Paul Vitry in 1923. Pierre Quarré also studied the statues in 1962.
+
+The statues are carved in a style later than that of Gislebertus. Their figures are tall and slender, with long vertical folds. Their faces are calm and expressive. Quarré discussed their place in Romanesque art. The exhibition of 1985 presented the tomb as a key work of the sculpture of Autun after Gislebertus.
+
+The photograph was taken in 2013. The Musée Rolin has been closed since October 2022. It is expected to reopen in 2030. Until then, the statues cannot be seen by the public. The photograph shows their arrangement before the closure.
+
+### The Tomb of Lazarus: Martha
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-24.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-24-zoom.jpg" alt="Stone half-length statue of a woman shown against a black background. She wears a close cap with a dotted border and a heavy mantle that falls in long folds. With her left hand she holds a fold of the mantle across her nose and mouth, while her right hand is raised with open fingers. Her eyes look down. The surface of the stone is worn and pitted in places.">
+  <figcaption>Monk Martin (?), Martha, statue from the tomb of Saint Lazarus, second half of the 12th century. Stone. Autun, Musée Rolin. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(Sa%C3%B4ne-et-Loire)_-_Mus%C3%A9e_Rolin_-_Mausol%C3%A9e_de_Saint-Lazare_(Marthe).jpg">Morio60</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* statue represents Martha, the sister of Lazarus. It comes from the tomb of Lazarus, which stood in the choir of Saint-Lazare. The statue is shown here at half length. Martha holds a fold of her mantle across her nose and mouth. Her other hand is raised, with open fingers.
+
+The gesture refers to the Gospel of John. When Christ asked for the stone of the tomb to be removed, Martha protested. She said that the body had been dead four days and already smelled. The sculptor showed this moment with a simple and direct gesture. It identifies the figure without any inscription.
+
+Martha wears a close cap with a dotted border. Her mantle covers her head and shoulders and falls in long folds. The folds are carved with deep grooves and sharp edges. The dotted borders are carved as rows of small drilled holes. They decorate the edges of the cap and of the mantle.
+
+The face is calm, with lowered eyes. Its features are regular and slightly elongated. The expression is restrained, despite the meaning of the gesture. The sculptor avoided any exaggeration. The figure has a quiet dignity.
+
+The statue was part of a group representing the Raising of Lazarus. The group stood inside the tomb, which had the form of a small church. Martha stood near her sister Mary Magdalen and the apostle Andrew. Other statues represented Lazarus and the apostle Peter. Not all of them are shown in the museum room.
+
+The tomb was demolished in 1766. The statues were damaged and dispersed. Some fragments were built into walls and found again in the nineteenth century. The statues are now in the Musée Rolin. Pierre Quarré published a study of them in 1962.
+
+The style of the statue differs from that of Gislebertus. The proportions are long, and the drapery falls in vertical folds. The figure is conceived as a column. Scholars have dated the tomb between about 1150 and the 1180s. Its sculptor was the monk Martin, named in the inscription of the tomb.
+
+The background of the photograph has been darkened for this page. The photograph was taken in 2013, before the museum closed. The stone is worn and pitted in places. The hands and the face are well preserved. The statue cannot be seen until the Musée Rolin reopens.
+
+### The Tomb of Lazarus: Mary Magdalen
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-25.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-25-zoom.jpg" alt="Stone half-length statue of a woman shown against a black background. She wears a rolled headdress like a turban and a long veil that falls on both sides of her face. Both hands are raised in front of her chest with the palms turned outwards. Her mantle falls in many fine horizontal and curved folds over her arms and body. Her face is calm, with a faint smile.">
+  <figcaption>Monk Martin (?), Mary Magdalen, statue from the tomb of Saint Lazarus, second half of the 12th century. Stone. Autun, Musée Rolin. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(Sa%C3%B4ne-et-Loire)_-_Mus%C3%A9e_Rolin_-_Mausol%C3%A9e_de_Saint-Lazare_(Marie-Madeleine).jpg">Morio60</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* statue represents Mary Magdalen, the sister of Lazarus. It comes from the tomb of Lazarus in the choir of Saint-Lazare. It is shown here at half length. Mary raises both hands in front of her chest, with the palms turned outwards. Her face is calm, with a faint smile.
+
+In the Middle Ages Mary of Bethany, the sister of Lazarus, was identified with Mary Magdalen. Her relics were venerated at Vézelay, in northern Burgundy. The cult of Lazarus at Autun was closely linked to hers. The north apse of Saint-Lazare was dedicated to her. On the tomb she stood beside her brother and her sister.
+
+Mary wears a rolled headdress like a turban. A long veil falls on both sides of her face. Her mantle covers her arms and falls in many fine folds. The folds are carved as horizontal and curved lines across the body. Their rhythm gives the figure a lively surface.
+
+The gesture of the raised hands may express wonder or prayer. In the scene of the Raising of Lazarus, it may show her reaction to the miracle. The two sisters are thus contrasted. Martha covers her nose, while Mary raises her hands. The sculptor gave each figure a distinct role in the scene.
+
+The face of Mary is regular and gently modelled. The eyes are almond-shaped, and the mouth is small. The faint smile gives the figure a gentle expression. Its features are simple and clearly drawn. Its calm contrasts with the dramatic faces of the tympanum.
+
+The statue was found again after the destruction of the tomb in 1766. Like the other figures, it is now in the Musée Rolin. The exhibition of 1985 was devoted to the tomb and its fragments. Its catalogue studied the reconstruction of the monument. The statue is well preserved.
+
+The style of the statue belongs to the second half of the twelfth century. The figure is tall and slender, like a column. The drapery clings to the body in fine folds. These features are close to those of the statue of Martha. The two sisters were probably carved by the same workshop.
+
+The background of the photograph has been darkened for this page. The photograph was taken in 2013, before the museum closed. The surface of the stone is worn, and the hands are slightly damaged. The headdress and the veil are well preserved. The statue cannot be seen until the Musée Rolin reopens.
+
+### The Tree of Jesse Window
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-26.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-26-zoom.jpg" alt="Stained-glass window with three tall pointed lights and tracery above, in bright red, blue, green, yellow and white glass. At the bottom centre a reclining old man sleeps under a canopy with twisted columns, and a tree grows from him up through the central light. Crowned kings in rich robes sit among its branches, one playing a harp. At the top of the central light the Virgin holds the Child. In the side lights at the bottom, two kneeling figures are presented by standing saints. The tracery above is filled with small angels playing instruments.">
+  <figcaption>Tree of Jesse window, 16th century. Stained glass. Autun, Cathedral of Saint-Lazare, chapel of the north aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_(71)_Cath%C3%A9drale_Saint-Lazare_Vitrail_177.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This* window shows the Tree of Jesse. It is one of the two windows of the cathedral that keep old glass. The French State dates it to the sixteenth century and classified it in 1840. It stands in a chapel of the north aisle. The State calls it the chapel of the bishops, while the city of Autun names the Morin chapel.
+
+The Tree of Jesse represents the ancestors of Christ. It is based on a prophecy of Isaiah: a shoot shall come out of the stock of Jesse. Jesse, the father of King David, lies asleep at the bottom of the window. A tree grows from his body and rises through the central light. The kings of Judah sit among its branches.
+
+One of the kings plays a harp. He is King David, the son of Jesse and the author of the Psalms. The other kings hold sceptres and wear rich robes and crowns. They are arranged in pairs on the branches. Their colours are bright red, blue, green and gold.
+
+At the top of the central light the Virgin holds the Child. She is the last link of the genealogy. Grivot and Zarnecki explain that the word *virga*, the shoot of the prophecy, was associated with *virgo*, the Virgin, and that its flower was understood as Christ. The window thus shows the human ancestry of Christ. The theme was common in Gothic and Renaissance stained glass.
+
+In the side lights at the bottom, two figures kneel in prayer. Each is presented by a standing saint. They are probably the donors of the window. Their identity is not given by the sources consulted here. An inscription runs along the bottom of the window.
+
+The tracery above the three lights is filled with small angels. They play musical instruments. Their white and yellow robes stand out against the blue background. They form a heavenly choir above the tree. The whole window is full of colour and movement.
+
+Grivot and Zarnecki recalled a capital of the nave with the Tree of Jesse. It was carved four centuries earlier than this window. On the capital, kings sit within the branches of a tree, as in the window. The same theme thus appears twice in the cathedral, in two very different forms. Grivot and Zarnecki noted that Burgundy played an important part in the early development of the theme.
+
+The photograph was taken in 2022. It shows the window from below, with the light shining through it. The colours are bright and saturated. The lower inscription is only partly visible. The window complements the Romanesque works described above.
+
+### The Porte d'Arroux, Roman Gate of Autun
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-27.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-27-zoom.jpg" alt="Upper part of a Roman stone gate against a clear blue sky. Two large round arches open at the bottom. Above them runs a heavy cornice, and above that a gallery of round arches separated by fluted pilasters with Corinthian capitals. The stone is grey and stained by weather, and ivy grows on the right side.">
+  <figcaption>Autun, Porte d'Arroux, Roman city gate, detail of the upper gallery with fluted pilasters. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Porte_d%27Arroux.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*The* Porte d'Arroux is one of the two Roman gates that survive at Autun. The town was founded under Augustus as Augustodunum, the town of Augustus. It was surrounded by walls with four gates. The Porte d'Arroux takes its name from the river Arroux, which flows nearby. It stood on the side of the town towards the river.
+
+The gate has two large arches for vehicles. Two smaller arches for pedestrians open at the sides. The photograph shows the two large arches and the upper part of the gate. Above the arches runs a heavy cornice. Above that rises a gallery of small round arches.
+
+The arches of the gallery are separated by fluted pilasters. The pilasters have Corinthian capitals with acanthus leaves. This is the classical motif that the builders of Saint-Lazare adopted. Grivot and Zarnecki saw in the gate a direct model for the triforium of the cathedral. The comparison with the photograph of the triforium in this catalogue is striking.
+
+In the cathedral, as here, a row of arches is framed by fluted pilasters. The proportions are different, and the scale is smaller. The capitals of the cathedral are carved with simpler foliage. The principle, however, is the same. The Romanesque builders reused a Roman form they could see every day.
+
+Grivot and Zarnecki also noted Roman forms in the pilasters of the apse. In their view, the sculptors of Autun studied Roman models independently of Cluny. Pierre Héliot pointed out that Cluny had already used the fluted pilaster around 1100. Both sources may therefore have contributed. At Autun, however, the Roman model was close at hand.
+
+The Roman past of Autun was visible everywhere in the Middle Ages. The town kept its walls, its gates, its theatre and many ruins. Grivot and Zarnecki also compared the Eve of the north portal with a Gallo-Roman relief of a reclining figure. That relief is in the museum of Beaune. The sculptors of Autun looked closely at the antiquities around them.
+
+A view of Autun of 1591 in the Musée Rolin shows Saint-Lazare and the Porte d'Arroux together. Grivot and Zarnecki reproduced it in their book. The cathedral stands at the top of the town, the gate at its foot. The two monuments are linked by their history and by their forms. The view of Autun at the end of this catalogue shows a similar arrangement.
+
+The photograph was taken in 2025. It has been cropped to show the upper gallery. In the original photograph, vehicles and barriers stand in the lower part of the gate. The stone is grey and weathered, and ivy grows on the right side. The gallery stands out clearly against the sky.
+
+### View of Autun, later copy of a view of 1600
+
+<figure>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-28.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-28-zoom.jpg" alt="Black-and-white engraved panorama of a town on a hillside above a winding river. Walls, towers and many houses climb the slope, with a tall pointed spire rising at the top right. Hills with fields and vineyards rise behind the town. At the top a decorative ribbon carries a title, flanked by two coats of arms and small cherubs. A radiant sun appears at the far left. At the lower right a framed panel lists numbered places in small text, and a cartouche below holds lines of Latin verse.">
+  <figcaption>Anonymous, view of the town of Autun "in 1600", later reproduction. Print. Image: <a href="https://commons.wikimedia.org/wiki/File:Vue_de_la_ville_d%27Autun_en_1600_-_reproduction.png">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+*This* print shows the town of Autun from the plain below. The town climbs the slope of a hill, above a winding river. Walls and towers surround it, and many houses fill the space within. At the top right rises the tall spire of Saint-Lazare. Hills with fields and vineyards rise behind the town.
+
+The print is known on Wikimedia Commons as a view of Autun in 1600. It is a later reproduction of an older view. Its author is unknown. The date of the reproduction is uncertain. It shows the town as it was believed to look around 1600.
+
+At the top a ribbon carries a title in French. Two coats of arms and small cherubs decorate it. At the far left a radiant sun lights the scene. At the lower right a framed panel lists the numbered places of the town. A cartouche below it holds lines of Latin verse.
+
+The spire of Saint-Lazare dominates the upper town. It was built in the fifteenth century after a fire caused by lightning. In the print it is the tallest structure of Autun. The upper town, within its walls, corresponds to the late antique castrum. The cathedral and the houses of the canons stood there.
+
+The view shows the town before the great changes of the eighteenth and nineteenth centuries. The cathedral of Saint-Nazaire still stood beside Saint-Lazare at this date. It was abandoned and finally demolished in the eighteenth century. The print shows the walls of the town around the upper and lower towns. The print records a town that was still medieval in its form.
+
+Another view of Autun, painted in 1591, is in the Musée Rolin. It shows the town besieged by the marshal d'Aumont during the wars of religion. Grivot and Zarnecki reproduced it as the first plate of their book. Its image on Wikimedia Commons is too small to be shown here. The present print gives a comparable view of the town at the same period.
+
+The river in the foreground is probably the Arroux. Bridges and roads lead from it towards the town. Several churches and towers can be seen within the walls. The spire of Saint-Lazare is the highest of them. The print shows the importance of the cathedral in the skyline of Autun.
+
+The image is in the public domain. Its source on Wikimedia Commons describes it as a reproduction. The print has been reduced for this page, but the zoom shows the details of the legend. The text of the legend is in very small letters. It lists the churches, gates and other places of the town.

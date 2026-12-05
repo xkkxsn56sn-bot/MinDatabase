@@ -1011,6 +1011,202 @@
       "sha256": "21c37f36c03640d1d9d80270bfd1436df133a965798caeb37a86bfaefd6be396"
     },
     {
+      "path": "Images/Autun-Cathedral/autun-cathedral-01-zoom.jpg",
+      "width": 3000,
+      "height": 1946,
+      "bytes": 1017688,
+      "sha256": "a2a1255b5d1d879c75bd362ad2fcfc69483fa81106f9b98c27700024261f981d"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-02-zoom.jpg",
+      "width": 3000,
+      "height": 2493,
+      "bytes": 1801297,
+      "sha256": "5bfcdd15f80a4220f96f39bbde4157f48545dc02f44d5830565781ee98b0328e"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-03-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1322674,
+      "sha256": "ccc085dde1323e9ec61dae610c5207fd2ffb87073b3d44566235137019dcf7bb"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-04-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1143021,
+      "sha256": "e9d44f613f850cc8c06910556805905a16817ecdedf2e95bada1fa5befb023bc"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-05-zoom.jpg",
+      "width": 3000,
+      "height": 2161,
+      "bytes": 1552800,
+      "sha256": "ed8d8f0afc3d1a9a6b07dfcefeb0ddfca01dd8ef8f2346b1de027fbb14b24364"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-06-zoom.jpg",
+      "width": 3000,
+      "height": 2130,
+      "bytes": 1730943,
+      "sha256": "766ea56494af55767c67c4c9159b60533f0c7277e7330c9b484aba2a5e5631c9"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-07-zoom.jpg",
+      "width": 2226,
+      "height": 3000,
+      "bytes": 1076169,
+      "sha256": "34bb2696ae781915172aea7a55ab40e6efe8860f7347e6b530795744dd7143be"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-08-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1443614,
+      "sha256": "6ecc4aefb9e4dc1e05d47ddc439050859022c8c25bd15cd69aa4f36a1081713a"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-09-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1124776,
+      "sha256": "826aa86e740889a034c742c0447abc7c130e9c8d9b4fb67f39a6a1de88c995eb"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-10-zoom.jpg",
+      "width": 1680,
+      "height": 3000,
+      "bytes": 847453,
+      "sha256": "3c998c8fa4f3c3ddbe177697003f21c99ba20d42fa7ed5b154a279c12e7b30ca"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-11-zoom.jpg",
+      "width": 3000,
+      "height": 2090,
+      "bytes": 1159117,
+      "sha256": "1e2e092acd87278896ee70ccf3ab95c34e072e0c657fc13ba9cd6166b60b2daa"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-12-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1073524,
+      "sha256": "17cff0555ed8a2fed901afaa6eb917863d9dec1b400ed7a9772a4d4d683f888c"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-13-zoom.jpg",
+      "width": 2493,
+      "height": 3000,
+      "bytes": 1316276,
+      "sha256": "2ba4c984a74f0c935a057f172fca82d2901fad2d93f5d7344ffba48b3d826ef4"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-14-zoom.jpg",
+      "width": 2160,
+      "height": 2160,
+      "bytes": 798822,
+      "sha256": "9a3d6108c2ce40fcd6ff0b82c8d3923a21ce11fa55e8ea90fa94418d66823000"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-15-zoom.jpg",
+      "width": 3000,
+      "height": 2493,
+      "bytes": 2144335,
+      "sha256": "485250a23c29aa5bf77af9a16b873dd21c305e78f4f202360545430aeba4a2fc"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-16-zoom.jpg",
+      "width": 3000,
+      "height": 2493,
+      "bytes": 2576244,
+      "sha256": "ba92a4e7e3cf67661c3cdd1a37d8f6f8305453c0b08da959bca54fdc316adea4"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-17-zoom.jpg",
+      "width": 3000,
+      "height": 2493,
+      "bytes": 2005515,
+      "sha256": "30cd7e68f222a00ee55992805c988d95d43f2f3ec054f7f40c159da08712bbc3"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-18-zoom.jpg",
+      "width": 3000,
+      "height": 2493,
+      "bytes": 1939822,
+      "sha256": "992668a1809303fda18c80ccbd3949cda6148000d3dbeb3112bb44848c2e5cf5"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-19-zoom.jpg",
+      "width": 3000,
+      "height": 2493,
+      "bytes": 2226191,
+      "sha256": "bda85421c4a51ea0f82ccd6b40bef73a9a8e054dadda98f6b58023f9f9141256"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-20-zoom.jpg",
+      "width": 3000,
+      "height": 2493,
+      "bytes": 2293835,
+      "sha256": "a27e8312a8e08011e8b42deae12ff7594630eb776bd22796f0143293cc2c1a9e"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-21-zoom.jpg",
+      "width": 3000,
+      "height": 1996,
+      "bytes": 1711368,
+      "sha256": "bcd530f828591b9a0ff18f9e52c44cf937620ffdff6e79616546fb186d60cb02"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-22-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1255176,
+      "sha256": "123777a33407d3f98c4d150b80e29c82326f31c568b9c6d2391f51a9cb23ed82"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-23-zoom.jpg",
+      "width": 3000,
+      "height": 1988,
+      "bytes": 2183471,
+      "sha256": "dce636ad21132b6b9553c224644e8e5ed34e08a305c895b89b57d87bd9669213"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-24-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1484376,
+      "sha256": "53201e69c51942759adb2748fa9e8fb92fd64ab853d2798eb012f5c9206be948"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-25-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1395882,
+      "sha256": "122b27b22dfc95989e63ac534bae43e6db810333ac70d01fa11ff3d8dad07e7a"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-26-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1265928,
+      "sha256": "585b7a8bdace3a035be6d75152ea4184096698ffd91e9b3382f58cbb64170324"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-27-zoom.jpg",
+      "width": 3000,
+      "height": 1972,
+      "bytes": 1317017,
+      "sha256": "1542ff300e2a349071aa4dd8c52f897280e232d7eaf0b4ff15038ba8c2ed345d"
+    },
+    {
+      "path": "Images/Autun-Cathedral/autun-cathedral-28-zoom.jpg",
+      "width": 2120,
+      "height": 1227,
+      "bytes": 815510,
+      "sha256": "538c2fc7b996421f688e7e4c20bfb5b575c443d98da5cea9da5f78217d2dab6b"
+    },
+    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-01-zoom.jpg",
       "width": 1720,
       "height": 2450,

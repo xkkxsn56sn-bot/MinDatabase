@@ -22959,18 +22959,252 @@
   "url": "/Content/Churches/Cappella-Palatina.html"
  },
  {
-  "src": "/Images/Autun/autun-01.jpg",
-  "alt": "Cathedral of Saint-Lazare at Autun",
-  "caption": "Cathedral of Saint-Lazare, Autun.",
+  "src": "/Images/Autun-Cathedral/autun-cathedral-01.jpg",
+  "alt": "Façade of a stone church seen from directly below against a clear blue sky. Two square towers with paired round-arched openings rise at the sides, joined by a low gable with three round-headed windows. Below them a deep round arch with a moulded border opens into the porch, its inner vault lit with a warm orange glow. Fluted pilasters and small capitals frame the arch, and the masonry shows blocks of pale and dark stone.",
+  "caption": "Autun, Cathedral of Saint-Lazare, west front, with the towers and the great arch of the porch, seen from below. Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons.",
   "entry": "Cathedral of Saint-Lazare, Autun",
   "section": "Churches",
   "century": "XII",
   "url": "/Content/Churches/Autun-Cathedral.html"
  },
  {
-  "src": "/Images/Autun/autun-02.jpg",
-  "alt": "Madonna of Chancellor Rolin, Jan van Eyck",
-  "caption": "Jan van Eyck (c. 1390–1441), Madonna of Chancellor Rolin, c. 1435, oil on panel, 66 x 62 cm, Paris, Musée du Louvre.",
+  "src": "/Images/Autun-Cathedral/autun-cathedral-02.jpg",
+  "alt": "Romanesque portal in pale stone under a vaulted porch. A large semicircular tympanum shows a tall seated Christ in an oval mandorla at the centre, with smaller figures crowded on both sides in two registers. Below runs a narrow lintel carved with a row of small figures. Two outer arches carved with roundels and foliage frame the tympanum, while the innermost arch is plain. The doorway is divided by a central pillar carrying three standing figures, and closed by two dark wooden doors with carved panels. Columns with carved and twisted shafts and foliage capitals line the jambs on both sides.",
+  "caption": "Gislebertus, west portal with the tympanum of the Last Judgement, c. 1130–1135. Limestone. Autun, Cathedral of Saint-Lazare. The trumeau with Lazarus, Martha and Mary is a nineteenth-century reconstruction. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-03.jpg",
+  "alt": "Wide view under a stone porch showing a Romanesque portal with a carved semicircular tympanum, a lintel and three arches, above two dark wooden doors divided by a central pillar with three statues. On each side round arches open into the side bays of the porch, carried by massive piers with attached columns. A broad flight of stone steps runs across the foreground. The stone is pale, with some darker blocks, and the light is soft.",
+  "caption": "Autun, Cathedral of Saint-Lazare, the west portal within the porch, with the side arches of the porch and the steps. Photo: GO69, CC BY 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-04.jpg",
+  "alt": "Tall view of the end wall of a transept in pale stone against a deep blue sky, rising in several storeys. At the bottom a round-arched doorway with wooden doors is reached by a short flight of steps with iron railings. Above it a row of small round arches, then round-headed windows and a blind arcade, and at the top a gable. To the left the base of a Gothic spire with pinnacles is visible, and to the right the long side of the church with chapels, flying buttresses and a small bell turret.",
+  "caption": "Autun, Cathedral of Saint-Lazare, north transept with the north portal, rebuilt in the eighteenth century, and the side of the nave. Photo: GFreihalter, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-05.jpg",
+  "alt": "View of the north side of a large stone church under a deep blue sky. On the left a tall Gothic spire with pinnacles rises above the crossing, and a Romanesque transept front stands below it. Along the side runs a row of Gothic chapels with large traceried windows, a pierced balustrade and pinnacles, beneath a roof of patterned glazed tiles in red and brown. A richly carved Renaissance doorway stands in one of the chapels. On the right rises one of the west towers. Paving stones fill the foreground.",
+  "caption": "Autun, Cathedral of Saint-Lazare, north side, with the chapels of the fifteenth and sixteenth centuries, the spire and a west tower. Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-06.jpg",
+  "alt": "View of the east end of a large church above a row of bright green trees under a blue sky. A semicircular apse with tall Gothic windows and buttresses rises in the centre, with smaller chapels and pointed roofs of grey slate at its sides. Behind them rises a square crossing tower with tall pointed windows and pinnacles, the base of a spire. The roofs are partly covered with patterned glazed tiles. The masonry is pale yellow stone.",
+  "caption": "Autun, Cathedral of Saint-Lazare, east end, with the apse, the side chapels and the crossing tower. Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-07.jpg",
+  "alt": "Tall stone spire with crockets along its edges and small pinnacles at its base, rising from a square Gothic tower with tall pointed windows and a pierced balustrade, against a clear deep blue sky. Below on the right are roofs of patterned glazed tiles in red and brown, with a balustrade and pinnacles along the edge of the chapels. A Romanesque gable is visible at the bottom left.",
+  "caption": "Autun, Cathedral of Saint-Lazare, crossing tower and spire, fifteenth century, built for Cardinal Jean Rolin. Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-08.jpg",
+  "alt": "Long view down the nave of a Romanesque church towards the choir. Tall pointed arches on massive piers with fluted pilasters line both sides, with carved capitals at the springing of the arches. Above them run a triforium of small arches and a row of round-headed windows, under a pointed barrel vault with transverse arches. At the far end the choir rises to an apse with three tall stained-glass windows and smaller windows below. Rows of wooden chairs fill the floor on both sides of a central aisle.",
+  "caption": "Autun, Cathedral of Saint-Lazare, the nave looking east towards the choir and the apse. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-09.jpg",
+  "alt": "Section of an interior wall in pale stone. In the middle runs a row of seven small round arches, each separated from the next by a fluted pilaster with a small carved capital. One arch is lit by bright sunlight. Above them a moulded string-course runs along the wall, and higher up are two round-headed windows with leaded glass. Below the arches runs a band of carved rosettes.",
+  "caption": "Autun, Cathedral of Saint-Lazare, section of the triforium with fluted pilasters and the clerestory windows above. Photo: GFreihalter, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-10.jpg",
+  "alt": "View along one side of a tall Romanesque nave in grey stone. Massive piers with fluted pilasters and attached half-columns carry pointed arches, with carved capitals at their springing. Above runs a row of small arches and then a row of round-headed windows, beneath a pointed barrel vault crossed by transverse arches that recede into the distance. Light comes from the windows high up. Rows of chairs fill the bottom of the image, and an iron grille closes a chapel on the left.",
+  "caption": "Autun, Cathedral of Saint-Lazare, elevation of the nave, with the arcade, the triforium, the clerestory and the vault. Detail cropped for this page. Photo: GFreihalter, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-11.jpg",
+  "alt": "View straight up into the crossing of a church. In the centre is an octagonal dome of brownish stone with a small round opening at its top, set within a square frame of pale stone arches. In the corners, small arched niches carry the transition from the square to the octagon. Four broad arches with pale voussoirs surround the dome, opening onto barrel vaults on each side. Spotlights shine from the upper left and right.",
+  "caption": "Autun, Cathedral of Saint-Lazare, dome of the crossing on squinches, seen from below. Photo: Zairon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-12.jpg",
+  "alt": "View of the choir of a Romanesque church looking east. Tall piers with fluted pilasters and half-columns rise on both sides to pointed arches. At the end, the semicircular apse has a row of five tall stained-glass windows in bright colours, under a ribbed half-dome. Below them are two rows of smaller round-headed windows, also with stained glass. A large crucifix hangs in front of the apse above the altar area. Rows of chairs fill the foreground.",
+  "caption": "Autun, Cathedral of Saint-Lazare, the choir and the central apse, with nineteenth- and twentieth-century stained glass. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-13.jpg",
+  "alt": "Carved stone capital shown against a black background. Two standing figures hold between them the model of a small church with a tower and round-arched openings. The figure on the left wears a short tunic and leans forward; the figure on the right wears a long robe and holds a staff. Above them a face looks out from a band of clouds, and other heads and a winged figure appear at the upper corners. Foliage fills the space below the model. The capital stands on a rough stone base decorated with a small rosette.",
+  "caption": "Gislebertus, capital with the Presentation of the Church, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, former chapter library; formerly on the west pier of the crossing. Background darkened for this page. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-14.jpg",
+  "alt": "Carved stone capital in pinkish stone shown against a black background. A small nude man with curly hair sits astride a large long-necked bird covered with scale-like feathers. He grips the bird's beak with one hand and raises a short sword with the other. The bird turns its head back towards him. A tall pine-cone-like fruit and leaves fill the left side, and acanthus leaves rise along the bottom of the block.",
+  "caption": "Gislebertus and workshop, capital with a pygmy fighting a crane, c. 1125–1135. Stone. Autun, Cathedral of Saint-Lazare, former chapter library. Background darkened for this page. Photo: Seudo, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-15.jpg",
+  "alt": "Carved stone capital in pale stone on a pier, under a moulded abacus. On the left, a bearded saint with a halo holds a large key, with another haloed figure behind him. In the centre a man falls head first, with his legs in the air and his hair hanging down, while large wings rise behind him. On the right a grinning horned demon with curly hair and clawed feet watches, holding the falling man. The figures are carved in high relief with fine linear folds.",
+  "caption": "Gislebertus, capital with the Fall of Simon Magus, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-16.jpg",
+  "alt": "Carved stone capital on a pier. In the centre rests a large ark in the shape of a house with a pitched roof, its planks marked by lines. Small faces look out of an opening in the roof and of an arched window in the side. The ark rests on a rounded mountain covered with rows of small leaves. Figures climb up the left and right sides of the capital, among curling leaves at the upper corners.",
+  "caption": "Gislebertus and workshop, capital with Noah's Ark, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-17.jpg",
+  "alt": "Carved stone capital on a pier. In the centre a tall figure of Christ with a cross-nimbus stands frontally, raising one hand. On the left a woman with a halo kneels and stretches her hands towards him. On the right two veiled women walk away, one holding a round vessel. Large curling leaves and stems fill the background and the upper corners. The figures wear long robes with fine pleated folds.",
+  "caption": "Gislebertus, capital with Christ appearing to Mary Magdalen, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-18.jpg",
+  "alt": "Carved stone capital on a pier, framed above by a band of carved leaves and lozenges. Two round arches on slender columns divide the face. Under the left arch the Virgin, with a halo, stands with one hand raised to her cheek. Under the right arch an angel with a large spread wing faces her and raises one hand. A twisted column rises at the left corner and a fluted column at the right.",
+  "caption": "Gislebertus, capital with the Annunciation, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-19.jpg",
+  "alt": "Carved stone capital on a fluted pilaster. In the centre a standing man in a long robe holds a horizontal bar across his shoulders, from which hang six bells. Two men in short tunics sit on either side, one striking a bell with a hammer and the other reaching up towards the bells. A band of lattice pattern runs across the top of the capital. The stone is pale and partly broken at the upper corners.",
+  "caption": "Gislebertus and workshop, capital with a man ringing bells, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-20.jpg",
+  "alt": "Carved stone capital on a fluted pilaster. A nude male body lies diagonally across the capital, its eyes closed and its head resting on one side. Two large birds with spread wings and scaly legs stand over it, one on each side, their wings meeting above the body. Between the wings rises a stylised plant with a fruit. Large acanthus leaves fill the lower part of the capital.",
+  "caption": "Gislebertus, capital with the body of Saint Vincent guarded by birds, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-21.jpg",
+  "alt": "Carved stone capital seen from below at an angle, in grey and pinkish light. Under a round arch, three small figures with round heads stand side by side, surrounded by tongues of flame rising from the bottom. Above them a figure with spread wings lies horizontally across the arch, stretching over the three. Foliage and small masks fill the corners, and bands of carved ornament run above and below.",
+  "caption": "Gislebertus and workshop, capital with the Three Hebrews in the Fiery Furnace, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: Gaudry daniel, CC BY-SA 3.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-22.jpg",
+  "alt": "Detail of a carved stone tympanum and lintel. At the top, the hem of a robe with deep folds and two bare feet rest on the edge of the mandorla. Below runs a narrow band with an inscription in Roman capitals, reading in part RNA DIEI, GISLEBERTVS and HOC FECIT, followed by the beginning of another word. Under the band, on the lintel, small nude figures rise with their hands joined or raised, and a tall angel with large wings stands among them in the centre. Thin wires for protection against birds cross the surface.",
+  "caption": "Gislebertus, west tympanum, detail with the inscription GISLEBERTVS HOC FECIT below the feet of Christ and the rising dead on the lintel, c. 1130–1135. Limestone. Autun, Cathedral of Saint-Lazare, west portal. Photo: Reinhard Dietrich, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-23.jpg",
+  "alt": "Corner of a museum room with beige walls and a long low platform. On the left stands a tall stone statue of a bearded man in a long cloak, holding one hand on his chest. In the background stand two slender stone statues of women: one covers her nose and mouth with a fold of her mantle, the other wears a headdress and raises her hands. On a small plinth in the centre lies a carved stone fragment. Labels are fixed to the edge of the platform.",
+  "caption": "Monk Martin (?), statues from the tomb of Saint Lazarus: Saint Andrew, Martha and Mary Magdalen, with a fragment of the tomb, second half of the 12th century. Stone. Autun, Musée Rolin. Photo: Morio60, CC BY-SA 2.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-24.jpg",
+  "alt": "Stone half-length statue of a woman shown against a black background. She wears a close cap with a dotted border and a heavy mantle that falls in long folds. With her left hand she holds a fold of the mantle across her nose and mouth, while her right hand is raised with open fingers. Her eyes look down. The surface of the stone is worn and pitted in places.",
+  "caption": "Monk Martin (?), Martha, statue from the tomb of Saint Lazarus, second half of the 12th century. Stone. Autun, Musée Rolin. Background darkened for this page. Photo: Morio60, CC BY-SA 2.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-25.jpg",
+  "alt": "Stone half-length statue of a woman shown against a black background. She wears a rolled headdress like a turban and a long veil that falls on both sides of her face. Both hands are raised in front of her chest with the palms turned outwards. Her mantle falls in many fine horizontal and curved folds over her arms and body. Her face is calm, with a faint smile.",
+  "caption": "Monk Martin (?), Mary Magdalen, statue from the tomb of Saint Lazarus, second half of the 12th century. Stone. Autun, Musée Rolin. Background darkened for this page. Photo: Morio60, CC BY-SA 2.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-26.jpg",
+  "alt": "Stained-glass window with three tall pointed lights and tracery above, in bright red, blue, green, yellow and white glass. At the bottom centre a reclining old man sleeps under a canopy with twisted columns, and a tree grows from him up through the central light. Crowned kings in rich robes sit among its branches, one playing a harp. At the top of the central light the Virgin holds the Child. In the side lights at the bottom, two kneeling figures are presented by standing saints. The tracery above is filled with small angels playing instruments.",
+  "caption": "Tree of Jesse window, 16th century. Stained glass. Autun, Cathedral of Saint-Lazare, chapel of the north aisle. Photo: GFreihalter, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-27.jpg",
+  "alt": "Upper part of a Roman stone gate against a clear blue sky. Two large round arches open at the bottom. Above them runs a heavy cornice, and above that a gallery of round arches separated by fluted pilasters with Corinthian capitals. The stone is grey and stained by weather, and ivy grows on the right side.",
+  "caption": "Autun, Porte d'Arroux, Roman city gate, detail of the upper gallery with fluted pilasters. Detail cropped for this page. Photo: Benjamin Smith, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cathedral of Saint-Lazare, Autun",
+  "section": "Churches",
+  "century": "XII",
+  "url": "/Content/Churches/Autun-Cathedral.html"
+ },
+ {
+  "src": "/Images/Autun-Cathedral/autun-cathedral-28.jpg",
+  "alt": "Black-and-white engraved panorama of a town on a hillside above a winding river. Walls, towers and many houses climb the slope, with a tall pointed spire rising at the top right. Hills with fields and vineyards rise behind the town. At the top a decorative ribbon carries a title, flanked by two coats of arms and small cherubs. A radiant sun appears at the far left. At the lower right a framed panel lists numbered places in small text, and a cartouche below holds lines of Latin verse.",
+  "caption": "Anonymous, view of the town of Autun \"in 1600\", later reproduction. Print. Image: Wikimedia Commons, public domain.",
   "entry": "Cathedral of Saint-Lazare, Autun",
   "section": "Churches",
   "century": "XII",
