@@ -1,39 +1,55 @@
 {
-  "updated_at": "2026-11-29T13:20:47+00:00",
+  "updated_at": "2026-12-05T12:38:44+00:00",
   "notices": [
     {
-      "title": "Meo da Siena",
+      "title": "Master of the Loeser Madonna",
       "section": "Artists",
-      "path": "Content/Artists/XIV-c/Meo-da-Siena.md",
-      "page_url": "/Content/Artists/XIV-c/Meo-da-Siena.html",
-      "change_type": "modified",
-      "pushed_at": "2026-11-29T14:19:38+01:00"
+      "path": "Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.md",
+      "page_url": "/Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.html",
+      "change_type": "created",
+      "pushed_at": "2026-12-05T13:38:13+01:00"
     },
     {
-      "title": "Vergilius Romanus",
-      "section": "Codices",
-      "path": "Content/Codex/Codex-Vergilius-Romanus.md",
-      "page_url": "/Content/Codex/Codex-Vergilius-Romanus.html",
+      "title": "Pietro Lorenzetti",
+      "section": "Artists",
+      "path": "Content/Artists/XIV-c/Pietro-Lorenzetti.md",
+      "page_url": "/Content/Artists/XIV-c/Pietro-Lorenzetti.html",
       "change_type": "modified",
-      "pushed_at": "2026-11-22T10:09:05+01:00"
+      "pushed_at": "2026-12-05T13:38:13+01:00"
     },
     {
-      "title": "Lippo Memmi",
-      "section": "Artists",
-      "path": "Content/Artists/XIV-c/Lippo-Memmi.md",
-      "page_url": "/Content/Artists/XIV-c/Lippo-Memmi.html",
+      "title": "Saint Humility (Umilt\u00e0 da Faenza)",
+      "section": "Saints",
+      "path": "Content/Saints/Saint-Humility.md",
+      "page_url": "/Content/Saints/Saint-Humility.html",
       "change_type": "modified",
-      "pushed_at": "2026-11-16T11:18:43+01:00"
+      "pushed_at": "2026-12-05T13:38:13+01:00"
     }
   ],
   "latest_push": [
     {
-      "title": "Meo da Siena",
+      "title": "Master of the Loeser Madonna",
       "section": "Artists",
-      "path": "Content/Artists/XIV-c/Meo-da-Siena.md",
-      "page_url": "/Content/Artists/XIV-c/Meo-da-Siena.html",
+      "path": "Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.md",
+      "page_url": "/Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.html",
+      "change_type": "created",
+      "pushed_at": "2026-12-05T13:38:13+01:00"
+    },
+    {
+      "title": "Pietro Lorenzetti",
+      "section": "Artists",
+      "path": "Content/Artists/XIV-c/Pietro-Lorenzetti.md",
+      "page_url": "/Content/Artists/XIV-c/Pietro-Lorenzetti.html",
       "change_type": "modified",
-      "pushed_at": "2026-11-29T14:19:38+01:00"
+      "pushed_at": "2026-12-05T13:38:13+01:00"
+    },
+    {
+      "title": "Saint Humility (Umilt\u00e0 da Faenza)",
+      "section": "Saints",
+      "path": "Content/Saints/Saint-Humility.md",
+      "page_url": "/Content/Saints/Saint-Humility.html",
+      "change_type": "modified",
+      "pushed_at": "2026-12-05T13:38:13+01:00"
     }
   ]
 }
