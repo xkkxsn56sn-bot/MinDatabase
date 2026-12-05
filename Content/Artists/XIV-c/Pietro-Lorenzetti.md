@@ -93,7 +93,7 @@ meta:
       - "Cavalcaselle restored the whole Assisi transept to him in 1864 and 1885"
       - "Modern monographs by DeWald (1930), Cecchi (1930) and Volpe (1989)"
       - "The Nativity of the Virgin is a landmark in the history of pictorial space"
-      - "Related pages on the site: Master of the Loeser Madonna; Duccio; Giotto; Giovanni Pisano; Simone Martini; Ugolino di Nerio; Tino di Camaino"
+      - "Related pages on the site: Ambrogio Lorenzetti; Master of the Loeser Madonna; Duccio; Giotto; Giovanni Pisano; Simone Martini; Ugolino di Nerio; Tino di Camaino"
 
 scholars:
   - title: "Bellosi, Luciano"
@@ -152,7 +152,7 @@ scholars:
 
 Few facts about his life are certain. His dates of birth and death are not recorded. A painter called "Petruccio di Lorenzo" was paid in February 1306 for a painting for the Nine, the government of Siena. The *Dizionario Biografico degli Italiani* suggests that this may be Pietro, which would place his birth around 1280. The identification is uncertain, and the first secure document is the contract for the Arezzo polyptych of 17 April 1320.
 
-Pietro is known as the brother of Ambrogio Lorenzetti. The only evidence is an inscription below frescoes on the façade of the Spedale di Santa Maria della Scala in Siena. It was recorded in 1649 by Isidoro Ugurgieri Azzolini and read "Hoc opus fecit Petrus Laurentii et Ambrosius eius frater", followed by the date 1335. Because Pietro is named first, he is often thought to be the elder brother. [Hayden B. J. Maginnis](/scholars.html#maginnis-hayden) called this a reasonable hypothesis, but only a hypothesis.
+Pietro is known as the brother of [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html). The only evidence is an inscription below frescoes on the façade of the Spedale di Santa Maria della Scala in Siena. It was recorded in 1649 by Isidoro Ugurgieri Azzolini and read "Hoc opus fecit Petrus Laurentii et Ambrosius eius frater", followed by the date 1335. Because Pietro is named first, he is often thought to be the elder brother. [Hayden B. J. Maginnis](/scholars.html#maginnis-hayden) called this a reasonable hypothesis, but only a hypothesis.
 
 The early sources treated him unkindly. [Lorenzo Ghiberti](/endnotes.html#fn-lorenzo-ghiberti) praised Ambrogio in his *Commentaries* but did not mention Pietro at all. [Giorgio Vasari](/endnotes.html#fn-giorgio-vasari) wrote a life of "Pietro Laurati", a name taken from a misreading of the signature on the Madonna from Pistoia. He did not connect this painter with Ambrogio, to whom he gave a separate life. Of the eight works Vasari described, five are lost or untraced and one is not by Pietro.
 
