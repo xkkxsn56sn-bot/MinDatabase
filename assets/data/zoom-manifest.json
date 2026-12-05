@@ -87,6 +87,426 @@
       "sha256": "db5390b8c4c2c91a902d10d66806594d76d513b797355d8e3413cbe90ed1c771"
     },
     {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-01-zoom.jpg",
+      "width": 1629,
+      "height": 3000,
+      "bytes": 824623,
+      "sha256": "5e0bc090a2a76563cfeb239bf13314249b32e92d32560c11097f1744a18892b3"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-02-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1338762,
+      "sha256": "d76360a7cc10d9ce4d8c4a8cfe4cbf3e7dee4a669fedad6cf29ad6c5afa50e3a"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-03-zoom.jpg",
+      "width": 3000,
+      "height": 1383,
+      "bytes": 798811,
+      "sha256": "220ef4ac31a616f68528d3c12a29be59618c18acbf51266c7aa478d997f70c9d"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-04-zoom.jpg",
+      "width": 2030,
+      "height": 3000,
+      "bytes": 1716237,
+      "sha256": "52d4ff12caa176acfc133965783144700bcf8fd834cf430e818886ae4712f615"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-05-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2180256,
+      "sha256": "8535590e9a65b09d0f40a187d9229f222707a2248432e1c46e7518d3ad22c5e9"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-06-zoom.jpg",
+      "width": 2444,
+      "height": 3000,
+      "bytes": 982368,
+      "sha256": "164eaf6724948db56e027d2176168c2f9b8809710b908d57724b3809a9161696"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-07-zoom.jpg",
+      "width": 1585,
+      "height": 3000,
+      "bytes": 687222,
+      "sha256": "69ab274c2016ea9825178d83284b16212037378b3ee73768425929ab0abd9e30"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-08-zoom.jpg",
+      "width": 3000,
+      "height": 2300,
+      "bytes": 1406932,
+      "sha256": "a77dd6fe2b954e6977560b248d97c406fef9131bb64c16d109663ca459631e2d"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-09-zoom.jpg",
+      "width": 2656,
+      "height": 3000,
+      "bytes": 1636720,
+      "sha256": "a54494cc0064c3bf6cb2802e1f3d0cc21094b26c0d5e6ef326268a75021e9112"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-10-zoom.jpg",
+      "width": 2794,
+      "height": 3000,
+      "bytes": 1664733,
+      "sha256": "3cf6d655432db5dede139c95e530b0054a5449feab182af8367823d4588542e2"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-11-zoom.jpg",
+      "width": 1876,
+      "height": 3000,
+      "bytes": 1191138,
+      "sha256": "d0a72790f8ea3074f65a2d3a1bf8a1e6f567d35a9a0c077fe91b695d34b6967e"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-12-zoom.jpg",
+      "width": 2973,
+      "height": 3000,
+      "bytes": 2117175,
+      "sha256": "7cdb393ee6158f50420a0d18d4923ffedfd7058a2842c78d3924d4e63a4030f5"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-13-zoom.jpg",
+      "width": 3000,
+      "height": 2266,
+      "bytes": 1873559,
+      "sha256": "d77f8e0e8b4007fb1b6ec2ab23ce90a0ba65be7e0c5f9db880ac3737e2e1a5bc"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-14-zoom.jpg",
+      "width": 3000,
+      "height": 1735,
+      "bytes": 1239508,
+      "sha256": "26b7b6cc415b4309cba94d2f19905cbfbd5fb8f3b51ff7d7e6941ac917cfe0b4"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-15-zoom.jpg",
+      "width": 3000,
+      "height": 1783,
+      "bytes": 812071,
+      "sha256": "70143863bdb34774575cd1ef20aa3085924c38dec3c3be9f85a84a21b7328144"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-16-zoom.jpg",
+      "width": 3000,
+      "height": 2855,
+      "bytes": 1692780,
+      "sha256": "d59646237e200506b20dae4aa4c066091a857eed2ca04a38e3e3c7a7a248d8cb"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-17-zoom.jpg",
+      "width": 2304,
+      "height": 2108,
+      "bytes": 1054241,
+      "sha256": "fde3fad65325291b739f12b7d01c638d548a3e2393f3c4f92d5bf4cfd5d2535f"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-18-zoom.jpg",
+      "width": 3000,
+      "height": 2923,
+      "bytes": 1580344,
+      "sha256": "a324c545be69b8f6572ef39066abc34a4cb7dd16009cf2cecaeafe044ab63c5a"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-19-zoom.jpg",
+      "width": 3000,
+      "height": 2966,
+      "bytes": 1738996,
+      "sha256": "4638c25ca174ff53b36d58d0b09434a4872e29fb3a1b0c3b7d510ef2fbd1d531"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-20-zoom.jpg",
+      "width": 3000,
+      "height": 2338,
+      "bytes": 1415473,
+      "sha256": "51ca0b2e8bec1f54143f51c4209ace985bcef195d5c38235c03d35bcc2e9b83d"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-21-zoom.jpg",
+      "width": 3000,
+      "height": 1796,
+      "bytes": 1407623,
+      "sha256": "2ee9d6ec81825829671545bce08fa00fc9d5a1c468231e35b412c55ab7ef1fd4"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-22-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1481013,
+      "sha256": "2e0dd445d88759059e58589c7f6878301bca3a110c4622a7f0aba69beb991bde"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-23-zoom.jpg",
+      "width": 2784,
+      "height": 3000,
+      "bytes": 1199156,
+      "sha256": "0028ae36be6f6ff5866f003fff0b9b2b6707df57458e4f5aa8f01f8a900b1374"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-24-zoom.jpg",
+      "width": 3000,
+      "height": 2678,
+      "bytes": 885707,
+      "sha256": "83b706ebd0288d402676287aed96e7ad775ddbb9ba6a8b9fc1b23d7537f43bc2"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-25-zoom.jpg",
+      "width": 3000,
+      "height": 1946,
+      "bytes": 1207546,
+      "sha256": "a6d5508e3d530fd602938514fe9392480f8f97423bfe1a0c929c2ed52945fd88"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-26-zoom.jpg",
+      "width": 2131,
+      "height": 3000,
+      "bytes": 1712467,
+      "sha256": "65f7c49450beb858d24d659d7492cb0f32c8684b5d63ae73fd68178ae7b85aa3"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-27-zoom.jpg",
+      "width": 3000,
+      "height": 1800,
+      "bytes": 969210,
+      "sha256": "5eb1ac18ce934865c5401585592f137b26399d974ac8e543cc38a9723f7acf5c"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-28-zoom.jpg",
+      "width": 3000,
+      "height": 1271,
+      "bytes": 985257,
+      "sha256": "b31881b409e18c028e8ca9f12e0c09af8db3c95ab4ee703aef19624f5930acbd"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-31-zoom.jpg",
+      "width": 2287,
+      "height": 3000,
+      "bytes": 1146105,
+      "sha256": "aee6c469aae545ff39e7100e56593e42176233b08ce8a88756ce99e293fb8e28"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-32-zoom.jpg",
+      "width": 3000,
+      "height": 1365,
+      "bytes": 1290014,
+      "sha256": "f6ca49948c9f2eda29b158b2c9b236bba702d821415b4de5cbba8c8995905ef9"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-33-zoom.jpg",
+      "width": 3000,
+      "height": 2228,
+      "bytes": 1180387,
+      "sha256": "72d7f058ef7b14fb0a37eb170594edd45e5da5b8c0f0b6aeb1400dd5bc99c73f"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-34-zoom.jpg",
+      "width": 3000,
+      "height": 2148,
+      "bytes": 1113942,
+      "sha256": "5a22f26651a884e2b655448b5f73428952f1dcb991e5c1438f171d7cf546f692"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-35-zoom.jpg",
+      "width": 3000,
+      "height": 1356,
+      "bytes": 1402215,
+      "sha256": "d560237ee9913a63f0feedb824592b866248f2b3b63574fecc1b592a41ae86a5"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-36-zoom.jpg",
+      "width": 1996,
+      "height": 2436,
+      "bytes": 1241843,
+      "sha256": "054eb85c4dafaac0207b0bf6ad10e2d83c83ceb0f715fac07554856aeaf75d91"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-37-zoom.jpg",
+      "width": 2536,
+      "height": 1829,
+      "bytes": 625107,
+      "sha256": "e8ebd51800556919e9c327989b04dcb43489841dbd1e89d3fb043ed9306d83ce"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-38-zoom.jpg",
+      "width": 3000,
+      "height": 2224,
+      "bytes": 1808025,
+      "sha256": "c3305373d7503b0b511ec559993b76cee85635e9cd018d1b03f7f56203fb0fe9"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-40-zoom.jpg",
+      "width": 2648,
+      "height": 2366,
+      "bytes": 874957,
+      "sha256": "c0d570c75e85548692175397a8bb3e2a1955cf41ef2c2e993246ebd61d9d0099"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-41-zoom.jpg",
+      "width": 2215,
+      "height": 3000,
+      "bytes": 1126592,
+      "sha256": "78b90acb538e17dce84e35ba0d579ca2f6350e1c90001502cd2c2b264d5795e6"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-42-zoom.jpg",
+      "width": 3000,
+      "height": 2019,
+      "bytes": 1264946,
+      "sha256": "6cbb5161dcd0c86d3b1cbe0d14df716e0a0a891e5c84634327e5e2e9bccc0006"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-43-zoom.jpg",
+      "width": 3000,
+      "height": 2453,
+      "bytes": 1466989,
+      "sha256": "79836d4cd66f089f318fdb1f8ff8ae5a4687dcf29785856b7f342a90d41c5a30"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-44-zoom.jpg",
+      "width": 3000,
+      "height": 1502,
+      "bytes": 1175142,
+      "sha256": "579f8c90ad81ee79a6c60de3962bb4a37f254317011669a3b44234c85c8b50c1"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-45-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1912805,
+      "sha256": "d126ed09ca1a09cb8610ab6e5f0283b65da15e3ffc258c82d59f99b70c2d0336"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-46-zoom.jpg",
+      "width": 3000,
+      "height": 1795,
+      "bytes": 959561,
+      "sha256": "dfe6065ab71cc555198edb9439e31950dc6038b8ec44adef412cc71466699662"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-47-zoom.jpg",
+      "width": 1927,
+      "height": 3000,
+      "bytes": 1322150,
+      "sha256": "6f75a12d85445b738e20b88c0b094bbf2a32f620d0e92932d7ed9d025d335dec"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-48-zoom.jpg",
+      "width": 2115,
+      "height": 3000,
+      "bytes": 1549087,
+      "sha256": "2d02a69472ff355f49da078ca249b0efbacb22e89744219a3a8830291284e511"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-49-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1730765,
+      "sha256": "a6d72b955fea502a2ba80cae0d6b4450c79e194e71f4d117b0f42ffe44e14472"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-50-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1507656,
+      "sha256": "6f605619d68028d8e495a2d2225544b0609d0254106788274f40f32ceb836cd6"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-51-zoom.jpg",
+      "width": 2028,
+      "height": 3000,
+      "bytes": 1555652,
+      "sha256": "bd7dd3acc92f40d297f5423717d8810cc5a6ab72101503bb697900adf211870c"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-52-zoom.jpg",
+      "width": 2227,
+      "height": 3000,
+      "bytes": 1733912,
+      "sha256": "93ab923d121018d2a923f29bb1e917ca9b61d2634d832eb1bea74189ff57214f"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-53-zoom.jpg",
+      "width": 3000,
+      "height": 2649,
+      "bytes": 1131016,
+      "sha256": "e71e4c4ab7c707977261e857293083f3bc2158e206e4b9a59c6c369ec31cde6f"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-54-zoom.jpg",
+      "width": 1732,
+      "height": 3000,
+      "bytes": 1203350,
+      "sha256": "28d09295b9755cf60b35ec8d53f8b949692cfc0f78a79483565b94e24b29cd99"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-55-zoom.jpg",
+      "width": 3000,
+      "height": 1227,
+      "bytes": 1095875,
+      "sha256": "46658e6dd43ebcfad9394e492d0e9c358bf4525443bcb4c8ab4e935a605a3153"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-56-zoom.jpg",
+      "width": 2789,
+      "height": 3000,
+      "bytes": 2725424,
+      "sha256": "0fa072d60ced8b611da188bfaa17bdd856e04d0c0c71755de8fdf43d2d322260"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-57-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1596126,
+      "sha256": "3fbeba4333e8b14f971c43e60fd77a3ddf6bc500551c6e5a37bc314af045346b"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-58-zoom.jpg",
+      "width": 2171,
+      "height": 3000,
+      "bytes": 1684236,
+      "sha256": "9b3deed2402aa07a03d7a2b06a8b2cb49027b9d94980912b227601f2ab9113af"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-59-zoom.jpg",
+      "width": 2039,
+      "height": 3000,
+      "bytes": 1253334,
+      "sha256": "58dddb8482a2a05de2472a80c6fbe5c8a9d9a30334e8fa7bb6d75edb1722ba13"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-60-zoom.jpg",
+      "width": 1284,
+      "height": 1815,
+      "bytes": 618076,
+      "sha256": "7bfee44a7e668af3e23c6f97d20882b90c975d65b9def470f3770a4f9677fb17"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-61-zoom.jpg",
+      "width": 2864,
+      "height": 3000,
+      "bytes": 2225962,
+      "sha256": "76fa7ab42e107798e7691af03344740d33417424bb50d4bf3c33fb24eb4d1f25"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-62-zoom.jpg",
+      "width": 2000,
+      "height": 2843,
+      "bytes": 1182940,
+      "sha256": "82b1dd3cb78a13e8d0541a1a3d8b792175c3cc1f7347da5e643bbf1d819267b3"
+    },
+    {
+      "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-63-zoom.jpg",
+      "width": 1583,
+      "height": 3000,
+      "bytes": 970213,
+      "sha256": "df78ddca29e3e829c04caa6a74896694a30bc9e35c364533fafeb2fc9810cb8f"
+    },
+    {
       "path": "Images/Andrea-Tafi/andrea-tafi-01-zoom.jpg",
       "width": 1470,
       "height": 1990,
