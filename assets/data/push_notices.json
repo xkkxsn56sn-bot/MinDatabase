@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-05T12:38:44+00:00",
+  "updated_at": "2026-12-06T12:32:59+00:00",
   "notices": [
+    {
+      "title": "Old Cathedral of Brescia (Duomo Vecchio)",
+      "section": "Churches",
+      "path": "Content/Churches/Duomo-Vecchio-Brescia.md",
+      "page_url": "/Content/Churches/Duomo-Vecchio-Brescia.html",
+      "change_type": "created",
+      "pushed_at": "2026-12-06T13:31:24+01:00"
+    },
     {
       "title": "Master of the Loeser Madonna",
       "section": "Artists",
@@ -20,20 +28,12 @@
   ],
   "latest_push": [
     {
-      "title": "Master of the Loeser Madonna",
-      "section": "Artists",
-      "path": "Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.md",
-      "page_url": "/Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.html",
+      "title": "Old Cathedral of Brescia (Duomo Vecchio)",
+      "section": "Churches",
+      "path": "Content/Churches/Duomo-Vecchio-Brescia.md",
+      "page_url": "/Content/Churches/Duomo-Vecchio-Brescia.html",
       "change_type": "created",
-      "pushed_at": "2026-12-05T13:38:13+01:00"
-    },
-    {
-      "title": "Pietro Lorenzetti",
-      "section": "Artists",
-      "path": "Content/Artists/XIV-c/Pietro-Lorenzetti.md",
-      "page_url": "/Content/Artists/XIV-c/Pietro-Lorenzetti.html",
-      "change_type": "modified",
-      "pushed_at": "2026-12-05T13:38:13+01:00"
+      "pushed_at": "2026-12-06T13:31:24+01:00"
     }
   ]
 }
