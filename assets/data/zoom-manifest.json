@@ -6002,6 +6002,125 @@
       "sha256": "0f9e9268a9cc24aecdf43646ee6552dd70f7d0dc35e28e2907d37421940a6802"
     },
     {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-01-zoom.jpg",
+      "width": 2759,
+      "height": 3000,
+      "bytes": 628024,
+      "sha256": "7003544acc3ce07d8be8c0c360a36853c04261dd19c34b0a0e12d5488201f88c"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-03-zoom.jpg",
+      "width": 2192,
+      "height": 2576,
+      "bytes": 945311,
+      "sha256": "9524d50ae649dbe08a4cee558a689afa742afa6d99fcea00b8f386624ea41a06"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-05-zoom.jpg",
+      "width": 2149,
+      "height": 3000,
+      "bytes": 2107728,
+      "sha256": "1ffbd8f58ad7dcf9479a7fd9dc18857d8e63e9ad65466c5bae0bf87cde3b1020"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-07-zoom.jpg",
+      "width": 1956,
+      "height": 3000,
+      "bytes": 1562978,
+      "sha256": "c936cbb00c139780a1c35fa8961856b7b7d9c01e74d08bb122048ef9dd4c8b2c"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-08-zoom.jpg",
+      "width": 1697,
+      "height": 3000,
+      "bytes": 1407390,
+      "sha256": "b36311f128f82e02228d0fe426199a15fd4e09dfd872d15f00816373bb58a34c"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-09-zoom.jpg",
+      "width": 3000,
+      "height": 2788,
+      "bytes": 1998706,
+      "sha256": "77c054162046924e43cd6a22f4d1f74799795709a69f7ebb822540cbaad0fe90"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-10-zoom.jpg",
+      "width": 3000,
+      "height": 2646,
+      "bytes": 2171322,
+      "sha256": "35c8d8a5571d952b537b47a2d09cdffa4c21d2132e8ee9123178548aa260468f"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-11-zoom.jpg",
+      "width": 2692,
+      "height": 3000,
+      "bytes": 2181958,
+      "sha256": "ea6b12e22f0757ec56758d9dc29bc4c9cf438fdc61647c1c29d27aa8614aaf61"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-12-zoom.jpg",
+      "width": 2606,
+      "height": 3000,
+      "bytes": 1839890,
+      "sha256": "710b03232e9ce83fc8542474d2cdcd39ddb786717c9ff94d944ba1013cb08cd8"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-13-zoom.jpg",
+      "width": 2597,
+      "height": 3000,
+      "bytes": 1970767,
+      "sha256": "fd98f9243a004a77f8f202e035d5011ad1494dffa2e5772976f0e0a8ca939b80"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-14-zoom.jpg",
+      "width": 3000,
+      "height": 1932,
+      "bytes": 1736629,
+      "sha256": "a9f12b8cef93c848d8a8cdc57d4a2133507799705f8dd80b76697d2a281b19ca"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-15-zoom.jpg",
+      "width": 2588,
+      "height": 3000,
+      "bytes": 1365593,
+      "sha256": "1a9f6994c709fff8b0dd5abe33dbd9422d4e9d373c92dac93902e0e541beb392"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-16-zoom.jpg",
+      "width": 1870,
+      "height": 3000,
+      "bytes": 1390951,
+      "sha256": "954656c867f7cb2a5895bf3d885a6b26728227f807dc70ce40b91ea64444e26a"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-17-zoom.jpg",
+      "width": 2580,
+      "height": 3000,
+      "bytes": 1020349,
+      "sha256": "4d1cd950a61b7d4f12b33a96923bb9cf601293fd3c2e8f4527c0a799d7e0f55f"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-18-zoom.jpg",
+      "width": 1956,
+      "height": 2184,
+      "bytes": 374098,
+      "sha256": "79900a024834ab3ec4fae9ca987bd3a0ebece342aff22e02cb6f0bb0371519cd"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-19-zoom.jpg",
+      "width": 1983,
+      "height": 3000,
+      "bytes": 2341755,
+      "sha256": "1581d1d429866c59dbc62808af43291d4fb4be66f06cb31366b92bbc0deaae3e"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-20-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1394669,
+      "sha256": "817064ccb28342d5d5dc245aba5169258c7747dd31a9bd769eaab73d6319147c"
+    },
+    {
       "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-10-zoom.jpg",
       "width": 2657,
       "height": 1752,
