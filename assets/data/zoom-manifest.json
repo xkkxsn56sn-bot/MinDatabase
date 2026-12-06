@@ -1494,6 +1494,377 @@
       "sha256": "f2530febb02db32b40f7beff96776085cbabe95bfe91f66f9f84222baac25983"
     },
     {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-01-zoom.jpg",
+      "width": 2542,
+      "height": 3000,
+      "bytes": 3127946,
+      "sha256": "1b761a6cf8a297de1becabc110a01a50f30b5ff3c1dacb17b7ff4bb62954b5d9"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-02-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 560426,
+      "sha256": "240d31270ee945a063d773f100b4070e02f59c04ad09a9042d3b9ff2f5d514b0"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-03-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 579708,
+      "sha256": "29246e64377799b861ff504b29b54095a7602878c9afed3d34300b36c92a9e7e"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-04-zoom.jpg",
+      "width": 3000,
+      "height": 1409,
+      "bytes": 693267,
+      "sha256": "8bc1520160a44c2fe0bf0c6085c70928b7a6ee9c9e4be149cf6653aafc92e80e"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-05-zoom.jpg",
+      "width": 2136,
+      "height": 1932,
+      "bytes": 827678,
+      "sha256": "c1c83074fae1a102d7caaf38eb2839526f253ab8a3a7417d36d0c6d02d08cba6"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-06-zoom.jpg",
+      "width": 2424,
+      "height": 1920,
+      "bytes": 765082,
+      "sha256": "d571839f3746505a6244732ff438c74a245b312d5dab6b22eaf7d27f84392bff"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-07-zoom.jpg",
+      "width": 1998,
+      "height": 1944,
+      "bytes": 644489,
+      "sha256": "34784e03e5962f7a9f55670e566289044c7659c3e6503983d707f797677fd966"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-08-zoom.jpg",
+      "width": 2524,
+      "height": 1356,
+      "bytes": 851739,
+      "sha256": "b3ef6b05dd2e6c65ac50f04d23efcfdb0e7c82cf95749cef2d747d15de355d89"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-09-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1001041,
+      "sha256": "c8785ae0ad6cdab1e9b5ae8c8b912a51156200d6672da6281165cf317d4b8dd7"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-10-zoom.jpg",
+      "width": 2048,
+      "height": 1360,
+      "bytes": 572366,
+      "sha256": "45a005b19e9eddb865b738a11660034b4c8772e34f6926ac981f7cdba670230b"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-11-zoom.jpg",
+      "width": 2048,
+      "height": 1360,
+      "bytes": 604966,
+      "sha256": "67ffe79d6403cf7524f179c897cc20476a210a42a156458df6c742af9c82c337"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-12-zoom.jpg",
+      "width": 1660,
+      "height": 700,
+      "bytes": 354331,
+      "sha256": "96844c5ef1af48554374c5482366d937604345733dac33029d6ec3a180089d9a"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-13-zoom.jpg",
+      "width": 2692,
+      "height": 2304,
+      "bytes": 1050583,
+      "sha256": "ad130a2beb5390de8abc30ebfcf05f1d7a86eae025b79512da3be08555c9fd15"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-14-zoom.jpg",
+      "width": 1968,
+      "height": 3000,
+      "bytes": 972041,
+      "sha256": "76d4b05098ada881b52fa66abf3f16d55393accf54f00a19ecb04cf56519c3f9"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-15-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1155579,
+      "sha256": "fe3ea429192041c7c60e381a1d78b7649805f0a6e0b25b7c3fa824eab5ba02f4"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-16-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1432451,
+      "sha256": "4c538d49e72610c90ef939809c7cf71fe40e4958b14ae46dac06a67438b891c1"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-17-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1226255,
+      "sha256": "bcb1a57b887be1590bad508d448d6f3645aa8fdd28506e632d5d7aa757e109c8"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-18-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1158586,
+      "sha256": "377c003ed459f551eee2ecac908584815bddea3d6390ce1a17ccc386e9556ea7"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-19-zoom.jpg",
+      "width": 3000,
+      "height": 1951,
+      "bytes": 1516951,
+      "sha256": "9714c1605e3e028591112014c2e708b3ecf54c4fbe932130c5832d50dfc8a8c0"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-20-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1239329,
+      "sha256": "b8023822e1eab661886a663a63f4103209935eb6246764d2acdaa95f535ed3c3"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1418090,
+      "sha256": "f4de29655cdf2a334559be694905971d0931acfd15ac39edbb7b5a395103abb4"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-22-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 702241,
+      "sha256": "dd5822e2b4364ffff8899d59a10a778311fd3cf8076fa315969de373fcdcf7a6"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-23-zoom.jpg",
+      "width": 2112,
+      "height": 2816,
+      "bytes": 906060,
+      "sha256": "cb005ee54406d459dbe5215d3d0e00d217b6a6635c205fb206cdab6d02375ca3"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-24-zoom.jpg",
+      "width": 1660,
+      "height": 2560,
+      "bytes": 832543,
+      "sha256": "c6c1312fd07a6fbe08c1acb8a3d182f195e1bf300f1a1b2671dd8b1f5e088cc9"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-25-zoom.jpg",
+      "width": 2116,
+      "height": 2824,
+      "bytes": 1044851,
+      "sha256": "2c9963c5ae48625e8b4a01b6e1dcb5893350b3b2cd39998af7c36270c6b0c68d"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-26-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1130344,
+      "sha256": "0e7da377cd6bc7e334d907823bb793ecb55df2940772ca00498b6abdd17986b5"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-27-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1133451,
+      "sha256": "f82d18ddb3052375430eaae9710c8fdc75d35de30a2623b618e4ae9308404fbd"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-28-zoom.jpg",
+      "width": 2057,
+      "height": 3000,
+      "bytes": 2394153,
+      "sha256": "07b4ddc8b8a7019841f132c5125dbc6dfc2c9b7c5306fd1aba28945d3b387ab1"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-29-zoom.jpg",
+      "width": 3000,
+      "height": 2171,
+      "bytes": 1718096,
+      "sha256": "a5cb0410e746bfdf11949b1939f5bf1e02b2c661156ff52d72e056083a781cec"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-30-zoom.jpg",
+      "width": 2030,
+      "height": 3000,
+      "bytes": 1129546,
+      "sha256": "aad55d030a8650657516c3938df92b8ff4bb420a9402d02460c0bf7062c69e9b"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-31-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 1243277,
+      "sha256": "2088cae938be25eb49dbbc18664fa657af37d4adba26d9b6014c22a89f85f28d"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-32-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 973153,
+      "sha256": "6d478a2bff8179d19dc38d8829f06d0abf8bcad1e1c4d88f629cefb1f6a0f605"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-33-zoom.jpg",
+      "width": 1698,
+      "height": 3000,
+      "bytes": 654428,
+      "sha256": "f68a118422b8c737586759b69d352713e08bde38bb83ba80414ee77d7510df5e"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-34-zoom.jpg",
+      "width": 1060,
+      "height": 2020,
+      "bytes": 597698,
+      "sha256": "dc2d017cfe7e08c46e88cff34659c3389ac89ba1275c481aa278a7dc6af07863"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-35-zoom.jpg",
+      "width": 1660,
+      "height": 2560,
+      "bytes": 815739,
+      "sha256": "557b55462e774a54383f04f738ead8ee5071c8a3e6464d32c81f89d3861515e3"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-36-zoom.jpg",
+      "width": 2907,
+      "height": 2020,
+      "bytes": 1699952,
+      "sha256": "f769b077eb0df7317fc7cd59f13599f4e871eb624befcf4028b06eecd7578791"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-37-zoom.jpg",
+      "width": 2454,
+      "height": 3000,
+      "bytes": 1340543,
+      "sha256": "793713b3b6a6f95f25dee74d5024a4e8cae1369b34994401b99da644fd12a0f5"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-38-zoom.jpg",
+      "width": 1900,
+      "height": 3000,
+      "bytes": 1395766,
+      "sha256": "c00defc1394d1211f8704ab619b4f7dff403877b98c310330c9e3556b5dff228"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-39-zoom.jpg",
+      "width": 2221,
+      "height": 3000,
+      "bytes": 953093,
+      "sha256": "d0405418a1b84e25ad21930fe11b82a331fc7caf0eec575377a7a88a66817e5b"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-40-zoom.jpg",
+      "width": 892,
+      "height": 1604,
+      "bytes": 249164,
+      "sha256": "3f2c2e445e9992928469f9b7b523100d4ebebe3a1e1116ab5b70c4cefe6ed1c5"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-41-zoom.jpg",
+      "width": 916,
+      "height": 2768,
+      "bytes": 462440,
+      "sha256": "ad37c8634076a71e9c9e8d223fec6440c41cad36b425925f70a1cabe108f98c7"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-42-zoom.jpg",
+      "width": 1518,
+      "height": 2831,
+      "bytes": 571134,
+      "sha256": "83089734352d787f4bd4005bc30b20eb2eac187be53a9f118cd1aa41e3f0e7a8"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-43-zoom.jpg",
+      "width": 2046,
+      "height": 1344,
+      "bytes": 287252,
+      "sha256": "8178081b1106666fc711ed7fad24b2c210f3db295eb32249755fff0fa0485c28"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-44-zoom.jpg",
+      "width": 2048,
+      "height": 1360,
+      "bytes": 562006,
+      "sha256": "25d0478f1313a29bbf1305cd70f9927888a0162c5be0e0e9dafbb2e9ba2130aa"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-45-zoom.jpg",
+      "width": 2496,
+      "height": 2260,
+      "bytes": 973342,
+      "sha256": "d1b7d368078d9358a2a8788912ba7fb29caf11a95776d6986e41a83992acc7b8"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-46-zoom.jpg",
+      "width": 2636,
+      "height": 2248,
+      "bytes": 1255849,
+      "sha256": "b386da43c0b04a9018004122ecbf4733cd6fee223eb43aeb9944ba993cf208d2"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-47-zoom.jpg",
+      "width": 3000,
+      "height": 1627,
+      "bytes": 846171,
+      "sha256": "794b93b513f0200f96e1e398cb99f0b0b2f7fd1570fda5b441300e381ec269fb"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-48-zoom.jpg",
+      "width": 1360,
+      "height": 2048,
+      "bytes": 741337,
+      "sha256": "486fc6909e2affadaddb2b94fca5b076a560a0855ccfcc620cab8f84daf9e046"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-49-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 887319,
+      "sha256": "54f5893d5bd8347d801a9ee80ec748c73de4dc5cfc68a9b584ca955a0851b558"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-50-zoom.jpg",
+      "width": 2584,
+      "height": 2048,
+      "bytes": 857651,
+      "sha256": "f3751a342c1c6fcfc6eaa92e434e89e944201ded06ef583b1aa46aaecc74129a"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-51-zoom.jpg",
+      "width": 1835,
+      "height": 755,
+      "bytes": 293367,
+      "sha256": "b4fe1cde016eedbb4899c661e9d394b485091ee9645b33d22dbe548dafd6d28d"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-52-zoom.jpg",
+      "width": 2386,
+      "height": 1591,
+      "bytes": 769870,
+      "sha256": "9f252931d43247372400a5fd5c24ec0ac185c0a6cc319e3d2a950ab73b00be67"
+    },
+    {
+      "path": "Images/Bonino-da-Campione/bonino-da-campione-53-zoom.jpg",
+      "width": 1663,
+      "height": 2360,
+      "bytes": 1350576,
+      "sha256": "8d164f72870a57bc9fa18332421029990aa86c5b2b0fb6c419b1b0982c765ba2"
+    },
+    {
       "path": "Images/Book-of-Armagh/book-of-armagh-context-ferdomnach-window-zoom.jpg",
       "width": 1549,
       "height": 2521,
