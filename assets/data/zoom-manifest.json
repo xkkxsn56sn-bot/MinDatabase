@@ -3,6 +3,132 @@
   "bucket": "mindatabase-zoom",
   "files": [
     {
+      "path": "Images/Adelricus/adelricus-10-zoom.jpg",
+      "width": 2000,
+      "height": 2358,
+      "bytes": 912075,
+      "sha256": "8d33964577984a734a16a35220063232119d6c8ae6fa0394be5dd013f2263ee1"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-11-zoom.jpg",
+      "width": 3000,
+      "height": 1853,
+      "bytes": 1047701,
+      "sha256": "28a6b283152a228c8a18ed60d66ba608a467f3505a0d268b9cebff2470473514"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-12-zoom.jpg",
+      "width": 1630,
+      "height": 1844,
+      "bytes": 508234,
+      "sha256": "5dbeba94742580f430b013d9624346137890fa96da26f92223aa4f27f40ff22d"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-13-zoom.jpg",
+      "width": 2240,
+      "height": 1296,
+      "bytes": 351038,
+      "sha256": "26d12409983ee0f37a1f5b4e7d25b573c500da2e40193f3c71fd802d35f4b8eb"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-14-zoom.jpg",
+      "width": 2210,
+      "height": 1200,
+      "bytes": 344159,
+      "sha256": "1c5a4cfff70eedb95dc6ced708cbf4f977f9382d332be93c576c9d5e0f8e8810"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-15-zoom.jpg",
+      "width": 2020,
+      "height": 1232,
+      "bytes": 437788,
+      "sha256": "d597ef41a7da61b43cb0c470cd5a963ca3e97ba154835c28ef13c097ca4949e0"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-16-zoom.jpg",
+      "width": 2804,
+      "height": 1376,
+      "bytes": 1002689,
+      "sha256": "e0b6ec3bd742967318b88d9eea4b5894d23961ef4f46776424e2d5ad05cf7ba9"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-17-zoom.jpg",
+      "width": 2806,
+      "height": 1216,
+      "bytes": 618051,
+      "sha256": "d3a907143e1a6f307d055e8dc5f82b24149afca45cef3ccfdd0996905208542a"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-18-zoom.jpg",
+      "width": 1928,
+      "height": 1264,
+      "bytes": 246985,
+      "sha256": "1bb39f4e13ba13740f0329494e8c1b92854bf93297c4bd05cbca7c760df6cbb2"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-19-zoom.jpg",
+      "width": 2800,
+      "height": 1376,
+      "bytes": 394308,
+      "sha256": "5ec77f4a8491e24f5fe6d63162c5946be9c3ef0fa0687f42cd0b350966883c65"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-20-zoom.jpg",
+      "width": 2562,
+      "height": 1296,
+      "bytes": 382995,
+      "sha256": "f27a4b8e88c72cd78da0f29e693409c6dabfa1972054a683c97db409c33c717f"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-21-zoom.jpg",
+      "width": 2768,
+      "height": 1264,
+      "bytes": 327025,
+      "sha256": "70c36fef9ad59e0c79940fb78daa9ce953d2be11d784958bfa8e8ae77f72dd5c"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-22-zoom.jpg",
+      "width": 2134,
+      "height": 1216,
+      "bytes": 290204,
+      "sha256": "6fa6a332d59517065665b0267aad5a0fdb0c1c66fa13484e4b0907dedcc0a9dd"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-23-zoom.jpg",
+      "width": 2312,
+      "height": 1440,
+      "bytes": 383823,
+      "sha256": "b5ddf37d6f6aa24b5be25d283280bb13a496df3dd9f81eb0dbf6c9517a24a681"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-24-zoom.jpg",
+      "width": 2756,
+      "height": 1280,
+      "bytes": 370086,
+      "sha256": "0f8a3bddda94873bad1f61806c604d2d39e9e5123a2b80aa0ee72dda19ed3666"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-25-zoom.jpg",
+      "width": 2156,
+      "height": 3000,
+      "bytes": 2243068,
+      "sha256": "097e676aaba7f90113ee044c23ec400b0c80f55d93c68f443d942cc37e86165d"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-28-zoom.jpg",
+      "width": 3000,
+      "height": 2853,
+      "bytes": 3361174,
+      "sha256": "41f3e46a349a81dc956f4ff66cf24ad2d147c50e4e03f1786a01f5bfa1389772"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-29-zoom.jpg",
+      "width": 3000,
+      "height": 2048,
+      "bytes": 2210394,
+      "sha256": "304cece446c168d8a786a2ab4eaebe6857c25663f098fc4c95deae4ec637d38d"
+    },
+    {
       "path": "Images/Alberto-Sozio/alberto-sozio-04-zoom.jpg",
       "width": 1833,
       "height": 896,
