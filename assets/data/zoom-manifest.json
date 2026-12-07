@@ -2992,6 +2992,34 @@
       "sha256": "b9fcd7a2440a02778e5d7065a1635a722e46042e7d25f8564330b9b72d7d47fb"
     },
     {
+      "path": "Images/Dagulf/dagulf-13-zoom.jpg",
+      "width": 1625,
+      "height": 2544,
+      "bytes": 2338385,
+      "sha256": "c427d73743597ae9500c3e357ef706f37a80e609d9f0877ea72c9ed9a1c6f6ff"
+    },
+    {
+      "path": "Images/Dagulf/dagulf-26-zoom.jpg",
+      "width": 3000,
+      "height": 2228,
+      "bytes": 972268,
+      "sha256": "17000ba54674e5f84f3016f65ce9d7342b8fea987c645c560709ea11d8fbda9f"
+    },
+    {
+      "path": "Images/Dagulf/dagulf-27-zoom.jpg",
+      "width": 1192,
+      "height": 2290,
+      "bytes": 757027,
+      "sha256": "1341ca5a3bafe0a618be9b1eb45b4523a1464ec063f2c96122ac537b5cbd91d5"
+    },
+    {
+      "path": "Images/Dagulf/dagulf-30-zoom.jpg",
+      "width": 1204,
+      "height": 2357,
+      "bytes": 714986,
+      "sha256": "4c258a587aacdcce2d21fdf617ef5a0cfc1e80df0842cc4995fce7f4315b10bf"
+    },
+    {
       "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-27-zoom.jpg",
       "width": 2132,
       "height": 2698,
