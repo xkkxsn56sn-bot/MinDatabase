@@ -941,10 +941,35 @@
 
         <div class="header-copy">
           <h1>Medieval Visions</h1>
-          <p class="subtitle">
-            "I saw the angel in the marble and carved until I set him free."
-            (Michelangelo Buonarroti)
+          <p class="subtitle" id="medieval-quote">
+            &ldquo;Mater Sancta Dei, sis causa Senis requiei, sis Ducio vita, te
+            quia pinxit ita.&rdquo;<br />
+            Holy Mother of God, be the cause of peace for Siena, and life for
+            Duccio, because he painted you thus. (Inscription on Duccio&rsquo;s
+            Maest&agrave;, Siena, 1311)
           </p>
+          <script>
+            (function () {
+              var quotes = [
+                ["Mater Sancta Dei, sis causa Senis requiei, sis Ducio vita, te quia pinxit ita.", "Holy Mother of God, be the cause of peace for Siena, and life for Duccio, because he painted you thus.", "Inscription on Duccio\u2019s Maest\u00e0, Siena, 1311"],
+                ["Inter scultores quanto sis dignus onore, claret scultura nunc, Wiligelme, tua.", "Among sculptors, how worthy you are of honour is now made clear by your sculpture, Wiligelmo.", "Inscription on the fa\u00e7ade of Modena Cathedral"],
+                ["Mens hebes ad verum per materialia surgit.", "The dull mind rises to truth through material things.", "Abbot Suger, inscription on the doors of Saint-Denis"],
+                ["Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.", "What writing offers to those who read, a picture offers to the unlearned who look.", "Gregory the Great, letter to Serenus of Marseille, 600"],
+                ["Credette Cimabue ne la pittura tener lo campo, e ora ha Giotto il grido.", "Cimabue thought to hold the field in painting, and now Giotto has the cry.", "Dante, Purgatorio XI"],
+                ["Gislebertus hoc fecit.", "Gislebertus made this.", "Signature on the tympanum of Autun Cathedral"],
+                ["Conviene avere fantasia e operazione di mano, di trovare cose non vedute.", "Painting calls for imagination and skill of hand, to discover things not seen.", "Cennino Cennini, Il libro dell\u2019arte, c. 1400"]
+              ];
+              var el = document.getElementById("medieval-quote");
+              if (!el) return;
+              var now = new Date();
+              var day = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 0)) / 86400000);
+              var q = quotes[day % quotes.length];
+              el.textContent = "";
+              el.appendChild(document.createTextNode("\u201c" + q[0] + "\u201d"));
+              el.appendChild(document.createElement("br"));
+              el.appendChild(document.createTextNode(q[1] + " (" + q[2] + ")"));
+            })();
+          </script>
           <p class="tagline">A Database of Medieval Art & Artists</p>
           <p id="apsis-flag" class="apsis-flag" aria-live="polite"></p>
         </div>
