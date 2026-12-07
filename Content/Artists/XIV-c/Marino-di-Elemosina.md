@@ -49,6 +49,7 @@ meta:
       - "Frescoes of the Maestà delle Volte (Perugia), Badia di Valfabbrica, Maestà di Piazza (Assisi), Pieve Pagliaccia and Sant'Egidio: grouped around the signed panel by Scarpellini (1980); no longer homogeneous for Lunghi (2015)"
       - "The Maestro della Maestà delle Volte and choir books for San Domenico before 1321: identified with Marino by Todini"
       - "The Primo maestro dei corali di San Lorenzo: at times confused with Marino (Caleca)"
+      - "The crosses of the Maestro della Croce di Gubbio: perhaps early works of Marino for Delpriori (2015); the Yale processional cross given to Elemosina di Forte and Marino by Kanter (2023)"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -73,6 +74,10 @@ scholars:
     url: "/scholars.html#boskovits-miklos"
   - title: "Caleca, Antonino"
     url: "/scholars.html#caleca-antonino"
+  - title: "Delpriori, Alessandro"
+    url: "/scholars.html#delpriori-alessandro"
+  - title: "Kanter, Laurence"
+    url: "/scholars.html#kanter-laurence"
   - title: "Lunghi, Elvio"
     url: "/scholars.html#lunghi-elvio"
   - title: "Scarpellini, Pietro"
@@ -149,7 +154,9 @@ Lunghi's view changes the meaning of the resemblances. The likeness between the 
 
 The confusion with the Primo maestro dei corali di San Lorenzo, recorded by Caleca, belongs to the same pattern. The illuminator and the panel painter worked in the same city and for similar patrons, and their works share features of style; but no document or signature joins them.
 
-The attributions are therefore of different weight. The signed panel is certain; the identification with the documented Marino d'Elemosina is probable; the frescoes, the Maestro della Maestà delle Volte and the choir books are hypotheses, some of them now questioned.
+Two more recent proposals concern the crosses of the [Maestro della Croce di Gubbio](/Content/Artists/XIV-c/Maestro-della-Croce-di-Gubbio.html). In 2015 [Alessandro Delpriori](/scholars.html#delpriori-alessandro) asked whether that anonymous master and Marino might be a single painter, in which case the crosses would belong to the beginning of Marino's career. In 2023 the catalogue of the Italian paintings at the Yale University Art Gallery, by [Laurence Kanter](/scholars.html#kanter-laurence) and Pia Palladino, gave the small double-sided processional cross at Yale to Elemosina di Forte and his son Marino. Kanter assigned the front to the father and the back to the son, whose hand he also found in the large cross of Gubbio. His argument rests on Lunghi's identification of two illuminators of the San Domenico choir books with Elemosina di Forte and Marino. Neither proposal rests on a document, and the conventional name of the Gubbio master remains in use.
+
+The attributions are therefore of different weight. The signed panel is certain; the identification with the documented Marino d'Elemosina is probable; the frescoes, the Maestro della Maestà delle Volte, the choir books and the crosses are hypotheses, some of them now questioned.
 
 What remains is the image of a Perugian master of the early Trecento who signed one of the great altarpieces of his city and whose art stood at the meeting point of Siena, Assisi and the illuminators of Perugia. The signed panel and its comparison with Duccio's Perugia Madonna show that meeting point most clearly.
 
