@@ -48,7 +48,7 @@ meta:
     list:
       - "The second painting of the cross of San Frediano, Pisa, and the first campaign of a headless cross in San Matteo: very probably the same master for Bianchi (2017); 'perhaps by the same hand' for Boskovits, with San Paolo all'Orto"
       - "The small cross in a Roman private collection: attributed outright to the master by Monciatti and Tartuferi and judged absolutely by the same hand by the Opificio, but rejected as autograph by Bianchi (2017: pupils, about 1190), doubted for authenticity by Longhi (1948), with repainting shown by Garrison's X-rays (1962)"
-      - "The cross of Castiglion Fiorentino: a later replica of lower quality for the Opificio, workshop work of about 1170-1180 for Bianchi; Garrison placed it about 1250"
+      - "The cross of Castiglion Fiorentino: a later replica of lower quality for the Opificio, workshop work of about 1170-1180 for Bianchi; Garrison placed it in 1240-1250"
       - "Rosano as a 'late twelfth-century' work (Garrison, repeated in a conference abstract): reflects the older chronology"
 
   - title: "STYLE AND FORMATION"
@@ -211,7 +211,7 @@ The painter's search for bodily presence sets him apart from his contemporary at
 
 ## Among the Earliest Crosses: the Question of an Oeuvre
 
-The cross from San Paolo all'Orto in Pisa, now in the Museo Nazionale di San Matteo, is generally placed around 1100–1120 and considered by many the earliest known Tuscan painted cross. The cross of San Frediano in Pisa has two superimposed campaigns: the earlier, uncovered in the restoration of 1968–1972, survives in the central Christ; the later, in the side scenes and the cimasa, has long been recognised as extremely close to Rosano.
+The cross from San Paolo all'Orto in Pisa, now in the Museo Nazionale di San Matteo, is generally placed around 1100–1120 and considered by many the earliest known Tuscan painted cross. The cross of San Frediano in Pisa has two superimposed campaigns: the earlier, uncovered in the restoration of 1968–1972 (Bianchi; 1960–1972 according to the national catalogue), survives in the central Christ; the later, in the side scenes and the cimasa, has long been recognised as extremely close to Rosano.
 
 [Fabrizio Bianchi](/scholars.html#bianchi-fabrizio), in a study of the San Frediano inscriptions (2017), dated the first campaign to about 1100–1120 and the second to about 1130–1140, and considered the second, together with the first campaign of a headless cross also in San Matteo, very probably by the same master as Rosano. Boskovits had already considered the Pisan works perhaps by the same hand. If accepted, these attributions would make the Master of Rosano a painter active in Pisa as well as in the Valdarno.
 
@@ -219,7 +219,7 @@ Guglielmo's cross at Sarzana, signed and dated 1138, remains the earliest painte
 
 The strongest candidate for a second work is a smaller painted cross in a Roman private collection, which Garrison recorded as coming from the Florentine art market. Monciatti and [Angelo Tartuferi](/scholars.html#tartuferi-angelo) attributed it outright to the Master of Rosano, and the Opificio judged it absolutely by the same hand. [Roberto Longhi](/scholars.html#longhi-roberto) (1948) doubted its authenticity, Garrison's X-rays of 1962 showed repainting of the torso and loincloth, and Bianchi rejects it as autograph, proposing a pupil working around 1190.
 
-The cross at Castiglion Fiorentino, from the former parish church of San Giuliano and now in the town's Pinacoteca, preserves Rosano's iconographic and structural model with cut-down side panels. The Opificio regarded it as a later replica of somewhat lower quality; Bianchi dates it about 1170–1180 as possible workshop work; Garrison placed it as late as about 1250. Its existence shows that the Rosano model persisted in the Arezzo region.
+The cross at Castiglion Fiorentino, from the former parish church of San Giuliano and now in the town's Pinacoteca, preserves Rosano's iconographic and structural model with cut-down side panels. The Opificio regarded it as a later replica of somewhat lower quality; Bianchi dates it about 1170–1180 as possible workshop work; Garrison placed it as late as 1240–1250. Its existence shows that the Rosano model persisted in the Arezzo region.
 
 It follows that the Master of Rosano should be treated as the author of one securely identified work. Around it a small, disputed group of attributions and derivations has formed. To speak of his career, his development or his workshop goes beyond the evidence, except as a framework for testing hypotheses.
 
@@ -550,7 +550,7 @@ The photograph shows the crypt as it appears today, restored and in use. Its qui
 
 The cross of San Frediano in Pisa is the comparison most closely bound up with the Master of Rosano. It has its own entry, the [Maestro della Croce di San Frediano](/Content/Artists/XII-c/Maestro-della-Croce-di-San-Frediano.html), where its history and its two painted campaigns are discussed.
 
-The cross carries two superimposed paintings. The earlier, uncovered in the restoration of 1968–1972, survives in the central Christ; the later survives in the side scenes and the cimasa. Bianchi (2017) dated the first to about 1100–1120 and the second to about 1130–1140, and considered the second very probably by the same master as Rosano.
+The cross carries two superimposed paintings. The earlier, uncovered in the restoration of 1968–1972 (Bianchi; 1960–1972 according to the national catalogue), survives in the central Christ; the later survives in the side scenes and the cimasa. Bianchi (2017) dated the first to about 1100–1120 and the second to about 1130–1140, and considered the second very probably by the same master as Rosano.
 
 The programme is close to Rosano's in type. A living, frontal Christ with open eyes stands at the centre; six scenes fill the *tabellone*, three to a side: the Agony in the Garden, Pilate washing his hands, the Way to Calvary, the Resurrection, the appearance on the Sea of Galilee and the Incredulity of Thomas. The cimasa, preserved here, shows the Pentecost, with the apostles seated in a row.
 

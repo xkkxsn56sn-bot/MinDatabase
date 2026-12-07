@@ -203,7 +203,7 @@ This does not mean that the painter was a foreigner. Tuscany in the twelfth cent
 
 The painted cross was the most important form of panel painting in central Italy in the twelfth and thirteenth centuries. A large wooden cross, painted with the figure of Christ and often with scenes and figures of saints, it hung above the high altar or on the screen that divided the church, where the faithful could see it. It was at once an image of devotion, a focus of the liturgy and a statement of the faith of the community.
 
-The oldest surviving examples are Tuscan. The cross of Rosano, near Florence, painted by the [Maestro di Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html), is considered by Boskovits the oldest surviving painted cross, perhaps of the early twelfth century. The cross of Sarzana, signed and dated by Guglielmo in 1138, is the oldest dated one. The cross no. 15 of Pisa follows, around the middle of the century according to Boskovits, and the cross of Spoleto by Alberto Sozio in 1187.
+The oldest surviving examples are Tuscan. The cross of Rosano, near Florence, painted by the [Maestro di Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html), is dated by Boskovits to 1129–1134, after the cross from San Paolo all'Orto and the first painting of the cross of San Frediano in Pisa. The cross of Sarzana, signed and dated by Guglielmo in 1138, is the oldest dated one. The cross no. 15 of Pisa follows, around the middle of the century according to Boskovits, and the cross of Spoleto by Alberto Sozio in 1187.
 
 The cross no. 432 belongs to this first group, and among them it is one of the richest in narrative. Garrison, in his corpus of Italian Romanesque panel painting (1949), listed nineteen crosses with narrative scenes beside the body of Christ, and the cross no. 432 is among the most elaborate of them, with seven scenes and the mourners on the arms.
 
@@ -612,7 +612,7 @@ The broken gates close the cycle of the cross with an image of victory. From the
   <figcaption>Maestro di Rosano, painted cross with Passion scenes, c. 1129–1134, tempera and gold on chestnut panel, 253 × 230 cm, for comparison. Rignano sull'Arno (Florence), monastery of Santa Maria a Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The cross of the Benedictine nunnery of Santa Maria a Rosano, in the upper valley of the Arno east of Florence, is considered by Boskovits the oldest surviving Tuscan painted cross. Its painter, the [Maestro di Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html), has his own entry, where its date, its restoration of 2006 and its history are discussed.
+The cross of the Benedictine nunnery of Santa Maria a Rosano, in the upper valley of the Arno east of Florence, is dated by Boskovits to 1129–1134, which makes it one of the oldest surviving Tuscan painted crosses. Its painter, the [Maestro di Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html), has his own entry, where its date, its restoration of 2006 and its history are discussed.
 
 The comparison is the most direct of all, because the cross of Rosano has the same structure as the cross no. 432. A living, open-eyed Christ in a blue loincloth stands on a gold ground, his arms stretched along a blue crossbar; mourners stand at the ends of the arms; six small scenes are arranged in two columns of three beside the body; and a seventh scene, the Denial of Peter, fills the lower shaft.
 

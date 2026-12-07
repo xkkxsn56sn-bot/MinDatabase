@@ -7591,6 +7591,104 @@
       "sha256": "f639488bdf2f1dafabceccc2500fa4d5f61f7b61f3cde51e51888d750482fda2"
     },
     {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-02-zoom.jpg",
+      "width": 2587,
+      "height": 2196,
+      "bytes": 1683132,
+      "sha256": "b7e329ee4099ab35a2a42f1c05270368ac232d56c4331e596fec00293df2a1c1"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-03-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1589569,
+      "sha256": "cd9e45d1385094e7e0adf7fc34a7e843735593aef4458e773ca247ade66e83bd"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-04-zoom.jpg",
+      "width": 1653,
+      "height": 3000,
+      "bytes": 1612754,
+      "sha256": "4c2c503cecb2999d83a3d2fbca6853ee5f2455524e027b5e133ef30351b21653"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-05-zoom.jpg",
+      "width": 1452,
+      "height": 3000,
+      "bytes": 1380830,
+      "sha256": "0b8e469bfaaf6ff240e6b1cafc67d61de98ff93acc4e2ebe6332b3b7d374de30"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-06-zoom.jpg",
+      "width": 2131,
+      "height": 3000,
+      "bytes": 1974434,
+      "sha256": "203c6ceffa96f85e64182d8a290911b607df8537e55259b7506903f4a253a49c"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-07-zoom.jpg",
+      "width": 3000,
+      "height": 2395,
+      "bytes": 1614030,
+      "sha256": "498acc419bb5f168f2c76679e0a71b66b0db285e0753d58338a8fe60815ed48c"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-08-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1185290,
+      "sha256": "6d9fdb04c26a0d116d4b8680d18c5d13cbb43eb19ad4b9fce574313b9ceb000c"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-09-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1132820,
+      "sha256": "a4dde491c9805102370fb59cfec0bda826dd0f40da326498e394ff80c4d57cca"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-10-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1243307,
+      "sha256": "e11bd41cb072e1ade02cddd90021358a418a98bf8f1f97883470054f59c6ba60"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-11-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1421381,
+      "sha256": "67afadab63632af29b8bbe56285c07ece5656d8931db0ad96b47aa4cdb951db5"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-12-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1711313,
+      "sha256": "49367825644b77f27d42d4f8d3624492aee9c53e20842b1f7db98a0fda7030e7"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-13-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 857263,
+      "sha256": "1cbb7d987ffb10c1c5d9119aff51de69da71ff4fabd6487b36337e0f78e4cb8b"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-14-zoom.jpg",
+      "width": 2765,
+      "height": 2784,
+      "bytes": 2205923,
+      "sha256": "41d799782c082ce71f93265aea7275e33c6631fb60bb4488c8353574a14f7996"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-15-zoom.jpg",
+      "width": 3000,
+      "height": 1971,
+      "bytes": 1418620,
+      "sha256": "97808a3806e608ee930b79c2b2bc3638d75e17bf43a761e4aee2c8ba63f52b24"
+    },
+    {
       "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-02-zoom.jpg",
       "width": 1218,
       "height": 1959,
