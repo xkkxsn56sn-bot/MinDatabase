@@ -69,10 +69,24 @@ meta:
       - "Related pages on the site: Godescalc; Godescalc Evangelistary; Codex Aureus of Lorsch"
 
 scholars:
+  - title: "Beer, Rudolf"
+    url: "/scholars.html#beer-rudolf"
   - title: "Bischoff, Bernhard"
     url: "/scholars.html#bischoff-bernhard"
+  - title: "Chroust, Anton"
+    url: "/scholars.html#chroust-anton"
+  - title: "Dümmler, Ernst"
+    url: "/scholars.html#dummler-ernst"
+  - title: "Goldschmidt, Adolph"
+    url: "/scholars.html#goldschmidt-adolph"
+  - title: "Hermann, Hermann Julius"
+    url: "/scholars.html#hermann-hermann-julius"
+  - title: "Holter, Kurt"
+    url: "/scholars.html#holter-kurt"
   - title: "Lowe, Elias Avery"
     url: "/scholars.html#lowe-elias-avery"
+  - title: "Molinier, Émile"
+    url: "/scholars.html#molinier-emile"
   - title: "Mütherich, Florentine"
     url: "/scholars.html#mutherich-florentine"
   - title: "Nees, Lawrence"
@@ -89,7 +103,7 @@ In the second of these poems Dagulf names himself. He offers the king the work o
 
 The psalter is one of the first books of the court school of Charlemagne. Its main text is written in Caroline minuscule in gold ink, with titles in uncial and display pages in gold and silver capitals. Three pages with large initials on purple and blue grounds open the three parts of the Psalms. The book has no figurative miniatures. Its only figures were carved on its ivory covers, which are now in the Louvre in Paris.
 
-The date of the book depends on its dedication. Pope Hadrian I died on 25 December 795, so the poems were written before that day. The catalogues of Hermann Julius Hermann (1923) and [Franz Unterkircher](/scholars.html#unterkircher-franz) (1969) date the psalter between 783 and 795. A study of its materials published in 2024 by the conservators of the Vienna library dates it to 793–795. It is uncertain whether the book ever reached Rome.
+The date of the book depends on its dedication. Pope Hadrian I died on 25 December 795, so the poems were written before that day. The catalogues of [Hermann Julius Hermann](/scholars.html#hermann-hermann-julius) (1923) and [Franz Unterkircher](/scholars.html#unterkircher-franz) (1969) date the psalter between 783 and 795. A study of its materials published in 2024 by the conservators of the Vienna library dates it to 793–795. It is uncertain whether the book ever reached Rome.
 
 This page replaces an earlier version. The earlier version described a colophon that does not exist and a signature of Hadrian I that the book does not contain. It said that Hadrian crowned Charlemagne emperor in 800, although Hadrian had died five years earlier. It also described miniatures and narrative scenes that are not in the manuscript. These errors are corrected below.
 
@@ -97,7 +111,7 @@ The essay first reads the two poems of the psalter and the other sources about D
 
 ## The Poems on Folios 4r and 4v
 
-*The* psalter opens with two poems written in gold minuscule on the two sides of folio 4. They were edited by Ernst Dümmler in 1881 among the poems of the Carolingian age. In the first poem the king speaks. In the second poem Dagulf speaks. The two poems address different people and have different purposes.
+*The* psalter opens with two poems written in gold minuscule on the two sides of folio 4. They were edited by [Ernst Dümmler](/scholars.html#dummler-ernst) in 1881 among the poems of the Carolingian age. In the first poem the king speaks. In the second poem Dagulf speaks. The two poems address different people and have different purposes.
 
 The first poem has ten couplets. It begins with a greeting from King Charles to «Hadriano summo papae patrique beato», Hadrian, highest pope and blessed father. The king asks the pope to accept the gift, which looks modest outside but holds a crown within. He asks Hadrian to remember him in his prayers and to hold the little book often in his hand. The poem ends with a wish for the pope's long life and good government of the Church.
 
@@ -105,7 +119,7 @@ The second poem has nine couplets. It begins with the words «Aurea Daviticos en
 
 Hadrian is not named in this second poem. Dagulf offers the book to his own lord, the king, not to the pope. The poem does not use the word scribe, and the book has no colophon at its end. The title «Dagulfus scriba» comes from the index of Dümmler's edition and from later catalogues. The poem «Ad Moulinum de Dagulfo scriptore», discussed in the next section, uses the word «scriptor».
 
-Scholars disagree about the author of the poems. Dümmler thought that the king's poem was also composed by Dagulf, because it resembles the second poem. Rudolf Beer, in 1910, attributed both poems and the prefaces of the psalter to Alcuin, according to Hermann. Neither view rests on a document. The poems show only that Dagulf wished to be named in the book he had written.
+Scholars disagree about the author of the poems. Dümmler thought that the king's poem was also composed by Dagulf, because it resembles the second poem. [Rudolf Beer](/scholars.html#beer-rudolf), in 1910, attributed both poems and the prefaces of the psalter to Alcuin, according to Hermann. Neither view rests on a document. The poems show only that Dagulf wished to be named in the book he had written.
 
 The two poems give the book a clear order. The king offers the psalter to the pope, and the scribe offers his work to the king. Each poem asks for a reward in prayer or favour. The pages that follow them are the work for which Dagulf asked to be remembered. The catalogue entries below describe both folios.
 
@@ -131,7 +145,7 @@ The date of the gift is known only within limits. Hadrian died on 25 December 79
 
 Other scholars have narrowed the range. [Elias Avery Lowe](/scholars.html#lowe-elias-avery), in the tenth volume of *Codices Latini Antiquiores* (1963), wrote only «before 795». The conservators of the Vienna library proposed in 2023 that the book was made probably between 794 and 795. Their article of 2024 in the journal *Restaurator* dates it to 793–795. The sources consulted for this page do not say who first proposed the later date.
 
-Whether the gift was delivered is not known. In 1866 a scholar named Schumacher thought that the book had reached the pope, according to Hermann. Anton Chroust thought instead that it stayed with Charles, because Hadrian died before it could be sent. The catalogue of the Vienna library calls the pope's possession of the book «fraglich», doubtful. No source shows that the psalter ever reached Rome.
+Whether the gift was delivered is not known. In 1866 a scholar named Schumacher thought that the book had reached the pope, according to Hermann. [Anton Chroust](/scholars.html#chroust-anton) thought instead that it stayed with Charles, because Hadrian died before it could be sent. The catalogue of the Vienna library calls the pope's possession of the book «fraglich», doubtful. No source shows that the psalter ever reached Rome.
 
 The later history of the book supports the second view. It was in Germany in the eleventh century and at Bremen until the seventeenth century. If it had gone to Rome, it would have had to come back across the Alps. This is possible, but nothing records such a journey. [Florentine Mütherich](/scholars.html#mutherich-florentine), in her account of the court school, describes the psalter as a book meant to be sent to Rome.
 
@@ -175,7 +189,7 @@ The first plaque shows David. Above, he stands among soldiers and speaks to four
 
 The second plaque shows Jerome. Above, a messenger brings him a letter from Pope Damasus asking for a correction of the psalter. Below, Jerome dictates the corrected text to a scribe. These scenes illustrate lines 9 and 10, in which the man who removed the thorns is Jerome. The central band carries the hand of God.
 
-The plaques were not always connected with the psalter. In 1884 Émile Molinier published them, and in 1896 he catalogued them. He described them as German work of the late ninth or early tenth century. He read two of the scenes as ordinations, of an exorcist and of a reader. Adolph Goldschmidt recognised in 1905 that the plaques illustrate Dagulf's poem and came from the binding of the psalter.
+The plaques were not always connected with the psalter. In 1884 [Émile Molinier](/scholars.html#molinier-emile) published them, and in 1896 he catalogued them. He described them as German work of the late ninth or early tenth century. He read two of the scenes as ordinations, of an exorcist and of a reader. [Adolph Goldschmidt](/scholars.html#goldschmidt-adolph) recognised in 1905 that the plaques illustrate Dagulf's poem and came from the binding of the psalter.
 
 Goldschmidt's identification gave the plaques a date before 795 and placed them among the first ivories of the court school. They show that the king's gift was planned as a whole, with text, ornament and binding. They also show that the binding illustrated the history of the Psalms, from David to Jerome, while the pages within were left without pictures. The plaques had left the book before it reached Vienna. Plaster casts of them are kept in the Vienna library, according to Hermann.
 
@@ -203,7 +217,7 @@ The book left Bremen in the middle of the seventeenth century. Hermann suggested
 
 In Vienna the book was first bound in blue silk. Its present binding of brown leather over pasteboard was made in Vienna in the middle of the nineteenth century. Michael Denis described the manuscript in 1793 in his catalogue of the theological manuscripts. Ernst Dümmler edited its poems in 1881, and Hermann catalogued it in 1923. Lowe and Unterkircher described it again in 1963 and 1969.
 
-A full facsimile appeared in 1980. It was published at Graz in the series *Codices selecti*, with a commentary by Kurt Holter. A copy of the facsimile is shown in the cathedral museum at Bremen. The commentary was not available for this page. Its account of the contents and history of the book should be checked when it can be consulted.
+A full facsimile appeared in 1980. It was published at Graz in the series *Codices selecti*, with a commentary by [Kurt Holter](/scholars.html#holter-kurt). A copy of the facsimile is shown in the cathedral museum at Bremen. The commentary was not available for this page. Its account of the contents and history of the book should be checked when it can be consulted.
 
 The most recent research concerns the materials of the book. Between 2021 and 2023 the conservators of the Vienna library studied its parchment, inks and pigments with partners in Vienna, Zurich, Piedmont and Copenhagen. Their results were published in 2023, 2024 and 2026. They decided that the silver needed no treatment and kept the book in a box made to measure. Sheets of Japanese tissue now protect its ornamented pages.
 
