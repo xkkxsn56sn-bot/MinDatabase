@@ -61,7 +61,7 @@ meta:
 
   - title: "RELATED ENTRIES"
     links:
-      - title: "Scivias - Interdisciplinary Examination"
+      - title: "Hildegard's Visions and the Physicians"
         url: "/Content/Papers/Scivias.html"
       - title: "Oratorio di San Pellegrino, Bominaco"
         url: "/Content/Churches/Oratory-of-San-Pellegrino-in-Bominaco.html"

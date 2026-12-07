@@ -12337,6 +12337,55 @@
       "sha256": "c92f2cbb5759cee766160a02285d8217277e99a75e4692346b06c10d6ce96595"
     },
     {
+      "path": "Images/Scivias/scivias-10-zoom.jpg",
+      "width": 2286,
+      "height": 3000,
+      "bytes": 2822155,
+      "sha256": "6081391c898301128d717d500b635d2f08692fd5844e40e3e51b79235a3ee1f9"
+    },
+    {
+      "path": "Images/Scivias/scivias-11-zoom.jpg",
+      "width": 2657,
+      "height": 3000,
+      "bytes": 4418560,
+      "sha256": "fe879b84aa56cc54f7fdcfa1bd9afb690595e317769a25be0723a2947ff32d70"
+    },
+    {
+      "path": "Images/Scivias/scivias-12-zoom.jpg",
+      "width": 1458,
+      "height": 1628,
+      "bytes": 1168575,
+      "sha256": "16ee525d54dd9d7d0dcd019c5d7c128a5e52fd5a6ed28b9f660362a87116b8ba"
+    },
+    {
+      "path": "Images/Scivias/scivias-13-zoom.jpg",
+      "width": 1156,
+      "height": 2824,
+      "bytes": 676677,
+      "sha256": "3ce87ef3bdd3d6ef3e846467f733c12949d1ebff0f087aa9dff19e491b44a03a"
+    },
+    {
+      "path": "Images/Scivias/scivias-14-zoom.jpg",
+      "width": 1881,
+      "height": 3000,
+      "bytes": 934747,
+      "sha256": "970415ab1d402581edcda192d788f64fb0866f9853f47e609581ba8c068d0287"
+    },
+    {
+      "path": "Images/Scivias/scivias-15-zoom.jpg",
+      "width": 2216,
+      "height": 2296,
+      "bytes": 943458,
+      "sha256": "71e83891536638add15f1f7a2ea220e2008d03444a09b94b6730d21be4ca3ba2"
+    },
+    {
+      "path": "Images/Scivias/scivias-16-zoom.jpg",
+      "width": 2202,
+      "height": 2706,
+      "bytes": 1028710,
+      "sha256": "a116ff2864ac4b01c02bd23d4b64b70df178045cbf462754c235d4e0e39e06bf"
+    },
+    {
       "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-10-zoom.jpg",
       "width": 2000,
       "height": 3000,
