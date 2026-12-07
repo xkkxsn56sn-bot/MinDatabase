@@ -6520,6 +6520,153 @@
       "sha256": "4c4b527b21a9531d3f26e65a79fc359e766e496cc03d57ccad3038966b12d2da"
     },
     {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-10-zoom.jpg",
+      "width": 2056,
+      "height": 2932,
+      "bytes": 1167751,
+      "sha256": "c4926b96d769252cde049f4a485adda796adada6f0681293c5da1635f0b57e53"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-11-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1455450,
+      "sha256": "72aaaf26c45e558abdcbf4841a2e7a6250f9bc6786a2c9147670bab54b3eccfe"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-12-zoom.jpg",
+      "width": 2089,
+      "height": 3000,
+      "bytes": 1042341,
+      "sha256": "167a3b68d5d0191784412ca65d097dbecb845d283113f59ca5b352552cb61825"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-13-zoom.jpg",
+      "width": 2018,
+      "height": 3000,
+      "bytes": 1146562,
+      "sha256": "0961242250664ab4b230aa4b6cb971e5fec2e2427de05b650df24c9ca4033f2f"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-14-zoom.jpg",
+      "width": 2084,
+      "height": 3000,
+      "bytes": 1192284,
+      "sha256": "9c4c0765a849fd983787b459e3a6cde3dfb452e2e4c9d11f818564a507240863"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-15-zoom.jpg",
+      "width": 1948,
+      "height": 3000,
+      "bytes": 1624584,
+      "sha256": "3262b3fc09ea4d4d86c42485b7e1bdcf419bd5305a9ac9813ed7726bec959bde"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-16-zoom.jpg",
+      "width": 2080,
+      "height": 3000,
+      "bytes": 1142882,
+      "sha256": "af0457049cec1f713393fca873435519f34adfd72cb5544d3a9cde68eae8ebd7"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-17-zoom.jpg",
+      "width": 3000,
+      "height": 2946,
+      "bytes": 847500,
+      "sha256": "89d8fcc812bd698875d586cef3afe8cf85ffdc825c26e0337500a59f431cb672"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-18-zoom.jpg",
+      "width": 3000,
+      "height": 2946,
+      "bytes": 820610,
+      "sha256": "bdccd328e659d262e2dea4eb1cc9af21feefc7aea93993d03be3f866b4b8c3fd"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-19-zoom.jpg",
+      "width": 1806,
+      "height": 3000,
+      "bytes": 1158083,
+      "sha256": "aaf95cdd9d6ad7abc4fa18b9c44267b1e2acb4df6bbf12a4752a7735d3ed9dfe"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-20-zoom.jpg",
+      "width": 2624,
+      "height": 3000,
+      "bytes": 1273941,
+      "sha256": "6a16b7b99892fe394964a89f269e4150bc90b5ef3c6a2860d55248d4e1b4b425"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-21-zoom.jpg",
+      "width": 2624,
+      "height": 3000,
+      "bytes": 1258503,
+      "sha256": "c295f151116a66aa4a5ad99b48a69f18e3e18df8777e77a6242a44954aa516b9"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-22-zoom.jpg",
+      "width": 2943,
+      "height": 3000,
+      "bytes": 1503670,
+      "sha256": "01f5bfd11ad1db2ea5582820b6a40d0b64884b198f9c15bcb5339298e69c043d"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-23-zoom.jpg",
+      "width": 2376,
+      "height": 2120,
+      "bytes": 1004211,
+      "sha256": "435c8f44626f259acd700c79d4e26589655ca60c5b8459f9f70e738d719aca34"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-24-zoom.jpg",
+      "width": 3000,
+      "height": 905,
+      "bytes": 573452,
+      "sha256": "7b7238a4bcb2389ed89fcfb58f4ce2fffad21dcf8ca4d7709e8665e65b6568d0"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-25-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 1193946,
+      "sha256": "1d4fe9e7f7930350d6675528fd2f54c210d7fc5dbb741432910231bad08f1277"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-26-zoom.jpg",
+      "width": 1932,
+      "height": 2980,
+      "bytes": 1275910,
+      "sha256": "95de917e48e0170f2a81c37a3564748b2d07c4d47a5976cc4e82bf622fc23375"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-27-zoom.jpg",
+      "width": 2277,
+      "height": 3000,
+      "bytes": 932678,
+      "sha256": "1f075dc9a0bf45254c8922b20be84a204997704f25f7134ee4865e9cc8029384"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-28-zoom.jpg",
+      "width": 2540,
+      "height": 3000,
+      "bytes": 1047707,
+      "sha256": "7850510fd833a23fc6aa83148e5f80b9eda587550941ae5806cef88545a95cd1"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-29-zoom.jpg",
+      "width": 2219,
+      "height": 3000,
+      "bytes": 718039,
+      "sha256": "f7ffdcc7033c7be6164c3f455dacefc7822503c55e716682c465e3ff294af65d"
+    },
+    {
+      "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-30-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1508132,
+      "sha256": "93286dd93a71a333fe3986e67a0f0ddb8a5d0f50de8b5b0e0e03d38ee68f8c69"
+    },
+    {
       "path": "Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg",
       "width": 1666,
       "height": 2576,
