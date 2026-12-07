@@ -201,7 +201,7 @@ In that section Singer first quotes Hildegard's account of her long illnesses. H
 
 <figure>
   <img src="/Images/Scivias/scivias-13.jpg" data-zoom-src="/Images/Scivias/scivias-13-zoom.jpg" alt="Tall painted copy of a miniature: a great star surrounded by many smaller stars at the top, and below them the stars falling and turning into black shapes in dark waves.">
-  <figcaption>The fall of the angels, Scivias III.1, Rupertsberg codex, fol. 123r. Hand-painted copy published by Charles Singer as Plate XXI in 1917, the main image of his argument. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14766500214).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>The fall of the angels, Scivias III.1, Rupertsberg codex, fol. 123r. Hand-painted copy published by Charles Singer as Plate XXI in 1917, the main image of his argument. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14766500214).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The* miniature is tall and narrow, and Singer's copy shows it within a plain frame. In the upper part, large stars are painted on a pale silver-grey ground. They are dark gold, with sharp points. One of them, near the top, is larger than the others.
@@ -218,7 +218,7 @@ He adds three more plates. The vision of the days of creation shows concentric c
 
 <figure>
   <img src="/Images/Scivias/scivias-14.jpg" data-zoom-src="/Images/Scivias/scivias-14-zoom.jpg" alt="A plate with two painted miniatures one above the other: above, a bright figure seated on a throne from which lines radiate; below, a winged head with lines radiating outwards.">
-  <figcaption>(a) The «Sedens lucidus», Rupertsberg codex, fol. 213v; (b) the Zeal of God, Scivias III.5, fol. 153r. Hand-painted copies published by Charles Singer as Plate XXIV in 1917, for the «fortification figures». Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14765698071).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>(a) The «Sedens lucidus», Rupertsberg codex, fol. 213v; (b) the Zeal of God, Scivias III.5, fol. 153r. Hand-painted copies published by Charles Singer as Plate XXIV in 1917, for the «fortification figures». Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14765698071).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The* plate combines two miniatures from the Rupertsberg codex. The upper one, labelled «Sedens lucidus», shows a figure in a red robe seated above a wall. He raises his right hand and holds a red book in his left. Behind him a band of silver and grey descends diagonally across a gold ground.
@@ -247,7 +247,7 @@ Sacks did not study the manuscript. His images came from Singer's book of 1928, 
 
 <figure>
   <img src="/Images/Scivias/scivias-15.jpg" data-zoom-src="/Images/Scivias/scivias-15-zoom.jpg" alt="Painted copy of a round miniature on a gold ground: silver crenellated walls and a tower form an angle; Christ with a halo stands at the top holding a white rod, a winged red head appears at the left, and small red figures fill a section of wall at the lower right.">
-  <figcaption>The Heavenly City, Scivias III.2, Rupertsberg codex. Hand-painted copy published by Charles Singer as Plate XXV in 1917; Sacks used the same image, redrawn from Singer, as the frontispiece of Migraine (1970). Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14582225449).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>The Heavenly City, Scivias III.2, Rupertsberg codex. Hand-painted copy published by Charles Singer as Plate XXV in 1917; Sacks used the same image, redrawn from Singer, as the frontispiece of Migraine (1970). Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14582225449).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The* miniature is set within a large circle on a square ground. Inside the circle, on a gold field, rise the silver walls of a building. They form an angle, with a tower at the left and long crenellated walls that run diagonally across the field. The walls are drawn as rows of square blocks, like those of the Zeal of God.
@@ -264,7 +264,7 @@ Sacks went further than Singer in one respect. He wrote that a physiological eve
 
 <figure>
   <img src="/Images/Scivias/scivias-16.jpg" data-zoom-src="/Images/Scivias/scivias-16-zoom.jpg" alt="Painted copy of a miniature: a blue human figure with raised hands stands within a ring of gold and a wider ring of silver-blue light on a dark ground.">
-  <figcaption>The Trinity, Scivias II.2, Rupertsberg codex, fol. 47r. Hand-painted copy published by Charles Singer as Plate XXIII in 1917. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788732593).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>The Trinity, Scivias II.2, Rupertsberg codex, fol. 47r. Hand-painted copy published by Charles Singer as Plate XXIII in 1917. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788732593).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The* miniature shows a single standing figure at the centre of the page. The figure is painted in blue-grey, with long dark hair, and raises both hands with the palms turned outwards. It wears a long robe and stands barefoot. Its outline is surrounded by a thin white edge.
