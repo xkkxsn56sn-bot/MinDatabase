@@ -98,6 +98,8 @@ scholars:
     url: "/scholars.html#bischoff-bernhard"
   - title: "Delisle, Léopold"
     url: "/scholars.html#delisle-leopold"
+  - title: "Dümmler, Ernst"
+    url: "/scholars.html#dummler-ernst"
   - title: "Koehler, Wilhelm"
     url: "/scholars.html#koehler-wilhelm"
   - title: "McKitterick, Rosamond"
@@ -510,11 +512,11 @@ The phrase *studuit complere* would then describe an intellectual and organizing
 
 Crivello compared Godescalc with Dagulf, the scribe of the later psalter for Pope Hadrian. He suggested that Dagulf replaced Godescalc as head of the court scriptorium some years later.
 
-Dagulf is probably the *scriniarius* mentioned by Alcuin in 789. The word suggests a keeper of the royal archive or treasury.
+[Ernst Dümmler](/scholars.html#dummler-ernst) thought that a letter of Alcuin to a *scriniarius* named Dogvulfus perhaps concerns Dagulf, but the year of the letter is uncertain. The word *scriniarius* suggests a keeper of documents.
 
 Dagulf's name appears in the dedicatory poem of the psalter now in Vienna. Like Godescalc, he calls himself a servant of the king, «exiguus famulus».
 
-A pupil of Dagulf named Deodatus is said to have written and decorated another psalter, now lost. The phrase *scripsit et ornavit* suggests that his teacher was more than a simple scribe.
+A poem on Dagulf's pupil Deodatus says that he wrote and ornamented a book, probably a psalter, which the poem does not name. The phrase *scripsit et ornavit* suggests that his teacher was more than a simple scribe.
 
 Crivello concluded that Dagulf was an experienced calligrapher who directed the work of the court school. The same might be true of Godescalc.
 
@@ -1544,7 +1546,7 @@ Dagulf calls himself «exiguus famulus», a humble servant. His formula echoes G
 
 The poem explains that the psalter was intended for Pope Hadrian. It was thus a royal gift to Rome, unlike the Godescalc Evangelistary.
 
-The ivory covers of the Dagulf Psalter are now in the Louvre. Verses connected with the book speak of the scenes carved on them.
+The ivory covers of the Dagulf Psalter are now in the Louvre. Lines 5 to 10 of Dagulf's poem, on folio 4v of the psalter, describe the scenes carved on them.
 
 The two poems show how the court presented its books. Each luxury book was accompanied by verses naming patron and scribe.
 
@@ -2008,7 +2010,7 @@ The poem of the book itself explains the colours. It links the purple, the gold 
 
 Other Carolingian texts show a similar interest in the meaning of precious materials. The poem of the Dagulf Psalter also opens with golden letters.
 
-The verses on the ivory covers of the Dagulf Psalter speak of the materials of the book as worthy of its content. Denoël quoted their opening, «Haec merito tabulis…».
+Dagulf's poem, on folio 4v of the psalter, says that the songs are rightly adorned with ivory tablets. Denoël quoted this line, «Haec merito tabulis…».
 
 The *Libri Carolini*, the treatise on images written for Charles in the early 790s, discuss the value of materials in religious art. They stress that the value of an image does not lie in its materials.
 
@@ -2862,7 +2864,7 @@ When Hadrian died in 795, Charles mourned him deeply. He had an epitaph composed
 
 That epitaph is still in the portico of Saint Peter's in Rome. It is one of the finest Carolingian inscriptions.
 
-The Dagulf Psalter, intended for Hadrian, was probably never sent. The pope may have died before it was completed.
+The Dagulf Psalter, intended for Hadrian, was probably never sent. The pope may have died before it could be sent.
 
 ## Early Scholarship
 
