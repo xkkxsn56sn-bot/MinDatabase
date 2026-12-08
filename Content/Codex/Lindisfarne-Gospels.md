@@ -1,67 +1,105 @@
 ---
 layout: entry
 title: "Lindisfarne Gospels"
+subtitle: "Illuminated Latin Gospel book made at Lindisfarne, with Aldred's Old English gloss, the oldest surviving translation of the Gospels into any form of English"
 dates: "c. 715–720 (production at Lindisfarne); Old English gloss added c. 950–970 at Chester-le-Street"
 century: "VIII"
-thematic_keywords:
-  - "Insular manuscript illumination and ornament"
-  - "Cult of St Cuthbert and Northumbrian Christianity"
-  - "Book as liturgical, devotional and identity-bearing object"
-  - "Interaction of Latin Scripture and vernacular gloss"
-  - "Cross-cultural artistic synthesis in the early Middle Ages"
+
+meta:
+  - title: "CORE DATA"
+    pairs:
+      - label: "Shelfmark"
+        value: "London, British Library, Cotton MS Nero D.IV"
+      - label: "Type"
+        value: "Illuminated Latin Gospel book (Vulgate) with an interlinear Old English gloss"
+      - label: "Maker"
+        value: "Eadfrith, bishop of Lindisfarne (698–721), as scribe and painter, according to Aldred's colophon"
+      - label: "Date"
+        value: "c. 715–720; gloss probably between about 950 and 970"
+      - label: "Support"
+        value: "Vellum, probably calfskin; originally some 259 folios; 340 x 250 mm"
+      - label: "Script"
+        value: "Insular half-uncial, attributed to a single scribe"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "The makers are named only in Aldred's colophon, written two centuries after the book"
+      - "Aldred names Eadfrith as scribe and painter, Æthelwald as binder, the hermit Billfrith as maker of the treasure binding, and himself as glossator"
+      - "Palaeography confirms a single scribe for the whole Latin text"
+      - "No lay or royal patron is named"
+      - "The original binding and the treasure binding are lost; the leaves were modestly trimmed in later rebinding"
+
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "635"
+        value: "Lindisfarne founded by Irish monks from Iona under the patronage of King Oswald"
+      - label: "687 and 698"
+        value: "Death of St Cuthbert; translation of his relics"
+      - label: "c. 715–720"
+        value: "The Gospels made at Lindisfarne"
+      - label: "793"
+        value: "Viking attacks on Lindisfarne begin"
+      - label: "c. 875"
+        value: "The community leaves the island with Cuthbert's body and the book, and later settles at Chester-le-Street"
+      - label: "c. 950–970"
+        value: "Aldred adds the Old English gloss and the colophon at Chester-le-Street"
+      - label: "After 995"
+        value: "The community moves to Durham; the Romanesque cathedral is completed in 1104"
+      - label: "After the dissolution of Durham Priory"
+        value: "The book enters the collections of Sir Robert Cotton, later part of the British Museum"
+      - label: "Nineteenth century"
+        value: "A new binding inspired by the medieval decoration"
+      - label: "Twentieth century"
+        value: "Transfer to the British Library"
+
+  - title: "KEY WORKS"
+    list:
+      - "Portrait of Saint Matthew, folio 25v"
+      - "Portrait of Saint Mark, folio 94v"
+      - "Portrait of Saint Luke, folio 137v"
+      - "Portrait of Saint John, folio 209v"
+      - "Canon tables under arcades and prefatory letters"
+      - "Four full-page cross-carpet pages and large incipit pages at the opening of each Gospel"
+      - "Aldred's interlinear gloss and colophon"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Place of production: Ireland, Echternach and Jarrow were proposed by earlier scholars; most recent studies accept Lindisfarne"
+      - "Date: tied to Eadfrith's episcopate (698–721) and to the translation of Cuthbert's relics in 698; no absolute date can be fixed"
+      - "Aldred's colophon: some scholars read it as shaped by tenth-century concerns, others find it confirmed by independent evidence"
+      - "Royal patronage: plausible, but undocumented and speculative"
+      - "Assistants or secondary hands: debated, but not conclusively demonstrated"
+      - "Coptic and eastern sources for the cross-carpet pages: possible"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Insular, or Hiberno-Saxon, art joining Celtic, Germanic and Mediterranean traditions"
+      - "Interlace, knotwork, spirals and animal ornament drawn from Celtic, Pictish and Germanic metalwork"
+      - "Evangelist portraits derived from Late Antique author portraits; canon tables framed by arcades"
+      - "Geometric planning visible in rulings, compass points and underlying grids"
+      - "An unusually rich palette, in part from Mediterranean mineral and organic pigments"
+      - "Close to Northumbrian stone sculpture and metalwork in design methods and motifs"
+      - "Between the Book of Durrow and the Book of Kells in the development of Insular style"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Lindisfarne church, acting through Bishop Eadfrith and the community"
+      - "The cult of St Cuthbert: the book made 'for God and St Cuthbert and all the saints on the island'"
+      - "Northumbrian kings, whose gifts to monasteries formed the economic base of the scriptorium"
+      - "A community balancing Irish monastic traditions and Roman norms after the Synod of Whitby in 664"
+      - "Links with Iona, Wearmouth–Jarrow and Continental centres"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Probably kept near Cuthbert's shrine and used in major feasts and processions"
+      - "Carried with Cuthbert's body in exile, then kept at Chester-le-Street and Durham"
+      - "Aldred's gloss is key evidence for the Northumbrian dialect of Old English"
+      - "A national treasure, often exhibited, reproduced in facsimile and lent to Durham and Lindisfarne"
+      - "Studied by Michelle P. Brown and other specialists as a meeting point of many visual traditions"
 
 scholars:
   - title: "Brown, Michelle P."
     url: "/scholars.html#brown-michelle-p"
-
-meta:
-  - title: "Core data"
-    pairs:
-      - label: "Attributed maker"
-        value: "Eadfrith, bishop of Lindisfarne (698–721), as scribe and designer; later gloss by Aldred"
-      - label: "Date"
-        value: "c. 715–720; Old English gloss c. 950–970"
-      - label: "Type"
-        value: "Illuminated Insular Gospel book with Latin text and Old English gloss"
-      - label: "Script"
-        value: "Insular half-uncial with later Insular minuscule gloss"
-
-  - title: "Place of origin"
-    list:
-      - "Produced in the monastic community of Lindisfarne (Holy Island), kingdom of Northumbria"
-      - "Gloss added at Chester-le-Street after the community’s translation inland"
-
-  - title: "Current location"
-    list:
-      - "British Library, London, Cotton MS Nero D.IV"
-
-  - title: "Contents"
-    list:
-      - "Complete Latin text of the four Gospels with prefatory material"
-      - "Eusebian canon tables and introductory letters"
-      - "Interlinear Old English translation (Aldred’s gloss)"
-
-  - title: "Materials and techniques"
-    list:
-      - "Fine vellum luxury codex"
-      - "Dark inks, coloured display scripts and complex ruling"
-      - "Rich polychromy with intricate interlace, knotwork and zoomorphic ornament"
-      - "Full-page carpet pages, evangelist portraits and monumental incipits"
-
-  - title: "Historical context"
-    list:
-      - "Produced in the Northumbrian ‘golden age’ of Christian culture"
-      - "Closely linked to the shrine and cult of St Cuthbert"
-      - "Carried with the community during Viking disruptions and later housed at Durham"
-      - "Old English gloss reflects 10th-century engagement with Scripture in the vernacular"
-
-  - title: "Thematic keywords"
-    list:
-      - "Insular art and manuscript culture"
-      - "Northumbrian monasticism and missionary activity"
-      - "Latin–vernacular interaction in biblical transmission"
-      - "Cross, carpet page and evangelist iconography"
-      - "Book as relic and symbol of community identity"
 ---
 
 

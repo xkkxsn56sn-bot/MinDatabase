@@ -8,149 +8,105 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Rinaldo da Siena"
-      - label: "Latin documentary form"
-        value: "Ranaldus pittor de Senis"
-      - label: "Also known as"
-        value: "Maestro delle Clarisse (convention name in earlier scholarship)"
+        value: "Rinaldo da Siena; recorded in Latin as Ranaldus pittor de Senis"
+      - label: "Conventional name"
+        value: "Maestro delle Clarisse, from the panel of Christ and the Virgin enthroned linked to the Poor Clares of Siena"
       - label: "Primary role"
-        value: "Panel painter and manuscript illuminator"
-      - label: "Main centers"
-        value: "Siena, San Gimignano, and Florence orbit"
-      - label: "Period"
-        value: "Duecento Tuscany; transition from Italo-Byzantine idiom to early Sienese naturalizing tendencies"
+        value: "Panel painter and manuscript illuminator; called pictor, not miniator, in the civic records"
+      - label: "Primary centres"
+        value: "Siena; San Gimignano in 1274; manuscripts for religious communities in Florence"
+      - label: "Documents"
+        value: "Payments of 1274, 1277, 1278 and 1281"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "His date and place of birth are unknown"
+      - "No record names his parents, siblings or household"
+      - "His death is not dated; he is assumed not to have lived long after the last payment of 1281"
+      - "The identification with the Maestro delle Clarisse is accepted by prevailing opinion, but no document links his name to the attributed panels"
+      - "The corpus of panels and manuscripts rests on attribution"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth"
-        value: "Unknown, probably Siena area, first half of XIII century (undocumented)"
-      - label: "Death"
-        value: "Unknown, probably late XIII century (after last documented payment in 1281)"
-      - label: "Documented activity"
-        value: "1274, 1277, 1278, 1281"
-      - label: "Secure archival anchors"
-        value: "San Gimignano civic payment (1274); Siena Biccherna and related communal commissions (1277-1281)"
-
-  - title: "IDENTITY AND ATTRIBUTION"
-    list:
-      - "Historically reconstructed identity tied to the convention name Maestro delle Clarisse"
-      - "Attribution path: Edward B. Garrison (1949), refined by James H. Stubblebine (1964), historically named as Rinaldo by Luciano Bellosi (1991), anticipated by Miklos Boskovits"
-      - "Career profile combines monumental panel painting with advanced manuscript illumination"
-      - "One of the key pre-Duccio figures for the formation of the Sienese school"
-
-  - title: "DOCUMENTARY RECORD"
-    pairs:
       - label: "1274"
-        value: "Comune of San Gimignano pays Ranaldus pittor de Senis for a pittura infamante on a church exterior"
-      - label: "1277-1278"
-        value: "Payments from Siena communal authorities (including Biccherna context)"
-      - label: "1278 (surviving object)"
-        value: "Biccherna tablet of Don Bartolomeo Alessi (Gemaldegalerie, Berlin)"
-      - label: "1281"
-        value: "Further communal payment attesting continued activity"
+        value: "The Comune of San Gimignano pays Ranaldus pittor de Senis for a pittura infamante on the outer wall of the town's principal church"
+      - label: "1270s"
+        value: "Two liturgical manuscripts attributed to him for religious communities in Florence, one for Santa Croce"
+      - label: "1277, 1278 and 1281"
+        value: "Payments from the Comune dei Quindici of Siena for Biccherna covers, insignia plaques and small votive shields"
+      - label: "July–December 1278"
+        value: "Biccherna tablet of Don Bartolomeo Alessi, monk of San Galgano"
+      - label: "Before 1285"
+        value: "Miniatures of the Livre du Gouvernement des princes, attributed to him"
+      - label: "1949–1991"
+        value: "Attribution set out by Garrison (1949), refined by Stubblebine (1964), joined to the name Rinaldo by Bellosi (1991), after Boskovits (1985)"
 
-  - title: "PATRONS AND CLIENTS"
+  - title: "KEY WORKS"
     list:
-      - "Comune of San Gimignano (civic commission, 1274)"
-      - "Comune dei Quindici of Siena / Biccherna administration (1277-1281)"
-      - "Cistercian milieu linked to San Galgano (through named officials in Biccherna commissions)"
-      - "Poor Clares of Siena (context for the panel linked to the Maestro delle Clarisse identity)"
-      - "Franciscan patrons in Florence (manuscript production attributed to his workshop in the 1270s)"
+      - "Biccherna tablet of Don Bartolomeo Alessi, monk of San Galgano, July–December 1278, tempera on wood, 365 x 225 mm, Berlin, Gemäldegalerie"
+      - "Christ and Mary on the throne (Madonna della Palla), c. 1270, tempera and gold on panel, 97 x 59 cm, Siena, Museo Diocesano; from the convent of Santa Petronilla"
+      - "Triptych with the Madonna and Child, the Crucifixion and the Deposition, c. 1265, tempera and gold on panel, Krakow, National Museum"
+      - "The Virgin and Child, 1265-68, tempera on wood, 31.4 × 19.5 cm, London, National Gallery (NG6576), as Master of the Clarisse (possibly Rinaldo da Siena)"
+      - "Madonna and Child with Four Saints, 1265-70, tempera and gold on wood, Memphis, Brooks Museum of Art"
+      - "The Virgin and Child, tempera on wood, Florence, Fondazione CR Firenze"
+      - "The Crucified Christ with the Virgin, Saint John and the Prophets, after 1250, tempera and gold on panel, 307 x 247 cm, San Gimignano, Museo Civico"
+      - "The Descent from the Cross, c. 1280, fresco, Siena, crypt of the cathedral"
+      - "Initial G with the Stigmatization of St Francis, c. 1275, tempera and gold on parchment, Los Angeles, J. Paul Getty Museum (MS 71)"
+      - "Miniatures of the Mulomedicina of Vegetius, 1275-78, Florence, Biblioteca Medicea Laurenziana, Plut. 45.16"
+      - "Miniatures of the Livre du Gouvernement des princes, before 1285, Paris, Bibliothèque nationale de France, ms. Italien 233"
 
-  - title: "ARTISTIC PROFILE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Base language in Italo-Byzantine Sienese conventions: gold grounds, hieratic frontal structures, codified physiognomies"
-      - "Progressive softening of contour and emotional register under Coppo di Marcovaldo and broader Cimabuesque pressure"
-      - "Frequent small-scale refinement in brushwork consistent with miniaturist practice"
-      - "Palette characterized by restrained, soft tonalities rather than aggressively primary contrasts"
-      - "Notable role in transmitting devotional intimacy into late Duecento Sienese imagery"
+      - "Identity with the Maestro delle Clarisse: accepted by prevailing opinion; the National Gallery keeps the cautious label 'possibly Rinaldo da Siena'"
+      - "Christ and Mary on the throne: c. 1270; the Zeri Foundation dates it between about 1285 and 1295"
+      - "Initial G in the Getty Museum: dated c. 1275 and, in the section on style, c. 1285"
+      - "Livre du Gouvernement des princes: made in Siena for a patron who took it to France, or reached Paris through the later dispersal of an Italian library; the question is unresolved"
 
-  - title: "MEDIA AND TECHNIQUES"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Tempera and gold on wood panel"
-      - "Painted Biccherna wooden covers"
-      - "Tempera and gold on parchment in historiated initials and manuscript cycles"
-      - "Fresco (attributed contexts)"
+      - "Rooted in the Byzantine vocabulary of Sienese art: gold grounds, frontal poses, chrysography, codified faces"
+      - "Elongated figures with a supple contour that avoids schematic rigidity"
+      - "Recurring faces: oblong skulls, drooping eyelids, swallow-wing moustaches, fleshy chins and broad jaws"
+      - "Soft, restrained palette of muted ochres, quiet carmines and delicate greens"
+      - "Thin, fluid brushwork shaped by his work as an illuminator"
+      - "Influenced by Coppo di Marcovaldo and, indirectly, by Cimabue; Pisan models behind his crosses"
 
-  - title: "KEY WORKS (ATTRIBUTED / DOCUMENTED)"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Biccherna: Don Bartolomeo Alessi, monk of San Galgano, camarlengo (1278), Gemaldegalerie, Berlin"
-      - "Christ and Mary on the Throne (Madonna della Palla), c. 1270 (or later dating proposals), Museo Diocesano, Siena"
-      - "Triptych with Madonna and Child, Crucifixion, and Deposition, c. 1265, National Museum, Krakow"
-      - "Virgin and Child, c. 1265-68, National Gallery, London (Master of the Clarisse / Rinaldo attribution orbit)"
-      - "Madonna and Child with Four Saints, c. 1265-70, Memphis Brooks Museum of Art"
-      - "Historiated Initial G with Stigmatization of St. Francis, c. 1275, J. Paul Getty Museum"
-      - "Miniatures for the Livre du Gouvernement des princes (before 1285), BnF, Paris, ms. Italien 233"
-      - "Miniatures of Vegetius Mulomedicina manuscript tradition (attribution orbit)"
+      - "The Comune of San Gimignano, 1274"
+      - "The Comune dei Quindici, the financial magistracy of Siena, 1277-1281"
+      - "The Cistercian abbey of San Galgano, named twice in the documents connected to him"
+      - "The Poor Clares of Siena, context of the panel that gave him his conventional name"
+      - "Religious communities in Florence, including the Franciscan basilica of Santa Croce"
+      - "Patrons with a taste for French vernacular literature, for the Livre du Gouvernement des princes"
 
-  - title: "GEOGRAPHY AND MOBILITY"
-    pairs:
-      - label: "Primary production center"
-        value: "Siena"
-      - label: "Documented movement"
-        value: "San Gimignano (1274 civic commission)"
-      - label: "Attributed external orbit"
-        value: "Florence and broader Tuscan manuscript patronage networks"
-      - label: "Mobility profile"
-        value: "Regional Tuscan mobility typical of late Duecento craft workshops"
-
-  - title: "ARTISTIC INFLUENCES"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Byzantine icon tradition mediated through Tuscany"
-      - "Coppo di Marcovaldo"
-      - "Cimabue and early Florentine reform currents"
-      - "Mendicant (Franciscan/Clarissan) devotional aesthetics"
-      - "Sienese panel-painting tradition prior to Duccio"
-
-  - title: "HISTORICAL SIGNIFICANCE"
-    list:
-      - "Crucial transitional artist between strict Italo-Byzantine formulae and the more affective language later consolidated by Duccio"
-      - "Important witness to the permeability between panel painting and manuscript illumination in XIII-century Tuscany"
-      - "Key case for attributional scholarship in the reconstruction of anonymous Sienese masters"
-      - "Documented contributor to Siena's civic visual culture via Biccherna production"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Duccio di Buoninsegna"
-        url: "/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html"
-      - title: "Coppo di Marcovaldo"
-        url: "/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-      - title: "Guido da Siena"
-        url: "/Content/Artists/XIII-c/Guido-da-Siena.html"
-
-  - title: "THEMATIC KEYWORDS"
-    list:
-      - "Rinaldo da Siena"
-      - "Maestro delle Clarisse"
-      - "Duecento Sienese painting"
-      - "Biccherna"
-      - "Italo-Byzantine"
-      - "Duccio prehistory"
-      - "Manuscript illumination"
-      - "Tuscan civic patronage"
+      - "A transitional painter between the Byzantine tradition and the language later canonised by Duccio"
+      - "His Florentine manuscripts of the 1270s predate Duccio's Rucellai Madonna of 1285 by over a decade"
+      - "A key case in the reconstruction of anonymous Sienese masters"
+      - "The National Gallery panel reached London through the dispersal of Sienese heritage in the eighteenth and nineteenth centuries"
 
 scholars:
-  - title: "Luciano Bellosi"
+  - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
-  - title: "Miklos Boskovits"
+  - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
-  - title: "Edward B. Garrison"
+  - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
-  - title: "James H. Stubblebine"
-    url: "/scholars.html#stubblebine-james-h"
-  - title: "Pietro Toesca"
-    url: "/scholars.html#toesca-pietro"
-  - title: "Richard Offner"
-    url: "/scholars.html#offner-richard"
-  - title: "Millard Meiss"
+  - title: "Meiss, Millard"
     url: "/scholars.html#meiss-millard"
-  - title: "Mario Salmi"
+  - title: "Offner, Richard"
+    url: "/scholars.html#offner-richard"
+  - title: "Salmi, Mario"
     url: "/scholars.html#salmi-mario"
+  - title: "Stubblebine, James H."
+    url: "/scholars.html#stubblebine-james-h"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
 ---
 
-*Rinaldo da Siena*, identified by modern scholarship with the anonymous convention-name *Maestro delle Clarisse*, stands as one of the most enigmatic and significant painters and manuscript illuminators of thirteenth-century Tuscany. Active in Siena between approximately 1260 and 1281, he represents a critical transitional figure in the development of central Italian painting: an artist rooted in the Byzantine tradition who nonetheless absorbed the humanizing reforms of *Coppo di Marcovaldo* and anticipated the formal innovations that Duccio di Buoninsegna would later canonize.
+*Rinaldo da Siena*, identified by modern scholarship with the anonymous convention-name *Maestro delle Clarisse*, stands as one of the most enigmatic and significant painters and manuscript illuminators of thirteenth-century Tuscany. Active in Siena between approximately 1260 and 1281, he represents a critical transitional figure in the development of central Italian painting: an artist rooted in the Byzantine tradition who nonetheless absorbed the humanizing reforms of *[Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html)* and anticipated the formal innovations that [Duccio di Buoninsegna](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) would later canonize.
 
 ## Family and Social Origins
 
@@ -186,7 +142,7 @@ The Fondazione CR Firenze's *Madonna col Bambino* attributed to him shows a nota
 
 The primary artistic influence on Rinaldo da Siena was the Byzantine tradition as it had been transmitted to central Italy through the commerce of painted panels, imported icons, and the work of Greek and Byzantine-trained craftsmen active in Tuscany during the twelfth and early thirteenth centuries. This tradition provided him with his formal vocabulary of gold grounds, frontal hieratic poses, chrysography in drapery, and the severe typology of sacred faces — all the elements that constituted the shared visual language of Sienese devotional art before Duccio. Of particular importance among his Italian contemporaries was the Florentine painter *Coppo di Marcovaldo*, documented between 1260 and 1276, whose work in Siena — most notably the *Madonna del Bordone* painted for Santa Maria dei Servi during Coppo's captivity following the Sienese victory at Montaperti in 1260 — introduced to Siena a more plastic and volumetrically ambitious interpretation of Byzantine formal types.
 
-Rinaldo absorbed from Coppo's example the possibility of inflecting the inherited Byzantine scheme with a greater sense of physical presence and emotional immediacy, an influence perceptible in the more naturalistic rendering of faces and the softer handling of form in his mature works. Cimabue, the great Florentine reformer of the Duecento, represents a more indirect influence, reaching Rinaldo through the mediation of the broader Sienese-Florentine artistic interchange rather than through any direct documented contact. The impact of Cimabue's radical reinterpretation of Byzantine pictorial conventions — particularly his willingness to introduce spatial recession, three-dimensional drapery, and expressive intensity into sacred figures — percolated into Sienese workshops of the 1270s and 1280s and can be read in Rinaldo's later works as a gentle but unmistakable pressure toward formal innovation.
+Rinaldo absorbed from Coppo's example the possibility of inflecting the inherited Byzantine scheme with a greater sense of physical presence and emotional immediacy, an influence perceptible in the more naturalistic rendering of faces and the softer handling of form in his mature works. [Cimabue](/Content/Artists/XIII-c/Cimabue.html), the great Florentine reformer of the Duecento, represents a more indirect influence, reaching Rinaldo through the mediation of the broader Sienese-Florentine artistic interchange rather than through any direct documented contact. The impact of Cimabue's radical reinterpretation of Byzantine pictorial conventions — particularly his willingness to introduce spatial recession, three-dimensional drapery, and expressive intensity into sacred figures — percolated into Sienese workshops of the 1270s and 1280s and can be read in Rinaldo's later works as a gentle but unmistakable pressure toward formal innovation.
 
 The Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a> spiritual reform was not merely a theological but also a profoundly aesthetic movement; its insistence on the humanity of Christ and the affective engagement of the faithful with the image of the suffering Savior created a new kind of patron who wanted images that spoke to the heart as well as the intellect, and this pressure shaped the direction of Rinaldo's stylistic evolution. Sienese painting of the period was also influenced by the Pisan tradition, and the close artistic interchange between the two cities — documented in the shared circulation of painted panels and the movement of craftsmen — is reflected in certain structural features of Rinaldo's *Crocifissi* that recall Pisan models. The strong devotional culture of the Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>4</sup></a> and mendicant orders for whom Rinaldo worked was itself a shaping influence on his style, since the liturgical functions of his works — from the *biccherna* tablets to the choir manuscripts — required an art that was simultaneously beautiful, legible, and spiritually efficacious within specific contexts of monastic use.
 
@@ -275,7 +231,7 @@ She is wrapped in the traditional *maphorion*, the dark, almost black-blue cloak
 
 The Bambino Gesù is depicted in the style of the *puer senex*, the infant who has the body of a child but the face and demeanor of an adult, a symbol of his divine nature pre-existing his birth. He holds a scroll or book (the Divine Word) in his left hand and raises his right hand in a gesture of blessing with his fingers arranged in the Latin style (*benedictio latina*). The National Gallery notes that the combination of images in this panel is rare, and that the work may derive from a Byzantine (Eastern Christian) prototype. This suggests that Rinaldo is not simply repeating a local Sienese model, but is drawing on an Eastern iconographic archetype, perhaps mediated by imported icons or models circulating in southern Italy and the Adriatic region.
 
-The style is fully attributable to the Sienese manner of the third quarter of the 13th century: clean, calligraphic contour lines; flat fields of color without chiaroscuro variations; gold leaf in the background that eliminates any sense of spatial depth and transforms the surface into a field of uncreated sacred light. The folds of the drapery follow abstract, repetitive patterns, with angular or V-shaped lines derived directly from the Constantinopolitan painting tradition filtered through Sicilian mosaics and the painting of Cimabue. Compared to the panels by Guido da Siena, with whom Rinaldo shares commissions and formal vocabulary, this small work displays a graphic quality of particular finesse, which can also be explained by its small size: painting on such a small surface requires a precise hand and a highly calibrated brushstroke.
+The style is fully attributable to the Sienese manner of the third quarter of the 13th century: clean, calligraphic contour lines; flat fields of color without chiaroscuro variations; gold leaf in the background that eliminates any sense of spatial depth and transforms the surface into a field of uncreated sacred light. The folds of the drapery follow abstract, repetitive patterns, with angular or V-shaped lines derived directly from the Constantinopolitan painting tradition filtered through Sicilian mosaics and the painting of Cimabue. Compared to the panels by [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html), with whom Rinaldo shares commissions and formal vocabulary, this small work displays a graphic quality of particular finesse, which can also be explained by its small size: painting on such a small surface requires a precise hand and a highly calibrated brushstroke.
 
 The work is one of the oldest in the National Gallery, and its presence in London bears witness to the dispersal of medieval Sienese artistic heritage that occurred between the 18th and 19th centuries, when the European antiquities market absorbed many small 13th-century panels from suppressed convents or private Tuscan collections. The fact that the National Gallery attributes it to the Master of the Clarisse (possibly Rinaldo da Siena) reflects the philological caution still required regarding this painter: the identification of the two names is accepted by prevailing critical opinion, but is not supported by direct documentation linking the master’s hand to this specific panel.
 

@@ -6,126 +6,105 @@ dates: "Founded 1279 (construction already under way); consecrated 1420; façade
 century: "XIII"
 
 meta:
-  - title: "Core data"
+  - title: "CORE DATA"
     pairs:
       - label: "Location"
-        value: "Piazza di Santa Maria Novella, Florence, Italy"
+        value: "North-western edge of the medieval city of Florence, beside the railway station; façade to the south"
       - label: "Order"
-        value: "Order of Preachers (Dominicans), settled on the site from 1221"
+        value: "Order of Preachers (Dominicans), granted the church of Santa Maria delle Vigne in 1221"
       - label: "Foundation stone"
-        value: "18 October 1279, laid by Cardinal Latino Malabranca Orsini"
+        value: "18 October 1279, laid by the Dominican cardinal Latino Malabranca Orsini; building already well under way"
       - label: "Consecration"
-        value: "1420, by Pope Martin V; raised to minor basilica in October 1919"
-      - label: "Earlier building"
-        value: "Santa Maria inter vineas, enlarged or reconsecrated around 1094; Romanesque pier bases excavated beneath the present sacristy"
-      - label: "Orientation"
-        value: "Façade to the south, unusually for a major church"
-
-  - title: "Architecture"
-    pairs:
-      - label: "Plan"
-        value: "Croce commissa: three-aisled nave meeting a broad transept, with square-ended cappella maggiore"
+        value: "1420, by Pope Martin V; minor basilica from October 1919"
+      - label: "Earlier church"
+        value: "Santa Maria inter vineas, enlarged or reconsecrated around 1094"
       - label: "Dimensions"
-        value: "Length 99.20 m, width 28.20 m, transept 61.54 m at its maximum"
-      - label: "Structure"
-        value: "Six nave bays, ribbed cross-vaults on pointed arches carried on polystyle piers, transverse arches banded in green and white"
-      - label: "Optical device"
-        value: "Pier spacing diminishes toward the altar, from about 15 m to 11.5 m, exaggerating the perceived depth"
-      - label: "Sources"
-        value: "Cistercian planimetric schemes adapted to the mendicant preaching church; fully vaulted, unlike the timber-roofed Santa Croce"
+        value: "Length 99.20 metres, width 28.20 metres, transept 61.54 metres at its maximum"
 
-  - title: "Architects and builders"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "The attribution to Fra Sisto da Firenze and Fra Ristoro da Campi is conventual tradition, not documented fact"
+      - "The designers of the church are not securely known; Fra Sisto da Firenze and Fra Ristoro da Campi are names of tradition"
       - "Fra Iacopo Talenti is securely credited with the campanile, sacristy, chapter house and much of the convent"
-      - "Fra Jacopo Passavanti and Benci di Cione Dami are recorded at various stages"
-      - "Leon Battista Alberti designed the upper façade for Giovanni Rucellai, from no earlier than 1458"
-      - "Giorgio Vasari remodelled the interior for Cosimo I between 1565 and 1571"
+      - "The date of the campanile is thinly documented; around 1330 is a traditional date"
+      - "Much received history derives from Vasari's Lives and from the eighteenth-century chronicle of Vincenzo Borghigiani"
+      - "The tramezzo removed by Vasari is known from a description of 1556 and from the conventual tomb registers"
 
-  - title: "The façade"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "c. 1094"
+        value: "The earlier church enlarged or reconsecrated"
+      - label: "1221"
+        value: "The friars granted the church with its cemetery, houses and land by the canons of the cathedral"
+      - label: "c. 1242–1246"
+        value: "Decision to build a larger church; papal indulgences from 1246"
+      - label: "18 October 1279"
+        value: "Foundation stone laid by Cardinal Latino Malabranca Orsini"
+      - label: "c. 1350"
+        value: "The three portals and six avelli of the lower façade"
+      - label: "c. 1365–68"
+        value: "Andrea di Bonaiuto frescoes the chapter house, later the Spanish Chapel"
+      - label: "1420"
+        value: "Consecration by Pope Martin V"
+      - label: "1458–1470"
+        value: "Alberti's upper façade, begun no earlier than 1458, inscribed 1470"
+      - label: "1565–1571"
+        value: "Vasari remodels the interior for Cosimo I and removes the tramezzo"
+      - label: "c. 1858–1861"
+        value: "Re-Gothicising restoration"
+      - label: "November 1966"
+        value: "The Arno flood gravely damages the frescoes of the Chiostro Verde"
+      - label: "2006–2008"
+        value: "Restoration of the façade"
+
+  - title: "KEY WORKS"
     list:
-      - "Lower zone medieval: green and white blind arcading with the avelli, family tombs, from around 1350"
-      - "Upper storey by Alberti, inscribed IOHANES ORICELLARIVS PAVLI F ANNO SAL MCCCCLXX"
-      - "Central portal modelled on the Pantheon; upper storey presenting a classical temple front"
-      - "The flanking volutes, masking the height difference between nave and aisles, were endlessly imitated thereafter"
-      - "Astronomical instruments installed in the later sixteenth century under Ignazio Danti"
-      - "The right-hand volute was clad in marble only in 1920"
+      - "Giotto, Crucifix, tempera and gold on wood, 578 × 406 cm, in the centre of the nave"
+      - "Masaccio, Trinity, fresco, 667 × 317 cm, about 1425–27, left aisle"
+      - "Duccio di Buoninsegna, Rucellai Madonna, 450 × 290 cm, commissioned 15 April 1285, now in the Uffizi"
+      - "Filippo Brunelleschi, wooden Crucifix, roughly 1.7 metres in each dimension, Cappella Gondi"
+      - "Andrea di Bonaiuto, frescoes of the Spanish Chapel, about 1365–68"
+      - "Nardo di Cione, frescoes of the Cappella Strozzi di Mantova, with Orcagna's polyptych dated 1357"
+      - "Domenico Ghirlandaio, Cappella Tornabuoni, 1485–1490"
+      - "Filippino Lippi, Cappella di Filippo Strozzi, contract 21 April 1487, completed 1502"
+      - "Paolo Uccello, the Flood and the Recession of the Waters, Chiostro Verde"
+      - "Leon Battista Alberti, upper façade for Giovanni Rucellai"
 
-  - title: "Chapels and cycles"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Cappellone degli Spagnoli: Andrea di Bonaiuto, c. 1365–68, contract of December 1365, endowed by Mico Guidalotti"
-      - "Cappella Strozzi di Mantova: Nardo di Cione, c. 1350/51–1357, with Orcagna's signed polyptych of 1357"
-      - "Cappella Tornabuoni: Domenico Ghirlandaio, contract 1 September 1485, executed 1485–90"
-      - "Cappella di Filippo Strozzi: Filippino Lippi, contract 21 April 1487, completed only in 1502"
-      - "Cappella Gondi: redecorated to a design by Giuliano da Sangallo, housing Brunelleschi's Crucifix"
-      - "Cappella Rucellai: once housed Duccio's Madonna, from which the panel takes its modern name"
+      - "Giotto's Crucifix: once given to the 'Master of the St Francis cycle' (Offner, 1939; Meiss, 1960), now settled for Giotto; dated 1288–89, c. 1290–95 or around 1300"
+      - "Spanish Chapel: given by Vasari to Simone Martini, Lippo Memmi and Taddeo Gaddi; now Andrea di Bonaiuto; the contract day given as 30 or 3 December 1365"
+      - "Rucellai Madonna: given by Vasari to Cimabue; now Duccio by consensus"
+      - "Masaccio's Trinity: the kneeling donors identified as Lenzi or as Berti"
+      - "Uccello's Flood: dated between the 1420s and c. 1447–48"
+      - "Brunelleschi's Crucifix: about 1410–15 or the 1420s; Vasari's story of Donatello's eggs is legend"
+      - "Cappella Strozzi di Mantova: neither the patron nor the date of the frescoes is securely recorded"
+      - "Traditions without documents: the friar-architects Sisto and Ristoro, Fra Giovanni da Salerno as leader of the first friars, Leonardo's cartoons in the Sala del Papa"
+      - "The 1858–61 restoration: its direction by Enrico Romoli is unverified"
 
-  - title: "Major works"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Giotto, Crucifix, tempera and gold on panel, 578 × 406 cm, c. 1290–95"
-      - "Masaccio, Trinity, fresco, 667 × 317 cm, c. 1425–27"
-      - "Duccio di Buoninsegna, Rucellai Madonna, 450 × 290 cm, commissioned 15 April 1285 (now Uffizi)"
-      - "Filippo Brunelleschi, Crucifix, wood, c. 170 × 170 cm, given to the friars around 1443"
-      - "Paolo Uccello, Stories from Genesis in terraverde, Chiostro Verde, dating contested between the 1420s and c. 1447–48"
+      - "Croce commissa plan: a three-aisled nave meeting a broad transept, with a square-ended cappella maggiore"
+      - "Six bays; pier spacing reduced toward the altar from about fifteen to eleven and a half metres, to deepen the view"
+      - "Ribbed cross-vaults on pointed arches carried on polystyle piers, transverse arches banded in green and white"
+      - "Cistercian schemes adapted to a preaching church; fully vaulted in stone, unlike the timber-roofed Santa Croce"
+      - "Façade: a medieval lower zone with the avelli, and Alberti's upper storey built on a system of squares, with flanking volutes"
+      - "Phases: Gothic plan and vaults, Albertian façade, Vasarian interior, neo-Gothic restoration"
 
-  - title: "The Dominican studium"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Teaching of Fra Remigio de' Girolami, pupil of Thomas Aquinas at Paris, lector for decades"
-      - "Raised to studium generale between 1305 and 1311, superseding the traditional date of 1294"
-      - "An inventory of 1489 lists some 932 codices held or on loan to the friars"
-      - "Hosted sessions of the Council of Florence in 1439; repeatedly housed resident popes"
+      - "The Dominican convent and its studium, raised to studium generale between 1305 and 1311"
+      - "Patrician families: Rucellai (façade), Guidalotti (Spanish Chapel), Tornabuoni and Strozzi (chapels)"
+      - "The Compagnia dei Laudesi, which commissioned the Rucellai Madonna for its chapel"
+      - "Duke Cosimo I, who commissioned Vasari's remodelling in the spirit of Tridentine reform"
+      - "The Council of Florence, which held sessions in the convent in 1439; popes resident in Florence lodged there"
 
-  - title: "Losses and later interventions"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Vasari removed the tramezzo, or ponte, and the friars' choir, concealing Masaccio's Trinity behind a stone altar"
-      - "The ponte extended some fourteen braccia down the nave and carried a walkable upper storey with chapels"
-      - "Re-Gothicising restoration around 1858–61; the Trinity reunited in its original position only in 1952"
-      - "The Chiostro Verde frescoes were gravely damaged in the Arno flood of November 1966"
-      - "Jubilee restoration of 2000; façade campaign April 2006 – March 2008"
-
-  - title: "Related entries"
-    links:
-      - title: "Andrea di Bonaiuto"
-        url: "/Content/Artists/XIV-c/Andrea-di-Bonaiuto.html"
-      - title: "Andrea di Cione (Orcagna)"
-        url: "/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html"
-      - title: "Giotto di Bondone"
-        url: "/Content/Artists/XIII-c/Giotto-di-Bondone.html"
-      - title: "Duccio di Buoninsegna"
-        url: "/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html"
-
-  - title: "Reference links"
-    links:
-      - title: "Saint Dominic de Guzmán"
-        url: "/endnotes.html#fn-dominic-guzman"
-      - title: "Saint Thomas Aquinas"
-        url: "/endnotes.html#fn-thomas-aquinas"
-      - title: "Pope Nicholas III"
-        url: "/endnotes.html#fn-nicholas-iii"
-      - title: "Pope Eugene IV"
-        url: "/endnotes.html#fn-eugene-iv"
-      - title: "The Alberti family"
-        url: "/endnotes.html#fn-alberti-family"
-      - title: "Cosimo I de' Medici"
-        url: "/endnotes.html#fn-cosimo-medici"
-
-  - title: "Reference Links"
-    links:
-      - title: "Lorenzo Ghiberti"
-        url: "/endnotes.html#fn-lorenzo-ghiberti"
-      - title: "Giorgio Vasari"
-        url: "/endnotes.html#fn-giorgio-vasari"
-
-  - title: "Keywords"
-    list:
-      - "Santa Maria Novella"
-      - "Dominican architecture"
-      - "Italian Gothic"
-      - "Leon Battista Alberti"
-      - "Tramezzo and rood screen"
-      - "Spanish Chapel"
-      - "Florentine patronage"
-      - "Vasarian tradition and documentary correction"
+      - "Alberti's volutes were endlessly imitated in later church façades"
+      - "The correction of Vasari's attributions became a classic case of documentary method"
+      - "Studies of 1974 reconstructed the ponte and changed the study of mendicant church interiors"
+      - "Today the Museo di Santa Maria Novella, one of the Musei Civici Fiorentini, and still a place of Dominican worship"
+      - "The adjoining Officina Profumo-Farmaceutica is one of the oldest pharmacies in the world still in activity"
 
 scholars:
   - title: "Bellosi, Luciano"
@@ -152,13 +131,13 @@ scholars:
 
 Few buildings compress the history of Italian art as densely as the basilica of *Santa Maria Novella*. Rising at the north-western edge of the medieval city, its green-and-white marble façade is, for many travellers arriving at the adjacent railway station, the first monument of Florence they encounter; yet the serene classical geometry of that frontispiece conceals a Gothic preaching-hall of severe grandeur, and behind and around it a convent that was for centuries one of the most important centres of Dominican learning in Europe.
 
-To write the history of Santa Maria Novella is, in effect, to write in miniature the history of Florentine culture from the age of the mendicant orders to the present: its walls carry Giotto's monumental Crucifix and Masaccio's perspectival Trinity, its confraternity once owned Duccio's Rucellai Madonna, its chapter house preserves one of the most ambitious doctrinal fresco programmes of the Trecento, and its transept chapels were painted by Nardo di Cione, Domenico Ghirlandaio and Filippino Lippi. Alberti gave it the first authentically all'antica church front in the city, and Vasari, in the following century, rebuilt its interior according to a wholly different ideal of what a church should be. The building is thus a stratigraphy of Florentine taste, each successive campaign legible against the layer beneath it.
+To write the history of Santa Maria Novella is, in effect, to write in miniature the history of Florentine culture from the age of the mendicant orders to the present: its walls carry [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)'s monumental Crucifix and Masaccio's perspectival Trinity, its confraternity once owned [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html)'s Rucellai Madonna, its chapter house preserves one of the most ambitious doctrinal fresco programmes of the Trecento, and its transept chapels were painted by Nardo di Cione, Domenico Ghirlandaio and Filippino Lippi. Alberti gave it the first authentically all'antica church front in the city, and Vasari, in the following century, rebuilt its interior according to a wholly different ideal of what a church should be. The building is thus a stratigraphy of Florentine taste, each successive campaign legible against the layer beneath it.
 
 The scholarly literature is correspondingly vast and uneven in reliability, and any responsible account must begin by acknowledging the sedimented layers of tradition through which the building has been transmitted. A great deal of what circulates in guidebooks derives ultimately from [Giorgio Vasari](/endnotes.html#fn-giorgio-vasari)'s *Lives of the Most Excellent Painters, Sculptors and Architects* (1550; second, enlarged edition of 1568), a source that is indispensable and yet demonstrably fallible; other received "facts" descend from the conventual chronicles, above all the eighteenth-century compilation of the Dominican friar Vincenzo Borghigiani.
 
 Modern scholarship has progressively separated the documented from the legendary, and the present essay attempts to make that separation explicit throughout. Four epistemic registers are distinguished: (a) facts firmly documented by archival or material evidence; (b) matters of settled scholarly consensus; (c) genuinely contested or debated questions; and (d) traditional attributions and anecdotes, above all Vasarian ones, that lack documentary support. Making this layering visible is not pedantry: the reputation of Santa Maria Novella has been shaped as much by its legends as by its documents, and to disentangle the two is itself an act of historical understanding.
 
-The modern connoisseurial tradition that made this sorting possible reaches back into the nineteenth century — to the systematic revision of attributions inaugurated by [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) in the great history of Italian painting he compiled with [J. A. Crowe](/scholars.html#crowe-joseph-archer) — and forward through the twentieth-century Florentine and Sienese schools of attribution, in which [Bernard Berenson](/scholars.html#berenson-bernard) was for a generation the most authoritative international voice on Italian painting. The most rigorous recent work on the Trecento fabric of the church and its painters belongs to the tradition of philological connoisseurship represented by [Luciano Bellosi](/scholars.html#bellosi-luciano) and by [Miklós Boskovits](/scholars.html#boskovits-miklos), whose reconstruction of late-fourteenth-century Florentine painting remains a fundamental instrument for anyone working on Andrea di Bonaiuto, Nardo di Cione or Orcagna. The study of the building's early Renaissance masterpieces has in turn been reshaped by broader theoretical interventions such as those of [Hans Belting](/scholars.html#belting-hans) on the status of the sacred image "before the era of art" and on the cross-cultural genesis of Renaissance perspective. Where this essay reports a specific archival or attributional finding whose author cannot at present be securely named within the constraints governing this text, the finding is attributed anonymously and flagged as such, rather than credited to a substitute or presented as anonymous common knowledge.
+The modern connoisseurial tradition that made this sorting possible reaches back into the nineteenth century — to the systematic revision of attributions inaugurated by [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) in the great history of Italian painting he compiled with [J. A. Crowe](/scholars.html#crowe-joseph-archer) — and forward through the twentieth-century Florentine and Sienese schools of attribution, in which [Bernard Berenson](/scholars.html#berenson-bernard) was for a generation the most authoritative international voice on Italian painting. The most rigorous recent work on the Trecento fabric of the church and its painters belongs to the tradition of philological connoisseurship represented by [Luciano Bellosi](/scholars.html#bellosi-luciano) and by [Miklós Boskovits](/scholars.html#boskovits-miklos), whose reconstruction of late-fourteenth-century Florentine painting remains a fundamental instrument for anyone working on [Andrea di Bonaiuto](/Content/Artists/XIV-c/Andrea-di-Bonaiuto.html), Nardo di Cione or [Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html). The study of the building's early Renaissance masterpieces has in turn been reshaped by broader theoretical interventions such as those of [Hans Belting](/scholars.html#belting-hans) on the status of the sacred image "before the era of art" and on the cross-cultural genesis of Renaissance perspective. Where this essay reports a specific archival or attributional finding whose author cannot at present be securely named within the constraints governing this text, the finding is attributed anonymously and flagged as such, rather than credited to a substitute or presented as anonymous common knowledge.
 
 ## The Site Before the Dominicans
 

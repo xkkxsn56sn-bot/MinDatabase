@@ -10,128 +10,92 @@ meta:
       - label: "Name"
         value: "Agostino di maestro Giovanni, called Agostino di Giovanni"
       - label: "Primary role"
-        value: "Sculptor, building contractor, civic works official, and hydraulic engineer"
-      - label: "Period"
-        value: "XIV century, second and third quarters of the Trecento"
-      - label: "Primary centers"
-        value: "Siena; Arezzo; Pistoia; Pisa; Grosseto and the Sienese contado"
-      - label: "Documentary status"
-        value: "One signed and dated monument, the Tarlati tomb of 1330; everything else is attribution"
+        value: "Sculptor, building contractor, civic works official and hydraulic engineer; called magister lapidum and operaio in the documents"
+      - label: "Primary centres"
+        value: "Siena; Arezzo; Pistoia; Massa Marittima; Grosseto"
+      - label: "Signed work"
+        value: "Tomb of Bishop Guido Tarlati, Arezzo Cathedral, signed with Agnolo di Ventura and dated 1330"
+      - label: "Family"
+        value: "Married Lagina di Nese in 1310; at least two sons, Giovanni and Domenico, both sculptors and architects"
 
-  - title: "IDENTITY AND BIOGRAPHICAL LIMITS"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Birth conventionally placed around 1285 by inference from the marriage of 1310, not by any recorded date"
-      - "Patronymic names a maestro Giovanni about whom nothing further is securely known"
-      - "Vasari's claim of training under Giovanni Pisano is now generally rejected"
-      - "Formation is placed on stylistic grounds in the ambit of Camaino di Crescentino, as hypothesis rather than documented apprenticeship"
-      - "Distinct from the contemporary Sienese master Agostino di maestro Rosso, with whom the older literature frequently confuses him"
+      - "His birth is placed around 1285 by inference from the marriage of 1310, not by any recorded date"
+      - "His father, a maestro Giovanni, gives the patronymic and nothing certain about his training"
+      - "One signed and dated monument; everything else in his catalogue is attribution"
+      - "Distinct from the Sienese master Agostino di maestro Rosso, with whom the older literature often associates him"
+      - "He worked in a family workshop with his sons, whose hands cannot always be told from his"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth"
-        value: "c. 1285, inferred from the marriage document of 1310"
-      - label: "First secure notice"
-        value: "11 September 1310, marriage to Lagina di Nese"
-      - label: "Pisan Annunciata"
-        value: "1321, if the inscription names the carver rather than the donor"
-      - label: "Errand to Pier Saccone Tarlati"
-        value: "1329, connected to the Aretine commission"
-      - label: "Tarlati monument"
-        value: "Signed and dated 1330, with Agnolo di Ventura"
-      - label: "Palazzo comunale of Siena"
-        value: "1331, vaults over the chamber where the Curia met"
-      - label: "Arezzo, Pieve di Santa Maria"
-        value: "1332 and 1333, Ghini chapel and a further chapel, with his son Giovanni"
-      - label: "Cassero at Massa Marittima"
-        value: "1336, completed by early 1337"
-      - label: "Cino monument at Pistoia"
-        value: "Documented 1337-1339"
-      - label: "Civic offices at Siena"
-        value: "1339, Operaio della Torre del Comune; 1340, water conduit to the Campo"
-      - label: "Palazzo Sansedoni"
-        value: "4 February 1340 (Sienese style), facade contract with Agostino di Rosso and Cecco di Casino"
-      - label: "Death"
-        value: "Before 27 June 1347, when his son is styled olim magistri Agostini"
+      - label: "11 September 1310"
+        value: "Marriage to Lagina di Nese, the earliest secure notice"
+      - label: "1321"
+        value: "Date on the base of the Pisan Annunciate Virgin, which names an Agustinus with Stefano Accolti"
+      - label: "1329"
+        value: "Paid by the Commune of Siena for carrying a letter to Pier Saccone Tarlati at Arezzo"
+      - label: "1330"
+        value: "Signs the Tarlati tomb with Agnolo di Ventura"
+      - label: "10 June 1331"
+        value: "Paid with a maestro Rosso for vaults in the Palazzo comunale of Siena"
+      - label: "1332 and 1333"
+        value: "Work with his son Giovanni in the Pieve di Santa Maria at Arezzo"
+      - label: "1336"
+        value: "Engaged on the cassero of Massa Marittima, completed by early 1337"
+      - label: "1337–1339"
+        value: "Documents for the Cino monument at Pistoia, naming Cellino di Nese"
+      - label: "1339"
+        value: "Operaio della Torre del Comune at Siena"
+      - label: "1340"
+        value: "Water conduit to the Campo; Sansedoni façade contract on 4 February (Sienese style); consent to Giovanni's appointment as capomaestro on 23 March"
+      - label: "1343"
+        value: "Living in the popolo of San Quirico, Siena"
+      - label: "By 27 June 1347"
+        value: "Dead: his son is called 'olim magistri Agostini'"
 
-  - title: "FAMILY AND WORKSHOP"
+  - title: "KEY WORKS"
     list:
-      - "Married Lagina di Nese in 1310; two sons, Giovanni and Domenico, both sculptors and architects"
-      - "Giovanni d'Agostino, born shortly after 1310, capomaestro of the Sienese Duomo from 1340, probably died in the plague of 1348"
-      - "Domenico d'Agostino, styled maestro by 1343, capomaestro of the Duomo from 1350"
-      - "The three operated as a single family workshop on shared sites and in a shared idiom"
-      - "Workshop practice is the structural cause of the attributional difficulty: unsigned works resist assignment to a single hand"
+      - "Funerary monument of Bishop Guido Tarlati, signed and dated 1330, marble, height c. 13 m, Arezzo Cathedral"
+      - "Annunciate Virgin, 1321, polychrome wood, Pisa, Museo Nazionale di San Matteo"
+      - "Funerary monument of Cino dei Sinibaldi, documented 1337–1339, marble, Pistoia Cathedral; the greater part attributed to him"
+      - "Saint Elizabeth of Hungary, second quarter of the 14th century, marble, Siena, Pinacoteca Nazionale (attributed)"
+      - "Saint Francis, second quarter of the 14th century, marble, Siena, Pinacoteca Nazionale (attributed)"
+      - "Sculpture of the southern portal and window of Grosseto Cathedral, with the workshop, mid-1330s"
+      - "Sculpture on the Duomo Nuovo and the Duomo of Siena, in part returned from Giovanni to Agostino"
 
-  - title: "SIGNED AND DOCUMENTED WORKS"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Funerary monument of Bishop Guido Tarlati, Arezzo Cathedral, signed with Agnolo di Ventura and dated 1330"
-      - "Vaults in the Palazzo comunale of Siena, documented 10 June 1331"
-      - "Chapels in the Pieve di Santa Maria at Arezzo, documented 1332 and 1333"
-      - "Fortress (cassero) at Massa Marittima, documented 1336"
-      - "Facade contract for the Palazzo Sansedoni at Siena, 4 February 1340"
+      - "Pisan Annunciate Virgin: Carli read the inscribed names as patrons or donors, not sculptors; the Enciclopedia dell'Arte Medievale treats it as his earliest work"
+      - "Tarlati monument: a 1938 study divided Master A and Master B; Kreytenberg gave parts to Giovanni d'Agostino; the hands cannot be clearly separated"
+      - "Agnolo di Ventura: his identification with the signatory rests on a nineteenth-century inference without documentary proof"
+      - "Rejected tombs: Gregory X and Raniero degli Ubertini (Arezzo), Bishop Malaspina (Sarzana), the Bardi tombs and Corrado della Penna (Florence), and the Gandoni and de' Bonandrei tombs (Bologna)"
+      - "Petroni chapel prospetto, San Francesco, Siena: accepted as possible by Carli; now given rather to Giovanni"
+      - "Porta Romana, Siena: a plausible conjecture, not a documented commission"
+      - "Vasari's claims rejected: Agnolo as his brother, training under Giovanni Pisano, Giotto's design for the Tarlati tomb, the Palazzo Pubblico and the works on the Po"
 
-  - title: "KEY ATTRIBUTED WORKS"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Annunciate Virgin, polychrome wood, Pisa, Museo Nazionale di San Matteo, inscribed 1321; authorship contested by Carli"
-      - "Funerary monument of Cino dei Sinibaldi, Pistoia Cathedral, 1337-1339, the greater part widely accepted as his"
-      - "Saint Elizabeth of Hungary, marble, Siena, Pinacoteca Nazionale, second quarter of the XIV century"
-      - "Saint Francis, marble, Siena, Pinacoteca Nazionale, natural companion to the Saint Elizabeth"
-      - "Sculptural decoration of the southern portal at Grosseto Cathedral, with the workshop, mid-1330s"
-      - "Sculpture on the Duomo Nuovo and Duomo of Siena, in part reassigned from the son to the father"
+      - "Formed, on stylistic grounds, in the ambit of Camaino di Crescentino: a hypothesis, not a documented apprenticeship"
+      - "Massive, broadly squared and flattened volumes in the manner of Tino di Camaino"
+      - "Drapery in firm tubular folds; faces as simplified planar ovals"
+      - "Relief as plastic volumes on a flat ground, set by Bartalini against the pictorial relief of his son Giovanni"
+      - "The Tarlati narratives related to Duccio's Maestà, to Ambrogio Lorenzetti and to Tino di Camaino and Simone Martini"
 
-  - title: "FORMERLY ATTRIBUTED, NOW REJECTED"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Monument of Gregory X and monument to Raniero degli Ubertini, San Domenico, Arezzo"
-      - "Tomb of Bishop Malaspina, San Francesco, Sarzana"
-      - "Bardi tombs in Santa Croce and tomb of Corrado della Penna in Santa Maria Novella, Florence"
-      - "Gandoni and de' Bonandrei tombs in Bologna, proposed in 1982 and rejected by Bartalini"
-      - "The Petroni chapel prospetto at San Francesco, Siena, now given rather to his son Giovanni"
+      - "Pier Saccone and Dolfo Tarlati, brothers of the bishop, who commissioned the Arezzo tomb"
+      - "The Commune of Siena under the government of the Nine: palace vaults, tower, conduit and the fortress at Massa Marittima"
+      - "The Sansedoni family, for the street-side façade of their palace"
+      - "The cathedral works of Siena and Grosseto"
+      - "Partnerships with Agnolo di Ventura, with his sons and with fellow Sienese masters"
 
-  - title: "STYLE"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Massive, broadly squared and flattened treatment of volume, descending from Tino di Camaino"
-      - "Drapery disciplined into firm tubular folds of almost architectural regularity"
-      - "Faces conceived as simplified planar ovals, grave and hieratic rather than psychologically nuanced"
-      - "Relief conceived as plastic volumes aligned upon a flat ground, not as bodies in illusory space"
-      - "Opposed by Bartalini to the atmospheric, pictorial relief of his son Giovanni, the chief positive criterion for dividing their hands"
-
-  - title: "HISTORICAL SIGNIFICANCE"
-    list:
-      - "Author, with Agnolo di Ventura, of one of the most historically eloquent monuments of the Italian Trecento"
-      - "The Tarlati reliefs celebrate a bishop as warrior-prince, a frank exercise in Ghibelline dynastic propaganda"
-      - "The Comune pelato relief adapts a lost Giotto allegory while inverting its politics from warning to recommendation"
-      - "Representative of the versatile magister lapidum through whom Siena built, decorated, and garrisoned its dominion under the Nine"
-      - "Textbook case of the passage from Vasarian tradition to documentary positivism in Italian art history"
-
-  - title: "ATTRIBUTION AND HISTORIOGRAPHY"
-    list:
-      - "Vasari's joint life of Agostino and Agnolo is unreliable in genealogy, chronology, training, and attribution"
-      - "Carli, in the Dizionario Biografico of 1960, set a sceptical baseline and contracted the corpus to a minimal secure nucleus"
-      - "Bartalini and Kreytenberg reopened and enlarged the question from the 1980s onward, redistributing works within the family"
-      - "The 1938 division of the Tarlati reliefs between a Master A and a Master B has never been settled to universal satisfaction"
-      - "Agnolo di Ventura's identity rests on a nineteenth-century inference with no documentary proof"
-      - "The 1783 restoration and the 1341 decapitations mean every connoisseurial reading confronts a twice-altered object"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Giovanni Pisano"
-        url: "/Content/Artists/XIII-c/Giovanni-Pisano.html"
-      - title: "Giotto di Bondone"
-        url: "/Content/Artists/XIII-c/Giotto-di-Bondone.html"
-      - title: "Simone Martini"
-        url: "/Content/Artists/XIV-c/Simone-Martini.html"
-      - title: "Andrea Pisano"
-        url: "/Content/Artists/XIV-c/Andrea-Pisano.html"
-      - title: "Giovanni di Balduccio"
-        url: "/Content/Artists/XIV-c/Giovanni-di-Balduccio.html"
-
-  - title: "Reference Links"
-    links:
-      - title: "Giorgio Vasari"
-        url: "/endnotes.html#fn-giorgio-vasari"
-      - title: "Guido Tarlati"
-        url: "/endnotes.html#fn-guido-tarlati"
-      - title: "Lorenzo Ghiberti"
-        url: "/endnotes.html#fn-lorenzo-ghiberti"
+      - "Famous for three centuries through Vasari's joint Life of Agostino and Agnolo"
+      - "Carli's Dizionario Biografico entry of 1960 reduced the corpus to a minimal secure nucleus"
+      - "Bartalini and Kreytenberg reopened the question from the 1980s and redistributed works within the family"
+      - "The Tarlati statuettes were decapitated in 1341 and the monument restored in 1783"
+      - "The 'Comune pelato' relief adapts a lost Giotto allegory while inverting its politics"
 
 scholars:
   - title: "Bartalini, Roberto"
@@ -152,7 +116,7 @@ This essay proceeds by a principle of epistemic layering, distinguishing firmly 
 
 The documentary skeleton of Agostino's life was assembled chiefly by the great Sienese archival compilations of the nineteenth and early twentieth centuries — the *Documenti per la storia dell'arte senese* published at Siena in 1854, and the supplementary *Nuovi documenti per la storia dell'arte senese* of 1898 — and it has been re-examined and refined by twentieth- and twenty-first-century scholarship, most systematically by Bartalini. The earliest secure notice dates from 11 September 1310 and concerns Agostino's marriage to Lagina di Nese, from whom he had at least two sons, Giovanni and Domenico, both of whom became sculptors and architects. Because the marriage is the first documentary trace, and because Agostino must have been an established adult by then, scholars conventionally place his birth around 1285; but this is an inference, not a recorded date, and it should be held as such.
 
-The name of Agostino's own father, a "maestro Giovanni," supplies his patronymic but tells us nothing certain about his training. Vasari's claim that he was reared in the workshop of Giovanni Pisano is now generally rejected. The stylistic evidence points instead to the ambit of [Camaino di Crescentino](/Content/Artists/XIV-c/Camaino-di-Crescentino.html) — the father of the far more famous [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) — with whose manner Agostino shares the massive, squared, broadly planar treatment of volume that characterizes his securest works. This is a hypothesis of formation rather than a documented apprenticeship, and it is offered in the literature as such; but it accords with the visual evidence in a way that Vasari's story does not.
+The name of Agostino's own father, a "maestro Giovanni," supplies his patronymic but tells us nothing certain about his training. Vasari's claim that he was reared in the workshop of [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html) is now generally rejected. The stylistic evidence points instead to the ambit of [Camaino di Crescentino](/Content/Artists/XIV-c/Camaino-di-Crescentino.html) — the father of the far more famous [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) — with whose manner Agostino shares the massive, squared, broadly planar treatment of volume that characterizes his securest works. This is a hypothesis of formation rather than a documented apprenticeship, and it is offered in the literature as such; but it accords with the visual evidence in a way that Vasari's story does not.
 
 From the late 1320s the documents thicken and locate Agostino within a dense network of Tuscan commissions, frequently in partnership. In 1329 the Commune of Siena compensated him for carrying a letter to Pier Saccone Tarlati at Arezzo; the payment records that Agostino "ivit ad dominum Petrum Sachonis," an errand directly connected to the great Aretine commission that would follow. In 1330 he signed, with Agnolo di Ventura, the tomb of Bishop Guido Tarlati. In 1331 he is documented working on the vaults of the Palazzo comunale of Siena; a document of 10 June 1331 records that he, together with a maestro Rosso, received two hundred *lire* for the construction of vaults in the part of the palace where the Curia was accustomed to meet.
 
@@ -187,9 +151,9 @@ The iconographic programme is the monument's most remarkable feature and its chi
 
 The "Comune pelato" relief has drawn the most sustained study. An aged, bearded figure personifying the commune sits dejected upon a throne while figures representing the city's rival factions shave and mock him: an allegory of the misgovernment of Tarlati's predecessors and of the necessity of submitting to a single lord in order to escape the self-lacerating strife of communal politics.
 
-It is generally accepted — Carli's *Dizionario Biografico* entry states it plainly — that this allegory "trova riscontro in un perduto affresco di Giotto," a lost Giotto composition described by Ghiberti<a href="/endnotes.html#fn-lorenzo-ghiberti" class="footnote"><sup>3</sup></a>, by the Anonimo Gaddiano, and by Vasari, and traditionally located in the Palazzo del Podestà (the Bargello) in Florence. The direction of the borrowing is significant: the Aretine relief adapts a Florentine, Giottesque invention, but inverts its political meaning, for the Florentine allegory warned against tyranny while the Aretine one recommends lordship. This specific, limited iconographic debt is almost certainly the kernel of truth behind Vasari's far larger and false claim that Giotto designed the whole tomb — a point to which we shall return.
+It is generally accepted — Carli's *Dizionario Biografico* entry states it plainly — that this allegory "trova riscontro in un perduto affresco di [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)," a lost Giotto composition described by Ghiberti<a href="/endnotes.html#fn-lorenzo-ghiberti" class="footnote"><sup>3</sup></a>, by the Anonimo Gaddiano, and by Vasari, and traditionally located in the Palazzo del Podestà (the Bargello) in Florence. The direction of the borrowing is significant: the Aretine relief adapts a Florentine, Giottesque invention, but inverts its political meaning, for the Florentine allegory warned against tyranny while the Aretine one recommends lordship. This specific, limited iconographic debt is almost certainly the kernel of truth behind Vasari's far larger and false claim that Giotto designed the whole tomb — a point to which we shall return.
 
-The stylistic sources of the reliefs reach beyond Giotto. The narrative amplitude of the ensemble, its readiness to unfold whole campaigns across a wall in tier upon tier of small figures, has been related to the extended storytelling of Duccio's *Maestà* in the Sienese cathedral; the evocation of landscapes, towers, and castellated hill-country recalls the topographical realism of [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html); and the linguistic base of the figures has been traced to the nexus of Tino di Camaino and Simone Martini. These are relationships of visual culture, inferred from the works themselves, rather than documented contacts, and they should be received as such. What they establish is that the Tarlati monument, for all the severity of its individual figures, was conceived within the most advanced currents of early-Trecento Tuscan art.
+The stylistic sources of the reliefs reach beyond Giotto. The narrative amplitude of the ensemble, its readiness to unfold whole campaigns across a wall in tier upon tier of small figures, has been related to the extended storytelling of Duccio's *Maestà* in the Sienese cathedral; the evocation of landscapes, towers, and castellated hill-country recalls the topographical realism of [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html); and the linguistic base of the figures has been traced to the nexus of Tino di Camaino and [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html). These are relationships of visual culture, inferred from the works themselves, rather than documented contacts, and they should be received as such. What they establish is that the Tarlati monument, for all the severity of its individual figures, was conceived within the most advanced currents of early-Trecento Tuscan art.
 
 The monument's later history is one of damage and clumsy repair, and it bears directly on any close reading of the surfaces. In 1341, when Pier Saccone and the Pietramaleschi were driven from Arezzo in the anti-Tarlati Guelf reaction that followed the city's cession to Florence in 1337, the monument suffered a kind of *damnatio memoriae*: the statuettes of the bishop were decapitated. In 1783 the monument was transferred, on the order of Bishop Niccolò Marcacci, from the chapel of the Sacrament to a position near the sacristy door — later descriptions place it on a wall of the cathedral — and on that occasion the reliefs were restored and missing parts reintegrated. The heads of the flanking armed figures were re-carved in that campaign, and the present stucco reintegrations date from it. Any connoisseurial reading of the monument must therefore reckon at every point with substantial eighteenth-century intervention, a caution that has not always been observed in the older literature.
 
@@ -233,7 +197,7 @@ There is, however, genuine scholarly disagreement here, and it must be reported 
 
 Few Trecento tombs celebrate the life of the mind as candidly as this one. The monument honours not a bishop or a knight but a professor: Cino dei Sinibaldi, the jurist and Stilnovist poet, friend of Dante and teacher of Bartolus, who died in 1336/7. Its programme is accordingly built around the act of teaching, stated twice over. On the front of the sarcophagus, carried on foliate corbels, a continuous relief unfolds a university lecture: the master at his raised desk on the left, and before him two crowded benches of students — some bent over their books, some disputing, one turning to his neighbour — rendered with an almost documentary relish for the furniture and postures of the medieval schoolroom. Above, on the chest itself, the lesson is restated in the round: Cino sits enthroned in his *cathedra* beside a small columnar lectern, his right hand raised in the gesture of exposition, while four standing pupils, scrolls and books in hand, attend on either side. Two spiral colonnettes with acanthus capitals frame the group and carry a broad trilobed arch beneath a crocketed gable, its spandrels ornamented with rosettes — a light, airy canopy that turns the wall into a lecture hall. The humanist epigraph on the slab beneath, hailing Cino as an eminent interpreter of the law and praeceptor of Bartolus, is a later addition, as is the small plaque recording the twentieth-century recomposition of his remains.
 
-The attributional history is itself a lesson in method. Vasari gave the tomb to Andrea Pisano; the commissioning documents — the allotment of 11 February 1337 and the final payment of 27 December 1339 — name Cellino di Nese, who is now understood to have been the contractor rather than the carver; and since the identification proposed in 1906, the greater part of the sculpture has been recognized as the work of Agostino di Giovanni, presumably carved in Siena, with a possible share for one of his sons in certain portions. The right hand of the seated Cino is a stucco restoration, and two flanking statues were removed at some point to the cathedral's Museo Capitolare, so the ensemble is seen today slightly reduced from its original state.
+The attributional history is itself a lesson in method. Vasari gave the tomb to [Andrea Pisano](/Content/Artists/XIV-c/Andrea-Pisano.html); the commissioning documents — the allotment of 11 February 1337 and the final payment of 27 December 1339 — name Cellino di Nese, who is now understood to have been the contractor rather than the carver; and since the identification proposed in 1906, the greater part of the sculpture has been recognized as the work of Agostino di Giovanni, presumably carved in Siena, with a possible share for one of his sons in certain portions. The right hand of the seated Cino is a stucco restoration, and two flanking statues were removed at some point to the cathedral's Museo Capitolare, so the ensemble is seen today slightly reduced from its original state.
 
 The attribution to Agostino, of the greater part of the work, is now widely accepted, with the qualification that certain portions — a male figure once joined to Cino's listeners, and an Annunciation group — may reflect the intervention of one of his sons, perhaps Domenico; the *Enciclopedia dell'Arte Medievale* dates the tomb about 1337–1339 and places it securely within Agostino's activity. Here the confusions are worth setting out plainly, because each has been repeated: the monument is not by Andrea Pisano (Vasari's error); it is not by Cellino di Nese, who was the contractor and not the carver; and it is not, in the sense sometimes loosely stated, a work of Agnolo di Ventura. During its various relocations the group suffered mutilations — the right hand of the statue of Cino was broken and later restored in stucco — and two flanking statues were at some point removed to the cathedral's Museo Capitolare, so that here too the modern viewer confronts an altered object.
 

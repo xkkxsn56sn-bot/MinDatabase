@@ -2,114 +2,116 @@
 layout: entry
 title: "Pietro Cavallini"
 subtitle: "Roman painter and mosaicist, leading figure of late Duecento naturalism in Rome and Naples"
-dates: "c. 1240-1245 - after 1330"
+dates: "c. 1240-1250 - c. 1330"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Pietro Cavallini (Petrus dictus Caballinus de Cerronibus)"
+        value: "Pietro Cavallini; in documents Petrus dictus Caballinus de Cerronibus"
+      - label: "Signature"
+        value: "He called himself pictor romanus in his signed works"
       - label: "Primary role"
-        value: "Roman painter and mosaicist"
-      - label: "Period"
-        value: "Late XIII to early XIV century"
-      - label: "Main centers"
-        value: "Rome and Naples"
-      - label: "Dates"
-        value: "Born c. 1240-1245, active through early Trecento, documented after 1330"
+        value: "Painter in fresco and mosaicist"
+      - label: "Primary centres"
+        value: "Rome; Naples from 1308"
+      - label: "Family"
+        value: "The Roman de' Cerroni, with residences near San Pietro in Vincoli"
 
-  - title: "IDENTITY AND FAMILY BACKGROUND"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Associated in documents with the Roman de Cerroni family"
-      - "Described in sources as a Roman master (pictor romanus)"
-      - "Career rooted in Roman ecclesiastical workshops"
-      - "Reputation preserved in later medieval and early modern historiography"
+      - "First documented as witness to a deed of sale in October 1273, in records found at the beginning of the twentieth century"
+      - "His descendant Giovanni Cavallini, a papal writer, recorded that he lived a hundred years; other accounts give about ninety"
+      - "The circumstances of his death are undocumented; he probably died in Naples, though he may have returned to Rome"
+      - "Many works are lost, fragmentary or only attributed"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Formation"
-        value: "Likely trained in Roman mosaic and fresco practices in the later Duecento"
-      - label: "Mature Roman phase"
-        value: "c. 1270s-1290s with major work in Santa Maria in Trastevere and Santa Cecilia"
-      - label: "Neapolitan phase"
-        value: "Early XIV century, linked to Angevin court patronage"
-      - label: "Late years"
-        value: "Documented after 1330"
-
-  - title: "PATRONAGE AND COMMISSIONS"
-    list:
-      - "Roman basilicas and titular churches"
-      - "Cardinal and curial patronage networks"
-      - "Stefaneschi family commissions in Trastevere and Velabro contexts"
-      - "Angevin court milieu in Naples under Charles II and successors"
-      - "Large-scale liturgical cycles in mosaic and fresco"
-
-  - title: "ARTISTIC PRACTICE"
-    list:
-      - "Mastery of both mosaic and buon fresco techniques"
-      - "Use of directional light to model volumes rather than purely symbolic illumination"
-      - "Integration of classical bodily structure with Byzantine iconographic frameworks"
-      - "Strong workshop organization for monumental ecclesiastical programs"
-      - "Narrative planning with clear spatial and emotional sequencing"
-
-  - title: "STYLE"
-    list:
-      - "Monumental figuration with sculptural weight"
-      - "Soft chromatic transitions and atmospheric unity"
-      - "Psychological individuality in faces and gestures"
-      - "Transitional synthesis between maniera greca and Trecento naturalism"
-      - "Foundational contribution to Roman proto-Renaissance visual language"
+      - label: "c. 1240-1250"
+        value: "Born in Rome"
+      - label: "October 1273"
+        value: "Witness to a deed of sale"
+      - label: "1277-1285"
+        value: "Fresco cycles of the Old and New Testament at San Paolo fuori le Mura, destroyed by fire in 1823"
+      - label: "1291-1296"
+        value: "Mosaics of the Life of the Virgin in Santa Maria in Trastevere, for Bertoldo Stefaneschi"
+      - label: "c. 1293"
+        value: "Last Judgement in Santa Cecilia in Trastevere"
+      - label: "1295"
+        value: "Apse frescoes at San Giorgio al Velabro, commissioned by Cardinal Giacomo Gaetani Stefaneschi"
+      - label: "1308"
+        value: "Works in Naples under Charles II of Anjou; San Domenico Maggiore"
+      - label: "1317"
+        value: "Santa Maria Donnaregina, Naples"
+      - label: "c. 1330"
+        value: "Death, probably in Naples; burial in San Paolo fuori le Mura"
 
   - title: "KEY WORKS"
     list:
-      - "Last Judgement fresco, Santa Cecilia in Trastevere, Rome"
-      - "Mosaic cycle with the Life of the Virgin, Santa Maria in Trastevere, Rome"
-      - "Frescoes in Santa Maria in Aracoeli and San Giorgio al Velabro, Rome (fragments and attributions)"
-      - "Fresco cycles for the Angevin court in Naples (Santa Maria Donna Regina Vecchia and others, partly lost or heavily restored)"
+      - "Mosaics of the Life of the Virgin, 1291-1296, Rome, Santa Maria in Trastevere, with the donor portrait of Bertoldo Stefaneschi"
+      - "Last Judgement, c. 1293, fresco, 320 x 400 cm, Rome, Santa Cecilia in Trastevere"
+      - "Apse paintings, Rome, San Giorgio al Velabro (attributed, fragmentary)"
+      - "Old and New Testament cycles, 1277-1285, Rome, San Paolo fuori le Mura (lost in 1823)"
+      - "Crucifixion, c. 1307, fresco, Naples, San Domenico Maggiore"
+      - "Madonna della Bocciata, 1277-80, fresco, Vatican City, Grotte Vaticane"
+      - "Mary with Saints Sebastian and Chrysogonus, mosaic, Rome, San Crisogono (attributed)"
 
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Among the principal agents of pictorial renewal in late Duecento Rome"
-      - "Key predecessor and parallel to early Trecento naturalist developments"
-      - "Crucial for understanding the Rome-Naples artistic corridor"
-      - "Central figure in the shift from hieratic abstraction toward humanized sacred narrative"
+      - "Mosaic in San Crisogono: the attribution is still debated"
+      - "Clement Bible: a possible attribution to him or his workshop, still uncertain"
+      - "Madonna della Bocciata: attribution debates have resurfaced, but it is generally read within his orbit"
+      - "Work at Assisi: probable, not documented"
+      - "Giotto: Cavallini's influence on the younger painter is stated; a reciprocal influence is not excluded"
+      - "Length of life: a hundred years according to Giovanni Cavallini, about ninety in other accounts"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Giotto di Bondone"
-        url: "/Content/Artists/XIII-c/Giotto-di-Bondone.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-      - title: "Jacopo Torriti"
-        url: "/Content/Artists/XIII-c/Jacopo-Torriti.html"
-      - title: "Filippo Rusuti"
-        url: "/Content/Artists/XIII-c/Filippo-Rusuti.html"
-      - title: "Arnolfo di Cambio"
-        url: "/Content/Artists/XIII-c/Arnolfo-di-Cambio.html"
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Early training in Byzantine methods of mosaic, colour preparation and figure drawing"
+      - "Classical Roman art and the fifth-century frescoes of San Paolo fuori le Mura as models"
+      - "Directional light used to model volume, giving figures sculptural weight"
+      - "Individual faces and gestures; drapery rendered through rounded modelling"
+      - "Gothic influence, above all through the Angevin court in Naples"
+      - "Dialogue with the sculpture of Arnolfo di Cambio"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Stefaneschi: Bertoldo at Santa Maria in Trastevere, Cardinal Giacomo Gaetani at San Giorgio al Velabro"
+      - "The great Roman basilicas, including San Paolo fuori le Mura"
+      - "The Santa Maria in Trastevere mosaics conceived in part for the Jubilee of 1300 of Pope Boniface VIII"
+      - "Charles II of Anjou in Naples, from 1308"
+      - "Collaboration with Filippo Rusuti in Naples"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Influence on younger painters, Giotto among them"
+      - "Buried in San Paolo fuori le Mura, according to Giorgio Vasari and Ridolfino Venuti"
+      - "His memory preserved by his descendants"
+      - "Seen by modern scholarship as a principal agent of the passage from Duecento to Trecento painting"
 
 scholars:
-  - title: "Maria Andaloro"
+  - title: "Andaloro, Maria"
     url: "/scholars.html#andaloro-maria"
-  - title: "Roberto Longhi"
-    url: "/scholars.html#longhi-roberto"
-  - title: "Miklos Boskovits"
-    url: "/scholars.html#boskovits-miklos"
-  - title: "Serena Romano"
-    url: "/scholars.html#romano-serena"
-  - title: "Pietro Toesca"
-    url: "/scholars.html#toesca-pietro"
-  - title: "Bruno Toscano"
-    url: "/scholars.html#toscano-bruno"
-  - title: "Cesare Brandi"
-    url: "/scholars.html#brandi-cesare"
-  - title: "Luciano Bellosi"
+  - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
-  - title: "Richard Offner"
-    url: "/scholars.html#offner-richard"
-  - title: "Millard Meiss"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
+  - title: "Brandi, Cesare"
+    url: "/scholars.html#brandi-cesare"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Meiss, Millard"
     url: "/scholars.html#meiss-millard"
-  - title: "Mario Salmi"
+  - title: "Offner, Richard"
+    url: "/scholars.html#offner-richard"
+  - title: "Romano, Serena"
+    url: "/scholars.html#romano-serena"
+  - title: "Salmi, Mario"
     url: "/scholars.html#salmi-mario"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
+  - title: "Toscano, Bruno"
+    url: "/scholars.html#toscano-bruno"
 ---
 
 
@@ -185,7 +187,7 @@ The cosmopolitan cultural environment of thirteenth-century Rome exposed Pietro 
 
 The scholarly and theological milieu of contemporary Rome provided Pietro with intellectual frameworks for understanding and justifying his artistic innovations within the context of Christian culture and classical learning. The renewed interest in classical philosophy and literature that characterised thirteenth-century intellectual life encouraged artistic exploration of classical themes and techniques, providing cultural legitimacy for Pietro's synthesis of ancient and contemporary elements. His exposure to contemporary theological scholarship enhanced his understanding of how religious art could serve both devotional and educational functions, influencing his approach to iconographic programme development and narrative organisation. The sophisticated intellectual environment of Rome thus provided both inspiration and justification for Pietro's artistic experiments.
 
-The influence of contemporary sculptural developments, particularly the work of Arnolfo di Cambio and other artists associated with major Roman building projects, provided Pietro with new understanding of how three-dimensional form could be suggested within two-dimensional compositions. His collaboration with sculptors on various projects enabled him to study problems of spatial representation and figure modelling from multiple perspectives, enriching his approach to painted representation through cross-media dialogue and experimentation. The sculptural quality that distinguishes Pietro's mature figures reflects this sustained engagement with contemporary developments in three-dimensional art, demonstrating how artistic innovation could benefit from interdisciplinary collaboration and exchange.
+The influence of contemporary sculptural developments, particularly the work of [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html) and other artists associated with major Roman building projects, provided Pietro with new understanding of how three-dimensional form could be suggested within two-dimensional compositions. His collaboration with sculptors on various projects enabled him to study problems of spatial representation and figure modelling from multiple perspectives, enriching his approach to painted representation through cross-media dialogue and experimentation. The sculptural quality that distinguishes Pietro's mature figures reflects this sustained engagement with contemporary developments in three-dimensional art, demonstrating how artistic innovation could benefit from interdisciplinary collaboration and exchange.
 
 Pietro's encounter with the artistic heritage preserved in major pilgrimage churches throughout central Italy exposed him to diverse approaches to religious art that had developed in response to different theological emphases and cultural contexts. His probable presence in Assisi brought him into contact with Franciscan artistic traditions that emphasised emotional accessibility and narrative clarity, influences that can be detected in his later work's enhanced psychological immediacy. The variety of artistic approaches encountered through travel and professional collaboration provided Pietro with a broad foundation of technical knowledge and creative strategies that he could adapt to meet the specific requirements of individual commissions whilst maintaining his distinctive personal style.
 
@@ -271,7 +273,7 @@ The attributed apse paintings at San Giorgio al Velabro, though fragmentary and 
   <figcaption>Crocifissione, c. 1307, fresco, San Domenico Maggiore, Naples.</figcaption>
 </figure>
 
-Pietro's work in Naples, including decorative programmes for San Domenico Maggiore (1308) and Santa Maria Donnaregina (1317), demonstrates his ability to adapt his Roman-developed techniques to meet the specific requirements of Angevin court culture. These projects required collaboration with local artists including Filippo Rusuti whilst maintaining the high standards of artistic quality expected by sophisticated international patrons. The integration of French Gothic influences with Pietro's established Roman style created synthetic approaches that influenced southern Italian artistic development throughout the fourteenth century. The successful completion of these challenging commissions established Pietro's reputation as an artist of European significance, capable of working effectively across cultural boundaries whilst maintaining artistic authenticity and technical excellence.
+Pietro's work in Naples, including decorative programmes for San Domenico Maggiore (1308) and Santa Maria Donnaregina (1317), demonstrates his ability to adapt his Roman-developed techniques to meet the specific requirements of Angevin court culture. These projects required collaboration with local artists including [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html) whilst maintaining the high standards of artistic quality expected by sophisticated international patrons. The integration of French Gothic influences with Pietro's established Roman style created synthetic approaches that influenced southern Italian artistic development throughout the fourteenth century. The successful completion of these challenging commissions established Pietro's reputation as an artist of European significance, capable of working effectively across cultural boundaries whilst maintaining artistic authenticity and technical excellence.
 
 The attributed mosaic of Mary with Saints Sebastian and Chrysogonus in San Crisogono represents Pietro's contribution to the renovation of another significant Roman church whilst demonstrating his versatility in handling different scales and formats of mosaic decoration. The sophisticated colour harmonies and spatial organisation evident in this work reflect Pietro's mature technical mastery whilst the successful adaptation to the specific architectural context demonstrates his understanding of how artistic programmes must respond to their physical settings. The continuing attribution debates surrounding this work reflect the broader scholarly challenge of distinguishing Pietro's personal contributions from those of his workshop and followers within the larger context of early fourteenth-century Roman artistic production.
 
