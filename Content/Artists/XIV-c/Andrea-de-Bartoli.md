@@ -5,93 +5,92 @@ subtitle: "Bolognese painter-illuminator of the Trecento active between manuscri
 dates: "Documented c. 1355–1369; b. probably early XIV century (Bologna?); d. unknown, likely after 1369"
 
 meta:
-  - title: "PERIOD"
-    list:
-      - "XIV century"
-      - "Middle to late Trecento (with documented activity from the 1350s to 1369)"
-
-  - title: "IDENTITY"
+  - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Andrea de' Bartoli, also known in the sources and signatures as Andrea da Bologna"
-      - label: "Attribution issue"
-        value: "Traditional identification of Andrea de' Bartoli with the signed Andrea da Bologna corpus remains debated in scholarship"
-      - label: "Primary fields"
-        value: "Manuscript illumination, panel painting, monumental fresco decoration"
+        value: "Andrea de' Bartoli, also known as Andrea da Bologna"
+      - label: "Fields"
+        value: "Manuscript illumination, panel painting and fresco"
+      - label: "Family"
+        value: "Brother of Bartolomeo de' Bartoli, poet and calligrapher, author of the Canzone delle Virtù e delle Scienze"
+      - label: "Documents"
+        value: "Activity documented from 1355; payments from 1359 in the archives of the Collegio di Spagna; last certain reference in 1369"
+      - label: "Principal patron"
+        value: "Cardinal Egidio Albornoz"
 
-  - title: "BIRTH & DEATH"
-    pairs:
-      - label: "Birth"
-        value: "Undocumented; generally placed in Bologna in the first quarter of the XIV century"
-      - label: "Death"
-        value: "Undocumented; last secure record connected to activity in 1369, with death often inferred in the 1370s or early 1380s"
-
-  - title: "DOCUMENTARY RECORD"
-    pairs:
-      - label: "First documented activity"
-        value: "c. 1355 (early professional horizon), with clearer documentary presence from 1359 in connection with Albornoz patronage"
-      - label: "Last secure reference"
-        value: "1369"
-      - label: "Core archival context"
-        value: "Collegio di Spagna and related Albornoz networks; later reconstructions by modern archival scholarship"
-
-  - title: "PATRONS"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Cardinal Egidio Albornoz — principal patronal axis"
-      - "Federico Alvarez (Albornoz's nephew) — commissioner connected to the Assisi cycle"
-      - "Cardinal Androin de la Roche — patronal continuity after Albornoz"
-      - "Visconti court context at Pavia"
+      - "Birth undocumented; generally placed in Bologna in the first quarter of the fourteenth century"
+      - "The 'Andrea da Bologna' who signed the Fermo polyptych (1369) and the Corridonia panel (1372) is traditionally equated with the documented Andrea de' Bartoli"
+      - "Roberto Longhi proposed that they may be two distinct painters; the question remains open"
+      - "Death undocumented; generally assumed in the 1370s or early 1380s"
 
-  - title: "KEY LOCATIONS"
-    list:
-      - "Bologna"
-      - "Cesena"
-      - "Pavia (Castello Visconteo)"
-      - "Assisi (Lower Church of San Francesco, Chapel of Saint Catherine)"
-      - "Marche (Corridonia and related Adriatic-Marchigian orbit)"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1355"
+        value: "Beginning of his documented activity"
+      - label: "1359"
+        value: "Payments for illuminated manuscripts recorded in the archives of the Collegio di Spagna; work at Cesena for Albornoz"
+      - label: "c. 1365"
+        value: "Frescoes in the Visconti castle at Pavia, under Cardinal Androin de la Roche"
+      - label: "1368"
+        value: "Frescoes of the Chapel of Saint Catherine, Lower Church of San Francesco, Assisi, for Federico Alvarez: 450 florins, and 10 more for painting the cardinal's tomb"
+      - label: "1369"
+        value: "Last certain reference, in connection with the Assisi frescoes; Fermo polyptych signed by Andrea da Bologna"
+      - label: "1372"
+        value: "Our Lady of Humility, Corridonia, signed and dated"
 
   - title: "KEY WORKS"
     list:
-      - "Illuminations for the 'Canzone delle Virtu e delle Scienze' (with Bartolomeo de' Bartoli), Musee Conde, Chantilly, c. 1358-1368"
-      - "Crucifix, c. 1370, tempera and gold on panel, Museo della Citta 'Luigi Tonini', Rimini"
-      - "Our Lady of Humility, signed and dated 1372, Pinacoteca Parrocchiale, Corridonia"
-      - "Virgin and Child with Angels (attributed), c. 1360, Pinacoteca Nazionale di Bologna"
-      - "The Archangel Michael, c. 1355-1359, private collection"
-      - "Christ Blessing fresco, c. 1365, Castello Visconteo, Pavia"
-      - "Fresco cycle of Saint Catherine, c. 1368, Chapel of Saint Catherine, Lower Church of San Francesco, Assisi"
+      - "Illuminations for Bartolomeo de' Bartoli's Canzone delle Virtù e delle Scienze, 1358–68, ms. 599, Musée Condé, Chantilly"
+      - "Stories of Saint Catherine of Alexandria and standing saints, 1368, fresco, Chapel of Saint Catherine, Lower Church of San Francesco, Assisi"
+      - "Christ Blessing, Geometry and Saints Stephen and Leonard, c. 1365, fresco, chapel of the Castello Visconteo, Pavia"
+      - "Polyptych, signed and dated 1369, Fermo"
+      - "Our Lady of Humility, signed and dated 1372, tempera and gold on panel, 175 × 92 cm, Pinacoteca Parrocchiale, Corridonia"
+      - "Crucifix, c. 1370, tempera and gold on panel, 206 × 152 cm, Museo della Città 'Luigi Tonini', Rimini"
+      - "Virgin and Child with Angels, folding triptych, c. 1360, Pinacoteca Nazionale di Bologna (attributed)"
+      - "The Archangel Michael, 1355–59, tempera and gold on panel, private collection"
 
-  - title: "ARTISTIC PROFILE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Synthesis of Bolognese Gothic refinement and neo-Giottesque volumetric/narrative ambitions"
-      - "Strong carryover from manuscript practice: detail density, ornamental borders, and gold-ground sophistication"
-      - "Adaptive handling across media: miniature, panel, and architectural fresco"
-      - "Devotional iconography paired with courtly ceremonial and heraldic registers"
+      - "One painter or two: Roberto Longhi separated the 'Andrea da Bologna' of the signed Fermo and Corridonia panels from the Andrea de' Bartoli of the documented frescoes, on grounds of style; the corpus is still catalogued under one name"
+      - "Bologna triptych: placed near Andrea de' Bartoli by the museum catalogue"
+      - "Abbey of Pomposa: a possible involvement, less well documented"
 
-  - title: "INFLUENCES & COMPARANDA"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Vitale da Bologna"
-      - "Simone dei Crocifissi"
-      - "Giotto"
-      - "Tommaso da Modena"
-      - "Jacopo Avanzi"
-      - "Bolognese manuscript illumination traditions"
-      - "Byzantine pictorial survivals filtered through Trecento naturalism"
+      - "Trained in Bologna in the orbit of Vitale da Bologna"
+      - "Bolognese Gothic refinement joined to the spatial and volumetric innovations of Giotto"
+      - "Detail, ornamental borders and gold from the practice of manuscript illumination"
+      - "Simone dei Crocifissi as his closest contemporary; Tommaso da Modena and Jacopo Avanzi as further influences"
+      - "In the Marche, softer inflections close to Allegretto Nuzi and Francescuccio Ghissi"
+      - "At Corridonia, the Madonna of Humility combined with the Woman of the Apocalypse"
 
-  - title: "LEGACY"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Crucial witness to artistic mobility across ecclesiastical and courtly patronage systems in Trecento Italy"
-      - "Central to debates on identity and corpus formation between documentary and stylistic methods"
-      - "Key figure for studying transfer between manuscript idioms and monumental painting"
+      - "Cardinal Egidio Albornoz, papal legate and vicar general for Italy from 1353, founder of the Collegio di Spagna in 1361"
+      - "Cardinal Androin de la Roche, for the frescoes at Pavia"
+      - "Federico Alvarez, Albornoz's nephew, for the cardinal's funerary chapel at Assisi, designed by Matteo Gattapone and begun in 1362"
+      - "Albornoz portrayed kneeling before Saint Clement in the Assisi chapel"
+      - "The church of Sant'Agostino in Corridonia (formerly Pausula), from which the Our Lady of Humility comes"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "A school formed around his work, including the anonymous Master of Tossino"
+      - "Francesco Filippini rediscovered and published crucial archival documents in the early twentieth century"
+      - "Millard Meiss discussed the Corridonia type in his 1936 study of the Madonna of Humility"
+      - "His punched gold grounds suit the kind of punch-mark analysis pioneered by Frinta"
+      - "A case study for attribution when documentary, stylistic and material evidence do not align"
 
 scholars:
   - title: "Filippini, Francesco"
     url: "/scholars.html#filippini-francesco"
+  - title: "Frinta, Mojmir Svatopluk"
+    url: "/scholars.html#frinta-mojmir-svatopluk"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
   - title: "Meiss, Millard"
     url: "/scholars.html#meiss-millard"
-  - title: "Frinta, Mojmir Svatopluk"
-    url: "/scholars.html#frinta-mojmir-svatopluk"
 ---
 
 ## Introduction
@@ -216,7 +215,7 @@ The Virgin dominates the panel, seated on the pink marble base, her body wrapped
 
 The Christ Child, blond and nude but for a rose-pink cloth, is cradled across her lap and turns to nurse, one hand at the breast, a bare foot extended. His halo is a separate tooled gold disc with a foliate-cusped rim. Unlike the Fermo altarpiece's fuller narrative cast, this is a strictly two-figure devotional image: mother and son, with no attendant saints or angels.
 
-In the gable above the Virgin's crown floats a large eight-pointed star — the *Stella Maris* — surrounded by smaller stars, rosettes and a quatrefoil flower, all incised and punched into the burnished gold. The gold ground behind and beside the figures is worked with a dense tooled brocade of teardrop / almond motifs, the kind of punch-mark decoration that repays exactly the sort of punch-catalogue analysis Frinta pioneered; it can be diagnostic for grouping workshop production.
+In the gable above the Virgin's crown floats a large eight-pointed star — the *Stella Maris* — surrounded by smaller stars, rosettes and a quatrefoil flower, all incised and punched into the burnished gold. The gold ground behind and beside the figures is worked with a dense tooled brocade of teardrop / almond motifs, the kind of punch-mark decoration that repays exactly the sort of punch-catalogue analysis [Frinta](/scholars.html#frinta-mojmir-svatopluk) pioneered; it can be diagnostic for grouping workshop production.
 
 Along the pink marble base runs the Latin band that spells out the apocalyptic program in the Virgin's own "voice": *MULIER AMICTA SOLE ET LUNA SUB PEDIBUS EIUS [ET IN CAPITE EIUS] CORONA STELLARUM DUODECIM* — the Revelation 12:1 text, confirming that the sun, moon and stellar crown are to be read as the Woman of the Apocalypse.
 

@@ -5,58 +5,98 @@ subtitle: "Anonymous Neapolitan painter, \"Lorenzettian\" mediator between Giott
 dates: "Active c. 1330–1345 (mid XIV century)"
 
 meta:
-  - title: "PERIOD"
-    list:
-      - "XIV century"
-      - "Active mainly c. 1330–1345, with some works possibly extending into the 1350s"
-
-  - title: "ROLE"
-    list:
-      - "Anonymous painter of panels and tempera-on-cloth works"
-      - "Court painter working for the Angevin crown of Naples (King Robert of Anjou, Queen Sancia of Majorca)"
-      - "Key mediator of Giottesque and Sienese innovations in the Neapolitan Trecento"
-      - "Possible identification with Pietro Orimina, proposed by Ferdinando Bologna (1969)"
-
-  - title: "LOCATION"
-    list:
-      - "Naples (base; Santa Chiara, San Domenico Maggiore, Castel Nuovo orbit)"
-      - "Sardinia — Ottana, Nuoro (Pala di Ottana, former cathedral of San Nicola)"
-      - "Basilicata — Colobraro (triptych, now Museo Diocesano Tursi-Lagonegro), Matera (Santa Lucia alle Malve fresco)"
-      - "Campania (altarpieces for parish and collegiate churches)"
-      - "Prague, National Gallery (portable tabernacle originally in Brno, bearing arms of Robert and Sancia)"
-
-  - title: "BIRTH & DEATH"
+  - title: "CORE DATA"
     pairs:
-      - label: "Birth"
-        value: "Unknown; possibly Naples (no archival source)"
-      - label: "Death"
-        value: "Unknown; probably after c. 1345–50 (no obituary or testamentary record; some catalogues propose c. 1382, but this is unattested)"
+      - label: "Name"
+        value: "Maestro delle Tempere Francescane (Master of the Franciscan Tempera), the conventional name given by modern scholarship"
+      - label: "Name-pieces"
+        value: "Four tempera-on-cloth paintings commissioned by King Robert of Anjou in 1336: Madonna with Child between Mary Magdalene and Clare, Stigmatization of Saint Francis, Flagellation of Christ, and a Crucifixion with royal donors; now in a private collection"
+      - label: "Activity"
+        value: "Naples, with works in Sardinia, Basilicata and Campania; mainly between about 1330 and 1345, with some works possibly extending into the 1350s"
+      - label: "Documents"
+        value: "None for the painter: documentary references concern only his patrons and sites, not his personal biography"
+      - label: "Possible identity"
+        value: "Pietro Orimina, proposed by Ferdinando Bologna; an influential hypothesis, not definitively proven"
 
-  - title: "DOCUMENTARY RECORD"
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "An anonymous painter: no archival document links the name of a historical artist to the corpus"
+      - "The name comes from the medium of the founding works, tempera on textile, and from their Franciscan iconography and patronage"
+      - "Perhaps Pietro Orimina, a Neapolitan painter documented in 1328 for frescoes in a chapel at Castel Nuovo; no work signed by Pietro can be securely matched with the corpus"
+      - "His personal name, date and place of birth and family relationships are unknown"
+      - "No record of the date, place or circumstances of his death"
+      - "The scale of his commissions presupposes a workshop of some size"
+
+  - title: "CHRONOLOGY"
     pairs:
-      - label: "Identity"
-        value: "Anonymous; notname derived from four tempera-on-cloth paintings commissioned by King Robert of Anjou in 1336 and probably destined for Santa Chiara, Naples (Musei nazionali di Matera); the national catalogue says they were executed for the convent of Santa Chiara by 1336 (entro il 1336)"
-      - label: "Possible identification"
-        value: "Pietro Orimina, documented 1328 for frescoes at Castel Nuovo (Ferdinando Bologna, 1969); hypothesis influential but not definitively proven"
-      - label: "Datable commission"
-        value: "Pala di Ottana — inscription allows dating to 1339–1344, during episcopate of Franciscan bishop Silvestro of Ottana and before Mariano IV became count of Arborea"
-      - label: "Workshop context"
-        value: "Scale of commissions presupposes a workshop of some size; related to the broader Orimina family milieu (Pietro and illuminator Cristoforo Orimina)"
+      - label: "1328"
+        value: "Pietro Orimina, with whom the Maestro may be identified, documented for frescoes in a chapel at Castel Nuovo, Naples"
+      - label: "1336"
+        value: "King Robert of Anjou commissions the four tempera cloths, probably destined for Santa Chiara in Naples (Musei nazionali di Matera); executed for the convent by 1336 according to the national catalogue"
+      - label: "1339–1344"
+        value: "The polyptych of Ottana, dated by its inscription to the episcopate of the Franciscan bishop Silvestro of Ottana, before Mariano IV became count of Arborea"
+      - label: "1345"
+        value: "Madonna and Child between Saints Francis and Clare, church of Santa Chiara, Naples"
+      - label: "c. 1350"
+        value: "Triptych from the church of San Nicola at Colobraro, now in the Museo Diocesano of Tursi-Lagonegro"
+      - label: "1969"
+        value: "Ferdinando Bologna's study, after which the Maestro takes a central place in accounts of Neapolitan Trecento painting"
 
   - title: "KEY WORKS"
     list:
-      - "Four tempera-on-cloth panels, 1336 (Matera, which calls them probably destined for Santa Chiara, Naples) or by 1336 (national catalogue, executed for the convent) — Madonna with Child between Mary Magdalene and Clare; Stigmatization of Saint Francis; Flagellation of Christ; Crucifixion with Robert of Anjou and Queen Sancia as donors — private collection"
-      - "Pala di Ottana (Polyptych of San Nicola), 1339–44, tempera and gold on panel, 172 × 229 cm, former cathedral of San Nicola, Ottana (Nuoro, Sardinia)"
-      - "Triptych: Madonna with Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity, c. 1350, tempera on panel, 138 × 149 cm, Museo Diocesano Tursi-Lagonegro (formerly church of San Nicola, Colobraro)"
-      - "Madonna of Humility with Saint Dominic and a donor, c. 1330–55, tempera on panel, Museo Nazionale di Capodimonte, Naples (formerly San Domenico Maggiore)"
+      - "Four tempera cloths for King Robert of Anjou, 1336, private collection"
+      - "Polyptych of San Nicola (Pala di Ottana), 1339–44, tempera and gold on panel, 172 × 229 cm, former cathedral of San Nicola, Ottana (Nuoro)"
+      - "Triptych with the Madonna and Child, Saint John the Baptist, Saint John the Evangelist, the Annunciation and the Trinity, c. 1350, tempera on panel, 138 × 149 cm, Museo Diocesano Tursi-Lagonegro (from San Nicola, Colobraro)"
+      - "Madonna of Humility with Saint Dominic and a donor, c. 1330–55, tempera on panel, Museo Nazionale di Capodimonte, Naples (from San Domenico Maggiore)"
+      - "Madonna and Child between Saints Francis and Clare, 1345, tempera and gold on panel, church of Santa Chiara, Naples"
+      - "Small domestic triptych with the Madonna and Child between Saint John the Baptist and Saint John the Evangelist, Matera"
+      - "Fresco fragment with the head of a saint, rock church of Santa Lucia alle Malve, Matera"
+      - "Portable tabernacle or polyptych with the arms of Robert and Sancia, Prague (originally in Brno)"
       - "Madonna and Child, c. 1330–50, tempera on panel, 37 × 20 cm, private collection"
-      - "Fresco fragment (head of a saint), rock church of Santa Lucia alle Malve, Matera"
-      - "Portable tabernacle / polyptych with arms of Robert of Anjou and Queen Sancia, National Gallery, Prague (originally Brno)"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Identification with Pietro Orimina: proposed by Ferdinando Bologna, noted as possible by Treccani's entry on Cristoforo Orimina; cautious and probabilistic rather than definitive"
+      - "Destination of the four cloths: probably Santa Chiara in Naples according to the Musei nazionali di Matera; executed for that convent by 1336 according to the national catalogue"
+      - "Colobraro triptych: long considered a Sienese work, until Bologna and Grelle Iusco assigned it to the Maestro and dated it to the 1330s; this entry gives c. 1350"
+      - "Madonna and Child in a private collection: attributed either to the Maestro or to Roberto d'Oderisio"
+      - "Life dates such as 'ca. 1330–1382' on some museum labels and online repositories: modern guesses, not archival facts"
+      - "Matera fresco fragment: by the Maestro or his immediate circle, according to Leone de Castris"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "A 'Lorenzettian' painter, mediating between Giotto and Maso di Banco and the Sienese Lorenzetti"
+      - "Compact, stage-like spaces, with architecture and modulated light that recall Giotto's Florentine and Roman cycles"
+      - "Elongated figures, intricate draperies and heightened pathos after Sienese models, above all Pietro and Ambrogio Lorenzetti"
+      - "A 'strongly expressive' early production, according to Leone de Castris"
+      - "Avignonese echoes in later works such as the Madonna of Humility from San Domenico Maggiore"
+      - "Pseudo-Arabic inscriptions on textiles, adapted from Mamluk metalwork and luxury imports"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "King Robert of Anjou and Queen Sancia of Majorca, shown as donors in the Crucifixion cloth"
+      - "Santa Chiara in Naples, where in 1336 Benedict XII admonished Robert not to allow the radical Franciscans to reside"
+      - "The Franciscan bishop Silvestro of Ottana and the young Mariano IV of Arborea, both portrayed in the Ottana polyptych"
+      - "Parish and collegiate churches in Basilicata and Campania; at Colobraro perhaps a link with the Franciscan dissident Angelo Clareno"
+      - "Dominican patrons in Naples, at San Domenico Maggiore"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Since Bologna's study of 1969 and the work of Leone de Castris, a central figure in Neapolitan Trecento painting"
+      - "Seen as a key mediator of Giottesque and Sienese innovations and as a visual interpreter of Franciscan Spiritual ideology at the Angevin court"
+      - "The Ottana polyptych: the first secure example of an aristocratic Sardinian commission addressed to a continental painter, according to SardegnaCultura"
+      - "Recent studies place him within the trans-Mediterranean artistic networks of the fourteenth century"
+
+scholars:
+  - title: "Bologna, Ferdinando"
+    url: "/scholars.html#bologna-ferdinando"
+  - title: "Leone de Castris, Pierluigi"
+    url: "/scholars.html#leone-de-castris-pierluigi"
 ---
 
 ## Introduction
 
-The *Maestro delle Tempere Francescane* (Master of the Franciscan Tempera) is the conventional name given by modern scholarship to an anonymous painter active in the Angevin kingdom of Naples and in parts of southern Italy and Sardinia between roughly 1330 and the mid 1340s. The notname derives from a group of four rare tempera-on-cloth paintings commissioned by King Robert of Anjou in 1336 and, according to the Musei nazionali di Matera, probably destined for the Franciscan convent of Santa Chiara in Naples, while the national catalogue says instead that they were executed for that convent by 1336 (entro il 1336); the group became the nucleus for reconstructing his oeuvre. Although no archival document explicitly links the name of a historical artist to this corpus, Ferdinando Bologna and subsequent scholars have suggested that he might be identifiable with the Neapolitan painter Pietro Orimina, a hypothesis that remains influential but not definitively proven.
+The *Maestro delle Tempere Francescane* (Master of the Franciscan Tempera) is the conventional name given by modern scholarship to an anonymous painter active in the Angevin kingdom of Naples and in parts of southern Italy and Sardinia between roughly 1330 and the mid 1340s. The notname derives from a group of four rare tempera-on-cloth paintings commissioned by King Robert of Anjou in 1336 and, according to the Musei nazionali di Matera, probably destined for the Franciscan convent of Santa Chiara in Naples, while the national catalogue says instead that they were executed for that convent by 1336 (entro il 1336); the group became the nucleus for reconstructing his oeuvre. Although no archival document explicitly links the name of a historical artist to this corpus, [Ferdinando Bologna](/scholars.html#bologna-ferdinando) and subsequent scholars have suggested that he might be identifiable with the Neapolitan painter Pietro Orimina, a hypothesis that remains influential but not definitively proven.
 
 ## Name, identity, and chronological frame
 
@@ -86,7 +126,7 @@ In Naples itself, the later Madonna of Humility with Saint Dominic and a donor, 
 
 Modern scholars consistently describe the Maestro delle Tempere Francescane as a "Lorenzettian" painter, whose style mediates between the dramatic spatial inventions of Giotto and Maso di Banco and the more narrative, expressive tendencies of the Sienese Lorenzetti, adapted to the Neapolitan context. In the cycle of tempera cloths probably destined for Santa Chiara, as reconstructed from surviving panels and written descriptions, the artist organizes scenes such as the Stigmatization of Saint Francis and the Flagellation of Christ in compact, stage-like spaces, using architecture and carefully modulated light to focus attention on the central figures and their gestures, in a way that recalls Giotto’s Florentine and Roman cycles. At the same time, the elongation of figures, the intricate draperies, and the heightened pathos in facial expressions resonate with Sienese models, particularly those of Pietro and [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html), which circulated widely in Angevin Naples through panel paintings and artists’ travel.
 
-The Beni Culturali catalogue entry for the Colobraro triptych notes that in the Crucifixion and Flagellation scenes of the four cloths the painter shows close affinities with Giottesque syntax in the definition of space and gesture, and especially in the construction of compositions and the handling of light that suggests knowledge of Maso’s works. Such observations are confirmed in the polyptych of Ottana, where the narratives of Saint Francis and Saint Nicholas unfold in a series of vignettes arranged around large standing figures, integrating clear spatial settings with vivid, almost theatrical action. The painter’s expressivity is particularly visible in the gaunt, secco figure of Saint John in the Colobraro triptych and in the intense faces of penitents and friars in the Franciscan stories at Ottana, features that led Leone de Castris to emphasize the "strongly expressive" character of his early production.
+The Beni Culturali catalogue entry for the Colobraro triptych notes that in the Crucifixion and Flagellation scenes of the four cloths the painter shows close affinities with Giottesque syntax in the definition of space and gesture, and especially in the construction of compositions and the handling of light that suggests knowledge of Maso’s works. Such observations are confirmed in the polyptych of Ottana, where the narratives of Saint Francis and Saint Nicholas unfold in a series of vignettes arranged around large standing figures, integrating clear spatial settings with vivid, almost theatrical action. The painter’s expressivity is particularly visible in the gaunt, secco figure of Saint John in the Colobraro triptych and in the intense faces of penitents and friars in the Franciscan stories at Ottana, features that led [Leone de Castris](/scholars.html#leone-de-castris-pierluigi) to emphasize the "strongly expressive" character of his early production.
 
 In small domestic works such as the Matera triptych Madonna with Child between Saint John the Baptist and Saint John the Evangelist, the Maestro scales down this dramatic language to the size of a household altarpiece. The central Virgin with Child follows the type of the "Madonna of affection": the Child presses his cheek against that of his mother and lightly touches her chin, a tender gesture framed by a patterned textile held by two angels, while the flanking saints maintain a more hieratic, iconic presence. Such works show his capacity to deploy the same repertory of Giottesque space, Sienese elegance, and affective communication in both grand polyptychs and intimate devotional panels, adapting scale and complexity to the needs of each setting.
 

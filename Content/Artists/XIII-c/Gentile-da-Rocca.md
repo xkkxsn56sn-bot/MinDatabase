@@ -3,99 +3,78 @@ layout: entry
 title: Gentile da Rocca
 subtitle: Abruzzese Duecento painter associated with Santa Maria ad Cryptas and Celestine patronage
 dates: c. 1240-1250 - after 1294?
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Also known as
-        value: Magister Gentilis pictor
-      - label: Born
-        value: c. 1240-1250, probably Roccamorice (Abruzzo)
-      - label: Died
-        value: after 1294? (undocumented)
-      - label: Nationality
-        value: Italian (Abruzzese)
-      - label: Active period
-        value: documented from 1271; active c. 1271 - after 1283, probably into the 1290s
-      - label: Media
-        value: Fresco; tempera on cloth mounted on wood; silver leaf; gold-ground panel painting
+      - label: "Name"
+        value: "Gentile da Rocca; 'Magister Gentilis pictor' in the documents connected to him"
+      - label: "Origin"
+        value: "Probably Roccamorice, province of Pescara"
+      - label: "Signed work"
+        value: "The Virgin Mary Enthroned, Nursing the Child, inscribed 'A(nno). D(omini). M. CC. Octogesimo. III. Gentile. d(e). Rocca. me. pi(nxit)', Museo nazionale d'Abruzzo, L'Aquila"
+      - label: "Documents"
+        value: "A witness record of 1271 at Santa Maria della Plebe, diocese of Chieti; the Vita et miracula s. Petri Coelestini, which names him at San Onofrio on Monte Morrone"
 
-  - title: Family and Workshop
+  - title: "IDENTITY AND LIMITS"
     list:
-      - Family background undocumented in surviving Abruzzese records
-      - Probably originated from the mountainous territory around Roccamorice
-      - Likely trained within a regional workshop shaped by Byzantine and central Italian models
-      - Documentary title Magister implies recognized professional status and probable workshop leadership
-      - Influence across inland Abruzzo suggests followers or an active local circle, even if no named apprentices survive
+      - "Date and place of birth unknown; 'da Rocca' most plausibly refers to Roccamorice"
+      - "Born no later than about 1240–1250, a date inferred from the document of 1271"
+      - "The Magister Gentilis of the documents is identified with the painter of the Fossa panel: Guglielmo Matthiae noted the rarity of the name in Abruzzo"
+      - "No record of his family, of named apprentices, or of his death"
+      - "The panel of 1283 is his only signed and dated work"
 
-  - title: Patrons
-    list:
-      - Ecclesiastical community of Santa Maria ad Cryptas, Fossa
-      - Morel de Saour, identified in modern scholarship as patron connected with Santa Maria ad Cryptas
-      - Celestine community at San Onofrio sul Monte Morrone
-      - Pietro del Morrone (later Pope Celestine V), associated with the Monte Morrone milieu
-      - Rural and monastic communities across the Aterno, Peligna, and Vomano valleys
-
-  - title: Key Works
-    list:
-      - Virgin Mary Enthroned, Nursing the Child, 1283 - MuNDA, L'Aquila (signed and dated panel from Santa Maria ad Cryptas)
-      - Fresco cycle of Santa Maria ad Cryptas, Fossa - attributed in substantial part to Gentile and workshop
-      - Last Supper - Santa Maria ad Cryptas, Fossa
-      - Christ Pantocrator - Santa Maria ad Cryptas, Fossa
-      - Creation of Adam - Santa Maria ad Cryptas, Fossa
-      - Crucifixion and Saints - Oratory of San Onofrio, Monte Morrone
-
-  - title: Artistic Influences
-    list:
-      - Byzantine painting - frontal figures, hieratic structure, gold and silver effects, elongated types
-      - Central Italian Duecento panel practice - signed devotional panels, throne Madonnas, narrative fresco cycles
-      - Local Abruzzese monumental painting, especially the earlier cycle of San Pellegrino at Bominaco
-      - Roman monumental painting in mediated form, especially through late Duecento central Italian currents
-      - Celestine and Benedictine devotional culture in inland Abruzzo
-
-  - title: Innovations and Style
-    list:
-      - Distinctive cool palette of clear, greenish, and bluish tones noted by Enzo Carli
-      - Blend of Byzantine frontality with more expressive and affective human relationships
-      - Use of cloth mounted on panel and silver leaf reinforcement in the signed Fossa work
-      - Strong narrative clarity in fresco cycles designed for doctrinal and devotional instruction
-      - Vivid eschatological and Passion imagery adapted to local ecclesiastical settings
-
-  - title: Geography and Mobility
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Probable origin
-        value: Roccamorice, province of Pescara
-      - label: Documented activity zones
-        value: Diocese of Chieti; Fossa near L'Aquila; Monte Morrone near Sulmona
-      - label: Attributed wider orbit
-        value: Santa Maria di Ronzano; San Clemente al Vomano; Fontecchio and other inland Abruzzese sites
-      - label: Mobility evidence
-        value: Career reconstructed through a 1271 witness document, the signed 1283 panel, Celestine connections, and dispersed regional attributions
+      - label: "1271"
+        value: "A 'Magister Gentilis pictor' witnesses a document at Santa Maria della Plebe, diocese of Chieti"
+      - label: "1283"
+        value: "Signed and dated panel for Santa Maria ad Cryptas, Fossa"
+      - label: "Before 1294"
+        value: "Probable activity at the oratory of San Onofrio on Monte Morrone, before Pietro del Morrone became Pope Celestine V"
+      - label: "1919"
+        value: "Pietro Piccirilli relates the Madonna of San Pio near Fontecchio to the Fossa panel"
+      - label: "1976–1981"
+        value: "Restoration of the Fossa panel by the Istituto Centrale del Restauro, Rome"
 
-  - title: Documentary Record
-    pairs:
-      - label: 1271
-        value: Magister Gentilis pictor recorded as witness in Santa Maria della Plebe, diocese of Chieti
-      - label: 1283
-        value: Signed inscription on the Fossa tabernacle - Gentile de Rocca me pinxit
-      - label: Late 13th century
-        value: Vita et miracula s. Petri Coelestini records Magister Gentilis pictor at San Onofrio sul Monte Morrone
-
-  - title: Historical Significance
+  - title: "KEY WORKS"
     list:
-      - One of the very few named painters active in 13th-century Abruzzo
-      - Central figure for the reconstruction of regional Duecento painting in the Abruzzese interior
-      - Key link between Byzantine visual tradition and local pre-Gothic narrative painting
-      - Essential reference point for the frescoes of Santa Maria ad Cryptas and the artistic culture around Celestine patronage
+      - "The Virgin Mary Enthroned, Nursing the Child, tabernacle with two doors, 1283, tempera on panel, 169 × 145 cm, Museo nazionale d'Abruzzo, L'Aquila (from Santa Maria ad Cryptas)"
+      - "Frescoes of the nave of Santa Maria ad Cryptas, Fossa, in substantial part: Last Supper, Christ Pantocrator, Creation of Adam, Last Judgment (attributed)"
+      - "Crucifixion and Saints Benedict, Mauro and Anthony Abbot, oratory of San Onofrio, Monte Morrone (attributed)"
+      - "Madonna in San Pio near Fontecchio (related to the Fossa panel by Piccirilli)"
+      - "Frescoes in Santa Maria di Ronzano and fragments in San Clemente al Vomano (attributed by Ferdinando Bologna)"
 
-  - title: Related Scholars
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - Guglielmo Matthiae
-      - Enzo Carli
-      - Ferdinando Bologna
-      - Valentino Pace
-      - Lucia Arbace
-      - Marta Vittorini
-      - Gilberto Paolini
+      - "Fossa frescoes: a substantial part attributed to Gentile by Enzo Carli, a view developed by Ferdinando Bologna; the cycle is dated between 1264 and 1283 in the text and 1285 in the captions"
+      - "San Onofrio frescoes: attributed by Carli on stylistic grounds, with the testimony of the Vita et miracula"
+      - "Santa Maria di Ronzano and San Clemente al Vomano: attributions of Bologna"
+      - "Workshop: led by artisans associated with Montecassino, according to Matthiae"
+      - "Madonna di Ambro, discussed in this entry: its inscription read as Madonna del Lampo by Marta Vittorini, or derived from 'Amroha' by Gilberto Paolini; linked by Bologna to the Anagni frescoes and the Master of Camerino"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Clear, greenish and bluish colours, the mark of his manner according to Enzo Carli"
+      - "Elongated, frontal Byzantine figures with a more affective relation between them"
+      - "Cloth on panel, with silver leaf beneath the throne drapery, in the Fossa panel"
+      - "A skilled draughtsman of Byzantine origin, without the enamelled effects of other icons in the museum, according to Lucia Arbace"
+      - "The cycle of San Pellegrino at Bominaco as the main local antecedent; a 'common development' links Bominaco, Ronzano and Fossa, according to Valentino Pace"
+      - "Roman painting, after Pietro Cavallini, in mediated form"
+      - "A regional continuum from Bominaco to Ronzano and Fossa, in the analysis of Maria Andaloro"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Santa Maria ad Cryptas at Fossa, whose patron is identified in modern scholarship as Morel de Saour"
+      - "The Celestine community of San Onofrio, under Pietro del Morrone"
+      - "Clerical institutions of the diocese of Chieti"
+      - "Rural devotional communities, such as San Pio near Fontecchio"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "One of the very few painters of thirteenth-century Abruzzo whose name is known from documents and works"
+      - "An anchor for the reconstruction of painting in inland Abruzzo"
+      - "Matthiae saw in the Creation scenes the author's 'creative and original spirit'"
 
 scholars:
   - title: "Andaloro, Maria"

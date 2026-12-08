@@ -5,93 +5,79 @@ subtitle: "Anonymous Duecento painter active between Faenza and Bologna"
 dates: "Active c. 1260-1290 (probable peak around 1280)"
 
 meta:
-  - title: "IDENTITY"
+  - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Conventional notname: Maestro di Faenza"
-      - label: "Named by"
-        value: "Edward Garrison (1949), from the Faenza panel"
-      - label: "Status"
-        value: "Anonymous painter reconstructed through attributed corpus"
-      - label: "Origin"
-        value: "Probably Emilia-Romagna (Faenza-Bologna orbit)"
-      - label: "Chronology"
-        value: "Late XIII century; generally dated to the last quarter of the Duecento"
+        value: "Maestro di Faenza, a conventional name coined by Edward Garrison in 1949"
+      - label: "Name-piece"
+        value: "Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Pinacoteca Comunale di Faenza"
+      - label: "Activity"
+        value: "Emilia-Romagna, probably around Faenza and Bologna, in the last quarter of the thirteenth century"
+      - label: "Documents"
+        value: "None: no birth date, birthplace, family record or death date survives"
 
-  - title: "BIOGRAPHICAL DATA"
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "Known only through a small corpus of paintings and scholarly attributions"
+      - "Described as Romagnol, Emilian-Romagnol or Bolognese"
+      - "His parents, marriage, children and workshop are unknown; recent scholarship has raised the possibility of a workshop"
+      - "Related to the Master of the Franciscan Crucifixes, but not necessarily the same painter"
+      - "Date and cause of death unknown"
+
+  - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth"
-        value: "Unknown; no documentary evidence"
-      - label: "Death"
-        value: "Unknown; no documentary evidence"
-      - label: "Family"
-        value: "Unknown; no secure archival references to parents, marriage, or descendants"
-      - label: "Workshop"
-        value: "Not documented; stylistic consistency suggests workshop context or close circle"
+      - label: "c. 1260–1280"
+        value: "Range of activity given in the entries on the Bolognese panels"
+      - label: "1266–1290"
+        value: "Building of the Augustinian church of San Giovanni Evangelista, Faenza, the possible origin of the Faenza panel"
+      - label: "1275–85"
+        value: "Nativity, Deposition and Lamentation, Pinacoteca Nazionale di Bologna"
+      - label: "c. 1280"
+        value: "The Faenza panel, dated by Giovanni Valagussa (2002)"
+      - label: "1884"
+        value: "The Faenza panel enters the public collections by bequest of the Ospedale Civile"
+      - label: "1949"
+        value: "Edward Garrison coins the name"
+      - label: "1963"
+        value: "Theft of the Stripping of Christ"
 
-  - title: "GEOGRAPHY OF ACTIVITY"
+  - title: "KEY WORKS"
     list:
-      - "Faenza - principal reference point; eponymous panel now in civic collection"
-      - "Bologna - strong stylistic relation to contemporary illumination and panel language"
-      - "Umbria-Romagna corridor - broader devotional and artistic network"
-      - "Possible links to Assisi-related Franciscan visual culture"
+      - "Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Pinacoteca Comunale di Faenza"
+      - "Nativity of Christ, 1275–85, tempera and gold on panel, 22 × 27.5 cm, Pinacoteca Nazionale di Bologna (attribution debated)"
+      - "Deposition from the Cross, 1275–85, tempera and gold on panel, 21 × 25 cm, Pinacoteca Nazionale di Bologna"
+      - "Lamentation over the Dead Christ, 1275–85, tempera on panel, 20.7 × 25 cm, Pinacoteca Nazionale di Bologna"
+      - "Stripping of Christ, stolen in 1963"
 
-  - title: "PATRONS AND COMMISSION CONTEXT"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Likely ecclesiastical or mendicant patrons rather than courtly aristocratic patronage"
-      - "Probable Augustinian context for the Faenza panel (hypothesis tied to San Giovanni Evangelista)"
-      - "Commissions shaped by liturgical and didactic devotional functions"
-      - "Possible donor allusion via inclusion of Saint Peter in the Crucifixion register"
+      - "Nativity: included in the corpus by Luciano Cuppini; given to the Master of Forlì by later scholars, including Giovanni Valagussa (2002)"
+      - "Altarpiece: Cuppini proposed reading the Bolognese panels as fragments of a single six-panel altarpiece, with the Faenza panel at the centre"
+      - "Faenza panel: dated around 1280 by Valagussa, as more mature than the Bolognese panels; some earlier writers proposed a Bolognese origin"
+      - "Lower scene of the Faenza panel: long misidentified as a Descent into Limbo; now read as the Ascension of Saint John the Evangelist"
+      - "Provenance from San Giovanni Evangelista in Faenza: a hypothesis of Anna Tambini, without documentary confirmation"
+      - "Saint Peter in the Crucifixion: read as a reference to the patron's name saint"
 
-  - title: "MEDIA AND TECHNIQUE"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Tempera on panel"
-      - "Gold-ground devotional panel tradition"
-      - "Compact narrative formats"
-      - "Structured register-based composition"
+      - "Between Byzantine formal order and the emotional naturalism of the late Duecento"
+      - "Close to the illuminations then produced in Bologna"
+      - "The Christus patiens of Giunta Pisano, especially in the mature phase"
+      - "Figures that step on the red frame dividing the registers, an early suggestion of depth"
+      - "Sharp contours, calligraphic drapery, and dark flesh with light highlights in the Greek manner"
 
-  - title: "STYLE"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Transitional language between Byzantine formal order and late Duecento emotional naturalism"
-      - "Severe, linear figuration with controlled pathos"
-      - "Narrative compression with clear iconographic hierarchy"
-      - "Early spatial experimentation (figures interacting with frame divisions)"
-      - "Strong relation to Bolognese manuscript culture"
+      - "Ecclesiastical communities, rectors of churches and donors at local altars, not courtly patrons"
+      - "Possibly the Augustinians of San Giovanni Evangelista in Faenza"
+      - "Franciscan and mendicant contexts"
+      - "The urban culture of Bologna, with its manuscripts and panel painting"
 
-  - title: "INFLUENCES"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Giunta Pisano and the Christus patiens model"
-      - "Bolognese miniature painting of the late XIII century"
-      - "Byzantine iconographic inheritance adapted to mendicant devotional needs"
-      - "Regional Emilia-Romagna and Umbrian visual circulation"
-
-  - title: "MAIN WORKS"
-    list:
-      - "Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, Pinacoteca Comunale di Faenza"
-      - "Nativity of Christ, 1275-85, tempera and gold on panel, Pinacoteca Nazionale di Bologna (attribution debated)"
-      - "Deposition from the Cross, 1275-85, tempera and gold on panel, Pinacoteca Nazionale di Bologna"
-      - "Lamentation over the Dead Christ, 1275-85, tempera on panel, Pinacoteca Nazionale di Bologna"
-
-  - title: "ATTRIBUTION NOTES"
-    list:
-      - "Corpus historically linked to Luciano Cuppini's reconstruction of a Bolognese panel group"
-      - "Part of the Bolognese material has been reassigned in later scholarship to the Master of Forli"
-      - "Attribution remains partly open; consensus strongest around the Faenza panel"
-
-  - title: "HISTORICAL SIGNIFICANCE"
-    list:
-      - "Important witness to late Duecento transitions in central-northern Italian panel painting"
-      - "Key example of interaction between panel painting and manuscript visual culture"
-      - "Relevant to the spread of affective Passion iconography in mendicant contexts"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Giunta Pisano"
-        url: "/Content/Artists/XIII-c/Giunta-Pisano.html"
-      - title: "Maestro dei Crocifissi francescani"
-        url: "/Content/Artists/XIII-c/Maestro-dei-Crocifissi-francescani.html"
-      - title: "Margarito"
-        url: "/Content/Artists/XIII-c/Margarito.html"
+      - "A scholarly construction grounded in objects; his recognition began only in modern connoisseurship"
+      - "The Lamentation is cited by Corrado Bologna (2004) as a key moment in the spread of this iconography in Emilia-Romagna"
+      - "A witness to the transition of panel painting in central and northern Italy in the late thirteenth century"
 
 scholars:
   - title: "Cuppini, Luciano"
@@ -126,7 +112,7 @@ The artist’s patrons can be identified only indirectly, through iconography, l
 
 The presence of St. Peter in the upper register of the Faenza panel has been read as a possible allusion to the commissioner, which suggests a patron with a specific devotional identity or personal name saint. That interpretation is cautious, not definitive, but it is one of the few clues available for patronage. The panel’s carefully layered imagery also implies a patron who valued learned iconography. A commission of this kind required both doctrinal clarity and a painter capable of narrative compression. The patron was likely attentive to the local prestige of image-making in Faenza and Bologna.
 
-More broadly, the artist seems to have worked for Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> and mendicant contexts, or at least for communities influenced by Franciscan devotional culture. The close relation of his style to Giunta Pisano and to the new *Christus patiens* iconography places him within a religious environment in which the suffering Christ became central. The Franciscan orbit is especially important for the related Master of the Franciscan Crucifixes, whose works are linked to Assisi, Bologna, and the Umbria-Romagna area. Although that is a related but not identical attribution, it shows the same devotional market. Such commissions favored emotionally direct imagery and large, legible forms.
+More broadly, the artist seems to have worked for Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> and mendicant contexts, or at least for communities influenced by Franciscan devotional culture. The close relation of his style to [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and to the new *Christus patiens* iconography places him within a religious environment in which the suffering Christ became central. The Franciscan orbit is especially important for the related [Master of the Franciscan Crucifixes](/Content/Artists/XIII-c/Maestro-dei-Crocifissi-francescani.html), whose works are linked to Assisi, Bologna, and the Umbria-Romagna area. Although that is a related but not identical attribution, it shows the same devotional market. Such commissions favored emotionally direct imagery and large, legible forms.
 
 The likely patrons of the Faenza artist were therefore ecclesiastical communities, rectors of churches, or donors attached to local altars and devotional institutions. The surviving works do not suggest aristocratic court patronage. Instead, they point to the urban religious culture of central-northern Italy in the later Duecento. The panel paintings would have served prayer, processions, or altar display. This makes patronage less personal than institutional, even when a saintly dedication may reflect the donor’s identity.
 

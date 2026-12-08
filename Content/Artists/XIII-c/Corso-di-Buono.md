@@ -3,61 +3,75 @@ layout: entry
 title: Corso di Buono
 subtitle: Also known through documents as a Florentine painter and rector of the Painters' Guild
 dates: c. 1250/1260 – after 1295
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Full name
-        value: Corso di Buono
-      - label: Occupation
-        value: Painter
-      - label: Civic office
-        value: Rector of the Painters' Guild, 1295
-      - label: Place of activity
-        value: Florence and the Florentine contado
-      - label: Death
-        value: After 1295; exact date unknown
+      - label: "Name"
+        value: "Corso di Buono, son of Buono"
+      - label: "Signed work"
+        value: "Frescoes in San Lorenzo, Montelupo Fiorentino, 1284, with his signature"
+      - label: "Office"
+        value: "Rector of the Painters' Guild in 1295, with Rossello di Lottiere"
+      - label: "Family"
+        value: "A brother, Segnorello di Buono; his wife Lore, recorded in later documents as his widow"
+      - label: "Activity"
+        value: "Florence and its contado"
 
-  - title: Family
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "Born presumably around the middle of the thirteenth century, in Florence or its territory; his guild office suggests a birth no later than 1250 or 1260"
+      - "The Montelupo cycle is his only confirmed work; the other works are attributions"
+      - "No documented children; no signed works by his brother Segnorello"
+      - "Date, place and cause of death unknown; presumed shortly after 1295"
+
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Father
-        value: Buono
-      - label: Sibling
-        value: Segnorello di Buono
-      - label: Spouse
-        value: Lore, later recorded as his widow
+      - label: "1284"
+        value: "Frescoes in the Pieve of San Lorenzo, Montelupo Fiorentino"
+      - label: "1295"
+        value: "Rector of the Painters' Guild"
+      - label: "After 1295"
+        value: "Death, presumably in the last years of the thirteenth century or the first years of the fourteenth; Lore later recorded as his widow"
 
-  - title: Patrons
+  - title: "KEY WORKS"
     list:
-      - Pieve of San Lorenzo, Montelupo Fiorentino — fresco cycle of 1284
-      - Arte di Calimala — Baptistery mosaics, including the Stories of St. John the Baptist
-      - Rural parish clergy, mendicant houses, and lay confraternities in Florence and its contado
+      - "Christ Pantocrator among cherubs, Saint John the Evangelist and the Miracles of Saint John the Evangelist, with the painter's signature, 1284, fresco, San Lorenzo, Montelupo Fiorentino"
+      - "Mosaics of the Stories of Saint John the Baptist, vault of the Baptistery, Florence (attributed)"
+      - "Frescoes in the Oratory of San Jacopo at Girone (attributed)"
+      - "Frescoes in Sant'Andrea a Mosciano (attributed)"
+      - "Madonna della Misericordia (attributed)"
+      - "Madonna and Child enthroned with Saints, panel sold at Christie's"
 
-  - title: Key Works
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - Saint John the Evangelist — fresco, San Lorenzo, Montelupo Fiorentino, 1284
-      - Corso di Buono's signature — fresco, San Lorenzo, Montelupo Fiorentino, 1284
-      - Christ Pantocrator among cherubs — fresco, San Lorenzo, Montelupo Fiorentino, 1284
-      - The Miracle of Saint John the Evangelist — fresco, San Lorenzo, Montelupo Fiorentino, 1284
-      - Baptistery vault mosaics, Stories of St. John the Baptist — attributed by Luciano Bellosi
+      - "Baptistery mosaics: Corso identified as a key hand by art historians, notably Luciano Bellosi"
+      - "Girone, Sant'Andrea a Mosciano, the Madonna della Misericordia and the Christie's panel: attributions, not documented works"
+      - "Journeys to Assisi and Rome: suggested by his style; no document places him there"
 
-  - title: Artistic Influences
+  - title: "STYLE AND FORMATION"
     list:
-      - Cimabue — monumental figure style, emotional gravitas, and Florentine workshop culture
-      - Coppo di Marcovaldo — expressive weight and darker Florentine inheritance
-      - Pietro Cavallini and the Roman school — volumetric forms and spatial authority
-      - Duccio — selective refinement of gesture and drapery
-      - Byzantine art — iconic formulas, gold grounds, and hieratic compositions
+      - "Cimabue the primary influence; Corso perhaps worked under or beside him, possibly at the Baptistery"
+      - "The expressive weight of Coppo di Marcovaldo"
+      - "Volume and spatial authority from Pietro Cavallini and the Roman school"
+      - "Selective borrowings from the young Duccio"
+      - "The maniera greca joined to a new emphasis on narrative and emotion"
+      - "Deep-set, almond-shaped eyes, long noses and small pursed mouths"
+      - "Figures standing on clouds beside the Virgin at Girone"
 
-  - title: Documentary Record
-    pairs:
-      - label: Earliest secure document
-        value: 1284, the San Lorenzo cycle at Montelupo Fiorentino
-      - label: Guild office
-        value: Rector of the Painters' Guild in 1295
-      - label: Later family references
-        value: Mention of his wife Lore as widow and of a brother, Segnorello di Buono
-      - label: Career span
-        value: Documented in the late thirteenth century; no exact death record survives
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The clergy of the Pieve of San Lorenzo, Montelupo Fiorentino"
+      - "The Arte di Calimala, responsible for the Baptistery of Florence"
+      - "Probably confraternities, mendicant houses and private patrons"
+      - "The Arte dei Medici e Speziali, which eventually took in the painters"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "A bridge between the generation of Coppo di Marcovaldo and the rise of Giotto"
+      - "No school of followers carried his name into the new century"
+      - "The Montelupo cycle helps to date similar anonymous frescoes"
+      - "Fragments of the Montelupo frescoes made visible again by modern restorations"
 
 scholars:
   - title: "Bellosi, Luciano"

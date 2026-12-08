@@ -3,76 +3,95 @@ layout: entry
 title: Maestro di Tressa
 subtitle: Anonymous Sienese painter
 dates: active c. 1215 – c. 1240
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Name
-        value: Anonymous — conventional *notname* established by Edward B. Garrison (1949)
-      - label: Named after
-        value: Church of Santa Maria a Tressa, Sienese contado
-      - label: Born
-        value: Unknown; presumably late XII century, Siena or surroundings
-      - label: Died
-        value: Unknown; presumably c. 1240–1250
-      - label: Nationality
-        value: Italian (Sienese)
-      - label: Active period
-        value: c. 1215 – c. 1240
-      - label: Media
-        value: Tempera and gold leaf on panel; pastiglia relief
+      - label: "Name"
+        value: "Maestro di Tressa, a conventional name established by Edward Garrison in his study of Italian Romanesque panel painting (1949)"
+      - label: "Named after"
+        value: "The church of Santa Maria a Tressa, near Siena, from which the Madonna di Tressa comes"
+      - label: "Activity"
+        value: "Siena, between about 1215 and 1240"
+      - label: "Documents"
+        value: "None: his name appears in no documentary record"
+      - label: "Earliest work"
+        value: "Paliotto del Salvatore, dated November 1215 by its inscription, the oldest dated work of the Sienese school"
 
-  - title: Patrons
+  - title: "IDENTITY AND LIMITS"
     list:
-      - Cathedral Chapter of Siena — Opera del Duomo (Madonna dagli occhi grossi, c. 1225)
-      - Benedictine or canonical community, Siena (Paliotto del Salvatore, 1215)
-      - Church of Santa Maria a Tressa, Sienese contado (Madonna di Tressa, c. 1230–40)
-      - Chigi Saracini noble family, Siena (Madonna and Child with Angels and Saints, c. 1240)
-      - Confraternity or canonical community devoted to the cult of Saint John the Baptist (Storie di san Giovanni Battista, location unknown)
+      - "An anonymous painter: Garrison grouped five related works under the name on formal and stylistic grounds"
+      - "No birth record, guild document, contract or testament is associated with him"
+      - "His family, training and travels can be reconstructed only by inference from the works"
+      - "Date and cause of death unknown; the surviving works stop around 1240"
 
-  - title: Key Works
-    list:
-      - Paliotto del Salvatore (Savior Blessing and Stories of the True Cross), 1215 — Pinacoteca Nazionale, Siena (98 × 198 cm)
-      - Madonna dagli occhi grossi (Madonna with the Big Eyes), c. 1225 — Museo dell'Opera del Duomo, Siena (97 × 67 cm)
-      - Madonna di Tressa, c. 1230–1240 — Museo Diocesano, Siena (75.5 × 56.5 cm)
-      - Madonna and Child with Angels and Saints, c. 1240 — Chigi Saracini Collection, Siena (93 × 52 cm)
-      - Two panels with Storie di san Giovanni Battista — location unknown
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "November 1215"
+        value: "Paliotto del Salvatore, dated by the inscription on its frame"
+      - label: "c. 1225"
+        value: "Madonna dagli occhi grossi, for the high altar of Siena Cathedral"
+      - label: "c. 1230–1240"
+        value: "Madonna di Tressa"
+      - label: "c. 1240"
+        value: "Madonna and Child with Angels and Saints, Chigi Saracini Collection"
+      - label: "September 1260"
+        value: "On the eve of Montaperti, the Sienese, led by the podestà Bonaguida Lucari, make their vow before the Madonna dagli occhi grossi"
+      - label: "1949"
+        value: "Edward Garrison establishes the name and the core corpus"
 
-  - title: Artistic Influences
+  - title: "KEY WORKS"
     list:
-      - Byzantine art — frontal figures, hierarchical scaling, gold ground, linear drapery highlights, Hodegetria type
-      - Central Italian Romanesque — material weight, sculptural drapery quality, robust corporeality
-      - Roman Early Christian and Paleo-Christian art — Maiestas Domini iconography, mandorla tradition
-      - Carolingian and Ottonian illuminated manuscripts — compositional models for multi-scene narrative panels
-      - Roman late-twelfth-century altar panels (Lazio and Umbrian workshops) — multi-scene retable format
-      - Berlinghiero Berlinghieri and Lucchese tradition — influence visible in the Madonna di Tressa
+      - "Paliotto del Salvatore (The Saviour Blessing and Stories of the True Cross), 1215, tempera and gold leaf on panel, 98 × 198 cm, Pinacoteca Nazionale, Siena"
+      - "Madonna dagli occhi grossi (Madonna with the Big Eyes), c. 1225, tempera and gold leaf on panel, 97 × 67 cm, Museo dell'Opera del Duomo, Siena"
+      - "Madonna di Tressa, c. 1230–1240, tempera and gold leaf on panel, 75.5 × 56.5 cm, Museo Diocesano, Siena"
+      - "Madonna and Child with Angels and Saints, c. 1240, tempera and gold leaf on panel, 93 × 52 cm, Chigi Saracini Collection, Siena"
+      - "Two panels with Stories of Saint John the Baptist, from a larger dossale, location unknown"
 
-  - title: Innovations
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - Founding visual language of the Sienese school — earliest coherent pictorial personality in Duecento Siena
-      - Systematic use of pastiglia three-dimensional relief technique for halos and crowns
-      - Synthesis of Romanesque corporeality with Byzantine iconic conventions
-      - Narrative multi-scene compositional format adapted to the Tuscan altarpiece tradition
-      - Paliotto del Salvatore (1215) remains the oldest dated work of the Sienese school
+      - "Function of the Paliotto del Salvatore: an altar frontal or an altarpiece placed above the altar"
+      - "Patron of the Paliotto: possibly the cathedral chapter or a Benedictine community; its programme is linked with the dedication of the abbey of San Salvatore e Alessandro in Fontebuona"
+      - "Name of the Madonna dagli occhi grossi: from the size of the eyes, or from the circular ex-votos once hung around the face"
+      - "Madonna di Tressa: from the church of Santa Maria a Tressa, perhaps conceived for Siena Cathedral"
+      - "Chigi Saracini panel: the two standing saints are generally identified as Anne and Joachim"
 
-  - title: Related Artists
+  - title: "STYLE AND FORMATION"
     list:
-      - Guido da Siena (principal successor in the Sienese school)
-      - Duccio di Buoninsegna (indirect successor — inherits the Sienese Marian tradition)
-      - Berlinghiero Berlinghieri (contemporary influence from Lucca)
-      - Coppo di Marcovaldo (Florentine contemporary whose style later supplanted his)
+      - "Byzantine frontality, hierarchical scale, gold ground and linear highlights on the drapery"
+      - "The weight and sculptural drapery of the central Italian Romanesque"
+      - "Large almond-shaped eyes, a long narrow nose and a small closed mouth"
+      - "Raised pastiglia in halos and crowns"
+      - "The multi-scene format of Romanesque altar panels from Lazio and Umbrian workshops; the Maiestas Domini tradition"
+      - "Hints of Lucchese innovations, such as those of Berlinghiero Berlinghieri, in the Madonna di Tressa"
+      - "A silver ground, now darkened, in the Chigi Saracini panel"
 
-  - title: Scholarly References
+  - title: "PATRONAGE AND SETTING"
     list:
-      - Edward B. Garrison — Italian Romanesque Panel Painting (1949); established the notname and core corpus
-      - Cesare Brandi — Sienese school historiography
-      - John White — Art and Architecture in Italy 1250–1400
+      - "Only ecclesiastical or quasi-ecclesiastical patrons; no secular civic commissions"
+      - "The Opera del Duomo and the canons of Siena Cathedral, for the Madonna dagli occhi grossi"
+      - "The rural church of Santa Maria a Tressa"
+      - "The Sienese urban aristocracy, through the panel now in the Chigi Saracini collection"
+      - "A patron devoted to Saint John the Baptist, perhaps a confraternity, a hospital or a canonical community"
+      - "Siena's growing wealth, its banking families and the Via Francigena"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "The most significant painter of the first half of the thirteenth century in Siena, and the first figure of the Sienese pictorial tradition"
+      - "The Madonna dagli occhi grossi became the focal image of Sienese civic piety"
+      - "His manner lost favour as Coppo di Marcovaldo and others brought newer currents to Siena"
+      - "The cathedral Madonna anticipates Duccio's Maestà"
+
+scholars:
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
 ---
 
 The *Maestro di Tressa* was an anonymous Italian painter active in Siena between approximately 1215 and 1240, widely recognized as the most significant artistic personality of the first half of the thirteenth century in the Sienese school. His conventional name derives from the small church of Santa Maria a Tressa, located in the countryside near Siena, from which one of his most important works originates.
 
 ## Identity and the Problem of Anonymity
 
-The figure known to art history as the Maestro di Tressa does not appear in any documentary record by name, and his identity remains one of the most tantalizing unsolved questions in the study of early Italian painting. The conventional designation, a so-called *notname*, or name of convenience, was established by the American scholar Edward B. Garrison in his foundational 1949 study of Italian Romanesque panel painting, in which he grouped five related works of early Duecento Sienese production under this single artistic personality. 
+The figure known to art history as the Maestro di Tressa does not appear in any documentary record by name, and his identity remains one of the most tantalizing unsolved questions in the study of early Italian painting. The conventional designation, a so-called *notname*, or name of convenience, was established by the American scholar [Edward B. Garrison](/scholars.html#garrison-edward) in his foundational 1949 study of Italian Romanesque panel painting, in which he grouped five related works of early Duecento Sienese production under this single artistic personality. 
 
 Garrison's attribution rested on formal and stylistic criteria rather than any archival evidence, and subsequent scholarship has largely confirmed and refined his grouping, recognizing the Maestro di Tressa as the inaugural figure of the Sienese pictorial tradition. The artist worked in a cultural environment that, like much of central Italy in the early thirteenth century, was navigating the competing pulls of the residual Romanesque tradition and the expanding influence of Byzantine pictorial conventions, and his works represent an extraordinary synthesis of these two tendencies. Because no birth record, guild document, contract, or testament has ever been associated with him, all biographical reconstruction must proceed through the indirect evidence of the works themselves and through the broader cultural history of Siena in the decades following the year 1200.
 
