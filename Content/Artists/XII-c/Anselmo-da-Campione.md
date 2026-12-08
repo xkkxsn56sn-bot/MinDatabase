@@ -2,7 +2,7 @@
 layout: entry
 title: Anselmo da Campione
 subtitle: Campionese master of Romanesque sculpture and architecture at Modena Cathedral
-dates: c. 1130-1145 - c. 1235
+dates: c. 1130-1145 - after 1209
 
 meta:
   - title: "CORE DATA"
@@ -37,8 +37,6 @@ meta:
         value: "The massaro Alberto directs the works at Modena Cathedral"
       - label: "1208–1225"
         value: "The massaro Bozzalino is active; he commissions the ambone on the left side of the pontile"
-      - label: "Around 1235"
-        value: "Conventional date of his death"
       - label: "1244"
         value: "Enrico di Ottavio renews the “perpetual” contract with Modena Cathedral"
       - label: "1386–1638"
@@ -117,7 +115,7 @@ Each of these programs was tailored to the specific liturgical and spatial funct
 
 The *Ghirlandina*<a href="/endnotes.html#fn-ghirlandina" class="footnote"><sup>2</sup></a>, whose later completion and decorative elements were handled by Anselmo’s successors, also bears traces of the same patronage mechanisms, since the tower’s construction and adornment were closely tied to the city’s communal identity and the prestige of the bishopric. The patronage of urban elites, often expressed through votive donations or through the commissioning of specific altars and chapels, further diversified the scope of Anselmo’s work, allowing him to respond to both private devotional needs and public ceremonial functions. Ultimately, the patronage of Modena Cathedral functioned as a cumulative rather than episodic force, ensuring that Anselmo’s contributions were not isolated interventions but integrated components of a continuous, evolving project that spanned several papal and episcopal administrations. This long‑term patronage environment enabled the Campionesi, under Anselmo’s leadership, to develop a distinctive sculptural language that responded consistently to the expectations of the cathedral’s ecclesiastical and civic patrons while leaving room for stylistic experimentation within clearly defined theological and architectural boundaries.
 
-Beyond the immediate circle of Modena’s cathedral, Anselmo’s patrons included other ecclesiastical institutions and possibly noble or civic entities in Lombardy and the wider Lombard–Emilian region, though the surviving documentation for these secondary commissions is fragmentary. The presence of Apostles sculpted for the north aisle of the cathedral of Milan and of an ark or arca under the high altar of the cathedral of Parma has been associated with his workshop, implying that other episcopal sees recognized the Campionese style as suitable for prestigious liturgical settings. In these cases, local bishops or chapters would have acted as patrons similar to those at Modena, commissioning works that balanced didactic clarity with sculptural grandeur.
+Beyond the immediate circle of Modena’s cathedral, Anselmo’s patrons included other ecclesiastical institutions and possibly noble or civic entities in Lombardy and the wider Lombard–Emilian region, though the surviving documentation for these secondary commissions is fragmentary. The eight Apostles now set into the inner wall of the north aisle of Milan Cathedral and the ark or arca under the high altar of the cathedral of Parma have been associated with his workshop, implying that other episcopal sees recognized the Campionese style as suitable for prestigious liturgical settings. In these cases, local bishops or chapters would have acted as patrons similar to those at Modena, commissioning works that balanced didactic clarity with sculptural grandeur.
 
 The attribution of such projects to Anselmo or his immediate followers points to a broader patronage network in which cathedral chapters competed for the services of well‑regarded workshops, often sustaining long‑term relationships that extended beyond a single commission. This pattern suggests that Anselmo’s reputation as a master of Romanesque sculpture had spread beyond Modena, so that his workshop was sought after by other bishops who wished to emulate the richly decorated interiors of the Modenese cathedral. The patronage of these other churches, while less well documented than that of Modena, still reveals a common pattern: the emphasis on apostolic, Passion, and Marian themes, the integration of sculpture with architectural elements, and the use of marble reliefs to demarcate sacred and liturgical spaces.
 
@@ -213,7 +211,7 @@ Even within a single city, Anselmo’s working life would have involved frequent
 
 ## Death
 
-Anselmo’s death is conventionally dated to the mid‑thirteenth century, around 1235, though the precise circumstances of his passing are not recorded in the surviving documentation. The absence of detailed biographical information suggests that he died in relative obscurity compared to his later fame, and that his death occurred after a long period of activity centered on Modena Cathedral and its associated projects. The causes of his death are unknown, as medieval sources rarely specify medical details for artisans, even those of Anselmo’s stature.
+Anselmo’s death date is not recorded. According to the *Dizionario Biografico degli Italiani*, he was active at Modena between the second half of the twelfth century and the early thirteenth, and he appears as a witness in a deed of 1209. The absence of detailed biographical information suggests that he died in relative obscurity compared to his later fame, and that his death occurred after a long period of activity centered on Modena Cathedral and its associated projects. The causes of his death are unknown, as medieval sources rarely specify medical details for artisans, even those of Anselmo’s stature.
 
 It is likely that he succumbed to age‑related illness or to the physical toll of a career spent in stone‑working, but this remains speculative. The most reliable indication of his passing is the gradual emergence of his sons and grandchildren—Alberto, Jacopo, Ottavio, and Enrico—as the primary figures in the Campionese workshop by the 1240s, a transition that suggests Anselmo had either retired or died by that time. The renewal of the “perpetual” contract linking the Campionesi to Modena Cathedral in 1244, signed by his grandson Enrico, marks the formal transfer of responsibility from one generation to the next and effectively closes the chapter begun by Anselmo at the end of the twelfth century. Despite the lack of biographical detail, Anselmo’s legacy persisted in the form of the sculptural programs he initiated and the workshop traditions he helped to institutionalize, ensuring that his influence extended well beyond his own lifetime.
 
@@ -278,21 +276,21 @@ Research and restoration work have revealed *traces of polychromy*: the backgrou
 
 <figure>
   <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-02.jpg" alt="Figures of Saints and Apostles">
-  <figcaption>Figures of Saints and Apostles, 1180-90, red Verona marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano.</figcaption>
+  <figcaption>Figures of Saints and Apostles, late 12th or early 13th century, red marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-04.jpg" alt="Figures of Saints and Apostles">
-  <figcaption>Figures of Saints and Apostles, 1175-84, red Verona marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano.</figcaption>
+  <figcaption>Figures of Saints and Apostles, late 12th or early 13th century, red marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano.</figcaption>
 </figure>
 
 The two images show two rectangular marble reliefs, arranged symmetrically along an interior wall, featuring rows of four standing saints/apostles within architectural niches supported by small columns. Each slab is arranged as a continuous frieze: a base with small plinths, four frontal figures in very shallow high relief, columns with Corinthian or composite capitals, and round arches surmounted by a decorated band.
 
-The panels appear to be carved from a single block of stone for each slab, with a rather shallow relief and largely “smoothed” surfaces, typical of Lombard Romanesque sculpture in the Campione tradition. The warm coloration, tending toward reddish-brown with light veins, suggests a local marble (likely a pinkish Lombard marble) rather than the white-gray Candoglia marble used in the Gothic construction of the Duomo; the use of a single slab for four figures indicates a cohesive project, conceived as a reused pluteus face or as a continuous frieze in its original form.
+The panels appear to be carved from a single block of stone for each slab, with a rather shallow relief and largely “smoothed” surfaces, typical of Lombard Romanesque sculpture in the Campione tradition. The warm coloration, tending toward reddish-brown with light veins, suggests a coloured marble rather than the white-gray Candoglia marble used in the Gothic construction of the Duomo; the use of a single slab for four figures indicates a cohesive project, conceived as a reused pluteus face or as a continuous frieze in its original form.
 
 Each figure is depicted standing, wearing a long tunic and a cloak wrapped around the body, with feet resting on a small base set atop a continuous horizontal band. The proportions are elongated, with slender bodies, relatively large heads, and accentuated hands that emphasize the gesture of presenting a book or an attribute; this lends a solemn, hieratic air, typical of apostolic iconography. The garments feature vertical and diagonal folds that build the volume of the bodies through the overlapping of panels, with a fairly regular rhythm reminiscent of “organ pipes,” attributable to a mature phase of the Romanesque period, close to the culture of Wiligelmo and the Campionesi.
 
-The two slabs originate from the *Basilica of Santa Maria Maggiore*, and today set into the walls of Milan Cathedral, in the baptismal area.
+The two slabs are now set into the inner wall of the north aisle of Milan Cathedral; according to the *Dizionario Biografico degli Italiani*, they were found in the nineteenth century in the vaults of the Camposanto. They are traditionally associated with the *Basilica of Santa Maria Maggiore*.
 
 The Basilica of Santa Maria Maggiore in Milan, the *basilica vetus*, was the liturgical heart of the city for nearly a millennium before the Gothic Duomo, and its history is intertwined with that of these Romanesque reliefs. It was a layered cathedral, founded in the early Christian era, renovated in the Carolingian-Romanesque style, and finally sacrificed, beginning in 1386, to make way for the new Visconti cathedral.
 

@@ -51,7 +51,7 @@ meta:
       - "Virgin and Child Enthroned and Four Saints (Maestà from San Gaggio), c. 1290, Galleria dell'Accademia, Florence"
       - "Polyptych from the Artaud de Montor collection, c. 1310: Christ Blessing, Saint Peter and Saint James Major, National Gallery of Art, Washington; Saint John the Baptist, Musée des beaux-arts de Chambéry"
       - "Tabernacle with the Madonna and Child and the Crucifixion, Gemäldegalerie, Berlin"
-      - "Dossale with Passion scenes, with the Magdalen Master, c. 1310, Timken Art Gallery, San Diego"
+      - "Dossale with Passion scenes, with the Magdalen Master, 1290s, Timken Art Gallery, San Diego"
       - "Tabernacle with the Madonna, Saint Paul, a female saint and nine Passion scenes, Christ Church Gallery, Oxford"
       - "Tabernacle with a kneeling donor, Brooks Memorial Art Gallery, Memphis"
       - "Deposition and Entombment, c. 1275–80, Rijksmuseum, Amsterdam"
@@ -62,7 +62,7 @@ meta:
     list:
       - "Artaud de Montor polyptych: published as Cimabue in the catalogue of 1843 and given to Cimabue by the young Bernard Berenson; the attribution to Grifo remained controversial for decades"
       - "Crawford triptych: the central Tebaide is so close to a Byzantine prototype that Luciano Bellosi observed it looks at first glance like the work of another hand"
-      - "Berlin tabernacle: attributed independently by Luciano Bellosi and Angelo Tartuferi in 1985 and 1986; dated to the mid-1280s in the text and 1300–05 in the caption"
+      - "Berlin tabernacle: attributed independently by Luciano Bellosi and Angelo Tartuferi in 1985 and 1986; dated to the mid-1280s"
       - "'Grifa Tancredi', Perugia, 1281: a probable, not certain, identification"
       - "'Grifo del fu Tancredi di Montegonzi', 1328: identification considered unlikely by most scholars, as by the Treccani entry of Angelo Tartuferi"
       - "The four saints of the San Gaggio Maestà: their identification is discussed"

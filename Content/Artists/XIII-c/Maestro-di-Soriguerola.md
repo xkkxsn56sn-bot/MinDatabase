@@ -45,8 +45,6 @@ meta:
         value: "Altar panel of Sant Miquel de Soriguerola (date in the caption)"
       - label: "1305-10"
         value: "Altar frontal of Sant Cristòfol de Toses and the two side panels in Barcelona (dates in the captions)"
-      - label: "1330-35"
-        value: "Altar frontal of Santa Eugènia de Saga (date in the caption)"
       - label: "1930"
         value: "Chandler Rathfon Post notes the affinities between the Soriguerola panel and other works from the Cerdanya and Ripollès"
       - label: "1932"
@@ -61,7 +59,7 @@ meta:
       - "Altar panel of Sant Miquel de Soriguerola, Barcelona, Museu Nacional d'Art de Catalunya"
       - "Altar frontal of Sant Cristòfol de Toses, Barcelona, Museu Nacional d'Art de Catalunya"
       - "Supplicant Soul between Saint Peter and Saint Paul, side panel, Barcelona, Museu Nacional d'Art de Catalunya"
-      - "Saint Michael Weighing Souls, side panel from the Ribes area, Barcelona, Museu Nacional d'Art de Catalunya"
+      - "Saint Michael Weighing Souls, side panel from Sant Cristòfol de Toses, Barcelona, Museu Nacional d'Art de Catalunya"
       - "Saint Peter and Paul and Saint Michael Weighing Souls, two panels from the Vall de Ribes, Vic, Museu Episcopal (MEV 9695 and MEV 9694)"
       - "Altar frontal of Santa Eugènia de Saga, Paris, Musée des Arts Décoratifs (attributed)"
       - "Altar frontal of Sant Vicenç de La Llaguna (attributed)"
@@ -341,7 +339,7 @@ The image served a catechetical and liturgical function: it visually illustrated
 
 <figure>
   <img src="/Images/Maestro-di-Soriguerola/image-7.jpg" alt="The Altar Frontal of Santa Eugènia de Saga">
-  <figcaption>The Altar Frontal of Santa Eugènia de Saga, 1330-35, tempera on wood, Musée des Arts Décoratifs, Paris.</figcaption>
+  <figcaption>The Altar Frontal of Santa Eugènia de Saga, tempera on wood, Musée des Arts Décoratifs, Paris.</figcaption>
 </figure>
 
 The altar frontal of Santa Eugènia de Saga, attributed to the Master of Soriguerola, is a paneled altar frontal that narrates, in a continuous narrative and using a late-Romanesque style already leaning toward linear Gothic, the main episodes of the legend of Saint Eugenia, depicted as a noble maiden and Christian martyr.

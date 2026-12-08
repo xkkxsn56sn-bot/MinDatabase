@@ -2,7 +2,7 @@
 layout: entry
 title: "Andrea de' Bartoli (Andrea da Bologna)"
 subtitle: "Bolognese painter-illuminator of the Trecento active between manuscript culture, courtly commissions, and monumental fresco cycles"
-dates: "Documented c. 1355–1369; b. probably early XIV century (Bologna?); d. unknown, likely after 1369"
+dates: "Documented c. 1355–1368; b. probably early XIV century (Bologna?); d. unknown, likely after 1368"
 
 meta:
   - title: "CORE DATA"
@@ -14,7 +14,7 @@ meta:
       - label: "Family"
         value: "Brother of Bartolomeo de' Bartoli, poet and calligrapher, author of the Canzone delle Virtù e delle Scienze"
       - label: "Documents"
-        value: "Activity documented from 1355; payments from 1359 in the archives of the Collegio di Spagna; last certain reference in 1369"
+        value: "Activity documented from 1355; payments from 1359 in the account book of Cardinal Albornoz's treasurer; last certain reference in 1368"
       - label: "Principal patron"
         value: "Cardinal Egidio Albornoz"
 
@@ -30,19 +30,19 @@ meta:
       - label: "1355"
         value: "Beginning of his documented activity"
       - label: "1359"
-        value: "Payments for illuminated manuscripts recorded in the archives of the Collegio di Spagna; work at Cesena for Albornoz"
+        value: "Payment at Cesena for illuminating books written by his brother Bartolomeo, recorded in the account book of Albornoz's treasurer"
       - label: "c. 1365"
         value: "Frescoes in the Visconti castle at Pavia, under Cardinal Androin de la Roche"
       - label: "1368"
-        value: "Frescoes of the Chapel of Saint Catherine, Lower Church of San Francesco, Assisi, for Federico Alvarez: 450 florins, and 10 more for painting the cardinal's tomb"
+        value: "Frescoes of the Chapel of Saint Catherine, Lower Church of San Francesco, Assisi, for Federico Alvarez: 450 florins, and 10 more for painting the cardinal's tomb; last certain reference"
       - label: "1369"
-        value: "Last certain reference, in connection with the Assisi frescoes; Fermo polyptych signed by Andrea da Bologna"
+        value: "Fermo polyptych signed by Andrea da Bologna"
       - label: "1372"
         value: "Our Lady of Humility, Corridonia, signed and dated"
 
   - title: "KEY WORKS"
     list:
-      - "Illuminations for Bartolomeo de' Bartoli's Canzone delle Virtù e delle Scienze, 1358–68, ms. 599, Musée Condé, Chantilly"
+      - "Illuminations for Bartolomeo de' Bartoli's Canzone delle Virtù e delle Scienze, before 1349, ms. 599, Musée Condé, Chantilly"
       - "Stories of Saint Catherine of Alexandria and standing saints, 1368, fresco, Chapel of Saint Catherine, Lower Church of San Francesco, Assisi"
       - "Christ Blessing, Geometry and Saints Stephen and Leonard, c. 1365, fresco, chapel of the Castello Visconteo, Pavia"
       - "Polyptych, signed and dated 1369, Fermo"
@@ -103,9 +103,9 @@ The brothers' collaborative work on the illuminated manuscript of the "Canzone d
 
 ## Patronage
 
-Cardinal Egidio Albornoz emerged as the most significant patron in Andrea de' Bartoli's career, establishing a relationship that would define the artist's most important commissions and secure his place in the artistic history of the fourteenth century. Albornoz, appointed by Pope Innocent VI<a href="/endnotes.html#fn-innocent-vi" class="footnote"><sup>2</sup></a> as papal legate and vicar general for Italy in 1353, was tasked with recovering the papal territories that had been lost during the Avignon papacy, making him one of the most powerful and influential figures in Italian politics and culture. The cardinal's patronage of Andrea began as early as 1359, when documents from the Collegio di Spagna archives recorded payments for illuminated manuscripts created by the artist to complement texts written by his brother Bartolomeo.
+Cardinal Egidio Albornoz emerged as the most significant patron in Andrea de' Bartoli's career, establishing a relationship that would define the artist's most important commissions and secure his place in the artistic history of the fourteenth century. Albornoz, appointed by Pope Innocent VI<a href="/endnotes.html#fn-innocent-vi" class="footnote"><sup>2</sup></a> as papal legate and vicar general for Italy in 1353, was tasked with recovering the papal territories that had been lost during the Avignon papacy, making him one of the most powerful and influential figures in Italian politics and culture. The cardinal's patronage of Andrea is documented from 18 August 1359, when he was paid at Cesena for illuminating books written by his brother Bartolomeo, according to the account book of the cardinal's treasurer.
 
-This early commission demonstrates the cardinal's appreciation for the integrated literary and artistic talents of the de' Bartoli brothers, as well as his understanding of the power of illuminated manuscripts in projecting ecclesiastical authority and cultural sophistication. Albornoz's establishment of the Collegio di Spagna in Bologna in 1361, endowed specifically for Spanish students at the university, created an institutional framework that would preserve documents relating to Andrea's work for centuries. The cardinal's patronage extended beyond mere artistic appreciation to encompass a strategic vision of cultural and political influence, using artistic commissions to assert papal authority and create lasting monuments to his legacy.
+This early commission demonstrates the cardinal's appreciation for the integrated literary and artistic talents of the de' Bartoli brothers, as well as his understanding of the power of illuminated manuscripts in projecting ecclesiastical authority and cultural sophistication. The cardinal's patronage extended beyond mere artistic appreciation to encompass a strategic vision of cultural and political influence, using artistic commissions to assert papal authority and create lasting monuments to his legacy.
 
 Cardinal Androin de la Roche<a href="/endnotes.html#fn-androin-de-la-roche" class="footnote"><sup>3</sup></a>, who succeeded Albornoz in certain administrative roles, continued this tradition of patronage, commissioning Andrea to create frescoes for the Visconti palace at Pavia in 1365. This expansion of patronage beyond Albornoz demonstrates Andrea's growing reputation and the interconnected nature of ecclesiastical patronage networks in fourteenth-century Italy. Federico Alvarez, identified as Albornoz's nephew, played a crucial role in commissioning Andrea's most famous work, the frescoes in the Chapel of Saint Catherine at Assisi following the cardinal's death in 1367. The substantial payment of 450 florins<a href="/endnotes.html#fn-gold-florin" class="footnote"><sup>4</sup></a> for the Assisi frescoes, along with an additional 10 florins for painting the cardinal's tomb, indicates both the importance of the commission and Andrea's established reputation as a master artist. These patronage relationships reveal the complex web of ecclesiastical politics and cultural ambition that characterized the later fourteenth century, with Andrea serving as a crucial artistic instrument in the expression of papal and cardinalatial authority.
 
@@ -135,21 +135,21 @@ His possible involvement in the decoration of the Abbey of Pomposa, though less 
 
 ## Death
 
-The circumstances and date of Andrea de' Bartoli's death remain undocumented in surviving historical records, with the last certain reference to the artist dating to 1369 in connection with his Assisi frescoes, after which he disappears from the documentary record. The panel dated 1372 at Corridonia is signed by an “Andrea da Bologna” whose identity with Andrea de' Bartoli is debated. The absence of death records or contemporary obituaries suggests either the loss of relevant documents over the centuries or the possibility that Andrea died in obscurity, despite his significant artistic achievements during his documented career. Scholars generally assume his death occurred sometime in the 1370s or early 1380s, based on the typical lifespan expectations of the period and the cessation of documentary evidence for his activity.
+The circumstances and date of Andrea de' Bartoli's death remain undocumented in surviving historical records, with the last certain reference to the artist dating to 1368, when he was paid for his Assisi frescoes, after which he disappears from the documentary record. The panel dated 1372 at Corridonia is signed by an “Andrea da Bologna” whose identity with Andrea de' Bartoli is debated. The absence of death records or contemporary obituaries suggests either the loss of relevant documents over the centuries or the possibility that Andrea died in obscurity, despite his significant artistic achievements during his documented career. Scholars generally assume his death occurred sometime in the 1370s or early 1380s, based on the typical lifespan expectations of the period and the cessation of documentary evidence for his activity.
 
 The cause of death remains entirely speculative, though the prevalence of plague outbreaks in fourteenth-century Italy, including the Black Death of 1347-1351 and subsequent epidemics, provides a possible context for his disappearance from the records. Unlike his contemporary Simone dei Crocifissi, who is documented until 1399 and whose death is recorded, Andrea's artistic career appears to have ended abruptly, suggesting either sudden death or withdrawal from active artistic practice. The survival of his major works, particularly the Assisi frescoes, has ensured his historical visibility despite the absence of detailed biographical documentation about his final years. His artistic legacy was perpetuated through the school that formed around his work, including the anonymous *Master of Tossino*, whose Madonna of Humility in the Pinacoteca of Forlì reflects Andrea's continuing influence on regional artistic development.
 
-The integration of his work into major ecclesiastical complexes like Assisi and the Collegio di Spagna ensured its preservation and continued visibility to subsequent generations of artists and patrons. Modern art historical scholarship has gradually reconstructed Andrea's career and significance through careful documentary research, particularly the work of [Francesco Filippini](/scholars.html#filippini-francesco) in the early twentieth century, who rediscovered and published crucial archival documents. The uncertain circumstances of his death reflect the broader challenges of documenting medieval artistic careers, where personal information was often considered less important than the works themselves and their ecclesiastical or civic functions.
+The integration of his work into major ecclesiastical complexes like Assisi ensured its preservation and continued visibility to subsequent generations of artists and patrons. Modern art historical scholarship has gradually reconstructed Andrea's career and significance through careful documentary research, particularly the work of [Francesco Filippini](/scholars.html#filippini-francesco) in the early twentieth century, who rediscovered and published crucial archival documents. The uncertain circumstances of his death reflect the broader challenges of documenting medieval artistic careers, where personal information was often considered less important than the works themselves and their ecclesiastical or civic functions.
 
 ## Works
 
-Andrea de' Bartoli's artistic legacy begins with his collaboration on the "Canzone delle Virtù e delle Scienze," an illuminated manuscript created in partnership with his brother Bartolomeo, now preserved in the Musée Condé at Chantilly. This manuscript, commissioned by Cardinal Albornoz around 1359, represents one of the finest examples of fourteenth-century Italian manuscript illumination, combining Bartolomeo's poetic composition with Andrea's sophisticated visual interpretations of allegorical themes. The illuminations demonstrate Andrea's mastery of the miniaturist's art, with intricate decorative borders, richly detailed figurative compositions, and extensive use of gold leaf that creates luminous effects characteristic of the finest Gothic manuscripts.
+Andrea de' Bartoli's artistic legacy begins with his collaboration on the "Canzone delle Virtù e delle Scienze," an illuminated manuscript created in partnership with his brother Bartolomeo, now preserved in the Musée Condé at Chantilly. This manuscript, composed and written by Bartolomeo for the wedding of Bruzio Visconti, is earlier than 1349, because Luchino Visconti, who died in that year, is named in it as still living, according to the Enciclopedia dell'Arte Medievale; the illuminations were first given to Andrea by Francesco Filippini in 1911. The illuminations demonstrate Andrea's mastery of the miniaturist's art, with intricate decorative borders, richly detailed figurative compositions, and extensive use of gold leaf that creates luminous effects characteristic of the finest Gothic manuscripts.
 
 ### Allegory of Justice
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-01.jpg" alt="Allegory of Justice">
-  <figcaption>Allegory of Justice, 1358-68 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
+  <figcaption>Allegory of Justice, before 1349 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
 </figure>
 
 The allegorical subject matter of the "Canzone" required Andrea to visualize abstract concepts of virtue and learning, drawing upon established iconographic traditions while developing innovative compositional solutions that reflect the humanist intellectual climate of Bologna University. Each illumination in the manuscript demonstrates Andrea's ability to balance narrative clarity with decorative sophistication, creating images that function both as illustrations of the text and as independent works of art worthy of contemplation. The collaborative nature of this project establishes the de' Bartoli brothers as exemplars of the integrated approach to literary and artistic production characteristic of fourteenth-century humanist culture.
@@ -158,10 +158,10 @@ The allegorical subject matter of the "Canzone" required Andrea to visualize abs
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-02.jpg" alt="The Author Kneeling in Front of the Young Visconti Prince to Offer his Book">
-  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, 1358-68 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
+  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, before 1349 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
 </figure>
 
-The manuscript's preservation in the prestigious Chantilly collection testifies to its recognition as a masterpiece of medieval book art, continuing to attract scholarly attention and artistic admiration centuries after its creation. The technical excellence of Andrea's illuminations, including his sophisticated use of perspective within miniature compositions and his innovative approach to figure modeling, positions this work as a crucial link between Gothic manuscript traditions and emerging Renaissance naturalism. The iconographic program of the manuscript, with its emphasis on intellectual virtues and classical learning, reflects the cultural ambitions of Cardinal Albornoz and the broader ecclesiastical reform movement of the fourteenth century. The survival of this manuscript provides crucial evidence for understanding Andrea's artistic development and his role within the sophisticated patronage networks of his time.
+The manuscript's preservation in the prestigious Chantilly collection testifies to its recognition as a masterpiece of medieval book art, continuing to attract scholarly attention and artistic admiration centuries after its creation. The technical excellence of Andrea's illuminations, including his sophisticated use of perspective within miniature compositions and his innovative approach to figure modeling, positions this work as a crucial link between Gothic manuscript traditions and emerging Renaissance naturalism. The iconographic programme of the manuscript, with its emphasis on intellectual virtues and classical learning, reflects the culture of the Visconti court for which the text was written. The survival of this manuscript provides crucial evidence for understanding Andrea's artistic development and his role within the sophisticated patronage networks of his time.
 
 ### Crucifix
 

@@ -46,8 +46,8 @@ meta:
         value: "The abbey suppressed; the monks carry the manuscript by way of Mainz to Erfurt"
       - label: "1801"
         value: "Acquired by Duke Ernst II of Saxe-Gotha-Altenburg through Jean-Baptiste Maugérard; later in the House of Saxe-Coburg and Gotha"
-      - label: "9 May 1955"
-        value: "Sold by the House of Coburg-Gotha to the Germanisches Nationalmuseum, according to German Wikipedia"
+      - label: "1955"
+        value: "Sold by the House of Coburg-Gotha to the Germanisches Nationalmuseum"
       - label: "1982"
         value: "Two-volume facsimile edited by Rainer Kahsnitz, with a commentary by Kahsnitz, Ursula Mende and Elisabeth Rücker"
 
@@ -70,7 +70,6 @@ meta:
       - "Original destination of the cover: Echternach from the first, the Sainte-Chapelle Gospels, or a gift of Egbert to Otto III and Theophanu; still contested"
       - "Gunther Wolf's reconstruction (ordered at Cologne at Christmas 988 after Theophanu's illness) is regarded as highly plausible but remains a hypothesis"
       - "The buyer of 1801 is sometimes garbled as 'Ernst II of Saxe-Coburg and Altenburg'; the correct house is Saxe-Gotha-Altenburg"
-      - "Price of the 1955 sale: 1.1 million Deutsche Mark, or 1.5 million in at least one German reference source"
       - "Third register of fol. 52v: read in this entry as the Canaanite Woman; an earlier proposal is withdrawn on the evidence of fol. 54r"
 
   - title: "STYLE AND FORMATION"
@@ -471,7 +470,7 @@ Two textual elements occupy the field. The first, set in short lines between the
 
 Read with these inscriptions, the composition resolves into a precise sequence:
 
-At the left, a woman in an ochre mantle bows steeply, her hands extended not towards the disciples. This is the intercession of verse 23, in which the disciples approach and entreat him on her behalf — a moment that Ottonian cycles rarely isolate, and whose presence here indicates a painter working from the Matthaean text rather than from a generic healing formula.
+At the left, a woman in an ochre mantle bows steeply towards the disciples, her hands raised before her face in supplication. This is the intercession of verse 23, in which the disciples approach and entreat him on her behalf — a moment that Ottonian cycles rarely isolate, and whose presence here indicates a painter working from the Matthaean text rather than from a generic healing formula.
 
 At the centre, Christ opens **both hands** in a gesture of restraint or refusal, addressing the disciples rather than the woman. The gesture corresponds to verse 24, the declaration that he was sent only to the lost sheep of the house of Israel; the doubled open palm, distinct from the single extended hand of blessing used in the adjacent healings, is the painter's means of distinguishing speech of refusal from act of cure.
 
@@ -881,7 +880,7 @@ For most of its life the Codex Aureus remained at Echternach. It was there that 
 
 The next stage is well documented but carries a persistent nominal confusion that must be flagged. In 1801 the manuscript was acquired by Duke Ernst II of Saxe-Gotha-Altenburg<a href="/endnotes.html#fn-ernst-ii-saxe-gotha-altenburg" class="footnote"><sup>5</sup></a> — this is the reading of the German scholarly literature (the [Kahsnitz](/scholars.html#kahsnitz-rainer)/Rücker commentary) and of the Gotha Research Library, which records that Duke Ernst II bought some fifty valuable medieval manuscripts from Echternach and Murbach through the enterprising French Benedictine Jean-Baptiste Maugérard (1735–1815). Some English-language and facsimile sources garble the ducal name as "Ernst II of Saxe-Coburg and Altenburg"; this appears to be an error, and the correct attribution is to the House of Saxe-Gotha-Altenburg. Through dynastic inheritance the manuscript passed into the collection of the House of Saxe-Coburg and Gotha (which after the First World War was placed in a foundation), and it remained there until after the Second World War.
 
-The modern acquisition is the last major episode. The ducal house resolved to sell the manuscript for financial reasons — German accounts connect the sale to the loss of the family's Gotha properties under Soviet occupation, forcing a distress sale. The then duke wished the book to stay in Germany, and its purchase was arranged jointly by the German federal government and the Länder, with Bavaria taking the lead, so that its new home would be the Germanisches Nationalmuseum in Nuremberg. German Wikipedia (echoing the museum's acquisition account) gives the sale as 9 May 1955, by the House of Coburg-Gotha to the GNM, "for financial reasons," at a price of 1.1 million Deutsche Mark; the price is reported variously, however (at least one German reference source gives 1.5 million DM), so the exact figure should be confirmed against the primary GNM acquisition record. The manuscript has remained in Nuremberg ever since, catalogued as Hs. 156142, with the treasure binding inventoried separately as KG 1138 and displayed in the museum's permanent medieval galleries; the manuscript block and the cover are deliberately kept and conserved apart so that each can be preserved under optimal conditions.
+The modern acquisition is the last major episode. The ducal house resolved to sell the manuscript for financial reasons — German accounts connect the sale to the loss of the family's Gotha properties under Soviet occupation, forcing a distress sale. The then duke wished the book to stay in Germany, and its purchase was arranged jointly by the German federal government and the Länder, with Bavaria taking the lead, so that its new home would be the Germanisches Nationalmuseum in Nuremberg. The sale took place in 1955. The manuscript has remained in Nuremberg ever since, catalogued as Hs. 156142, with the treasure binding inventoried separately as KG 1138 and displayed in the museum's permanent medieval galleries; the manuscript block and the cover are deliberately kept and conserved apart so that each can be preserved under optimal conditions.
 
 ## Historiography and scholarly debate
 

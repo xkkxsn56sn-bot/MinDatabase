@@ -131,22 +131,9 @@ No surviving document records the birth of Georgios Kalliergis, and the conventi
 
 The foundation of his biographical reconstruction, such as it is, rests on two primary documents that between them span barely a decade.
 
-The first is the metrical inscription in the Church of the Resurrection of Christ in Veroia, composed in dodecasyllabic verse — a literary form demanding a degree of educated refinement — and published by [Spyridon Lampros](/scholars.html#lampros-spyridon-pavlos), who first brought the painter to the attention of modern scholarship:
+The first is the metrical inscription in the Church of the Resurrection of Christ in Veroia, composed in dodecasyllabic verse — a literary form demanding a degree of educated refinement — and published by [Spyridon Lampros](/scholars.html#lampros-spyridon-pavlos), who first brought the painter to the attention of modern scholarship. The inscription reads, in translation:
 
-<div style="text-align: center;">
-Ξένος Ψαλιδάς (ή ψαλίδας) ναόν ϋ·εοΰ εγείρει<br>
-αφεοιν ζητών των πολλών εγκλημάτων<br>
-τής, Αναοτάσεως Χρίστου ονομα ύέμενος<br>
-Ευφροσύνη σννεβνος (=σννεννος) τούτον εκπληροΐ.<br>
-'Ιστοριογράφος όνομα Καλιέργης<br>
-τούς καλούς και κοαμίονς ανταδέλφους μου<br>
-δλης Θετταλίας αριστος ζωγράφος.<br>
-Πατριαρχική χειρ καθιστά τον ναόν<br>
-του μεγάλου βασιλέως *Ανδρονίκου<br>
-Κομνηνον τον Παλαιόλόγον εν ετέι [,ς] ωκγ'.
-</div>
-
-Translation: A foreigner from Psalida (or Psalidas) built a temple for the Resurrection of Christ, seeking forgiveness for the many crimes committed. His name was Euphrosyne, the Heavenly One (=Sennos). He completed this. Historian Kaliergis, my good and kind brothers, from Thettalia, an excellent painter. Patriarchal hand erected the temple of the great king Andronikos Komnenus Palaiologos in the year [,s] okg.
+Xenos Psalidas raises the church of God, seeking remission of his many sins, and gives it the name of the Resurrection of Christ; Euphrosyne, his wife, completes it. The painter, Kalliergis by name, [with] my good and orderly brothers, the best painter of all Thessaly. The patriarchal hand consecrates the church, [in the reign] of the great emperor Andronikos Komnenos Palaiologos, in the year 6823 (1314/1315).
 
 <figure class="figure--right figure--right-400">
   <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-01.jpg" alt="Church of the Resurrection of Christ in Veroia">
@@ -831,4 +818,4 @@ Pelekanidis, who devoted his most sustained scholarly effort to establishing Kal
 
 There is one further consideration that the historian of medieval art is entitled to raise in a concluding assessment. The Palaiologan Renaissance, for all its brilliance, unfolded against the background of a civilization under existential pressure: Andronikos II's reign was marked by military reverses, territorial contraction, and the fiscal crisis that led to the dissolution of the Byzantine navy. The theological controversies that Kalothetos and his circle prefigured would erupt within decades into the violent Hesychast disputes that divided the empire. The Black Death would devastate the Aegean world from 1347 onward. Within this historical arc, the art of Kalliergis acquires an additional resonance: it represents a civilization's capacity, even in conditions of political and demographic crisis, to produce art of the first order — art that speaks not of anxiety or decline but of a concentrated spiritual seriousness, a will to achieve beauty and depth as an act of both devotion and affirmation. The Veroia frescoes are not the last gasp of a dying culture but the masterwork of a living tradition, confident in its forms and in their meanings. In this sense, as much as in any formal or technical sense, Kalliergis was indeed what his inscription claimed: the best of his place and time.
 
-What distinguishes him within that company, and what will continue to give his art its claim on the attention of serious students of Byzantine painting, is the particular quality of inwardness that his figures communicate — an inwardness that seems to place the viewer in the presence not simply of sacred images but of sacred persons, individual spiritual beings who have turned the gaze of their contemplation toward a reality beyond the visible world. It is this quality, more than any formal or technical achievement, however considerable, that ensures Kalliergis a permanent place in the canon of Byzantine art. The Church of Christ in Veroia, now a UNESCO-recognized monument within the ensemble of early Christian and Byzantine monuments of Thessaloniki, preserves his only signed work and the most complete evidence of his achievement. For the student of medieval painting making the journey to Macedonia, it remains an encounter of the first order — an encounter with a painter who understood, perhaps as well as any master of his generation, that the purpose of sacred art is not to dazzle the eye but to quiet the soul.
+What distinguishes him within that company, and what will continue to give his art its claim on the attention of serious students of Byzantine painting, is the particular quality of inwardness that his figures communicate — an inwardness that seems to place the viewer in the presence not simply of sacred images but of sacred persons, individual spiritual beings who have turned the gaze of their contemplation toward a reality beyond the visible world. It is this quality, more than any formal or technical achievement, however considerable, that ensures Kalliergis a permanent place in the canon of Byzantine art. The Church of Christ in Veroia preserves his only signed work and the most complete evidence of his achievement. For the student of medieval painting making the journey to Macedonia, it remains an encounter of the first order — an encounter with a painter who understood, perhaps as well as any master of his generation, that the purpose of sacred art is not to dazzle the eye but to quiet the soul.

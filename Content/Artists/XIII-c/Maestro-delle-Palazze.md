@@ -47,7 +47,7 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "The Last Supper and Christ in the Garden of Gethsemane, 1290-1300, fresco transferred to canvas, 236 x 256 cm, Worcester, Worcester Art Museum"
+      - "The Last Supper and Christ in the Garden of Gethsemane, 1290-1300, fresco transferred to canvas, 235 x 256 cm, Worcester, Worcester Art Museum"
       - "Crucifixion, 1290-1300, fresco transferred to canvas, 294.3 x 203.5 cm, Worcester, Worcester Art Museum"
       - "Madonna and Child with Saints Francis and Clare, 1290-1300, Spoleto, Museo Nazionale del Ducato"
       - "Derision of Christ, 1290-1300, 308 x 189 cm, Spoleto, Museo Nazionale del Ducato"
@@ -162,7 +162,7 @@ The Master's documented activity in two distinct locations within Spoleto itself
 
 <figure>
   <img src="/Images/Maestro-Palazze/image-1.jpg" alt="The Last Supper and Christ in the Garden of Gethsemane">
-  <figcaption>The Last Supper and Christ in the Garden of Gethsemane, 1290-1300, fresco transferred to canvas, 236 x 256 cm, Worcester Art Museum, Worcester, MA.</figcaption>
+  <figcaption>The Last Supper and Christ in the Garden of Gethsemane, 1290-1300, fresco transferred to canvas, 235 x 256 cm, Worcester Art Museum, Worcester, MA.</figcaption>
 </figure>
 
 The work depicts, within a single narrative panel, The Last Supper and Christ in the Garden of Gethsemane, in a large fresco fragment (approximately 235 × 256 cm) removed from the monastery of Santa Maria inter Angelos near Spoleto and now in the Worcester Art Museum; it is attributed to the Master of the Palazze and dates to around 1300. The painting was part of the Christological cycle intended for the upper oratory of the Poor Clares, where the images served as a visual aid to the liturgy that the nuns could only hear, not see directly.

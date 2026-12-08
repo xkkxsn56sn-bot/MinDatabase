@@ -37,7 +37,7 @@ meta:
         value: "The polyptych of Ottana, dated by its inscription to the episcopate of the Franciscan bishop Silvestro of Ottana, before Mariano IV became count of Arborea"
       - label: "1345"
         value: "Madonna and Child between Saints Francis and Clare, church of Santa Chiara, Naples"
-      - label: "c. 1350"
+      - label: "Second quarter of the 14th century"
         value: "Triptych from the church of San Nicola at Colobraro, now in the Museo Diocesano of Tursi-Lagonegro"
       - label: "1969"
         value: "Ferdinando Bologna's study, after which the Maestro takes a central place in accounts of Neapolitan Trecento painting"
@@ -46,10 +46,9 @@ meta:
     list:
       - "Four tempera cloths for King Robert of Anjou, 1336, private collection"
       - "Polyptych of San Nicola (Pala di Ottana), 1339–44, tempera and gold on panel, 172 × 229 cm, former cathedral of San Nicola, Ottana (Nuoro)"
-      - "Triptych with the Madonna and Child, Saint John the Baptist, Saint John the Evangelist, the Annunciation and the Trinity, c. 1350, tempera on panel, 138 × 149 cm, Museo Diocesano Tursi-Lagonegro (from San Nicola, Colobraro)"
+      - "Triptych with the Madonna and Child, Saint John the Baptist, Saint John the Evangelist, the Annunciation and the Trinity, second quarter of the 14th century, tempera on panel, 138 × 149 cm, Museo Diocesano Tursi-Lagonegro (from San Nicola, Colobraro)"
       - "Madonna of Humility with Saint Dominic and a donor, c. 1330–55, tempera on panel, Museo Nazionale di Capodimonte, Naples (from San Domenico Maggiore)"
       - "Madonna and Child between Saints Francis and Clare, 1345, tempera and gold on panel, church of Santa Chiara, Naples"
-      - "Small domestic triptych with the Madonna and Child between Saint John the Baptist and Saint John the Evangelist, Matera"
       - "Fresco fragment with the head of a saint, rock church of Santa Lucia alle Malve, Matera"
       - "Portable tabernacle or polyptych with the arms of Robert and Sancia, Prague (originally in Brno)"
       - "Madonna and Child, c. 1330–50, tempera on panel, 37 × 20 cm, private collection"
@@ -58,7 +57,7 @@ meta:
     list:
       - "Identification with Pietro Orimina: proposed by Ferdinando Bologna, noted as possible by Treccani's entry on Cristoforo Orimina; cautious and probabilistic rather than definitive"
       - "Destination of the four cloths: probably Santa Chiara in Naples according to the Musei nazionali di Matera; executed for that convent by 1336 according to the national catalogue"
-      - "Colobraro triptych: long considered a Sienese work, until Bologna and Grelle Iusco assigned it to the Maestro and dated it to the 1330s; this entry gives c. 1350"
+      - "Colobraro triptych: long considered a Sienese work, until Bologna and Grelle Iusco assigned it to the Maestro and dated it to the 1330s; second quarter of the 14th century according to the national catalogue"
       - "Madonna and Child in a private collection: attributed either to the Maestro or to Roberto d'Oderisio"
       - "Life dates such as 'ca. 1330–1382' on some museum labels and online repositories: modern guesses, not archival facts"
       - "Matera fresco fragment: by the Maestro or his immediate circle, according to Leone de Castris"
@@ -128,7 +127,7 @@ Modern scholars consistently describe the Maestro delle Tempere Francescane as a
 
 The Beni Culturali catalogue entry for the Colobraro triptych notes that in the Crucifixion and Flagellation scenes of the four cloths the painter shows close affinities with Giottesque syntax in the definition of space and gesture, and especially in the construction of compositions and the handling of light that suggests knowledge of Maso’s works. Such observations are confirmed in the polyptych of Ottana, where the narratives of Saint Francis and Saint Nicholas unfold in a series of vignettes arranged around large standing figures, integrating clear spatial settings with vivid, almost theatrical action. The painter’s expressivity is particularly visible in the gaunt, secco figure of Saint John in the Colobraro triptych and in the intense faces of penitents and friars in the Franciscan stories at Ottana, features that led [Leone de Castris](/scholars.html#leone-de-castris-pierluigi) to emphasize the "strongly expressive" character of his early production.
 
-In small domestic works such as the Matera triptych Madonna with Child between Saint John the Baptist and Saint John the Evangelist, the Maestro scales down this dramatic language to the size of a household altarpiece. The central Virgin with Child follows the type of the "Madonna of affection": the Child presses his cheek against that of his mother and lightly touches her chin, a tender gesture framed by a patterned textile held by two angels, while the flanking saints maintain a more hieratic, iconic presence. Such works show his capacity to deploy the same repertory of Giottesque space, Sienese elegance, and affective communication in both grand polyptychs and intimate devotional panels, adapting scale and complexity to the needs of each setting.
+In the triptych from Colobraro, the Maestro adapts this dramatic language to a smaller altarpiece; according to the Beni Culturali catalogue entry, the triptych was taken to Matera for the opening of the Museo d'Arte medievale e moderna di Basilicata. The central Virgin with Child follows the type of the "Madonna of affection": the Child presses his cheek against that of his mother and lightly touches her chin, a tender gesture framed by a patterned textile held by two angels, while the flanking saints maintain a more hieratic, iconic presence. Such works show his capacity to deploy the same repertory of Giottesque space, Sienese elegance, and affective communication in both grand polyptychs and smaller altarpieces, adapting scale and complexity to the needs of each setting.
 
 ## Artistic influences and cultural context
 
@@ -140,7 +139,7 @@ The Lorenzettian aspect underlined by SardegnaCultura—in particular, a taste f
 
 Although no travel documents survive for the Maestro, the geographical dispersion of his works allows a partial reconstruction of his movements or of the circulation of his workshop. His career was rooted in Naples, where the four cloths probably destined for Santa Chiara, the Madonna of Humility with Saint Dominic and a donor, and likely other now-lost works for royal and mendicant patrons were produced. From this base, his paintings—or perhaps the painter himself—reached Sardinia, where the Ottana polyptych in the former cathedral of San Nicola stands as a major import that materializes the artistic and ideological links between the Catalan-Aragonese and Angevin courts in the central Mediterranean.
 
-In mainland southern Italy, the triptych from Colobraro (now in Tursi-Lagonegro), the small domestic-form triptych in Matera, and the fresco fragment of a saint’s head in the rock church of Santa Lucia alle Malve in Matera attest to his presence or influence in Basilicata. Leone de Castris has emphasized that the Matera fresco fragment, a palimpsest overpainted by a later image of Saint Vitus, is stylistically close to the Ottana polyptych and to other works of the Maestro, suggesting that he (or his immediate circle) worked as a kind of itinerant Franciscan painter across various sites in the Mezzogiorno. Finally, the portable tabernacle or polyptych now in Prague, originally in Brno and bearing the arms of Robert and Sancia, implies that works produced by his workshop for the Angevin court could travel far beyond the kingdom itself, following the networks of dynastic, diplomatic, and devotional exchange that connected Naples with central Europe.
+In mainland southern Italy, the triptych from Colobraro (now in Tursi-Lagonegro) and the fresco fragment of a saint’s head in the rock church of Santa Lucia alle Malve in Matera attest to his presence or influence in Basilicata. Leone de Castris has emphasized that the Matera fresco fragment, a palimpsest overpainted by a later image of Saint Vitus, is stylistically close to the Ottana polyptych and to other works of the Maestro, suggesting that he (or his immediate circle) worked as a kind of itinerant Franciscan painter across various sites in the Mezzogiorno. Finally, the portable tabernacle or polyptych now in Prague, originally in Brno and bearing the arms of Robert and Sancia, implies that works produced by his workshop for the Angevin court could travel far beyond the kingdom itself, following the networks of dynastic, diplomatic, and devotional exchange that connected Naples with central Europe.
 
 ## Death and historiographical reception
 

@@ -72,7 +72,7 @@ meta:
       - "Madonna del Voto, Siena Cathedral: credited to Guido or his workshop by guides and local historians for centuries, later revised to Dietisalvi di Speme"
       - "Altar frontal on linen canvas: attributed to Guido by Berenson (1936) and widely confirmed, although some sources refer to his workshop or hand; its origin from Santa Cecilia in Crevole (Murlo) is uncertain"
       - "The Virgin and Child on the Throne, Arezzo: formerly given to Margaritone or other artists, now traced to the circle of Guido"
-      - "The dispersed narrative panels: thought to come from the high altar of the Badia di Sant'Agata Ardenga; the Princeton Annunciation is also linked to a polyptych probably from San Domenico in Siena"
+      - "The dispersed narrative panels: thought to come from the high altar of the Badia di Sant'Agata Ardenga; the Princeton Annunciation is also possibly linked to the altarpiece of San Domenico in Siena"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -99,8 +99,8 @@ meta:
       - "Later historiography made him a patriarch of the Sienese school, a role that greatly exceeds the slender documentary base"
       - "The re-dating of the Madonna from San Domenico has reshaped assessments of his chronology and relative primacy in the Sienese school"
       - "Guides and local historians long credited him with the Madonna del Voto, as the city's inaugural master"
-      - "Sienese antiquarians, such as Cesare Brandi, sought to elevate his pedigree; these efforts were more ideological than evidentiary"
-      - "By the time of Giorgio Vasari and local antiquarians, his name was attached to works that may or may not have been his own"
+      - "Sienese antiquarians from the seventeenth century onwards, such as Isidoro Ugurgieri Azzolini, Uberto Benvoglienti and Guglielmo Della Valle, sought to elevate his pedigree; these efforts were more ideological than evidentiary"
+      - "By the time of later historians such as Giorgio Vasari and Sienese antiquarians, his name was attached to works that may or may not have been his own"
       - "Dietisalvi di Speme, Rinaldo da Siena and Duccio di Buoninsegna build on the same iconographic and stylistic language"
       - "A crucial link between the hieratic formulas of the mid-thirteenth century and the narrative mode of Duccio and his followers"
 

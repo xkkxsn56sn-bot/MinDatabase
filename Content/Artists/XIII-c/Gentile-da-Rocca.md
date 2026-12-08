@@ -47,7 +47,7 @@ meta:
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Fossa frescoes: a substantial part attributed to Gentile by Enzo Carli, a view developed by Ferdinando Bologna; the cycle is dated between 1264 and 1283 in the text and 1285 in the captions"
+      - "Fossa frescoes: a substantial part attributed to Gentile by Enzo Carli, a view developed by Ferdinando Bologna; the cycle is dated between 1264 and 1283"
       - "San Onofrio frescoes: attributed by Carli on stylistic grounds, with the testimony of the Vita et miracula"
       - "Santa Maria di Ronzano and San Clemente al Vomano: attributions of Bologna"
       - "Workshop: led by artisans associated with Montecassino, according to Matthiae"
@@ -216,14 +216,12 @@ This system was widely used in 13th-century Abruzzo cycles and in Italian painti
 
 In the scene of the Creation of Adam, Gentile da Rocca depicts the Creator in the act of shaping or animating the male figure, following the biblical iconographic tradition of the plasma dei, the potter God who shapes man from clay. Here, God retains the same youthful, beardless appearance already seen in the previous cosmogonic scenes—a figurative consistency that the scholar Matthiae interpreted as an expression of the “author’s creative and original spirit.” The depiction of Eve follows immediately, with the female figure extracted from the side of the sleeping Adam, according to the account in the Book of Genesis (Gen 2:21–22), a compositional scheme common to both Western and Eastern medieval painting traditions.
 
-### Crucifixion and Saints
+### Crucifixion and Saints at the Oratory of San Onofrio, Monte Morrone
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-05.jpg" alt="Crucifixion and Saints">
-  <figcaption>Crucifixion and Saints, 1285, fresco, Oratory of San Onofrio, Monte Morrone.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-07.jpg" alt="Crucifixion">
+  <figcaption>Crucifixion, second half of the 13th century, fresco, oratory of San Onofrio, Monte Morrone. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Eremo_di_Sant%27Onofrio_al_Morrone3.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
-
-### Crucifixion and Saints at the Oratory of San Onofrio, Monte Morrone
 
 The small oratory of the Celestine hermitage of San Onofrio sul Monte Morrone, near Sulmona in the province of L'Aquila, preserves a fresco program that scholars, beginning with Carli, have associated with the activity of Gentile da Rocca on the basis of both stylistic analysis and the documentary testimony of the *Vita et miracula s. Petri Coelestini*. The principal surviving frescoes include a *Crucifixion* and busts of Saints Benedict, Mauro, and Anthony Abbot, subjects that reflect the dual Benedictine and Celestine spirituality of the community that inhabited and patronized the site.
 

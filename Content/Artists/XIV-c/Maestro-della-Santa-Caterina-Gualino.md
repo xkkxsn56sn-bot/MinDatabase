@@ -56,6 +56,7 @@ meta:
     list:
       - "Saint Catherine of Alexandria, 1335–40, Private Collection, Turin"
       - "Enthroned Madonna with Christ Child, first half of the 14th century, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila"
+      - "A second Enthroned Madonna and Child, also at the Museo Nazionale d'Abruzzo (MuNDA), L'Aquila"
       - "Enthroned Madonna with Christ, first half of the 14th century, Basilica Cattedrale di Santa Maria Assunta, Teramo"
       - "Madonna and Child, 1320-30, Collezione Cerruti, Rivoli, Turin"
       - "Madonna and Child, 1315-45, National Museums of Scotland, Edinburgh (attributed)"
@@ -106,18 +107,8 @@ scholars:
     url: "/scholars.html#bartalini-roberto"
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
-  - title: "Berenson, Bernard"
-    url: "/scholars.html#berenson-bernard"
-  - title: "Bologna, Ferdinando"
-    url: "/scholars.html#bologna-ferdinando"
-  - title: "Boskovits, Miklós"
-    url: "/scholars.html#boskovits-miklos"
-  - title: "Cannon, Joanna"
-    url: "/scholars.html#cannon-joanna"
   - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
-  - title: "De Benedictis, Cristina"
-    url: "/scholars.html#de-benedictis-cristina"
   - title: "De Francovich, Géza"
     url: "/scholars.html#de-francovich-geza"
   - title: "De Marchi, Andrea"
@@ -126,30 +117,18 @@ scholars:
     url: "/scholars.html#delpriori-alessandro"
   - title: "Fratini, Corrado"
     url: "/scholars.html#fratini-corrado"
-  - title: "Freuler, Gaudenz"
-    url: "/scholars.html#freuler-gaudenz"
   - title: "Frinta, Mojmir Svatopluk"
     url: "/scholars.html#frinta-mojmir-svatopluk"
-  - title: "Leone de Castris, Pierluigi"
-    url: "/scholars.html#leone-de-castris-pierluigi"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
-  - title: "Maginnis, Hayden B. J."
-    url: "/scholars.html#maginnis-hayden"
   - title: "Previtali, Giovanni"
     url: "/scholars.html#previtali-giovanni"
   - title: "Skaug, Erling Sigvard"
     url: "/scholars.html#skaug-erling"
-  - title: "Stubblebine, James H."
-    url: "/scholars.html#stubblebine-james-h"
-  - title: "Tartuferi, Angelo"
-    url: "/scholars.html#tartuferi-angelo"
   - title: "Venturi, Adolfo"
     url: "/scholars.html#venturi-adolfo"
   - title: "Venturi, Lionello"
     url: "/scholars.html#venturi-lionello"
-  - title: "Weigelt, Curt H."
-    url: "/scholars.html#weigelt-curt"
   - title: "Zeri, Federico"
     url: "/scholars.html#zeri-federico"
 ---
@@ -189,7 +168,7 @@ The statue's early fortune is bound up with a single, persistent misattribution.
 
 **La statua fu esposta nel 1957 alla celebre 'Mostra di sculture lignee medioevali' presso il Museo Poldi Pezzoli di Milano, con il riferimento a un artista senese (cfr. F. De' Maffei, pp. 57–58).**
 
-That is: the piece was catalogued as the work of a Sienese artist by Fernanda de' Maffei, in a volume prefaced by [Géza de Francovich](/scholars.html#de-francovich-geza), pp. 57–58. Previtali overturned that attribution a few years later, relocating the master's culture and radius of activity firmly to southern Umbria — a placement later research has pushed toward Ascoli Piceno and, above all, toward northern Abruzzo and Teramo. As [Lucia Arbace](/scholars.html#arbace-lucia) has summarised, Previtali "very early on, having immediately set aside the presumed Sienese ancestry with appropriate arguments, had suspected an Abruzzese origin." The "Sienese painter in Duccio's orbit" invoked elsewhere is thus a ghost: the discredited 1957 label, transposed from sculpture to painting and fused with the genuinely Ducciesque *Gualino Madonna* panel and with Simone Martini's unrelated Pisa Saint Catherine polyptych.
+That is: the piece was catalogued as the work of a Sienese artist by Fernanda de' Maffei, in a volume prefaced by [Géza de Francovich](/scholars.html#de-francovich-geza), pp. 57–58. Previtali overturned that attribution a few years later, relocating the master's culture and radius of activity firmly to southern Umbria — a placement later research has pushed toward Ascoli Piceno and, above all, toward northern Abruzzo and Teramo. As [Lucia Arbace](/scholars.html#arbace-lucia) has summarised, Previtali "very early on, having immediately set aside the presumed Sienese ancestry with appropriate arguments, had suspected an Abruzzese origin." The notion of a "Sienese painter in Duccio's orbit" is thus a ghost: the discredited 1957 label, transposed from sculpture to painting and fused with the genuinely Ducciesque *Gualino Madonna* panel and with Simone Martini's unrelated Pisa Saint Catherine polyptych.
 
 The compiler of the ICCD record judged the statue one of the most compelling surviving works of fourteenth-century Italian wood sculpture, poised between iconographic formulas still Duecentesque in taste and an entirely modern Gothic language of French flavour — echoing the assessment by Previtali already quoted above.
 
@@ -328,7 +307,7 @@ This campaign was accompanied by public-facing writing by Luca Palozzi ("Meet th
 
 ## The Attributional and Historiographical Debate
 
-Because the true identity of this master is that of an anonymous wood carver, the "attributional debate" is not a contest between "early Simone Martini," "Ugolino di Nerio," and "the Duccio workshop." Those names belong to the study of Sienese panel painting and are irrelevant here. The real debate has three axes, all internal to the study of central-Italian medieval wood sculpture.
+Because the true identity of this master is that of an anonymous wood carver, the attributional debate does not concern early Simone Martini, Ugolino di Nerio or the Duccio workshop; those names belong to the study of Sienese panel painting. The real debate has three axes, all internal to the study of central-Italian medieval wood sculpture.
 
 - Cultural origin:
 
@@ -342,7 +321,7 @@ Previtali's grouping "has since been universally accepted in art historical publ
 
 No scholar has proposed a documented anagraphic identity for the master; he remains strictly anonymous. Arbace situates him among named Teraman and Abruzzese artists of the period (Antonio d'Atri; Leonardo di Sabino da Teramo, alias the Master of the Beffi Triptych; Matteo da Campli) as *context*, but does not identify him with any of them. This is an important negative finding: unlike some *Notnamen* later resolved into documented masters, the Gualino sculptor has not been so resolved.
 
-A note on the commission's list of scholars. Of the names supplied in the commission, only a subset is genuinely relevant to this sculptor: Giovanni Previtali (namer), Luciano Bellosi (editor of Previtali's posthumous *Studi*; verbal confirmations of attributions), Roberto Bartalini and Alessandro Bagnoli (Previtali's pupils; the 1987 *Scultura dipinta* exhibition and the 1988 *Umbri e toscani* catalogue), Enzo Carli, and the recent technical scholars, plus Lucia Arbace and Angela Negro. The remaining names — [Bernard Berenson](/scholars.html#berenson-bernard), [Ferdinando Bologna](/scholars.html#bologna-ferdinando), [Miklós Boskovits](/scholars.html#boskovits-miklos), [Pierluigi Leone de Castris](/scholars.html#leone-de-castris-pierluigi), [Cristina De Benedictis](/scholars.html#de-benedictis-cristina), [Angelo Tartuferi](/scholars.html#tartuferi-angelo), Andrea De Marchi, [Gaudenz Freuler](/scholars.html#freuler-gaudenz), Machtelt Israëls, [Joanna Cannon](/scholars.html#cannon-joanna), John White, [James Stubblebine](/scholars.html#stubblebine-james-h), [Hayden Maginnis](/scholars.html#maginnis-hayden), [Curt H. Weigelt](/scholars.html#weigelt-curt) — belong overwhelmingly to the study of Sienese and Florentine *panel painting* and do not, on the evidence gathered, figure in the literature on this wood sculptor. (De Marchi is a partial exception as a historian of the altarpiece and of central-Italian polychrome sculpture whose framework illuminates the tabernacle typology, but no specific De Marchi attribution to this master was verified; Leone de Castris's relevant work is on Angevin Naples and Simone Martini, not on this sculptor.) Presenting any of these figures as having pronounced on the Gualino master would be a fabrication, and I decline to do so.
+Much of the scholarship on Sienese and Florentine panel painting does not concern this sculptor. The relevant literature is that of Giovanni Previtali, who named him, of Luciano Bellosi, editor of Previtali's posthumous *Studi*, of Previtali's pupils Roberto Bartalini and Alessandro Bagnoli, of Enzo Carli, of Lucia Arbace and Angela Negro, and of the recent technical studies.
 
 ## The Gualino Collection and the Circumstances of Its Transfer to the State
 
@@ -372,7 +351,7 @@ What is not in doubt is the coherence of the visual evidence on which the attrib
 
 Equally undeniable is the geographic and cultural argument Previtali built around that formal core. His notion of "l'Umbria alla sinistra del Tevere" gave the master a plausible world to inhabit: a left-bank Umbria resistant to the Sienese norm radiating from Orvieto, linked southward by the Via degli Abruzzi to an Angevin Naples whose wood-carving traditions left their own mark on the Teramano and the Marsica. Whether the master's formation began in the Orvietan orbit and travelled south, as Previtali suspected and Palozzi's itinerant-sculptor model elaborates, or began in Abruzzo itself, as Carli and Arbace have argued, the debate has never questioned the geographic logic Previtali supplied — only where within it to place the master's origin.
 
-The physical evidence gathered around individual works reinforces this picture without ever closing it. The painted nimbus surviving on the plank behind the Teramo Madonna, the iron pintles still fixed to the Cerruti panel, and the tabernacle hypothesis the MuNDA extends to its own Madonna together establish beyond real doubt that these were never intended as freestanding statues in the round, but as the carved cores of shuttered devotional ensembles — *tabernacoli a sportelli* — in which sculpture, painted ground, and painted wing were conceived as a single ceremonial object. Any account of the master's style that ignores this liturgical function risks mistaking a fragment, however beautiful, for the whole.
+The physical evidence gathered around individual works reinforces this picture without ever closing it. The painted nimbus surviving on the plank behind the Teramo Madonna, the iron pintles still fixed to the Cerruti panel, and the tabernacle hypothesis the MuNDA extends to its own Madonnas together establish beyond real doubt that these were never intended as freestanding statues in the round, but as the carved cores of shuttered devotional ensembles — *tabernacoli a sportelli* — in which sculpture, painted ground, and painted wing were conceived as a single ceremonial object. Any account of the master's style that ignores this liturgical function risks mistaking a fragment, however beautiful, for the whole.
 
 Against this coherence stands the sobering result of the recent scientific campaign. The joint work of National Museums Scotland and the Isabella Stewart Gardner Museum, culminating in the 2024 study "Two Sculptures, One Master?", applied dendrochronology, XRF, and comparative technical analysis to the Edinburgh Madonna and the Boston *Saint Agnes* precisely in order to test what connoisseurship had long taken for granted. Its conclusion — that the instrumental evidence could neither confirm nor refute the single-hand attribution — is not a defeat for Previtali's thesis so much as an honest demonstration of the limits of the method now available to examine polychrome wood sculpture, where carving and painting were often the work of collaborating specialists rather than a single unified hand.
 
