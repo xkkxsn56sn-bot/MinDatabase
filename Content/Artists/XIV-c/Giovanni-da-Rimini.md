@@ -1,61 +1,116 @@
 ---
 layout: entry
-title: Giovanni da Rimini
-subtitle: Founding master of the Riminese school; the earliest Adriatic reader of Giotto's Rimini crucifix
+title: "Giovanni da Rimini"
+subtitle: "Founding master of the Riminese school; one of the earliest Adriatic readers of Giotto's Rimini crucifix"
 dates: "Documented 1292–1300; signed cross dated 1309 (or 1314)"
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Born
-        value: "c. 1270 (inferred from his acting at law in 1292; not documented); Rimini"
-      - label: Died
+      - label: "Name"
+        value: "Iohannes pictor in the signature and the records; Zagnonus pictor in some notices. 'Giovanni da Rimini' is a modern convention"
+      - label: "Born"
+        value: "Around 1270, an inference from his acting at law for his brothers in 1292; not documented"
+      - label: "Died"
         value: "Unknown; probably before 1338, when the Sant'Ermete parcel was let to others (circumstantial)"
-      - label: Nationality
-        value: Italian (Riminese)
-      - label: Active period
-        value: "1292 (first notice as pictor) – 1309 or 1314 (Mercatello inscription)"
-      - label: Documented
-        value: "22 March 1292 (Iohannes pictor, for his brothers), 15 and 26 December 1292, 1295, 27 December 1299, 4 January 1300 (magister, with Zangolo and Giuliano)"
-      - label: Signature
-        value: "Iohannes pictor (Mercatello crucifix)"
-      - label: Other name forms
-        value: "Zagnonus (Giovannone), Zohannes"
-      - label: Media
-        value: Tempera and gold on panel; fresco
+      - label: "Family"
+        value: "Son of Martino; brother of the painters Zangolo and Giuliano; Foscolo, also a son of a Martino, is at most a possible brother"
+      - label: "Documented"
+        value: "Rimini, 22 March 1292 to 4 January 1300, always in the contrada of San Giovanni Evangelista; called magister in 1300"
+      - label: "Name-piece"
+        value: "Painted cross, signed Iohannes pictor, dated 1309 or 1314, tempera and gold on panel, 300 × 227 cm. Mercatello sul Metauro, San Francesco"
+      - label: "Media"
+        value: "Tempera and gold on panel; fresco"
 
-  - title: Family background
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "A painter reconstructed from one signature and a short run of Riminese notarial records, most of them about rents in kind and leases"
+      - "No document records a commission, a payment for a painting or a single work by him"
+      - "That the Iohannes pictor of the Mercatello cross is the Iohannes pictor of the records is highly probable and universally accepted, but it is an assumption"
+      - "Zagnonus is identified with Iohannes through the same leasehold land, not through the name"
+      - "Long confused with Giovanni Baronzio, a painter active a generation later; Brandi separated the two in 1937"
+      - "Not connected with Giovanni Francesco da Rimini (c. 1420–1469), a fifteenth-century painter, beyond his birthplace"
+      - "His birth around 1270 is an inference, and no document records his death"
+      - "His brothers Zangolo and Giuliano are documented; that Giuliano the brother signed the Boston dossal of 1307 is a very strong inference, not a documented identity"
+
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Father
-        value: "Martino"
-      - label: Brothers
-        value: "Zangolo and Giuliano, painters, documented with him in 1300 in the contrada of San Giovanni Evangelista"
-      - label: Possible relative
-        value: "Foscolo, also a son of a Martino; membership of the family uncertain"
+      - label: "22 March 1292"
+        value: "Iohannes pictor pays the rent on land of the hospital of San Lazzaro at Sant'Ermete, in his own name and that of his brothers"
+      - label: "15 and 26 December 1292"
+        value: "Witness to a concession of lands in Sant'Ermete and San Paolo; Zagnonus pictor pays a rent in capons for the same parcel"
+      - label: "1295 and 27 December 1299"
+        value: "Further rent payments, the second made by Zanutius, a kinsman of Zagnonus the painter"
+      - label: "4 January 1300"
+        value: "The abbot of San Giuliano renews the concession of a house in Sant'Eufemia to magister Iohannes pictor, with his brothers Zangolo and Giuliano"
+      - label: "c. 1300–1305"
+        value: "Diotallevi cross, the Rome and London panels and the Faenza panel, in current opinion"
+      - label: "Before 1307"
+        value: "Frescoes of the chapel of the Virgin in Sant'Agostino, Rimini, possibly before 1303"
+      - label: "1309 or 1314"
+        value: "Date on the signed cross at Mercatello"
+      - label: "1316"
+        value: "His name no longer appears beside his brothers' in dealings with the monastery of San Giuliano"
+      - label: "1338"
+        value: "The Sant'Ermete parcel is let to someone else; he probably died before this date (Dizionario Biografico degli Italiani)"
 
-  - title: Key Works
+  - title: "KEY WORKS"
     list:
-      - "Painted Crucifix, signed, dated 1309 (or 1314) — tempera and gold on panel, 300 × 227 cm, San Francesco, Mercatello sul Metauro"
-      - "Diotallevi Crucifix, c. 1300–05 — tempera and gold on panel, 185 × 179 cm, Museo della Città, Rimini"
-      - "Scenes from the Life of Christ, c. 1300–05 — tempera and gold on panel, 52.5 × 34.5 cm, Gallerie Nazionali di Arte Antica, Palazzo Barberini, Rome"
-      - "Scenes from the Lives of the Virgin and other Saints, c. 1300–05 — egg tempera on wood, 54.4 × 36.5 cm, National Gallery, London"
-      - "Virgin and Child with Saints — tempera and gold on panel, Pinacoteca Comunale, Faenza"
-      - "Stories of the Virgin, before 1307 (possibly before 1303) — fresco, chapel at the base of the campanile, Sant'Agostino, Rimini"
+      - "Painted cross, signed, dated 1309 or 1314, Mercatello sul Metauro, San Francesco"
+      - "Diotallevi cross, c. 1300–1305, Rimini, Museo della Città"
+      - "Scenes from the Life of Christ, c. 1300–1305, Rome, Gallerie Nazionali di Arte Antica, Palazzo Barberini"
+      - "Scenes from the Lives of the Virgin and other Saints, probably about 1300–05, London, National Gallery, acquired in 2015"
+      - "Virgin and Child with two angels and five saints, 1300–1305, Faenza, Pinacoteca Comunale"
+      - "Stories of the Virgin, fresco, before 1307 (possibly before 1303), Rimini, Sant'Agostino, chapel at the base of the campanile"
+      - "Goudstikker cross, cut down, 1309–14 (2021 exhibition), London, Moretti collection; generally accepted"
+      - "Talamello cross, San Lorenzo, Talamello; generally accepted, date disputed"
 
-  - title: Attributed and Disputed Works
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Talamello Crucifix, 1300–05 or after 1309 — San Lorenzo, Talamello"
-      - "Goudstikker Crucifix, 1309–14 — cut down, Moretti collection"
-      - "Last Judgement, triumphal arch of Sant'Agostino, Rimini — probable, contested"
-      - "Crucifixion, San Marco, Jesi; Painted Cross, San Francesco, Sassoferrato — minority attribution; the prevailing view gives both to Giuliano"
+      - "Mercatello cross: first read as 1344 and given to Giovanni Baronzio; Volpe (1965) read the date as 1309 or 1314. The flood of 1966 left the damaged numeral unresolved"
+      - "Diotallevi cross: dated near 1345 by Brandi (1937); c. 1300–1305 in current opinion; around 1310, after Mercatello, in the regional catalogue of 1997"
+      - "Diotallevi cross: its origin in Sant'Agostino, linked to the will of Omizolo di Neri of 1303, is a hypothesis"
+      - "Talamello cross: first of the crosses for Volpe, the biographical dictionary and the photographic archive (1300–1305); after 1309, perhaps around 1315, with a possible collaborator, for the 2021 exhibition"
+      - "Goudstikker cross: shown as Giuliano in 1929 and as Giovanni Baronzio (?) in 1935; placed by Benati between the Diotallevi and Mercatello crosses"
+      - "Rome and London panels: long called a diptych, now doubted; a proposal of 1996 made them wings of a triptych centred on the Faenza panel, rejected by the Faenza catalogue following Benati (2021)"
+      - "Faenza panel: first given to Bitino da Faenza, then to the circle of Cavallini, before its attribution to Giovanni in the 1930s"
+      - "Sant'Agostino chapel: given to Giuliano in a study of 1961, a view not followed"
+      - "Last Judgement, Sant'Agostino: given by Volpe to the Master of the Arengo; reassigned to Giovanni from the late 1980s; probable but not certain"
+      - "Crucifixion, San Marco, Jesi, and painted cross, San Francesco, Sassoferrato: given to Giovanni in 1988, a minority position; the more cautious consensus gives both to Giuliano"
+      - "Lesser proposals: a Madonna del Latte formerly in the Paolini collection, a Saint Apollonia at Ravenna and the cross from Sassocorvaro, the last linked to his workshop"
+      - "Foscolo as the eldest brother, and a proposal of 1971 to identify Giovanni with Zangolo, are not supported by the documents"
+      - "Death dates of 1338 or around 1316, and the formula 'active 1292–1336', go beyond the evidence"
 
-  - title: Related Artists
+  - title: "STYLE AND FORMATION"
     list:
-      - Giuliano da Rimini (brother)
-      - Zangolo da Rimini (brother)
-      - Neri da Rimini (miniaturist, signed leaf of 1300)
-      - Pietro da Rimini (second generation)
-      - Giovanni Baronzio (later Riminese painter, long confused with him)
-      - Giotto di Bondone (Rimini crucifix, Assisi)
+      - "Formed in an older Byzantine tradition and probably active from the late 1280s, according to Benati"
+      - "He met Giotto's Rimini cross as a mature painter, an interpreter rather than a pupil; his adherence to Giotto has been called 'painfully critical'"
+      - "Training with Giotto at Assisi, or work in Giotto's lost cycle at Rimini, are hypotheses without documentary support"
+      - "Luminous, almost disembodied modelling: Giotto's mass kept but dissolved in light"
+      - "A miniaturist's register in the small panels, with gold striations on the draperies; nothing documents him as an illuminator"
+      - "Byzantine elements: the Greek christogram IC XC, the Pelagonitissa, the archangel with globe, the Ascension of the Evangelist and the Descent into Limbo"
+      - "Specific borrowings from Giotto: polylobed terminals, the transparent loincloth, twisted columns on consoles, the figure seen from behind and the stooping bath-women"
+      - "Mercatello cross (2021 restoration): maple panel, cypress crossbeams, soft charcoal underdrawing; cinnabar, azurite, lead white, earths and copper green on gesso"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Rimini, an Adriatic port under the rising power of the Malatesta, with links to Ravenna, Venice and Byzantium"
+      - "Mendicant patrons in the city: Franciscans at San Francesco, Augustinian hermits at San Giovanni Evangelista (Sant'Agostino), Servites and Poor Clares"
+      - "The family lived in the contrada of San Giovanni Evangelista and dealt with the hospital of San Lazzaro and the Benedictine monastery of San Giuliano"
+      - "Mercatello: the inscription names a Brother Tobaldo, generally taken to be a Franciscan of the convent; the cross probably stood on a beam at the entrance to the apse (2021 catalogue)"
+      - "Talamello: the commission is held to have been Augustinian"
+      - "The London panel was probably made for Sant'Agostino, given the prominence of Saint John the Evangelist; the Rome and London panels were very probably a pair for private contemplation"
+      - "Faenza: an origin in the Clarissan convent of Faenza is an inference from the Franciscan saints"
+      - "The brothers seem to have shared a household and probably a workshop"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Placed at the head of the Riminese school as its oldest identifiable personality"
+      - "Rediscovered by Brandi (exhibition of 1935, article of 1937), restored to the first years of the century by Volpe (1965), and studied by Benati (exhibitions of 1995 and 2021)"
+      - "Called 'the leading personality of the first phase of Riminese Giottism' in the encyclopaedia entry on Giuliano"
+      - "His models passed to Giuliano, to Pietro da Rimini and to Baronzio; his Redeemer type became canonical for later Riminese painters"
+      - "Exhibitions in London and Rome in 2017 and in Rimini in 2021 ('L'oro di Giovanni'), after the restoration of the Mercatello cross"
+      - "Praise such as 'not inferior in quality to Giotto' belongs to exhibition rhetoric"
 
 scholars:
   - title: "Benati, Daniele"

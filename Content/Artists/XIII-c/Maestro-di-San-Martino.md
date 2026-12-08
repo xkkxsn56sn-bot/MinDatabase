@@ -8,122 +8,110 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Maestro di San Martino (conventional notname)"
-      - label: "Probable identity"
-        value: "Frequently identified with Ugolino di Tedice (hypothesis)"
-      - label: "Primary role"
-        value: "Panel painter in the Pisan Duecento tradition"
-      - label: "Primary center"
-        value: "Pisa and its ecclesiastical orbit"
-      - label: "Period"
-        value: "XIII century"
-      - label: "Documentary status"
-        value: "Attribution-defined corpus; identity reconstructed through stylistic and archival comparison"
+        value: "Maestro di San Martino, a convention of modern art history, from his most celebrated work, made for the church of San Martino in Cinzica in Pisa"
+      - label: "Proposed identity"
+        value: "Ugolino di Tedice, a Pisan painter attested in documents between 1251 and 1277, according to Luciano Bellosi; the hypothesis is not universally accepted"
+      - label: "Signed work"
+        value: "Crucifix signed 'Ugolinus', State Hermitage Museum, Saint Petersburg: the only work in the corpus that bears a signature"
+      - label: "Family"
+        value: "If identified with Ugolino di Tedice: a Pisan family of painters headed in the previous generation by Tedice, with the elder brother Enrico di Tedice and the son Ranieri di Ugolino"
+      - label: "Place of activity"
+        value: "Pisa"
+      - label: "Documents"
+        value: "No document of the period mentions him by this name; no contracts, payment records or dedicatory inscriptions survive for his commissions"
 
-  - title: "IDENTITY AND ATTRIBUTION"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Notname derived from the Madonna of San Martino in Cinzica (Pisa)"
-      - "Luciano Bellosi proposed identification with Ugolino di Tedice"
-      - "Identification supported by physiognomic correspondences with the signed Hermitage Crucifix"
-      - "Attribution remains influential but not universally accepted"
-      - "Corpus formation strongly shaped by Roberto Longhi's connoisseurial reconstruction"
+      - "A conventional name, not a historical record: the biography must be reconstructed from style, archival inference and iconography"
+      - "The identification with Ugolino di Tedice rests on visual analysis: Joachim in the Madonna di San Martino and Christ in the signed Hermitage Crucifix share an incised line from the eye down the cheek (Bellosi)"
+      - "The corpus was defined above all by Roberto Longhi"
+      - "The date of birth, the date of death and the cause of death are not recorded"
+      - "If he is Ugolino di Tedice, he died between 1277 and 1286"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Early horizon"
-        value: "c. 1250-1265, within the mature legacy of Giunta Pisano"
-      - label: "Main phase"
-        value: "c. 1265-1280, including major Marian commissions in Pisa"
-      - label: "Late horizon"
-        value: "c. 1280-1290, with works showing stronger dialogue with Cimabue and proto-naturalist trends"
-      - label: "Documentary anchors"
-        value: "If identified with Ugolino di Tedice: documented 1251-1277; deceased before 1286"
-
-  - title: "FAMILY AND WORKSHOP CONTEXT"
-    list:
-      - "Likely linked to the Tedice workshop dynasty of Pisa"
-      - "Possible kinship network includes Enrico di Tedice and Ranieri di Ugolino"
-      - "Workshop practice implies transmission of models, panel preparation methods, and pigment recipes"
-      - "Artistic profile reflects a specifically Pisan urban and ecclesiastical production context"
-
-  - title: "PATRONAGE AND COMMISSIONS"
-    list:
-      - "Church of San Martino in Cinzica (Pisa)"
-      - "Church of Sant'Anna (Pisa)"
-      - "Possible Franciscan and confraternal devotional contexts"
-      - "Likely commissions connected to cathedral-affiliated clergy and urban parish institutions"
-      - "Probable participation in the liturgical visual culture of the Opera del Duomo environment"
-
-  - title: "ARTISTIC PRACTICE"
-    list:
-      - "Tempera and gold on wooden panels"
-      - "Gold-ground Marian altarpieces with narrative side scenes"
-      - "Devotional crucifix production within Giuntesque traditions"
-      - "Possible manuscript-related work (attribution debated)"
-      - "Sophisticated surface finishing with incisions, gilding, and luminous brush highlights"
-
-  - title: "STYLE"
-    list:
-      - "Giuntesque foundation reworked through heightened luminosity and narrative expressiveness"
-      - "Characteristic strigilature luminose in drapery, landscape accents, and flesh highlights"
-      - "Warm chromatic modulation and less rigid contouring than many contemporary Byzantine-derived models"
-      - "Strong emotional tenor in faces, especially in Marian and Passion imagery"
-      - "Selective assimilation of classicalizing volume associated with Nicola Pisano's sculptural milieu"
-
-  - title: "ARTISTIC INFLUENCES"
-    list:
-      - "Giunta Pisano"
-      - "Byzantine neo-Hellenic visual culture"
-      - "Nicola Pisano and the Pisan sculptural classicizing current"
-      - "Early Cimabue in Pisa"
-      - "Possible stylistic kinship with the Third Master of Anagni (identity debated)"
+      - label: "1240s and 1250s"
+        value: "Formative years, according to scholarly consensus, in the Pisa of Giunta Pisano"
+      - label: "1250-60"
+        value: "Crucifix signed 'Ugolinus', State Hermitage Museum, Saint Petersburg"
+      - label: "1251-1277"
+        value: "Ugolino di Tedice attested in documents"
+      - label: "c. 1270"
+        value: "Madonna di San Martino and Saint Anne Enthroned, both now in the Museo Nazionale di San Matteo, Pisa; the Madonna is dated by scholars between the 1250s and the 1290s, mostly to the 1260s-1270s"
+      - label: "c. 1285"
+        value: "Monk before Saint Francis, Philadelphia Museum of Art (attributed)"
+      - label: "1286"
+        value: "Ugolino di Tedice certainly no longer alive, according to archival evidence relating to his family"
+      - label: "c. 1290"
+        value: "Madonna col Bambino e angeli, formerly in the Acton Collection, Florence, as dated by critics from Caleca onward"
+      - label: "1912"
+        value: "Khovoshinsky and Salmi attribute the Saint Anne panel to the Maestro di San Martino"
+      - label: "1958"
+        value: "Carli proposes the attribution of miniatures in the Exultet 3 scroll of the Museo dell'Opera della Primaziale Pisana"
 
   - title: "KEY WORKS"
     list:
-      - "Madonna di San Martino, c. 1270, Museo Nazionale di San Matteo, Pisa"
-      - "Saint Anne Enthroned with the Infant Mary and Two Angels, Museo Nazionale di San Matteo, Pisa"
-      - "Crucifix signed 'Ugolinus', c. 1250-1260, State Hermitage Museum, Saint Petersburg"
-      - "Cristo Benedicente (fragment), Museo Nazionale di San Matteo, Pisa"
-      - "Monk before Saint Francis, c. 1285 (attributed), Philadelphia Museum of Art, Johnson Collection"
+      - "Madonna di San Martino (Madonna and Child with stories of Joachim and Anna), c. 1270, tempera and gold on panel, 162 x 125 cm, Pisa, Museo Nazionale di San Matteo; from San Martino in Cinzica"
+      - "Saint Anne Enthroned with the Infant Mary and Two Angels, c. 1270, tempera on panel, 125 x 75 cm, Pisa, Museo Nazionale di San Matteo; from the church of Sant'Anna in Pisa"
+      - "Crucifix signed 'Ugolinus', 1250-60, tempera on poplar panel, 90 x 62 cm, Saint Petersburg, State Hermitage Museum"
+      - "Cristo Benedicente, the upper part of a dismembered crucifix according to Roberto Longhi, Pisa, Museo Nazionale di San Matteo"
+      - "Monk before Saint Francis, c. 1285, Philadelphia Museum of Art, Johnson Collection (attributed by Longhi)"
+      - "Madonna col Bambino e angeli, formerly Acton Collection, Florence (attributed by Longhi)"
 
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Key mediator between mature Italo-Byzantine Pisan painting and later Duecento renewal"
-      - "Essential case for attribution studies linking named and anonymous masters"
-      - "Important witness to Pisan Marian and Passion devotion in panel form"
-      - "Central to debates on pre-Cimabuesque and proto-naturalist developments in Tuscany"
+      - "Identity with Ugolino di Tedice: proposed by Bellosi and endorsed by a substantial part of the critical community, but not universally accepted"
+      - "Identity with the Terzo Maestro di Anagni: held by Longhi; on balance the critical community has declined to adopt it"
+      - "Monk before Saint Francis: attributed to the Maestro di San Martino by Longhi; attributed by the museum curator to a Master of Montelabate"
+      - "Madonna from San Biagio in Cisanello: attributed to the Maestro by some scholars, including Cuppini; Carli later expressed reservations on stylistic grounds"
+      - "Miniatures in the Exultet 3 scroll, Pisa: a possible attribution, proposed by Carli in 1958"
+      - "Date of the Madonna di San Martino: placed by various scholars between the 1250s and the 1290s"
+      - "Priority between the Madonna di San Martino and Cimabue's Maestà for San Francesco in Pisa: still debated"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Ugolino di Tedice"
-        url: "/Content/Artists/XIII-c/Ugolino-di-Tedice.html"
-      - title: "Enrico di Tedice"
-        url: "/Content/Artists/XIII-c/Enrico-di-Tedice.html"
-      - title: "Ranieri di Ugolino"
-        url: "/Content/Artists/XIII-c/Ranieri-di-Ugolino.html"
-      - title: "Giunta Pisano"
-        url: "/Content/Artists/XIII-c/Giunta-Pisano.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-      - title: "Terzo Maestro di Anagni"
-        url: "/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html"
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Formed in Pisa in the tradition of Giunta Pisano; the Hermitage Crucifix is close to Giunta's style"
+      - "The strigilatura luminosa: fine luminous strokes applied with the tip of the brush to drapery, landscape and the highlights of flesh"
+      - "Faces of gentle melancholy, without heavy dark contours, in a warm and modulated colour"
+      - "Lively narrative in the eleven scenes from the lives of Joachim and Anna, compared with Nicola Pisano's pulpit for the Baptistery of Pisa (1260)"
+      - "Byzantine neo-Hellenic sources, with analogies to the Vatican Greek manuscript cod. gr. 1158"
+      - "Knowledge of Cimabue's Maestà for San Francesco in Pisa (now in the Louvre), above all in the Christ Child"
+      - "Thin translucent layers over gesso, with deep crimsons, muted azurites and warm ochres; supports of vertical planks, confirmed by technical examination of the altarpiece in San Matteo"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "San Martino in Cinzica, a parish church in the Kinzica district of Pisa, linked to the canons of the cathedral of Santa Maria"
+      - "The church of Sant'Anna in Pisa, the provenance of the Saint Anne panel"
+      - "A Franciscan commission, implied by the Monk before Saint Francis"
+      - "A patron from the Florentine or Tuscan nobility, implied by the Madonna formerly in the Acton Collection"
+      - "Possibly the Opera del Duomo of Pisa, if the Exultet 3 miniatures are his"
+      - "The family workshop was probably in the Kinzica district"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Roberto Longhi did most to define the canonical corpus"
+      - "The attribution of the Saint Anne panel by Khovoshinsky and Salmi (1912) has been consistently maintained"
+      - "He did not generate a school of followers comparable to that of Cimabue and remains a singular and somewhat isolated figure"
+      - "If the identification with Ugolino di Tedice is confirmed, one family carried the legacy of Giunta Pisano across three generations"
+      - "His relationship with Cimabue remains one of the central challenges in the study of late Duecento Pisan painting"
+      - "The Monk before Saint Francis reached Philadelphia through the art market of the nineteenth and early twentieth centuries"
 
 scholars:
-  - title: "Luciano Bellosi"
+  - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
-  - title: "Roberto Longhi"
-    url: "/scholars.html#longhi-roberto"
-  - title: "Luciano Cuppini"
-    url: "/scholars.html#cuppini-luciano"
-  - title: "Enzo Carli"
-    url: "/scholars.html#carli-enzo"
-  - title: "Antonino Caleca"
+  - title: "Caleca, Antonino"
     url: "/scholars.html#caleca-antonino"
-  - title: "Pietro Toesca"
-    url: "/scholars.html#toesca-pietro"
-  - title: "Mario Salmi"
+  - title: "Carli, Enzo"
+    url: "/scholars.html#carli-enzo"
+  - title: "Cuppini, Luciano"
+    url: "/scholars.html#cuppini-luciano"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Salmi, Mario"
     url: "/scholars.html#salmi-mario"
-  - title: "Adolfo Venturi"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
+  - title: "Venturi, Adolfo"
     url: "/scholars.html#venturi-adolfo"
 ---
 
@@ -131,19 +119,19 @@ scholars:
 
 The *Maestro di San Martino* stands as one of the most singular and compelling personalities in the history of Tuscan painting of the second half of the thirteenth century, yet his very name is a convention of modern art history rather than a historical record, a convention arising from the circumstance that his most celebrated work was produced for the church of San Martino in Cinzica in Pisa. He is an anonymous painter in the strictest sense: no document of the period mentions him by the conventional name by which scholarship knows him, and his biography must be reconstructed through the patient triangulation of stylistic analysis, archival inference, and comparative iconography.
 
-The most significant and broadly accepted scholarly hypothesis regarding his true identity was advanced by the distinguished Italian art historian [Luciano Bellosi](/scholars.html#bellosi-luciano), who proposed to identify the Maestro di San Martino with *Ugolino di Tedice*, a Pisan painter attested in documents between 1251 and 1277. This identification rests on careful visual analysis, particularly on the striking physiognomic analogies between the sleeping figure of Joachim in the *Madonna di San Martino* panel and the *suffering Christ in the signed Crucifix* of the Hermitage in Saint Petersburg, both marked by a distinctive incised line running from the eye down the cheek.
+The most significant and broadly accepted scholarly hypothesis regarding his true identity was advanced by the distinguished Italian art historian [Luciano Bellosi](/scholars.html#bellosi-luciano), who proposed to identify the Maestro di San Martino with *[Ugolino di Tedice](/Content/Artists/XIII-c/Ugolino-di-Tedice.html)*, a Pisan painter attested in documents between 1251 and 1277. This identification rests on careful visual analysis, particularly on the striking physiognomic analogies between the sleeping figure of Joachim in the *Madonna di San Martino* panel and the *suffering Christ in the signed Crucifix* of the Hermitage in Saint Petersburg, both marked by a distinctive incised line running from the eye down the cheek.
 
 The hypothesis, while not universally accepted, has been endorsed by a substantial portion of the critical community and has significantly advanced understanding of the painter's place within the broader Pisan artistic milieu. If the identification holds, then Ugolino di Tedice was born in Pisa, presumably in the second quarter of the thirteenth century, the web gallery of art biography suggests activity from 1251, and his formation took place entirely within the rich, cosmopolitan culture of the city on the Arno.
 
-Pisa, at the height of its maritime and commercial power in the mid-Duecento, was a crucible of artistic innovation, uniquely positioned at the crossroads of Byzantine, Romanesque, and nascent Gothic currents. The city's ports received craftsmen, icons, illuminated codices, and luxury objects from Constantinople, the Crusader states, and the Norman south of Italy, and it was this culture of visual pluralism that fundamentally shaped the painter's sensibility. His name, Ugolino di Tedice, situates him within the social fabric of the Pisan artisanal class, and the first element of his name links him to an older Pisan nomenclature rooted in the Germanic traditions of the Lombard period. The exact date of birth remains unrecorded, as is invariably the case for artists of this period and social station, but scholarly consensus places his formative years in the 1240s and 1250s, when the artistic revolution initiated by Giunta Pisano was at its most potent and generative phase.
+Pisa, at the height of its maritime and commercial power in the mid-Duecento, was a crucible of artistic innovation, uniquely positioned at the crossroads of Byzantine, Romanesque, and nascent Gothic currents. The city's ports received craftsmen, icons, illuminated codices, and luxury objects from Constantinople, the Crusader states, and the Norman south of Italy, and it was this culture of visual pluralism that fundamentally shaped the painter's sensibility. His name, Ugolino di Tedice, situates him within the social fabric of the Pisan artisanal class, and the first element of his name links him to an older Pisan nomenclature rooted in the Germanic traditions of the Lombard period. The exact date of birth remains unrecorded, as is invariably the case for artists of this period and social station, but scholarly consensus places his formative years in the 1240s and 1250s, when the artistic revolution initiated by [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) was at its most potent and generative phase.
 
 ## Family and Artistic Dynasty
 
 The Maestro di San Martino, if identified as Ugolino di Tedice, belonged to one of the most remarkable artistic families of thirteenth-century Pisa, a family whose collective importance in the history of Tuscan painting is comparable in scope and ambition to that of the Berlinghieri of Lucca, the other great dynasty of Duecento painters in north-western Tuscany. The Tedice family was constituted around a principle of artistic transmission from one generation to the next, a shared professional identity that defined not only the economic life of its members but also their social networks, their workshop practices, and their access to ecclesiastical patronage.
 
-The head of the family's previous generation was Tedice himself, a painter of the early Duecento whose works have not been securely identified but whose name appears in Pisan documents as evidence of artistic activity in the city. Ugolino's elder brother, *Enrico di Tedice*, was himself a practitioner of panel painting in the Byzantine mode, and while his independent corpus is small, his presence in contemporary records confirms the family's sustained engagement with the pictorial arts across the middle decades of the century.
+The head of the family's previous generation was Tedice himself, a painter of the early Duecento whose works have not been securely identified but whose name appears in Pisan documents as evidence of artistic activity in the city. Ugolino's elder brother, *[Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html)*, was himself a practitioner of panel painting in the Byzantine mode, and while his independent corpus is small, his presence in contemporary records confirms the family's sustained engagement with the pictorial arts across the middle decades of the century.
 
-Ugolino's own contribution to the dynasty was amplified through his son, *Ranieri di Ugolino*, who continued the workshop tradition and entered the profession that his father and uncle had so vigorously shaped. This three-generational continuity, from Tedice through Enrico and Ugolino to Ranieri, represents an unusually well-documented instance of the hereditary transmission of craft knowledge in the context of medieval Pisan painting, a transmission that would have involved the sharing of cartoon designs, preparatory techniques, pigment recipes, and compositional conventions. Within the family workshop, Ugolino's mastery appears to have been pre-eminent: his only signed work, the Crucifix in the Hermitage, demonstrates a command of painterly means that surpasses anything attributable to Enrico, and the breadth of the corpus assembled by later scholarship under the conventional name confirms a prolific and sustained career.
+Ugolino's own contribution to the dynasty was amplified through his son, *[Ranieri di Ugolino](/Content/Artists/XIII-c/Ranieri-di-Ugolino.html)*, who continued the workshop tradition and entered the profession that his father and uncle had so vigorously shaped. This three-generational continuity, from Tedice through Enrico and Ugolino to Ranieri, represents an unusually well-documented instance of the hereditary transmission of craft knowledge in the context of medieval Pisan painting, a transmission that would have involved the sharing of cartoon designs, preparatory techniques, pigment recipes, and compositional conventions. Within the family workshop, Ugolino's mastery appears to have been pre-eminent: his only signed work, the Crucifix in the Hermitage, demonstrates a command of painterly means that surpasses anything attributable to Enrico, and the breadth of the corpus assembled by later scholarship under the conventional name confirms a prolific and sustained career.
 
 The family's social standing in Pisa was that of the professional artisan class, neither aristocratic nor mendicant in its institutional affiliations, yet sufficiently embedded in the civic and ecclesiastical life of the city to receive commissions from its most important religious institutions. It is likely that the family workshop was located in the working districts of Pisa south of the Arno, in the area known as *Kinzica*, the very same neighbourhood that gave its name to the church for which Ugolino's most famous panel was made.
 
@@ -157,13 +145,13 @@ The church of San Martino in Cinzica was associated in the thirteenth century wi
 
 The cathedral of Pisa itself was one of the most powerful and wealthy institutions in the western Mediterranean during the thirteenth century, and its dependent clergy, including the canons and their affiliated congregations, disposed of the resources necessary to commission polyptychs of the scale and technical complexity of the Maestro's surviving works. A second major commission came from the church of Sant'Anna in Pisa, which provided the provenance for the panel depicting *Sant'Anna in trono con Maria bambina e due angeli*, now in the Museo Nazionale di San Matteo, a work whose formal affinities with the *Madonna di San Martino* confirm its attribution to the same hand. The church of Sant'Anna, like San Martino in Cinzica, was an urban parish church of Pisa, and the commission of a panel representing Saint Anne enthroned with the infant Virgin speaks to the devotional culture of a congregation that associated itself with the veneration of Mary's mother, a cult that gathered significant force in the course of the thirteenth century under the influence of mendicant preaching and apocryphal devotional literature.
 
-[Roberto Longhi](/scholars.html#longhi-roberto), the scholar who did most to define the painter's canonical corpus, attributed to him a small panel depicting a monk before Saint Francis, now in the Johnson Collection at the Philadelphia Museum of Art, which implies a Franciscan commission and thereby connects the Maestro to the thriving culture of mendicant patronage that shaped so much of Duecento art in central Italy. A further work attributed by Longhi is a *Madonna col Bambino e angeli* formerly in the Acton Collection in Florence, a panel that critics from Caleca onward have dated to approximately 1290 and that implies a patron from the circles of the Florentine or Tuscan nobility capable of acquiring a prestigious Pisan altarpiece for a private or semi-private devotional setting.
+[Roberto Longhi](/scholars.html#longhi-roberto), the scholar who did most to define the painter's canonical corpus, attributed to him a small panel depicting a monk before Saint Francis, now in the Johnson Collection at the Philadelphia Museum of Art, which implies a Franciscan commission and thereby connects the Maestro to the thriving culture of mendicant patronage that shaped so much of Duecento art in central Italy. A further work attributed by Longhi is a *Madonna col Bambino e angeli* formerly in the Acton Collection in Florence, a panel that critics from [Caleca](/scholars.html#caleca-antonino) onward have dated to approximately 1290 and that implies a patron from the circles of the Florentine or Tuscan nobility capable of acquiring a prestigious Pisan altarpiece for a private or semi-private devotional setting.
 
 The church of San Biagio in Cisanello, a suburban parish of Pisa, provided the provenance for a Madonna with Child that some scholars, including [Cuppini](/scholars.html#cuppini-luciano), have attributed to the Maestro, though [Carli](/scholars.html#carli-enzo) later expressed reservations about this attribution on stylistic grounds, noting the painting's markedly archaic, Coppo-influenced character. The possible attribution of miniatures in a Pisan Exultet scroll (*Exultet 3* of the Museo dell'Opera della Primaziale Pisana) to the same hand, proposed by Carli in 1958, would indicate that the painter also worked within the liturgical production of the Pisan Opera del Duomo, the administrative body responsible for the fabric and furnishings of the cathedral.
 
 ## Painting Style
 
-The pictorial style of the Maestro di San Martino is one of the most distinctive and technically sophisticated in the canon of Duecento Italian painting, combining a deep absorption of Byzantine formal vocabulary with a naturalizing sensibility that points toward the revolution associated with Cimabue and ultimately with Giotto. His most characteristic invention is the so-called *strigilatura luminosa*, a system of fine, strigil-like luminous strokes applied with the tip of the brush to drapery, landscape elements, and above all to the highlights of flesh, producing a shimmering, gold-tinted radiance across the surface of his panels that is entirely without direct precedent in the Pisan or central Italian tradition.
+The pictorial style of the Maestro di San Martino is one of the most distinctive and technically sophisticated in the canon of Duecento Italian painting, combining a deep absorption of Byzantine formal vocabulary with a naturalizing sensibility that points toward the revolution associated with [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and ultimately with Giotto. His most characteristic invention is the so-called *strigilatura luminosa*, a system of fine, strigil-like luminous strokes applied with the tip of the brush to drapery, landscape elements, and above all to the highlights of flesh, producing a shimmering, gold-tinted radiance across the surface of his panels that is entirely without direct precedent in the Pisan or central Italian tradition.
 
 This technique derives in spirit from the filiform brushwork of Giunta Pisano, who used extremely fine threads of paint to articulate the chiaroscuro of flesh in his crucifixes, but it transforms Giunta's expressive linearism into something altogether more decorative and luminous, replacing anatomical articulation with a kind of optical splendour that evokes the golden ground of the Byzantine icon without being reducible to it. The faces painted by the Maestro di San Martino reveal a studied melancholy and psychological depth that distinguish them from the more rigidly hieratic productions of contemporary Pisan and Lucchese painters; the Virgin's face in the *Madonna di San Martino* is rendered without the heavy dark contours that characterize so much Byzantine-influenced Italian painting of the mid-century, instead bathed in a warm, modulated colorism that gives it a gentle, almost tragic expressivity.
 
@@ -181,9 +169,9 @@ The first and most pervasive influence on his style was that of *Giunta Pisano*,
 
 A second major source of influence was the Byzantine neo-Hellenic current of the late twelfth and thirteenth centuries, accessible to the Pisan painter through both imported icons and illuminated manuscripts; scholars have specifically noted the analogies between the figural types of the *Madonna di San Martino* and those of the Vatican Greek manuscript cod. gr. 1158, which represents a particularly refined example of the Constantinopolitan neo-classical revival. The influence of Nicola Pisano's sculptural classicism, already discussed in relation to the painter's narrative style, constitutes a third formative current: the Baptistery pulpit of 1260, with its directly Roman-derived figure types and its volumetric, spatially credible compositions, offered the Pisan painters of the subsequent generation an entirely new model of how the human figure could be rendered with physical weight and emotional persuasion.
 
-The scholarship of Longhi further posited an important connection between the Maestro di San Martino and the so-called *Terzo Maestro di Anagni* (Third Master of Anagni), the anonymous fresco painter responsible for the most innovative sections of the crypt cycle of San Magno beneath Anagni Cathedral; Longhi believed the two to be the same artist, a view that, if accepted, would place the Pisan panel painter's earlier career within the fresco culture of Lazio and the political orbit of the mid-thirteenth-century papacy.
+The scholarship of Longhi further posited an important connection between the Maestro di San Martino and the so-called *[Terzo Maestro di Anagni](/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html)* (Third Master of Anagni), the anonymous fresco painter responsible for the most innovative sections of the crypt cycle of San Magno beneath Anagni Cathedral; Longhi believed the two to be the same artist, a view that, if accepted, would place the Pisan panel painter's earlier career within the fresco culture of Lazio and the political orbit of the mid-thirteenth-century papacy.
 
-The argument rested above all on a perceived concordance in the treatment of light across painted surfaces: the *strigilature luminose* that constitute the Maestro di San Martino's most distinctive technical signature appeared to Longhi as the panel-painting expression of the same fundamental sensibility toward luminous tonal modelling that Toesca had identified as the hallmark of the Third Master's fresco style, the two techniques representing, in his view, distinct medium-specific solutions to the same underlying pictorial problem rather than independent inventions by independent personalities.
+The argument rested above all on a perceived concordance in the treatment of light across painted surfaces: the *strigilature luminose* that constitute the Maestro di San Martino's most distinctive technical signature appeared to Longhi as the panel-painting expression of the same fundamental sensibility toward luminous tonal modelling that [Toesca](/scholars.html#toesca-pietro) had identified as the hallmark of the Third Master's fresco style, the two techniques representing, in his view, distinct medium-specific solutions to the same underlying pictorial problem rather than independent inventions by independent personalities.
 
 Both figures share, moreover, a formation whose most profound debt is to the most refined layer of the Byzantine neo-Hellenic tradition, a tradition accessible in the mid-Duecento through imported panel icons, illuminated manuscripts from Constantinople, and the networks of the papal court; scholars have observed that the specific figural analogues of both bodies of work, most notably the parallels with the Vatican Greek manuscript cod. gr. 1158, point toward a common cultural register of exceptional refinement rather than the generic Byzantinism of the regional mainstream. The further circumstance that Giunta Pisano was documented in Rome in 1239, during precisely the years when the Third Master is believed to have been executing the Aula Gotica at the Santi Quattro Coronati, offers a structural occasion for exactly the kind of encounter between the Roman fresco tradition and the Pisan panel-painting inheritance that the Longhi hypothesis requires, whether one interprets that encounter as a meeting of two phases of a single career or as the productive collision of two distinct but closely kindred pictorial intelligences.
 
@@ -214,7 +202,7 @@ The date and cause of the Maestro di San Martino's death are not recorded in any
 
 The *Madonna di San Martino*, the painter's eponymous masterpiece and the work from which his conventional scholarly designation derives, is a large polyptych panel in tempera and gold on wood measuring approximately 162 by 125 centimetres, now conserved in the Museo Nazionale e Civico di San Matteo in Pisa. It was originally made for the church of San Martino in Cinzica, a parish church located in the Kinzica district of Pisa south of the Arno, and its iconographic programme reflects the dual dedication of that institution to the Virgin Mary and to Saint Martin of Tours. The central field of the panel presents the Virgin Mary enthroned in majesty (*Maestà*), holding the Christ Child on her left arm in the Byzantine *Hodegetria* mode, a compositional type that the painter inherited from Giunta Pisano and transformed through his characteristic *strigilature luminose*.
 
-The Virgin's face is rendered with remarkable psychological subtlety: her expression is one of gentle melancholy, the contours of her features softened by a warm, modulated colorism that departs from the rigid linearity of contemporary Byzantine-influenced painting and anticipates the humanizing tendencies of the late Duecento. The Christ Child, seated on the Virgin's arm and turned slightly toward the viewer, shows direct knowledge of the figural type deployed by Cimabue in his *Maestà* for San Francesco in Pisa (now in the Louvre), a parallel noted by every major scholar since Venturi. Flanking the central image of the Virgin and arranged in two vertical registers on either side of the throne are eleven narrative panels depicting episodes from the apocryphal lives of Saints Joachim and Anna, drawn from the Protoevangelium of James, a text that circulated widely in medieval Europe as the primary source for the early life of the Virgin.
+The Virgin's face is rendered with remarkable psychological subtlety: her expression is one of gentle melancholy, the contours of her features softened by a warm, modulated colorism that departs from the rigid linearity of contemporary Byzantine-influenced painting and anticipates the humanizing tendencies of the late Duecento. The Christ Child, seated on the Virgin's arm and turned slightly toward the viewer, shows direct knowledge of the figural type deployed by Cimabue in his *Maestà* for San Francesco in Pisa (now in the Louvre), a parallel noted by every major scholar since [Venturi](/scholars.html#venturi-adolfo). Flanking the central image of the Virgin and arranged in two vertical registers on either side of the throne are eleven narrative panels depicting episodes from the apocryphal lives of Saints Joachim and Anna, drawn from the Protoevangelium of James, a text that circulated widely in medieval Europe as the primary source for the early life of the Virgin.
 
 These narrative scenes include the Annunciation to Joachim, the Dream of Joachim, the Meeting at the Golden Gate, the Birth of the Virgin, and several episodes relating to the presentation of Mary in the Temple, each executed with a narrative vivacity and compositional intelligence that are wholly exceptional for Pisan painting of the mid-thirteenth century. In the lower register at the right of the altarpiece, four saints are depicted within a lateral compartment, providing the iconic figures required for the complete liturgical programme of the altarpiece. Below the Virgin's throne, occupying a separate horizontal register, appears the episode of Saint Martin dividing his cloak with the poor man, the titular subject of the church, rendered in a compact, narrative idiom that links the altarpiece's Marian programme to the hagiographic identity of its original ecclesiastical location. Stylistically, the work has been dated by various scholars to between the 1250s and the 1290s, with the majority of critical opinion in the late twentieth and early twenty-first centuries gravitating toward the 1260s–1270s as the most probable period of execution.
 
@@ -225,7 +213,7 @@ These narrative scenes include the Annunciation to Joachim, the Dream of Joachim
   <figcaption>Saint Anne Enthroned with the Infant Mary and Two Angels, c. 1270, tempera on panel, 125 x 75 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
 </figure>
 
-The panel depicting *Sant'Anna in trono con Maria bambina e due angeli*, now also in the Museo Nazionale di San Matteo in Pisa, was attributed to the Maestro di San Martino on the basis of its evident formal affinities with the eponymous altarpiece by Khovoshinsky and Salmi in 1912, and this attribution has been consistently maintained by subsequent scholarship. The work measures depicts Saint Anne, the mother of the Virgin, a figure of great importance to the Marian cult and to the devotional life of thirteenth-century Italy, seated on a throne of Byzantine type and holding the infant Mary on her lap. Two angels flank the throne, their figures rendered in the characteristic stylistic mode of the Maestro, with flowing drapery marked by the golden strigilature that distinguish his hand from those of his contemporaries.
+The panel depicting *Sant'Anna in trono con Maria bambina e due angeli*, now also in the Museo Nazionale di San Matteo in Pisa, was attributed to the Maestro di San Martino on the basis of its evident formal affinities with the eponymous altarpiece by Khovoshinsky and [Salmi](/scholars.html#salmi-mario) in 1912, and this attribution has been consistently maintained by subsequent scholarship. The work measures depicts Saint Anne, the mother of the Virgin, a figure of great importance to the Marian cult and to the devotional life of thirteenth-century Italy, seated on a throne of Byzantine type and holding the infant Mary on her lap. Two angels flank the throne, their figures rendered in the characteristic stylistic mode of the Maestro, with flowing drapery marked by the golden strigilature that distinguish his hand from those of his contemporaries.
 
 The iconographic type of the enthroned Saint Anne with the infant Virgin has its roots in the Byzantine tradition of the enthroned Virgin with the Christ Child (*Theotokos*), and the Maestro's adaptation of this schema for a representation of Mary's earthly mother constitutes one of the earliest and most refined Italian examples of this devotional image. The work's provenance from the church of Sant'Anna in Pisa indicates that it was commissioned for a congregation with a specific devotional investment in the cult of Saint Anne, a cult that grew in importance in central Italy in the second half of the Duecento under the influence of Franciscan and Dominican preaching. The panel is consistent in date with the *Madonna di San Martino* and is regarded by most scholars as a roughly contemporary work, produced within the same creative phase of the painter's activity.
 

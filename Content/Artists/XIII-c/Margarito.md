@@ -5,101 +5,129 @@ subtitle: "Aretine Panel Painter in the Italo-Byzantine Tradition"
 dates: "Documented 1262; active c. 1250–1290"
 
 meta:
-  - title: "PERIOD"
-    list:
-      - "XIII century"
-
-  - title: "ROLE"
-    list:
-      - "Painter"
-
-  - title: "LOCATION"
-    list:
-      - "Arezzo, Tuscany"
-
-  - title: "BIRTH & DEATH"
+  - title: "CORE DATA"
     pairs:
-      - label: "Birth"
-        value: "Arezzo (?), ca. 1240 — estimate, undocumented"
+      - label: "Name"
+        value: "Margarito, the name in the document of 1262 and in his signatures; Margaritone in Vasari; Margarito di Magnano in several museum catalogues, including that of the Vatican Museums"
+      - label: "Profession"
+        value: "Painter (pictor); Vasari's claims that he was also a sculptor and architect are without foundation"
+      - label: "Place"
+        value: "Arezzo, where he was active in and around the third quarter of the thirteenth century"
+      - label: "Document"
+        value: "A single notarial act of 1262, drawn up in the cloister of San Michele in Arezzo, names him as a witness: 'Margarito pictore filio quondam Magnani'"
+      - label: "Signature"
+        value: "MARGARIT(VS) DE ARITIO ME FECIT, with minor variations, on most of the surviving panels"
       - label: "Death"
-        value: "ca. 1290 — estimate, undocumented"
-      - label: "Vasarian tradition"
-        value: "d. 1316, aged 77"
+        value: "Around 1290, according to modern scholarship; Vasari gives 1316 (1550 edition) and an age of seventy-seven"
 
-  - title: "STYLE"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Italo-Byzantine"
+      - "One contemporary document only: it gives his name, his father's name, his city and his profession"
+      - "No document records his birth, death, training or family"
+      - "Roughly a dozen surviving panels, most of them signed, almost none securely dated"
+      - "Only one work bears a date, the Vertighe dossal, and that date is fragmentary"
+      - "No secure chronology of his career has been established, as the Washington catalogue states"
+      - "A serial workshop production: the line between autograph works, workshop replicas and follower's copies is disputed"
+      - "Vasari's sculptor and architect, and his technical inventor, are a sixteenth-century construction, not supported by documents or surviving works"
 
-  - title: "TECHNIQUE"
-    list:
-      - "Egg tempera on panel (poplar, fir)"
-      - "Gold or silver leaf laid directly on the gesso, without bole, punched and incised"
-      - "Mecca glaze over metal leaf"
-      - "Relief ornament, crowns and haloes worked in gesso (pastiglia)"
-      - "Integrated engaged wood frames"
-
-  - title: "FIRST DOCUMENTATION"
+  - title: "CHRONOLOGY"
     pairs:
-      - label: "Date"
-        value: "1262"
-      - label: "Source"
-        value: "Aretine notarial record naming him as pictor"
+      - label: "c. 1240/1245"
+        value: "Date of the Washington Madonna in the National Gallery of Art catalogue; other proposals range up to about 1270"
+      - label: "c. 1250"
+        value: "Traditional date of the Montelungo Madonna, from a later inscription recorded as seventeenth-century; not documentary"
+      - label: "1262"
+        value: "Notarial act in the cloister of San Michele in Arezzo, naming Margarito the painter as a witness"
+      - label: "Probably 1263–4"
+        value: "Date of the London dossal, from its dependence on the Legenda Aurea (Dillian Gordon, 2011)"
+      - label: "1250–1260 or 1260s"
+        value: "Proposed dates of the painted cross from the Pieve di Santa Maria; the 1260s in the Dizionario Biografico degli Italiani"
+      - label: "MCCL[…]III"
+        value: "Date on the Vertighe dossal, painted with Restaurus, read as 1269, 1274 or 1283"
+      - label: "Around 1290"
+        value: "Death of the painter, according to modern scholarship"
+      - label: "1550 and 1568"
+        value: "Vasari's biography of Margaritone in the two editions of the Lives"
+      - label: "1857"
+        value: "The National Gallery in London buys the dossal with the Lombardi-Baldi collection"
+      - label: "1872"
+        value: "The Saint Francis from Sargiano enters the Aretine collection after the suppression of the convent"
+      - label: "1925"
+        value: "The Saint Francis of Montepulciano is rediscovered in the communal archive during the review by Luigi Dami"
+      - label: "1948"
+        value: "Roberto Longhi's essay 'Giudizio sul Duecento' calls Margarito 'un incantevole caposcuola della prima metà del secolo'"
+      - label: "2020–2025"
+        value: "Scientific campaign by London, Washington, Arezzo and Southern Switzerland; conference in Arezzo in October 2025; monograph expected in 2027"
 
   - title: "KEY WORKS"
     list:
-      - "Madonna di Montelungo, ca. 1250 – Museo Nazionale d'Arte Medievale e Moderna, Arezzo"
-      - "Virgin and Child Enthroned with Four Saints, ca. 1240–45 – National Gallery of Art, Washington DC"
-      - "Virgin and Child Enthroned with Narrative Scenes, ca. 1263–64 – National Gallery, London"
-      - "Vertighe Dossal (with Restaur[…], perhaps Restoro d'Arezzo), inscribed MCCL[…]III, read as 1274 or 1283 – Sanctuary of Santa Maria delle Vertighe, Monte San Savino"
-      - "Crucifix (Christus triumphans), ca. 1250–60 – Pieve di Santa Maria, Arezzo"
-      - "Crucifix (Christus triumphans), attributed – Collezione Chigi-Saracini (Banca Monte dei Paschi), Siena"
-      - "Saint Francis, from Sargiano, ca. 1260–75 – Museo Nazionale d'Arte Medievale e Moderna, Arezzo"
-      - "Saint Francis, from Ganghereto, ca. 1260–85 – Museo Nazionale d'Arte Medievale e Moderna, Arezzo"
-      - "Saint Francis, ca. 1250 – Pinacoteca Nazionale, Siena"
-      - "Saint Francis, ca. 1240–60 – Pinacoteca Comunale, Castiglion Fiorentino"
-      - "Saint Francis, ca. 1240–60 – Museo Civico Pinacoteca Crociani, Montepulciano"
-      - "Saint Francis, ca. 1240–60 – Pinacoteca Vaticana, Vatican City"
-      - "Saint Francis, ca. 1275–85, attributed – San Francesco a Ripa, Rome"
+      - "Madonna di Montelungo, c. 1250, signed – Arezzo, Museo Nazionale d'Arte Medievale e Moderna"
+      - "Madonna and Child Enthroned with Four Saints, 1240–45 (National Gallery of Art catalogue), signed – Washington DC, National Gallery of Art"
+      - "The Virgin and Child Enthroned, with Narrative Scenes, probably 1263–4, signed – London, National Gallery (NG564)"
+      - "Madonna and Child with Four Scenes from the Life of the Virgin, with Restaurus, perhaps Restoro d'Arezzo, inscribed MCCL[…]III – Monte San Savino, Santuario di Santa Maria delle Vertighe"
+      - "Painted cross (Christus triumphans), attributed, 1250–60 or 1260s – Arezzo, Pieve di Santa Maria"
+      - "Painted cross (Christus triumphans), attributed – Siena, Chigi-Saracini collection (Banca Monte dei Paschi)"
+      - "Saint Francis, from Sargiano, 1260–75, signed – Arezzo, Museo Nazionale d'Arte Medievale e Moderna"
+      - "Saint Francis, from Ganghereto, 1260–85, Margarito or workshop, signed – Arezzo, Museo Nazionale d'Arte Medievale e Moderna"
+      - "Saint Francis, c. 1250, signed – Siena, Pinacoteca Nazionale"
+      - "Saint Francis, 1240–60, signed – Castiglion Fiorentino, Pinacoteca Comunale"
+      - "Saint Francis, 1240–60, signed – Montepulciano, Museo Civico Pinacoteca Crociani"
+      - "Saint Francis, 1240–60, signed – Vatican City, Pinacoteca Vaticana"
+      - "Saint Francis, 1275–85, attributed to Margarito or a follower – Rome, San Francesco a Ripa"
+      - "Saint Francis, a further version recorded by the Dizionario Biografico degli Italiani – Zurich, Kunsthaus"
 
-  - title: "INFLUENCES"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Byzantine icon tradition (Theotokos in maiestas)"
-      - "Anonymous Tuscan masters of the early Duecento (Master of the Bigallo, Master of Tressa)"
-      - "Aretine manuscript illumination"
-      - "Umbrian and Roman-Lazio painting (the Umbrian Petrus, Spoletan models)"
-      - "Giunta Pisano, and through him Byzantine neo-Hellenism in Tuscany"
-      - "Coppo di Marcovaldo"
-      - "Romanesque ornamental schemes (frames, architectural motifs)"
+      - "Date of the Washington Madonna: from about 1235–1245 to about 1270; its autograph status is also questioned, as it may be a workshop derivation of the Montelungo panel"
+      - "Date of the Vertighe dossal: 1269, 1274 or 1283; the national catalogue gives 1274, with 1283 as an alternative, and Maetzke placed it between these two years"
+      - "The second master of the Vertighe dossal: Restaurus, identified with Restoro d'Arezzo on Maetzke's reading, widely accepted but not documented; Del Vita and Maria Monica Donato connected him with a 'Restaurus pictor' of the Misericordia"
+      - "The authorship of the saints on the Vertighe dossal remains unresolved"
+      - "The older view that Margarito only restored an earlier panel at Vertighe rested on a misreading of the inscription and has been superseded"
+      - "The Franciscan panels: the Sargiano panel as sole autograph, or the Ganghereto panel as prototype; a chronology based on the stigmata places them between about 1240 and 1260"
+      - "Saint Francis of San Francesco a Ripa: a replica of the Ganghereto type for the Dizionario Biografico degli Italiani, the work of a follower for another proposal; the claim that it copies the Vatican panel is not supported"
+      - "Date of the Pieve cross: the 1260s (Dizionario Biografico degli Italiani) or about 1250–1260"
+      - "Origin of the London dossal: possibly San Niccolò in Arezzo; the nunnery of Santa Margherita is rejected by the London catalogue"
+      - "The fleur-de-lis crown as a sign of the diocese's imperial loyalties (Sonia Chiodo): a hypothesis, tempered by the local precedent of the Pieve lunette of 1216"
+      - "Tomb of Gregory X in Arezzo Cathedral: given to Margarito by Vasari, now unanimously denied to him; dated 1300–1310 by Julian Gardner and 1303–1304 by Guido Tigler, who attributed it to Gano di Fazio"
+      - "Wooden sculptures in the Pieve, the Palazzo dei Governatori and San Ciriaco at Ancona, frescoes in Old St Peter's: Vasarian claims without foundation"
+      - "Chronology of the career: about 1260–1290 for a group of mid-twentieth-century scholars; beginnings in the 1230s after Longhi"
+      - "Longhi's 'ancient Copto-Syriac current': now generally regarded as untenable"
 
-  - title: "COLLABORATORS"
-    pairs:
-      - label: "Vertighe Dossal"
-        value: "Restoro d'Arezzo (named in the Vertighe inscription; identification with the author of the Composizione del mondo unconfirmed)"
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Formation generally traced to anonymous Tuscan masters of the first half of the Duecento, such as the Master of the Bigallo and the Master of Tressa"
+      - "Aretine manuscript illumination and Umbrian and Roman-Lazio references, from the Umbrian painter Petrus to Spoletan models"
+      - "Through Giunta Pisano, the classicizing tendencies of Byzantine neo-Hellenism; close links with Coppo di Marcovaldo and the mosaics of the Florence Baptistery"
+      - "Italo-Byzantine maniera greca: frontal, hieratic figures, bold contour, bright and limited colour, no spatial recession"
+      - "A Franciscan type of the saint alone, frontal and portrait-like, related to Tommaso da Celano's description; Bonaventura Berlinghieri's Pescia dossal is thought to lie behind it"
+      - "Serial production from a stock of interchangeable elements, almost always signed"
+      - "Tempera on panel (poplar, probably, in London; fir in the Vatican), with linen interleaf and thick gesso ground"
+      - "Gold laid directly on the gesso without bole (London); silver leaf patinated to imitate gold (Washington) and silvered grounds (Montepulciano); mecca glaze over metal leaf"
+      - "Relief ornament in gesso (pastiglia) for crowns and haloes, punched decoration, engaged frames"
+      - "Azurite, natural ultramarine, indigo, orpiment, and vermilion glazed with lac lake"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Arnolfo di Cambio"
-        url: "/Content/Artists/XIII-c/Arnolfo-di-Cambio.html"
-      - title: "Bonaventura Berlinghieri"
-        url: "/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-      - title: "Coppo di Marcovaldo"
-        url: "/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html"
-      - title: "Gaddo Gaddi"
-        url: "/Content/Artists/XIII-c/Gaddo-Gaddi.html"
-      - title: "Giotto di Bondone"
-        url: "/Content/Artists/XIII-c/Giotto-di-Bondone.html"
-      - title: "Giunta Pisano"
-        url: "/Content/Artists/XIII-c/Giunta-Pisano.html"
-      - title: "Maestro del Bigallo"
-        url: "/Content/Artists/XIII-c/Maestro-del-Bigallo.html"
-      - title: "Maestro di Tressa"
-        url: "/Content/Artists/XIII-c/Maestro-di-Tressa.html"
-      - title: "Restoro d'Arezzo"
-        url: "/Content/Artists/XIII-c/Restoro-di-Arezzo.html"
-      - title: "Spinello Aretino"
-        url: "/Content/Artists/XIV-c/Spinello-Aretino.html"
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Arezzo, a centre of learning with a Studium by 1255, the home of Guittone d'Arezzo and Restoro d'Arezzo"
+      - "The Ghibelline city of Bishop Guglielmino degli Ubertini (1248–1289), who protected the Franciscans and consecrated the church of La Verna"
+      - "Franciscan churches and convents of central Italy, for which the workshop replicated the image of the saint (Sargiano, Ganghereto, San Francesco a Ripa)"
+      - "The London dossal possibly made for a church of Saint Nicholas or Saint John, perhaps San Niccolò in Arezzo; a Benedictine or Camaldolese element among the patrons cannot be demonstrated"
+      - "The Washington saints, if Benedict, Flora and Lucilla, would suit a Benedictine context in Arezzo; no documented provenance"
+      - "The Montelungo Madonna from Santa Maria a Montelungo, near Terranuova Bracciolini; the bishop saint possibly Donatus, patron of Arezzo"
+      - "The Marian sanctuary of Santa Maria delle Vertighe near Monte San Savino"
+      - "The Pieve di Santa Maria, the principal parish church of Arezzo, for the painted cross"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Vasari's biography made him a painter, sculptor and architect and a local hero of Arezzo"
+      - "In 1858 the National Gallery's report called the London dossal a sign of 'the barbarous state into which art had sunk'"
+      - "Joseph Archer Crowe and Giovanni Battista Cavalcaselle called a related panel 'one of the least ugly paintings left by this painter'"
+      - "In 1908 Anatole France, in L'Île des Pingouins, made him the emblem of the 'primitive'"
+      - "In 1928 the collector Robert Lehman praised the Washington Madonna as 'a supreme achievement of the art of the pre-giottesque period'"
+      - "Roberto Longhi's rehabilitation of 1948 read his archaism as chronological priority, not provincial belatedness"
+      - "Anna Maria Maetzke's studies of 1973 and 1974 remain the foundation of the modern catalogue"
+      - "The Saint Francis type shaped the image of the saint in central Italy for a generation; the panel at San Francesco a Ripa was venerated in Rome as a true portrait"
+      - "The scientific campaign of the 2020s placed him at the centre of the study of thirteenth-century painting"
 
 scholars:
   - title: "Cavalcaselle, Giovanni Battista"
@@ -108,6 +136,8 @@ scholars:
     url: "/scholars.html#chiodo-sonia"
   - title: "Crowe, Joseph Archer"
     url: "/scholars.html#crowe-joseph-archer"
+  - title: "Donato, Maria Monica"
+    url: "/scholars.html#donato-maria-monica"
   - title: "Gardner, Julian"
     url: "/scholars.html#gardner-julian"
   - title: "Gordon, Dillian Rosalind"
@@ -366,7 +396,7 @@ The only dated work in Margarito's corpus, and the most problematic, is the doss
 
 Two facts of real significance emerge from it.
 
-The first is a collaboration. The inscription names two authors: Margaritus, and a second master whose name, lost in a lacuna, has been convincingly restored as Restaurus. He has been identified, on Maetzke's reading, with Restoro d'Arezzo, the author of *La composizione del mondo* — an identification widely accepted but not documented. Maetzke suggested that he was also a miniaturist, and Del Vita and Maria Monica Donato connected him with a "Restaurus pictor" recorded in the Aretine confraternity of Santa Maria della Misericordia; the Dizionario Biografico degli Italiani concludes that none of these identifications can be confirmed with absolute certainty. The reading and the identification are due to the modern restoration and re-examination of the inscription, associated above all with the work of [Anna Maria Maetzke](/scholars.html#maetzke-anna-maria).
+The first is a collaboration. The inscription names two authors: Margaritus, and a second master whose name, lost in a lacuna, has been convincingly restored as Restaurus. He has been identified, on Maetzke's reading, with Restoro d'Arezzo, the author of *La composizione del mondo* — an identification widely accepted but not documented. Maetzke suggested that he was also a miniaturist, and Del Vita and [Maria Monica Donato](/scholars.html#donato-maria-monica) connected him with a "Restaurus pictor" recorded in the Aretine confraternity of Santa Maria della Misericordia; the Dizionario Biografico degli Italiani concludes that none of these identifications can be confirmed with absolute certainty. The reading and the identification are due to the modern restoration and re-examination of the inscription, associated above all with the work of [Anna Maria Maetzke](/scholars.html#maetzke-anna-maria).
 
 On this reconstruction, the central portion of the panel, with its firmer plasticity and more calibrated composition, is the work of Margarito. The lateral scenes, close to the Coppesque mosaics of the Florence Baptistery and to Spoletan art of the 1250s, are given to Restoro, while the authorship of the saints remains unresolved. The collaboration matters because it ties Margarito to the intellectual and artistic circle of one of the most original Aretine minds of the century, and because the panel itself attests it, rather than later tradition.
 
@@ -637,7 +667,7 @@ Whatever its authorship, the San Francesco a Ripa panel is an important witness 
 
 Beyond the Virgins and the Franciscan images, the most significant survival is the painted cross from the Pieve di Santa Maria in Arezzo, which the Dizionario Biografico degli Italiani counts among the artist's most significant and expressive works. The cross is unsigned and is attributed to Margarito on stylistic grounds. After a period in the Museo Nazionale d'Arte Medievale e Moderna, it has returned to the Pieve, where it is displayed in the raised presbytery.
 
-It shows the Christus triumphans, the living, open-eyed Christ of the earlier medieval tradition, rather than the suffering Christus patiens. The DBI notes his great, intensely dark eyes and a nervous, plastic insistence on anatomy. The mourning figures of the Virgin and Saint John the Evangelist flank him. The cross has been heavily cut at its terminals, of which only fragments remain, including part of a scene of the Denial of Saint Peter at the foot. Its style has been related in general terms to the Lucchese tradition of painted crosses, but far more pointedly to the art of Giunta Pisano and above all of the Florentine painter Coppo di Marcovaldo.
+It shows the Christus triumphans, the living, open-eyed Christ of the earlier medieval tradition, rather than the suffering Christus patiens. The DBI notes his great, intensely dark eyes and a nervous, plastic insistence on anatomy. The mourning figures of the Virgin and Saint John the Evangelist flank him. The cross has been heavily cut at its terminals, of which only fragments remain, including part of a scene of the Denial of Saint Peter at the foot. Its style has been related in general terms to the Lucchese tradition of painted crosses, but far more pointedly to the art of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and above all of the Florentine painter Coppo di Marcovaldo.
 
 The proximity to works such as Coppo's cross of 1255–1260 in San Gimignano, and to the mosaics of the Florence Baptistery, has led the DBI to date Margarito's cross to the 1260s, though a date around 1250–1260 has also been proposed. A second painted cross, in the Chigi-Saracini collection in Siena, is also attributed to Margarito. Its blue loincloth, formed of small geometric folds and gathered in a knot just below the navel, is almost identical to that of the Pieve cross.
 

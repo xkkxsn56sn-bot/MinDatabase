@@ -2,75 +2,137 @@
 layout: papers-entry
 title: "The Fontana Maggiore, Perugia"
 subtitle: "Water, sculpture and civic ideology on the acropolis: Nicola and Giovanni Pisano, Fra Bevignate and the commune of 1278"
+dates: "Aqueduct begun 1254; fountain carved 1277–1278 and completed 1278; water supply restored 1322"
 century: "XIII"
+
 meta:
-  - title: "SUBJECT"
-    list:
-      - "The Fontana Maggiore as the monumental terminus of the Monte Pacciano aqueduct"
-      - "Fifty reliefs and twenty-four statues by Nicola and Giovanni Pisano and their workshop"
-      - "The fountain as an argument about communal identity, legitimacy and the bonum commune"
-
-  - title: "CHRONOLOGICAL FRAME"
+  - title: "CORE DATA"
     pairs:
-      - label: "Aqueduct begun"
-        value: "1254, stalled by c. 1260"
-      - label: "Works resumed"
-        value: "January 1277, under the Venetian master Boninsegna"
-      - label: "Sculptural campaign"
-        value: "1277-1278; bronze cup signed by Rubeus 1277, verse inscription dated 1278"
-      - label: "Aqueduct restored"
-        value: "1322, recorded in the Gothic-lettered inscription on the upper basin"
-      - label: "Damage and recovery"
-        value: "Earthquake of 1348; uprising of 1859; restorations of 1948-49 and 1995-99"
+      - label: "Subject"
+        value: "Public fountain at the terminus of the aqueduct from Monte Pacciano: a stepped circular podium, two diminishing polygonal basins and a bronze cup"
+      - label: "Location"
+        value: "Perugia, Piazza IV Novembre, the medieval platea magna, between the cathedral of San Lorenzo and the Palazzo dei Priori"
+      - label: "Sculptors"
+        value: "Nicola Pisano and his son Giovanni, with a large workshop, both named in the verse inscription"
+      - label: "Director of works"
+        value: "Fra Bevignate, a Benedictine monk of the Silvestrine congregation, named as operis structor and per omnia ductor"
+      - label: "Hydraulic master"
+        value: "Boninsegna, a Venetian, called from Orvieto and named in the inscription as ductor aquarum"
+      - label: "Bronze-founder"
+        value: "Rubeus, who signed the bronze cup in 1277; generally identified with the Perugian bronze-worker Rosso 'padellaio'"
+      - label: "Sculpture"
+        value: "Fifty reliefs on the lower basin of twenty-five sides; twenty-four statues on the upper basin of twelve faces; a bronze group of three female figures at the summit"
+      - label: "Materials"
+        value: "White Carrara marble for the figured panels and the statues; pink-and-white local stone, the pink slabs of the middle basin quarried at Bettona; bronze for the cup, the group at the summit and the twelve animal-head spouts"
+      - label: "Originals in the museum"
+        value: "The Roma, the she-wolf relief, the bronze group of water-bearers and bronze griffins from the fountain are in the Galleria Nazionale dell'Umbria; copies stand on the fountain in place of the first three"
 
-  - title: "PLACE AND PATRONAGE"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Piazza IV Novembre, the medieval platea magna, between the cathedral of San Lorenzo and the Palazzo dei Priori"
-      - "The Guelph commune of the popolo, its podesta and capitano del popolo"
-      - "Fra Bevignate of the Silvestrine congregation as director of works"
+      - "The fountain names its makers and dates itself in its inscriptions: the verse inscription of 1278, the signature of Rubeus of 1277 and the Gothic-lettered inscription of 1322"
+      - "There are only two epigraphic fixed points for the sculpture: the verse inscription naming Nicola and Giovanni, and Giovanni's signature on one of the eagle reliefs"
+      - "The original order of the reliefs and statues was disturbed by the reassembly after the earthquake of 1348; the present order is a reconstruction"
+      - "Not all the panels can be securely enumerated and sequenced"
+      - "No literary source for the programme survives, and its deviser is unknown"
+      - "Rubeus is little more than a name attached to documented castings"
+      - "The figures in the square are partly copies, so the study of the fountain is partly a study of the originals in the museum"
 
-  - title: "SCULPTURE AND PROGRAMME"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1254"
+        value: "Work on the aqueduct from Monte Pacciano begins; by about 1260 it has stalled"
+      - label: "January 1277"
+        value: "The general council of the commune resumes the works; the Venetian master Boninsegna is called from Orvieto"
+      - label: "10 September 1277"
+        value: "Charles of Anjou authorises Arnolfo di Cambio, then in his service in Rome, to go to Perugia"
+      - label: "1277"
+        value: "Rubeus signs and dates the bronze cup"
+      - label: "1278"
+        value: "Date of the verse inscription; the fountain completed under the podestà Matteo da Correggio and the capitano del popolo Ermanno da Sassoferrato"
+      - label: "January 1281"
+        value: "Arnolfo di Cambio documented completing the smaller fountain at the foot of the square"
+      - label: "1308"
+        value: "The aqueduct is out of commission; a programme of repair follows"
+      - label: "1322"
+        value: "The water supply restored, as recorded by the Gothic-lettered inscription on the upper basin"
+      - label: "1348"
+        value: "Earthquake (conventional date), followed by an arbitrary reassembly of the fountain"
+      - label: "1508"
+        value: "A bronze group of lions and griffins added at the summit"
+      - label: "1568"
+        value: "Vasari describes the fountain in the Lives"
+      - label: "1859"
+        value: "The statue of Rome and the she-wolf relief damaged in the civic uprising; later replaced by copies"
+      - label: "1948–49"
+        value: "Philological recomposition; the bronzes of 1508 and the summit figures removed to the museum; report by Francesco Santi, published in 1951"
+      - label: "1995–99"
+        value: "Thorough restoration under a plexiglass dome; the fountain reopened in 1999"
+      - label: "2012, 2016, 2022"
+        value: "Interventions on the bronzes; in 2022 the restorer Giacomo Perna treated the spouts, the cup and the three water-bearers"
+
+  - title: "KEY WORKS"
     list:
-      - "The labours of the months and the zodiac on the lower basin"
-      - "The seven Liberal Arts crowned by Philosophy"
-      - "Genesis, the Old Testament exempla, the Roman origin legend and the Aesopic fables"
-      - "The twenty-four statues of the upper basin around a wind-rose of four cardinal figures"
-      - "The bronze crown of Rubeus and the three water-bearers"
+      - "The labours of the months with the signs of the zodiac, twenty-four panels of the lower basin"
+      - "The seven Liberal Arts crowned by Philosophy, between the Guelph lion and Perugian griffin and the two eagles"
+      - "The eagle relief signed by Giovanni Pisano, the only autograph signature on the fountain"
+      - "Genesis, Samson, David and Goliath, Romulus and Remus, the she-wolf with Rea Silvia, and two Aesopic fables of the wolf"
+      - "The twenty-four statues of the upper basin, around the cardinal figures of Euliste (north), Augusta Perusia (south), Solomon (east) and Rome (west)"
+      - "The two magistrates of 1278, Matteo da Correggio and Ermanno da Sassoferrato, among the statues"
+      - "The original Roma, damaged in 1859, Galleria Nazionale dell'Umbria"
+      - "The bronze cup signed by Rubeus, 1277, and the group of three water-bearers (original in the Galleria Nazionale dell'Umbria; copy in situ)"
+      - "The aqueduct from Monte Pacciano, with its pressurised conduit of lead pipes"
+      - "The lost Fontana Minore at the foot of the square, assigned by most scholars to Arnolfo di Cambio; fragments in the Galleria Nazionale dell'Umbria"
 
-  - title: "MATERIALS AND TECHNIQUE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "White Carrara marble for the figured panels and the statues"
-      - "Pink-and-white local stone, the middle basin's slabs quarried at Bettona"
-      - "Cast bronze for the summit cup and the twelve animal-head spouts"
-      - "Prefabrication in the workshop and assembly on site within a single campaign"
+      - "The opening verse: the transmitted 'iocundum vivere fontes' against 'iocundo murmure fontes' in the edition of Bartoli Langeli and Zurli (1996); the verb of the second line transmitted as 'respicias' or 'prospicias'"
+      - "The division of hands between Nicola, Giovanni and the workshop rests on style alone"
+      - "The analysis of 1993 gave May to Nicola, and October, December, the Liberal Arts, the eagles and the Ecclesia Romana to Giovanni"
+      - "The Romulus relief: placed in Nicola's circle in the museum catalogue of 1969, given to Nicola himself in its revision of 1985"
+      - "Francesco Cavallucci saw Nicola's hand in a group of statues that includes the Baptist, Salome and Saint Michael"
+      - "Melchizedek: Max Seidel (1971) connected a statue fragment in the Museo Guarnacci, Volterra, with the figure, as a hypothesis on Giovanni Pisano"
+      - "Philosophy or Theology: the relief is inscribed FILOSOFIA, but part of the literature, including the analysis of 1993, speaks of a Theology; the statue beside Saint Paul, transmitted as Theology, is inscribed DIVINITAS EXCELSA"
+      - "Arnolfo di Cambio: long believed intended for the Fontana Maggiore; the prevailing view gives him the lost Fontana Minore; a minority still argues for his presence on the great fountain"
+      - "Matteo da Correggio as podestà and Ermanno da Sassoferrato as capitano del popolo in the prevailing tradition; part of the literature reverses the two offices"
+      - "The three bronze women: nymphs or water-bearers, the theological virtues (the Comune), the three Graces (older literature) or caryatids (Treccani)"
+      - "Rubeus: connected with the Rubeus of a bronze architrave at Orvieto cathedral, with a German origin, or with the founder of the finial of Siena cathedral; none of these identifications is secure"
+      - "Fra Bevignate: a project director in the prevailing view; a minority tradition makes him the creative author of the monument"
+      - "Domina Clusi: sometimes read as Chiusi; more probably the Chiugi of Perugia, between Chiusi and the lake"
 
-  - title: "HISTORIOGRAPHY"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Vasari's attribution of the whole monument to the Pisani"
-      - "Giusta Nicco Fasola's monograph of 1951 and the archival record"
-      - "The critical edition of the inscription by Bartoli Langeli and Zurli, 1996"
-      - "The encyclopedic reading of the programme and its limits"
-      - "The Arnolfo di Cambio question and the lost Fontana Minore"
+      - "Two faceted basins of slightly unequal design, one above the other, so that the eye moves around the monument"
+      - "Water brought uphill without pumps through a pressurised conduit of lead pipes, on the principle of communicating vessels"
+      - "Prefabrication in the workshop and assembly in the square, within roughly a single year"
+      - "Several carvers worked on the same piece, which gives the fountain its unity and defeats the division of hands"
+      - "Overall design attributed to Nicola; execution shared with Giovanni and a large workshop"
+      - "Figures given to Nicola are composed, with heavy regular folds recalling Roman sarcophagi; those given to Giovanni are nervous and dynamic, worked with the drill"
+      - "The Liberal Arts in a low, ivory-like relief; the eagles are the deepest carving of that face"
+      - "Antique models: the Spinario in March, the she-wolf, the Roman armour of Saint Michael"
+      - "A steady increase in plastic rendering from the reliefs of the lower basin to the bronzes at the summit, according to Treccani"
 
-  - title: "CONSERVATION"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Arbitrary reassembly after the earthquake of 1348"
-      - "Originals removed to the Galleria Nazionale dell'Umbria and replaced by copies"
-      - "The philological recomposition of 1948-49 and its cement repairs"
-      - "The campaign of 1995-99 and the recent bronze interventions"
+      - "The commune of the popolo, governed by a podestà and a capitano del popolo, both foreigners appointed for fixed terms"
+      - "A Guelph city: the Perugian griffin is paired with the Guelph lion on the lower basin"
+      - "The bonum commune: public works described in terms of utilitas and decus"
+      - "Between the cathedral of San Lorenzo and the Palazzo dei Priori, begun in 1293"
+      - "Fra Bevignate, later documented at Orvieto cathedral from 1291 and named director of all the commune's construction in 1305"
+      - "Saint Benedict and his disciples on the upper basin, an homage to the Benedictine director of works"
+      - "The fables of the wolf also in the frescoes of the Sala dei Notari, in the palace across the square"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Nicola Pisano"
-        url: "/Content/Artists/XIII-c/Nicola-Pisano.html"
-      - title: "Giovanni Pisano"
-        url: "/Content/Artists/XIII-c/Giovanni-Pisano.html"
-      - title: "Arnolfo di Cambio"
-        url: "/Content/Artists/XIII-c/Arnolfo-di-Cambio.html"
-      - title: "Fra Bevignate"
-        url: "/endnotes.html#fn-bevignate"
-      - title: "Giorgio Vasari"
-        url: "/endnotes.html#fn-giorgio-vasari"
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Vasari (1568) gave the whole fountain to the Pisani, above all to Giovanni, and did not name Fra Bevignate"
+      - "An engraved corpus of the imagery of the 1830s reflects the older tradition linking Arnolfo di Cambio with the fountain"
+      - "Giusta Nicco Fasola's monograph of 1951, with the archival documents and Francesco Santi's report on the restoration of 1948–49"
+      - "The critical edition of the inscription by Attilio Bartoli Langeli and Loriano Zurli, 1996"
+      - "Chiara Frugoni's reading of the calendar as a celebration of communal labour"
+      - "Kathrin Hoffmann-Curtius's reading of the statues under the sign of regnum, sacerdotium et studium"
+      - "The encyclopedic reading of the programme: influential, but to be held with caution; a study of 2025 proposed a reading grounded in the legal and political context"
+      - "Seen in this entry as an anticipation of the imagery of good government that Ambrogio Lorenzetti painted in Siena around 1338–40"
+      - "The restoration of 1948–49 criticised in retrospect for its use of cement"
+      - "Often read as 'proto-Renaissance'; the essay reads it as the supreme monument of the medieval commune"
 
 scholars:
   - title: "Bartoli Langeli, Attilio"
@@ -108,7 +170,7 @@ The correction changes more than a word. In the restored reading the fountain ca
 
 At the highest point of Perugia, in the piazza that medieval documents call the *platea magna* and that today bears the name Piazza IV Novembre, stands a fountain that is at once a work of hydraulic engineering, a masterpiece of Duecento sculpture, and a sustained visual and verbal argument about the identity of the city that built it. The *Fontana Maggiore*, completed in 1278, is not a decorative afterthought placed in a public square but the deliberate terminus of a water system, the crowning gesture of an enterprise that had preoccupied the commune for more than two decades. Water reached the acropolis, and where it arrived the city raised a monument that told passers-by who the Perugians believed themselves to be, where they came from, and by what right they governed themselves.
 
-To read the Fontana Maggiore well is to hold three registers together. The first is functional: the fountain is the visible mouth of the aqueduct that carried water uphill from Monte Pacciano, and its form — a stepped podium supporting two diminishing polygonal marble basins crowned by a bronze cup — is organised around the fall of water from a summit vessel down through the basins. The second is sculptural: the lower basin carries fifty carved panels and the upper basin twenty-four statues, executed by Nicola Pisano and his son Giovanni at the very end of Nicola's career, with a workshop of considerable size. The third register is epigraphic and ideological: a long verse inscription runs around the monument, naming its makers and dating the work, and the imagery constitutes a program that has invited, and resisted, interpretation as a "secular encyclopedia" of late medieval knowledge and civic ideology.
+To read the Fontana Maggiore well is to hold three registers together. The first is functional: the fountain is the visible mouth of the aqueduct that carried water uphill from Monte Pacciano, and its form — a stepped podium supporting two diminishing polygonal marble basins crowned by a bronze cup — is organised around the fall of water from a summit vessel down through the basins. The second is sculptural: the lower basin carries fifty carved panels and the upper basin twenty-four statues, executed by [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html) and his son [Giovanni](/Content/Artists/XIII-c/Giovanni-Pisano.html) at the very end of Nicola's career, with a workshop of considerable size. The third register is epigraphic and ideological: a long verse inscription runs around the monument, naming its makers and dating the work, and the imagery constitutes a program that has invited, and resisted, interpretation as a "secular encyclopedia" of late medieval knowledge and civic ideology.
 
 <figure class="figure--right figure--right-400">
   <img src="/Images/Fontana-Maggiore-Perugia/fontana-maggiore-pe-00.jpg" alt="Fontana Maggiore of Perugia">
@@ -147,7 +209,7 @@ The nature of his role at the fountain has been debated. The inscription's langu
 
 Rubeus is named in the inscription on the bronze cup: *Rubeus me fecit*, "Rubeus made me," dated 1277. He was the founder who cast the bronze basin of the upper stage, and he is generally identified with the Perugian bronze-worker known as Rosso "padellaio" (Rosso the pan-maker). His artistic identity beyond his documented activity as a caster remains genuinely obscure. He is often connected with the Rubeus who signed a bronze architrave at the Porta della Postierla (also called the Porta del Vescovado) of Orvieto cathedral, a work made toward the end of the century, and his presence in the Orvieto workshop has been linked to Fra Bevignate's role there; some scholars have gone further and proposed a German origin for him, or an identification with the Rosso "padellaio" who cast the metal finial for the dome of Siena cathedral. None of these identifications is secure, and the honest position is that Rubeus is a name attached to documented castings and little more.
 
-Nicola Pisano, named on the fountain in terms of extraordinary praise as the *flos sculptorum*, the flower of sculptors, was by 1278 at the very end of a career that had transformed Italian sculpture. His origins are obscure — Sienese notarial acts of 1266 describe him as "de Apulia," and the prevailing view derives his formation from the artistic milieu fostered in the south under the emperor Frederick II, with its cultivated attention to antique models. His major works before Perugia were the hexagonal pulpit for the Baptistery of Pisa, signed and dated 1260; the pulpit of Siena cathedral, executed between 1265 and 1268 with a team that included his son Giovanni and the young Arnolfo di Cambio; and the Arca di San Domenico in Bologna, of the mid-1260s. The Fontana Maggiore is his last documented work: an archival record of March 1284 shows that by that date he was dead. The fountain thus stands as the culmination of the most influential sculptural career of the Italian Duecento, and the fact that it is a secular, civic commission — a fountain, not a pulpit or a tomb — makes it all the more remarkable as the summation of that career.
+Nicola Pisano, named on the fountain in terms of extraordinary praise as the *flos sculptorum*, the flower of sculptors, was by 1278 at the very end of a career that had transformed Italian sculpture. His origins are obscure — Sienese notarial acts of 1266 describe him as "de Apulia," and the prevailing view derives his formation from the artistic milieu fostered in the south under the emperor Frederick II, with its cultivated attention to antique models. His major works before Perugia were the hexagonal pulpit for the Baptistery of Pisa, signed and dated 1260; the pulpit of Siena cathedral, executed between 1265 and 1268 with a team that included his son Giovanni and the young [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html); and the Arca di San Domenico in Bologna, of the mid-1260s. The Fontana Maggiore is his last documented work: an archival record of March 1284 shows that by that date he was dead. The fountain thus stands as the culmination of the most influential sculptural career of the Italian Duecento, and the fact that it is a secular, civic commission — a fountain, not a pulpit or a tomb — makes it all the more remarkable as the summation of that career.
 
 Giovanni Pisano, Nicola's son and by 1278 his indispensable collaborator, is named in the verse inscription alongside his father, but his most personal mark on the monument is elsewhere. On one of the two eagle reliefs of the lower basin he inscribed his own signature — the only autograph signature on the entire fountain. The choice of the eagle is not incidental: the eagle is the symbol of the evangelist John, Giovanni's name-saint, so that the signed relief functions simultaneously as a maker's mark and a piece of iconographic self-celebration, the assertion of an individual artistic personality distinct from his father's overwhelming fame. Giovanni would go on to a great independent career — the façade of Siena cathedral, the pulpits of Pistoia and Pisa — and his hand at Perugia is generally sought in the most dynamic and emotionally charged of the figures.
 

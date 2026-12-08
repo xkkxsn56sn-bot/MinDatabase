@@ -1,91 +1,121 @@
 ---
 layout: entry
-title: Giuliano da Rimini
-subtitle: Painter of the Rimini School; transitional master between Byzantine solemnity and Giottesque naturalism
+title: "Giuliano da Rimini"
+subtitle: "Painter of the Rimini School; transitional master between Byzantine solemnity and Giottesque naturalism"
 dates: "Documented 1307–1324; dead by 19 March 1346"
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Born
-        value: "Date and place unknown; the family is documented in Rimini"
-      - label: Died
-        value: "Before 19 March 1346, when a charter names his widow (uxor quondam magistri Zuliani pictoris); no record shows him alive after 1324"
-      - label: Nationality
-        value: Italian (Riminese)
-      - label: Active period
-        value: "1307 (signed dossal) – 1324 (Padua inscription); family records of 1292 and 1300 if the identification is accepted"
-      - label: Documented
-        value: "1307 (signature), 1316 (through his brother Zangolo), 1323 (magister Iulianus depintor), 1324 (Padua inscription, transcribed 1527)"
-      - label: Signature
-        value: "Iulianus pictor de Arimino (dossal of 1307)"
-      - label: Media
-        value: Tempera and gold on panel; fresco
-
-  - title: Family background
-    pairs:
-      - label: Father
-        value: "Martino"
-      - label: Brothers
-        value: "Giovanni da Rimini (magister; the elder, on the reading generally accepted) and Zangolo, painters, sharing a household and workshop in the contrada of San Giovanni Evangelista"
-      - label: Wife
+      - label: "Name"
+        value: "Giuliano da Rimini; signs 'Iulianus pictor de Arimino' (1307); 'magister Iulianus depintor' (1323), 'Iuliani' (Padua inscription, 1324), 'Zuliani' (1346)"
+      - label: "Born"
+        value: "Date of birth unknown; the family is documented in Rimini"
+      - label: "Died"
+        value: "Before 19 March 1346, when a charter names his widow (uxor quondam magistri Zuliani pictoris); no known record shows him alive after 1324"
+      - label: "Documented"
+        value: "1307 (signed dossal), 1316 (through his brother Zangolo), 1323 (magister Iulianus depintor), 1324 (Padua inscription, transcribed 1527); family records of 1292 and 1300 if the identification is accepted"
+      - label: "Family"
+        value: "Son of Martino; brother of the painters Giovanni (generally held to be the elder) and Zangolo, with a shared household and workshop in the contrada of San Giovanni Evangelista, Rimini"
+      - label: "Wife"
         value: "Catalina, daughter of magister Carbone, named as his widow in 1346"
-      - label: Possible relative
-        value: "Foscolo, also a son of a Martino; his membership of the family is much less certain"
+      - label: "Signed work"
+        value: "Virgin and Child Enthroned with Eight Saints (dossal), 1307, Boston, Isabella Stewart Gardner Museum"
+      - label: "Media"
+        value: "Tempera and gold on panel; fresco"
 
-  - title: Patrons
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Franciscan setting at Casteldurante (Urbania): the confraternity of San Giovanni Decollato 'dei Morti' and devout women (Poor Clares according to the Gardner Museum); no commissioning document is known"
-      - "Servites of San Pellegrino, Forlì — chapter-house Crucifixion"
-      - "Augustinian Hermits of the Eremitani, Padua — lost polyptych of 1324, commissioned through frater Nicolaus de Sancta Cecilia"
-      - "Possibly the Dominicans of San Cataldo, Rimini — Norfolk triptych, origin disputed with Santa Colomba and San Giorgio in Foro"
+      - "Known for certain through one signed and dated work, the dossal of 1307; everything else attributed to him rests on stylistic judgement"
+      - "His biography comes almost entirely from notarial documents, which are about land and houses, not painting"
+      - "The archival research of Oreste Delucca (1992) established that Giovanni, Giuliano and Zangolo were brothers, sons of a Martino"
+      - "Whether the painter Foscolo, also a son of a Martino, belonged to the same family is much less certain"
+      - "The standard reference works describe him as documented from 1307 to 1323 or 1324 and dead by 1346; the idea that he was 'documented from 1307 to 1346' needs correcting"
+      - "Not the founder of the Riminese school in the strict sense: the documents and the critical consensus give that role to his brother Giovanni"
+      - "No comprehensive monograph on Giuliano is known"
 
-  - title: Key Works
-    list:
-      - "Virgin and Child Enthroned with Eight Saints (dossal), 1307, signed and dated — tempera and gold on panel, 164 × 300 cm, Isabella Stewart Gardner Museum, Boston"
-      - "Crucifixion with the Virgin and St John the Evangelist, c. 1307–08 — detached fresco, 137 × 220 cm, Complesso di San Pellegrino (Palazzo dei Servi di Maria), Forlì"
-      - "Virgin and Child Enthroned, c. 1307–10 — fresco, Oratorio della Madonna del Carmine, Urbania"
-      - "Coronation of the Virgin with Saints (Norfolk Triptych), c. 1320 — tempera and gold on panel, central panel 190.5 × 71.5 cm, wings 155 × 67 cm, Fondazione Cassa di Risparmio di Rimini, on deposit at the Museo della Città, Rimini"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "22 March 1292"
+        value: "The painter Giovanni pays a rent 'suo nomine et fratrum'; the earliest trace of Giuliano, if the family reconstruction is accepted"
+      - label: "4 January 1300"
+        value: "A deed renewing the lease of a house in the parish of Sant'Eufemia names Zangolo and Giuliano with the magister Giovanni"
+      - label: "1307"
+        value: "Signs and dates the dossal for a Franciscan setting at Casteldurante (Urbania)"
+      - label: "c. 1307–08"
+        value: "Crucifixion in the chapter house of the Servites of San Pellegrino, Forlì; the precise date of 1308 is an inference"
+      - label: "c. 1307–1310"
+        value: "Virgin and Child Enthroned, fresco, Oratorio della Madonna del Carmine, Urbania"
+      - label: "9 April 1316"
+        value: "His brother Zangolo pays a rent to the abbot of San Giuliano in his own name and Giuliano's"
+      - label: "c. 1310–1320"
+        value: "Crucifixion at Jesi and painted cross at Sassoferrato, if the attributions to Giuliano are accepted"
+      - label: "c. 1320"
+        value: "Norfolk triptych of the Coronation of the Virgin, his last surviving work"
+      - label: "25 March 1323"
+        value: "'Magister Iulianus depintor' pays an emphyteutic rent to the monastery of San Giuliano"
+      - label: "1324"
+        value: "Lost polyptych for the Eremitani at Padua, made with Pietro da Rimini; the inscription is known from a transcription of 1527"
+      - label: "19 March 1346"
+        value: "A Riminese charter names Catalina as his widow; he was dead by then"
 
-  - title: Attributed and Disputed Works
+  - title: "KEY WORKS"
     list:
-      - "Crucifixion, c. 1310–20 — fresco, church of San Marco, Jesi (Giuliano or Giovanni da Rimini)"
-      - "Painted Cross, c. 1310–20 — tempera and gold on panel, church of San Francesco, Sassoferrato (Giuliano or Giovanni da Rimini)"
-      - "St Catherine of Alexandria, early 1320s — fragment, formerly Galleria Moretti, Florence (Boskovits 1993)"
-      - "Head of the Crucified Christ, c. 1320 — fragment of a painted cross, c. 30 × 20 cm, Fondazione Cassa di Risparmio di Rimini (proposed)"
-      - "Polyptych for the Eremitani, Padua, 1324, with Pietro da Rimini — lost, known from a transcription of its inscription"
+      - "Virgin and Child Enthroned with Eight Saints (dossal), 1307, signed and dated, tempera and gold on panel, 164 × 300 cm, Boston, Isabella Stewart Gardner Museum"
+      - "Crucifixion with the Virgin and St John the Evangelist, c. 1307–08, detached fresco, 137 × 220 cm, Forlì, Complesso di San Pellegrino (Palazzo dei Servi di Maria)"
+      - "Virgin and Child Enthroned, c. 1307–1310, fresco, Urbania, Oratorio della Madonna del Carmine"
+      - "Coronation of the Virgin with Saints (Norfolk triptych), c. 1320, tempera and gold on panel, central panel 190.5 × 71.5 cm, wings 155 × 67 cm, Fondazione Cassa di Risparmio di Rimini, on deposit at the Museo della Città, Rimini"
+      - "St Catherine of Alexandria, perhaps early 1320s, fragment, formerly Galleria Moretti, Florence (attributed by Boskovits, 1993)"
+      - "Crucifixion, c. 1310–1320, fresco, Jesi, San Marco (attributed)"
+      - "Painted cross, c. 1310–1320, tempera and gold on panel, Sassoferrato, San Francesco (attributed)"
+      - "Head of the Crucified Christ, fragment of a painted cross, c. 1320, c. 30 × 20 cm, Fondazione Cassa di Risparmio di Rimini (proposed)"
+      - "Polyptych for the Eremitani, Padua, 1324, with Pietro da Rimini (lost; known from a transcription of its inscription)"
 
-  - title: Artistic Influences
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Giotto di Bondone — the St Francis cycle of the Upper Church, attributed to Giotto, and the chapel of St Nicholas at Assisi; the Rimini crucifix in the Tempio Malatestiano"
-      - "Giovanni da Rimini — his brother's Presentation at Sant'Agostino, whose figures recur in the 1307 dossal"
-      - "Adriatic-Byzantine tradition — gold-ground dossal format and chrysography"
-      - "Pietro Cavallini — the older Roman reading of the Riminese idiom, which has not stood up; the classicism is now traced to Giotto and his Assisi workshop"
-      - "Late phase — the Gothic turn of the Norfolk triptych, possibly in dialogue with Pietro da Rimini and, as an open question, Paolo Veneziano"
+      - "The 1307 inscription: called a later addition, with the panel dated to the 1320s–1340s, in Fenway Court (1982); the Dizionario Biografico (2001) calls these doubts 'argomenti inconsistenti', and the date of 1307 is generally accepted"
+      - "Destination of the dossal: the church of the confraternity of San Giovanni Decollato 'dei Morti' at Urbania (main Italian accounts); San Francesco at Urbania (Benati); a commission of the Order of Clares (Gardner Museum). No commissioning document is known"
+      - "Jesi Crucifixion: Giuliano according to Benati and the Dizionario Biografico; Giovanni da Rimini according to Boskovits"
+      - "Sassoferrato cross: the Master of the Choir of Sant'Agostino (Volpe, 1965); Giuliano (Tambini, 1988, and the Enciclopedia dell'Arte Medievale); Giovanni (Boskovits). The balance of opinion favours Giuliano"
+      - "Urbania fresco: painted on a wall of the Rocca and moved to the oratory in about 1516–17 (local historiography); in the oratory from the start (Leonardi, 1988). Still close to the dossal (Dizionario Biografico) or somewhat later (Benati)"
+      - "Norfolk triptych: from San Cataldo (Fondazione Zeri, Benati), San Cataldo or Santa Colomba (Dizionario Biografico), or San Giorgio in Foro (a local report of 2003); the female martyr may be St Catherine or St Colomba"
+      - "Head of the Crucified Christ: the attribution to Giuliano is a proposal, not an established fact"
+      - "Padua chapter-house fragments: oriented mainly towards Pietro da Rimini, with some accents that suit Giuliano (Dizionario Biografico); Volpe saw Giuliano's hand there"
+      - "Cappellone of San Nicola, Tolentino: a Giuliano–Pietro collaboration proposed in 1958 and thought very likely in the Dizionario Biografico; rejected by Benati, who gives the design entirely to Pietro"
+      - "Sant'Agostino, Rimini: the frescoes of the chapel at the base of the campanile, given to Giuliano in 1961, are now generally recognised as Giovanni's"
+      - "Rejected: the refectory frescoes of Pomposa (given to Giuliano in 1902, now Pietro da Rimini); the Hamburg diptych with the Crucifixion and Dormition (given to Giuliano in 1933); the Urbino triptych, already 'formerly attributed to Giuliano da Rimini' in 1937"
 
-  - title: Innovations
+  - title: "STYLE AND FORMATION"
     list:
-      - "First signed and dated work of the Riminese school (1307)"
-      - "Earliest securely dated quotations of the Assisi St Francis cycle and of the chapel of St Nicholas, a terminus for their chronology"
-      - "Giotto's monumental twisted columns transferred into a gold-ground dossal"
-      - "Sgraffito mantle of the Virgin, among the most elaborate of its date"
-      - "Late 'classicismo gotico' (Boskovits): elongated proportions and fine parallel drapery folds"
+      - "Formed in the family workshop of his brother Giovanni; the Baptist and St Catherine of the dossal repeat figures from Giovanni's Presentation in the Temple at Sant'Agostino (Benati)"
+      - "Quotations from the Assisi frescoes: the Stigmatization from the Upper Church, citations from the chapel of St Nicholas, twisted columns 'of Assisi inspiration'; very probably a stay at Assisi (Dizionario Biografico)"
+      - "The type of Christ in the Forlì Crucifixion follows Giotto's painted crucifix in Rimini"
+      - "A lyrical and narrative art: Giottesque elements taken up freely, without spatial construction or sculptural modelling as the main concern; light and luminous colour"
+      - "Less interest than Giovanni in emotional characterisation; a more even, decorative sensibility"
+      - "Gold-ground dossal format, chrysography and an elaborate sgraffito mantle; the Byzantine element less obvious than in Giovanni's early works"
+      - "Late 'classicismo gotico' (Boskovits) in the Norfolk triptych: elongated proportions and fine parallel folds; a solemn, neo-Byzantine tone (Dizionario Biografico)"
+      - "The older Roman reading, through Pietro Cavallini, has not stood up; the Riminese classicism is now traced to Giotto and his Assisi workshop"
 
-  - title: Travels
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Assisi — probable stay, inferred from the dossal's quotations"
-      - "Casteldurante (Urbania) — the 1307 dossal and the Madonna del Carmine fresco"
-      - "Forlì — the Servite chapter house"
-      - "Padua — the Eremitani polyptych with Pietro da Rimini, 1324"
-      - "Jesi and Sassoferrato — only if the disputed attributions are accepted"
+      - "Rimini under the Malatesta, who took control of the city in 1295; the mendicant orders were the main patrons of monumental painting"
+      - "Casteldurante (Urbania): a Franciscan setting in which a confraternity and devout women were central (dossal of 1307); the Madonna del Carmine fresco"
+      - "Servites of San Pellegrino, Forlì: the chapter-house Crucifixion"
+      - "Augustinian Hermits of the Eremitani, Padua: the polyptych of 1324, commissioned through 'frater Nicolaus de Sancta Cecilia'"
+      - "Possibly the Dominicans of San Cataldo, Rimini, for the Norfolk triptych (origin disputed)"
+      - "Franciscans of San Francesco, Sassoferrato, if the cross is his"
+      - "No document connects Giuliano with the Malatesta, and no work attributed to him bears Malatesta heraldry"
 
-  - title: Related Artists
+  - title: "RECEPTION AND LEGACY"
     list:
-      - Giovanni da Rimini (brother, generally held to be the elder; leading master of the first generation)
-      - Zangolo da Rimini (brother; tentatively identified by Benati with the Master of the Choir of Sant'Agostino)
-      - Pietro da Rimini (partner at Padua, 1324)
-      - Neri da Rimini (miniaturist of the first generation)
-      - Giotto di Bondone (Assisi and Rimini models)
-      - Giovanni Baronzio (later Riminese generation, documented from 1343)
+      - "His dossal is the first signed and dated work of the Riminese school and the earliest securely dated work to quote the Assisi St Francis cycle, a latest date for that cycle and for the chapel of St Nicholas"
+      - "The dossal was in the sacristy of Urbania cathedral by 1863; a study in Predella (2024) argues that it was illegally transferred in 1901; Isabella Stewart Gardner bought it in 1903"
+      - "Discussed in the 1883 Italian edition of Crowe and Cavalcaselle; introduced to English-language scholarship by the Burlington Magazine in 1916"
+      - "Used in the debate on the date of the Assisi Legend of St Francis (Burlington Magazine, 1956)"
+      - "The 1935 Rimini exhibition and Carlo Volpe's La pittura riminese del Trecento (1965), which gave him the Forlì Crucifixion and called him 'the more archaic Giuliano'"
+      - "Boskovits (1992–93) added the Norfolk triptych and the St Catherine; Benati's exhibition Il Trecento riminese (1995) and his entry in the Enciclopedia dell'Arte Medievale"
+      - "The Norfolk triptych acquired in 1996 by the Fondazione Cassa di Risparmio di Rimini and restored in 2001–2003"
+      - "The documented link between the founding generation of Giovanni and Neri da Rimini and the next generation of Pietro da Rimini"
 
 scholars:
   - title: "Benati, Daniele"
