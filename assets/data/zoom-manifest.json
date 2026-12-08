@@ -7773,6 +7773,132 @@
       "sha256": "97808a3806e608ee930b79c2b2bc3638d75e17bf43a761e4aee2c8ba63f52b24"
     },
     {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-02-zoom.jpg",
+      "width": 2379,
+      "height": 3000,
+      "bytes": 1199785,
+      "sha256": "cec649fa799eabb46c356753e4c7791e00cbe4f0dc88e4179ad2fa71a4345e42"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-03-zoom.jpg",
+      "width": 3000,
+      "height": 1936,
+      "bytes": 1081166,
+      "sha256": "474099bce70840eb51a889a93dedf3afc32690ee15b6da8b1f0b118a84b30789"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-04-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1461879,
+      "sha256": "c7e814fbd6d4a9743b165c3a8b0bb31409cf7fae3022956698e0e7d214b8752c"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-05-zoom.jpg",
+      "width": 2422,
+      "height": 3000,
+      "bytes": 1457377,
+      "sha256": "371dd6924d372b4dce6894952531e596482ca1bd151a3e5f5f1632a5d7d327b6"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-06-zoom.jpg",
+      "width": 3000,
+      "height": 1363,
+      "bytes": 808136,
+      "sha256": "5f13a23cb8b784eafea6279513676625569ef811fe601ef053d5f7faae771c6b"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-07-zoom.jpg",
+      "width": 3000,
+      "height": 1398,
+      "bytes": 1010987,
+      "sha256": "a3bedf098bcac5946f83fc34a1737ea935b0eb8d8982f9516cdf34ebf0a69827"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-08-zoom.jpg",
+      "width": 2003,
+      "height": 1926,
+      "bytes": 1026958,
+      "sha256": "6f1061572ffc1cbaf270c3e6cf1596a03b80e4e4fc8a2a30a4ed0e44b0a42ce2"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-09-zoom.jpg",
+      "width": 1566,
+      "height": 1909,
+      "bytes": 691284,
+      "sha256": "d333e9ba072e361c24e721d3f548f4f7278f47ba71e013f0c6e827a2a2827f63"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-10-zoom.jpg",
+      "width": 1775,
+      "height": 2055,
+      "bytes": 851487,
+      "sha256": "94c27364fe29aa1bf5009477f1e6d6875b293d4f52fafab2fd9bb78fb7619feb"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-11-zoom.jpg",
+      "width": 2500,
+      "height": 1980,
+      "bytes": 1133137,
+      "sha256": "fcd5b235cafa1322b96efa6c70773bf7c869506faf7838e514343e4c9d61b045"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-12-zoom.jpg",
+      "width": 2465,
+      "height": 1806,
+      "bytes": 1165495,
+      "sha256": "0323bbf61e7079b3a7fc901eea6121aa1c3d393fbbcde64ae6513f4bcc9555d0"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-13-zoom.jpg",
+      "width": 2435,
+      "height": 1866,
+      "bytes": 1080538,
+      "sha256": "e81afbfffb61f06944e8587bee537a79a1ca1eabb91a58f7655b29acc3bc60a4"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-14-zoom.jpg",
+      "width": 2349,
+      "height": 3000,
+      "bytes": 1562888,
+      "sha256": "e5210cfa51a2a44cacd7d4e4643afcfe15a67d76ce50f9de05c1457de5ef60c9"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-15-zoom.jpg",
+      "width": 3000,
+      "height": 2532,
+      "bytes": 1291401,
+      "sha256": "6c2cb8e8d6881da70d3fc7b61e944d27db206359fcc4ddd04b613ca04a1c058b"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-16-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1031755,
+      "sha256": "7e9c394e7d9c9c305fa4483bf01554d739b56dde1b6cdfd516cc6dd5d516f6c6"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-17-zoom.jpg",
+      "width": 3000,
+      "height": 1498,
+      "bytes": 1039979,
+      "sha256": "a2143e85c27a03f460ee3521c1fc988e281540a71cdb24170be3c75d314a73a3"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-18-zoom.jpg",
+      "width": 2000,
+      "height": 1500,
+      "bytes": 839816,
+      "sha256": "1e3654ee2d016cd8b442693007227ec2f87090b3c0310d6fe817bb1cdb060e4f"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-19-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 826420,
+      "sha256": "9a9bf9d01cd4ad09f03a756a9630331eb6d7d9925d16609ac519cf2354d36b41"
+    },
+    {
       "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-02-zoom.jpg",
       "width": 1218,
       "height": 1959,
