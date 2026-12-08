@@ -4,133 +4,110 @@ title: "Book of Kells"
 subtitle: "Dublin, Trinity College Library, MS 58 — the most lavishly decorated Gospel book to survive from the Insular world"
 dates: "c. 800 (late 8th – early 9th century)"
 century: "IX"
-thematic_keywords:
-  - "Insular manuscript illumination and the Columban paruchia"
-  - "The origin debate: Iona, Kells, Northumbria and the Pictish/Portmahomack hypothesis"
-  - "Correction of the lapis lazuli and gold-leaf myths through Raman spectroscopy"
-  - "The scribes-and-artists problem: three, four or two hands"
-  - "Function as ceremonial altar book and relic rather than a working service book"
-  - "Reception as national symbol, cultural icon and tourist attraction"
+
+meta:
+  - title: "CORE DATA"
+    pairs:
+      - label: "Shelfmark"
+        value: "Dublin, Trinity College Library, MS 58; also catalogued historically as MS A. I. 58"
+      - label: "Other names"
+        value: "Latin Codex Cenannensis; Irish Leabhar Cheanannais"
+      - label: "Date"
+        value: "Late eighth or early ninth century, generally dated to around 800; no colophon or internal date"
+      - label: "Contents"
+        value: "The four Gospels in Latin, Vulgate with Old Latin readings, with the Eusebian canon tables, breves causae, argumenta and fragmentary lists of Hebrew names"
+      - label: "Extent"
+        value: "340 vellum folios (680 pages), probably about 370 at first; about 330 × 250–255 mm, larger before the trimming of 1821"
+      - label: "Binding"
+        value: "Four volumes, one for each Gospel, since the rebinding of 1953"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "No colophon, contemporary notice or internal date survives to say where or exactly when the book was made"
+      - "None of the scribes or artists recorded their names, and their number is not known"
+      - "The old tradition that Columba wrote the book himself cannot be sustained: script and decoration are well over a century later than his death"
+      - "The book is incomplete: leaves are lost at the beginning and end, John breaks off at John 17:13, and the portraits of Mark and Luke do not survive"
+      - "Some ornament was never finished and survives only in outline"
+      - "Gerald of Wales's 'work of an angel' describes a book he saw at Kildare and cannot be securely attached to MS 58"
+
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "Around 563"
+        value: "Columba founds the monastery on Iona, later head of the familia Columbae"
+      - label: "Around 800"
+        value: "Date generally given to the book, within a range from the late eighth to the early ninth century"
+      - label: "795, 802 and 806"
+        value: "Viking raids on Iona; 68 members of the community killed in 806"
+      - label: "807–814"
+        value: "The new monastery of Kells built; its church consecrated in 814"
+      - label: "1006 (1007)"
+        value: "Annals of Ulster: 'the great Gospel of Colum Cille' stolen from Kells for its shrine and recovered without its gold; the first secure notice of the book"
+      - label: "c. 1033–1161"
+        value: "Dates of the Kells charters written into its blank spaces and margins"
+      - label: "1661"
+        value: "Sent to Dublin around 1653–54, the book passes to Trinity College Dublin through Henry Jones, Bishop of Meath"
+      - label: "1953"
+        value: "Rebound into four volumes, one for each Gospel, after the bindings of 1742, 1821 and the later nineteenth century"
+
+  - title: "KEY WORKS"
+    list:
+      - "The Virgin and Child, fol. 7v, the earliest surviving Virgin and Child in a Western codex"
+      - "Portraits of Matthew, fol. 28v, and John, fol. 291v, the only surviving evangelist portraits"
+      - "Christ Enthroned, fol. 32v"
+      - "The Carpet Page, fol. 33r, the only carpet page in the codex"
+      - "The Chi Rho page, fol. 34r, for Trinity College Dublin 'the single most famous page in medieval art'"
+      - "The Arrest of Christ, fol. 114r, and the Temptation of Christ, fol. 202v, the two surviving narrative miniatures"
+      - "Thirteen full pages of decorated text and countless smaller initials, figures and creatures"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Place of origin: Iona (the majority view and the position of Trinity College Dublin); begun at Iona and finished at Kells; Kells alone; Northumbria; a Pictish or eastern Scottish centre such as Dunkeld"
+      - "Portmahomack in Easter Ross: proposed by Victoria Whitworth (2025), drawing on Martin Carver's excavation; a minority view and contested"
+      - "Occasion: the dedication of the new church at Kells (814) or the bicentenary of Columba's death (around 797); plausible but conjectural"
+      - "Scribes: several (Lowe); three hands A–C (a 1974 study); one 'great scribe' (Brown, 1972); four hands A–D (later Trinity College Dublin scholarship, now generally accepted); two craftsmen (the most recent view)"
+      - "Whether scribes and artists were the same people remains unresolved"
+      - "Blue: lapis lazuli in older literature; indigo or woad according to the Raman analysis"
+      - "Fol. 32v once read as Matthew or an author portrait, now as Christ enthroned; the large figure around John on fol. 291v read as God the Father, Christ or the divine Word"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Insular majuscule (Insular half-uncial), with 'head-under-wing' line endings and red-dotted initials"
+      - "Vellum from about 185 calfskins, a reasoned estimate rather than a documented count; quires of eight to ten folios"
+      - "Palette identified by Raman spectroscopy (2004–2006): indigo, red lead, orpiment, vergaut, carbon and iron-gall black, gypsum white and orcein purple"
+      - "No gold leaf: the gold effects are orpiment, with up to three pigments laid over a base layer"
+      - "Each Gospel introduced by a page of evangelist symbols, an evangelist portrait and an ornamented incipit"
+      - "Frontal, hieratic figures in frames that become crosses; ornament compared with the Tara Brooch and the Ardagh Chalice"
+      - "The end of the sequence of Insular gospel books, after Durrow and Lindisfarne; a text carelessly copied"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Columban monastic world, with Iona as the principal house of the familia Columbae"
+      - "Kells, County Meath, founded from 807 after the Viking raids on Iona, which was not abandoned"
+      - "A ceremonial altar book and relic, for occasions such as Easter, rather than a working service book"
+      - "Venerated at Kells as 'the great Gospel of Colum Cille' and kept in a gold cumdach"
+      - "The Kells charters in its margins, among the earliest written Irish"
+      - "Trinity College Dublin since 1661; on display in the Old Library since the mid-nineteenth century"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "From the nineteenth century an emblem of Irish identity, its ornament taken up as a 'Celtic' style by antiquarians and the Arts and Crafts movement"
+      - "Motifs on coins, stamps, jewellery and typography; the animated film The Secret of Kells (2009)"
+      - "More than 500,000 visitors a year; one million in a single year in 2018"
+      - "Facsimile by Faksimile Verlag Luzern (1990) with a commentary volume; full digital copy online since 2012"
+      - "The Trinity College Dublin conference of 1992, published in 1994"
+      - "The Old Library Redevelopment Project and the Book of Kells Experience, announced in October 2023"
 
 scholars:
+  - title: "Brown, Michelle P."
+    url: "/scholars.html#brown-michelle-p"
   - title: "Brown, Thomas Julian"
     url: "/scholars.html#brown-thomas-julian"
-  - title: "Whitworth, Victoria"
-    url: "/scholars.html#whitworth-victoria"
   - title: "Carver, Martin"
     url: "/scholars.html#carver-martin"
   - title: "Lowe, Elias Avery"
     url: "/scholars.html#lowe-elias-avery"
-  - title: "Brown, Michelle P."
-    url: "/scholars.html#brown-michelle-p"
-
-meta:
-  - title: "Core data"
-    pairs:
-      - label: "Also catalogued as"
-        value: "MS A. I. 58; Latin Codex Cenannensis; Irish Leabhar Cheanannais"
-      - label: "Date"
-        value: "c. 800 (late 8th – early 9th century)"
-      - label: "Type"
-        value: "Insular illuminated Gospel book (Latin Vulgate)"
-      - label: "Script"
-        value: "Insular majuscule (Insular half-uncial)"
-      - label: "Folios"
-        value: "340 extant (680 pages); c. 370 estimated original"
-      - label: "Dimensions"
-        value: "c. 330 × 250–255 mm"
-      - label: "Shelfmark"
-        value: "MS 58"
-
-  - title: "Place of origin"
-    list:
-      - "Most probable: Iona, Inner Hebrides, Scotland — Columban scriptorium (majority view, including Trinity College Dublin's own position)"
-      - "Also proposed: begun at Iona, completed at Kells; made entirely at Kells; Northumbria; Pictish eastern Scotland (Dunkeld; Portmahomack)"
-      - "No colophon, contemporary notice or internal date survives to settle the question"
-
-  - title: "Current location"
-    list:
-      - "Trinity College Library, Dublin — MS 58"
-      - "On public display in the Old Library since the mid-19th century; over 500,000 visitors a year"
-      - "Rebound into four volumes (one per Gospel) by Roger Powell in 1953"
-      - "Full digital surrogate freely available via Trinity's Digital Collections since 2012"
-
-  - title: "Contents"
-    list:
-      - "Four Gospels in Latin (Vulgate with Old Latin admixture)"
-      - "Eusebian canon tables, breves causae and argumenta"
-      - "Fragmentary lists of Hebrew names"
-      - "Kells charters added into the margins, 11th–12th century"
-
-  - title: "Illuminated programme"
-    list:
-      - "Evangelist portraits: Matthew (fol. 28v), John (fol. 291v) — portraits of Mark and Luke lost"
-      - "The Virgin and Child (fol. 7v) — earliest in a Western manuscript"
-      - "Christ Enthroned (fol. 32v)"
-      - "The Arrest of Christ (fol. 114r); the Temptation of Christ (fol. 202v)"
-      - "The Chi Rho monogram page (fol. 34r)"
-      - "The Carpet Page (fol. 33r) — the manuscript's only one"
-      - "Thirteen further full pages of decorated text"
-
-  - title: "Pigments and materials"
-    pairs:
-      - label: "Blue"
-        value: "Indigo/woad — not lapis lazuli, as shown by 2009 Raman spectroscopy at Trinity College Dublin"
-      - label: "'Gold'"
-        value: "Orpiment (arsenic sulphide) — no gold leaf used anywhere in the manuscript"
-      - label: "Other pigments"
-        value: "Red lead, vergaut green, gypsum white, orcein purple, carbon/iron-gall black"
-      - label: "Support"
-        value: "Vellum; an estimated ~185 calfskins"
-
-  - title: "Script and scribes"
-    list:
-      - "Insular majuscule (Insular half-uncial)"
-      - "E. A. Lowe: several scribes; a later Trinity College Dublin scheme identifies four hands (A–D), now generally accepted"
-      - "T. J. Brown (1972) argued for essentially a single 'great scribe'"
-      - "Most recent scholarship has proposed a two-craftsman model (a 'Scribe-Artist' and a 'Master-Artist')"
-      - "Whether scribes and artists were the same individuals remains an unresolved question"
-
-  - title: "Historical context"
-    list:
-      - "Product of the Columban familia founded on Iona by Columba, c. 563"
-      - "Viking raids on Iona (795, 802, 806) precipitated the founding of Kells, from 807"
-      - "First securely datable notice: theft from Kells for its gold cumdach, Annals of Ulster, 1006/1007"
-      - "Kells charters (c. 1033–1161) copied into its margins"
-      - "Passed to Trinity College Dublin via Henry Jones, 1661"
-
-  - title: "Binding history"
-    list:
-      - "Rebound by John Exshaw, 1742"
-      - "Rebound and heavily trimmed, 1821"
-      - "Sent to London for rebinding, later 19th century"
-      - "Rebound into four volumes by Roger Powell, 1953"
-
-  - title: "Function"
-    list:
-      - "Ceremonial altar Gospel book and relic rather than a working service book"
-      - "Sumptuous decoration paired with a carelessly transcribed text"
-      - "Venerated at Kells as 'the great Gospel of Colum Cille'"
-
-  - title: "Thematic keywords"
-    list:
-      - "Insular manuscript illumination and the Columban paruchia"
-      - "Origin debate: Iona, Kells, Northumbria, Pictish Portmahomack"
-      - "Correction of the lapis lazuli and gold-leaf myths"
-      - "The scribes-and-artists problem"
-      - "Function as ceremonial altar book and relic"
-      - "Reception as national symbol and tourist icon"
-
-  - title: "Related entries"
-    links:
-      - title: "Book of Durrow"
-        url: "/Content/Codex/Book-of-Durrow.html"
-      - title: "Lindisfarne Gospels"
-        url: "/Content/Codex/Lindisfarne-Gospels.html"
-      - title: "Lichfield Gospels"
-        url: "/Content/Codex/Lichfield-Gospels.html"
-      - title: "Columba"
-        url: "/Content/Papers/Columba.html"
+  - title: "Whitworth, Victoria (née Victoria Thompson)"
+    url: "/scholars.html#whitworth-victoria"
 ---
 
 ## Introduction
@@ -163,7 +140,7 @@ No colophon, contemporary notice or internal date survives to tell us where or e
 
 The current majority academic opinion, and the position taken by Trinity College Dublin itself, attributes the book to the scriptorium of Iona, while frankly acknowledging that "there is no way of knowing if the book was produced wholly at Iona or at Kells, or partially at each location." The Italian art-historical tradition reflects the same consensus: the Treccani *Enciclopedia dell'Arte Medievale* states that there is broad agreement (*ampio accordo tra gli studiosi*) that the book was made at Iona in the second half of the eighth century to honour the memory of Columba and reached Kells only about a century later. A commonly floated hypothesis links the book's creation to the dedication of the new church at Kells (completed 814), the making of a magnificent gospel book being a fitting adornment for the altar of the new *civitas*; others have connected it to the bicentenary of Columba's death (597), which would point to a date around 797. These associations are attractive and chronologically plausible but remain conjectural; they cannot be documented.
 
-The dating range advanced in the literature runs from the late eighth to the early ninth century, clustering on "around 800." The manuscript belongs at the culminating point of a sequence of Insular gospel books, and its place in that sequence is itself an argument for its late date. The relevant comparanda include the Cathach of St Columba (an early psalter, traditionally associated with Columba himself), the Book of Durrow (later seventh century), the Durham Gospels, the Echternach Gospels, the Lindisfarne Gospels (early eighth century), the Lichfield/St Chad Gospels, the Book of Armagh (early ninth century, also at Trinity College), the St Gall Gospels, and the Turin and Milan (Ambrosiana) fragments. The Book of Kells shares with these the standard Insular decorative programme — evangelist symbols, incipit pages with enlarged and ornamented initials, cross-carpet pages, canon tables — and its handling of these elements is manifestly the most elaborate and the most technically advanced, which places it at the end of the series rather than the beginning. Italian and broader Mediterranean connections in the Insular tradition — iconographic models, the transmission of Coptic and Byzantine motifs — bear on the sources of particular images (see §7) rather than on the place of manufacture.
+The dating range advanced in the literature runs from the late eighth to the early ninth century, clustering on "around 800." The manuscript belongs at the culminating point of a sequence of Insular gospel books, and its place in that sequence is itself an argument for its late date. The relevant comparanda include the Cathach of St Columba (an early psalter, traditionally associated with Columba himself), the [Book of Durrow](/Content/Codex/Book-of-Durrow.html) (later seventh century), the Durham Gospels, the Echternach Gospels, the [Lindisfarne Gospels](/Content/Codex/Lindisfarne-Gospels.html) (early eighth century), the [Lichfield/St Chad Gospels](/Content/Codex/Lichfield-Gospels.html), the Book of Armagh (early ninth century, also at Trinity College), the St Gall Gospels, and the Turin and Milan (Ambrosiana) fragments. The Book of Kells shares with these the standard Insular decorative programme — evangelist symbols, incipit pages with enlarged and ornamented initials, cross-carpet pages, canon tables — and its handling of these elements is manifestly the most elaborate and the most technically advanced, which places it at the end of the series rather than the beginning. Italian and broader Mediterranean connections in the Insular tradition — iconographic models, the transmission of Coptic and Byzantine motifs — bear on the sources of particular images (see §7) rather than on the place of manufacture.
 
 Two important points of scholarly attribution must be handled carefully, because the popular literature frequently garbles them.
 

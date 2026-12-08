@@ -6,119 +6,101 @@ dates: "c. 688–716 (before June 716); commonly dated around 700"
 century: "VIII"
 
 meta:
-  - title: "Core Data"
+  - title: "CORE DATA"
     pairs:
       - label: "Type"
-        value: "Pandect: the whole of Scripture in a single volume, in Jerome's Latin"
+        value: "Pandect: a complete Bible in a single volume, in Jerome's Latin translation"
       - label: "Current location"
-        value: "Biblioteca Medicea Laurenziana, Florence"
-      - label: "Shelfmark"
-        value: "MS Amiatino 1; siglum A (or am) in the critical editions; CLA III.299"
+        value: "Florence, Biblioteca Medicea Laurenziana, MS Amiatino 1"
+      - label: "Catalogue and siglum"
+        value: "Codices Latini Antiquiores III.299 (Lowe); siglum A (or am) in the critical editions"
       - label: "Origin"
-        value: "Wearmouth-Jarrow, Northumbria, at the command of Abbot Ceolfrith"
+        value: "Wearmouth-Jarrow, Northumbria, made at the command of Abbot Ceolfrith"
+      - label: "Date"
+        value: "Before June 716; the commonly cited range is c. 688–716, and some scholars propose c. 692–716 or a date around 700"
       - label: "Intended destination"
-        value: "The tomb of St Peter in Rome, as a gift; whether it arrived is undocumented"
-      - label: "Language and script"
-        value: "Latin in uncial, laid out per cola et commata; display in rustic capitals and higher uncial"
+        value: "A gift for the tomb of St Peter in Rome; whether it arrived is not documented"
 
-  - title: "Physical Description"
-    list:
-      - "Leaves approximately 505 × 340 mm; written area c. 360–375 × 260 mm; book-block c. 260 mm thick"
-      - "Weight around thirty-four kilograms: among the bulkiest books to survive from the first millennium"
-      - "Folio count given variously as 1,029 (Chazelle) or 1,030; the figure of 1,040 appears erroneous"
-      - "Quaternions throughout; two columns of some forty-three to forty-four lines"
-      - "No early binding survives; removed from nineteenth-century covers in 1999 for the facsimile campaign"
-
-  - title: "Parchment and Production"
-    list:
-      - "Gameson (1992) calculated c. 1,545 skins for the three pandects, roughly 515 a volume"
-      - "Spread across 688–716 the requirement is about fifty-five skins a year: substantial but manageable"
-      - "Vnouček (2020) argues the Amiatinus text-block is goat and sheep, the sister leaves calf; contested, awaiting ZooMS confirmation"
-      - "The story of Aldfrith granting land for two hundred cattle in 692 is a modern paraphrase and is not in the sources"
-      - "Non-destructive analysis 1999–2001: XRF, PIXE, Raman, ultraviolet, and study of the offsets"
-
-  - title: "Scribes and Scriptorium"
-    list:
-      - "Seven hands are the most cited count (Marsden, Darby); earlier writers proposed nine"
-      - "Cardwell (2025) distinguishes an eighth and ninth hand in the sister pandects, with a possible tenth at Hereford"
-      - "Parkes (1982) identified a graded system of uncial including a working 'Capitular Uncial'"
-      - "The uniformity of a script not native to Britain implies a trained cohort, not one or two calligraphers"
-
-  - title: "The Erased Dedication"
-    list:
-      - "Fol. 1v carries twelve lines of verse under an arch, with three passages written over erasures in a different ink"
-      - "CORPVS became CENOBIVM, PETRI became SALVATORIS, CEOLFRIDVS ANGLORVM became PETRVS LANGOBARDORVM"
-      - "Every substitution is longer than what it displaced, and the hexameters collapse"
-      - "Bandini noticed the erasures in the eighteenth century but could not recover the original"
-      - "De Rossi proposed and Hort demonstrated (1886–1888) that the Vita Ceolfridi preserves the original verses"
-      - "The retained phrase caput ecclesiae, proper to Peter and not to the Saviour, is the alteration's undoing"
-
-  - title: "The Prefatory Quire"
-    list:
-      - "Its original order is disordered; the present foliation reflects a rearrangement of 1876"
-      - "Tabernacle diagram across a bifolium, oriented by Greek cardinal terms in Latin letters"
-      - "Purple prologue and contents pages, evoking late-antique luxury bookmaking"
-      - "The seated scribe conventionally identified as Ezra, with nine volumes in an armarium behind him"
-      - "Three competing divisions of Scripture, after Hilary and Epiphanius, Augustine, and Jerome"
-      - "Maiestas Domini at the head of the New Testament (fol. 796v), followed by seven pages of canon tables"
-
-  - title: "The Text"
+  - title: "IDENTITY AND LIMITS"
     list:
       - "The earliest surviving complete Latin Vulgate; only the incomplete León palimpsest is older"
+      - "Catalogued as a sixth-century Italian book until de Rossi and Hort showed in 1886–1888 that it was made at Wearmouth-Jarrow"
+      - "The third of three matched pandects commissioned by Ceolfrith; the other two are lost except for a few leaves"
+      - "Its making is described by near-contemporary sources: Bede's Historia abbatum and the anonymous Vita Ceolfridi"
+      - "No source names Bede in connection with the pandects; his involvement is probable but undocumented"
+      - "Its route from Langres to Monte Amiata is unknown, and the three centuries before the eleventh are dark"
+
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "c. 688–716"
+        value: "The commonly cited range of production, from Ceolfrith's accession as sole abbot to his departure"
+      - label: "4 June 716"
+        value: "Ceolfrith leaves Northumbria with the gift; he dies at Langres on 25 September 716 and his companions continue the journey"
+      - label: "1036"
+        value: "An inventory of the relics of San Salvatore on Monte Amiata describes the Bible as written by the hand of Pope Gregory"
+      - label: "1587"
+        value: "Carried to Rome for the Sixtine revision of the Vulgate; returned to Monte Amiata after the death of Sixtus V in 1590"
+      - label: "1782, 1785 or 1786"
+        value: "After the suppression of San Salvatore, the codex passes to the Biblioteca Medicea Laurenziana in Florence"
+      - label: "1886–1888"
+        value: "De Rossi proposes, and Hort demonstrates, that the dedication was altered and that the book is Northumbrian"
+      - label: "1999–2001"
+        value: "Removed from its nineteenth-century covers in 1999; non-destructive analysis of the pigments and of the offsets"
+      - label: "19 October 2018 – 19 February 2019"
+        value: "Lent to the British Library for the exhibition Anglo-Saxon Kingdoms: Art, Word, War"
+
+  - title: "KEY WORKS"
+    list:
+      - "Dedication page, fol. 1v: twelve lines of verse under an arch, with three passages written over erasures"
+      - "Tabernacle diagram across a bifolium, cited as ff. 2v–3r and as ff. II/2v–III/7r"
+      - "Purple prologue and contents pages, fol. IV/3r and IV/3v"
+      - "Ezra miniature, fol. 5r: a seated scribe before a book-cupboard with nine volumes"
+      - "Three diagrams of the divisions of Scripture, after Hilary and Epiphanius, after Augustine and after Jerome"
+      - "Maiestas Domini at the head of the New Testament, fol. 796v, followed by seven pages of canon tables"
+      - "Leaves of the sister pandects: the Greenwell Leaf, the Middleton Leaves and the Bankes Leaf (British Library)"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Ezra miniature: an author-portrait of Cassiodorus relabelled as Ezra (Bruce-Mitford, 1967), or a figure designed as Ezra at Wearmouth-Jarrow (Meyvaert, 2005)"
+      - "First quire: close dependence on Cassiodoran material (Corsano, 1987), or models redesigned in Northumbria, with Bede as the likely designer (Meyvaert)"
+      - "Painters: an Italo-Byzantine painter in Northumbria (Nordhagen, 1977), or Northumbrian artists copying imported models, now generally preferred on the evidence of orpiment"
+      - "Parchment: goat and sheep for the Amiatinus and calf for the sister leaves (Vnouček, 2020); contested and awaiting ZooMS confirmation"
+      - "Scribes: seven hands in the most cited count (Marsden, Darby); earlier writers proposed nine"
+      - "Folios: 1,029 (following Chazelle) or 1,030; the figure of 1,040 appears to be erroneous"
+      - "The grant by King Aldfrith in 692 of land for two hundred cattle to supply vellum: a modern paraphrase not found in the sources"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Uncial script, with display in rustic capitals and higher grades of uncial; Parkes identified a working 'Capitular Uncial'"
+      - "Two columns of some forty-three to forty-four lines, arranged per cola et commata"
+      - "Leaves of about 505 × 340 mm in quaternions; the volume weighs some thirty-four kilograms"
+      - "Gameson calculated about 1,545 skins for the three pandects, roughly 515 a volume"
+      - "Miniatures after late-antique Mediterranean models, almost free of interlace, spirals and zoomorphic ornament"
+      - "A text close to Jerome's, with affinities to southern Italy; the Psalter is the iuxta Hebraeos, not the Gallican version"
+      - "The 'Columba' psalm headings, shared with the Cathach of St Columba, point to an Irish psalter behind the text"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Commissioned by Ceolfrith, sole abbot of Wearmouth-Jarrow from 688, as one of three pandects"
+      - "Two pandects placed in the churches of Wearmouth and Jarrow; the third intended for Pope Gregory II and the shrine of St Peter"
+      - "The twin monastery founded by Benedict Biscop at Monkwearmouth around 673–674 and at Jarrow in 681–682"
+      - "A library assembled by Biscop with books from Rome and Gaul, and doubled by Ceolfrith"
+      - "Cassiodorus's Codex Grandior, or a Vivarium book very like it, probably available at Wearmouth-Jarrow (an inference)"
+      - "A Roman orientation, or Romanitas, read by O'Reilly as a theological claim about Peter and the unity of the Church"
+      - "At San Salvatore on Monte Amiata the dedication was altered to name the Lombard abbot Peter and a community of the Saviour"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Revered at San Salvatore as a relic of Gregory the Great, a misattribution that guaranteed its preservation"
+      - "Cited by Bonizo of Sutri in the eleventh century; examined by Pius II in 1462"
+      - "Consulted in Rome in 1587 for the Sixtine revision of the Vulgate"
+      - "Catalogued at the Laurenziana by Bandini, who noticed the erasures but could not recover the original"
       - "A primary witness in Tischendorf, Wordsworth and White, the Roman Vulgate and the Stuttgart edition"
-      - "Textual affinities point to Italy, and specifically to the south"
-      - "Quality is uneven: Wisdom, Ecclesiasticus and Maccabees are judged inferior"
-      - "The Psalter is Jerome's iuxta Hebraeos, not the Gallican version usually assumed"
-      - "The Columba series of psalm headings, shared with the Cathach, betrays an Irish thread"
-
-  - title: "The Sister Bibles"
-    list:
-      - "Ceolfrith commissioned three matched pandects; two remained at Wearmouth and Jarrow and are lost"
-      - "Greenwell Leaf (BL Add MS 37777); Middleton Leaves (BL Add MS 45025); Bankes Leaf (BL Loan MS 81)"
-      - "The Bankes leaf surfaced in 1982 at Kingston Lacy, having wrapped Dorset deeds since 1585"
-      - "Their dimensions match the Amiatinus, converting Bede's testimony from assertion into demonstrated fact"
-
-  - title: "Provenance"
-    list:
-      - "Ceolfrith left Northumbria on 4 June 716 and died at Langres on 25 September; his companions went on"
-      - "Three centuries are dark between Langres and the abbey of San Salvatore on Monte Amiata"
-      - "Attested at San Salvatore by an inventory of 1036, where it passes as the work of Gregory the Great"
-      - "Carried to Rome in 1587 for the Sixtine revision of the Vulgate; returned after the pope's death in 1590"
-      - "To the Laurenziana after the suppression of the abbey, in 1782 or shortly after"
-      - "Lent to the British Library for Anglo-Saxon Kingdoms, 19 October 2018 – 19 February 2019"
-
-  - title: "Related Entries"
-    links:
-      - title: "Codex Usserianus Primus"
-        url: "/Content/Codex/Codex-Usserianus-Primus.html"
-      - title: "Book of Armagh"
-        url: "/Content/Codex/Book-of-Armagh.html"
-      - title: "Book of Durrow"
-        url: "/Content/Codex/Book-of-Durrow.html"
-      - title: "Lindisfarne Gospels"
-        url: "/Content/Codex/Lindisfarne-Gospels.html"
-
-  - title: "Reference Links"
-    links:
-      - title: "Bede"
-        url: "/endnotes.html#fn-bede"
-
-  - title: "Keywords"
-    list:
-      - "Codex Amiatinus"
-      - "Ceolfrith"
-      - "Wearmouth-Jarrow"
-      - "Bede"
-      - "Pandect"
-      - "Vulgate"
-      - "Uncial"
-      - "Per cola et commata"
-      - "Cassiodorus and the Codex Grandior"
-      - "Romanitas"
-      - "Biblioteca Medicea Laurenziana"
+      - "Facsimile on CD-ROM in 2000 and printed facsimile in 2003"
+      - "Shown at the British Library in 2018–2019, described as its first return in over 1,300 years"
 
 scholars:
-  - title: "Alidori Battistini, Laura"
+  - title: "Alidori Monti, Laura"
     url: "/scholars.html#alidori-monti-laura"
   - title: "Bandini, Angelo Maria"
     url: "/scholars.html#bandini-angelo-maria"
@@ -138,9 +120,9 @@ scholars:
     url: "/scholars.html#corsano-karen"
   - title: "Darby, Peter"
     url: "/scholars.html#darby-peter"
-  - title: "de Lagarde, Paul"
+  - title: "De Lagarde, Paul"
     url: "/scholars.html#de-lagarde-paul"
-  - title: "de Rossi, Giovanni Battista"
+  - title: "De Rossi, Giovanni Battista"
     url: "/scholars.html#de-rossi-giovanni-battista"
   - title: "Farr, Carol"
     url: "/scholars.html#farr-carol"
@@ -152,7 +134,7 @@ scholars:
     url: "/scholars.html#grocock-christopher"
   - title: "Hort, Fenton John Anthony"
     url: "/scholars.html#hort-fenton-john-anthony"
-  - title: "Houghton, Hugh"
+  - title: "Houghton, Hugh A. G."
     url: "/scholars.html#houghton-hugh"
   - title: "Lowe, Elias Avery"
     url: "/scholars.html#lowe-elias-avery"
@@ -170,7 +152,7 @@ scholars:
     url: "/scholars.html#oloughlin-thomas"
   - title: "O'Reilly, Jennifer"
     url: "/scholars.html#oreilly-jennifer"
-  - title: "Parkes, Malcolm"
+  - title: "Parkes, Malcolm Beckwith"
     url: "/scholars.html#parkes-malcolm"
   - title: "Ricci, Luigi G. G."
     url: "/scholars.html#ricci-luigi"
@@ -180,7 +162,7 @@ scholars:
     url: "/scholars.html#vnoucek-jiri"
   - title: "Wander, Steven"
     url: "/scholars.html#wander-steven"
-  - title: "Wood, Ian"
+  - title: "Wood, Ian N."
     url: "/scholars.html#wood-ian"
   - title: "Wordsworth, John"
     url: "/scholars.html#wordsworth-john"
@@ -190,7 +172,7 @@ scholars:
 
 For the greater part of two centuries, the largest and most imposing Bible to survive from the early Middle Ages was catalogued as an Italian book. It stood in the Biblioteca Medicea Laurenziana in Florence, where it had arrived from a suppressed Tuscan abbey in the 1780s, and its uncial script, its Mediterranean-looking miniatures, and its exceptionally pure Hieronymian text all seemed to place it securely in sixth-century Italy, most probably in the south. [Angelo Maria Bandini](/scholars.html#bandini-angelo-maria), the Laurenziana's librarian, catalogued it as such. [Constantin von Tischendorf](/scholars.html#tischendorf-constantin-von), who in the mid-nineteenth century published its New Testament and thereby made it famous among biblical scholars, accepted the attribution. The manuscript's own dedication page appeared to confirm it, naming as donor a certain Peter, abbot "from the far borders of the Lombards."
 
-The attribution was wrong. In 1886–1888 [Giovanni Battista de Rossi](/scholars.html#de-rossi-giovanni-battista) proposed, and [Fenton John Anthony Hort](/scholars.html#hort-fenton-john-anthony) demonstrated, that the dedication had been tampered with, that beneath the alterations lay the name of Ceolfrith, abbot of the Northumbrian twin monastery of Wearmouth-Jarrow, and that the codex was therefore an Anglo-Saxon book of the years around 700, made in the far north of Britain and carried south as a gift for the tomb of St Peter. The recognition ranks among the most consequential single acts of manuscript detection in the history of the discipline. It transformed the *Codex Amiatinus* from an anonymous late-antique survival into the most eloquent surviving witness to the intellectual ambitions of the monastery in which Bede spent his life.
+The attribution was wrong. In 1886–1888 [Giovanni Battista de Rossi](/scholars.html#de-rossi-giovanni-battista) proposed, and [Fenton John Anthony Hort](/scholars.html#hort-fenton-john-anthony) demonstrated, that the dedication had been tampered with, that beneath the alterations lay the name of Ceolfrith, abbot of the Northumbrian twin monastery of Wearmouth-Jarrow, and that the codex was therefore an Anglo-Saxon book of the years around 700, made in the far north of Britain and carried south as a gift for the tomb of St Peter. The recognition ranks among the most consequential single acts of manuscript detection in the history of the discipline. It transformed the *Codex Amiatinus* from an anonymous late-antique survival into the most eloquent surviving witness to the intellectual ambitions of the monastery in which [Bede](/endnotes.html#fn-bede) spent his life.
 
 This essay attempts a synthetic account of the manuscript on four planes that scholarship has come to treat as inseparable. The first is material: the Amiatinus as a physical object of extraordinary scale, whose production required resources, planning, and a trained workforce on a level almost without parallel in its period, and whose parchment has recently become the subject of fresh scientific dispute. The second is documentary: the manuscript's relationship to two near-contemporary Northumbrian texts, Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>1</sup></a>'s *Historia abbatum* and the anonymous *Vita Ceolfridi*, which between them describe its commissioning, its purpose, and its departure for Rome, and which make the Amiatinus one of the very few early medieval books whose origins are narrated by identifiable contemporaries. The third is artistic and intellectual: the programme of images and diagrams occupying its opening quire, which has generated a large and unresolved literature concerning its models, its designer, and its theological argument. The fourth is textual: the codex's standing as the earliest complete Latin Vulgate in existence and, in consequence, as a foundational witness for every critical edition of Jerome's Bible from Tischendorf to Stuttgart.
 
@@ -261,7 +243,7 @@ The Jarrow stone is therefore among the very small number of securely dated insc
 
 Biscop travelled repeatedly to Rome and Gaul, returning with books, relics, panel paintings, liturgical practice, and craftsmen; the glaziers and masons he brought from the Continent gave his churches a fabric unlike anything then being built in Northumbria. The library he assembled, and which Ceolfrith afterwards doubled, was the material condition of everything Bede subsequently wrote. It is important to grasp what this meant in practice. A Northumbrian monk of the late seventh century, writing at the northern edge of the known world, had access to a working collection of patristic, exegetical, grammatical, and computistical texts that would have been respectable in Rome itself. The Amiatinus is the visible face of that acquisition programme: not merely a book made at Wearmouth-Jarrow but a book made *possible* by the library, and made in emulation of it.
 
-The monastery's cultural orientation was self-consciously Roman. This is the quality that scholarship has come to label *Romanitas*, and it operated at every level of the Amiatinus: in the choice of uncial rather than an Insular minuscule or half-uncial; in the *per cola et commata* layout; in the late-antique idiom of the miniatures, which are almost entirely free of the interlace, spirals, and zoomorphic ornament that define the Lindisfarne Gospels or the Book of Durrow; in the selection of a text as close to Jerome's as could be obtained; and, most explicitly of all, in the destination of the third pandect, which was to be laid at the tomb of St Peter. The contrast with the Insular manuscripts produced in the same generation and within a few miles is one of the most instructive juxtapositions in early medieval art. It is not a contrast between provincial and metropolitan, or between crude and accomplished; it is a contrast between two fully realised visual cultures, one drawing on native and Irish ornamental traditions and the other on Mediterranean models, coexisting in the same kingdom and sometimes in the same generation.
+The monastery's cultural orientation was self-consciously Roman. This is the quality that scholarship has come to label *Romanitas*, and it operated at every level of the Amiatinus: in the choice of uncial rather than an Insular minuscule or half-uncial; in the *per cola et commata* layout; in the late-antique idiom of the miniatures, which are almost entirely free of the interlace, spirals, and zoomorphic ornament that define the [Lindisfarne Gospels](/Content/Codex/Lindisfarne-Gospels.html) or the [Book of Durrow](/Content/Codex/Book-of-Durrow.html); in the selection of a text as close to Jerome's as could be obtained; and, most explicitly of all, in the destination of the third pandect, which was to be laid at the tomb of St Peter. The contrast with the Insular manuscripts produced in the same generation and within a few miles is one of the most instructive juxtapositions in early medieval art. It is not a contrast between provincial and metropolitan, or between crude and accomplished; it is a contrast between two fully realised visual cultures, one drawing on native and Irish ornamental traditions and the other on Mediterranean models, coexisting in the same kingdom and sometimes in the same generation.
 
 Ceolfrith himself is the pivot. He had accompanied Biscop, knew Rome, and on becoming sole abbot in 688 pursued an expansionist policy for the library and the scriptorium. [Ian Wood](/scholars.html#wood-ian)'s Jarrow Lecture of 1995, *The Most Holy Abbot Ceolfrid*, remains the standard treatment of his career and of the way the community subsequently remembered him. Bede, who entered the monastery as a boy and remained there until his death, is the other presence, and the question of his personal involvement in the pandect project is among the most debated issues in the modern literature. It is taken up below.
 

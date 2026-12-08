@@ -8,100 +8,96 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Giunta di Capitino, known as Giunta Pisano"
-      - label: "Primary role"
-        value: "Panel painter specializing in monumental painted crucifixes"
-      - label: "Period"
-        value: "XIII century, central Italian Duecento"
-      - label: "Primary center"
-        value: "Pisa, with work at Assisi and Bologna and a probable Roman stay in 1239"
-      - label: "Documentary status"
-        value: "Four signatures on the works; secure archival record between 1236 and 1254"
+        value: "Giunta di Capitino, called Giunta Pisano; 'Capitinus' is a patronymic, the name of his father, not a surname"
+      - label: "Signed works"
+        value: "Four signatures: the lost Assisi cross of 1236 and the surviving crosses of Santa Maria degli Angeli, San Ranierino and San Domenico"
+      - label: "Documents"
+        value: "The Roman acts of May 1239, the Calci sale of 1241 and the oath of fealty of August 1254"
+      - label: "Places of work"
+        value: "Pisa, Assisi, Bologna and probably Rome"
+      - label: "Life dates"
+        value: "Birth inferred in the last two decades of the twelfth century; death undocumented, after August 1254"
 
-  - title: "IDENTITY AND FAMILY"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Capitinus is the father's name, a patronymic and not a family surname in the modern sense"
-      - "Formation most often placed in the Byzantinizing culture of Pisa around 1200, against a minority Lucchese-Berlinghieresque thesis"
-      - "Roman acts of May 1239 name his son Leopardo, a cleric, and Giovanni Pisano, his famulus"
-      - "Land at Calci in 1241 and the oath of 1254 sworn among the city's nobles indicate standing beyond the artisan baseline"
+      - "The earliest Italian painter whose name survives inscribed on extant works"
+      - "Known from four signatures and a handful of records; most statements about his life are inference"
+      - "The record of 1229 names Giunta di Guidotto, probably a namesake and not the painter"
+      - "The birth date of c. 1180 is a loose inference from the age of his son Leopardo in 1239"
+      - "His death is undocumented; a document of 1257 may imply he was already dead, but it cannot be securely linked to him"
+      - "The forms 'Giunta Capitini' and 'Giunta Capitanio' are misleading modernizations of a medieval patronymic"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth"
-        value: "c. 1180-1200, inferred backwards from his son Leopardo's age in 1239; no record survives"
-      - label: "Early activity"
-        value: "Undocumented before 1236; the Calci record of 1229 probably concerns a namesake, not the painter"
-      - label: "Assisi milestone"
-        value: "1236, cross signed and dated for Frater Elia (lost)"
-      - label: "Roman trace"
-        value: "4 and 26 May 1239, notarial acts at San Clemente naming his son and his famulus"
-      - label: "Last secure record"
-        value: "28 August 1254, oath of fealty to Archbishop Federico Visconti, Pisa"
-
-  - title: "PATRONAGE AND COMMISSIONS"
-    list:
-      - "Franciscan commissions at the highest level, centered on Assisi"
-      - "Dominican commission for San Domenico, Bologna, the mother church of the order"
-      - "In effect the first painter of the Franciscan order, prefiguring the role of Cimabue and Giotto"
-      - "Mobility between centres rather than export from a single workshop: Pisa, Assisi, Bologna, probably Rome"
-      - "Institutional patrons seeking affective Passion iconography"
-
-  - title: "ARTISTIC PRACTICE"
-    list:
-      - "Tempera and gold on wooden supports for monumental devotional display"
-      - "Complex layered flesh modeling over green-ochre underpainting"
-      - "Workshop organization with delegated secondary passages"
-      - "Signed works and inscriptional self-identification as master painter"
-      - "Integration of iconic figure focus and liturgical placement logic"
-
-  - title: "STYLE"
-    list:
-      - "The Christus patiens was Byzantine and already in Pisa by c. 1210: Giunta amplified the type, he did not invent it"
-      - "Marked bodily curvature and heightened corporeal gravity in crucifix figures"
-      - "Narrative terminals suppressed in favour of geometric ornament, leaving the figure alone on the panel"
-      - "Constructive chiaroscuro modelling ribs, sternum and abdomen as volumes rather than ciphers"
-      - "Repeated returns to Byzantine models across the career, from Comnenian painting to Crusader manuscripts"
+      - label: "29 January 1229"
+        value: "A Giunta di Guidotto owns land at Calci; probably a namesake, not the painter"
+      - label: "1236"
+        value: "Giunta signs and dates a cross for Frate Elia in San Francesco, Assisi (lost)"
+      - label: "4 and 26 May 1239"
+        value: "Acts drawn up at San Clemente in Rome name his son Leopardo, a cleric, and Giovanni Pisano, his famulus"
+      - label: "28 January 1241"
+        value: "'Iuncta pictor' appears as owner of land at Calci in a contract of sale"
+      - label: "1250–55"
+        value: "Conventional date of the cross of San Domenico in Bologna; a minority argues for an earlier date"
+      - label: "28 August 1254"
+        value: "'Juncta Capitinus pictor' swears fealty to Archbishop Federico Visconti among the nobles of Pisa; the last secure record"
+      - label: "1623"
+        value: "The Assisi cross is lowered and the inscription naming Elias, the year 1236 and the painter is discovered"
+      - label: "1793"
+        value: "Alessandro Da Morrona finds the San Ranierino cross in the kitchen of Sant'Anna in Pisa and reads the signature"
 
   - title: "KEY WORKS"
     list:
-      - "Assisi crucifix signed and dated 1236 for Frater Elia (lost, known through the inscription)"
-      - "Crucifix of Santa Maria degli Angeli, Assisi, 1230s: earliest surviving signed cross of Italian painting"
-      - "Crucifix of San Ranierino, Pisa, c. 1250-55, the latest and most fully neo-Hellenistic of the three signed crosses"
-      - "Crucifix of San Domenico, Bologna, c. 1250-1255, signed CVIVS DOCTA MANVS ME PINXIT IVNTA PISANVS"
-      - "Saint Francis dossals in Assisi, the Vatican Pinacoteca and Pisa, variously attributed"
+      - "Cross for Frate Elia, San Francesco, Assisi, signed and dated 1236 (lost, known through the inscription and a seventeenth-century copy)"
+      - "Crucifix of Santa Maria degli Angeli, Assisi, signed; conventionally placed in the first half of the 1230s"
+      - "Crucifix of San Ranierino, Pisa, Museo Nazionale di San Matteo, signed IUNCTA PISANUS ME FECIT; conventionally placed in the 1240s"
+      - "Crucifix of San Domenico, Bologna, signed CVIVS DOCTA MANVS ME PINXIT IVNTA PISANVS; conventionally dated 1250–55"
+      - "Dossals of Saint Francis in Pisa, Assisi and the Vatican Pinacoteca, attributed to Giunta or to his circle"
 
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Earliest Italian painter whose name survives inscribed on extant works"
-      - "Codified the monumental affective crucifix type that shaped later Tuscan painting"
-      - "Decisive precursor for Cimabue, whose Arezzo cross depends point for point on the Bologna model"
-      - "Central figure in Franciscan and Dominican visual-pastoral reform"
-      - "Unknown to Vasari, who reassigned the Assisi cross to Margaritone d'Arezzo; recovered only from the seventeenth century"
+      - "The order and dates of the three signed crosses: none is dated, and the sequence followed in the entry sits uneasily with the conventional dates"
+      - "The Bologna cross: 1250–55 by convention; earlier for a minority, linked to building in the 1220s and the translation of Dominic's relics in 1233"
+      - "The Assisi Treasury dossal: a close follower of Giunta (Garrison, 1949) or Giunta himself (Boskovits, 1973; Tartuferi, 1991 and 2001); dated c. 1253, the 1270s or toward 1230 (Perugia exhibition, 2024)"
+      - "The Vatican Pinacoteca dossal: grouped tentatively with Giunta by Boskovits; rejected by Tartuferi in 2001"
+      - "The Pisa dossal with six stories: given to Giunta by Da Morrona and attributed to him in the national catalogue; some critics prefer a close follower"
+      - "His formation: Pisan-Byzantine (Lazarev, Tartuferi; the majority view) or Lucchese, in the ambit of the Berlinghieri (Brandi; a minority)"
+      - "The cross of 1272 by the Master of Saint Francis as a copy of the lost Assisi cross: a conjectural hypothesis"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "San Domenico Crucifix"
-        url: "/Content/Papers/San-Domenico-Crucifix.html"
-      - title: "Berlinghiero di Melanese"
-        url: "/Content/Artists/XIII-c/Berlinghiero-di-Melanese.html"
-      - title: "Bonaventura Berlinghieri"
-        url: "/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-      - title: "Coppo di Marcovaldo"
-        url: "/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html"
-      - title: "Maestro di San Francesco"
-        url: "/Content/Artists/XIII-c/Maestro-di-San-Francesco.html"
-      - title: "Margarito d'Arezzo"
-        url: "/Content/Artists/XIII-c/Margarito.html"
-      - title: "Ugolino di Tedice"
-        url: "/Content/Artists/XIII-c/Ugolino-di-Tedice.html"
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Formed in the Byzantinizing culture of Pisa around 1200, according to the majority view"
+      - "He did not invent the Christus patiens, which was Byzantine and already in Pisa in Cross no. 20 around 1210"
+      - "Narrative scenes removed from the cross and replaced by geometric ornament, leaving the body alone on the panel"
+      - "The body thrown into an arc, most violent in the Bologna cross and tempered in the San Ranierino cross"
+      - "A constructive chiaroscuro that models the ribs, sternum and abdomen as volumes"
+      - "Repeated returns to Byzantine models, from Comnenian painting to the manuscripts of the Crusader scriptoria"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Frate Elia, minister general of the Franciscans, commissioned the Assisi cross of 1236"
+      - "In effect the first official painter of the Franciscan order, according to Tartuferi"
+      - "The Dominicans commissioned the cross for San Domenico in Bologna, the church of Dominic's burial, consecrated in 1251"
+      - "The Bologna cross hung above the tramezzo, inclined toward the nave"
+      - "Work in several centres, probably in person, rather than panels sent out from a Pisan workshop"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Unknown to Vasari, who gave the Assisi cross to Margaritone d'Arezzo; the name remained unknown until the seventeenth century"
+      - "Recovered by the Pisan érudits of the late eighteenth century, among them Alessandro Da Morrona in 1793"
+      - "Brandi (1936): 'No painter is greater than he in Italy before Cimabue and Duccio'"
+      - "Longhi (1948) gave the most memorable adverse verdict, on the Christ of the Bologna cross"
+      - "Followers in Pisa, Florence, Umbria and Emilia, among them Ugolino di Tedice, Coppo di Marcovaldo and the Master of the Blue Crucifixes"
+      - "Cimabue's cross of San Domenico in Arezzo depends on the Bologna cross"
+      - "Restored to the front rank by the modern literature, most fully by Tartuferi"
 
 scholars:
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
   - title: "Brandi, Cesare"
     url: "/scholars.html#brandi-cesare"
+  - title: "Da Morrona, Alessandro"
+    url: "/scholars.html#da-morrona-alessandro"
   - title: "De Marchi, Andrea"
     url: "/scholars.html#de-marchi-andrea"
   - title: "Garrison, Edward B."
@@ -116,6 +112,8 @@ scholars:
     url: "/scholars.html#ludovico-da-pietralunga"
   - title: "Picchiarelli, Veruska"
     url: "/scholars.html#picchiarelli-veruska"
+  - title: "Sandberg-Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
   - title: "Scarpellini, Pietro"
     url: "/scholars.html#scarpellini-pietro"
   - title: "Tartuferi, Angelo"
@@ -142,7 +140,7 @@ The modern literature on Giunta is overwhelmingly Italian, and it is punctuated 
 
 ## Documentary evidence and biography: the Pisan and Roman records
 
-The secure documentary base for Giunta is astonishingly thin, and it is essential to state exactly what it consists of before any biography is built on it. The foundational work of sorting the many Pisan documents of the period that mention persons named Giunta — a common name — from those that genuinely concern the painter was done in an archival study published in the Bollettino d'Arte in 1922, which critically re-examined the labours of the eighteenth-century Pisan érudits (notably Tempesti in 1790 and Da Morrona<a href="/endnotes.html#fn-alessandro-da-morrona" class="footnote"><sup>1</sup></a> in 1793). That study, and the modern scholarship that has refined it, yields the following.
+The secure documentary base for Giunta is astonishingly thin, and it is essential to state exactly what it consists of before any biography is built on it. The foundational work of sorting the many Pisan documents of the period that mention persons named Giunta — a common name — from those that genuinely concern the painter was done in an archival study published in the Bollettino d'Arte in 1922, which critically re-examined the labours of the eighteenth-century Pisan érudits (notably Tempesti in 1790 and [Da Morrona](/scholars.html#da-morrona-alessandro)<a href="/endnotes.html#fn-alessandro-da-morrona" class="footnote"><sup>1</sup></a> in 1793). That study, and the modern scholarship that has refined it, yields the following.
 
 The single most repeated datum about Giunta — that he was "active from 1229 to 1254," a formula that recurs in encyclopaedias and museum labels alike — is in fact insecure at its lower bound, and this is the first correction the primary record demands. The document of 29 January 1229 that is conventionally cited as the beginning of Giunta's career records a certain Giunta di Guidotto who owned land in the district of Calci, near Pisa. Recent scholarship has argued, persuasively, that this man is not the painter but a namesake — the more so because a further Pisan document of 30 January 1239 names a "Iunte q. Guidocti de Colle" without any painterly appellation. The temptation to attach the painter to the 1229 record is understandable, since Giunta the painter would indeed later be attested as a landowner at Calci; but coincidence of place is not identity of person, and the "1229" that opens so many accounts of Giunta's life should be regarded as, at best, unproven and probably erroneous.
 
@@ -437,7 +435,7 @@ Seen whole, the dossal of San Matteo is the necessary complement to the signed c
 
 No claim about Giunta is more often repeated, and none is more in need of correction, than that he "invented" the image of the dead or dying Christ on the cross — the Christus patiens — in place of the older image of the living, triumphant Christ, the Christus triumphans. The correction is not a quibble; it goes to the heart of what Giunta actually did.
 
-The iconography of the suffering, dead Christ, head fallen on the shoulder and eyes closed, was not an Italian and certainly not a Franciscan invention. It was a Byzantine development, present in Eastern art from the eleventh century, if not earlier, and it had already reached Italy at the beginning of the thirteenth century. The decisive local witness stands in the very same museum as Giunta's Pisan cross: the so-called Cross no. 20 of the Museo Nazionale di San Matteo, a shaped panel painted in tempera and gold on a skin laid over wood (the state catalogue gives cuoio, leather, in its technique field and, reporting Sandberg-Vavalà, parchment glued to wood in its notes), recorded at 298 by 233 centimetres, the work of an anonymous Byzantine (or Pisan-Byzantine) master of about 1210.
+The iconography of the suffering, dead Christ, head fallen on the shoulder and eyes closed, was not an Italian and certainly not a Franciscan invention. It was a Byzantine development, present in Eastern art from the eleventh century, if not earlier, and it had already reached Italy at the beginning of the thirteenth century. The decisive local witness stands in the very same museum as Giunta's Pisan cross: the so-called Cross no. 20 of the Museo Nazionale di San Matteo, a shaped panel painted in tempera and gold on a skin laid over wood (the state catalogue gives cuoio, leather, in its technique field and, reporting [Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn), parchment glued to wood in its notes), recorded at 298 by 233 centimetres, the work of an anonymous Byzantine (or Pisan-Byzantine) master of about 1210.
 
 It is generally regarded as the earliest Christus patiens on a shaped, painted cross in the Western world, and it was proposed as early as 1936, by [Viktor Lazarev](/scholars.html#lazarev-viktor-nikitich), as the probable ancestor and model of Giunta's crosses — a filiation reaffirmed by much subsequent scholarship, including Tartuferi. Cross no. 20 shows precisely the "new" iconography, its Christ already dead; what it does not yet have is Giunta's radical treatment of it.
 
