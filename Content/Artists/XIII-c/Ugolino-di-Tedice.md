@@ -60,7 +60,7 @@ meta:
       - "Madonna and Child with two angels - Pisa, San Biagio in Cisanello: given to Ranieri by Cuppini; judged unrecognisable through repainting by Lasareff; regarded by Bay and Nieri as the earliest work given to the Maestro di San Martino on stylistic grounds"
       - "Painted cross of San Pierino, Pisa: given to Ugolino by Bacci; rejected by Lasareff"
       - "Works of the Master of the Castellare Crucifix: identified with Ugolino by Garrison; rejected by Lasareff"
-      - "The panel of Saint Francis in San Francesco and cross no. 20 of the Pisan museum: given to Ugolino by Sirén; rejected by Lasareff"
+      - "The panel of Saint Francis in San Francesco at Pisa: given to Ugolino by Sirén; rejected by Lasareff. Sirén discussed cross no. 20 of the Pisan museum beside Ugolino's cross but excluded the same hand"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -165,7 +165,7 @@ Before 1955 the name of Ugolino had been attached to several works. Bacci, notin
 
 Lasareff rejected the inference. That two legal documents were drawn up in the archbishop's palace beside San Pierino, he wrote, does not mean that the cross in that church was painted by the man named in them as a witness and a tenant. The San Pierino cross was given later, by Burresi and Caleca, to [Michele di Baldovino](/Content/Artists/XIII-c/Michele-di-Baldovino.html).
 
-[Osvald Sirén](/scholars.html#siren-osvald) added to Ugolino the panel of Saint Francis in San Francesco at Pisa and the cross numbered 20 in the Pisan museum, and [Edward B. Garrison](/scholars.html#garrison-edward) identified him with the anonymous Master of the Castellare Crucifix, giving him the Madonna of the Bargello, the cross of Castellare and a Madonna in Santi Eufrasia e Barbara. Lasareff rejected all these attributions as having no connection with the signed cross.
+[Osvald Sirén](/scholars.html#siren-osvald) added to Ugolino the panel of Saint Francis in San Francesco at Pisa, while he discussed [cross no. 20](/Content/Artists/XIII-c/Maestro-della-Croce-n-20.html) of the Pisan museum beside Ugolino's cross but excluded that the two were by the same painter, and [Edward B. Garrison](/scholars.html#garrison-edward) identified him with the anonymous Master of the Castellare Crucifix, giving him the Madonna of the Bargello, the cross of Castellare and a Madonna in Santi Eufrasia e Barbara. Lasareff rejected all these attributions as having no connection with the signed cross.
 
 He was equally cautious about his own proposals. In his view no surviving Duecento painting could be attributed to Ugolino with full certainty, but a group of crosses showed an unmistakable likeness to the Hermitage cross: crosses at Faenza, in San Francesco and San Michele in Bosco at Bologna, at Smith College in Northampton, and the Virgin and Saint John in the National Gallery of Art in Washington.
 
