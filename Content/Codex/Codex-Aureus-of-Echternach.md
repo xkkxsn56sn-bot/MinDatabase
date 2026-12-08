@@ -153,7 +153,7 @@ As to state of preservation and material history, the manuscript block is in goo
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-binding.jpg" alt="The treasure binding (Buchdeckel)">
-  <figcaption>The treasure binding (Buchdeckel), Nurenberg, Germanisches National Museum, Hs. 156142.</figcaption>
+  <figcaption>The treasure binding (Buchdeckel), Nuremberg, Germanisches Nationalmuseum, KG 1138.</figcaption>
 </figure>
 
 The front cover of the Codex Aureus is one of the most celebrated pieces of Ottonian goldsmith's work to survive, and it is significantly older than the manuscript it now protects. The GNM dates the binding to "between 983 and 991, perhaps 985–987" (*zwischen 983 und 991, vielleicht 985-987*), and localises its manufacture to Trier, in one of the leading goldsmith workshops of the age — the workshop associated with Archbishop Egbert of Trier (in office 977–993), the great episcopal patron whose atelier produced the finest Trier metalwork and whose [Gregory Master](/Content/Artists/X-c/Maestro-del-Registrum-Gregorii.html) shaped Trier painting. The English reference literature frames the dating slightly differently but to the same effect: the cover "must date between Otto III's royal coronation of 983 and Theophanu's death in 991." The GNM's own object record grounds this dating on the inscription beside the boy ruler on the cover, who is titled "Otto III" — a title he received at his coronation as German king in 983, at the age of three — so that the cover must postdate 983 and, given the presence of his mother, predate her death in 991.
@@ -162,7 +162,7 @@ The cover was a gift (*Stiftung*) of the Empress Theophanu, the Byzantine prince
 
 The ivory plaque at the centre depicts Christ on the Cross between the two soldiers of the Passion narrative: Longinus (who pierces Christ's side with the lance) at the right and Stephaton (who offers the vinegar-soaked sponge) at the left, with the personification of Terra (Earth) crouching to support the *suppedaneum* (foot-support), and roundels of Sol and Luna in the upper corners; the titulus reads "(I)HC NAZARENV(S)" and the base of the suppedaneum is inscribed "TERRA." The GNM condition report notes only sparse remains of colour — traces of purple on the figures' legs and garments, on the body of Christ, on the relief ground and the frame, and gold on the edge of the cross, the suppedaneum, the ground and the foliate frame, with the cross blue and various subsidiary elements green, and the pupils blackened. [Adolf Goldschmidt](/scholars.html#goldschmidt-adolph) (1918) judged the surviving colour not to be original.
 
-The surrounding gold repoussé reliefs form an iconographic programme keyed to Echternach. Along the top and bottom compartments are the symbols of the four evangelists paired with the four rivers of Paradise, signifying the spread of the Gospel to the four quarters of the earth. Along the long sides stand a series of figures, each labelled by inscription: the Virgin Mary and Saint Peter (the patrons of Echternach abbey) at the top of the sides; Echternach's founder Saint Willibrord, and Saints Boniface and Ludger (Liudger), also early missionaries in Germany; and Saint Benedict, founder of the order — together with, at the lowest position on each side, the standing donor figures of King Otto III and the Empress Theophanu, presented as equals among the saints, an image of the close binding of ruling house and Church. These elongated, elegant repoussé figures contrast strongly in style with the forceful, slightly squat figures of the central ivory — a stylistic disjunction that has been much discussed (see §8).
+The surrounding gold repoussé reliefs form an iconographic programme keyed to Echternach. Along the top and bottom compartments are the symbols of the four evangelists paired with the four rivers of Paradise, signifying the spread of the Gospel to the four quarters of the earth. Along the long sides stand a series of figures, each labelled by inscription: the Virgin Mary and Saint Peter (the patrons of Echternach abbey) at the top of the sides; Echternach's founder Saint Willibrord, and Saints Boniface and Ludger (Liudger), also early missionaries in Germany; and Saint Benedict, founder of the order — together with, at the lowest position on each side, the standing donor figures of King Otto III and the Empress Theophanu, presented as equals among the saints, an image of the close binding of ruling house and Church. These elongated, elegant repoussé figures contrast strongly in style with the forceful, slightly squat figures of the central ivory — a stylistic disjunction that has been much discussed (see Historiography and scholarly debate below).
 
 The relationship of cover to codex, and the question for whom the cover was originally made, remains genuinely open. Because every figure on the cover has an Echternach connection, one natural reading is that it was made for Echternach from the first. But some scholars have argued that the cover (or the manuscript it originally clothed) was not made for Echternach at all — for example that Archbishop Egbert presented it to Otto III and Theophanu, perhaps as a reconciliation gift after he had initially supported Henry the Quarrelsome against the child Otto III in 983–984, and that the imperial family subsequently passed it to Echternach.
 
@@ -190,9 +190,9 @@ The peak of the Echternach scriptorium, under Abbot Humbert and then his success
 - The **Golden Gospels of Henry III / Codex Aureus Escorialensis** (also "Speyer Gospels," *Codex Aureus Spirensis*), c. 1043–1046, presented by Henry III to Speyer Cathedral, now Real Biblioteca del Monasterio de San Lorenzo de El Escorial, Cod. Vitrinas 17 — a very large book (c. 50 × 33–35 cm) with text in gold.
 - The **Codex Caesareus Upsaliensis** (the "Emperor's Bible" / "Goslar Gospels"), c. 1050, presented by Henry III to Saints Simon and Jude at Goslar, now Uppsala University Library, MS C 93 — the youngest of the group, carried off to Sweden during the Thirty Years' War; the standard scholarly facsimile and commentary was published by [Carl Nordenfalk](/scholars.html#nordenfalk-carl) in 1971.
 
-A fourth, only partially preserved, large Echternach Gospel book now in the Bibliothèque nationale de France in Paris. On the evidence of the BnF's own catalogue this is **BnF, Nouvelles acquisitions latines 2196** ("Evangelia quatuor, pars"; the *Évangiles de Luxeuil* / "Luxeuil Gospels"), a fragmentary large-format manuscript (surviving as 50 leaves, c. 405 × 287 mm) datable to the second quarter/middle of the eleventh century, whose scribe the BnF describes as "very close to copyist B of the Codex Aureus preserved at Nuremberg (Germanisches Nationalmuseum, Hs. 156142)," and which the catalogue situates art-historically between the Nuremberg and Escorial books. (A caution: a second Echternach-related Gospel book, BnF, Latin 10438, the *Évangiles de Saint-Sauveur de Metz*, is a smaller-format book usually cited as a comparandum rather than as one of the four large books; the "fourth large, partially preserved" manuscript is NAL 2196.)
+A fourth, only partially preserved, large Echternach Gospel book is now in the Bibliothèque nationale de France in Paris. On the evidence of the BnF's own catalogue this is **BnF, Nouvelles acquisitions latines 2196** ("Evangelia quatuor, pars"; the *Évangiles de Luxeuil* / "Luxeuil Gospels"), a fragmentary large-format manuscript (surviving as 50 leaves, c. 405 × 287 mm) datable to the second quarter/middle of the eleventh century, whose scribe the BnF describes as "very close to copyist B of the Codex Aureus preserved at Nuremberg (Germanisches Nationalmuseum, Hs. 156142)," and which the catalogue situates art-historically between the Nuremberg and Escorial books. (A caution: a second Echternach-related Gospel book, BnF, Latin 10438, the *Évangiles de Saint-Sauveur de Metz*, is a smaller-format book usually cited as a comparandum rather than as one of the four large books; the "fourth large, partially preserved" manuscript is NAL 2196.)
 
-To these should be added the **Pericopes (Gospel Lectionary) of Henry III** in Bremen (Staats- und Universitätsbibliothek Bremen, msb 0021, older cited form "Ms. b. 21"), with thirty-eight full-page miniatures, produced c. 1039–1043; and the abbey's own liturgical books, such as the Echternach Sacramentary and Gradual (Darmstadt, Universitäts- und Landesbibliothek, Hs. 1946), of c. 1030. The task's reference to "Uppsala Gospels" and "Luxembourg fragments" is thus captured by the Codex Caesareus and by the Echternach material dispersed across libraries (much survives in the Bibliothèque nationale de Luxembourg, including an incomplete Bible, Ms. 15, and a giant Bible, Ms. 264). All of the large golden Gospels are stylistically dependent on the Trier Gregory-Master tradition transmitted at Echternach.
+To these should be added the **Pericopes (Gospel Lectionary) of Henry III** in Bremen (Staats- und Universitätsbibliothek Bremen, msb 0021, older cited form "Ms. b. 21"), with thirty-eight full-page miniatures, produced c. 1039–1043; and the abbey's own liturgical books, such as the Echternach Sacramentary and Gradual (Darmstadt, Universitäts- und Landesbibliothek, Hs. 1946), of c. 1030. Related material includes the Codex Caesareus (the "Uppsala Gospels") and the Echternach manuscripts dispersed across libraries (much survives in the Bibliothèque nationale de Luxembourg, including an incomplete Bible, Ms. 15, and a giant Bible, Ms. 264). All of the large golden Gospels are stylistically dependent on the Trier Gregory-Master tradition transmitted at Echternach.
 
 ## Iconographic programme and illumination
 
@@ -206,7 +206,7 @@ The parable pages reward close reading as narrative machines. The Dives and Laza
 
 The **evangelist portraits** and the **Maiestas Domini** descend, via the Trier Gregory Master, from Late Antique author-portrait and majesty types, though the Echternach painters translated these models into a more ornamental idiom; the incipit pages and full-page initials ("Liber" opening Matthew, "In principio" opening John, and so on) are constructed as architectures of gold interlace. Most of the miniatures are attributed to two principal hands — a "workshop master" and a presumed pupil — with a third, cruder painter contributing some of the narrative scenes; the compositions and underdrawings are thought to be largely the master's, so that the changes of executant are not conspicuous. The overall style has been both praised and criticised. [C. R. Dodwell](/scholars.html#dodwell-charles-reginald)'s verdict is characteristic: the Echternach style "produced some vigorous and cheerful patterns, as in the St Luke, but it could descend to fussiness, as in the Christ in Majesty, where the strength of the composition has been frittered away by the ornamental vagaries of the Echternach artist"; in the evangelist portraits, he complained, "the ornamental bands of the Sainte-Chapelle Gospels are degraded into decorative garrulity, and there is so little weight and structure under the draperies that they might be covering mere inanimate cushions." This tension between narrative power and ornamental excess is itself a recurring theme of the manuscript's critical reception.
 
-The **canon tables** (ten decorated pages) present the Eusebian apparatus — the system of numbered concordances allowing a reader to find parallel passages across the four Gospels — within columned and arched frames of an antique architectural type, ornamented with geometric and acanthus borders. Their derivation from Late Antique models is one strand of the larger argument (see §6) that the Echternach programme reaches back, through its Trier and Byzantine intermediaries, to Early Christian and Late Antique picture sources.
+The **canon tables** (ten decorated pages) present the Eusebian apparatus — the system of numbered concordances allowing a reader to find parallel passages across the four Gospels — within columned and arched frames of an antique architectural type, ornamented with geometric and acanthus borders. Their derivation from Late Antique models is one strand of the larger argument (see Art-historical significance below) that the Echternach programme reaches back, through its Trier and Byzantine intermediaries, to Early Christian and Late Antique picture sources.
 
 ## Folios (2v-20v)
 
@@ -214,7 +214,7 @@ The **canon tables** (ten decorated pages) present the Eusebian apparatus — th
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f002v.jpg" alt="Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets">
-  <figcaption>Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 2v.</figcaption>
+  <figcaption>Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 2v.</figcaption>
 </figure>
 
 The folio is conceived as a full-page frontispiece of great chromatic ambition. The leaf is dyed a deep murex-toned purple across its outer margins, reserving a broad field of undyed parchment within which the painted panel is set — a deliberate evocation of late antique and Byzantine imperial codices, and a visual claim to the prestige of purple-and-gold bookmaking that the manuscript's very designation (*codex aureus*) asserts.
@@ -237,7 +237,7 @@ The page constructs a fourfold-by-fourfold concordance. The tetramorph derives u
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003r.jpg" alt="Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues">
-  <figcaption>Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 3r.</figcaption>
+  <figcaption>Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3r.</figcaption>
 </figure>
 
 The folio forms the recto half of a purple opening, facing the *Maiestas Domini* of fol. 2v — of which the outer roundels are just visible at the left edge of the photograph. The two pages were plainly conceived as a single visual and textual unit: the enthroned Christ on the verso is the image to which the verses on the recto refer, and the reader encounters them simultaneously.
@@ -268,7 +268,7 @@ The choice of the *cardinal* rather than the theological virtues is worth noting
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003v.jpg" alt="Incipit Page to the Preface of St Jerome">
-  <figcaption>Incipit Page to the Preface of St Jerome, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 3v.</figcaption>
+  <figcaption>Incipit Page to the Preface of St Jerome, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3v.</figcaption>
 </figure>
 
 The folio marks the transition from the manuscript's pictorial prologue to its text, and it does so with the full apparatus of the display page. The leaf is again purple-dyed, and here the dye extends across the whole outer field, with a band of reserved parchment — now a pale silvery-lilac rather than white — forming a second, inner margin around the painted panel. The effect is of a framed panel mounted on a coloured ground, and the reader arriving from the angels of fol. 3r encounters no pictorial figure at all: the page is given over entirely to written words made monumental.
@@ -293,7 +293,7 @@ The design also demonstrates the Echternach workshop's characteristic strategy o
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f004r.jpg" alt="Decorated Initial B opening Jerome's Letter to Pope Damasus">
-  <figcaption>Decorated Initial B opening Jerome's Letter to Pope Damasus, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 4r.</figcaption>
+  <figcaption>Decorated Initial B opening Jerome's Letter to Pope Damasus, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 4r.</figcaption>
 </figure>
 
 The folio is the answering half of the opening begun on fol. 3v, and the pairing is deliberate: the verso announced the preface in six horizontal bands of capitals, the recto delivers its first word in a single monumental letter. The reader passes from statement to enactment across the gutter.
@@ -316,7 +316,7 @@ More broadly, the four folios examined so far form a graduated approach to the G
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f018v.jpg" alt="From Annunciation to Herod's Court: The Infancy Cycle">
-  <figcaption>From Annunciation to Herod's Court: The Infancy Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 18v.</figcaption>
+  <figcaption>From Annunciation to Herod's Court: The Infancy Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 18v.</figcaption>
 </figure>
 
 The folio presents a full-page narrative miniature articulated into three superimposed registers, each framed in burnished gold and separated by horizontal bands bearing tituli in gold rustic capitals against a coloured ground. The painted field is set within a broad margin of rose-stained parchment — an economical evocation of imperial purple that is characteristic of the manuscript's luxury register — with an inner border of plain vellum functioning as a mount. The tituli are now partly abraded; legible fragments include references to the Creator issuing forth from the Virgin and to the Spirit's inflaming presence, together with the salutation of the Virgin, but any full transcription should be established against the facsimile rather than from photographic reproduction.
@@ -339,7 +339,7 @@ Stylistically the page exemplifies the mature Echternach manner: elongated figur
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019r.jpg" alt="Gifts, Dreams and Departures: The Magi Cycle">
-  <figcaption>Gifts, Dreams and Departures: The Magi Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 19r.</figcaption>
+  <figcaption>Gifts, Dreams and Departures: The Magi Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19r.</figcaption>
 </figure>
 
 The recto continues the infancy cycle begun on the facing verso, retaining the same tripartite structure: three registers of unequal height enclosed within a gold fillet, separated by inscribed bands, and set against a broad field of rose-tinted parchment. The continuity of format across the opening confirms that the two folios were conceived as a single visual argument rather than as discrete pages.
@@ -362,7 +362,7 @@ The page displays the same idiom as the verso: elongated, small-headed figures w
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019v.jpg" alt="From the Angel's Command to the Jordan: Narrative Acceleration">
-  <figcaption>From the Angel's Command to the Jordan: Narrative Acceleration, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 19v.</figcaption>
+  <figcaption>From the Angel's Command to the Jordan: Narrative Acceleration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19v.</figcaption>
 </figure>
 
 The verso maintains the tripartite scheme of the preceding pages but marks a decisive narrative turn: with its lowest register the cycle passes from the infancy proper to the threshold of Christ's public ministry. Three registers of gold-framed fields are separated by inscribed bands in blue rustic capitals on burnished gold; here, exceptionally, the third band carries two hexametric lines rather than one, a redoubling that signals the compression of two independent episodes into a single register.
@@ -385,10 +385,8 @@ The page is the most rhetorically varied of the opening. The painter modulates g
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020r.jpg" alt="Hic … hic: Temptation, Calling and Table">
-  <figcaption>Hic … hic: Temptation, Calling and Table, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 20r.</figcaption>
+  <figcaption>Hic … hic: Temptation, Calling and Table, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20r.</figcaption>
 </figure>
-
-## Description
 
 With this folio the cycle has fully entered the public ministry. The tripartite scheme persists — three gold-framed registers divided by inscribed bands in blue capitals on burnished gold — but the narrative method shifts audibly: each register now accommodates two or three distinct moments, and the tituli have become explicitly deictic, marking off successive episodes with repeated *hic*. The page is, in effect, a diagram of continuous narration made articulate by its own captions.
 
@@ -410,7 +408,7 @@ The painter exploits ground colour as a structural device with growing confidenc
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020v.jpg" alt="Carne Domini voce: The Evangelist Portrait of Matthew">
-  <figcaption>Carne Domini voce: The Evangelist Portrait of Matthew, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 20v.</figcaption>
+  <figcaption>Carne Domini voce: The Evangelist Portrait of Matthew, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20v.</figcaption>
 </figure>
 
 The folio marks a decisive change of register within the manuscript's visual economy. The narrative sequence of the preceding pages, with its three-tiered fields and continuous *hic … hic* captioning, gives way here to a single hieratic composition: the author portrait of Matthew, prefacing his Gospel. The shift from narrative to iconic mode is emphatic and evidently programmatic — the reader passes from the story of Christ's life to the person who authorises its telling.
@@ -429,7 +427,7 @@ The page belongs to the most conservative stratum of the manuscript's imagery, d
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f049v.jpg" alt="MARCUS: The Monogram Incipit Page">
-  <figcaption>MARCUS: The Monogram Incipit Page, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 49v.</figcaption>
+  <figcaption>MARCUS: The Monogram Incipit Page, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 49v.</figcaption>
 </figure>
 
 The folio belongs to a wholly different category of page from the narrative and iconic miniatures examined so far: it is a display page of pure letterforms, in which script itself becomes the sole ornamental subject. No figures, no architecture and no narrative content appear; the entire visual argument is carried by two lines of monumental gold capitals set against a field of purple.
@@ -438,7 +436,7 @@ A rectangular panel occupies the upper half of the writing area, framed by a bro
 
 The composition is organised as a monogram above and a completing sequence below. The upper element is a large squared monogram set within a green-ground panel, in which the strokes of the letters are formed of broad gold bands filled with dense interlace and foliate scroll, reserved in red and pale lilac; the diagonal and vertical shafts are highlighted with white reserves that read as light striking the burnished surface. Beneath, separated by a wide expanse of bare purple, runs a second line of five letters — A R C U S — treated in the same manner, each letter serving as a compartment for its own independent interlace. Read together, monogram and line yield the name **MARCUS**, the initial M compressed into the monogrammatic square above and the remaining letters spelled out below.
 
-The page therefore introduces the second Gospel. Whether it opens the Gospel text proper or the prefatory material — the Monarchian prologue to Mark begins with the evangelist's name — cannot be determined from the image alone and must be checked against the codicological description; the position at fol. 49v, immediately preceding a page of continuous script visible at the gutter's right edge, is consistent with either.
+The page therefore introduces the second Gospel. Whether it opens the Gospel text proper or the prefatory material — the Monarchian prologue to Mark begins with the evangelist's name — cannot be determined from the image alone; the position at fol. 49v, immediately preceding a page of continuous script visible at the gutter's right edge, is consistent with either.
 
 The page exemplifies the Ottonian conception of the incipit as ceremonial threshold. Gold on purple is deliberately imperial in association, evoking the *codices purpurei* of Late Antiquity and, through them, the visual language of chancery and court. The dissolution of the letterform into interlace — legible as script, yet requiring an effort of decipherment — belongs to a tradition ultimately Insular in origin but here regularised into a square, architectonic discipline entirely foreign to Insular practice. The generous emptiness of the purple field is itself a statement of luxury: parchment stained and gilded at this scale, then left largely bare, advertises expenditure as clearly as any figural miniature in the book.
 
@@ -446,7 +444,7 @@ The page exemplifies the Ottonian conception of the incipit as ceremonial thresh
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f052v.jpg" alt="Water into Wine, Leper into Whole: The Miracle Cycle">
-  <figcaption>Water into Wine, Leper into Whole: The Miracle Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 52v.</figcaption>
+  <figcaption>Water into Wine, Leper into Whole: The Miracle Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 52v.</figcaption>
 </figure>
 
 The folio returns to the narrative mode established in the opening quires, but with a marked change of palette and setting: where the infancy pages were built on lapis and rose, the miniature cycle of the miracles unfolds against grounds of mineral green and pale mauve, and the surrounding margin is stained a deep, saturated purple rather than the soft rose of the earlier folios. The tripartite structure persists — three registers separated by inscribed bands in red capitals on burnished gold — and each register again accommodates two or three episodes disposed in continuous narration, without dividing frames.
@@ -463,7 +461,7 @@ Three healings compressed into a single green field. At the left, the Cleansing 
 
 Two further episodes against a green ground animated by stylised trees with mushroom-like canopies and red trunks. At the left, a healing of the blind: Christ, at the head of a crowd of disciples, extends his hand towards two seated figures, one of whom holds a staff and inclines his head to receive the touch.
 
-The two candidates episodes are:
+The two candidate episodes are:
 
 The blind man of Bethsaida (Mark 8:22–26), in which the man is led to Christ by companions and Christ lays hands on his eyes twice. The presence of a second, actively intervening figure fits this account unusually well. Bartimaeus at Jericho (Mark 10:46–52), where the blind man sits by the wayside and is summoned; here, however, the Gospel specifies no touch, and the second figure would be harder to explain. The bending figure in orange looks like a companion leading and presenting the blind man, so the Bethsaida episode is the stronger reading. One further piece of evidence. The titulus of this register, though badly abraded, appears to open with a sequence beginning AC LV… or AC LU…. If that resolves to lucem or lumen, it would confirm the subject as the restoration of sight and effectively settle the identification.
 
@@ -489,7 +487,7 @@ The page displays the mature Echternach manner in its most fluent narrative appl
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f053v.jpg" alt="Hic sanatus abiit: Six Miracles and Three Distichs">
-  <figcaption>Hic sanatus abiit: Six Miracles and Three Distichs, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 53v.</figcaption>
+  <figcaption>Hic sanatus abiit: Six Miracles and Three Distichs, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 53v.</figcaption>
 </figure>
 
 The folio continues the miracle cycle in the same tripartite format, but is exceptional within the sequence examined so far for the **legibility of its tituli**: all three bands survive in a state that permits confident reading, and the second and third are among the best-preserved verses in the codex. The page is correspondingly valuable as a control on the more abraded folios, since it shows the *hic … hic* captioning system operating at full strength.
@@ -512,10 +510,10 @@ The page confirms two things that the preceding folios could only suggest. First
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054r.jpg" alt="Decem mundabat: Miracle, Caption and Continuous Narration">
-  <figcaption>Decem mundabat: Miracle, Caption and Continuous Narration, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 54r.</figcaption>
+  <figcaption>Decem mundabat: Miracle, Caption and Continuous Narration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54r.</figcaption>
 </figure>
 
-The recto continues the miracle cycle in the established tripartite format and, like fol. 53v, preserves its three tituli in near-complete legibility. The page is of particular interest because it contains, at the head of the first register, the very episode which I had earlier proposed — wrongly — for the third register of fol. 52v. Its appearance here, correctly captioned and unambiguously staged, supplies the decisive argument against that earlier reading and in favour of the Canaanite Woman.
+The recto continues the miracle cycle in the established tripartite format and, like fol. 53v, preserves its three tituli in near-complete legibility. The page is of particular interest because it contains, at the head of the first register, the very episode that might otherwise be proposed for the third register of fol. 52v. Its appearance here, correctly captioned and unambiguously staged, supplies the decisive argument against that reading and in favour of the Canaanite Woman.
 
 - Upper register
 
@@ -535,7 +533,7 @@ Three features deserve emphasis. First, the **captioning system** here operates 
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054v.jpg" alt="Fortior est omni: The Lion, the Pallium and the Authority of Mark">
-  <figcaption>Fortior est omni: The Lion, the Pallium and the Authority of Mark, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 54v.</figcaption>
+  <figcaption>Fortior est omni: The Lion, the Pallium and the Authority of Mark, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54v.</figcaption>
 </figure>
 
 With this folio the narrative sequence of the miracle cycle closes and the codex returns to its iconic register: the author portrait of Mark, prefacing the second Gospel. The page repeats the structural formula established for Matthew at fol. 20v — symbol above, evangelist below, inscribed band between — but elaborates it considerably, and a comparison of the two pages is instructive for the workshop's handling of variation within a fixed scheme.
@@ -556,7 +554,7 @@ The page confirms that the four evangelist frontispieces operate as a system of 
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f076v.jpg" alt="Mundi vinea: The Parable of the Labourers">
-  <figcaption>Mundi vinea: The Parable of the Labourers, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 76v.</figcaption>
+  <figcaption>Mundi vinea: The Parable of the Labourers, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 76v.</figcaption>
 </figure>
 
 This folio departs from everything examined so far in the codex. The tripartite armature persists, but the subject is neither a Gospel narrative nor an author portrait: it is a **parable**, illustrated at length and with a degree of attention to agricultural labour that is exceptional in Ottonian book painting. The three registers are given over to the Parable of the Labourers in the Vineyard (Matthew 20:1–16), and the pictorial resources of the workshop — continuous narration, category-labels, sequential hiring — are here applied to a story that has no historical referent at all.
@@ -579,7 +577,7 @@ Two observations seem worth pursuing. First, the presence of an extended parable
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077r.jpg" alt="Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard">
-  <figcaption>Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 77r.</figcaption>
+  <figcaption>Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77r.</figcaption>
 </figure>
 
 The recto continues the vineyard theme of the facing verso but turns to a different and darker parable: the **Wicked Husbandmen** (Matthew 21:33–41; Mark 12:1–9; Luke 20:9–16). The tripartite armature is retained, yet the page is compositionally the most inventive encountered so far in this survey, since the painter has abandoned the lateral frieze in favour of a **great oval enclosure** — the vineyard's hedge — which dominates the upper two registers and organises the narrative from within rather than along a groundline.
@@ -604,7 +602,7 @@ Taken with fol. 76v, this recto confirms that the parable section of the manuscr
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077v.jpg" alt="Adhuc locus: The Great Banquet, its Excuses and its Hell">
-  <figcaption>Adhuc locus: The Great Banquet, its Excuses and its Hell, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 77v.</figcaption>
+  <figcaption>Adhuc locus: The Great Banquet, its Excuses and its Hell, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77v.</figcaption>
 </figure>
 
 The verso presents the third of the four parables prefacing Luke: the **Great Banquet** (Luke 14:16–24). It is the most legible page of the parable cycle so far — all three *tituli* survive substantially intact in gold capitals on purple — and it is also the most complex in its narrative logic, since the painter has been obliged to represent not a sequence of events but a set of *simultaneous refusals*, each with its own spoken excuse.
@@ -619,7 +617,7 @@ At the right stands a servant in green, holding out a covered golden vessel, and
 
 - Middle register
 
-The first two refusals, disposed across a landscape of green and rose. The compositional device here is striking and, so far as I can see, unique in the cycle: at the left, a **jagged, flame-edged field** of grey-mauve and orange encloses a group of tormented figures — bodies contorted, one prostrate, one gripped and dragged. This is not a scene from the parable but its consequence, the fate of those who refuse: an infernal zone intruding into the narrative field, marked off by an irregular border rather than a frame.
+The first two refusals, disposed across a landscape of green and rose. The compositional device here is striking and apparently unique in the cycle: at the left, a **jagged, flame-edged field** of grey-mauve and orange encloses a group of tormented figures — bodies contorted, one prostrate, one gripped and dragged. This is not a scene from the parable but its consequence, the fate of those who refuse: an infernal zone intruding into the narrative field, marked off by an irregular border rather than a frame.
 
 To its right, the excuses proper. A servant with a staff addresses a man in red who gestures in refusal, above an inscription referring to the farm; further right, a second exchange takes place on a green hill before a walled city, where a servant confronts a man in red beside a pair of oxen, with an inscription that appears to name the calling and the yoke of oxen. The *titulus* gives both excuses in the first person: one begs to be excused because the business of the farm detains him, and the other asks not to be compelled, since he goes to prove his yoke of oxen.
 
@@ -641,7 +639,7 @@ Third, this folio makes explicit what the Dives and Lazarus page on fol. 78r wil
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f078v.jpg" alt="Ob mortem Christi: The Ox, the Passion and the Portrait of Luke">
-  <figcaption>Ob mortem Christi: The Ox, the Passion and the Portrait of Luke, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 78v.</figcaption>
+  <figcaption>Ob mortem Christi: The Ox, the Passion and the Portrait of Luke, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 78v.</figcaption>
 </figure>
 
 With this folio the parable cycle closes and the codex returns to its iconic register: the author portrait of Luke, prefacing the third Gospel. The page follows the armature established for Matthew (fol. 20v) and Mark (fol. 54v) — ornamental border, arched aedicula, symbol in the lunette, inscribed band, evangelist enthroned below — but it is the most chromatically confident of the three, and it introduces a motif in the arch that does not appear on the earlier pages.
@@ -666,11 +664,11 @@ Read against fols. 20v and 54v, the page confirms that the evangelist frontispie
 
 The cycle can now be delimited exactly. The Echternach picture programme places four parables, each occupying a full page, before the Gospel of Luke: the Workers in the Vineyard, the Wicked Husbandmen, the Great Banquet and the Rich Man and Lazarus. Only two of these involve a vineyard at all; the Banquet and Dives–Lazarus (fol. 78r, where the three registers show Lazarus dying at the rich man's door, his soul carried to Abraham's bosom, and the rich man's soul dragged to hell) have nothing to enclose.
 
-So the comparison reduces to the facing pair, and the result is sharper than I expected: **the two vineyard folios treat the vineyard in opposite ways**. On fol. 76v the vineyard is an open lateral field, with VINEA repeated three times across a landscape and no boundary of any kind. On fol. 77r it is enclosed three times over — twice in woven wattle, once in paling — and the enclosure is captioned SEPES.
+So the comparison reduces to the facing pair, and the result is sharp: **the two vineyard folios treat the vineyard in opposite ways**. On fol. 76v the vineyard is an open lateral field, with VINEA repeated three times across a landscape and no boundary of any kind. On fol. 77r it is enclosed three times over — twice in woven wattle, once in paling — and the enclosure is captioned SEPES.
 
 The reason is almost certainly textual. Matthew 20:1–16 mentions no hedge. Matthew 21:33 and Mark 12:1 both do, together with the winepress and tower. The painter drew an enclosure on one page and not the other because one text names it and the other does not. This considerably strengthens the "annotated vineyard" reading: the composition is generated by the words of the parable, item by item.
 
-It has to be taken into account that Luke 20:9, the version in the Gospel this cycle prefaces, gives only that a man planted a vineyard and let it to husbandmen — no hedge, no winepress, no tower. The painter therefore cannot be following Luke. This is a hard textual discriminator, not an impression: fol. 77r depends on Matthew 21:33 or Mark 12:1, on a page introducing Luke. It corroborates the harmonisation you have already observed on fols. 52v–54r, and here with unusual precision, since the evidence is the presence of three named objects rather than a general impression of gospel-mixing. The harmonising principle itself is established in the literature: the scenes cover the life and ministry of Jesus without concern for whether a particular scene is covered in the gospel it precedes.
+It has to be taken into account that Luke 20:9, the version in the Gospel this cycle prefaces, gives only that a man planted a vineyard and let it to husbandmen — no hedge, no winepress, no tower. The painter therefore cannot be following Luke. This is a hard textual discriminator, not an impression: fol. 77r depends on Matthew 21:33 or Mark 12:1, on a page introducing Luke. It corroborates the harmonisation already observed on fols. 52v–54r, and here with unusual precision, since the evidence is the presence of three named objects rather than a general impression of gospel-mixing. The harmonising principle itself is established in the literature: the scenes cover the life and ministry of Jesus without concern for whether a particular scene is covered in the gospel it precedes.
 
 #### Hedge, tower and winepress: named attributions
 
@@ -688,9 +686,9 @@ Jerome again: an altar; or those winepresses after which three Psalms are entitl
 
 Jerome: the Temple, on the authority of Micah's cloudy tower of the daughter of Sion. Hilary: the eminence of the Law, from which as from a watchtower the coming of Christ might be spied.
 
-The citation I would actually use is Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>4</sup></a>, because he gives the set compactly in one place — the hedge is the wall of the city, the winefat is the altar, or those winefats by which three psalms receive their name — and because the Irish *Pseudo-Jerome* commentary transmitted alongside him supplies the complementary triad: the hedge is the guardianship of angels, the winefat the law, the tower the temple, and the husbandmen the priests.
+The most convenient citation is Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>4</sup></a>, because he gives the set compactly in one place — the hedge is the wall of the city, the winefat is the altar, or those winefats by which three psalms receive their name — and because the Irish *Pseudo-Jerome* commentary transmitted alongside him supplies the complementary triad: the hedge is the guardianship of angels, the winefat the law, the tower the temple, and the husbandmen the priests.
 
-Why did I choose Bede rather than Jerome? The reason is that the abbey was founded from Northumbria by Willibrord, and its library and script traditions retain that Insular inheritance. Bede is therefore the more probable text physically present in the house. I would put this as a plausibility argument, clearly marked as such, not as a demonstrated source relation.
+Bede is preferred here to Jerome because the abbey was founded from Northumbria by Willibrord, and its library and script traditions retain that Insular inheritance. Bede is therefore the more probable text physically present in the house. This is a plausibility argument, not a demonstrated source relation.
 
 ## Folios (110v-112v)
 
@@ -698,10 +696,10 @@ Why did I choose Bede rather than Jerome? The reason is that the abbey was found
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f110v.jpg" alt="Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial">
-  <figcaption>Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 110v.</figcaption>
+  <figcaption>Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 110v.</figcaption>
 </figure>
 
-The folio opens the fourth and final narrative sequence of the codex, the four picture pages preceding John, which carry the story from the Passion to the Ascension and Pentecost. The tripartite armature is unchanged, but two things immediately distinguish the page from those examined earlier. First, the surrounding margin is stained purple and **printed with a repeating green tendril motif** — a patterned rather than plain ground, one of the "textile" pages for which the codex is known. Second, the three *tituli* are preserved in a state of legibility unmatched anywhere in the manuscript: all six hexameters can be read at reproduction scale, and they constitute the single most usable text on any folio we have looked at.
+The folio opens the fourth and final narrative sequence of the codex, the four picture pages preceding John, which carry the story from the Passion to the Ascension and Pentecost. The tripartite armature is unchanged, but two things immediately distinguish the page from those examined earlier. First, the surrounding margin is stained purple and **printed with a repeating green tendril motif** — a patterned rather than plain ground, one of the "textile" pages for which the codex is known. Second, the three *tituli* are preserved in a state of legibility unmatched anywhere in the manuscript: all six hexameters can be read at reproduction scale, and they constitute the single most usable text on any folio examined here.
 
 - Upper register
 
@@ -737,7 +735,7 @@ Finally, the **patterned purple margin** distinguishes this page from the plain-
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111r.jpg" alt="Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle">
-  <figcaption>Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 111r.</figcaption>
+  <figcaption>Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111r.</figcaption>
 </figure>
 
 The recto continues the Passion sequence begun on the facing verso and carries it to its close: Crowning with Thorns, Carrying of the Cross, Crucifixion, Deposition and Entombment. It is, in every respect, the culminating page of the manuscript's narrative programme. The three *tituli* are preserved in full and are the most theologically charged in the codex; the central register abandons the paired-episode structure used throughout the cycle in favour of a **single unified composition** occupying the whole field; and the older attribution literature assigns this page and those following to the workshop master himself, the Crowning with Thorns marking the point at which his hand takes over from the pupil.
@@ -774,7 +772,7 @@ Finally, the **unified central register** breaks the compositional rule that has
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111v.jpg" alt="In primo fragmine panis: Modes of Recognition in the Resurrection Cycle">
-  <figcaption>In primo fragmine panis: Modes of Recognition in the Resurrection Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 111v.</figcaption>
+  <figcaption>In primo fragmine panis: Modes of Recognition in the Resurrection Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111v.</figcaption>
 </figure>
 
 The verso turns from Passion to Resurrection, and the change of subject brings with it a marked change of pictorial temper. Where fol. 111r was dominated by mass, violence and the great architecture of the cross, this page is composed of encounters: five scenes of recognition, each turning on a gesture of the hand. The tripartite armature and the paired-episode structure return, and the three *tituli* are again preserved complete — with fols. 110v and 111r, this gives eighteen consecutive legible hexameters, a sufficient corpus for a proper study of the verse programme.
@@ -803,13 +801,13 @@ The page is organised around a **theology of recognition**, and the *tituli* mak
 
 The **circular enclosure at Emmaus** is formally the closest analogue in the codex to the oval hedge of fol. 77r, and its presence here bears directly on the question raised earlier. If the workshop possessed a general habit of enclosing scenes in circular or oval boundaries, then the *sepes* of fol. 77r is less an invention prompted by the text than an application of an existing formal preference — though the fact that it is captioned SEPES there, and unlabelled here, still tells in favour of the text-driven reading. The two instances should be compared directly.
 
-Finally, the **vocative address to the beholder** in the first *titulus* completes the rhetorical range of the Passion–Resurrection verses: apostrophe to a figure within the narrative, apostrophe to Christ, interrogation, typology, and now direct address to the reader. This is a considered rhetorical programme, and the case for treating the verses as a poem in their own right — rather than as captions — now seems to me strong enough to state in print, provided the transcriptions are secure.
+Finally, the **vocative address to the beholder** in the first *titulus* completes the rhetorical range of the Passion–Resurrection verses: apostrophe to a figure within the narrative, apostrophe to Christ, interrogation, typology, and now direct address to the reader. This is a considered rhetorical programme, and the case for treating the verses as a poem in their own right — rather than as captions — is strong, provided the transcriptions are secure.
 
 ### Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112r.jpg" alt="Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church">
-  <figcaption>Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 112r.</figcaption>
+  <figcaption>Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112r.</figcaption>
 </figure>
 
 This is the last narrative page of the codex, closing the fourth picture sequence and with it the whole programme: Ascension, Pentecost, and the community of the hundred and twenty. The tripartite armature persists, but the page departs decisively from the method that has governed every preceding narrative folio. There are no paired episodes, no dividing towers or trees, no continuous narration. Each register carries **one event only**, presented frontally and symmetrically, and the three are bound together by a single ascending-descending axis of light. The cycle ends by abandoning narrative for hieratic display.
@@ -822,7 +820,7 @@ The *titulus* is complete and opens with the angels' words of Acts 1:11, address
 
 - Middle register
 
-Pentecost. The apostles are seated in a continuous arcade of gold and green, their columns crowned with flaring orange acanthus, in a broad arc that curves forward at the centre and recedes at the edges — a spatial device that gathers them into a hemicycle rather than a row. They are ten in number, neither the eleven of the period before Matthias' election nor the canonical twelve; the same count recurs among the standing figures of the register below, which suggests that the painter treats a group of ten as a sign of an assembly rather than as an enumeration of it. From a disc of concentric colour at the top centre, rays of red and gold descend in a great fan, touching each head individually. The apostles raise their hands in a variety of responses; the group is captioned APOSTOLI, the word divided across the field. Beneath them sweeps a wide band of blue and rose, the seat of the assembly.53v
+Pentecost. The apostles are seated in a continuous arcade of gold and green, their columns crowned with flaring orange acanthus, in a broad arc that curves forward at the centre and recedes at the edges — a spatial device that gathers them into a hemicycle rather than a row. They are ten in number, neither the eleven of the period before Matthias' election nor the canonical twelve; the same count recurs among the standing figures of the register below, which suggests that the painter treats a group of ten as a sign of an assembly rather than as an enumeration of it. From a disc of concentric colour at the top centre, rays of red and gold descend in a great fan, touching each head individually. The apostles raise their hands in a variety of responses; the group is captioned APOSTOLI, the word divided across the field. Beneath them sweeps a wide band of blue and rose, the seat of the assembly.
 
 The *titulus* is again complete and unusually precise in its diction: the sorrowing disciples, sitting together in the temple, suddenly receive tongues of every kind from the Spirit. Two features are worth remark. The verse specifies the **temple** rather than the upper room, a detail with exegetical rather than narrative warrant. And it uses the Greek-derived *pneuma* rather than *spiritus* — a hellenising choice that recurs in the third *titulus* and that says something about the learning, or the pretensions, of the verse programme's author.
 
@@ -838,13 +836,13 @@ The **abandonment of narrative structure** on the final page is programmatic. Ev
 
 The **striated aureole** is the formal device that carries this argument. It appears first as a small disc behind Christ's head, then as a fan of rays, then as the entire ground of the lowest register. The progression is legible as a diagram: the light that surrounds Christ descends upon the apostles and finally encloses the whole community. Whether this was consciously designed is not demonstrable from the image alone, but the sequence is too orderly to be accidental.
 
-Finally, the *tituli* here confirm what the Passion pages suggested: the verse programme is the work of someone with real command of Latin verse and some Greek vocabulary, deploying vocative address, exegetical substitution (temple for upper room) and hellenising diction. Across fols. 110v–112r we now have **twenty-four consecutive legible hexameters**, and I would treat them as a single poem in four parts. That is a claim worth making, but only once the transcriptions are secure.
+Finally, the *tituli* here confirm what the Passion pages suggested: the verse programme is the work of someone with real command of Latin verse and some Greek vocabulary, deploying vocative address, exegetical substitution (temple for upper room) and hellenising diction. Across fols. 110v–112r there are **twenty-four consecutive legible hexameters**, which can be read as a single poem in four parts, provided the transcriptions are secure.
 
 ### Est aquilae similis: The Eagle, the Closed Book and the Portrait of John
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112v.jpg" alt="Est aquilae similis: The Eagle, the Closed Book and the Portrait of John">
-  <figcaption>Est aquilae similis: The Eagle, the Closed Book and the Portrait of John, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 112v.</figcaption>
+  <figcaption>Est aquilae similis: The Eagle, the Closed Book and the Portrait of John, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112v.</figcaption>
 </figure>
 
 The last of the four evangelist frontispieces, prefacing John, and with it the close of the codex's pictorial programme. The armature established for Matthew, Mark and Luke is retained in full — ornamental border, arched aedicula, symbol in the lunette, inscribed band, evangelist enthroned below — but the page differs from its three predecessors in one decisive respect, and the difference appears to be programmatic.
@@ -895,7 +893,7 @@ The manuscript and its cover entered the art-historical literature with Wilhelm 
 
 - The three principal specialists
 
-Three scholars stand out as most closely associated with the study of this specific manuscript. Peter Metz produced the first monographic treatment, *Das Goldene Evangelienbuch von Echternach im Germanischen Nationalmuseum zu Nürnberg* (Munich: Prestel, 1956), issued in English as *The Golden Gospels of Echternach* (New York: Praeger, 1957), which remains the foundational full-length study in English and the basis of most later summaries. Rainer Kahsnitz directed the modern scholarly reappraisal: he was the editor of and principal commentator on the 1982 facsimile and its accompanying volume (with Ursula Mende and Elisabeth Rücker), *Das Goldene Evangelienbuch von Echternach: Eine Prunkhandschrift des 11. Jahrhunderts*, whose essays on the Trier–Echternach background, the binding, and the picture programme set the terms of current understanding. Carl Nordenfalk, finally, shaped the study of the whole Echternach golden-Gospels group and of its Trier sources: beyond his 1932 dating article, his work on the Master of the Registrum Gregorii (the Gregory Master) and his 1971 facsimile-commentary on the Codex Caesareus Upsaliensis provide the comparative frame within which the Codex Aureus is now placed. (Other important contributors — [Karl Oettinger](/scholars.html#oettinger-karl) on the ivory carver, Gunther Wolf and Hiltrud Westermann-Angerhausen on the cover's date and patronage, Peter Lasko and C. R. Dodwell and Henry Mayr-Harting in the general histories, and Anja Grebe in the 2007 GNM exhibition catalogue — are drawn on throughout this essay and listed in the bibliography, but the three specialists most directly identified with the manuscript itself are Metz, Kahsnitz and Nordenfalk.)
+Three scholars stand out as most closely associated with the study of this specific manuscript. Peter Metz produced the first monographic treatment, *Das Goldene Evangelienbuch von Echternach im Germanischen Nationalmuseum zu Nürnberg* (Munich: Prestel, 1956), issued in English as *The Golden Gospels of Echternach* (New York: Praeger, 1957), which remains the foundational full-length study in English and the basis of most later summaries. Rainer Kahsnitz directed the modern scholarly reappraisal: he was the editor of and principal commentator on the 1982 facsimile and its accompanying volume (with Ursula Mende and Elisabeth Rücker), *Das Goldene Evangelienbuch von Echternach: Eine Prunkhandschrift des 11. Jahrhunderts*, whose essays on the Trier–Echternach background, the binding, and the picture programme set the terms of current understanding. Carl Nordenfalk, finally, shaped the study of the whole Echternach golden-Gospels group and of its Trier sources: beyond his 1932 dating article, his work on the Master of the Registrum Gregorii (the Gregory Master) and his 1971 facsimile-commentary on the Codex Caesareus Upsaliensis provide the comparative frame within which the Codex Aureus is now placed. (Other important contributors — [Karl Oettinger](/scholars.html#oettinger-karl) on the ivory carver, Gunther Wolf and Hiltrud Westermann-Angerhausen on the cover's date and patronage, Peter Lasko and C. R. Dodwell and Henry Mayr-Harting in the general histories, and Anja Grebe in the 2007 GNM exhibition catalogue — are drawn on throughout this essay, but the three specialists most directly identified with the manuscript itself are Metz, Kahsnitz and Nordenfalk.)
 
 - The dating controversy
 
@@ -915,11 +913,11 @@ The principal scholarly facsimile is the two-volume edition produced in 1982 by 
 
 The standard monograph remains Peter Metz's *The Golden Gospels of Echternach* (1957; German original 1956). The modern GNM exhibition catalogue by Anja Grebe, *Codex Aureus. Das Goldene Evangelienbuch von Echternach* (Darmstadt: Primus Verlag / Wissenschaftliche Buchgesellschaft, 2007), accompanied the 2007–2008 exhibition and is the most accessible up-to-date treatment; the technical study by Doris Oltrogge and Robert Fuchs, *Die Maltechnik des Codex Aureus aus Echternach: ein Meisterwerk im Wandel* (Nuremberg: Verlag des Germanischen Nationalmuseums, 2009), is the essential source on materials and painting process. The manuscript is also catalogued in Hardo Hilg's catalogue of the Latin medieval manuscripts of the GNM.
 
-The manuscript is presented as a digital facsimile on the GNM's own digital library ("Digitale Bibliothek") under the shelfmark Hs. 156142, and the GNM's library pages advertise a "Codex Aureus Epternacensis – digital" version; independent scholarly accounts confirm that the complete codex can be viewed there. (A caveat: because the GNM digital-library viewer is a JavaScript application, the precise technical specifications — total image count, viewer software, and whether a IIIF manifest is exposed for the manuscript block — could not be verified from the page's static content and should be checked in a live browser.) The treasure binding is independently catalogued in the GNM Objektkatalog (KG 1138) and is available there with a IIIF (Presentation API v2) manifest comprising seven images of the cover, published under a Creative Commons BY-NC-ND 4.0 licence. The fragmentary related manuscript in Paris (BnF, NAL 2196) is digitised on Gallica.
+The manuscript is presented as a digital facsimile on the GNM's own digital library ("Digitale Bibliothek") under the shelfmark Hs. 156142, and the GNM's library pages advertise a "Codex Aureus Epternacensis – digital" version; independent scholarly accounts confirm that the complete codex can be viewed there. The treasure binding is independently catalogued in the GNM Objektkatalog (KG 1138) and is available there with a IIIF (Presentation API v2) manifest comprising seven images of the cover, published under a Creative Commons BY-NC-ND 4.0 licence. The fragmentary related manuscript in Paris (BnF, NAL 2196) is digitised on Gallica.
 
 ## Italian scholarship and exhibition treatments
 
-Italian-language scholarship treats the Codex Aureus chiefly within general accounts of Ottonian art and illumination, and within the study of its Trier model, the Gregory Master. Liana Castelfranchi Vegas's *L'arte ottoniana intorno al Mille* (Milan: Jaca Book, 2002; ISBN 978-88-16-40579-0) is the standard Italian synthesis of Ottonian art around the year 1000, emphasising the extraordinary vitality of the "minor arts" — illuminated codices, ivories and goldsmith's work — as the era's supreme achievement, and situating Echternach within that panorama alongside Reichenau, Trier, Cologne and the Lombard centres. The Treccani *Enciclopedia dell'Arte Medievale* treats the manuscript directly in its articles on "Miniatura" and on the "Maestro del Registrum Gregorii": the former identifies the *Codex Aureus Epternacensis* (Nuremberg, Germanisches Nationalmuseum, 156142) as bearing the decisive imprint of the Gregory Master and locates the Echternach scriptorium's peak in the 1030s–1040s under Abbot Humbert and the protection of Henry III; the latter analyses the Gregory Master's style as an intense reworking of Late Antique and Byzantine figural sources, the fountainhead of the Echternach manner. The Italian illuminated-manuscript magazine *Alumina – Pagine Miniate* has also published on the codex. Italian Wikipedia and the Italian Catholic encyclopaedia Cathopedia carry descriptive entries consistent with the German and English scholarship (136 folios, 446 × 310 mm, gold text, Ottonian illumination, model for Henry III's commissions).
+Italian-language scholarship treats the Codex Aureus chiefly within general accounts of Ottonian art and illumination, and within the study of its Trier model, the Gregory Master. Liana Castelfranchi Vegas's *L'arte ottoniana intorno al Mille* (Milan: Jaca Book, 2002; ISBN 978-88-16-40579-0) is the standard Italian synthesis of Ottonian art around the year 1000, emphasising the extraordinary vitality of the "minor arts" — illuminated codices, ivories and goldsmith's work — as the era's supreme achievement, and situating Echternach within that panorama alongside Reichenau, Trier, Cologne and the Lombard centres. The Treccani *Enciclopedia dell'Arte Medievale* treats the manuscript directly in its articles on "Miniatura" and on the "Maestro del Registrum Gregorii": the former identifies the *Codex Aureus Epternacensis* (Nuremberg, Germanisches Nationalmuseum, 156142) as bearing the decisive imprint of the Gregory Master and locates the Echternach scriptorium's peak in the 1030s–1040s under Abbot Humbert and the protection of Henry III; the latter analyses the Gregory Master's style as an intense reworking of Late Antique and Byzantine figural sources, the fountainhead of the Echternach manner. The Italian illuminated-manuscript magazine *Alumina – Pagine Miniate* has also published on the codex.
 
 ## Conclusion
 

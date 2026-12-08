@@ -135,7 +135,7 @@ His possible involvement in the decoration of the Abbey of Pomposa, though less 
 
 ## Death
 
-The circumstances and date of Andrea de' Bartoli's death remain undocumented in surviving historical records, with the last certain reference to the artist dating to 1369 in connection with his Assisi frescoes, after which he disappears from the documentary record. The absence of death records or contemporary obituaries suggests either the loss of relevant documents over the centuries or the possibility that Andrea died in obscurity, despite his significant artistic achievements during his documented career. Scholars generally assume his death occurred sometime in the 1370s or early 1380s, based on the typical lifespan expectations of the period and the cessation of documentary evidence for his activity.
+The circumstances and date of Andrea de' Bartoli's death remain undocumented in surviving historical records, with the last certain reference to the artist dating to 1369 in connection with his Assisi frescoes, after which he disappears from the documentary record. The panel dated 1372 at Corridonia is signed by an “Andrea da Bologna” whose identity with Andrea de' Bartoli is debated. The absence of death records or contemporary obituaries suggests either the loss of relevant documents over the centuries or the possibility that Andrea died in obscurity, despite his significant artistic achievements during his documented career. Scholars generally assume his death occurred sometime in the 1370s or early 1380s, based on the typical lifespan expectations of the period and the cessation of documentary evidence for his activity.
 
 The cause of death remains entirely speculative, though the prevalence of plague outbreaks in fourteenth-century Italy, including the Black Death of 1347-1351 and subsequent epidemics, provides a possible context for his disappearance from the records. Unlike his contemporary Simone dei Crocifissi, who is documented until 1399 and whose death is recorded, Andrea's artistic career appears to have ended abruptly, suggesting either sudden death or withdrawal from active artistic practice. The survival of his major works, particularly the Assisi frescoes, has ensured his historical visibility despite the absence of detailed biographical documentation about his final years. His artistic legacy was perpetuated through the school that formed around his work, including the anonymous *Master of Tossino*, whose Madonna of Humility in the Pinacoteca of Forlì reflects Andrea's continuing influence on regional artistic development.
 
@@ -149,7 +149,7 @@ Andrea de' Bartoli's artistic legacy begins with his collaboration on the "Canzo
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-01.jpg" alt="Allegory of Justice">
-  <figcaption>Allegory of Justice, 1358-68 (From "Canzone delle Sette Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
+  <figcaption>Allegory of Justice, 1358-68 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
 </figure>
 
 The allegorical subject matter of the "Canzone" required Andrea to visualize abstract concepts of virtue and learning, drawing upon established iconographic traditions while developing innovative compositional solutions that reflect the humanist intellectual climate of Bologna University. Each illumination in the manuscript demonstrates Andrea's ability to balance narrative clarity with decorative sophistication, creating images that function both as illustrations of the text and as independent works of art worthy of contemplation. The collaborative nature of this project establishes the de' Bartoli brothers as exemplars of the integrated approach to literary and artistic production characteristic of fourteenth-century humanist culture.
@@ -158,7 +158,7 @@ The allegorical subject matter of the "Canzone" required Andrea to visualize abs
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-02.jpg" alt="The Author Kneeling in Front of the Young Visconti Prince to Offer his Book">
-  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, 1358-68 (From "Canzone delle Sette Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
+  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, 1358-68 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
 </figure>
 
 The manuscript's preservation in the prestigious Chantilly collection testifies to its recognition as a masterpiece of medieval book art, continuing to attract scholarly attention and artistic admiration centuries after its creation. The technical excellence of Andrea's illuminations, including his sophisticated use of perspective within miniature compositions and his innovative approach to figure modeling, positions this work as a crucial link between Gothic manuscript traditions and emerging Renaissance naturalism. The iconographic program of the manuscript, with its emphasis on intellectual virtues and classical learning, reflects the cultural ambitions of Cardinal Albornoz and the broader ecclesiastical reform movement of the fourteenth century. The survival of this manuscript provides crucial evidence for understanding Andrea's artistic development and his role within the sophisticated patronage networks of his time.
@@ -170,7 +170,7 @@ The manuscript's preservation in the prestigious Chantilly collection testifies 
   <figcaption>Crucifix, c. 1370, tempera and gold on panel, 206 x 152 cm, Museo della Città “Luigi Tonini”, Rimini.</figcaption>
 </figure>
 
-This is a *croce dipinta sagomata* — a shaped painted crucifix of the type that hung above altars or on rood-screens in Italian churches through the Trecento. The panel is cut to the outline of the cross itself, with the four terminals expanded into cusped, star-shaped medallions (*tabelloni*) that carry the accompanying figures. What you have here is the standard developed programme of the mature painted cross: the dead Christ at the crossing, the two mourners on the arms, the blessing Redeemer at the summit, and a further figure at the foot.
+This is a *croce dipinta sagomata* — a shaped painted crucifix of the type that hung above altars or on rood-screens in Italian churches through the Trecento. The panel is cut to the outline of the cross itself, with the four terminals expanded into cusped, star-shaped medallions (*tabelloni*) that carry the accompanying figures. The panel follows the standard developed programme of the mature painted cross: the dead Christ at the crossing, the two mourners on the arms, the blessing Redeemer at the summit, and a further figure at the foot.
 
 Christ is shown as the *Christus mortuus* (or *Christus patiens*): already dead rather than reigning in triumph. The head has fallen onto the right shoulder, the eyes are closed, and the body sags into the pronounced Gothic S-curve, the weight pulling the torso to Christ's left and the hips swinging out to the right. The flesh is painted in a livid grey-green — the deliberate pallor of death — with the ribcage and sternum modelled in sharp relief to convey emaciation. A cruciform gold nimbus sits behind the head; the long hair falls in reddish strands over the shoulders. The wound in the right side bleeds in thin red rivulets down the flank, and blood also issues from the nailed hands and feet. The feet are crossed and fixed with a single nail (the three-nail Gothic scheme rather than the older four-nail type), consistent with a later-fourteenth-century date. A white *perizonium*, knotted at the hip, is the only drapery. The body is set against a tooled gold field that follows the contour of the cross, its surface now showing extensive craquelure.
 
@@ -184,10 +184,10 @@ The lowest cusp contains a small figure in red at the foot of the cross, who is 
 
 The work is tempera and gold leaf on a wooden panel, with the gold ground tooled and punched — the kind of surface where a punch-mark analysis can be informative for grouping and attribution, though the wooden support was removed and the paint film transferred during the 1977–78 restoration by Pietro Tranchina — so strictly the object today is a transferred paint film mounted on a new support. Stylistically the elongated, swaying body, the mournful restraint of the flanking figures, and the cusped shaped format sit comfortably in the Bolognese–Riminese orbit of the later Trecento to which Andrea da Bologna belongs.
 
-### Our lady of Humility
+### Our Lady of Humility
 
 <figure>
-  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-04.jpg" alt="Our lady of Humility">
+  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-04.jpg" alt="Our Lady of Humility">
   <figcaption>Our Lady of Humility, 1372, tempera and gold on panel, 175 × 92 cm, Pinacoteca Parrocchiale, Corridonia.</figcaption>
 </figure>
 
@@ -221,7 +221,7 @@ Along the pink marble base runs the Latin band that spells out the apocalyptic p
 
 At the very bottom is the signature and date. Andrea signs, as at Fermo, with the formula *De Bononia natus Andreas* ("Andreas, born of Bologna"), followed by the year *Anno Domini MCCCLXXII* — 1372. This is what makes the panel a documentary keystone rather than merely an attribution.
 
-By 1372 Andrea, Bolognese-trained in the orbit of Vitale da Bologna, had been working on the Adriatic–Marchigian coast for roughly a decade, and the panel shows him shedding the more emphatic Bolognese manner in favour of the softer, courtlier inflections of the local Marchigian painters — [Allegretto Nuzi](/Content/Artists/XIV-c/Allegretto-Nuzi.html) and [Francescuccio Ghissi](/Content/Artists/XIV-c/Francescuccio-Ghissi.html) are the usual comparisons, both for handling and for this very iconography.
+By 1372 Andrea, Bolognese-trained in the orbit of Vitale da Bologna, had been working on the Adriatic–Marchigian coast for roughly a decade, and the panel shows him shedding the more emphatic Bolognese manner in favour of the softer, courtlier inflections of the local Marchigian painters — [Allegretto Nuzi](/Content/Artists/XIV-c/Allegretto-Nuzi.html) and Francescuccio Ghissi are the usual comparisons, both for handling and for this very iconography.
 
 ### Virgin and Child with Angels (attr.)
 
@@ -238,6 +238,8 @@ The two lateral panels are filled, top to bottom, with tiered ranks of angels �
 
 At the foot of each wing, the angels become musicians — the *concerto angelico* (angelic concert). On the left wing, the foreground angel in blue-grey plays a portative organ (*organetto*), its rank of pipes and small bellows clearly shown. On the right wing, the foreground angels play strings: one in a blue mantle over rose robe holds a bowed fiddle (a medieval *vielle* / *lira da braccio*), with a companion in green beside. The music-making angels at the base and the silent, adoring ranks above together turn the whole triptych into an image of the Virgin surrounded by the praise of heaven.
 
+### The Archangel Michael
+
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-07.jpg" alt="The Archangel Michael">
   <figcaption>The Archangel Michael, 1355-59, tempera and gold on panel, Private collection.</figcaption>
@@ -247,7 +249,7 @@ The panel sits in an elaborate carved and gilded Gothic tabernacle frame — a s
 
 Michael stands frontally, youthful and beardless, his long curling reddish-blond hair bound by a fillet, the head inclined down and to his own left so that he gazes toward the souls and the foe below. His great wings spread behind him, the feathers laid in overlapping rows that shade from green-gold into rose and white — the "peacock-eyed" angelic wing of the period. He is dressed as a warrior in gilded and embossed armour: a cuirass with pauldrons, a scaled *lorica*-like skirt carrying an embossed grotesque or lion-mask at the centre (a self-consciously antique motif), mail at the arms, greaves, and soft red-orange boots. A red mantle sweeps behind and across the shoulders, its folds falling to the ground.
 
-- The two themes fused: dragon-slayer and weigher of souls
+#### The two themes fused: dragon-slayer and weigher of souls
 
 Michael here is at once the *miles Dei* (the warrior of God) and the *psychopompos* (the weigher of souls) — the two attributes the medieval West most often combined in a single image of the archangel.
 

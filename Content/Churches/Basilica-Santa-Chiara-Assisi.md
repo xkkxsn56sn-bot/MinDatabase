@@ -212,10 +212,10 @@ Among the objects preserved in the basilica, none carries greater devotional wei
 
 <figure>
   <img src="/Images/Varie/crocifisso-san-damiano-ignoto-01.jpg" alt="Crocifisso di San Damiano">
-  <figcaption>Crocifisso di San Damiano, dated debated, tempera on walnut wood with glued cloth, 190 x 120 x 12 cm, Assisi, Basilica di Santa Chiara.</figcaption>
+  <figcaption>Crocifisso di San Damiano, date debated, tempera on walnut wood with glued cloth, 190 x 120 x 12 cm, Assisi, Basilica di Santa Chiara.</figcaption>
 </figure>
 
-The cross is a *croce dipinta* of the type known as an "icon cross," in which the central figure of Christ is surrounded by smaller figures — the Virgin and John the Evangelist, Mary Magdalene, Mary of Cleophas and the centurion, and, in the upper register, ascending Christ and angels — who participate in the meaning of the image. Its iconography belongs to the *Christus triumphans* tradition: Christ is shown wounded but not suffering, upright and serene, victorious over death rather than collapsing beneath it. The physical description most often repeated gives the work a height of about 190 centimetres, a width of about 120, and a thickness of about 12 centimetres, painted on walnut wood to which cloth (linen) was glued, though at least one source gives larger dimensions (210 × 130), a discrepancy that would need to be checked against a technical publication.
+The cross is a *croce dipinta* of the type known as an "icon cross," in which the central figure of Christ is surrounded by smaller figures — the Virgin and John the Evangelist, Mary Magdalene, Mary of Cleophas and the centurion, and, in the upper register, ascending Christ and angels — who participate in the meaning of the image. Its iconography belongs to the *Christus triumphans* tradition: Christ is shown wounded but not suffering, upright and serene, victorious over death rather than collapsing beneath it. The physical description most often repeated gives the work a height of about 190 centimetres, a width of about 120, and a thickness of about 12 centimetres, painted on walnut wood to which cloth (linen) was glued, though at least one source gives larger dimensions (210 × 130).
 
 On date and origin, the sources diverge in ways that a careful essay must register rather than resolve. The dominant view assigns the cross to the twelfth century and to an anonymous Umbrian painter, and it is frequently described as the work "of the first half of the twelfth century." Beyond this, opinion fragments. A widely repeated tradition attributes the cross, or its type, to Syrian influence, citing the documented presence of Syrian monks in the Spoleto valley, and some accounts go so far as to call the painter a Syrian monk; a parallel tradition credits the importation of the *Christus triumphans* type to Serbian monks.
 
@@ -245,7 +245,7 @@ The frescoes of the transept and apse present an even thornier tangle of attribu
 
 <figure>
   <img src="/Images/Varie/maestro-espressionista-santa-chiara-01.jpg" alt="La volta con le Sante in gloria">
-  <figcaption>La volta con le Sante in gloria, c. 1337, fresco, Assisi, Basilica di Santa Chiara.</figcaption>
+  <figcaption>La volta con le Sante in gloria, first quarter of the 14th century, fresco, Assisi, Basilica di Santa Chiara.</figcaption>
 </figure>
 
 In his 2002 volume, [Alessandro Tomei](/scholars.html#tomei-alessandro) argued for a substantially Giottesque paternity for much of the right-transept decoration, with collaborators including a personality close to the Expressionist Master, and proposed the reign of the first Franciscan pope, Nicholas IV (1288–1292), as a *terminus post quem* for the Old Testament (Genesis) cycle in the transept.

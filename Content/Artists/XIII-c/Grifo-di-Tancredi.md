@@ -138,7 +138,7 @@ Grifo di Tancredi occupies a singular and complex position in the history of lat
 
 In his earliest attributable works, the two small panels in the Rijksmuseum in Amsterdam depicting the *Deposition* and the *Entombment of Christ*, dateable to around 1275–80, one already perceives a departure from the Magdalen Master's more placid idiom: the drawing is more agitated and incisive, the physiognomic and emotional accents more sharply rendered, and a palpable straining toward dramatic intensity that points unmistakably toward the innovations of Cimabue. The influence of Cimabue proved decisive for Grifo's artistic identity in the decade of the 1280s, during which he absorbed the great master's bold chiaroscuro, his capacity for expressive weight in the rendering of drapery, and his willingness to endow sacred figures with a degree of psychological interiority that had been largely absent from the Florentine tradition before him.
 
-Yet Grifo's engagement with Cimabue was never simply imitative; it was interpretive and, at times, what Tartuferi has aptly described as almost "academic" in the precision of its morphological fidelity, suggesting an artist who had mastered a formal language thoroughly enough to deploy it with conscious control rather than instinctive spontaneity. This quality is strikingly apparent in the polyptych once in the Artaud de Montor collection in Paris, now divided between the National Gallery of Art in Washington and the Musée Benoît-Molin in Chambéry, which was so convincingly Cimabuesque in its formal properties that the young [Bernard Berenson](/scholars.html#berenson-bernard) attributed it directly to Cimabue himself.
+Yet Grifo's engagement with Cimabue was never simply imitative; it was interpretive and, at times, what Tartuferi has aptly described as almost "academic" in the precision of its morphological fidelity, suggesting an artist who had mastered a formal language thoroughly enough to deploy it with conscious control rather than instinctive spontaneity. This quality is strikingly apparent in the polyptych once in the Artaud de Montor collection in Paris, now divided between the National Gallery of Art in Washington and the Musée des beaux-arts in Chambéry, which was so convincingly Cimabuesque in its formal properties that the young [Bernard Berenson](/scholars.html#berenson-bernard) attributed it directly to Cimabue himself.
 
 The narrative gifts that distinguish Grifo from many of his contemporaries are most vividly expressed in the wing panels of his tabernacles and portable altarpieces, where small-scale scenes of the Passion unfold with a lively storytelling energy, populated by figures whose gestures and facial expressions convey emotional states with a directness that anticipates the narrative clarity of *Giotto* without achieving his spatial mastery. The settings in these narrative scenes remain fundamentally flat, with architectural backdrops rendered in schematic perspective that reveals, as [Boskovits](/scholars.html#boskovits-miklos) observed, Grifo's persistent difficulty in constructing optically convincing environments around his figures, a limitation that marks the boundary between his proto-Giottesque ambitions and the revolutionary spatial intelligence of his younger contemporary.
 
@@ -180,7 +180,7 @@ The precise date and cause of Grifo di Tancredi's death are entirely unknown, as
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-01.jpg" alt="The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings)">
-  <figcaption>The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings), 1280-90, tempera and gold on panel, Overall (with wings open): 118.5 x 124.5 x 7.6 cm; Central panel: 112 x 62; Wings (left): 87.4 x 30.9 cm; Wings (right): 87.8 x 31 cm; Overall (with wings closed): 118.8 x 65.7 x 7.6 cm; Shadow box: 134 x 138 x 13 cm, National Gallery of Scotland, Edinburgh.</figcaption>
+  <figcaption>The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings), 1280-90, tempera and gold on panel, Overall (with wings open): 118.5 x 124.5 x 7.6 cm; Central panel: 112 x 62 cm; Wings (left): 87.4 x 30.9 cm; Wings (right): 87.8 x 31 cm; Overall (with wings closed): 118.8 x 65.7 x 7.6 cm; Shadow box: 134 x 138 x 13 cm, National Gallery of Scotland, Edinburgh.</figcaption>
 </figure>
 
 The most important work in terms of Grifo's scholarly identification, this portable triptych was formerly in the collection of the Earl of Crawford and Balcarres in London and is currently on loan to the National Gallery of Scotland in Edinburgh. The central panel presents a *Tebaide*, a depiction of the desert communities of Egyptian monasticism, in a composition that depends so closely on a Byzantine prototype as to suggest, at first glance, a different artist from the one responsible for the animated narrative scenes on the wings.
@@ -193,7 +193,7 @@ This triptych is the anchor of Grifo's entire reconstructed catalogue, since its
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-02.jpg" alt="Virgin and Child Enthroned and Four Saints">
-  <figcaption>Virgin and Child Enthroned and Four Saints, c. 1290, tempera on panel, 188 x 101,5 cm, Galleria dell'Accademia, Florence.</figcaption>
+  <figcaption>Virgin and Child Enthroned and Four Saints, c. 1290, tempera on panel, 188 x 101.5 cm, Galleria dell'Accademia, Florence.</figcaption>
 </figure>
 
 Now preserved in the Galleria dell'Accademia in Florence, this large panel painting was originally executed for the Benedictine convent of San Gaggio, located just outside the Porta Romana on the southern edge of Florence. The composition presents the Virgin enthroned in Majesty with the Christ Child on her lap, flanked by four standing saints whose identification has been the subject of some discussion among scholars.
@@ -225,7 +225,7 @@ The throne is rendered with a Trecento spatial ambition, decorated with Cosmates
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-06.jpg" alt="Saint John the Baptist">
-  <figcaption>Saint John the Baptist, c. 1310, tempera on panel, 58,9 x 35,1 cm, Musée des beaux-arts de Chambéry.</figcaption>
+  <figcaption>Saint John the Baptist, c. 1310, tempera on panel, 58.9 x 35.1 cm, Musée des beaux-arts de Chambéry.</figcaption>
 </figure>
 
 This polyptych, now divided between the National Gallery of Art in Washington and the Musée des beaux-arts de Chambéry, was formerly in the celebrated Parisian collection of A.F. Artaud de Montor, whose catalogue of 1843 published it as a work by Cimabue, an attribution subsequently proposed in the scholarly literature by the young Bernard Berenson. The Washington panels preserve the central Christ in Benediction flanked by Saints Peter and James the Greater, while the Chambéry panel retains the figure of Saint John the Baptist, forming part of what was once a multi-panel devotional ensemble of substantial size and quality.
@@ -236,7 +236,7 @@ The Cimabuesque quality of these panels is so thoroughly assimilated that their 
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-07.jpg" alt="Tabernacle">
-  <figcaption>Tabernacle, 1300-05, tempera and gold on panel, 39 x 59 cm, Gemäldegalerie, Berlin.</figcaption>
+  <figcaption>Tabernacle, c. 1285, tempera and gold on panel, 39 x 59 cm, Gemäldegalerie, Berlin.</figcaption>
 </figure>
 
 The portable tabernacle now in the Gemäldegalerie in Berlin, dateable to around the mid-1280s, is one of the most formally refined works in Grifo's catalogue, and its attribution was established independently and simultaneously by Luciano Bellosi and Angelo Tartuferi in 1985 and 1986. The central panel presents the Madonna and Child in a composition closely modeled on that of the dossale by Manfredino da Pistoia in the Acton collection in Florence, a relationship that provides important evidence for the dense network of formal borrowing and creative competition that characterized the Florentine painting milieu of the 1280s. The right shutter of the tabernacle contains a Crucifixion scene in which the expressive vocabulary of Cimabue is deployed with particular intensity, the inclined body of Christ against the cross rendered with a physical weight and emotional gravity that goes beyond mere formal citation to achieve a genuinely moving devotional image. The tabernacle was presumably created for private devotional use, most likely for a wealthy lay patron or a small religious house in or near Florence, and its relatively intimate scale, typical of objects designed for personal prayer in private spaces, contrasts with the public or semi-public contexts for which Grifo's larger altarpieces were made.
@@ -245,7 +245,7 @@ The portable tabernacle now in the Gemäldegalerie in Berlin, dateable to around
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-08.jpg" alt="Dossale with Passion Scenes">
-  <figcaption>Dossale with Passion Scenes, c. 1310, tempera and gold on panel, 67,3 x 179,3 cm, Timken Art Gallery, San Diego.</figcaption>
+  <figcaption>Dossale with Passion Scenes, 1290s, tempera and gold on panel, 67.3 x 179.3 cm, Timken Art Gallery, San Diego.</figcaption>
 </figure>
 
 The *dossale* preserved in the Timken Art Gallery in San Diego is of particular importance for the understanding of workshop practices in late Duecento Florence, as it was executed in collaboration between Grifo and the Magdalen Master, with Grifo being responsible for the twelve narrative scenes of the Passion and the Magdalen Master contributing the central devotional image. The Passion scenes are arranged in two registers on either side of the central Madonna, presenting events from the Last Supper through the Resurrection in a sequence that reflects the standard iconographic programme of thirteenth-century Italian narrative panels.

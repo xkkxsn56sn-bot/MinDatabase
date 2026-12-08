@@ -203,7 +203,7 @@ Against this background of loss, two works stand as the immovable anchors of the
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-01.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child ("Madonna del cardellino"), signed "Jacobus Mini de Senis" and dated 1342 (or 1344), tempera and gold on panel, Sarteano, church of San Martino, Sala d'arte "Domenico Beccafumi.</figcaption>
+  <figcaption>Madonna and Child ("Madonna del cardellino"), signed "Jacobus Mini de Senis" and dated 1342 (or 1344), tempera and gold on panel, Sarteano, church of San Martino, Sala d'arte "Domenico Beccafumi".</figcaption>
 </figure>
 
 The first is a panel of the Madonna and Child at Sarteano, a town in the southern Sienese contado. Painted for the medieval church of San Martino in Foro — demolished in 1841 — it is today displayed in the nineteenth-century church of San Martino (also documented as Santi Martino e Vittoria), within the Sala d'arte "Domenico Beccafumi" that gathers the artistic patrimony of the town's churches. It bears the signature "Jacobus Mini de Senis" together with a painted date read as 1342. The signature is secure; the date, however, carries a genuine philological caveat that responsible scholarship has always acknowledged: the final characters are damaged, and some doubt about the exact reading persists, so that the panel is generally cited as of 1342 but occasionally proposed as of 1344. The prudent position is that it is signed and datable to the early-to-mid 1340s, with 1342 the most probable reading. This work, popularly called the Madonna del cardellino from the bird clasped in the Child's hand, is the foundation of our knowledge of Jacopo's early manner.
@@ -237,7 +237,7 @@ On the right wing the Archangel Michael appears in golden armour and flame-orang
 
 It is on the basis of these two panels and the numerous documents that the whole modern effort to reconstruct the artist's career has proceeded. The chain of scholarship—Perkins in 1930, [Van Marle](/scholars.html#van-marle-raimond) in 1934, [Carli](/scholars.html#carli-enzo) in 1955, and their successors—took these two anchors as its calibration points. The essential methodological fact to keep in view is this: everything beyond the two signed panels is attribution, and attribution in Trecento Siena is a notoriously unstable business.
 
-Formation and Stylistic Orientation: Lorenzetti, Gaddi, and the Return to Simone Martini
+## Formation and Stylistic Orientation: Lorenzetti, Gaddi, and the Return to Simone Martini
 
 The question of Jacopo's artistic formation is one on which the documents are silent and the scholarship is inferential. Nothing is recorded about his apprenticeship. What can be said proceeds entirely from analysis of the works, and it is complicated by the fact—stressed by every serious student of the painter—that his manner underwent pronounced changes across his career.
 
@@ -329,7 +329,7 @@ The current attribution to Jacopo commands wide acceptance, and the museum prese
 ### Madonna 'Belverde' — Madonna and Child Enthroned between Two Angels
 
 <figure>
-  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-04.jpg" alt="Coronation of the Virgin with Eleven Angels">
+  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-04.jpg" alt="Madonna and Child enthroned between two angels (Madonna 'Belverde')">
   <figcaption>Taddeo di Bartolo (formerly attributed to Jacopo di Mino del Pellicciaio), Madonna 'Belverde' — Madonna and Child Enthroned between Two Angels, c. 1405, tempera on gold ground on panel, 150.7 × 65.7 cm, Siena, Basilica di Santa Maria dei Servi.</figcaption>
 </figure>
 
@@ -343,7 +343,7 @@ The facts are these. The will of Francesco di Guglielmaccio Petroni, drawn up in
 
 The Restituzioni conservation campaign ([Solberg](/scholars.html#solberg-gail)'s scheda, Restituzioni 2018) recovered the full splendour of this surface, and its radiographs yielded a discovery of real art-historical consequence: traces of a Gothic arch above the Virgin's head, indicating that the panel — now cut to a rectangular, icon-like format — originally rose to a pointed profile and may have formed the centre of a polyptych comparable in structure to Jacopo di Mino's signed triptych in the Pinacoteca.
 
-The restorers' second discovery was decisive for the attribution: at the lower right, the fragmentary remains of an inscription ending in "eus," logically the close of "Tadeus" — Taddeo di Bartolo's signature. The physiognomies confirm what the letters imply: the broad, softly modelled faces with their small mouths and level gazes, the sturdy blessing Child, the sweetened elegance of the whole belong to the generation after Jacopo, to the neo-martinian tradition as Taddeo received and transformed it around 1405. The image became an object of particular cult in the early sixteenth century, and copies were produced for private devotion down to the nineteenth — a fortuna that long shielded the traditional attribution from scrutiny. Therefore, the 1363 mandate to Jacopo, in other words, "evidently was not carried out."
+The restorers' second discovery was decisive for the attribution: at the lower right, the fragmentary remains of an inscription ending in "eus," logically the close of "Tadeus" — Taddeo di Bartolo's signature. The physiognomies confirm what the letters imply: the broad, softly modelled faces with their small mouths and level gazes, the sturdy blessing Child, the sweetened elegance of the whole belong to the generation after Jacopo, to the neo-martinian tradition as Taddeo received and transformed it around 1405. The image became an object of particular cult in the early sixteenth century, and copies were produced for private devotion down to the nineteenth — a fortuna that long shielded the traditional attribution from scrutiny. Therefore, the 1363 mandate to Jacopo "evidently was not carried out."
 
 Solberg's scheda adds a further point: Perkins had already observed in 1930 that the present panel is a remaking or replacement of an older venerated image called the 'Belvedere' — hence the significance of the double name, 'Belverde' versus 'Belvedere' (the latter is Milanesi's form), which are not mere variants but may distinguish the c. 1405 panel from its lost predecessor. The Restituzioni web summary dates Jacopo's Pinacoteca triptych to 1363, where Treccani and the standard literature give 1362; the web text is almost certainly mistaken.
 
@@ -391,7 +391,7 @@ The two small panels, each in its engaged gilt moulding, form a portable diptych
 
 On the right leaf the Virgin receives the message seated on a bench ornamented with cosmatesque intarsia, before a gold-brocaded cloth of honour; a lectern at her side carries the open book of her interrupted reading, its lines of script minutely rendered, while from the upper corner the dove of the Holy Spirit plunges toward her on red-gold wings. Her response is the gesture of humble acceptance: head bowed beneath its punched halo, arms crossed upon her breast, the deep blue mantle pooling about her in long calligraphic folds. Everything in the pair — the profile elegance of the angel, the recoiling modesty of the Virgin, the sumptuous patterning of textiles and punched borders, the gold ground framed by continuous rosette bands — declares the neo-martinian idiom at its most concentrated: Simone's great public Annunciation translated into the intimate register of private devotion. It is exactly the kind of object through which the martinian revival that the scholarship credits to Jacopo circulated beyond the altarpiece into the household.
 
-Here there is a genuine divergence worth registering. The label under which the photograph circulates gives "1342–50 ca.," but Magister's DBI entry places the diptych explicitly in Jacopo's later phase — the "settimo-nono decennio," the 1360s–1380s, the years of the martinian revival — and the style of the panels (the attenuated profiles, the olive-branch iconography, the decorative saturation) sits far more comfortably there than beside the robust Sarteano Madonna of 1342.
+Here there is a genuine divergence worth registering. Photographs of the diptych circulate with the date "1342–50 ca.," but Magister's DBI entry places the diptych explicitly in Jacopo's later phase — the "settimo-nono decennio," the 1360s–1380s, the years of the martinian revival — and the style of the panels (the attenuated profiles, the olive-branch iconography, the decorative saturation) sits far more comfortably there than beside the robust Sarteano Madonna of 1342.
 
 Perkins attributed the "piccolo dittico" to Niccolò di Buonaccorso in 1918, and it was Bellosi, in the same 1972 article that founded the modern Jacopo, who took it from Niccolò and restored it to Jacopo di Mino — with [Marcucci](/scholars.html#marcucci-luisa) (1965) having discussed the panels in between. So the Fiesole Annunciation joins Montepulciano, Perugia, and the Pinacoteca polyptych in the gallery of works that reached Jacopo's catalogue only by displacing another master's name — and, pleasingly, the displaced master here is Niccolò di Buonaccorso, one of the very neo-martinians whom De Benedictis says Jacopo *anticipated*. The confusion between them is itself indirect evidence of the thesis.
 
@@ -422,7 +422,7 @@ The wide ornamental border that encloses the whole, with its candelabra of acant
 ### Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis; in the pinnacles, the Crucifixion with the Virgin, Saint John the Evangelist, and the Magdalene, and Half-Length Saints
 
 <figure>
-  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-09.jpg" alt="Maestà (Madonna and Child Enthroned)">
+  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-09.jpg" alt="Polyptych of the Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis">
   <figcaption>Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis; in the pinnacles, the Crucifixion with the Virgin, Saint John the Evangelist, and the Magdalene, and Half-Length Saints, cusped polyptych, tempera and gold on panel, Siena, Pinacoteca Nazionale.</figcaption>
 </figure>
 
@@ -436,8 +436,10 @@ The pinnacles complete the theology of the whole: over the centre rises the Cruc
 
 The polyptych in the Siena Pinacoteca is also worth pausing over, both because it is a substantial work now generally given to Jacopo and because its attribution, too, has fluctuated. Berenson at one point associated the polyptych with the hand of Martino di Bartolomeo di Biagio; other critics proposed still other names; and Federico Zeri's catalogue notes register the earlier attributions of Berenson (1932) and [Cesare Brandi](/scholars.html#brandi-cesare) (1933) before the work's consolidation in Jacopo's œuvre by Longhi and, subsequently, in [Torriti's](/scholars.html#torriti-piero) catalogue of the Pinacoteca (1977). The panel represents the *Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis*, with a *Crucifixion* group in the upper register—an iconographic program that again underscores the mendicant (here Franciscan and Augustinian) orientation of much of Jacopo's production.
 
+### Mystic Marriage of Saint Catherine of Alexandria, with Saint Ansanus and Angels; on the wings, Saints Mary Magdalene and Elizabeth of Hungary (?); in the pinnacles, the Annunciation and the Blessing Redeemer
+
 <figure>
-  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-10.jpg" alt="Maestà (Madonna and Child Enthroned)">
+  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-10.jpg" alt="Portable triptych of the Mystic Marriage of Saint Catherine of Alexandria">
   <figcaption>Mystic Marriage of Saint Catherine of Alexandria, with Saint Ansanus and Angels; on the wings, Saints Mary Magdalene and Elizabeth of Hungary (?); in the pinnacles, the Annunciation and the Blessing Redeemer, portable triptych, 1355–60, tempera and gold on panel, Perugia, Galleria Nazionale dell'Umbria.</figcaption>
 </figure>
 

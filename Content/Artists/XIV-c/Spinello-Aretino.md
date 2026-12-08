@@ -158,7 +158,7 @@ The commission for the Antella oratory is particularly revealing of the Alberti 
 
 The Comune of Siena commissioned Spinello, beginning in 1404, to work first for the Opera del Duomo and then, from 1407, for the Palazzo Pubblico, where he and his son Parri executed the monumental fresco cycle in the Sala di Balìa. This Sienese civic commission — celebrating the pontificate of the Sienese-born Pope Alexander III in sixteen episodes — represented the most prestigious secular patronage of Spinello's career and was motivated by Siena's political desire to celebrate its distinguished ecclesiastical heritage in the rooms of its own municipal government.
 
-The Opera del Duomo of Pisa had also been among Spinello's patrons, with documentary evidence suggesting that Puccio di Landuccio, *capomagistro* of the Pisan cathedral works from 1369 to 1389, commissioned a polyptych from him, probably during the period of the artist's activity in Lucca and Pisa. The Florentine Confraternity of Sant'Angelo in Arezzo and the Confraternity of the Flagellants of the Holy Sepulchre in Gubbio also featured among Spinello's patrons, with the latter commissioning a processional banner — partly preserved in the Metropolitan Museum of Art in New York — that testifies to the geographically broad demand for Spinello's work. Across his entire career, Spinello's patronage base thus encompassed reformed Benedictine monks, Florentine banking oligarchs, Sienese civic authorities, Aretine lay confraternities, and female Florentine monastic communities — a breadth that speaks to his exceptional professional standing and the versatility of his pictorial language.
+The Opera del Duomo of Pisa had also been among Spinello's patrons, with documentary evidence suggesting that Puccio di Landuccio, *capomagistro* of the Pisan cathedral works from 1369 to 1389, commissioned a polyptych from him, probably during the period of the artist's activity in Lucca and Pisa. The Confraternity of Sant'Angelo in Arezzo and the Confraternity of the Flagellants of the Holy Sepulchre in Gubbio also featured among Spinello's patrons, with the latter commissioning a processional banner — partly preserved in the Metropolitan Museum of Art in New York — that testifies to the geographically broad demand for Spinello's work. Across his entire career, Spinello's patronage base thus encompassed reformed Benedictine monks, Florentine banking oligarchs, Sienese civic authorities, Aretine lay confraternities, and female Florentine monastic communities — a breadth that speaks to his exceptional professional standing and the versatility of his pictorial language.
 
 ## Painting Style
 
@@ -226,7 +226,7 @@ In the left panel, two patron saints of Lucca dominate the composition: Saint Pa
   <figcaption>Annunciation, 1395-1405, tempera and gold on panel, each panel: 80 x 50.8 cm, Fitzwilliam Museum, Cambridge.</figcaption>
 </figure>
 
-This devotional composition, likely intended for a private altar or tabernacle, reflects Spinello’s style, characterized by slender figures, fluid Gothic drapery, and a masterful use of the gold background, which amplifies the sacredness of the scene, evoking the divine incarnation in a moment of intense emotional tension. The Arezzo-born painter, active between the 13th and 15th centuries, blends Giotto’s influences with Sienese and Byzantine elements here, creating a balance between expressive naturalism and hieratic solemnity, typical of his artistic maturity during his stays in Florence or Arezzo.
+This devotional composition, likely intended for a private altar or tabernacle, reflects Spinello’s style, characterized by slender figures, fluid Gothic drapery, and a masterful use of the gold background, which amplifies the sacredness of the scene, evoking the divine incarnation in a moment of intense emotional tension. The Arezzo-born painter, active between the 14th and 15th centuries, blends Giotto’s influences with Sienese and Byzantine elements here, creating a balance between expressive naturalism and hieratic solemnity, typical of his artistic maturity during his stays in Florence or Arezzo.
 
 The two panels form a compact diptych with the Archangel Gabriel on the left and the Virgin Mary on the right, separated by a slender Gothic architectural column simulating a sacred arch, while the uniform gold background, punctuated by stamped details, unifies the space into a timeless and celestial dimension. The scene captures the moment of the Gospel Annunciation (Luke 1:26–38), with measured gestures and exchanged glances that convey wonder and acceptance, in a compositional rhythm that guides the believer’s gaze from the periphery to the theological center. The small dimensions suggest intimate liturgical use, perhaps for personal contemplation, with vivid colors—ultramarine blue, cinnabar reds, and pure golds—that accentuate the spiritual drama against the luminous background.
 
@@ -277,10 +277,10 @@ The two upper tondos depict the prophets Jeremiah and Moses. Their presence has 
 
 The work is therefore much more than a simple Madonna and Child: it is a great devotional manifesto that unites the celebration of the Virgin, the protective presence of the saints, and the prophetic framework of the Old Testament. Spinello creates an altarpiece of strong hierarchical clarity, in which each figure has a precise function within the spiritual and liturgical discourse. The linear quality, the richness of the gold ground, and the controlled number of figures make this triptych one of the pinnacles of late Florentine Gothic, capable of combining elegance and religious intensity.
 
-### Saints Benedikt and Pontian
+### Saints Benedict and Pontian
 
 <figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-05.jpg" alt="Saints Benedikt and Pontian">
+  <img src="/Images/Spinello-Aretino/spinello-aretino-05.jpg" alt="Saints Benedict and Pontian">
   <figcaption>Saints Benedict and Pontian, 1384-85, tempera and gold on poplar panel, 127,5 x 44,5 cm and 130 x 41,5 cm, Hermitage, Saint Petersburg.</figcaption>
 </figure>
 
@@ -336,7 +336,7 @@ Overall, the north wall constructs a true “trial phase” of the cycle: carnal
 
 <figure>
   <img src="/Images/Spinello-Aretino/spinello-aretino-08.jpg" alt="Stories of the life of S. Benedict (east wall)">
-  <figcaption>Stories of the life of S. Benedict (east wll), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.</figcaption>
+  <figcaption>Stories of the life of S. Benedict (east wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.</figcaption>
 </figure>
 
 The east wall of Spinello Aretino’s cycle in the sacristy of San Miniato al Monte features four particularly significant scenes, as they depict, in succession, the inner workings of the monastic community: the departure from a corrupt environment, the welcoming of disciples, the struggle with the devil in the physical world, and the revelation of Benedict’s prophetic power in the face of political power. This section of the cycle is rich in symbolic gestures and interpersonal relationships, featuring clearly distinct characters and a narrative clarity that anticipates the modern theatrical staging of a scene.
