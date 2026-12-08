@@ -2285,6 +2285,90 @@
       "sha256": "e7c6af1eb0de016cf711cb0791e6b595dd3122c1b4e104b4ebba4d83c647ee91"
     },
     {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-02-zoom.jpg",
+      "width": 1361,
+      "height": 2048,
+      "bytes": 468417,
+      "sha256": "a72fd356f0b7adef4c26563ee60c58d9ff3333024ec6ef31d062dcde3552f8d4"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-03-zoom.jpg",
+      "width": 2083,
+      "height": 2458,
+      "bytes": 200677,
+      "sha256": "676aa8f3415629b5476d9c581e4a9d72f3583fd1196673115a32ea9bb5b4d8f3"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-04-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 563508,
+      "sha256": "ff0819d6f8f5589ec2d57fa1a062ac278fd32dab2b17f473c85024e2b453329f"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-05-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1123766,
+      "sha256": "2f1f8816e3fb080d93f2d4b44b0cd2037b4efeb2a69cd6e99397e348194614ee"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-06-zoom.jpg",
+      "width": 3000,
+      "height": 1796,
+      "bytes": 1999130,
+      "sha256": "8a7284eaba557d572187fdd35ed42ecf6b93cb396082d41703b87c62f14d2eb8"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-07-zoom.jpg",
+      "width": 3000,
+      "height": 1779,
+      "bytes": 1530195,
+      "sha256": "ceac102659e3472206294d0b472d0b4d49a083190c1de245eeda820d14ea3eb2"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-08-zoom.jpg",
+      "width": 2560,
+      "height": 1622,
+      "bytes": 805562,
+      "sha256": "762186c44e420e6339a867ee697b0d485e271f13d5c0af019bde2580353d40b5"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-09-zoom.jpg",
+      "width": 2024,
+      "height": 2490,
+      "bytes": 631801,
+      "sha256": "5949a29be8de61e1a0677300befc21389c6b1810a1d62881522465707084abfc"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-10-zoom.jpg",
+      "width": 2896,
+      "height": 1704,
+      "bytes": 906346,
+      "sha256": "6a63dc814070dd464cf1d98021e9b318f8f3f1bdbab094c3eec6894e3bcfb4a0"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-11-zoom.jpg",
+      "width": 911,
+      "height": 3000,
+      "bytes": 567483,
+      "sha256": "f79fd9933c6934b0c2e3b34222ee13f657b243c860b875dd466e7df38402ba89"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-12-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1260109,
+      "sha256": "ae17307a2869015ab421a8e75297416ffbfd6a57a15b79e03856fa68fdde0fde"
+    },
+    {
+      "path": "Images/Cappella-Peruzzi/cappella-peruzzi-13-zoom.jpg",
+      "width": 1936,
+      "height": 3000,
+      "bytes": 1304931,
+      "sha256": "71b16860bf6d926cb2ec59679dee6183d51095f43979f7d69af668f8d7f0e3c0"
+    },
+    {
       "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-04-zoom.jpg",
       "width": 1799,
       "height": 1680,
