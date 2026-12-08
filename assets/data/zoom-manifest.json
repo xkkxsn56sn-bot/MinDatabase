@@ -8116,6 +8116,55 @@
       "sha256": "deab80e2a196e04eeafed4976baf5fd56b69a60a34dacc6abb70fee0d1d583ee"
     },
     {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-02-zoom.jpg",
+      "width": 2227,
+      "height": 3000,
+      "bytes": 1389991,
+      "sha256": "33a51aa2a6520e56cecbba06eda1be33d71eabd135cb9933846404c3b7c4ba29"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-03-zoom.jpg",
+      "width": 2700,
+      "height": 800,
+      "bytes": 546658,
+      "sha256": "dd5b1ada1ab54cf8a6a6d247d0f8c70289f10c0e83e4725c316bd2260d3c7078"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-06-zoom.jpg",
+      "width": 1700,
+      "height": 2400,
+      "bytes": 667033,
+      "sha256": "6d2764317395d6ff5c42540a4e2b4fed302aa61617cbb1305a9343f0b81f5571"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-07-zoom.jpg",
+      "width": 1462,
+      "height": 2000,
+      "bytes": 1264397,
+      "sha256": "5ae376bf65e3a0abafbca02717f539b09a8c36162fe8db81dc2f05305574288e"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-09-zoom.jpg",
+      "width": 2253,
+      "height": 3000,
+      "bytes": 1693973,
+      "sha256": "8dc1f84c2ba88a4cb7664b8c8e1e8c92e1cdb57dda2e550e34b23a2a8ca92d42"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-10-zoom.jpg",
+      "width": 2128,
+      "height": 2848,
+      "bytes": 1033981,
+      "sha256": "7239099cc58448c6a1e364b47df7259ad0747961f2dade5e25835e994a6316a5"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-11-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 743011,
+      "sha256": "e54851f25274e447992b1d027f5dca288f0c33b41276376b3d236ab1d2830036"
+    },
+    {
       "path": "Images/Maestro-di-Panzano/maestro-di-panzano-01-zoom.jpg",
       "width": 2576,
       "height": 2042,
