@@ -8,96 +8,150 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Maestro della Santa Caterina Gualino (anonymous notname master, named after the Saint Catherine of Alexandria statue from Riccardo Gualino's second collection)"
+        value: "Maestro della Santa Caterina Gualino, a conventional name coined by Giovanni Previtali in 1965 after the Saint Catherine of Alexandria from Riccardo Gualino's second collection"
+      - label: "Name-piece"
+        value: "Saint Catherine of Alexandria, 1335–40, carved polychromed wood, 139 x 31 cm. Turin, private collection"
       - label: "Primary role"
-        value: "Carver of polychromed devotional wood statuary, probably also active as polychromer within a combined carver-painter workshop"
+        value: "Carver of polychrome devotional wood statuary; Previtali defined the master as both painter and woodcarver"
       - label: "Period"
         value: "First half of the fourteenth century"
       - label: "Cultural region"
-        value: "Southern Umbria “alla sinistra del Tevere” and northern Abruzzo (Teramano, Aquilano)"
-      - label: "Documentary status"
-        value: "No archival identity survives; the corpus is reconstructed through connoisseurship and, since 2015, technical and scientific analysis"
+        value: "Southern Umbria 'alla sinistra del Tevere' and northern Abruzzo (Teramano, Aquilano); later research also points to Ascoli Piceno"
+      - label: "Documents"
+        value: "None: no documented personal name has been proposed; the corpus rests on connoisseurship and, since 2015, on technical and scientific analysis"
 
-  - title: "ATTRIBUTION HISTORY"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Name coined by Giovanni Previtali in 1965 (“Sulle tracce di una scultura umbra del Trecento,” Paragone)"
-      - "Corpus expanded by Previtali himself in 1966 and again in 1984, eventually to some twelve sculptures"
-      - "Enzo Carli (1984) and Lucia Arbace (2009-2019) argued for an Abruzzese/Teraman rather than Umbrian origin"
-      - "Luca Palozzi (2014) added further pieces and proposed an itinerant Umbria-to-Abruzzo career"
-      - "A 2015-2024 technical campaign by National Museums Scotland and the Isabella Stewart Gardner Museum tested, without confirming or refuting, the single-hand attribution"
+      - "An anonymous wood carver: the name holds together a small group of polychrome wood sculptures"
+      - "No scholar has proposed a documented identity; Arbace sets him among named Teraman and Abruzzese artists of the period only as context"
+      - "Previtali's group grew to twelve sculptures; further pieces have been added by other scholars, including Luca Palozzi (2014)"
+      - "Whether the group is one hand, a workshop or a regional idiom is unresolved; National Museums Scotland asks whether the master existed at all or is a twentieth-century construction"
+      - "Not to be confused with the Gualino Madonna, a panel painting in the Galleria Sabauda, nor with Simone Martini's Saint Catherine polyptych from Pisa"
+      - "The 'Sienese painter in Duccio's orbit' sometimes invoked is a ghost of the discredited 1957 label"
 
-  - title: "GEOGRAPHY"
+  - title: "CHRONOLOGY"
     pairs:
-      - label: "Likely working zone"
-        value: "Southern Umbria “to the left of the Tiber,” Ascoli Piceno, and the Teramo, Aquila and Rieti districts of Abruzzo"
-      - label: "Probable mobility"
-        value: "Possibly formed near Orvieto and active thereafter along the Via degli Abruzzi into Abruzzese territory"
-      - label: "Regional significance"
-        value: "A principal sculptural exponent of the “Umbria alla sinistra del Tevere” culture theorised by Previtali after Longhi"
-
-  - title: "FORMATION AND STYLE"
-    list:
-      - "A highly personal, sophisticated “francesizzante” (Frenchifying) Gothic manner"
-      - "Elongated facial oval, thin sensitive lips, sharp knife-edged nose, and raised orbital arches"
-      - "A columnar, frontal conception of the body with an arched, cascading cadence of drapery"
-      - "Works conceived as the carved cores of shuttered devotional tabernacles (tabernacoli a sportelli)"
+      - label: "c. 1315"
+        value: "Saint Agnes, Boston, so dated by Previtali in 1965"
+      - label: "1320-30"
+        value: "Madonna and Child, Collezione Cerruti, Rivoli, Turin"
+      - label: "1335–40"
+        value: "Saint Catherine of Alexandria, Turin, private collection"
+      - label: "6 October 1897"
+        value: "Isabella Stewart Gardner buys the Saint Agnes from Stefano Bardini in Florence"
+      - label: "1950"
+        value: "The Edinburgh Madonna and Child acquired from the collection of Sir Michael Sadler"
+      - label: "1957"
+        value: "The Saint Catherine shown at the Mostra di sculture lignee medioevali, Museo Poldi Pezzoli, Milan, as the work of a Sienese artist"
+      - label: "1965"
+        value: "Previtali names the master in Paragone"
+      - label: "1966"
+        value: "Previtali adds the 71-cm Madonna and Child (Paragone)"
+      - label: "1984"
+        value: "Previtali's second 'Due lezioni' in Prospettiva; Enzo Carli's essay leaning toward Abruzzo"
+      - label: "2015–2024"
+        value: "Technical campaign by National Museums Scotland and the Isabella Stewart Gardner Museum, ending in the study 'Two Sculptures, One Master?'"
 
   - title: "KEY WORKS"
     list:
-      - "Saint Catherine of Alexandria, 1335-40, Private Collection, Turin"
+      - "Saint Catherine of Alexandria, 1335–40, Private Collection, Turin"
       - "Enthroned Madonna with Christ Child, first half of the 14th century, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila"
-      - "Enthroned Madonna with Christ Child, first half of the 14th century, Basilica Cattedrale di Santa Maria Assunta, Teramo"
+      - "Enthroned Madonna with Christ, first half of the 14th century, Basilica Cattedrale di Santa Maria Assunta, Teramo"
       - "Madonna and Child, 1320-30, Collezione Cerruti, Rivoli, Turin"
-      - "Madonna and Child, 1315-45, National Museums of Scotland, Edinburgh"
-      - "Saint Agnes, c. 1315, Isabella Stewart Gardner Museum, Boston"
+      - "Madonna and Child, 1315-45, National Museums of Scotland, Edinburgh (attributed)"
+      - "Saint Agnes, c. 1315, Isabella Stewart Gardner Museum, Boston (attributed)"
 
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Central case study for Previtali's extension of Roberto Longhi's studies of the Umbrian Trecento from painting to sculpture"
-      - "A rare instance of an anonymous medieval woodcarver's personality reconstructed through sustained connoisseurship"
-      - "Subject of a recent interdisciplinary technical campaign that has tested, and exposed the limits of, stylistic attribution in polychrome wood sculpture"
+      - "Saint Catherine: given to a Sienese artist by Fernanda de' Maffei at the 1957 exhibition; the attribution overturned by Previtali"
+      - "Saint Agnes: probably French, fourteenth century (Gardner General Catalogue, 1935); the Master of the Gualino Saint Catherine, about 1315 (Previtali, 1965); Aquilan, about 1315 (Vermeule, 1977)"
+      - "Origin: an Umbrian formation (Previtali, who suspected an Abruzzese origin but resisted it); Abruzzo (Carli, 1984); a Teraman origin (Arbace, from around 2009–2010 and in 2019); trained in Umbria, then itinerant in Abruzzo (Palozzi, 2014)"
+      - "His Gothic manner has also been held to stand closer to the wooden sculpture of Angevin Naples"
+      - "One hand or many: the 2024 technical study could neither confirm nor refute Previtali's single-hand attribution"
+      - "The Edinburgh Madonna: its fuller facial type departs from the canonical one; the entry describes it and the Boston Saint Agnes as attributed to the master"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "A highly personal, sophisticated 'francesizzante' (Frenchifying) Gothic manner"
+      - "Elongated facial oval, thin sensitive lips, sharp knife-edged nose and raised orbital arches"
+      - "A columnar, frontal body and an arched, cascading cadence of drapery over a suppressed or barely articulated throne"
+      - "Surfaces worked without digging deeply, in broad planes prepared to receive the painted decoration"
+      - "Works conceived as the carved cores of shuttered devotional tabernacles (tabernacoli a sportelli), with painted grounds and wings"
+      - "Previtali saw the master's style in the stone reliefs of Orvieto Cathedral; Palozzi proposed a first training as a stone carver"
+      - "Poplar wood; on the Saint Agnes vermilion mixed with lead white and gold leaf over tin leaf; an underdrawing on the Edinburgh Madonna"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Umbria 'alla sinistra del Tevere', which in Previtali's view kept older local traditions against the Sienese norm of Orvieto"
+      - "The Via degli Abruzzi, the route from Naples to Tuscany, busiest in the Angevin period"
+      - "In this region the workshops of the carver and the painter often coincided, according to Corrado Fratini and others"
+      - "Monumental tabernacles may have been the most widespread form of altarpiece here until the early fifteenth century (Delpriori and De Marchi)"
+      - "A more provincial and devotionally conservative clientele than that of Siena"
+      - "Later owners: Riccardo Gualino and Carlo De Carlo (Saint Catherine), Isabella Stewart Gardner (Saint Agnes), Sir Michael Sadler (Edinburgh Madonna), the Cerruti collection"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Central to Previtali's extension of Roberto Longhi's studies of the Umbrian Trecento from painting to sculpture"
+      - "One of the rare reconstructions of an anonymous medieval woodcarver"
+      - "This line of research fed into the exhibition 'Scultura dipinta' (Siena, 1987), curated by Alessandro Bagnoli and Roberto Bartalini"
+      - "Previtali's grouping universally accepted in art historical publications, according to the technical study"
+      - "The ICCD record counts the Saint Catherine among the most compelling surviving works of fourteenth-century Italian wood sculpture"
+      - "The Saint Catherine shown in 'I mondi di Riccardo Gualino' (Turin, Musei Reali, 2019)"
+      - "A recent technical campaign that tested, and exposed the limits of, stylistic attribution in polychrome wood sculpture"
 
 scholars:
-  - title: "Adolfo Venturi"
-    url: "/scholars.html#venturi-adolfo"
-  - title: "Alessandro Delpriori"
-    url: "/scholars.html#delpriori-alessandro"
-  - title: "Andrea De Marchi"
-    url: "/scholars.html#de-marchi-andrea"
-  - title: "Angelo Tartuferi"
-    url: "/scholars.html#tartuferi-angelo"
-  - title: "Bernard Berenson"
-    url: "/scholars.html#berenson-bernard"
-  - title: "Corrado Fratini"
-    url: "/scholars.html#fratini-corrado"
-  - title: "Erling Skaug"
-    url: "/scholars.html#skaug-erling"
-  - title: "Ferdinando Bologna"
-    url: "/scholars.html#bologna-ferdinando"
-  - title: "Géza de Francovich"
-    url: "/scholars.html#de-francovich-geza"
-  - title: "Giovanni Previtali"
-    url: "/scholars.html#previtali-giovanni"
-  - title: "James Stubblebine"
-    url: "/scholars.html#stubblebine-james-h"
-  - title: "Joanna Cannon"
-    url: "/scholars.html#cannon-joanna"
-  - title: "Lionello Venturi"
-    url: "/scholars.html#venturi-lionello"
-  - title: "Lucia Arbace"
+  - title: "Arbace, Lucia"
     url: "/scholars.html#arbace-lucia"
-  - title: "Luciano Bellosi"
-    url: "/scholars.html#bellosi-luciano"
-  - title: "Miklós Boskovits"
-    url: "/scholars.html#boskovits-miklos"
-  - title: "Mojmír Frinta"
-    url: "/scholars.html#frinta-mojmir-svatopluk"
-  - title: "Pierluigi Leone de Castris"
-    url: "/scholars.html#leone-de-castris-pierluigi"
-  - title: "Roberto Bartalini"
+  - title: "Bartalini, Roberto"
     url: "/scholars.html#bartalini-roberto"
-  - title: "Roberto Longhi"
+  - title: "Bellosi, Luciano"
+    url: "/scholars.html#bellosi-luciano"
+  - title: "Berenson, Bernard"
+    url: "/scholars.html#berenson-bernard"
+  - title: "Bologna, Ferdinando"
+    url: "/scholars.html#bologna-ferdinando"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
+  - title: "Cannon, Joanna"
+    url: "/scholars.html#cannon-joanna"
+  - title: "Carli, Enzo"
+    url: "/scholars.html#carli-enzo"
+  - title: "De Benedictis, Cristina"
+    url: "/scholars.html#de-benedictis-cristina"
+  - title: "De Francovich, Géza"
+    url: "/scholars.html#de-francovich-geza"
+  - title: "De Marchi, Andrea"
+    url: "/scholars.html#de-marchi-andrea"
+  - title: "Delpriori, Alessandro"
+    url: "/scholars.html#delpriori-alessandro"
+  - title: "Fratini, Corrado"
+    url: "/scholars.html#fratini-corrado"
+  - title: "Freuler, Gaudenz"
+    url: "/scholars.html#freuler-gaudenz"
+  - title: "Frinta, Mojmir Svatopluk"
+    url: "/scholars.html#frinta-mojmir-svatopluk"
+  - title: "Leone de Castris, Pierluigi"
+    url: "/scholars.html#leone-de-castris-pierluigi"
+  - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
+  - title: "Maginnis, Hayden B. J."
+    url: "/scholars.html#maginnis-hayden"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
+  - title: "Skaug, Erling Sigvard"
+    url: "/scholars.html#skaug-erling"
+  - title: "Stubblebine, James H."
+    url: "/scholars.html#stubblebine-james-h"
+  - title: "Tartuferi, Angelo"
+    url: "/scholars.html#tartuferi-angelo"
+  - title: "Venturi, Adolfo"
+    url: "/scholars.html#venturi-adolfo"
+  - title: "Venturi, Lionello"
+    url: "/scholars.html#venturi-lionello"
+  - title: "Weigelt, Curt H."
+    url: "/scholars.html#weigelt-curt"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
 ---
 
 ## The Name and Its Coinage: Giovanni Previtali, 1965
@@ -196,7 +250,7 @@ The Child, set against the Virgin's proper left and rising to the height of her 
 
 The iconographic crux lies at the centre of the composition, where the Virgin's hands are brought together before her body, palms upward, cradling an elongated pale object marked with parallel striations, while beneath the Child's hand appears a shallow gilded form of concave profile. Neither element can be securely identified from photography alone. The first might be a rolled *rotulus*, a book, or a folded cloth; the second might be a vessel, the remains of a gilded attribute, or a reworked passage. Given the abrasion of the surfaces and the likelihood of restoration in this area, both should be recorded as unresolved and referred to direct examination and to the Cerruti catalogue entry, rather than resolved by analogy.
 
-The reference to the Master of the Santa Caterina Gualino has not, so far as I can establish, been contested. The sculpture is described as a hieratic wooden figure attributed to the master and dated 1320–30, kept among the earliest works of the collection in the *camera della Torre* of the Villa Cerruti, alongside Starnina's *Madonna dell'Umiltà* and Sassetta's *Sant'Agostino* — a room whose acquisitions may have been advised by Federico Zeri. Other accounts of the collection likewise refer the sculpture to the master, described as active in Umbria and Abruzzo in the opening decades of the Trecento, and note the piquancy of its presence in a Turinese collection, given that the master's conventional name derives from another great Turinese collector, Riccardo Gualino.
+The reference to the Master of the Santa Caterina Gualino has not, so far as I can establish, been contested. The sculpture is described as a hieratic wooden figure attributed to the master and dated 1320–30, kept among the earliest works of the collection in the *camera della Torre* of the Villa Cerruti, alongside Starnina's *Madonna dell'Umiltà* and Sassetta's *Sant'Agostino* — a room whose acquisitions may have been advised by [Federico Zeri](/scholars.html#zeri-federico). Other accounts of the collection likewise refer the sculpture to the master, described as active in Umbria and Abruzzo in the opening decades of the Trecento, and note the piquancy of its presence in a Turinese collection, given that the master's conventional name derives from another great Turinese collector, Riccardo Gualino.
 
 ### Madonna and Child (National Museums of Scotland)
 
@@ -256,7 +310,7 @@ Previtali himself located the master's *formation* in Umbria while candidly *sus
 
 ## Style, Technique, and the Recent Scientific Turn
 
-Previtali's stylistic characterisation. Previtali and his followers describe a highly personal, sophisticated, "francesizzante" (Frenchifying) Gothic manner. The beniculturali entries and the auction apparatus, quoting Previtali and Carli, confirm the same diagnostic markers already itemised above — the facial oval, the sharp nose, the thin lips, the raised orbital arches, the columnar body, the arched drapery cadence — and add one further technical observation: the surfaces are worked "without digging deeply, almost grazing the wood without wounding it," with broad, almost lathe-turned planes prepared to receive the painted decoration.
+Previtali's stylistic characterisation. Previtali and his followers describe a highly personal, sophisticated, "francesizzante" (Frenchifying) Gothic manner. The beniculturali entries and the auction apparatus, quoting Previtali and [Carli](/scholars.html#carli-enzo), confirm the same diagnostic markers already itemised above — the facial oval, the sharp nose, the thin lips, the raised orbital arches, the columnar body, the arched drapery cadence — and add one further technical observation: the surfaces are worked "without digging deeply, almost grazing the wood without wounding it," with broad, almost lathe-turned planes prepared to receive the painted decoration.
 
 The typology of the enthroned Madonna — frontal, hieratic, the Child seated on the Virgin's knee — belongs, as the Pandolfini apparatus notes (citing G. Castelfranco, "Madonne romaniche in legno," *Dedalo*, X, 1929–30), to a tradition of tabernacle statuary rooted in Umbria and Abruzzo from the mid-thirteenth to the early fourteenth century, in which the central carved figure was originally enclosed by a tabernacle with folding painted wings.
 
@@ -288,7 +342,7 @@ Previtali's grouping "has since been universally accepted in art historical publ
 
 No scholar has proposed a documented anagraphic identity for the master; he remains strictly anonymous. Arbace situates him among named Teraman and Abruzzese artists of the period (Antonio d'Atri; Leonardo di Sabino da Teramo, alias the Master of the Beffi Triptych; Matteo da Campli) as *context*, but does not identify him with any of them. This is an important negative finding: unlike some *Notnamen* later resolved into documented masters, the Gualino sculptor has not been so resolved.
 
-A note on the commission's list of scholars. Of the names supplied in the commission, only a subset is genuinely relevant to this sculptor: Giovanni Previtali (namer), Luciano Bellosi (editor of Previtali's posthumous *Studi*; verbal confirmations of attributions), Roberto Bartalini and Alessandro Bagnoli (Previtali's pupils; the 1987 *Scultura dipinta* exhibition and the 1988 *Umbri e toscani* catalogue), Enzo Carli, and the recent technical scholars, plus Lucia Arbace and Angela Negro. The remaining names — [Bernard Berenson](/scholars.html#berenson-bernard), [Ferdinando Bologna](/scholars.html#bologna-ferdinando), [Miklós Boskovits](/scholars.html#boskovits-miklos), [Pierluigi Leone de Castris](/scholars.html#leone-de-castris-pierluigi), Cristina De Benedictis, [Angelo Tartuferi](/scholars.html#tartuferi-angelo), Andrea De Marchi, Gaudenz Freuler, Machtelt Israëls, [Joanna Cannon](/scholars.html#cannon-joanna), John White, [James Stubblebine](/scholars.html#stubblebine-james-h), Hayden Maginnis, Curt H. Weigelt — belong overwhelmingly to the study of Sienese and Florentine *panel painting* and do not, on the evidence gathered, figure in the literature on this wood sculptor. (De Marchi is a partial exception as a historian of the altarpiece and of central-Italian polychrome sculpture whose framework illuminates the tabernacle typology, but no specific De Marchi attribution to this master was verified; Leone de Castris's relevant work is on Angevin Naples and Simone Martini, not on this sculptor.) Presenting any of these figures as having pronounced on the Gualino master would be a fabrication, and I decline to do so.
+A note on the commission's list of scholars. Of the names supplied in the commission, only a subset is genuinely relevant to this sculptor: Giovanni Previtali (namer), Luciano Bellosi (editor of Previtali's posthumous *Studi*; verbal confirmations of attributions), Roberto Bartalini and Alessandro Bagnoli (Previtali's pupils; the 1987 *Scultura dipinta* exhibition and the 1988 *Umbri e toscani* catalogue), Enzo Carli, and the recent technical scholars, plus Lucia Arbace and Angela Negro. The remaining names — [Bernard Berenson](/scholars.html#berenson-bernard), [Ferdinando Bologna](/scholars.html#bologna-ferdinando), [Miklós Boskovits](/scholars.html#boskovits-miklos), [Pierluigi Leone de Castris](/scholars.html#leone-de-castris-pierluigi), [Cristina De Benedictis](/scholars.html#de-benedictis-cristina), [Angelo Tartuferi](/scholars.html#tartuferi-angelo), Andrea De Marchi, [Gaudenz Freuler](/scholars.html#freuler-gaudenz), Machtelt Israëls, [Joanna Cannon](/scholars.html#cannon-joanna), John White, [James Stubblebine](/scholars.html#stubblebine-james-h), [Hayden Maginnis](/scholars.html#maginnis-hayden), [Curt H. Weigelt](/scholars.html#weigelt-curt) — belong overwhelmingly to the study of Sienese and Florentine *panel painting* and do not, on the evidence gathered, figure in the literature on this wood sculptor. (De Marchi is a partial exception as a historian of the altarpiece and of central-Italian polychrome sculpture whose framework illuminates the tabernacle typology, but no specific De Marchi attribution to this master was verified; Leone de Castris's relevant work is on Angevin Naples and Simone Martini, not on this sculptor.) Presenting any of these figures as having pronounced on the Gualino master would be a fabrication, and I decline to do so.
 
 ## The Gualino Collection and the Circumstances of Its Transfer to the State
 

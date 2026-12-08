@@ -5,6 +5,120 @@ subtitle: "Imperial luxury Gospel book of the Carolingian Renaissance, its Gospe
 dates: "c. 810 (before 814; a minority view extends book or covers into the 820s)"
 century: "IX"
 
+meta:
+  - title: "CORE DATA"
+    pairs:
+      - label: "Type"
+        value: "Illuminated Gospel book in Latin: the four Gospels in a good Vulgate recension, with prefaces and prologues, twelve canon tables and the capitulare evangeliorum"
+      - label: "Place of origin"
+        value: "The court scriptorium of Charlemagne, generally located at Aachen; no colophon names the place, and Aachen, Fulda, Lorsch and (for the Godescalc book) Worms have been proposed for members of the group"
+      - label: "Date"
+        value: "c. 810, before Charlemagne's death in 814; a minority view puts the capitulare and covers, or the whole book, in the 820s"
+      - label: "Script"
+        value: "Gold uncial for the Gospel text; capitalis for display pages and rubrics; Carolingian minuscule for the capitulare evangeliorum"
+      - label: "Size and support"
+        value: "About 37.4 × 27 cm; calf parchment, two columns of thirty-one lines"
+      - label: "First half"
+        value: "Prefatory matter, canon tables, Matthew and Mark: Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1"
+      - label: "Second half"
+        value: "Luke, John and the capitulare evangeliorum: Biblioteca Apostolica Vaticana, Pal. lat. 50"
+      - label: "Front cover"
+        value: "Ivory with the Virgin and Child: London, Victoria and Albert Museum, 138-1866"
+      - label: "Back cover"
+        value: "Ivory with Christ treading the beasts: Vatican, Museo Sacro, catalogued under the shelfmark Pal. lat. 50"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "A Gospel book of the Court School of Charlemagne, the 'Ada group', and according to Papahagi its last product"
+      - "No colophon names the place; the attribution to the court rests on stylistic, palaeographical and textual continuity with the group"
+      - "The work of several scribes and painters; the number of hands has never been fixed"
+      - "Now in four parts in three countries: two halves of the manuscript and two ivory covers"
+      - "The folio and quire structure of each half is reported inconsistently, partly because the Alba Iulia volume has an old pagination beside a modern foliation"
+      - "The original book is given as 474 pages, as 478 in some English-language sources and as 473 in the Lucerne facsimile"
+      - "No scientific analysis of its gold, silver and purple has been published"
+
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "c. 810"
+        value: "The book made at Charlemagne's court; the ivory covers carved at Aachen at the same time, in the current consensus"
+      - label: "c. 850–860"
+        value: "First securely recorded in the third Lorsch catalogue (Pal. lat. 1877), as dated by Bischoff and Angelika Häse; the catalogues of about 830 list only the armarium"
+      - label: "1479"
+        value: "The book rebound, according to a note at the end; probably divided into two volumes at this time or by then"
+      - label: "1556"
+        value: "Ottheinrich dissolves Lorsch and takes its library to the Bibliotheca Palatina in Heidelberg (some sources give 1563)"
+      - label: "1622/23"
+        value: "The Palatina taken to Rome; the Luke–John half enters the Vatican as Pal. lat. 50; the Matthew–Mark half probably diverted by Leone Allacci"
+      - label: "1711"
+        value: "The Matthew–Mark half reckoned lost"
+      - label: "c. 1781–82"
+        value: "The Matthew–Mark half listed in the catalogue of the library of Cardinal Christoph Anton von Migazzi"
+      - label: "1782, 1785 or 1786"
+        value: "The Migazzi library bought by Ignác Batthyány, bishop of Transylvania; the sources disagree on the year"
+      - label: "1853–1866"
+        value: "The front ivory in the Leven sale (1853) and the Soltykoff sale (1861), then bought by the Victoria and Albert Museum from John Webb in 1866"
+      - label: "1912"
+        value: "The Alba Iulia half brought to scholarly attention by the librarian Robert Szentiványi"
+      - label: "1965"
+        value: "The four parts shown together at the Charlemagne exhibition in Aachen"
+      - label: "18 May 2023"
+        value: "Inscribed in the UNESCO Memory of the World Register with the manuscripts of Charlemagne's Court School"
+      - label: "17–21 December 2024"
+        value: "Shown to the general public in Romania for the first time"
+
+  - title: "KEY WORKS"
+    list:
+      - "Maiestas Domini, Alba Iulia, Ms. R II 1, p. 36, facing the purple incipit of Matthew"
+      - "Portrait of Matthew, Alba Iulia, Ms R II 1, p. 26"
+      - "Portrait of Mark, Alba Iulia, Ms R II 1, p. 148"
+      - "Portrait of Luke and the incipit of its argumentum, Vatican, Pal. lat. 50, fols. Iv and 1r"
+      - "Portrait of John and the incipit of its argumentum, Vatican, Pal. lat. 50, fols. 67v and 68r"
+      - "The incipit of the Gospel of John in red capitals on gold, Vatican, Pal. lat. 50, fols. 70v–71r"
+      - "Twelve canon tables under arcades, with the heron in a spandrel"
+      - "The capitulare evangeliorum, Vatican, Pal. lat. 50, fols. 116r–124v"
+      - "Front ivory cover (Marientafel): the Virgin and Child between St John the Baptist and Zacharias, London, Victoria and Albert Museum"
+      - "Back ivory cover (Christustafel): Christ treading the beasts, Vatican, Museo Sacro; its bottom plaque reuses a leaf of a consular diptych of Flavius Anastasius"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Date: c. 810 (consensus); the whole book and its ivories in the 820s (Peter Harbison, extending an observation of Bischoff on the capitulare); the extension rejected by Papahagi, following Schefers"
+      - "Place: the court, generally located at Aachen; Fulda and Lorsch also proposed for members of the group"
+      - "The division into two volumes: at or by the rebinding of 1479 (V&A record, German reference literature) or during the dispersal of 1622/23 (Papahagi, following the 2000 commentary)"
+      - "Front and back covers reversed in popular summaries, including the English Wikipedia article; settled by Morey: the London Virgin plaque is the front"
+      - "The two figures beside Christ on the back cover: prophets, apostles (Peter and Paul) or a second pairing of the Baptist and Zacharias; unresolved. The label 'angels' in some popular sources is rejected in this entry"
+      - "The ivories and the miniatures: links scarcely demonstrable (Fillitz, 2000); a unitary conception (Papahagi, Williamson, Zanichelli, Poilpré, Nees)"
+      - "The placement of the portraits: a rejection of the Court School canon that casts doubt on the book's origin (James Harmon); a deliberate rethinking that confirms its Court School affiliation (Papahagi)"
+      - "The date of the sale to Batthyány: 1782 (Hungarian literature, Papahagi), 1785 (V&A record) or 1786 (Romanian press)"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "The whole Gospel text in gold uncial, less mannered than in other Court School books (McKitterick's 'holiday look') and closer to the Coronation Gospels of Vienna"
+      - "Every text page framed by its own border of foliate ornament; no frame repeats, as Koehler noted"
+      - "Display pages in purple on a gold ground; the purple probably an organic lake rather than Tyrian purple, by analogy with the Dagulf Psalter, but not measured"
+      - "Canon tables and portraits from lost late antique models, Byzantine or Italic; decorated initials and interlace from Insular models"
+      - "The portraits placed before the prefaces, not facing the Gospel incipits; the Maiestas Domini made the dominant image of the book (Papahagi)"
+      - "The Maiestas copies the Christ of the Soissons initial almost in every detail, as Boeckler noted"
+      - "The Matthew and Mark portraits painted on single leaves pasted at the start of a quire, so some miniatures were made separately"
+      - "Each cover made of five ivory plaques, after the five-part diptychs of sixth-century Constantinople; at least two carvers (Schnitzler)"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Charlemagne's court, the workshop thought to be the scriptorium of the imperial chapel at Aachen"
+      - "The Court School books as instruments of Charlemagne's renovatio, sent as imperial gifts to great churches"
+      - "Most probably given to Lorsch by Charlemagne or Louis the Pious, to Abbot Adalung"
+      - "Lorsch, a royal abbey from 772, with roughly five hundred codices by the middle of the ninth century; the book kept in the sacristy or on the altars"
+      - "A programme that glorifies the Word rather than cult images, read in the light of the Synod of Frankfurt of 794"
+      - "The Batthyaneum at Alba Iulia, nationalised under communism; the Catholic Church's claim to it finally dismissed in 2021"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "The minuscule of its capitulare the model for the reform of the Lorsch hand, the 'younger Lorsch style' (Bischoff)"
+      - "The portraits and the Maiestas copied around 969 in the Gero Codex, Darmstadt, Cod. 1948"
+      - "Through the Gero Codex, a source for the Petershausen Sacramentary and for Reichenau book art"
+      - "Followed in the Gospel books of the Hildesheim scriptorium, such as the Guntbald Gospels"
+      - "Facsimiles edited by Wolfgang Braunfels (two years after 1965) and by the Faksimile Verlag of Lucerne (around 1998–2000, commentary edited by Schefers in 2000)"
+      - "Virtually reunited in the Heidelberg project 'Bibliotheca Laureshamensis – digital'"
+
 scholars:
   - title: "Bischoff, Bernhard"
     url: "/scholars.html#bischoff-bernhard"
@@ -34,65 +148,6 @@ scholars:
     url: "/scholars.html#williamson-paul"
   - title: "Zanichelli, Giuseppa Z."
     url: "/scholars.html#zanichelli-giuseppa"
-
-meta:
-  - title: "Core data"
-    pairs:
-      - label: "Place of origin"
-        value: "Court scriptorium of Charlemagne (Aachen?; Fulda, Lorsch and Worms also proposed — no colophon names the place)"
-      - label: "Date"
-        value: "c. 810 (before 814; a minority view extends book or covers into the 820s)"
-      - label: "Century"
-        value: "IX"
-      - label: "Type"
-        value: "Illuminated Gospel book in Latin (Vulgate text with liturgical apparatus)"
-      - label: "Script"
-        value: "Golden uncial (Gospel text); capitalis (display pages); Caroline minuscule (capitulare, not in gold)"
-
-  - title: "Current location"
-    list:
-      - "Manuscript, first half (canon tables, Matthew, Mark): Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1"
-      - "Manuscript, second half (Luke, John, capitulare evangeliorum): Biblioteca Apostolica Vaticana, Pal. lat. 50"
-      - "Front ivory cover: Victoria and Albert Museum, London, 138-1866"
-      - "Back ivory cover: Vatican Museums, Museo Sacro, Rome"
-
-  - title: "Contents"
-    list:
-      - "Four Gospels in Latin with prefatory material (canon tables, prologues and ornamental pages)"
-      - "Full-page miniatures of Christ in Majesty and the Evangelists"
-      - "Gold-framed ornamental pages and decorated initials"
-
-  - title: "Materials and techniques"
-    list:
-      - "High-quality calf parchment, c. 37.4 × 27 cm, two columns of thirty-one lines"
-      - "Gold and silver inks; no published scientific pigment analysis"
-      - "Display pages written in purple on a gold ground, with two full purple pages at the opening of Matthew"
-      - "The purple has never been chemically identified: probably an organic lake rather than murex-derived Tyrian purple"
-      - "Full-page miniatures, canon tables, interlace and acanthus borders; no ornamental frame repeats"
-      - "Carved elephant ivory covers with Christ in Majesty and Virgin and Child"
-
-  - title: "Historical context"
-    list:
-      - "Produced at the height of the Carolingian Renaissance under Charlemagne"
-      - "Member of the Ada Group of court manuscripts, the last product of the group"
-      - "Imperial gift to Lorsch Abbey; recorded in the Lorsch library catalogue of c. 850–860 (the c. 830 catalogues list only the armarium)"
-      - "Divided into two volumes by 1479 or during the dispersal of 1622/23; the ivory covers separated thereafter"
-
-  - title: "Thematic keywords"
-    list:
-      - "Carolingian Renaissance"
-      - "Court School of Charlemagne (Ada Group)"
-      - "Imperial patronage and treasury books"
-      - "Gold-script Gospel books"
-      - "Diplomatic and liturgical gifts"
-      - "Dismemberment, diaspora and digital reunification"
-
-  - title: "Related entries"
-    links:
-      - title: "Book of Kells"
-        url: "/Content/Codex/Book-of-Kells.html"
-      - title: "Godescalc Evangelistary"
-        url: "/Content/Codex/Godescalc-Evangelistary.html"
 ---
 
 ## Introduction and Historiographical Framing
@@ -331,7 +386,7 @@ The Lorsch Maiestas differs from its ancestors precisely in this dominance. The 
 
 The art of the Court School is a conscious act of retrieval, and the Lorsch Gospels wears its sources openly. The canon tables and evangelist portraits derive from late antique models, Byzantine or Italic, that have not survived; the decorative initials, uncommon in the Mediterranean tradition, draw on Insular models, so that the book fuses a Mediterranean figural language with a Hiberno-Saxon ornamental vocabulary. In the Maiestas the figure of Christ is Byzantine in its classical drapery, its regularised features and its piercing frontal gaze, while the interlace and abstract patterning of the frame are Insular; within the mandorla the evangelist symbols are rendered in an Insular idiom beside small figures reminiscent of late antique portraiture.
 
-The Maiestas Domini itself has a long ancestry that the Carolingian designers evidently knew in some form. Its distant origins lie in the secular Roman imagery of enthroned consuls and officials — witness the diptych of Rufius Probianus (Berlin) — and in the *Traditio legis* in which Christ, flanked by Peter and Paul, hands over the law in imitation of an emperor promulgating a decree, as on the sarcophagus of Junius Bassus (359) or in the apse of Santa Pudenziana (c. 420). Early manuscript variants appear in the Anglo-Saxon Codex Amiatinus (c. 700), the Frankish Gundohinus Gospels (754–755) and the Insular Book of Kells (c. 800). The Lorsch designers stand consciously in this line, adapting a specifically imperial vocabulary of majesty to the enthroned Christ, a genealogy studied at length by [Anne-Orange Poilpré](/scholars.html#poilpre-anne-orange). That the same iconography appears as the frontispiece of several Touronian Gospels, as [Herbert Kessler](/scholars.html#kessler-herbert-leon) showed in his study of the illustrated Bibles from Tours, confirms how central the theme was to Carolingian book art as a whole.
+The Maiestas Domini itself has a long ancestry that the Carolingian designers evidently knew in some form. Its distant origins lie in the secular Roman imagery of enthroned consuls and officials — witness the diptych of Rufius Probianus (Berlin) — and in the *Traditio legis* in which Christ, flanked by Peter and Paul, hands over the law in imitation of an emperor promulgating a decree, as on the sarcophagus of Junius Bassus (359) or in the apse of Santa Pudenziana (c. 420). Early manuscript variants appear in the Anglo-Saxon Codex Amiatinus (c. 700), the Frankish Gundohinus Gospels (754–755) and the Insular [Book of Kells](/Content/Codex/Book-of-Kells.html) (c. 800). The Lorsch designers stand consciously in this line, adapting a specifically imperial vocabulary of majesty to the enthroned Christ, a genealogy studied at length by [Anne-Orange Poilpré](/scholars.html#poilpre-anne-orange). That the same iconography appears as the frontispiece of several Touronian Gospels, as [Herbert Kessler](/scholars.html#kessler-herbert-leon) showed in his study of the illustrated Bibles from Tours, confirms how central the theme was to Carolingian book art as a whole.
 
 ## The Ivory Covers and the Reuse of Antiquity
 

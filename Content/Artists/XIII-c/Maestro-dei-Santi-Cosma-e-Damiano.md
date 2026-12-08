@@ -8,117 +8,113 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Maestro dei Santi Cosma e Damiano (conventional attribution name)"
-      - label: "Primary role"
-        value: "Panel painter of Marian devotional imagery in tempera and gold"
-      - label: "Period"
-        value: "Mid-XIII century (Duecento)"
-      - label: "Primary centers"
-        value: "Pisa and Siena, with circulation across Tuscan devotional contexts"
-      - label: "Documentary status"
-        value: "Anonymous corpus defined by style; possible identification with Gilio di Pietro remains debated"
+        value: "Maestro dei Santi Cosma e Damiano, a notname (Master of Saints Cosmas and Damian) coined by Garrison after a Madonna in the Pisan church of Santi Cosma e Damiano"
+      - label: "Activity"
+        value: "About 1240 to 1270, placed by stylistic and archival evidence; Pisan school, in close dependence on the maniera greca of Giunta Pisano"
+      - label: "Centres"
+        value: "Pisa and Siena"
+      - label: "Name-piece"
+        value: "Madonna and Child known as the Madonna del Patrocinio, tempera and gold on panel, 75 × 49 cm, c. 1260–1270. From the church of Santi Cosma e Damiano, Pisa; now Pisa, Museo Nazionale di San Matteo"
+      - label: "Documents"
+        value: "None for the Master; if he is Gilio di Pietro, Sienese records between 1247 and 1261, including a Biccherna payment of 1258"
 
-  - title: "IDENTITY AND ATTRIBUTION"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Notname established around the Madonna linked to Santi Cosma e Damiano in Pisa"
-      - "Also referenced as Master of the Madonna of Saints Cosmas and Damian"
-      - "Proposed civil identification with Gilio di Pietro (Luciano Bellosi) is influential but not universally accepted"
-      - "Corpus remains grounded in connoisseurship, iconography, and workshop-style analysis"
+      - "His civil name, family and life dates are not recorded in surviving documents"
+      - "The notname rests on style: Garrison isolated a small, coherent group of panels around the Madonna in Santi Cosma e Damiano"
+      - "He was probably born in the second quarter of the thirteenth century, in Pisa or its contado; this is inferred, not documented"
+      - "Bellosi proposed to identify him with Gilio di Pietro, a painter documented in Siena; the proposal remains debated"
+      - "No contracts, tax records or guild rolls for the Master have emerged; his career is reconstructed from the works, their settings and their patrons"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Probable birth horizon"
-        value: "Second quarter of XIII century, likely in Pisa or nearby territory (hypothetical)"
-      - label: "Core activity"
-        value: "c. 1240-1270 across Pisan-Sienese devotional and civic commissions"
-      - label: "Documentary anchor if equated with Gilio"
-        value: "Sienese references between 1247 and 1261, including Biccherna activity"
-      - label: "Possible death horizon"
-        value: "Possibly Siena, 1261, only under the Gilio di Pietro hypothesis"
-
-  - title: "PATRONAGE AND COMMISSIONS"
-    list:
-      - "Church of Santi Cosma e Damiano, Pisa, for the Madonna del Patrocinio context"
-      - "Carmelite church of San Niccolo al Carmine, Siena, for the Madonna dei Mantellini tradition"
-      - "Sienese Biccherna civic office through the 1258 Frate Ugo tablet (if tied to Gilio di Pietro)"
-      - "Private and semi-private devotional patrons for small-format Marian panels"
-      - "Ecclesiastical and communal institutions favoring conservative Italo-Byzantine imagery"
-
-  - title: "ARTISTIC PRACTICE"
-    list:
-      - "Tempera and gold leaf on panel with dense chrysography and punched halos"
-      - "Serial adaptation of Marian half-length formulas for varying scales and settings"
-      - "Workshop repetition of Giuntesque facial and drapery motifs with local inflections"
-      - "Strong emphasis on icon-like frontality and symbolic gold-ground sacral space"
-      - "Controlled variation between public liturgical and intimate devotional formats"
-
-  - title: "STYLE"
-    list:
-      - "Conservative Italo-Byzantine language rooted in Pisan maniera greca"
-      - "Giuntesque line systems, strigil-like folds, and incisive facial typologies"
-      - "Hierarchy and frontal symmetry prioritized over deep spatial construction"
-      - "Selective softening toward affective Marian tenderness in Sienese-related works"
-      - "Transitional profile between strict icon formalism and later Gothic naturalization"
+      - label: "Second quarter of the thirteenth century"
+        value: "Probable birth, perhaps in Pisa or its contado (inferred)"
+      - label: "c. 1240–1270"
+        value: "Period of activity, according to stylistic and archival evidence"
+      - label: "1247–1261"
+        value: "Gilio di Pietro recorded as a painter in Siena; relevant only if the identification is accepted"
+      - label: "1258"
+        value: "The Biccherna pays Maestro Gilio di Pietro five soldi for a painted register cover with the camerlengo Frate Ugo"
+      - label: "c. 1260"
+        value: "The two Madonnas with Two Angels in the Museo Nazionale di San Matteo, inv. 1574 and 1575"
+      - label: "c. 1260–1270"
+        value: "Madonna del Patrocinio, Madonna dei Mantellini and the Madonna and Child in the Fogg Art Museum"
+      - label: "1261"
+        value: "Death of Gilio di Pietro in Siena; a plausible terminus for the Master only under the contested identification"
+      - label: "1926"
+        value: "The Madonna and Child enters the Fogg Art Museum (inv. 1926.41)"
+      - label: "1932"
+        value: "Brandi attributes the Madonna dei Mantellini to the Master"
+      - label: "1945"
+        value: "The Madonna del Patrocinio leaves the church of Santi Cosma e Damiano for the San Matteo museum"
+      - label: "1949"
+        value: "Garrison defines the group and gives the painter his name"
+      - label: "1990"
+        value: "Angelo Tartuferi gives inv. 1574 and inv. 1575 to the same hand"
+      - label: "1998"
+        value: "Bellosi's proposal of Gilio di Pietro, as cited in this entry"
 
   - title: "KEY WORKS"
     list:
-      - "Madonna del Patrocinio, Santi Cosma e Damiano, Pisa, c. 1260-1270"
-      - "Madonna dei Mantellini, San Niccolo al Carmine / Pinacoteca Nazionale, Siena, c. 1260-1270"
-      - "Madonna and Child with Two Angels, inv. 1574, Museo Nazionale di San Matteo, Pisa, c. 1260"
-      - "Madonna and Child with Two Angels, inv. 1575, Museo Nazionale di San Matteo, Pisa, c. 1260"
-      - "Madonna and Child, Fogg Art Museum (Harvard), c. 1260-1270"
-      - "Virgin and Child, Galleria Regionale della Sicilia, Palermo (attributed)"
+      - "Madonna and Child (Madonna del Patrocinio), from Santi Cosma e Damiano, Pisa, now Pisa, Museo Nazionale di San Matteo, c. 1260–1270"
+      - "Madonna dei Mantellini, originally on the high altar of San Niccolò al Carmine, Siena, later transferred to the Pinacoteca Nazionale, c. 1260–1270"
+      - "Madonna and Child with Two Angels, Pisa, Museo Nazionale di San Matteo, inv. 1575, c. 1260"
+      - "Madonna and Child with Two Angels, Pisa, Museo Nazionale di San Matteo, inv. 1574, c. 1260"
+      - "Madonna and Child, Cambridge, Massachusetts, Fogg Art Museum, inv. 1926.41, c. 1260–1270"
+      - "Virgin and Child, Palermo, Galleria Regionale della Sicilia (attributed)"
       - "Saint Mary Magdalen, Yale University Art Gallery (attributed)"
-      - "Biccherna cover of Frate Ugo, Archivio di Stato, Siena, 1258, under Gilio di Pietro attribution"
+      - "Biccherna cover with the camerlengo Frate Ugo, Siena, Archivio di Stato, 1258, tied to Gilio di Pietro by inscription and payment record"
 
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Defines a key anonymous node linking Pisan Giuntesque tradition and Sienese Marian devotion"
-      - "Illustrates how conservative icon formulas persisted during stylistic transition in XIII-century Tuscany"
-      - "Central case study for attribution debates between connoisseurship and archival identity"
-      - "Important witness to the devotional and institutional image economy of Pisa and Siena"
+      - "Identity: Bellosi identified the Master with Gilio di Pietro, comparing the face of Frate Ugo on the 1258 Biccherna cover with the Madonna dei Mantellini; not all scholars accept this"
+      - "Madonna dei Mantellini: attributed to the Master since Brandi (1932), or to Gilio di Pietro under Bellosi's proposal"
+      - "Corpus: later scholarship has refined the group and reattributed some panels"
+      - "The suggestion that Massarello di Giglio, a Biccherna painter active between 1291 and 1339, was Gilio's son remains conjectural"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Giunta Pisano"
-        url: "/Content/Artists/XIII-c/Giunta-Pisano.html"
-      - title: "Maestro di San Martino"
-        url: "/Content/Artists/XIII-c/Maestro-di-San-Martino.html"
-      - title: "Ugolino di Tedice"
-        url: "/Content/Artists/XIII-c/Ugolino-di-Tedice.html"
-      - title: "Guido da Siena"
-        url: "/Content/Artists/XIII-c/Guido-da-Siena.html"
-      - title: "Dietisalvi di Speme"
-        url: "/Content/Artists/XIII-c/Dietisalvi-di-Speme.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-      - title: "Duccio di Buoninsegna"
-        url: "/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html"
-      - title: "Gilio di Pietro"
-        url: "/Content/Artists/XIII-c/Gilio-di-Pietro.html"
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Rooted in the Pisan maniera greca and close to Giunta Pisano; probably trained in a workshop with access to Giunta's models"
+      - "Stern, elongated faces with arched eyebrows and eyes ringed by concentric white lines, close to Giunta's crucifixes and to the Master of San Martino"
+      - "Flesh modelled with parallel striations; dark mantles with gold chrysography and radiating 'strigil' folds"
+      - "Half-length Madonnas on gold grounds, frontal and symmetrical, with punched halos and little interest in space"
+      - "Execution sometimes described as cruder than Giunta's, read as a sign of workshop practice"
+      - "A softer, more affective tone in the Madonna dei Mantellini, linked to Eleousa prototypes and to Sienese Marian piety"
+      - "Byzantine models reached Pisa through its trade with the Eastern Mediterranean; art historians have also suggested the influence of illuminated manuscripts"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Mainly ecclesiastical and communal institutions, not a court or a single family"
+      - "The church of Santi Cosma e Damiano in Pisa, for the Madonna del Patrocinio; a small kneeling donor may stand for a confraternity or guild, but no written source confirms this"
+      - "The Carmelites of San Niccolò al Carmine in Siena, for the Madonna dei Mantellini, the centre of a cult for newborn infants and their mothers"
+      - "The Sienese Biccherna, for the 1258 cover, if the Master is Gilio di Pietro"
+      - "Smaller Madonnas probably made for private or semi-private devotion, by patrons known only by inference"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Entered modern art history in the mid-twentieth century through Garrison's grouping"
+      - "The debate on Gilio di Pietro is a case of the tension between connoisseurship and documentary evidence"
+      - "Seen as a conservative and mediating painter who carried the Italo-Byzantine idiom between Pisa and Siena"
+      - "Described as a transitional link from Giunta Pisano to Duccio and Cimabue, though his direct influence on later works cannot be firmly documented"
+      - "His works are now dispersed, in Pisa, Siena, Palermo, Cambridge, Massachusetts, and at Yale, probably through trade and the art market"
 
 scholars:
-  - title: "Luciano Bellosi"
+  - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
-  - title: "Edward B. Garrison"
-    url: "/scholars.html#garrison-edward"
-  - title: "Roberto Longhi"
-    url: "/scholars.html#longhi-roberto"
-  - title: "Millard Meiss"
-    url: "/scholars.html#meiss-millard"
-  - title: "Richard Offner"
-    url: "/scholars.html#offner-richard"
-  - title: "Mario Salmi"
-    url: "/scholars.html#salmi-mario"
-  - title: "Pietro Toesca"
-    url: "/scholars.html#toesca-pietro"
-  - title: "Miklos Boskovits"
-    url: "/scholars.html#boskovits-miklos"
-  - title: "Cesare Brandi"
+  - title: "Brandi, Cesare"
     url: "/scholars.html#brandi-cesare"
+  - title: "Burresi, Mariagiulia"
+    url: "/scholars.html#burresi-mariagiulia"
+  - title: "Caleca, Antonino"
+    url: "/scholars.html#caleca-antonino"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
+  - title: "Tartuferi, Angelo"
+    url: "/scholars.html#tartuferi-angelo"
 ---
 
-The *Maestro dei Santi Cosma e Damiano* remains an anonymous figure whose civil name, family background, and precise life dates are not recorded in surviving documents. Stylistic and archival evidence situate his activity between about 1240 and 1270, within the Pisan school and in close dependence on the *maniera greca* of *Giunta Pisano* and his circle. In the absence of direct biographical sources, scholars infer that he was likely born in the second quarter of the thirteenth century, probably in Pisa or its contado, because his earliest attributions are deeply rooted in Pisan workshop practice and iconography. No medieval text specifies a day, month, or even year of birth, and no record identifies his parents or kin, so any reconstruction of his early life necessarily rests on circumstantial argument rather than documentation.
+The *Maestro dei Santi Cosma e Damiano* remains an anonymous figure whose civil name, family background, and precise life dates are not recorded in surviving documents. Stylistic and archival evidence situate his activity between about 1240 and 1270, within the Pisan school and in close dependence on the *maniera greca* of *[Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html)* and his circle. In the absence of direct biographical sources, scholars infer that he was likely born in the second quarter of the thirteenth century, probably in Pisa or its contado, because his earliest attributions are deeply rooted in Pisan workshop practice and iconography. No medieval text specifies a day, month, or even year of birth, and no record identifies his parents or kin, so any reconstruction of his early life necessarily rests on circumstantial argument rather than documentation.
 
 ## Family background and historical significance
 
@@ -130,7 +126,7 @@ The question of family can be re‑posed in institutional rather than genealogic
 
 If Bellosi’s identification with Gilio di Pietro is accepted, one might imagine an initial formation in a Pisan environment followed by a move to Siena, where Gilio is recorded as a painter from 1247, but this remains an inference rather than a documented trajectory. The suggestion that *Massarello di Giglio*, another painter active on Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>1</sup></a> panels in Siena between 1291 and 1339, was Gilio’s son illustrates how modern scholars attempt to reconstruct artistic “families” by combining patronymics with stylistic affinities, yet such genealogies remain conjectural.
 
-For the Master of Saints Cosmas and Damian, therefore, the only securely traceable “family” is the stylistic one, comprising *Giunta Pisano*, the *Master of San Martino* (often linked with *Ugolino di Tedice*), and *Cimabue* as the most closely related peers or successors. This stylistic kinship is visible above all in the Madonnas attributed to the Master, which replicate and subtly modify formulae disseminated through Pisan painting in the mid‑thirteenth century. In this sense, the artist’s identity is embedded in a broader artistic lineage rather than anchored in private biographical detail. The lack of personal documentation invites a methodological reflection on the limits of biographical writing when only visual and liturgical evidence survive.
+For the Master of Saints Cosmas and Damian, therefore, the only securely traceable “family” is the stylistic one, comprising *Giunta Pisano*, the *[Master of San Martino](/Content/Artists/XIII-c/Maestro-di-San-Martino.html)* (often linked with *[Ugolino di Tedice](/Content/Artists/XIII-c/Ugolino-di-Tedice.html)*), and *[Cimabue](/Content/Artists/XIII-c/Cimabue.html)* as the most closely related peers or successors. This stylistic kinship is visible above all in the Madonnas attributed to the Master, which replicate and subtly modify formulae disseminated through Pisan painting in the mid‑thirteenth century. In this sense, the artist’s identity is embedded in a broader artistic lineage rather than anchored in private biographical detail. The lack of personal documentation invites a methodological reflection on the limits of biographical writing when only visual and liturgical evidence survive.
 
 If the Master is indeed to be associated with Gilio di Pietro, the sparse archival notices concerning that painter offer a faint glimpse of an urban artisan embedded in Sienese civic life. Gilio appears in records between 1247 and 1261, the latter given as the year of his death, but the documents concern payments for a Biccherna cover and do not mention his wife, children, or parents, so they illuminate professional rather than domestic identity. The famous Biccherna tablet of 1258 depicting the camerlengo Frate Ugo of San Galgano, now in the Archivio di Stato in Siena, is the only work firmly tied to Gilio by a contemporary inscription and payment record, and Bellosi’s proposal to extend this small documentary nucleus to include the entire corpus of the Master of Saints Cosmas and Damian remains debated.
 
@@ -188,7 +184,7 @@ The Palermo Virgin and Child, by contrast, shows the Master’s idiom transplant
 
 Within the broader development of thirteenth‑century Tuscan painting, the Master of Saints Cosmas and Damian occupies a position that can be described as both conservative and mediating. His adherence to the Giuntesque *maniera greca* places him among those painters who maintained a strong Byzantine orientation at a time when other artists, especially in Siena and later in Florence, were beginning to explore more volumetric forms and narrative complexity. At the same time, subtle shifts in his treatment of faces, gestures, and the relationship between figures and angels suggest a receptive engagement with emerging trends, even if he did not fully abandon the iconic, frontal mode.
 
-The use of gently inclined heads, tender cheek‑to‑cheek contact, and more nuanced modelling in works like the Madonna dei Mantellini indicates an incipient concern for affective piety that would later be developed more fully by painters such as Duccio. Yet the Master never pushes these elements to the point of undermining the hieratic dignity of his subjects; his Madonnas remain firmly anchored in liturgical and iconic functions rather than in narrative or anecdotal contexts. Consequently, his style can be seen as a stabilising force that transmitted the authoritative Italo‑Byzantine idiom into settings where patrons and worshippers valued continuity over innovation. This balancing act between fidelity to tradition and discreet modulation of affect gives his work a distinctive place in the stylistic spectrum of his time.
+The use of gently inclined heads, tender cheek‑to‑cheek contact, and more nuanced modelling in works like the Madonna dei Mantellini indicates an incipient concern for affective piety that would later be developed more fully by painters such as [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html). Yet the Master never pushes these elements to the point of undermining the hieratic dignity of his subjects; his Madonnas remain firmly anchored in liturgical and iconic functions rather than in narrative or anecdotal contexts. Consequently, his style can be seen as a stabilising force that transmitted the authoritative Italo‑Byzantine idiom into settings where patrons and worshippers valued continuity over innovation. This balancing act between fidelity to tradition and discreet modulation of affect gives his work a distinctive place in the stylistic spectrum of his time.
 
 ## Artistic influences
 
@@ -200,7 +196,7 @@ Beyond Giunta, the broader Italo‑Byzantine tradition transmitted through Pisa�
 
 Details such as the Virgin’s maphorion, the Christ Child’s scroll, and the angels’ hand‑covering gesture in the Madonna dei Mantellini correspond to established Byzantine conventions that emphasise theological meanings over anecdotal narrative. The Master’s relatively strict adherence to these conventions, even when operating in Siena, suggests a continued allegiance to the prestige of Byzantine models. At the same time, the subtle softening of expression and the introduction of more intimate poses indicate a dialogue with local devotional sensibilities that were beginning to value emotional accessibility alongside doctrinal orthodoxy. Thus, Byzantine influence in his work is not static but dynamically reinterpreted within a Tuscan context.
 
-The Sienese painting milieu of the mid‑thirteenth century provides a further layer of influence, particularly if the identification with Gilio di Pietro is accepted. Siena, often described as the “City of the Virgin,” cultivated a distinctive Marian iconography that combined Byzantine severity with increasing tenderness and narrative elaboration, as seen in works by artists such as Guido da Siena and Dietisalvi di Speme. The Madonna dei Mantellini, with its tender cheek‑to‑cheek contact between Mother and Child, can be situated within this emerging Sienese tendency towards greater affective engagement, even though its overall format remains iconic rather than narrative.
+The Sienese painting milieu of the mid‑thirteenth century provides a further layer of influence, particularly if the identification with Gilio di Pietro is accepted. Siena, often described as the “City of the Virgin,” cultivated a distinctive Marian iconography that combined Byzantine severity with increasing tenderness and narrative elaboration, as seen in works by artists such as [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) and [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html). The Madonna dei Mantellini, with its tender cheek‑to‑cheek contact between Mother and Child, can be situated within this emerging Sienese tendency towards greater affective engagement, even though its overall format remains iconic rather than narrative.
 
 Moreover, the city’s intense devotion to the Virgin as civic protectress likely encouraged painters to explore small but meaningful adjustments in pose and expression that would resonate with local expectations. The Master’s works thus seem to register the impact of Sienese Marian piety on a fundamentally Pisan stylistic base, producing hybrid images that speak both to the authority of Byzantine prototypes and to the specificity of Sienese devotional culture. This hybridity underscores the artist’s position at the intersection of two regional traditions rather than within a single, monolithic school.
 
@@ -277,7 +273,7 @@ Tempera on stamped gold dominates, with an extensive golden background simulatin
 
 The gold leaf, hammered and scratched with floral motifs, evokes the Eucharistic liturgy, with visible abrasions revealing the underlying red ochre, common in Pisan works subjected to devotional wear.
 
-Attributed to the Master (fl. 1240–1270), a disciple of Giunta Pisano, the work is cataloged as Madonna and Child with Two Angels (inv. 1574, ex no. 13), a twin of the eponymous work from the Pisan church (inv. 1575), both attributed to the same hand by Angelo Tartuferi in 1990. Documented at the Civic Museum of Pisa prior to its transfer to San Matteo, it bears witness to the diaspora of Pisan devotional altarpieces, with Sienese echoes in the Madonna dei Mantellini (78 x 49 cm, Siena).
+Attributed to the Master (fl. 1240–1270), a disciple of Giunta Pisano, the work is cataloged as Madonna and Child with Two Angels (inv. 1574, ex no. 13), a twin of the eponymous work from the Pisan church (inv. 1575), both attributed to the same hand by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) in 1990. Documented at the Civic Museum of Pisa prior to its transfer to San Matteo, it bears witness to the diaspora of Pisan devotional altarpieces, with Sienese echoes in the Madonna dei Mantellini (78 x 49 cm, Siena).
 Within the Tuscan landscape, it marks the persistence of the Byzantine style in contrast to Florentine innovation, with “rough” features that delight historians for their workshop authenticity.
 
 <u>Comparison with Variants</u>
@@ -305,7 +301,7 @@ The Madonna is depicted in half-length within a large golden halo, with a transp
 This eleousa variant, less hierarchical than the Pisan odigitria (e.g., inv. 1574/1575), derives from Paleologian icons imported to Pisa, emphasizing the Marian compassion dear to the emerging Franciscan spirituality. Executed in oil tempera on gold leaf stamped with star and floral motifs, the surface prioritizes sacred flatness, with pale figures highlighted by concentric whites in the eyes and glazes for psychological depth. The fluid yet rigid drapery, with wave-like folds and linear breaks, employs cinnabar reds and golds for symbolic contrast, while the halo is scratched to create luminous effects. Its small dimensions (64 x 44 cm) suggest portable use, perhaps as an altarpiece or private icon, and it is in good condition despite abrasions.
 Such “clumsy” techniques, scleral circles and radiating strigils, distinguish the master from more refined pupils such as Cimabue, preserving Byzantine archaism in a Pisan style.
 
-The painting entered the Fogg in 1926 (inv. 1926.41), cataloged by Garrison (no. 170) as a work by the Master, active 1240–1270 in the circle of Giunta Pisano, and confirmed by scholars such as Burresi-Caleca (2005). Probably originating from Pisa or Siena (cf. Madonna dei Mantellini), it reflects the circulation of Tuscan devotional altarpieces to U.S. collections. The dating to 1260–1270 places the work in the master’s mature period, following the eponymous Pisan Madonna (ca. 1260).
+The painting entered the Fogg in 1926 (inv. 1926.41), cataloged by Garrison (no. 170) as a work by the Master, active 1240–1270 in the circle of Giunta Pisano, and confirmed by scholars such as [Burresi](/scholars.html#burresi-mariagiulia)-[Caleca](/scholars.html#caleca-antonino) (2005). Probably originating from Pisa or Siena (cf. Madonna dei Mantellini), it reflects the circulation of Tuscan devotional altarpieces to U.S. collections. The dating to 1260–1270 places the work in the master’s mature period, following the eponymous Pisan Madonna (ca. 1260).
 
 It bears witness to Pisan cultural export, with Sienese traits suggesting hypotheses such as Gilio di Pietro (Bellosi, 1998), a painter documented in Siena from 1249 to 1261.
 
@@ -337,7 +333,7 @@ Tempera on gold leaf stamped with stars and plant motifs, the work employs fine 
 
 This hybrid technique reflects the Pisan-Sienese workshops, with gold dominating to create a celestial aura and more natural folds that anticipate *Coppo di Marcovaldo*.
 
-Created for the Carmelites of Siena (13th cent.), the work owes its name to the mantles hung as votive offerings; today it's on display in the Siena National Art Gallery. Attributed to the Maestro from Brandi (1932), with a proposed identification as *Gilio di Pietro* (documented in Siena 1247–1261, Bellosi), it links Pisa and Siena through artistic exchanges. Dated 1260–1270, post-Pisan (e.g., Fogg, does Mantellini precede?), it marks the master’s expansion into Siena.
+Created for the Carmelites of Siena (13th cent.), the work owes its name to the mantles hung as votive offerings; today it's on display in the Siena National Art Gallery. Attributed to the Maestro from [Brandi](/scholars.html#brandi-cesare) (1932), with a proposed identification as *Gilio di Pietro* (documented in Siena 1247–1261, Bellosi), it links Pisa and Siena through artistic exchanges. Dated 1260–1270, post-Pisan (e.g., Fogg, does Mantellini precede?), it marks the master’s expansion into Siena.
 
 Popular devotion, with Carmelite festivals, made it a focal point of worship until its confiscation in the 19th century.
 

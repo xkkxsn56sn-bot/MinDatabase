@@ -8,136 +8,155 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Giovanni di Balduccio (Giovanni, son of Balduccio di Alboneto)"
+        value: "Giovanni di Balduccio, son of Balduccio di Alboneto according to Kreytenberg, from a Milanese notarial act of 19 November 1349"
       - label: "Primary role"
-        value: "Marble sculptor, tomb designer, and workshop master"
-      - label: "Period"
-        value: "XIV century (Trecento), active c. 1317/1318-1349"
-      - label: "Primary centers"
-        value: "Pisa, Lucca/Lunigiana, Genoa, Florence, Bologna, Milan"
-      - label: "Documentary status"
-        value: "Four signed works form the secure core; broader corpus remains attribution-based"
+        value: "Marble sculptor of tombs, pulpits, tabernacles, façade sculpture and relief cycles, and head of a workshop in Milan"
+      - label: "Documented activity"
+        value: "From 1317–18 to 1349; Ascani dates his documented activity from 1318 to about 1350"
+      - label: "Places of work"
+        value: "Pisa, Genoa, Sarzana, Florence, San Casciano, Bologna, Milan"
+      - label: "Signed works"
+        value: "Four: the tomb at Sarzana (1327–28), the San Casciano pulpit (c. 1330–31), the Arca di San Pietro Martire (1339) and the façade sculptures of Santa Maria di Brera (1347)"
+      - label: "Documents"
+        value: "A wage entry of 1317–18 and the offer of the post of capomastro of 19 August 1349 in the Pisan accounts, and a Milanese notarial act of 19 November 1349; no contract, workshop ledger or testament survives"
 
-  - title: "IDENTITY AND BIOGRAPHICAL LIMITS"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Probably born in Pisa around 1300 in the orbit of the Opera del Duomo"
-      - "First securely recorded in 1317-1318 in Pisan cathedral workshop accounts"
-      - "Named in a Milanese notarial act of 19 November 1349, the last certain document"
-      - "Offer of Pisan capomastership (19 August 1349) indicates very high professional standing"
-      - "Likely died after 1349 in Lombardy, with no secure evidence of a return to Pisa"
+      - "Probably born around 1300 in Pisa"
+      - "Trained in the workshops of the Opera del Duomo of Pisa; generally not held to be, strictly speaking, a pupil of Giovanni Pisano"
+      - "Only four works carry his signature; everything else in the corpus rests on stylistic attribution"
+      - "The notarial act of 19 November 1349 is the last secure trace; he is presumed to have died after that date, probably without returning to Pisa (Kreytenberg)"
+      - "He receives no Life in Vasari; his modern rediscovery belongs to the nineteenth and twentieth centuries"
+      - "No reliable source connects him with Milan Cathedral, begun in 1386, long after his death"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Formation"
-        value: "Pisan workshop culture after Giovanni Pisano and Tino di Camaino"
-      - label: "First signed phase"
-        value: "1327-1328, tomb of Guarniero (Gualtiero) degli Antelminelli, Sarzana"
-      - label: "Florentine-Bolognese maturity"
-        value: "c. 1330-1334, Baroncelli context, San Casciano pulpit, Bologna marble ensemble"
-      - label: "Milanese culmination"
-        value: "c. 1335-1339, Arca di San Pietro Martire in Sant'Eustorgio"
-      - label: "Late phase"
-        value: "1347, signed Brera facade sculptures; documented in Milan through 1349"
+      - label: "c. 1300"
+        value: "Probably born in Pisa"
+      - label: "1317–18"
+        value: "First recorded, with a respectable daily wage, in the account books of the Opera del Duomo of Pisa"
+      - label: "Around 1320"
+        value: "Earliest works, all attributed, in the Camposanto of Pisa"
+      - label: "About 1323–25 to 1330"
+        value: "Capitals for the cloister of the Dominicans of Santa Caterina in Pisa, attributed by Seidel (1979)"
+      - label: "Around 1325"
+        value: "Two funerary monuments probably for San Francesco di Castelletto in Genoa, according to Kreytenberg"
+      - label: "1327–28"
+        value: "Signed tomb of Guarniero (Gualtiero) degli Antelminelli, San Francesco, Sarzana"
+      - label: "c. 1330–31"
+        value: "Signed reliefs of the pulpit of Santa Maria del Prato, San Casciano"
+      - label: "1330–32"
+        value: "Rocca di Galliera built in Bologna; the marble polyptych probably made for its chapel was moved to San Domenico in 1334"
+      - label: "1333–34"
+        value: "Tabernacle of the Madonna of Orsanmichele, Florence"
+      - label: "Around 1334–35"
+        value: "Called to Milan by Azzone Visconti"
+      - label: "1339"
+        value: "Arca di San Pietro Martire, Sant'Eustorgio, Milan, begun about 1335–36 and completed in 1339, as recorded on the monument"
+      - label: "Presumably 1342–46"
+        value: "Tomb of Azzone Visconti, San Gottardo in Corte, Milan, as dated by Kreytenberg"
+      - label: "1347"
+        value: "Signed and dated sculptures of the façade of Santa Maria di Brera, Milan"
+      - label: "19 August 1349"
+        value: "The Opera del Duomo of Pisa offers him the post of capomastro; he apparently declined, since he remained in Milan"
+      - label: "19 November 1349"
+        value: "Witness in a Milanese notarial act, the last secure trace of him"
 
-  - title: "PATRONAGE AND NETWORKS"
+  - title: "KEY WORKS"
     list:
-      - "Antelminelli seignorial patronage in Lucca-Lunigiana (Castruccio Castracani milieu)"
-      - "Dominican institutional patronage across Pisa, San Casciano, Bologna, and Milan"
-      - "Urban mercantile and family commissions in Florence (Baroncelli context)"
-      - "Papal-legatine and Bolognese ecclesiastical networks in the 1330s"
-      - "Visconti court patronage under Azzone Visconti in Milan"
+      - "Tomb of Guarniero (Gualtiero) degli Antelminelli, 1327–28, San Francesco, Sarzana (signed)"
+      - "Virgin and Child from the tabernacle of the Sarzana tomb, Philadelphia Museum of Art"
+      - "Baroncelli tomb, Santa Croce, Florence, a two-sided monument in the entrance wall of the chapel"
+      - "Pulpit reliefs, Santa Maria del Prato, San Casciano Val di Pesa, c. 1330–31 (signed)"
+      - "Fragments of the dismembered marble polyptych of San Domenico, Bologna, among them the Saint Petronius in the Museo di Santo Stefano (attributed)"
+      - "Reliefs from the tabernacle of the Madonna of Orsanmichele, 1333–34, including the Charity in Washington and a Poverty in the Bargello"
+      - "Arca di San Pietro Martire, dated 1339, Sant'Eustorgio, Milan (signed)"
+      - "Tomb of Azzone Visconti, San Gottardo in Corte, Milan, much rearranged"
+      - "Façade sculptures of Santa Maria di Brera, Milan, 1347 (signed, fragmentary)"
 
-  - title: "ARTISTIC PRACTICE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Specialized in marble tombs, pulpits, tabernacles, and relief cycles"
-      - "Combined free-standing sculpture with architectonic framing and heraldic programs"
-      - "Used deeply undercut drapery and clear silhouette for high or distant viewing"
-      - "Employed workshop collaboration while retaining control over key focal passages"
-      - "Reused and transformed late Pisano motifs into calmer devotional languages"
+      - "End of his life: documented until 1349 (Kreytenberg); active in Lombardy until at least 1365 in a minority tradition going back to Stefano Ticozzi, a hypothesis that depends on attribution, not on documents"
+      - "Arca di Sant'Agostino in Pavia: attributed to him by Girelli; its precise authorship remains open"
+      - "Earliest Pisan works: monumental heads and two small telamones in the Camposanto (Kreytenberg, after Tolaini and Carli); more cautiously, the angel-telamones of the main portal (Ascani, after Novello)"
+      - "Date of the Arca di San Pietro Martire: 1339 in the reading of the Museo di Sant'Eustorgio and Kreytenberg; 1338 in the Victoria and Albert Museum record of a nineteenth-century cast, most plausibly a miscount"
+      - "Bologna polyptych: the reconstructions by Kreytenberg (1990) and Medica (1996) need revision, according to Kreytenberg"
+      - "Saint Petronius: the attribution, going back to Ragghianti and Gnudi, rests on style and reconstruction, not on a signature or document"
+      - "Milan Cathedral: popular claims that he was its architect are anachronistic"
 
-  - title: "STYLE"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Rooted in Giovanni Pisano's formal inheritance but softened into lyrical restraint"
-      - "Psychological gentleness and measured pathos in Marian and funerary subjects"
-      - "Strong narrative clarity in compact relief formats"
-      - "Frequent decorative drilling and occasional lead-paste eye effects in selected works"
-      - "Synthesis of Tuscan Gothic invention with Lombard monumental display"
+      - "Formed in the Pisan milieu of Lupo di Francesco after Giovanni Pisano left in 1314 (Kreytenberg, Ascani)"
+      - "An artistic sodality with Tino di Camaino, with shared stylistic formulae and executional traits"
+      - "Reused late motifs of Giovanni Pisano, as Seidel showed, but turned their drama into a calm, lyrical and gentle idiom"
+      - "A ‘terse and delicate plasticism’, with soft, flat drapery and full forms in the faces (Ascani)"
+      - "Almond eyes with lead-paste irises and wide use of the drill for beards and hair, among the criteria for the corpus"
+      - "Deeply undercut drapery and clear silhouettes for figures seen from below, as in the Philadelphia Virgin and Child"
+      - "From the Baroncelli tomb onwards, pictorial elements such as twisted colonnettes, frescoed lunettes and polychromy"
+      - "Inventive in iconography and typology, but uneven in execution, with crowded narrative reliefs (Ascani)"
+      - "Growing use of assistants from San Casciano onwards; in Milan he kept the most visible parts for his own hand"
 
-  - title: "SIGNED WORKS"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Tomb of Guarniero (Gualtiero) degli Antelminelli, 1327-1328, San Francesco, Sarzana"
-      - "Pulpit reliefs, Santa Maria del Prato, c. 1330-1331, San Casciano Val di Pesa"
-      - "Arca di San Pietro Martire, dated 1339, Sant'Eustorgio, Milan"
-      - "Facade sculptures of Santa Maria di Brera, dated 1347, Milan (fragmentary)"
+      - "The Antelminelli of Lucca: the tomb of Castruccio Castracani's son Guarniero at Sarzana"
+      - "Genoa, where Giovanni Pisano's tomb of Margaret of Brabant offered a model for his tomb sculpture (Seidel)"
+      - "The Dominicans, a thread of patronage from San Casciano to Bologna and Milan"
+      - "The Bandini Baroncelli, Florentine merchant-bankers, at Santa Croce"
+      - "Pope John XXII and the chapel of the Rocca di Galliera in Bologna"
+      - "Azzone Visconti, who called him to Milan and helped to fund the Arca di San Pietro Martire"
+      - "Luchino and Giovanni Visconti, who commissioned the tomb of Azzone"
 
-  - title: "KEY ATTRIBUTED WORKS"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Baroncelli funerary monument, Santa Croce, Florence"
-      - "Fragments from a Genoese funerary group (Museo di Sant'Agostino, Genoa)"
-      - "Bolognese marble polyptych fragments linked to San Domenico/Rocca di Galliera"
-      - "Orsanmichele pre-Orcagna tabernacle fragments (apostles, virtues, tympanum)"
-      - "Detached devotional sculptures including the Philadelphia Madonna and Washington Charity"
-
-  - title: "HISTORICAL SIGNIFICANCE"
-    list:
-      - "Principal vector for transmitting Tuscan Gothic sculptural language into northern Italy"
-      - "Major contributor to the Trecento development of wall tomb and shrine typologies"
-      - "Crucial bridge between Pisano/Tino legacies and Lombard late-medieval sculpture"
-      - "Central case study in how signed nuclei anchor broad connoisseurial reconstructions"
-
-  - title: "ATTRIBUTION AND DEBATE"
-    list:
-      - "Only four signed works provide firm documentary anchors"
-      - "Expanded corpus depends on stylistic analysis and remains partly contested"
-      - "Dating of early Tuscan-Ligurian works varies across scholars"
-      - "End-of-life chronology intersects with disputed links to Pavia material"
-      - "Workshop participation is significant in major mid-career and late commissions"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Giotto di Bondone"
-        url: "/Content/Artists/XIII-c/Giotto-di-Bondone.html"
-      - title: "Andrea Pisano"
-        url: "/Content/Artists/XIV-c/Andrea-Pisano.html"
-      - title: "Pietro Cavallini"
-        url: "/Content/Artists/XIII-c/Pietro-Cavallini.html"
-      - title: "Giovanni di Apparecchiato"
-        url: "/Content/Artists/XIII-c/Giovanni-di-Apparecchiato.html"
+      - "For Ascani, he contributed more than any artist other than Giotto to the diffusion of Gothic forms in northern Italy"
+      - "A Tuscan and Lombard/Campionese school formed around him in Milan; the Maestro della Lunetta di Viboldone was perhaps his finest Lombard pupil (Fiorio, 1991)"
+      - "The Brera façade influenced Viboldone, San Cristoforo sul Naviglio, Santa Maria in Strada and San Giovanni Battista at Monza (Ascani, following Romanini)"
+      - "Bonino da Campione remained relatively little interested in his Tuscan novelties, according to the Treccani entry on him"
+      - "Moskowitz read the Arca di San Pietro Martire as a descendant of Nicola Pisano's Arca di San Domenico and as a devotional and preaching apparatus"
+      - "Rediscovered from Cicognara (1823) and Meyer (1893) to Valentiner, Gnudi, Pope-Hennessy, Seidel, Novello and Girelli"
 
 scholars:
-  - title: "Valerio Ascani"
+  - title: "Ascani, Valerio"
     url: "/scholars.html#ascani-valerio"
-  - title: "Gert Kreytenberg"
-    url: "/scholars.html#kreytenberg-gert"
-  - title: "Wilhelm R. Valentiner"
-    url: "/scholars.html#valentiner-wilhelm-r"
-  - title: "Cesare Gnudi"
-    url: "/scholars.html#gnudi-cesare"
-  - title: "John Pope-Hennessy"
-    url: "/scholars.html#pope-hennessy-john"
-  - title: "Anita Fiderer Moskowitz"
-    url: "/scholars.html#moskowitz-anita-fiderer"
-  - title: "Max Seidel"
-    url: "/scholars.html#max-seidel"
-  - title: "Roberto Paolo Novello"
-    url: "/scholars.html#novello-roberto-paolo"
-  - title: "Francesca Girelli"
-    url: "/scholars.html#girelli-francesca"
-  - title: "Enzo Carli"
+  - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
-  - title: "Carlo Ludovico Ragghianti"
-    url: "/scholars.html#ragghianti-carlo-ludovico"
-  - title: "Serena Romano"
-    url: "/scholars.html#romano-serena"
-  - title: "Alfred Gotthold Meyer"
+  - title: "Girelli, Francesca"
+    url: "/scholars.html#girelli-francesca"
+  - title: "Gnudi, Cesare"
+    url: "/scholars.html#gnudi-cesare"
+  - title: "Kreytenberg, Gert"
+    url: "/scholars.html#kreytenberg-gert"
+  - title: "Medica, Massimo"
+    url: "/scholars.html#medica-massimo"
+  - title: "Meyer, Alfred Gotthold"
     url: "/scholars.html#meyer-alfred-gotthold"
-  - title: "Adolfo Venturi"
+  - title: "Moskowitz, Anita Fiderer"
+    url: "/scholars.html#moskowitz-anita-fiderer"
+  - title: "Novello, Roberto Paolo"
+    url: "/scholars.html#novello-roberto-paolo"
+  - title: "Pope-Hennessy, John"
+    url: "/scholars.html#pope-hennessy-john"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
+  - title: "Ragghianti, Carlo Ludovico"
+    url: "/scholars.html#ragghianti-carlo-ludovico"
+  - title: "Romanini, Angiola Maria"
+    url: "/scholars.html#romanini-angiola-maria"
+  - title: "Romano, Serena"
+    url: "/scholars.html#romano-serena"
+  - title: "Seidel, Max"
+    url: "/scholars.html#max-seidel"
+  - title: "Tolaini, Emilio"
+    url: "/scholars.html#tolaini-emilio"
+  - title: "Valentiner, Wilhelm"
+    url: "/scholars.html#valentiner-wilhelm-r"
+  - title: "Venturi, Adolfo"
     url: "/scholars.html#venturi-adolfo"
 ---
 
 ## Introduction
 
-*Giovanni di Balduccio* (c. 1300 – after 1349) occupies a singular position in the history of Italian medieval sculpture: he is the artist who, more than any other, carried the achievements of the Tuscan Gothic sculptural tradition of Nicola and Giovanni Pisano and [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) across the Apennines and grafted them onto the very different soil of Lombardy. His signed masterpiece, the Arca di San Pietro Martire (Tomb of St Peter Martyr) in the Basilica of Sant'Eustorgio in Milan, dated 1339, stands as one of the most complete and influential expressions of the free-standing saint's tomb in fourteenth-century Italy. The Enciclopedia dell'Arte Medievale entry by [Valerio Ascani](/scholars.html#ascani-valerio) concludes that Giovanni contributed, more than any artist other than Giotto, to the diffusion of properly Gothic forms in northern Italy.
+*Giovanni di Balduccio* (c. 1300 – after 1349) occupies a singular position in the history of Italian medieval sculpture: he is the artist who, more than any other, carried the achievements of the Tuscan Gothic sculptural tradition of Nicola and Giovanni Pisano and [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) across the Apennines and grafted them onto the very different soil of Lombardy. His signed masterpiece, the Arca di San Pietro Martire (Tomb of St Peter Martyr) in the Basilica of Sant'Eustorgio in Milan, dated 1339, stands as one of the most complete and influential expressions of the free-standing saint's tomb in fourteenth-century Italy. The Enciclopedia dell'Arte Medievale entry by [Valerio Ascani](/scholars.html#ascani-valerio) concludes that Giovanni contributed, more than any artist other than [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), to the diffusion of properly Gothic forms in northern Italy.
 
 This biography surveys Giovanni's career on the basis of the authoritative scholarly record — above all the two Treccani entries ([Gert Kreytenberg](/scholars.html#kreytenberg-gert)'s Dizionario Biografico degli Italiani article of 2001 and Valerio Ascani's Enciclopedia dell'Arte Medievale article of 1995), together with museum curatorial records and the specialist literature of [Wilhelm Valentiner](/scholars.html#valentiner-wilhelm-r), [Cesare Gnudi](/scholars.html#gnudi-cesare), [John Pope-Hennessy](/scholars.html#pope-hennessy-john), [Anita Fiderer Moskowitz](/scholars.html#moskowitz-anita-fiderer), [Max Seidel](/scholars.html#max-seidel), [Roberto Paolo Novello](/scholars.html#novello-roberto-paolo), and [Francesca Girelli](/scholars.html#girelli-francesca). Throughout, I have tried to distinguish firmly documented facts from scholarly hypotheses and to attribute contested positions to specific scholars. As will become clear, Giovanni's oeuvre is unusually dependent on connoisseurship: only four works carry his signature, and around this small nucleus a much larger corpus has been reconstructed by stylistic argument, with all the attendant uncertainties.
 
@@ -177,7 +196,7 @@ For that reason, the signed monuments are not merely works of art but documentar
 
 Giovanni's apprenticeship as a stonecutter took place in the workshops of the Opera del Duomo of Pisa. Kreytenberg emphasises that the environment was still shaped, until 1314, by the presence of Giovanni Pisano, and that after his departure the field was left to the circle of Lupo di Francesco. Ascani similarly locates Giovanni's education in the Pisan milieu revolving around Lupo di Francesco, an environment he describes as still incompletely understood by scholars.
 
-A persistent question concerns Giovanni's precise relationship to the great masters. It is generally agreed that he was not, strictly speaking, a pupil of Giovanni Pisano — chronology makes a direct master–pupil relationship unlikely — and there is no documented occasion of contact with Andrea Pisano and his workshop. Instead, scholars have posited an artistic sodality with Tino di Camaino, with whom Giovanni seems to share certain stylistic formulae and many executional characteristics. Max Seidel's fundamental studies (published in the Städel-Jahrbuch in 1975 and 1977) analysed precisely this reception of the late work of Giovanni Pisano by both Giovanni di Balduccio and Tino di Camaino.
+A persistent question concerns Giovanni's precise relationship to the great masters. It is generally agreed that he was not, strictly speaking, a pupil of Giovanni Pisano — chronology makes a direct master–pupil relationship unlikely — and there is no documented occasion of contact with [Andrea Pisano](/Content/Artists/XIV-c/Andrea-Pisano.html) and his workshop. Instead, scholars have posited an artistic sodality with Tino di Camaino, with whom Giovanni seems to share certain stylistic formulae and many executional characteristics. Max Seidel's fundamental studies (published in the Städel-Jahrbuch in 1975 and 1977) analysed precisely this reception of the late work of Giovanni Pisano by both Giovanni di Balduccio and Tino di Camaino.
 
 The Treccani short entry captures a paradox that recurs in the critical literature: Giovanni "felt the influence of Giovanni Pisano but arrived at opposite effects, calm and delicate." Where Giovanni Pisano is dramatic, agitated, and pathetic, Giovanni di Balduccio is serene, lyrical, and gentle. This transformation of a shared inheritance into a personal, tenderly psychological idiom is the hallmark of his art.
 
@@ -193,7 +212,7 @@ That distance is the real subject of the section. Giovanni's training did not pr
 
 ## Early Works in Tuscany and Liguria
 
-The reconstruction of Giovanni's earliest activity, around 1320, is entirely a matter of attribution. Kreytenberg proposes that his first works were probably some monumental heads (following Tolaini, 1958) and two small telamones (following [Carli](/scholars.html#carli-enzo), 1943) set into the pilasters of the Camposanto of Pisa; he also considers it possible that Giovanni carved the two statuettes recomposed on the corner pillars of the tabernacle at the entrance to the Camposanto. Ascani, more cautiously, suggests it may be possible to associate with Giovanni the angel-telamones of the main portal of the Camposanto (following Novello, 1990).
+The reconstruction of Giovanni's earliest activity, around 1320, is entirely a matter of attribution. Kreytenberg proposes that his first works were probably some monumental heads (following [Tolaini](/scholars.html#tolaini-emilio), 1958) and two small telamones (following [Carli](/scholars.html#carli-enzo), 1943) set into the pilasters of the Camposanto of Pisa; he also considers it possible that Giovanni carved the two statuettes recomposed on the corner pillars of the tabernacle at the entrance to the Camposanto. Ascani, more cautiously, suggests it may be possible to associate with Giovanni the angel-telamones of the main portal of the Camposanto (following Novello, 1990).
 
 Also assigned to these early years is a monumental Annunciation group in the church of San Michele at Coreglia Antelminelli (following [Ragghianti](/scholars.html#ragghianti-carlo-ludovico)), and — importantly — the completion of the great cloister of the Dominicans of Santa Caterina in Pisa, for which, between about 1323–25 and 1330, Giovanni carved capitals with strongly expressive heads and masks. Two of these survive intact, one in Pisa (Museo dell'Opera del Duomo) and one in Frankfurt (Liebieghaus); their attribution to Giovanni is due to Seidel (1979). Ascani notes that the Frankfurt capital in particular shows airy little heads of unquestionable Balduccesque authorship, inspired by figures of Giovanni Pisano but with almond eyes enlivened by lead-paste irises — a technical device that recurs throughout Giovanni's career.
 
@@ -330,7 +349,7 @@ figure>
 
 ### The Bologna Altarpiece
 
-To the same decade belongs a marble polyptych that long stood in San Domenico in Bologna, now dismembered and partly dispersed. According to Kreytenberg, it was probably executed for the chapel of the Rocca di Galliera, built in 1330–32 on the commission of Pope John XXII<a href="/endnotes.html#fn-john-xxii" class="footnote"><sup>4</sup></a> when he intended to transfer the papal seat to Bologna; a contemporary chronicle (cited by Novello, 1992) records that the marble altar was transferred to San Domenico when the papal legate was driven from Bologna in 1334. Of this ensemble little survives: a relief with the Nativity of Christ (Bologna); a statue of St Peter Martyr (Bologna, Museo Civico Medievale); a statue of the Madonna (Detroit Institute of Arts); a statue of St Dominic (Marseille, Musée Grobet-Labadié); a statue of St Petronius (Bologna, Museo di Santo Stefano); and a relief with the Prophet Baruch (Faenza, Pinacoteca Civica). Kreytenberg regards this as the first marble polyptych and a presupposition of Giotto's painted Bolognese polyptych; he explicitly notes that the various reconstructions attempted (his own of 1990; Medica's of 1996) need revision.
+To the same decade belongs a marble polyptych that long stood in San Domenico in Bologna, now dismembered and partly dispersed. According to Kreytenberg, it was probably executed for the chapel of the Rocca di Galliera, built in 1330–32 on the commission of Pope John XXII<a href="/endnotes.html#fn-john-xxii" class="footnote"><sup>4</sup></a> when he intended to transfer the papal seat to Bologna; a contemporary chronicle (cited by Novello, 1992) records that the marble altar was transferred to San Domenico when the papal legate was driven from Bologna in 1334. Of this ensemble little survives: a relief with the Nativity of Christ (Bologna); a statue of St Peter Martyr (Bologna, Museo Civico Medievale); a statue of the Madonna (Detroit Institute of Arts); a statue of St Dominic (Marseille, Musée Grobet-Labadié); a statue of St Petronius (Bologna, Museo di Santo Stefano); and a relief with the Prophet Baruch (Faenza, Pinacoteca Civica). Kreytenberg regards this as the first marble polyptych and a presupposition of Giotto's painted Bolognese polyptych; he explicitly notes that the various reconstructions attempted (his own of 1990; [Medica](/scholars.html#medica-massimo)'s of 1996) need revision.
 
 ### Saint Petronius
 
@@ -442,13 +461,13 @@ Giovanni di Balduccio's historical significance lies above all in his role as th
 
 This influence operated on two levels. In sculpture, the workshop and its followers — the Maestro di Viboldone above all — transmitted Balduccesque delicacy into the Campionese tradition; the Arca di Sant'Agostino in Pavia, whatever its precise authorship, demonstrates the reach of his typological and compositional models. It is telling, however, that the greatest Lombard sculptor of the next generation, [Bonino da Campione](/Content/Artists/XIV-c/Bonino-da-Campione.html), remained, in the judgement of the Treccani entry on him, relatively little interested in the Tuscan novelties that Giovanni had introduced, staying closer to the more conservative local plastic tradition — a reminder that Giovanni's impact, though decisive, was not total.
 
-In architecture, the façade of Santa Maria di Brera proved unexpectedly influential. Ascani, following Romanini, reconstructs a group of buildings erected in the years immediately after Brera with characteristics derived from it: the Humiliati foundation at Viboldone outside Milan (a Lombard "transcription" in terracotta of Giovanni's work), the church of San Cristoforo sul Naviglio, and later Santa Maria in Strada and the collegiate church of San Giovanni Battista at Monza — a defined current of taste that influenced some of the most important Lombard undertakings of the following decades, including the Campionese porches of Santa Maria Maggiore in Bergamo. This trecento sculptural and architectural culture, enriched by the Tuscan graft Giovanni had provided, formed part of the background from which the great enterprise of Milan Cathedral would eventually emerge at the century's end under Gian Galeazzo Visconti. (It should be noted that occasional popular claims making Giovanni an "architect of Milan Cathedral" are anachronistic: the Duomo was begun in 1386, long after his death, and no reliable source connects him with it.)
+In architecture, the façade of Santa Maria di Brera proved unexpectedly influential. Ascani, following [Romanini](/scholars.html#romanini-angiola-maria), reconstructs a group of buildings erected in the years immediately after Brera with characteristics derived from it: the Humiliati foundation at Viboldone outside Milan (a Lombard "transcription" in terracotta of Giovanni's work), the church of San Cristoforo sul Naviglio, and later Santa Maria in Strada and the collegiate church of San Giovanni Battista at Monza — a defined current of taste that influenced some of the most important Lombard undertakings of the following decades, including the Campionese porches of Santa Maria Maggiore in Bergamo. This trecento sculptural and architectural culture, enriched by the Tuscan graft Giovanni had provided, formed part of the background from which the great enterprise of Milan Cathedral would eventually emerge at the century's end under Gian Galeazzo Visconti. (It should be noted that occasional popular claims making Giovanni an "architect of Milan Cathedral" are anachronistic: the Duomo was begun in 1386, long after his death, and no reliable source connects him with it.)
 
 ## Critical Reception and Historiography
 
 The historiography of Giovanni di Balduccio is itself instructive. Unlike the Pisani or the Sienese sculptors, he receives no Life in Vasari; the Vite treat the Tuscan Gothic sculptors selectively (Andrea and Nino Pisano, Agostino and Agnolo of Siena), and Giovanni fell outside Vasari's canon. His modern rediscovery is a story of the nineteenth and twentieth centuries. Kreytenberg's bibliography traces it from Cicognara (1823) and the monographic study of G. Calvi (1857) through the fundamental work of [A. G. Meyer](/scholars.html#meyer-alfred-gotthold), whose Lombardische Denkmäler des vierzehnten Jahrhunderts: Giovanni di Balduccio da Pisa und die Campionesen (Stuttgart, 1893) first set Giovanni in relation to the Campionese sculptors, to [Adolfo Venturi](/scholars.html#venturi-adolfo)'s Storia dell'arte italiana (IV, 1906).
 
-The twentieth century saw the reconstruction of the oeuvre through connoisseurship. Wilhelm Valentiner's series of articles (1927, 1935, 1947) attributed to Giovanni key works in Florence and northern Italy and repeatedly revised the chronology. Cesare Gnudi worked on the Bologna altarpiece (1946–51, 1949). John Pope-Hennessy gave Giovanni a chapter in his authoritative Italian Gothic Sculpture (1955) and advanced a hypothesis on the Arca di San Domenico (1951). Enzo Carli devoted several studies to the Pisan and Milanese works (1938, 1943, 1989). Max Seidel's Städel-Jahrbuch studies (1975, 1977, 1979) placed Giovanni's reception of Giovanni Pisano's late work on a new footing and attributed the Santa Caterina capitals. Giovanni Previtali's Studi sulla scultura gotica in Italia (1991) situated him within the historical geography of Italian Gothic sculpture. Anita Moskowitz reoriented interpretation toward function (1991, 1994).
+The twentieth century saw the reconstruction of the oeuvre through connoisseurship. Wilhelm Valentiner's series of articles (1927, 1935, 1947) attributed to Giovanni key works in Florence and northern Italy and repeatedly revised the chronology. Cesare Gnudi worked on the Bologna altarpiece (1946–51, 1949). John Pope-Hennessy gave Giovanni a chapter in his authoritative Italian Gothic Sculpture (1955) and advanced a hypothesis on the Arca di San Domenico (1951). Enzo Carli devoted several studies to the Pisan and Milanese works (1938, 1943, 1989). Max Seidel's Städel-Jahrbuch studies (1975, 1977, 1979) placed Giovanni's reception of Giovanni Pisano's late work on a new footing and attributed the Santa Caterina capitals. [Giovanni Previtali](/scholars.html#previtali-giovanni)'s Studi sulla scultura gotica in Italia (1991) situated him within the historical geography of Italian Gothic sculpture. Anita Moskowitz reoriented interpretation toward function (1991, 1994).
 
 The most sustained recent work is that of Roberto Paolo Novello, whose doctoral thesis Giovanni di Balduccio da Pisa (Pisa, 1990) underlies much of the modern reconstruction, and of Francesca Girelli, whose monograph Giovanni di Balduccio prima di Milano: la scalata al successo (1326–1335) is the first complete study devoted to the pre-Milanese phase and who has argued for the attribution of the Pavia arca. The trajectory of the literature — from a "Lombard" reputation centred on the Arca di San Pietro Martire toward a fuller understanding of the Tuscan and Ligurian origins of his success — reflects a scholarly effort to recover the whole arc of a career long known chiefly by its Milanese climax.
 
