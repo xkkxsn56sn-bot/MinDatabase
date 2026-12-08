@@ -2,73 +2,136 @@
 layout: papers-entry
 title: "The Baptistery of San Giovanni and the Camposanto Monumentale, Pisa"
 subtitle: "Font and grave at the two termini of the Piazza del Duomo: building history, sculpture, fresco, and the catastrophe of 1944"
+dates: "Baptistery founded 1152; Camposanto begun 1277/1278; frescoes c. 1336 – c. 1485; fire of 27 July 1944"
+
 meta:
-  - title: "SUBJECT"
-    list:
-      - "The Baptistery and the Camposanto as the two termini of the Pisan programme, from the font to the grave"
-      - "Sculpture, mural painting, and the epigraphic and antique collections of the Piazza del Duomo"
-      - "The 1944 fire, the recovery of the sinopie, and the long restoration as a laboratory of conservation method"
-
-  - title: "CHRONOLOGICAL FRAME"
+  - title: "CORE DATA"
     pairs:
-      - label: "Baptistery founded"
-        value: "1152 (1153 Pisan style), under Diotisalvi"
-      - label: "Sculptural campaigns"
-        value: "Guido Bigarelli font 1246; Nicola Pisano pulpit 1260; Gothic upper orders c. 1260-1284; dome from 1358"
-      - label: "Camposanto begun"
-        value: "1277/1278, under Giovanni di Simone"
-      - label: "Fresco campaigns"
-        value: "c. 1336-1341 (South Wall) to Benozzo Gozzoli 1469-1484"
-      - label: "Rupture and recovery"
-        value: "27 July 1944 fire; emergency detachment, sinopie, and restoration to the present"
+      - label: "Subject"
+        value: "The Baptistery of San Giovanni and the Camposanto Monumentale, the two termini of the Piazza del Duomo: the Baptistery as birth into the faith, the Camposanto as death and the hope of resurrection"
+      - label: "Place"
+        value: "Piazza del Duomo, Pisa (popularly 'Piazza dei Miracoli' or 'Campo dei Miracoli'), at the north-western edge of the medieval city"
+      - label: "Baptistery"
+        value: "Founded 1152 ('1153 mense Augusti' in the Pisan calendar); founding architect Diotisalvi, named on a signed pier; the largest baptistery in Christendom, 107.24 metres round and 54.86 metres high"
+      - label: "Camposanto"
+        value: "Land given by Archbishop Federico Visconti on 19 June 1277; inscription of 1278 naming 'master Giovanni', generally identified with Giovanni di Simone"
+      - label: "Administration"
+        value: "The Opera della Primaziale Pisana, the lay body that has administered, financed and maintained the monuments for centuries"
+      - label: "Heritage status"
+        value: "Piazza del Duomo inscribed on the UNESCO World Heritage List in December 1987 (reference 395; the Camposanto 395bis)"
 
-  - title: "PLACE AND PATRONAGE"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Piazza del Duomo, Pisa, at the north-western edge of the medieval city"
-      - "The maritime republic at its zenith and the archiepiscopal primacy over Sardinia and Corsica"
-      - "Contraction after Meloria (1284) and Florentine dominion from 1406"
+      - "An essay on two monuments of the Piazza, not on one artist; the Cathedral and the campanile appear only as context"
+      - "The foundation of both buildings is documented: the Baptistery by its inscription of 1153 (Pisan style), the Camposanto by the donation of 1277 and the inscription of 1278"
+      - "The 'legend of the holy earth' from Golgotha appears in written sources only from the later fourteenth century; it is treated here as a medieval myth, not as history"
+      - "No archival document names the painter of the south-wall frescoes"
+      - "The Camposanto frescoes were ruined in the fire of 27 July 1944; Lasinio's engravings and the sinopie are now primary records of what was lost"
+      - "Much of the Baptistery's present look comes from the restorations of 1841–1856; the bareness of its interior is in part a nineteenth-century artefact"
+      - "The phases of the Baptistery's dome and the sequence of the Camposanto's galleries are still being refined by documentary research"
 
-  - title: "SCULPTURE AND ARCHITECTURE"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1152"
+        value: "Baptistery founded; Diotisalvi generally credited with directing the work to about 1180"
+      - label: "1246"
+        value: "Guido Bigarelli da Como completes and signs the baptismal font"
+      - label: "1260"
+        value: "Nicola Pisano signs and dates the pulpit; Guido Spadaio, head of the Opera, swears to build a new cemetery"
+      - label: "c. 1260–1284"
+        value: "Nicola Pisano completes the middle loggia of the Baptistery; Giovanni Pisano at work on the gables, conventionally c. 1278–1284"
+      - label: "1277/1278"
+        value: "Archbishop Federico Visconti gives the land (19 June 1277); the foundation inscription is dated 1278"
+      - label: "1319–1332"
+        value: "Under the operaio Giovanni Rossi the first project is abandoned for four roofed galleries round a central lawn"
+      - label: "c. 1336–1341"
+        value: "Triumph of Death, Last Judgement and Thebaid on the south wall, attributed to Buffalmacco"
+      - label: "1358"
+        value: "Several sources date the Baptistery dome from this year; the foundations of the Camposanto's north side not yet dug"
+      - label: "1359–1360"
+        value: "Tomb of Ligo Ammannati, commissioned 8 June 1359 and completed by 17 May 1360"
+      - label: "1451–1463"
+        value: "Marble tracery inserted in the Camposanto arcades"
+      - label: "1469–1484"
+        value: "Benozzo Gozzoli paints the Old Testament cycle on the north wall"
+      - label: "1594"
+        value: "Cappella Dal Pozzo added along the east wall; Aurelio Lomi's Saint Jerome dated 1595"
+      - label: "1807–1838"
+        value: "Carlo Lasinio conservatore of the Camposanto; his engravings of the frescoes appear in 1812"
+      - label: "1841–1856"
+        value: "Baptistery restored under Alessandro Gherardesca and then Pietro Bellini"
+      - label: "27 July 1944"
+        value: "Artillery fire sets the Camposanto roof alight; the frescoes are detached by strappo and the sinopie discovered"
+      - label: "1979"
+        value: "The Museo delle Sinopie opens in the former Spedale Nuovo"
+      - label: "From the 1990s to 2018"
+        value: "Detached frescoes returned to the walls; the Triumph of Death reinstalled in 2018"
+      - label: "From 2021"
+        value: "Restoration of the Baptistery's dome, matroneum and lower surfaces by the Opera della Primaziale"
+
+  - title: "KEY WORKS"
     list:
-      - "Diotisalvi's Romanesque rotunda and the double-shell roofing system"
-      - "The east portal and its Byzantinising Tuscan-Lombard lintel"
-      - "Guido Bigarelli's octagonal font (1246) and Nicola Pisano's pulpit (1260)"
-      - "The Camposanto cloister, its Gothic tracery, and the funerary chapels"
+      - "Baptistery of San Giovanni, Pisa, begun 1152 to the design of Diotisalvi"
+      - "East portal of the Baptistery: lintel with the life of Saint John the Baptist and a procession of Christ, the Virgin and apostles, late twelfth century; Madonna and Child after Giovanni Pisano in the tympanum (copy; original c. 1300, Museo dell'Opera del Duomo)"
+      - "Octagonal baptismal font by Guido Bigarelli da Como, signed and dated 1246"
+      - "Hexagonal pulpit by Nicola Pisano, signed and dated 1260"
+      - "Camposanto Monumentale, begun 1277/1278, with three chapels: Ammannati, Aulla and Dal Pozzo"
+      - "Tomb of Ligo Ammannati, 1359–1360, by Francesco del fu Lippo, Colo di Coscio Mucido, Matteo di Tone and Puccio di Landuccio"
+      - "Giovanni della Robbia, Assumption of the Virgin among saints and prophets, glazed terracotta, 1518, Cappella Aulla"
+      - "Triumph of Death, Last Judgement with Hell, and Thebaid, south wall, c. 1336–1341, attributed to Buonamico Buffalmacco"
+      - "Story of Job by Taddeo Gaddi (c. 1341–1343); life of San Ranieri by Andrea di Firenze and Antonio Veneziano (1376–1386); Ephesus and Potitus by Spinello Aretino (1391–1392)"
+      - "Old Testament cycle on the north wall, begun by Pietro di Puccio (1389–1390) and continued by Benozzo Gozzoli (1469–1484)"
+      - "Roman sarcophagi, among them the Phaedra and Hippolytus sarcophagus reused for Beatrice of Lorraine (died 1076)"
+      - "The sinopie of the Camposanto frescoes, now in the Museo delle Sinopie"
 
-  - title: "PAINTING AND ICONOGRAPHY"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "The Triumph of Death, Last Judgement and Thebaid on the South Wall"
-      - "The attribution debate from Vasari's Orcagna to Buffalmacco"
-      - "The plague and the dating question: before or after 1348"
-      - "Nineteenth-century reception and Liszt's Totentanz"
+      - "South-wall frescoes: Orcagna, Nardo di Cione and Pietro Lorenzetti (Vasari, 1568); Francesco Traini, tentatively (Supino, 1896) and c. 1350 (Meiss, 1933); an anonymous Bolognese master, c. 1360 (Longhi)"
+      - "Buffalmacco, c. 1336–1341 (Bellosi, 1974), endorsed by Caleca and the Opera: the standard view, but majority rather than unanimous; some reference works still favour Traini"
+      - "East-wall Crucifixion: attributed to Francesco Traini, c. 1330; the Enciclopedia dell'Arte Medievale gives the east wall to Buffalmacco"
+      - "The Triumph of Death as a response to the Black Death (Meiss, 1951): substantially undone by Bellosi's redating to c. 1336"
+      - "Holy earth from Golgotha, brought under Archbishop Ubaldo Lanfranchi around 1200 or 1203: a later legend; the Lanfranchi attribution is flagged as legendary"
+      - "'Master Giovanni' of the 1278 inscription: generally Giovanni di Simone; some older tradition proposed a 'Giovanni di Nicola'"
+      - "Baptistery dome: dated from 1358 and linked with Cellino di Nese and a 'Maestro Zibellino' of Bologna by several sources, to be treated with caution"
+      - "Patron of the pulpit: usually Archbishop Federico Visconti; some popular sources give Filippo Visconti"
+      - "Cause of the 1944 fire: shells of the Anglo-American field artillery in the Italian sources, not an Allied air raid as English summaries often say; whether the round was incendiary is not established"
+      - "Liszt's Totentanz: inspired by the Triumph of Death according to his principal biographer; Holbein's Dance of Death woodcuts at least as plausible a source"
+      - "Galileo's lamp: the tradition rests only on Viviani's late account; the cathedral lamp of 1587 cannot be the one, and the Aulla lamp is the better candidate, conditionally"
 
-  - title: "CONSERVATION"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Subsidence and the restoration history of the Baptistery"
-      - "The 1944 fire and the loss of the lead roof"
-      - "Emergency strappo, the discovery of the sinopie, and the Museo delle Sinopie"
-      - "Long restoration campaigns and the current state of the question"
+      - "Baptistery: Diotisalvi's Romanesque rotunda, circular in plan, commonly read as evoking the Holy Sepulchre in Jerusalem"
+      - "Gothic upper register by Nicola and Giovanni Pisano; a double-shell roof, with a truncated-cone inner dome and a later hemispherical outer calotte"
+      - "East portal: Byzantinising reliefs in the maniera greca; older scholarship linked them with the orbit of Bonanno Pisano and with Lombard carvers, and the question of hands remains open"
+      - "Font: Comacine relief carving fused with Cosmatesque polychrome inlay; an octagon with four smaller wells for infants"
+      - "Pulpit: hexagonal and free-standing, with figures studied from Roman sarcophagi; Fortitude as a nude Hercules"
+      - "Camposanto: first an open walled field with a church of the Holy Trinity; from the 1320s four roofed galleries round a lawn, Romanesque outside to match the Cathedral"
+      - "Frescoes: the painter of the first campaign worked without cartoons, drawing directly in red earth on the plaster"
+      - "Acoustics: a reverberation time of about 13 seconds, traced by the Bologna study (2020) to the ambulatory and matroneum rather than to the dome"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Nicola Pisano"
-        url: "/Content/Artists/XIII-c/Nicola-Pisano.html"
-      - title: "Giovanni Pisano"
-        url: "/Content/Artists/XIII-c/Giovanni-Pisano.html"
-      - title: "Arnolfo di Cambio"
-        url: "/Content/Artists/XIII-c/Arnolfo-di-Cambio.html"
-      - title: "Francesco Traini"
-        url: "/Content/Artists/XIV-c/Francesco-Traini.html"
-      - title: "Spinello Aretino"
-        url: "/Content/Artists/XIV-c/Spinello-Aretino.html"
-      - title: "Giorgio Vasari"
-        url: "/endnotes.html#fn-giorgio-vasari"
-      - title: "Lorenzo Ghiberti"
-        url: "/endnotes.html#fn-lorenzo-ghiberti"
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Pisan maritime republic at its zenith; the Cathedral begun, by tradition, with the tithe of the booty taken from Palermo in 1063"
+      - "The archbishops of Pisa held a primacy over the sees of Sardinia and Corsica"
+      - "The Opera di Santa Maria commissioned the font in the mid-1240s; Archbishop Federico Visconti is usually named as patron of the pulpit"
+      - "The Camposanto was built to gather the burials around the Cathedral into one enclosed space"
+      - "Pietro Gambacorta commissioned the San Ranieri cycle in 1376; Benozzo Gozzoli worked under Archbishop Filippo de' Medici"
+      - "Ligo Ammannati, professor of medicine, charged his executors with his tomb; Archbishop Carlo Antonio Dal Pozzo prepared his chapel as his own funerary chapel from 1600"
+      - "Decline after the defeat at Meloria (1284); Sardinia lost by 1326 and Florentine dominion from 1406"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Ghiberti praised the frescoes in his Commentarii; Vasari, in 1568, made the first systematic assignment of the murals to named masters"
+      - "A school of the antique: in the classic demonstration, the Phaedra sarcophagus supplies the Virgin of the Adoration on Nicola Pisano's pulpit; the individual derivations are inferences"
+      - "The pulpit founded a tradition: Nicola's Siena pulpit, Giovanni Pisano's pulpits at Pistoia and in Pisa Cathedral, and Arnolfo di Cambio"
+      - "Carlo Lasinio, conservatore from 1807, turned the Camposanto into the first public museum of the city; his engravings are primary documents for what was lost in 1944"
+      - "A fixed station of the Grand Tour, with the monument to Francesco Algarotti raised by Frederick II of Prussia"
+      - "Franz Liszt is reported to have visited the Camposanto in 1838"
+      - "The sinopie revealed by the strappo after 1944 form the largest existing corpus of fourteenth- and fifteenth-century monumental drawing"
+      - "Galileo Galilei is recorded to have been baptised in the font in 1564"
+      - "The return of the frescoes to the walls remains a reference case in the debate over strappo and reversible supports"
 
 scholars:
-  - title: "Ahl, Diane Cole"
-    url: "/scholars.html#ahl-diane-cole"
   - title: "Baracchini, Clara"
     url: "/scholars.html#baracchini-clara"
   - title: "Bellosi, Luciano"
@@ -77,20 +140,18 @@ scholars:
     url: "/scholars.html#caleca-antonino"
   - title: "Castelnuovo, Enrico"
     url: "/scholars.html#castelnuovo-enrico"
+  - title: "Da Morrona, Alessandro"
+    url: "/scholars.html#da-morrona-alessandro"
   - title: "Lasinio, Carlo"
     url: "/scholars.html#lasinio-carlo"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
   - title: "Meiss, Millard"
     url: "/scholars.html#meiss-millard"
-  - title: "Ronzani, Mauro"
-    url: "/scholars.html#ronzani-mauro"
   - title: "Sacchetti, Franco"
     url: "/scholars.html#sacchetti-franco"
   - title: "Supino, Igino Benvenuto"
     url: "/scholars.html#supino-igino-benvenuto"
-  - title: "Tolaini, Emilio"
-    url: "/scholars.html#tolaini-emilio"
 ---
 
 ## Introduction: A Unified Programme in Marble
@@ -424,7 +485,7 @@ The Canossa burial deserves to be told in full, because it is the clearest singl
 
 "Sinner though I am, I was called the lady Beatrice; I who was a countess lie here, laid in the tomb."
 
-Tiziana Lazzari has argued that the choice of container was Matilda's own, made around 1100 during her first documented stay in Pisa, some twenty-four years after the death it commemorated, and that it presupposes an educated reading of the classical relief and a deliberate appeal to the prestige of the antique. The sarcophagus was displaced early in the fourteenth century when the cathedral steps were built — 1302 by Lazzari's reckoning, 1303 in other accounts, and the sources disagree over whether the move took it within the building or to the outer wall of the apse — and it reached the Camposanto only in 1810, the transfer recorded by an inscription of that year; Alessandro da Morrona published in 1812 a further text, dated 1116, in which Matilda endows the church for her mother's soul. The reuse is therefore not antiquarian recycling but a dynastic argument conducted in Roman marble, and it long predates the building that now houses it.
+Tiziana Lazzari has argued that the choice of container was Matilda's own, made around 1100 during her first documented stay in Pisa, some twenty-four years after the death it commemorated, and that it presupposes an educated reading of the classical relief and a deliberate appeal to the prestige of the antique. The sarcophagus was displaced early in the fourteenth century when the cathedral steps were built — 1302 by Lazzari's reckoning, 1303 in other accounts, and the sources disagree over whether the move took it within the building or to the outer wall of the apse — and it reached the Camposanto only in 1810, the transfer recorded by an inscription of that year; [Alessandro da Morrona](/scholars.html#da-morrona-alessandro) published in 1812 a further text, dated 1116, in which Matilda endows the church for her mother's soul. The reuse is therefore not antiquarian recycling but a dynastic argument conducted in Roman marble, and it long predates the building that now houses it.
 
 That same sarcophagus is the pivot of the Camposanto's claim to have been a school of the antique, and the claim can be tested rather than merely asserted. Vasari made the connection in the *Vite*, writing that Nicola, pondering the beauty of the ancient work and greatly pleased by it, put such study and diligence into imitating that manner and other good sculptures among the antique sarcophagi that he was soon held the best sculptor of his day. The classic demonstration is the Phaedra relief itself: the seated Phaedra with her attendants supplies the Virgin of the Adoration of the Magi on the Baptistery pulpit of 1260, and figures from the Calydonian hunt sarcophagus have likewise been traced in the Massacre of the Innocents.
 
@@ -451,7 +512,7 @@ The chief source of the Camposanto's modern fame is the vast cycle of frescoes t
   <figcaption>The Triumph of Death, 1336-41, fresco, 560 x 1500 cm, Camposanto Monumentale (South Wall), Pisa.</figcaption>
 </figure>
 
-The first campaign occupied the ritual core in the south-eastern corner. On the east wall a monumental Crucifixion, attributed to Francesco Traini and dated around 1330, was painted; the attribution is discussed, and the Enciclopedia dell'Arte Medievale, relying on the verse guide of Michelangelo di Cristofano, gives Buffalmacco the east wall from the Crucifixion to the Ascension. On the south wall was painted the most famous ensemble: the Triumph of Death, the Last Judgement (with a strikingly expanded Hell), and the Thebaid — scenes from the lives of the Desert Fathers offered as models for the preservation of the soul. The programme, likely shaped by Dominican preaching, confronted the visitor with death's omnipotence and unpredictability, the particular judgement of the soul, the terrors of damnation, and the redemptive example of the hermits.
+The first campaign occupied the ritual core in the south-eastern corner. On the east wall a monumental Crucifixion, attributed to [Francesco Traini](/Content/Artists/XIV-c/Francesco-Traini.html) and dated around 1330, was painted; the attribution is discussed, and the Enciclopedia dell'Arte Medievale, relying on the verse guide of Michelangelo di Cristofano, gives Buffalmacco the east wall from the Crucifixion to the Ascension. On the south wall was painted the most famous ensemble: the Triumph of Death, the Last Judgement (with a strikingly expanded Hell), and the Thebaid — scenes from the lives of the Desert Fathers offered as models for the preservation of the soul. The programme, likely shaped by Dominican preaching, confronted the visitor with death's omnipotence and unpredictability, the particular judgement of the soul, the terrors of damnation, and the redemptive example of the hermits.
 
 #### The Last Judgement and Hell
 
@@ -467,7 +528,7 @@ The first campaign occupied the ritual core in the south-eastern corner. On the 
   <figcaption>The Thebaid, 1336-41, fresco, Camposanto Monumentale (South Wall), Pisa.</figcaption>
 </figure>
 
-To the west along the south wall, Giotto's pupil Taddeo Gaddi painted the story of Job around 1341–1343, introducing the two-register, six-scene layout that would govern all subsequent phases. After a long interruption, a cycle of the life of San Ranieri, the Pisan patron, was commissioned in 1376 by Pietro Gambacorta: begun by Andrea di Firenze (Andrea Bonaiuti) and, left unfinished at his death, completed by Antonio Veneziano in 1384–1386. The final section of the south wall, devoted to the Sardinian martyrs Ephesus and Potitus — recalling Pisa's lost dominion over Sardinia — was painted by Spinello Aretino in 1391–1392.
+To the west along the south wall, Giotto's pupil Taddeo Gaddi painted the story of Job around 1341–1343, introducing the two-register, six-scene layout that would govern all subsequent phases. After a long interruption, a cycle of the life of San Ranieri, the Pisan patron, was commissioned in 1376 by Pietro Gambacorta: begun by Andrea di Firenze (Andrea Bonaiuti) and, left unfinished at his death, completed by Antonio Veneziano in 1384–1386. The final section of the south wall, devoted to the Sardinian martyrs Ephesus and Potitus — recalling Pisa's lost dominion over Sardinia — was painted by [Spinello Aretino](/Content/Artists/XIV-c/Spinello-Aretino.html) in 1391–1392.
 
 In the north gallery, the Opera commissioned from Pietro di Puccio of Orvieto, as early as 1389–1390, a great cosmological diagram (the "macrocosm") and the first scenes of an Old Testament cycle. That cycle — the Camposanto's most extensive narrative — was continued about eight decades later, under Archbishop Filippo de' Medici, by Benozzo Gozzoli, who was commissioned in January 1469 to cover the long north wall. His immense series of Old Testament scenes — variously counted as some twenty-three to twenty-six large narratives, plus an Adoration of the Magi with an Annunciation over the Ammannati chapel door — occupied him for more than fifteen years: the earliest, the Wine Harvest and Drunkenness of Noah, is signed and dated 1469, and the Visit of the Queen of Sheba to Solomon was finished in May 1484. So esteemed was the work that in 1478 the citizens of Pisa granted Benozzo a tomb beneath his own fresco of Joseph interpreting Pharaoh's dream. The Gozzoli campaign, undertaken decades after the Florentine conquest of 1406, expressed a renewed appropriation of the Camposanto as a monument of Tuscan cultural identity.
 

@@ -5,55 +5,98 @@ subtitle: "Romanesque sculptor (traditional attribution)"
 dates: "Active ca. 1130–1140 (Grove)"
 
 meta:
-  - title: "IDENTITY"
+  - title: "CORE DATA"
     pairs:
-      - label: "Name variants"
-        value: "Giselbertus, Gislebertus"
+      - label: "Name"
+        value: "Gislebertus (Latin for Gilbert), known only from the inscription GISLEBERTVS HOC FECIT beneath the feet of Christ on the west tympanum of Saint-Lazare, Autun"
       - label: "Field"
         value: "Romanesque monumental sculpture"
-      - label: "Attribution status"
-        value: "The sculptor's very identity is debated: canonical portrait built by Zarnecki (1960), dismantled by Seidel (1999)"
+      - label: "Role"
+        value: "Sculptor in the traditional reading; a patron or benefactor in the reading proposed by Linda Seidel (1999)"
+      - label: "Place"
+        value: "Autun, Burgundy: the cathedral of Saint-Lazare"
+      - label: "Documents"
+        value: "None: nothing in any contemporary document independently identifies the person the inscription names"
 
-  - title: "PERIOD"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "XII century"
+      - "The name is known from a single inscription; it reads hoc fecit, 'made this', not me fecit, 'made me'"
+      - "The identity of Gislebertus is unknown; 'sculptor' remains the traditional and still widely held interpretation"
+      - "His identification as the sculptor dates only from the 1830s, according to Seidel"
+      - "The romantic biography of Gislebertus (training, movements, temperament) is a modern construction, not a medieval datum"
+      - "The single-hand corpus built by Grivot and Zarnecki is now seen as overbuilt; later scholarship distinguishes an earlier campaign on the eastern parts of the church from the atelier associated with the name"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Activity window"
-        value: "c. 1130–1140 (Grove)"
-  
-  - title: "ROLE"
-    list:
-      - "Sculptor (traditional); donor/patron per revisionist reading"
-  
-  - title: "LOCATION"
-    list:
-      - "Autun, Burgundy"
-  
+      - label: "Around 1120"
+        value: "Construction of Saint-Lazare begins; the driving force is the bishop Étienne de Bâgé (1112–1139)"
+      - label: "28 December 1130 or 1132"
+        value: "Consecration of the church by Pope Innocent II; the sources disagree on the year"
+      - label: "c. 1130–1140"
+        value: "Date of the tympanum in the Grove/Oxford tradition; other estimates fall between roughly 1120–1130 and 1130–1145"
+      - label: "1146"
+        value: "Translation of the relics of Lazarus into the church on 20 October; the porch still unfinished"
+      - label: "1766"
+        value: "The canons dismantle the north portal and sell the lintel as building stone; the head of Christ is separated from the tympanum, which is covered with plaster around the same time"
+      - label: "1837"
+        value: "The plaster is removed and the tympanum revealed; the tradition names the Abbé Devoucoux"
+      - label: "1856 or 1866"
+        value: "The Eve comes to light in the Hôtel d'Orsenne: 1866 according to Terret and the French national records, 1856 according to Grivot and Zarnecki"
+      - label: "1948"
+        value: "The head of Christ, kept unrecognised in the Musée Rolin, is matched to the tympanum and restored to its place"
+      - label: "1960–1961"
+        value: "Grivot and Zarnecki publish Gislebertus, sculpteur d'Autun (English edition 1961; second French edition 1965)"
+      - label: "1999"
+        value: "Seidel publishes Legends in Limestone: Lazarus, Gislebertus, and the Cathedral of Autun"
+      - label: "2009"
+        value: "Restoration of the tympanum and repositioning of eight fragments"
+
   - title: "KEY WORKS"
     list:
-      - "Last Judgment tympanum, Autun Cathedral"
-      - "Eve, north doorway lintel (Musée Rolin, Autun)"
-      - "Seven historiated capitals, nave and choir of Saint-Lazare"
+      - "Last Judgment tympanum with the inscription GISLEBERTVS HOC FECIT, west portal, Cathedral of Saint-Lazare, Autun"
+      - "The Temptation of Eve, fragment of the lintel of the north portal, Autun, Musée Rolin"
+      - "Historiated capitals of the nave and choir, several now in the salle capitulaire: the Dream of the Magi, the Adoration of the Magi, the Flight into Egypt, the Suicide of Judas, the Triumph of the Virtues over the Vices"
+      - "The Death of Cain, historiated capital, Cathedral of Saint-Lazare, Autun"
+      - "God's Reproach of Adam, historiated capital, Autun, Musée Rolin"
 
-  - title: "PATRONAGE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Cathedral authorities of Saint-Lazare (Autun)"
-      - "Ecclesiastical networks tied to Burgundian Romanesque building campaigns"
+      - "The inscription: an artist's signature (Grivot and Zarnecki, 1960) or the name of a patron or benefactor (Seidel, 1999); neither reading has prevailed"
+      - "Seidel's candidate patrons, Gilbert of Chalon (died 956) and a twelfth-century Gislebertus who witnessed a charter, judged 'ghost-like' by Diebold (2000)"
+      - "The formula hoc fecit: said to be typical of donors; against this, fecit fieri was the standard formula for a patron; the philology is ambiguous"
+      - "The capitals: assigned almost entirely to Gislebertus by Grivot and Zarnecki; a French reviewer of the second edition objected in the mid-1960s, and later scholarship has largely agreed"
+      - "Date of the tympanum: roughly 1120–1130 or 1130–1145 in the literature; c. 1130–1140 in the Grove/Oxford tradition"
+      - "The career from Cluny to Vézelay to Autun: a hypothesis of mid-twentieth-century scholarship; an older tradition saw three distinct ateliers"
+      - "The fuller reconstruction of the north portal by Grivot and Zarnecki: disputed, as some fragments do not obviously accord with the 1482 description"
+      - "The right-hand pair of the Virtues capital, read as Patience over Wrath: a traditional identification that merits verification"
 
-  - title: "STYLE"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Elongated, highly expressive figures"
-      - "Dramatic narrative reliefs with strong moral contrast"
-      - "Advanced integration of sculpture with architectural framing"
-  
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Autun Cathedral"
-        url: "/Content/Churches/Autun-Cathedral.html"
-      - title: "Saint Savin sur Gartempe Abbey"
-        url: "/Content/Churches/Saint-Savin-sur-Gartempe-Abbey.html"
+      - "Trained at Cluny, then at work at Vézelay and Autun, according to the traditional account; the dates are inference, not documented biography"
+      - "Burgundian and Cluniac style: elongated figures, close parallel drapery folds and nervous linear energy, close to Vézelay"
+      - "Direct borrowings from the Roman remains of Augustodunum: capitals, pilasters and figural conventions"
+      - "Corinthian-derived capitals with acanthus and fluted stems, from which the scenes seem to grow"
+      - "Narrative economy and strong moral contrast, from the Last Judgment to the Judas capital"
+      - "The tympanum assembled from twenty-nine blocks; its design plausibly reflects a single master mind, even if many hands executed it"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The cathedral of Saint-Lazare at Autun, raised from around 1120 for relics believed to be those of Lazarus of Bethany, in fact those of Lazarus of Aix"
+      - "The bishop Étienne de Bâgé, closely tied to Cluny, the driving force of the building"
+      - "Land associated by tradition with a donation by Duke Hugh II of Burgundy, nephew of Pope Callixtus II"
+      - "Rivalry with Vézelay, which claimed the relics of Mary Magdalene"
+      - "An architecture of the Cluniac orbit, with Paray-le-Monial as its most immediate model"
+      - "The north portal as the everyday entrance of pilgrims; the west portal perhaps a ceremonial and quasi-juridical space, according to more recent literature"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "The cathedral classified among the historic monuments of France in 1840"
+      - "Canonised by the Grivot–Zarnecki monograph (1960–61), prefaced by Paul Deschamps, with photographs by Gérard Franceschi"
+      - "André Malraux reportedly called him 'a Romanesque Cézanne'; Time magazine used the phrase as its headline on 3 March 1961"
+      - "The Eve compared with El Greco and Gauguin by Porter; celebrated as the first large-scale nude in monumental European sculpture since antiquity"
+      - "Seidel's critique (1999) made the invention of Gislebertus visible; her patron thesis was received sceptically, by Diebold and in Verzar's review"
+      - "Recent French scholarship concentrates on the function of the portals and on the programme rather than on his identity"
+      - "Autun and Vézelay point forward to the column-statues of early Gothic"
 
 scholars:
   - title: "Diebold, William J."
@@ -76,7 +119,7 @@ scholars:
 
 ## Introduction
 
-Few names in the history of medieval art carry the mythic charge of *Gislebertus.* Carved in bold Roman capitals along the lower edge of the mandorla that frames the enthroned Christ of the Last Judgment tympanum at the cathedral of Saint-Lazare in Autun, the two words *GISLEBERTVS HOC FECIT* — "Gislebertus made this" — have for more than a century been read as the proud signature of a lone genius, a Romanesque master who supposedly stepped out of the anonymity that shrouds nearly all twelfth-century craftsmen to claim his masterpiece. On this reading, Gislebertus becomes the exception that proves the rule: the one Burgundian sculptor whose name we know, and to whom, by extension, an entire cathedral's worth of carving — tympanum, lintel, and dozens of historiated capitals — can be attributed.
+Few names in the history of medieval art carry the mythic charge of *Gislebertus.* Carved in bold Roman capitals along the lower edge of the mandorla that frames the enthroned Christ of the Last Judgment tympanum at the [cathedral of Saint-Lazare in Autun](/Content/Churches/Autun-Cathedral.html), the two words *GISLEBERTVS HOC FECIT* — "Gislebertus made this" — have for more than a century been read as the proud signature of a lone genius, a Romanesque master who supposedly stepped out of the anonymity that shrouds nearly all twelfth-century craftsmen to claim his masterpiece. On this reading, Gislebertus becomes the exception that proves the rule: the one Burgundian sculptor whose name we know, and to whom, by extension, an entire cathedral's worth of carving — tympanum, lintel, and dozens of historiated capitals — can be attributed.
 
 This essay sets out to examine that legend critically. It treats "Gislebertus" less as a settled biographical fact than as a problem — epigraphic, historiographic, and art-historical — that opens onto the whole world of Saint-Lazare: the Gallo-Roman city that framed it, the cult of Lazarus that occasioned it, the Cluniac architectural culture that shaped it, the extraordinary carvings that adorn it, and the modern scholarship that reconstructed, mythologised, and then contested the figure to whom those carvings are ascribed. Throughout, the aim is to keep three registers of knowledge distinct: what is documented or physically certain; what constitutes broad scholarly consensus; and what remains hypothesis or live debate. Where popular accounts and even some scholarly ones have repeated errors — the uncritical assumption that the inscription is an artist's signature, the romantic invention of a biography for Gislebertus, or the misdating of individual elements — these will be flagged rather than reproduced. The three scholars whose work most directly structures the modern understanding of Gislebertus — [Denis Grivot](/scholars.html#grivot-denis) and [George Zarnecki](/scholars.html#zarnecki-george), whose 1960 monograph created the canonical portrait of the sculptor, and [Linda Seidel](/scholars.html#seidel-linda), whose 1999 study dismantled it — recur throughout as the principal interlocutors.
 

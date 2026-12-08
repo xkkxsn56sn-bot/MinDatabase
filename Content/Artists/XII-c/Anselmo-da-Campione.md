@@ -5,84 +5,94 @@ subtitle: Campionese master of Romanesque sculpture and architecture at Modena C
 dates: c. 1130-1145 - c. 1235
 
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Also known as
-        value: Magister Anselmus de Campilione
-      - label: Primary role
-        value: Sculptor, architect, and workshop master
-      - label: Origin
-        value: Campione d'Italia, in the diocese of Como
-      - label: Period
-        value: XII-XIII century (Romanesque to early Gothic transition)
-      - label: Core geographic orbit
-        value: Modena, with workshop-related attributions in Milan and Parma
+      - label: "Name"
+        value: "Anselmo da Campione"
+      - label: "Origin"
+        value: "Campione d'Italia, near Lake Lugano, then in the diocese of Como"
+      - label: "Activity"
+        value: "Sculptor and architect, leading master of a Campionese family workshop"
+      - label: "Main site"
+        value: "Modena Cathedral, where a “perpetual” contract bound him and his descendants to the works"
+      - label: "Documents"
+        value: "Contracts with Modena Cathedral, renewed by his descendants in 1244; his date of birth, his parents and the circumstances of his death are not recorded"
 
-  - title: Chronology
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "Little is known of his private life; his date of birth and the names of his parents are not preserved"
+      - "Known as a sculptor and architect; no painting by him is documented"
+      - "His sons Alberto, Jacopo and Ottavio and his descendant Enrico continued the workshop; the entry calls Enrico his grandson in one passage and his great-grandson in others"
+      - "The works in Milan and Parma are associated with his workshop, not documented as his own"
+
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Birth
-        value: Likely between 1130 and 1145 (undocumented)
-      - label: Main activity in Modena
-        value: From the 1160s through the early XIII century (workshop phase)
-      - label: Porta Regia campaign
-        value: Commonly placed between 1209 and 1231 within Campionese operations
-      - label: Death
-        value: Conventionally around 1235
-      - label: Posthumous continuity
-        value: Contracts and cathedral work renewed by descendants in 1244
+      - label: "Between 1130 and 1145"
+        value: "Likely period of his birth at Campione; the date is unrecorded"
+      - label: "From the 1160s"
+        value: "Active at Modena Cathedral, probably while coordinating assistants at other sites"
+      - label: "1175–1184"
+        value: "Passion reliefs on the parapet of the pontile, Modena Cathedral"
+      - label: "1190–1208"
+        value: "The massaro Alberto directs the works at Modena Cathedral"
+      - label: "1208–1225"
+        value: "The massaro Bozzalino is active; he commissions the ambone on the left side of the pontile"
+      - label: "Around 1235"
+        value: "Conventional date of his death"
+      - label: "1244"
+        value: "Enrico di Ottavio renews the “perpetual” contract with Modena Cathedral"
+      - label: "1386–1638"
+        value: "Santa Maria Maggiore in Milan is demolished in phases; the reliefs of saints are reused in the new cathedral"
 
-  - title: Family and Workshop
+  - title: "KEY WORKS"
     list:
-      - Sons documented in tradition: Alberto, Jacopo, and Ottavio
-      - Grandson named in workshop continuity: Enrico
-      - Multi-generational Campionese workshop structure
-      - Kinship and apprenticeship operated together in production
-      - Long-term contractual ties to the Modena cathedral fabbrica
+      - "Passion reliefs on the parapet of the pontile (Last Supper, Kiss and Arrest, Christ before Pilate, Christ carrying the Cross), marble, 1175–1184, Modena Cathedral"
+      - "Pulpit with Christ enthroned and the symbols of the evangelists, Modena Cathedral"
+      - "Ambone on the left side of the pontile, commissioned by the massaro Bozzalino and credited to Anselmo and at least one of his sons"
+      - "Porta Regia, opening onto Piazza Grande, Modena Cathedral; the Campionesi were also responsible for the Porta dei Principi"
+      - "Rose window on the façade of Modena Cathedral"
+      - "Two reliefs with four standing saints or apostles each, from Santa Maria Maggiore, now in Milan Cathedral (associated with his workshop)"
+      - "Arca under the high altar of Parma Cathedral (associated with his workshop)"
 
-  - title: Patrons
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - Cathedral chapter and ecclesiastical administration of Modena
-      - Massari (including Alberto and Bozzalino in the documented narrative)
-      - Urban and communal elites supporting major campaigns
-      - Indirect civic patronage through cathedral-centered identity politics
+      - "Workshop attribution of the pontile and related reliefs: a debate opened by De Francovich"
+      - "The Apostles in Milan and the arca in Parma: associated with his workshop and attributed to Anselmo or his immediate followers"
+      - "The ambone: credited to Anselmo and at least one of his sons"
+      - "Travel to Provence: suggested by style, but documentary evidence for it is lacking"
 
-  - title: Artistic Profile
+  - title: "STYLE AND FORMATION"
     list:
-      - Romanesque monumental clarity with progressive linear refinement
-      - Strong architectural integration of relief, portal, and liturgical space
-      - Narrative compression in Passion and apostolic cycles
-      - Campionese workshop language balancing Lombard mass and Provençal line
-      - Transitional role in the shift toward early Gothic solutions
+      - "Formed in the Lombard Romanesque tradition of the maestri comacini"
+      - "Lombard massiveness combined with Provençal linear elegance, as critics have noted"
+      - "Robust figures with bold, incised folds, kept subordinate to the architectural frame"
+      - "Compact narrative scenes in shallow space, framed by arches and read in sequence"
+      - "Sculpture integrated with architecture and liturgy in portals, pontile, pulpit and choir"
+      - "His work at Modena extends the earlier building of Lanfranco"
 
-  - title: Key Works and Attributions
+  - title: "PATRONAGE AND SETTING"
     list:
-      - Pontile and Passion reliefs, Modena Cathedral (late XII century context)
-      - Ambone linked to Bozzalino patronage (early XIII century context)
-      - Porta Regia, Modena Cathedral, within Campionese campaign
-      - Apostolic figures associated with Milan cathedral context
-      - Arca under the high altar associated with Parma cathedral context
+      - "The ecclesiastical administration of Modena Cathedral: bishops, chapter and massari"
+      - "The massaro Alberto, named in the foundational contract with the Campionesi"
+      - "The massaro Bozzalino, patron of the ambone"
+      - "The urban elite and the communal authorities of Modena, as indirect patrons"
+      - "Bishops and chapters at Milan and Parma, for works associated with his workshop"
 
-  - title: Historical Significance
+  - title: "RECEPTION AND LEGACY"
     list:
-      - Central Campionese master in the long Modena building campaign
-      - Key mediator between Wiligelmic inheritance and later Campionese phases
-      - Workshop model with regional influence across Lombardy and Emilia
-      - Important case study for patronage, liturgy, and urban identity in medieval sculpture
-
-  - title: Related Entries
-    links:
-      - title: Wiligelmo
-        url: "/Content/Artists/XI-c/Wiligelmo.html"
-      - title: Giovanni di Ugo da Campione
-        url: "/Content/Artists/XIV-c/Giovanni-di-Ugo-da-Campione.html"
+      - "His sons and descendants lead the workshop by the 1240s and renew the contract with Modena Cathedral in 1244"
+      - "Studied by De Francovich, Salvini and Quintavalle, whose research defines the core of modern scholarship on him"
+      - "Salvini and Quintavalle stress the role of the Campionese masters in the transition from Romanesque to early Gothic"
+      - "The reliefs from Santa Maria Maggiore, reused in Milan's Gothic cathedral, give his work a second life"
+      - "His work is said to have influenced Romanesque and early Gothic painting in northern Italy"
 
 scholars:
-  - title: Geza de Francovich
+  - title: "De Francovich, Géza"
     url: "/scholars.html#de-francovich-geza"
-  - title: Roberto Salvini
-    url: "/scholars.html#salvini-roberto"
-  - title: Arturo Carlo Quintavalle
+  - title: "Quintavalle, Arturo Carlo"
     url: "/scholars.html#quintavalle-arturo-carlo"
+  - title: "Salvini, Roberto"
+    url: "/scholars.html#salvini-roberto"
 ---
 
 Little is known of *Anselmo da Campione*’s private life, yet the available evidence situates him firmly within a tightly knit, multi‑generational community of stone masons and sculptors originating from the small Lombard enclave of Campione d’Italia, near Lake Lugano. His precise date of birth remains unrecorded, though scholars generally place his birth in the second quarter of the twelfth century, likely between 1130 and 1145, in the village of Campione itself, then part of the diocese of Como. His family background is typically described as that of a local lapideus or tagliapietre, embedded in the long‑established tradition of itinerant stone‑working workshops that roamed northern Italy during the Romanesque period.
@@ -161,7 +171,7 @@ Modern scholarship on Anselmo da Campione and the maestri Campionesi has develop
 
 Within this historiography, De Francovich's work remains crucial because it treated attribution not as a closed stylistic verdict but as a historical problem shaped by chronology, workshop organization, and the mobility of sculptors across Lombardy and Emilia. His proposals on the pontile and related reliefs encouraged later scholars to read Campionese production as a collaborative system rather than as a sequence of isolated signatures. In practical terms, this shifted attention from single masterpieces to the technical and iconographic coherence of entire building campaigns.
 
-Salvini, by contrast, strengthened the comparative dimension of the field, placing Modena in relation to wider currents of European Romanesque sculpture and insisting on the importance of visual language, spatial function, and liturgical setting. His studies on Wiligelmo and on Modena Cathedral offered a framework in which Anselmo's interventions could be measured against both earlier Modenese sculptural traditions and broader transalpine developments. This approach has remained influential for scholars who analyze Campionese works through both local fabric and international stylistic exchange.
+Salvini, by contrast, strengthened the comparative dimension of the field, placing Modena in relation to wider currents of European Romanesque sculpture and insisting on the importance of visual language, spatial function, and liturgical setting. His studies on [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) and on Modena Cathedral offered a framework in which Anselmo's interventions could be measured against both earlier Modenese sculptural traditions and broader transalpine developments. This approach has remained influential for scholars who analyze Campionese works through both local fabric and international stylistic exchange.
 
 Quintavalle's contribution further consolidated a workshop-centered reading of Anselmo by connecting documentary evidence, construction chronology, and iconographic program into a single interpretive model. His emphasis on the <em>officina</em>, the operative workshop as a multi-generational organism, has been especially important for understanding how Campionese production could maintain continuity while adapting to new architectural and theological demands. Taken together, these lines of research by De Francovich, Salvini, and Quintavalle define the core scholarly matrix through which Anselmo da Campione is studied today.
 

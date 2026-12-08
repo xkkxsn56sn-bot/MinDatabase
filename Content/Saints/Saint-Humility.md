@@ -4,84 +4,94 @@ title: Saint Humility (Umiltà da Faenza)
 subtitle: Vallombrosan anchoress, abbess, foundress, and attributed author of Latin sermons
 dates: "c. 1226 - 22 May 1310"
 century: "XIII"
+
 meta:
-  - title: IDENTITY
+  - title: "CORE DATA"
     pairs:
-      - label: Name
-        value: Umiltà da Faenza; Latin - Humilitas
-      - label: Birth name
-        value: Rosanese Negusanti (traditional attribution)
-      - label: Historical profile
-        value: Wife turned nun, anchoress, abbess, and foundress of Vallombrosan female houses
-      - label: Religious affiliation
-        value: Vallombrosan reform branch within the Benedictine family
-      - label: Feast day
-        value: 22 May
-      - label: Cult status
-        value: Long-standing local cult; formally confirmed in the early modern period (traditionally 1720)
+      - label: "Name"
+        value: "Umiltà (Humility), the religious name received at Santa Perpetua; Latinised as Humilitas"
+      - label: "Birth name"
+        value: "Rosanese Negusanti, according to the tradition; the name appears with orthographic variation"
+      - label: "Order"
+        value: "Vallombrosan, a reform congregation within the Benedictine family; regarded as foundress of its female branch"
+      - label: "Feast day"
+        value: "22 May"
+      - label: "Title"
+        value: "Commonly called 'Beata' (Blessed); sometimes styled 'Santa' in devotional and popular contexts"
+      - label: "Sources"
+        value: "Two Latin Vitae and a small corpus of Latin sermones, both edited critically by Adele Simonetti"
 
-  - title: CHRONOLOGY
-    pairs:
-      - label: Birth
-        value: "Traditionally c. 1226, Faenza (hagiographic reckoning)"
-      - label: Marriage and family life
-        value: Married to Ugolotto (tradition); two children, both deceased young
-      - label: Conversion
-        value: Husband's grave illness and mutual renunciation of married life
-      - label: Early religious life
-        value: Entry at Santa Perpetua near Faenza; receives name Umiltà
-      - label: Anchoritic phase
-        value: Enclosed near Sant'Apollinare, Faenza, traditionally about 12 years
-      - label: Monastic foundations
-        value: Female Vallombrosan houses at/near Faenza and later Florence (San Giovanni Evangelista)
-      - label: Death
-        value: "22 May 1310, Florence (traditional date)"
-      - label: Ecclesiastical confirmation
-        value: "Traditionally 1720, with terminology varying across sources"
-
-  - title: GEOGRAPHY
+  - title: "IDENTITY AND LIMITS"
     list:
-      - Faenza (birth tradition; early life; conversion context)
-      - Santa Perpetua near Faenza (early monastic phase)
-      - Sant'Apollinare, Faenza (anchoritic enclosure)
-      - Vallombrosa (institutional orbit of the order)
-      - Florence (foundation of San Giovanni Evangelista; death; long-term cult center)
-      - Uffizi, Florence and Gemaldegalerie, Berlin (dispersed Lorenzetti panels)
+      - "Everything known of her descends from two Latin Vitae, two redactions of a single Vallombrosan hagiographic tradition"
+      - "The evidence is internal to the cult: there is no contemporary chronicle, no dated charter and no autograph document"
+      - "The authorship of the Vitae is not securely established; they are best described as anonymous works of the Vallombrosan milieu, composed in the decades after her death"
+      - "The birth year 1226 rests on hagiographic reckoning; ages, intervals and the sequence of foundations are provisional"
+      - "The names, the families and the social setting may be accepted with reasonable confidence"
+      - "The relation of the sermones to the historical woman is contested"
 
-  - title: PRIMARY SOURCES
-    links:
-      - title: Two Latin Vitae (Vallombrosan redactions; critical edition by Adele Simonetti)
-      - title: Latin sermones attributed to Umiltà (critical edition by Adele Simonetti)
-      - title: Acta Sanctorum (Bollandist compilations)
-      - title: Bibliotheca Sanctorum (reference tradition)
-    note: Documentation is internally produced by the cult tradition; source-critical reading is necessary for all biographical claims.
-
-  - title: RESEARCH THEMES
-    list:
-      - Hagiography and source criticism in late medieval Italy
-      - Female religious authority, enclosure, and institutional leadership
-      - Women's Latinity and attributed preaching corpora
-      - Vallombrosan monastic reform and female branches
-      - Sanctity, miracle narratives, and posthumous cult formation
-      - Trecento vita-panels and visual hagiography
-      - Pietro Lorenzetti attribution, dating debates, and panel reconstruction
-
-  - title: VISUAL DOSSIER
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Major monument
-        value: Dismembered vita altarpiece attributed to Pietro Lorenzetti
-      - label: Original context
-        value: Convent of San Giovanni Evangelista, Florence
-      - label: Current holdings
-        value: Uffizi (Florence) and Gemaldegalerie (Berlin)
-      - label: Core issues
-        value: Contested dating, attribution debates, and reconstruction of original narrative sequence
+      - label: "Around 1226"
+        value: "Born in Faenza into the Negusanti family, according to the received tradition"
+      - label: "Married life"
+        value: "Married to Ugolotto of the Caccianemici; two children, both of whom died in infancy or early childhood"
+      - label: "Conversion"
+        value: "Her husband's grave illness leads to a mutual resolution to enter religious life; she enters the double monastery of Santa Perpetua near Faenza and takes the name Umiltà"
+      - label: "Some twelve years"
+        value: "Enclosed as an anchoress in a cell adjoining the church of Sant'Apollinare in Faenza; the tradition places the gift of Latin in this period"
+      - label: "Later decades of the century"
+        value: "Leaves the anchorhold and founds a community of nuns near Faenza, associated in the sources with Santa Maria Novella (the name varies)"
+      - label: "Later"
+        value: "Moves to Florence and founds the monastery of San Giovanni Evangelista"
+      - label: "22 May 1310"
+        value: "Death in Florence, according to the tradition; the day becomes her feast"
+      - label: "1316 or around 1341"
+        value: "Competing dates for the Lorenzetti altarpiece, partly based on readings of its inscription"
+      - label: "1720"
+        value: "Confirmation of her cult, according to the tradition; the juridical character of the act should be verified"
 
-  - title: HISTORIOGRAPHICAL NOTES
-    paragraphs:
-      - Modern work on Umiltà depends on critical philology of the Vitae and sermones and on close separation of documented data from hagiographic topoi.
-      - Claims about chronology, juridical status of cult confirmation, and sermon count remain partly provisional and should be cited with explicit source control.
-      - Art-historical interpretation of the Lorenzetti ensemble must distinguish secure evidence from reconstruction hypotheses.
+  - title: "KEY WORKS"
+    list:
+      - "Two Latin Vitae in two redactions (critical edition by Adele Simonetti); a manuscript in Florence, Biblioteca Riccardiana, cod. 271"
+      - "Latin sermones attributed to her, conventionally around nine (critical edition by Adele Simonetti)"
+      - "Altarpiece of the Blessed Humility with scenes from her life, attributed to Pietro Lorenzetti, made for San Giovanni Evangelista in Florence; the central image and most scenes in Florence, Gallerie degli Uffizi"
+      - "Two scenes in Berlin, Staatliche Museen, Gemäldegalerie: The Blessed Humility Heals a Sick Nun (1077) and The Miracle of the Ice (1077A)"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Date of the altarpiece: an inscription read by some as 1316; others argue for a date around 1341; the question is unresolved"
+      - "Attribution of the altarpiece to Pietro Lorenzetti: the prevailing view, but debated; workshop participation is not excluded"
+      - "Reconstruction of the altarpiece: the number and order of the scenes, and their division between Florence and Berlin, remain a hypothesis"
+      - "Number of the sermones: traditionally nine, but some accounts give a larger total"
+      - "Authorship of the sermones: her own teaching, a Latin version by her circle, or texts composed in her voice"
+      - "Authorship of the Vitae: associated with figures close to her community, but not securely established"
+      - "Name of the first foundation near Faenza (Santa Maria Novella): it varies in the sources"
+      - "Title: 'Beata' or 'Santa'; the juridical character of the act of 1720 is uncertain"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "A progressive ascent through stricter forms of religious life: marriage, conversion, double monastery, anchorhold, foundations"
+      - "Said to be unlettered; the tradition presents her Latin as a miraculous gift received during her enclosure"
+      - "The sermones are contemplative and monastic discourses, close to monastic lectio and collation, not public homilies"
+      - "The altarpiece is a vita-panel: a central image of the standing saint framed by small narrative scenes"
+      - "Iconography: the habit of her order and the book; possibly the crozier and a model of a church or monastery"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Faenza, a communal city of the Romagna caught in the conflicts of Guelfs and Ghibellines; her family belonged to its elite"
+      - "The double monastery of Santa Perpetua near Faenza; the church of Sant'Apollinare, a Benedictine establishment"
+      - "The Vallombrosan Order, founded by John Gualbert in the eleventh century, with its mother house at Vallombrosa"
+      - "San Giovanni Evangelista in Florence, her second foundation, for which the altarpiece was made by or for the convent"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "A cult above all Vallombrosan and Florentine, centred on her body, her relics and her miracles"
+      - "Miracles of provision, healing and spiritual gifts gathered in the Vitae; some shown in the altarpiece"
+      - "Known earlier through the Acta Sanctorum of the Bollandists and the Bibliotheca Sanctorum; an entry in the Dizionario Biografico degli Italiani"
+      - "Simonetti's editions are now the foundation of modern study"
+      - "A case in modern research on women's preaching, Latinity and religious authority"
+      - "The altarpiece is one of the fullest surviving vita-panels dedicated to a female saint"
 
 scholars:
   - title: "Simonetti, Adele"

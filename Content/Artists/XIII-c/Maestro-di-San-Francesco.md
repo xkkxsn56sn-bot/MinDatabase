@@ -5,107 +5,120 @@ subtitle: "Anonymous Duecento master of Franciscan painting active between Assis
 dates: "active c. 1250-1280 (last dated work: 1272)"
 
 meta:
-  - title: "IDENTITY"
+  - title: "CORE DATA"
     pairs:
-      - label: "Conventional designation"
-        value: "Maestro di San Francesco (Master of Saint Francis)"
-      - label: "Name origin"
-        value: "Coined by Heinrich Thode (1885) from the panel of Saint Francis with Two Angels at Santa Maria degli Angeli, Assisi"
-      - label: "Attribution status"
-        value: "Anonymous master reconstructed through stylistic and iconographic analysis"
-      - label: "Primary role"
-        value: "Panel painter, fresco painter, and workshop leader; probable designer of stained-glass cartoons"
+      - label: "Name"
+        value: "Maestro di San Francesco (Master of Saint Francis), a name coined by Heinrich Thode in 1885"
+      - label: "Name-piece"
+        value: "Saint Francis with Two Angels, tempera and gold leaf on panel, 107 x 57 cm. Assisi, Museo della Porziuncola at Santa Maria degli Angeli; recorded by Thode in the sacristy of Santa Maria degli Angeli"
+      - label: "Activity"
+        value: "Assisi and Perugia, between approximately 1250 and 1280"
+      - label: "Media"
+        value: "Fresco, tempera and gold on panel, and designs for stained glass (attributed)"
+      - label: "Documents"
+        value: "None: no contract, notarial act, testament or guild record naming him has been identified"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "An art-historical construction: works of coherent style and shared iconography grouped under one conventional name"
+      - "His given name, family, birth and death are unknown; the date 1272 on the Perugia Crucifix is the last firm anchor of his career"
+      - "Possibly a member of the Franciscan Order ('forse un religioso', as Italian critics have phrased it); the hypothesis is not proved"
+      - "The head of a workshop: collaborators are distinguished in the Lower Church cycle, among them a 'Maestro dei Funerali'"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Floruit"
-        value: "c. 1250-1280"
-      - label: "Assisi phase"
-        value: "c. 1260-1265, Lower Basilica narrative cycle; related activity in Upper Basilica glass campaigns"
-      - label: "Perugia phase"
-        value: "c. 1272, Crucifix and double-sided high-altar polyptych for San Francesco al Prato"
-      - label: "Last secure date"
-        value: "1272 (Perugia Crucifix inscription/date)"
-      - label: "Death"
-        value: "Unknown; likely after 1272"
-
-  - title: "LOCATION"
-    list:
-      - "Assisi (Basilica of San Francesco; Santa Maria degli Angeli/Porziuncola context)"
-      - "Perugia (San Francesco al Prato; Galleria Nazionale dell'Umbria)"
-      - "Umbrian regional network (probable workshop diffusion to nearby centers)"
-      - "Possible formative links to Pisa and broader central Italian itinerant workshop circuits"
-
-  - title: "PATRONAGE"
-    list:
-      - "Franciscan Order (Friars Minor) as principal institutional patron"
-      - "Basilica of San Francesco at Assisi: major theological-narrative commissions"
-      - "Franciscan church of San Francesco al Prato, Perugia: liturgical high-altar ensemble"
-      - "Papal-Franciscan devotional framework (including Gregory IX's stigmata authentication tradition)"
-
-  - title: "ARTISTIC PROFILE"
-    list:
-      - "Transforms giuntesque Italo-Byzantine language into an emotionally charged Franciscan narrative style"
-      - "Strong pathos in Passion scenes; typological pairing of vita Christi and vita Francisci"
-      - "Bold chromatic contrasts and highly energized contour drawing"
-      - "Synthesis of Byzantine figural conventions and Gothic decorative vocabularies"
-      - "Workshop-based production with distinguishable collaborator hands"
-
-  - title: "MEDIA AND TECHNIQUE"
-    list:
-      - "Tempera and gold on wood panel"
-      - "Monumental fresco (Lower Church cycle at Assisi)"
-      - "Design/participation in stained-glass programs (Upper Church at Assisi, attributed sphere)"
-      - "Complex liturgical furnishing (double-sided altarpiece and processional/double-sided crucifix types)"
+      - label: "c. 1220–1235"
+        value: "Possible birthdate, if the hypothesis of Pisan origins is accepted"
+      - label: "c. 1255"
+        value: "Saint Francis with Two Angels for the Porziuncula, the earliest surviving work attributed to him"
+      - label: "c. 1260–1265"
+        value: "Fresco cycle in the nave of the Lower Church of San Francesco, Assisi"
+      - label: "After c. 1265"
+        value: "Stained glass of the Upper Church at Assisi attributed to his workshop; the Golden Legend gives a terminus post quem"
+      - label: "c. 1265–70"
+        value: "Crucifix now in the National Gallery, London (NG6361), dated by the National Gallery"
+      - label: "1272"
+        value: "Painted Cross for San Francesco al Prato, Perugia, dated by an inscription that names the pontificate of Gregory X"
+      - label: "c. 1272"
+        value: "Double-sided polyptych for the high altar of San Francesco al Prato; processional cross now in the Galleria Nazionale dell'Umbria"
+      - label: "After 1272"
+        value: "Very close followers continue to work in his style; he probably stopped painting in the 1270s or at the latest the early 1280s"
+      - label: "1403"
+        value: "The polyptych of San Francesco al Prato is replaced by a new altarpiece"
+      - label: "1885"
+        value: "Heinrich Thode records the Saint Francis panel at Santa Maria degli Angeli and names the master"
+      - label: "1921"
+        value: "Three polyptych panels sold through the Arciconfraternita della Pietà del Camposanto Teutonico in Rome; they are now in New York and Washington"
+      - label: "1965"
+        value: "The London Crucifix acquired by the National Gallery"
 
   - title: "KEY WORKS"
     list:
-      - "Saint Francis with Two Angels, c. 1255, Museo della Porziuncola, Santa Maria degli Angeli, Assisi"
-      - "Lower Basilica fresco cycle, c. 1260-1265, Basilica di San Francesco, Assisi"
-      - "Crucifix (London), c. 1265-1270, National Gallery, London"
-      - "Crucifix (Perugia), dated 1272, Galleria Nazionale dell'Umbria"
-      - "Double-sided polyptych fragments from San Francesco al Prato, c. 1272, now dispersed across Perugia, Assisi, New York, and Washington"
+      - "Saint Francis with Two Angels, c. 1255, Assisi, Museo della Porziuncola, Santa Maria degli Angeli"
+      - "Five Passion scenes and five scenes from the life of Saint Francis, c. 1260–1265, frescoes in the nave of the Lower Church, San Francesco, Assisi"
+      - "Stained glass windows of the nave and right transept, Upper Church, San Francesco, Assisi (attributed to his workshop)"
+      - "Crucifix, c. 1265–70, London, National Gallery (NG6361), once double-sided"
+      - "Painted Cross, 1272, from San Francesco al Prato, Perugia, Galleria Nazionale dell'Umbria"
+      - "Double-sided polyptych from the high altar of San Francesco al Prato, c. 1272, panels in Perugia, Assisi, New York and Washington"
+      - "Processional cross, c. 1272, Perugia, Galleria Nazionale dell'Umbria, from Santa Maria della Misericordia"
 
-  - title: "PROVENANCE AND DISPERSAL"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Major Perugian polyptych dismantled in late medieval/early modern phases and dispersed"
-      - "Fragments now split among multiple museum collections in Italy and the United States"
-      - "Reconstruction advanced by modern scholarship through panel joins, iconography, and liturgical context"
+      - "Origin: Pisan for some scholars, from his affinities with the workshop of Giunta Pisano; trained in Umbria for others"
+      - "Membership of the Franciscan Order: suggested by several Italian critics, without proof"
+      - "Stained glass of the Upper Church at Assisi: argued by Marchini and Romano, but less universally accepted than the fresco cycle"
+      - "Lower Church cycle: the Renunciation and the Dream of Innocent III given to a collaborator, and the Funeral to a more summary hand"
+      - "Date of the Lower Church cycle: long debated; a broad consensus now places it after Bonaventure's election in 1258, around 1260 to 1263"
+      - "Processional cross in Perugia: attributed to the master or a very close follower; the most recent studies confirm the attribution"
+      - "Identification with an anonymous collaborator of the early campaigns at Assisi: speculation without conclusive evidence"
 
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Foundational painter for Franciscan visual theology before Cimabue and Giotto"
-      - "Crucial transitional figure in late Duecento central Italian painting"
-      - "Key agent in shaping the emotional language of Passion imagery in Umbrian-Tuscan contexts"
-      - "Major catalyst for later Trecento developments in narrative and devotional art"
+      - "Probably trained in the workshop of Giunta Pisano; for Serena Romano his art is an important evolution of Giunta's manner"
+      - "A rapid, often heavy line and vivid colours placed side by side 'a intarsio'"
+      - "Theatrical expression of grief, as in the swooning Virgin of the Lamentation in the Lower Church"
+      - "Byzantine conventions, such as gold ground and chrysography, joined to Gothic decoration of Franco-English, late Norman type"
+      - "Possible knowledge of Byzantine provincial painting such as Nerezi and Peć, according to Romano"
+      - "Comparisons with manuscript illumination, drawn by Pietro Toesca in 1927"
+      - "Greater gravity in the Perugia panels, which Romano links to Nicola Pisano's Arca di San Domenico (1265)"
+      - "The Christus patiens with closed eyes and bowed head, and Saint Francis kneeling at the foot of the cross"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Giunta Pisano"
-        url: "/Content/Artists/XIII-c/Giunta-Pisano.html"
-      - title: "Cimabue"
-        url: "/Content/Artists/XIII-c/Cimabue.html"
-      - title: "Pietro Cavallini"
-        url: "/Content/Artists/XIII-c/Pietro-Cavallini.html"
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "So far as the surviving record shows, he worked only within the orbit of the Franciscan Order"
+      - "Assisi: the friars of the Porziuncula and the Basilica of San Francesco, a papal basilica"
+      - "The Saint Francis panel carries a text from the bull of 1237 in which Gregory IX defended the stigmata"
+      - "The Lower Church cycle follows the Vita secunda of Thomas of Celano and was almost certainly commissioned by the Franciscan general chapter or its representatives"
+      - "Perugia: the Franciscan community of San Francesco al Prato, for the Painted Cross and the double-sided high altarpiece"
+      - "The double-sided altarpiece answered a choir placed behind the high altar (Donal Cooper, 2001)"
+      - "The processional cross may come from a Perugian lay confraternity; it was recorded in the nineteenth century at Santa Maria della Misericordia"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "His workshop dispersed towards the neighbouring Umbrian centres; very close followers worked on after 1272"
+      - "Italian sources see his influence on Cimabue; the National Gallery, London, suggests that he may have influenced Duccio and other Sienese painters"
+      - "Seen by Joanna Cannon and Serena Romano as a transitional figure between Byzantine painting and Cimabue"
+      - "The Perugia polyptych reconstructed by Garrison and others, and by Dillian Gordon in the Burlington Magazine (1982)"
+      - "Panels of the polyptych now divided among Perugia, Assisi, the Metropolitan Museum of Art in New York and the National Gallery of Art in Washington"
 
 scholars:
-  - title: "Thode, Heinrich"
-    url: "/scholars.html#thode-heinrich"
   - title: "Cannon, Joanna"
     url: "/scholars.html#cannon-joanna"
-  - title: "Romano, Serena"
-    url: "/scholars.html#romano-serena"
-  - title: "Toesca, Pietro"
-    url: "/scholars.html#toesca-pietro"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
   - title: "Gordon, Dillian Rosalind"
     url: "/scholars.html#gordon-dillian-rosalind"
+  - title: "Romano, Serena"
+    url: "/scholars.html#romano-serena"
+  - title: "Thode, Heinrich"
+    url: "/scholars.html#thode-heinrich"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
 ---
 
 The *Maestro di San Francesco*, designated in Italian scholarship as *Maestro di S. Francesco* and rendered in anglophone literature as the Master of Saint Francis, stands as one of the most consequential and yet most irreducibly anonymous figures in the history of thirteenth-century Italian painting. His very identity is a scholarly construction, the product of art-historical inference rather than archival documentation, and his biography must therefore be reconstructed through stylistic analysis, iconographic interpretation, and the historical circumstances of his commissions rather than through any surviving documentary record that names him directly.
 
-The denomination by which he is universally known was coined in 1885 by the German art historian [Heinrich Thode](/scholars.html#thode-heinrich), who associated several works of coherent style and shared iconographic vocabulary under the rubric of a single master, deriving the name from a panel painting of *Saint Francis with Two Angels* then preserved in the sacristy of Santa Maria degli Angeli in Assisi. As an anonymous master, he was almost certainly active in the third quarter of the thirteenth century, with scholarly consensus placing the arc of his career between approximately 1250 and 1280. Hypotheses regarding his place of birth have varied considerably across more than a century of art-historical debate: some scholars have proposed Pisan origins, citing formal and stylistic affinities with the Pisan pictorial tradition and in particular with the workshop of Giunta Pisano, while others have emphasized his thorough assimilation of Umbrian artistic culture and suggested that his training, if not his birth, was solidly rooted in Umbria.
+The denomination by which he is universally known was coined in 1885 by the German art historian [Heinrich Thode](/scholars.html#thode-heinrich), who associated several works of coherent style and shared iconographic vocabulary under the rubric of a single master, deriving the name from a panel painting of *Saint Francis with Two Angels* then preserved in the sacristy of Santa Maria degli Angeli in Assisi. As an anonymous master, he was almost certainly active in the third quarter of the thirteenth century, with scholarly consensus placing the arc of his career between approximately 1250 and 1280. Hypotheses regarding his place of birth have varied considerably across more than a century of art-historical debate: some scholars have proposed Pisan origins, citing formal and stylistic affinities with the Pisan pictorial tradition and in particular with the workshop of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html), while others have emphasized his thorough assimilation of Umbrian artistic culture and suggested that his training, if not his birth, was solidly rooted in Umbria.
 
 If the hypothesis of Pisan origins is accepted, one might tentatively propose a birthdate somewhere in the second or third decade of the thirteenth century, perhaps around 1220 to 1235, consistent with a career beginning in earnest by the mid-1250s. The alternative hypothesis, advanced by those who find his formation inseparable from the Umbrian milieu, does not necessarily contradict a Pisan origin, since mobility between artistic centers was entirely normal for a craftsman of his period and attainment. Some scholars, noting that he was possibly a member of the Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> Order itself, *forse un religioso*, as Italian critics have phrased it, have suggested that his formation may have taken place within the walls of a Franciscan house, perhaps combining monastic discipline with artistic apprenticeship in a tradition common among mendicant painters of the Duecento. Whatever his origins, the painter who would later be identified by Thode as the Maestro di San Francesco was formed at a historically remarkable moment:
 
@@ -143,7 +156,7 @@ Whether or not he was formally a member of the Order, the Maestro di San Frances
 
 The question of whether the Maestro di San Francesco had descendants, artistic or biological, is one that can only be addressed through the analysis of later works that show his influence. As already noted, some scholars identify within the fresco cycle at Assisi the hands of several collaborators and minor masters who worked alongside or under the direction of the principal painter, and who subsequently dispersed to work independently in various Umbrian centers. The gradual dissolution of the Assisi workshop, which the same source describes as a process of *rallentamento e progressiva dispersione della bottega originaria verso i centri circonvicini* (slowing and progressive dispersal of the original workshop toward neighboring centers), implies that the Maestro di San Francesco did indeed form a generation of younger painters who carried elements of his style into the wider Umbrian and central Italian pictorial tradition.
 
-The influence of his workshop is detectable in anonymous Umbrian paintings of the 1270s and 1280s, in works associated with Perugia and Gubbio, and, most significantly for the subsequent history of Italian art, in the style of Cimabue, whom Italian sources identify as having been influenced by the Maestro di San Francesco. The Maestro's "artistic children," in other words, include some of the most important figures of the subsequent generation of Italian painters, even if the precise mechanisms of transmission remain a subject of ongoing scholarly discussion. The dispersal of the polyptych panels from the high altar of San Francesco al Prato across European and American collections, panels that now reside in Perugia, Assisi, New York, and Washington, is itself a testament to the far-reaching afterlife of his artistic legacy, the scattered fragments of a once-unified commission that continues to attract scholarly attention and to generate new attributions and reattributions.
+The influence of his workshop is detectable in anonymous Umbrian paintings of the 1270s and 1280s, in works associated with Perugia and Gubbio, and, most significantly for the subsequent history of Italian art, in the style of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), whom Italian sources identify as having been influenced by the Maestro di San Francesco. The Maestro's "artistic children," in other words, include some of the most important figures of the subsequent generation of Italian painters, even if the precise mechanisms of transmission remain a subject of ongoing scholarly discussion. The dispersal of the polyptych panels from the high altar of San Francesco al Prato across European and American collections, panels that now reside in Perugia, Assisi, New York, and Washington, is itself a testament to the far-reaching afterlife of his artistic legacy, the scattered fragments of a once-unified commission that continues to attract scholarly attention and to generate new attributions and reattributions.
 
 ## Patrons and Commissions
 

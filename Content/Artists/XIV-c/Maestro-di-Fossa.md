@@ -3,82 +3,130 @@ layout: entry
 title: Maestro di Fossa
 subtitle: Anonymous sculptor-painter of the Spoletan Trecento and master of the Fossa tabernacle
 dates: "active c. 1330s–1350s; identity and death unknown"
+
 meta:
-  - title: IDENTITY
+  - title: "CORE DATA"
     pairs:
-      - label: Designation
-        value: Maestro di Fossa (Master of Fossa)
-      - label: Status
-        value: Anonymous artist reconstructed entirely from style and attributed works
-      - label: Geographic attribution
-        value: Spoletan artist active across southern Umbria and Abruzzo
-      - label: Documentary status
-        value: No surviving archival identity, contract, or signed work
-      - label: Eponymous place
-        value: Fossa, near L'Aquila, from the wooden tabernacle preserved in Santa Maria ad Cryptas
+      - label: "Name"
+        value: "Maestro di Fossa (Master of Fossa), a critical label and not a name, from Fossa, a village in the Aterno valley south-east of L'Aquila"
+      - label: "Name-piece"
+        value: "Carved and painted wooden tabernacle of the Virgin and Child (Madonna di Fossa), from Santa Maria ad Cryptas, Fossa. L'Aquila, Museo Nazionale d'Abruzzo (MuNDA), inv. 1148"
+      - label: "Origin"
+        value: "A Spoletan artist, by the consensus of modern scholarship, active across southern Umbria and Abruzzo"
+      - label: "Activity"
+        value: "First half of the fourteenth century; mature period in the 1330s–1350s"
+      - label: "Documents"
+        value: "None: no document, inscription, contract or signed work names him"
 
-  - title: KEY WORKS
+  - title: "IDENTITY AND LIMITS"
     list:
-      - Madonna di Fossa — carved and painted wooden Virgin and Child, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila
-      - Painted shutters of the Fossa tabernacle — Annunciation, Adoration of the Magi, Presentation in the Temple, Crucifixion, Flagellation, Kiss of Judas; five stolen in 1979 and still lost
-      - Christ blessing — painted cusp of the Fossa tabernacle
-      - Presentation at the Temple — surviving panel from the shutters, now in MuNDA
-      - Madonna di San Silvestro — frequently discussed in the attributional orbit of the master
+      - "A body of works rather than a man: the master is reconstructed entirely from style"
+      - "His name, family, workshop and dates are unknown; the archives of the region were largely destroyed by fires, neglect and earthquakes"
+      - "He is named for the fourteenth-century wooden tabernacle alone, not for the thirteenth-century frescoes of Santa Maria ad Cryptas"
+      - "Whether he was also the sculptor of the wooden images (the Master of the Madonna of the Duomo of Spoleto) is still an open question"
+      - "The boundary between his own works and those of his close followers is uncertain"
 
-  - title: ATTRIBUTION AND STYLE
-    paragraphs:
-      - The master is reconstructed as a regional painter and, possibly, sculptor whose style combines Giottesque structure, Simone Martini's elegance, Pietro Lorenzetti's dramatic density, and an added French or Angevin refinement.
-      - His most characteristic format is the monumental tabernacle with a carved central image and hinged painted wings, a type that belongs to the artistic culture of the "Umbria to the left of the Tiber."
-      - The corpus is defined by delicate facial modelling, soft and luminous colour, courtly drapery, and devotional intensity rather than spatial illusionism.
-      - Whether the painter and sculptor were one person remains an open question in the scholarship.
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1310s or early 1320s"
+        value: "Possible start of his activity, if the Bargello Holy Bishop is an early work, as De Marchi suggests; unproven"
+      - label: "1330s–1340s"
+        value: "Usual date of the Fossa tabernacle; first half of the century (c. 1300–c. 1350) in the catalogue of the Fondazione Federico Zeri"
+      - label: "1330s–1350s"
+        value: "His mature period, in parallel with Puccio Capanna, according to De Marchi"
+      - label: "1953–1954"
+        value: "Roberto Longhi reconstructs the master in his Florence course on Umbrian painting, published in Paragone in 1973"
+      - label: "January 1979"
+        value: "The painted shutters of the tabernacle are stolen from Santa Maria ad Cryptas and sawn apart; only the Presentation in the Temple is recovered"
+      - label: "2018"
+        value: "The exhibition Capolavori del Trecento reassembles his corpus at Montefalco for the first time in modern history"
 
-  - title: CONTEXT AND RECEPTION
-    paragraphs:
-      - The master is usually placed within the Spoletan school and the trans-Apennine corridor linking Spoleto, the Valnerina, Abruzzo, and the via degli Abruzzi.
-      - His modern reconstruction passed through local antiquarian study, Longhi's mid-twentieth-century scholarship, Previtali's sculptural studies, and recent syntheses by Delpriori and De Marchi.
-      - The Fossa tabernacle and related works have been central to scholarship on wooden sculpture, painted tabernacles, and the relationship between painting and carving in central Italy.
-      - The 1979 theft of the shutters and repeated earthquake damage have made conservation history inseparable from art-historical reconstruction.
+  - title: "KEY WORKS"
+    list:
+      - "Madonna di Fossa, carved and painted wood, from Santa Maria ad Cryptas. L'Aquila, Museo Nazionale d'Abruzzo (MuNDA)"
+      - "Christ blessing, the painted cusp of the Fossa tabernacle. L'Aquila, Museo Nazionale d'Abruzzo (MuNDA)"
+      - "Presentation in the Temple, the only recovered panel from the shutters of the Fossa tabernacle. L'Aquila, Museo Nazionale d'Abruzzo (MuNDA); the other five scenes are known only from photographs"
+      - "St Michael the Archangel with Two Donors, fresco with gold dust and lapis lazuli. Spoleto, crypt of San Ponziano"
+      - "The Montefalco dossale"
+      - "The tabelloni of the wooden Crucifix of Ussita, attributed by Matteo Mazzalupi (2009)"
+      - "Panel of Saint Peter Martyr, rediscovered at San Domenico in Spoleto and drawn into the discussion by Toscano"
 
-  - title: LEGACY
-    paragraphs:
-      - The master is treated as the caposcuola of the Spoletan Trecento, a source for later painters and for the persistence of local tabernacle forms well into the fifteenth century.
-      - His afterlife is traced through later followers, regional repetitions, and the survival of his visual grammar in Umbrian and Abruzzese devotional objects.
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Madonna di San Silvestro (MuNDA): a derivation of the Madonna di Fossa for Costanza Gradara (1921); dated to the late fourteenth or early fifteenth century by Serra (1929); linked to the Madonna di Scurcola Marsicana by Mariani (1930); given to a Tuscan sculptor in the circle of Tino di Camaino by Gabbrielli (1933)"
+      - "Painter and sculptor as one artist: argued by Delpriori, following Fratini; 'highly probable' for De Marchi; other specialists warn against merging the two"
+      - "Holy Bishop, Florence, Museo del Bargello: an early work according to De Marchi; attractive but unproven"
+      - "Sulmona frescoes: the attribution is accepted by De Marchi; the works are in poor condition and hard to date"
+      - "The frescoes of Santa Maria ad Cryptas: linked to him in popular and online literature; they are Duecento work and not by the master"
+      - "The French element: from Angevin Naples in the older literature; from the French works at Assisi and Orvieto and the Avignon papal presence according to Previtali"
+      - "St Michael at San Ponziano: at least one catalogue describes his attributes as a sword and scales; the wall shows a staff and an orb"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Formed at Assisi, on the Giotto of the Lower Church, Simone Martini and Pietro Lorenzetti, with a close parallel in Puccio Capanna"
+      - "Giottesque structure joined to the grace of Simone Martini; crowded Calvaries modelled on Pietro Lorenzetti's Crucifixion in the Lower Basilica"
+      - "An Angevin or northern French refinement: soft modelling, clear flesh tones, delicate oval faces and courtly drapery"
+      - "Architectural settings rendered as flat backdrops; the interest is emotional and devotional rather than spatial"
+      - "Rich use of gold leaf, gold dust and lapis lazuli; on the Madonna di Fossa, polychromy over a layer of silver leaf"
+      - "His typical format is the monumental tabernacle with a carved central image and hinged painted wings"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The old Duchy of Spoleto and its Apennine hinterland, the 'Umbria to the left of the Tiber' of Previtali and Toscano"
+      - "The via degli Abruzzi, the corridor from Assisi to L'Aquila by way of Spoleto, along which his works and presumably the master himself travelled"
+      - "Santa Maria ad Cryptas, an isolated Cistercian church at Fossa, where the tabernacle stood until 1979"
+      - "Monumental tabernacles made above all for the enclosed choirs of female monastic communities"
+      - "The San Ponziano fresco shows two kneeling donors, a man and a bizzocca"
+      - "A region continually crossed by French papal officials in the Avignon years"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "First studied by Abruzzese local scholars, among them Pietro Piccirilli, who suggested that the shutters and the statue were by the same hand"
+      - "Reconstructed as a coherent artistic identity by Roberto Longhi (course of 1953–1954, published in 1973)"
+      - "Previtali's studies of Umbrian wooden sculpture, from 1965, opened the question of the master as a sculptor"
+      - "Bellosi put a work by the master on the cover of his volume of 1966, when the master was still almost unknown"
+      - "Delpriori's monograph La scuola di Spoleto (2015) and the exhibition catalogue of 2018 are the main modern sources"
+      - "The caposcuola of the Spoletan Trecento; his followers include the Master of the Calvaries, the Maestro di Eggi and, in the early Quattrocento, Giovanni di Corraduccio"
 
 scholars:
-  - title: "Alessandro Delpriori"
-    url: "/scholars.html#delpriori-alessandro"
-  - title: "Andrea De Marchi"
-    url: "/scholars.html#de-marchi-andrea"
-  - title: "Bruno Toscano"
-    url: "/scholars.html#toscano-bruno"
-  - title: "Carlo Volpe"
-    url: "/scholars.html#volpe-carlo"
-  - title: "Corrado Fratini"
-    url: "/scholars.html#fratini-corrado"
-  - title: "Cristiana Pasqualetti"
-    url: "/scholars.html#pasqualetti-cristiana"
-  - title: "Edward B. Garrison"
-    url: "/scholars.html#garrison-edward"
-  - title: "Elvio Lunghi"
-    url: "/scholars.html#lunghi-elvio"
-  - title: "Federico Zeri"
-    url: "/scholars.html#zeri-federico"
-  - title: "Ferdinando Bologna"
-    url: "/scholars.html#bologna-ferdinando"
-  - title: "Filippo Todini"
-    url: "/scholars.html#todini-filippo"
-  - title: "Giovanni Previtali"
-    url: "/scholars.html#previtali-giovanni"
-  - title: "Luciano Bellosi"
+  - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
-  - title: "Mina Gregori"
-    url: "/scholars.html#gregori-mina"
-  - title: "Miklós Boskovits"
+  - title: "Bologna, Ferdinando"
+    url: "/scholars.html#bologna-ferdinando"
+  - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
-  - title: "Pietro Piccirilli"
-    url: "/scholars.html#piccirilli-pietro"
-  - title: "Vittoria Garibaldi"
+  - title: "De Marchi, Andrea"
+    url: "/scholars.html#de-marchi-andrea"
+  - title: "Delpriori, Alessandro"
+    url: "/scholars.html#delpriori-alessandro"
+  - title: "Fratini, Corrado"
+    url: "/scholars.html#fratini-corrado"
+  - title: "Garibaldi, Vittoria"
     url: "/scholars.html#garibaldi-vittoria"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
+  - title: "Gregori, Mina"
+    url: "/scholars.html#gregori-mina"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Lunghi, Elvio"
+    url: "/scholars.html#lunghi-elvio"
+  - title: "Mazzalupi, Matteo"
+    url: "/scholars.html#mazzalupi-matteo"
+  - title: "Pasqualetti, Cristiana"
+    url: "/scholars.html#pasqualetti-cristiana"
+  - title: "Piccirilli, Pietro"
+    url: "/scholars.html#piccirilli-pietro"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
+  - title: "Todini, Filippo"
+    url: "/scholars.html#todini-filippo"
+  - title: "Toscano, Bruno"
+    url: "/scholars.html#toscano-bruno"
+  - title: "Volpe, Carlo"
+    url: "/scholars.html#volpe-carlo"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
 ---
 ## A note on names and the shape of a life
 
@@ -193,7 +241,7 @@ The traditional label "Maestro di Fossa" rests on Costanza Gradara's 1921 readin
 
 The fresco fills the conch of the right apsidiole, its curved field closed above by a triple polychrome border of stars, lozenges, rosettes and dogtooth motifs that follows the arc of the vault. Against a deep green-to-blue ground the archangel stands frontal and hieratic, occupying almost the full height of the semidome, his great wings spread symmetrically and graded from pale gold at the shoulders through ochre to a burning red at the pinions — the effect produced by the gold dust and lapis lazuli that the sources single out as the fresco's costliest and most conspicuous material feature, and which lends the plumage its unusual chromatic brilliance. The face is broad, pale and impassive beneath a crown of blond curls and a wide incised nimbus worked with radiating strokes; the gaze is level and remote, in keeping with the courtly rather than martial conception of the figure.
 
-That courtliness is carried by the vesture. Michael wears a long white alb falling in quiet vertical folds, over which lies a richly embroidered gold loros-like stole crossed on the breast and descending to a broad jewelled orphrey at the hem, with matching jewelled cuffs and a gemmed pectoral at the throat; a red cord ending in a tasselled ornament hangs at the centre. This is the dress of a celestial dignitary — the archangel as prince of the heavenly court, in the Byzantine-derived imperial idiom — and it accords with the "French" Gothic component that Longhi detected in the master's Spoletan works, transmitted through his Abruzzese connections. The attributes reinforce the same reading. In his lowered right hand he grasps a slender vertical staff or sceptre, and in his raised left hand a golden sphere or globe. It is worth noting that at least one catalogue describes his attributes instead as a sword and scales; what is actually legible on the wall is the thin rod and the orb, so the figure reads as a cosmocrator-prince holding the globe of dominion rather than as the militant dragon-slayer or the soul-weigher of the psychostasis — an iconographic distinction I'd preserve carefully in the entry, and one that separates this Michael from the warrior-Michael type common elsewhere in the Spoletano.
+That courtliness is carried by the vesture. Michael wears a long white alb falling in quiet vertical folds, over which lies a richly embroidered gold loros-like stole crossed on the breast and descending to a broad jewelled orphrey at the hem, with matching jewelled cuffs and a gemmed pectoral at the throat; a red cord ending in a tasselled ornament hangs at the centre. This is the dress of a celestial dignitary — the archangel as prince of the heavenly court, in the Byzantine-derived imperial idiom — and it accords with the "French" Gothic component that [Longhi](/scholars.html#longhi-roberto) detected in the master's Spoletan works, transmitted through his Abruzzese connections. The attributes reinforce the same reading. In his lowered right hand he grasps a slender vertical staff or sceptre, and in his raised left hand a golden sphere or globe. It is worth noting that at least one catalogue describes his attributes instead as a sword and scales; what is actually legible on the wall is the thin rod and the orb, so the figure reads as a cosmocrator-prince holding the globe of dominion rather than as the militant dragon-slayer or the soul-weigher of the psychostasis — an iconographic distinction I'd preserve carefully in the entry, and one that separates this Michael from the warrior-Michael type common elsewhere in the Spoletano.
 
 At the archangel's feet kneel the two small oranti, dwarfed by his stature in the conventional hierarchy of scale. At the lower left, in profile, a male figure in a long crimson robe kneels with hands joined and face lifted toward the saint — the figure read variously as pilgrim or cardinal. At the lower right a female religious in a brown habit and white wimple kneels in the same attitude of prayer; her identification as a **bizzocca** points to the specifically Umbrian world of unenclosed penitent women, of whom [Angela of Foligno](/Content/Saints/Angela-da-Foligno.html) is the most famous. The lower zone around both figures is dense with incised graffiti — names, dates and invocations left by later visitors across the fifteenth and sixteenth centuries, a genuine visitors' album — and it is here that the bizzocca suffered a later indignity: her eyes were scratched out and a mocking rhymed insult against beguines scrawled before her face, apparently the spite of a rejected admirer. These accretions, together with the reported later insertion of the oranti themselves, make the lower half of the composition a palimpsest of devotion and vandalism laid over the trecentesque original.
 
@@ -221,7 +269,7 @@ The decisive moment in the master's rediscovery came from Roberto Longhi. In the
 
 The roll of students who attended that Florentine course reads like a directory of the next generation of Italian art history: [Carlo Volpe](/scholars.html#volpe-carlo), [Ferdinando Bologna](/scholars.html#bologna-ferdinando), [Mina Gregori](/scholars.html#gregori-mina), Giovanni Previtali, and Bruno Toscano. Several of them would carry forward, each in his own direction, the study of this region. Around 1970 Carlo Volpe, together with his young Hungarian assistant [Miklós Boskovits](/scholars.html#boskovits-miklos), planned a large study of Umbrian Trecento painting; it was never completed, but Boskovits's own contributions (from 1971) opened important lines of inquiry into the milieu.
 
-A small but telling episode in the master's fortune concerns Luciano Bellosi. In 1966, in his volume for the popular *Maestri del Colore* series devoted to central Italian painting in the gothic age (*Pittura dell'Italia centrale nell'età gotica*), Bellosi placed a work by the Master of Fossa on the cover — this at a moment when the master was, in De Marchi's memorable phrase, virtually a *carneade*, an unknown quantity in the scholarship. The choice was prescient: it registered, ahead of the general consensus, the exceptional quality of an artist whom the wider discipline had not yet learned to see.
+A small but telling episode in the master's fortune concerns [Luciano Bellosi](/scholars.html#bellosi-luciano). In 1966, in his volume for the popular *Maestri del Colore* series devoted to central Italian painting in the gothic age (*Pittura dell'Italia centrale nell'età gotica*), Bellosi placed a work by the Master of Fossa on the cover — this at a moment when the master was, in De Marchi's memorable phrase, virtually a *carneade*, an unknown quantity in the scholarship. The choice was prescient: it registered, ahead of the general consensus, the exceptional quality of an artist whom the wider discipline had not yet learned to see.
 
 Giovanni Previtali's contribution deserves separate emphasis, because it opened a dimension of the master's activity that painting-centred scholarship had ignored: sculpture. In an article in *Paragone* in 1965 ("Sulle tracce di una scultura umbra del Trecento"), and in a series of studies over the following two decades culminating in his lectures on Umbrian Trecento sculpture (collected and re-edited in *Studi sulla scultura gotica in Italia: storia e geografia*, 1991), Previtali did for the sculpture of this region what Longhi had done for its painting: he brought into existence, as an object of study, the very idea of an Umbrian Trecento wooden sculpture.
 
@@ -229,11 +277,11 @@ Two of his insights are fundamental for the Master of Fossa. First, that in this
 
 Bruno Toscano, another of Longhi's Florentine pupils, developed over a lifetime a distinctive "geographical" or territorial method for the study of this region's art — a method attentive above all to what has been *lost*. Toscano's guiding assumption, reiterated across his work, is that we study only a minimal fraction of what once existed; his fundamental essays on the fortune of the primitives (from the 1960s) and his study *Conservato e perduto in territorio spoletino* (1995) are essential for understanding both the dispersal of the Spoletan patrimony and the original contexts of works like the Fossa tabernacle. Toscano also directed the intellectually refined *Manuali del territorio* (on the Valnerina, 1977, and on Spoleto, 1978), models of a capillary, interdisciplinary, and civically engaged survey of a threatened patrimony. It was Toscano who, over the years, drew several of the master's works into the discussion — among them the panel of Saint Peter Martyr rediscovered at San Domenico in Spoleto.
 
-Filippo Todini's two-volume *La pittura umbra dal Duecento al primo Cinquecento* (Longanesi, 1989) is, for all the criticism it has attracted, an indispensable reference tool: it catalogues the Master of Fossa's works and reproduces them (I, p. 141; II, figs. 316, 322–323). Todini had already, in the mid-1980s, recognised the specificity of a Spoletan Trecento culture and described its painters as the most original and fascinating of Umbrian Trecento art. De Marchi has nonetheless criticised the 1989 repertory sharply, as an atomising, de-hierarchising, and de-contextualising enterprise — a system of Berensonian lists that extracts works from their settings and severs painting from the woodcarving with which, in this region, it was inextricably compounded. The criticism is important because it defines, by negation, the methodological program of the current scholarship: a return to context, to the reintegration of painting and sculpture, and to rigorous philology.
+[Filippo Todini](/scholars.html#todini-filippo)'s two-volume *La pittura umbra dal Duecento al primo Cinquecento* (Longanesi, 1989) is, for all the criticism it has attracted, an indispensable reference tool: it catalogues the Master of Fossa's works and reproduces them (I, p. 141; II, figs. 316, 322–323). Todini had already, in the mid-1980s, recognised the specificity of a Spoletan Trecento culture and described its painters as the most original and fascinating of Umbrian Trecento art. De Marchi has nonetheless criticised the 1989 repertory sharply, as an atomising, de-hierarchising, and de-contextualising enterprise — a system of Berensonian lists that extracts works from their settings and severs painting from the woodcarving with which, in this region, it was inextricably compounded. The criticism is important because it defines, by negation, the methodological program of the current scholarship: a return to context, to the reintegration of painting and sculpture, and to rigorous philology.
 
 The reconstruction of the Master of Fossa entered a new and decisive phase with a younger generation of scholars. Alessandro Delpriori's doctoral thesis, defended at the University of Florence in 2010 (*Produzione figurativa a Spoleto e in Valnerina nel XIV secolo. Problemi, contesti, casi esemplari*), became the basis for his monograph *La scuola di Spoleto. Immagini dipinte e scolpite nel Trecento tra Valle Umbra e Valnerina* (Quattroemme, Perugia, 2015), with a substantial introduction by Andrea De Marchi. This book — the first systematic, richly illustrated synthesis of the subject — treats the Master of Fossa at length (chapter VIII, "Il Maestro di Fossa e il Maestro della Madonna del Duomo di Spoleto"; catalogue pp. 219–230, 237–240, 256–258) and constitutes the fundamental modern reference for the artist. Delpriori's overarching thesis, developed from earlier intuitions of Corrado Fratini (1997, 1998, 2000), is that in this region the workshop of the woodcarver and the workshop of the painter coincided — a claim with direct consequences for how we understand the Master of Fossa.
 
-Alongside Delpriori, several scholars have refined the Abruzzese dimension of the corpus. Stefania Paone's essay "Tabernacoli dipinti e scultura lignea in Abruzzo: il Maestro di Fossa e il Maestro del Crocifisso d'argento" (*Studi medievali e moderni*, 15, 2011, pp. 45–68) situates the master within the Abruzzese production of painted tabernacles and polychrome sculpture. [Cristiana Pasqualetti](/scholars.html#pasqualetti-cristiana), editor of the volume *La via degli Abruzzi e le arti nel Medioevo (secc. XIII–XV)* (L'Aquila, 2014), has advanced the study of the trans-Apennine artistic corridor and the Abruzzese context; Delpriori's own essay in that volume ("Il San Nicola di Monticchio e i tabernacoli monumentali come pale d'altare") extends the discussion of the monumental tabernacle-as-altarpiece. Matteo Mazzalupi (2009) made known a painted crucifix at Ussita whose *tabelloni* he attributed to the Master of Fossa — an addition of real importance for the master's activity as a painter of sculpted crosses.
+Alongside Delpriori, several scholars have refined the Abruzzese dimension of the corpus. Stefania Paone's essay "Tabernacoli dipinti e scultura lignea in Abruzzo: il Maestro di Fossa e il Maestro del Crocifisso d'argento" (*Studi medievali e moderni*, 15, 2011, pp. 45–68) situates the master within the Abruzzese production of painted tabernacles and polychrome sculpture. [Cristiana Pasqualetti](/scholars.html#pasqualetti-cristiana), editor of the volume *La via degli Abruzzi e le arti nel Medioevo (secc. XIII–XV)* (L'Aquila, 2014), has advanced the study of the trans-Apennine artistic corridor and the Abruzzese context; Delpriori's own essay in that volume ("Il San Nicola di Monticchio e i tabernacoli monumentali come pale d'altare") extends the discussion of the monumental tabernacle-as-altarpiece. [Matteo Mazzalupi](/scholars.html#mazzalupi-matteo) (2009) made known a painted crucifix at Ussita whose *tabelloni* he attributed to the Master of Fossa — an addition of real importance for the master's activity as a painter of sculpted crosses.
 
 The culminating public event was the great exhibition *Capolavori del Trecento. Il cantiere di Giotto, Spoleto e l'Appennino*, curated by [Vittoria Garibaldi](/scholars.html#garibaldi-vittoria), Alessandro Delpriori, and Bernardino Sperandio, held from 24 June to 4 November 2018 across four sites — Trevi, Montefalco, Spoleto, and Scheggino. The exhibition gathered some seventy gold-ground panels, polychrome wooden sculptures, and illuminated manuscripts, and at Montefalco it reassembled, for the first time in modern history, the *corpus* of the Master of Fossa's works, including pieces normally kept from public view in the papal apartments of the Vatican and restored for the occasion by the Vatican Museums' laboratories. The exhibition catalogue (Garibaldi–Delpriori, 2018) remains, with Delpriori's 2015 monograph, the principal modern source. Most recently, the first monograph devoted entirely to the church of Santa Maria ad Cryptas — *Santa Maria ad Cryptas. Storia, arte, restauri*, edited by Michele Maccherini and Luca Pezzuto (Editori Paparo, 2022), with contributions by scholars including Laura Cavazzini and Aldo Galli — has renewed attention to the site and its history.
 
