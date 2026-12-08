@@ -54,6 +54,12 @@ exclude:
   - logs/
   - package.json
   - package-lock.json
+  # Prompt di lavoro e CSV che nessuna pagina usa: restano nel repo, non nel
+  # sito. I due distanza_terra_sole_* servono a index.html e restano.
+  - Content/prompts/
+  - luna_distanza_1300.csv
+  - fasi_lunari_2026_otto_fasi_doppia_data.csv
+  - fasi_lunari_2026_otto_fasi_doppia_data_validation.csv
 
 # Jekyll Plugins
 plugins:
