@@ -8,112 +8,113 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Allegretto Nuzi (also Allegretto di Nuzio; in the sources Allegrittus Nuttii, Allegritus de Fabriano)"
-      - label: "Primary role"
-        value: "Painter of polyptychs, devotional panels, and Marian altarpieces"
-      - label: "Period"
-        value: "Trecento central Italy, XIV century"
-      - label: "Primary center"
-        value: "Fabriano (Marche), with commissions across the neighbouring Marchigian centers"
-      - label: "Documentary profile"
-        value: "Florentine enrolment of 1346, Fabrianese notarial records of 1348 and 1350, testament of 26 September 1373"
+        value: "Allegretto Nuzi; in documents and on his panels Allegretto di Nuzio, Allegrittus Nuttii and Allegritus de Fabriano"
+      - label: "Born"
+        value: "Fabriano, c. 1315–1320; 1316–1320 in the National Gallery of Art's catalogue and for the Kress Foundation"
+      - label: "Died"
+        value: "Fabriano, 1373, after his testament of 26 September and before 20 November; some museum catalogues give 1373/1374"
+      - label: "Activity"
+        value: "Altarpieces, small panels for private devotion and fresco cycles, mainly at Fabriano and in Macerata, Apiro, San Severino and other centres of the Marche"
+      - label: "Documents"
+        value: "Florentine enrolment of 1346; notarial records at Fabriano in 1348 and 1350; an undated entry in the register of a Fabriano confraternity begun in 1343; testament of 26 September 1373"
+      - label: "Signed works"
+        value: "Several panels, signed with his patronymic or as 'Allegritus de Fabriano'; the Via San Filippo shrine is the only fresco that survives with his signature"
 
-  - title: "IDENTITY AND FAMILY"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Born at Fabriano c. 1315-1320 (National Gallery of Art and Kress: 1316-1320)"
-      - "Patronymic from his father Nuzio: Allegretto di Nuzio means Allegretto, son of Nuzio"
-      - "Signed several works Allegritus de Fabriano, proclaiming his native city"
-      - "Registered at Florence in 1346 as Allegrettus Nuccii de Senis, after a period spent in Siena"
-      - "Workshop shared with Francescuccio di Cecco Ghissi, his pupil, emulator and collaborator"
+      - "His Fabrianese origin is secure: he signed several works 'Allegritus de Fabriano', and 'Allegretto di Nuzio' means 'Allegretto, son of Nuzio'"
+      - "Registered at Florence in 1346 as 'Allegrettus Nuccii de Senis'; the widely accepted explanation is a formative period in Siena, not Sienese birth"
+      - "The contents of the testament (bequests, heirs, any endowment) are not reported in the standard literature"
+      - "The dated panels of 1345 and 1349 reported in Santa Lucia are lost, and their dates cannot be verified"
+      - "The corpus rests on a series of dated works; the larger body of panels and frescoes is attributed on stylistic and technical grounds"
+      - "Much was made with the workshop: the boundary between his hand, Francescuccio Ghissi's and his assistants' is in many works a matter of judgement rather than proof"
+      - "A second Florentine journey around 1360 and a late journey into Veneto territory are hypotheses, not documented"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth"
-        value: "c. 1315-1320, Fabriano"
-      - label: "Florence"
-        value: "1346, enrolment in the Compagnia di San Luca and in the Arte dei Medici e Speziali"
-      - label: "Return to Fabriano"
-        value: "1347 (De Marchi and Mazzalupi) or c. 1348 (Enciclopedia dell'Arte Medievale); notarial records of 1348 and 1350"
-      - label: "Dated spine"
-        value: "1354 - 1365 - 1366 (twice) - 1369 - 1372"
-      - label: "Signed and dated"
-        value: "Vatican triptych 1365, San Severino Madonna of Humility 1366, Macerata triptych 1369, Urbino Madonna 1372"
-      - label: "Dated by the donor's inscription"
-        value: "Washington triptych 1354 (frate Giovanni), Apiro polyptych 1366 (frater Ofredutius Gualterutii)"
-      - label: "Testament"
-        value: "26 September 1373, Fabriano, before the notary Diotisalvi di Bonaventura"
-      - label: "Death"
-        value: "Before 20 November 1373 (some catalogues 1373/1374); buried in San Niccolo, Fabriano"
+      - label: "c. 1315–1320"
+        value: "Born at Fabriano"
+      - label: "1346"
+        value: "Enrolled at Florence in the Compagnia di San Luca and in the register of foreign members of the Arte dei Medici e Speziali"
+      - label: "1347 or c. 1348"
+        value: "Return to Fabriano: 1347 according to De Marchi and Mazzalupi; around 1348, linked to the flight from the Black Death, according to the Enciclopedia dell'Arte Medievale"
+      - label: "1348 and 1350"
+        value: "Notarial documents place him at Fabriano"
+      - label: "1354"
+        value: "Washington triptych, painted with Puccio di Simone; the inscription records that Friar Giovanni had it made"
+      - label: "1358"
+        value: "Much-damaged Madonna and Child dated on the base of the throne, formerly in the Sabatucci collection, now in a private collection"
+      - label: "1365"
+        value: "Vatican triptych, signed and dated"
+      - label: "1366"
+        value: "Apiro polyptych, commissioned by a Franciscan friar; San Severino Madonna of Humility, signed and dated"
+      - label: "1369"
+        value: "Macerata triptych, signed and dated, a near-identical version of the Washington altarpiece"
+      - label: "1372"
+        value: "Urbino Madonna and Child Enthroned, signed and dated, the last dated work"
+      - label: "1373"
+        value: "Testament at Fabriano on 26 September, before the notary Diotisalvi di Bonaventura; dead before 20 November; buried in San Niccolò, according to Anselmi (1906)"
 
   - title: "KEY WORKS"
     list:
-      - "Madonna and Child Enthroned with Saints Anthony Abbot and Venantius, 1354, Washington, National Gallery of Art (with Puccio di Simone)"
+      - "Madonna and Child Enthroned with Saints and Angels, and Saints Anthony Abbot and Venantius, with Puccio di Simone, 1354, Washington, National Gallery of Art"
       - "Triptych with the Madonna and Child Enthroned with Donors, Saint Michael and Saint Ursula, signed and dated 1365, Pinacoteca Vaticana"
       - "Polyptych with the Madonna and Child and Saints Catherine, Francis, Martin and Lucy, 1366, Apiro, Palazzo Comunale"
-      - "Madonna of Humility, signed and dated 1366, San Severino Marche, Pinacoteca Civica P. Tacchi Venturi"
-      - "Triptych with the Madonna and Child between Saints Anthony Abbot and Julian, signed and dated 1369, Macerata, Duomo di San Giuliano"
+      - "Madonna of Humility, signed and dated 1366, San Severino Marche, Pinacoteca Civica 'P. Tacchi Venturi'"
+      - "Triptych with the Madonna and Child between Saints Anthony Abbot and Julian, signed and dated 1369, Macerata, Duomo"
       - "Madonna and Child Enthroned, signed and dated 1372, Urbino, Galleria Nazionale delle Marche"
-      - "Fresco cycles in San Venanzio, San Domenico and Sant'Agostino at Fabriano, with substantial workshop participation"
+      - "Pentaptych with the Madonna and Child and Saints Mary Magdalene, John the Evangelist, Bartholomew and Venantius, 1360s, Fabriano, Pinacoteca Civica 'Bruno Molajoli'"
+      - "Coronation of the Virgin, c. 1360, Southampton City Art Gallery, with two wing panels of saints and angels in Houston, Museum of Fine Arts"
+      - "Frescoes of the chapel of San Lorenzo in San Venanzio and of the chapel of Saint Ursula in San Domenico, Fabriano, with workshop participation"
+      - "The Mystic Marriage of Saint Catherine, signed fresco from a street shrine in Via San Filippo, Fabriano, Pinacoteca Civica 'Bruno Molajoli'"
 
-  - title: "PATRONAGE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Antonine friars: the Washington triptych of 1354 and its Macerata replica of 1369, both naming a commissioning friar Giovanni"
-      - "Franciscan patrons: the Apiro polyptych of 1366, commissioned by frater Ofredutius Gualterutii"
-      - "Dominican houses: the San Severino Madonna of Humility, from the church of San Domenico"
-      - "The churches and religious houses of Fabriano for the fresco cycles (San Venanzio, San Domenico, Sant'Agostino)"
-      - "A Fabriano confraternity whose register, begun in 1343, records his name"
-      - "Private devotion: diptychs, portable triptychs and tabernacles for individual owners"
+      - "Lost panel of 1345 in Santa Lucia: identified by Amico Ricci (1834) with a Madonna formerly in the D'Abernon collection; the identification remains unprovable"
+      - "Philadelphia polyptych with Saints Mary Magdalene, James, Stephen and a bishop saint: given to 'Giottino' by Berenson (1913), now recognised as Allegretto's"
+      - "Philadelphia Virgin and Child Enthroned with Saints Lucy, John the Baptist and Anthony Abbot: attributed to Bernardo Daddi by Berenson (1913)"
+      - "Detroit tabernacle: attributed to Giotto in the Scripps catalogue (1889); to Allegretto by Berenson (1908), accepted since; dated c. 1365 (museum catalogue, 1944) or to the early Daddesque phase"
+      - "Richmond Crucifixion: Jacopo di Cione (Berenson, 1932); a collaborator of Giotto (Lionello Venturi, 1933); Maso di Banco (Minneapolis; Virginia Museum, 1966), rejected by Wilkins (1969); Allegretto (Berenson, 1936 and 1968); the Master of San Lucchese (Volpe, 1971; Boskovits, 1975; Fahy, 2001–2002)"
+      - "Berlin diptych: early in the Enciclopedia dell'Arte Medievale; 1365 according to Imondi Romagnoli (1927); 1350–70 in the museum's range"
+      - "Southampton Coronation and Houston wings: c. 1370, with Ghissi (Zeri); early, close to Daddi (Marabottini); 1360 (Southampton) and c. 1370 (Houston)"
+      - "Saint Augustine compartments in Fabriano: c. 1362 or c. 1372; the Dizionario Biografico degli Italiani regarded them as his last work; a collaboration with Ghissi has been proposed"
+      - "Orvieto Saint Bartholomew: attributed on stylistic grounds only, to be treated with caution"
+      - "London Saints Catherine and Bartholomew: Allegretto's punches, but Ghissi's style and lettering; the National Gallery gives it to both"
+      - "Bowdoin roundel: connected with the London panel (National Gallery, after Gordon, 2011) or with the Fribourg Crucifixion polyptych (Zappasodi, 2022); the two proposals are incompatible"
+      - "Chapel of San Lorenzo frescoes: c. 1345 (Boskovits), c. 1365 (Marabottini), the 1360s (Donnini)"
+      - "Babylon the Great in the sacristy of San Domenico, Fabriano: Allegretto or Francescuccio Ghissi; the attribution is not settled"
+      - "Saint John the Evangelist in Santa Maria Maddalena, Fabriano: traditionally dated 1336 and given to Allegretto; grouped under the Master of Campodonico in the Zeri photo archive"
+      - "Vault frescoes in San Domenico, Perugia: assigned to Allegretto by Boskovits (1973); traditional rather than proven"
 
-  - title: "STYLE"
+  - title: "STYLE AND FORMATION"
     list:
-      - "A personal resolution of the Florentine-Sienese dialectic, transplanted across the Apennines"
-      - "Florentine plasticity after Maso di Banco: figures of real weight occupying real space"
-      - "Sienese line and colour after Ambrogio Lorenzetti: softly modelled faces, caressing contour"
-      - "Gold worked into shimmering pattern: an extraordinary variety of punches, textile rendered as pure ornament"
-      - "Symmetrical polyptych structure balanced against the intimate scale of the devotional panel"
-      - "Increasingly linear and decorative in the last works, with a first intimation of Venetian taste"
+      - "Early contact with local masters, the Master of Campodonico above all, and with the Riminese Giottesque painters active in the Marche"
+      - "A Florentine foundation essentially from Maso di Banco, with a strong admixture of Bernardo Daddi"
+      - "Sienese line and colour from Ambrogio Lorenzetti, dominant throughout his career according to Marabottini"
+      - "From the mid-1350s an interest in Orcagna and Nardo di Cione: graver, frontal figures on gold"
+      - "Over the 1360s a flatter, more linear and ornamental manner, with brocades, tooled gold and fabrics patterned with birds and tortoises"
+      - "Gold worked with punches, granulation and sgraffito; an extraordinary variety of punches"
+      - "A possible Venetian inflection in the last works, after Paolo and Lorenzo Veneziano; a hypothesis"
 
-  - title: "ARTISTIC INFLUENCES"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Maso di Banco: sculptural volume and the gravity of the Giottesque tradition"
-      - "Bernardo Daddi: rounded contour, tender exchanges of glance, the portable tabernacle"
-      - "Ambrogio Lorenzetti: dominant throughout the career, in face type, line and patterned textile"
-      - "Andrea di Cione (Orcagna): iconic frontality and monumentality after the Black Death"
-      - "Riminese Giottism and the local intermediaries of the Marche, the Master of Campodonico above all"
-      - "An incipient Venetian decorativism in the final works"
+      - "Fabriano, a prosperous commune of paper and wool in the Papal States, with churches, mendicant houses and confraternities"
+      - "Antonine friars: the Washington triptych of 1354 and the Macerata triptych of 1369 both name a Friar Giovanni; a common patron was supposed by Berenson and by Serra (1929)"
+      - "Franciscans: the Apiro polyptych, commissioned by Friar Ofreduzio di Gualteruccio in 1366"
+      - "The Vatican triptych, probably commissioned by Nofrio di Santi for the chapel of Saints Ursula and Michael in Santa Lucia, Fabriano, according to the Vatican catalogue"
+      - "The cathedral of San Venanzio and the Dominicans and Augustinians of Fabriano: frescoes in San Venanzio, San Domenico and Sant'Agostino"
+      - "Small diptychs, triptychs and tabernacles for private devotion"
+      - "The Via San Filippo shrine, with a kneeling donor, probably a knight"
 
-  - title: "TRAVELS AND GEOGRAPHY"
-    pairs:
-      - label: "Home base"
-        value: "Fabriano, where he worked continuously from 1347/1348 until his death"
-      - label: "Documented stay"
-        value: "Florence, 1346: enrolment in the Compagnia di San Luca and the guild register"
-      - label: "Formative residence"
-        value: "Siena, implied by the Florentine register's Allegrettus Nuccii de Senis"
-      - label: "Regional commissions"
-        value: "Macerata, Apiro, San Severino Marche"
-      - label: "Career pattern"
-        value: "A second Florentine journey around 1360 and a late Venetian contact remain hypotheses"
-
-  - title: "DEATH AND LEGACY"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Testament drawn up at Fabriano on 26 September 1373; dead before 20 November of that year"
-      - "Buried in the church of San Niccolo at Fabriano, according to Anselmi's study of 1906"
-      - "Founder of the Fabrianese school, the region's first artistic personality of enduring consequence"
-      - "Transmitted the Florentine-Sienese synthesis to Francescuccio Ghissi and the Marchigian workshops"
-      - "Ancestor, across a single generation, of Gentile da Fabriano and the International Gothic"
-      - "Polyptychs dismembered and dispersed; eleven panels returned from foreign museums for the 2021 Fabriano exhibition"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Puccio di Simone"
-        url: "/Content/Artists/XIV-c/Puccio-di-Simone.html"
-      - title: "Francescuccio Ghissi"
-        url: "/Content/Artists/XIV-c/Francescuccio-Ghissi.html"
-      - title: "Bernardo Daddi"
-        url: "/Content/Artists/XIV-c/Bernardo-Daddi.html"
-      - title: "Andrea di Cione di Arcangelo (Orcagna)"
-        url: "/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html"
+      - "Founder of the Fabrianese school; Francescuccio Ghissi took over his types, above all the Madonna of Humility"
+      - "Gentile da Fabriano began within the tradition shaped by Allegretto and Ghissi, according to the consensus of scholarship"
+      - "Passed over by Vasari; first sustained modern treatment by Amico Ricci (1834)"
+      - "Testament published by Anselmi in 1893; Berenson, van Marle, Lionello Venturi and Offner brought the panels to international attention"
+      - "Monograph by Imondi Romagnoli (1927); modern framework from Marabottini (1951–1952, 1960) and Boskovits"
+      - "Polyptychs dismembered and dispersed across the museums of Europe and North America"
+      - "First exhibition devoted to him, Fabriano, 2021–2022, curated by De Marchi and Mazzalupi: some thirty works, eleven panels from foreign museums"
 
 scholars:
   - title: "Berenson, Bernard"
@@ -126,12 +127,16 @@ scholars:
     url: "/scholars.html#crowe-joseph-archer"
   - title: "De Marchi, Andrea"
     url: "/scholars.html#de-marchi-andrea"
+  - title: "Donnini, Giampiero"
+    url: "/scholars.html#donnini-giampiero"
   - title: "Gordon, Dillian Rosalind"
     url: "/scholars.html#gordon-dillian-rosalind"
   - title: "Imondi Romagnoli, Fernanda"
     url: "/scholars.html#imondi-romagnoli-fernanda"
   - title: "Marabottini, Alessandro"
     url: "/scholars.html#marabottini-alessandro"
+  - title: "Marcelli, Fabio"
+    url: "/scholars.html#marcelli-fabio"
   - title: "Mazzalupi, Matteo"
     url: "/scholars.html#mazzalupi-matteo"
   - title: "Neri Lusanna, Enrica"
@@ -146,6 +151,8 @@ scholars:
     url: "/scholars.html#post-chandler-rathfon"
   - title: "Procacci, Ugo"
     url: "/scholars.html#procacci-ugo"
+  - title: "Sassi, Romualdo"
+    url: "/scholars.html#sassi-romualdo"
   - title: "Skaug, Erling Sigvard"
     url: "/scholars.html#skaug-erling"
   - title: "Strehlke, Carl Brandon"
@@ -192,7 +199,7 @@ The first firm date in his biography is 1346, and it locates him not in Fabriano
 
 Allegretto's Florentine sojourn was not prolonged. He returned to Fabriano at the end of the 1340s — the recent scholarship of [Andrea De Marchi](/scholars.html#de-marchi-andrea) and [Matteo Mazzalupi](/scholars.html#mazzalupi-matteo) dates the return firmly to 1347, from which year he is said to have worked continuously ("stabilmente") at Fabriano until his death, while the older tradition represented by the Treccani Enciclopedia dell'Arte Medievale places the return around 1348 and links it explicitly to the flight from the Black Death.
 
-Whichever year is preferred, notarial documents place him back in his native city in 1348 and 1350, and his name also appears, undated, in the register of a Fabriano confraternity begun in 1343 — a record published by Stefano Felicetti in his "Regesti documentari, 1299–1499" appended to the 1998 volume on the Master of Campodonico edited by Fabio Marcelli (the notice on page 215). From this point until his death, Allegretto worked principally at Fabriano and in the surrounding Marchigian centres — Macerata, Apiro, San Severino and others — producing altarpieces for churches and confraternities, small portable panels for private devotion, and extensive fresco cycles. Scholarship has suggested, on stylistic grounds, that he may have renewed his Florentine contacts in the 1350s, drawing closer to the flourishing workshop of [Andrea Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html) and his brother Nardo di Cione; some have even hypothesised a second Florentine journey around 1360. Whether or not he travelled again to Tuscany, the evidence of his panels makes clear that he remained in living dialogue with Florentine developments throughout his career.
+Whichever year is preferred, notarial documents place him back in his native city in 1348 and 1350, and his name also appears, undated, in the register of a Fabriano confraternity begun in 1343 — a record published by Stefano Felicetti in his "Regesti documentari, 1299–1499" appended to the 1998 volume on the Master of Campodonico edited by [Fabio Marcelli](/scholars.html#marcelli-fabio) (the notice on page 215). From this point until his death, Allegretto worked principally at Fabriano and in the surrounding Marchigian centres — Macerata, Apiro, San Severino and others — producing altarpieces for churches and confraternities, small portable panels for private devotion, and extensive fresco cycles. Scholarship has suggested, on stylistic grounds, that he may have renewed his Florentine contacts in the 1350s, drawing closer to the flourishing workshop of [Andrea Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html) and his brother Nardo di Cione; some have even hypothesised a second Florentine journey around 1360. Whether or not he travelled again to Tuscany, the evidence of his panels makes clear that he remained in living dialogue with Florentine developments throughout his career.
 
 The most poignant of the documents is the last. Allegretto's testament was drawn up on 26 September 1373 at Fabriano, before the notary Diotisalvi di Bonaventura; it was first published by Anselmi in 1893. He died shortly afterwards, in any case before 20 November 1373, so that his death can be placed with precision between late September and late November of that year (some museum catalogues, allowing for the interval between the will and the settlement of his affairs, extend the possible death date into 1374, hence the occasional "1373/1374"). He was buried, according to a second study by Anselmi published in 1906, in the church of San Niccolò at Fabriano.
 
@@ -1676,7 +1683,7 @@ In San Domenico, Allegretto and his workshop frescoed the chapel of Sant'Orsola 
   <figcaption>Allegretto Nuzi and Workshop, The Voyage of Saint Ursula and Pope Cyriacus, c. 1365, fresco, Fabriano, church of San Domenico (formerly Santa Lucia Novella), Chapel of Saint Ursula (also known as the Chapel of Saint Michael).</figcaption>
 </figure>
 
-The fresco belongs to the cycle that decorates the chapel opening to the left of the presbytery in the church of San Domenico at Fabriano, formerly known as Santa Lucia Novella. The chapel is dedicated jointly to Saint Michael and Saint Ursula. Its programme combines a monumental Archangel Michael weighing souls, which fills an entire wall, with narrative cycles of Saint Ursula and Saint Nicholas on the facing walls. The date of 1365 commonly attached to the scene should be treated as an approximation rather than a documented fact. Claudia Ghisalberti's entry in the *Enciclopedia dell'Arte Medievale* places the Ursula cycle shortly after the frescoes of the Chapel of San Lorenzo in Fabriano Cathedral. The dating of that cycle is itself disputed: Miklós Boskovits proposed c. 1345, Alessandro Marabottini c. 1365, and Giampiero Donnini the 1360s. A date in the mid-to-late 1360s is therefore the most defensible, placing the frescoes in the same years as the signed Vatican triptych of 1365.
+The fresco belongs to the cycle that decorates the chapel opening to the left of the presbytery in the church of San Domenico at Fabriano, formerly known as Santa Lucia Novella. The chapel is dedicated jointly to Saint Michael and Saint Ursula. Its programme combines a monumental Archangel Michael weighing souls, which fills an entire wall, with narrative cycles of Saint Ursula and Saint Nicholas on the facing walls. The date of 1365 commonly attached to the scene should be treated as an approximation rather than a documented fact. Claudia Ghisalberti's entry in the *Enciclopedia dell'Arte Medievale* places the Ursula cycle shortly after the frescoes of the Chapel of San Lorenzo in Fabriano Cathedral. The dating of that cycle is itself disputed: Miklós Boskovits proposed c. 1345, Alessandro Marabottini c. 1365, and [Giampiero Donnini](/scholars.html#donnini-giampiero) the 1360s. A date in the mid-to-late 1360s is therefore the most defensible, placing the frescoes in the same years as the signed Vatican triptych of 1365.
 
 The attribution requires nuance. Donnini observed in 1986 that the Ursula stories resulted from extensive collaboration between the painter and his assistants. He identified at least two hands besides Nuzi's own, which he recognised in the Archangel Michael and in some scenes from the saint's life. Other sources are more cautious still: the Touring Club Italiano guide describes the chapel's frescoes simply as school of Allegretto Nuzi. The formula "Allegretto Nuzi and workshop" is therefore the most accurate label for this scene. It acknowledges both the unity of the design, which clearly depends on the master, and the plurality of execution typical of large fresco campaigns in the Trecento.
 
@@ -1898,7 +1905,7 @@ The ultimate significance of this school lies in the road it opened to Gentile d
 
 The critical fortune of Allegretto Nuzi is itself an instructive chapter in the history of taste, tracing the long arc by which a provincial master, all but forgotten in the centuries after his death, was gradually restored to view. [Giorgio Vasari](/endnotes.html#fn-giorgio-vasari), whose Lives fixed the canon of Italian art around a Florentine and Tuscan axis, passed him over in silence, as he did most of the painters of the Marche; the rediscovery of Allegretto would therefore have to await the rise of local antiquarian scholarship and, later, of connoisseurship.
 
-The founding text of Marchigian art history, and the point of departure for all study of Allegretto, is the Memorie storiche delle arti e degli artisti della Marca di Ancona, published at Macerata in 1834 by the Marchese Amico Ricci (1794–1862), the first systematic survey of the art of the region. Ricci gathered the local traditions, recorded works and inscriptions since lost, and gave Allegretto his first sustained modern treatment; it is to Ricci that we owe, among much else, the report of the lost dated works in Santa Lucia and the early notice of the Urbino Madonna in the Castrica collection. The later nineteenth and early twentieth centuries saw the documentary foundations laid: Anselmi published the testament in 1893 and established the date of death and place of burial in 1906; local scholars such as Marcoaldi, Sassi and Zonghi combed the Fabriano archives; and the panels began to attract the attention of the international connoisseurs — Bernard Berenson, who devoted a pioneering study to Allegretto's "early works" in 1921–1922, Raimond van Marle, Lionello Venturi, whose 1915 "Attraverso le Marche" reconstructed key inscriptions, and Richard Offner, whose Corpus of Florentine Painting situated Allegretto within the Florentine orbit.
+The founding text of Marchigian art history, and the point of departure for all study of Allegretto, is the Memorie storiche delle arti e degli artisti della Marca di Ancona, published at Macerata in 1834 by the Marchese Amico Ricci (1794–1862), the first systematic survey of the art of the region. Ricci gathered the local traditions, recorded works and inscriptions since lost, and gave Allegretto his first sustained modern treatment; it is to Ricci that we owe, among much else, the report of the lost dated works in Santa Lucia and the early notice of the Urbino Madonna in the Castrica collection. The later nineteenth and early twentieth centuries saw the documentary foundations laid: Anselmi published the testament in 1893 and established the date of death and place of burial in 1906; local scholars such as Marcoaldi, [Sassi](/scholars.html#sassi-romualdo) and Zonghi combed the Fabriano archives; and the panels began to attract the attention of the international connoisseurs — Bernard Berenson, who devoted a pioneering study to Allegretto's "early works" in 1921–1922, Raimond van Marle, Lionello Venturi, whose 1915 "Attraverso le Marche" reconstructed key inscriptions, and Richard Offner, whose Corpus of Florentine Painting situated Allegretto within the Florentine orbit.
 
 The modern scholarly foundation, however, was laid at mid-century, and here the specialist literature converges on a small number of authoritative voices. The first is Alessandro Marabottini, whose monographic study of 1951–1952 in the Rivista d'arte and whose entry in the second volume of the Dizionario Biografico degli Italiani (1960) together constituted the first rigorous modern account of the artist's life and work, establishing the chronological framework — the movement from an early Daddesque phase, through the Orcagnesque turn of the mid-1350s, to the increasingly Sienese and decorative maturity, and finally to the Venetian-inflected last works — that has structured all subsequent discussion. Marabottini's reading, with its insistence on the dominance of Ambrogio Lorenzetti throughout Allegretto's career and its cautious hypothesis of a late Venetian journey, remains the indispensable point of reference.
 
