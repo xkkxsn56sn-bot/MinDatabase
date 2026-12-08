@@ -46,6 +46,14 @@ exclude:
   - node_modules/
   - Gemfile
   - Gemfile.lock
+  # File di lavoro interni: istruzioni per gli agenti, bozze Telegram, registri
+  # della sincronizzazione R2 e manifest npm. Non vanno nel sito pubblicato.
+  - "MinDatabase - AI Agent Instructions.md"
+  - TELEGRAM.md
+  - telegram-drafts/
+  - logs/
+  - package.json
+  - package-lock.json
 
 # Jekyll Plugins
 plugins:
