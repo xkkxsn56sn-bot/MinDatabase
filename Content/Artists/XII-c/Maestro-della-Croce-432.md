@@ -654,7 +654,7 @@ The comparison shows that the cross no. 432 belongs to the same family as Sarzan
 ### Comparison: the Cross of the Santo Sepolcro, Pisa
 
 <figure>
-  <img src="/Images/Maestro-Croce-432/maestro-croce-432-18.jpg" data-zoom-src="/Images/Maestro-Croce-432/maestro-croce-432-18-zoom.jpg" alt="A painted cross on a gold ground. Christ stands upright and frontal with open eyes, a relief halo and a long knotted loincloth, his arms stretched along a dark blue band. The ends of the crossbar show two crowded scenes with the apostles at table and under arcades. Three scenes on each side of the body, with many small figures under arches; a panel at the foot with seated apostles; at the top a cimasa with the Virgin among angels and apostles, above a titulus.">
+  <img src="/Images/Maestro-Croce-432/maestro-croce-432-18.jpg" data-zoom-src="/Images/Maestro-Croce-432/maestro-croce-432-18-zoom.jpg" alt="A painted cross on a gold ground. Christ stands upright and frontal with open eyes, a relief halo and a long knotted loincloth, his arms stretched along a dark blue band. The ends of the crossbar show two crowded scenes with the apostles at table and under arcades. Three scenes on each side of the body, with many small figures under arches; a panel at the foot with seated apostles; at the top a cimasa with the lower part of an Ascension, the Virgin among angels and apostles, above a titulus.">
   <figcaption>Maestro della Croce del Santo Sepolcro, painted cross (Croce n. 15), second half of the twelfth century or about 1200, tempera and gold on panel, 282 × 236 cm, for comparison. Pisa, Museo Nazionale di San Matteo, inv. 1578, from the church of the Santo Sepolcro. Photo: public domain, via Wikimedia Commons.</figcaption>
 </figure>
 

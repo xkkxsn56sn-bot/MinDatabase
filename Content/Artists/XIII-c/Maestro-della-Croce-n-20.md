@@ -432,7 +432,7 @@ The photographs are by Sabari68, Zairon and Pere Garcia on Wikimedia Commons. Th
 
 Among the crosses of the museum are Cross no. 15 from the church of the Santo Sepolcro and the cross from San Paolo all'Orto. The museum also holds the cross of San Ranierino by Giunta Pisano. These works allow the cross of San Matteo to be compared with what came before and after it. The cross from San Paolo all'Orto and Cross no. 15 show the living Christ. The cross of Giunta shows the dead Christ in a new and more dramatic form.
 
-Cross no. 15 is the closest to the cross no. 20 in structure. Both have scenes in the side panels and a top panel with Christ, and Sandberg-Vavalà found the anatomy of their torsos alike. The national catalogue compares the loincloth and the belly of the two works. Both also show the double scene of Emmaus. Their dates and painters are nevertheless different.
+Cross no. 15 is the closest to the cross no. 20 in structure. Both have scenes in the side panels and a top panel with an image of Christ, lost in Cross no. 15, and Sandberg-Vavalà found the anatomy of their torsos alike. The national catalogue compares the loincloth and the belly of the two works. Both also show the double scene of Emmaus. Their dates and painters are nevertheless different.
 
 Giunta's cross of San Ranierino stands at the other end of the comparison. Its Christ hangs dead, with the body bent in a strong curve and the face marked by suffering. The calm of the cross no. 20 gives way to pathos. The side panels with scenes are gone, replaced by ornament, and the mourners appear at the ends of the arms. The cross of Giunta thus keeps some features of the older work and changes others.
 
