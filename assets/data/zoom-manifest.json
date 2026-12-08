@@ -4161,6 +4161,20 @@
       "sha256": "fb22f78a8eafef61424d52c5059129b92ec5caba55a95dc548bebfccd7f7858e"
     },
     {
+      "path": "Images/Giovanni-da-Rimini/giovanni-da-rimini-09-zoom.jpg",
+      "width": 1920,
+      "height": 3000,
+      "bytes": 2702703,
+      "sha256": "f15f5f22685911e00a7b3339c6c414dc2a7c2b1b4964f57881040cc8cd2aa473"
+    },
+    {
+      "path": "Images/Giovanni-da-Rimini/giovanni-da-rimini-10-zoom.jpg",
+      "width": 2874,
+      "height": 3000,
+      "bytes": 579942,
+      "sha256": "e20ff0c46bbe66573f5c0220f0a9643307ac736e6f2f5859966bec352ca70778"
+    },
+    {
       "path": "Images/Giovanni-di-Agostino/giovanni-di-agostino-01-zoom.jpg",
       "width": 2091,
       "height": 2788,
