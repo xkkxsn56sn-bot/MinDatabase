@@ -299,7 +299,7 @@ Within a richly cusped ogee arch sits a painted lunette of the **Madonna and Chi
 
 Below the lunette runs a horizontal band of deeply undercut foliate scrollwork (rinceaux) studded with rosettes — a decorative register separating the sacred image above from the tomb aperture below.
 
-The centre of the lower zone is a rectangular opening closed by a Gothic wrought-iron grille of interlocking quatrefoil links — this is the aperture that pierces the wall, and through it the frescoed chapel interior is visible (as your photograph captures). The opening is framed by two twisted (barley-sugar / spiral) colonnettes with foliate capitals — note the small carved head worked into the left capital, the same taste for populating capitals with heads that appears at Sarzana. The jambs around the grille are filled with dense foliate relief and small figures.
+The centre of the lower zone is a rectangular opening closed by a Gothic wrought-iron grille of interlocking quatrefoil links — this is the aperture that pierces the wall, and through it the frescoed chapel interior is visible. The opening is framed by two twisted (barley-sugar / spiral) colonnettes with foliate capitals — note the small carved head worked into the left capital, the same taste for populating capitals with heads that appears at Sarzana. The jambs around the grille are filled with dense foliate relief and small figures.
 
 Beneath the grille runs the inscription band in Gothic majuscule, naming the family and stating the commemorative and salvific purpose of the foundation — the text from which we know the patrons and the dedication.
 
@@ -340,7 +340,7 @@ Beneath this return runs the artist's **signature** in Gothic majuscule. The cor
   <figcaption>The San Casciano Pulpit (left side), 1330s, church of Santa Maria del Prato, San Casciano Val di Pesa.</figcaption>
 </figure>
 
-The left lateral panel depicts **Saint Peter Martyr** (Peter of Verona), the Order's great martyr, likewise half-length, haloed, and in Dominican habit. He holds a book and displays the blade — the knife/cleaver of his martyrdom — his standard attribute. His inclusion is doubly apt: the church is Dominican, and, for your research narrative, this is the same saint whose great Milanese shrine, the Arca di San Pietro Martire in Sant'Eustorgio (signed 1339), Giovanni would carve a decade later. The San Casciano panel is, in effect, an early, quiet statement of a subject he would monumentalize in Lombardy.
+The left lateral panel depicts **Saint Peter Martyr** (Peter of Verona), the Order's great martyr, likewise half-length, haloed, and in Dominican habit. He holds a book and displays the blade — the knife/cleaver of his martyrdom — his standard attribute. His inclusion is doubly apt: the church is Dominican, and this is the same saint whose great Milanese shrine, the Arca di San Pietro Martire in Sant'Eustorgio (signed 1339), Giovanni would carve a decade later. The San Casciano panel is, in effect, an early, quiet statement of a subject he would monumentalize in Lombardy.
 
 The manner here is serene, smooth, and classicizing rather than dramatic — the Enciclopedia dell'Arte Medievale even detects Campionese echoes in the elegance of the San Casciano pulpit, alongside the debt to Roman sarcophagus models. This is also, per Treccani, roughly the moment Giovanni began relying more heavily on assistants, reserving the most visible passages for his own hand — a caution to keep in mind before assigning every square inch to the master.
 

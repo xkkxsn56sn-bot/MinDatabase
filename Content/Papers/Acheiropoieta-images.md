@@ -133,7 +133,7 @@ scholars:
     url: "/scholars.html#wilson-ian"
 ---
 
-The term *acheiropoieta* (from the Greek ἀχειροποίητα, "made without hands"), also spelled *acheropita* or *acheropite* in Latin and Italian usage refers to the most theologically charged and historically complex image types in all of Christian art history, and they form a fascinating intersection of devotional practice, iconographic theory, relic culture, and material craft. Below is a full academic analysis organized according to your specifications.
+The term *acheiropoieta* (from the Greek ἀχειροποίητα, "made without hands"), also spelled *acheropita* or *acheropite* in Latin and Italian usage refers to the most theologically charged and historically complex image types in all of Christian art history, and they form a fascinating intersection of devotional practice, iconographic theory, relic culture, and material craft.
 
 ## I · Origins
 
