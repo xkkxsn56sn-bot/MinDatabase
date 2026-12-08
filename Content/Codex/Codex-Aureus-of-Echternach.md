@@ -6,48 +6,103 @@ dates: "Manuscript c. 1030-1045/50; treasure binding c. 983-991 (Trier)"
 century: "XI"
 
 meta:
-  - title: "Core data"
+  - title: "CORE DATA"
     pairs:
-      - label: "Place of origin"
-        value: "Benedictine abbey of Echternach (present-day Luxembourg); treasure cover made in Trier"
-      - label: "Date"
-        value: "Manuscript c. 1030-1045/50; cover c. 983-991, perhaps 985-987"
-      - label: "Current location"
-        value: "Germanisches Nationalmuseum, Nuremberg (manuscript Hs. 156142; cover KG 1138)"
+      - label: "Name"
+        value: "Codex Aureus of Echternach; in Latin Codex Aureus Epternacensis, in German Das Goldene Evangelienbuch von Echternach"
       - label: "Type"
-        value: "Gospel book in Latin, written entirely in gold on calfskin parchment (chrysograph)"
+        value: "Gospel book in Latin, written entirely in gold on calfskin parchment (a chrysograph), with Jerome's prefaces and the letter of Eusebius to Carpianus"
+      - label: "Place of origin"
+        value: "Benedictine abbey of Echternach (present-day Luxembourg); the treasure cover made in Trier"
+      - label: "Date"
+        value: "Manuscript c. 1030–1045/50; cover between 983 and 991, perhaps 985–987"
+      - label: "Current location"
+        value: "Germanisches Nationalmuseum, Nuremberg: manuscript Hs. 156142; front cover KG 1138, kept and conserved separately"
+      - label: "Extent"
+        value: "136 folios, described in the facsimile literature as seventeen quaternions; c. 446 × 310 mm (445 × 310 mm in German and Italian descriptions)"
+      - label: "Patron"
+        value: "Probably Abbot Humbert of Echternach (abbot 1028–1051), named in the facsimile literature; the cover a gift of the Empress Theophanu with Otto III"
 
-  - title: "Current location"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Manuscript block: Germanisches Nationalmuseum, Nuremberg, Hs. 156142"
-      - "Treasure binding (front cover): Germanisches Nationalmuseum, Nuremberg, KG 1138"
+      - "A composite of two separate commissions half a century apart: an Echternach text block and a Trier treasure cover"
+      - "Not the Gospel book that Henry III gave to Goslar around 1050: that is the Codex Caesareus Upsaliensis (Uppsala University Library, MS C 93)"
+      - "Not documented as an imperial commission; scholars do not agree on the book's original intended beneficiary"
+      - "The scribes and painters are anonymous: at least two, probably more, copyists; two principal painters, a 'workshop master' and a presumed pupil, and a third, cruder hand"
+      - "The GNM speaks only of 'over 60 pictorial and ornamental pages' and 'over 500 initials'; the fuller breakdown comes from the English reference literature and the facsimile publisher"
+      - "The collation is known from the facsimile literature; the technical details of the GNM digital facsimile could not be verified"
 
-  - title: "Contents"
-    list:
-      - "Four Gospels in Latin, entirely in gold, with Jerome's prefaces and the letter of Eusebius to Carpianus"
-      - "GNM's own description speaks only of 'over 60 pictorial and ornamental pages' and 'over 500 initials'; the more precise breakdown of sixteen full-page miniatures, nine full-page initial pages, sixteen half-page initials and ten canon-table pages comes from the English-language reference literature and the facsimile publisher, and is not independently confirmed by the conserving institution"
-      - "Evangelist portraits, double textile/carpet pages, and, per the facsimile literature, 503 smaller initials in colours, gold and silver"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "698"
+        value: "Willibrord founds the abbey of Echternach"
+      - label: "973"
+        value: "Otto I has the abbey repopulated with reform monks from Sankt Maximin in Trier"
+      - label: "983–991"
+        value: "The treasure cover made in Trier, perhaps 985–987, between Otto III's coronation and Theophanu's death"
+      - label: "c. 1030–1045/50"
+        value: "The manuscript written and illuminated at Echternach, in the mainstream dating; the cover joined to it most probably not long after the consecration of the abbey's new church on 19 October 1031"
+      - label: "1795/1796"
+        value: "The abbey suppressed; the monks carry the manuscript by way of Mainz to Erfurt"
+      - label: "1801"
+        value: "Acquired by Duke Ernst II of Saxe-Gotha-Altenburg through Jean-Baptiste Maugérard; later in the House of Saxe-Coburg and Gotha"
+      - label: "9 May 1955"
+        value: "Sold by the House of Coburg-Gotha to the Germanisches Nationalmuseum, according to German Wikipedia"
+      - label: "1982"
+        value: "Two-volume facsimile edited by Rainer Kahsnitz, with a commentary by Kahsnitz, Ursula Mende and Elisabeth Rücker"
 
-  - title: "Materials and techniques"
+  - title: "KEY WORKS"
     list:
-      - "Calfskin parchment (vellum); dimensions given as c. 446 x 310 mm in the English-language reference literature and c. 445 x 310 mm in German and Italian descriptions — a divergence between bibliographic traditions rather than a settled figure"
-      - "136 folios in seventeen quaternions, per the facsimile literature rather than direct codicological collation"
-      - "Chrysography (text in gold ink) with imperial purple grounds and silver tones"
-      - "Cover: oak board, carved ivory Crucifixion plaque, cloisonne enamel, gold repousse, gems and pearls, silk spine"
+      - "Treasure cover: ivory Crucifixion, cloisonné enamel, gold repoussé figures of saints with Otto III and Theophanu, gems and pearls (KG 1138)"
+      - "Maiestas Domini (fol. 2v) and angels displaying the dedicatory tabula, framed by the four cardinal virtues (fol. 3r)"
+      - "Incipit page to the preface of Jerome (fol. 3v) and the initial B opening Jerome's letter to Pope Damasus (fol. 4r)"
+      - "Infancy and ministry cycle before Matthew (fols 18v–20r) and the portrait of Matthew (fol. 20v)"
+      - "MARCUS monogram page (fol. 49v), the miracle cycle (fols 52v–54r) and the portrait of Mark (fol. 54v)"
+      - "Four parables before Luke (fols 76v–78r), including Dives and Lazarus (fol. 78r), and the portrait of Luke (fol. 78v)"
+      - "Passion, Resurrection, Ascension and Pentecost before John (fols 110v–112r) and the portrait of John (fol. 112v)"
+      - "The textile (carpet) pages and the ten canon-table pages"
 
-  - title: "Historical context"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Possibly produced under Abbot Humbert of Echternach (abbot 1028-1051), named in the facsimile literature as the probable person who commissioned the book; scholars do not agree on the manuscript's original intended beneficiary"
-      - "Cover a gift of Empress Theophanu, made in Trier a generation before the manuscript"
-      - "Admired by Henry III, whose commissions for Speyer and Goslar it is thought to have inspired"
+      - "Presentation to Goslar by Henry III around 1050: sometimes stated, but rejected; the Goslar book is the Codex Caesareus Upsaliensis"
+      - "Date of the manuscript: c. 1030 or 1030/45 (GNM); 1030–1045 (Bibliothèque nationale de Luxembourg); c. 1045 (Grebe); 1053–1056 (Metz, followed by Lasko), not accepted by later scholars"
+      - "Date of the ivory: contemporary with the cover (Metz); 1053–1056 (Lasko); a workshop possibly at Trier in the last twenty years of the tenth century (Beckwith); linked to sculpture under Henry III (Oettinger, 1960)"
+      - "Original destination of the cover: Echternach from the first, the Sainte-Chapelle Gospels, or a gift of Egbert to Otto III and Theophanu; still contested"
+      - "Gunther Wolf's reconstruction (ordered at Cologne at Christmas 988 after Theophanu's illness) is regarded as highly plausible but remains a hypothesis"
+      - "The buyer of 1801 is sometimes garbled as 'Ernst II of Saxe-Coburg and Altenburg'; the correct house is Saxe-Gotha-Altenburg"
+      - "Price of the 1955 sale: 1.1 million Deutsche Mark, or 1.5 million in at least one German reference source"
+      - "Third register of fol. 52v: read in this entry as the Canaanite Woman; an earlier proposal is withdrawn on the evidence of fol. 54r"
 
-  - title: "Thematic keywords"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Ottonian and Salian book art"
-      - "Echternach scriptorium and the Trier Gregory Master"
-      - "Chrysography and imperial purple"
-      - "Treasure bindings and Ottonian goldsmith's work"
-      - "Golden Gospels group (Echternach, Speyer, Goslar)"
+      - "The whole text in gold, with imperial purple grounds and silver tones, on unusually white parchment"
+      - "Caroline minuscule for the text; display scripts in square capitals, uncial elements and rustic capitals; gold interlace initials"
+      - "A fixed sequence before each Gospel: summary pages, textile pages, four narrative pages in three registers, evangelist portrait, decorative text and full-page initial"
+      - "Textile pages imitating Byzantine or Oriental woven silks"
+      - "Models from the Trier Gregory Master, the Egbert Codex, other Trier manuscripts and a mid-Byzantine source; not part of the Reichenau group"
+      - "A harmonised narrative cycle, not tied to the Gospel it introduces, with tituli and 'hic … hic' captions"
+      - "Reworkings on about a third of the leaves, most probably during production and for aesthetic reasons (Oltrogge and Fuchs, 2009)"
+      - "On the cover, elongated repoussé figures in contrast with the squat figures of the central ivory"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Benedictine abbey of Echternach, founded by Willibrord, with Anglo-Saxon and Irish influences from the start"
+      - "Repopulated in 973 with reform monks from Sankt Maximin in Trier, a house of the Gorze reform, which tied Echternach to Trier"
+      - "Abbot Humbert (1028–1051), under whom the Echternach school reached its zenith"
+      - "The Trier workshop associated with Archbishop Egbert, where the cover was made as a gift of Theophanu"
+      - "Henry III, who raised Echternach to an imperial scriptorium of the Salian dynasty"
+      - "The golden Gospels group: the Codex Aureus Escorialensis, the Codex Caesareus Upsaliensis, BnF NAL 2196 and the Bremen Pericopes of Henry III"
+      - "The Ottonian-Salian Reichskirche: gold script, purple grounds, painted silks and the imperial donors among the saints"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Henry III's admiration of the book is generally held to have prompted his Gospel books for Speyer and Goslar"
+      - "Its prefatory sequence became a template for the later Echternach books"
+      - "More pictorial decoration than any manuscript of the period except the Golden Gospels of Henry III, according to the facsimile literature"
+      - "Dodwell found 'vigorous and cheerful patterns' in the style, but also fussiness and 'decorative garrulity'"
+      - "Studied by Vöge (1891, 1899) and Goldschmidt (1918); monograph by Metz (1956; English 1957); exhibition catalogue by Anja Grebe (2007)"
+      - "Facsimile of 1982 in 850 copies; partial facsimile with commentary by Johannes Pommeranz (2015); digital facsimile in the GNM Digitale Bibliothek"
+      - "Treated in Italian by Castelfranchi Vegas and the Treccani Enciclopedia dell'Arte Medievale"
 
 scholars:
   - title: "Beckwith, John"
@@ -58,6 +113,8 @@ scholars:
     url: "/scholars.html#dodwell-charles-reginald"
   - title: "Fuchs, Robert"
     url: "/scholars.html#fuchs-robert"
+  - title: "Goldschmidt, Adolph"
+    url: "/scholars.html#goldschmidt-adolph"
   - title: "Kahsnitz, Rainer"
     url: "/scholars.html#kahsnitz-rainer"
   - title: "Lasko, Peter"
@@ -70,6 +127,8 @@ scholars:
     url: "/scholars.html#oettinger-karl"
   - title: "Oltrogge, Doris"
     url: "/scholars.html#oltrogge-doris"
+  - title: "Westermann-Angerhausen, Hiltrud"
+    url: "/scholars.html#westermann-angerhausen-hiltrud"
 ---
 
 ## Introduction and scope
@@ -101,7 +160,7 @@ The front cover of the Codex Aureus is one of the most celebrated pieces of Otto
 
 The cover was a gift (*Stiftung*) of the Empress Theophanu, the Byzantine princess who married Otto II and who governed as regent for her young son, together with Otto III. It is materially sumptuous. Mounted on an oak board, it centres on a carved ivory plaque of the Crucifixion; around this run bands of cloisonné enamel plaques (executed in the *Zellenschmelz* technique of soldered gold cells filled with coloured glass), alternating with plaques bearing cell-mosaic and filigree ornament; between and around these are set gold repoussé reliefs, large semi-precious and precious stones in gold filigree mounts, and rows of pearls. The facsimile description counts forty-eight larger gemstones in filigree settings, each accompanied by four smaller heart- or drop-shaped gems, with pearls at the corners. The spine and back cover are covered in silk. Thin gold bands set with small pearls run along the diagonals, subdividing the relief figures into compartments and forming an "X" that has been read as a Christogram — recalling the "X" traced in ash on the floor of a church at its consecration.
 
-The ivory plaque at the centre depicts Christ on the Cross between the two soldiers of the Passion narrative: Longinus (who pierces Christ's side with the lance) at the right and Stephaton (who offers the vinegar-soaked sponge) at the left, with the personification of Terra (Earth) crouching to support the *suppedaneum* (foot-support), and roundels of Sol and Luna in the upper corners; the titulus reads "(I)HC NAZARENV(S)" and the base of the suppedaneum is inscribed "TERRA." The GNM condition report notes only sparse remains of colour — traces of purple on the figures' legs and garments, on the body of Christ, on the relief ground and the frame, and gold on the edge of the cross, the suppedaneum, the ground and the foliate frame, with the cross blue and various subsidiary elements green, and the pupils blackened. Adolf Goldschmidt (1918) judged the surviving colour not to be original.
+The ivory plaque at the centre depicts Christ on the Cross between the two soldiers of the Passion narrative: Longinus (who pierces Christ's side with the lance) at the right and Stephaton (who offers the vinegar-soaked sponge) at the left, with the personification of Terra (Earth) crouching to support the *suppedaneum* (foot-support), and roundels of Sol and Luna in the upper corners; the titulus reads "(I)HC NAZARENV(S)" and the base of the suppedaneum is inscribed "TERRA." The GNM condition report notes only sparse remains of colour — traces of purple on the figures' legs and garments, on the body of Christ, on the relief ground and the frame, and gold on the edge of the cross, the suppedaneum, the ground and the foliate frame, with the cross blue and various subsidiary elements green, and the pupils blackened. [Adolf Goldschmidt](/scholars.html#goldschmidt-adolph) (1918) judged the surviving colour not to be original.
 
 The surrounding gold repoussé reliefs form an iconographic programme keyed to Echternach. Along the top and bottom compartments are the symbols of the four evangelists paired with the four rivers of Paradise, signifying the spread of the Gospel to the four quarters of the earth. Along the long sides stand a series of figures, each labelled by inscription: the Virgin Mary and Saint Peter (the patrons of Echternach abbey) at the top of the sides; Echternach's founder Saint Willibrord, and Saints Boniface and Ludger (Liudger), also early missionaries in Germany; and Saint Benedict, founder of the order — together with, at the lowest position on each side, the standing donor figures of King Otto III and the Empress Theophanu, presented as equals among the saints, an image of the close binding of ruling house and Church. These elongated, elegant repoussé figures contrast strongly in style with the forceful, slightly squat figures of the central ivory — a stylistic disjunction that has been much discussed (see §8).
 
@@ -814,7 +873,7 @@ The Codex Aureus of Echternach occupies a pivotal place at the hinge between Ott
 
 First, in the sheer scale and coherence of its decoration it is one of the two or three most lavishly illuminated manuscripts of its era — the facsimile literature claims it carries more pictorial decoration than any other manuscript of the period except the Golden Gospels of Henry III — and its systematic prefatory architecture (summary, textile, narrative, portrait, incipit, initial) became a template for the later Echternach books. The narrative cycle in particular, with its Late Antique-derived register format, transmits an Early Christian mode of continuous pictorial narration into the eleventh century.
 
-Second, the manuscript is a key document of the relationship between Ottonian-Salian art and its Late Antique and Byzantine models. The dependence of the Echternach painters on the Trier Gregory Master is decisive here: the Gregory Master's own style, as the Italian scholarship emphasises, consisted precisely in an intense reworking of Late Antique and Byzantine figural sources, converting the spirit of classical composition into the pictorial conception of the tenth century — the so-called Ottonian renaissance. The Echternach golden Gospels inherit this classicism at one remove; the painted silks and purple grounds, and the parable and miracle cycles, all point back to Late Antique and Byzantine prototypes. The Byzantine dimension is doubly present: in the pictorial models the painters used, and in the person of the Empress Theophanu, the Byzantine princess whose donation the cover was, and whose presence in Ottonian art has itself been the subject of scholarship (Hiltrud Westermann-Angerhausen's study of "traces of Theophanu" in Ottonian treasure art).
+Second, the manuscript is a key document of the relationship between Ottonian-Salian art and its Late Antique and Byzantine models. The dependence of the Echternach painters on the Trier Gregory Master is decisive here: the Gregory Master's own style, as the Italian scholarship emphasises, consisted precisely in an intense reworking of Late Antique and Byzantine figural sources, converting the spirit of classical composition into the pictorial conception of the tenth century — the so-called Ottonian renaissance. The Echternach golden Gospels inherit this classicism at one remove; the painted silks and purple grounds, and the parable and miracle cycles, all point back to Late Antique and Byzantine prototypes. The Byzantine dimension is doubly present: in the pictorial models the painters used, and in the person of the Empress Theophanu, the Byzantine princess whose donation the cover was, and whose presence in Ottonian art has itself been the subject of scholarship ([Hiltrud Westermann-Angerhausen](/scholars.html#westermann-angerhausen-hiltrud)'s study of "traces of Theophanu" in Ottonian treasure art).
 
 Third, the book is an instrument of imperial ideology and of the politics of the Ottonian-Salian *Reichskirche* (imperial church). Its very materials — gold script, purple grounds, painted imperial silks, a treasure cover displaying the imperial donors Otto III and Theophanu among the saints — proclaim the fusion of sacred and imperial authority. Its large format announces its function as an object of ecclesiastical and imperial representation. The programme on the cover, associating the ruling house directly with the abbey's saints and with the four-fold diffusion of the Gospel, is a visual statement of the alliance of throne and altar on which the imperial church system rested. And the manuscript's role as the admired model that prompted Henry III's commissions for Speyer and Goslar makes it a node in the network by which the Salian dynasty used luxury Gospel books to bind its principal religious foundations to itself. In the broader literature on Ottonian book illumination — pre-eminently Henry Mayr-Harting's *Ottonian Book Illumination: An Historical Study* (an expanded version of his 1987 Slade Lectures at Oxford) — such books are read exactly as showing "how religion and political ideology were intertwined in Ottonian culture from about 950 to 1050."
 

@@ -8,125 +8,121 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Andrea di Ugolino di Nino da Pontedera, known as Andrea Pisano"
-      - label: "Primary role"
-        value: "Goldsmith, bronze relief sculptor, marble sculptor, and cathedral capomaestro"
-      - label: "Period"
-        value: "XIV century, early-to-mid Trecento"
-      - label: "Primary centers"
-        value: "Pontedera and Pisa; Florence; late phase in Orvieto"
-      - label: "Documentary status"
-        value: "One fully secure signed masterpiece with a wider attributed corpus complicated by workshop overlap with Nino Pisano"
+        value: "Andrea di Ugolino di Nino da Pontedera, known as Andrea Pisano; on the Baptistery door he signed 'Andreas Ugolini Nini de Pisis'"
+      - label: "Born"
+        value: "Pontedera, then under Pisan authority, around 1290; the bracket c. 1290 to c. 1295 is an inference, not a record"
+      - label: "Died"
+        value: "Most probably at Orvieto, between 26 August 1348 and 19 July 1349, most likely of plague"
+      - label: "Activity"
+        value: "Goldsmith and sculptor in bronze and marble; capomaestro of the cathedral works in Florence from 1337 and in Orvieto from 1347"
+      - label: "Signed work"
+        value: "South door of the Baptistery of San Giovanni, Florence, gilded bronze, dated 1330 and set in place by 20 June 1336; now Museo dell'Opera del Duomo, Florence"
+      - label: "Family"
+        value: "Son of the notary Ser Ugolino di Nino; father of the sculptors Nino and Tommaso; grandfather of Andrea di Nino"
 
-  - title: "IDENTITY AND BIOGRAPHICAL LIMITS"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Born probably around 1290 to 1295 in Pontedera, within the Pisan territorial orbit"
-      - "Called 'Pisano' from civic and regional identity, not from kinship with Nicola or Giovanni Pisano"
-      - "Son of Ser Ugolino di Nino, a Pisan notary, which places the family in a literate and respectable urban milieu"
-      - "Early life, apprenticeship, and travels remain largely reconstructive rather than documented"
-      - "Modern biography depends on separating archival fact from Vasarian legend and later connoisseurial inference"
+      - "Only one work is securely his by signature and documents: the south door of the Florence Baptistery"
+      - "He is called 'Pisano' from the Pisan orbit of his life and his signature, not from any kinship with Nicola and Giovanni Pisano"
+      - "A Florentine document of 27 December 1335 fixes his parentage and still calls him a goldsmith, son of the late Ser Ugolino, notary, of Pisa"
+      - "His birth date is not documented; the older date of around 1270, after Vasari, is now generally rejected"
+      - "No securely documented work survives from before 1330; his training and early career are largely unknown"
+      - "Almost nothing is known of his marriage and domestic life"
+      - "The shared family workshop makes it hard to separate his hand from those of his sons Nino and Tommaso"
+      - "Vasari's Life is systematically unreliable on his dates, burial, journeys and works"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth"
-        value: "c. 1290-1295, probably Pontedera"
-      - label: "First secure Florentine phase"
-        value: "1330, recorded as master of the Baptistery doors"
-      - label: "Baptistery south door"
-        value: "Design dated 1330; casting, chasing, and installation completed by 1336"
-      - label: "Capomaestro at Florence"
-        value: "After Giotto's death in 1337, oversaw the cathedral works and campanile programme"
-      - label: "Return to Pisa"
-        value: "c. 1341-1347, directing a mature family workshop"
-      - label: "Orvieto appointment"
-        value: "1347, named capomaestro of Orvieto Cathedral"
-      - label: "Death"
-        value: "Between 26 August 1348 and 19 July 1349, probably at Orvieto and likely during the Black Death"
-
-  - title: "FAMILY AND WORKSHOP"
-    list:
-      - "Father: Ser Ugolino di Nino, documented as a notary"
-      - "Sons: Nino Pisano and Tommaso, both active as sculptors"
-      - "Grandson: Andrea di Nino, continuing the family trade"
-      - "Workshop structure is central to attribution problems because father and sons shared premises, assistants, and commissions"
-      - "Modern scholarship often treats the Pisano enterprise as a family firm rather than a single-master bottega"
-
-  - title: "ARTISTIC PRACTICE"
-    list:
-      - "Formed as a goldsmith, with wax modelling, chasing, gilding, and metalworking discipline shaping all later sculpture"
-      - "Designer and modeller of monumental bronze reliefs, especially for the Florence Baptistery"
-      - "Producer of marble reliefs and freestanding devotional sculpture in Florence, Pisa, and Orvieto"
-      - "Worked within cathedral and guild commissions of high civic and liturgical prestige"
-      - "Directed complex workshop production while retaining a strongly individual relief language"
+      - label: "c. 1290"
+        value: "Probable date of birth at Pontedera (c. 1290 to c. 1295, an inference)"
+      - label: "22 January 1330"
+        value: "First registered in the records of the Arte di Calimala as master of the doors of the Baptistery"
+      - label: "20 June 1336"
+        value: "The door is set in place; according to Simone della Tosa, Andrea is granted Florentine citizenship"
+      - label: "1337"
+        value: "After Giotto's death in January, capomaestro of the Florentine cathedral works"
+      - label: "1339–1340"
+        value: "Marble Saint Stephen for the niche of the Arte di Calimala at Orsanmichele"
+      - label: "Around 1341"
+        value: "Leaves the Opera del Duomo after trying to depart from Giotto's design, according to Antonio Pucci; returns to Pisa, where he works until about 1347"
+      - label: "May 1347"
+        value: "Moves to Orvieto as capomaestro of the cathedral"
+      - label: "1348–1349"
+        value: "Last recorded alive on 26 August 1348; his son Nino is documented as his successor at Orvieto on 19 July 1349"
 
   - title: "KEY WORKS"
     list:
-      - "South Door of the Florence Baptistery, 1330-1336, gilded bronze, Museo dell'Opera del Duomo, Florence"
-      - "Campanile reliefs of Florence Cathedral (partly attributed), after 1337"
-      - "Saint Stephen for Orsanmichele / Museo dell'Opera del Duomo, Florence, 1339-1340"
-      - "Christ Blessing and Saint Reparata, marble statuettes, Museo dell'Opera del Duomo, Florence"
-      - "Tomb of Archbishop Simone Saltarelli, c. 1342-1343, Santa Caterina, Pisa, with workshop participation"
-      - "Madonna del Latte, Pisa, attributed or collaborative with Nino Pisano"
-      - "Madonna della Rosa, Pisa, attributed or collaborative with Nino Pisano"
-      - "Madonna and Child, Orvieto/Pisa-related late workshop sculptures, variously attributed"
+      - "South door of the Baptistery of San Giovanni, Florence, 1330–1336, gilded bronze: twenty scenes from the life of Saint John the Baptist and eight Virtues; Museo dell'Opera del Duomo, Florence"
+      - "Reliefs of the campanile of Florence Cathedral, after 1337, in part assigned to his own hand by Kreytenberg"
+      - "Statuettes of Christ Blessing and Saint Reparata, Museo dell'Opera del Duomo, Florence"
+      - "Saint Stephen for Orsanmichele, 1339–1340, Museo dell'Opera del Duomo, Florence"
+      - "Tympanum relief of the Virgin and Child from the campanile portal, around 1342 to 1343, Museo dell'Opera del Duomo, Florence"
+      - "Tomb of Archbishop Simone Saltarelli, Santa Caterina, Pisa, around 1342 to 1343, with his sons"
+      - "Madonna and Child, Museo dell'Opera del Duomo, Orvieto, partly from marble shipped from Pisa in 1348"
+      - "Madonna del Latte (Museo Nazionale di San Matteo) and Madonna della Rosa (Santa Maria della Spina), Pisa, with his son Nino"
 
-  - title: "STYLE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Translation of Giotto's monumental pictorial logic into shallow relief sculpture"
-      - "Fusion of Gothic elegance and linear grace with new bodily weight and gravity"
-      - "Goldsmith-like clarity: gilded figures set against plain grounds, controlled surfaces, and selective detail"
-      - "Narrative compression with lucid staging, measured emotion, and emphasis on legible gesture"
-      - "Classicising tendencies in selected motifs and figure balance without full Renaissance classicism"
+      - "Madonna del Latte: given to Nino by Vasari; to Andrea, or to Andrea with Nino around 1345 to 1348, following Becherucci; a minority still defends Nino and a later date"
+      - "Orvieto Madonna and Child: an early Nino for Vasari, reassigned to Andrea's late years by Lányi in 1933"
+      - "Campanile reliefs: the shares of Giotto, Andrea, Nino, Maso di Banco and the workshop remain contested"
+      - "Saint Reparata: listed in 1885 as a work of Niccolò d'Arezzo; given to Andrea by Schmarsow, with Venturi and Bode dissenting"
+      - "Crucifix of the reliquary cross at Massa Marittima and a marble Madonna in Berlin: proposed as early works, but not secure"
+      - "Rejected Vasarian attributions: the Madonna of the Misericordia (by Alberto Arnoldi, according to Cicognara), the tomb of Cino da Pistoia (given by others to Goro di Gregorio), and engineering works such as the castle of Scarperia"
+      - "Travels: Vasari's year in Venice and a French training are rejected; a visit to Padua, proposed by Kreytenberg, is a conjecture from style"
+      - "Death: Vasari gives 1340 (1550) and 1345 (1568) and a burial in Florence Cathedral; the documents point to Orvieto in 1348–1349"
 
-  - title: "HISTORICAL SIGNIFICANCE"
+  - title: "STYLE AND FORMATION"
     list:
-      - "Foundational master of Florentine bronze sculpture through the Baptistery south door"
-      - "One of the clearest hinge figures between late Gothic art and the proto-Renaissance"
-      - "Crucial sculptural mediator of Giotto's humanised narrative language"
-      - "Important precedent for later Florentine bronze relief, including Ghiberti"
-      - "Laboratory case for the method of distinguishing documented fact, attributed oeuvre, and historiographical myth"
+      - "Trained as a goldsmith, possibly under the Pistoian Andrea di Jacopo d'Ognabene, a hypothesis rather than a documented fact"
+      - "Goldsmith's technique: wax modelling, fine chasing, gilding, and gilded figures set against a plain ground"
+      - "Giotto's principles of monumental painting applied to relief, in the formula of Ilse Falk (1940)"
+      - "Gothic elegance and linear grace joined to a new weight and volume of the figure"
+      - "Calm figures that respect the law of gravity, the criterion used since Lányi to separate his hand from Nino's"
+      - "French Gothic traits received through Sienese and Pistoian intermediaries rather than by direct contact"
+      - "Antique models, such as the source of the Agricultura relief in the Camposanto of Pisa, used in isolated quotations, not as a system (Moskowitz)"
+      - "His independence from the relief art of Giovanni Pisano, argued by Wundram, against others who stress continuity"
 
-  - title: "ATTRIBUTION AND HISTORIOGRAPHY"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Only the Baptistery south door is wholly secure by signature and documentation"
-      - "The campanile sculptures remain a collaborative and partially unresolved field"
-      - "Late Pisan and Orvietan Madonnas are divided among Andrea, Nino, Tommaso, and workshop participation"
-      - "Vasari's biography is indispensable as reception history but unreliable as factual biography"
-      - "Modern Andrea Pisano studies were built through archival correction, stylistic discrimination, and subtraction of legend"
+      - "The Arte di Calimala, the guild responsible for the Florence Baptistery, commissioned the door and in 1329 sent Piero di Jacopo to study the bronze doors of Pisa Cathedral"
+      - "The casting was entrusted to the Venetian bell-founder Leonardo d'Avanzo; Andrea modelled the reliefs in wax"
+      - "The Opera del Duomo of Florence, whose works he directed as capomaestro from 1337 to around 1341"
+      - "The churches of Pisa, for which his workshop made marble and wooden sculpture from about 1341 to 1347"
+      - "Orvieto Cathedral, where he seems to have made altar tabernacles and statuary while keeping his workshop in Pisa"
 
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Giotto di Bondone"
-        url: "/Content/Artists/XIII-c/Giotto-di-Bondone.html"
-      - title: "Nicola Pisano"
-        url: "/Content/Artists/XIII-c/Nicola-Pisano.html"
-      - title: "Arnolfo di Cambio"
-        url: "/Content/Artists/XIII-c/Arnolfo-di-Cambio.html"
-
-  - title: "Reference Links"
-    links:
-      - title: "Giorgio Vasari"
-        url: "/endnotes.html#fn-giorgio-vasari"
-      - title: "Lorenzo Ghiberti"
-        url: "/endnotes.html#fn-lorenzo-ghiberti"
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "The Signoria of Florence attended the installation of the door in 1336, and Giovanni Villani recorded it as a work of marvellous craftsmanship"
+      - "Ghiberti studied the door and praised it in his Commentarii; it was moved to the south portal in the fifteenth century to make way for his Gates of Paradise"
+      - "The founding monument of Florentine bronze sculpture, by an artist seen by Pope-Hennessy as both late Gothic and a precursor of the Renaissance"
+      - "His sons Nino and Tommaso and his grandson Andrea di Nino continued the workshop; Nino succeeded him at Orvieto"
+      - "Vasari's Life produced a largely fictional Andrea; modern scholarship from Schmarsow to Kreytenberg and Moskowitz rebuilt him by subtraction"
+      - "The door was damaged in the flood of 4 November 1966, restored by the Opificio delle Pietre Dure from 2016 to 2019, and shown in the Museo dell'Opera del Duomo since 9 December 2019"
 
 scholars:
-  - title: "John Pope-Hennessy"
-    url: "/scholars.html#pope-hennessy-john"
-  - title: "Jenő Lányi"
-    url: "/scholars.html#lanyi-jeno"
-  - title: "Gert Kreytenberg"
-    url: "/scholars.html#kreytenberg-gert"
-  - title: "Ilse Falk"
-    url: "/scholars.html#falk-ilse"
-  - title: "Mariagiulia Burresi"
+  - title: "Becherucci, Luisa"
+    url: "/scholars.html#becherucci-luisa"
+  - title: "Burresi, Mariagiulia"
     url: "/scholars.html#burresi-mariagiulia"
-  - title: "August Schmarsow"
+  - title: "Falk, Ilse"
+    url: "/scholars.html#falk-ilse"
+  - title: "Kreytenberg, Gert"
+    url: "/scholars.html#kreytenberg-gert"
+  - title: "Lányi, Jenő"
+    url: "/scholars.html#lanyi-jeno"
+  - title: "Moskowitz, Anita Fiderer"
+    url: "/scholars.html#moskowitz-anita-fiderer"
+  - title: "Pope-Hennessy, John"
+    url: "/scholars.html#pope-hennessy-john"
+  - title: "Schmarsow, August"
     url: "/scholars.html#schmarsow-august"
-  - title: "Adolfo Venturi"
-    url: "/scholars.html#venturi-adolfo"
-  - title: "Pietro Toesca"
+  - title: "Supino, Igino Benvenuto"
+    url: "/scholars.html#supino-igino-benvenuto"
+  - title: "Toesca, Pietro"
     url: "/scholars.html#toesca-pietro"
+  - title: "Venturi, Adolfo"
+    url: "/scholars.html#venturi-adolfo"
 ---
 
 ## The problem of Andrea Pisano
@@ -141,9 +137,9 @@ This biography proceeds accordingly. It begins with what can be said about his o
 
 ## Origins, name, and the family enterprise
 
-Andrea Pisano was born in Pontedera, a small town in the lower valley of the Arno some twenty kilometres east of Pisa and then subject to Pisan authority, around the year 1290. Every element of that sentence except the place requires qualification. The birth date is not documented; it is an inference, arrived at by modern scholars working backward from his first securely attested activity and from the generational logic of his relationship to Giotto and to the sculptors who preceded him. The commonly cited bracket of c. 1290 to c. 1295 rests on the argument, developed by scholars such as Igino Benvenuto Supino, that Andrea belonged to the generation after Giotto, together with the ambiguous chronological datum offered by [Lorenzo Ghiberti](/endnotes.html#fn-lorenzo-ghiberti) in his fifteenth-century *Commentarii*. Older tradition, following Vasari, pushed his birth back as far as around 1270, which would make him a near-contemporary of Giotto rather than a successor; this earlier dating is now generally rejected, but the reader should understand that the whole question rests on inference rather than on any record of his birth. What is not in doubt is Pontedera, the town that gave him one of his names and that anchors him firmly in the Pisan territorial world rather than in the city of Pisa proper.
+Andrea Pisano was born in Pontedera, a small town in the lower valley of the Arno some twenty kilometres east of Pisa and then subject to Pisan authority, around the year 1290. Every element of that sentence except the place requires qualification. The birth date is not documented; it is an inference, arrived at by modern scholars working backward from his first securely attested activity and from the generational logic of his relationship to Giotto and to the sculptors who preceded him. The commonly cited bracket of c. 1290 to c. 1295 rests on the argument, developed by scholars such as [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto), that Andrea belonged to the generation after Giotto, together with the ambiguous chronological datum offered by [Lorenzo Ghiberti](/endnotes.html#fn-lorenzo-ghiberti) in his fifteenth-century *Commentarii*. Older tradition, following Vasari, pushed his birth back as far as around 1270, which would make him a near-contemporary of Giotto rather than a successor; this earlier dating is now generally rejected, but the reader should understand that the whole question rests on inference rather than on any record of his birth. What is not in doubt is Pontedera, the town that gave him one of his names and that anchors him firmly in the Pisan territorial world rather than in the city of Pisa proper.
 
-The matter of his names is worth dwelling on, because it has generated one of the most persistent confusions in the literature. Andrea signed his masterpiece, and appears in Florentine documents, as *Andrea di Ugolino di Nino da Pontedera* — Andrea, son of Ugolino, son of Nino, of Pontedera. He is called "Pisano" because he identified himself as being "of Pisa" in the inscription on the Baptistery door and because his training and early career unfolded in the Pisan orbit, not because of any family relationship to the celebrated dynasty of *Nicola and Giovanni Pisano* who had transformed Italian sculpture in the preceding two generations. This point cannot be stressed too heavily, precisely because the shared toponymic surname has repeatedly seduced writers into assuming a connection that did not exist. Andrea da Pontedera was no relation of the great Pisani; the coincidence of the epithet is exactly that, a coincidence, and the assumption of kinship has done real damage to the understanding of his artistic formation, which was quite distinct from and in important respects opposed to theirs. When Vasari, in his 1550 edition, went so far as to list Nicola and Giovanni Pisano among Andrea's own pupils — an inversion of chronology so gross that Nicola had died before Andrea was born — he exposed with a single stroke the unreliability of the tradition he was transmitting.
+The matter of his names is worth dwelling on, because it has generated one of the most persistent confusions in the literature. Andrea signed his masterpiece, and appears in Florentine documents, as *Andrea di Ugolino di Nino da Pontedera* — Andrea, son of Ugolino, son of Nino, of Pontedera. He is called "Pisano" because he identified himself as being "of Pisa" in the inscription on the Baptistery door and because his training and early career unfolded in the Pisan orbit, not because of any family relationship to the celebrated dynasty of *[Nicola](/Content/Artists/XIII-c/Nicola-Pisano.html) and Giovanni Pisano* who had transformed Italian sculpture in the preceding two generations. This point cannot be stressed too heavily, precisely because the shared toponymic surname has repeatedly seduced writers into assuming a connection that did not exist. Andrea da Pontedera was no relation of the great Pisani; the coincidence of the epithet is exactly that, a coincidence, and the assumption of kinship has done real damage to the understanding of his artistic formation, which was quite distinct from and in important respects opposed to theirs. When Vasari, in his 1550 edition, went so far as to list Nicola and Giovanni Pisano among Andrea's own pupils — an inversion of chronology so gross that Nicola had died before Andrea was born — he exposed with a single stroke the unreliability of the tradition he was transmitting.
 
 Andrea's father, Ser Ugolino di Nino, was a notary who practised in Pisa, and this is one of the relatively few facts about the family that rests on firm documentary ground. The honorific "Ser" that precedes his name in the records marks his notarial status, a respectable calling that placed the household within the literate and propertied stratum of Pisan society rather than among the artisan class. The confirmation comes in a Florentine document of 27 December 1335, which describes the artist as "Andrea, goldsmith, son of the late Ser Ugolino, notary, of Pisa." That single notice does a remarkable amount of work: it fixes Andrea's parentage beyond dispute; it tells us that by the mid-1330s Ugolino was already dead; and it records, with a precision that the reader should note, that even at this date — with the Baptistery door largely complete — Andrea was still being described first and foremost as a goldsmith, an *orifice*, rather than as a sculptor. The notarial background of the family may have some bearing on the literate sophistication of the iconographic programmes Andrea would later execute, though this is an inference offered tentatively rather than a demonstrable link. What the paternity establishes with certainty is that Andrea was not born into a sculptor's workshop and must therefore have learned his craft through apprenticeship outside the family — a fact whose importance will become clear when we consider his formation.
 
@@ -250,7 +246,7 @@ Andrea signed the completed work with an inscription that deserves to be quoted 
 
 The programme of the door is a masterpiece of lucid theological organisation. It comprises twenty-eight quatrefoil relief panels arranged in two leaves; the upper twenty depict scenes from the life of Saint John the Baptist, while the lower eight present allegorical figures of the Virtues — the three Theological virtues of Faith, Hope, and Charity, and the four Cardinal virtues of Justice, Prudence, Temperance, and Fortitude, together with an eighth figure, Humility, completing the lowest register. The narrative of the Baptist's life is read in the natural order, from top to bottom and from the left leaf to the right, opening with the Annunciation to Zacharias — the angel's announcement to the aged priest that his wife Elizabeth would bear a son — and proceeding through the Baptist's birth, his retreat into the wilderness, his preaching and baptising, his baptism of Christ, his imprisonment, and the grim sequence of his death: the dance of Salome, the beheading, the presentation of the head to Herod, and finally the burial. The iconography draws on the Baptistery's own thirteenth-century ceiling mosaics and on Giotto's frescoes of the Baptist's life in the [Peruzzi Chapel](/Content/Churches/Cappella-Peruzzi.html) of Santa Croce, but Andrea transforms his sources into something wholly his own — a series of gravely beautiful tableaux in which a few essential figures, rendered in gilded relief against a plain bronze ground, enact each episode with maximum clarity and minimum distraction.
 
-It is in these panels that we can study, with certainty, the qualities that define Andrea's art. Within the confining lozenges of the quatrefoil frames he achieves a remarkable spatial economy, deploying diminutive architecture, abbreviated landscape, and a small cast of figures to stage each scene with lucid legibility. The emotional register is measured but never cold; the scene of the Baptist's entombment, in particular, with its mournful mourners and the artful fall of their drapery, has been singled out again and again as the summit of his narrative art, an image of restrained and dignified grief that loses nothing in power for its refusal of melodrama. Anita Moskowitz, whose monograph on the sculpture of Andrea and Nino Pisano remains the standard treatment, captured the essence of this mode when she observed that Andrea interprets divine events in the most human and down-to-earth terms without ever sacrificing their dignity. This is the Giottesque principle translated into relief: the sacred narrative brought down to a human scale, made legible and moving through the eloquence of gesture and attitude rather than through elaborate setting or crowded incident. The gilded figures set against the dark, plain ground — a formula that derives, as Kreytenberg noted, from early fourteenth-century Sienese metalwork and sculpture rather than from any monumental precedent — give the whole a jewel-like preciousness that betrays the goldsmith at every turn.
+It is in these panels that we can study, with certainty, the qualities that define Andrea's art. Within the confining lozenges of the quatrefoil frames he achieves a remarkable spatial economy, deploying diminutive architecture, abbreviated landscape, and a small cast of figures to stage each scene with lucid legibility. The emotional register is measured but never cold; the scene of the Baptist's entombment, in particular, with its mournful mourners and the artful fall of their drapery, has been singled out again and again as the summit of his narrative art, an image of restrained and dignified grief that loses nothing in power for its refusal of melodrama. [Anita Moskowitz](/scholars.html#moskowitz-anita-fiderer), whose monograph on the sculpture of Andrea and Nino Pisano remains the standard treatment, captured the essence of this mode when she observed that Andrea interprets divine events in the most human and down-to-earth terms without ever sacrificing their dignity. This is the Giottesque principle translated into relief: the sacred narrative brought down to a human scale, made legible and moving through the eloquence of gesture and attitude rather than through elaborate setting or crowded incident. The gilded figures set against the dark, plain ground — a formula that derives, as Kreytenberg noted, from early fourteenth-century Sienese metalwork and sculpture rather than from any monumental precedent — give the whole a jewel-like preciousness that betrays the goldsmith at every turn.
 
 The subsequent history of the door is itself a chapter in the history of Florentine art, for the door has moved and suffered and been restored. Originally it was mounted on the east portal of the Baptistery, the side facing the cathedral, the place of honour; but in the mid-fifteenth century it was shifted to the south portal to make way for Lorenzo Ghiberti's second and more famous pair of doors, the so-called Gates of Paradise, whose very existence and conception were made possible by Andrea's precedent. Ghiberti, who had studied Andrea's door with the closest attention and who wrote about it admiringly in his *Commentarii*, was in a real sense Andrea's heir, and the whole tradition of Florentine bronze relief that culminates in the fifteenth century begins with the south door. The door survived the catastrophic flood of the Arno on 4 November 1966, though not unscathed: the right wing split in two, several panels fell to the ground, and one of the forty-eight lion heads that adorn the frame was lost. In more recent years the original door was removed from the Baptistery on the night of 15 to 16 April 2016 and subjected to a thorough conservation campaign by the Opificio delle Pietre Dure, financed by the Opera di Santa Maria del Fiore, which recovered the original gilding and repaired the flood damage. Since 9 December 2019 the restored original has been displayed inside the Museo dell'Opera del Duomo in Florence, in the great hall that also houses Ghiberti's two doors, so that the visitor can now see the three sets of doors together and trace the whole arc of development in a single room; a replica occupies the Baptistery's south portal in the original's stead.
 
@@ -296,7 +292,7 @@ The fifth influence, contemporary goldsmith work, was arguably the most formativ
 
 Around 1341, having left the Florentine cathedral works in the wake of the dispute over Giotto's design, Andrea returned to his Pisan homeland, and there he spent the years from about 1341 to 1347 directing a flourishing workshop that produced marble and wooden sculpture for the churches of Pisa. This return marks the beginning of the final phase of his career, a phase that older scholarship, misled by Vasari and by the difficulty of distinguishing his hand from his son's, largely failed to recognise, but that twentieth-century connoisseurship has substantially recovered. The recovery is one of the genuine achievements of modern Pisano studies, and it turns on the reassignment to Andrea's late maturity of works that Vasari and earlier critics had given to Nino. The pivotal case is the marble Madonna and Child now in the Museo dell'Opera del Duomo of Orvieto, which Vasari and his successors regarded as an early work of Nino but which Lányi, in a fundamental study of 1933, reassigned convincingly to Andrea's late maturity, using the criterion of the calm, gravity-respecting equilibrium that distinguishes the father from the gravity-defying son. This reassignment opened the way to a fuller understanding of Andrea's final years as a period of high achievement in marble, no longer overshadowed by the assumption that all the finest late Pisano Madonnas must be Nino's.
 
-The most celebrated and most contested of these late works is the marble Madonna del Latte, the Nursing Madonna, originally set in a niche of the jewel-like Pisan oratory of Santa Maria della Spina on the bank of the Arno and now preserved in the Museo Nazionale di San Matteo in Pisa. This tender image of the Virgin nursing the Christ Child is a landmark of Trecento affective naturalism, and it has been attributed variously to Andrea alone, to Nino, or to a collaboration between father and son, with proposed dates ranging from the mid-1340s to the later 1360s depending on the attribution. Vasari assigned it to Nino, but a significant body of modern opinion, following Luisa Becherucci, favours Andrea or an Andrea-Nino collaboration around 1345 to 1348. The disagreement is instructive, for it shows how the shared character of the workshop makes even a single famous work a site of unresolved debate; the reader should understand that the attribution and dating of the Madonna del Latte remain genuinely open questions, and that any confident assignment of it to one hand or one decade goes beyond the evidence. Other Pisan works of these years are more securely connected to Andrea's workshop, if not always to his own hand: the tomb of Archbishop Simone Saltarelli in the Dominican church of Santa Caterina in Pisa, generally dated around 1342 to 1343 and attributed to Andrea working in collaboration with his sons, is the most substantial of them.
+The most celebrated and most contested of these late works is the marble Madonna del Latte, the Nursing Madonna, originally set in a niche of the jewel-like Pisan oratory of Santa Maria della Spina on the bank of the Arno and now preserved in the Museo Nazionale di San Matteo in Pisa. This tender image of the Virgin nursing the Christ Child is a landmark of Trecento affective naturalism, and it has been attributed variously to Andrea alone, to Nino, or to a collaboration between father and son, with proposed dates ranging from the mid-1340s to the later 1360s depending on the attribution. Vasari assigned it to Nino, but a significant body of modern opinion, following [Luisa Becherucci](/scholars.html#becherucci-luisa), favours Andrea or an Andrea-Nino collaboration around 1345 to 1348. The disagreement is instructive, for it shows how the shared character of the workshop makes even a single famous work a site of unresolved debate; the reader should understand that the attribution and dating of the Madonna del Latte remain genuinely open questions, and that any confident assignment of it to one hand or one decade goes beyond the evidence. Other Pisan works of these years are more securely connected to Andrea's workshop, if not always to his own hand: the tomb of Archbishop Simone Saltarelli in the Dominican church of Santa Caterina in Pisa, generally dated around 1342 to 1343 and attributed to Andrea working in collaboration with his sons, is the most substantial of them.
 
 ### Tomb of Archbishop Simone Saltarelli (with Nino and workshop)
 
