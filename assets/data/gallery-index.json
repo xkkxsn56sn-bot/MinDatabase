@@ -1234,8 +1234,8 @@
  },
  {
   "src": "/Images/Roger-di-Helm/roger-di-helm-04.jpg",
-  "alt": "",
-  "caption": "Thr original site where the Helmarshausen Abbey was located.",
+  "alt": "Site of Helmarshausen Abbey",
+  "caption": "The original site where the Helmarshausen Abbey was located.",
   "entry": "Roger of Helmarshausen",
   "section": "Artists",
   "century": "XI",
@@ -1243,7 +1243,7 @@
  },
  {
   "src": "/Images/Roger-di-Helm/roger-di-helm-05.jpg",
-  "alt": "",
+  "alt": "Ruins of Stavelot Abbey and the Historical Museum of the Principality of Stavelot-Malmedy",
   "caption": "Historical Museum of the Principality of Stavelot-Malmedy with the ruins of the original Stavelot Abbey.",
   "entry": "Roger of Helmarshausen",
   "section": "Artists",
@@ -1810,8 +1810,8 @@
  },
  {
   "src": "/Images/Anselmo-da-Campione/anselmo-da-campione-03.jpg",
-  "alt": "Terracotta pulpit",
-  "caption": "Terracotta pulpit, 1175-84, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena.",
+  "alt": "Marble pulpit with a seated blessing figure holding a book, the eagle and the winged ox, and standing figures",
+  "caption": "Pulpit, 1208-25, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena.",
   "entry": "Anselmo da Campione",
   "section": "Artists",
   "century": "XII",
@@ -4133,7 +4133,7 @@
  {
   "src": "/Images/Cimabue/cimabue-01.jpg",
   "alt": "Santa Trinità Maestà",
-  "caption": "Madonna and Child Enthroned with Angels and Prophets (Santa Trinità Maestà), 1280-90, tempera on panel, 335 x 223 cm, Galleria degli Uffizi, Florence.",
+  "caption": "Madonna and Child Enthroned with Angels and Prophets (Santa Trinità Maestà), 1280-90, tempera on panel, 385 x 223 cm, Galleria degli Uffizi, Florence.",
   "entry": "Cimabue",
   "section": "Artists",
   "century": "XIII",
@@ -4619,7 +4619,7 @@
  {
   "src": "/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05.jpg",
   "alt": "Stained Glass Window",
-  "caption": "Stained Glass Window, 1286-87, stained glass, 560 cm diameter, Museo dell'Opera del Duomo, Siena.",
+  "caption": "Stained Glass Window, 1287-88, stained glass, 560 cm diameter, Museo dell'Opera del Duomo, Siena.",
   "entry": "Duccio di Buoninsegna",
   "section": "Artists",
   "century": "XIII",
@@ -4664,7 +4664,7 @@
  {
   "src": "/Images/Enrico-di-Tedice/enrico-di-tedice-05.jpg",
   "alt": "Deposition from the Cross",
-  "caption": "Deposition from the Cross, c. 1250, tempera and gold on panel, 57,5 x 35 cm, Museo Nazionale di San Matteo, Pisa.",
+  "caption": "Deposition from the Cross, c. 1250, tempera and gold on panel, 57.5 x 35 cm, Museo Nazionale di San Matteo, Pisa.",
   "entry": "Enrico di Tedice",
   "section": "Artists",
   "century": "XIII",
@@ -4925,7 +4925,7 @@
  {
   "src": "/Images/Gentile-da-Rocca/gentile-da-rocca-02.jpg",
   "alt": "The Last Supper",
-  "caption": "The Last Supper, 1285, fresco, church of Santa Maria ad Cryptas, Fossa.",
+  "caption": "The Last Supper, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa.",
   "entry": "Gentile da Rocca",
   "section": "Artists",
   "century": "XIII",
@@ -4934,7 +4934,7 @@
  {
   "src": "/Images/Gentile-da-Rocca/gentile-da-rocca-03.jpg",
   "alt": "Christ Pantocrator",
-  "caption": "Christ Pantocrator, 1285, fresco, church of Santa Maria ad Cryptas, Fossa.",
+  "caption": "Christ Pantocrator, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa.",
   "entry": "Gentile da Rocca",
   "section": "Artists",
   "century": "XIII",
@@ -4943,7 +4943,7 @@
  {
   "src": "/Images/Gentile-da-Rocca/gentile-da-rocca-04.jpg",
   "alt": "Creation of Adam",
-  "caption": "The Creation of Adam, 1285, fresco, church of Santa Maria ad Cryptas, Fossa.",
+  "caption": "The Creation of Adam, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa.",
   "entry": "Gentile da Rocca",
   "section": "Artists",
   "century": "XIII",
@@ -4961,7 +4961,7 @@
  {
   "src": "/Images/Gentile-da-Rocca/gentile-da-rocca-06.jpg",
   "alt": "Madonna and Child known as Madonna di Ambro",
-  "caption": "Madonna and Child known as Madonna di Ambro, after 1287, tempera and gold canvas mounted on panel, 179 × 66 × 4,5 cm, Museo nazionale d'Abruzzo, L'Aquila.",
+  "caption": "Madonna and Child known as Madonna di Ambro, first half of the 13th century, tempera and gold canvas mounted on panel, 179 × 66 × 4.5 cm, Museo nazionale d'Abruzzo, L'Aquila.",
   "entry": "Gentile da Rocca",
   "section": "Artists",
   "century": "XIII",
@@ -5950,8 +5950,8 @@
  },
  {
   "src": "/Images/Giunta-Pisano/giunta-pisano-03.jpg",
-  "alt": "Painted crucifix by Giunta Pisano, c. 1250-55, showing the dead Christ with closed eyes, his body arched to the left against a dark cross with gold borders; half-length mourning Virgin and Saint John in the lateral terminals, a red INRI tablet above, and a blessing Christ in a roundel at the summit. Museo Nazionale di San Matteo, Pisa.",
-  "caption": "Crucifix of San Ranierino, c. 1250-55, tempera and gold on panel, 185 x 135 cm, Pisa, Museo Nazionale di San Matteo.",
+  "alt": "Painted crucifix by Giunta Pisano, c. 1240-50, showing the dead Christ with closed eyes, his body arched to the left against a dark cross with gold borders; half-length mourning Virgin and Saint John in the lateral terminals, a red INRI tablet above, and a blessing Christ in a roundel at the summit. Museo Nazionale di San Matteo, Pisa.",
+  "caption": "Crucifix of San Ranierino, c. 1240-50, tempera and gold on panel, 185 x 135 cm, Pisa, Museo Nazionale di San Matteo.",
   "entry": "Giunta Pisano",
   "section": "Artists",
   "century": "XIII",
@@ -5978,7 +5978,7 @@
  {
   "src": "/Images/Giunta-Pisano/giunta-pisano-01.jpg",
   "alt": "Rectangular gold-ground dossal, thirteenth century, by a follower of Giunta Pisano, showing Saint Francis standing frontally in a dark habit with a red cross and an open book, flanked by four scenes of his posthumous miracles set at his tomb and altar, framed by dark ornamental bands with red lozenges. Pinacoteca Vaticana, Vatican Museums.",
-  "caption": "Saint Francis of Assisi and four post-mortem miracles. On the left: Healing of the child with the twisted neck; Healing of the cripple Bartolomeo di Narni; on the right: Liberation of the demon; Healing of the crippled Niccolò da Foligno, 1260-70, tempera and gold on poplar panel, 67 x 86,5 cm, Città del Vaticano, Musei Vaticani, inv. MV.40023.0.0.",
+  "caption": "Saint Francis of Assisi and four post-mortem miracles. On the left: Healing of the child with the twisted neck; Healing of the cripple Bartolomeo di Narni; on the right: Liberation of the demon; Healing of the crippled Niccolò da Foligno, 1260-70, tempera and gold on poplar panel, 67 x 86.5 cm, Città del Vaticano, Musei Vaticani, inv. MV.40023.0.0.",
   "entry": "Giunta Pisano",
   "section": "Artists",
   "century": "XIII",
@@ -5987,7 +5987,7 @@
  {
   "src": "/Images/Giunta-Pisano/giunta-pisano-06.jpg",
   "alt": "Gabled (cuspidate) gold-ground dossal, mid-thirteenth century, attributed to Giunta Pisano, showing Saint Francis standing frontally in a dark habit with a white knotted cord, raising his right hand to display the stigma and holding a red-bound book, two angels beside his head in the gable, flanked by six scenes of miracles at his tomb and altar. Museo Nazionale di San Matteo, Pisa.",
-  "caption": "St. Francis and Six Stories from his Life, 1250-60, tempera and gold on panel, 155 x 132,5 cm, Pisa, Museo Nazionale di San Matteo.",
+  "caption": "St. Francis and Six Stories from his Life, 1250-60, tempera and gold on panel, 155 x 132.5 cm, Pisa, Museo Nazionale di San Matteo.",
   "entry": "Giunta Pisano",
   "section": "Artists",
   "century": "XIII",
@@ -5996,7 +5996,7 @@
  {
   "src": "/Images/Grifo-di-Tancredi/grifo-di-tancredi-01.jpg",
   "alt": "The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings)",
-  "caption": "The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings), 1280-90, tempera and gold on panel, Overall (with wings open): 118.5 x 124.5 x 7.6 cm; Central panel: 112 x 62; Wings (left): 87.4 x 30.9 cm; Wings (right): 87.8 x 31 cm; Overall (with wings closed): 118.8 x 65.7 x 7.6 cm; Shadow box: 134 x 138 x 13 cm, National Gallery of Scotland, Edinburgh.",
+  "caption": "The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings), 1280-90, tempera and gold on panel, Overall (with wings open): 118.5 x 124.5 x 7.6 cm; Central panel: 112 x 62 cm; Wings (left): 87.4 x 30.9 cm; Wings (right): 87.8 x 31 cm; Overall (with wings closed): 118.8 x 65.7 x 7.6 cm; Shadow box: 134 x 138 x 13 cm, National Gallery of Scotland, Edinburgh.",
   "entry": "Grifo di Tancredi",
   "section": "Artists",
   "century": "XIII",
@@ -6005,7 +6005,7 @@
  {
   "src": "/Images/Grifo-di-Tancredi/grifo-di-tancredi-02.jpg",
   "alt": "Virgin and Child Enthroned and Four Saints",
-  "caption": "Virgin and Child Enthroned and Four Saints, c. 1290, tempera on panel, 188 x 101,5 cm, Galleria dell'Accademia, Florence.",
+  "caption": "Virgin and Child Enthroned and Four Saints, c. 1290, tempera on panel, 188 x 101.5 cm, Galleria dell'Accademia, Florence.",
   "entry": "Grifo di Tancredi",
   "section": "Artists",
   "century": "XIII",
@@ -6041,7 +6041,7 @@
  {
   "src": "/Images/Grifo-di-Tancredi/grifo-di-tancredi-06.jpg",
   "alt": "Saint John the Baptist",
-  "caption": "Saint John the Baptist, c. 1310, tempera on panel, 58,9 x 35,1 cm, Musée des beaux-arts de Chambéry.",
+  "caption": "Saint John the Baptist, c. 1310, tempera on panel, 58.9 x 35.1 cm, Musée des beaux-arts de Chambéry.",
   "entry": "Grifo di Tancredi",
   "section": "Artists",
   "century": "XIII",
@@ -6050,7 +6050,7 @@
  {
   "src": "/Images/Grifo-di-Tancredi/grifo-di-tancredi-07.jpg",
   "alt": "Tabernacle",
-  "caption": "Tabernacle, 1300-05, tempera and gold on panel, 39 x 59 cm, Gemäldegalerie, Berlin.",
+  "caption": "Tabernacle, c. 1285, tempera and gold on panel, 39 x 59 cm, Gemäldegalerie, Berlin.",
   "entry": "Grifo di Tancredi",
   "section": "Artists",
   "century": "XIII",
@@ -6059,7 +6059,7 @@
  {
   "src": "/Images/Grifo-di-Tancredi/grifo-di-tancredi-08.jpg",
   "alt": "Dossale with Passion Scenes",
-  "caption": "Dossale with Passion Scenes, c. 1310, tempera and gold on panel, 67,3 x 179,3 cm, Timken Art Gallery, San Diego.",
+  "caption": "Dossale with Passion Scenes, 1290s, tempera and gold on panel, 67.3 x 179.3 cm, Timken Art Gallery, San Diego.",
   "entry": "Grifo di Tancredi",
   "section": "Artists",
   "century": "XIII",
@@ -6131,7 +6131,7 @@
  {
   "src": "/Images/Guido-da-Siena/guido-da-siena-08.jpg",
   "alt": "The Crucifixion with the Penitent Magdalen",
-  "caption": "The Crucifixion with the Penitent Magdalen, c. 1270-80, tempera and gold leaf on panel, 65.1 × 96.5 cm, Yale University Art Museum, New Haven.",
+  "caption": "The Crucifixion with the Penitent Magdalen, c. 1270-80, tempera and gold leaf on panel, 65.1 × 96.5 cm, Yale University Art Gallery, New Haven.",
   "entry": "Guido da Siena",
   "section": "Artists",
   "century": "XIII",
@@ -6554,7 +6554,7 @@
  {
   "src": "/Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-01.jpg",
   "alt": "Christus Patiens - Museo della Basilica di San Francesco d'Assisi, Assisi",
-  "caption": "Christus patiens, c. 1250, tempera and gold leaf on wooden panel, Museo della Basilica di San Francesco d'Assisi, Assisi.",
+  "caption": "Christus patiens, c. 1265–1275, tempera and gold leaf on wooden panel, Museo della Basilica di San Francesco d'Assisi, Assisi.",
   "entry": "Maestro dei Crocifissi francescani",
   "section": "Artists",
   "century": "XIII",
@@ -6562,8 +6562,8 @@
  },
  {
   "src": "/Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-06.jpg",
-  "alt": "Christus Patiens - Pinacoteca Nazionale dell'Umbria, Perugia",
-  "caption": "Christus patiens, 1272, tempera and gold leaf on wooden panel, 410 × 328 cm, Pinacoteca Nazionale dell'Umbria, Perugia.",
+  "alt": "Christus Patiens - Galleria Nazionale dell'Umbria, Perugia",
+  "caption": "Christus patiens, 1272, tempera and gold leaf on wooden panel, 410 × 328 cm, Galleria Nazionale dell'Umbria, Perugia.",
   "entry": "Maestro dei Crocifissi francescani",
   "section": "Artists",
   "century": "XIII",
@@ -6833,7 +6833,7 @@
  {
   "src": "/Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-04.jpg",
   "alt": "Our Lady of the Mantellini",
-  "caption": "Our Lady of the Mantellini, 1260-70, tempera and gold leaf on panel, 78 x 49 cm, church of San Niccolò del Carmine, Siena.",
+  "caption": "Our Lady of the Mantellini, 1260-70, tempera and gold leaf on panel, 78 x 49 cm, church of San Niccolò al Carmine, Siena.",
   "entry": "Maestro dei Santi Cosma e Damiano",
   "section": "Artists",
   "century": "XIII",
@@ -8057,7 +8057,7 @@
  {
   "src": "/Images/Maestro-della-Maddalena/maestro-della-maddalena-01.jpg",
   "alt": "Penitent Magdalen with 8 scenes from her life",
-  "caption": "Penitent Magdalen with 8 scenes from her life, 1280-85, tempera and gold on panel, 178 x 91 cm, Galleria dell'Accademia, Florence.",
+  "caption": "Penitent Magdalen with 8 scenes from her life, 1280-85, tempera and gold on panel, 180 x 91 cm, Galleria dell'Accademia, Florence.",
   "entry": "Maestro della Maddalena",
   "section": "Artists",
   "century": "XIII",
@@ -8183,7 +8183,7 @@
  {
   "src": "/Images/Maestro-di-Faenza/maestro-di-faenza-03.jpg",
   "alt": "Nativity of Christ",
-  "caption": "Nativity of Christ, 1275-85, tempera and gold on panel, 22 x 27,5 cm, Pinacoteca Nazionale di Bologna.",
+  "caption": "Nativity of Christ, 1275-85, tempera and gold on panel, 22 x 27.5 cm, Pinacoteca Nazionale di Bologna.",
   "entry": "Maestro di Faenza",
   "section": "Artists",
   "century": "XIII",
@@ -8201,7 +8201,7 @@
  {
   "src": "/Images/Maestro-di-Faenza/maestro-di-faenza-02.jpg",
   "alt": "Lamentation over the dead Christ",
-  "caption": "Lamentation over the dead Christ, 1275-85, tempera on panel, 20,7 x 25 cm, Pinacoteca Nazionale di Bologna.",
+  "caption": "Lamentation over the dead Christ, 1275-85, tempera on panel, 20.7 x 25 cm, Pinacoteca Nazionale di Bologna.",
   "entry": "Maestro di Faenza",
   "section": "Artists",
   "century": "XIII",
@@ -8885,7 +8885,7 @@
  {
   "src": "/Images/MaestroTorpe/maestrotorpe-01.jpg",
   "alt": "Saint John the Evangelist",
-  "caption": "Saint John the Evangelist, 1310-20, tempera on gold ground on wood panel, 53,3 x 38,4 cm, Lindenau Museum, Altenberg.",
+  "caption": "Saint John the Evangelist, 1310-20, tempera on gold ground on wood panel, 53,3 x 38,4 cm, Lindenau Museum, Altenburg.",
   "entry": "Maestro di San Torpè",
   "section": "Artists",
   "century": "XIII",
@@ -8930,7 +8930,7 @@
  {
   "src": "/Images/MaestroTorpe/maestrotorpe-06.jpg",
   "alt": "The Witness of John the Baptist",
-  "caption": "The Witness of John the Baptist, 1310-20, tempera on gold ground on panel, 61 x 66.4 cm, Saint Louis Art Museum, Saint Louis, MI.",
+  "caption": "The Witness of John the Baptist, 1310-20, tempera on gold ground on panel, 61 x 66.4 cm, Saint Louis Art Museum, Saint Louis, MO.",
   "entry": "Maestro di San Torpè",
   "section": "Artists",
   "century": "XIII",
@@ -9371,7 +9371,7 @@
  {
   "src": "/Images/Maestro-Tressa/maestro-tressa-03.jpg",
   "alt": "Madonna di Tressa",
-  "caption": "Madonna di Tressa, 1230-40, tempera and gold leaf on panel, 75,5 x 56,5, Museo Diocesano di Siena.",
+  "caption": "Madonna di Tressa, 1230-40, tempera and gold leaf on panel, 75.5 x 56.5 cm, Museo Diocesano di Siena.",
   "entry": "Maestro di Tressa",
   "section": "Artists",
   "century": "XIII",
@@ -9928,8 +9928,8 @@
  },
  {
   "src": "/Images/Maestro-di-Soriguerola/image-3.jpg",
-  "alt": "Supplicant Soul between Saint Peter Saint Paul",
-  "caption": "Supplicant Soul between Saint Peter Saint Paul, 1305-10, tempera on Scots pine wood, 103 × 100.5 × 7.3 cm, Museu Nacional d'Art de Catalunya, Barcelona.",
+  "alt": "Supplicant Soul between Saint Peter and Saint Paul",
+  "caption": "Supplicant Soul between Saint Peter and Saint Paul, 1305-10, tempera on Scots pine wood, 103 × 100.5 × 7.3 cm, Museu Nacional d'Art de Catalunya, Barcelona.",
   "entry": "Master of Soriguerola",
   "section": "Artists",
   "century": "XIII",
@@ -11099,7 +11099,7 @@
  {
   "src": "/Images/Cavallini/Crocifissione.jpg",
   "alt": "Crucifixion fresco by Pietro Cavallini",
-  "caption": "Crocifissione, c. 1307, fresco, San Domenico Maggiore, Naples.",
+  "caption": "Crocifissione, 1308-10, fresco, San Domenico Maggiore, Naples.",
   "entry": "Pietro Cavallini",
   "section": "Artists",
   "century": "XIII",
@@ -11648,7 +11648,7 @@
  {
   "src": "/Images/Rinaldo-da-Siena/rinaldo-da-siena-04.jpg",
   "alt": "The Virgin and Child",
-  "caption": "The Virgin and Child, 1265-68, tempera on wood (poosibly walnut), 31.4 × 19.5 cm, National Gallery, London.",
+  "caption": "The Virgin and Child, 1265-68, tempera on wood (possibly walnut), 31.4 × 19.5 cm, National Gallery, London.",
   "entry": "Rinaldo da Siena",
   "section": "Artists",
   "century": "XIII",
@@ -11666,7 +11666,7 @@
  {
   "src": "/Images/Rinaldo-da-Siena/rinaldo-da-siena-06.jpg",
   "alt": "Tavoletta di Biccherna di Don Bartolomeo Alessi, Monaco di San Galgano, camarlingo",
-  "caption": "Tavoletta di Biccherna di Don Bartolomeo Alessi, Monaco di San Galgano, camarlingo, 1265-70, tempera on wood, 365 x 225 mm, Staatliche Museen zu Berlin.",
+  "caption": "Tavoletta di Biccherna di Don Bartolomeo Alessi, Monaco di San Galgano, camarlingo, 1278, tempera on wood, 365 x 225 mm, Staatliche Museen zu Berlin.",
   "entry": "Rinaldo da Siena",
   "section": "Artists",
   "century": "XIII",
@@ -11709,9 +11709,9 @@
   "url": "/Content/Artists/XIII-c/Rinaldo-da-Siena.html"
  },
  {
-  "src": "/Images/Rinaldo-da-Siena/rinaldo-da-siena-10.jpg",
+  "src": "/Images/Rinaldo-da-Siena/rinaldo-da-siena-11.jpg",
   "alt": "Miniatures of the Livre du Gouvernement des princes",
-  "caption": "Miniatures of the Livre du Gouvernement des princes, before 1285, tempera and gold leaf on parchment, Biblioteque Nationale de France, Paris, ms. Italien 233 (BnF, It. 233).",
+  "caption": "Miniatures of the Livre du Gouvernement des princes, before 1285, tempera and gold leaf on parchment, Bibliothèque nationale de France, Paris, ms. Italien 233 (BnF, It. 233).",
   "entry": "Rinaldo da Siena",
   "section": "Artists",
   "century": "XIII",
@@ -12628,7 +12628,7 @@
  },
  {
   "src": "/Images/Allegretto-Nuzi/allegretto-nuzi-36.jpg",
-  "alt": "",
+  "alt": "Fragment of a detached fresco showing the head of the Christ Child, with dark eyes and red lips, on cracked and worn ochre plaster",
   "caption": "Head of the Christ Child (fragment of a Saint Christopher?), c. 1360, detached fresco mounted on a support, 52.7 × 29.4 cm, Fabriano, Pinacoteca Civica \"Bruno Molajoli\", from the great vaulted passageway (voltone) of the Palazzo del Podestà in Fabriano.",
   "entry": "Allegretto Nuzi",
   "section": "Artists",
@@ -13223,7 +13223,7 @@
  {
   "src": "/Images/Andrea-de-Bartoli/andrea-de-bartoli-01.jpg",
   "alt": "Allegory of Justice",
-  "caption": "Allegory of Justice, 1358-68 (From \"Canzone delle Sette Virtù e delle Scienze\"), watercolour on paper, ms. 599, Musée Condé, Chantilly.",
+  "caption": "Allegory of Justice, 1358-68 (From \"Canzone delle Virtù e delle Scienze\"), watercolour on paper, ms. 599, Musée Condé, Chantilly.",
   "entry": "Andrea de' Bartoli (Andrea da Bologna)",
   "section": "Artists",
   "century": "XIV",
@@ -13232,7 +13232,7 @@
  {
   "src": "/Images/Andrea-de-Bartoli/andrea-de-bartoli-02.jpg",
   "alt": "The Author Kneeling in Front of the Young Visconti Prince to Offer his Book",
-  "caption": "The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, 1358-68 (From \"Canzone delle Sette Virtù e delle Scienze\"), watercolour on paper, ms. 599, Musée Condé, Chantilly.",
+  "caption": "The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, 1358-68 (From \"Canzone delle Virtù e delle Scienze\"), watercolour on paper, ms. 599, Musée Condé, Chantilly.",
   "entry": "Andrea de' Bartoli (Andrea da Bologna)",
   "section": "Artists",
   "century": "XIV",
@@ -13249,7 +13249,7 @@
  },
  {
   "src": "/Images/Andrea-de-Bartoli/andrea-de-bartoli-04.jpg",
-  "alt": "Our lady of Humility",
+  "alt": "Our Lady of Humility",
   "caption": "Our Lady of Humility, 1372, tempera and gold on panel, 175 × 92 cm, Pinacoteca Parrocchiale, Corridonia.",
   "entry": "Andrea de' Bartoli (Andrea da Bologna)",
   "section": "Artists",
@@ -14204,7 +14204,7 @@
  {
   "src": "/Images/Bernardo-Daddi/bernardo-daddi-05.jpg",
   "alt": "Christ Enthroned with Saints",
-  "caption": "Christ Enthroned with Saints, 1325, tempera and gold leaf on wood, 19,1 x 22,9 cm, The Metropolitan Museum of Art, New York.",
+  "caption": "Christ Enthroned with Saints, c. 1325, tempera and gold leaf on wood, 19,1 x 22,9 cm, The Metropolitan Museum of Art, New York.",
   "entry": "Bernardo Daddi",
   "section": "Artists",
   "century": "XIV",
@@ -14213,7 +14213,7 @@
  {
   "src": "/Images/Bernardo-Daddi/bernardo-daddi-06.jpg",
   "alt": "The Polyptych of Santa Reparata (San Pancrazio)",
-  "caption": "The Polyptych of Santa Reparata (San Pancrazio) (Madonna and Child Enthroned with Angels, Saint Pancras, Saint Nereus, Saint John the Evangelist, Saint John the Baptist, Saint Achilleus, Saint Reparata, Saint Joachim Expelled from the Temple, Saint Joachim Comforted by the Angel, Meeting of Saint Anne and Saint Joachim at the Golden Gate, Birth of the Virgin Mary, Presentation of the Virgin Mary at the Temple, Annunciation, Nativity of Christ), 1330-38, tempera and gold leaf on wood, Galleria degli Uffizi, Florence.",
+  "caption": "The Polyptych of Santa Reparata (San Pancrazio) (Madonna and Child Enthroned with Angels, Saint Pancras, Saint Zenobius, Saint John the Evangelist, Saint John the Baptist, Saint Minias, Saint Reparata, Saint Joachim Expelled from the Temple, Saint Joachim Comforted by the Angel, Meeting of Saint Anne and Saint Joachim at the Golden Gate, Birth of the Virgin Mary, Presentation of the Virgin Mary at the Temple, Annunciation, Nativity of Christ), 1330-38, tempera and gold leaf on wood, Galleria degli Uffizi, Florence.",
   "entry": "Bernardo Daddi",
   "section": "Artists",
   "century": "XIV",
@@ -14293,8 +14293,8 @@
  },
  {
   "src": "/Images/Bernardo-Daddi/bernardo-daddi-15.jpg",
-  "alt": "Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixtion; the Annunciation",
-  "caption": "Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixtion; the Annunciation, c. 1330, tempera and gold leaf on wood, 57.2 x 52.1 cm, Frick Museum, Pittsburgh.",
+  "alt": "Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixion; the Annunciation",
+  "caption": "Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixion; the Annunciation, c. 1330, tempera and gold leaf on wood, 57.2 x 52.1 cm, Frick Museum, Pittsburgh.",
   "entry": "Bernardo Daddi",
   "section": "Artists",
   "century": "XIV",
@@ -14313,6 +14313,15 @@
   "src": "/Images/Bernardo-Daddi/bernardo-daddi-17.jpg",
   "alt": "Triptych (Nativity; Coronation of the Virgin; Crucifixion)",
   "caption": "Triptych (Nativity; Coronation of the Virgin; Crucifixion), 1338-40, tempera and gold leaf on poplar wood, center panel 42.2 x 21.5 cm, each wing 37.5 x 15 cm, Staatliche Museen zu Berlin.",
+  "entry": "Bernardo Daddi",
+  "section": "Artists",
+  "century": "XIV",
+  "url": "/Content/Artists/XIV-c/Bernardo-Daddi.html"
+ },
+ {
+  "src": "/Images/Bernardo-Daddi/bernardo-daddi-18.jpg",
+  "alt": "The Temptation of Saint Thomas Aquinas",
+  "caption": "The Temptation of Saint Thomas Aquinas, 1338, tempera and gold leaf on poplar wood, 38,2 x 33,3 cm, Staatliche Museen zu Berlin.",
   "entry": "Bernardo Daddi",
   "section": "Artists",
   "century": "XIV",
@@ -16193,7 +16202,7 @@
  {
   "src": "/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-09.jpg",
   "alt": "The Tomb of Azzone Visconti",
-  "caption": "The Tomb of Azzone Visconti, 1333-34, white marble, church of San Gottardo in Corte, Milan.",
+  "caption": "The Tomb of Azzone Visconti, 1342-46, white marble, church of San Gottardo in Corte, Milan.",
   "entry": "Giovanni di Balduccio",
   "section": "Artists",
   "century": "XIV",
@@ -16967,7 +16976,7 @@
  {
   "src": "/Images/Jacopo-del-Pellicciaio/pellicciaio-01.jpg",
   "alt": "Madonna and Child",
-  "caption": "Madonna and Child (\"Madonna del cardellino\"), signed \"Jacobus Mini de Senis\" and dated 1342 (or 1344), tempera and gold on panel, Sarteano, church of San Martino, Sala d'arte \"Domenico Beccafumi.",
+  "caption": "Madonna and Child (\"Madonna del cardellino\"), signed \"Jacobus Mini de Senis\" and dated 1342 (or 1344), tempera and gold on panel, Sarteano, church of San Martino, Sala d'arte \"Domenico Beccafumi\".",
   "entry": "Jacopo di Mino del Pellicciaio",
   "section": "Artists",
   "century": "XIV",
@@ -16993,7 +17002,7 @@
  },
  {
   "src": "/Images/Jacopo-del-Pellicciaio/pellicciaio-04.jpg",
-  "alt": "Coronation of the Virgin with Eleven Angels",
+  "alt": "Madonna and Child enthroned between two angels (Madonna 'Belverde')",
   "caption": "Taddeo di Bartolo (formerly attributed to Jacopo di Mino del Pellicciaio), Madonna 'Belverde' — Madonna and Child Enthroned between Two Angels, c. 1405, tempera on gold ground on panel, 150.7 × 65.7 cm, Siena, Basilica di Santa Maria dei Servi.",
   "entry": "Jacopo di Mino del Pellicciaio",
   "section": "Artists",
@@ -17038,7 +17047,7 @@
  },
  {
   "src": "/Images/Jacopo-del-Pellicciaio/pellicciaio-09.jpg",
-  "alt": "Maestà (Madonna and Child Enthroned)",
+  "alt": "Polyptych of the Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis",
   "caption": "Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis; in the pinnacles, the Crucifixion with the Virgin, Saint John the Evangelist, and the Magdalene, and Half-Length Saints, cusped polyptych, tempera and gold on panel, Siena, Pinacoteca Nazionale.",
   "entry": "Jacopo di Mino del Pellicciaio",
   "section": "Artists",
@@ -17047,7 +17056,7 @@
  },
  {
   "src": "/Images/Jacopo-del-Pellicciaio/pellicciaio-10.jpg",
-  "alt": "Maestà (Madonna and Child Enthroned)",
+  "alt": "Portable triptych of the Mystic Marriage of Saint Catherine of Alexandria",
   "caption": "Mystic Marriage of Saint Catherine of Alexandria, with Saint Ansanus and Angels; on the wings, Saints Mary Magdalene and Elizabeth of Hungary (?); in the pinnacles, the Annunciation and the Blessing Redeemer, portable triptych, 1355–60, tempera and gold on panel, Perugia, Galleria Nazionale dell'Umbria.",
   "entry": "Jacopo di Mino del Pellicciaio",
   "section": "Artists",
@@ -18749,7 +18758,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-07.jpg",
   "alt": "Painted Cross with St. Francis",
-  "caption": "Painted Cross with St. Francis, 1320-25, tempera an gold on panel, 353 x 229,5 cm, Complesso Museale di S. Francesco, Trevi.",
+  "caption": "Painted Cross with St. Francis, c. 1315-20, tempera and gold on panel, 353 x 229,5 cm, Complesso Museale di S. Francesco, Trevi.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18758,7 +18767,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-01.jpg",
   "alt": "The Entombment",
-  "caption": "The Entombment, 1320-30, tempera an gold on panel, 39,5 x 39,8 cm, Alana Collection, Newark.",
+  "caption": "The Entombment, 1320-30, tempera and gold on panel, 39,5 x 39,8 cm, Alana Collection, Newark.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18767,7 +18776,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-02.jpg",
   "alt": "Crucifixion with the Virgin, St John the Evangelist and St Nicholas of Tolentino",
-  "caption": "Crucifixion with the Virgin, St John the Evangelist and St Nicholas of Tolentino, 1320-30, tempera an gold on panel, 39,1 x 35 cm, Musei Vaticani, Vatican City.",
+  "caption": "Crucifixion with the Virgin, St John the Evangelist and St Nicholas of Tolentino, 1320-30, tempera and gold on panel, 39,1 x 35 cm, Musei Vaticani, Vatican City.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18776,7 +18785,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-03.jpg",
   "alt": "Kiss of Judas",
-  "caption": "Kiss of Judas, 1320-30, tempera an gold on panel, 33,8 x 34,3 cm, Musei Vaticani, Vatican City.",
+  "caption": "Kiss of Judas, 1320-30, tempera and gold on panel, 33,8 x 34,3 cm, Musei Vaticani, Vatican City.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18785,7 +18794,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-04.jpg",
   "alt": "Flagellation",
-  "caption": "Flagellation, 1320-30, tempera an gold on panel, 35,5 x 34 cm, Musei Vaticani, Vatican City.",
+  "caption": "Flagellation, 1320-30, tempera and gold on panel, 35,5 x 34 cm, Musei Vaticani, Vatican City.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18794,7 +18803,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-05.jpg",
   "alt": "The Entombment",
-  "caption": "The Entombment, 1320-30, tempera an gold on panel, 36,6 x 34,9 cm, Musei Vaticani, Vatican City.",
+  "caption": "The Entombment, 1320-30, tempera and gold on panel, 36,6 x 34,9 cm, Musei Vaticani, Vatican City.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18803,7 +18812,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-06.jpg",
   "alt": "The Resurrection",
-  "caption": "The Resurrection, 1320-30, tempera an gold on panel, 34,1 x 33,4 cm, Musei Vaticani, Vatican City.",
+  "caption": "The Resurrection, 1320-30, tempera and gold on panel, 34,1 x 33,4 cm, Musei Vaticani, Vatican City.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18812,7 +18821,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-12.jpg",
   "alt": "The Poldi Pezzoli diptych",
-  "caption": "The Poldi Pezzoli diptych, c. 1320, tempera an gold on panel, Museo Poldi Pezzoli, Milan.",
+  "caption": "The Poldi Pezzoli diptych, c. 1320, tempera and gold on panel, Museo Poldi Pezzoli, Milan.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18821,7 +18830,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-10.jpg",
   "alt": "The Annunciation and Madonna Enthroned with Child and Saints",
-  "caption": "The Annunciation and Madonna Enthroned with Child and Saints, c. 1320, tempera an gold on panel, 23 x 18 cm, Museo Poldi Pezzoli, Milan.",
+  "caption": "The Annunciation and Madonna Enthroned with Child and Saints, c. 1320, tempera and gold on panel, 23 x 18 cm, Museo Poldi Pezzoli, Milan.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18830,7 +18839,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-11.jpg",
   "alt": "The Stigmatization of St. Francis",
-  "caption": "The Stigmatization of St. Francis, c. 1320, tempera an gold on panel, 7.8 x 8.2 cm, Museo Poldi Pezzoli, Milan.",
+  "caption": "The Stigmatization of St. Francis, c. 1320, tempera and gold on panel, 7.8 x 8.2 cm, Museo Poldi Pezzoli, Milan.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18839,7 +18848,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-08.jpg",
   "alt": "The Crucifixion",
-  "caption": "The Crucifixion, c. 1320, tempera an gold on panel, 23.3 x 17.8 cm, Museo Poldi Pezzoli, Milan.",
+  "caption": "The Crucifixion, c. 1320, tempera and gold on panel, 23.3 x 17.8 cm, Museo Poldi Pezzoli, Milan.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18848,7 +18857,7 @@
  {
   "src": "/Images/Maestro-Croce-Trevi/maestro-croce-trevi-09.jpg",
   "alt": "The Flagellation",
-  "caption": "The Flagellation, c. 1320, tempera an gold on panel, 8 x 8.8 cm, Museo Poldi Pezzoli, Milan.",
+  "caption": "The Flagellation, c. 1320, tempera and gold on panel, 8 x 8.8 cm, Museo Poldi Pezzoli, Milan.",
   "entry": "Maestro della Croce di Trevi",
   "section": "Artists",
   "century": "XIV",
@@ -18901,7 +18910,7 @@
  },
  {
   "src": "/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-03.jpg",
-  "alt": "",
+  "alt": "The Crucifix of San Salvatore a Campi",
   "caption": "The Crucifix of San Salvatore a Campi, 1330-40, carved and polychromed wood (corpus); tempera on panel (painted terminal tablets), from the church of San Salvatore, Campi di Norcia; Museo Diocesano, Spoleto.",
   "entry": "Maestro della Croce di Visso",
   "section": "Artists",
@@ -18910,7 +18919,7 @@
  },
  {
   "src": "/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-04.jpg",
-  "alt": "The Crucifix of San Salvatore a Campi",
+  "alt": "The Crucifix of San Domenico, Spoleto: carved and painted figure of the dead Christ, without its cross",
   "caption": "The Crucifix of San Domenico, 1330-40, carved and polychromed wood (corpus), church of San Domenico, Spoleto.",
   "entry": "Maestro della Croce di Visso",
   "section": "Artists",
@@ -19090,8 +19099,8 @@
  },
  {
   "src": "/Images/Maestro-delle-Tempere-Francescane/image.jpg",
-  "alt": "Madonna con Bambino, San Giovanni Battista, San Giovanni Evangelista, Annunciazione, Trinità (trittico, opera isolata)",
-  "caption": "Madonna con Bambino, San Giovanni Battista, San Giovanni Evangelista, Annunciazione, Trinità (trittico, opera isolata), c. 1350, tempera on wooden panel, 138 x 149 cm, Museo Diocesano Tursi-Lagonegro.",
+  "alt": "Madonna and Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity (triptych)",
+  "caption": "Madonna and Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity (triptych), second quarter of the 14th century, tempera on wooden panel, 138 x 149 cm, Museo Diocesano Tursi-Lagonegro.",
   "entry": "Maestro delle Tempere Francescane",
   "section": "Artists",
   "century": "XIV",
@@ -19289,7 +19298,7 @@
  {
   "src": "/Images/Maestro-di-Fossa/maestro-di-fossa-03.jpg",
   "alt": "Presentation at the Temple",
-  "caption": "Presentation at the Temple, 1385–90, carved and painted wood, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila.",
+  "caption": "Presentation at the Temple, first half of the 14th century, tempera on panel, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila.",
   "entry": "Maestro di Fossa",
   "section": "Artists",
   "century": "XIV",
@@ -21242,7 +21251,7 @@
  {
   "src": "/Images/Puccio-Capanna/puccio-capanna-03.jpg",
   "alt": "Martyrdom of St Stanislas",
-  "caption": "Martyrdom of St Stanislas, 1337-47, fresco, Lower Basilica of San Francesco, Assisi.",
+  "caption": "Martyrdom of St Stanislas, 1330-40, fresco, Lower Basilica of San Francesco, Assisi.",
   "entry": "Puccio Capanna",
   "section": "Artists",
   "century": "XIV",
@@ -21268,7 +21277,7 @@
  },
  {
   "src": "/Images/Puccio-Capanna/puccio-capanna-05.jpg",
-  "alt": "Madonna and Child enthroned among angels with Annunciation and Saints Catherine of Alexandria, Agnes, Lucia, Mary Magdalene, Elizabeth of Hungary, Clare, Agate",
+  "alt": "Votive tablet with the Madonna and Child enthroned among angels on the left, the Crucifixion on the right, and small compartments with saints around them",
   "caption": "Madonna and Child with the Crucifixion, Angels and Saints (votive tablet - attr.), 1335–45, tempera on parchment, 33.5 × 48.5 x 2 cm, Galleria Nazionale dell'Umbria, Perugia.",
   "entry": "Puccio Capanna",
   "section": "Artists",
@@ -22780,7 +22789,7 @@
  },
  {
   "src": "/Images/Spinello-Aretino/spinello-aretino-05.jpg",
-  "alt": "Saints Benedikt and Pontian",
+  "alt": "Saints Benedict and Pontian",
   "caption": "Saints Benedict and Pontian, 1384-85, tempera and gold on poplar panel, 127,5 x 44,5 cm and 130 x 41,5 cm, Hermitage, Saint Petersburg.",
   "entry": "Spinello Aretino",
   "section": "Artists",
@@ -22808,7 +22817,7 @@
  {
   "src": "/Images/Spinello-Aretino/spinello-aretino-08.jpg",
   "alt": "Stories of the life of S. Benedict (east wall)",
-  "caption": "Stories of the life of S. Benedict (east wll), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.",
+  "caption": "Stories of the life of S. Benedict (east wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.",
   "entry": "Spinello Aretino",
   "section": "Artists",
   "century": "XIV",
@@ -24013,7 +24022,7 @@
  },
  {
   "src": "/Images/Badia-a-Passignano/badia-a-passignano-04.jpg",
-  "alt": "Eternal father with playing angels",
+  "alt": "Eternal Father with playing angels",
   "caption": "Domenico Cresti (1559–1638), Eternal Father with playing angels, 1601, fresco, Cappella Maggiore, Badia di San Michele Arcangelo, Passignano.",
   "entry": "Badia a Passignano",
   "section": "Churches",
@@ -26066,7 +26075,7 @@
  {
   "src": "/Images/Varie/crocifisso-san-damiano-ignoto-01.jpg",
   "alt": "Crocifisso di San Damiano",
-  "caption": "Crocifisso di San Damiano, dated debated, tempera on walnut wood with glued cloth, 190 x 120 x 12 cm, Assisi, Basilica di Santa Chiara.",
+  "caption": "Crocifisso di San Damiano, date debated, tempera on walnut wood with glued cloth, 190 x 120 x 12 cm, Assisi, Basilica di Santa Chiara.",
   "entry": "Basilica di Santa Chiara, Assisi",
   "section": "Churches",
   "century": "XIII",
@@ -26093,7 +26102,7 @@
  {
   "src": "/Images/Varie/maestro-espressionista-santa-chiara-01.jpg",
   "alt": "La volta con le Sante in gloria",
-  "caption": "La volta con le Sante in gloria, c. 1337, fresco, Assisi, Basilica di Santa Chiara.",
+  "caption": "La volta con le Sante in gloria, first quarter of the 14th century, fresco, Assisi, Basilica di Santa Chiara.",
   "entry": "Basilica di Santa Chiara, Assisi",
   "section": "Churches",
   "century": "XIII",
@@ -29027,7 +29036,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-binding.jpg",
   "alt": "The treasure binding (Buchdeckel)",
-  "caption": "The treasure binding (Buchdeckel), Nurenberg, Germanisches National Museum, Hs. 156142.",
+  "caption": "The treasure binding (Buchdeckel), Nuremberg, Germanisches Nationalmuseum, KG 1138.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29036,7 +29045,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f002v.jpg",
   "alt": "Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets",
-  "caption": "Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 2v.",
+  "caption": "Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 2v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29045,7 +29054,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003r.jpg",
   "alt": "Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues",
-  "caption": "Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 3r.",
+  "caption": "Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29054,7 +29063,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003v.jpg",
   "alt": "Incipit Page to the Preface of St Jerome",
-  "caption": "Incipit Page to the Preface of St Jerome, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 3v.",
+  "caption": "Incipit Page to the Preface of St Jerome, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29063,7 +29072,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f004r.jpg",
   "alt": "Decorated Initial B opening Jerome's Letter to Pope Damasus",
-  "caption": "Decorated Initial B opening Jerome's Letter to Pope Damasus, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 4r.",
+  "caption": "Decorated Initial B opening Jerome's Letter to Pope Damasus, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 4r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29072,7 +29081,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f018v.jpg",
   "alt": "From Annunciation to Herod's Court: The Infancy Cycle",
-  "caption": "From Annunciation to Herod's Court: The Infancy Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 18v.",
+  "caption": "From Annunciation to Herod's Court: The Infancy Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 18v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29081,7 +29090,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019r.jpg",
   "alt": "Gifts, Dreams and Departures: The Magi Cycle",
-  "caption": "Gifts, Dreams and Departures: The Magi Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 19r.",
+  "caption": "Gifts, Dreams and Departures: The Magi Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29090,7 +29099,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019v.jpg",
   "alt": "From the Angel's Command to the Jordan: Narrative Acceleration",
-  "caption": "From the Angel's Command to the Jordan: Narrative Acceleration, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 19v.",
+  "caption": "From the Angel's Command to the Jordan: Narrative Acceleration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29099,7 +29108,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020r.jpg",
   "alt": "Hic … hic: Temptation, Calling and Table",
-  "caption": "Hic … hic: Temptation, Calling and Table, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 20r.",
+  "caption": "Hic … hic: Temptation, Calling and Table, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29108,7 +29117,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020v.jpg",
   "alt": "Carne Domini voce: The Evangelist Portrait of Matthew",
-  "caption": "Carne Domini voce: The Evangelist Portrait of Matthew, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 20v.",
+  "caption": "Carne Domini voce: The Evangelist Portrait of Matthew, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29117,7 +29126,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f049v.jpg",
   "alt": "MARCUS: The Monogram Incipit Page",
-  "caption": "MARCUS: The Monogram Incipit Page, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 49v.",
+  "caption": "MARCUS: The Monogram Incipit Page, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 49v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29126,7 +29135,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f052v.jpg",
   "alt": "Water into Wine, Leper into Whole: The Miracle Cycle",
-  "caption": "Water into Wine, Leper into Whole: The Miracle Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 52v.",
+  "caption": "Water into Wine, Leper into Whole: The Miracle Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 52v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29135,7 +29144,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f053v.jpg",
   "alt": "Hic sanatus abiit: Six Miracles and Three Distichs",
-  "caption": "Hic sanatus abiit: Six Miracles and Three Distichs, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 53v.",
+  "caption": "Hic sanatus abiit: Six Miracles and Three Distichs, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 53v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29144,7 +29153,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054r.jpg",
   "alt": "Decem mundabat: Miracle, Caption and Continuous Narration",
-  "caption": "Decem mundabat: Miracle, Caption and Continuous Narration, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 54r.",
+  "caption": "Decem mundabat: Miracle, Caption and Continuous Narration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29153,7 +29162,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054v.jpg",
   "alt": "Fortior est omni: The Lion, the Pallium and the Authority of Mark",
-  "caption": "Fortior est omni: The Lion, the Pallium and the Authority of Mark, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 54v.",
+  "caption": "Fortior est omni: The Lion, the Pallium and the Authority of Mark, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29162,7 +29171,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f076v.jpg",
   "alt": "Mundi vinea: The Parable of the Labourers",
-  "caption": "Mundi vinea: The Parable of the Labourers, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 76v.",
+  "caption": "Mundi vinea: The Parable of the Labourers, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 76v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29171,7 +29180,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077r.jpg",
   "alt": "Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard",
-  "caption": "Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 77r.",
+  "caption": "Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29180,7 +29189,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077v.jpg",
   "alt": "Adhuc locus: The Great Banquet, its Excuses and its Hell",
-  "caption": "Adhuc locus: The Great Banquet, its Excuses and its Hell, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 77v.",
+  "caption": "Adhuc locus: The Great Banquet, its Excuses and its Hell, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29189,7 +29198,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f078v.jpg",
   "alt": "Ob mortem Christi: The Ox, the Passion and the Portrait of Luke",
-  "caption": "Ob mortem Christi: The Ox, the Passion and the Portrait of Luke, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 78v.",
+  "caption": "Ob mortem Christi: The Ox, the Passion and the Portrait of Luke, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 78v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29198,7 +29207,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f110v.jpg",
   "alt": "Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial",
-  "caption": "Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 110v.",
+  "caption": "Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 110v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29207,7 +29216,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111r.jpg",
   "alt": "Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle",
-  "caption": "Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 111r.",
+  "caption": "Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29216,7 +29225,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111v.jpg",
   "alt": "In primo fragmine panis: Modes of Recognition in the Resurrection Cycle",
-  "caption": "In primo fragmine panis: Modes of Recognition in the Resurrection Cycle, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 111v.",
+  "caption": "In primo fragmine panis: Modes of Recognition in the Resurrection Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29225,7 +29234,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112r.jpg",
   "alt": "Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church",
-  "caption": "Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 112r.",
+  "caption": "Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112r.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -29234,7 +29243,7 @@
  {
   "src": "/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112v.jpg",
   "alt": "Est aquilae similis: The Eagle, the Closed Book and the Portrait of John",
-  "caption": "Est aquilae similis: The Eagle, the Closed Book and the Portrait of John, Nurenberg, Germanisches National Museum, Hs. 156142, fol. 112v.",
+  "caption": "Est aquilae similis: The Eagle, the Closed Book and the Portrait of John, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112v.",
   "entry": "Codex Aureus of Echternach",
   "section": "Codex",
   "century": "XI",
@@ -30377,7 +30386,7 @@
  {
   "src": "/Images/Acheropoieta/acheropoieta-01.jpg",
   "alt": "Abgar V of Edessa receiving the Mandylion from Thaddeus",
-  "caption": "Abgar V of Edessa receiving the Mandylion from Addai (Thaddeus), after 944, encaustic painting, Saint Catherine's Monastery, Saint Catherine, Moint Sinai, Egypt",
+  "caption": "Abgar V of Edessa receiving the Mandylion from Addai (Thaddeus), after 944, encaustic painting, Saint Catherine's Monastery, Saint Catherine, Mount Sinai, Egypt",
   "entry": "Acheiropoieta Images",
   "section": "Papers",
   "century": "",
@@ -30413,7 +30422,7 @@
  {
   "src": "/Images/Acheropoieta/Lateran-acheropita.jpg",
   "alt": "Lateran acheropita",
-  "caption": "Lateran Acheropita, middle V century, wax painting on linen canvas mounted on a wooden panel, 143.5 × 56.8 cm, Sancta Sanctorum, Arcibasilica Papale di San Giovanni in Laterano, Rome.",
+  "caption": "Lateran Acheropita, 5th or 6th–7th century, wax painting on linen canvas mounted on a wooden panel, 143.5 × 56.8 cm, Sancta Sanctorum, Arcibasilica Papale di San Giovanni in Laterano, Rome.",
   "entry": "Acheiropoieta Images",
   "section": "Papers",
   "century": "",
