@@ -3,95 +3,106 @@ layout: entry
 title: Guido da Siena
 subtitle: Early Sienese master of the Italo-Byzantine tradition
 dates: c. 1230 – c. 1290
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Also known as
-        value: Guido di Siena
-      - label: Born
-        value: c. 1230, Siena (undocumented)
-      - label: Died
-        value: c. 1285–1290, Siena (undocumented)
-      - label: Nationality
-        value: Italian (Sienese)
-      - label: Active period
-        value: c. 1260 – c. 1285
-      - label: Media
-        value: Tempera on panel, tempera on canvas, tempera with silver leaf, gold ground
+      - label: "Name"
+        value: "Guido da Siena, also known as Guido di Siena"
+      - label: "Dates"
+        value: "Conventionally placed ca. 1230–1290; no firm documentation of his birth survives, and his death is not recorded"
+      - label: "Activity"
+        value: "Painter active in Siena in the second half of the thirteenth century"
+      - label: "Signatures"
+        value: "Me Guido de Senis on the Madonna from San Domenico, with the date 1221; Guido de Senis and the date 1270 on the dossale now in the Pinacoteca Nazionale, Siena"
+      - label: "Media"
+        value: "Tempera and gold on panel; tempera and gold on linen canvas; tempera and silver leaf on panel"
+      - label: "Documents"
+        value: "None: no civic, guild or payment record names him; his name survives almost only through inscriptions on panels"
 
-  - title: Family and Workshop
+  - title: "IDENTITY AND LIMITS"
     list:
-      - Family background undocumented in surviving Sienese records
-      - No secure identification with Guido di Graziano, despite older scholarly confusion
-      - Probably trained in a local Sienese workshop shaped by Byzantine and central Italian models
-      - Career suggests integration into high-status ecclesiastical patronage networks rather than a purely local artisan sphere
+      - "His name is preserved almost exclusively through inscriptions on panels"
+      - "His family origins are not documented, and no named relatives are known"
+      - "No document places him outside Siena; his travels can only be inferred from where his works were made"
+      - "The date and cause of his death are not recorded; modern estimates place his death around 1290"
+      - "Many works are given to Guido, his workshop or his circle, and some sources speak only of the workshop or the hand of Guido da Siena"
+      - "Secular civic and private commissions are not securely documented for him"
 
-  - title: Patrons
-    list:
-      - Dominican Order — Basilica di San Domenico, Siena
-      - Franciscan friary — San Francesco, Colle di Val d'Elsa
-      - Benedictine Order — Badia di Sant'Agata Ardenga, near Siena
-      - Franciscan Hospital of the Misericordia, Grosseto
-      - Commune of Siena (indirect — Palazzo Pubblico)
-
-  - title: Key Works
-    list:
-      - Madonna Enthroned with Six Angels (c. 1260s–1270s) — Basilica di San Domenico, Siena
-      - Altarpiece — Transfiguration, Entry into Jerusalem, Raising of Lazarus (c. 1270) — Pinacoteca Nazionale, Siena
-      - The Last Judgment (1280) — Museo Archeologico e d'Arte della Maremma, Grosseto
-      - Dossale n. 7 — Madonna and Child with Saints (1270) — Pinacoteca Nazionale, Siena
-      - The Annunciation (c. 1270) — Princeton University Art Museum, Princeton
-      - The Virgin and Child on the Throne (c. 1270) — Museo di Arte Medievale e Moderna, Arezzo
-      - Christ Mounting the Cross and the Funeral of Saint Clare (c. 1290) — Davis Museum, Wellesley College
-      - The Flagellation of Christ (c. 1270–80) — Lindenau Museum, Altenburg
-      - The Crucifixion with the Penitent Magdalen (c. 1270–80) — Yale University Art Gallery, New Haven
-
-  - title: Artistic Influences
-    list:
-      - Italo-Byzantine tradition — Hodegetria and Theotokos iconographic types
-      - Coppo di Marcovaldo — chiaroscuro modelling, elongated facial types
-      - Roman and Umbrian fresco tradition — narrative frieze compositions
-      - Cistercian and mendicant reform aesthetic — affective, doctrinally clear imagery
-      - French and northern Italian manuscript illumination — ornamental detail and gold grounds
-      - Anonymous early Sienese masters — bright palette, clear outline
-
-  - title: Innovations
-    list:
-      - One of the earliest known uses of painting on linen canvas (Pinacoteca dossale, c. 1270)
-      - Softened modelling of Byzantine types towards a more intimate Madonna-and-Child relationship
-      - Integration of narrative Infancy and Passion cycles into a single large altarpiece format
-      - Incipient spatial organisation of narrative scenes anticipating Duccio's compositional approach
-      - Pioneering use of mordant gilding technique on canvas support
-
-  - title: Geography and Mobility
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Primary production center
-        value: Siena
-      - label: Main documented or attributed orbit
-        value: Siena, Colle di Val d'Elsa, Grosseto, and other Tuscan ecclesiastical contexts
-      - label: Mobility evidence
-        value: No secure documentary travel record; geographic range reconstructed chiefly from surviving commissions and later attributions
+      - label: "ca. 1230–1290"
+        value: "Conventional dates of his life"
+      - label: "1261"
+        value: "Coppo di Marcovaldo arrives in Siena; his work is read as an influence on Guido"
+      - label: "1260s or 1270s"
+        value: "Execution of the Madonna from San Domenico, according to modern scholarship, although the inscription bears the date 1221"
+      - label: "1270"
+        value: "Dossale with the Madonna and Child with Saints, signed Guido de Senis and dated 1270 (Pinacoteca Nazionale, Siena)"
+      - label: "c. 1270–1275"
+        value: "Altar frontal on linen canvas with the Transfiguration, the Entry into Jerusalem and the Raising of Lazarus (Pinacoteca Nazionale, Siena)"
+      - label: "c. 1270–1280"
+        value: "The Flagellation of Christ (Altenburg) and the Crucifixion with the Penitent Magdalen (New Haven)"
+      - label: "1280"
+        value: "The Last Judgment, now in Grosseto"
+      - label: "c. 1290"
+        value: "Christ Mounting the Cross and the Funeral of Saint Clare (Wellesley), attributed to Guido or his circle"
+      - label: "Late 1280s or very early 1290s"
+        value: "Probable time of his death, according to modern estimates"
+      - label: "1936"
+        value: "Berenson attributes the altar frontal on linen canvas to Guido"
 
-  - title: Historical Significance
+  - title: "KEY WORKS"
     list:
-      - One of the earliest named masters in the history of Sienese painting
-      - Key predecessor to Duccio in the formation of a distinct Sienese pictorial language
-      - Important mediator between rigid Italo-Byzantine formula and more affective late Duecento panel painting
-      - Central figure in later historiography of the origins of the Sienese school
+      - "Madonna Enthroned with six angels and the bust of Christ above, from the Dominican church of San Domenico, Siena; signed, with the date 1221"
+      - "Altar frontal with the Transfiguration, the Entry into Jerusalem and the Raising of Lazarus, c. 1270–1275, tempera and gold on linen canvas, Siena, Pinacoteca Nazionale (inv. 8)"
+      - "Dossale n. 7, Madonna and Child with Saints, 1270, Siena, Pinacoteca Nazionale"
+      - "The Last Judgment, 1280, Grosseto, Museo Archeologico e d'Arte della Maremma"
+      - "Panels with scenes of the Infancy and Passion of Christ, now dispersed among museums in Paris, Altenburg, Utrecht and Siena"
+      - "The Annunciation, c. 1270, Princeton University Art Museum"
+      - "The Flagellation of Christ, c. 1270–80, Altenburg, Lindenau Museum"
+      - "The Crucifixion with the Penitent Magdalen, c. 1270–80, New Haven, Yale University Art Gallery"
+      - "The Virgin and Child on the Throne, c. 1270, Arezzo, Museo di Arte Medievale e Moderna (circle of Guido)"
+      - "Christ Mounting the Cross and the Funeral of Saint Clare, c. 1290, Wellesley College, Davis Museum (Guido or his circle)"
 
-  - title: Related Artists
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - Coppo di Marcovaldo (contemporary influence)
-      - Dietisalvi di Speme (Sienese follower)
-      - Rinaldo da Siena (workshop circle)
-      - Duccio di Buoninsegna (principal successor in the Sienese school)
-      - Guido di Graziano (distinct contemporary, often confused)
+      - "Date of the Madonna from San Domenico: modern scholarship places it in the 1260s or 1270s and reads the date 1221 as a later restoration note or a commemorative formula"
+      - "Guido di Graziano: an identification with this documented Sienese painter is conjectural and now widely rejected; Luciano Bellosi and others treat them as distinct"
+      - "Madonna del Voto, Siena Cathedral: credited to Guido or his workshop by guides and local historians for centuries, later revised to Dietisalvi di Speme"
+      - "Altar frontal on linen canvas: attributed to Guido by Berenson (1936) and widely confirmed, although some sources refer to his workshop or hand; its origin from Santa Cecilia in Crevole (Murlo) is uncertain"
+      - "The Virgin and Child on the Throne, Arezzo: formerly given to Margaritone or other artists, now traced to the circle of Guido"
+      - "The dispersed narrative panels: thought to come from the high altar of the Badia di Sant'Agata Ardenga; the Princeton Annunciation is also linked to a polyptych probably from San Domenico in Siena"
 
-  - title: Scholarly References
+  - title: "STYLE AND FORMATION"
     list:
-      - Luciano Bellosi — distinction of Guido from Guido di Graziano
-      - Bernard Berenson — attribution of Pinacoteca panels (1936)
-      - Cesare Brandi — Sienese school historiography
+      - "A late form of the Italo-Byzantine tradition, joining hieratic formality to an emerging Gothic naturalism"
+      - "The Hodegetria type, with softer modelling and a more intimate relationship between Mother and Son than in earlier prototypes"
+      - "Probably trained through apprenticeship in a Sienese workshop linked to the Italo-Byzantine tradition"
+      - "Chiaroscuro and facial types close to Coppo di Marcovaldo, but more linear and less volumetric"
+      - "Frieze-like narrative scenes that echo Roman and Umbrian painting"
+      - "Possible debts to French and northern Italian illuminated manuscripts in the ornament of gold grounds and garments"
+      - "Saturated colour, gold grounds and strong contours"
+      - "The altar frontal on linen canvas is one of the oldest known paintings on canvas, gilded with gold leaf on a mordant"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Dominican community of Siena, for whom he painted the great Madonna Enthroned in San Domenico"
+      - "The commune of Siena, indirectly: the Madonna from San Domenico was later moved to the Sala del Mappamondo in the Palazzo Pubblico"
+      - "The Franciscan friary of San Francesco in Colle di Val d'Elsa, to which the 1270 dossale is traced"
+      - "The Benedictine Badia di Sant'Agata Ardenga, just outside Siena, whose high altarpiece with the Infancy and Passion of Christ is thought to be his"
+      - "A Franciscan charitable institution, likely the Hospital of the Misericordia in Grosseto, for the Last Judgment"
+      - "Works now in Paris, London, Altenburg, Utrecht and New Haven left Siena through later dispersal, not through travels of the painter"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Later historiography made him a patriarch of the Sienese school, a role that greatly exceeds the slender documentary base"
+      - "The re-dating of the Madonna from San Domenico has reshaped assessments of his chronology and relative primacy in the Sienese school"
+      - "Guides and local historians long credited him with the Madonna del Voto, as the city's inaugural master"
+      - "Sienese antiquarians, such as Cesare Brandi, sought to elevate his pedigree; these efforts were more ideological than evidentiary"
+      - "By the time of Giorgio Vasari and local antiquarians, his name was attached to works that may or may not have been his own"
+      - "Dietisalvi di Speme, Rinaldo da Siena and Duccio di Buoninsegna build on the same iconographic and stylistic language"
+      - "A crucial link between the hieratic formulas of the mid-thirteenth century and the narrative mode of Duccio and his followers"
 
 scholars:
   - title: "Bellosi, Luciano"
@@ -101,7 +112,6 @@ scholars:
   - title: "Brandi, Cesare"
     url: "/scholars.html#brandi-cesare"
 ---
-
 *Guido da Siena*, also known as Guido di Siena, was an Italian painter active in Siena during the second half of the thirteenth century, conventionally placed ca. 1230–1290, although no firm documentation of his birth or precise biographical details survives. His name is preserved almost exclusively through inscriptions on panels, most famously the large Madonna with Christ Child Enthroned, originally in the Basilica di San Domenico in Siena, which bears the line *Me Guido de Senis diebus depinxit amenis / quem Christus lenis nullis velit angere penes. Anno Domini MCCXXI.* Modern scholarship generally places the actual execution of that panel closer to the 1260s or 1270s and views the famous date 1221 either as a later restoration note or as a commemorative formula rather than a literal record of execution, a reconceptualisation that has reshaped assessments of his chronology and relative primacy in the Sienese school.
 
 ## Family background

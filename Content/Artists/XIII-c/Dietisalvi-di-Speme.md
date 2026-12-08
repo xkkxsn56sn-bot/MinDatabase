@@ -5,148 +5,115 @@ subtitle: "Transitional Sienese painter and principal civic artist of thirteenth
 dates: "Documented 1250 – 1291"
 
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Also known as
-        value: "Dietisalvi di Speme (also recorded as Dietisalvi di Schettino in some archival sources)"
-      - label: Primary role
-        value: "Panel painter and civic artist"
-      - label: Main affiliation
-        value: "Biccherna administration, Comune di Siena; Siena Cathedral"
-      - label: Nationality
-        value: "Italian (Sienese)"
-      - label: Period
-        value: "XIII century, second half; transitional Italo-Byzantine to Gothic"
-      - label: Active period
-        value: "1250–1291"
-      - label: Securely attributed evidence
-        value: "Four surviving Biccherna covers (Archivio di Stato, Siena, and Museum of Fine Arts, Budapest); documentary records of approximately fifty-six civic commissions"
+      - label: "Name"
+        value: "Dietisalvi di Speme; the patronymic 'di Speme' appears in the documents only once, on 18 January 1290 (1289 in Sienese usage)"
+      - label: "Activity"
+        value: "Documented in Siena from 1250 to 1291; no record of activity outside the city"
+      - label: "Role"
+        value: "Painter of panels and of civic works for the commune of Siena: Biccherna covers, a gonfalon, chests and an inscription"
+      - label: "Surviving civic works"
+        value: "Four Biccherna covers, of 1264, 1267, 1270 and 1282, in the Archivio di Stato, Siena, and the Museum of Fine Arts, Budapest"
+      - label: "Attributed panels"
+        value: "The Madonna di San Bernardino, the Madonna Galli-Dunn, the Madonna del Voto and other panels, attributed to him by Luciano Bellosi in 1991"
+      - label: "Documents"
+        value: "About fifty-six Biccherna covers recorded between 1259 and 1288; a gonfalon (1262), an inscription (1281 or 1291) and two chests (1285 and August 1291), all lost"
 
-  - title: Family and Workshop
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Name 'Dietisalvi' (May-God-Save-You) and patronymic 'di Speme' (of Hope) indicate probable foundling status"
-      - "No verifiable records for parents, siblings, spouse, or children"
-      - "Patronymic 'di Speme' attested only once in documents, dated 18 January 1290 (Sienese usage: 1289)"
-      - "Birthplace presumed Siena; no documentation of activity outside the city"
-      - "Social mobility achieved through guild membership and sustained civic patronage"
-      - "Workshop practice included panel painting, small-scale civic painting, and collaborative production"
+      - "His name means 'May-God-Save-You' 'of Hope' and suggests that he was a foundling; this is a likelihood, not a documented fact"
+      - "No record survives of his date of birth, parents, siblings, wife or children; scholars generally place his birth in the early decades of the thirteenth century"
+      - "Siena appears to have been his birthplace: all documents place him in the city"
+      - "His training is undocumented and is inferred from his style"
+      - "No apprentices or assistants are documented"
+      - "Only four of about fifty-six recorded Biccherna covers survive; his gonfalon, chests and inscription are lost"
+      - "Before Luciano Bellosi's study of 1991 he was known mainly through his civic commissions"
+      - "No document mentions him after August 1291; he probably died in late 1291 or shortly thereafter"
 
-  - title: Patrons
-    list:
-      - "Biccherna (Sienese civic finance administration): approximately fifty-six cover commissions, 1259–1288"
-      - "Opera del Duomo, Siena Cathedral: Madonna del Voto altar commission"
-      - "Confraternity of the Blessed Ever-Virgin Mary: Madonna di San Bernardino (1262)"
-      - "Casa della Misericordia / cult of Beato Andrea Gallerani: reliquary diptych"
-      - "Civic commissions: gonfalon for Terzo di San Martino (1262); Palazzo Pubblico inscription (1281/1291)"
-      - "Post-1272: competed with Duccio di Buoninsegna and others for Biccherna contracts while retaining majority of commissions"
-
-  - title: Chronology
+  - title: "CHRONOLOGY"
     pairs:
-      - label: First documentary mention
-        value: "1250 Biccherna tablet (known through eighteenth-century transcription by G.G. Carli; original lost)"
-      - label: Exclusive civic employment phase
-        value: "1259–1272, Biccherna administration"
-      - label: Major religious commission
-        value: "Madonna del Voto, Siena Cathedral, c. 1267"
-      - label: Collaborative phase
-        value: "c. 1270, reliquary diptych of Beato Andrea Gallerani with Guido da Siena"
-      - label: Late civic phase
-        value: "1272–1288, majority of Biccherna commissions amid growing competition including Duccio"
-      - label: Final documented activity
-        value: "August 1291, decoration of chests for civic patrons"
+      - label: "1250"
+        value: "First mention, in a Biccherna tablet known from an eighteenth-century transcription by Giovan Girolamo Carli; the original is lost"
+      - label: "1259–1272"
+        value: "Employed exclusively by the Biccherna for the covers of its registers"
+      - label: "1262"
+        value: "Madonna di San Bernardino for the Confraternity of the Blessed Ever-Virgin Mary; a gonfalon for the Terzo di San Martino, now lost"
+      - label: "1264"
+        value: "Biccherna cover of the camarlingo Ildebrandino Pagliaresi"
+      - label: "circa 1267"
+        value: "Madonna del Voto for a new altar to the Virgin in Siena Cathedral, promoted from 1262 and finally approved in 1267"
+      - label: "circa 1270"
+        value: "Outer doors of the reliquary of Beato Andrea Gallerani; the inner doors are by Guido da Siena"
+      - label: "After 1272"
+        value: "The Biccherna also employs other painters, including Duccio di Buoninsegna; Dietisalvi keeps the majority of the commissions until 1288"
+      - label: "circa 1280"
+        value: "Five Passion panels of the Dossale di Badia Ardenga"
+      - label: "1281 or 1291"
+        value: "Inscription for the Palazzo Pubblico"
+      - label: "1285"
+        value: "Living in the contrada of Sant'Egidio de' Malavolti; decoration of a chest"
+      - label: "August 1291"
+        value: "Last mention, for the decoration of chests; by 1291 he lived in the contrada of San Donato"
 
-  - title: Key Works
-    pairs:
-      - label: Madonna di San Bernardino
-        value: "1262, tempera and gold on panel, 142 × 100 cm, Pinacoteca Nazionale, Siena"
-      - label: Madonna del Voto
-        value: "c. 1267–68, tempera and gold on panel, 122 × 70 cm, Siena Cathedral"
-      - label: Madonna Galli-Dunn
-        value: "c. 1262, tempera and gold on panel, 120 × 70 cm, Pinacoteca Nazionale, Siena"
-      - label: "Biccherna cover: camarlingo Ildebrandino Pagliaresi"
-        value: "July–December 1264, tempera on panel, 36.4 × 24.2 cm, Archivio di Stato, Siena (inv. 2)"
-      - label: "Biccherna cover: heraldic devices of four provisors"
-        value: "July–December 1267, Archivio di Stato, Siena (inv. 3)"
-      - label: "Biccherna cover: camarlingo Ranieri Pagliaresi"
-        value: "January–June 1270, Archivio di Stato, Siena (inv. 4)"
-      - label: "Biccherna cover: don Griffolino"
-        value: "July–December 1282, tempera on panel, Museum of Fine Arts, Budapest (inv. 2-36)"
-      - label: Reliquary diptych of Beato Andrea Gallerani (outer doors)
-        value: "c. 1270, tempera and gold on panel, 128 × 77 cm, Pinacoteca Nazionale, Siena (inv. 5); inner doors by Guido da Siena"
-      - label: Dossale di Badia Ardenga (five Passion panels)
-        value: "c. 1280, tempera on panel, Pinacoteca Nazionale, Siena; remaining panels dispersed to Altenburg, Utrecht, London, and Princeton"
-      - label: Madonna col Bambino in trono
-        value: "1270–80, tempera on panel, 198 × 122 cm, Museo Nazionale d'Arte Medievale e Moderna, Arezzo"
-      - label: Crucifix
-        value: "Late career, Museo delle Pie Disposizioni, Siena; influenced by Cimabue's Maestà"
-
-  - title: Artistic Practice
+  - title: "KEY WORKS"
     list:
-      - "Panel painting in egg tempera and gold leaf on wooden support"
-      - "Fresco decoration (cathedral crypt, Siena, attributed)"
-      - "Small-scale civic painting: Biccherna and Gabella covers in miniature format"
-      - "Decorative work: processional gonfalons, painted chests, monumental inscriptions"
-      - "Collaborative workshop production alongside Guido da Siena on major commissions"
-      - "Competence in heraldic representation, civil portraiture, and Marian devotional imagery"
+      - "Madonna di San Bernardino, 1262, tempera and gold on panel, 142 x 100 cm. Siena, Pinacoteca Nazionale (attribution debated)"
+      - "Madonna Galli-Dunn, c. 1262, tempera and gold on panel, 120 x 70 cm. Siena, Pinacoteca Nazionale"
+      - "Madonna del Voto, 1267-68, tempera and gold on panel, 122 x 70 cm. Siena Cathedral, Cappella delle Grazie"
+      - "Biccherna cover of the camarlingo Ildebrandino Pagliaresi, July-December 1264, tempera on panel, 36.4 x 24.2 cm. Siena, Archivio di Stato, inv. 2"
+      - "Biccherna cover with the heraldic devices of the four provisors, July-December 1267. Siena, Archivio di Stato, inv. 3"
+      - "Biccherna cover of the camarlingo Ranieri Pagliaresi, January-June 1270. Siena, Archivio di Stato, inv. 4"
+      - "Biccherna cover with don Griffolino, July-December 1282. Budapest, Museum of Fine Arts, inv. 2-36"
+      - "Reliquary of Beato Andrea Gallerani, outer doors, circa 1270, tempera and gold on panel, 128 x 77 cm. Siena, Pinacoteca Nazionale, inv. 5"
+      - "Five Passion panels from the Dossale di Badia Ardenga, circa 1280. Siena, Pinacoteca Nazionale; other parts of the altarpiece are in Altenburg, Utrecht, London and Princeton"
+      - "Madonna col Bambino in trono, 1270-80, tempera on panel, 198 x 122 cm. Arezzo, Museo Nazionale d'Arte Medievale e Moderna; from the church of San Francesco, Arezzo"
+      - "Crucifix, a late work. Siena, Museo delle Pie Disposizioni"
+      - "Frescoes in the crypt of Siena Cathedral, including a Kiss of Judas (attributed)"
 
-  - title: Artistic Influences
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Byzantine foundation: gold backgrounds, hieratic frontality, chrysography, elongated proportions"
-      - "Early influence of Coppo di Marcovaldo, especially in Marian iconography (1260s)"
-      - "Late assimilation of Cimabue's monumental scale and expressive pathos"
-      - "Collaborative exchange with Guido da Siena and the Sienese civic workshop milieu"
+      - "Madonna di San Bernardino: long given to an anonymous Master of San Bernardino; attributed to Dietisalvi by Luciano Bellosi in 1991 and again in the catalogue of La fortuna dei primitivi (2014), but still a matter of debate"
+      - "Bellosi (1991) gave to Dietisalvi major works previously assigned to Guido da Siena; later scholarship has generally accepted these attributions"
+      - "Madonna col Bambino in trono, Arezzo: the attribution is described as well established, but some catalogues list the panel as 'attributed'"
+      - "Crypt frescoes of Siena Cathedral: his share rests on stylistic comparison with his panels"
+      - "Palazzo Pubblico inscription: dated 1281, or 1291 according to other documents"
 
-  - title: Innovations
+  - title: "STYLE AND FORMATION"
     list:
-      - "Progressive departure from Coppo toward greater corporeality and chromatic refinement"
-      - "Looser, more spontaneous brushwork than the more diligent Guido da Siena"
-      - "Outstanding adaptation of devotional panel language to civic administrative imagery"
-      - "Transitional position between rigid Italo-Byzantine conventions and emerging Gothic sensibility"
-      - "One of the earliest major painters to define Siena's civic visual identity through Biccherna production"
+      - "Probably trained under a master working in the Italo-Byzantine manner; the training itself is undocumented"
+      - "A Byzantine basis: gold grounds, frontal figures, chrysography, elongated proportions and almond-shaped eyes"
+      - "An early debt to Coppo di Marcovaldo, especially to his Madonna del Bordone of 1261 in Santa Maria dei Servi, Siena"
+      - "A gradual move away from Coppo towards fuller bodies and more refined colour; in the Madonna del Voto he comes closer to the Pisan Gilio di Pietro"
+      - "Looser, more spontaneous brushwork than the more diligent Guido da Siena; the Biccherna covers show a growing debt to Giunta Pisano and Cimabue"
+      - "The late crucifix in the Museo delle Pie Disposizioni reflects Cimabue's Maestà"
+      - "Small angels in medallions around the Virgin's halo in the Madonna di San Bernardino, unusual in Italy and drawn from Greek models"
+      - "The 1264 Biccherna cover is placed by critics in a Romanesque current rather than the Byzantine one then dominant in Siena"
+      - "Subjects: the Hodigitria Virgin, the Maestà with angels, the camarlingo at work, Passion narratives and the charity of Beato Andrea Gallerani"
+      - "A wide practice: panels, fresco, small Biccherna covers, gonfalons, chests and inscriptions"
 
-  - title: Iconographic Profile
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Marian Hodighitria (Odeghétria) typology: Virgin pointing to Child as way of salvation"
-      - "Maiestas: Virgin and Child Enthroned with Angels"
-      - "Civic portraiture: camarlingo at administrative desk with heraldic devices"
-      - "Narrative Passion cycle: Massacre of the Innocents, Kiss of Judas, Crucifixion, Deposition, Lamentation"
-      - "Hagiographic imagery: Beato Andrea Gallerani welcoming mendicants and pilgrims"
-      - "Byzantine-derived chrysography and gold leaf backgrounds throughout career"
-      - "Unusual medallion angels around Madonna's halo, derived from direct Byzantine models"
+      - "The Biccherna, Siena's chief financial administration, his main patron: about fifty-six covers for its account registers between 1259 and 1288"
+      - "The Confraternity of the Blessed Ever-Virgin Mary, owner of the Madonna di San Bernardino (1262)"
+      - "Siena Cathedral: the altar to the Virgin promoted by the civic authorities after Montaperti, for which the Madonna del Voto was painted, and the crypt frescoes (attributed)"
+      - "The cult of Beato Andrea Gallerani, founder of the Casa della Misericordia: the reliquary painted with Guido da Siena"
+      - "The Dossale di Badia Ardenga, made circa 1280 for Siena Cathedral and later at the abbey near Montalcino"
+      - "Civic commissions: a gonfalon for the Terzo di San Martino (1262), an inscription for the Palazzo Pubblico and two chests (1285 and 1291)"
+      - "Siena after the victory at Montaperti in 1260, which the Sienese attributed to the Virgin, followed by a surge of Marian panels"
+      - "Coppo di Marcovaldo's presence in Siena after his capture at Montaperti"
 
-  - title: Geography and Mobility
-    pairs:
-      - label: Primary production center
-        value: "Siena (exclusive throughout documented career)"
-      - label: Documented residences
-        value: "Contrada of Sant'Egidio de' Malavolti (1285); Contrada of San Donato (1291)"
-      - label: Mobility evidence
-        value: "No documentary record of activity outside Siena; stylistic influences absorbed through works arriving in the city rather than travel"
-      - label: Key external influence in Siena
-        value: "Coppo di Marcovaldo, present in Siena after capture at Montaperti (1261)"
-
-  - title: Historical Significance
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Principal civic painter of Siena for over three decades; primary visual agent of Biccherna governance"
-      - "Author of the Madonna del Voto, one of the most venerated images in Siena, still honoured as Advocata Senensium"
-      - "Represents the essential transition between Italo-Byzantine rigidity and pre-Ducciesque Gothic refinement"
-      - "Social model: probable foundling who achieved professional recognition and civic integration through artistic practice"
-      - "Critical rehabilitation by Luciano Bellosi (1991) elevated him from minor civic painter to major figure of thirteenth-century Sienese painting"
-      - "Documented collaboration with Guido da Siena illustrates workshop cooperation and artistic networks of medieval Siena"
-
-  - title: Related Artists
-    list:
-      - "Coppo di Marcovaldo"
-      - "Guido da Siena"
-      - "Cimabue"
-      - "Duccio di Buoninsegna"
-      - "Margarito d'Arezzo"
-
-  - title: Scholarly References
-    list:
-      - "Luciano Bellosi — decisive 1991 reassessment and reconstruction of the oeuvre"
-      - "Archivio di Stato di Siena — documentary base for Biccherna commissions and civic activity"
-      - "Modern Siena Cathedral and Biccherna scholarship — context for his role in civic visual culture"
+      - "Early scholars of Sienese painting focused on Duccio and gave earlier painters a preliminary status"
+      - "Luciano Bellosi's study 'Per un contesto cimabuesco senese' (1991) made him a major figure of thirteenth-century Sienese painting"
+      - "The exhibition 'Duccio: Alle origini della pittura senese' (Siena, 2003-2004) set his work in the context of painting before Duccio"
+      - "The Madonna del Voto became famous as miraculous in the fourteenth century, as the 'Madonna delle Grazie'; Francesco and Andrea Vanni added a predella in 1400; it was placed on the altar of San Bonifacio in 1420"
+      - "Around the mid-fifteenth century the City of Siena built the Cappella delle Grazie for the Madonna del Voto; its present layout is by Gian Lorenzo Bernini for Pope Alexander VII Chigi"
+      - "The Madonna del Voto is still venerated as Advocata Senensium"
+      - "The Madonna di San Bernardino passed to Abbot Ciaccheri in 1783, then to the Municipal Library, and in 1816 to the present gallery"
+      - "The Dossale di Badia Ardenga was recorded on the high altar in 1575 and dismembered around 1840; Johann Anton Ramboux drew its fragments, and the drawings are in the Städel, Frankfurt"
+      - "Duccio di Buoninsegna and the younger generation later superseded his style"
 
 scholars:
   - title: "Bellosi, Luciano"

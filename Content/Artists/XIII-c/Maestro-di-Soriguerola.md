@@ -3,100 +3,111 @@ layout: entry
 title: Master of Soriguerola
 subtitle: Anonymous Catalan Pyrenean painter linking Romanesque inheritance and early Gothic lineal language
 dates: c. 1230 - active c. 1275-1320
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Conventional name
-        value: Master of Soriguerola (Maestro di Soriguerola)
-      - label: Named after
-        value: Altar panel from Sant Miquel de Soriguerola (Cerdanya)
-      - label: Born
-        value: c. 1230 (scholarly reconstruction), probably in the Cerdanya area
-      - label: Died
-        value: Unknown; activity likely extends into the early fourteenth century
-      - label: Nationality
-        value: Catalan (Crown of Aragon / Kingdom of Mallorca context)
-      - label: Active period
-        value: Late 13th century to early 14th century
-      - label: Media
-        value: Tempera on wood, painted/engraved metal leaf, gesso ground
+      - label: "Name"
+        value: "Master of Soriguerola, a scholarly convention for a painter, or more precisely a local workshop"
+      - label: "Name-piece"
+        value: "Altar panel from the church of Sant Miquel de Soriguerola, in the Cerdanya, 1295-1305, tempera and painted metal sheet on fir wood, 96.3 x 234.5 x 7.5 cm. Barcelona, Museu Nacional d'Art de Catalunya"
+      - label: "Born"
+        value: "Approximately 1230, a scholarly inference; almost certainly in the broad cultural sphere of the lower Cerdanya"
+      - label: "Died"
+        value: "Unknown; no document records his death"
+      - label: "Active"
+        value: "Principally in the final quarter of the thirteenth century and the opening decades of the fourteenth"
+      - label: "Area"
+        value: "The Cerdanya plain, the Ripollès, the Conflent and the Ribes Valley; the workshop possibly based in or near Puigcerdà"
+      - label: "Technique"
+        value: "Tempera on wood over a gesso ground, with painted, engraved and punched metal leaf"
+      - label: "Documents"
+        value: "None: no notarial record, guild inscription or ecclesiastical contract has been associated with him beyond reasonable doubt"
 
-  - title: Family and Workshop
+  - title: "IDENTITY AND LIMITS"
     list:
-      - No secure personal documents survive; identity remains anonymous
-      - Production indicates a stable workshop with multiple hands and internal hierarchy
-      - Workshop likely operated in the Cerdanya-Ripolles zone, possibly near Puigcerda
-      - Stylistic continuity suggests transmission across at least one generation
+      - "No document from the period identifies him by name; his name is a historiographical construction"
+      - "The name may cover a local workshop rather than a single painter"
+      - "The corpus rests on stylistic analogies and on the local distribution of the works"
+      - "The place of his birth is unknown; his family name will probably remain unknown unless notarial records in Puigcerdà or the episcopal archives of Urgell yield a document"
+      - "Several scholars see at least two distinct hands in the workshop corpus"
+      - "The range of works suggests either a workshop that outlasted its founder or a master of exceptional longevity"
 
-  - title: Patrons and Commissions
-    list:
-      - Rural parishes of Cerdanya, Ripolles, and Conflent
-      - Ecclesiastical institutions linked to monastic and episcopal networks (including Urgell sphere)
-      - Sant Miquel de Soriguerola (eponymous commission context)
-      - Sant Cristofol de Toses, Santa Eugenia de Saga, Sant Vicenc de La Llaguna, and Ribes Valley churches
-
-  - title: Key Works
-    list:
-      - Altar Panel of Sant Miquel de Soriguerola (MNAC, Barcelona)
-      - Altar Frontal of Sant Cristofol de Toses (MNAC, Barcelona)
-      - Supplicant Soul between Saint Peter and Saint Paul (MNAC, from Ribes area)
-      - Saint Michael Weighing Souls (MNAC / related Ribes panels at MEV, Vic)
-      - Altar Frontal of Santa Eugenia de Saga (Musee des Arts Decoratifs, Paris)
-      - Altar Frontal of Sant Vicenc de La Llaguna (attributed)
-
-  - title: Style and Technique
-    list:
-      - Strong linear contour and compact, expressive figures
-      - Flat chromatic fields (reds, yellows, greens) with decisive black outlines
-      - Persistent Romanesque compositional order combined with early Gothic dynamism
-      - Frequent use of psychostasia and intercessory eschatological iconography
-      - Tempera layers over gesso on local fir/scots pine supports
-
-  - title: Materials and Pigments
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Wood support
-        value: Primarily fir and Scots pine from Pyrenean zones
-      - label: Main pigments
-        value: Cinnabar, orpiment, carbon black, and local aerinite blues
-      - label: Surface enrichment
-        value: Painted and engraved metal leaf (often tin-based)
+      - label: "c. 1230"
+        value: "Conventional birthdate, inferred from the likely chronology of his earliest works"
+      - label: "1276"
+        value: "Partition by James I of Aragon: the Cerdanya passes to the Kingdom of Mallorca, which lasts until 1343"
+      - label: "Last quarter of the thirteenth century"
+        value: "Main period of activity; the two panels from the Vall de Ribes in Vic dated to the late thirteenth century"
+      - label: "1295-1305"
+        value: "Altar panel of Sant Miquel de Soriguerola (date in the caption)"
+      - label: "1305-10"
+        value: "Altar frontal of Sant Cristòfol de Toses and the two side panels in Barcelona (dates in the captions)"
+      - label: "1330-35"
+        value: "Altar frontal of Santa Eugènia de Saga (date in the caption)"
+      - label: "1930"
+        value: "Chandler Rathfon Post notes the affinities between the Soriguerola panel and other works from the Cerdanya and Ripollès"
+      - label: "1932"
+        value: "The Soriguerola panel acquired by the MNAC from the collection of Lluís Plandiura"
+      - label: "1954"
+        value: "Joan Ainaud de Lasarte first uses the name systematically"
+      - label: "1999"
+        value: "Archaeological excavations at Soriguerola identify the place of a structure matching the panel's dimensions"
 
-  - title: Artistic Influences
+  - title: "KEY WORKS"
     list:
-      - Catalan Romanesque wall and panel painting traditions
-      - Byzantine-derived iconographic schemata transmitted in the western Mediterranean
-      - Franco-Languedoc lineal Gothic currents crossing the Pyrenees
-      - Mendicant devotional culture emphasizing legible narrative theology
+      - "Altar panel of Sant Miquel de Soriguerola, Barcelona, Museu Nacional d'Art de Catalunya"
+      - "Altar frontal of Sant Cristòfol de Toses, Barcelona, Museu Nacional d'Art de Catalunya"
+      - "Supplicant Soul between Saint Peter and Saint Paul, side panel, Barcelona, Museu Nacional d'Art de Catalunya"
+      - "Saint Michael Weighing Souls, side panel from the Ribes area, Barcelona, Museu Nacional d'Art de Catalunya"
+      - "Saint Peter and Paul and Saint Michael Weighing Souls, two panels from the Vall de Ribes, Vic, Museu Episcopal (MEV 9695 and MEV 9694)"
+      - "Altar frontal of Santa Eugènia de Saga, Paris, Musée des Arts Décoratifs (attributed)"
+      - "Altar frontal of Sant Vicenç de La Llaguna (attributed)"
 
-  - title: Geography and Mobility
-    pairs:
-      - label: Core activity zone
-        value: Cerdanya plain and adjacent Pyrenean valleys
-      - label: Extended range
-        value: Ripolles, Conflent, and Ribes Valley
-      - label: Political frame
-        value: Late 13th-century Crown of Aragon and Kingdom of Mallorca cross-Pyrenean networks
-
-  - title: Historical Significance
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - Key transitional master between Catalan Romanesque and first Gothic linear formulations
-      - Essential witness to the visual culture of small Pyrenean ecclesiastical communities
-      - Central case study for workshop-based authorship in medieval Iberian painting
+      - "The division of the panels between at least two hands remains a matter of ongoing scholarly debate"
+      - "The end of his activity is debated; some scholars place the end of workshop production as late as the first decades of the fourteenth century"
+      - "His training is unresolved: a more distant centre such as Barcelona or Montpellier, or an entirely local formation"
+      - "French manuscript illumination as a source is plausible and discussed by several scholars, but cannot be shown from surviving documents"
 
-  - title: Documentary Status
-    pairs:
-      - label: Direct archival record
-        value: No secure notarial identification of the master by personal name
-      - label: Historiographic construction
-        value: Corpus defined through stylistic comparison and regional provenance
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Squat figures with round faces; expression conveyed through gesture, posture and the hands"
+      - "Intense red, yellow or green backgrounds, with figures in heavy black outline"
+      - "Pigments: cinnabar, orpiment, charcoal and aerinite, a blue mineral found in the Pyrenean region"
+      - "Fir panels with a gesso ground and tempera in an egg or animal-glue binder; Scots pine in the captions of the two side panels in Barcelona"
+      - "Micro-architectural frames and a hieratic planarity, without spatial recession"
+      - "Formed in Catalan Romanesque painting, with Byzantine models received through it"
+      - "Influenced by the Lineal Gothic from southern France, Languedoc and the Anglo-French tradition"
+      - "His narrative clarity may reflect the visual culture of Mendicant preaching"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Small rural parishes and dependent communities of the Cerdanya, Ripollès and Conflent"
+      - "Sant Miquel de Soriguerola, a rural chapel near Urtx, belonged to the Benedictine monastery of Santa Maria de Serrateix"
+      - "Some commissions possibly mediated or funded by the wider Benedictine network"
+      - "Patrons were modest ecclesiastical communities, supported by tithes, donations and local lords, rather than aristocratic or royal donors"
+      - "After 1276 the Cerdanya belonged to the Kingdom of Mallorca, with new contacts with southern France"
+      - "The Dominicans in Puigcerdà, at the convent of Sant Domènec, give a context for his workshop"
+      - "The Soriguerola panel was likely part of a Romanesque canopy over the altar"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Joan Ainaud de Lasarte called him the 'link between the last forms of Romanesque painting and the beginning of the Gothic'; the phrase has been widely adopted"
+      - "Rosa Alcoy places his work in the last quarter of the thirteenth century, when the first Lineal Gothic was taking shape in Catalonia"
+      - "The Saga frontal reached Paris through the art market of the nineteenth and early twentieth centuries"
+      - "Seen as one of the most distinctive voices in Catalan painting between Romanesque and Gothic"
 
 scholars:
-  - title: Joan Ainaud de Lasarte
-    url: /scholars.html#ainaud-de-lasarte-joan
-  - title: Chandler Rathfon Post
-    url: /scholars.html#post-chandler-rathfon
-  - title: Rosa Alcoy i Pedros
-    url: /scholars.html#alcoy-rosa-i-pedros
+  - title: "Ainaud de Lasarte, Joan"
+    url: "/scholars.html#ainaud-de-lasarte-joan"
+  - title: "Alcoy i Pedros, Rosa"
+    url: "/scholars.html#alcoy-rosa-i-pedros"
+  - title: "Post, Chandler Rathfon"
+    url: "/scholars.html#post-chandler-rathfon"
 ---
 
 The *Master of Soriguerola* is among the most distinctive and historiographically significant anonymous painters of the medieval Crown of Aragon, active principally during the final quarter of the thirteenth century and the opening decades of the fourteenth, in the mountainous borderlands of Catalonia straddling the Pyrenees. His designation is a scholarly convention, coined to identify a painter—or, more precisely, a local workshop—whose eponymous work, the altar panel from the church of Sant Miquel de Soriguerola, has given this master his place in the canon of medieval Catalan art.

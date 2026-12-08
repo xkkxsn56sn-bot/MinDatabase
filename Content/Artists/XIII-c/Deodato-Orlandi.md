@@ -3,77 +3,114 @@ layout: entry
 title: Deodato Orlandi
 subtitle: Also known as Deodato di Orlando; documented as Deodato Orlandi Bentivegna
 dates: c. 1260 – before 1331
+
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Full name
-        value: Deodato Orlandi (also Deodato di Orlando; Deodato Orlandi Bentivegna)
-      - label: Born
-        value: c. 1260, Lucca
-      - label: Died
-        value: before 16 October 1331, Lucca (referenced as deceased in a Lucchese document of that date)
-      - label: Nationality
-        value: Italian (Lucchese)
-      - label: Active period
-        value: c. 1284 – 1315 (documented)
-      - label: Media
-        value: Tempera on panel, fresco, mosaic
+      - label: "Name"
+        value: "Deodato Orlandi, also known as Deodato di Orlando; documented in some sources as Deodato Orlandi Bentivegna"
+      - label: "Born"
+        value: "Lucca, around 1260; the date follows from his place in the Consiglio generale del popolo of Lucca in 1284, an assembly open to citizens aged eighteen"
+      - label: "Died"
+        value: "Before 16 October 1331, when a Lucchese document refers to him as deceased"
+      - label: "Active"
+        value: "From at least 1284 through 1315, according to documented records"
+      - label: "Media"
+        value: "Tempera on panel, fresco and mosaic"
+      - label: "Area"
+        value: "Lucca and Pisa, with a commission at San Miniato in the Valdarno"
 
-  - title: Patrons
+  - title: "IDENTITY AND LIMITS"
     list:
-      - Church of San Cerbone, near Lucca — 1288 Crucifix
-      - Franciscan Order — San Francesco, Lucca (cloister fresco, c. after 1274)
-      - Caetani Family (Pope Boniface VIII) — San Piero a Grado, Pisa (fresco cycle, c. 1298–1300)
-      - Dominican Order — Convent of San Matteo in Soarta, Pisa (altarpiece, 1301)
-      - Poor Clares — Conservatorio di Santa Chiara, San Miniato (Crucifix, 1301)
-      - Cathedral Chapter of Lucca — portal mosaic, 1314 (destroyed 1786)
+      - "A citizen of Lucca, recorded in the Consiglio generale del popolo in 1284"
+      - "The patronymic 'di Orlando' suggests that his father was called Orlando"
+      - "'Bentivegna' is possibly a family surname or a nickname; its exact nature remains uncertain"
+      - "No records identify his mother, siblings or other family; no evidence shows whether he married or had children"
+      - "No documented connection with the Berlinghieri family; his apprenticeship has left no archival trace"
+      - "A document of 1332 mentions him as a rebel and exile; the circumstances remain obscure"
+      - "The documented works are thought to represent only a fraction of his production"
 
-  - title: Key Works
-    list:
-      - Madonna with Child, Saint Francis, and donor (fresco) — cloister of San Francesco, Lucca, c. after 1274
-      - Crucifix — Museo Nazionale di Villa Guinigi, Lucca, 1288; tempera and gold on panel; from San Cerbone
-      - Fresco cycle (papal portraits; lives of Peter and Paul; Constantine and Sylvester) — San Piero a Grado, Pisa, c. 1298–1300
-      - Madonna and Child with Saints Peter, Paul, James, and Dominic — Museo Nazionale di San Matteo, Pisa, 1301; 71.5 × 206 cm
-      - Crucifix — Museo del Conservatorio di Santa Chiara, San Miniato, 1301; 295 × 192 cm
-      - Madonna and Child — Musée du Louvre, Paris, c. 1300s; 88.2 × 41.2 cm
-      - Madonna and Child — formerly Hurd Collection, New York, 1308
-      - Madonna with Child and Two Angels (mosaic) — Cathedral of Lucca, 1314; removed and destroyed 1786
-
-  - title: Artistic Influences
-    list:
-      - Berlinghiero Berlinghieri and the Lucchese school — linear elegance, Byzantine iconographic conventions
-      - Bonaventura Berlinghieri — local workshop tradition and panel painting technique
-      - Cimabue — Christus patiens iconography, chiaroscuro modeling, emotional naturalism
-      - Pietro Cavallini — Roman monumental fresco tradition and spatial illusionism
-      - Giotto di Bondone — proto-Giottesque volumetric figural construction and spatial definition
-      - Byzantine art — hierarchic compositions, gold grounds, iconic devotional formulae
-
-  - title: Related Artists
-    list:
-      - Berlinghiero Berlinghieri
-      - Bonaventura Berlinghieri
-      - Cimabue
-      - Pietro Cavallini
-      - Giotto di Bondone
-      - Coppo di Marcovaldo
-      - Meliore di Jacopo
-
-  - title: Documentary Record
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Earliest document
-        value: "Lucca, 1284 — participant in the Consiglio generale del popolo, establishing citizenship and minimum age of 18"
-      - label: Latest documented activity
-        value: Lucca, 1315
-      - label: Death reference
-        value: Lucchese document of 16 October 1331 refers to him as deceased
-      - label: Posthumous note
-        value: "1332 document describes him as a rebel and exile — circumstances unknown"
+      - label: "After 1274"
+        value: "Fresco of the Madonna with Child, Saint Francis and a donor in the cloister of San Francesco, Lucca; it may be his earliest surviving work"
+      - label: "1284"
+        value: "Takes part in the Consiglio generale del popolo of Lucca"
+      - label: "1288"
+        value: "Signed and dated Crucifix for the church of San Cerbone near Lucca, now in the Museo Nazionale di Villa Guinigi"
+      - label: "1300"
+        value: "Fresco cycle at San Piero a Grado near Pisa, commissioned by the Caetani family for the Jubilee year"
+      - label: "1301"
+        value: "Signed and dated altarpiece now in the Museo Nazionale di San Matteo, Pisa; Crucifix for the Conservatorio di Santa Chiara, San Miniato"
+      - label: "1308"
+        value: "Madonna panel, formerly in the Hurd Collection, New York"
+      - label: "1314"
+        value: "Mosaic of the Madonna with Child and Two Angels over a lateral portal of Lucca cathedral"
+      - label: "1315"
+        value: "Latest documented record in Lucca"
+      - label: "Before 16 October 1331"
+        value: "A Lucchese document refers to him as deceased"
+      - label: "1332"
+        value: "A document mentions him as a rebel and exile"
+      - label: "1786"
+        value: "The cathedral mosaic is removed and replaced with a relief sculpture"
+
+  - title: "KEY WORKS"
+    list:
+      - "Madonna with Child, Saint Francis and a donor, fresco in the lunette above the tomb of Bonagiunta Tignosini, cloister of San Francesco, Lucca; datable to after 1274"
+      - "Crucifix with the Sorrowful, 1288, tempera and gold on panel, Lucca, Museo Nazionale di Villa Guinigi; signed and dated; from San Cerbone near Lucca (or perhaps from Marlia)"
+      - "Fresco cycle with portraits of popes from Saint Peter through John XVIII, stories of Saints Peter and Paul, Constantine and Sylvester, and the Celestial City, San Piero a Grado near Pisa; for the Jubilee year of 1300"
+      - "Madonna and Child with Saints Peter, Paul, James and Dominic, 1301, tempera and gold on poplar panel, 71.5 × 206 cm, Pisa, Museo Nazionale di San Matteo; signed and dated"
+      - "Crucifix with the Sorrowful, 1301, tempera and gold on poplar panel, 295 × 192 cm, San Miniato, Museo del Conservatorio di Santa Chiara; signed and dated"
+      - "Madonna and Child, tempera and gold on poplar panel, 88.2 × 41.2 cm, Paris, Louvre Museum; attributed to the first decade of the fourteenth century"
+      - "Madonna, dated 1308, formerly in the Hurd Collection, New York"
+      - "Mosaic of the Madonna with Child and Two Angels, lunette above a lateral portal of Lucca cathedral, 1314; removed in 1786 and recorded in eighteenth-century drawings"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Crucifix from San Francesco in Pisa: attributed to Orlandi as an early work, if correctly assigned to his hand"
+      - "Louvre Madonna: attributed to the first decade of the fourteenth century; the date is controversial, and some sources place it around 1320 or in the third decade"
+      - "Crucifix of 1288: from San Cerbone near Lucca, or perhaps from Marlia"
+      - "Crucifix of San Miniato: the upper frieze shows God the Father blessing, or Christ the Judge in some accounts"
+      - "Altarpiece of 1301: the Dominican house that ordered it is unidentified in documents; it likely comes from the convent of San Matteo in Soarta in Pisa"
+      - "A journey to Rome: proposed by Longhi (1948) from the San Piero a Grado frescoes; no documentary evidence confirms it"
+      - "A journey to Assisi to study Cimabue's frescoes: a scholarly hypothesis, not an established fact"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Presumed early training in the Lucchese tradition of Berlinghiero Berlinghieri and his son Bonaventura: linear elegance, hieratic compositions and Byzantine iconographic formulae"
+      - "From the mid-1280s, the influence of Cimabue: the 1288 Crucifix shows the dead Christ with a sagging body and subtle chiaroscuro, in comparison with the Crucifix of Santa Croce in Florence"
+      - "From 1301, proto-Giottesque elements: the San Miniato Crucifix shows awareness of Giotto's crucifix at Santa Maria Novella"
+      - "Affinities with Pietro Cavallini's mosaics in Santa Maria in Trastevere, suggesting possible direct knowledge of Roman monuments"
+      - "Awareness of Sienese developments in the Madonna of 1308"
+      - "A gentle, lyrical manner, with harmonious colour and a constant delight in decoration and punched gold"
+      - "At San Piero a Grado, architectural frameworks derived from Cimabue's lost frescoes at Old Saint Peter's and from the Upper Church at Assisi; shallow, additive space and variable workshop execution"
+      - "Late works, including the Madonna panels in Lucca and the Louvre, move further towards Giotto but show a certain diminution of creative energy"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "Mainly ecclesiastical patrons; civic patronage appears less prominently in his documented career"
+      - "The church of San Cerbone near Lucca, a rural parish: the Crucifix of 1288"
+      - "Franciscan patronage and a lay donor of the Tignosini family: the fresco in the cloister of San Francesco, Lucca"
+      - "The Caetani family of Pope Boniface VIII: the frescoes of San Piero a Grado, where tradition held that Saint Peter had preached on landing in Italy"
+      - "Dominican patronage: the altarpiece of 1301, likely from the convent of San Matteo in Soarta in Pisa"
+      - "The Poor Clares of Santa Chiara in San Miniato: the Crucifix of 1301; no document names the patron"
+      - "The cathedral of Lucca: the portal mosaic of 1314"
+      - "A practice centred on Lucca and Pisa; no commissions are documented in Florence or Siena"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Longhi (1948) related the San Piero a Grado frescoes to Cimabue's lost cycle in the atrium of Old Saint Peter's and proposed that Orlandi had visited Rome"
+      - "The Crucifix of 1288 provides a terminus ante quem for dating Cimabue's works"
+      - "The San Piero a Grado cycle was considered significant enough to warrant later restorations"
+      - "His reputation remained primarily regional"
+      - "No family workshop or artist descendants named Orlandi are recorded"
+      - "The Louvre Madonna attests to nineteenth-century collecting of medieval Italian works"
 
 scholars:
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
 ---
-
 *Deodato Orlandi*, also known as *Deodato di Orlando* and documented in some sources as *Deodato Orlandi Bentivegna*, stands as one of the most significant transitional painters operating in Tuscany during the late thirteenth and early fourteenth centuries. Born in Lucca around 1260, this dating is established through documentary evidence placing him among the participants of the Consiglio generale del popolo of Lucca in 1284, an assembly restricted to citizens who had attained their eighteenth year. His birthplace in the city of Lucca, a thriving commercial and artistic center of medieval Tuscany, provided the foundational environment for his artistic development.
 
 The approximate birth year of 1260 situates Orlandi within the generation of artists who would witness and participate in the revolutionary transformation of Italian painting from Byzantine conventions toward the naturalistic innovations of the early Trecento. This chronological positioning proves crucial for understanding his artistic trajectory, as he matured during the very decades when Cimabue was executing his monumental works and when the young Giotto was beginning to reshape the visual language of Western art.

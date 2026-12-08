@@ -3,102 +3,131 @@ layout: papers-entry
 title: "Byzantine Frescoes at Saint Panteleimon, Nerezi"
 subtitle: "Komnenian patronage, affective pathos, and the transmission of Byzantine visual language"
 century: "XII"
+
 meta:
-  - title: "SUBJECT"
-    list:
-      - "The Church of Saint Panteleimon at Nerezi as a key surviving monument of late Komnenian painting"
-      - "Affective and theological reconfiguration of Passion imagery in twelfth-century Byzantium"
-      - "The role of Nerezi in debates on Byzantine contributions to early Italian painting"
-
-  - title: "CHRONOLOGICAL FRAME"
+  - title: "CORE DATA"
     pairs:
-      - label: "Foundation and dedication"
-        value: "September 1164, under Alexios Angelos Komnenos"
-      - label: "Major post-medieval rupture"
-        value: "1555 earthquake with dome collapse and upper-zone losses"
-      - label: "Rediscovery and modern phase"
-        value: "1923-1926 uncovering; major conservation interventions from the 1950s onward"
+      - label: "Monument"
+        value: "Church of Saint Panteleimon at Gorno Nerezi, a cross-in-square church crowned by five domes, the katholikon of a small monastic foundation"
+      - label: "Location"
+        value: "Southern slopes of Mount Vodno, some five kilometres southwest of Skopje, North Macedonia, at roughly six hundred metres above sea level"
+      - label: "Patron"
+        value: "Alexios Angelos Komnenos, son of Constantine Angelos and Theodora Komnene, first cousin of Emperor Manuel I Komnenos"
+      - label: "Dedication"
+        value: "September 1164, recorded in a Greek inscription on the marble lintel between the narthex and the naos"
+      - label: "Painters"
+        value: "Anonymous; at least two principal painters, the leading one conventionally called the Master of Nerezi"
+      - label: "Custodian"
+        value: "The Republic Institute for the Protection of Cultural Monuments of Macedonia; the church is an active place of Orthodox worship"
 
-  - title: "PLACE AND PATRONAGE"
+  - title: "IDENTITY AND LIMITS"
     list:
-      - "Gorno Nerezi, on the slopes of Mount Vodno near Skopje"
-      - "Aristocratic Komnenian foundation with metropolitan ambition"
-      - "Monastic context and cultic dedication to Saint Panteleimon"
+      - "The principal surviving witness to the painting of Komnenian Constantinople, whose own decoration was lost after 1204"
+      - "No contract, signature or document names the painters"
+      - "The original dome and much of the upper-zone decoration were lost in the earthquake of 1555"
+      - "No scriptorium is documented at the monastery, and no manuscript can be linked to the foundation"
+      - "No portable icons, liturgical vessels, textiles or manuscripts from the original foundation are known to survive"
+      - "No published instrumental analysis of the pigments, binders or plaster; the underdrawing has not been examined"
+      - "Not on the UNESCO World Heritage List nor on North Macedonia's Tentative List; the nomination remains incomplete as of 2026"
 
-  - title: "ICONOGRAPHIC CORE"
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "September 1164"
+        value: "Dedication by Alexios Angelos Komnenos; the church decorated almost immediately thereafter"
+      - label: "1166"
+        value: "Alexios present at the Church Council of Constantinople with his brothers John, Andronikos and Isaac"
+      - label: "1555"
+        value: "An earthquake brings down the central dome and damages the apse; local masters rebuild the dome and repaint the lost areas"
+      - label: "1885"
+        value: "Local artists repaint the church, covering the medieval and post-Byzantine layers"
+      - label: "1923–1926"
+        value: "Nikolai Okunev uncovers the medieval layers; he publishes them in Slavia in 1927"
+      - label: "1954–1957"
+        value: "Structural consolidation of the north wall and the arches of the naos"
+      - label: "26 July 1963"
+        value: "The Skopje earthquake; the church suffers only minor cracking"
+      - label: "1969"
+        value: "The narthex rebuilt and the last nineteenth-century overpaintings removed"
+
+  - title: "KEY WORKS"
     list:
-      - "Threnos (Lamentation) with unprecedented emotional intimacy"
-      - "Deposition with dynamic bodily articulation and grief choreography"
-      - "Christological feasts, Evangelists, bishop-saints, warrior saints, and hymnographers"
-      - "Programmatic post-Iconoclast emphasis on image theology"
+      - "Lamentation (Threnos), north wall of the naos"
+      - "Deposition from the Cross, next to the Threnos"
+      - "Hypapante (Presentation in the Temple), on the wall opposite the Threnos"
+      - "Cycle of Saints Hermolaos, Hermippos and Hermokrator in the narthex"
+      - "Five Hymnographers in the standing frieze of the north wall, with warrior saints and desert monks"
+      - "Communion of the Apostles above the Hetoimasia, flanked by eight bishop-saints, in the bema"
+      - "Fresco-icons of Saint Panteleimon and the Theotokos in carved stucco proskynetaria frames on the templon"
+      - "Evangelists in the squinches"
 
-  - title: "MATERIALS AND TECHNIQUE"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Lime plaster fresco with selective secco passages"
-      - "Blue grounds likely based on azurite secco application"
-      - "Byzantine flesh modeling with green underpaint and warm overlays"
-      - "Unresolved pigment and binder questions pending instrumental analysis"
+      - "Building: a minority of scholars, noted by Miljković-Pepek, propose an earlier Macedonian structure reused by Alexios; the dominant view sees a single Komnenian campaign"
+      - "The same principal hand at Veljusa (1164–1170) and in parts of Saint Nicholas Kasnitzi, Kastoria (c. 1175), according to Miljković-Pepek; the entry calls it both secure and a view still to be accepted"
+      - "The Master of Nerezi and the Kokkinobaphos Master: Sinkević and others resist identifying them as one painter because of the gap in dates; a shared Constantinopolitan workshop tradition is broadly accepted"
+      - "Link with Giotto: direct prefiguration of the Padua Lamentation (Graham-Dixon; earlier Demus and Grabar) or indirect transmission through intermediaries (Belting, Cormack)"
+      - "The blue ground: called 'cobalt blue' by Dimitrova as a description of colour only; almost certainly azurite, with ultramarine possible but unverified"
+      - "Panel icons of Passion subjects from the same workshops: a hypothesis the entry calls unprovable"
 
-  - title: "ARTISTIC CONTEXT"
+  - title: "STYLE AND FORMATION"
     list:
-      - "At least two principal painters with shared high-level training"
-      - "Strong alignment with Constantinopolitan workshop language"
-      - "Comparative proximity to the Kokkinobaphos manuscript tradition"
-      - "Regional echoes in Veljusa, Kastoria, and Kurbinovo"
+      - "Cross-in-square plan of about 16.90 by 9.60 metres with five domes, recalling the lost Holy Apostles in Constantinople, according to Sinkević"
+      - "Stone with thick lime mortar and courses of brick; pseudo-Kufic brick ornament on the drum and façades"
+      - "Two-layer fresco on arriccio and intonaco; the blues and finest highlights applied a secco, probably in egg tempera"
+      - "Flesh underpainted in terre verte with warm rose modelling; ochres, cinnabar or vermilion, lime white and carbon black"
+      - "Two principal painters of Constantinopolitan training, told apart by colour rather than drawing"
+      - "The dynamic or agitated style of late Komnenian painting: elongated figures and drapery with sharp white highlights"
+      - "Closest parallels in the Homilies of James the Monk of Kokkinobaphos, Vatican gr. 1162 and Paris gr. 1208 (c. 1130–1150)"
+      - "Phases: the Komnenian campaign of 1164; post-Byzantine repainting after 1555; the 1885 overpainting, now removed"
 
-  - title: "RECEPTION AND INFLUENCE"
+  - title: "PATRONAGE AND SETTING"
     list:
-      - "Transmission into later Byzantine and Serbian monumental painting"
-      - "Long historiographic debate on relation to Cimabue, Duccio, and Giotto"
-      - "Nerezi as a reference point for affective sacred image theory"
+      - "An aristocratic dynastic foundation of Alexios Angelos Komnenos, on what appear to have been family estates"
+      - "Dedicated to the physician-martyr Panteleimon of Nicomedia, reflecting the Komnenian enthusiasm for healing cults and possibly a therapeutic and pilgrimage role"
+      - "A learned programme that reflects the theological debates of the court of Manuel I: Hymnographers, Eucharistic bema, patristic portraits"
+      - "The Hymnographers read by Olga Ovcharova (2004) as an assertion of the legitimacy of sacred images after Iconoclasm"
+      - "A hillside site in the seismic Skopje basin, exposed to condensation and to humidity from visitors"
 
-  - title: "CONSERVATION AND RISK"
+  - title: "RECEPTION AND LEGACY"
     list:
-      - "Layered history: medieval campaign, post-Byzantine repainting, and modern removals"
-      - "High seismic vulnerability in the Skopje basin"
-      - "Microclimate stress from humidity and visitor load"
-      - "Need for coordinated scientific campaign and long-term preventive strategy"
-
-  - title: "RELATED ENTRIES"
-    links:
-      - title: "Hildegard's Visions and the Physicians"
-        url: "/Content/Papers/Scivias.html"
-      - title: "Oratorio di San Pellegrino, Bominaco"
-        url: "/Content/Churches/Oratory-of-San-Pellegrino-in-Bominaco.html"
-      - title: "Cappella Palatina"
-        url: "/Content/Churches/Cappella-Palatina.html"
-      - title: "Hildegard von Bingen"
-        url: "/Content/Artists/XII-c/Hildegard-von-Bingen.html"
+      - "Revealed by Nikolai Okunev and published in Slavia (1927)"
+      - "Studied by Miljković-Pepek (1966), Weitzmann and Maguire on the Threnos, Mouriki and Hadermann-Misguich on style, Sinkević (2000) and Dimitrova (2015)"
+      - "Its most direct descendant is Saint George at Kurbinovo (1191); the Nerezi vocabulary returns in the Kastoria churches"
+      - "Carried into the Serbian cycles of Studenica, Mileševa and Sopoćani, in the account of Djurić (1974)"
+      - "A central monument in the debate on the origins of Italian painting, set beside Cimabue at Assisi, Duccio's Maestà and Giotto's Lamentation at Padua"
+      - "The Threnos seen as the Eastern prototype of the Pietà"
 
 scholars:
-  - title: "Sinkevic, Ida"
-    url: "/scholars.html#sinkevic-ida"
-  - title: "Grabar, Andre"
+  - title: "Balabanov, Kosta Lazarov"
+    url: "/scholars.html#balabanov-kosta-lazarov"
+  - title: "Belting, Hans"
+    url: "/scholars.html#belting-hans"
+  - title: "Cormack, Robin Sinclair"
+    url: "/scholars.html#cormack-robin-sinclair"
+  - title: "Demus, Otto"
+    url: "/scholars.html#demus-otto"
+  - title: "Grabar, André"
     url: "/scholars.html#grabar-andre"
   - title: "Hadermann-Misguich, Lydie"
     url: "/scholars.html#hadermann-misguich-lydie"
   - title: "Kondakov, Nikodim Pavlovich"
     url: "/scholars.html#kondakov-nikodim-pavlovich"
-  - title: "Miljkovic-Pepek, Petar"
-    url: "/scholars.html#miljkovic-pepek-petar"
-  - title: "Maguire, Henry"
+  - title: "Lazarev, Viktor Nikitich"
+    url: "/scholars.html#lazarev-viktor-nikitich"
+  - title: "Maguire, Henry P."
     url: "/scholars.html#maguire-henry-p"
+  - title: "Miljković-Pepek, Petar"
+    url: "/scholars.html#miljkovic-pepek-petar"
+  - title: "Mouriki, Doula"
+    url: "/scholars.html#mouriki-doula"
   - title: "Okunev, Nikolai Lvovich"
     url: "/scholars.html#okunev-nikolai-lvovich"
   - title: "Ovcharova, Olga V."
     url: "/scholars.html#ovcharova-olga-v"
+  - title: "Sinkević, Ida"
+    url: "/scholars.html#sinkevic-ida"
   - title: "Weitzmann, Kurt"
     url: "/scholars.html#weitzmann-kurt"
-  - title: "Mouriki, Doula"
-    url: "/scholars.html#mouriki-doula"
-  - title: "Belting, Hans"
-    url: "/scholars.html#belting-hans"
-  - title: "Cormack, Robin"
-    url: "/scholars.html#cormack-robin-sinclair"
-  - title: "Demus, Otto"
-    url: "/scholars.html#demus-otto"
-  - title: "Balabanov, Kosta"
-    url: "/scholars.html#balabanov-kosta-lazarov"
 ---
 
 ## I · Introduction
@@ -117,7 +146,7 @@ The programme of the frescoes encompasses the full canonical repertoire of Middl
 > *"Nerezi is one of the major surviving monuments of twelfth-century Byzantium, decorated by some of the best artists of the period, and crowned by five domes in emulation of famous buildings of the Byzantine capital, Constantinople."*
 > — Ida Sinkević, 2000
 
-The scholarly literature on Nerezi is relatively recent by the standards of Byzantine art history. The Russian émigré art historian Nikolai Lvovich Okunev revealed the medieval layers beneath a thick nineteenth-century overpainting in a campaign of 1923–1926, publishing his discovery in the journal *Slavia* in 1927 and inaugurating a tradition of inquiry that encompasses the foundational monograph by [Petar Miljković-Pepek](/scholars.html#miljkovic-pepek-petar) (1966), the iconological studies of [Kurt Weitzmann](/scholars.html#weitzmann-kurt) and [Henry Maguire](/scholars.html#maguire-henry-p), the stylistic analyses of [Doula Mouriki](/scholars.html#mouriki-doula) and [Lydie Hadermann-Misguich](/scholars.html#hadermann-misguich-lydie), and the standard modern monograph by Ida Sinkević (Reichert Verlag, 2000), based on her 1994 Princeton dissertation. Italian scholarship has contributed through Viktor Lazarev's translated *Storia della pittura bizantina* (Turin, 1967), through Miljković-Pepek's entry in the Treccani *Enciclopedia dell'Arte Medievale* (vol. VIII, 1997), and through discussions in *Byzantion* and in the proceedings of the Ravenna courses on Byzantine art. The most recent monographic treatment is by Elizabeta Dimitrova (Skopje, Cultural Heritage Protection Office, 2015).
+The scholarly literature on Nerezi is relatively recent by the standards of Byzantine art history. The Russian émigré art historian Nikolai Lvovich Okunev revealed the medieval layers beneath a thick nineteenth-century overpainting in a campaign of 1923–1926, publishing his discovery in the journal *Slavia* in 1927 and inaugurating a tradition of inquiry that encompasses the foundational monograph by [Petar Miljković-Pepek](/scholars.html#miljkovic-pepek-petar) (1966), the iconological studies of [Kurt Weitzmann](/scholars.html#weitzmann-kurt) and [Henry Maguire](/scholars.html#maguire-henry-p), the stylistic analyses of [Doula Mouriki](/scholars.html#mouriki-doula) and [Lydie Hadermann-Misguich](/scholars.html#hadermann-misguich-lydie), and the standard modern monograph by Ida Sinkević (Reichert Verlag, 2000), based on her 1994 Princeton dissertation. Italian scholarship has contributed through [Viktor Lazarev](/scholars.html#lazarev-viktor-nikitich)'s translated *Storia della pittura bizantina* (Turin, 1967), through Miljković-Pepek's entry in the Treccani *Enciclopedia dell'Arte Medievale* (vol. VIII, 1997), and through discussions in *Byzantion* and in the proceedings of the Ravenna courses on Byzantine art. The most recent monographic treatment is by Elizabeta Dimitrova (Skopje, Cultural Heritage Protection Office, 2015).
 
 The significance of Nerezi extends well beyond the confines of Byzantine studies. The frescoes occupy a critical position in the historiography of the origins of Italian Renaissance painting, a debate that has animated art historians from [André Grabar](/scholars.html#grabar-andre) and [Otto Demus](/scholars.html#demus-otto) through [Hans Belting](/scholars.html#belting-hans) and [Robin Cormack](/scholars.html#cormack-robin-sinclair). The emotional realism pioneered by the anonymous master of Nerezi — a realism rooted not in classical naturalism but in the theological imperative to make the Passion of Christ palpably, unbearably present to the viewer — anticipates by roughly one hundred and forty years the revolutionary Lamentation that [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) painted in the Arena Chapel at Padua in 1303–1305. Whether that anticipation constitutes direct influence or parallel evolution mediated through a chain of intervening monuments and objects remains a central question in the literature, but the formal correspondences are impossible to dismiss.
 
@@ -162,7 +191,7 @@ The painters of Nerezi are anonymous; no contract, signature, or documentary ref
 
 The attribution of both principal painters to a Constantinopolitan workshop is supported by multiple converging lines of evidence. The iconographic programme presupposes familiarity with the most sophisticated theological debates of the Komnenian court; the palaeographic character of the Greek inscriptions accompanying the figures is metropolitan in quality and distinct from the more provincial hands attested in contemporaneous Macedonian painting; and the stylistic vocabulary — the system of proportions, the typology of faces, the conventions for rendering architectural backdrops and landscape elements — finds its closest parallels not in regional Macedonian production but in the most refined manuscript illumination surviving from Constantinopolitan workshops of the second quarter of the twelfth century. Miljković-Pepek, in his Treccani entry of 1997, further notes that the same principal hand can be identified with confidence in the second fresco layer at **Veljusa near Strumica** (1164–1170) and in parts of **Saint Nicholas Kasnitzi at Kastoria** (c. 1175), demonstrating that the Nerezi master was a mobile professional painter active across a network of aristocratic Komnenian foundations in the Macedonian region.
 
-The formal language of the Master of Nerezi belongs to what art historians designate the *dynamic* or *agitated style* of late Komnenian painting: figures of pronounced vertical elongation, swathed in draperies whose cascading folds are articulated by sharp white highlights that trace parabolic and spiral paths across the surface with an almost calligraphic precision. Faces are constructed from a layered system of modelling in which the olive-green underflesh of the *terre verte* shows through the warm rose passages to create a quality of inner luminosity, and individual physiognomies are differentiated by a fine sensitivity to the signs of age, grief, and spiritual transport. What distinguishes Nerezi decisively from other Komnenian ensembles working within this same formal vocabulary — including the broadly contemporaneous mosaics of the Palatine Chapel at Palermo (c. 1140–1160) and the somewhat later frescoes at Kurbinovo (1191) — is the quality of psychological individualisation: the Master of Nerezi uses the Komnenian calligraphic idiom not as an end in itself but as a means of achieving unprecedented emotional specificity.
+The formal language of the Master of Nerezi belongs to what art historians designate the *dynamic* or *agitated style* of late Komnenian painting: figures of pronounced vertical elongation, swathed in draperies whose cascading folds are articulated by sharp white highlights that trace parabolic and spiral paths across the surface with an almost calligraphic precision. Faces are constructed from a layered system of modelling in which the olive-green underflesh of the *terre verte* shows through the warm rose passages to create a quality of inner luminosity, and individual physiognomies are differentiated by a fine sensitivity to the signs of age, grief, and spiritual transport. What distinguishes Nerezi decisively from other Komnenian ensembles working within this same formal vocabulary — including the broadly contemporaneous mosaics of the [Palatine Chapel at Palermo](/Content/Churches/Cappella-Palatina.html) (c. 1140–1160) and the somewhat later frescoes at Kurbinovo (1191) — is the quality of psychological individualisation: the Master of Nerezi uses the Komnenian calligraphic idiom not as an end in itself but as a means of achieving unprecedented emotional specificity.
 
 The closest manuscript parallels to the Nerezi frescoes are the celebrated **Homilies of James the Monk of Kokkinobaphos**, preserved in two volumes: Vatican gr. 1162 and Paris gr. 1208, both produced in Constantinople in the period c. 1130–1150 for the Sebastokratorissa Eirene, widow of the Sebastokrator Andronikos Komnenos, second son of John II. The illuminator of these manuscripts — identified in the scholarship of Jeffrey C. Anderson as the "Kokkinobaphos Master" — works in a style that shares with Nerezi the same sharply profiled elongated faces, the same angelic types with fluttering draperies, and the same compressed architectural backgrounds in which the perspective is simultaneously rationalised and decoratively flattened. The precise relationship between the Kokkinobaphos Master and the Master of Nerezi remains debated: Sinkević and others resist identifying them as the same individual — the chronological gap of approximately fifteen to thirty years argues against a single career — but the conclusion that both emerged from closely related Constantinopolitan workshop traditions sharing models, pattern books, and perhaps masters is broadly accepted.
 

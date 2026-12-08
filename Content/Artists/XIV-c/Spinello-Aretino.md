@@ -5,129 +5,117 @@ subtitle: Aretine master of late Trecento fresco and panel painting; pivotal tra
 dates: c. 1346/1352 – 1410
 
 meta:
-  - title: Identity
+  - title: "CORE DATA"
     pairs:
-      - label: Full name
-        value: Spinello di Luca Spinelli
-      - label: Epithet
-        value: "Aretino — designating his origins in the commune of Arezzo"
-      - label: Born
-        value: c. 1346–1352, Capolona (territory of Arezzo), Tuscany
-      - label: Died
-        value: 14 March 1410, Arezzo; buried in the church of San Marco (now destroyed)
-      - label: Nationality
-        value: Italian (Aretine)
-      - label: Active period
-        value: c. 1375 – 1410
-      - label: Media
-        value: Fresco, tempera on panel, processional banner
+      - label: "Name"
+        value: "Spinello di Luca Spinelli, known as Spinello Aretino; the epithet Aretino designates his origins in the commune of Arezzo"
+      - label: "Born"
+        value: "Around 1346 to 1352, Capolona, in the territory of Arezzo"
+      - label: "Died"
+        value: "14 March 1410, Arezzo; buried in the church of San Marco, now destroyed"
+      - label: "Family"
+        value: "Son of the goldsmith Luca di Spinello; brother of the sculptor Niccolò di Luca Spinelli; father of the painter Parri Spinelli"
+      - label: "Media"
+        value: "Fresco, tempera and gold on panel, processional banner"
+      - label: "Active in"
+        value: "Arezzo, Florence, Lucca, Pisa, Gubbio and Siena; Rome and Genoa plausible but less securely documented"
 
-  - title: Family and Workshop
+  - title: "IDENTITY AND LIMITS"
     list:
-      - Father Luca di Spinelli, a skilled goldsmith of Florentine origin who migrated to Arezzo after the Ghibelline expulsion from Florence in 1310
-      - Grandfather also named Spinello, an Aretine goldsmith of good standing
-      - Brother Niccolò di Luca Spinelli (sculptor), participated in the 1401 Florentine Baptistery doors competition
-      - Son Parri Spinelli (c. 1387 – c. 1452), painter; collaborated with Spinello in his final years; later worked with Lorenzo Ghiberti and became principal artist of Arezzo
-      - Family descended from a Ghibelline goldsmith dynasty; the craft tradition directly informed Spinello's refined linear and coloristic sensibility
-      - Vasari dedicated separate Lives to both Spinello and Parri; noted Parri as the first Tuscan painter to abandon verdaccio under flesh tones
+      - "A documented painter with a known name, family and place of death"
+      - "The precise year of his birth remains a matter of scholarly debate; Pasqui (1917) and Procacci (1927–1928) point to the years between 1346 and 1352"
+      - "The first chronologically fixed work is the painted tomb fresco of Clemente Pucci in Sant'Agostino, Arezzo, 1377"
+      - "The early chapel decoration for the Confraternity of Santa Maria in the pieve of Arezzo, c. 1375, is lost"
+      - "The cause of his death is not specified in the documentary sources"
+      - "In the last years his son Parri collaborated with him, and, in the judgment of the Treccani, the Sala di Balìa frescoes may reflect Parri's growing participation"
 
-  - title: Patrons
-    list:
-      - Confraternity of Santa Maria, Arezzo — chapel decoration in the local pieve, c. 1375 (lost)
-      - Clemente Pucci, Arezzo — painted tomb fresco, Sant'Agostino, Arezzo, 1377
-      - Olivetan Order — multiple polyptych altarpieces; fresco cycle at San Miniato al Monte, Florence
-      - Prior of Santa Maria Nova, Rome (Olivetan) — triptych, c. 1383–1385
-      - Olivetan abbey of San Ponziano, Lucca — polyptych, c. 1383–1385
-      - Benedetto di Nerozzo Alberti, Florence — sacristy of San Miniato al Monte (testament bequest, 1387); oratory of Santa Caterina all'Antella (Passion cycle of Saint Catherine of Alexandria)
-      - Abbess of Santa Felicita, Florence — large polyptych, commissioned 1399, completed 1401 (Galleria dell'Accademia, Florence)
-      - Opera Primaziale Pisana, Pisa — Camposanto fresco cycle, 1391–1392
-      - Comune of Siena / Opera del Duomo — work from 1404
-      - Palazzo Pubblico, Siena — Sala di Balìa fresco cycle (with Parri Spinelli), 1407–1408
-      - Confraternity of Sant'Angelo, Arezzo
-      - Confraternity of the Flagellants of the Holy Sepulchre, Gubbio — processional banner (partly preserved, Metropolitan Museum of Art, New York)
-
-  - title: Key Works
-    list:
-      - Tomb fresco of Clemente Pucci — Sant'Agostino, Arezzo, 1377 (first chronologically fixed work)
-      - Saints Benedict and Pontian — Hermitage, Saint Petersburg, 1384–85; tempera and gold on poplar panel; 127.5 × 44.5 cm and 130 × 41.5 cm
-      - Stories from the Life of St. Benedict (fresco cycle) — sacristy of San Miniato al Monte, Florence, 1387–88
-      - Santa Caterina all'Antella fresco cycle (life of Saint Catherine of Alexandria) — oratory of Santa Caterina all'Antella, near Florence, late 1380s
-      - Triptych of Madonna Enthroned with Child and Saints — Galleria dell'Accademia, Florence, 1391; tempera and gold on panel; 170 × 209 cm
-      - Camposanto fresco cycle — Pisa, 1391–1392
-      - Crucifixion Triptych — Museo Nazionale di Villa Guinigi, Lucca, c. 1395; tempera and gold on panel; 125 × 191.7 cm
-      - Polyptych — Santa Felicita, Florence (now Galleria dell'Accademia), completed 1401
-      - Annunciation (diptych) — Fitzwilliam Museum, Cambridge, 1395–1405; tempera and gold on panel; each panel 80 × 50.8 cm
-      - Saint Stephen — Galleria dell'Accademia, Florence, 1400–05; tempera and gold on panel; 93 × 33 cm
-      - Sala di Balìa frescoes (with Parri Spinelli; sixteen episodes of Pope Alexander III) — Palazzo Pubblico, Siena, 1407–1408
-      - Processional banner — partly preserved, Metropolitan Museum of Art, New York (commission from Confraternity of the Flagellants of the Holy Sepulchre, Gubbio)
-
-  - title: Artistic Influences
-    list:
-      - Andrea di Nerio — primary Aretine formative encounter; conduit for Florentine pictorial culture of the 1330s
-      - Maestro del Vescovado and Maestro della Pieve di Sietina — early Aretine anonymous masters
-      - Maso di Banco — structural vocabulary and architectural severity of the Giottesque tradition
-      - Taddeo Gaddi — formal solidity and restrained expressiveness
-      - Orcagna (Andrea di Cione) and Nardo di Cione — Orcagnesque severity and solemn expressiveness of the 1340s–1360s
-      - Giotto di Bondone — foundational compositional clarity and volumetric figure construction
-      - Andrea Pisano — sculptural linearity and elegant drapery (identified by Longhi, 1960); linked to goldsmith family descent
-      - Bernardo Daddi — sweet coloration and refined narrative intimacy; visible in panel paintings of the late 1380s
-      - Simone Martini — expressive individualization, elegant drapery, and narrative refinement
-      - Pietro Lorenzetti — pictorial narrative absorbed into mature fresco production (Camposanto di Pisa)
-      - Agnolo Gaddi — refined courtly elegance and increasingly sophisticated spatial articulation in later production
-
-  - title: Related Artists
-    list:
-      - Parri Spinelli (son and workshop collaborator)
-      - Lorenzo Monaco (formation influenced by Spinello)
-      - Giotto di Bondone
-      - Maso di Banco
-      - Orcagna (Andrea di Cione)
-      - Taddeo Gaddi
-      - Agnolo Gaddi
-      - Andrea Pisano
-      - Bernardo Daddi
-      - Simone Martini
-
-  - title: Geography and Mobility
+  - title: "CHRONOLOGY"
     pairs:
-      - label: Primary base
-        value: Arezzo (birthplace and permanent center throughout career)
-      - label: Florence
-        value: c. 1385–1400 — San Miniato al Monte, Sant'Orsola, Santa Caterina all'Antella
-      - label: Lucca and Pisa
-        value: c. 1383–1385 (first documented displacement); Pisa again for Camposanto, 1391–1392
-      - label: Siena
-        value: c. 1404–1408 — Opera del Duomo and Sala di Balìa, Palazzo Pubblico
-      - label: Gubbio
-        value: Processional banner commission (date uncertain)
-      - label: Rome and Genoa
-        value: Plausible but less securely documented activity; Olivetan network connection for Rome; Genoese work c. 1395 proposed by Cambi auction house
+      - label: "1310"
+        value: "His father Luca migrates from Florence to Arezzo after the expulsion of the Ghibelline party from Florence"
+      - label: "c. 1346–1352"
+        value: "Born in Capolona, in the territory of Arezzo"
+      - label: "c. 1375"
+        value: "Chapel decoration in the pieve of Arezzo for the Confraternity of Santa Maria (lost)"
+      - label: "1377"
+        value: "Painted tomb fresco of Clemente Pucci, Sant'Agostino, Arezzo"
+      - label: "c. 1383–1385"
+        value: "In Lucca and Pisa: polyptych for the Olivetan abbey of San Ponziano, Lucca, and a related triptych for Santa Maria Nova, Rome"
+      - label: "c. 1385–1400"
+        value: "Florentine period: San Miniato al Monte, Sant'Orsola and Santa Caterina all'Antella"
+      - label: "1387"
+        value: "Will of Benedetto di Nerozzo Alberti, with a bequest for the decoration of the sacristy of San Miniato al Monte"
+      - label: "1387–88"
+        value: "Stories from the Life of St. Benedict, sacristy of San Miniato al Monte, Florence"
+      - label: "1391–1392"
+        value: "Fresco cycle in the Camposanto, Pisa"
+      - label: "1399–1401"
+        value: "Polyptych for the convent of Santa Felicita, Florence, commissioned in 1399 and completed in 1401"
+      - label: "1404"
+        value: "Work for the Opera del Duomo, Siena"
+      - label: "1407–1408"
+        value: "Sala di Balìa frescoes, Palazzo Pubblico, Siena, with his son Parri"
+      - label: "14 March 1410"
+        value: "Death in Arezzo"
 
-  - title: Documentary Record
-    pairs:
-      - label: Earliest documented work
-        value: Painted tomb fresco of Clemente Pucci, Sant'Agostino, Arezzo, 1377
-      - label: Birth range
-        value: c. 1346–1352, established by documentary analysis (Pasqui 1917; Procacci 1927–1928)
-      - label: Death
-        value: 14 March 1410, Arezzo; buried in the church of San Marco (subsequently demolished)
-      - label: Key contracts
-        value: Alberti testament bequest (1387) for San Miniato sacristy; Sienese civic commission for Sala di Balìa (from 1407)
-      - label: Vasarian source
-        value: Giorgio Vasari dedicated an entire Life to Spinello in Le Vite (1550 and 1568); also wrote a separate Life for Parri Spinelli
-
-  - title: Historical Significance
+  - title: "KEY WORKS"
     list:
-      - Most distinguished painter of late Trecento Arezzo; praised by Vasari for the prodigious naturalness of his vocation
-      - Crucial transitional figure bridging the late Giottesque tradition and the emerging International Gothic culture of Tuscany
-      - Identified by Boskovits (1975) as one of the most decisive artistic personalities of the last quarter of the Trecento
-      - Key figure in the formation of Lorenzo Monaco, according to Toesca (1951), Longhi (1960, 1965), and Boskovits (1975)
-      - Career spans fresco, polyptych, and panel painting across Arezzo, Florence, Lucca, Pisa, and Siena — one of the most geographically extensive careers of any Tuscan painter of the period
+      - "Tomb fresco of Clemente Pucci, Sant'Agostino, Arezzo, 1377"
+      - "Saints Benedict and Pontian, two side panels of a polyptych, tempera and gold on poplar panel, Hermitage, Saint Petersburg, 1384–85"
+      - "Stories from the Life of St. Benedict, fresco cycle in two registers of eight scenes each, sacristy of San Miniato al Monte, Florence, 1387–88"
+      - "Scenes from the life of Saint Catherine of Alexandria, oratory of Santa Caterina all'Antella, near Florence"
+      - "Road to Calvary, fresco, sacristy of Santa Croce, Florence, 1380–90 (attributed)"
+      - "Triptych of the Madonna enthroned with the Child and saints, Galleria dell'Accademia, Florence, 1391"
+      - "Fresco cycle in the Camposanto, Pisa, 1391–1392"
+      - "Madonna enthroned with the Child and four saints, Santa Maria a Quinto, Sesto Fiorentino, 1393"
+      - "Crucifixion Triptych, Museo Nazionale di Villa Guinigi, Lucca, c. 1395"
+      - "Annunciation, diptych, Fitzwilliam Museum, Cambridge, 1395–1405"
+      - "Polyptych for Santa Felicita, Florence, completed 1401, now Galleria dell'Accademia"
+      - "Saint Stephen, Galleria dell'Accademia, Florence, 1400–05"
+      - "Sala di Balìa frescoes, sixteen episodes of Pope Alexander III, Palazzo Pubblico, Siena, 1407–1408, with Parri Spinelli"
+      - "Processional banner for the Confraternity of the Flagellants of the Holy Sepulchre, Gubbio, partly preserved in the Metropolitan Museum of Art, New York"
 
-  - title: "Reference Links"
-    links:
-      - title: "Giorgio Vasari"
-        url: "/endnotes.html#fn-giorgio-vasari"
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Year of birth: debated; Pasqui (1917) and Procacci (1927–1928) place it between 1346 and 1352"
+      - "A Genoese phase, with a work of about 1395 in a Genoese private collection, proposed by the Cambi auction house"
+      - "Activity in Rome and Genoa: plausible but less securely documented"
+      - "Road to Calvary in the sacristy of Santa Croce: attributed to Spinello"
+      - "The relationship of Andrea di Nerio, the Maestro del Vescovado and the Maestro della Pieve di Sietina to one another and to the young Spinello has been debated"
+      - "Vasari's story that Spinello died of fright after a dream of the demon in his Fall of Lucifer is almost certainly apocryphal"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "Born into a family of goldsmiths: his grandfather Spinello and his father Luca"
+      - "Formed in Arezzo on Andrea di Nerio, the Maestro del Vescovado and the Maestro della Pieve di Sietina, and through them on Florentine painting of the 1330s, above all Maso di Banco"
+      - "Rooted in the tradition of Giotto and his followers, especially the solidity and restrained expressiveness of Maso di Banco and Taddeo Gaddi"
+      - "In Florence close to the Orcagnesque tradition of Andrea di Cione (Orcagna) and Nardo di Cione, visible in his early fresco cycle at San Francesco in Arezzo"
+      - "Longhi (1960) pointed to the sculpture of Andrea Pisano as a major source, and in 1965 linked this to his descent from a family of goldsmiths"
+      - "Sienese colour and elegance from Simone Martini and Pietro Lorenzetti; Britannica calls him a link between the school of Giotto and that of Siena"
+      - "Bernardo Daddi's sweetness of tone in the panel paintings of the late 1380s; Agnolo Gaddi's courtly elegance in the later work"
+      - "From about 1380, a gradual opening towards late Gothic sensibility"
+      - "In the Camposanto of Pisa, the 'frozen energy' of the Florentine work became a new fluency of gesture, partly under the stimulus of ancient sculpture"
+      - "Vasari and later critics generally considered his panel paintings inferior to his frescoes"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Confraternity of Santa Maria, Arezzo: chapel decoration in the pieve, c. 1375 (lost)"
+      - "Clemente Pucci: tomb fresco in Sant'Agostino, Arezzo, 1377"
+      - "The Olivetan Order, perhaps his most important institutional patron: polyptychs, the San Ponziano altarpiece in Lucca, a triptych for the prior of Santa Maria Nova in Rome, and the frescoes at San Miniato al Monte"
+      - "Benedetto di Nerozzo Alberti: bequest of 1387 for the sacristy of San Miniato al Monte; subjects for the oratory of Santa Caterina all'Antella, where the Alberti arms are on the vault ribs"
+      - "The abbess of Santa Felicita, Florence: polyptych commissioned in 1399"
+      - "The Opera del Duomo of Pisa: a polyptych probably commissioned by Puccio di Landuccio, capomagistro from 1369 to 1389"
+      - "The Comune of Siena: the Opera del Duomo from 1404 and the Palazzo Pubblico from 1407"
+      - "The Confraternity of Sant'Angelo in Arezzo and the Confraternity of the Flagellants of the Holy Sepulchre in Gubbio"
+      - "Arezzo remained his permanent base throughout his career"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "Vasari wrote a Life of Spinello, calling him the most distinguished painter of Arezzo, and a separate Life of his son Parri"
+      - "A key figure in the formation of Lorenzo Monaco, according to Toesca (1951), Longhi (1960, 1965) and Boskovits (1975)"
+      - "One of 'the most decisive artistic personalities of the last quarter of the Trecento', in the words of Boskovits"
+      - "A bridge between the Giottesque tradition and International Gothic painting in Tuscany"
+      - "His workshop tradition was continued by his son Parri Spinelli, later the principal artist of Arezzo"
 
 scholars:
   - title: "Boskovits, Miklós"
