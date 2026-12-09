@@ -136,8 +136,8 @@ The first is the metrical inscription in the Church of the Resurrection of Chris
 Xenos Psalidas raises the church of God, seeking remission of his many sins, and gives it the name of the Resurrection of Christ; Euphrosyne, his wife, completes it. The painter, Kalliergis by name, [with] my good and orderly brothers, the best painter of all Thessaly. The patriarchal hand consecrates the church, [in the reign] of the great emperor Andronikos Komnenos Palaiologos, in the year 6823 (1314/1315).
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-01.jpg" alt="Church of the Resurrection of Christ in Veroia">
-  <figcaption>Church of the Resurrection of Christ in Veroia, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-12.jpg" data-zoom-src="/Images/Georgios-Kalliergis/georgios-kalliergis-12-zoom.jpg" alt="Church of the Resurrection of Christ in Veroia">
+  <figcaption>Church of the Resurrection of Christ in Veroia, Greece. Photo: <a href="https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%BD%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82_%CF%84%CE%BF%CF%85_%CE%A3%CF%89%CF%84%CE%AE%CF%81%CE%BF%CF%82_%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%8D_%CE%92%CE%AD%CF%81%CE%BF%CE%B9%CE%B1%CF%82_01.jpg">Darkmap</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second is a deed of 9 November 1322 preserved in the archive of the Hilandar Monastery on Mount Athos, recording the sale of three houses in Thessaloniki to Athonite monks, in which the painter appears as a witness described as "the painter lord Georgios Kalliergis" (*ὁ ζωγράφος κύριος Γεώργιος Καλλιέργης*). It was Georgios Theocharides who, in his foundational 1960 article in *Makedonika*, identified this witnessing painter with the master of the Veroia frescoes and thereby established Kalliergis as a historical person, rooting him in the documented social fabric of early-fourteenth-century Thessaloniki.
@@ -213,8 +213,8 @@ The posthumous influence of Kalliergis's manner on later Byzantine and post-Byza
 ### Virgin and Child (Hodegetria)
 
 <figure>
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-07.jpg" alt="Virgin and Child">
-  <figcaption>Virgin and Child (Hodegetria), 1315, tempera on wood panel (portable icon), Byzantine Museum, Veroia, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-15.jpg" alt="Virgin and Child">
+  <figcaption>Virgin and Child (Hodegetria), 1315, tempera on wood panel (portable icon), Byzantine Museum, Veroia, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%AF%CE%B1_%CE%9F%CE%B4%CE%B7%CE%B3%CE%AE%CF%84%CF%81%CE%B9%CE%B1_%CE%A0%CF%81%CF%8E%CF%84%CE%B7_%CE%B5%CE%B9%CE%BA%CE%BF%CF%83%CE%B1%CE%B5%CF%84%CE%AF%CE%B1_%CF%84%CE%BF%CF%85_14%CE%BF%CF%85_%CE%B1%CE%B9._%CE%92%CE%AD%CF%81%CE%BF%CE%B9%CE%B1,_%CE%99%CE%B5%CF%81%CF%8C%CF%82_%CE%BD%CE%B1%CF%8C%CF%82_%CE%91%CE%BD%CE%B1%CF%83%CF%84%CE%AC%CF%83%CE%B5%CF%89%CF%82_%CF%84%CE%BF%CF%85_%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%8D.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The painting reproduced here is a *portable panel icon*: a small devotional image painted in tempera on a wooden support, with a clearly visible painted wooden frame or border of warm red-orange pigment constituting its outer edge. The distinction is not merely technical but functional and art-historical: a portable icon is a movable liturgical object, an independent devotional image that could be carried in procession, placed on an iconostasis, venerated privately, or donated to a church as an *ex voto*. Its small scale and self-contained frame are the physical markers of this portability and independence.
@@ -275,7 +275,7 @@ The upper zone carries the principal narrative program, the Christological cycle
 
 <figure>
   <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-03.jpg" alt="The Crucifixion">
-  <figcaption>The Crucifixion, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece.</figcaption>
+  <figcaption>The Crucifixion, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Christ_Church_in_Veria_Crucifixion_Fresco_by_Georgios_Kalliergis,_1315.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The fresco occupies a semicircular lunette defined by a broad arched surround — most probably the conch of a prothesis niche or a lateral arched recess within the naos, its hemispherical concave surface providing the architectural field within which the Crucifixion is deployed. This setting is itself theologically resonant: the arch frames the sacred scene as if within an apse or sanctuary, imparting to the Crucifixion the character of a perpetual liturgical act rather than a historical episode located in a specific past moment. The shape of the arch encloses the entire composition with the authority of a reliquary or a sacred portal, and the curving surface of the lunette would have caught and transformed the light of candles and oil lamps within the church in ways that no flat wall surface could replicate.
@@ -369,8 +369,8 @@ Together, the *Crucifixion* and the *Koimesis* constitute the core of a unified 
 ### The Resurrection of Christ
 
 <figure>
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-04.jpg" alt="The Resurrection of Christ">
-  <figcaption>The Resurrection of Christ, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-13.jpg" alt="The Resurrection of Christ">
+  <figcaption>The Resurrection of Christ, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:%CE%A4%CE%BF%CE%B9%CF%87%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%AF%CE%B1_%CF%84%CE%BF%CF%85_%CE%B6%CF%89%CE%B3%CF%81%CE%AC%CF%86%CE%BF%CF%85_%CE%93%CE%B5%CF%89%CF%81%CE%B3%CE%AF%CE%BF%CF%85_%CE%9A%CE%B1%CE%BB%CE%BB%CE%B9%CE%AD%CF%81%CE%B3%CE%B7_%CF%80%CE%BF%CF%85_%CE%B5%CE%B9%CE%BA%CE%BF%CE%BD%CE%AF%CE%B6%CE%B5%CE%B9_%CF%84%CE%B7%CE%BD_%CE%91%CE%BD%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7,_1315,_%CE%92%CE%AD%CF%81%CE%BF%CE%B9%CE%B1,_%CE%9D%CE%B1%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%8D..jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Before undertaking the formal description, a fundamental clarification of iconographic terminology is essential. What Western Christian art designates as "the Resurrection" — and conventionally depicts as Christ emerging physically from the sealed tomb, often before astonished soldiers — is a scene entirely absent from Byzantine iconographic tradition, which draws instead on the apocryphal *Gospel of Nicodemus* and on the patristic theology of the Harrowing of Hell for its standard representation of the Resurrection event. That standard Byzantine representation is the *Anastasis* (Greek: *Ἀνάστασις*, "Rising Up") — the Descent into Hades — in which the Risen Christ descends into the realm of the dead between his Crucifixion and his bodily Resurrection, shattering the gates of Hades, binding or trampling the personified figure of Death, and raising from their tombs the righteous souls of the Old Testament, beginning with Adam and Eve.
@@ -459,7 +459,7 @@ Together with the *Koimesis* and the *Crucifixion*, this *Anastasis* confirms th
 
 <figure>
   <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-02.jpg" alt="The Dormition of the Virgin">
-  <figcaption>The Dormition of the Virgin, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece.</figcaption>
+  <figcaption>The Dormition of the Virgin, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Christ_Church_in_Veria_Dormition_Fresco_by_Georgios_Kalliergis,_1315.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The fresco occupies a broad horizontal register — almost certainly the west wall of the naos or the lunette above a principal doorway — its panoramic format perfectly suited to the processional, multi-figural character of the *Koimesis* iconographic programme. The composition extends across the full breadth of the wall surface in a single continuous scene, without internal compartmentalization, giving it the expansive authority of a great narrative frieze in the classical tradition redeployed within a Byzantine theological framework.
@@ -537,8 +537,8 @@ Kalliergis's self-identification as the finest painter of his region was the sta
 ### Annunciation, Apse, and Saints
 
 <figure>
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-05.jpg" alt="Annunciation, Apse, and Saints">
-  <figcaption>Annunciation, Apse, and Saints, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-14.jpg" alt="Annunciation, Apse, and Saints">
+  <figcaption>Annunciation, Apse, and Saints, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece. Photo: <a href="https://commons.wikimedia.org/wiki/File:Beroia_Resurrection_of_Christ_church_interior.jpg">Pjposullivan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Before undertaking the iconographic description, it is essential to establish precisely what the photograph records. This is not a single fresco but a view of the entire eastern wall and apse zone of the church — the most theologically charged wall of any Byzantine church building, **the wall that faces the congregation and toward which all liturgical action is directed**. The image captures simultaneously several distinct zones and scenes of the decorative programme: the apse conch, the bema (the altar space where one could celebrate the liturgy) arch with the Annunciation on its flanking walls, the decorative cornice frieze, an upper gable register with narrative scenes, and isolated saint figures in the lower register. Reading this wall as a whole is indispensable to understanding the Annunciation within it.
@@ -617,10 +617,9 @@ Together these zones constitute not merely a decorative programme but a complete
 
 ### Four great Church Fathers
 
-<figure>
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-06.jpg" alt="Four great Church Fathers">
-  <figcaption>Four great Church Fathers: John Chrysostom, Basil the Great, Gregory the Theologian, and in the fourth position probably Athanasius the Great, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Four great Church Fathers: John Chrysostom, Basil the Great, Gregory the Theologian, and in the fourth position probably Athanasius the Great, 1315, fresco, church of the Resurrection of Christ, Veroia, Greece.
 
 This fresco occupies a horizontal rectangular register in the lower zone of one of the church's naos walls — almost certainly the southern or northern wall of the sanctuary area — a position that is, in the Byzantine decorative system, among the most canonically prescribed of all pictorial placements. The painting of Church Fathers and episcopal saints in the lower register of the sanctuary zone is not a decorative convention but a theological statement of precise liturgical meaning: these figures stand as permanent, painted participants in every Eucharistic celebration enacted in the church above and before which they are placed, their written and preached teaching constituting the doctrinal foundation upon which the liturgy they witness is built.
 
@@ -628,7 +627,7 @@ The format is a continuous frieze of four standing figures disposed at regular i
 
 The condition of the fresco is consistent with what has been observed throughout the Veroia programme: the same pervasive smoke blackening and surface darkening that affects the eastern wall and other zones here suppresses the chromatic information of the garments and backgrounds almost entirely, reducing the visible palette to the warm ochre-gold of the haloes — which survive with remarkable legibility — and the ghost-like traces of the figure contours and vestments emerging from the generalized dark ground. The surface has also sustained considerable physical loss, with large areas of intonaco flaked or abraded away, particularly in the lower portions of all four figures. Despite this damage, the essential iconographic content — the identity-markers, vestments, gestures, attributes, and the crucial presence of the donor figure — remains sufficiently recoverable to support a detailed analysis.
 
-The red-painted horizontal border visible at the top of the register — a thin band of warm red separating this zone from the one above — is a standard Kalliergis framing device consistent with the decorative borders seen in the *Koimesis* and other Veroia frescoes.
+The red-painted horizontal border at the top of the register — a thin band of warm red separating this zone from the one above — is a standard Kalliergis framing device consistent with the decorative borders seen in the *Koimesis* and other Veroia frescoes.
 
 In the canonical Byzantine decorative system as it was articulated and refined across the eleventh through fourteenth centuries, the lower register of the sanctuary walls was reserved for a specific category of sacred figure: the bishops, theologians, and doctors of the Church in their capacity as guardians and transmitters of Orthodox doctrine and as the human authors of the liturgical texts celebrated in the space they inhabit. Their placement is not merely honorific but functionally liturgical: by standing painted on the walls of the sanctuary, the Church Fathers participate permanently in the Eucharistic act, their written theology and their authored prayers surrounding and undergirding the celebrant priest at the altar.
 
@@ -636,7 +635,7 @@ The **Three Holy Hierarchs — John Chrysostom, Basil the Great, and Gregory the
 
 The leftmost figure can be identified as *John Chrysostom*<a href="/endnotes.html#fn-john-chrysostom" class="footnote"><sup>6</sup></a>, the greatest preacher of the Eastern Church, whose surname *Chrysostomos* ("Golden-mouthed") attests to the universal recognition of his homiletic gifts in antiquity and the Middle Ages. He is the author of the Divine Liturgy of Saint John Chrysostom, the form of the Eucharistic rite celebrated on the vast majority of Sundays and feasts in the Byzantine Church — a fact that gives his painted presence in the sanctuary a uniquely direct liturgical relevance: the priest at the altar recites Chrysostom's own prayers while Chrysostom's own painted image stands on the wall.
 
-In the image, the figure presents a standing frontal posture characteristic of episcopal saints in the lower register: upright, hieratic, facing the viewer in the posture of eternal liturgical readiness. The golden halo is clearly legible, its warm disc contrasting with the dark ground. The figure's body is partially recoverable through the darkening: a tall standing form in what appear to be episcopal vestments — the polystavrion or similar hierarchical garment — though the specific vestment details (omophorion, epitrachelion, sakkos) are difficult to distinguish through the surface damage.
+The figure presents a standing frontal posture characteristic of episcopal saints in the lower register: upright, hieratic, facing the viewer in the posture of eternal liturgical readiness. The golden halo is clearly legible, its warm disc contrasting with the dark ground. The figure's body is partially recoverable through the darkening: a tall standing form in what appear to be episcopal vestments — the polystavrion or similar hierarchical garment — though the specific vestment details (omophorion, epitrachelion, sakkos) are difficult to distinguish through the surface damage.
 
 The attribute held by or associated with the figure — partially visible — is most likely a Gospel book (*Evangelion*), the standard attribute of Church Father figures in Byzantine iconography, held against the chest or at waist height with both hands, its jewelled cover or decorated binding affirming the identity of its bearer as a doctor of the written Word.
 
@@ -644,7 +643,7 @@ To the left of this figure, running vertically in the lower-left portion of his 
 
 The second figure from the left can be identified as *Basil the Great* — Archbishop of Caesarea in Cappadocia (370–379), theologian, monastic legislator, and author of the Divine Liturgy of Saint Basil the Great, celebrated ten times annually in the Byzantine rite including on all Sundays of Great Lent. Basil's theological achievement was decisive in the consolidation of Nicene Trinitarian doctrine against the Arian<a href="/endnotes.html#fn-arianism" class="footnote"><sup>7</sup></a> and semi-Arian parties of the fourth century; his *Adversus Eunomium* and the *De Spiritu Sancto* are foundational texts of Byzantine theology.
 
-This figure is among the best-preserved of the four in the photograph, its contours and vestment traces more legible than the others. The halo is clearly defined, and the figure's overall form — tall, vertical, standing in frontal hieratic posture — is recoverable. The warm ochre-gold tonality of the garments, surviving through the general darkening more clearly here than in the flanking figures, suggests vestments of rich coloration — consistent with the episcopal polystavrion or the decorated sakkos of hierarchical Byzantine vesture.
+This figure is among the best-preserved of the four, its contours and vestment traces more legible than the others. The halo is clearly defined, and the figure's overall form — tall, vertical, standing in frontal hieratic posture — is recoverable. The warm ochre-gold tonality of the garments, surviving through the general darkening more clearly here than in the flanking figures, suggests vestments of rich coloration — consistent with the episcopal polystavrion or the decorated sakkos of hierarchical Byzantine vesture.
 
 Basil is typically distinguished in Byzantine iconographic tradition by a long, dark beard — fuller and more ample than the shorter beard of John Chrysostom — and by his relatively angular, ascetic facial features, reflecting the tradition of his rigorous monastic life. Though facial detail is largely suppressed by the surface condition here, the general physiognomic type is consistent with this identification.
 
@@ -668,13 +667,13 @@ The kneeling figure's position between Basil the Great and Gregory the Theologia
 
 The third figure from the left can be identified as *Gregory the Theologian* (Gregory of Nazianzus)<a href="/endnotes.html#fn-gregory-the-theologian" class="footnote"><sup>8</sup></a>, poet, orator, and the theologian whose *Five Theological Orations*, delivered in Constantinople in 380, constitute the definitive patristic articulation of Trinitarian and Christological doctrine in the Eastern tradition. His honorific title *ho Theologos* ("the Theologian") is shared in the Byzantine tradition only with the Apostle and Evangelist John — an extraordinary distinction that reflects the universal recognition of his doctrinal achievement.
 
-The third figure is visible through the pervasive darkening as a standing frontal form with a clearly legible golden halo — here appearing slightly larger or more prominent than those of the flanking figures, possibly a function of the photograph's angle and light rather than an intentional iconographic distinction. The body and vestments are largely suppressed by smoke damage, though the outline of a tall standing episcopal figure is recoverable.
+The third figure is visible through the pervasive darkening as a standing frontal form with a clearly legible golden halo — here appearing slightly larger or more prominent than those of the flanking figures, though not necessarily as an intentional iconographic distinction. The body and vestments are largely suppressed by smoke damage, though the outline of a tall standing episcopal figure is recoverable.
 
 Gregory is traditionally distinguished in Byzantine iconography by a short or medium-length beard, sometimes described as sparse, and by a relatively thin or ascetic facial structure reflecting the literary tradition of his physical delicacy and frequent illness. His standard attribute, like the other Church Fathers, is the Gospel book or, in some traditions, a scroll bearing a verse from one of his theological orations.
 
 The rightmost figure, identified with appropriate scholarly caution as probably *Athanasius the Great*<a href="/endnotes.html#fn-athanasius-the-great" class="footnote"><sup>9</sup></a>, the supreme defender of Nicene orthodoxy against Arianism, celebrated with the epithet *Athanasios kata tou kosmou* ("Athanasius against the world") in recognition of his five exiles and his lifelong solitary resistance to imperial and theological pressure — completes the quartet of Church Fathers.
 
-This figure is the most damaged of the four in the photograph, its contours and attributes most suppressed by the surface darkening and physical paint loss. The golden halo nonetheless survives with reasonable clarity, confirming the figure's sacred identity, and the general outline of a standing episcopal personage is recoverable in the right portion of the register.
+This figure is the most damaged of the four, its contours and attributes most suppressed by the surface darkening and physical paint loss. The golden halo nonetheless survives with reasonable clarity, confirming the figure's sacred identity, and the general outline of a standing episcopal personage is recoverable in the right portion of the register.
 
 Athanasius's inclusion alongside the Three Holy Hierarchs reflects a deliberate programmatic decision by the patron or the painter. The Three Hierarchs constitute a canonical group celebrating the tradition of Greek-language theological eloquence; Athanasius, by contrast, represents the tradition of doctrinal combat and confession — the bishop who maintained orthodox faith against the world at personal cost over decades. His presence extends the programme's theological reference from the brilliance of patristic eloquence to the martyrological dimension of doctrinal fidelity, the willingness to suffer for the truth. Together the four Fathers embody the full range of what the Eastern Church understands as the episcopal vocation: preaching (Chrysostom), organization and legislation (Basil), theology (Gregory), and confession under persecution (Athanasius).
 
@@ -686,7 +685,7 @@ The *omophorion* — the broad episcopal stole worn over the shoulders and falli
 
 The Gospel book (*Evangelion*) — held against the chest or at waist height — is the attribute common to all four figures as doctors of the biblical and apostolic tradition. In more elaborate Palaiologan representations, the Gospel book's jewelled cover is rendered with considerable detail; here the surface damage makes this difficult to confirm, but the presence of the attribute is iconographically certain.
 
-The partially legible Greek text visible in the lower-left area of the first figure's zone constitutes one of the most significant surviving textual elements of the Veroia programme. Several lines of inscription are discernible, their individual letterforms partially readable despite the damage.
+The partially legible Greek text in the lower-left area of the first figure's zone constitutes one of the most significant surviving textual elements of the Veroia programme. Several lines of inscription are discernible, their individual letterforms partially readable despite the damage.
 
 Such inscriptions in the lower register of Byzantine church walls serve multiple functions:
 
@@ -715,8 +714,8 @@ Together, the four Church Fathers and their kneeling supplicant constitute one o
 Beyond the Veroia frescoes, the scholarly debate over Kalliergis's oeuvre encompasses several further monuments whose attribution to his hand remains contested and in some cases actively disputed. The attribution discussions are significant not only for the history of Kalliergis's individual career but for the broader project of mapping the artistic landscape of early-Palaiologan Thessaloniki.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-09.jpg" alt="The Church of Taxiarches, Thessaloniki Upper Town">
-  <figcaption>Church of Taxiarches (view from the north-west), Thessaloniki Upper Town, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-17.jpg" data-zoom-src="/Images/Georgios-Kalliergis/georgios-kalliergis-17-zoom.jpg" alt="The Church of Taxiarches, Thessaloniki Upper Town">
+  <figcaption>Church of Taxiarches (view from the north-west), Thessaloniki Upper Town, Greece. Photo: <a href="https://commons.wikimedia.org/wiki/File:THES-Taxiarchs.jpg">Marsyas</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The frescoes of the Taxiarchon (Taxiarches) church in the upper town of Thessaloniki — identified as a dependency of Hilandar and dated to the first fifteen years of the fourteenth century — have been attributed by Euthymios Tsigaridas to Kalliergis's own production. The Princeton *Mapping Eastern Europe* project records that the church is "decorated with frescoes attributed to some scholars to Georgios Kalliergis," confirming the status of the attribution as a scholarly proposal rather than a consensus. If accepted, this attribution would place Kalliergis's brush within a Thessalonian institution directly connected to the Hilandar world documented in the 1322 deed, forming a coherent circle of monastic and Athonite patronage.
@@ -724,8 +723,8 @@ The frescoes of the Taxiarchon (Taxiarches) church in the upper town of Thessalo
 The physical setting of the monument strengthens, though does not prove, the plausibility of this attribution. The church stands within the fortified upper town (*Ano Poli*), the sector of Thessaloniki where monastic foundations, urban aristocratic chapels, and strategic devotional sites formed a dense sacred topography in the late Byzantine period. A painter active in the city's principal ecclesiastical networks, and already linked by document to Athonite-Hilandar interests, would have been a natural candidate for commissions in precisely this milieu. In this sense, the Taxiarchon attribution is historically coherent even before style is considered: it fits the social geography of patronage that governed major fresco commissions in early-fourteenth-century Thessaloniki.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-08.jpg" alt="The Church of Taxiarches, Thessaloniki Upper Town">
-  <figcaption>Church of Taxiarches (view from the north-east), Thessaloniki Upper Town, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-16.jpg" data-zoom-src="/Images/Georgios-Kalliergis/georgios-kalliergis-16-zoom.jpg" alt="The Church of Taxiarches, Thessaloniki Upper Town">
+  <figcaption>Church of Taxiarches (view from the east), Thessaloniki Upper Town, Greece. Photo: <a href="https://commons.wikimedia.org/wiki/File:THES-Taxiarchs_2.jpg">Marsyas</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the stylistic level, proponents of the attribution emphasize traits that align the surviving fragments with the Veroia ensemble: elongated but controlled figure proportions, restrained emotional rhetoric in faces, and a chromatic logic that privileges deep fields against which haloes and selective warm accents carry the theological weight of the composition. Equally significant is the compositional discipline reported for the Taxiarchon decoration, in which narrative scenes are organized with clarity rather than expanded through redundant anecdotal detail. These are precisely the qualities that distinguish Kalliergis from the more dramatic and rhetorically amplified current associated with other Thessalonian workshops of the same generation.
@@ -733,8 +732,8 @@ At the stylistic level, proponents of the attribution emphasize traits that alig
 Methodologically, however, caution remains essential. The present state of preservation, the probable participation of assistants, and the permeability of workshop idioms in Palaiologan Macedonia make definitive hand-attribution difficult without systematic technical study (pigment analysis, plaster stratigraphy, and close epigraphic comparison of inscriptions where extant). For this reason, the most defensible formulation at present is one of calibrated probability: the Taxiarchon frescoes may represent either Kalliergis himself, a close collaborator operating under his supervision, or a workshop trained in his immediate stylistic orbit. Even in this more cautious form, the attribution remains art-historically consequential, because it enlarges the map of a Thessalonian classicizing current whose impact reached from urban Macedonia to the Athonite and Serbian patronage spheres.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-10.jpg" alt="The Church of St. Nicholas Orphanos, Thessaloniki">
-  <figcaption>Church of St. Nicholas Orphanos, Thessaloniki, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-18.jpg" data-zoom-src="/Images/Georgios-Kalliergis/georgios-kalliergis-18-zoom.jpg" alt="The Church of St. Nicholas Orphanos, Thessaloniki">
+  <figcaption>Church of St. Nicholas Orphanos, Thessaloniki, Greece. Photo: <a href="https://commons.wikimedia.org/wiki/File:Thessaloniki_Church_of_Saint_Nicolas_the_Orphan_front_side.jpg">Ymblanter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The frescoes of the Church of St. Nicholas Orphanos in Thessaloniki (c. 1310–1320) represent one of the most complex attribution problems in the entire field. The church was almost certainly founded under the patronage of the Serbian king Milutin, and its frescoes, described in the monument's own documentation as "associated with the artistic circle of the painters Georgios Kalliergis, Michael and Eutychios Astrapas, all from Thessaloniki," represent a convergence of two or more stylistic currents that scholarship has struggled to disaggregate. Direct attribution of specific scenes to Kalliergis's own hand has been proposed and subsequently contested. As the most recent study published on Zenodo summarizes, attributions have "been associated with" multiple painters rather than assigned securely to any single one. The problem reflects both the genuine complexity of a collaborative workshop production and the difficulty of establishing clean attribution boundaries in an age of workshop practice.
@@ -748,8 +747,8 @@ For attributional method, the most productive path now lies in integrating styli
 ### Two Deaths, One Wall: Kalliergis and the Theology of Sacred Passage
 
 <figure>
-  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-11.jpg" alt="Frescoes in the Church of St. Nicholas Orphanos, Thessaloniki">
-  <figcaption>Two Deaths, One Wall: Kalliergis and the Theology of Sacred Passage, 1310-20, fresco, church of St. Nicholas Orphanos, Thessaloniki, Greece.</figcaption>
+  <img src="/Images/Georgios-Kalliergis/georgios-kalliergis-19.jpg" data-zoom-src="/Images/Georgios-Kalliergis/georgios-kalliergis-19-zoom.jpg" alt="Frescoes in the Church of St. Nicholas Orphanos, Thessaloniki">
+  <figcaption>Two Deaths, One Wall: Kalliergis and the Theology of Sacred Passage, 1310-20, fresco, church of St. Nicholas Orphanos, Thessaloniki, Greece. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:%CE%97_%CE%9A%CE%BF%CE%AF%CE%BC%CE%B7%CF%83%CE%B7_(1310-1320).jpg">PLAKLE</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This image captures several scenes from the north or south wall decoration of the naos. The dominant composition is the Koimesis, but multiple narrative registers and individual saint figures are also visible.
@@ -781,24 +780,24 @@ To the right, a Crucifixion is also represented:
 - The cross is visible with Christ's body displayed against the characteristic dark ground consistent with the rest of Kalliergis's chromatic programme
 - Christ's body shows the slight lateral inflection typical of Palaiologan Crucifixion iconography — departing from the rigid vertical of Middle Byzantine tradition
 - The perizonium (loincloth) appears rendered in white with painted shadow-folds
-- The head appears inclined, as is conventional for the *Nekrosis* type — Christ already dead
+- The head appears inclined (outside the frame of the photograph above), as is conventional for the *Nekrosis* type — Christ already dead
 - The Virgin Mary is identifiable to Christ's right — her dark maphorion and contained, grief-stricken posture are consistent with her canonical role
 - To Christ's left, a figure likely representing St. John the Evangelist — younger, in lighter drapery
 - Additional mourning figures appear to extend the scene laterally
 
-To the left of the Koimesis, a series of smaller narrative panels is arranged vertically, framed by painted borders:
+To the left of the Koimesis, a series of smaller narrative panels is arranged vertically, framed by painted borders (largely outside the frame of the photograph above):
 
 A scene with multiple haloed figures in an architectural interior — figures appear to be in discussion or ritual action. The architectural canopy/ciborium visible at the upper left suggests a temple or church interior setting. This may represent a scene from the life of the Virgin (Presentation in the Temple, or Annunciation antechamber), or possibly a healing miracle.
 
 Figures in orange and grey drapery, some with gestures of surprise or supplication — consistent with a miracle narrative.
 
-At the bottom of the visible wall surface, below the main narrative register:
+At the bottom of the wall surface, below the main narrative register (outside the frame of the photograph above):
 
-- Two haloed busts are clearly visible in the lower left — rendered in the standard Byzantine *tondo* format
+- Two haloed busts occupy the lower left of the wall — rendered in the standard Byzantine *tondo* format
 - The left figure appears to be an elderly male saint (bishop or ascetic), with white hair and beard
 - The right figure, shown slightly larger, is a younger male saint, possibly a martyr or deacon
 - Fragmentary Greek inscriptions accompany them (partially readable: what appears to be ΟΣΙΟΣ — *Holy* — and a name abbreviation)
-- A small vessel or ampulla is visible to the lower left of these medallions — an attribute potentially identifying one of these figures as a healer-saint (*anargyroi*, such as Cosmas and Damian, or St. Panteleimon)
+- A small vessel or ampulla lies to the lower left of these medallions — an attribute potentially identifying one of these figures as a healer-saint (*anargyroi*, such as Cosmas and Damian, or St. Panteleimon)
 
 This wall surface exemplifies Kalliergis's synthesis of Constantinopolitan Palaiologan refinement with Macedonian painterly dynamism:
 

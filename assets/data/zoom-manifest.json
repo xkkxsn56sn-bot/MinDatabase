@@ -920,6 +920,90 @@
       "sha256": "fe5b20abe2f9cb8dcaddac2d3174d07611ed9620dc1c042edac827d7b021f47c"
     },
     {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-01-zoom.jpg",
+      "width": 2212,
+      "height": 3000,
+      "bytes": 1070026,
+      "sha256": "68f79ab375ae9456de7f3e60bf0b7a01f4337526852b19c0ff7b4daa624703a8"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-04-zoom.jpg",
+      "width": 1358,
+      "height": 3000,
+      "bytes": 744600,
+      "sha256": "ff820c18f9dba769a7beb455a66fb889f10c587f1c1a4c4a6e5d33bb89a83deb"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-05-zoom.jpg",
+      "width": 3000,
+      "height": 2314,
+      "bytes": 1478074,
+      "sha256": "3425a09c3f72652ac487bdd3dbccdbb18338aedfa3486448e23f4dee74a60e46"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-08-zoom.jpg",
+      "width": 1554,
+      "height": 2537,
+      "bytes": 1064752,
+      "sha256": "76ed27554e7b0ad843f346fec077e6629e7b784badf188dbfac579307b9351b2"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-09-zoom.jpg",
+      "width": 3000,
+      "height": 1552,
+      "bytes": 1093584,
+      "sha256": "ba59f8054ee879bc5a7a3fed52576f305832e9d3b9845712f67c2f49e2927b5d"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-10-zoom.jpg",
+      "width": 3000,
+      "height": 2812,
+      "bytes": 2124170,
+      "sha256": "c120b75d8fa8047472fdc7271d07137ffeb7b41036d06a4748d782807a21d2c3"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-11-zoom.jpg",
+      "width": 3000,
+      "height": 2130,
+      "bytes": 1421852,
+      "sha256": "762be43775ca229a94a4868ef780c00085e68865a992f9c3e24caa901c33a6f3"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-12-zoom.jpg",
+      "width": 1189,
+      "height": 3000,
+      "bytes": 916847,
+      "sha256": "0280b06adb5d9d87001805096258fcc2b7185c6dc87e0a41c24f68791771f495"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-13-zoom.jpg",
+      "width": 3000,
+      "height": 2891,
+      "bytes": 1652348,
+      "sha256": "708c68bd5a93964b30d6f204bace40cf16f62af46c0ba8ff8e5f5eaf2be0eba6"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-14-zoom.jpg",
+      "width": 2678,
+      "height": 3000,
+      "bytes": 1153510,
+      "sha256": "1914db7c12e462862b03fee0184df42dc8b8ed4d42426b9b6da4130c6c547d69"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-15-zoom.jpg",
+      "width": 2260,
+      "height": 1588,
+      "bytes": 870340,
+      "sha256": "de093406fbc80e7a48ac41dd4002440fc8a10f8b4852789842faccbccbd8289b"
+    },
+    {
+      "path": "Images/Andrea-di-Nerio/andrea-di-nerio-16-zoom.jpg",
+      "width": 2176,
+      "height": 1538,
+      "bytes": 911696,
+      "sha256": "4b96565141f0ad93f5159942ba019ccfa83b4db6dc0b4e59c646d3cc5627c780"
+    },
+    {
       "path": "Images/Angela-da-Foligno/angela-da-foligno-10-zoom.jpg",
       "width": 1740,
       "height": 2360,
@@ -2530,6 +2614,13 @@
       "sha256": "3c8b9ff6c03807983752d9aeccc06a1d0265bf12f7012f5862f3b55fad2808a4"
     },
     {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-01-zoom.jpg",
+      "width": 1706,
+      "height": 3000,
+      "bytes": 1321630,
+      "sha256": "e0ad308d53247f9f2cf15d066f6120945b29176a98f3517b6ecaa9adf77595a6"
+    },
+    {
       "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-04-zoom.jpg",
       "width": 1799,
       "height": 1680,
@@ -2542,6 +2633,13 @@
       "height": 3000,
       "bytes": 2602340,
       "sha256": "fdc8aad8a9c86e22e0816af5e0cb66cc6ad3c86c28fd85741ec1e01a50e9af2b"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-11-zoom.jpg",
+      "width": 1351,
+      "height": 1700,
+      "bytes": 265498,
+      "sha256": "57e4855e88bc41c47685c1d5801f3f8a4ee163c83d16969608dd6b18ad5110b6"
     },
     {
       "path": "Images/Chiara-da-Montefalco/chiara-da-montefalco-02-zoom.jpg",
@@ -4154,6 +4252,20 @@
       "sha256": "5895a5f903e8c515b8230f0001368cb30d20b54ef73cd3494efee7ba82aa593f"
     },
     {
+      "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-05-zoom.jpg",
+      "width": 2424,
+      "height": 2988,
+      "bytes": 1640307,
+      "sha256": "25a82b9925cb1d46498259192814d79bb4fc5d20415d6557ba7b7d2a6e65385b"
+    },
+    {
+      "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-06-zoom.jpg",
+      "width": 2149,
+      "height": 3000,
+      "bytes": 992561,
+      "sha256": "c0d1fa081c424f3582d877d97bdd52bbc2c225e90e352ad0a9764f74f9650ada"
+    },
+    {
       "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-11-zoom.jpg",
       "width": 3000,
       "height": 2630,
@@ -4173,6 +4285,41 @@
       "height": 2800,
       "bytes": 3464084,
       "sha256": "61dcac113f96bba56763631bd02e3a63c2c8007e6a0069cef9f1392803b2867d"
+    },
+    {
+      "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-15-zoom.jpg",
+      "width": 1660,
+      "height": 2532,
+      "bytes": 1176551,
+      "sha256": "08a4fa4562a3287f6c2e9d08acac9a9637889e82f802006edef57e183f6cf6da"
+    },
+    {
+      "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-18-zoom.jpg",
+      "width": 3000,
+      "height": 2844,
+      "bytes": 2319990,
+      "sha256": "ae02447e42ac3a74a390f27ab10eb6b6310cdd4a339ea6b438b1e7ba4fc4b5af"
+    },
+    {
+      "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-19-zoom.jpg",
+      "width": 3000,
+      "height": 2605,
+      "bytes": 2215421,
+      "sha256": "f71530864d601f833a60fb6d8ddd9410911a2fd2ad2f07192ea5d4e4b51e6c5d"
+    },
+    {
+      "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-20-zoom.jpg",
+      "width": 3000,
+      "height": 2738,
+      "bytes": 2700746,
+      "sha256": "988b1f6aff456e6bbb3c9b0ec3d69d7fee501a232a7e4b96bc36c529b489a5a8"
+    },
+    {
+      "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-21-zoom.jpg",
+      "width": 3000,
+      "height": 2757,
+      "bytes": 2644870,
+      "sha256": "c7c2624553acc55e534418c9e510e3ab6119ff36e533c5c98d8d9b2852776c09"
     },
     {
       "path": "Images/Fulda-Abbey/fulda-abbey-01-zoom.jpg",
@@ -4229,6 +4376,41 @@
       "height": 1219,
       "bytes": 545030,
       "sha256": "a4949b8e91da602e841c55520258ff9e7dcc6463587b792f74e9be9f20d02800"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-12-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1619973,
+      "sha256": "844fa52d45af970f425c02d505ebf01846723951c7ae7e801d7cc576ca7e53e1"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-16-zoom.jpg",
+      "width": 2000,
+      "height": 1500,
+      "bytes": 925488,
+      "sha256": "8f4051f3a37c3d2d1114332ea3a232b9cd9ca95ff1a3cb996297956cf531a89b"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-17-zoom.jpg",
+      "width": 2000,
+      "height": 1500,
+      "bytes": 792945,
+      "sha256": "348a5994d92d11e093ab0bce0ee5bbdc2e7217951030f4238520eb27ee00f481"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-18-zoom.jpg",
+      "width": 3000,
+      "height": 2001,
+      "bytes": 1964843,
+      "sha256": "8dee7a7413752081f611d4226ed153a7501335774035afa2304d33b605ef0958"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-19-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2341070,
+      "sha256": "ddc3f495ec7e7b2102b92e2b6bd4949adcdd4c022953d94a4bf2a556291b78b8"
     },
     {
       "path": "Images/Gilio-di-Pietro/gilio-di-pietro-02-zoom.jpg",
@@ -5050,11 +5232,74 @@
       "sha256": "bb84f64ad3b0142c7cd55a745437dece3f2ccdcb27427669b1ccac948c07f577"
     },
     {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-02-zoom.jpg",
+      "width": 1762,
+      "height": 1843,
+      "bytes": 500553,
+      "sha256": "376c77b4bd803695a5898d0901ebf444a57c620e504df09cd45f8a226bd7f460"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-03-zoom.jpg",
+      "width": 1118,
+      "height": 3000,
+      "bytes": 355012,
+      "sha256": "ad75af3d2eb3a4930be1783ee6a82edd4b6236613571101437cd1601b085d84c"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-04-zoom.jpg",
+      "width": 2390,
+      "height": 1873,
+      "bytes": 761554,
+      "sha256": "081ca19e617affd1865fbcc7db86368a4e84820010c3c0b37eb6a4bb50e2224f"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-05-zoom.jpg",
+      "width": 2756,
+      "height": 2291,
+      "bytes": 3626543,
+      "sha256": "e1f87c07104639da647f25d7a5b6384dedfa42c8fba9c66dfd90f8abc0c9371a"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-06-zoom.jpg",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 252249,
+      "sha256": "29d10f6255d0eb3a9cfddc8b0e9616eec6a18637774c20c98fa6fbe5d096a339"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-07-zoom.jpg",
+      "width": 1095,
+      "height": 3000,
+      "bytes": 311981,
+      "sha256": "bcd18ca807bcbb0d797a6b7aa605d44a6447a3290640d3b3cd3db10864c5037e"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-08-zoom.jpg",
+      "width": 2025,
+      "height": 3000,
+      "bytes": 844168,
+      "sha256": "c05924f2dd45d98b69be6fab87d335a0b2c121f8249049f9d5e26517ec0f1e83"
+    },
+    {
       "path": "Images/Goro-di-Gregorio/goro-di-gregorio-10-zoom.jpg",
       "width": 1862,
       "height": 3000,
       "bytes": 1132438,
       "sha256": "431f404d002daf34e5109904bb6944d1ad78c25286f155482c30e504082478b6"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-11-zoom.jpg",
+      "width": 2422,
+      "height": 3000,
+      "bytes": 947476,
+      "sha256": "9c2ebb5e3b343ee9d4313be5af359f2e5c2cd1b9a1cc62efd099ce8c5d7e372e"
+    },
+    {
+      "path": "Images/Goro-di-Gregorio/goro-di-gregorio-14-zoom.jpg",
+      "width": 2701,
+      "height": 3000,
+      "bytes": 2295176,
+      "sha256": "f7bf7b918b9d519378691a929b231d2867cc59d17b0a999148797eba8bdee01c"
     },
     {
       "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-10-zoom.jpg",
@@ -10893,41 +11138,6 @@
       "height": 2576,
       "bytes": 934066,
       "sha256": "c043805b03785be4ccba7c22c65574e71de6c9b2b97055b9970ec86d7c08a794"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-20-zoom.jpg",
-      "width": 1994,
-      "height": 3000,
-      "bytes": 1876669,
-      "sha256": "ae0952bdeaf2ab4239172eb08a82b9464a4bceafea151ed51480a8cc312e2e96"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-21-zoom.jpg",
-      "width": 1921,
-      "height": 3000,
-      "bytes": 1734488,
-      "sha256": "f06bf807f74038854465b48075ed777babc036670dc863cedd8b034792922edf"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-22-zoom.jpg",
-      "width": 1978,
-      "height": 3000,
-      "bytes": 1873370,
-      "sha256": "6a604283f17ba64d634526c88cf37082a1ac2a0458e4fdc89a1316474b8faccf"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-23-zoom.jpg",
-      "width": 1698,
-      "height": 2576,
-      "bytes": 852812,
-      "sha256": "2a8b34c3981eef5a72bfafe2ba26f7b66999b7abcc88d5c27627bbfcb0cb1bdb"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-24-zoom.jpg",
-      "width": 1649,
-      "height": 2576,
-      "bytes": 998261,
-      "sha256": "99839114a74a0a7d42025b66441d448401704f26533f73366091e87da48539d4"
     },
     {
       "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-25-zoom.jpg",

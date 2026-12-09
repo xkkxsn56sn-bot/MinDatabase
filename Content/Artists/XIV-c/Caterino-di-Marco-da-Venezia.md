@@ -163,8 +163,8 @@ Earlier attributions to the joint workshop extend this problem. The Enciclopedia
 ### Coronation of the Virgin, Fondazione Querini Stampalia, Venice
 
 <figure>
-  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-01.jpg" alt="Tall arched gold-ground panel in a gilded frame: Christ, in a red tunic and a blue mantle streaked with gold, holds a sceptre and crowns the Virgin seated beside him on a wide throne hung with a red and gold cloth; a blue starry arc and a dense choir of haloed angels with a vielle, lutes, a psaltery and a portative organ rise above them, other angels lean over the throne, and three small angels kneel at its foot between two dark cartouches bearing the date 1372 and the painters' names">
-  <figcaption>Donato and Catarino di Marco, Coronation of the Virgin, signed and dated August 1372, tempera and gold on panel, Venice, Fondazione Querini Stampalia, Pinacoteca. Central panel of a dismembered polyptych.</figcaption>
+  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-01.jpg" data-zoom-src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-01-zoom.jpg" alt="Tall arched gold-ground panel in a gilded frame: Christ, in a red tunic and a blue mantle streaked with gold, holds a sceptre and crowns the Virgin seated beside him on a wide throne hung with a red and gold cloth; a blue starry arc and a dense choir of haloed angels with a vielle, lutes, a psaltery and a portative organ rise above them, other angels lean over the throne, and three small angels kneel at its foot between two dark cartouches bearing the date 1372 and the painters' names">
+  <figcaption>Donato and Catarino di Marco, Coronation of the Virgin, signed and dated August 1372, tempera and gold on panel, Venice, Fondazione Querini Stampalia, Pinacoteca. Central panel of a dismembered polyptych. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Donato_e_catarino,_incoronazione_della_vergine,_1382,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel is the only surviving work signed jointly by Donato and Catarino. It is the one visual document of a partnership otherwise known from the receipt of 1367 for a lost Cross and from the Zadar commission of 1386. The biographical dictionary entry on Donato describes it as the central element of a polyptych whose other parts are lost, which accounts for its tall proportions and strongly axial design. The gilded frame with its bead moulding and hanging ring follows the mixtilinear arch of the panel. Whether it is original has to be established from the museum's catalogue.
@@ -201,7 +201,7 @@ The Coronation of 1375 in the Gallerie dell'Accademia (cat. 16) is the cornersto
 
 <figure>
   <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-02.jpg" alt="Arched gold-ground panel: Christ, crowned and in a rose tunic and gold-patterned blue mantle, sets a crown on the head of the Virgin seated beside him on a shared throne; behind them hang an orange cloth with dark floral motifs and a starry blue hemisphere, over which eight angels lean, some playing a lute, a portative organ and a vielle; a three-line signature with the date 1375 runs along the step below">
-  <figcaption>Coronation of the Virgin, signed and dated March 1375, tempera and gold on panel, 89 × 58 cm, Venice, Gallerie dell'Accademia, cat. 16 (purchased from Count Vincenzo Galli, 1877).</figcaption>
+  <figcaption>Coronation of the Virgin, signed and dated March 1375, tempera and gold on panel, 89 × 58 cm, Venice, Gallerie dell'Accademia, cat. 16 (purchased from Count Vincenzo Galli, 1877). Image: <a href="https://commons.wikimedia.org/wiki/File:Catarino_-_Coronation_of_the_Virgin_-_WGA04559.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel is the earliest surviving work that Catarino signed alone, and so the fixed point from which his independent manner has to be judged. It follows by only three years the Coronation he signed with Donato in 1372 (Fondazione Querini Stampalia), and by three months the lost ancona for San Giorgio, known from nineteenth-century descriptions as dated December 1374. The gallery's record gives its modern history only from the purchase of 1877. Its original destination is unrecorded, as is whether it stood alone or formed the centre of a larger complex.
@@ -230,7 +230,7 @@ Condition bears on any judgement of quality. The gold ground is abraded in the u
 
 <figure>
   <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-03.jpg" alt="Three unframed gold-ground panels shown side by side. In the arched central panel Christ, in a blue tunic and red mantle, crowns the Virgin, who wears a blue mantle with large gold motifs; they sit on a pink Gothic throne before a starry blue arc with five angels above, and a fragmentary signature runs along the base. At the left stands Saint Lucy, crowned, in red and green, holding a lamp; at the right Saint Nicholas of Tolentino, in a black habit, holds a red book">
-  <figcaption>Coronation of the Virgin with Saints Lucy and Nicholas of Tolentino, signed, after 1375, tempera and gold on panel, Venice, Gallerie dell'Accademia, cat. 702 (purchased from Tommaso Mazzoli of Venice, 1902).</figcaption>
+  <figcaption>Coronation of the Virgin with Saints Lucy and Nicholas of Tolentino, signed, after 1375, tempera and gold on panel, Venice, Gallerie dell'Accademia, cat. 702 (purchased from Tommaso Mazzoli of Venice, 1902). Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:4_Catarino._Incoronazione_di_Maria_Vergine,Santa_Lucia,San_Nicola_da_Tolentino_(257x190cm)_1362-1390_Venezia_-_Accademia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The triptych is one of the few works that carry Catarino's signature, and the only one in which a Coronation is preserved together with its lateral saints. It is undated. The Italian state catalogue places it after the Coronation of 1375 and records that its original provenance is unknown. Its documented history begins with the purchase of 1902. Pallucchini set it at the end of a sequence running from the 1375 panel through the Baltimore polyptych, as the point where the painter stands furthest from the tradition of Paolo Veneziano.
@@ -261,7 +261,7 @@ Taken together, the three panels show where Catarino's manner was heading after 
 
 <figure>
   <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-04.jpg" data-zoom-src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-04-zoom.jpg" alt="Gilded Gothic polyptych in three tiers. In the centre the Virgin, in a blue mantle with large gold motifs, sits on a flowering meadow holding the Child, with a tiny donor kneeling at her side. Four standing saints flank her: Anthony Abbot, John the Baptist, Christopher carrying the Christ Child through water, and James the Great. Above are four half-length saints and, at the top, a Crucifixion between two small standing female saints. A painted base carries the signature">
-  <figcaption>Madonna and Child, the Crucifixion, and Saints, signed, c. 1380–1389, tempera and gold on panel, 176.5 × 185.9 cm with frame and original base, Baltimore, The Walters Art Museum, inv. 37.635 (acquired by Henry Walters, 1908–1909).</figcaption>
+  <figcaption>Madonna and Child, the Crucifixion, and Saints, signed, c. 1380–1389, tempera and gold on panel, 176.5 × 185.9 cm with frame and original base, Baltimore, The Walters Art Museum, inv. 37.635 (acquired by Henry Walters, 1908–1909). Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:5_Catarino._Madonna_and_Child,_the_Crucifixion,_and_Saints_1380-89_Walters_Gallery,_Baltimor.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 #### Madonna and Child with a donor
@@ -420,10 +420,9 @@ The upward glance is unusual among the saints of the polyptych. It directs the e
 
 ### Madonna of Humility, Worcester Art Museum
 
-<figure>
-  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-05.jpg" alt="Small gold-ground panel in a gilded frame with a cusped arch and twisted colonnettes. The Virgin, in a dark blue mantle with fine gold scrollwork over a red dress, sits low on a flowering meadow and nurses the Child, who is wrapped in an orange and gold cloth. Gold rays spread from her figure, a white crescent moon lies at her feet, and a small scroll at the lower right carries the painter's signature">
-  <figcaption>Madonna of Humility, signed, 1380–82, tempera and gold on panel, 40.6 × 33.4 cm, Worcester, Massachusetts, Worcester Art Museum, inv. 1923.213 (from Eugene Bolton, London).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Madonna of Humility, signed, 1380–82, tempera and gold on panel, 40.6 × 33.4 cm, Worcester, Massachusetts, Worcester Art Museum, inv. 1923.213 (from Eugene Bolton, London).
 
 The panel is the one Madonna of Humility in Catarino's catalogue that bears a complete signature. The others are attributed on grounds of style, and the related Madonna of Humility from the Franciscan convent of Pietracuta, in the Museo Diocesano at Pennabilli, preserves only the end of his name: restoration brought to light a truncated inscription ending in "-rinus" (Scassellati Riccardi, 1964). The Worcester picture is therefore the fixed term of comparison for the whole group, from the Madonnas in San Francesco della Vigna in Venice and the Museo di Palazzo Venezia in Rome to those at Faenza and Cleveland. The museum dates it to about 1380–1382, close to the date it gives for the Baltimore polyptych.
 
@@ -437,11 +436,11 @@ Three details give the image its apocalyptic sense. Fine gold rays are incised i
 
 The mantle is covered with a fine gold pattern of scrolling tendrils. This is the delicate scrollwork of the 1375 Coronation, and it differs from the large ogival motifs of the Baltimore polyptych and the Accademia triptych. A green lining shows in the broad fold across her lap. The dress is red with gold at the neck and waist, and the halo is tooled in concentric rings. The gold ground is worn, and the red bole shows through in many places.
 
-The signature is written on a small white scroll painted in the lower right corner, over the meadow. In the image it reads
+The signature is written on a small white scroll painted in the lower right corner, over the meadow. It reads
 
 > […]TARINVS PINXIT,
 
-preceded by a small cross. The opening letters of the name are not legible at this size, and it is unclear whether the scroll gives the form Chatarinus, as at Baltimore and in the Coronation of 1375. The museum's transcription should be preferred.
+preceded by a small cross. The opening letters of the name are not legible, and it is unclear whether the scroll gives the form Chatarinus, as at Baltimore and in the Coronation of 1375. The museum's transcription should be preferred.
 
 Several vertical cracks run through the lower part of the panel and cross the mantle. They need to be allowed for in any judgement of the surface. The head of the Virgin is softly modelled, with a long nose and heavy eyelids, and is gentler than the heads of the Coronations. The DBI traces the type to models of Lorenzo Veneziano. The panel shows Catarino adapting that model for a small devotional image, a format he then repeated many times.
 
@@ -451,10 +450,9 @@ The panels that follow are unsigned. Each rests on style, and each is weighed ag
 
 ### Madonna of Humility, Faenza
 
-<figure>
-  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-06.jpg" alt="The Virgin, in a plain blue mantle over a red dress, bends her head towards the Child, who lies across her arm wrapped in an orange cloth and turns to look up at her. Both have gold haloes, and thin gold rays spread from them across a bright red ground with a lobed upper edge. Grey patches mark losses in the haloes and at the Virgin's breast">
-  <figcaption>Catarino di Marco (attr.) or a follower, Madonna of Humility, 1370–80, tempera on panel, 85 × 67 cm, Faenza, Pinacoteca Comunale, inv. 102.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Catarino di Marco (attr.) or a follower, Madonna of Humility, 1370–80, tempera on panel, 85 × 67 cm, Faenza, Pinacoteca Comunale, inv. 102.
 
 The panel carries no signature, and its place in Catarino's catalogue depends on style alone. The museum's record sets out the history. When it was first published in 1964 it was read as a Romagnol work. Flores d'Arcais attributed it to Catarino in 1965. From 1982 later criticism raised doubts, and the museum now allows that it may be by a follower imitating him. It dates the picture to between 1370 and 1380.
 
@@ -466,9 +464,9 @@ The Child lies across her right arm with his back to the viewer and twists his h
 
 The Virgin's head is bent well to the left, with a long nose, a small mouth and large eyes that look out past the Child. The modelling is smooth and pale, with a little pink in the cheeks. The type is close to the Virgin of the signed panel at Worcester, where the head is inclined in the same way and the Child lies on the same side. That resemblance supports the attribution.
 
-The setting is much barer than at Worcester. There the Virgin sits on a flowering meadow, with a crescent moon at her feet and a gold disc on her breast. Here two brown mounds rise at the lower corners, which may be the ground or a cushion, and no meadow or moon is visible. The lower edge is damaged, and the photograph does not show whether the panel has been reduced. If it has, attributes of that kind may have been lost.
+The setting is much barer than at Worcester. There the Virgin sits on a flowering meadow, with a crescent moon at her feet and a gold disc on her breast. Here two brown mounds rise at the lower corners, which may be the ground or a cushion, and no meadow or moon is visible. The lower edge is damaged, and it is not clear whether the panel has been reduced. If it has, attributes of that kind may have been lost.
 
-The doubts raised since 1982 concern drawing and ornament. Critics have pointed to the uncertain drawing of the Child's arm and of his foreshortened feet, and to the poverty of the decoration. The photograph bears out the second point. The Worcester mantle is covered with gold scrollwork and its halo is tooled in rings, while here the mantle is bare and the haloes are plain discs. The first point is a matter of judgement, and the twisting pose of the Child is at least ambitious.
+The doubts raised since 1982 concern drawing and ornament. Critics have pointed to the uncertain drawing of the Child's arm and of his foreshortened feet, and to the poverty of the decoration. The panel bears out the second point. The Worcester mantle is covered with gold scrollwork and its halo is tooled in rings, while here the mantle is bare and the haloes are plain discs. The first point is a matter of judgement, and the twisting pose of the Child is at least ambitious.
 
 Condition limits what can be concluded. The red ground is abraded throughout, the gold of the haloes is broken, and several losses have been filled in a neutral grey, around both heads and at the breast. Some of the apparent plainness may therefore be the result of wear. The panel is twice the height of the Worcester picture and repeats its type on a larger scale. Whether by Catarino or by a painter working from his model, it shows how widely that type circulated.
 
@@ -476,7 +474,7 @@ Condition limits what can be concluded. The red ground is abraded throughout, th
 
 <figure>
   <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-07.jpg" data-zoom-src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-07-zoom.jpg" alt="Gold-ground panel under a round gilded arch with carved foliage in the corners. The Virgin, in a blue mantle with large gold motifs and a green lining over a pink dress, sits low on a broad red ground and nurses the Child, who wears a red tunic patterned in gold. A small gold sun with rays shines on her breast and a gold star on her shoulder, faint gold rays spread around her, and a Latin inscription naming the Madonna of Humility runs along the bottom">
-  <figcaption>Catarino di Marco (attr.), Madonna of Humility, late 1370s, tempera and gold on panel, 79.6 × 54.6 cm (91.5 × 70 × 4 cm framed), Cleveland, The Cleveland Museum of Art, inv. 1963.500, gift of Dr. Rudolf J. Heinemann.</figcaption>
+  <figcaption>Catarino di Marco (attr.), Madonna of Humility, late 1370s, tempera and gold on panel, 79.6 × 54.6 cm (91.5 × 70 × 4 cm framed), Cleveland, The Cleveland Museum of Art, inv. 1963.500, gift of Dr. Rudolf J. Heinemann. Image: <a href="https://clevelandart.org/art/1963.500">The Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The panel belongs to the group of Madonnas of Humility that criticism has gathered around Catarino's signed picture at Worcester. It carries no signature. Its inscription names the image, not the painter, so the attribution rests on style. The museum dates it to the late 1370s, a little earlier than the Worcester panel, and records that it was cut down from a larger altarpiece. It may therefore once have been the centre of a polyptych, as the Madonna is at Baltimore.
@@ -501,14 +499,13 @@ which the museum translates as Holy Mary of Humility. Written titles of this kin
 
 ### Madonna of Humility, Columbus
 
-<figure>
-  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-08.jpg" alt="Small round-arched gold-ground panel. The Virgin, in a dark blue mantle scattered with small flower sprigs over a pink dress, sits low and nurses the Child, who is wrapped in an orange and yellow cloth on her green-lined lap. An orange cushion lies at her side, and a dark flowering meadow fills the lower right corner">
-  <figcaption>Catarino di Marco (attr.), Madonna of Humility, tempera and gold on panel, 28.9 × 25.4 cm, Columbus, Ohio, Columbus Museum of Art, inv. 1931.041, gift of Ferdinand Howald.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Catarino di Marco (attr.), Madonna of Humility, tempera and gold on panel, 28.9 × 25.4 cm, Columbus, Ohio, Columbus Museum of Art, inv. 1931.041, gift of Ferdinand Howald.
 
 The Columbus panel is one of the Madonnas of Humility that criticism has attributed to Catarino. It is unsigned. Its value for the catalogue lies in comparison with the signed Madonna at Worcester and the attributed panels at Cleveland and Faenza. At under thirty centimetres high it is the smallest of the group and was made for private devotion.
 
-The painted field ends in a round arch against a dark border. Whether that border is a later frame, an old repaint or the edge of an engaged moulding cannot be judged from this image. The lower edge cuts across the Virgin's mantle and leaves her feet and most of the meadow out of view. The panel has probably been reduced at the bottom, which would explain the absence of the signature scroll or the crescent moon found in this position at Worcester.
+The painted field ends in a round arch against a dark border. Whether that border is a later frame, an old repaint or the edge of an engaged moulding cannot be judged. The lower edge cuts across the Virgin's mantle and leaves her feet and most of the meadow out of view. The panel has probably been reduced at the bottom, which would explain the absence of the signature scroll or the crescent moon found in this position at Worcester.
 
 The Virgin sits low on the ground in the posture of humility. An orange cushion lies beside her at the right, and a dark meadow with small white and red flowers fills the lower right corner. Her mantle spreads across the lower half of the panel in a broad dark mass. The arrangement corresponds closely to the Worcester panel, where the same cushion lies at her side on a similar meadow.
 
@@ -516,9 +513,9 @@ She nurses the Child, who sits on the green lining of her mantle across her lap.
 
 Her head is inclined towards him, with a long nose, a small mouth and heavy eyelids, and her gaze drops past him to the lower left. A dark veil frames the face, and a pink dress shows at the neck. The type matches the Worcester Virgin more closely than the frontal, outward-looking Virgin at Cleveland.
 
-The mantle is a very dark blue scattered with small sprigs of flowers in a lighter colour, perhaps gold. This is neither the fine continuous scrollwork of Worcester nor the large ogival motifs of Cleveland and Baltimore. A spaced, repeated sprig of this kind is a simpler form of textile ornament. Whether it is painted or mordant-gilt cannot be determined from this reproduction.
+The mantle is a very dark blue scattered with small sprigs of flowers in a lighter colour, perhaps gold. This is neither the fine continuous scrollwork of Worcester nor the large ogival motifs of Cleveland and Baltimore. A spaced, repeated sprig of this kind is a simpler form of textile ornament. Whether it is painted or mordant-gilt cannot be determined.
 
-The gold ground appears to carry incised rays spreading from the figure, and some small gold points near the top. The halos of both figures are faint and the gold is worn. A network of craquelure covers the ground. No disc on the breast and no star on the shoulder can be made out, though at this resolution their absence cannot be confirmed.
+The gold ground appears to carry incised rays spreading from the figure, and some small gold points near the top. The halos of both figures are faint and the gold is worn. A network of craquelure covers the ground. No disc on the breast and no star on the shoulder can be made out, though their absence cannot be confirmed.
 
 The Columbus panel repeats in miniature the formula of the signed Worcester Madonna: the low seat, the cushion, the meadow, the nursing Child and the bowed head. Its reduced size and simpler ornament fit a painting made for a modest patron, as do many in the group. A secure judgement between Catarino and his workshop would need a high-resolution image and the museum's catalogue entry.
 
@@ -526,7 +523,7 @@ The Columbus panel repeats in miniature the formula of the signed Worcester Mado
 
 <figure>
   <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-09.jpg" alt="Unframed gold-ground panel. Christ, in a red tunic and a dark mantle patterned with large gold star-shaped motifs, holds a long sceptre and places a jewelled crown on the head of the Virgin, who sits beside him with joined hands in a matching dark mantle. Behind them hangs a red cloth patterned in gold, held up by winged angels, and above it a dark blue sky full of gold stars shows a sun with a face at the left and a crescent moon at the right, under a crowded choir of haloed angels">
-  <figcaption>Coronation of the Virgin, fourteenth century, tempera and gold on poplar panel, 120 × 75 cm, St Petersburg, State Hermitage Museum, inv. ГЭ-6662 (formerly N. P. Likhachev collection; State Russian Museum from 1914; Hermitage from 1923).</figcaption>
+  <figcaption>Coronation of the Virgin, fourteenth century, tempera and gold on poplar panel, 120 × 75 cm, St Petersburg, State Hermitage Museum, inv. ГЭ-6662 (formerly N. P. Likhachev collection; State Russian Museum from 1914; Hermitage from 1923). Image: <a href="https://commons.wikimedia.org/wiki/File:Catarino_-_Coronation_of_Mary_-_WGA04561.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Hermitage attributes the panel to Caterino Veneziano. It is unsigned, as far as can be seen, and the attribution rests on comparison with his signed Coronations of 1372 and 1375. It is not the only one in play: the DBI entry on Donato reports that criticism has tried to enlarge Donato's catalogue with a Coronation of the Virgin and Stories of Blessed Giuliana of Collalto in the Hermitage (Pallucchini, 1964), and whether that is this panel is not known. Its recorded history begins in the collection of the historian and collector N. P. Likhachev. It was bought in 1914, passed to the State Russian Museum and entered the Hermitage in 1923. Nothing is known of its original setting. Its height of 120 cm and its unframed edges suggest the central panel of a dismembered polyptych, as the Querini Stampalia Coronation is.
@@ -549,7 +546,7 @@ Along the base, in the lower left and lower right corners, are traces of small i
 
 <figure>
   <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-10.jpg" alt="Small cusped-arched panel set in a later gilded frame on green velvet. Christ, in a red tunic patterned with gold and a dark blue mantle, raises a jewelled crown over the head of the Virgin, who sits at the left with joined hands in a blue mantle with gold flowers and a white veil. They sit in a dark architectural throne with small angel heads looking in from the sides, and above a cornice three winged angels lean over a parapet">
-  <figcaption>Catarino di Marco (attr.), Coronation of the Virgin, 1370s, tempera and gold on panel, 27.8 × 13.7 cm, Munich, Lingenauber collection.</figcaption>
+  <figcaption>Catarino di Marco (attr.), Coronation of the Virgin, 1370s, tempera and gold on panel, 27.8 × 13.7 cm, Munich, Lingenauber collection. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:6_Catarino._Coll._Lingenauber,_MonacoTempera_on_panel_27,8_x_13,7_cm.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This is the smallest Coronation associated with Catarino. At under twenty-eight centimetres high, it was made for private devotion, or as one compartment of a small portable altarpiece. It is now mounted in a modern setting, a gilded pointed arch lined with green velvet, which tells nothing of its original arrangement. The shape of the painted field, with its cusped ogee head and lobed sides, suggests that it was once set within a carved frame of matching outline, perhaps as the centre of a small triptych.
@@ -571,8 +568,8 @@ The architectural throne, the joined hands and the absence of musicians set the 
 ### Crucifix with the Virgin, St John and an archangel, Zadar
 
 <figure>
-  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-11.jpg" alt="Large shaped wooden cross with a gold ground and stepped edges. The dead Christ hangs on a dark painted cross, his head fallen to his right shoulder, his ribs and swollen belly sharply modelled, a thin white loincloth at his hips and his feet crossed. In the quatrefoil terminals the grieving Virgin in green appears at the left, Saint John in pink and blue at the right, and a winged archangel holding a staff and an orb at the top. A small titulus above the head reads I.N.R.I., and the lower terminal shows a dark rocky mound">
-  <figcaption>Catarino di Marco (attr.), Painted Crucifix, 1375–1400, tempera and gold on panel, 348 × 250 cm, Zadar, collection of sacred art.</figcaption>
+  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-11.jpg" data-zoom-src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-11-zoom.jpg" alt="Large shaped wooden cross with a gold ground and stepped edges. The dead Christ hangs on a dark painted cross, his head fallen to his right shoulder, his ribs and swollen belly sharply modelled, a thin white loincloth at his hips and his feet crossed. In the quatrefoil terminals the grieving Virgin in green appears at the left, Saint John in pink and blue at the right, and a winged archangel holding a staff and an orb at the top. A small titulus above the head reads I.N.R.I., and the lower terminal shows a dark rocky mound">
+  <figcaption>Catarino di Marco (attr.), Painted Crucifix, 1375–1400, tempera and gold on panel, 348 × 250 cm, Zadar, collection of sacred art. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:7_Catarino._Crucifix-_Zadar,_Sacral_art_collection._348x250cm_1375-1400.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The attribution goes back to an article of 1965–66 in the Croatian journal *Peristil*, whose title, "A work by Catarino in Zadar?", already carries the question mark. According to the Enciclopedia dell'Arte Medievale, Petricioli excluded that the cross could be the work of the two older painters of the commission, Donato and Pietro di Nicolò, and so proposed Catarino, doubtfully. The cross comes from the Dominican convent of San Platone, later San Domenico, in Zadar. In 1386 that convent commissioned a crucifix and two anconas from a group of Venetian masters that included Catarino and Donato. If the attribution holds, the cross would be the only surviving witness of Catarino's late activity and of his work in Dalmatia.
