@@ -2,7 +2,7 @@
 layout: entry
 title: "Gilio di Pietro"
 subtitle: "Sienese painter documented from the late 1240s to 1261, author of the oldest surviving cover of the Biccherna, the account books of the Commune of Siena"
-dates: "Documented in Siena from 1247 or 1249; died 1261"
+dates: "Documented in Siena from 1249; died 1261"
 century: "XIII"
 
 meta:
@@ -13,13 +13,13 @@ meta:
       - label: "Profession"
         value: "Painter, documented in the account books of the Commune of Siena"
       - label: "Activity"
-        value: "Siena, from 1247 or 1249 to 1261"
+        value: "Siena, from 1249 to 1261"
       - label: "Only certain work"
         value: "Cover of the Biccherna register for July–December 1258, Siena, Archivio di Stato, Tavolette di Biccherna, no. 1"
       - label: "Payment"
         value: "Five soldi, recorded in Biccherna register 28, fol. 3v"
       - label: "Family"
-        value: "Massarello di Giglio, painter of Biccherna covers documented 1291–1339, probably his son"
+        value: "Massarello di Giglio, painter documented 1291–1339, perhaps his son (Carli 1951)"
 
   - title: "IDENTITY AND LIMITS"
     list:
@@ -30,7 +30,7 @@ meta:
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "1247 or 1249"
+      - label: "1249"
         value: "First mention in the Sienese documents"
       - label: "1257"
         value: "The camarlengo don Ugo of San Galgano has the first Biccherna cover painted, by a certain Bartolomeo; it is lost, as are the covers of the next two semesters"
@@ -39,7 +39,7 @@ meta:
       - label: "1261"
         value: "Last mention; death"
       - label: "1291–1339"
-        value: "Massarello di Giglio, probably his son, documented as a painter of Biccherna covers"
+        value: "Massarello di Giglio, perhaps his son, documented as a painter in Siena from 1291 to 1339"
 
   - title: "KEY WORKS"
     list:
@@ -47,7 +47,7 @@ meta:
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "The works of the Master of Saints Cosmas and Damian (Madonnas in Pisa, Siena, Palermo and Cambridge, Massachusetts): attributed to Gilio by Bellosi (1998); rejected by Tomei (2002); not mentioned by Burresi and Caleca (2005)"
+      - "The works of the Master of Saints Cosmas and Damian (Madonnas in Pisa, Siena, Palermo and Cambridge, Massachusetts): attributed to Gilio by Bellosi (1998); rejected by Tomei (2002); not adopted by Burresi and Caleca (2005)"
       - "The lost cover of 1257: paid to a painter named Bartolomeo, not to Gilio"
 
   - title: "STYLE AND FORMATION"
@@ -85,7 +85,7 @@ scholars:
 
 ## A Painter in the Accounts of Siena
 
-*Gilio di Pietro* is one of the first Sienese painters known by name. He appears in the documents of the Commune of Siena from 1247, or from 1249 according to some older publications, until 1261, the year of his death. His name means Gilio, son of Pietro; Gilio is a Tuscan form of Egidio, the Latin Aegidius.
+*Gilio di Pietro* is one of the first Sienese painters known by name. He appears in the documents of the Commune of Siena from 1249, the date given by Carli and Bellosi, until 1261, the year of his death. His name means Gilio, son of Pietro; Gilio is a Tuscan form of Egidio, the Latin Aegidius.
 
 Almost everything known about him comes from the account books of the Biccherna, the financial office of the Commune. These registers record payments, not biographies. They name the painter, the work and the sum, and say nothing of his birth, his family, his training or the place he came from.
 
@@ -97,7 +97,7 @@ Five soldi was a modest sum. The cover was a small panel, 35 × 24 cm, with one 
 
 The documents do not call Gilio an illuminator, and no illuminated manuscript has been connected with him. He is called a painter, and the only work that survives is a painting on wood.
 
-A painter named Massarello di Giglio is documented in Siena from 1291 to 1339, and he too painted covers for the Biccherna. The name means Massarello, son of Giglio, and he is generally considered Gilio's son. If so, the family worked for the same office over two generations.
+A painter named Massarello di Giglio is documented in Siena from 1291 until his death in 1339, and in 1305 he painted a crucifix for the chapel of the Nove in the Palazzo Pubblico. The name means Massarello, son of Giglio, and Carli suggested in 1951 that he was perhaps Gilio's son. If so, the family worked for the offices of the Commune over two generations.
 
 Gilio died in 1261. He did not live to see the generation of Guido da Siena, Dietisalvi di Speme and Duccio, who would make Sienese painting famous, but his cover stands at the beginning of the long tradition of painted tablets that accompanied Sienese civic life for four centuries.
 
@@ -134,7 +134,7 @@ The camarlengo is don Ugo, the Cistercian monk of San Galgano who held the offic
 
 He wears the white habit of the Cistercians, with the hood drawn up over his head; the tonsure is visible above his brow. His face is turned in profile toward the book, with a heavy nose, a small mouth and a large eye marked by a dark line.
 
-The book is the register itself, or a register like it. On its pages are written a few words and numbers, which have been read as the date of the semester: the month of July and the year 1258. A recent restoration confirmed the last digit of the year, which had been in doubt.
+The book is the register itself, or a register like it. On its pages are written a few words and numbers, read as the month of July and a year. Carli transcribed the year in 1951 as M.CC.LVII, 1257, while later readings give 1258, the year of the semester, and a recent restoration is reported to have confirmed the last digit.
 
 The figure is drawn with a firm outline and painted in flat colours: white for the habit, red for the chair and lectern, black for the ground. The folds of the habit are marked with lines of ochre, the face with a few strokes of darker colour. There is no gold, and no attempt at depth beyond the overlap of the chair, the figure and the lectern.
 
@@ -163,7 +163,7 @@ The two parts of the painting work together. The inscription gives the date and 
 
 The detail also shows the state of the panel. The paint is worn along the edges and cracked across the red field, and the parchment strap crossing the inscription covers part of one line. The black ground behind the monk has lost some of its surface, revealing a lighter layer beneath.
 
-The book that don Ugo holds carries a second, smaller inscription, written as if on its pages. Its letters are uneven and partly lost; the date read in them, July 1258, agrees with the semester named in the main inscription.
+The book that don Ugo holds carries a second, smaller inscription, written as if on its pages. Its letters are uneven and partly lost; the date is now read as July 1258, in agreement with the semester named in the main inscription, although Carli read July 1257.
 
 ## Don Ugo and San Galgano
 
@@ -207,7 +207,7 @@ Yet the structure is the same: inscription on the left, figure on the right, bar
 
 Between Gilio and Guido stood other painters of the early covers. Dietisalvi di Speme, documented from 1259, painted several of them in the 1260s and 1270s, and the cover of 1264 with the camarlengo Ildebrandino Pagliaresi is among the works given to him.
 
-Gilio's own family continued the work. Massarello di Giglio, probably his son, was paid for Biccherna covers between 1291 and 1339. The craft of the covers was in part a family trade, passed from father to son within the circle of painters who worked for the Commune.
+Gilio's own family may have continued the work. Massarello di Giglio, perhaps his son, is documented from 1291, painted a crucifix for the Palazzo Pubblico in 1305, and died in 1339. The craft of the covers may thus have been in part a family trade, passed from father to son within the circle of painters who worked for the Commune.
 
 Seen in this sequence, Gilio's panel is a beginning. It is plainer than what followed, with less space and less narrative, but it already contains the elements that the Sienese painters of the next generations would develop.
 
@@ -215,22 +215,22 @@ Seen in this sequence, Gilio's panel is a beginning. It is plainer than what fol
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-05.jpg" alt="A worn panel with much of its paint lost, showing the Virgin half-length, her head inclined to the left, in a dark blue mantle with a gold-edged border over her brow, holding the Child, who presses his face to hers, on her left arm. Her face is olive-green with large eyes and a small mouth. In the lower right corner a small standing female saint in red. The gold ground is largely abraded.">
-  <figcaption>Master of Saints Cosmas and Damian, Madonna and Child (Madonna del latte), c. 1270–1274 according to the Fondazione Zeri catalogue, tempera and gold on panel. From the church of Santi Cosma e Damiano, Pisa, where the catalogue records it until 1945; since then in the Museo Civico, Pisa. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of Saints Cosmas and Damian, Madonna and Child (Madonna del latte), 1250s–1260s according to the catalogue Cimabue a Pisa (c. 1270–1274 according to the Fondazione Zeri), tempera and gold on panel. Pisa, new church of Santi Cosma e Damiano, from the destroyed church of the same name. Image: public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-In 1949 [Edward B. Garrison](/scholars.html#garrison-edward) gathered a small group of Madonnas painted in the manner of Giunta Pisano and gave their author a conventional name, the Master of Saints Cosmas and Damian, from the panel in the Pisan church of that dedication. The group includes Madonnas in Pisa, in the church of San Niccolò al Carmine in Siena, in Palermo and in the Fogg Art Museum at Cambridge, Massachusetts.
+In 1949 [Edward B. Garrison](/scholars.html#garrison-edward) gathered a small group of Madonnas painted in the manner of Giunta Pisano and gave their author a conventional name, the Master of Saints Cosmas and Damian, from the panel in the Pisan church of that dedication. He gave him as his own the Pisan panel and the Madonna dei Mantellini in the church of San Niccolò al Carmine in Siena, and placed in the same group Madonnas in Pisa, in Palermo and in the Fogg Art Museum at Cambridge, Massachusetts.
 
-Garrison dated the group to 1260–1285. Later scholars, among them Luiz Marques (1987) and Bellosi, moved it earlier, to about 1240–1270. [Enzo Carli](/scholars.html#carli-enzo) had already noted in 1958 the link between the Siena Madonna, known as the Madonna dei Mantellini, and the panel in Pisa.
+Garrison dated the group to 1265–1285. Bellosi later argued that the painter, a follower of Giunta, must have begun much earlier, and the catalogue *Cimabue a Pisa* dates the Pisan name-piece to the 1250s or 1260s. [Enzo Carli](/scholars.html#carli-enzo) had already noted in 1958 the link between the Siena Madonna, known as the Madonna dei Mantellini, and the panel in Pisa.
 
-In 1998, in his book on Cimabue, [Luciano Bellosi](/scholars.html#bellosi-luciano) proposed that the Master of Saints Cosmas and Damian was Gilio di Pietro. His argument rested on the faces: he saw in the features of don Ugo on the cover of 1258 the same hand as in the face of the Madonna dei Mantellini.
+In 1998, in his book on Cimabue, [Luciano Bellosi](/scholars.html#bellosi-luciano) proposed that the Master of Saints Cosmas and Damian was Gilio di Pietro. His argument rested on the faces: he saw in don Ugo on the cover of 1258 the distinctive features of the Master's faces, not those of a single panel, and he took the presence of the Madonna dei Mantellini in Siena as a sign that the painter had worked there.
 
 If the proposal were accepted, Gilio would become the author of a group of devotional panels, a painter trained in the Pisan manner of Giunta and active in Siena, and the Madonnas would gain a name and a date. The presence of a Pisan-style Madonna in Siena would then be explained by a painter who worked in both cities.
 
-The proposal has not been generally accepted. [Alessandro Tomei](/scholars.html#tomei-alessandro), in his book on the Biccherna covers (2002), rejected it, and [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) and [Antonino Caleca](/scholars.html#caleca-antonino), in the catalogue *Cimabue a Pisa* (2005), no longer mention it.
+The proposal has not been generally accepted. [Alessandro Tomei](/scholars.html#tomei-alessandro), in his book on the Biccherna covers (2002), rejected it, and [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) and [Antonino Caleca](/scholars.html#caleca-antonino), in the catalogue *Cimabue a Pisa* (2005), cite Bellosi's book but do not adopt it.
 
 The difficulty is one of comparison. The cover of 1258 is a small secular image, a monk in profile at his book, painted in flat colours without gold. The Madonnas are devotional icons on gold grounds, in the Byzantine type of the Virgin holding the Child. The two kinds of image share little beyond the period, and a likeness between two faces is a slender basis for an attribution.
 
-The Madonna in Pisa shown here, the panel that gave the Master his name, makes the difference clear. Its Virgin, with her olive-green flesh, large eyes and the Child pressed against her cheek, belongs to the world of Pisan icons; the monk of the Biccherna belongs to the practical world of the Sienese office.
+The Madonna in Pisa shown here, the panel that gave the Master his name, makes the difference clear. Its Virgin, with her olive-green flesh, large eyes and the Child at her breast, belongs to the world of Pisan icons; the monk of the Biccherna belongs to the practical world of the Sienese office.
 
 This entry therefore treats the works of the Master of Saints Cosmas and Damian as his, not Gilio's. They are discussed in the entry on the [Master of Saints Cosmas and Damian](/Content/Artists/XIII-c/Maestro-dei-Santi-Cosma-e-Damiano.html). The only work that can be given to Gilio with confidence remains the cover of 1258.
 
@@ -261,14 +261,14 @@ The honest portrait of Gilio di Pietro is therefore a short one: a painter of Si
 
 **Name:** Gilio di Pietro.
 
-**Dates:** Documented in Siena from 1247 (or 1249) to 1261; died 1261.
+**Dates:** Documented in Siena from 1249 to 1261; died 1261.
 
 **Documents:** Payments in the accounts of the Biccherna; for the cover of July–December 1258, five soldi, Biccherna register 28, fol. 3v.
 
 **Certain work:** Cover of the Biccherna register with the camarlengo don Ugo of San Galgano, July–December 1258, tempera on panel, 35 × 24 cm. Siena, Archivio di Stato, Tavolette di Biccherna, no. 1.
 
-**Proposed attribution:** The group of the Master of Saints Cosmas and Damian (Madonnas in Pisa, Santi Cosma e Damiano and Museo Nazionale di San Matteo; Siena, San Niccolò al Carmine, Madonna dei Mantellini; Palermo, Galleria Regionale della Sicilia; Cambridge, Massachusetts, Fogg Art Museum): Bellosi 1998; rejected by Tomei 2002; not mentioned by Burresi and Caleca 2005.
+**Proposed attribution:** The group of the Master of Saints Cosmas and Damian (Madonnas in Pisa, Santi Cosma e Damiano and Museo Nazionale di San Matteo; Siena, San Niccolò al Carmine, Madonna dei Mantellini; Palermo, Galleria Regionale della Sicilia; Cambridge, Massachusetts, Fogg Art Museum): Bellosi 1998; rejected by Tomei 2002; not adopted by Burresi and Caleca 2005.
 
-**Family:** Massarello di Giglio, painter of Biccherna covers, documented 1291–1339, probably his son.
+**Family:** Massarello di Giglio, painter, documented 1291–1339, perhaps his son (Carli 1951).
 
 **Bibliography:** A. Lisini, *Le tavolette dipinte di Biccherna e di Gabella del R. Archivio di Stato in Siena*, 1901; E. B. Garrison, *Italian Romanesque Panel Painting*, 1949; E. Carli, *Les tablettes peintes de la «Biccherna» et de la «Gabella» de l'ancienne République de Sienne*, 1951; E. Carli, *Pittura medievale pisana*, 1958; U. Morandi, *Le Biccherne senesi*, 1964; L. Marques, *La peinture du Duecento en Italie centrale*, 1987; L. Bellosi, *Cimabue*, 1998; A. Tomei (ed.), *Le Biccherne di Siena. Arte e finanza all'alba dell'economia moderna*, 2002; M. Burresi and A. Caleca (eds.), *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, 2005; Archivio di Stato di Siena, *Tavole di Biccherna*, online catalogue.
