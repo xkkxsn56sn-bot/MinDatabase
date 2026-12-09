@@ -14,7 +14,7 @@ meta:
       - label: "Centres"
         value: "Pisa and Siena"
       - label: "Name-piece"
-        value: "Madonna and Child known as the Madonna del Patrocinio, a Madonna del latte, tempera and gold on panel, 75 × 49 cm, c. 1260–1270. From the church of Santi Cosma e Damiano, Pisa; now Pisa, Museo Nazionale di San Matteo"
+        value: "Madonna and Child known as the Madonna del Patrocinio, a Madonna del latte, tempera and gold on panel, 75 × 49 cm, c. 1270–1274 according to the Fondazione Zeri catalogue. From the church of Santi Cosma e Damiano, Pisa; the same catalogue records it in the church until 1945 and then in the Museo Civico, Pisa"
       - label: "Documents"
         value: "None for the Master; if he is Gilio di Pietro, Sienese records between 1247 and 1261, including a Biccherna payment of 1258"
 
@@ -32,6 +32,8 @@ meta:
         value: "Probable birth, perhaps in Pisa or its contado (inferred)"
       - label: "c. 1240–1270"
         value: "Period of activity, according to stylistic and archival evidence"
+      - label: "c. 1240–1250"
+        value: "Madonna dei Mantellini, according to the Fondazione Zeri catalogue"
       - label: "1247–1261"
         value: "Gilio di Pietro recorded as a painter in Siena; relevant only if the identification is accepted"
       - label: "1258"
@@ -39,13 +41,15 @@ meta:
       - label: "c. 1260"
         value: "The two Madonnas with Two Angels in the Museo Nazionale di San Matteo, inv. 1574 and 1575"
       - label: "c. 1260–1270"
-        value: "Madonna del Patrocinio, Madonna dei Mantellini and the Madonna and Child in the Fogg Art Museum"
+        value: "The Madonna and Child in the Fogg Art Museum"
+      - label: "c. 1270–1274"
+        value: "Madonna del Patrocinio, according to the Fondazione Zeri catalogue"
       - label: "1261"
         value: "Death of Gilio di Pietro in Siena; a plausible terminus for the Master only under the contested identification"
       - label: "1926"
         value: "The Madonna and Child enters the Fogg Art Museum (inv. 1926.41)"
       - label: "1945"
-        value: "The Madonna del Patrocinio leaves the church of Santi Cosma e Damiano for the San Matteo museum"
+        value: "The Madonna del Patrocinio leaves the church of Santi Cosma e Damiano for the Museo Civico, Pisa, according to the Fondazione Zeri catalogue"
       - label: "1949"
         value: "Garrison defines the group and gives the painter his name"
       - label: "1990"
@@ -55,8 +59,8 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "Madonna and Child (Madonna del Patrocinio), a Madonna del latte, from Santi Cosma e Damiano, Pisa, now Pisa, Museo Nazionale di San Matteo, c. 1260–1270"
-      - "Madonna dei Mantellini, originally on the high altar of San Niccolò al Carmine, Siena, kept in the Pinacoteca Nazionale until 1934 and now back in the church, c. 1260–1270"
+      - "Madonna and Child (Madonna del Patrocinio), a Madonna del latte, from Santi Cosma e Damiano, Pisa, c. 1270–1274 according to the Fondazione Zeri catalogue"
+      - "Madonna dei Mantellini, originally on the high altar of San Niccolò al Carmine, Siena, kept in the Pinacoteca Nazionale until 1934 and now back in the church, c. 1240–1250 according to the Fondazione Zeri catalogue"
       - "Madonna and Child with Two Angels, Pisa, Museo Nazionale di San Matteo, inv. 1575, c. 1260"
       - "Madonna and Child with Two Angels, Pisa, Museo Nazionale di San Matteo, inv. 1574, c. 1260"
       - "Madonna and Child, Cambridge, Massachusetts, Fogg Art Museum, inv. 1926.41, c. 1260–1270"
@@ -142,11 +146,11 @@ The patrons of the Master of Saints Cosmas and Damian were predominantly *eccles
 
 Mendicant orders and urban confraternities, meanwhile, promoted new forms of lay devotion that emphasised the Virgin’s intercessory role, fuelling a demand for Marian images in churches and, increasingly, in private spaces. The Master’s oeuvre, as reconstructed by Garrison and later scholars, fits neatly within this matrix: a Marian panel for a Pisan parish church, an iconic Madonna for a Carmelite church in Siena, a civic Biccherna cover, and several smaller Madonnas that may have served for private devotion. Although the names of individual lay donors are largely absent, the institutional identities of these patrons are legible in the iconography, inscriptions, and documented functions of the works. The painter’s career thus unfolded at the intersection of ecclesiastical, communal, and lay devotional patronage, rather than under the aegis of a single princely court or aristocratic clan. This patronage context shaped both the scale and the rhetorical strategies of his works, which were designed to serve corporate bodies more than individuated sitters.
 
-The Pisan church of Santi Cosma e Damiano, which gave the Master his notname, appears to have been one of his principal patrons, at least in terms of the prestige and visibility of the commission associated with it. The Madonna col Bambino now known as the Madonna del Patrocinio, attributed to the Master and dated around 1260–1270, once presided over the liturgical life of this parish church, where it functioned as a visual guarantor of the saints’ protection. The Virgin is shown half‑length, holding the Child on her left arm and gesturing with her right hand in a manner that suggests intercession, a compositional choice consonant with the church’s dedication to Cosmas and Damian, patron saints of physicians and healing.
+The Pisan church of Santi Cosma e Damiano, which gave the Master his notname, appears to have been one of his principal patrons, at least in terms of the prestige and visibility of the commission associated with it. The Madonna col Bambino now known as the Madonna del Patrocinio, attributed to the Master and dated around 1270–1274 by the Fondazione Zeri catalogue, once presided over the liturgical life of this parish church, where it functioned as a visual guarantor of the saints’ protection. The Virgin is shown half‑length, holding the Child on her left arm and gesturing with her right hand in a manner that suggests intercession, a compositional choice consonant with the church’s dedication to Cosmas and Damian, patron saints of physicians and healing.
 
 At the right edge of the panel, beside the Virgin’s mantle, stands a small female figure with a halo, in a red mantle over a pale robe, with her right hand raised. No written source names an individual or corporate patron for the panel. The Pisan State catalogue describes the work as belonging to the Pisan cultural sphere, executed in tempera and gold on panel, and notes the elaborate chrysography on the Virgin’s garments, indicating a commission of some expense. As patron, the church of Santi Cosma e Damiano invested in an image that would articulate both local identity and supra‑local devotion, anchoring the community’s prayer in a recognisable Italo‑Byzantine type. Through this commission, the Master entered the visual economy of Pisan ecclesiastical life, his panel serving as a durable mediator between the parish and its heavenly protectors.
 
-In Siena, the Carmelite church of San Niccolò al Carmine formed another crucial pole of patronage for the Master, whether under his notname or, in Bellosi’s reconstruction, under the civil name of Gilio di Pietro. The celebrated Madonna dei Mantellini, dated to around 1260–1270 and long associated with the Master of Saints Cosmas and Damian, was originally installed on the high altar of this church, where it became the focus of a cult particularly linked to the protection of infants and mothers. The painting presents a half‑length Virgin holding the Child, who presses his cheek affectionately against hers, while two diminutive angels hover in the upper corners, extending their covered hands towards the Christ Child in a gesture of reverent service.
+In Siena, the Carmelite church of San Niccolò al Carmine formed another crucial pole of patronage for the Master, whether under his notname or, in Bellosi’s reconstruction, under the civil name of Gilio di Pietro. The celebrated Madonna dei Mantellini, dated to around 1240–1250 by the Fondazione Zeri catalogue and long associated with the Master of Saints Cosmas and Damian, was originally installed on the high altar of this church, where it became the focus of a cult particularly linked to the protection of infants and mothers. The painting presents a half‑length Virgin holding the Child, who presses his cheek affectionately against hers, while two diminutive angels hover in the upper corners, extending their covered hands towards the Christ Child in a gesture of reverent service.
 
 Historical accounts emphasise that newborns were customarily swaddled in mantellini under the image, seeking the Virgin’s blessing, a ritual that effectively integrated the panel into the life‑cycle of Sienese families. The Carmelite community thus emerges as both patron and guardian of the work, commissioning an image in a deliberately archaic Italo‑Byzantine idiom even as Sienese painting was beginning to move in more innovative directions. According to Bellosi, the stylistic features of the Madonna dei Mantellini correspond closely to those of the Biccherna panel signed by Gilio, reinforcing the proposed identity of the two painters, although some scholars remain sceptical. Regardless of the attributional debate, the Carmelite church’s role as patron underscores how mendicant orders could shape local artistic production, favouring icons that visually condensed their spiritual programme. The Madonna dei Mantellini thereby stands as a privileged witness to the intersection of institutional patronage, Marian devotion, and conservative stylistic choice in mid‑thirteenth‑century Siena.
 
@@ -251,7 +255,7 @@ The painting, dated around 1260 and housed at the National Museum of San Matteo 
 The artist, likely a workshop pupil of Giunta, worked during a transitional period toward the Gothic style, employing archaic features such as elongated proportions and emphatic gestures that foreshadow the more fluid style of Ugolino di Nerio or Cimabue.
 Possibly originating from Pisan devotional contexts, it attests to the vitality of panel painting in medieval Tuscany, influenced by Mediterranean exchanges.
 
-This Madonna exemplifies the Pisan Giunta style: rigid yet expressive, with an emphasis on sacred hierarchy and gold as a symbol of eternal light, distinguishing itself from the more elegant Sienese trends. Compared to contemporary works such as the Madonna dei Mantellini by the same master (Siena, ca. 1260), here the angels add dynamism, foreshadowing the complex polyptychs of the late 13th century.
+This Madonna exemplifies the Pisan Giunta style: rigid yet expressive, with an emphasis on sacred hierarchy and gold as a symbol of eternal light, distinguishing itself from the more elegant Sienese trends. Compared to contemporary works such as the Madonna dei Mantellini by the same master (Siena), here the angels add dynamism, foreshadowing the complex polyptychs of the late 13th century.
 
 ### Madonna and Child with Two Angels, inv. 1574
 
@@ -316,10 +320,10 @@ These variations illustrate the workshop’s versatility, ranging from intimate 
 
 <figure>
   <img src="/Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-04.jpg" alt="Our Lady of the Mantellini">
-  <figcaption>Our Lady of the Mantellini, 1260-70, tempera and gold leaf on panel, 78 x 49 cm, church of San Niccolò al Carmine, Siena.</figcaption>
+  <figcaption>Our Lady of the Mantellini, c. 1240–1250 according to the Fondazione Zeri catalogue, tempera and gold leaf on panel, 78 x 49 cm, church of San Niccolò al Carmine, Siena.</figcaption>
 </figure>
 
-The Madonna dei Mantellini (c. 1260–1270), attributed to the Master of Saints Cosmas and Damian (or *Gilio di Pietro*), is a tempera on panel with gold leaf (78 x 49 cm) that was originally part of the high altar of the church of San Niccolò al Carmine in Siena, in Pian dei Mantellini. This Byzantine-style icon of the Virgin Eleousa, an object of Carmelite devotion for the “mantellini” (small cloaks) donated by mothers in gratitude for their children’s graces, represents the Sienese master’s crowning achievement.
+The Madonna dei Mantellini (c. 1240–1250 according to the Fondazione Zeri catalogue), attributed to the Master of Saints Cosmas and Damian (or *Gilio di Pietro*), is a tempera on panel with gold leaf (78 x 49 cm) that was originally part of the high altar of the church of San Niccolò al Carmine in Siena, in Pian dei Mantellini. This Byzantine-style icon of the Virgin Eleousa, an object of Carmelite devotion for the “mantellini” (small cloaks) donated by mothers in gratitude for their children’s graces, represents the Sienese master’s crowning achievement.
 
 The Virgin Mary is depicted in half-length within twin golden halos, with a starry veil on her head, a navy blue mantle adorned with red studs, and a red robe beneath, affectionately holding the Child to her right cheek in a pose of tenderness (eleousa). Christ, blessing with his right hand and holding a scroll in his left, rests his head against his mother, with plump limbs and a cruciferous halo, evoking maternal protection and divine mercy. Symbols such as the small heart or flower near his left foot add secular tenderness, while Marian inscriptions (e.g., “M” for Mary) adorn the halos.
 
@@ -329,7 +333,7 @@ Tempera on gold leaf stamped with stars and plant motifs, the work employs fine 
 
 This hybrid technique reflects the Pisan-Sienese workshops, with gold dominating to create a celestial aura and more natural folds that anticipate *Coppo di Marcovaldo*.
 
-Created for the Carmelites of Siena (13th cent.), the work owes its name to the mantles hung as votive offerings; it was in the Pinacoteca Nazionale of Siena until 1934 and is now back in San Niccolò al Carmine, according to the Fondazione Zeri catalogue. Grouped with the Master's works by Garrison (1949), with a proposed identification as *Gilio di Pietro* (documented in Siena 1247–1261, Bellosi), it links Pisa and Siena through artistic exchanges. Dated 1260–1270, after the Pisan works, it marks the master’s expansion into Siena.
+Created for the Carmelites of Siena (13th cent.), the work owes its name to the mantles hung as votive offerings; it was in the Pinacoteca Nazionale of Siena until 1934 and is now back in San Niccolò al Carmine, according to the Fondazione Zeri catalogue. Grouped with the Master's works by Garrison (1949), with a proposed identification as *Gilio di Pietro* (documented in Siena 1247–1261, Bellosi), it links Pisa and Siena through artistic exchanges. The same catalogue dates it to 1240–1250 and also lists 1275–1285 as another dating.
 
 Popular devotion, with Carmelite festivals, made it a focal point of worship until its confiscation in the 19th century.
 
@@ -348,10 +352,10 @@ These variations demonstrate an evolution from rigid Byzantine to expressive Sie
 
 <figure>
   <img src="/Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-05.jpg" alt="Madonna and Child (Our Lady of the Patronage)">
-  <figcaption>Madonna and Child (Our Lady of the Patronage), 1260-70, tempera and gold leaf on panel, 75 x 49 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <figcaption>Madonna and Child (Our Lady of the Patronage), c. 1270–1274 according to the Fondazione Zeri catalogue, tempera and gold leaf on panel, 75 x 49 cm, from the church of Santi Cosma e Damiano, Pisa.</figcaption>
 </figure>
 
-The image depicts the eponymous Madonna and Child (ca. 1260–1270), a tempera on panel with gold leaf by the Master of Saints Cosmas and Damian, originally housed in the church of the same name in Pisa and now in the National Museum of San Matteo (Pisa). Known as the Madonna del Latte or Our Lady of Patronage, this weathered icon bears witness to local devotion, its condition altered by abrasions and repainting that accentuate greenish tones.
+The image depicts the eponymous Madonna and Child (c. 1270–1274 according to the Fondazione Zeri catalogue), a tempera on panel with gold leaf by the Master of Saints Cosmas and Damian, originally housed in the church of the same name in Pisa and later in the Museo Civico, Pisa, according to the same catalogue. Known as the Madonna del Latte or Our Lady of Patronage, this weathered icon bears witness to local devotion, its condition altered by abrasions and repainting that accentuate greenish tones.
 
 The Virgin Mary is depicted in half-length within faded golden halos, wearing a heavy black-blue mantle and a fragmentary red robe, nursing the Child at her right breast in the glykophilousa pose (sweet kiss), while her left hand supports the Son’s head.
  Christ, chubby and blessing, turns his face toward the Marian milk—a Eucharistic symbol—with a small cruciferous halo and crossed legs in a judging gesture. Greek letters (MP ΘY) identify the Theotokos, while the absence of a throne emphasizes a protective intimacy, typical of ecclesiastical patronage.
@@ -362,7 +366,7 @@ Tempera on oxidized and minimally stamped gold, with greenish discoloration from
 
 The wear, visible in abrasions and craquelure, reflects centuries of tactile veneration, with modern restorations preserving the archaic authenticity of the Pisan master.
 
-Named after the master (Garrison 1949, no. 104), the work was in the Church of Saints Cosmas and Damian in Pisa until 1945 (transferred to the San Matteo Museum); dated to the third quarter of the 13th century, it predates Sienese works such as the Madonna dei Mantellini.
+Named after the master (Garrison 1949, no. 104), the work was in the Church of Saints Cosmas and Damian in Pisa until 1945, when it passed to the Museo Civico, Pisa; the Fondazione Zeri catalogue dates it to the third quarter of the 13th century (c. 1270–1274).
 
 Devotion to the “patronage” links the icon to an ex-voto for maternal protection, common in Crusader ports.
 

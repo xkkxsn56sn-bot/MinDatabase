@@ -31,7 +31,7 @@ meta:
       - label: "1266–1290"
         value: "Building of the Augustinian church of San Giovanni Evangelista, Faenza, the possible origin of the Faenza panel"
       - label: "1275–85"
-        value: "Nativity, Deposition and Lamentation, Pinacoteca Nazionale di Bologna"
+        value: "Nativity, Deposition and Entombment, Pinacoteca Nazionale di Bologna"
       - label: "c. 1280"
         value: "The Faenza panel, dated by Giovanni Valagussa (2002)"
       - label: "1884"
@@ -46,7 +46,7 @@ meta:
       - "Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Pinacoteca Comunale di Faenza"
       - "Nativity of Christ, 1275–85, tempera and gold on panel, 22 × 27.5 cm, Pinacoteca Nazionale di Bologna (attribution debated)"
       - "Deposition from the Cross, 1275–85, tempera and gold on panel, 21 × 25 cm, Pinacoteca Nazionale di Bologna"
-      - "Lamentation over the Dead Christ, 1275–85, tempera on panel, 20.7 × 25 cm, Pinacoteca Nazionale di Bologna"
+      - "Entombment of Christ, 1275–85, tempera on panel, 20.7 × 25 cm, Pinacoteca Nazionale di Bologna"
       - "Stripping of Christ, stolen in 1963"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
@@ -76,7 +76,7 @@ meta:
   - title: "RECEPTION AND LEGACY"
     list:
       - "A scholarly construction grounded in objects; his recognition began only in modern connoisseurship"
-      - "The Lamentation is cited by Corrado Bologna (2004) as a key moment in the spread of this iconography in Emilia-Romagna"
+      - "The Entombment of Christ is catalogued in the general catalogue of the Pinacoteca Nazionale di Bologna (Marsilio, 2004, pp. 48–51)"
       - "A witness to the transition of panel painting in central and northern Italy in the late thirteenth century"
 
 scholars:
@@ -130,7 +130,7 @@ The handling of the Crucifixion reveals a solemn compositional discipline. Chris
 
 The lower scene is more intellectually demanding, because it represents the Ascension of St. John the Evangelist from an apocryphal text, the *Acts of John*. The painter distinguishes the episode through costume repetition, narrative continuity, and a clear separation from the upper register. This choice suggests not only iconographic learning but also confidence in the viewer’s interpretive abilities. The artist expects a cultivated audience or a clerical mediator. His painting is therefore didactic in a sophisticated way.
 
-Attributional studies link the master with small panel fragments in Bologna, including the *Stripping of Christ*, the *Deposition from the Cross*, and the *Lamentation over the Dead Christ*, once considered parts of a larger altarpiece front. Whether or not that reconstruction is accepted, the group shows a coherent narrative habit. He prefers condensed scenes, solemn faces, and rhythmic drapery. Ornament is present, but never allowed to dominate structure. This balance is one of the clearest signs of his stylistic identity.
+Attributional studies link the master with small panel fragments in Bologna, including the *Stripping of Christ*, the *Deposition from the Cross*, and the *Entombment of Christ*, once considered parts of a larger altarpiece front. Whether or not that reconstruction is accepted, the group shows a coherent narrative habit. He prefers condensed scenes, solemn faces, and rhythmic drapery. Ornament is present, but never allowed to dominate structure. This balance is one of the clearest signs of his stylistic identity.
 
 His technique also shows an awareness of contemporary developments associated with Giunta Pisano, especially in the more mature phase of his work. That influence does not erase his individuality; rather, it sharpens it by giving him a more forceful conception of the crucified body and of devotional gravity. In his hands, the Byzantine legacy becomes less static and more emotionally focused. He is important precisely because he stands at a historical hinge. The painter shows how regional Italian art transformed inherited formulas without abandoning their sacred authority.
 
@@ -202,7 +202,7 @@ The style of the Faenza panel, however, appears more mature than that of the Bol
 
 The panel preserved at the Pinacoteca Nazionale in Bologna is one of the most significant works by the painter conventionally known as the Master of Faenza. The work measures just 22 × 27.5 cm and is a rare example of a small-format panel painting from central-northern Italy in the late 13th century, likely intended for private devotion or as an altar frontal.
 
-Modern scholarship has long debated the attribution of this Nativity. [Luciano Cuppini](/scholars.html#cuppini-luciano) initially included the panel in the corpus of the Master of Faenza, along with other Bolognese panels depicting the Descent from the Cross and the Lamentation over the Dead Christ. However, subsequent scholars, including Giovanni Valagussa (2002), have proposed attributing this specific Nativity to the *Master of Forlì*, noting stylistic differences from the other Bolognese panels. The painter, active between approximately 1260 and 1280, is generally situated within the Emilia-Romagna region and shows close ties to Bolognese miniature painting and to the late work of Giunta Pisano.
+Modern scholarship has long debated the attribution of this Nativity. [Luciano Cuppini](/scholars.html#cuppini-luciano) initially included the panel in the corpus of the Master of Faenza, along with other Bolognese panels depicting the Descent from the Cross and the Entombment of Christ. However, subsequent scholars, including Giovanni Valagussa (2002), have proposed attributing this specific Nativity to the *Master of Forlì*, noting stylistic differences from the other Bolognese panels. The painter, active between approximately 1260 and 1280, is generally situated within the Emilia-Romagna region and shows close ties to Bolognese miniature painting and to the late work of Giunta Pisano.
 
 The panel is organized according to the Byzantine compositional tradition of the Nativity, which does not depict a single moment but condenses multiple simultaneous narrative episodes into a single pictorial space, following the principle of continuous narration typical of Eastern iconography. The gold ground unifies the space, negating naturalistic depth and conferring a sacred and timeless quality on the entire scene.
 The composition is punctuated by stylized pyramidal rocks that delimit distinct narrative zones.
@@ -228,7 +228,7 @@ From a technical and stylistic standpoint, the panel reveals a training deeply r
   <figcaption>Deposition from the Cross, 1275-85, tempera and gold on panel, 21 x 25 cm, Pinacoteca Nazionale di Bologna.</figcaption>
 </figure>
 
-The Descent from the Cross is one of the most representative works in the oeuvre of the Master of Faenza, a painter active between approximately 1260 and 1280 in the Emilia-Romagna region. The panel measures 21 × 25 cm, is executed in tempera on wood, and belongs to a cycle of panels—along with the Nativity, the Lamentation over the Dead Christ, and the lost Stripping of Christ—which Luciano Cuppini has proposed interpreting as fragments of a single six-panel altarpiece, with the Faenza panel at the center.
+The Descent from the Cross is one of the most representative works in the oeuvre of the Master of Faenza, a painter active between approximately 1260 and 1280 in the Emilia-Romagna region. The panel measures 21 × 25 cm, is executed in tempera on wood, and belongs to a cycle of panels—along with the Nativity, the Entombment of Christ, and the lost Stripping of Christ—which Luciano Cuppini has proposed interpreting as fragments of a single six-panel altarpiece, with the Faenza panel at the center.
 
 The scene unfolds before a large black cross that stands out horizontally in the upper band, a dominant element that compresses the pictorial space downward. On the left side, a stylized architectural element—a tower with an arched opening—emerges, representing Jerusalem, depicted according to the Italo-Byzantine convention of indicating urban space with an emblematic building. The gold background unifies the composition within a timeless sacred dimension, while the decorative band at the base of the cross’s pedestal features refined ornamentation that punctuates the space.
 
@@ -250,14 +250,14 @@ The one closest to the center, wrapped in a gray-blue cloak, leaning forward to 
 
 From a stylistic point of view, the Deposition shares with the other panels of the Bolognese cycle the same halo decoration (with geometric engravings on a gold background), the same dimensions, and an identical color scheme based on the contrast between the black/dark blue of the garments and the reds, pinks, and whites of the figures. The figures feature sharp contours, drapery with calligraphic lines, and faces rendered using the technique of dark, highlighted flesh tones typical of the Greek manner. The emotional intensity of the composition—exceptional given the panel’s small size—testifies to the painter’s maturity, capable of condensing the entire theology of Redemption into just a few square centimeters.
 
-### Lamentation over the dead Christ
+### The Entombment of Christ
 
 <figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-02.jpg" alt="Lamentation over the dead Christ">
-  <figcaption>Lamentation over the dead Christ, 1275-85, tempera on panel, 20.7 x 25 cm, Pinacoteca Nazionale di Bologna.</figcaption>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-02.jpg" alt="The Entombment of Christ">
+  <figcaption>The Entombment of Christ, 1275-85, tempera on panel, 20.7 x 25 cm, Pinacoteca Nazionale di Bologna.</figcaption>
 </figure>
 
-The Lamentation over the Dead Christ is the third panel of the Master of Faenza’s Bolognese cycle, closely linked to the Descent from the Cross and the Nativity due to their identical dimensions and the decoration of the halos. According to the reconstruction proposed by Luciano Cuppini, this panel—together with the Deposition, the Stripping (stolen in 1963), and the Nativity—originally formed part of a single six-panel altarpiece, with the Faenza panel at the center. The work is also cited by Corrado Bologna (2004) as a key moment in the spread of the iconography of the Lamentation in the Emilia-Romagna region, chronologically close to the Deposition by the same master and the works of the Master of Forlì.
+The Entombment of Christ is the third panel of the Master of Faenza’s Bolognese cycle, closely linked to the Descent from the Cross and the Nativity due to their identical dimensions and the decoration of the halos. According to the reconstruction proposed by Luciano Cuppini, this panel—together with the Deposition, the Stripping (stolen in 1963), and the Nativity—originally formed part of a single six-panel altarpiece, with the Faenza panel at the center. The panel is catalogued in Jadranka Bentini, Gian Piero Cammarota and Daniela Scaglietti Kelescian (eds), *Pinacoteca Nazionale di Bologna: Catalogo generale, 1. Dal Duecento a Francesco Francia* (Venice: Marsilio, 2004), pp. 48–51. The title follows the Fondazione Zeri, which catalogues the panel as *Deposizione di Cristo nel sepolcro*. The panel is also known as the Lamentation.
 
 The scene belongs to the Greek iconographic type of the *Threnos* (funeral lament), known in the West also as Lamentatio or Lamentation, which has no direct counterpart in the canonical Gospels but developed between the 11th and 12th centuries in Byzantine iconography before spreading to Italy through Eastern models. The episode depicts the moment between the deposition from the cross and the burial: Christ’s body already lies on the white sarcophagus, but has not yet been sealed in the tomb. At the top of the panel, two angels in flight soar on opposite sides—one on the left in white robes, one on the right in dark robes—both leaning downward in a gesture of cosmic grief. This angelic presence, typical of 13th-century Italo-Byzantine Threnos, extends the mourning from the human to the celestial realm.
 

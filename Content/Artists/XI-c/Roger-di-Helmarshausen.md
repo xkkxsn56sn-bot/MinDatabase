@@ -15,7 +15,7 @@ meta:
       - label: "Main affiliation"
         value: "Abbey of Helmarshausen in Saxony, after a period at St. Pantaleon in Cologne (c. 1100–1107)"
       - label: "Most securely attributed work"
-        value: "Portable altar of Saints Kilian and Liborius, c. 1120, commissioned by Bishop Henry II of Werl. Paderborn, Cathedral"
+        value: "Portable altar of Saints Kilian and Liborius, c. 1120, commissioned by Bishop Henry II of Werl. Paderborn, Diözesanmuseum (from the Cathedral treasury; in the museum since 1975)"
       - label: "Documents"
         value: "The obituary of Helmarshausen Abbey records his death on 15 February; his name last appears in a dated document after 1125"
 
@@ -48,7 +48,7 @@ meta:
   - title: "KEY WORKS"
     list:
       - "Crucifix of Minden, c. 1070, bronze originally gilded, 105 cm. Minden, Cathedral (Helmarshausen school; if the date is correct, earlier than Roger's documented activity)"
-      - "Portable altar of Saints Kilian and Liborius, c. 1120, oak clad in partly gilded silver. Paderborn, Cathedral"
+      - "Portable altar of Saints Kilian and Liborius, c. 1120, oak clad in partly gilded silver. Paderborn, Diözesanmuseum (from the Cathedral treasury; in the museum since 1975)"
       - "Abdinghof portable altar, 1120–1130. Paderborn, Diözesanmuseum, on loan from the Franciscan friary of Paderborn (attributed to the Helmarshausen workshop)"
       - "Modoaldus Cross, reverse of a processional cross, after 1107, engraved copper with remnants of gilding. Cologne, Museum Schnütgen"
       - "Female Martyr with a Palm, plaque from a reliquary of Iburg Monastery, c. 1150, gilded copper. Cologne, Museum Schnütgen (if the date is correct, made after Roger's death by his workshop)"
@@ -317,8 +317,8 @@ The stylistic lineage runs from *Bernward of Hildesheim's* bronze doors and colu
 ### Portable altar of Saints Kilian and Liborius
 
 <figure>
-  <img src="/Images/Roger-di-Helm/roger-di-helm-02.jpg" alt="portable altar of Saints Kilian and Liborius - Paderborn Cathedral">
-  <figcaption>Portable altar of Saints Kilian and Liborius, c. 1120, Oak box, clad in partly gilded silver, feet of gilded bronze, 165 x 345 x 212 mm, Cathedral of Paderborn, Germany.</figcaption>
+  <img src="/Images/Roger-di-Helm/roger-di-helm-02.jpg" alt="portable altar of Saints Kilian and Liborius - Paderborn, Diözesanmuseum">
+  <figcaption>Portable altar of Saints Kilian and Liborius, c. 1120, Oak box, clad in partly gilded silver, feet of gilded bronze, 165 x 345 x 212 mm, Diözesanmuseum Paderborn, Germany (from the Cathedral treasury; in the museum since 1975).</figcaption>
 </figure>
 
 This is a *Tragaltar* — a portable altar (*altare portatile*) — one of the most sophisticated and theologically deliberate categories of Romanesque liturgical metalwork. Its function was to allow the celebration of the Eucharist in the absence of a consecrated stone altar: a bishop or traveling cleric could carry such an object and establish a valid liturgical space anywhere. The form is that of a rectangular *capsa* or *scrinium* (reliquary box), since portable altars of this type invariably also served as containers for the relics of the saints to whom the altar was dedicated — in this case Saints Kilian and Liborius, the two principal dedicatees.

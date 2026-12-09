@@ -284,7 +284,7 @@ The final scene depicts the death and funeral of Mary Magdalene, presided over b
 
 This reference has helped date the panel to the ninth decade of the 13th century.
 
-A comparison with contemporary works reveals how the Master of Mary Magdalene moves with great awareness between tradition and innovation. The central figure of Mary Magdalene, frontal and hieratic, still reflects the solemnity of Byzantine icons; the narrative scenes, on the other hand, display a compositional freedom and a rendering of architectural space that anticipate Cimabue’s explorations and foreshadow Giotto’s achievements. The dating to 1280–1285 places this panel at a crucial moment in the history of Florentine art, just a few years after the creation of Cimabue’s Maestà for Santa Trinità.
+A comparison with contemporary works reveals how the Master of Mary Magdalene moves with great awareness between tradition and innovation. The central figure of Mary Magdalene, frontal and hieratic, still reflects the solemnity of Byzantine icons; the narrative scenes, on the other hand, display a compositional freedom and a rendering of architectural space that anticipate Cimabue’s explorations and foreshadow Giotto’s achievements. The dating to 1280–1285 places this panel at a crucial moment in the history of Florentine art, just a few years after the creation of Cimabue’s Maestà for Santa Trinita.
 
 ### Saint Luke the Evangelist
 

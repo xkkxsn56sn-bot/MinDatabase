@@ -10,11 +10,11 @@ meta:
       - label: "Name"
         value: "Duccio di Buoninsegna; the patronymic names his father, Buoninsegna"
       - label: "Primary role"
-        value: "Panel painter; he also designed the circular stained glass window for the apse of Siena Cathedral"
+        value: "Panel painter; the circular stained glass window of the apse of Siena Cathedral is attributed to his design"
       - label: "Primary centre"
         value: "Siena, with a documented stay in Florence around 1285"
       - label: "Media"
-        value: "Tempera and gold on panel; designs for stained glass"
+        value: "Tempera and gold on panel; design for stained glass (attributed)"
       - label: "Workshop"
         value: "In the Stalloreggi district of Siena, near the cathedral, where he owned a house"
 
@@ -36,7 +36,7 @@ meta:
       - label: "c. 1285"
         value: "Rucellai Madonna for the Compagnia dei Laudesi of Santa Maria Novella, Florence"
       - label: "c. 1287-1288"
-        value: "Designs the circular stained glass window for the apse of Siena Cathedral"
+        value: "Circular stained glass window for the apse of Siena Cathedral, attributed to his design, in hand"
       - label: "1308"
         value: "The Maestà commissioned for the high altar of Siena Cathedral"
       - label: "June 1311"
@@ -52,7 +52,7 @@ meta:
     list:
       - "Maestà, 1308-1311, tempera and gold on panel, central panel 214 × 435 cm, Siena, Museo dell'Opera del Duomo; predella and back panels dispersed among museums in London, New York, Washington and elsewhere"
       - "Virgin and Child enthroned, surrounded by angels (Rucellai Madonna), c. 1285, tempera and gold on panel, 450 × 290 cm, Florence, Galleria degli Uffizi"
-      - "Circular stained glass window for the apse of Siena Cathedral, designed c. 1287-1288, about 6 metres in diameter, Siena, Museo dell'Opera del Duomo"
+      - "Circular stained glass window for the apse of Siena Cathedral, attributed to Duccio, in hand in 1287-1288, about 6 metres in diameter. Siena, Museo dell'Opera del Duomo (a copy now fills the apse)"
       - "Madonna and Child with Saints, polyptych, ca. 1305–1318, tempera and gold on panel, 128 × 234 cm, Siena, Pinacoteca Nazionale"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
@@ -95,6 +95,8 @@ scholars:
     url: "/scholars.html#boskovits-miklos"
   - title: "Brandi, Cesare"
     url: "/scholars.html#brandi-cesare"
+  - title: "Carli, Enzo"
+    url: "/scholars.html#carli-enzo"
   - title: "De Marchi, Andrea"
     url: "/scholars.html#de-marchi-andrea"
   - title: "Longhi, Roberto"
@@ -127,7 +129,7 @@ The cathedral chapter's decision to entrust this supreme commission to Duccio, r
 
 The celebration surrounding the Maestà's installation in June 1311, documented in contemporary chronicles describing a processional movement of the altarpiece from Duccio's workshop to the cathedral accompanied by clergy, civic officials, and rejoicing crowds, testifies to the work's perceived importance as a civic as well as religious monument. This public triumph, rare in medieval artistic production, positioned Duccio as a figure of civic pride whose achievements brought glory to the Sienese republic.
 
-The Maestà's subsequent history, remaining on the cathedral's high altar until 1506 when it was moved to accommodate changing liturgical practices and later dismantled with panels dispersed to various museums, ensures its enduring accessibility to scholarship while tragically destroying the original unified composition. The Opera del Duomo's continuing patronage extended to other commissions, including the great circular stained glass window for the cathedral's apse, with the Burial, Assumption and Coronation of the Virgin between the four Evangelists and four saints, designed by Duccio around 1287-1288 and executed in colored glass by workshop specialists, demonstrating his versatility across different media and his capacity to design for architectural integration.
+The Maestà's subsequent history, remaining on the cathedral's high altar until 1506 when it was moved to accommodate changing liturgical practices and later dismantled with panels dispersed to various museums, ensures its enduring accessibility to scholarship while tragically destroying the original unified composition. The Opera del Duomo's continuing patronage extended to other commissions, including the great circular stained glass window for the cathedral's apse, with the Burial, Assumption and Coronation of the Virgin between the four Evangelists and four saints. The documents show that work on it was in hand in 1287-1288 but do not name its designer; the attribution to Duccio was proposed by <a href="/scholars.html#carli-enzo">Enzo Carli</a> in 1946.
 
 The *Compagnia dei Laudesi*<a href="/endnotes.html#fn-compagnia-dei-laudesi" class="footnote"><sup>4</sup></a>, the lay confraternity associated with the Dominican church of Santa Maria Novella in Florence, provided Duccio with his most significant Florentine commission—the great Rucellai Madonna, executed around 1285. This work, though long attributed to Cimabue before its commissioning contract of 1285 was connected with the panel in 1889 and accepted in the early twentieth century, represents a crucial moment in the cross-pollination between Florentine and Sienese artistic traditions.
 
@@ -253,12 +255,12 @@ The work's attribution history illuminates broader issues of artistic identity a
 
 <figure>
   <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05.jpg" alt="Stained Glass Window">
-  <figcaption>Stained Glass Window, 1287-88, stained glass, 560 cm diameter, Museo dell'Opera del Duomo, Siena.</figcaption>
+  <figcaption>Stained Glass Window, attributed to Duccio, 1287-88, stained glass, about 6 m in diameter, Museo dell'Opera del Duomo, Siena (a copy now fills the apse).</figcaption>
 </figure>
 
-The great circular window designed by Duccio for the cathedral's apse demonstrates his versatility across different media and his capacity to design for architectural integration. The window, approximately 6 meters in diameter, shows three scenes of the Virgin in its central vertical band: from the bottom, her Burial, her Assumption and her Coronation, according to the Treccani *Enciclopedia dell'Arte Medievale*. The four Evangelists sit at their desks in the corner fields, and Saints Bartholomew, Ansanus, Crescentius and Savinus stand in the side fields. Ornamental borders fill the rest of the circular format. The design required translation of Duccio's characteristic figure style and chromatic sophistication into the distinct medium of colored glass, where light transmission rather than surface reflection creates visual effects and where the lead caming dividing individual glass pieces imposes structural constraints on design possibilities. The collaboration between Duccio as designer providing the cartoon (full-scale preparatory drawing) and specialized glaziers executing the actual glass cutting, leading, and installation exemplifies the division of labor common in medieval artistic production, with different crafts contributing specialized expertise to collaborative projects.
+The great circular window made for the cathedral's apse is attributed to Duccio. The documents show that work on it was in hand in 1287-1288 but do not name its designer. The attribution was proposed by Carli in 1946. According to the Treccani *Enciclopedia dell'Arte Medievale*, it is hard to dispute, given the close affinities with the Rucellai Madonna and the Crevole Madonna, although it has been disputed; White (1979) even gave the window to Cimabue. The window, about 6 meters in diameter, shows three scenes of the Virgin in its central vertical band: from the bottom, her Burial, her Assumption and her Coronation. The four Evangelists sit at their desks in the corner fields, and Saints Bartholomew, Ansanus, Crescentius and Savinus stand in the side fields. Ornamental borders fill the rest of the circular format. If the design is Duccio's, it required translation of his characteristic figure style and chromatic sophistication into the distinct medium of colored glass, where light transmission rather than surface reflection creates visual effects and where the lead caming dividing individual glass pieces imposes structural constraints on design possibilities. In that case the collaboration between the designer providing the cartoon (full-scale preparatory drawing) and specialized glaziers executing the actual glass cutting, leading, and installation exemplifies the division of labor common in medieval artistic production, with different crafts contributing specialized expertise to collaborative projects.
 
-The window's prominent architectural position, filling the apse's circular opening and visible throughout the cathedral's interior, made it a focus of devotional attention and a demonstration of the Opera del Duomo's willingness to invest in artistic excellence across multiple media. The colored glass, with its jewellike intensity when illuminated by sunlight streaming through from behind, created chromatic effects impossible in panel painting or fresco, producing a glowing, immaterial vision appropriate to representing the Virgin and celestial court. The integration of the window with the cathedral's overall decorative program, coordinating with the sculptural elements of the façade and the painted altarpieces within, demonstrates the Opera del Duomo's comprehensive approach to creating unified artistic environments wherein different media reinforced common theological and aesthetic messages. The survival of the window, despite various restorations and replacements of damaged glass sections over seven centuries, preserves Duccio's design in substantially original form and ensures continuing visibility of his achievement in a medium where few medieval examples survive in good condition.
+Made for the circular opening of the apse (the *occhio*) and visible throughout the cathedral's interior, the window was a focus of devotional attention and a demonstration of the Opera del Duomo's willingness to invest in artistic excellence across multiple media. The colored glass, with its jewellike intensity when illuminated by sunlight streaming through from behind, created chromatic effects impossible in panel painting or fresco, producing a glowing, immaterial vision appropriate to representing the Virgin and celestial court. The integration of the window with the cathedral's overall decorative program, coordinating with the sculptural elements of the façade and the painted altarpieces within, demonstrates the Opera del Duomo's comprehensive approach to creating unified artistic environments wherein different media reinforced common theological and aesthetic messages. The original is no longer in the apse. It has been moved to the Museo dell'Opera del Duomo, where it stands at the end of the gallery of the sculptures from the façade, and according to the Opera della Metropolitana a copy has replaced it in the apse. Its survival preserves the design in a medium where few medieval examples survive in good condition.
 
 ### Madonna and Child with Saints
 
