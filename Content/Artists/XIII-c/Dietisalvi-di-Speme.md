@@ -84,7 +84,7 @@ meta:
       - "Probably trained under a master working in the Italo-Byzantine manner; the training itself is undocumented"
       - "A Byzantine basis: gold grounds, frontal figures, chrysography, elongated proportions and almond-shaped eyes"
       - "An early debt to Coppo di Marcovaldo, especially to his Madonna del Bordone of 1261 in Santa Maria dei Servi, Siena"
-      - "A gradual move away from Coppo towards fuller bodies and more refined colour; in the Madonna del Voto he comes closer to the Pisan Gilio di Pietro"
+      - "A gradual move away from Coppo towards fuller bodies and more refined colour; in the Madonna del Voto he comes closer to the Sienese painter Gilio di Pietro"
       - "Looser, more spontaneous brushwork than the more diligent Guido da Siena; the Biccherna covers show a growing debt to Giunta Pisano and Cimabue"
       - "The late crucifix in the Museo delle Pie Disposizioni reflects Cimabue's Maestà"
       - "Small angels in medallions around the Virgin's halo in the Madonna di San Bernardino, unusual in Italy and drawn from Greek models"
@@ -246,7 +246,7 @@ The work was created during a period of exceptional civic and religious fervor i
 
 From an iconographic perspective, the Madonna is of the Hodigitria type, a Byzantine-derived typology in which the Virgin holds the Child with one arm and, with the other hand, points to him as the guide and savior of humanity. The Child is depicted in the act of blessing, with a solemn, frontal gesture of Greco-Eastern origin. This iconographic choice places the work squarely within the medieval Sienese tradition, which even in the late 13th century drew deeply from the formal repertoire of Byzantine art, while beginning to distance itself from it.
 
-The style of the work reveals a transitional phase in the production of Dietisalvi di Speme. Compared to his earlier works—the Madonna di San Bernardino and the Madonna Galli-Dunn—there is a shift away from the influence of Coppo di Marcovaldo, the great Florentine master who had worked in Siena, moving instead closer to the artistic explorations of the Pisan Gilio di Pietro. 
+The style of the work reveals a transitional phase in the production of Dietisalvi di Speme. Compared to his earlier works—the Madonna di San Bernardino and the Madonna Galli-Dunn—there is a shift away from the influence of Coppo di Marcovaldo, the great Florentine master who had worked in Siena, moving instead closer to the artistic explorations of the Sienese painter Gilio di Pietro. 
 
 A revealing stylistic detail is the nearly unbroken shadow line that descends from the inner corner of the Virgin’s left eye to her upper lip, creating a subtle yet sculptural facial modeling. Equally significant is the rigid, metallic edge of the headdress beneath the veil, rendered with a precision bordering on goldsmithing that betrays the artist’s training in the field of wooden panel decoration—the famous Sienese Biccherne.
 It was the scholar Luciano Bellosi, in 1991, who definitively attributed the Madonna del Voto to his hand, identifying him as the leading figure of 13th-century Sienese painting. His works clearly show the influence of Cimabue and a gradual departure from the Byzantine tradition.

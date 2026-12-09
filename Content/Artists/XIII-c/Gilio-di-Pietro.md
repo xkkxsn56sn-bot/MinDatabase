@@ -214,7 +214,7 @@ Seen in this sequence, Gilio's panel is a beginning. It is plainer than what fol
 ## The Master of Saints Cosmas and Damian
 
 <figure>
-  <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-05.jpg" alt="A worn panel with much of its paint lost, showing the Virgin half-length, her head inclined to the left, in a dark blue mantle with a gold-edged border over her brow, holding the Child, who presses his face to hers, on her left arm. Her face is olive-green with large eyes and a small mouth. In the lower right corner a small standing female saint in red. The gold ground is largely abraded.">
+  <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-05.jpg" alt="A worn panel with much of its paint lost, showing the Virgin half-length, her head inclined to the left, in a dark blue mantle with a gold-edged border over her brow, holding the Child on her left arm as he feeds at her breast. Her face is olive-green with large eyes and a small mouth. In the lower right corner a small standing female saint in red. The gold ground is largely abraded.">
   <figcaption>Master of Saints Cosmas and Damian, Madonna and Child (Madonna del latte), 1250s–1260s according to the catalogue Cimabue a Pisa (c. 1270–1274 according to the Fondazione Zeri), tempera and gold on panel. Pisa, new church of Santi Cosma e Damiano, from the destroyed church of the same name. Image: public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
