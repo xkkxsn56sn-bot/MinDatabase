@@ -9,7 +9,7 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Bonino da Campione; «Boninus de Campigliono» in the signature at Verona, «Bonino de Campinone» in the eighteenth-century transcriptions of his signatures at Cremona"
+        value: "Bonino da Campione; «Boninus de Campigliono» in the signature at Verona in Meyer's reading (Calvi reads «Campiliono»), «Bonino de Campinone» in the eighteenth-century transcriptions of his signatures at Cremona"
       - label: "Origin"
         value: "Campione, on the Lake of Lugano, in the diocese of Milan («Mediolanensis diocesis» in the signature at Verona); of the Fusina family according to Franchetti (1821), Calvi (1859) and Biscaro (1908)"
       - label: "Primary role"
@@ -122,7 +122,7 @@ This entry first follows the life and works of Bonino in the order of time. It t
 
 *Campione* lies on the eastern shore of the Lake of Lugano. In the Middle Ages it belonged to the abbey of Sant'Ambrogio in Milan and to the diocese of Milan. From the twelfth century its families of masons and sculptors worked in many cities of northern Italy. Historians call them the Campionese masters, or the Campionesi. They worked in Modena, Bergamo, Milan and other places as builders and sculptors.
 
-Bonino signed his tomb in Verona as a native of the diocese of Milan. The inscription calls him «Boninus de Campigliono Mediolanensis diocesis». This means Bonino of Campione, of the diocese of Milan. The form of the place name varies in the sources. The Cremona inscriptions are known as «Campinone», and a modern reading of the Cremona sarcophagus suggests «Campiliono».
+Bonino signed his tomb in Verona as a native of the diocese of Milan. In the reading of Meyer and of the Dizionario Biografico, the inscription calls him «Boninus de Campigliono Mediolanensis diocesis». This means Bonino of Campione, of the diocese of Milan. The form of the place name varies in the sources. At Verona, Scipione Maffei read «Campiglione» in 1732, Luigi Calvi read «Campiliono» in 1859 and Meyer read «Campigliono» in 1893. At Cremona, Vairani and Merzario give «Campinone». A full-resolution photograph of the Cremona sarcophagus shows a signature ending in «-piliono», with one L and no G, and not in «-none». The letters before it are too small to read with certainty.
 
 Several writers place Bonino in the Fusina family of Campione. The claim goes back to Giovanni Franchetti in 1821 and to Gerolamo Luigi Calvi in 1859. Giuseppe Biscaro repeated it in 1908. Beatrice Bolandrini and Federica Siddi accepted it in 2023. The Fusina family later produced other sculptors, among them Andrea Fusina, who worked in Milan around 1500.
 
@@ -156,7 +156,7 @@ The inscription below the tomb names the bishop and the date of his death. It re
 
 Meyer, Lidia Bellone and Baroni accepted the tomb as a work of Bonino. Pistilli called it an early work in 1992. The catalogue of the Italian cultural heritage follows the same attribution, citing Antonio Morassi and Gaetano Panazza. No scholar has rejected it in the sources consulted. The catalogue gives its size as 200 by 230 centimetres.
 
-Gigliola Gorio published a study of the tomb in 2021, whose title means «Bonino da Campione in Brescia: an itinerant artist for a foreign bishop». The title stresses two facts: Bonino came from outside Brescia, and so did the bishop. The study was not accessible for this entry. Gorio also wrote her degree thesis on the tomb, under the direction of Stefania Buganza. Her conclusions are therefore not reported here.
+Gigliola Gorio published a study of the tomb in 2021, on pages 111–120 of a volume edited by Federico Troletti: «Storia, arte e archeologia in Valcamonica, Sebino e Franciacorta. Studi in onore di don Romolo Putelli» (Capo di Ponte, Edizioni del Centro, 2021). The title of her essay means «Bonino da Campione in Brescia: an itinerant artist for a foreign bishop». It presents Bonino as an itinerant artist and the bishop as an outsider to Brescia. The text of the essay was not accessible for this entry. Gorio also wrote her degree thesis on the tomb, under the direction of Stefania Buganza. Her conclusions are therefore not reported here.
 
 The tomb was restored in 1988. The hands of the bishop are damaged. The tomb is discussed again in the page on the Old Cathedral of Brescia on this site. That page reports the view of Panazza that the tomb derives from Giovanni di Balduccio. This view is one of the three positions described in the previous section.
 
@@ -166,7 +166,7 @@ The tomb was restored in 1988. The hands of the bishop are damaged. The tomb is 
 
 The inscription was transcribed in the eighteenth century by Antonio Vairani. Giuseppe Merzario printed his transcription in 1893. It names Folchino as a noble knight and an expert in law, and records the date of his death. It also names the four cardinal virtues: Justice, Temperance, Fortitude and Prudence. It ends with the words «Magis[ter] Bonino de Campinone me fec[it]», that is, master Bonino of Campione made me.
 
-The text of Vairani has not been checked against the stone in recent studies. A full-resolution photograph of the sarcophagus, published on Wikimedia Commons, shows the signature on the lower frame. A provisional reading of this photograph gives «Bonino de Campiliono», not «Campinone». This reading must be verified on the stone. The rest of the inscription has not been checked.
+The text of Vairani has not been checked against the stone in recent studies. A full-resolution photograph of the sarcophagus, published on Wikimedia Commons, shows the signature on the lower frame, under the central coat of arms. The place name ends in «-piliono», not in «-none». The letters before this ending are abbreviated and too small to read with certainty, so «Campiliono» is probable but not proved. The reading must be confirmed on the stone. The rest of the inscription has not been checked.
 
 In the same year Bonino made a tomb for the relics of Saint Omobono, the patron saint of Cremona. This tomb is lost. Vairani recorded its inscription among the lost stones of Cremona. It read «Magister Boninus de Campinone me fecit», with the date 25 June 1357. The Dizionario Biografico and the Enciclopedia dell'Arte Medievale both mention this lost work.
 
@@ -220,7 +220,7 @@ The tomb left San Giovanni in Conca in the nineteenth century. It was kept at Br
 
 *Cansignorio* della Scala became lord of Verona in 1359, after he killed his brother Cangrande II. He ruled the city until his death in October 1375. His tomb stands beside the small church of Santa Maria Antica, among the tombs of his family. These tombs, raised on columns in the open air, are known as the Arche Scaligere. The tomb of Cansignorio is the largest of them.
 
-The tomb is signed. An inscription says that Bonino made and carved the work and calls him a man of the diocese of Milan. Scipione Maffei read the name as «Campiglione» in 1732. Meyer, Venturi and the modern dictionaries read «Campigliono». A second inscription, in verse, names both Bonino as sculptor and a certain Gaspare as «recultor».
+The tomb is signed. An inscription says that Bonino made and carved the work and calls him a man of the diocese of Milan. Scipione Maffei read the name as «Campiglione» in 1732. Meyer read «Campigliono» in 1893, and so do the Dizionario Biografico and the Enciclopedia dell'Arte Medievale. Calvi gave «Campiliono» in 1859. A second inscription, in verse, names both Bonino as sculptor and a certain Gaspare as «recultor».
 
 The formula «fecit et sculpsit», made and carved, is rare. Ettore Napione found only one other example, in the signature of the Veronese sculptor Giovanni di Rigino. He thinks that Giovanni imitated Bonino, impressed by the tomb of Cansignorio. According to Napione, the tomb was finished by 1376. Its commission belongs to the years when Alberico da Marcellise, the son-in-law of Giovanni di Rigino, was chancellor of the court.
 
@@ -252,7 +252,7 @@ Two statues of Virtues are in the National Gallery of Art in Washington. They re
 
 The date of the Washington Virtues is uncertain. The title of the museum's photograph gives about 1357. The Zeri photo archive in Bologna gives about 1360 to 1370. The date of 1357 recalls the four Virtues named in the inscription of Folchino degli Schizzi in Cremona. No source consulted for this entry connects the two works.
 
-The Madonna Litta is now in the Castello Sforzesco in Milan. It is a small standing statue, about eighty centimetres high, of the crowned Virgin holding the Child. It comes from the church of Santa Maria delle Selve at Vedano al Lambro, where it is documented from 1568. It belonged to the Ospedale Maggiore of Milan from 1914 and was placed in the Castello in 2004. Carlo Travi dated it between 1370 and 1375 in 2012.
+The Madonna Litta is now in the Castello Sforzesco in Milan. It is a small standing statue, about eighty centimetres high, of the crowned Virgin holding the Child. It comes from the church of Santa Maria delle Selve at Vedano al Lambro, where it is documented from 1568. It belonged to the Ospedale Maggiore of Milan from 1914 and has been on deposit in the Castello since 2004. Carlo Travi dated it between 1370 and 1375 in 2012.
 
 A seated Virgin and Child in the Detroit Institute of Arts was published as a work of Bonino by Valentiner in 1938. The photograph on Wikimedia Commons dates it between 1360 and 1375. Other Madonnas have been attributed to Bonino in Los Angeles, at the Musée de Cluny in Paris and at Trezzo d'Adda. In Milan the churches of Santa Maria Segreta and San Nicolao have also been mentioned. The Madonna in San Nicolao is now given to his school.
 
@@ -373,11 +373,11 @@ The photograph was taken by Stefano Bolognini and published on Wikimedia Commons
 
 The inscription has five lines in Gothic capital letters. It reads: «Sepulcrum reverendi in Christo patris domini domini Lambertini de Bononia olim bone memorie episcopi Brixie qui obiit die tercio septembris millesimo trecentesimo XL nono». This means: the tomb of the reverend father in Christ, the lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September in the year 1349. The words are abbreviated on the stone. The national catalogue transcribes them with their abbreviations.
 
-The inscription calls the bishop Lambertino of Bologna. Modern writers use other forms of his name. The page on the Old Cathedral on this site calls him Balduino Lambertini or Lamberto Baldovino. Gigliola Gorio calls him Lambertino Balduini. One record of the national catalogue gives the form «Lambertino Balduccio», which is an error.
+The inscription calls the bishop Lambertino of Bologna. Modern writers use other forms of his name. The page on the Old Cathedral on this site calls him Balduino Lambertini or Lamberto Baldovino. Gigliola Gorio's academic CV calls him Lambertino Balduini. One record of the national catalogue gives the form «Lambertino Balduccio», which is an error.
 
 The three shields bear a diagonal band. Letters are carved in the fields beside the band. They may stand for the name of the bishop. The shields are separated by panels with a rough carved texture. These panels may once have held painted or carved decoration.
 
-The inscription gives the date of death but not the date of the tomb. The tomb was therefore made after September 1349. Nothing indicates how long after. His executors may have ordered it. Gorio called Lambertini a foreign bishop, because he came from Bologna.
+The inscription gives the date of death but not the date of the tomb. The tomb was therefore made after September 1349. Nothing indicates how long after. His executors may have ordered it. The title of Gorio's essay calls Lambertini a foreign bishop.
 
 The inscription does not name the sculptor. This is why the attribution to Bonino rests on style alone. The signed works of Bonino, in Cremona and Verona, name him in their inscriptions. Here the inscription speaks only of the dead man. Many tombs of the period had no signature.
 
@@ -492,7 +492,7 @@ The inscription transcribed by Antonio Vairani names the four cardinal virtues. 
 
 The central scene is crowded. A seated figure in the centre seems to be the Virgin with the Child. Figures kneel and stand on both sides. A figure with a mitre and a crozier, probably a bishop, stands on the left. The details are hard to read at the size of the photograph.
 
-Below the front runs a band of lettering. A provisional reading of the full-resolution photograph gives the words «Bonino de Campiliono me fe[cit]». Vairani and Merzario transcribed the name as «Campinone». The difference must be checked on the stone. The rest of the inscription was not checked for this entry.
+Below the front runs a band of lettering with the epitaph of Folchino. The signature is on the lower frame, under the central coat of arms. In the full-resolution photograph it ends «-piliono me fe[cit]»: the place name has one L and no G, and it does not end in «-none». The letters before «-piliono» are too small to read with certainty. Vairani and Merzario transcribed the name as «Campinone». The difference must be checked on the stone. The rest of the inscription was not checked for this entry.
 
 Below the band are three panels with coats of arms. The arms show a pattern of small triangles. They are probably the arms of the Schizzi family. Between them the brackets end in carved heads. Foliage fills the spaces around the shields.
 
@@ -1046,7 +1046,7 @@ The statue of Cansignorio can be compared with that of Bernabò in Milan. Meyer 
 
 The face of the rider is visible under the open helmet. Meyer wrote that the open visor and the plain cap made a poor end to the monument. In the tomb of Mastino II, he noted, the sculptor had used a general, heraldic type of rider. Here Bonino chose a portrait. The face is small and hard to see from the ground.
 
-It is not clear from the sources consulted whether the statue on the tomb today is the original or a copy. The sources describe the statue without raising the question. This should be checked before the statue is discussed further. The photograph shows the statue as it stands today. Its surface is clean and pale.
+The Comune di Verona states that the equestrian statues of Cangrande I and of Mastino II on their tombs are copies, and that the originals are in the Museo di Castelvecchio. Its page on the Arche Scaligere gives no such note for the statue of Cansignorio, and the sculpture pages of Castelvecchio do not list it. This suggests that the statue still on the tomb is the original. No source consulted says so, and the point should be confirmed with the museum. The photograph shows the statue as it stands today. Its surface is clean and pale.
 
 The statue was once painted and gilded, like the rest of the tomb. The recent restoration found colour on other parts of the tomb. The armour of the warrior saints had gold on the borders. The rider may have had similar decoration. No trace of it is visible in the photograph.
 
@@ -1056,10 +1056,10 @@ The photograph was taken by Dimitris Kamaras and published on Wikimedia Commons 
 
 <figure>
   <img src="/Images/Bonino-da-Campione/bonino-da-campione-33.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-33-zoom.jpg" alt="A marble fragment fixed upright against a dark panel on a pale wall. At the top is the head of an animal with an open mouth. Below it a broad mantle with small carved ladder emblems spreads out, ending in large curling scrolls at the sides and a pointed lower part.">
-  <figcaption>Workshop of Bonino da Campione, Crest of the della Scala family, from the tomb of Cansignorio della Scala, c. 1375. Marble. Verona (museum to be confirmed). Photo: <a href="https://commons.wikimedia.org/wiki/File:Bottega_di_bonino_da_campione,_cimiero_dei_della_scala,_dalla_tomba_di_cansignorio,_1375_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Bonino da Campione, Crest of the della Scala family, from the tomb of Cansignorio della Scala, c. 1375. Marble. Verona, Museo degli Affreschi G.B. Cavalcaselle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bottega_di_bonino_da_campione,_cimiero_dei_della_scala,_dalla_tomba_di_cansignorio,_1375_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* marble fragment comes from the tomb of Cansignorio della Scala. It is a crest, the ornament that knights wore on top of their helmets. The title of the photograph on Wikimedia Commons gives it to the workshop of Bonino and dates it about 1375. The museum where it is kept is not named in the sources consulted. It is probably in Verona.
+*This* marble fragment comes from the tomb of Cansignorio della Scala. It is a crest, the ornament that knights wore on top of their helmets. The title of the photograph on Wikimedia Commons gives it to the workshop of Bonino and dates it about 1375. The Wikimedia Commons description of the photograph places it in the Museo degli Affreschi G.B. Cavalcaselle in Verona, the museum at the tomb of Juliet. The web pages of the museum do not list the piece, and no inventory number was found.
 
 The crest shows the head of an animal with an open mouth. The della Scala used a dog as their emblem. Several members of the family had names with the word «cane», dog, such as Cangrande and Cansignorio. The animal of the crest is probably a dog. The head is damaged and its features are worn.
 
@@ -1239,15 +1239,15 @@ The photograph was taken by Giovanni Dall'Orto in 2008 and published on Wikimedi
 ### Madonna and Child from the Ospedale Maggiore
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-41.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-41-zoom.jpg" alt="Tall narrow marble statue of the crowned Virgin standing on a moulded base, against a pale wall. She holds the Child on her left arm and smiles at him, and with her right hand she offers him a small object. The Child, dressed in a tunic, turns towards her. Her mantle falls in long folds from her arm to the ground.">
-  <figcaption>Bonino da Campione (attributed), Madonna and Child, probably the Madonna Litta, c. 1370–1375. Marble. Milan, Castello Sforzesco, from the Ospedale Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_campione,_madonna_col_bambino,_1360_ca.,_da_osp._maggiore.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-41.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-41-zoom.jpg" alt="Tall narrow marble statue of the crowned Virgin standing on a moulded base, against a pale wall. She holds the Child on her left arm and smiles at him, and with her right hand she steadies a book. The Child, dressed in a tunic, writes in the book with a pen. Her mantle falls in long folds from her arm to the ground.">
+  <figcaption>Bonino da Campione (attributed), Madonna Litta, c. 1370–1375. Marble, inv. 2001. Milan, Castello Sforzesco, Museo d'Arte Antica, on deposit from the Ospedale Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_campione,_madonna_col_bambino,_1360_ca.,_da_osp._maggiore.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* standing statue of the Virgin and Child came from the Ospedale Maggiore of Milan. The title of the photograph on Wikimedia Commons gives it to Bonino and dates it about 1360. It is probably the statue known as the Madonna Litta. This statue belonged to the Ospedale Maggiore from 1914. It has been in the Castello Sforzesco since 2004.
+*This* standing statue of the Virgin and Child came from the Ospedale Maggiore of Milan. The title of the photograph on Wikimedia Commons gives it to Bonino and dates it about 1360. It is the statue known as the Madonna Litta, inventory number 2001. This statue belonged to the Ospedale Maggiore from 1914. It has been in the Castello Sforzesco since 2004, on temporary deposit from the hospital.
 
 The Madonna Litta comes from the church of Santa Maria delle Selve at Vedano al Lambro, north of Milan. It is documented there from 1568. The regional catalogue gives its height as 79.5 centimetres. The statue is narrow, only 22.5 centimetres wide. Carlo Travi dated it between 1370 and 1375 in 2012.
 
-The identification of the photograph should be checked. The Ospedale Maggiore owned other statues of the Virgin and Child. One of them, dated about 1350, was once attributed to Bonino and later removed from his catalogue. The regional catalogue gives it to his circle. The narrow form of the statue in this photograph fits the measurements of the Madonna Litta.
+The identification of the photograph rests on the record of the Castello Sforzesco in the regional catalogue. The record describes a standing Virgin on a moulded base, holding the Child in the act of writing in a book, as in the photograph. The Wikimedia Commons categories place the photograph in Room 5 of the Museo d'Arte Antica. The Ospedale Maggiore owned another standing Madonna, about 62 centimetres high and dated about 1350. It was once attributed to Bonino and is now given to his circle.
 
 The Virgin stands upright and wears a crown. She holds the Child on her left arm. With her right hand she offers him a small object. She smiles and looks at him. The Child, dressed in a tunic, turns towards her.
 
@@ -1255,7 +1255,7 @@ The mantle of the Virgin falls in long folds from her arm to the ground. Under i
 
 The regional catalogue compares the Madonna Litta with other Madonnas attributed to Bonino. It names the Madonnas of Detroit, Cluny and Trezzo and the Madonna of Santa Maria Segreta. It also names the Virgin on the tomb of Stefano Visconti. These comparisons support the attribution. Baroni published the statue as a work of Bonino in 1955.
 
-Statues of this kind were made for private devotion or for altars. Their small size allowed them to be moved. The Madonna Litta passed from a country church to a hospital and then to a museum. Its history shows how such statues changed owners and settings. The origin of the name Litta is not explained in the sources consulted.
+Statues of this kind were made for private devotion or for altars. Their small size allowed them to be moved. The Madonna Litta passed from a country church to a hospital and then to a museum. Its history shows how such statues changed owners and settings. The name Litta comes from Countess Eugenia Litta, whose bequest brought the statue to the Ospedale Maggiore in 1914.
 
 The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY licence. It shows the statue straight on against a pale wall. The light is soft. The surface of the marble is smooth and white. Some small losses are visible on the crown.
 
