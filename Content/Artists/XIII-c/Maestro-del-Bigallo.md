@@ -381,7 +381,7 @@ The dossal and its scenes are illustrated and discussed in detail in the entry o
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-15.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-15-zoom.jpg" alt="A painted cross on a gold ground hung against a grey wall. At the top a roundel with the bust of Christ in red and blue holding a scroll; below it the Virgin with raised hands between two angels. The letters IC XC on a blue panel. Christ, alive, with open eyes and an upright body, his arms along a blue band, wears a green knotted loincloth. In the terminals, two angels; beside the body, the Virgin in a dark red mantle and Saint John in a bright red cloak, with inscriptions above them. At the foot, two nailed feet on a blue panel and, below, a cock on a red mound between two small figures.">
-  <figcaption>Maestro del Bigallo, painted crucifix, tempera and gold on panel. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, tempera and gold on panel. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_croce_dipinta,_1230_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The crucifix in the Galleria Nazionale d'Arte Antica at Palazzo Barberini in Rome is the closest of the master's works to the cross of the Bigallo. It repeats its scheme almost exactly, and its attribution to the same hand is generally accepted.
@@ -478,7 +478,7 @@ The panel has been published by Rosanna Caterina Proto Pisani in her guide to th
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-20.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-20-zoom.jpg" alt="A tall gold-ground panel with a large projecting halo with radiating ridges at the top. The Virgin, in a dark red mantle with a blue and white head-band over a blue dress sown with small gold dots, sits frontally on a throne with large red cushions and a carved base with rows of leaf ornament, her feet on a pink footstool. On her lap the Child, in a robe covered with gold lines, blesses and holds a scroll. At the upper corners two winged angels in pink and blue fly towards her with outstretched hands.">
-  <figcaption>Maestro del Bigallo, Madonna and Child enthroned with two angels, c. 1230, tempera and gold on panel, 119.5 × 61 cm. Florence, Gallerie degli Uffizi, inv. 1890 n. 10301. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo, Madonna and Child enthroned with two angels, c. 1230, tempera and gold on panel, 119.5 × 61 cm. Florence, Gallerie degli Uffizi, inv. 1890 n. 10301. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_maest%C3%A0_con_due_angeli,_1230_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna with two angels in the Gallerie degli Uffizi is the best preserved of the master's Madonnas. It is dated about 1230, measures 119.5 by 61 centimetres and bears the inventory number 10301 of the inventory of 1890. It hangs in the rooms of thirteenth-century painting.

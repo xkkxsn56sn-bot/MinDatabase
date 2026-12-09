@@ -259,7 +259,7 @@ The cross was restored in 2013, together with the cross no. 432 of the same room
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-11.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-11-zoom.jpg" alt="Detail of the upper part of a painted cross. The head of Christ, with long dark hair falling on his shoulders, a dark beard and closed eyes, is bowed on his right shoulder within a raised gold halo with radiating ribs, set with oval inserts of glass or stone, some missing. The golden-brown chest is modelled in light and shade. Behind the arms, a dark blue band with borders of red, blue and white. Below, the tops of two scenes: two seated priests before a building on the left, a ladder and a cross with a titulus on the right.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, detail of the head and chest of Christ. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, detail of the head and chest of Christ. Florence, Gallerie degli Uffizi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the head of Christ and the upper part of his body, seen closer and in raking light. The head is bowed on the right shoulder, and the face is turned down and to the side. The eyes are closed, drawn as two long curved lines under heavy lids, and the brows rise towards the centre of the forehead in an expression of pain.
@@ -282,7 +282,7 @@ The detail allows the painting to be seen at close range. The colours of the fle
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-12.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-12-zoom.jpg" alt="A small scene on a gold ground. On the left, a group of men in red, pink and blue lead Christ, in a dark blue mantle, to the right, one of them raising his hand. On the right, before a building with a pink and green front, two elderly bearded men with white head-cloths sit side by side, one in red, the other in blue, the nearer one raising his hand towards Christ.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, Christ before the high priests. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, Christ before the high priests. Florence, Gallerie degli Uffizi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._04.jpg">Francesco Bini</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first scene of the left column opens the story of the Passion with the trial of Christ. On the left, Christ is led forward by a group of men; on the right, two elderly men sit before a building and receive him. The Uffizi identify the scene as Christ before the Sanhedrin, the council of the Jews, which the Gospels place on the night of his arrest.
@@ -305,7 +305,7 @@ Other narrative crosses begin the story earlier: the cross no. 432, in the same 
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-13.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-13-zoom.jpg" alt="A small crowded scene on a gold ground. Christ sits at the centre on a throne with a green cushion, in a dark blue mantle, a crown on his head, his eyes lowered. Around him men in red, pink and blue mock him: one kneels before him on the left, others stand on either side, some raising their hands, one striking at his head.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, the Mocking and crowning with thorns. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, the Mocking and crowning with thorns. Florence, Gallerie degli Uffizi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene of the left column shows the mocking of Christ by the soldiers. Christ is seated at the centre, frontal, on a seat with a green cushion, and around him a crowd of men surrounds him on every side. The Uffizi identify the scene as the Mocking and the crowning with thorns.
@@ -328,7 +328,7 @@ The scene is one of the best preserved of the cross. The faces of the mockers, w
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-14.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-14-zoom.jpg" alt="A small scene on a gold ground. At the centre Christ, naked to the waist and bearded, is bound to a tall slender column. Two men in short tunics, one green, one pink, raise scourges to strike him. On the left, before a pink building, a man with a crown, in a red and white robe, sits on a red cushion holding a long white scroll, and a figure stands behind him.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, the Flagellation. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, the Flagellation. Florence, Gallerie degli Uffizi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._06.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third scene shows the Flagellation of Christ. Christ stands at the centre, bound to a tall, thin column that rises to the top of the scene, and two men stand on either side of him, raising their scourges. On the left a crowned figure sits before a building, watching.
@@ -351,7 +351,7 @@ The scene is well preserved, with only small losses at the edges. The colours of
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-15.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-15-zoom.jpg" alt="A small scene on a gold ground. Christ, in a brown robe, carries a large dark cross on his shoulder, walking to the right. Around him soldiers and men in tunics, one in armour on the left, a haloed figure in red behind Christ; on the right two men, one holding a basket. Behind them rises a steep reddish rock.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, the Way to Calvary. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, the Way to Calvary. Florence, Gallerie degli Uffizi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._07.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fourth and last scene of the left column shows the Way to Calvary. Christ walks to the right, carrying on his shoulder a large dark cross whose arms rise above the heads of the crowd. Soldiers and other men surround him, and behind them rises a steep rock, the hill of Golgotha towards which the procession moves.
@@ -374,7 +374,7 @@ With this scene the left column of the cross ends. It has led the viewer from th
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-16.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-16-zoom.jpg" alt="A small scene on a gold ground. A wooden cross with a titulus stands at the centre, with a ladder leaning against it. A man on the ladder lowers the limp body of Christ. On the left the Virgin, in a dark blue mantle, bends to take his hand; on the right Saint John in red stands, and a kneeling man draws the nail from the feet with pincers. Behind, a crenellated wall and a tower.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, the Deposition. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, the Deposition. Florence, Gallerie degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._08.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first scene of the right column shows the Deposition from the cross. A wooden cross stands at the centre, with a titulus at the top, and a ladder leans against it. On the ladder a man, Joseph of Arimathea, holds the body of Christ, which hangs limp over his shoulder. The Virgin, John and a kneeling man complete the group.
@@ -397,7 +397,7 @@ The Deposition is one of the most refined scenes of the cross. The gesture of th
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-17.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-17-zoom.jpg" alt="A small scene on a gold ground. Two men carry the body of Christ, wrapped in a white shroud and with a gold halo, towards a dark arched opening in a green rock on the right. On the left a group of mourners in red, blue and dark mantles follows, one bending to the body.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, the Entombment. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, the Entombment. Florence, Gallerie degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._09.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene of the right column shows the Entombment. Two men carry the body of Christ, wrapped in a white shroud, towards a dark opening in a rock on the right. A group of mourners follows them on the left. The tomb is not a sarcophagus but a cave, as the Gospels describe it: a tomb hewn in the rock.
@@ -420,7 +420,7 @@ The scene is well preserved, and the green of the rock, the white of the shroud 
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-18.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-18-zoom.jpg" alt="A small scene on a gold ground. On the left three women in green, red and pink mantles stand together. On the right an angel in white, with large dark wings, sits on a stone and points towards an empty tomb in a green rock, in which a white shroud lies. Below the angel, sleeping soldiers lie on the ground.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, the holy women at the tomb. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, the holy women at the tomb. Florence, Gallerie degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._10.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third scene of the right column shows the holy women at the tomb on the morning of Easter. Three women stand on the left, and on the right an angel in white sits on a stone before the empty tomb. The Uffizi describe the scene as the meeting of the pious women with the angel, who announces the Resurrection.
@@ -443,7 +443,7 @@ The scene is well preserved, with some losses in the figures of the soldiers. Th
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-19.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-19-zoom.jpg" alt="A small scene on a gold ground. Christ, in a dark mantle, sits frontally at the centre behind a table covered with a white cloth, on which stand a chalice and round loaves. On either side, a disciple with a halo sits on a stool, one in light green and blue on the left, one in blue on the right, turned towards him. Behind them buildings with towers and an arch.">
-  <figcaption>Maestro della Croce 434, painted cross no. 434, the supper at Emmaus. Florence, Gallerie degli Uffizi. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross no. 434, the supper at Emmaus. Florence, Gallerie degli Uffizi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_con_otto_storie_dela_passione,_1240_ca._11.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The last scene of the right column shows the supper at Emmaus. Christ sits frontally at the centre, behind a table covered with a white cloth, and two disciples sit on either side of him, turned towards him. The Uffizi describe the scene as the appearance of the risen Christ at Emmaus.
@@ -880,7 +880,7 @@ The cross is described in the entry on [Berlinghiero](/Content/Artists/XIII-c/Be
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-15.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-15-zoom.jpg" alt="A painted cross on a gold ground. At the top a roundel with the bust of Christ holding a scroll; below it the Virgin with raised hands between two angels. The letters IC XC on a blue panel. Christ, alive, with open eyes and an upright body, his arms along a blue band, wears a green knotted loincloth. In the terminals, two angels; beside the body, the Virgin in a dark red mantle and Saint John in a bright red cloak. At the foot, two nailed feet on a blue panel and, below, a cock on a red mound between two small figures.">
-  <figcaption>Maestro del Bigallo, painted cross, tempera and gold on panel, for comparison. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo, painted cross, tempera and gold on panel, for comparison. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_croce_dipinta,_1230_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html), named after a cross in the Museo del Bigallo in Florence, was the other leading painter in Florence in the second quarter of the thirteenth century. His cross in the Galleria Nazionale d'Arte Antica at Palazzo Barberini in Rome repeats the scheme of the Bigallo cross, and its attribution to the same hand is generally accepted.
