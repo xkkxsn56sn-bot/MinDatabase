@@ -1004,6 +1004,27 @@
       "sha256": "01a20f410bc75f58ae424f58f5322ae65a12526e8b53975ec4113dd98eb04489"
     },
     {
+      "path": "Images/Anselmo/anselmo-14-zoom.jpg",
+      "width": 3000,
+      "height": 1230,
+      "bytes": 660534,
+      "sha256": "208fe58f2e9ed747d1ff2153b9c0636a497abce0ff448825f9e3228068522810"
+    },
+    {
+      "path": "Images/Anselmo/anselmo-15-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1787595,
+      "sha256": "240718a1a8a51748d9bcd1276808ea98a85765336cba3b1c2b6ee6506e9ac7df"
+    },
+    {
+      "path": "Images/Anselmo/anselmo-16-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1389567,
+      "sha256": "48636f2e7ca8496c2c2c329924e700f6aaccb0189bf8ad37373b83c172a76987"
+    },
+    {
       "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-10-zoom.jpg",
       "width": 2352,
       "height": 3000,
@@ -1340,13 +1361,6 @@
       "sha256": "30e730f36b3727fdd42091a49cb1eb60b9fd236d943f0fde61ebc07c19731d99"
     },
     {
-      "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-02-zoom.jpg",
-      "width": 1500,
-      "height": 853,
-      "bytes": 358793,
-      "sha256": "cfc88ae864361a1671733a727cc99db0261dd9e49f440468d4d3b38fd5f72a58"
-    },
-    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-03-zoom.jpg",
       "width": 2178,
       "height": 2257,
@@ -1443,6 +1457,13 @@
       "height": 657,
       "bytes": 245600,
       "sha256": "756ec5fdfbbed94d6cbdbee11e3c67777e90369638e6bf92b0d840fc047e8bbe"
+    },
+    {
+      "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-17-zoom.jpg",
+      "width": 3000,
+      "height": 1681,
+      "bytes": 2152342,
+      "sha256": "f8d5a17c3a51128aa0fbbfdfc0990dcb0b4b59265c02e9663a23fd80dc215db3"
     },
     {
       "path": "Images/Bartolomeo-da-Camogli/bartolomeo-da-camogli-01-zoom.jpg",
@@ -3160,6 +3181,13 @@
       "sha256": "ca11db5e93fa325dfdbf2547da16af56d1827e29bd847e02aa80c3ddadf934ee"
     },
     {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-45-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1364694,
+      "sha256": "738d42335522f64b70e63b5486fc9e7a4b39f543f8e3faceb8dda3f5996c8e9b"
+    },
+    {
       "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-01-zoom.jpg",
       "width": 1956,
       "height": 2140,
@@ -4854,39 +4882,11 @@
       "sha256": "f187cd480d25bbc52ee17ce677b0c5ec1c1140b0a235ce5d8d8b9661ea9fb3f3"
     },
     {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-01-zoom.jpg",
-      "width": 1011,
-      "height": 1200,
-      "bytes": 242270,
-      "sha256": "aa34bc6119abe6b6e18be45f2506874985b68bc1166ea72f0be13493da379628"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-02-zoom.jpg",
-      "width": 1682,
-      "height": 1200,
-      "bytes": 391149,
-      "sha256": "5c18b886a1b214edf4f864d0dca7e4eaee2eda0014c31e0c9e3b67134a8989f4"
-    },
-    {
       "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-03-zoom.jpg",
       "width": 1500,
       "height": 1200,
       "bytes": 559321,
       "sha256": "39c86dda431cc9cde36b666f031f264dacf512ffce34e9166e7d3933e88066fc"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-04-zoom.jpg",
-      "width": 1458,
-      "height": 1162,
-      "bytes": 408260,
-      "sha256": "b1f0b6adb6f2f433460dd1ea0b023f3ca63b8ea76dad44f234668da430f09e3f"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-05-zoom.jpg",
-      "width": 1530,
-      "height": 1200,
-      "bytes": 338334,
-      "sha256": "4e7702ecfecfe58ac59dac47c907749d613740e394d8e9bfed76ba9b06d421c0"
     },
     {
       "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-08-zoom.jpg",
@@ -4978,6 +4978,34 @@
       "height": 1200,
       "bytes": 372831,
       "sha256": "684e4f0f49b2b8a93ca3182aba0da1a300e24ede24ec20b5939c7c6bc2d8d716"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-21-zoom.jpg",
+      "width": 2425,
+      "height": 3000,
+      "bytes": 2493199,
+      "sha256": "7fd4b552c582c952a233be27c9cd914b57333ffbd81d3194f7f21c7402e182d2"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-22-zoom.jpg",
+      "width": 2065,
+      "height": 1815,
+      "bytes": 1708493,
+      "sha256": "52726316bd512d39d2689a1eac099c2761c52f8149af8d5f6662c3de6ac01670"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-23-zoom.jpg",
+      "width": 2412,
+      "height": 944,
+      "bytes": 804140,
+      "sha256": "ae42f18fd6f5db177aa0ba553a7cae413a2389b5537842783aeaba70a02ca43a"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-24-zoom.jpg",
+      "width": 2577,
+      "height": 861,
+      "bytes": 767345,
+      "sha256": "bed1a37ae708de6127e9c19145d348d35199d8d991836149c3c8191cada1f369"
     },
     {
       "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-01-zoom.jpg",
@@ -5349,13 +5377,6 @@
       "height": 1672,
       "bytes": 337597,
       "sha256": "555fa990d7f6e39a247395c741e43492b00188d80e8d4e2941e7b042e53c0634"
-    },
-    {
-      "path": "Images/Lippo-Memmi/lippo-memmi-12-zoom.jpg",
-      "width": 2131,
-      "height": 3000,
-      "bytes": 3199695,
-      "sha256": "4d559b914c124d33dd23924e597d363037e43eb4729701ce1e95a836ccd511a7"
     },
     {
       "path": "Images/Lippo-Memmi/lippo-memmi-13-zoom.jpg",
@@ -5776,6 +5797,13 @@
       "height": 2770,
       "bytes": 1078758,
       "sha256": "0beb8ef29ebe77f574e4855a0c69da92e4a4472765ad0bf9fc5ab1dcefe35fc3"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-81-zoom.jpg",
+      "width": 1931,
+      "height": 2720,
+      "bytes": 1436677,
+      "sha256": "121a3c3b7d0bd0e30bb3c8843b7bf391d41ca4db1c1591d56f833857723741dd"
     },
     {
       "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-06-zoom.jpg",
@@ -9789,6 +9817,13 @@
       "sha256": "317e9eb2c1242d946645a0d847dd2604957f7a7365f720ab19a7671c0529943a"
     },
     {
+      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-19-zoom.jpg",
+      "width": 1015,
+      "height": 2000,
+      "bytes": 577873,
+      "sha256": "e913f546f5a71f7b759a6eac782edfc0ba4ed24ddb97a84d11c6b97695b0c4a0"
+    },
+    {
       "path": "Images/Nicholaus/nicholaus-05-zoom.jpg",
       "width": 1984,
       "height": 2130,
@@ -10853,41 +10888,6 @@
       "sha256": "96e7c0ee027aedb32cb6a5af855d439cc1e9a2cdbc00e7c49a8289ea0a8ec9d9"
     },
     {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-01-zoom.jpg",
-      "width": 1334,
-      "height": 1500,
-      "bytes": 481371,
-      "sha256": "986676d1d7331c6270916ebcaa1f46d64e584e6985e811207e47a41739df9b8f"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-02-zoom.jpg",
-      "width": 1500,
-      "height": 917,
-      "bytes": 320871,
-      "sha256": "af8b014ed356f7b94a34212a0149b9e79a7f7f4a26708b1b9c7f92f975527362"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-03-zoom.jpg",
-      "width": 936,
-      "height": 1500,
-      "bytes": 376604,
-      "sha256": "96958bd5dcd3f6d62d9c0f55e14b87a5b6d798cbd4e606a084ba6e452d13a5dd"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-04-zoom.jpg",
-      "width": 972,
-      "height": 1500,
-      "bytes": 310516,
-      "sha256": "6258925012f5a497b60d88f71eb8ae9e317ad1fd0efc54aafc7f587718e6965e"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-05-zoom.jpg",
-      "width": 961,
-      "height": 1500,
-      "bytes": 313914,
-      "sha256": "bd5155dda90b126e24c99c8847e1f57896b234cb4d9662571e34927d1d3f026e"
-    },
-    {
       "path": "Images/Paolo-Veneziano/paolo-veneziano-06-zoom.jpg",
       "width": 1591,
       "height": 2542,
@@ -10991,6 +10991,41 @@
       "height": 1853,
       "bytes": 442128,
       "sha256": "62e0bf09d50208e4a7259bd1d64205ef356a809adf65e9519dc26bdeb1a57177"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-23-zoom.jpg",
+      "width": 2636,
+      "height": 3000,
+      "bytes": 1602111,
+      "sha256": "0b7caaf52313059e5b6b39f676f8aee8a96955df40285dbfceb99bb90f370bee"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-24-zoom.jpg",
+      "width": 3000,
+      "height": 1802,
+      "bytes": 1760079,
+      "sha256": "e072dbfd9ef6549fc06f872aec92de9232c4f6eede27b2fb2d619e61a28b86c9"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-25-zoom.jpg",
+      "width": 1875,
+      "height": 3000,
+      "bytes": 2172305,
+      "sha256": "a1b3518dd028eb87ae0ad08c02a4976e3998adfe357bafd54ae8f43af9c97f22"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-26-zoom.jpg",
+      "width": 1916,
+      "height": 3000,
+      "bytes": 1565396,
+      "sha256": "9f9610fe33aef1eb2f7a97dd8ca968b8ae965b835fdea84eb0c38724705d83b8"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-27-zoom.jpg",
+      "width": 1910,
+      "height": 3000,
+      "bytes": 1613064,
+      "sha256": "8bb75a4566600a3a7c5040bb8820762a0d706c2a367b96c36b874153a5cce4e6"
     },
     {
       "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-01-zoom.jpg",
@@ -12953,13 +12988,6 @@
       "sha256": "986e90ad2d461b51059787d152d4b473b04f7883104a653573e5a19e03b9a4d4"
     },
     {
-      "path": "Images/Simeone-e-Machilone/simeone-e-machilone-13-zoom.jpg",
-      "width": 1759,
-      "height": 939,
-      "bytes": 107969,
-      "sha256": "fd6ccb003e4b7c7ff3f4e4a3723a05762168ada9804c2a16a19a868121c07f6b"
-    },
-    {
       "path": "Images/Simeone-e-Machilone/simeone-e-machilone-14-zoom.jpg",
       "width": 1604,
       "height": 2576,
@@ -12972,6 +13000,13 @@
       "height": 2576,
       "bytes": 856736,
       "sha256": "451304aaa8112380a11a3bfaf6cd5e1150c05282d6b37cabcc952af15ac9c970"
+    },
+    {
+      "path": "Images/Simeone-e-Machilone/simeone-e-machilone-16-zoom.jpg",
+      "width": 1132,
+      "height": 2732,
+      "bytes": 514058,
+      "sha256": "265f1a317c022e773cf250bf266619b750b1c5aa96634f05dcbecbc79cce7dca"
     },
     {
       "path": "Images/Simone-Martini/simone-martini-01-zoom.jpg",
@@ -13681,88 +13716,11 @@
       "sha256": "a8145b509d16690eac0ac9cce52a177b4df0a2b2e23c2a7d490f194816772ccd"
     },
     {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-04-zoom.jpg",
-      "width": 1600,
-      "height": 1100,
-      "bytes": 574917,
-      "sha256": "706a7cd963d6fd778af89524e94b2903f0db5b8cb36d9931dc45210e9ce41aa9"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-05-zoom.jpg",
-      "width": 1600,
-      "height": 1111,
-      "bytes": 627709,
-      "sha256": "2d6911d002403009aaf4991ae0a448e7e4aec5252336e7db08fb2c1689d44309"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-06-zoom.jpg",
-      "width": 1600,
-      "height": 1111,
-      "bytes": 604003,
-      "sha256": "a9c9e53ced7e91e11c5c99443e5c3e89425f2957af6ba790b92e45a71b40f125"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-07-zoom.jpg",
-      "width": 1600,
-      "height": 1137,
-      "bytes": 548976,
-      "sha256": "cbe7b14b9513cce9281e35ee70782d79dfd9fe4f306f422e6c4257f15a1ca99a"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-08-zoom.jpg",
-      "width": 1432,
-      "height": 1600,
-      "bytes": 853949,
-      "sha256": "eb93bd110e16398c72a786164dfc4988798301c292e7ddbfc3430fb4ffca8b76"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-09-zoom.jpg",
-      "width": 1438,
-      "height": 1600,
-      "bytes": 851182,
-      "sha256": "69adb6b2c370c6ba08bc242851b8285afed69688bba0d560aede047910ad4243"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-10-zoom.jpg",
-      "width": 1141,
-      "height": 1600,
-      "bytes": 513591,
-      "sha256": "92c8850fdfb57333b4737362cb92ac703367ff87ad05f626dcf75d746c60b43f"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-11-zoom.jpg",
-      "width": 893,
-      "height": 1600,
-      "bytes": 438694,
-      "sha256": "34850dcdce17d62e75270040fddc6aea05a36c1e92ab37519e618414899c7a31"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-12-zoom.jpg",
-      "width": 893,
-      "height": 1600,
-      "bytes": 496788,
-      "sha256": "05755e95c39039d9701aba238fe89cce19a716be2f70d910d3875012d54e6d11"
-    },
-    {
       "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-13-zoom.jpg",
       "width": 1600,
       "height": 738,
       "bytes": 409640,
       "sha256": "7a3e9d64b23b98399d15ff54fbb39e4eeba95bd9288cfc2ceed504f35b44a3ec"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-14-zoom.jpg",
-      "width": 1600,
-      "height": 716,
-      "bytes": 448617,
-      "sha256": "24b2ac961c5bf9ff6b03ada603b7a46c773c0ce8e47569a1dbedc2157778bae2"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-15-zoom.jpg",
-      "width": 1099,
-      "height": 1600,
-      "bytes": 659360,
-      "sha256": "4bf64023cb81ca642fb83d179b451d8462f3942b273f1f0833c135ba5eefdc9f"
     },
     {
       "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-16-zoom.jpg",
@@ -13798,13 +13756,6 @@
       "height": 1698,
       "bytes": 804690,
       "sha256": "771fae3a6a419e7c2fa7ee77c99df86ae4e6a9de72ebfe8462cb16e107af7c3a"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-25-zoom.jpg",
-      "width": 1031,
-      "height": 1500,
-      "bytes": 431502,
-      "sha256": "ca95ba13615c144875ca7a59104964bd64051384d96ae5b266d6135ce51df96b"
     },
     {
       "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-27-zoom.jpg",
@@ -13849,20 +13800,6 @@
       "sha256": "11ab60e80edcfacef3dffa9af19e0e362b8e01447e15f4000c96bb1c6e5b8898"
     },
     {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-36-zoom.jpg",
-      "width": 1159,
-      "height": 1600,
-      "bytes": 420616,
-      "sha256": "41a5f6fea0fcd7f36461be80e429fa2c836a2ecc4d36c0dffa987ce55f336c9c"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-37-zoom.jpg",
-      "width": 1055,
-      "height": 1455,
-      "bytes": 380685,
-      "sha256": "207c8d8b9915c8552c3d804b85cb0f9f5d47f62e20058ce4d05cdda488ec5cfa"
-    },
-    {
       "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-38-zoom.jpg",
       "width": 1406,
       "height": 2000,
@@ -13875,6 +13812,55 @@
       "height": 2576,
       "bytes": 1275552,
       "sha256": "d94710f24d7400edbb44ad38c0951fec0cd70f4687db69a52f8f8309ac99e201"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-40-zoom.jpg",
+      "width": 1818,
+      "height": 2669,
+      "bytes": 1633687,
+      "sha256": "38b093af2f108331f77b64071370db7887f965fe1a168e32b06c52d1618ff565"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-42-zoom.jpg",
+      "width": 3000,
+      "height": 1952,
+      "bytes": 1785071,
+      "sha256": "2d47325d617a174f60a3e62e4e85863a05d9bf3a4cc3ce2a8a4162ac929f8587"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-43-zoom.jpg",
+      "width": 3000,
+      "height": 1949,
+      "bytes": 1733138,
+      "sha256": "7781f19d6ef842405c44d47ae1c5cba6f26949fe597f1bd7f4a7e00e01408ccb"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-44-zoom.jpg",
+      "width": 3000,
+      "height": 1957,
+      "bytes": 1694722,
+      "sha256": "29baac385afb7ba9f9784b86a9eb3f111f7954d1def7334b36b6ddcede097907"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-45-zoom.jpg",
+      "width": 3000,
+      "height": 1974,
+      "bytes": 1623307,
+      "sha256": "c3dbfd4cf65cc37e29cf8fa76d4b252a864363b11ca3ca0eb79c76d519d4b1a7"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-48-zoom.jpg",
+      "width": 2194,
+      "height": 3000,
+      "bytes": 1596583,
+      "sha256": "c18cee820542e3b7e81844f740798fee2a04b2147d183368d36f839ef5886880"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-52-zoom.jpg",
+      "width": 3000,
+      "height": 1312,
+      "bytes": 1474269,
+      "sha256": "25944f355433c11a38aba732dbd38719f2867c258b2373d7bd2b43971fde0e2b"
     },
     {
       "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-01-zoom.jpg",

@@ -156,9 +156,9 @@ The dates of the slab also date the reliefs. The return of 1167 is the subject o
 
 ## Girardus: The Return of the Milanese
 
-<figure data-no-download>
-  <img src="/Images/Anselmo/anselmo-09.jpg" alt="Black-and-white photograph of a carved stone frieze with an inscription along the top. Under three arches decorated with large scrolls, small figures move to the right: at the left a cleric holding a long processional cross with a banner streaming behind it, followed by a figure with a cross; in the centre a woman with a bundle, a rider on a horse and a child; at the right a woman with a staff, a child and a man leading an animal.">
-  <figcaption>Girardus, the Return of the Milanese, relief from the Porta Romana, signed, 1171, stone, 48 × 181 × 85 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 769. Photo: © Comune di Milano – Civiche Raccolte Artistiche, Castello Sforzesco, Milano, via Google Arts &amp; Culture.</figcaption>
+<figure>
+  <img src="/Images/Anselmo/anselmo-14.jpg" data-zoom-src="/Images/Anselmo/anselmo-14-zoom.jpg" alt="Photograph of a carved stone frieze with an inscription along the top. Under three arches decorated with large scrolls, small figures move to the right: at the left a cleric holding a long processional cross with a banner streaming behind it, followed by a figure with a cross; in the centre a woman with a bundle, a rider on a horse and a child; at the right a woman with a staff, a child and a man leading an animal.">
+  <figcaption>Girardus, the Return of the Milanese, relief from the Porta Romana, signed, 1171, stone, 48 × 181 × 85 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 769. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_119.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Return of the Milanese is signed by Girardus, not by Anselmus, and it is the necessary comparison for understanding Anselmus's work. It shows the citizens coming back to Milan on 27 April 1167.
@@ -179,9 +179,9 @@ The two reliefs were made for the same gate, in the same years, by two sculptors
 
 ## Anselmus: Frate Jacopo and the Troops of the League
 
-<figure data-no-download>
-  <img src="/Images/Anselmo/anselmo-10.jpg" alt="Black-and-white photograph of a carved stone frieze under a moulded cornice inscribed HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER. At the left a figure walks out of an arch carrying a sword; a line of six soldiers with conical helmets, swords and shields follows, then two bearded knights in mail; at the right a man holds a banner on a pole topped by a cross, before a crenellated gate with two arches. Short inscriptions run above the figures.">
-  <figcaption>Anselmus, Frate Jacopo leads the troops of the Lombard League to Milan, relief from the Porta Romana, signed, 1171, stone, 72 × 201 × 131 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 767. Photo: © Comune di Milano – Civiche Raccolte Artistiche, Castello Sforzesco, Milano, via Google Arts &amp; Culture.</figcaption>
+<figure>
+  <img src="/Images/Anselmo/anselmo-15.jpg" data-zoom-src="/Images/Anselmo/anselmo-15-zoom.jpg" alt="Photograph, taken at an angle, of a carved stone frieze under a moulded cornice inscribed HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER. At the left a figure walks out of an arch carrying a sword; a line of six soldiers with conical helmets, swords and shields follows, then two bearded knights in mail; at the right a man holds a banner on a pole topped by a cross, before a crenellated gate with two arches. Short inscriptions run above the figures. Below the frieze, set into the pedestal, part of the slab of the consuls is visible.">
+  <figcaption>Anselmus, Frate Jacopo leads the troops of the Lombard League to Milan, relief from the Porta Romana, signed, 1171, stone, 72 × 201 × 131 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 767. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_Museo_d%27arte_antica_(Milan)_42.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The relief signed by Anselmus shows the troops of the Lombard League marching towards Milan. It is the companion of the Return of the Milanese: the citizens come home, and the allied soldiers who made the return possible accompany them.
@@ -202,9 +202,9 @@ The composition is simple: a single file of figures, a gate at the end, inscript
 
 ## Anselmus: Saint Ambrose Drives Out the Arians
 
-<figure data-no-download>
-  <img src="/Images/Anselmo/anselmo-11.jpg" alt="Black-and-white photograph of a carved stone frieze under a moulded cornice inscribed AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. At the left a bishop in a low mitre reaches out towards a figure holding a staff topped by a cross; to the right a long row of men, women and children in pleated tunics, some with bundles and baskets, stand side by side facing the viewer. Spaced letters run along the upper edge of the frieze.">
-  <figcaption>Anselmus, Saint Ambrose driving out the Arians, relief from the Porta Romana, 1171, stone, 71 × 202 × 96 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 770. Photo: © Comune di Milano – Civiche Raccolte Artistiche, Castello Sforzesco, Milano, via Google Arts &amp; Culture.</figcaption>
+<figure>
+  <img src="/Images/Anselmo/anselmo-16.jpg" data-zoom-src="/Images/Anselmo/anselmo-16-zoom.jpg" alt="Photograph, taken at an angle, of a carved stone frieze under a moulded cornice inscribed AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. At the left a bishop in a low mitre reaches out towards a figure holding a staff topped by a cross; to the right a long row of men, women and children in pleated tunics, some with bundles and baskets, stand side by side facing the viewer. Spaced letters run along the upper edge of the frieze.">
+  <figcaption>Anselmus, Saint Ambrose driving out the Arians, relief from the Porta Romana, 1171, stone, 71 × 202 × 96 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 770. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_117.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third surviving relief, given to Anselmus in the regional catalogue, shows [Saint Ambrose](/Content/Saints/Saint-Ambrose.html) driving the Arians out of Milan. It decorated an impost of the gate and runs from the side of the block onto its front.
