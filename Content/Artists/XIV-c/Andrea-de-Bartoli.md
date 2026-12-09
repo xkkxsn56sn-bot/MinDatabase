@@ -42,7 +42,7 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "Illuminations for Bartolomeo de' Bartoli's Canzone delle Virtù e delle Scienze, before 1349, ms. 599, Musée Condé, Chantilly"
+      - "Illuminations for Bartolomeo de' Bartoli's Canzone delle Virtù e delle Scienze, before 1349, Ms. 599 (1426), Musée Condé, Chantilly"
       - "Stories of Saint Catherine of Alexandria and standing saints, 1368, fresco, Chapel of Saint Catherine, Lower Church of San Francesco, Assisi"
       - "Christ Blessing, Geometry and Saints Stephen and Leonard, c. 1365, fresco, chapel of the Castello Visconteo, Pavia"
       - "Polyptych, signed and dated 1369, Fermo"
@@ -149,7 +149,7 @@ Andrea de' Bartoli's artistic legacy begins with his collaboration on the "Canzo
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-01.jpg" alt="Allegory of Justice">
-  <figcaption>Allegory of Justice, before 1349 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
+  <figcaption>Allegory of Justice, before 1349 (From "Canzone delle Virtù e delle Scienze"), drawing tinted with watercolour on parchment, Ms. 599 (1426), Musée Condé, Chantilly.</figcaption>
 </figure>
 
 The allegorical subject matter of the "Canzone" required Andrea to visualize abstract concepts of virtue and learning, drawing upon established iconographic traditions while developing innovative compositional solutions that reflect the humanist intellectual climate of Bologna University. Each illumination in the manuscript demonstrates Andrea's ability to balance narrative clarity with decorative sophistication, creating images that function both as illustrations of the text and as independent works of art worthy of contemplation. The collaborative nature of this project establishes the de' Bartoli brothers as exemplars of the integrated approach to literary and artistic production characteristic of fourteenth-century humanist culture.
@@ -158,7 +158,7 @@ The allegorical subject matter of the "Canzone" required Andrea to visualize abs
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-02.jpg" alt="The Author Kneeling in Front of the Young Visconti Prince to Offer his Book">
-  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, before 1349 (From "Canzone delle Virtù e delle Scienze"), watercolour on paper, ms. 599, Musée Condé, Chantilly.</figcaption>
+  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, before 1349 (From "Canzone delle Virtù e delle Scienze"), drawing tinted with watercolour on parchment, Ms. 599 (1426), Musée Condé, Chantilly.</figcaption>
 </figure>
 
 The manuscript's preservation in the prestigious Chantilly collection testifies to its recognition as a masterpiece of medieval book art, continuing to attract scholarly attention and artistic admiration centuries after its creation. The technical excellence of Andrea's illuminations, including his sophisticated use of perspective within miniature compositions and his innovative approach to figure modeling, positions this work as a crucial link between Gothic manuscript traditions and emerging Renaissance naturalism. The iconographic programme of the manuscript, with its emphasis on intellectual virtues and classical learning, reflects the culture of the Visconti court for which the text was written. The survival of this manuscript provides crucial evidence for understanding Andrea's artistic development and his role within the sophisticated patronage networks of his time.
