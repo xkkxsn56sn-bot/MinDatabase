@@ -2684,6 +2684,174 @@
       "sha256": "f4aa291729a95735a171aa1281310bafc229c5bc742df44147b59edda5c93245"
     },
     {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-01-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1728147,
+      "sha256": "af852c554601f7b9fe1966b11100aeb083107c32b10548f487fcee77fa144851"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f002v-alt-zoom.jpg",
+      "width": 1840,
+      "height": 2564,
+      "bytes": 1416561,
+      "sha256": "97b14fd9e146874d501d488e909f480063655c2c4788183b7b3246b05fc536a9"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003r-alt-zoom.jpg",
+      "width": 1820,
+      "height": 2577,
+      "bytes": 1534033,
+      "sha256": "e8d2bc4812f3cfb2884e2bf6b023c67a2f7687d4a73ab1733a087033041bcb91"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003v-alt-zoom.jpg",
+      "width": 1840,
+      "height": 2587,
+      "bytes": 1318931,
+      "sha256": "8300cf1d2127a71b671cc39566f18e323660a9635b9c53f069db815330182d85"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f004r-alt-zoom.jpg",
+      "width": 1820,
+      "height": 2595,
+      "bytes": 1499326,
+      "sha256": "30ca05ac3afd7edcd563a03ee74fc4795a7f4238840a66f5b9f65f5c59759044"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f018v-alt-zoom.jpg",
+      "width": 1800,
+      "height": 2623,
+      "bytes": 1277651,
+      "sha256": "b31858e98a8f33a112bb79f9cf5688b8f7f2c9016e3356de9f48ecb110d60a37"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019r-alt-zoom.jpg",
+      "width": 1820,
+      "height": 2609,
+      "bytes": 1355431,
+      "sha256": "43a2fcb47b4246d803c6fc693962f78381b7f50ef5240bada3d7d2ab51ab9029"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019v-alt-zoom.jpg",
+      "width": 1780,
+      "height": 2589,
+      "bytes": 1253165,
+      "sha256": "9d2f1a7e89240e445d4f56fb28a78425d6bf75bde96a01e1f08a4d987730be95"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020r-alt-zoom.jpg",
+      "width": 1800,
+      "height": 2581,
+      "bytes": 1412452,
+      "sha256": "0b7caf1aad79a160ee635b86832bf3604fe1a8df67250ffeab9d665fa911700b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020v-alt-zoom.jpg",
+      "width": 1779,
+      "height": 2584,
+      "bytes": 1422923,
+      "sha256": "2fe1c861cfdb889d01cd74c192d1f9657e39cbf2a4c3c95438a5aef6836fa158"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f049v-alt-zoom.jpg",
+      "width": 1760,
+      "height": 2597,
+      "bytes": 1263206,
+      "sha256": "2e924853e06900d0435a48cb6537c492fe36813fbd32ae51188bb57bb6485c40"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f052v-alt-zoom.jpg",
+      "width": 1740,
+      "height": 2626,
+      "bytes": 1253641,
+      "sha256": "11cb6da88a9b3dd3704addfb9f5442d8a8c6ea251799d49783ba6e0f39aeec2e"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f053v-alt-zoom.jpg",
+      "width": 1780,
+      "height": 2594,
+      "bytes": 1231073,
+      "sha256": "f1e2732347b653eb8af0c62b1e6b3dc30023ed6fcd456d8f3ec5b6a55f8230c0"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054r-alt-zoom.jpg",
+      "width": 1780,
+      "height": 2608,
+      "bytes": 1258423,
+      "sha256": "f30fb50590da84e065e0daaf6dfcb1502c96db581079c8c8908fe1608eb83e19"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054v-alt-zoom.jpg",
+      "width": 1760,
+      "height": 2575,
+      "bytes": 1151688,
+      "sha256": "ef40b61fdacdacbc5a56b868697511cdbd61039ffa0d1af01748edefd83182d1"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f076v-alt-zoom.jpg",
+      "width": 1740,
+      "height": 2626,
+      "bytes": 1252405,
+      "sha256": "071a8659430bfa8b4a1fbfbed9562a3aad12ec71b4f6e90dd1612e21f50478dd"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077r-alt-zoom.jpg",
+      "width": 1760,
+      "height": 2631,
+      "bytes": 1496816,
+      "sha256": "7821914fbf49d6a8c9b24114483305766238799b4c70e806cfe3e6e877b16621"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077v-alt-zoom.jpg",
+      "width": 1778,
+      "height": 2642,
+      "bytes": 1239991,
+      "sha256": "0c138ded5244d23768f39af1edd98436770e8e00ffe2e0e12aeb79b174ce2dec"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f078v-alt-zoom.jpg",
+      "width": 1778,
+      "height": 2652,
+      "bytes": 1239111,
+      "sha256": "5aa628637901c026fd04e5314df8729f6787c22a4e995adda2f6f2fa41a75331"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f110v-alt-zoom.jpg",
+      "width": 1820,
+      "height": 2605,
+      "bytes": 1228535,
+      "sha256": "9e548f3dbfc581d373b5b1ac2a21b26e33c80e874cec3be6ad8c81b8d37b4abe"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111r-alt-zoom.jpg",
+      "width": 1780,
+      "height": 2627,
+      "bytes": 1304443,
+      "sha256": "39818358a847dcd9c7ef8aee5941fda42cba2ea2be0669cde28f144772566d10"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111v-alt-zoom.jpg",
+      "width": 1820,
+      "height": 2609,
+      "bytes": 1176752,
+      "sha256": "f6ee0f6e48a6193b1308b979a4502233cd72b0a011e402fe221e699d388e9c5b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112r-alt-zoom.jpg",
+      "width": 1800,
+      "height": 2599,
+      "bytes": 1260381,
+      "sha256": "29e43fce466a087e6a4c4212f5c1d8fc6e8b2e39447afe6e9258891fcea18a1d"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112v-alt-zoom.jpg",
+      "width": 1800,
+      "height": 2599,
+      "bytes": 1213280,
+      "sha256": "83d1727a6bb2edf05d49181bd16eec9c07ce2d2adfdc9f58d8121210ebb1aa81"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-binding-zoom.jpg",
       "width": 2803,
       "height": 1998,
@@ -2780,6 +2948,55 @@
       "height": 2576,
       "bytes": 1542936,
       "sha256": "03166518ae738f8d494b8ab4eb40fc48bee9c7c2f76f0a75b99ff8ed55ed84b2"
+    },
+    {
+      "path": "Images/Codex-Egberti/codex-egberti-f002r-zoom.jpg",
+      "width": 1768,
+      "height": 2238,
+      "bytes": 844741,
+      "sha256": "c38cef35564427bdca281eb3502fbe25116aabafc5597b4f3fb0f4d476db9511"
+    },
+    {
+      "path": "Images/Codex-Egberti/codex-egberti-f020v-alt-zoom.jpg",
+      "width": 1843,
+      "height": 1476,
+      "bytes": 758645,
+      "sha256": "2ed66fa305388770a3f109b48a7a332adbbacd26aea6f282b8af39acfcce2b3d"
+    },
+    {
+      "path": "Images/Codex-Egberti/codex-egberti-f025r-zoom.jpg",
+      "width": 3000,
+      "height": 2128,
+      "bytes": 1219687,
+      "sha256": "8a46ebe3a885085d147d9228bfadae21ad8b694eb9500d91e44ee9bac49617bc"
+    },
+    {
+      "path": "Images/Codex-Egberti/codex-egberti-f027v-zoom.jpg",
+      "width": 1895,
+      "height": 1720,
+      "bytes": 626322,
+      "sha256": "1df4598c2cb65520b3cb2ea551c2f0ede4702fc4d35d687a73b2574ae54fd818"
+    },
+    {
+      "path": "Images/Codex-Egberti/codex-egberti-f031r-zoom.jpg",
+      "width": 3000,
+      "height": 2784,
+      "bytes": 1566838,
+      "sha256": "f5b693e166bda153c83e12ae692d199ea61c8d57a5a53bd7263ec33ec032f197"
+    },
+    {
+      "path": "Images/Codex-Egberti/codex-egberti-f085v-zoom.jpg",
+      "width": 1905,
+      "height": 2628,
+      "bytes": 814807,
+      "sha256": "ecb96190b57f29e3421fe7b9b7107fdb7dd03e3966f6e885703a7aa3bb0ee932"
+    },
+    {
+      "path": "Images/Codex-Egberti/codex-egberti-f090r-zoom.jpg",
+      "width": 1895,
+      "height": 1758,
+      "bytes": 605188,
+      "sha256": "3d005950a02d85de8d62713dd602ddad8b56caafe0864810250b660617b00efd"
     },
     {
       "path": "Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-durrow-f086r-zoom.jpg",

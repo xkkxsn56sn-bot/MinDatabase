@@ -151,8 +151,8 @@ As to state of preservation and material history, the manuscript block is in goo
 ## The treasure binding (Buchdeckel)
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-binding.jpg" alt="The treasure binding (Buchdeckel)">
-  <figcaption>The treasure binding (Buchdeckel), Nuremberg, Germanisches Nationalmuseum, KG 1138.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-01.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-01-zoom.jpg" alt="The treasure binding (Buchdeckel)">
+  <figcaption>The treasure binding (Buchdeckel), Nuremberg, Germanisches Nationalmuseum, KG 1138. Photo: <a href="https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Germanisches_Nationalmuseum_Codex_Aureus_Epternacensis_951.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The front cover of the Codex Aureus is one of the most celebrated pieces of Ottonian goldsmith's work to survive, and it is significantly older than the manuscript it now protects. The GNM dates the binding to "between 983 and 991, perhaps 985–987" (*zwischen 983 und 991, vielleicht 985-987*), and localises its manufacture to Trier, in one of the leading goldsmith workshops of the age — the workshop associated with Archbishop Egbert of Trier (in office 977–993), the great episcopal patron whose atelier produced the finest Trier metalwork and whose [Gregory Master](/Content/Artists/X-c/Maestro-del-Registrum-Gregorii.html) shaped Trier painting. The English reference literature frames the dating slightly differently but to the same effect: the cover "must date between Otto III's royal coronation of 983 and Theophanu's death in 991." The GNM's own object record grounds this dating on the inscription beside the boy ruler on the cover, who is titled "Otto III" — a title he received at his coronation as German king in 983, at the age of three — so that the cover must postdate 983 and, given the presence of his mother, predate her death in 991.
@@ -212,8 +212,8 @@ The **canon tables** (ten decorated pages) present the Eusebian apparatus — th
 ### Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f002v.jpg" alt="Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets">
-  <figcaption>Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 2v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f002v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f002v-alt-zoom.jpg" alt="Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets">
+  <figcaption>Maiestas Domini: Christ in Majesty with the symbols of the four Evangelists and the four major prophets, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 2v. Image: <a href="https://dlib.gnm.de/item/Hs156142/8">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio is conceived as a full-page frontispiece of great chromatic ambition. The leaf is dyed a deep murex-toned purple across its outer margins, reserving a broad field of undyed parchment within which the painted panel is set — a deliberate evocation of late antique and Byzantine imperial codices, and a visual claim to the prestige of purple-and-gold bookmaking that the manuscript's very designation (*codex aureus*) asserts.
@@ -235,8 +235,8 @@ The page constructs a fourfold-by-fourfold concordance. The tetramorph derives u
 ### Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003r.jpg" alt="Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues">
-  <figcaption>Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003r-alt-zoom.jpg" alt="Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues">
+  <figcaption>Angels Displaying the Dedicatory Tabula, Framed by the Four Cardinal Virtues, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3r. Image: <a href="https://dlib.gnm.de/item/Hs156142/9">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio forms the recto half of a purple opening, facing the *Maiestas Domini* of fol. 2v — of which the outer roundels are just visible at the left edge of the photograph. The two pages were plainly conceived as a single visual and textual unit: the enthroned Christ on the verso is the image to which the verses on the recto refer, and the reader encounters them simultaneously.
@@ -266,8 +266,8 @@ The choice of the *cardinal* rather than the theological virtues is worth noting
 ### Incipit Page to the Preface of St Jerome
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003v.jpg" alt="Incipit Page to the Preface of St Jerome">
-  <figcaption>Incipit Page to the Preface of St Jerome, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f003v-alt-zoom.jpg" alt="Incipit Page to the Preface of St Jerome">
+  <figcaption>Incipit Page to the Preface of St Jerome, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 3v. Image: <a href="https://dlib.gnm.de/item/Hs156142/10">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio marks the transition from the manuscript's pictorial prologue to its text, and it does so with the full apparatus of the display page. The leaf is again purple-dyed, and here the dye extends across the whole outer field, with a band of reserved parchment — now a pale silvery-lilac rather than white — forming a second, inner margin around the painted panel. The effect is of a framed panel mounted on a coloured ground, and the reader arriving from the angels of fol. 3r encounters no pictorial figure at all: the page is given over entirely to written words made monumental.
@@ -291,8 +291,8 @@ The design also demonstrates the Echternach workshop's characteristic strategy o
 ### Decorated Initial B opening Jerome's Letter to Pope Damasus
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f004r.jpg" alt="Decorated Initial B opening Jerome's Letter to Pope Damasus">
-  <figcaption>Decorated Initial B opening Jerome's Letter to Pope Damasus, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 4r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f004r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f004r-alt-zoom.jpg" alt="Decorated Initial B opening Jerome's Letter to Pope Damasus">
+  <figcaption>Decorated Initial B opening Jerome's Letter to Pope Damasus, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 4r. Image: <a href="https://dlib.gnm.de/item/Hs156142/11">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio is the answering half of the opening begun on fol. 3v, and the pairing is deliberate: the verso announced the preface in six horizontal bands of capitals, the recto delivers its first word in a single monumental letter. The reader passes from statement to enactment across the gutter.
@@ -314,8 +314,8 @@ More broadly, the four folios examined so far form a graduated approach to the G
 ### From Annunciation to Herod's Court: The Infancy Cycle
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f018v.jpg" alt="From Annunciation to Herod's Court: The Infancy Cycle">
-  <figcaption>From Annunciation to Herod's Court: The Infancy Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 18v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f018v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f018v-alt-zoom.jpg" alt="From Annunciation to Herod's Court: The Infancy Cycle">
+  <figcaption>From Annunciation to Herod's Court: The Infancy Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 18v. Image: <a href="https://dlib.gnm.de/item/Hs156142/40">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio presents a full-page narrative miniature articulated into three superimposed registers, each framed in burnished gold and separated by horizontal bands bearing tituli in gold rustic capitals against a coloured ground. The painted field is set within a broad margin of rose-stained parchment — an economical evocation of imperial purple that is characteristic of the manuscript's luxury register — with an inner border of plain vellum functioning as a mount. The tituli are now partly abraded; legible fragments include references to the Creator issuing forth from the Virgin and to the Spirit's inflaming presence, together with the salutation of the Virgin, but any full transcription should be established against the facsimile rather than from photographic reproduction.
@@ -337,8 +337,8 @@ Stylistically the page exemplifies the mature Echternach manner: elongated figur
 ### Gifts, Dreams and Departures: The Magi Cycle
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019r.jpg" alt="Gifts, Dreams and Departures: The Magi Cycle">
-  <figcaption>Gifts, Dreams and Departures: The Magi Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019r-alt-zoom.jpg" alt="Gifts, Dreams and Departures: The Magi Cycle">
+  <figcaption>Gifts, Dreams and Departures: The Magi Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19r. Image: <a href="https://dlib.gnm.de/item/Hs156142/41">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The recto continues the infancy cycle begun on the facing verso, retaining the same tripartite structure: three registers of unequal height enclosed within a gold fillet, separated by inscribed bands, and set against a broad field of rose-tinted parchment. The continuity of format across the opening confirms that the two folios were conceived as a single visual argument rather than as discrete pages.
@@ -360,8 +360,8 @@ The page displays the same idiom as the verso: elongated, small-headed figures w
 ### From the Angel's Command to the Jordan: Narrative Acceleration
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019v.jpg" alt="From the Angel's Command to the Jordan: Narrative Acceleration">
-  <figcaption>From the Angel's Command to the Jordan: Narrative Acceleration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f019v-alt-zoom.jpg" alt="From the Angel's Command to the Jordan: Narrative Acceleration">
+  <figcaption>From the Angel's Command to the Jordan: Narrative Acceleration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 19v. Image: <a href="https://dlib.gnm.de/item/Hs156142/42">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The verso maintains the tripartite scheme of the preceding pages but marks a decisive narrative turn: with its lowest register the cycle passes from the infancy proper to the threshold of Christ's public ministry. Three registers of gold-framed fields are separated by inscribed bands in blue rustic capitals on burnished gold; here, exceptionally, the third band carries two hexametric lines rather than one, a redoubling that signals the compression of two independent episodes into a single register.
@@ -383,8 +383,8 @@ The page is the most rhetorically varied of the opening. The painter modulates g
 ### Hic … hic: Temptation, Calling and Table
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020r.jpg" alt="Hic … hic: Temptation, Calling and Table">
-  <figcaption>Hic … hic: Temptation, Calling and Table, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020r-alt-zoom.jpg" alt="Hic … hic: Temptation, Calling and Table">
+  <figcaption>Hic … hic: Temptation, Calling and Table, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20r. Image: <a href="https://dlib.gnm.de/item/Hs156142/43">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 With this folio the cycle has fully entered the public ministry. The tripartite scheme persists — three gold-framed registers divided by inscribed bands in blue capitals on burnished gold — but the narrative method shifts audibly: each register now accommodates two or three distinct moments, and the tituli have become explicitly deictic, marking off successive episodes with repeated *hic*. The page is, in effect, a diagram of continuous narration made articulate by its own captions.
@@ -406,8 +406,8 @@ The painter exploits ground colour as a structural device with growing confidenc
 ### Carne Domini voce: The Evangelist Portrait of Matthew
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020v.jpg" alt="Carne Domini voce: The Evangelist Portrait of Matthew">
-  <figcaption>Carne Domini voce: The Evangelist Portrait of Matthew, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f020v-alt-zoom.jpg" alt="Carne Domini voce: The Evangelist Portrait of Matthew">
+  <figcaption>Carne Domini voce: The Evangelist Portrait of Matthew, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 20v. Image: <a href="https://dlib.gnm.de/item/Hs156142/44">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio marks a decisive change of register within the manuscript's visual economy. The narrative sequence of the preceding pages, with its three-tiered fields and continuous *hic … hic* captioning, gives way here to a single hieratic composition: the author portrait of Matthew, prefacing his Gospel. The shift from narrative to iconic mode is emphatic and evidently programmatic — the reader passes from the story of Christ's life to the person who authorises its telling.
@@ -425,8 +425,8 @@ The page belongs to the most conservative stratum of the manuscript's imagery, d
 ### MARCUS: The Monogram Incipit Page
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f049v.jpg" alt="MARCUS: The Monogram Incipit Page">
-  <figcaption>MARCUS: The Monogram Incipit Page, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 49v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f049v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f049v-alt-zoom.jpg" alt="MARCUS: The Monogram Incipit Page">
+  <figcaption>MARCUS: The Monogram Incipit Page, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 49v. Image: <a href="https://dlib.gnm.de/item/Hs156142/102">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio belongs to a wholly different category of page from the narrative and iconic miniatures examined so far: it is a display page of pure letterforms, in which script itself becomes the sole ornamental subject. No figures, no architecture and no narrative content appear; the entire visual argument is carried by two lines of monumental gold capitals set against a field of purple.
@@ -442,8 +442,8 @@ The page exemplifies the Ottonian conception of the incipit as ceremonial thresh
 ### Water into Wine, Leper into Whole: The Miracle Cycle
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f052v.jpg" alt="Water into Wine, Leper into Whole: The Miracle Cycle">
-  <figcaption>Water into Wine, Leper into Whole: The Miracle Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 52v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f052v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f052v-alt-zoom.jpg" alt="Water into Wine, Leper into Whole: The Miracle Cycle">
+  <figcaption>Water into Wine, Leper into Whole: The Miracle Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 52v. Image: <a href="https://dlib.gnm.de/item/Hs156142/108">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio returns to the narrative mode established in the opening quires, but with a marked change of palette and setting: where the infancy pages were built on lapis and rose, the miniature cycle of the miracles unfolds against grounds of mineral green and pale mauve, and the surrounding margin is stained a deep, saturated purple rather than the soft rose of the earlier folios. The tripartite structure persists — three registers separated by inscribed bands in red capitals on burnished gold — and each register again accommodates two or three episodes disposed in continuous narration, without dividing frames.
@@ -485,8 +485,8 @@ The page displays the mature Echternach manner in its most fluent narrative appl
 ### Hic sanatus abiit: Six Miracles and Three Distichs
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f053v.jpg" alt="Hic sanatus abiit: Six Miracles and Three Distichs">
-  <figcaption>Hic sanatus abiit: Six Miracles and Three Distichs, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 53v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f053v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f053v-alt-zoom.jpg" alt="Hic sanatus abiit: Six Miracles and Three Distichs">
+  <figcaption>Hic sanatus abiit: Six Miracles and Three Distichs, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 53v. Image: <a href="https://dlib.gnm.de/item/Hs156142/110">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio continues the miracle cycle in the same tripartite format, but is exceptional within the sequence examined so far for the **legibility of its tituli**: all three bands survive in a state that permits confident reading, and the second and third are among the best-preserved verses in the codex. The page is correspondingly valuable as a control on the more abraded folios, since it shows the *hic … hic* captioning system operating at full strength.
@@ -508,8 +508,8 @@ The page confirms two things that the preceding folios could only suggest. First
 ### Decem mundabat: Miracle, Caption and Continuous Narration
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054r.jpg" alt="Decem mundabat: Miracle, Caption and Continuous Narration">
-  <figcaption>Decem mundabat: Miracle, Caption and Continuous Narration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054r-alt-zoom.jpg" alt="Decem mundabat: Miracle, Caption and Continuous Narration">
+  <figcaption>Decem mundabat: Miracle, Caption and Continuous Narration, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54r. Image: <a href="https://dlib.gnm.de/item/Hs156142/111">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The recto continues the miracle cycle in the established tripartite format and, like fol. 53v, preserves its three tituli in near-complete legibility. The page is of particular interest because it contains, at the head of the first register, the very episode that might otherwise be proposed for the third register of fol. 52v. Its appearance here, correctly captioned and unambiguously staged, supplies the decisive argument against that reading and in favour of the Canaanite Woman.
@@ -531,8 +531,8 @@ Three features deserve emphasis. First, the **captioning system** here operates 
 ### Fortior est omni: The Lion, the Pallium and the Authority of Mark
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054v.jpg" alt="Fortior est omni: The Lion, the Pallium and the Authority of Mark">
-  <figcaption>Fortior est omni: The Lion, the Pallium and the Authority of Mark, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f054v-alt-zoom.jpg" alt="Fortior est omni: The Lion, the Pallium and the Authority of Mark">
+  <figcaption>Fortior est omni: The Lion, the Pallium and the Authority of Mark, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 54v. Image: <a href="https://dlib.gnm.de/item/Hs156142/112">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 With this folio the narrative sequence of the miracle cycle closes and the codex returns to its iconic register: the author portrait of Mark, prefacing the second Gospel. The page repeats the structural formula established for Matthew at fol. 20v — symbol above, evangelist below, inscribed band between — but elaborates it considerably, and a comparison of the two pages is instructive for the workshop's handling of variation within a fixed scheme.
@@ -552,8 +552,8 @@ The page confirms that the four evangelist frontispieces operate as a system of 
 ### Mundi vinea: The Parable of the Labourers
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f076v.jpg" alt="Mundi vinea: The Parable of the Labourers">
-  <figcaption>Mundi vinea: The Parable of the Labourers, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 76v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f076v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f076v-alt-zoom.jpg" alt="Mundi vinea: The Parable of the Labourers">
+  <figcaption>Mundi vinea: The Parable of the Labourers, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 76v. Image: <a href="https://dlib.gnm.de/item/Hs156142/156">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 This folio departs from everything examined so far in the codex. The tripartite armature persists, but the subject is neither a Gospel narrative nor an author portrait: it is a **parable**, illustrated at length and with a degree of attention to agricultural labour that is exceptional in Ottonian book painting. The three registers are given over to the Parable of the Labourers in the Vineyard (Matthew 20:1–16), and the pictorial resources of the workshop — continuous narration, category-labels, sequential hiring — are here applied to a story that has no historical referent at all.
@@ -575,8 +575,8 @@ Two observations seem worth pursuing. First, the presence of an extended parable
 ### Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077r.jpg" alt="Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard">
-  <figcaption>Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077r-alt-zoom.jpg" alt="Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard">
+  <figcaption>Sepes, Turris, Torcular: The Wicked Husbandmen and the Annotated Vineyard, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77r. Image: <a href="https://dlib.gnm.de/item/Hs156142/157">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The recto continues the vineyard theme of the facing verso but turns to a different and darker parable: the **Wicked Husbandmen** (Matthew 21:33–41; Mark 12:1–9; Luke 20:9–16). The tripartite armature is retained, yet the page is compositionally the most inventive encountered so far in this survey, since the painter has abandoned the lateral frieze in favour of a **great oval enclosure** — the vineyard's hedge — which dominates the upper two registers and organises the narrative from within rather than along a groundline.
@@ -600,8 +600,8 @@ Taken with fol. 76v, this recto confirms that the parable section of the manuscr
 ### Adhuc locus: The Great Banquet, its Excuses and its Hell
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077v.jpg" alt="Adhuc locus: The Great Banquet, its Excuses and its Hell">
-  <figcaption>Adhuc locus: The Great Banquet, its Excuses and its Hell, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f077v-alt-zoom.jpg" alt="Adhuc locus: The Great Banquet, its Excuses and its Hell">
+  <figcaption>Adhuc locus: The Great Banquet, its Excuses and its Hell, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 77v. Image: <a href="https://dlib.gnm.de/item/Hs156142/158">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The verso presents the third of the four parables prefacing Luke: the **Great Banquet** (Luke 14:16–24). It is the most legible page of the parable cycle so far — all three *tituli* survive substantially intact in gold capitals on purple — and it is also the most complex in its narrative logic, since the painter has been obliged to represent not a sequence of events but a set of *simultaneous refusals*, each with its own spoken excuse.
@@ -637,8 +637,8 @@ Third, this folio makes explicit what the Dives and Lazarus page on fol. 78r wil
 ### Ob mortem Christi: The Ox, the Passion and the Portrait of Luke
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f078v.jpg" alt="Ob mortem Christi: The Ox, the Passion and the Portrait of Luke">
-  <figcaption>Ob mortem Christi: The Ox, the Passion and the Portrait of Luke, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 78v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f078v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f078v-alt-zoom.jpg" alt="Ob mortem Christi: The Ox, the Passion and the Portrait of Luke">
+  <figcaption>Ob mortem Christi: The Ox, the Passion and the Portrait of Luke, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 78v. Image: <a href="https://dlib.gnm.de/item/Hs156142/160">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 With this folio the parable cycle closes and the codex returns to its iconic register: the author portrait of Luke, prefacing the third Gospel. The page follows the armature established for Matthew (fol. 20v) and Mark (fol. 54v) — ornamental border, arched aedicula, symbol in the lunette, inscribed band, evangelist enthroned below — but it is the most chromatically confident of the three, and it introduces a motif in the arch that does not appear on the earlier pages.
@@ -694,8 +694,8 @@ Bede is preferred here to Jerome because the abbey was founded from Northumbria 
 ### Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f110v.jpg" alt="Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial">
-  <figcaption>Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 110v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f110v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f110v-alt-zoom.jpg" alt="Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial">
+  <figcaption>Regnator caeli fit uilis sessor aselli: Entry, Betrayal and Denial, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 110v. Image: <a href="https://dlib.gnm.de/item/Hs156142/224">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The folio opens the fourth and final narrative sequence of the codex, the four picture pages preceding John, which carry the story from the Passion to the Ascension and Pentecost. The tripartite armature is unchanged, but two things immediately distinguish the page from those examined earlier. First, the surrounding margin is stained purple and **printed with a repeating green tendril motif** — a patterned rather than plain ground, one of the "textile" pages for which the codex is known. Second, the three *tituli* are preserved in a state of legibility unmatched anywhere in the manuscript: all six hexameters can be read at reproduction scale, and they constitute the single most usable text on any folio examined here.
@@ -733,8 +733,8 @@ Finally, the **patterned purple margin** distinguishes this page from the plain-
 ### Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111r.jpg" alt="Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle">
-  <figcaption>Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111r-alt-zoom.jpg" alt="Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle">
+  <figcaption>Granum depositum: Rhetoric, Typology and the Climax of the Passion Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111r. Image: <a href="https://dlib.gnm.de/item/Hs156142/225">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The recto continues the Passion sequence begun on the facing verso and carries it to its close: Crowning with Thorns, Carrying of the Cross, Crucifixion, Deposition and Entombment. It is, in every respect, the culminating page of the manuscript's narrative programme. The three *tituli* are preserved in full and are the most theologically charged in the codex; the central register abandons the paired-episode structure used throughout the cycle in favour of a **single unified composition** occupying the whole field; and the older attribution literature assigns this page and those following to the workshop master himself, the Crowning with Thorns marking the point at which his hand takes over from the pupil.
@@ -770,8 +770,8 @@ Finally, the **unified central register** breaks the compositional rule that has
 ### In primo fragmine panis: Modes of Recognition in the Resurrection Cycle
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111v.jpg" alt="In primo fragmine panis: Modes of Recognition in the Resurrection Cycle">
-  <figcaption>In primo fragmine panis: Modes of Recognition in the Resurrection Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f111v-alt-zoom.jpg" alt="In primo fragmine panis: Modes of Recognition in the Resurrection Cycle">
+  <figcaption>In primo fragmine panis: Modes of Recognition in the Resurrection Cycle, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 111v. Image: <a href="https://dlib.gnm.de/item/Hs156142/226">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The verso turns from Passion to Resurrection, and the change of subject brings with it a marked change of pictorial temper. Where fol. 111r was dominated by mass, violence and the great architecture of the cross, this page is composed of encounters: five scenes of recognition, each turning on a gesture of the hand. The tripartite armature and the paired-episode structure return, and the three *tituli* are again preserved complete — with fols. 110v and 111r, this gives eighteen consecutive legible hexameters, a sufficient corpus for a proper study of the verse programme.
@@ -805,8 +805,8 @@ Finally, the **vocative address to the beholder** in the first *titulus* complet
 ### Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112r.jpg" alt="Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church">
-  <figcaption>Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112r.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112r-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112r-alt-zoom.jpg" alt="Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church">
+  <figcaption>Quid statis suspicientes: Ascension, Pentecost and the Constitution of the Church, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112r. Image: <a href="https://dlib.gnm.de/item/Hs156142/227">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 This is the last narrative page of the codex, closing the fourth picture sequence and with it the whole programme: Ascension, Pentecost, and the community of the hundred and twenty. The tripartite armature persists, but the page departs decisively from the method that has governed every preceding narrative folio. There are no paired episodes, no dividing towers or trees, no continuous narration. Each register carries **one event only**, presented frontally and symmetrically, and the three are bound together by a single ascending-descending axis of light. The cycle ends by abandoning narrative for hieratic display.
@@ -840,8 +840,8 @@ Finally, the *tituli* here confirm what the Passion pages suggested: the verse p
 ### Est aquilae similis: The Eagle, the Closed Book and the Portrait of John
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112v.jpg" alt="Est aquilae similis: The Eagle, the Closed Book and the Portrait of John">
-  <figcaption>Est aquilae similis: The Eagle, the Closed Book and the Portrait of John, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112v.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112v-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-f112v-alt-zoom.jpg" alt="Est aquilae similis: The Eagle, the Closed Book and the Portrait of John">
+  <figcaption>Est aquilae similis: The Eagle, the Closed Book and the Portrait of John, Nuremberg, Germanisches Nationalmuseum, Hs. 156142, fol. 112v. Image: <a href="https://dlib.gnm.de/item/Hs156142/228">Germanisches Nationalmuseum, Nuremberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The last of the four evangelist frontispieces, prefacing John, and with it the close of the codex's pictorial programme. The armature established for Matthew, Mark and Luke is retained in full — ornamental border, arched aedicula, symbol in the lunette, inscribed band, evangelist enthroned below — but the page differs from its three predecessors in one decisive respect, and the difference appears to be programmatic.
