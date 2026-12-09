@@ -114,7 +114,7 @@ The fresco now in the Palazzo dell'Opera shows the Madonna and Child enthroned b
 
 Marcheselli considers this a hypothesis still to be tested: no document records the removal of the fresco from the Camposanto. The fresco is therefore an attributed work, not a documented one.
 
-The attribution had already appeared earlier: [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto), in *Arte pisana* (1904), recorded Giovanni's work in the Opera. The fresco is published on Wikimedia Commons under the names of Vincino and Giovanni and the date 1299.
+The documents were already known in 1904. [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto), in *Arte pisana* (pp. 263–264), records that in the Camposanto, from 1299, Vincino of Pistoia and Giovanni Apparecchiato of Lucca made an image of the Virgin and Child between Saint John the Baptist and Saint John the Evangelist. He does not mention the fresco in the Opera, and the identification of that fresco with the work of 1299 came later. The fresco is published on Wikimedia Commons under the names of Vincino and Giovanni and the date 1299.
 
 Marcheselli also notes a feature of the fresco relevant to the history of the altarpiece: the three figures stand under separate arches divided by columns. The contract of 1301 asks for *colonnellis*, a word that may mean the small columns dividing the compartments of a panel or buttresses at its sides; if the first sense is right, the fresco shows a comparable arrangement.
 
@@ -146,7 +146,7 @@ The contract of Santa Chiara was made during these months. Marcheselli observes 
 
 A painter Vincino completed the apse mosaic, in 1320 according to an inscription reported by Vasari; Marcheselli asks, with a question mark, whether he is the Vincino da Pistoia who worked with Giovanni in 1299. The three painters belonged to the same network of artists, mostly from neighbouring cities, who worked for the cathedral and from there for the other churches of Pisa.
 
-The network included Vanni di Bindo, called Piastra, a painter from Siena who in 1305 received from frate Enrico the commission for a second polyptych for Santa Chiara, *cum colonnellis et bredula*, with five saints. His contract asked for a panel *ad modum tabule*, after the model of an existing one, perhaps the altarpiece of Cimabue and Nuccolo.
+The network included Vanni di Bindo, called Piastra, a painter from Siena who in 1305 received from frate Enrico the commission for a second polyptych for Santa Chiara, *cum colonnellis et bredula*, with five saints. His contract asked for a panel *ad modum tabule*, after the model of the one "above the altar of Santa Chiara" of the hospital. Marcheselli reads this either as a separate altar of Saint Clare or as the high altar, in which case the model would be the altarpiece of Cimabue and Nuccolo.
 
 It also included Cagnasso, who had worked with Cimabue on the mosaics of the cathedral and in 1309 rented a workshop with Vanni di Bindo. These contacts show how ideas and forms passed between the painters of the cathedral and those of the hospital.
 
@@ -264,7 +264,7 @@ Marcheselli reviews the reconstructions proposed for the altarpiece. The taberna
 
 She also shows that the dedication of the altar to the Holy Spirit explains the iconography. The apostles, witnesses of Pentecost, recur in the contract of 1402 for the same altar, where the cross of 1301 was replaced by a Trinity.
 
-Whether the altarpiece was completed is not known. Cimabue is last recorded in February 1302, and no later document mentions the panel. In 1305, however, frate Enrico asked Vanni di Bindo for a polyptych *ad modum tabule*, perhaps after the model of the panel already on the high altar.
+Whether the altarpiece was completed is not known. Cimabue is last recorded in February 1302, and no later document mentions the panel. In 1305, however, frate Enrico asked Vanni di Bindo for a polyptych *ad modum tabule*, after the model of a panel "above the altar of Santa Chiara" of the hospital. Marcheselli reads the phrase in two ways: as an altar of Saint Clare distinct from the high altar, or as the high altar itself, which would make the model the altarpiece of Cimabue and Nuccolo.
 
 Frate Enrico was not a papal rector but the *magister* of the hospital, and the contract, now available in Marcheselli's appendix, gives the details summarised here.
 
