@@ -149,6 +149,8 @@ scholars:
     url: "/scholars.html#tomei-alessandro"
   - title: "Vigni, Giorgio"
     url: "/scholars.html#vigni-giorgio"
+  - title: "Weigelt, Curt H."
+    url: "/scholars.html#weigelt-curt"
   - title: "Weitzmann, Kurt"
     url: "/scholars.html#weitzmann-kurt"
 ---
@@ -171,7 +173,7 @@ This page replaces an earlier version. The earlier version said that the nationa
 
 *The* panels of the group were known long before they were grouped. Guides and catalogues of the late nineteenth and early twentieth centuries described the two Madonnas now in the Museo di San Matteo as works of the Pisan school, in the Byzantine manner. [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto) did so in 1894, and A. Bellini Pietri in his guide to Pisa of 1906. [Osvald Sirén](/scholars.html#siren-osvald), in 1914, placed one of them in the sphere of Giunta Pisano and the other in Giunta's workshop. These opinions are reported by the national catalogue, which lists them in its bibliography.
 
-[Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) discussed the Madonna dei Mantellini and the panel now in Cambridge in her book on the iconography of the Virgin and Child in Duecento painting, published in 1934. The Fondazione Zeri cites her pages on the Siena panel, and Harvard Art Museums her note on the Cambridge panel. Curt Weigelt had already published the Cambridge panel in 1928, two years after it entered the Fogg Art Museum. Whether Sandberg-Vavalà already considered the two panels the work of one painter could not be checked for this page. In 1936 V. Lasareff called the larger Pisan panel the work of a Pisan painter of about 1280, according to the national catalogue.
+[Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) discussed the Madonna dei Mantellini and the panel now in Cambridge in her book on the iconography of the Virgin and Child in Duecento painting, published in 1934. The Fondazione Zeri cites her pages on the Siena panel, and Harvard Art Museums her note on the Cambridge panel. [Curt H. Weigelt](/scholars.html#weigelt-curt) had already published the Cambridge panel in 1928, two years after it entered the Fogg Art Museum. Whether Sandberg-Vavalà already considered the two panels the work of one painter could not be checked for this page. In 1936 V. Lasareff called the larger Pisan panel the work of a Pisan painter of about 1280, according to the national catalogue.
 
 Garrison gave the painter his name in 1949. In his index he called him the «SS. Cosma e Damiano Madonna Master», Pisan, active about 1265 to 1285, and listed the panel from Santi Cosma e Damiano and the Madonna dei Mantellini as autograph works, numbers 104 and 125. To the same group he assigned the Madonnas in Palermo, in the Museo Civico of Pisa and in Cambridge, numbers 100, 105 and 170. He described the painter as one of a group of Giuntesque painters of Madonnas who borrowed details from elsewhere, above all from Coppesque Florence, and found the finest of the Madonnas to be the one in Palermo. The second Pisan panel of the museum, now inv. 1575, he catalogued separately as number 339, by a Pisan painter of about 1265–1275.
 
