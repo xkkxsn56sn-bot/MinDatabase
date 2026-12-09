@@ -198,6 +198,11 @@ The four evangelist symbols — the Man (Matthew), the Lion (Mark), the Calf/Ox 
 
 ### Matthew the Evangelist
 
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f028v.jpg" alt="Saint Matthew seated frontally inside an arched frame, holding a small red book against his chest, with a halo around his curly head; beasts' heads and interlace fill the columns and arch, and a border of interlace with stepped corners and round projections surrounds the page.">
+  <figcaption>Book of Kells, fol. 28v, portrait of Saint Matthew. Colour plate from E. Sullivan, <em>The Book of Kells</em> (London: The Studio, 1914), pl. V. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
 The portrait of Matthew occupies the recto-facing verso preceding the *Liber generationis* incipit, and belongs to the prefatory apparatus that the Kells master conceived for each Gospel: symbol page, evangelist portrait, decorated incipit. Only two of the four author portraits survive in the codex — Matthew on fol. 28v and John on fol. 291v — the leaves bearing Mark and Luke having been lost, a lacuna that gives the present folio disproportionate weight in any reconstruction of the manuscript's original programme.
 
 The evangelist is presented frontally and hieratically, seated within an architectural aedicule whose columns and arch have been almost entirely dissolved into ornament. He wears a deep purple-maroon mantle strewn with trefoil clusters of dots over a lilac-pink tunic; the drapery is articulated not by modelling but by heavy contour lines that channel the cloth into symmetrical, calligraphic folds falling in a broad lyre-shaped cascade over the knees. His left hand, rendered in unmodulated white, holds a small codex against the body — the attribute of authorship reduced to an emblematic rectangle of orange panels rather than an object of use. Below, the feet emerge splayed and flattened over a lozenge-diapered ground, entangled with a knot of serpentine forms at the base of the throne.
@@ -211,6 +216,11 @@ Chromatically the page depends on a restricted but subtly varied palette — orp
 Typologically, the image descends from the late antique author portrait transmitted through Mediterranean exemplars — the lineage visible in the Ezra miniature of the Codex Amiatinus and, in Insular terms, in the Lindisfarne evangelists. But where Lindisfarne preserves a residual illusionism and the fiction of the scribe at work, the Kells Matthew has abandoned narrative pretext altogether. The figure does not write, does not turn, does not occupy space; he is an icon of the Gospel rather than its author caught in the act. This is the same aesthetic logic that governs the manuscript's initial pages, and it situates fol. 28v firmly within the late phase of Insular illumination around or shortly after 800, whether one accepts an Iona origin, a Kells origin, or the compromise position of a work begun in the Columban west and completed in Ireland.
 
 ### John the Evangelist
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f291v.jpg" alt="Saint John seated frontally on a cushioned throne, holding a red book in his raised left hand and a quill in his right, with a large round halo; the figure sits in a stepped frame with four cross-shaped panels of interlace, and small beasts at the outer corners.">
+  <figcaption>Book of Kells, fol. 291v, portrait of Saint John. Colour plate from E. Sullivan, <em>The Book of Kells</em> (London: The Studio, 1914), pl. XVIII. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
 The portrait of John immediately precedes the *In principio erat uerbum* incipit on fol. 292r, and forms with it the culminating decorative statement of the codex. It is the second and last of the surviving evangelist portraits, its companion on fol. 28v representing Matthew; the corresponding leaves for Mark and Luke are lost. Of the two survivors, the John page is by some distance the more complex, both formally and iconographically, and it is the only image in the manuscript in which the frame is explicitly inhabited by a second figure.
 
