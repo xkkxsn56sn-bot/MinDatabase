@@ -105,7 +105,7 @@ meta:
       - "The San Piero a Grado cycle was considered significant enough to warrant later restorations"
       - "His reputation remained primarily regional"
       - "No family workshop or artist descendants named Orlandi are recorded"
-      - "The Louvre Madonna attests to nineteenth-century collecting of medieval Italian works"
+      - "The Louvre Madonna entered the museum in 1945 (inv. RF 1945-21), after the Ergas collection in Florence, sales in Munich (1931) and Milan (1934), and the Goudstikker collection in Amsterdam"
 
 scholars:
   - title: "Longhi, Roberto"
@@ -276,7 +276,7 @@ Egg tempera on poplar panel, embellished with beaten and stamped gold leaf, is t
 
 This work in the Louvre, attributed to the first decade of the 14th century, marks a transitional phase: it softens the tragic Cimabue-style of his earlier works (such as the Pisan altarpiece of 1301 in the Museum of San Matteo) and develops proto-Giottesque elements, with greater naturalness in gestures and facial expressions. The date is controversial—the Fondazione Zeri catalogue gives c. 1320–1330, and the Treccani *Dizionario Biografico* places it in the third decade—but it reflects Orlandi’s stylistic evolution toward a more modern, Florentine-Sienese idiom.
 
-This Madonna exemplifies the role of sacred painting as a devotional tool, inviting the faithful to contemplate the humanity of Christ through maternal tenderness, a central theme in the Franciscan and Dominican spirituality of the time. Its presence at the Louvre attests to 19th-century collecting of medieval Italian works, while for scholars it represents a bridge between Byzantine rigidity and Giotto’s naturalism, with a particular focus on the ornamentation characteristic of Lucca art. Similar works, such as the Madonna from the Hurd Collection (dated 1308), confirm Orlandi’s serial production for altars and private devotees.
+This Madonna exemplifies the role of sacred painting as a devotional tool, inviting the faithful to contemplate the humanity of Christ through maternal tenderness, a central theme in the Franciscan and Dominican spirituality of the time. The panel entered the Louvre only in 1945 (inventory RF 1945-21); before that it was in the Ergas collection in Florence and was sold at auction in Munich in 1931 and in Milan in 1934, and then belonged to the Goudstikker collection in Amsterdam, according to the Fondazione Zeri catalogue. For scholars it represents a bridge between Byzantine rigidity and Giotto’s naturalism, with a particular focus on the ornamentation characteristic of Lucca art. Similar works, such as the Madonna from the Hurd Collection (dated 1308), confirm Orlandi’s serial production for altars and private devotees.
 
 ### Crucifix with the Sorrowful (1301)
 

@@ -37,10 +37,14 @@ meta:
         value: "The massaro Alberto directs the works at Modena Cathedral"
       - label: "1208–1225"
         value: "The massaro Bozzalino is active; he commissions the ambone on the left side of the pontile"
+      - label: "1209"
+        value: "Anselmo appears as a witness in a deed, according to a notice reported by Dondi"
       - label: "1244"
         value: "Enrico di Ottavio renews the “perpetual” contract with Modena Cathedral"
       - label: "1386–1638"
-        value: "Santa Maria Maggiore in Milan is demolished in phases; the reliefs of saints are reused in the new cathedral"
+        value: "Santa Maria Maggiore in Milan is demolished in phases"
+      - label: "19th century"
+        value: "Eight reliefs of apostles, given to Anselmo's circle, are found in the vaults of the Camposanto of Milan Cathedral; they are now set into the north aisle"
 
   - title: "KEY WORKS"
     list:
@@ -81,7 +85,7 @@ meta:
       - "His sons and descendants lead the workshop by the 1240s and renew the contract with Modena Cathedral in 1244"
       - "Studied by De Francovich, Salvini and Quintavalle, whose research defines the core of modern scholarship on him"
       - "Salvini and Quintavalle stress the role of the Campionese masters in the transition from Romanesque to early Gothic"
-      - "The reliefs from Santa Maria Maggiore, reused in Milan's Gothic cathedral, give his work a second life"
+      - "The reliefs of apostles from his circle, now in Milan Cathedral, give his work a second life"
       - "His work is said to have influenced Romanesque and early Gothic painting in northern Italy"
 
 scholars:
@@ -302,7 +306,7 @@ Before the Gothic Duomo, Milan had a “dual cathedral” system: Santa Maria Ma
 
 In 1386, the collapse of the bell tower (1353) and the progressive deterioration of the structures made the need for a radical intervention in the cathedral area evident. *Archbishop Antonio da Saluzzo*, with the political support of *Gian Galeazzo Visconti*, decided to build a new and larger cathedral, the future Metropolitan Cathedral of the Nativity of the Blessed Virgin Mary. The resolution of May 12, 1386, established that the new building was to be erected exactly where the ancient basilicas of Santa Maria Maggiore and Santa Tecla stood, thus marking the beginning of a gradual demolition of the previous structure.
 
-In this context, Santa Maria Maggiore was “incorporated” into the construction site, used partly as a service structure and partly as a storage area for materials and furnishings, before being definitively sacrificed.​ The demolition of Santa Maria Maggiore was not immediate: the church continued to coexist for decades with the Duomo construction site, being dismantled in phases. The basilica’s façade, in particular, was used for a long time as a temporary façade for the new cathedral, serving as a temporary closure of the construction site facing the square. Sources note that this “ancient” façade remained in use for decades and was finally demolished in 1638, when a more permanent arrangement of the cathedral’s front was implemented. At the same time, stone elements and liturgical furnishings—such as the Romanesque reliefs depicting saints holding books, now embedded within the cathedral—were reused in the new structure, thus preserving material fragments of the memory of Santa Maria Maggiore.
+In this context, Santa Maria Maggiore was “incorporated” into the construction site, used partly as a service structure and partly as a storage area for materials and furnishings, before being definitively sacrificed.​ The demolition of Santa Maria Maggiore was not immediate: the church continued to coexist for decades with the Duomo construction site, being dismantled in phases. The basilica’s façade, in particular, was used for a long time as a temporary façade for the new cathedral, serving as a temporary closure of the construction site facing the square. Sources note that this “ancient” façade remained in use for decades and was finally demolished in 1638, when a more permanent arrangement of the cathedral’s front was implemented. The Romanesque reliefs of saints described above are traditionally connected with the old basilica, but they came to light only in the nineteenth century, in the vaults of the Camposanto.
 
 ## Conclusion
 
@@ -318,6 +322,6 @@ The question of mobility further sharpens Anselmo’s historical importance. Whe
 
 Equally significant is the dynastic and pedagogical dimension of his workshop. The repeated emergence of sons and descendants in documentary records indicates that technical practice, iconographic habits, and institutional trust were transmitted as inherited capital. In medieval terms, this was not merely family continuity but a mechanism of quality control and social legitimacy. The renewal of obligations by later generations confirms that Anselmo’s authority survived him as a workshop tradition embedded in legal and devotional structures. His legacy therefore belongs as much to the history of labor organization and artisanal governance as to the history of style.
 
-Seen in a longer chronology, the later reuse of Romanesque elements in the fabric of Milan’s Gothic cathedral gives his oeuvre a second historical life. Stones carved in one theological and architectural regime were preserved, relocated, and reinterpreted within another, demonstrating the resilience of Campionese work beyond its original context. This afterlife is crucial: it shows that medieval sculpture was not static heritage but active material memory, repeatedly integrated into new urban and ecclesiastical projects. Through such reuse, Anselmo’s language remained visible to later centuries, even when its first setting had vanished.
+Seen in a longer chronology, the later display of Romanesque reliefs from his circle in Milan’s Gothic cathedral gives his oeuvre a second historical life. Stones carved in one theological and architectural regime were preserved and given a new setting within another, demonstrating the resilience of Campionese work beyond its original context. This afterlife is crucial: it shows that medieval sculpture was not static heritage but active material memory, repeatedly integrated into new urban and ecclesiastical projects. In this way, Anselmo’s language remained visible to later centuries, even when its first setting had vanished.
 
 For all these reasons, Anselmo da Campione should be understood as a foundational mediator in the visual culture of the twelfth and early thirteenth centuries: a master who translated institutional theology into durable narrative form, organized workshop knowledge into transgenerational practice, and shaped the civic-sacred image of major cathedral spaces. The documentary gaps in his private life do not diminish this stature; rather, they highlight the medieval conditions under which artistic identity was constructed through works, contracts, and collective memory. Future study will continue to benefit from reading his oeuvre comparatively, across sculpture, architecture, liturgy, and regional circulation, because it is precisely at those intersections that his historical significance becomes most fully legible.

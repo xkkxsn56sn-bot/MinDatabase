@@ -225,7 +225,7 @@ The display of the Santa Trinita Maestà in the Uffizi's medieval galleries, pos
 
 <figure>
   <img src="/Images/Cimabue/cimabue-01.jpg" alt="Santa Trinità Maestà">
-  <figcaption>Madonna and Child Enthroned with Angels and Prophets (Santa Trinità Maestà), 1280-90, tempera on panel, 385 x 223 cm, Galleria degli Uffizi, Florence.</figcaption>
+  <figcaption>Madonna and Child Enthroned with Angels and Prophets (Santa Trinità Maestà), 1280-90, tempera on panel, 384 × 223 cm, Galleria degli Uffizi, Florence.</figcaption>
 </figure>
 
 At the center stands the figure of the Madonna in Majesty, seated on a slender ivory throne decorated with carvings, gemstones, and mosaic motifs that evoke the religious architecture of Tuscany from that era. The throne is depicted in “herringbone” perspective, with curved and diagonal steps that create an effect of depth innovative for Italian art, guiding the gaze toward the interior of the sacred space.
@@ -237,7 +237,7 @@ The Madonna and Child form the theological focal point: Mary points to her Son w
 
 In the lower band, beneath the throne, four Old Testament prophets are depicted in half-length portraits, identified by scrolls bearing biblical quotations that foreshadow the Incarnation and the Virginity of Mary: from the left, Jeremiah (with Jeremiah 31:22), Abraham (Genesis 22:18), David (Psalms 131:11), and Isaiah (Isaiah 7:14). Jeremiah and Isaiah, on the sides, look upward in a prophetic posture; Abraham and David, in the center, turn toward one another in a serene and solemn pose, revealing an innovative psychological attention to detail in their expressions and gestures.
 
-Painted in tempera on wood (dimensions approximately 385 x 223 cm, with slight variations in sources), the work comes from the high altar of the Vallombrosan church of Santa Trinità in Florence, from which it was transferred to the Uffizi in 1565. Cimabue uses agemina for the drapery, creating luminous reflections, and models the faces with shading that suggests volume, breaking with the flatness of Byzantine iconography. The Fondazione Zeri catalogue dates it to about 1280–90; it embodies the Gothic transition in Italy, with an attention to movement and space that anticipates the Renaissance.
+Painted in tempera on wood, the work measures 384 × 223 cm according to the Uffizi, while the Fondazione Zeri catalogue gives 425 × 243 cm. It comes from the high altar of the Vallombrosan church of Santa Trinità in Florence, where it remained until 1810, according to the same catalogue. Cimabue uses agemina for the drapery, creating luminous reflections, and models the faces with shading that suggests volume, breaking with the flatness of Byzantine iconography. The Fondazione Zeri catalogue dates it to about 1280–90; it embodies the Gothic transition in Italy, with an attention to movement and space that anticipates the Renaissance.
 
 ### Crucifix
 

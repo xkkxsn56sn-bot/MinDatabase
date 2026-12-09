@@ -44,8 +44,6 @@ meta:
         value: "Death of Gilio di Pietro in Siena; a plausible terminus for the Master only under the contested identification"
       - label: "1926"
         value: "The Madonna and Child enters the Fogg Art Museum (inv. 1926.41)"
-      - label: "1932"
-        value: "Brandi attributes the Madonna dei Mantellini to the Master"
       - label: "1945"
         value: "The Madonna del Patrocinio leaves the church of Santi Cosma e Damiano for the San Matteo museum"
       - label: "1949"
@@ -69,7 +67,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "Identity: Bellosi identified the Master with Gilio di Pietro, comparing the face of Frate Ugo on the 1258 Biccherna cover with the Madonna dei Mantellini; not all scholars accept this"
-      - "Madonna dei Mantellini: attributed to the Master since Brandi (1932), or to Gilio di Pietro under Bellosi's proposal"
+      - "Madonna dei Mantellini: grouped with the Master's works by Garrison (1949), or given to Gilio di Pietro under Bellosi's proposal"
       - "Corpus: later scholarship has refined the group and reattributed some panels"
       - "The suggestion that Massarello di Giglio, a Biccherna painter active between 1291 and 1339, was Gilio's son remains conjectural"
 
@@ -271,7 +269,7 @@ Tempera on stamped gold dominates, with an extensive golden background simulatin
 
 The gold leaf, hammered and scratched with floral motifs, evokes the Eucharistic liturgy, with visible abrasions revealing the underlying red ochre, common in Pisan works subjected to devotional wear.
 
-Attributed to the Master (fl. 1240–1270), a disciple of Giunta Pisano, the work is cataloged as Madonna and Child with Two Angels (inv. 1574, ex no. 13), a twin of the eponymous work from the Pisan church (inv. 1575), both attributed to the same hand by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) in 1990. Documented at the Civic Museum of Pisa prior to its transfer to San Matteo, it bears witness to the diaspora of Pisan devotional altarpieces, with Sienese echoes in the Madonna dei Mantellini (78 x 49 cm, Siena).
+Attributed to the Master (fl. 1240–1270), a disciple of Giunta Pisano, the work is cataloged as Madonna and Child with Two Angels (inv. 1574, ex no. 13), a twin of the Madonna with inventory number 1575 in the same museum, both attributed to the same hand by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) in 1990. Documented at the Civic Museum of Pisa prior to its transfer to San Matteo, it bears witness to the diaspora of Pisan devotional altarpieces, with Sienese echoes in the Madonna dei Mantellini (78 x 49 cm, Siena).
 Within the Tuscan landscape, it marks the persistence of the Byzantine style in contrast to Florentine innovation, with “rough” features that delight historians for their workshop authenticity.
 
 <u>Comparison with Variants</u>
@@ -331,7 +329,7 @@ Tempera on gold leaf stamped with stars and plant motifs, the work employs fine 
 
 This hybrid technique reflects the Pisan-Sienese workshops, with gold dominating to create a celestial aura and more natural folds that anticipate *Coppo di Marcovaldo*.
 
-Created for the Carmelites of Siena (13th cent.), the work owes its name to the mantles hung as votive offerings; it was in the Pinacoteca Nazionale of Siena until 1934 and is now back in San Niccolò al Carmine, according to the Fondazione Zeri catalogue. Attributed to the Maestro from Brandi (1932), with a proposed identification as *Gilio di Pietro* (documented in Siena 1247–1261, Bellosi), it links Pisa and Siena through artistic exchanges. Dated 1260–1270, after the Pisan works, it marks the master’s expansion into Siena.
+Created for the Carmelites of Siena (13th cent.), the work owes its name to the mantles hung as votive offerings; it was in the Pinacoteca Nazionale of Siena until 1934 and is now back in San Niccolò al Carmine, according to the Fondazione Zeri catalogue. Grouped with the Master's works by Garrison (1949), with a proposed identification as *Gilio di Pietro* (documented in Siena 1247–1261, Bellosi), it links Pisa and Siena through artistic exchanges. Dated 1260–1270, after the Pisan works, it marks the master’s expansion into Siena.
 
 Popular devotion, with Carmelite festivals, made it a focal point of worship until its confiscation in the 19th century.
 

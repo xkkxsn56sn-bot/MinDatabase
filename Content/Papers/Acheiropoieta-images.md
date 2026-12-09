@@ -46,8 +46,6 @@ meta:
         value: "Pope Stephen II carries the Lateran Acheropita barefoot in procession against the Lombard siege led by Astolfo; first attestation in the Liber Pontificalis"
       - label: "944"
         value: "Transfer of the Mandylion from Edessa to Constantinople under Emperor Romanos I Lekapenos; the Narratio de imagine Edessena"
-      - label: "1011"
-        value: "A custodian of the Veil of Veronica documented at St. Peter's"
       - label: "1198–1216"
         value: "Pope Innocent III commissions the gilded silver plate that covers the Lateran Acheropita"
       - label: "1204"
@@ -78,7 +76,7 @@ meta:
       - "Lateran Acheropita, wax painting on linen canvas mounted on a wooden panel, under the silver plate of Innocent III. Rome, Sancta Sanctorum"
       - "Veil of Veronica, in its reliquary of rock crystal and gilded metal. Vatican City, Saint Peter's Basilica"
       - "Volto Santo of Lucca, life-size wooden crucifix. Lucca, cathedral of San Martino"
-      - "Image of Camuliana: the lost original, and a later painted copy of the Camuliana type"
+      - "Image of Camuliana: the lost original; the type of the face of Christ on cloth is shown here by a Mandylion icon by Simon Ushakov, 1677"
       - "Légende du Saint-Voult, illuminated for Dino and Jacques Rapondi, Paris, c. 1400–1405. Vatican City, BAV, MS Pal. Lat. 1988"
       - "Abgar V of Edessa receiving the Mandylion from Addai (Thaddeus), after 944, encaustic. Sinai, Saint Catherine's Monastery"
       - "Frescoes of the Sancta Sanctorum, Rome, 1278–79"
@@ -341,7 +339,7 @@ The relic is housed in a chapel carved out by Bernini inside one of the four pil
 On the corresponding pillar stands the famous colossal statue of Saint Veronica (1629–1640) by Francesco Mochi, which depicts the saint holding the veil with her arms outstretched in a gesture of Baroque exuberance; above the statue is the Lodge of Veronica, with a balcony from which the relic is displayed to the faithful.
 Tradition links the veil to the Sixth Station of the Cross: Veronica is said to have wiped the sweaty and bloodied face of Jesus during the ascent to Calvary, and the image of his face is said to have been miraculously imprinted on the fabric. The name “Veronica” itself is said to derive from the Latin-Greek vera icon, meaning “true image.”
 
-The relic has been attested at St. Peter’s since at least the early 11th century—a custodian of the cloth is already documented in 1011.
+According to the Treccani *Enciclopedia dell'Arte Medievale*, the cult of the Veronica does not appear in Rome before the 12th century.
 
 In 1216, Pope Innocent III attributed an extraordinary event to the relic: during a procession to the Hospital of Santo Spirito, the veil is said to have turned on its own inside the reliquary.
 The relic is considered one of the three most important in the Basilica, along with a fragment of the True Cross and the lance that pierced Christ’s side. Every Fifth Sunday of Lent and during Jubilees (without interruption since 1300), the Veil is solemnly displayed for the veneration of pilgrims. During the Jubilee of 2025, the relic was displayed in the Loggia della Veronica with a special liturgy on April 6.
@@ -363,10 +361,10 @@ The image was elaborated over centuries: a marble tabernacle by Matteo Civitali,
 
 <figure>
   <img src="/Images/Acheropoieta/Camouliana.jpg" alt="Image of Camouliana">
-  <figcaption>Holy Mandylion, painted icon of the Camuliana type, inscribed ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ; later copy, location not identified.</figcaption>
+  <figcaption>Simon Ushakov, The Holy Mandylion, 1677, icon inscribed ΤΟ ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ. Image: <a href="https://commons.wikimedia.org/wiki/File:Ushakov_Nerukotvorniy.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The image is an iconographic representation of the Camuliana Icon (Καμουλιανή), one of the earliest recorded acheropita (icons “not made by human hands”) depicting the face of Christ in the Byzantine tradition, originating from the city of Camuliana in Cappadocia.
+The image illustrates the type of the Camuliana Icon (Καμουλιανή) with a later work: it is a Mandylion, the face of Christ on cloth, painted by the Russian icon painter Simon Ushakov in 1677. The Camuliana was one of the earliest recorded acheropita (icons “not made by human hands”) depicting the face of Christ in the Byzantine tradition, originating from the city of Camuliana in Cappadocia.
 
 The icon depicts exclusively the frontal face of Christ, isolated and monumental, according to the iconographic type known as Mandylion — the “holy cloth” or “veil.” The face emerges at the center of the composition with perfect, solemn symmetry: long, dark hair falling neatly over the shoulders, a short, dark, forked beard, arched eyebrows, and large eyes with a penetrating, slightly asymmetrical gaze—a characteristic typical of this iconographic type, intended to convey an impression of supernatural vitality.
 
@@ -382,4 +380,4 @@ Its place in imperial worship was later taken by the Mandylion of Edessa, transf
 
 Unfortunately, no copy or reproduction of the original survives, and the material data are derived exclusively from late antique and Byzantine textual sources. The most established material source, attested by the chronicle of Zacharias Rhetor and other 6th-century texts, describes the image as an imprint on white linen fabric (othone in Greek), of the same type as the Mandylion of Edessa. The historian Theophylact Simocatta, describing the image before the Battle of Arzamon (late 6th century), significantly defines it as an image “that seemed neither woven nor painted”—a key phrase designating the miraculous and acheropita nature of the support, distinct from any man-made artifact. This statement excludes the use of pigments in the legendary original, attributing the image to a direct divine imprint on the textile fiber.
 
-The image shown is a medieval or post-medieval painted copy of the Camuliana type, not the ancient original; the materials used belong to the Orthodox iconographic tradition: wooden panel as a rigid support, a chalk ground (levkas), tempera pigments based on egg yolk with earth tones (ochre, umber, white lead) for the face, and gold leaf or gold pigment for the cruciform halo and the architectural backgrounds. The inscription ΟΩΝ and the text ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ at the bottom are rendered in black pigments on a light background, in accordance with the graphic conventions of medieval and post-Byzantine Greek iconography.
+The image shown is a seventeenth-century Russian icon of the Mandylion type, not the ancient original; the materials used belong to the Orthodox iconographic tradition: wooden panel as a rigid support, a chalk ground (levkas), tempera pigments based on egg yolk with earth tones (ochre, umber, white lead) for the face, and gold leaf or gold pigment for the cruciform halo and the architectural backgrounds. The inscription ΟΩΝ and the text ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ at the bottom are rendered in black pigments on a light background, in accordance with the graphic conventions of Byzantine and Russian iconography.
