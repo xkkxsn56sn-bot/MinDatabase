@@ -6415,6 +6415,62 @@
       "sha256": "f03fba01a703b0532086e25f57f45c31dcfa3b7b61fa6c56b2dcfe0d1cf85eff"
     },
     {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-06-zoom.jpg",
+      "width": 1136,
+      "height": 1720,
+      "bytes": 903543,
+      "sha256": "05e0f45e1cd6a240a8393e6fbac9e7e57c33289cd175ecc08fcaca3b578891b6"
+    },
+    {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-07-zoom.jpg",
+      "width": 1404,
+      "height": 2040,
+      "bytes": 755491,
+      "sha256": "167ebe2ab2a3da4e33a1704f889e21b93ac20e05c4d5b9a42922ecd29bdbb22e"
+    },
+    {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-08-zoom.jpg",
+      "width": 1945,
+      "height": 3000,
+      "bytes": 881891,
+      "sha256": "aa6a59fe7b68e16eadb3cd5f26425fc0f6619a1f8e0dadeaeee15e5a7e4db743"
+    },
+    {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-09-zoom.jpg",
+      "width": 1156,
+      "height": 1950,
+      "bytes": 869956,
+      "sha256": "0639c880e499e905f981937e5952d17b5b924e359e5f4294524a92cb267bd8cd"
+    },
+    {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-10-zoom.jpg",
+      "width": 1161,
+      "height": 1705,
+      "bytes": 809039,
+      "sha256": "80cdb7eb05ede2664f081c9f854c344c606892518f63bea7c2b3088ed4ae7d8e"
+    },
+    {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-12-zoom.jpg",
+      "width": 1648,
+      "height": 2400,
+      "bytes": 1116493,
+      "sha256": "f46fb2d0bf668f17a2b02dd9376aaa97b7b54722497ebcfc73e5c87bd3393660"
+    },
+    {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-15-zoom.jpg",
+      "width": 1577,
+      "height": 1920,
+      "bytes": 1014833,
+      "sha256": "8eadd32a3bbda2aad29f19b3724e688d8af8ec12642a8a504f450baa12c81787"
+    },
+    {
+      "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-16-zoom.jpg",
+      "width": 2281,
+      "height": 3000,
+      "bytes": 1094996,
+      "sha256": "cd993dcecf0a93295a124e8cf9b3beae7ec1fb2ab5fb4dcf8dd26dce83aa7ab7"
+    },
+    {
       "path": "Images/Maestro-Croce-432/maestro-croce-432-02-zoom.jpg",
       "width": 2147,
       "height": 2576,
