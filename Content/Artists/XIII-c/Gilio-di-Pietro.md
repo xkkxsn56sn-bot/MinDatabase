@@ -215,7 +215,7 @@ Seen in this sequence, Gilio's panel is a beginning. It is plainer than what fol
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-05.jpg" alt="A worn panel with much of its paint lost, showing the Virgin half-length, her head inclined to the left, in a dark blue mantle with a gold-edged border over her brow, holding the Child, who presses his face to hers, on her left arm. Her face is olive-green with large eyes and a small mouth. In the lower right corner a small standing female saint in red. The gold ground is largely abraded.">
-  <figcaption>Master of Saints Cosmas and Damian, Madonna and Child, c. 1240–1270, tempera and gold on panel. Pisa, church of Santi Cosma e Damiano. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of Saints Cosmas and Damian, Madonna and Child (Madonna del latte), c. 1270–1274 according to the Fondazione Zeri catalogue, tempera and gold on panel. From the church of Santi Cosma e Damiano, Pisa, where the catalogue records it until 1945; since then in the Museo Civico, Pisa. Image: public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 In 1949 [Edward B. Garrison](/scholars.html#garrison-edward) gathered a small group of Madonnas painted in the manner of Giunta Pisano and gave their author a conventional name, the Master of Saints Cosmas and Damian, from the panel in the Pisan church of that dedication. The group includes Madonnas in Pisa, in the church of San Niccolò al Carmine in Siena, in Palermo and in the Fogg Art Museum at Cambridge, Massachusetts.
