@@ -256,7 +256,7 @@ The buildings form a long, compact block with pale walls and red tiled roofs. A 
 
 What the photograph shows is not the monastery of John Gualbert. His first community lived in wooden huts and prayed in a simple oratory built of wood. Andrea of Strumi writes that three monks often shared one loaf of bread. Everything a monk owned and wore fitted into a single bag. The stone buildings came later and were rebuilt several times.
 
-The monastery was reconstructed in the middle of the fifteenth century by the abbot Francesco Altoviti. It was enlarged again in the following centuries. In 1810 the Napoleonic suppression interrupted monastic life, which was restored in 1815. In 1866 the abbey passed to the Italian state and became the seat of the national school of forestry. The monks returned after the Second World War.
+The monastery was reconstructed in the middle of the fifteenth century by the abbot Francesco Altoviti. It was enlarged again in the following centuries. In 1810 the Napoleonic suppression interrupted monastic life. In 1866 the abbey passed to the Italian state and became the seat of the national school of forestry. The monks returned after the Second World War.
 
 The first document that names the place dates from 27 January 1037. It calls it *Valle Umbrosa*, also called *Aquabella*. The land belonged to the convent of Sant'Ilario, whose abbess Itta gave it to the monks on 3 July 1039. From these first gifts the abbey grew into the head of a congregation of monasteries. The abbot of Vallombrosa governed the whole congregation.
 
