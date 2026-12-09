@@ -169,7 +169,7 @@ In November 1329 the Calimala dispatched one of its goldsmiths, Piero di Jacopo,
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-05.jpg" alt="South Door of Florence Baptistery">
-  <figcaption>South Door of Florence Baptistery, 1330-36, gilded bronze, 494 x 295 cm, Museo dell'Opera del Duomo, Florence.</figcaption>
+  <figcaption>South Door of Florence Baptistery, 1330-36, gilded bronze, 494 x 295 cm, Museo dell'Opera del Duomo, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_Pisano,_porta_sud_del_battistero_di_Firenze,_1329-1336,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The door is divided into twenty-eight panels arranged in seven rows of four, each scene framed by a lobed lozenge — the "Gothic compass," or quatrefoil (c. 49.7 × 43.2 cm). Each quatrefoil sits within a further rectangular frame, producing what Italian scholarship rightly calls a continuous tension between straight, curved and broken lines. The panels are separated by 74 gilded friezes, each decorated with rosettes alternating with pyramidal diamond-headed nails (imitating the studs of a wooden door), and at the vertices of the quatrefoils sit 48 lion heads. One of the lion heads was lost in the flood of 4 November 1966 and has never been recovered.
@@ -298,7 +298,7 @@ The most celebrated and most contested of these late works is the marble Madonna
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-08.jpg" alt="Tomb of Archbishop Simone Saltarelli">
-  <figcaption>Tomb of Archbishop Simone Saltarelli, 1342-43, white marble, church of Santa Caterina d'Alessandria, Pisa.</figcaption>
+  <figcaption>Tomb of Archbishop Simone Saltarelli, 1342-43, white marble, church of Santa Caterina d'Alessandria, Pisa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea,_nino_pisano_e_aiuti,_monumento_funebre_dell'arcivescovo_simone_saltarelli,_1342,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The monument is a multi-tiered wall aedicule. Reading it from the ground:
@@ -358,7 +358,7 @@ The securely attributed works form the firm ground from which the connoisseurial
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-01.jpg" alt="Christ Blessing">
-  <figcaption>Christ Blessing, 1330-43, marble, Museo dell'Opera del Duomo, Florence.</figcaption>
+  <figcaption>Christ Blessing, 1330-43, marble, Museo dell'Opera del Duomo, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Christ_Pisano_OPA_Florence.jpg">Jastrow</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 Christ stands frontally, in a soft Gothic *déhanchement*: the weight rests on the right leg, the left knee pushes forward through the drapery, and the hip swings gently to the viewer's left. The right hand is raised before the chest in benediction, fingers extended and slightly curled. The left arm, drawn across the torso, clasps a closed codex against the flank — the Book, not a scroll, and unopened, so no inscription and no legible text.
@@ -376,7 +376,7 @@ Two material facts, drawn from the Opera del Duomo's own catalogue file, deserve
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-02.jpg" alt="Saint Reparata">
-  <figcaption>Saint Reparata, 1330-43, marble, 71 x 24 x 21 cm, Museo dell'Opera del Duomo, Florence.</figcaption>
+  <figcaption>Saint Reparata, 1330-43, marble, 71 x 24 x 21 cm, Museo dell'Opera del Duomo, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_Pisano,_St_Reparata,_1337-40,_Museo_dell'Opera_del_Duomo,_Florence.jpg">MenkinAlRire</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The saint stands in a slow serpentine curve, the characteristic Gothic *déhanchement*: the hip thrusts to her left, the torso compensates, and the head inclines forward and downward, tilting the gaze below the horizontal. In her right hand, held low against the body, she grasps the palm — the attribute of martyrdom. With her left, raised to the breast, she gathers a fold of the mantle where it is pinned by a small rosette-shaped clasp at the throat.
@@ -413,7 +413,7 @@ Around this core cluster the more debated attributions, which range from the hig
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-03.jpg" alt="Madonna del latte">
-  <figcaption>Madonna del Latte (with his son Nino), 1343-48, marble with traces of original polychromy and gilding, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <figcaption>Madonna del Latte (with his son Nino), 1343-48, marble with traces of original polychromy and gilding, Museo Nazionale di San Matteo, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_Pisano_Latte_01.jpg">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is a half-length figure — the Virgin is cut off at the level of the hips — carved fully in the round, finished on the back as well as the front. She stands (or perhaps once sat: see below) veiled, her head bent forward and slightly to her right, cradling the Child on her left arm. Her right hand supports him from beneath. The Child, already a sturdy toddler rather than a neonate, presses one hand against the breast that emerges through a discreet opening in the Virgin's gown, and turns his head outward while nursing.
@@ -434,7 +434,7 @@ Not everyone concurs. There remains a scholarly minority that defends Nino's aut
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-04.jpg" alt="Madonna della Rosa">
-  <figcaption>Madonna della Rosa (with his son Nino), 1345-48, marble with surviving traces of polychromy and gilding, church of Santa Maria della Spina (presbytery), Pisa.</figcaption>
+  <figcaption>Madonna della Rosa (with his son Nino), 1345-48, marble with surviving traces of polychromy and gilding, church of Santa Maria della Spina (presbytery), Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_e_nino_pisano,_madonna_col_bambino,_1345-48_circa_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Virgin stands in a pronounced Gothic S-curve. The weight falls on her right leg; the left hip swings out and forward to carry the Child, who is seated high on her left arm and held against her shoulder. The counter-thrust runs up through the torso and is resolved by the inclination of the head, which turns and tilts slightly toward him. The whole figure is conceived as a single slow spiral — the body of the mother bent into a support.
@@ -457,7 +457,7 @@ The name is not innocent, either. A *rose* in the hand of the Virgin, in a churc
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-06.jpg" alt="Madonna with Child">
-  <figcaption>Madonna with Child (with Nino?), 1345-49, marble, Museo dell'Opera del Duomo, Pisa.</figcaption>
+  <figcaption>Madonna with Child (with Nino?), 1345-49, marble, Museo dell'Opera del Duomo, Pisa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_pisano,_madonna_col_bambino,_1346_ca.,_dalla_sommità_della_facciata_del_duomo_di_pisa_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In 1345 the Opera del Duomo bought a marble block from the *marmoraio* Bertuccio di Ugolino da Carrara, carted to the Opera's warehouses by Puccio di Lando, destined for a "nostra donna sopra la porta reale" — a Madonna above the royal door.
@@ -476,7 +476,7 @@ The surface tells its own history. Six and a half centuries of exposure have gra
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-07.jpg" alt="Madonna with Child">
-  <figcaption>Madonna with Child, c. 1335, marble, 48,5 x 19 x 16,5 cm (without octagonal plinth), Staatliche Museen zu Berlin.</figcaption>
+  <figcaption>Madonna with Child, c. 1335, marble, 48,5 x 19 x 16,5 cm (without octagonal plinth), Staatliche Museen zu Berlin. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Virgin_and_Child_by_Andrea_Pisano,_c-1330-35,_marble_at_Bode_Museum.jpg">Yair Haklai</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Virgin stands, veiled but uncrowned, on an integral octagonal plinth with a stepped and chamfered moulding. Waved hair escapes from beneath the veil on either side of the brow. The Child sits high on her left arm — remarkably high, almost at shoulder level — supported beneath the thigh by her left hand, whose fingers are individually carved and slightly splayed under his weight.
@@ -495,7 +495,7 @@ Early dating places the piece in Andrea's Florentine decade, contemporaneous wit
 
 <figure>
   <img src="/Images/Andrea-Pisano/andrea-pisano-09.jpg" alt="Madonna with Child">
-  <figcaption>Madonna with Child, 1330-40, marble with traces of gilding, Base: 5 x 15.9 x 15.1 cm; without base: 32.7 x 15 x 9.6 cm, The Cleveland Museum of Art, Cleveland.</figcaption>
+  <figcaption>Madonna with Child, 1330-40, marble with traces of gilding, Base: 5 x 15.9 x 15.1 cm; without base: 32.7 x 15 x 9.6 cm, The Cleveland Museum of Art, Cleveland. Image: <a href="https://clevelandart.org/art/1972.51">The Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 A standing Virgin, carved in cream-coloured, fine-grained marble and polished to a soft sheen, supports the Christ Child on her left arm. Her weight falls on the right leg, and the resulting hip-shift — the courtly *hanchement* of French Gothic ivories — is absorbed and moderated by the mass of the drapery, which falls in deep, tubular folds and gathers over the raised left forearm. The proportions remain compact and columnar rather than attenuated: the figure reads as a small monument rather than a precious object.

@@ -208,7 +208,7 @@ Spinello Aretino's surviving oeuvre is large and varied, encompassing monumental
 
 <figure>
   <img src="/Images/Spinello-Aretino/spinello-aretino-01.jpg" alt="Crucifixion Triptych">
-  <figcaption>Crucifixion Triptych, c. 1395, tempera and gold on panel, 125 x 191,7 cm, Museo nazionale di Villa Guinigi, Lucca.</figcaption>
+  <figcaption>Crucifixion Triptych, c. 1395, tempera and gold on panel, 125 x 191,7 cm, Museo nazionale di Villa Guinigi, Lucca. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spinello_Aretino_Triptico_da_Crucifica%C3%A7%C3%A3o.jpg">GualdimG</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Triptych of the Crucifixion is an emblematic work of late 14th-century Arezzo painting, characterized by a rich narrative style and a focus on the emotional drama of the sacred scene. Painted in tempera on a panel with a gold ground, it measures approximately 125 x 191.7 cm, dimensions typical of a devotional triptych intended for an ecclesiastical setting in Lucca, likely a private chapel or an oratory. The structure of three symmetrical central panels emphasizes the centrality of the Crucifix, with figures on the sides creating a compositional balance between pathos and solemnity, reflecting Giotto’s influence as mediated through the Sienese and local traditions.
@@ -223,7 +223,7 @@ In the left panel, two patron saints of Lucca dominate the composition: Saint Pa
 
 <figure>
   <img src="/Images/Spinello-Aretino/spinello-aretino-02.jpg" alt="Annunciation">
-  <figcaption>Annunciation, 1395-1405, tempera and gold on panel, each panel: 80 x 50.8 cm, Fitzwilliam Museum, Cambridge.</figcaption>
+  <figcaption>Annunciation, 1395-1405, tempera and gold on panel, each panel: 80 x 50.8 cm, Fitzwilliam Museum, Cambridge. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Spinello_Aretino_(1350-1352-1410)_-_Annunciation_-_550_-_Fitzwilliam_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This devotional composition, likely intended for a private altar or tabernacle, reflects Spinello’s style, characterized by slender figures, fluid Gothic drapery, and a masterful use of the gold background, which amplifies the sacredness of the scene, evoking the divine incarnation in a moment of intense emotional tension. The Arezzo-born painter, active between the 14th and 15th centuries, blends Giotto’s influences with Sienese and Byzantine elements here, creating a balance between expressive naturalism and hieratic solemnity, typical of his artistic maturity during his stays in Florence or Arezzo.
@@ -239,8 +239,8 @@ This Annunciation exemplifies Spinello’s stylistic evolution toward an interna
 ### Saint Stephen
 
 <figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-03.jpg" alt="Saint Stephen">
-  <figcaption>Saint Stephen, 1400-05, tempera and gold on panel, 93 x 33 cm, Galleria dell'Accademia, Florence.</figcaption>
+  <img src="/Images/Spinello-Aretino/spinello-aretino-12.jpg" data-zoom-src="/Images/Spinello-Aretino/spinello-aretino-12-zoom.jpg" alt="Saint Stephen">
+  <figcaption>Saint Stephen, 1400-05, tempera and gold on panel, 93 x 33 cm, Galleria dell'Accademia, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spinello_aretino,_santo_stefano_e_crocifissione_coi_dolenti,_1400-05,_dal_tribunale_della_mercanzia_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work combines the elegant style of the late Gothic period with a strong iconographic clarity: the saint occupies almost the entire panel, while the upper triangle features a narrative scene related to his martyrdom.
@@ -257,8 +257,8 @@ The composition as a whole creates an image of powerful symbolic intensity: Step
 ### Triptych of Madonna enthroned with child and saints
 
 <figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-04.jpg" alt="Triptych of Madonna enthroned with child and saints">
-  <figcaption>Triptych of Madonna enthroned with child and saints, 1391, tempera and gold on panel, 170 x 209 cm, Galleria dell'Accademia, Florence.</figcaption>
+  <img src="/Images/Spinello-Aretino/spinello-aretino-17.jpg" data-zoom-src="/Images/Spinello-Aretino/spinello-aretino-17-zoom.jpg" alt="Triptych of Madonna enthroned with child and saints">
+  <figcaption>Triptych of Madonna enthroned with child and saints, 1391, tempera and gold on panel, 170 x 209 cm, Galleria dell'Accademia, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spinello_aretino,_madonna_col_bambino,_angeli_e_santi,_1391,_da_s._andrea_a_lucca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The composition combines liturgical solemnity with Gothic refinement: at the center, the Virgin appears enthroned with the Child, while saints associated with the patronage are depicted on either side, and in the upper medallions, prophets who expand the theological significance of the work.
@@ -280,8 +280,8 @@ The work is therefore much more than a simple Madonna and Child: it is a great d
 ### Saints Benedict and Pontian
 
 <figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-05.jpg" alt="Saints Benedict and Pontian">
-  <figcaption>Saints Benedict and Pontian, 1384-85, tempera and gold on poplar panel, 127,5 x 44,5 cm and 130 x 41,5 cm, Hermitage, Saint Petersburg.</figcaption>
+  <img src="/Images/Spinello-Aretino/spinello-aretino-13.jpg" data-zoom-src="/Images/Spinello-Aretino/spinello-aretino-13-zoom.jpg" alt="Saints Benedict and Pontian">
+  <figcaption>Saints Benedict and Pontian, 1384-85, tempera and gold on poplar panel, 127,5 x 44,5 cm and 130 x 41,5 cm, Hermitage, Saint Petersburg. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spinello_aretino,_santi_benedetto_e_ponziano.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Saint Benedict is depicted as an abbot, standing upright and facing forward, within a two-dimensional space dominated by a gold background. He wears a dark monastic habit and holds the abbot’s staff, which signifies his role as the founder of Western monasticism and as a spiritual guide. The figure is solemn and composed: Spinello does not focus on the narrative, but on the sacred presence of the saint, who appears as a model of discipline and contemplation.
@@ -297,8 +297,8 @@ Spinello Aretino’s fresco *Stories from the Life of St. Benedict* in the sacri
 The patron was *Benedetto degli Alberti*, a wealthy banker exiled from Florence, who in 1387 left a bequest for the decoration of the sacristy, thus linking the figure of Abbot Benedict to that of a Florentine patron associated with the themes of exile and redemption. Saint Benedict thus appears both as the founder of the Order and as a charismatic patron capable of subduing kings and demons, exalting the moral primacy of the ascetic over temporal power.
 
 <figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-06.jpg" alt="Stories of the life of S. Benedict (south wall)">
-  <figcaption>Stories of the life of S. Benedict (south wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.</figcaption>
+  <img src="/Images/Spinello-Aretino/spinello-aretino-14.jpg" data-zoom-src="/Images/Spinello-Aretino/spinello-aretino-14-zoom.jpg" alt="Stories of the life of S. Benedict (south wall)">
+  <figcaption>Stories of the life of S. Benedict (south wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte_Sakristei_Fresko_Florenz-2.jpg">Rufus46</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The south wall is particularly significant because it ideally opens and closes the cycle with the beginning of the saint’s vocation and his death, linking departure and fulfillment.
@@ -316,8 +316,8 @@ This choice to place scenes 15 and 16 at the bottom is not accidental: the lower
 ### Stories of the life of S. Benedict (north wall)
 
 <figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-07.jpg" alt="Stories of the life of S. Benedict (north wall)">
-  <figcaption>Stories of the life of S. Benedict (north wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.</figcaption>
+  <img src="/Images/Spinello-Aretino/spinello-aretino-15.jpg" data-zoom-src="/Images/Spinello-Aretino/spinello-aretino-15-zoom.jpg" alt="Stories of the life of S. Benedict (north wall)">
+  <figcaption>Stories of the life of S. Benedict (north wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte_(Florence)_-_Spinello_Aretino_fresco_1.JPG">Divot</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 The north wall of the sacristy of San Miniato al Monte features four key scenes from Spinello Aretino’s Benedictine cycle, all centered on the theme of trial: temptation, internal and external corruption, the disciple’s fidelity, and miraculous salvation. This segment of the narrative takes place immediately after the monastery’s founding and serves to illustrate how Benedict’s spiritual journey is fraught with conflicts, both internal and with the outside world.
@@ -334,18 +334,17 @@ Overall, the north wall constructs a true “trial phase” of the cycle: carnal
 
 ### Stories of the life of S. Benedict (east wall)
 
-<figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-08.jpg" alt="Stories of the life of S. Benedict (east wall)">
-  <figcaption>Stories of the life of S. Benedict (east wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*Stories of the life of S. Benedict (east wall)*, 1387-88, fresco, sacristy of San Miniato al Monte, Florence.
 
 The east wall of Spinello Aretino’s cycle in the sacristy of San Miniato al Monte features four particularly significant scenes, as they depict, in succession, the inner workings of the monastic community: the departure from a corrupt environment, the welcoming of disciples, the struggle with the devil in the physical world, and the revelation of Benedict’s prophetic power in the face of political power. This section of the cycle is rich in symbolic gestures and interpersonal relationships, featuring clearly distinct characters and a narrative clarity that anticipates the modern theatrical staging of a scene.
 
-In the upper left, we see *Saint Benedict leaving the monastery of Vicovaro*, an episode in which the saint departs from a corrupt monastic community because the monks are unwilling to follow his strict rule of life. The scene marks a moment of rupture and renewal: Benedict, dressed in a simple, dark robe, breaks away from the group—sometimes accompanied by one or two disciples—while the monks remain in an attitude of hostility or rejection. Spinello accentuates the contrast between the figure of the saint—serene and determined—and the group of monks, who are more sullen and closed off in their gestures, creating a composition that dramatizes the tension between the dominant clerical-monastic tradition and the new Benedictine spirituality.
+In the upper left is *Saint Benedict leaving the monastery of Vicovaro*, an episode in which the saint departs from a corrupt monastic community because the monks are unwilling to follow his strict rule of life. The scene marks a moment of rupture and renewal: Benedict, dressed in a simple, dark robe, breaks away from the group—sometimes accompanied by one or two disciples—while the monks remain in an attitude of hostility or rejection. Spinello accentuates the contrast between the figure of the saint—serene and determined—and the group of monks, who are more sullen and closed off in their gestures, creating a composition that dramatizes the tension between the dominant clerical-monastic tradition and the new Benedictine spirituality.
 
 At the top right appears *Saint Benedict Accepts Mauro and Placido as Disciples*, a scene that marks the emotional and spiritual core of his future community. The two young men, often depicted with slender bodies and open faces, are presented to the saint by their parents or a figure of authority, in a gesture reminiscent of the offering of pueri to medieval churches. Benedict welcomes them with a gesture of blessing and fatherly care, while the composition is rendered as a small, intimate, sacramental episode in which the monastic vocation is linked to an idea of spiritual adoption. This scene is central because it foreshadows the growth of the monastery of Monte Cassino as a spiritual family, guided by a fatherly figure who knows his disciples intimately.
 
-In the lower left corner is *The Prayer of Saint Benedict*, which allows the monks to lift the stone upon which the devil sits, an episode emblematic of the struggle between grace and evil. A group of monks tries to move a large stone but fails; only when Benedict kneels and prays does the stone yield, and the demon—often depicted as a small figure or a hidden presence—is revealed. Spinello constructs a small theatrical climax here: first the monks’ struggle, then the saint’s tranquility in prayer, and finally the demon’s fall or discovery, with a scene that unfolds in three distinct moments, almost like a small three-act drama. The image is paradigmatic of Benedictine spirituality: manual labor is never merely toil, but is always intertwined with prayer and the struggle against dark forces.
+In the lower left corner is *The Prayer of Saint Benedict*, which allows the monks to lift the stone upon which the devil sits, an episode emblematic of the struggle between grace and evil. A group of monks tries to move a large stone but fails; only when Benedict kneels and prays does the stone yield, and the demon—often depicted as a small figure or a hidden presence—is revealed. Spinello constructs a small theatrical climax here: first the monks’ struggle, then the saint’s tranquility in prayer, and finally the demon’s fall or discovery, with a scene that unfolds in three distinct moments, almost like a small three-act drama. The scene is paradigmatic of Benedictine spirituality: manual labor is never merely toil, but is always intertwined with prayer and the struggle against dark forces.
 
 In the lower right corner is depicted *Saint Benedict recognizing Riggo, the sword-bearer disguised as King Totila*, the episode that heralds the confrontation with Ostrogothic power. The king sends a squire, Riggo, dressed in his cloak and insignia, to test Benedict’s prophetic ability; Benedict immediately identifies him as an impostor, revealing that he is not the true king. Spinello constructs the scene with great theatrical flair: the false king in a solemn pose at the head of an armed escort, the saint seated calmly under a portico with his arm stretched out towards him and three monks behind him, and the soldiers who bow or raise their hands in surprise. This episode is essential because it foreshadows the subsequent scene in which the genuine king kneels before Benedict, transforming a test of pride into a political humiliation and an act of spiritual recognition.
 
@@ -355,7 +354,7 @@ Overall, the east wall serves as a narrative bridge between the community’s fo
 
 <figure>
   <img src="/Images/Spinello-Aretino/spinello-aretino-09.jpg" alt="Stories of the life of S. Benedict (west wall)">
-  <figcaption>Stories of the life of S. Benedict (west wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence.</figcaption>
+  <figcaption>Stories of the life of S. Benedict (west wall), 1387-88, fresco, sacristy of San Miniato al Monte, Florence. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte_Sakristei_Fresko_Florenz-1.jpg">Rufus46</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The west wall of Spinello Aretino’s cycle in the sacristy of San Miniato al Monte concludes the central part of the narrative, with four scenes focusing on the founding of the monastery of Montecassino, its governance, miraculous protection, and prophetic revelation. This wall ties together Benedict’s early hermitic life, the building of the monastic community, and his ability to intercede with the divine to save the monks and point out the true order of things. The narrative is once again linear, didactic, and highly dramatic, but with a growing focus on architectural interiors and spatial hierarchies.
@@ -373,8 +372,8 @@ Overall, the west wall functions as the “heart” of the Order’s foundation:
 ### Road to Calvary
 
 <figure>
-  <img src="/Images/Spinello-Aretino/spinello-aretino-10.jpg" alt="Road to Calvary">
-  <figcaption>Road to Calvary, 1380-90, fresco, sacristy of Santa Croce, Florence.</figcaption>
+  <img src="/Images/Spinello-Aretino/spinello-aretino-16.jpg" data-zoom-src="/Images/Spinello-Aretino/spinello-aretino-16-zoom.jpg" alt="Road to Calvary">
+  <figcaption>Road to Calvary, 1380-90, fresco, sacristy of Santa Croce, Florence. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frescoes_in_a_side_chapel,_Basilica_of_Santa_Croce,_Florence_(3).jpg">Richard Mortel</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fresco Road to Calvary (Salita al Calvario), attributed to Spinello Aretino in the sacristy of Santa Croce in Florence, is part of the large 14th-century cycle dedicated to the Passion of Christ. The work belongs to the late-Gothic Florentine tradition and is distinguished by its strong narrative density, the dense crowd of figures, and the emphasis on the processional aspect of the scene.
@@ -394,7 +393,7 @@ Spinello uses color and the arrangement of the figures to accentuate the dramati
 
 <figure>
   <img src="/Images/Spinello-Aretino/spinello-aretino-11.jpg" alt="Madonna Enthroned with the Child and Four Saints">
-  <figcaption>Madonna Enthroned with the Child and Four Saints, 1393, tempera and gold on panel, church of Santa Maria a Quinto, Sesto Fiorentino.</figcaption>
+  <figcaption>Madonna Enthroned with the Child and Four Saints, 1393, tempera and gold on panel, church of Santa Maria a Quinto, Sesto Fiorentino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spinello_aretino,_Madonna_in_trono_col_Bambino_e_quattro_santi,_1393,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The central panel depicts the Virgin seated facing forward on a monumental throne, with the Child in her lap; the composition is solemn yet also very human, as the faces are softened and the relationship between mother and child is rendered with a certain tenderness. The frame with pointed compartments and the gold background place the painting within the international style of the late 14th century, where linear elegance, decorative refinement, and narrative clarity coexist.

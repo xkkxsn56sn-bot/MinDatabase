@@ -223,8 +223,8 @@ Around 1325, according to Kreytenberg, Giovanni produced two funerary monuments 
 Giovanni's first signed work, and his first major commission, is the sepulchral monument of Guarniero (Gualtiero) degli Antelminelli in the church of San Francesco at Sarzana. Guarniero was the young son of Castruccio Castracani, lord of Lucca; he died in 1327 while still a small child, predeceasing his father. The tomb was certainly completed after Castruccio's death, in 1327–28, as the epigraph proves.
 
 <figure>
-  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-01.jpg" alt="Tomb of Guarniero degli Antelminelli">
-  <figcaption>Tomb of Guarniero degli Antelminelli, 1327-28, Carrara marble, church of San Francesco, Sarzana.</figcaption>
+  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-01.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-01-zoom.jpg" alt="Tomb of Guarniero degli Antelminelli">
+  <figcaption>Tomb of Guarniero degli Antelminelli, 1327-28, Carrara marble, church of San Francesco, Sarzana. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_Balduccio,_Sepolcro_di_Guarnerio_degli_Antelminelli,_sec._xiv_01.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The tomb commemorates Guarniero, the ill-fated youngest son of Castruccio Castracani degli Antelminelli, lord of Lucca and imperial vicar, who died in early childhood. It was the artist's first major commission, and was certainly completed after the death of the Lucchese lord — Castruccio himself died in 1328.
@@ -250,8 +250,8 @@ Giovanni developed a distinctive, slightly mannered modelling style derived from
 ### Virgin and Child
 
 <figure>
-  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-06.jpg" alt="Virgin and Child">
-  <figcaption>Virgin and Child, 1327-28, Carrara marble, 36 × 22.2 cm, Philadelphia Museum of Art, Philadelphia.</figcaption>
+  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-11.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-11-zoom.jpg" alt="Virgin and Child">
+  <figcaption>Virgin and Child, 1327-28, Carrara marble, 36 × 22.2 cm, Philadelphia Museum of Art, Philadelphia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio,_madonna_col_bambino,_1325_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is the crowning figure from the Sarzana tomb — the Madonna that once stood in the tabernacle above the monument to Guarniero degli Antelminelli, stolen from the site and now in Philadelphia.
@@ -285,8 +285,8 @@ For that reason, it is no exaggeration to call these the years of maturity. If t
 ### The Baroncelli Tomb
 
 <figure>
-  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-02.jpg" alt="The Baroncelli Tomb">
-  <figcaption>The Baroncelli Tomb, 1328-31, Carrara marble and fresco, Basilica di Santa Croce, Florence.</figcaption>
+  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-02.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-02-zoom.jpg" alt="The Baroncelli Tomb">
+  <figcaption>The Baroncelli Tomb, 1328-31, Carrara marble and fresco, Basilica di Santa Croce, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_Balduccio,_tomba_baroncelli,_1327,_08.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The monument was commissioned by the Bandini Baroncelli, wealthy Florentine merchant-bankers, for the "wellbeing and salvation" of their souls and those of their ancestors — a purpose recorded in the inscription on the tomb itself. The chapel was founded in 1328, and the tomb is a two-sided work by Giovanni di Balduccio that pierces the chapel's entrance wall, so it reads from both the south transept and the chapel interior. This is an early Florentine example of the new Trecento funerary type — a wall-mounted monument enriched with sculptural elements — a departure from the older floor-slab tradition. Unusually, it has no conventional sarcophagus with recumbent effigy; the burial aperture is closed instead by a metal grille.
@@ -310,8 +310,8 @@ Carrara marble is the sculptural medium throughout, originally enlivened with po
 ### The San Casciano Pulpit
 
 <figure>
-  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-03.jpg" alt="The San Casciano Pulpit">
-  <figcaption>The San Casciano Pulpit, 1330s, church of Santa Maria del Prato, San Casciano Val di Pesa.</figcaption>
+  <img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-03.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-03-zoom.jpg" alt="The San Casciano Pulpit">
+  <figcaption>The San Casciano Pulpit, 1330s, church of Santa Maria del Prato, San Casciano Val di Pesa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio,_pergamo_di_san_casciano,_1330_circa,_02_annunciazione.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work is a wall-mounted pulpit (pergamo) in the former Dominican church of Santa Maria del Prato — today the Chiesa della Misericordia — a foundation of 1304 dependent on the Dominicans of Santa Maria Novella in Florence. It is one of the few works Giovanni di Balduccio signed, his second signature after Sarzana. On patronage the sources give two complementary accounts: the commission came from the Santa Maria Novella Dominicans, while the coat of arms on the surviving console points to a lay donor family — named as the Bonaccorsi in the Comune's description.
@@ -327,8 +327,8 @@ The front face is divided into two framed marble reliefs.
 - Right panel: the Virgin Annunciate. Mary is seated, veiled, her right hand drawn to her breast in a gesture of humble acceptance. The commentary of the Misericordia notes the classicism of the conception: she is posed like an enthroned Roman matron, an echo of the antique sarcophagi in the Camposanto of Pisa, and in the face the relief rises almost to full round. Before her stands a lectern with an open book, inscribed with her reply — *Ecce ancilla Domini, fiat mihi secundum verbum tuum* ("Behold the handmaid of the Lord…"). Beside the lectern is a tall vase of flowering lilies (the Marian emblem of purity), and beneath it a small architectural structure with an arched doorway — a tabernacle-like "house" evoking the Temple. A curtain is draped behind her.
 
 <figure>
-<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-05.jpg" alt="The San Casciano Pulpit">
-  <figcaption>The San Casciano Pulpit (right side), 1330s, church of Santa Maria del Prato, San Casciano Val di Pesa.</figcaption>
+<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-05.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-05-zoom.jpg" alt="The San Casciano Pulpit">
+  <figcaption>The San Casciano Pulpit (right side), 1330s, church of Santa Maria del Prato, San Casciano Val di Pesa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio,_pergamo_di_san_casciano,_1330_circa,_03_san_domenico_e_firma.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The right lateral panel shows **Saint Dominic**, founder of the Order, half-length and haloed, in the Dominican habit (white tunic, dark mantle/cappa). He holds a stem of lily in one hand — again the emblem of purity — and a book (the Rule or Gospels) in the other. The frieze above the panel carries his titulus, legible as *S(anctus) Dominicus*.
@@ -336,8 +336,8 @@ The right lateral panel shows **Saint Dominic**, founder of the Order, half-leng
 Beneath this return runs the artist's **signature** in Gothic majuscule. The core of the text reads as a standard maker's formula — *Hoc opus fecit Ioh(anne)s Balduccii … de Pisis* ("Johannes [son] of Balduccio, of Pisa, made this work"), with "magister" among the visible words. Below the inscription sits the marble console with the family shield and a foliate scroll-bracket incorporating a small carved head.
 
 <figure>
-<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-04.jpg" alt="The San Casciano Pulpit">
-  <figcaption>The San Casciano Pulpit (left side), 1330s, church of Santa Maria del Prato, San Casciano Val di Pesa.</figcaption>
+<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-04.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-04-zoom.jpg" alt="The San Casciano Pulpit">
+  <figcaption>The San Casciano Pulpit (left side), 1330s, church of Santa Maria del Prato, San Casciano Val di Pesa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio,_pergamo_di_san_casciano,_1330_circa,_01_san_pietro_martire.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The left lateral panel depicts **Saint Peter Martyr** (Peter of Verona), the Order's great martyr, likewise half-length, haloed, and in Dominican habit. He holds a book and displays the blade — the knife/cleaver of his martyrdom — his standard attribute. His inclusion is doubly apt: the church is Dominican, and this is the same saint whose great Milanese shrine, the Arca di San Pietro Martire in Sant'Eustorgio (signed 1339), Giovanni would carve a decade later. The San Casciano panel is, in effect, an early, quiet statement of a subject he would monumentalize in Lombardy.
@@ -351,8 +351,8 @@ To the same decade belongs a marble polyptych that long stood in San Domenico in
 ### Saint Petronius
 
 <figure>
-<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-07.jpg" alt="Saint Petronius">
-  <figcaption>Saint Petronius, 1332-34, Carrara marble with gilding and rich punched/incised surface ornament, Museo di Santo Stefano, Bologna.</figcaption>
+<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-07.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-07-zoom.jpg" alt="Saint Petronius">
+  <figcaption>Saint Petronius, 1332-34, Carrara marble with gilding and rich punched/incised surface ornament, Museo di Santo Stefano, Bologna. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_Balduccio,_San_Petronio,_Bologna_-_Museo_di_Santo_Stefano_-_2024-09-24_18-41-45_001.JPG">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The statue is not an independent statuette but a surviving fragment of a large dismembered marble polyptych that stood for a long time on the high altar of the Basilica of San Domenico in Bologna. It was Carlo Ludovico Ragghianti who, in 1939, first recognized that the San Petronius belonged to that San Domenico altar.
@@ -374,8 +374,8 @@ The attribution to Giovanni di Balduccio, though widely accepted and going back 
 ### Charity
 
 <figure>
-<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-08.jpg" alt="Charity">
-  <figcaption>Charity, c. 1330, white marble, 45.1 x 35.3 cm, National Gallery of Art, Washington.</figcaption>
+<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-08.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-08-zoom.jpg" alt="Charity">
+  <figcaption>Charity, c. 1330, white marble, 45.1 x 35.3 cm, National Gallery of Art, Washington. Image: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_Balduccio,_Charity,_c._1330,_NGA_46012.jpg">National Gallery of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The relief represents Charity (Caritas) — the greatest of the three theological virtues — personified as a woman, shown as a half-length figure from roughly the thighs up. She embodies the two-fold medieval definition of charity at once: love of God and love of neighbour. Her sharply upturned gaze, craning up and to the viewer's left, expresses *amor Dei*; the two small children she gathers and nourishes express *amor proximi*. This developed dual iconography is exactly the type traced in R. Freyhan's classic study of the evolution of the Caritas figure (1948), which the Gallery cites for the piece.
@@ -405,8 +405,8 @@ The reconstruction of Giovanni's earliest Milanese activity is hampered by heavy
 The Arca di San Pietro Martire in Sant'Eustorgio, the Dominican church of Milan, is Giovanni's masterpiece and the summit of his career. He worked on it assiduously, with workshop assistance, from about 1335–36, and completed it in 1339, as recorded on the monument itself.
 
 <figure>
-<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-10.jpg" alt="The Arca di San Pietro Martire">
-  <figcaption>The Arca di San Pietro Martire, 1339, white marble, Basilica di Sant'Eustorgio, Milan.</figcaption>
+<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-10.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-10-zoom.jpg" alt="The Arca di San Pietro Martire">
+  <figcaption>The Arca di San Pietro Martire, 1339, white marble, Basilica di Sant'Eustorgio, Milan. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio_e_aiuti,_arca_di_san_pietro_martire,_1336-39,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Peter of Verona (St Peter Martyr) was a Dominican friar, preacher, and inquisitor murdered by heretics near Barlassina in 1252. His canonisation was extraordinarily swift: the papal bull of Pope Innocent IV is dated 9 March 1253, and the ceremony took place on 25 March 1253 (the Feast of the Annunciation) in the piazza before the Dominican church at Perugia — some 337 days after his death, the fastest canonisation in papal history. His body was taken to Sant'Eustorgio and initially laid in a simple tomb. In 1335 the friars decided to honour him with a monument comparable to that of St Dominic in Bologna. Funds were provided by Azzone Visconti and other wealthy Milanese; the Museo di Sant'Eustorgio dates the carving to between 1336 and 1339. The body was transferred into the new sarcophagus in 1340, when the tomb stood in the nave of the church. The Arca was moved into the adjacent Renaissance Portinari Chapel in 1736 (to the choir), and to the centre of that chapel around 1875, where it remains. It was dismantled and reassembled again during the Second World War.
@@ -430,8 +430,8 @@ Given the monumentality of the work, Giovanni executed it with many workshop ass
 ### The Tomb of Azzone Visconti
 
 <figure>
-<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-09.jpg" alt="The Tomb of Azzone Visconti">
-  <figcaption>The Tomb of Azzone Visconti, 1342-46, white marble, church of San Gottardo in Corte, Milan.</figcaption>
+<img src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-09.jpg" data-zoom-src="/Images/Giovanni-di-Balduccio/giovanni-di-balduccio-09-zoom.jpg" alt="The Tomb of Azzone Visconti">
+  <figcaption>The Tomb of Azzone Visconti, 1342-46, white marble, church of San Gottardo in Corte, Milan. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Azzone_San_Gottardo_03.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 To Giovanni also belongs the funerary monument of his patron Azzone Visconti, who died in 1339, in the palatine church of San Gottardo in Corte. Kreytenberg dates it presumably to 1342–46. The tomb was commissioned by Azzone's uncles Luchino and Giovanni Visconti. Its surviving carved parts show it originally corresponded in construction to the Sarzana tomb: a sarcophagus supported by lions and surmounted by a tent-shaped baldachin ending in a tabernacle, with the effigy of Azzone above. On the front of the chest is carved a procession with the personifications of the Comune of Milan and of Gallura (the Visconti dominion), to whom pay homage ten personifications of North Italian cities, presented by their patron saints and introduced by St Ambrose at the centre. As Ascani and Novello read it, this is a manifesto of the civil and religious legitimation of Visconti power: the subject cities kneel in an act of vassalage rather than of prayer. The refinement of Giovanni's hand is visible in the detail of the clothing and the grace of the figures; the monument survives, much rearranged, in San Gottardo, with fragments also in the Castello Sforzesco.

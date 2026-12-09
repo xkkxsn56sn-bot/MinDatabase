@@ -148,8 +148,8 @@ Andrea de' Bartoli's artistic legacy begins with his collaboration on the "Canzo
 ### Allegory of Justice
 
 <figure>
-  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-01.jpg" alt="Allegory of Justice">
-  <figcaption>Allegory of Justice, before 1349 (From "Canzone delle Virtù e delle Scienze"), drawing tinted with watercolour on parchment, Ms. 599 (1426), Musée Condé, Chantilly.</figcaption>
+  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-09.jpg" alt="Allegory of Justice">
+  <figcaption>Allegory of Justice, before 1349 (From "Canzone delle Virtù e delle Scienze"), drawing tinted with watercolour on parchment, Ms. 599 (1426), Musée Condé, Chantilly. Monochrome facsimile (L. Dorez, 1904). Image: <a href="https://commons.wikimedia.org/wiki/File:La_canzone_delle_virt%C3%B9_e_delle_scienze_di_Bartolomeo_di_Bartoli_da_Bologna_-_testo_inedito_del_secolo_XIV_(IA_lacanzonedellevi00dore).pdf?page=129">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The allegorical subject matter of the "Canzone" required Andrea to visualize abstract concepts of virtue and learning, drawing upon established iconographic traditions while developing innovative compositional solutions that reflect the humanist intellectual climate of Bologna University. Each illumination in the manuscript demonstrates Andrea's ability to balance narrative clarity with decorative sophistication, creating images that function both as illustrations of the text and as independent works of art worthy of contemplation. The collaborative nature of this project establishes the de' Bartoli brothers as exemplars of the integrated approach to literary and artistic production characteristic of fourteenth-century humanist culture.
@@ -157,8 +157,8 @@ The allegorical subject matter of the "Canzone" required Andrea to visualize abs
 ### The Author Kneeling in Front of the Young Visconti Prince to Offer his Book
 
 <figure>
-  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-02.jpg" alt="The Author Kneeling in Front of the Young Visconti Prince to Offer his Book">
-  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, before 1349 (From "Canzone delle Virtù e delle Scienze"), drawing tinted with watercolour on parchment, Ms. 599 (1426), Musée Condé, Chantilly.</figcaption>
+  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-10.jpg" alt="The Author Kneeling in Front of the Young Visconti Prince to Offer his Book">
+  <figcaption>The Author Kneeling in Front of the Young Visconti Prince to Offer his Book, before 1349 (From "Canzone delle Virtù e delle Scienze"), drawing tinted with watercolour on parchment, Ms. 599 (1426), Musée Condé, Chantilly. Monochrome facsimile (L. Dorez, 1904). Image: <a href="https://commons.wikimedia.org/wiki/File:La_canzone_delle_virt%C3%B9_e_delle_scienze_di_Bartolomeo_di_Bartoli_da_Bologna_-_testo_inedito_del_secolo_XIV_(IA_lacanzonedellevi00dore).pdf?page=123">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The manuscript's preservation in the prestigious Chantilly collection testifies to its recognition as a masterpiece of medieval book art, continuing to attract scholarly attention and artistic admiration centuries after its creation. The technical excellence of Andrea's illuminations, including his sophisticated use of perspective within miniature compositions and his innovative approach to figure modeling, positions this work as a crucial link between Gothic manuscript traditions and emerging Renaissance naturalism. The iconographic programme of the manuscript, with its emphasis on intellectual virtues and classical learning, reflects the culture of the Visconti court for which the text was written. The survival of this manuscript provides crucial evidence for understanding Andrea's artistic development and his role within the sophisticated patronage networks of his time.
@@ -167,7 +167,7 @@ The manuscript's preservation in the prestigious Chantilly collection testifies 
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-03.jpg" alt="Crucifix">
-  <figcaption>Crucifix, c. 1370, tempera and gold on panel, 206 x 152 cm, Museo della Città “Luigi Tonini”, Rimini.</figcaption>
+  <figcaption>Crucifix, c. 1370, tempera and gold on panel, 206 x 152 cm, Museo della Città “Luigi Tonini”, Rimini. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_da_Bologna,_Crocifisso,_1370_ca._01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is a *croce dipinta sagomata* — a shaped painted crucifix of the type that hung above altars or on rood-screens in Italian churches through the Trecento. The panel is cut to the outline of the cross itself, with the four terminals expanded into cusped, star-shaped medallions (*tabelloni*) that carry the accompanying figures. The panel follows the standard developed programme of the mature painted cross: the dead Christ at the crossing, the two mourners on the arms, the blessing Redeemer at the summit, and a further figure at the foot.
@@ -188,7 +188,7 @@ The work is tempera and gold leaf on a wooden panel, with the gold ground tooled
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-04.jpg" alt="Our Lady of Humility">
-  <figcaption>Our Lady of Humility, 1372, tempera and gold on panel, 175 × 92 cm, Pinacoteca Parrocchiale, Corridonia.</figcaption>
+  <figcaption>Our Lady of Humility, 1372, tempera and gold on panel, 175 × 92 cm, Pinacoteca Parrocchiale, Corridonia. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_da_bologna,_madonna_dell%27umilt%C3%A0,_1372,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This signed and dated Corridonia panel of 1372 is, together with the Fermo polyptych of 1369, one of the two firm anchors on which the artistic identity of Andrea de' Bartoli has traditionally been reconstructed. Both are inscribed *de Bononia natus Andreas*, and it is this signing "Andrea da Bologna" whom the received tradition equates with the documented Andrea de' Bartoli — the Bolognese painter-illuminator in the service of Cardinal Albornoz. It was precisely against these two secure panels that [Roberto Longhi](/scholars.html#longhi-roberto) questioned the equation, proposing that "Andrea da Bologna" and "Andrea de' Bartoli" may be two distinct painters of the later Trecento. His doubt rested on the stylistic distance between the frescoes documented to de' Bartoli (Assisi and the Pavia–Visconti orbit) and these signed panels — a divergence some critics have been reluctant to accommodate within a single hand. The corpus is nonetheless still catalogued under one artist, even as Longhi's separation leaves the attribution an open question.
@@ -227,7 +227,7 @@ By 1372 Andrea, Bolognese-trained in the orbit of Vitale da Bologna, had been wo
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-05.jpg" alt="Virgin and Child with Angels">
-  <figcaption>Virgin and Child with Angels, c. 1360, tempera and gold on panel, Pinacoteca Nazionale di Bologna.</figcaption>
+  <figcaption>Virgin and Child with Angels, c. 1360, tempera and gold on panel, Pinacoteca Nazionale di Bologna. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_de%27_bartoli_(attr.),_madonna_col_bambino_e_angeli,_1360_ca.,_forse_da_convento_della_carit%C3%A0_(bo).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 It is a small portable folding triptych — three sharply gabled (cuspidate) panels joined by metal hinges (visible along the inner edges), tempera and gold on panel, designed to close for travel or private devotion. The inventory number 351 is painted in red at the lower right of the right wing. All three fields are set against burnished gold, tooled and punched in the gables with fine scroll and dot patterns.
@@ -240,10 +240,9 @@ At the foot of each wing, the angels become musicians — the *concerto angelico
 
 ### The Archangel Michael
 
-<figure>
-  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-07.jpg" alt="The Archangel Michael">
-  <figcaption>The Archangel Michael, 1355-59, tempera and gold on panel, Private collection.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*The Archangel Michael*, 1355-59, tempera and gold on panel. Private collection.
 
 The panel sits in an elaborate carved and gilded Gothic tabernacle frame — a steep crocketed gable with scrolling foliate finials at the shoulders and a foliate boss at the apex, over a cusped ogival arch that springs from twisted (barley-sugar) colonnettes, all on a moulded base. Behind the figure the gold ground is tooled and punched with a pointed-arch niche pattern that frames the saint like an architectural canopy. This kind of fully worked tabernacle setting, with the *all'antica* armour, gives the whole thing a distinctly courtly, late-Gothic sumptuousness.
 
@@ -269,7 +268,7 @@ The fragmentary frescoes that survive in the castle chapel include religious sub
 
 <figure>
   <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-06.jpg" alt="Christ Blessing">
-  <figcaption>Christ Blessing, c. 1365, fresco, Castello Visconteo, Pavia.</figcaption>
+  <figcaption>Christ Blessing, c. 1365, fresco, Castello Visconteo, Pavia. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Musei_civici_pavia2.jpg">FabioRomanoni</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The commission also included two standing saints, identified as Saint Stephen and Saint Leonard, painted on the pier supports of the chapel arcade, demonstrating Andrea's ability to integrate figure painting with architectural elements in a manner that enhances the spatial coherence of the ensemble. The presence of other distinguished artists at the Pavia court, including works attributed to *Giusto de' Menabuoi* and later contributions by *Michelino da Besozzo* and *Gentile da Fabriano*, places Andrea's work within a chronological sequence of artistic campaigns that transformed the castle into a showcase of contemporary painting. The survival of these frescoes, despite the castle's partial destruction in 1525, provides valuable evidence for the quality and character of Andrea's mature style and his ability to compete successfully within the most demanding artistic environments of his time. The integration of Andrea's religious subjects within the broader decorative program of the castle demonstrates the sophisticated approach to artistic planning that characterized major fourteenth-century commissions, where individual artists contributed to unified aesthetic visions. The Pavia commission established Andrea's reputation beyond the ecclesiastical sphere and demonstrated his ability to satisfy the cultural ambitions of secular patrons while maintaining his distinctive artistic identity.
@@ -282,10 +281,7 @@ Andrea's fresco cycle depicts scenes from the life of Saint Catherine of Alexand
 
 ### The Martyrdom of Saint Catherine of Alexandria
 
-<figure>
-  <img src="/Images/Andrea-de-Bartoli/andrea-de-bartoli-08.jpg" alt="The Martyrdom of Saint Catherine of Alexandria">
-  <figcaption>The Martyrdom of Saint Catherine of Alexandria, 1368, fresco, Chapel of Saint Catherine, Lower Church of San Francesco, Assisi.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The technical execution of these frescoes demonstrates Andrea's mastery of the monumental scale, with figure modeling that shows sophisticated understanding of light and shadow while maintaining the decorative elegance characteristic of his manuscript illumination background. The architectural settings within the frescoes reveal Andrea's growing command of perspectival space, creating convincing interior environments that enhance the narrative impact while demonstrating his familiarity with contemporary developments in Tuscan painting. The survival of these frescoes within the prestigious context of the Basilica of San Francesco ensures their continued accessibility to scholars and pilgrims, maintaining Andrea's presence within one of Europe's most important pilgrimage destinations. The integration of these frescoes with the broader decorative program of the Lower Church, which includes works by Pietro Lorenzetti, Simone Martini, and other masters, demonstrates Andrea's ability to hold his own within the most demanding artistic company while contributing to the unified sacred environment that makes Assisi a pinnacle of medieval religious art.
 

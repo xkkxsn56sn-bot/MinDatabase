@@ -4616,6 +4616,76 @@
       "sha256": "b6e81ff2e61c10e68cd68453eafeff8718b1b5aeb56d83fe52c30cbea09e0bb6"
     },
     {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-01-zoom.jpg",
+      "width": 1448,
+      "height": 3000,
+      "bytes": 877931,
+      "sha256": "3bd34e4e84d1008dc6309d5fa37e34c9f76404e554c3344205e5a3bc4a169497"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-02-zoom.jpg",
+      "width": 1161,
+      "height": 2949,
+      "bytes": 1018409,
+      "sha256": "5190ecfe0ad524cddfc1de768c1a76e787c740b250f6c85f4918b908feaa7bf0"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-03-zoom.jpg",
+      "width": 3000,
+      "height": 2235,
+      "bytes": 1153877,
+      "sha256": "8f58061d8c8000084c46e2c67b4c1d11ce2617efe3ca6dc510030faae84eb972"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-04-zoom.jpg",
+      "width": 2798,
+      "height": 3000,
+      "bytes": 1187210,
+      "sha256": "92d000cf1bae75f39972e153f564a895fc70f2b29530e18ceb896d91995d3ac3"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-05-zoom.jpg",
+      "width": 1706,
+      "height": 3000,
+      "bytes": 867008,
+      "sha256": "84adaea38b3b04ccf58a6509499fdafb91aab762d3a500b4678b49284fbae344"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-07-zoom.jpg",
+      "width": 1522,
+      "height": 3000,
+      "bytes": 500592,
+      "sha256": "cd41df5aa55906217d60768a94bcf773fd357f2079c3327b5f2a77108e9c6dd7"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-08-zoom.jpg",
+      "width": 2291,
+      "height": 3000,
+      "bytes": 1513226,
+      "sha256": "24403b65eb4794da48ec73005c6713a48de7f668191926497b0c6b3eddb67abb"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-09-zoom.jpg",
+      "width": 3000,
+      "height": 1999,
+      "bytes": 820031,
+      "sha256": "88b62a46214828cc65137255b192456cb3f0e41a906cf48105f5ad5d9397b287"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-10-zoom.jpg",
+      "width": 1792,
+      "height": 3000,
+      "bytes": 1067932,
+      "sha256": "f866be2a8b5db274418dbeff2a298bb38d3047482c782dc866c8dfb60f27f939"
+    },
+    {
+      "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-11-zoom.jpg",
+      "width": 1109,
+      "height": 2298,
+      "bytes": 456840,
+      "sha256": "371716a19cbb012bbc8b94ed740fabac929f205b8e6d91988fecad2030078e19"
+    },
+    {
       "path": "Images/Giovanni-di-Nicola-da-Pisa/giovanni-di-nicola-da-pisa-01-zoom.jpg",
       "width": 1225,
       "height": 457,
@@ -5491,6 +5561,13 @@
       "sha256": "fdaec7b5384c432d813e9aba6639acbba7a498534a2008259ae3ebdcd634bb12"
     },
     {
+      "path": "Images/Jacopo-del-Pellicciaio/pellicciaio-11-zoom.jpg",
+      "width": 2977,
+      "height": 3000,
+      "bytes": 1386574,
+      "sha256": "214898b1dca634482106b6f43be6004b962abd8d2ff4086a0eb2e0e1bf9d6c7d"
+    },
+    {
       "path": "Images/Liber-Divinorum-Operum/liber-divinorum-operum-f001v-zoom.jpg",
       "width": 1091,
       "height": 1590,
@@ -6112,6 +6189,48 @@
       "height": 1100,
       "bytes": 264559,
       "sha256": "61e23bc6457451c29251101a0c396110e571b436c6e03188cb705251af8c3382"
+    },
+    {
+      "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-25-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1024463,
+      "sha256": "0a94afab65e57582a1954ca019ac4e3e01a9cf7d3807e0cbf0f19f9de3eaf71a"
+    },
+    {
+      "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-26-zoom.jpg",
+      "width": 2283,
+      "height": 3000,
+      "bytes": 1333670,
+      "sha256": "b6a5b41dc7be7bc39f2ae99b841e6bd1dc6b532e7ec54348ae5184b015673dc4"
+    },
+    {
+      "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-27-zoom.jpg",
+      "width": 2471,
+      "height": 3000,
+      "bytes": 1583869,
+      "sha256": "b6f075ee547968272cb31c551be7b63000d85d10c689d3bc297e072178abb2e9"
+    },
+    {
+      "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-28-zoom.jpg",
+      "width": 2144,
+      "height": 2232,
+      "bytes": 1423323,
+      "sha256": "695fe4eb5030558fb5105445bafeaaa9168d7572019708792094fa2d06935517"
+    },
+    {
+      "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-29-zoom.jpg",
+      "width": 3000,
+      "height": 2641,
+      "bytes": 1655334,
+      "sha256": "d16b768e11db7831ad39b7d9c1ff3f53051b6604f08bb4b6f55e8f4c62a2f4fc"
+    },
+    {
+      "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-30-zoom.jpg",
+      "width": 3000,
+      "height": 2032,
+      "bytes": 1643426,
+      "sha256": "3ac4ecd51ff414eb24a4f4b06cfdbc1858bc3eed74096fdfb2c2bef2f19118a5"
     },
     {
       "path": "Images/Luca-di-Tomme/luca-di-tomme-30-zoom.jpg",
@@ -7521,6 +7640,13 @@
       "sha256": "3a20e27ce2f6415b6afae6a71c8ff9cda5a9e6fdd63b3479488674ef57266bd8"
     },
     {
+      "path": "Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-10-zoom.jpg",
+      "width": 1128,
+      "height": 2920,
+      "bytes": 425926,
+      "sha256": "2e5ba85bb155a7e123ed09d56d48a7e348f1cc0134dd3d9aecc7969ed8d02ed7"
+    },
+    {
       "path": "Images/Maestro-dei-Mesi/maestro-dei-mesi-12-zoom.jpg",
       "width": 1690,
       "height": 3000,
@@ -8611,6 +8737,13 @@
       "height": 2000,
       "bytes": 743011,
       "sha256": "e54851f25274e447992b1d027f5dca288f0c33b41276376b3d236ab1d2830036"
+    },
+    {
+      "path": "Images/Maestro-di-Campodonico/maestro-di-campodonico-09-zoom.jpg",
+      "width": 3000,
+      "height": 1720,
+      "bytes": 1111053,
+      "sha256": "b728c66fa160973f059b5321c28a108156d0d9dc12ad7b47123e196c22c80855"
     },
     {
       "path": "Images/Maestro-di-Panzano/maestro-di-panzano-01-zoom.jpg",
@@ -13938,6 +14071,48 @@
       "height": 357,
       "bytes": 273236,
       "sha256": "8c6bbe7fde86cbe2a3b70a87617ae7d1f510fa87d3855544579595f1307b9395"
+    },
+    {
+      "path": "Images/Spinello-Aretino/spinello-aretino-12-zoom.jpg",
+      "width": 1180,
+      "height": 2956,
+      "bytes": 637687,
+      "sha256": "adce69328927fe30584de3a451d541edd6711c6877a42a0117994801b763be98"
+    },
+    {
+      "path": "Images/Spinello-Aretino/spinello-aretino-13-zoom.jpg",
+      "width": 1767,
+      "height": 1849,
+      "bytes": 565279,
+      "sha256": "a56a66a76534923ab4df68387097428871881022d0af608fdb180d807a0e2621"
+    },
+    {
+      "path": "Images/Spinello-Aretino/spinello-aretino-14-zoom.jpg",
+      "width": 3000,
+      "height": 2094,
+      "bytes": 1560272,
+      "sha256": "7a54e263782618cbae434b47999dfc903bec793558d6b08de95d3342c3ab8e4f"
+    },
+    {
+      "path": "Images/Spinello-Aretino/spinello-aretino-15-zoom.jpg",
+      "width": 2220,
+      "height": 1962,
+      "bytes": 1042094,
+      "sha256": "49ec11cd3b19a630aa291ab6481baad168673920bd53e3f708a0c746fb2fe85f"
+    },
+    {
+      "path": "Images/Spinello-Aretino/spinello-aretino-16-zoom.jpg",
+      "width": 3000,
+      "height": 2173,
+      "bytes": 1466190,
+      "sha256": "7f1e4d5738eecfdf960a3d7c0e7e830c290d091742a4a8150a093402de9aff7c"
+    },
+    {
+      "path": "Images/Spinello-Aretino/spinello-aretino-17-zoom.jpg",
+      "width": 2496,
+      "height": 2048,
+      "bytes": 1055277,
+      "sha256": "411930ad854379961ec035d2e41eae854c5abb3c7be051c726256bdd4c3d797e"
     },
     {
       "path": "Images/Spoleto-Cathedral/spoleto-cathedral-01-zoom.jpg",

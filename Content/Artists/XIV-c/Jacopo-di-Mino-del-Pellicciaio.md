@@ -203,7 +203,7 @@ Against this background of loss, two works stand as the immovable anchors of the
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-01.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child ("Madonna del cardellino"), signed "Jacobus Mini de Senis" and dated 1342 (or 1344), tempera and gold on panel, Sarteano, church of San Martino, Sala d'arte "Domenico Beccafumi".</figcaption>
+  <figcaption>Madonna and Child ("Madonna del cardellino"), signed "Jacobus Mini de Senis" and dated 1342 (or 1344), tempera and gold on panel, Sarteano, church of San Martino, Sala d'arte "Domenico Beccafumi". Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_Mino_del_Pellicciaio,_Madonna_col_Bambino,_1342_o_1344,_dalla_chiesa_di_San_Martino_in_foro,_poi_in_San_Francesco.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first is a panel of the Madonna and Child at Sarteano, a town in the southern Sienese contado. Painted for the medieval church of San Martino in Foro — demolished in 1841 — it is today displayed in the nineteenth-century church of San Martino (also documented as Santi Martino e Vittoria), within the Sala d'arte "Domenico Beccafumi" that gathers the artistic patrimony of the town's churches. It bears the signature "Jacobus Mini de Senis" together with a painted date read as 1342. The signature is secure; the date, however, carries a genuine philological caveat that responsible scholarship has always acknowledged: the final characters are damaged, and some doubt about the exact reading persists, so that the panel is generally cited as of 1342 but occasionally proposed as of 1344. The prudent position is that it is signed and datable to the early-to-mid 1340s, with 1342 the most probable reading. This work, popularly called the Madonna del cardellino from the bird clasped in the Child's hand, is the foundation of our knowledge of Jacopo's early manner.
@@ -218,7 +218,7 @@ The two motifs together give the image its quiet doctrinal charge: the bird and 
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-02.jpg" alt="Mystic Coronation of Saint Catherine of Alexandria, with Saints Mary Magdalene, Lucy, and Agnes, between Saints Anthony Abbot and Michael the Archangel">
-  <figcaption>Mystic Coronation of Saint Catherine of Alexandria, with Saints Mary Magdalene, Lucy, and Agnes, between Saints Anthony Abbot and Michael the Archangel, 1362, tempera and gold on panel, Siena, Pinacoteca Nazionale.</figcaption>
+  <figcaption>Mystic Coronation of Saint Catherine of Alexandria, with Saints Mary Magdalene, Lucy, and Agnes, between Saints Anthony Abbot and Michael the Archangel, 1362, tempera and gold on panel, Siena, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_mino_del_pellicciaio,_incoronazione_di_s._caterina_d%27alessandria_e_santi,_1362.JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second fixed point is a triptych, signed and dated 1362, representing the mystic Coronation of Saint Catherine of Alexandria — the Child, from the Virgin's lap, places a crown upon the kneeling saint's head — accompanied in the central panel by Saints Mary Magdalene, Lucy, and Agnes, and flanked on the wings by Saints Anthony Abbot and Michael the Archangel. (The DBI describes the scene as the *Sposalizio*, the Mystic Marriage; the cataloguing tradition and the iconography itself favour the cognate scene of the Coronation.)
@@ -307,7 +307,7 @@ It was also Bellosi who advanced the estimate of Jacopo's quality that has becom
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-03.jpg" alt="Coronation of the Virgin with Eleven Angels">
-  <figcaption>Coronation of the Virgin with Eleven Angels, central compartment of a dismembered polyptych, tempera and punched gold leaf on panel, mid-fourteenth century, Montepulciano, Museo Civico–Pinacoteca Crociani (Palazzo Neri Orselli).</figcaption>
+  <figcaption>Coronation of the Virgin with Eleven Angels, central compartment of a dismembered polyptych, tempera and punched gold leaf on panel, mid-fourteenth century, Montepulciano, Museo Civico–Pinacoteca Crociani (Palazzo Neri Orselli). Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Coronation_of_Virgin_Jacopo_di_mino_Montepulciano.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 No single work illustrates the vicissitudes of Jacopo's critical fortune better than the great panel of the Coronation of the Virgin now in the Museo Civico–Pinacoteca Crociani at Montepulciano. Its attributional history is a compressed history of Sienese connoisseurship itself, and it deserves detailed treatment.
@@ -330,7 +330,7 @@ The current attribution to Jacopo commands wide acceptance, and the museum prese
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-04.jpg" alt="Madonna and Child enthroned between two angels (Madonna 'Belverde')">
-  <figcaption>Taddeo di Bartolo (formerly attributed to Jacopo di Mino del Pellicciaio), Madonna 'Belverde' — Madonna and Child Enthroned between Two Angels, c. 1405, tempera on gold ground on panel, 150.7 × 65.7 cm, Siena, Basilica di Santa Maria dei Servi.</figcaption>
+  <figcaption>Taddeo di Bartolo (formerly attributed to Jacopo di Mino del Pellicciaio), Madonna 'Belverde' — Madonna and Child Enthroned between Two Angels, c. 1405, tempera on gold ground on panel, 150.7 × 65.7 cm, Siena, Basilica di Santa Maria dei Servi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_mino_del_pellicciaio_o_taddeo_di_bartolo,_madonna_del_belvedere_(col_bambino_in_trono_tra_due_angeli),_1364_o_1405_ca.,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 If the Montepulciano *Coronation* illustrates the instability of purely stylistic attribution, the case of the so-called Madonna 'Belverde' in the Sienese church of Santa Maria dei Servi (the Basilica di San Clemente) illustrates an even subtler danger: the danger of over-reading a document. It is a case that repays close attention, because it has been the source of a persistent and instructive error.
@@ -367,7 +367,7 @@ Beyond the two signed panels and the disputed masterpieces, the reconstructed ea
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-05.jpg" alt="Madonna and Child with Saints John the Baptist and John the Evangelist">
-  <figcaption>Madonna and Child with Saints John the Baptist and John the Evangelist; in the crownings, the Annunciation, Paired Apostles, and Angels, c. 1340s, tempera and gold leaf on panel, church of San Francesco at Sarteano.</figcaption>
+  <figcaption>Madonna and Child with Saints John the Baptist and John the Evangelist; in the crownings, the Annunciation, Paired Apostles, and Angels, c. 1340s, tempera and gold leaf on panel, church of San Francesco at Sarteano. Retouched for this page (background darkened, hanging lamp removed). Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_Mino_del_Pellicciaio,_Madonna_col_Bambino,_San_Giovanni_Battista_e_San_Giovanni_Evangelista.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The triptych presents itself as a compact aedicular ensemble: three gabled panels, each crowned by its own stepped entablature-like cornice — a carpentry whose somewhat anomalous, architectonic character suggests reworking or remounting at a later date, though only direct examination could confirm it. In the central panel the Virgin, in a deep blue mantle drawn over a white veil and crimson robe, holds the Child on her right arm; he reaches up with both hands to clutch the edge of her veil at the breast — a gesture of instinctive, almost grasping infantile intimacy that belongs squarely to the Lorenzettian repertory of maternal naturalism, and that links this panel closely to the signed *Madonna del cardellino* of 1342 painted for the same town.
@@ -384,7 +384,7 @@ The second work meriting comment is the group of frescoes at Sarteano and Ascian
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-06.jpg" alt="The Annunciation: The Archangel Gabriel and the Virgin Annunciate">
-  <figcaption>The Annunciation: The Archangel Gabriel and the Virgin Annunciate, devotional diptych, undated, tempera and gold on panel, Fiesole, Museo Bandini.</figcaption>
+  <figcaption>The Annunciation: The Archangel Gabriel and the Virgin Annunciate, devotional diptych, undated, tempera and gold on panel, Fiesole, Museo Bandini. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_mino_del_pellicciaio,_annunciazione,_1342-50_ca,_dittico_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The two small panels, each in its engaged gilt moulding, form a portable diptych of the Annunciation divided across the physical gap between them — a format in which the very space between the leaves becomes the charged interval that the angelic salutation must cross. On the left leaf Gabriel alights on one knee in pure profile, his great wing still raised from flight, clad in a grey-blue patterned tunic beneath a mantle of orange-gold damask whose hem whips behind him with the momentum of his arrival; his right hand rises in address, while his left holds out a dark leafy branch that reads as the olive of Sienese usage — the emblem, since Simone Martini's Uffizi altarpiece of 1333, of the peace announced to Mary, and a deliberately Sienese alternative to the Florentine lily.
@@ -399,7 +399,7 @@ Perkins attributed the "piccolo dittico" to Niccolò di Buonaccorso in 1918, and
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-07.jpg" alt="Coronation of the Virgin with Music-Making Angels; below, Scenes of the Martyrdom of a Female Saint (Victoria?)">
-  <figcaption>Coronation of the Virgin with Music-Making Angels; below, Scenes of the Martyrdom of a Female Saint (Victoria?), fresco ensemble from the ruined pieve of Santa Vittoria (?), Sarteano, church of San Francesco.</figcaption>
+  <figcaption>Coronation of the Virgin with Music-Making Angels; below, Scenes of the Martyrdom of a Female Saint (Victoria?), fresco ensemble from the ruined pieve of Santa Vittoria (?), Sarteano, church of San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_mino_del_pellicciaio,_incoronazione_della_vergine,_martirio_di_una_santa,_annunciazione,_xiv_secolo_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Within a walled-up arch whose exposed brickwork bears witness to the wartime injuries and subsequent consolidations of the building, the lunette preserves a Coronation of the Virgin of pronounced courtly refinement. Christ, in a pale blue mantle sown with stars over a gold-banded tunic, turns to set the crown upon the Virgin, who inclines toward him with crossed hands, wrapped in a white mantle worked throughout with a delicate dark palmette brocade; behind the pair stretches a cloth of honour of flaming vermilion damask, and beneath their feet runs a pavement of cosmatesque inlay. Six angels attend the ceremony in symmetrical wings — at the left one bows a vielle while two clasp their hands in prayer; at the right two adore and one sounds a lute — their haloes forming twin constellations against the red ground.
@@ -410,7 +410,7 @@ An ornamental frieze of rosettes and lozenges separates the lunette from the low
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-08.jpg" alt="Maestà (Madonna and Child Enthroned)">
-  <figcaption>Maestà (Madonna and Child Enthroned), detached fresco from the cloister of the convent of San Francesco, before 1396, Siena, Basilica di San Francesco, first transept chapel.</figcaption>
+  <figcaption>Maestà (Madonna and Child Enthroned), detached fresco from the cloister of the convent of San Francesco, before 1396, Siena, Basilica di San Francesco, first transept chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_Mino_del_Pellicciaio,_madonna_col_bambino_in_trono,_ante_1396.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Set within the black-and-white striped marble revetment of the basilica, the fresco presents the Virgin enthroned in strict frontality upon a throne of astonishing architectural ambition: a polychrome Gothic aedicule in white and red, its tall crocketed pinnacles and gabled canopy rising against a deep blue ground strewn with gilt stars, its arms and base inlaid with cosmatesque ornament and crowned by slender finials — less a seat than a miniature cathedral, translating into paint the language of Sienese marble furniture.
@@ -423,7 +423,7 @@ The wide ornamental border that encloses the whole, with its candelabra of acant
 
 <figure>
   <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-09.jpg" alt="Polyptych of the Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis">
-  <figcaption>Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis; in the pinnacles, the Crucifixion with the Virgin, Saint John the Evangelist, and the Magdalene, and Half-Length Saints, cusped polyptych, tempera and gold on panel, Siena, Pinacoteca Nazionale.</figcaption>
+  <figcaption>Madonna and Child with Saints Clare, John the Baptist, Augustine, and Francis; in the pinnacles, the Crucifixion with the Virgin, Saint John the Evangelist, and the Magdalene, and Half-Length Saints, cusped polyptych, tempera and gold on panel, Siena, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_mino_del_pellicciaio,_madonna_col_bambino_e_santi.JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The polyptych survives with its full carpentry — five gabled compartments under crocketed cusps, slender pinnacles, twisted colonnettes, and a continuous moulded base — so that it still reads as the miniature golden façade its makers intended. At the centre the Virgin, in a deep blue mantle open over a red robe, holds the Child wrapped in a gold-brocaded mantle; he clasps a small bird to his chest with one hand and with the other displays an unfurled cartellino inscribed
@@ -439,8 +439,8 @@ The polyptych in the Siena Pinacoteca is also worth pausing over, both because i
 ### Mystic Marriage of Saint Catherine of Alexandria, with Saint Ansanus and Angels; on the wings, Saints Mary Magdalene and Elizabeth of Hungary (?); in the pinnacles, the Annunciation and the Blessing Redeemer
 
 <figure>
-  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-10.jpg" alt="Portable triptych of the Mystic Marriage of Saint Catherine of Alexandria">
-  <figcaption>Mystic Marriage of Saint Catherine of Alexandria, with Saint Ansanus and Angels; on the wings, Saints Mary Magdalene and Elizabeth of Hungary (?); in the pinnacles, the Annunciation and the Blessing Redeemer, portable triptych, 1355–60, tempera and gold on panel, Perugia, Galleria Nazionale dell'Umbria.</figcaption>
+  <img src="/Images/Jacopo-del-Pellicciaio/pellicciaio-11.jpg" data-zoom-src="/Images/Jacopo-del-Pellicciaio/pellicciaio-11-zoom.jpg" alt="Portable triptych of the Mystic Marriage of Saint Catherine of Alexandria">
+  <figcaption>Mystic Marriage of Saint Catherine of Alexandria, with Saint Ansanus and Angels; on the wings, Saints Mary Magdalene and Elizabeth of Hungary (?); in the pinnacles, the Annunciation and the Blessing Redeemer, portable triptych, 1355–60, tempera and gold on panel, Perugia, Galleria Nazionale dell'Umbria. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_di_mino_del_pellicciaio,_trittico_portatile,_1370-90_ca.,_da_s._domenico_a_perugia.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The little triptych survives complete with its hinged wings and crocketed central gable, a portable altar whose modest scale belies the density of its programme. In the central panel the Virgin, seated in a mantle of deep blue-green sown with gold stars over a red robe, supports the Child on her knee as he leans across to slip the ring onto the finger of Saint Catherine — here the Mystic Marriage proper, ring and all, where the Siena triptych of 1362 gives the cognate Coronation.

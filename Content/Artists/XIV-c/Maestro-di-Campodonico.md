@@ -135,10 +135,9 @@ Together they are the core of the master's catalogue. The Crucifixion is his onl
 
 ### The Crucifixion of San Biagio in Caprile (1345): Grief, Stone and Light
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-01.jpg" alt="Detached fresco of the Crucifixion under a round arch: Christ on the cross against a dark blue sky, God the Father in a red circular glory above, the fainting Virgin supported by holy women at left, the Magdalene embracing the cross, Saint John and Longinus at right, a Gothic inscription below.">
-  <figcaption>Crucifixion, 1345, detached fresco, 450 × 398 cm, from the abbey of San Biagio in Caprile, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*Crucifixion*, 1345, detached fresco, 450 × 398 cm, from the abbey of San Biagio in Caprile, Fabriano, Pinacoteca Civica "Bruno Molajoli".
 
 The official catalogue record provides a useful inventory from which to begin. It lists Christ crucified, the Virgin, Mary Magdalene, John the Evangelist, Longinus, the holy women, God the Father, angels, a number of unnamed male figures, a horse and a rocky landscape, and it identifies as attributes the cross, Longinus's lance, a sword and the chalices held by the angels. It records no donor, and none is to be seen in the painting: the patron is present only in the words of the inscription, which commemorates the abbot without portraying him.
 
@@ -147,11 +146,6 @@ The image occupies a round-headed field enclosed within a painted frame. The out
 The upper zone is dominated by a large circular glory with a deep red rim, within which a figure extends its arms. This is the God the Father of the catalogue, though he is now badly worn and his head almost entirely lost. The written sources leave open whether he was framed by a mandorla; the painting itself settles the question, for the glory is a full circle rather than the almond-shaped form. On either side of it, two groups of haloed figures stand upon the clouds, those at the left in rose and red garments crossed by pale bands, among them at least one bearded head, those at the right in paler greens and creams. The abrasion of the surface forbids any secure identification, and they may be angels, saints or prophets; whatever their identity, they compose a heavenly court that presides over the sacrifice enacted below.
 
 In the lower zone the body of Christ rises from the rocks of Golgotha against a sky that the Pinacoteca describes as monochrome and "almost timeless", a field of dense, dark blue without a horizon. The museum's account insists on the extreme anatomical tension of the body, on its lean musculature and on its translucent, almost transfigured flesh, and the painting bears out each of these observations. The arms are stretched almost level along the crossbar and the head sinks towards the right shoulder; the abdomen is drawn in, the ribs are exposed, and the crossed feet are fixed by a single nail. The flesh is a pale, almost greenish white, and a transparent loincloth, fluttering to one side, supplies the only movement in an otherwise motionless figure. Anyone familiar with the Crucifixions of the Lower Church at Assisi will recognise the type. This is not the serenely sagging Christ of the older Giottesque formula but a body whose weight and strain are registered in the tension of the arms and the ribcage.
-
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-02.jpg" alt="Detached fresco of the Crucifixion under a round arch: Christ on the cross against a dark blue sky: detail of the whole fresco">
-  <figcaption>Crucifixion (detail), 1345, detached fresco, 450 × 398 cm, from the abbey of San Biagio in Caprile, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
 
 Small angels circle the cross. One at the right, with golden wings, holds a bowl towards Christ's left hand, while another, robed in white, hovers at the left. These are the chalice-bearing angels named in the catalogue, gathering the blood from the wounds, and the eucharistic motif binds the painted sacrifice to the Mass celebrated at the altar beneath it. The sky also contains two details that the written sources pass over. At the right, level with the angels, two white letters can be made out, apparently "PO". They form no part of the inscription below, and on the present evidence their meaning cannot be established: they may be the remnant of a lost painted text or a later mark, and neither possibility can be confirmed without direct examination of the surface. Near both edges of the sky, moreover, float pale and barely legible figures and shapes, which may be all that survives of the horse and of the other figures recorded in the catalogue but no longer clearly readable.
 
@@ -185,10 +179,7 @@ The Galleria appears in the lenders' list as the source of the Crucifixion, and 
 
 The second group from San Biagio is a niche, also on deposit in Fabriano. The ICCD records it as inventory 1990 D 13, State property, under the Galleria Nazionale delle Marche, and dates it 1345. That date comes from its link to the Crucifixion, not from any inscription on the niche, so it should read "c. 1345". The attribution goes back to the 1915 survey and to *L'arte nelle Marche* (1929), and no one disputes it.
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-03.jpg" alt="Detached round-arched painted niche: an Annunciation with the kneeling angel at left and the Virgin in a slender pavilion at right, separated by a blank window; badly damaged Flagellation fragments below; bishop and monk saints on the side walls; quatrefoils with saints in the arch.">
-  <figcaption>Annunciation, Flagellation, Enthroned Saint and Saints, 1345, detached fresco, 339 × 249 × 61 cm, from the abbey of San Biagio in Caprile, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The niche is a complete painted space. The museum has kept its three-dimensional form, mounting it on a dark plinth so that the visitor stands in front of it as the monks once did. It is 339 cm high, 249 cm wide and 61 cm deep, and it has a round head. Every surface is painted: the back wall, the curved intrados of the arch, and the side walls. This is rare for a detached fresco. The group of paintings stays a single architectural object and does not break into separate images, so the relations the painter set up between the walls can still be read.
 
@@ -208,10 +199,9 @@ The niche is also a document of the programme that surrounded the 1345 Crucifixi
 
 ### The Archangel Gabriel: Weight, Colour and the Word
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-05.jpg" alt="Fresco of the archangel Gabriel kneeling in profile to the right, in a rose-red robe with a turquoise sash, large pink wings open behind him, one hand raised in a speaking gesture, against a dark ground within an orange frame.">
-  <figcaption>The Archangel Gabriel, detail of the Annunciation in the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*The Archangel Gabriel*, detail of the Annunciation in the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
 
 Gabriel kneels in the left field of the lunette, in strict profile, turned towards the Virgin across the window. The field is a tall rectangle cut into the curve of the arch, with an orange border that steps around the painted corbel at lower left. Above it, a triangular spandrel on an ochre ground is filled with a large, stylised leafy ornament. The angel occupies almost the whole lower part of the field, and his mass seems to press against the frame.
 
@@ -231,10 +221,9 @@ The figure belongs to the Giottesque tradition of solid, weighty angels, as seen
 
 ### The Virgin Annunciate: Humility in a Fragile Pavilion
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-04.jpg" alt="Fresco of the Virgin kneeling in profile to the left with arms crossed on her breast and head bowed, in a pale mantle over a red dress, enclosed in a slender white pavilion on a polygonal platform, with a doorway behind and a saint in a quatrefoil above">
-  <figcaption>The Virgin Annunciate, detail of the Annunciation in the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*The Virgin Annunciate*, detail of the Annunciation in the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
 
 The Virgin kneels in the right field of the lunette, facing Gabriel across the window. She is in near profile, turned to the left. Her arms are crossed over her breast and her head is bowed, and she seems to look down rather than at the angel. This is the moment of acceptance, the *fiat*. The gesture of crossed arms expresses humility and consent together, and the painter has given it a quiet, withdrawn intensity.
 
@@ -248,16 +237,15 @@ The head is small and delicate in relation to the body. The face is pale, with l
 
 The proportions deserve attention. The Virgin's body is long and slender, with narrow shoulders, and the kneeling figure is almost as tall as the pavilion. This is not a mistake of scale. It is a way of making her fill her space and seem both confined and important. The effect answers the angel's breadth: he spreads outward, and she draws inward and upward.
 
-At the top right of the field, the intrados of the arch shows a quatrefoil with a half-length saint in an ochre-yellow robe on a dark ground. The catalogue identifies the saints of the intrados as Peter and Paul. Since the other quatrefoil shows Paul, this one is presumably Peter, but no attribute can be made out clearly in the photograph. To the right, a painted corbel and a strip of orange marbling complete the frame.
+At the top right of the field, the intrados of the arch shows a quatrefoil with a half-length saint in an ochre-yellow robe on a dark ground. The catalogue identifies the saints of the intrados as Peter and Paul. Since the other quatrefoil shows Paul, this one is presumably Peter, but no attribute can be made out clearly. To the right, a painted corbel and a strip of orange marbling complete the frame.
 
 The panel is well preserved, with only small losses and some thinning in the mantle and the background. It shows the painter's more lyrical side, which is rarely visible in the dramatic Crucifixion. Here restraint replaces tension: the stillness of the pose, the silver tones of the mantle and the fragile pavilion speak of a painter who knew the lessons of Siena as well as those of Assisi.
 
 ### Saint Paul in the Arch: A Portrait of Apostolic Severity
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-06.jpg" alt="Fresco detail from the arch intrados: half-length Saint Paul in profile to the left, bald with a dark beard and stern expression, in a salmon-red mantle over a green tunic, holding a white rounded pommel, within a white quatrefoil on a dark ground surrounded by red and green lozenges">
-  <figcaption>Saint Paul, quatrefoil from the intrados of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*Saint Paul*, quatrefoil from the intrados of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
 
 The apostle appears in a quatrefoil frame, one of the ornamental fields on the curve of the arch. A white moulded border outlines four lobes around a diamond, against a dark blue-grey ground. Around it, triangles of red and green form a lozenge lattice. The red fields are painted with loose, rapid strokes that imitate veined stone. The pattern of lozenges and quatrefoils is typical of Trecento architectural decoration, and the painter handles it with skill.
 
@@ -277,10 +265,9 @@ In the programme, Paul faces Peter across the arch. Together the two founders of
 
 ### Saint Blaise: The Patron of the Abbey
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-07.jpg" alt="Fresco of Saint Blaise, frontal half-length bishop with a white mitre and long white beard, wide staring eyes, in a red vestment, against a dark blue ground in a green frame with a pearl-pattern frieze; the lower half is lost and filled with neutral plaster">
-  <figcaption>Saint Blaise, side wall of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*Saint Blaise*, side wall of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
 
 Saint Blaise, bishop of Sebaste and patron of the abbey, occupies the left side wall of the niche. He appears in a rectangular frame with a green border. At the top runs a narrow frieze of white circles on a reddish ground, a pearled motif typical of the period. The dark blue background brings forward the head and the mitre. The lower half of the panel is lost. The museum identifies the figure as Saint Blaise, and the mitre and vestments support the identification.
 
@@ -292,7 +279,7 @@ The vestments are painted in red, with patches of gold and ochre at the collar a
 
 The large area of neutral fill below leaves only one small island of paint. On it, a thin vertical line punctuated with red marks can be seen, probably the shaft of the crozier. It is a reminder of how much of the figure has been lost, and of the bishop's full-length or half-length presentation with his pastoral staff.
 
-At the right edge, the photograph shows part of the neighbouring field with a strip of red drapery on an ochre ground. It may belong to the angel above or to another part of the niche. The exact relationship cannot be determined from the image alone.
+At the right edge, the fresco shows part of the neighbouring field with a strip of red drapery on an ochre ground. It may belong to the angel above or to another part of the niche. The exact relationship cannot be determined from the surviving paint alone.
 
 The head of Blaise is perhaps the finest single passage in the niche. The painter builds the face with firm, broad planes of light and shade and does not overload it with detail, so that it reads from a distance. The intensity of the gaze and the individual features make it easy to see why the museum speaks of one of the most valuable series of portraits of the Italian Trecento.
 
@@ -300,14 +287,13 @@ In the programme, Blaise is the abbey's patron and its name-saint. His place on 
 
 ### Saint Benedict: The Father of the Rule
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-08.jpg" alt="Fresco of Saint Benedict in three-quarter view to the left, wearing a grey monastic hood and habit, gaunt stern face, holding a short rod in his right hand, against a grey ground in a green frame; the lower part is heavily damaged and partly lost">
-  <figcaption>Saint Benedict, side wall of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*Saint Benedict*, side wall of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
 
 Saint Benedict occupies the right side wall, facing Blaise across the niche. He is shown half-length in a rectangular frame with a green border, beneath a frieze of red foliate scrolls on an ochre ground. The background is a grey-blue that harmonises with his habit. The museum identifies him as Saint Benedict, founder of the rule followed by the monks of San Biagio.
 
-He is turned three-quarters to the left, towards the centre of the niche and, presumably, towards Blaise and the Flagellation. His head is covered by the ample hood of the monastic habit, which frames the face in a heavy oval. The habit is painted in greys that shade to near-black in the folds. In art the Benedictines are traditionally shown in black, and the grey here may reflect the original colour, alterations of the pigment, or wear. The photograph does not allow a decision.
+He is turned three-quarters to the left, towards the centre of the niche and, presumably, towards Blaise and the Flagellation. His head is covered by the ample hood of the monastic habit, which frames the face in a heavy oval. The habit is painted in greys that shade to near-black in the folds. In art the Benedictines are traditionally shown in black, and the grey here may reflect the original colour, alterations of the pigment, or wear. The surviving paint does not allow a decision.
 
 The face is gaunt and deeply lined. The forehead is furrowed, the nose long and sharp, the mouth pressed shut, and the eyes set under frowning brows. His sidelong look is stern and penetrating. It is not the face of a gentle founder but of a master of discipline. The museum's praise of the portraits is fully justified here: the physiognomy is individual, marked by age and austerity.
 
@@ -315,7 +301,7 @@ In his right hand, raised across his chest, he holds a short ochre object that l
 
 The lower half of the panel is badly damaged. The paint has flaked away in large patches, exposing the preparatory layers in ochre and grey. Below that is an area of neutral fill. In the middle of the damaged zone, a small light rectangle with traces of green and red may be the edge of a book, another traditional attribute of Benedict as author of the rule. It is too fragmentary to be sure.
 
-The right edge of the photograph shows part of a polychrome wooden sculpture displayed nearby in the museum. It is not part of the niche. It reminds us that the fresco is now seen in a museum setting, not in its original church.
+To the right of the niche a polychrome wooden sculpture is displayed in the museum. It is not part of the niche. It reminds us that the fresco is now seen in a museum setting, not in its original church.
 
 Stylistically, Benedict is the counterpart of Blaise. Blaise is frontal and hieratic; Benedict is turned and more narrative, as if caught in thought or about to speak. Both share the broad, firm modelling and the intense faces that mark the painter's hand, and together they frame the niche with two strong personalities.
 
@@ -332,8 +318,8 @@ Its iconography is unusual. The angel approaches from the right, reversing the c
 ### Passion and Incarnation
 
 <figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-09.jpg" alt="Wide view of a damaged fresco wall: at left a Crucifixion with the mourning Virgin and Saint John against a dark mottled ground; at right, after a patterned border, an Annunciation with the standing Virgin in a Gothic loggia and a kneeling pink-robed angel with green wings">
-  <figcaption>Crucifixion with the Virgin and Saint John and Annunciation, 1330s, fresco, Fabriano, Santa Maria Maddalena.</figcaption>
+  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-09.jpg" data-zoom-src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-09-zoom.jpg" alt="Wide view of a damaged fresco wall: at left a Crucifixion with the mourning Virgin and Saint John against a dark mottled ground; at right, after a patterned border, an Annunciation with the standing Virgin in a Gothic loggia and a kneeling pink-robed angel with green wings">
+  <figcaption>Crucifixion with the Virgin and Saint John and Annunciation, 1330s, fresco, Fabriano, Santa Maria Maddalena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifissione,_Annunciazione_-_Maestro_di_Campodonico.jpg">Theluoz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 #### The Crucifixion with the Virgin and Saint John
@@ -396,10 +382,9 @@ One further item remains open. The Zeri archive also cites a 2001 essay, "Il Mae
 
 ### The Valletta Panel: Last Judgement, Flagellation and Saints
 
-<figure>
-  <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-10.jpg" alt="Gabled gilded panel painting: in the triangular top, Christ enthroned in a blue mantle surrounded by haloed apostles; below, in a vaulted room, Christ bound to a column scourged by two tormentors, flanked at left by holy women in blue and red and at right by three saints, a bishop, a deacon and a saint in red">
-  <figcaption>Master of Campodonico (attr.), Last Judgement, Flagellation of Christ and Saints, 1320–1340, tempera on panel, 93 × 106 cm, La Valletta, MUŻA (già National Museum of Fine Arts).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Master of Campodonico (attr.), *Last Judgement, Flagellation of Christ and Saints*, 1320–1340, tempera on panel, 93 × 106 cm, La Valletta, MUŻA (già National Museum of Fine Arts).
 
 The panel has an unusual shape: a broad rectangle crowned by a low gable. It is enclosed in a gilded frame with carved leafy crockets that curl outward at the corners of the gable and along its sides. The field is divided into two zones. The triangular top holds a heavenly scene of judgement. The rectangular lower part holds the Flagellation, flanked by two groups of figures. Nothing is known of the panel's original setting before it entered the Messina collection in Malta. Its format and size suggest a small altarpiece or devotional image, but that remains an assumption.
 
