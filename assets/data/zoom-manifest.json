@@ -2397,6 +2397,90 @@
       "sha256": "71b16860bf6d926cb2ec59679dee6183d51095f43979f7d69af668f8d7f0e3c0"
     },
     {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-101-zoom.jpg",
+      "width": 2024,
+      "height": 2047,
+      "bytes": 506725,
+      "sha256": "f6540a027ed7450febb80f36d194410683e9dff8e3681e6c1cf927181215969c"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-108-zoom.jpg",
+      "width": 2772,
+      "height": 2758,
+      "bytes": 1693237,
+      "sha256": "7f75d96fa495c39072b830ee1f92ec225036e65a70028830fadf941488ad201b"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-109-zoom.jpg",
+      "width": 2624,
+      "height": 2544,
+      "bytes": 1616767,
+      "sha256": "4a07fb837e34536acde32db86a63257c2ef3b75cb7475091cad7b565f5bb2eaf"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-110-zoom.jpg",
+      "width": 3000,
+      "height": 2925,
+      "bytes": 3147529,
+      "sha256": "30a5c1869e79b9fc06ac375ea722250b06f62ac80861b150b0b8544630753212"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-114-zoom.jpg",
+      "width": 2024,
+      "height": 1855,
+      "bytes": 544459,
+      "sha256": "24c25f61796ff236f51868f28b5b5e3dea467d3542de02f9c9f0a43d502f9c66"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-115-zoom.jpg",
+      "width": 3000,
+      "height": 2822,
+      "bytes": 2784894,
+      "sha256": "30075ba42635670d8a37804f41e592374d5adce8a3dc30d429254e7b1b0d8a5a"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-122-zoom.jpg",
+      "width": 1000,
+      "height": 1674,
+      "bytes": 222032,
+      "sha256": "b4df0b526ebd7c01340fd196dd0dc81eef1561ece8133b12298a5ba745e9a42c"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-135-zoom.jpg",
+      "width": 1580,
+      "height": 2197,
+      "bytes": 1256304,
+      "sha256": "833635440057ad3ce041a29c8d167b4cc86d93e5d7bdaa1806349786b3ad704b"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-136-zoom.jpg",
+      "width": 3000,
+      "height": 2168,
+      "bytes": 1844628,
+      "sha256": "bd028d7b482804bf4fe7b811dfc205a3e8a08e93968737e7da16155465ecf280"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-84-zoom.jpg",
+      "width": 3000,
+      "height": 2467,
+      "bytes": 1837890,
+      "sha256": "3ee0e953b32f1038a31b7de77e33c566f432f8b957d2530739abe916d8da959a"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-85-zoom.jpg",
+      "width": 3000,
+      "height": 2838,
+      "bytes": 2472792,
+      "sha256": "fe17060d47f31aaa14d319ae7f8fba4ded4cbf2a779259d4b9f684bc73fa4682"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-89-zoom.jpg",
+      "width": 2024,
+      "height": 1965,
+      "bytes": 798892,
+      "sha256": "3c8b9ff6c03807983752d9aeccc06a1d0265bf12f7012f5862f3b55fad2808a4"
+    },
+    {
       "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-04-zoom.jpg",
       "width": 1799,
       "height": 1680,
