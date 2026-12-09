@@ -2460,6 +2460,20 @@
       "sha256": "bd028d7b482804bf4fe7b811dfc205a3e8a08e93968737e7da16155465ecf280"
     },
     {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-138-zoom.jpg",
+      "width": 3000,
+      "height": 1980,
+      "bytes": 1341635,
+      "sha256": "684c2edb9adc590c07fb88ec5e77f33a83e08b3d02e93495420fcafc6a2584fa"
+    },
+    {
+      "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-139-zoom.jpg",
+      "width": 3000,
+      "height": 1939,
+      "bytes": 1937186,
+      "sha256": "96b0e09697c657017ed353488b9b2712c3aba8ec4300696fc6ac635266c9fbb5"
+    },
+    {
       "path": "Images/Cappella-degli-Scrovegni/cappella-degli-scrovegni-84-zoom.jpg",
       "width": 3000,
       "height": 2467,
