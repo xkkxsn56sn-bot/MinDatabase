@@ -132,7 +132,7 @@ This monastic connection is significant, as it suggests that at least some of th
 
 <figure class="figure--right figure--right-400">
   <img src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-08.jpg" alt="Church of Sant Miquel de Soriguerola">
-  <figcaption>Church of Sant Miquel de Soriguerola (back view).</figcaption>
+  <figcaption>Church of Sant Miquel de Soriguerola (back view). Photo: <a href="https://commons.wikimedia.org/wiki/File:Sant_Miquel_de_Soriguerola_-_panoramio.jpg">jordi domènech</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The patronage of the church of Sant Vicenç de La Llaguna, another attributed work, reflects the broad geographic range of the workshop's clientele and the consistent demand for narrative painted frontals among the parishes of the eastern Pyrenean valleys. The altar frontal from Santa Eugènia de Saga, now preserved in the Musée des Arts Décoratifs in Paris, was commissioned for another small Cerdanya parish, its subsequent dispersal to a French collection being a consequence of the nineteenth- and early twentieth-century art market rather than of any medieval patronage link to France.
@@ -181,10 +181,9 @@ Whether the master himself had received his training in a more distant centre—
 
 ### The Altar Panel of Sant Miquel de Soriguerola
 
-<figure>
-  <img src="/Images/Maestro-di-Soriguerola/image-1.jpg" alt="The Altar Panel of Sant Miquel de Soriguerola">
-  <figcaption>The Altar Panel of Sant Miquel de Soriguerola, 1295-1305, tempera and painted metal sheet on fir wood, 96.3 x 234.5 x 7.5 cm, Museu Nacional d'Art de Catalunya, Barcelona.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+The Altar Panel of Sant Miquel de Soriguerola, 1295-1305, tempera and painted metal sheet on fir wood, 96.3 x 234.5 x 7.5 cm, Museu Nacional d'Art de Catalunya, Barcelona.
 
 The Panel of Saint Michael by the Master of Soriguerola is one of the most significant masterpieces of late 13th-century Catalan painting, reflecting the transition from the Romanesque to the Proto-Gothic style. The composition takes the form of an exceptionally long altarpiece, executed in tempera and painted metal leaf on fir wood, characterized by intensely chromatic backgrounds—reds, yellows, and greens—against which the figures are outlined with bold black contours. The work comes from the church of Sant Miquel in Soriguerola, in the Pyrenean Cerdanya, and was acquired by the MNAC in 1932 from the collection of Lluís Plandiura.
 
@@ -202,10 +201,9 @@ The panel was likely part of a Romanesque canopy placed over the altar, as sugge
 
 ### The Altar Frontal of Sant Cristòfol de Toses
 
-<figure>
-  <img src="/Images/Maestro-di-Soriguerola/image-2.jpg" alt="The Altar Frontal of Sant Cristòfol de Toses">
-  <figcaption>The Altar Frontal of Sant Cristòfol de Toses, 1305-10, engraving (frame and colored metal leaf on wood), 102.2 x 158.3 x 7 cm, Museu Nacional d'Art de Catalunya, Barcelona.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+The Altar Frontal of Sant Cristòfol de Toses, 1305-10, engraving (frame and colored metal leaf on wood), 102.2 x 158.3 x 7 cm, Museu Nacional d'Art de Catalunya, Barcelona.
 
 The work comes from the parish church of Sant Cristòfol in Toses, in the Ripollès region, and measures approximately 102.2 x 158.3 x 7 cm. It features a narrative cycle divided into several scenes depicting the life and martyrdom of the giant saint who carried Christ.
 
@@ -228,8 +226,8 @@ The frame, according to technical analyses by the MNAC and studies on the Master
 ### Supplicant Soul between Saint Peter and Saint Paul
 
 <figure>
-  <img src="/Images/Maestro-di-Soriguerola/image-3.jpg" alt="Supplicant Soul between Saint Peter and Saint Paul">
-  <figcaption>Supplicant Soul between Saint Peter and Saint Paul, 1305-10, tempera on Scots pine wood, 103 × 100.5 × 7.3 cm, Museu Nacional d'Art de Catalunya, Barcelona.</figcaption>
+  <img src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-09.jpg" data-zoom-src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-09-zoom.jpg" alt="Supplicant Soul between Saint Peter and Saint Paul">
+  <figcaption>Supplicant Soul between Saint Peter and Saint Paul, 1305-10, tempera on Scots pine wood, 103 × 100.5 × 7.3 cm, Museu Nacional d'Art de Catalunya, Barcelona. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lateral_de_altar_(1)_(48999560998).jpg">Ángel M. Felicísimo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work presents a scene in which every element is perfectly balanced: it is a side altarpiece from the parish church of Sant Cristòfol de Toses (Ripollès), now in the Museu Nacional d’Art de Catalunya, dating from the early decades of the 14th century and attributed to the so-called Master of Soriguerola.
@@ -260,8 +258,8 @@ His style is recognizable by the combination of elements still rooted in the Rom
 ### Saint Michael Weighing Souls, Barcelona
 
 <figure>
-  <img src="/Images/Maestro-di-Soriguerola/image-4.jpg" alt="Saint Michael Weighing Souls">
-  <figcaption>Saint Michael Weighing Souls, 1305-10, tempera on Scots pine wood, 103 × 100 × 7.5 cm, Museu Nacional d'Art de Catalunya, Barcelona.</figcaption>
+  <img src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-10.jpg" data-zoom-src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-10-zoom.jpg" alt="Saint Michael Weighing Souls">
+  <figcaption>Saint Michael Weighing Souls, 1305-10, tempera on Scots pine wood, 103 × 100 × 7.5 cm, Museu Nacional d'Art de Catalunya, Barcelona. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lateral_de_altar_(2)_(48999561713).jpg">Ángel M. Felicísimo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work depicts the Psychostasia, the moment when the Archangel Michael weighs the souls, and is one of the side panels of an altarpiece from the parish church of Sant Cristòfol de Toses (Ripollès), according to the Museu Nacional d’Art de Catalunya, where it is now kept. It dates to the early 14th century and is attributed to the Master of Soriguerola.
@@ -298,8 +296,8 @@ In this sense, the panel of Saint Michael is not merely a doctrinal representati
 ### Saint Peter and Paul
 
 <figure>
-  <img src="/Images/Maestro-di-Soriguerola/image-5.jpg" alt="Saint Peter and Paul">
-  <figcaption>Saint Peter and Paul, late 13th century, tempera on wood, 101 × 84.5 × 6 cm, Museu Episcopal de Vic (MEV 9695); from the Vall de Ribes.</figcaption>
+  <img src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-11.jpg" data-zoom-src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-11-zoom.jpg" alt="Saint Peter and Paul">
+  <figcaption>Saint Peter and Paul, late 13th century, tempera on wood, 101 × 84.5 × 6 cm, Museu Episcopal de Vic (MEV 9695); from the Vall de Ribes. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lateral_de_altar_del_valle_de_Ribes_(48967961857).jpg">Ángel M. Felicísimo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work, attributed to the Master of Soriguerola and housed at the Museu Episcopal de Vic, is a devotional panel painting of great narrative simplicity, executed in tempera on wood. The subject depicts Saint Peter and Saint Paul, not as isolated, monumental figures, but as presences imbued with salvific significance, set within a composition that alludes to the destiny of the soul and apostolic mediation.
@@ -319,8 +317,8 @@ This panel is also important because it demonstrates the maturity of the style o
 ### Saint Michael Weighing Souls, Vic
 
 <figure>
-  <img src="/Images/Maestro-di-Soriguerola/image-6.jpg" alt="Saint Michael Weighing Souls">
-  <figcaption>Saint Michael Weighing Souls, late 13th century, tempera on wood, 100 × 85 × 5.5 cm, Museu Episcopal de Vic (MEV 9694); from the Vall de Ribes.</figcaption>
+  <img src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-12.jpg" data-zoom-src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-12-zoom.jpg" alt="Saint Michael Weighing Souls">
+  <figcaption>Saint Michael Weighing Souls, late 13th century, tempera on wood, 100 × 85 × 5.5 cm, Museu Episcopal de Vic (MEV 9694); from the Vall de Ribes. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lateral_de_altar_del_valle_de_Ribes_(48967238248).jpg">Ángel M. Felicísimo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel by the Master of Soriguerola depicts the Weighing of Souls (Psychostasis), painted in tempera on wood in the late thirteenth century and housed at the Museu Episcopal de Vic.
@@ -338,8 +336,8 @@ The technique is tempera on wood with a gesso ground, as was customary in the pa
 The image served a catechetical and liturgical function: it visually illustrated the doctrine of judgment and angelic-apostolic mediation for the assembled congregation, admonishing them to moral vigilance and offering consolation in the presence of heavenly intercession. In the context of a parish or monastic devotion, the panel thus served both as a teaching tool and as an image of meditation for the faithful.
 
 <figure>
-  <img src="/Images/Maestro-di-Soriguerola/image-7.jpg" alt="The Altar Frontal of Santa Eugènia de Saga">
-  <figcaption>The Altar Frontal of Santa Eugènia de Saga, tempera on wood, Musée des Arts Décoratifs, Paris.</figcaption>
+  <img src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-13.jpg" data-zoom-src="/Images/Maestro-di-Soriguerola/maestro-di-soriguerola-13-zoom.jpg" alt="The Altar Frontal of Santa Eugènia de Saga">
+  <figcaption>The Altar Frontal of Santa Eugènia de Saga, tempera on wood, Musée des Arts Décoratifs, Paris. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mestre_Soriguerola_Taula_Santa_Eugenia.jpg">Amadalvarez</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The altar frontal of Santa Eugènia de Saga, attributed to the Master of Soriguerola, is a paneled altar frontal that narrates, in a continuous narrative and using a late-Romanesque style already leaning toward linear Gothic, the main episodes of the legend of Saint Eugenia, depicted as a noble maiden and Christian martyr.

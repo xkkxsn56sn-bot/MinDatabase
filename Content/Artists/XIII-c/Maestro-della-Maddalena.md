@@ -243,7 +243,7 @@ The date and cause of the Maestro della Maddalena's death are, like the circumst
 
 <figure>
   <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-01.jpg" alt="Penitent Magdalen with 8 scenes from her life">
-  <figcaption>Penitent Magdalen with 8 scenes from her life, 1280-85, tempera and gold on panel, 180 x 91 cm, Galleria dell'Accademia, Florence.</figcaption>
+  <figcaption>Penitent Magdalen with 8 scenes from her life, 1280-85, tempera and gold on panel, 180 x 91 cm, Galleria dell'Accademia, Florence. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_e_otto_storie_della_sua_vita,_1280-1285_178x90c,.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Saint Mary Magdalene the Penitent and Eight Scenes from Her Life is a cusp-topped panel (with a pointed top) painted in tempera and gold on wood, dating from around 1280–1285, and housed in the Galleria dell'Accademia in Florence (Inv. 1890 no. 8466).
@@ -290,7 +290,7 @@ A comparison with contemporary works reveals how the Master of Mary Magdalene mo
 
 <figure>
   <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-02.jpg" alt="Saint Luke the Evangelist">
-  <figcaption>Saint Luke the Evangelist, 1275-90, tempera and gold on panel, 132 x 50 cm, Galleria degli Uffizi, Florence.</figcaption>
+  <figcaption>Saint Luke the Evangelist, 1275-90, tempera and gold on panel, 132 x 50 cm, Galleria degli Uffizi, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_s._luca_evangelista,_1280-90_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Saint Luke the Evangelist in the Uffizi is one of the most refined works by the Master of the Magdalene and stands out from the panel in the Accademia for its monumental composition and the exceptional quality of the drapery.
@@ -320,8 +320,8 @@ Critical analysis pioneered by Osvald Sirén (1922) identified this panel as the
 ### Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-03.jpg" alt="Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories">
-  <figcaption>Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories, 1275-80, tempera and gold on panel, 93 x 133 cm, Musée des Arts Décoratifs, Paris.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-08.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-08-zoom.jpg" alt="Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories">
+  <figcaption>Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories, 1275-80, tempera and gold on panel, 93 x 133 cm, Musée des Arts Décoratifs, Paris. Perspective corrected. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dalla_maddalena,_altare_della_vergine_col_bambino_tra_i_santi_andrea_e_giacomo,_1275-80_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Paris panel is considered by many scholars—including Osvald Sirén, [Hautecoeur](/scholars.html#hautecoeur-louis-eugene-georges), [Toesca](/scholars.html#toesca-pietro), and Offner—to be the most beautiful and significant work in the entire oeuvre of the Master of the Magdalene. Its full title in the Zeri catalog is: Madonna and Child Enthroned between Saint Andrew, Saint James, and a Donor, the Annunciation, the Nativity of Jesus, the Adoration of the Magi, the Presentation of Jesus in the Temple, the Flight into Egypt, and the Dormition of the Virgin.
@@ -363,7 +363,7 @@ The Paris panel represents the pinnacle of the Master of the Magdalene’s outpu
 
 <figure>
   <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-04.jpg" alt="Madonna and Child Enthroned">
-  <figcaption>Madonna and Child Enthroned, c. 1270, tempera and gold on panel, Central panel 40.6 x 28.3 cm; left wing 38.1 x 14.3 cm; right wing 38.1 x 14 cm, Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>Madonna and Child Enthroned, c. 1270, tempera and gold on panel, Central panel 40.6 x 28.3 cm; left wing 38.1 x 14.3 cm; right wing 38.1 x 14 cm, Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/437016">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The triptych in the Metropolitan Museum of Art, executed in tempera and gold on panel, measuring 40.6 by 56.6 centimetres, represents the Maestro's most complete surviving exploration of the triptych format, a compositional type that allowed for the juxtaposition of a central devotional image with flanking sacred figures within a single, architecturally organised field.
@@ -388,7 +388,7 @@ The workshop was acutely aware of the local tradition and produced both large-sc
 
 <figure>
   <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-05.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, c. 1280, tempera on panel, 74.9 x 46.4 cm, Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>Madonna and Child, c. 1280, tempera on panel, 74.9 x 46.4 cm, Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/437015">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This panel at the Metropolitan Museum (inv. 64.189.1) is actually a fragment of a larger composition: it is the head of the Virgin Mary cut out from a larger Madonna and Child, a work by the Master of the Magdalene dated around 1280.
@@ -410,7 +410,7 @@ The practice of cutting out the face of the Madonna from a larger panel belongs 
 
 <figure>
   <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-06.jpg" alt="Enthroned Madonna with Child and Angels">
-  <figcaption>Enthroned Madonna with Child and Angels, 1280-90, tempera on panel, Abbazia di San Fedele, Poppi, Arezzo.</figcaption>
+  <figcaption>Enthroned Madonna with Child and Angels, 1280-90, tempera on panel, Abbazia di San Fedele, Poppi, Arezzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_di_poppi,_1290_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Enthroned Madonna and Child with Angels preserved in the Abbazia di San Fedele at Poppi, in the Casentino valley of the province of Arezzo, is one of the most geographically remote surviving works attributable to the Maestro's workshop and one of the most revealing for the understanding of the provincial reach of his atelier's reputation and production.
@@ -427,7 +427,7 @@ The panel was originally situated in the right transept of the church, where it 
 
 <figure>
   <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-07.jpg" alt="fragment of a Last Supper">
-  <figcaption>Last Supper (fragment), 1250-75, tempera on panel, Musée du Petit Palais, Avignon.</figcaption>
+  <figcaption>Last Supper (fragment), 1250-75, tempera on panel, Musée du Petit Palais, Avignon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_(bottega),_ultima_cena,_1250-75_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Among the lesser-known works in the Maestro's corpus, the fragment of a Last Supper formerly located in Chambéry and later in Avignon at the Musée du Petit Palais deserves particular mention as evidence of the Maestro's capacity to operate within the demanding conventions of monumental narrative painting, beyond the altarpiece format that constitutes the bulk of his surviving production.

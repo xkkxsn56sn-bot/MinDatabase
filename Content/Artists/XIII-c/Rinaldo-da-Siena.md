@@ -159,8 +159,8 @@ The manuscript now in Paris, the illuminations of the *Livre du Gouvernement des
 ### Trittico della Madonna col Bambino, Crocifissione e Deposizione
 
 <figure>
-  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-01.jpg" alt="Trittico della Madonna col Bambino, Crocifissione e Deposizione">
-  <figcaption>Trittico della Madonna col Bambino, Crocifissione e Deposizione, c. 1265, tempera and gold on panel, National Museum, Krakow.</figcaption>
+  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-12.jpg" alt="Trittico della Madonna col Bambino, Crocifissione e Deposizione">
+  <figcaption>Trittico della Madonna col Bambino, Crocifissione e Deposizione, c. 1265, tempera and gold on panel, National Museum, Krakow. Image: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_Siena._Tryptych_Madonna_and_Child,_Crucifixion,_Entombment._Siena,_ca._1270,_Krakow,_Czartorysky_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Triptych of the Madonna and Child, the Crucifixion, and the Deposition is one of the few surviving examples of a 13th-century Sienese portable triptych, combining three distinct narrative and devotional scenes on a single wooden panel, arranged according to the Byzantine-derived tradition of panel painting.
@@ -180,8 +180,8 @@ The right panel depicts the Deposition from the Cross (Depositio or Lamentation 
 ### Christ and Mary on the throne
 
 <figure>
-  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-02.jpg" alt="Christ and Mary on the throne">
-  <figcaption>Christ and Mary on the throne, c. 1270, tempera and gold on panel, 97 x 59 cm, Museo Diocesano, Siena.</figcaption>
+  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-13.jpg" alt="Christ and Mary on the throne">
+  <figcaption>Christ and Mary on the throne, c. 1270, tempera and gold on panel, 97 x 59 cm, Museo Diocesano, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Christ_Enthroned,_Rinaldo_da_Siena.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The work comes from the Franciscan convent of Santa Petronilla in Siena and embodies an extraordinary local devotional tradition.
@@ -204,7 +204,7 @@ At the same time, the work anticipates the emotional sensitivity and linear refi
 
 <figure>
   <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-03.jpg" alt="Miniatures of the Mulomedicina of Vegetius">
-  <figcaption>Miniatures of the Mulomedicina of Vegetius, 1275-78, Bibliotheca Medicea Laurenziana, MS. Plut. 45.16, Florence.</figcaption>
+  <figcaption>Miniatures of the Mulomedicina of Vegetius, 1275-78, Bibliotheca Medicea Laurenziana, MS. Plut. 45.16, Florence. Image: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_Siena._Miniature_in_Tractate_of_Mulomedicina_ca._1278,_Florence,_Bibliotheca_Medicea_Laurenziana.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Mulomedicina (or Digestorum Artis Mulomedicinae Libri) is a Latin treatise on equine veterinary medicine written by Publius Vegetius Renatus in the 4th–5th centuries AD, the same author of the famous De Re Militari. The work systematically discusses the diseases of horses and mules, their causes, symptoms, and remedies, organized into four books. It enjoyed great popularity in the Middle Ages, as the care of horses was essential for both warfare and the agricultural economy. The manuscript Plut. 45.16 is one of the most richly illustrated 13th-century copies of this text, and the presence of a skilled illuminator such as Rinaldo da Siena elevates it to an exceptional example of Sienese book production in the late 13th century.
@@ -218,7 +218,7 @@ Stylistically, the miniatures display the same formal vocabulary as Rinaldo’s 
 
 <figure>
   <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-04.jpg" alt="The Virgin and Child">
-  <figcaption>The Virgin and Child, 1265-68, tempera on wood (possibly walnut), 31.4 × 19.5 cm, National Gallery, London.</figcaption>
+  <figcaption>The Virgin and Child, 1265-68, tempera on wood (possibly walnut), 31.4 × 19.5 cm, National Gallery, London. Image: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_Siena._The_Virgin_and_Child,_ca._1265-75,_National_Gallery,_London.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Virgin and Child at the National Gallery in London (inv. NG6576) is one of the earliest works in the museum’s entire collection, attributed to the Master of the Clarisse (possibly Rinaldo da Siena) and dated to around 1265–1268. It is a small panel painted in egg tempera on wood (possibly walnut), measuring 31.4 × 19.5 cm, most likely intended for private devotion—an object to be held in one’s hands or placed on a kneeler, not an altarpiece.
@@ -239,7 +239,7 @@ The work is one of the oldest in the National Gallery, and its presence in Londo
 
 <figure>
   <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-05.jpg" alt="Madonna and Child with Four Saints">
-  <figcaption>Madonna and Child with Four Saints, 1265-70, tempera and gold on wood, 100,3 × 191,1 cm, Brooks Museum of Art, Memphis, TN.</figcaption>
+  <figcaption>Madonna and Child with Four Saints, 1265-70, tempera and gold on wood, 100,3 × 191,1 cm, Brooks Museum of Art, Memphis, TN. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Clarisse,_possibly_Rinaldo_da_Siena_-_Madonna_and_Child_with_Four_Saints,_c._1285,_K1930.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The dossale (from the Latin *dorsum*, “back”) is a type of painted panel placed vertically on the altar table, between the altar itself and the celebrant, or immediately behind it—a function distinct from that of the paliotto, which covers the front of the altar. The elongated horizontal format—nearly twice as wide as it is tall—is characteristic of Sienese altarpieces from the late 13th century, where the central figure of the Madonna is flanked by saints in separate compartments or within a single continuous field. The work entered American collections through a donation from the Samuel H. Kress Collection in 1961 (accession number 61.21).
@@ -256,7 +256,7 @@ The color fields remain flat, the outlines linear and sharp, the faces stylized 
 
 <figure>
   <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-06.jpg" alt="Tavoletta di Biccherna di Don Bartolomeo Alessi, Monaco di San Galgano, camarlingo">
-  <figcaption>Tavoletta di Biccherna di Don Bartolomeo Alessi, Monaco di San Galgano, camarlingo, 1278, tempera on wood, 365 x 225 mm, Staatliche Museen zu Berlin.</figcaption>
+  <figcaption>Tavoletta di Biccherna di Don Bartolomeo Alessi, Monaco di San Galgano, camarlingo, 1278, tempera on wood, 365 x 225 mm, Staatliche Museen zu Berlin. Image: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_Siena_(13._Jahrhundert)_-_Cover_of_an_account_book_of_the_Sienese_tax_authorities_with_the_portrait_of_the_treasurer_-_M.580_-_Gem%C3%A4ldegalerie.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This is one of the very few documented works by this artist, commissioned by the City of Siena for the period July–December 1278, and depicts Don Bartolomeo de Alexis (or Alessi), a monk of the Cistercian Abbey of San Galgano, in his role as treasurer of the Sienese Biccherna.
@@ -274,8 +274,8 @@ It is worth noting that there is also a companion tablet depicting the same Don 
 ### The Virgin and Child
 
 <figure>
-  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-07.jpg" alt="The Virgin and Child">
-  <figcaption>The Virgin and Child, tempera on wood, Fondazione CR Firenze.</figcaption>
+  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-14.jpg" data-zoom-src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-14-zoom.jpg" alt="The Virgin and Child">
+  <figcaption>The Virgin and Child, tempera on wood, Fondazione CR Firenze. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_siena,_madonna_col_bambino,_1250-1300_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The painting, which is part of the Fondazione CR Firenze collection, dates to the second half of the 13th century. It is executed in tempera on wood and depicts the Madonna and Child according to the iconographic model of the Byzantine-derived Hodegetria.
@@ -290,7 +290,7 @@ Rinaldo da Siena belongs to a phase of Tuscan painting that is still fully Byzan
 
 <figure>
   <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-08.jpg" alt="The Crucified Christ with the Sorrowing Virgin Mary and Saint John the Evangelist, and the Prophets">
-  <figcaption>The Crucified Christ with the Sorrowing Virgin Mary and Saint John the Evangelist, and the Prophets, after 1250, tempera and gold on panel, 307 x 247 x 12 cm, Museo Civico, San Gimignano.</figcaption>
+  <figcaption>The Crucified Christ with the Sorrowing Virgin Mary and Saint John the Evangelist, and the Prophets, after 1250, tempera and gold on panel, 307 x 247 x 12 cm, Museo Civico, San Gimignano. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_Siena._Crucifix_with_Mourners,_the_Prophets_Isaiah_and_Jeremiah_and_Christ_Giving_His_Blessing._c._1270-80_San_Gimignano_Pinacoteca.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel, composed of several wooden planks joined together, features a cornice, a base, side panels, and square finials at the four ends of the cross. The frame is carved in relief and slightly protrudes from the painted surface. The work comes from the Convent of San Girolamo in San Gimignano.
@@ -309,8 +309,8 @@ The work reflects Rinaldo da Siena’s training within the tradition of pre-Ducc
 ### The Descent from the Cross
 
 <figure>
-  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-09.jpg" alt="The Descent from the Cross">
-  <figcaption>The Descent from the Cross, c. 1280, fresco, Crypt of the Cathedral, Siena.</figcaption>
+  <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-15.jpg" data-zoom-src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-15-zoom.jpg" alt="The Descent from the Cross">
+  <figcaption>The Descent from the Cross, c. 1280, fresco, Crypt of the Cathedral, Siena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_siena_(attr.),_deposizione,_1280_circa_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The crypt of Siena Cathedral is an extraordinary discovery: buried for nearly six centuries after being filled with debris in the 14th century, it was rediscovered only in 1999 during restoration work. Thanks to this prolonged sealing, the approximately 180 square meters of frescoed surface have been preserved with colors of extraordinary brilliance, making the cycle a unicum virtually without equal in the history of medieval art. The frescoes are distributed across two registers: the upper one dedicated to the Old Testament, the lower one to the New Testament.
@@ -327,7 +327,7 @@ The Deposition was the focal scene of the space: it was the first image one saw 
 
 <figure>
   <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-10.jpg" alt="Initial G: The Stigmatization of St. Francis">
-  <figcaption>Initial G: The Stigmatization of St. Francis, c. 1275, tempera and gold on parchment, (Initial): 18.1 × 12.9 cm, Leaf: 52.9 × 37.2 cm, J. Paul Getty Museum, Los Angeles (MS 71, verso).</figcaption>
+  <figcaption>Initial G: The Stigmatization of St. Francis, c. 1275, tempera and gold on parchment, (Initial): 18.1 × 12.9 cm, Leaf: 52.9 × 37.2 cm, J. Paul Getty Museum, Los Angeles (MS 71, verso). Image: <a href="https://www.getty.edu/art/collection/object/1095PM">J. Paul Getty Museum</a> (Open Content Program), public domain.</figcaption>
 </figure>
 
 The scene depicts one of the most significant episodes in the life of Francis of Assisi: the reception of the stigmata on Mount La Verna in Tuscany, which took place around September 14, 1224, the Feast of the Exaltation of the Cross. According to St. Bonaventure, Francis had a vision of Christ Crucified in the form of a six-winged seraphim, from whom he received the five wounds of Christ on his hands, feet, and side. This miracle was decisive for the saint’s rapid canonization, which took place as early as 1228 by Pope Gregory IX, just two years after his death in 1226.
@@ -340,7 +340,7 @@ The work fully reflects the language of Sienese painting from the third quarter 
 
 <figure>
   <img src="/Images/Rinaldo-da-Siena/rinaldo-da-siena-11.jpg" alt="Miniatures of the Livre du Gouvernement des princes">
-  <figcaption>Miniatures of the Livre du Gouvernement des princes, before 1285, tempera and gold leaf on parchment, Bibliothèque nationale de France, Paris, ms. Italien 233 (BnF, It. 233).</figcaption>
+  <figcaption>Miniatures of the Livre du Gouvernement des princes, before 1285, tempera and gold leaf on parchment, Bibliothèque nationale de France, Paris, ms. Italien 233 (BnF, It. 233). Image: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_da_Siena._Miniature_from_Livre_du_gouvernement_des_princes._ca._1280,_Bibliotheque_Nationale,_Paris..jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The manuscript is housed at the Bibliothèque nationale de France in Paris under the call number ms. Italien 233 (BnF, It. 233). In addition to the vernacular translation of Egidio Romano’s (Gilles de Rome) *De regimine principum*, the manuscript also contains a rare Arezzo vernacular version of St. Thomas Aquinas’s *De regno ad regem Cypri*, making it a codex of extraordinary philological and historical-artistic interest.

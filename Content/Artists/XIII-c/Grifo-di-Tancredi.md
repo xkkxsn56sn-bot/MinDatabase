@@ -179,8 +179,8 @@ The precise date and cause of Grifo di Tancredi's death are entirely unknown, as
 ### The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings)
 
 <figure>
-  <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-01.jpg" alt="The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings)">
-  <figcaption>The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings), 1280-90, tempera and gold on panel, Overall (with wings open): 118.5 x 124.5 x 7.6 cm; Central panel: 112 x 62 cm; Wings (left): 87.4 x 30.9 cm; Wings (right): 87.8 x 31 cm; Overall (with wings closed): 118.8 x 65.7 x 7.6 cm; Shadow box: 134 x 138 x 13 cm, National Gallery of Scotland, Edinburgh.</figcaption>
+  <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-09.jpg" alt="The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings)">
+  <figcaption>The Death of St Ephraim and Scenes from the Lives of the Hermits (central panel); Scenes from the Passion of Christ (in the wings), 1280-90, tempera and gold on panel, Overall (with wings open): 118.5 x 124.5 x 7.6 cm; Central panel: 112 x 62 cm; Wings (left): 87.4 x 30.9 cm; Wings (right): 87.8 x 31 cm; Overall (with wings closed): 118.8 x 65.7 x 7.6 cm; Shadow box: 134 x 138 x 13 cm, National Gallery of Scotland, Edinburgh. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_San_Gaggio_-_Triptych._Centre_Scenes_from_the_Lives_of_the_Thebaid_Saints._Wings_Scenes_from_the_Passion_of_Christ_-_National_galleries-edimburgo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The most important work in terms of Grifo's scholarly identification, this portable triptych was formerly in the collection of the Earl of Crawford and Balcarres in London and is currently on loan to the National Gallery of Scotland in Edinburgh. The central panel presents a *Tebaide*, a depiction of the desert communities of Egyptian monasticism, in a composition that depends so closely on a Byzantine prototype as to suggest, at first glance, a different artist from the one responsible for the animated narrative scenes on the wings.
@@ -192,8 +192,8 @@ This triptych is the anchor of Grifo's entire reconstructed catalogue, since its
 ### Virgin and Child Enthroned and Four Saints
 
 <figure>
-  <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-02.jpg" alt="Virgin and Child Enthroned and Four Saints">
-  <figcaption>Virgin and Child Enthroned and Four Saints, c. 1290, tempera on panel, 188 x 101.5 cm, Galleria dell'Accademia, Florence.</figcaption>
+  <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-10.jpg" data-zoom-src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-10-zoom.jpg" alt="Virgin and Child Enthroned and Four Saints">
+  <figcaption>Virgin and Child Enthroned and Four Saints, c. 1290, tempera on panel, 188 x 101.5 cm, Galleria dell'Accademia, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grifo_di_tancredi,_madonna_in_trono_col_bambino_e_santi,_1300_ca.,_da_s._gaggio_a_fi,_01.jpg">Francesco Bini (Sailko)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Now preserved in the Galleria dell'Accademia in Florence, this large panel painting was originally executed for the Benedictine convent of San Gaggio, located just outside the Porta Romana on the southern edge of Florence. The composition presents the Virgin enthroned in Majesty with the Christ Child on her lap, flanked by four standing saints whose identification has been the subject of some discussion among scholars.
@@ -204,28 +204,28 @@ The throne is rendered with a Trecento spatial ambition, decorated with Cosmates
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-05.jpg" alt="Christ Blessing">
-  <figcaption>Christ Blessing, c. 1310, tempera on panel, 78.2 × 55.5 × 1.5 cm, National Gallery of Art, Washington.</figcaption>
+  <figcaption>Christ Blessing, c. 1310, tempera on panel, 78.2 × 55.5 × 1.5 cm, National Gallery of Art, Washington. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Christ_Blessing_A17314.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ### Saint Peter
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-03.jpg" alt="Saint Peter">
-  <figcaption>Saint Peter, c. 1310, tempera on panel, 66.2 × 36.6 × 1 cm, National Gallery of Art, Washington.</figcaption>
+  <figcaption>Saint Peter, c. 1310, tempera on panel, 66.2 × 36.6 × 1 cm, National Gallery of Art, Washington. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Peter_A17317.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ### Saint James Major
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-04.jpg" alt="Saint James Major">
-  <figcaption>Saint James Major, c. 1310, tempera on panel, 66.7 × 36.7 × 1.2 cm, National Gallery of Art, Washington.</figcaption>
+  <figcaption>Saint James Major, c. 1310, tempera on panel, 66.7 × 36.7 × 1.2 cm, National Gallery of Art, Washington. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_James_Major_A17320.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ### Saint John the Baptist
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-06.jpg" alt="Saint John the Baptist">
-  <figcaption>Saint John the Baptist, c. 1310, tempera on panel, 58.9 x 35.1 cm, Musée des beaux-arts de Chambéry.</figcaption>
+  <figcaption>Saint John the Baptist, c. 1310, tempera on panel, 58.9 x 35.1 cm, Musée des beaux-arts de Chambéry. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Grifo_di_Tancredi_saint_Jean-Baptiste_(volet_du_Polyptyque_Montor)_Chambery.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This polyptych, now divided between the National Gallery of Art in Washington and the Musée des beaux-arts de Chambéry, was formerly in the celebrated Parisian collection of A.F. Artaud de Montor, whose catalogue of 1843 published it as a work by Cimabue, an attribution subsequently proposed in the scholarly literature by the young Bernard Berenson. The Washington panels preserve the central Christ in Benediction flanked by Saints Peter and James the Greater, while the Chambéry panel retains the figure of Saint John the Baptist, forming part of what was once a multi-panel devotional ensemble of substantial size and quality.
@@ -236,17 +236,16 @@ The Cimabuesque quality of these panels is so thoroughly assimilated that their 
 
 <figure>
   <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-07.jpg" alt="Tabernacle">
-  <figcaption>Tabernacle, c. 1285, tempera and gold on panel, 39 x 59 cm, Gemäldegalerie, Berlin.</figcaption>
+  <figcaption>Tabernacle, c. 1285, tempera and gold on panel, 39 x 59 cm, Gemäldegalerie, Berlin. Image: <a href="https://commons.wikimedia.org/wiki/File:Grifo_di_tancredi_-_Tabernacle_de_Berlin_(inv._N1047).jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The portable tabernacle now in the Gemäldegalerie in Berlin, dateable to around the mid-1280s, is one of the most formally refined works in Grifo's catalogue, and its attribution was established independently and simultaneously by Luciano Bellosi and Angelo Tartuferi in 1985 and 1986. The central panel presents the Madonna and Child in a composition closely modeled on that of the dossale by Manfredino da Pistoia in the Acton collection in Florence, a relationship that provides important evidence for the dense network of formal borrowing and creative competition that characterized the Florentine painting milieu of the 1280s. The right shutter of the tabernacle contains a Crucifixion scene in which the expressive vocabulary of Cimabue is deployed with particular intensity, the inclined body of Christ against the cross rendered with a physical weight and emotional gravity that goes beyond mere formal citation to achieve a genuinely moving devotional image. The tabernacle was presumably created for private devotional use, most likely for a wealthy lay patron or a small religious house in or near Florence, and its relatively intimate scale, typical of objects designed for personal prayer in private spaces, contrasts with the public or semi-public contexts for which Grifo's larger altarpieces were made.
 
 ### Dossale with Passion Scenes
 
-<figure>
-  <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-08.jpg" alt="Dossale with Passion Scenes">
-  <figcaption>Dossale with Passion Scenes, 1290s, tempera and gold on panel, 67.3 x 179.3 cm, Timken Art Gallery, San Diego.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Dossale with Passion Scenes, 1290s, tempera and gold on panel, 67.3 x 179.3 cm, Timken Art Gallery, San Diego.
 
 The *dossale* preserved in the Timken Art Gallery in San Diego is of particular importance for the understanding of workshop practices in late Duecento Florence, as it was executed in collaboration between Grifo and the Magdalen Master, with Grifo being responsible for the twelve narrative scenes of the Passion and the Magdalen Master contributing the central devotional image. The Passion scenes are arranged in two registers on either side of the central Madonna, presenting events from the Last Supper through the Resurrection in a sequence that reflects the standard iconographic programme of thirteenth-century Italian narrative panels.
 

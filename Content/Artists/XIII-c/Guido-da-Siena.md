@@ -184,7 +184,7 @@ That silence in the historical record is not unusual for a painter of his status
 
 <figure>
   <img src="/Images/Guido-da-Siena/guido-da-siena-01.jpg" alt="Altarpiece depicting the Transfiguration, the Entry into Jerusalem, and the Raising of Lazarus">
-  <figcaption>Altarpiece depicting the Transfiguration, the Entry into Jerusalem, and the Raising of Lazarus, c. 1270, tempera on linen canvas, 91 x 187 cm, Pinacoteca Nazionale, Siena.</figcaption>
+  <figcaption>Altarpiece depicting the Transfiguration, the Entry into Jerusalem, and the Raising of Lazarus, c. 1270, tempera on linen canvas, 91 x 187 cm, Pinacoteca Nazionale, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_da_siena,_Trasfigurazione,_entrata_di_Cristo_a_Gerusalemme_e_resurrezione_di_Lazzaro.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The altar frontal depicting The Transfiguration, Christ’s Entry into Jerusalem, and the Raising of Lazarus, attributed to Guido da Siena and dated to around 1270–1275, is an important pictorial example of so-called *Sienese Primitivism* and one of the earliest paintings on linen canvas to have survived to the present day, featuring backgrounds and halos gilded with gold leaf applied using a mordant.
@@ -226,8 +226,8 @@ In summary, Guido da Siena’s altar frontal combines a strong devotional signif
 ### The Last Judgment
 
 <figure>
-  <img src="/Images/Guido-da-Siena/guido-da-siena-02.jpg" alt="The Last Judgment">
-  <figcaption>The Last Judgment, 1280, tempera and gold on panel, 140 x 100 cm, Museo Archeologico e d’Arte della Maremma, Grosseto.</figcaption>
+  <img src="/Images/Guido-da-Siena/guido-da-siena-09.jpg" alt="The Last Judgment">
+  <figcaption>The Last Judgment, 1280, tempera and gold on panel, 140 x 100 cm, Museo Archeologico e d’Arte della Maremma, Grosseto. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_da_siena,_giudizio_universale_di_grosseto_2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The composition follows a traditional vertical layered structure, typical of medieval depictions of the Last Judgment. In the upper section, Christ the Judge dominates the scene within a celestial mandorla, seated on a rainbow, bearing the stigmata and with his side pierced from which flows the blood of the Passion—an explicit reference to redemption. On either side, four angels sound the trumpets of Judgment, dressed in long, elaborate, and richly ornamented tunics, signaling the emergence of Gothic sensibilities in the rendering of folds and decorative details.
@@ -242,7 +242,7 @@ The presence of the Franciscan saint, together with the tradition of the blessed
 
 <figure>
   <img src="/Images/Guido-da-Siena/guido-da-siena-03.jpg" alt="Dossale n. 7">
-  <figcaption>Dossale n. 7, 1270, tempera and gold on panel, 96 x 186 cm, Pinacoteca Nazionale, Siena.</figcaption>
+  <figcaption>Dossale n. 7, 1270, tempera and gold on panel, 96 x 186 cm, Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_da_siena,_madonna_col_bambino_e_santi.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 “Altarpiece No. 7” is a pointed-arch altarpiece depicting the Madonna and Child with Saints, featuring a compositional structure typical of 13th-century Sienese deesis paintings, in which the Virgin is at the center, while figures of saints in adoration and intercession appear on either side. The work, which has been damaged at the sides, originally included a pair of additional saints at the extremities, and features an inscription with the date “1270” at the base, confirming its chronology and Sienese cultural context.
@@ -281,7 +281,7 @@ The work was originally an altar frontal (or altar cloth), serving as liturgical
 
 <figure>
   <img src="/Images/Guido-da-Siena/guido-da-siena-04.jpg" alt="The Annunciation">
-  <figcaption>The Annunciation, c. 1270, tempera on panel, 35,1 x 48,8 cm, Princeton University Art Museum, Princeton.</figcaption>
+  <figcaption>The Annunciation, c. 1270, tempera on panel, 35,1 x 48,8 cm, Princeton University Art Museum, Princeton. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_da_Siena_-_Annunciation_-_y144_-_Princeton_University_Art_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Guido da Siena’s Annunciation, housed at the Princeton University Art Museum, is a small tempera panel on wood, dating from around 1270, and considered one of the rare examples in North America of a painting signed or attributed to one of the most important Sienese masters of the second half of the 13th century. It was originally part of a polyptych, possibly linked to the altarpiece of San Domenico in Siena (a hypothesis reported by the Treccani *Dizionario Biografico*, which records the panels at the Badia Ardenga from 1575), which presented a narrative cycle of the Life of Christ divided into twelve scenes, with the Annunciation occupying the initial position, at the top left.
@@ -297,8 +297,8 @@ The support is a wooden panel, prepared with gesso and gilding, on which vegetab
 ### The Virgin and Child on the Throne
 
 <figure>
-  <img src="/Images/Guido-da-Siena/guido-da-siena-05.jpg" alt="The Virgin and Child on the Throne">
-  <figcaption>The Virgin and Child on the Throne, c. 1270, tempera and gold on panel, 198 x 122 cm, Palazzo Bruni-Ciocchi, Museo di Arte Medievale e Moderna, Arezzo.</figcaption>
+  <img src="/Images/Guido-da-Siena/guido-da-siena-10.jpg" data-zoom-src="/Images/Guido-da-Siena/guido-da-siena-10-zoom.jpg" alt="The Virgin and Child on the Throne">
+  <figcaption>The Virgin and Child on the Throne, c. 1270, tempera and gold on panel, 198 x 122 cm, Palazzo Bruni-Ciocchi, Museo di Arte Medievale e Moderna, Arezzo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_madonna_col_bambino_in_trono,_1270-80_ca._da_s._francesco,_arezzo,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Virgin is seated on a high, cathedral-style throne, with a grand, geometric design, which rises from a background entirely covered in hallmarked gold in the Byzantine and Italo-Byzantine tradition. Mary’s body is rigid and frontal, with her head slightly tilted toward the Child, who rests on her lap: the pose is almost “half-length” in relation to the throne, but the choice of such a large panel creates an almost mural-like effect, like a lost stencil. On the sides, angels or saints often appear in similar works by Guido and his circle (in some cases, the Blessing Christ above), emphasizing the painting’s function as a true compositional icon.
@@ -313,7 +313,7 @@ Originally, this type of panel painting was intended to be an object of collecti
 
 <figure>
   <img src="/Images/Guido-da-Siena/guido-da-siena-06.jpg" alt="Christ Mounting the Cross and the Funeral of Saint Clare">
-  <figcaption>Christ Mounting the Cross and the Funeral of Saint Clare, c. 1290, tempera and silver leaf on panel, 79,4 x 51,8 cm, Davis Museum, Wellesley College, Wellesley, MA.</figcaption>
+  <figcaption>Christ Mounting the Cross and the Funeral of Saint Clare, c. 1290, tempera and silver leaf on panel, 79,4 x 51,8 cm, Davis Museum, Wellesley College, Wellesley, MA. Image: <a href="https://commons.wikimedia.org/wiki/File:Italian_-_Christ_Mounting_the_Cross_and_the_Funeral_of_Saint_Clare,_ca._1290,_1905.2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The work, attributed to Guido da Siena or his circle, is organized into two overlapping registers: the upper register depicts Christ ascending the cross, with a figure of Christ in a solemn pose, often shown standing or in a meditative posture as he is led to the place of execution, surrounded by figures of soldiers or saints. The style still owes much to Byzantine iconography, with sharp outlines, flat colors, and a strong decorative quality, but with a certain dramatic exaggeration of gesture that foreshadows the greater emotional intensity typical of 14th-century Sienese painting.
@@ -327,7 +327,7 @@ The technique of tempera with silver leaf lends the panel a luminous and preciou
 
 <figure>
   <img src="/Images/Guido-da-Siena/guido-da-siena-07.jpg" alt="The Flagellation of Christ">
-  <figcaption>The Flagellation of Christ, c. 1270-80, tempera and gold leaf on poplar panel, 33,8 x 45,8 cm, Lindenau Museum, Altenburg.</figcaption>
+  <figcaption>The Flagellation of Christ, c. 1270-80, tempera and gold leaf on poplar panel, 33,8 x 45,8 cm, Lindenau Museum, Altenburg. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_Da_Siena_-_Flagellation_-_WGA10988.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Guido da Siena’s painting *The Flagellation of Christ* is part of a series of twelve panels of nearly identical dimensions that were intended for a large polyptych depicting scenes from the life of Christ, likely commissioned for an altar in Siena or an important Tuscan church.
@@ -340,7 +340,7 @@ The theme of the flagellation, widespread in the late medieval period, was parti
 
 <figure>
   <img src="/Images/Guido-da-Siena/guido-da-siena-08.jpg" alt="The Crucifixion with the Penitent Magdalen">
-  <figcaption>The Crucifixion with the Penitent Magdalen, c. 1270-80, tempera and gold leaf on panel, 65.1 × 96.5 cm, Yale University Art Gallery, New Haven.</figcaption>
+  <figcaption>The Crucifixion with the Penitent Magdalen, c. 1270-80, tempera and gold leaf on panel, 65.1 × 96.5 cm, Yale University Art Gallery, New Haven. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_da_siena,_crocifissione_di_yale.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 At the center of the panel, the cross of the crucified Christ dominates the composition, set within a frontal and solemn framework, with Christ’s body rendered with linear precision, in keeping with the Byzantine tradition of horizontal iconography, yet with a focus on the gestures and emotional reactions of the figures. At the foot of the cross appears the figure of the penitent Mary Magdalene, kneeling or in a deeply prayerful posture, with her long hair often loose as a sign of penance and emotion, while other figures of saints and figures in the background (such as John the Evangelist, the Virgin Mary, and other disciples) are arranged in a lower register, punctuating the scene in an almost processional manner.

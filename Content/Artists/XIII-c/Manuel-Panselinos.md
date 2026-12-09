@@ -136,8 +136,8 @@ scholars:
 The biographical recovery of Manuel Panselinos must begin with a frank acknowledgement that almost nothing about his origins can be documented. The earliest written source to name him is the *Hermeneia* (*Interpretation of the Art of Painting*), compiled on Mount Athos around 1730 by the monk and painter Dionysios of Fourna, more than four centuries after the painter is presumed to have worked. Dionysios states that he learned his craft by imitating *the brilliant Manuel Panselinos of Thessaloniki, who painted the churches of Mount Athos,* and it is from this single phrase that the tradition of a Thessalonican birth derives. No contemporary baptismal record, monastic register or donor inscription survives to confirm a date or place of birth. Modern consensus, following Andreas Xyngopoulos and Manolis Chatzidakis, places his activity in the late thirteenth and early fourteenth centuries, which implies a birth in the second half of the thirteenth century. Thessaloniki, the second city of the Byzantine Empire and the acknowledged epicentre of the Macedonian School, is the most plausible birthplace, both because Dionysios asserts it and because the Protaton frescoes share their idiom with securely Thessalonican monuments. The name itself, "Panselinos" ("full moon"), is widely regarded as a sobriquet rather than a family surname, a point now broadly accepted in the scholarship. Consequently any reconstruction of his "family" is necessarily inferential, drawn from the social world of the Thessalonican painting workshops rather than from genealogical record. The honest position is that the man behind the Protaton has no securely documented family at all.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/ManuelPanselinos/manuelpanselinos-13.jpg" alt="The Protaton at Karyes">
-  <figcaption>The Protaton church at Karyes, Mount Athos, Greece.</figcaption>
+  <img src="/Images/ManuelPanselinos/manuelpanselinos-18.jpg" data-zoom-src="/Images/ManuelPanselinos/manuelpanselinos-18-zoom.jpg" alt="The Protaton at Karyes">
+  <figcaption>The Protaton church at Karyes, Mount Athos, Greece. Photo: <a href="https://commons.wikimedia.org/wiki/File:%CE%A0%CF%81%CF%8C%CF%83%CE%BF%CF%88%CE%B7_%CF%84%CE%BF%CF%85_%CE%BD%CE%B1%CE%BF%CF%8D.jpg">Akonstand</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The social and professional milieu into which he was presumably born can nonetheless be sketched with some confidence. Late thirteenth-century Thessaloniki sustained numerous flourishing iconographic ateliers, and painting was typically a family trade transmitted from father to son within hereditary workshops. The most famous such atelier was that of *Michael Astrapas* and *Eutychios*, Thessalonican painters whose signatures survive in churches at Ohrid, Prizren, Staro Nagoričane and Čučer. Scholars including [Miodrag Marković](/scholars.html#markovic-miodrag) have argued that Eutychios was the father of Michael Astrapas, since Michael repeatedly signed himself "by the hand of Michael, son of Eutychios" (*cheir Michael Eutychiou*), revealing precisely the kind of paternal-filial transmission characteristic of the trade. It is into this kind of hereditary workshop structure, rather than into any documented household of his own, that the painter called Panselinos must be placed. The proximity of his style to that of the Astrapas family has repeatedly led scholars to suspect a familial or workshop connection between them. The *Oxford Dictionary of Byzantium* notes that Manuel has sometimes been tentatively equated with members of the Astrapas family, though without firm evidence. In December 2024, court-appointed handwriting expert [Christina Sotirakoglou](/scholars.html#sotirakoglou-christina) matched lettering on the Protaton frescoes with the script of Marcian Codex GR 516, a manuscript attributed to Ioannis Astrapas, leading Father Cosmas Simonopetritis to state to the Associated Press that
@@ -213,8 +213,8 @@ The date and cause of Manuel Panselinos's death are entirely unknown, and any st
 ### Protaton church: Jesus as a Child
 
 <figure>
-  <img src="/Images/ManuelPanselinos/manuelpanselinos-01.jpg" alt="Jesus as a Child">
-  <figcaption>Jesus as a Child, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <img src="/Images/ManuelPanselinos/manuelpanselinos-19.jpg" alt="Jesus as a Child">
+  <figcaption>Jesus as a Child, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Unsleeping_eye_of_Protat.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This fresco is conventionally dated to around 1290–1300, placing it within the extraordinary season of artistic renewal known as the Palaiologan Renaissance, which flourished under the patronage of the Palaiologos dynasty in the closing decades of the thirteenth century. While certain scholars have proposed a slightly later dating extending to circa 1310, the prevailing critical consensus firmly anchors the work within the final years of the 1200s.
@@ -235,7 +235,7 @@ Taken together, these qualities — the mastery of volumetric modelling, the sub
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-02.jpg" alt="John the Baptist">
-  <figcaption>John the Baptist, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>John the Baptist, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Paintings_of_John_the_Baptist_of_Protat.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This celebrated fresco portrait of John the Baptist, executed by Manuel Panselinos in the closing years of the thirteenth century, represents one of the most commanding figural achievements in the entire corpus of Byzantine monumental painting. Forming part of the same decorative programme that adorns the interior of the Protaton at Karyes — the oldest and most venerable church on Mount Athos — the image stands as a defining document of the Palaiologan Renaissance and of the Macedonian School at its fullest maturity.
@@ -256,7 +256,7 @@ What makes this image so remarkable in the broader context of Byzantine art is t
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-03.jpg" alt="Jesus and Samaritan Woman at the Well">
-  <figcaption>Jesus and Samaritan Woman at the Well, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Jesus and Samaritan Woman at the Well, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Photina_of_Protat.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This fresco depicting the encounter between Christ and the Samaritan Woman at Jacob's Well — a narrative drawn from the Gospel of John (4:1–42) — ranks among the most compositionally sophisticated works within the decorative programme of the Protaton at Karyes, and offers a compelling demonstration of Manuel Panselinos's capacity to unite theological depth with pictorial invention of the highest order. Executed in the final decade of the thirteenth century, the work belongs to the mature phase of the Palaiologan Renaissance, a period in which Byzantine painters across Macedonia and Thessaloniki were pushing the inherited conventions of sacred art towards new levels of narrative complexity and spatial articulation.
@@ -281,7 +281,7 @@ Considered as a whole, this fresco exemplifies the qualities that place Panselin
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-04.jpg" alt="The Presentation of the Virgin">
-  <figcaption>The Presentation of the Virgin, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>The Presentation of the Virgin, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Presentation_of_Mary_of_Protat.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Presentation of the Virgin in the Temple — known in the Byzantine liturgical tradition as the *Eisodos tis Theotokou* and celebrated as one of the twelve Great Feasts of the Orthodox Church — here receives from Manuel Panselinos a treatment of exceptional compositional ambition and narrative richness. Executed as part of the comprehensive decorative programme of the Protaton at Karyes in the closing years of the thirteenth century, the fresco stands as one of the most elaborate multi-figure compositions in the entire cycle, and as a remarkable demonstration of the painter's capacity to organise a complex gathering of figures within an architecturally defined space while preserving throughout the psychological individuality and expressive coherence of each participant.
@@ -306,7 +306,7 @@ What elevates this fresco above the level of competent narrative illustration is
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-05.jpg" alt="Saint Demetrius">
-  <figcaption>Saint Demetrius, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Saint Demetrius, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Demetrius_of_Protat.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The image of Saint Demetrius of Thessaloniki that Panselinos has set upon the walls of the Protaton at Karyes is among the most magnificent representations of the warrior-saint tradition in the entire history of Byzantine painting, and constitutes one of the supreme achievements of the Palaiologan Renaissance in its treatment of the armed, standing figure. Executed in the final decade of the thirteenth century as part of the comprehensive decorative programme of the oldest church on Mount Athos, this fresco commands the viewer's attention with an authority and a formal splendour that reflect both the exceptional status of Saint Demetrius within the Orthodox devotional tradition and the full maturity of Panselinos's pictorial powers.
@@ -333,7 +333,7 @@ Considered in its totality, this image of Saint Demetrius stands as one of the m
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-06.jpg" alt="Saint Eustace">
-  <figcaption>Saint Eustace, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Saint Eustace, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Eustace_of_Prorat.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The figure of Saint Eustace — the Roman general Placidas who, according to hagiographic tradition, was converted to Christianity through a vision of Christ appearing between the antlers of a stag while hunting, and who subsequently suffered martyrdom together with his entire family — here receives from Manuel Panselinos a treatment of quiet but penetrating power that stands in instructive contrast to the blazing military splendour of the Saint Demetrius examined previously. Where the image of the Thessalonian patron-saint deploys an almost overwhelming chromatic richness and decorative elaboration, the portrait of Eustace is conceived in a more restrained and intimate register, its authority resting less upon the accumulated grandeur of armour and attribute than upon the singular force of a human face rendered with consummate psychological acuity.
@@ -358,7 +358,7 @@ Considered in the broader context of the Protaton programme, the Saint Eustace s
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-08.jpg" alt="Saint John the Theologian on the Island of Patmos">
-  <figcaption>Saint John the Theologian on the Island of Patmos, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Saint John the Theologian on the Island of Patmos, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_John_the_Evangelist_on_Patmos_of_Protat.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Among all the frescoes that Panselinos executed for the Protaton at Karyes, the image of Saint John the Theologian dictating the Apocalypse to his disciple Prochoros on the island of Patmos occupies a position of singular importance, both within the decorative programme of the church itself and within the broader history of Byzantine narrative painting. It is a composition that succeeds simultaneously on multiple levels — as a theologically precise image of divine inspiration, as a study in human relationship and intellectual exchange, as a landscape of remarkable atmospheric sensitivity, and as a demonstration of pictorial craft of the very highest order. To stand before this fresco is to encounter Panselinos at perhaps the fullest expression of his artistic intelligence, a moment in which every element of the composition — figure, gesture, landscape, colour, light — is held in a perfect and self-sustaining equilibrium.
@@ -387,7 +387,7 @@ What ultimately distinguishes this fresco above all others in the Protaton cycle
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-09.jpg" alt="Saints Mercurius and Artemius of Antioch">
-  <figcaption>Saints Mercurius and Artemius of Antioch, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Saints Mercurius and Artemius of Antioch, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Mercurius_and_Artemius_of_Antioch.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This double image of Saints Mercurius and Artemius, presented as a paired composition of facing warrior-saints upon the walls of the Protaton at Karyes, constitutes one of the most commanding and iconographically rich passages in the entire decorative programme attributed to Manuel Panselinos. The juxtaposition of two military martyrs within a single pictorial field was a well-established convention in Byzantine sacred art, rooted in the theological understanding that the warrior-saints formed a coherent category of holiness — a heavenly army of intercessors whose shared condition of martyrdom and shared identity as soldiers of Christ made their collective representation both doctrinally meaningful and devotionally powerful. What distinguishes the Protaton version of this convention is the degree to which Panselinos, working within the established parameters of the type, has succeeded in differentiating the two figures with sufficient individuality of armour, physiognomy, gesture, and expressive character to make of the pairing not a simple repetition but a genuine dialogue between two distinct sacred presences.
@@ -414,7 +414,7 @@ The pairing of these two figures within a single compositional field invites ref
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-10.jpg" alt="Saints Theodore Stratelates and Theodore Tyron">
-  <figcaption>Saints Theodore Stratelates and Theodore Tyron, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Saints Theodore Stratelates and Theodore Tyron, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Theodore_Stratilat_and_Theodore_Tyron_of_Protat.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The paired image of the two Theodores — Theodore Stratelates, the General, and Theodore Tyron, the Recruit — represents within the Protaton cycle a compositional challenge of particular subtlety, one that differs in a fundamental respect from the pairing of Mercurius and Artemius examined previously. Where those two saints were distinguished by markedly different armour, physiognomy, and expressive character, the two Theodores share not only a name but a broadly similar military identity, a comparable hagiographic profile, and an iconographic tradition that had long tended to render them in closely analogous visual terms. That Panselinos succeeds, within these constraints, in producing a composition of genuine differentiation and internal dialogue is a measure of his pictorial intelligence and of his capacity to find, within the most restrictive iconographic conventions, sufficient room for individual artistic expression. The result is a fresco that rewards sustained attention precisely because its distinctions are subtle rather than dramatic, registered through nuance of colour, armour type, facial modelling, and atmospheric treatment rather than through the more immediately legible contrasts available in the Mercurius and Artemius pairing.
@@ -443,7 +443,7 @@ Considered together, the Saints Theodore Stratelates and Theodore Tyron constitu
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-12.jpg" alt="Christ Bearing the Cross">
-  <figcaption>Christ Bearing the Cross, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Christ Bearing the Cross, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B1%CE%BD%CE%BF%CF%85%CE%AE%CE%BB_%CE%A0%CE%B1%CE%BD%CF%83%CE%AD%CE%BB%CE%B7%CE%BD%CE%BF%CF%82,%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%84%CE%BF_%CE%91%CE%B3.%CE%9F%CF%81%CE%BF%CF%85%CF%82_13%CE%BF%CF%82_%CE%B1%CE%B9%CF%8E%CE%BD%CE%B1%CF%82.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This fresco — depicting the Via Crucis, the carrying of the Cross on the road from Jerusalem to Golgotha — presents Panselinos working in a pictorial register of concentrated dramatic intensity quite distinct from the expansive compositional ambition of the Anastasis examined previously, yet no less commanding in its theological seriousness and no less sophisticated in its management of pictorial means. The scene is densely compressed, the figures pressed close together within a field of deep atmospheric darkness that lends the entire composition a quality of urgent, almost oppressive weight entirely appropriate to its subject — the moment in the Passion narrative in which the physical burden of the Crucifixion is most immediately and viscerally present, when the Son of God moves, bent and constrained, through the narrow space between judgment and death.
@@ -470,7 +470,7 @@ In the upper left of the composition, a swirling, dynamic form — possibly an a
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-11.jpg" alt="The Resurrection of Christ">
-  <figcaption>The Anastasis (Resurrection) of Christ, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>The Anastasis (Resurrection) of Christ, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B1%CE%BD%CE%BF%CF%85%CE%AE%CE%BB_%CE%A0%CE%B1%CE%BD%CF%83%CE%AD%CE%BB%CE%B7%CE%BD%CE%BF%CF%82,%CE%A0%CF%81%CF%89%CF%84%CE%B1%CF%84%CE%BF_%CE%91%CE%B3.%CE%9F%CF%81%CE%BF%CF%85%CF%82_13%CE%BF%CF%82_%CE%B1%CE%B9%CF%8E%CE%BD%CE%B1%CF%82_2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The *Anastasis* — the Byzantine iconographic tradition's supreme rendering of the Resurrection of Christ, known in the Western church as the Harrowing of Hell — here receives from Manuel Panselinos a treatment of such compositional ambition, theological density, and pictorial power that it must be counted among the masterworks not only of the Protaton cycle but of the entire tradition of late Byzantine monumental painting. To engage seriously with this fresco is to encounter an image that operates simultaneously on multiple registers of meaning — narrative, theological, liturgical, and purely pictorial — and that achieves, through the integration of these registers into a single coherent visual statement, an effect of overwhelming spiritual authority that no amount of scholarly analysis can fully account for or exhaust.
@@ -499,7 +499,7 @@ What ultimately makes this fresco the supreme achievement of the Protaton cycle 
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-14.jpg" alt="Christ Enthroned (The Blessing Christ)">
-  <figcaption>Christ Enthroned (The Blessing Christ), 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Christ Enthroned (The Blessing Christ), 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Icono_religioso_de_Dios_Hijo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Among all the works that constitute the decorative programme of the Protaton at Karyes, the image of Christ Enthroned in the act of blessing — the *Christos Pantokrator* in his seated, full-length manifestation — occupies a position of supreme theological and hierarchical authority within the sacred space of the church. It is, in the most fundamental sense, the image to which all other images in the programme are subordinate and towards which they are ultimately oriented: the representation of the divine source from which every act of sanctity, every miracle, every martyrdom, and every moment of sacred history depicted elsewhere upon these walls ultimately proceeds. To describe this fresco adequately is therefore not merely to account for a single composition within a larger programme, but to engage with the theological and pictorial centre of gravity around which the entire decorative scheme of the Protaton revolves.
@@ -528,7 +528,7 @@ Considered in its totality, this image of the Blessing Christ constitutes the th
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-15.jpg" alt="Saint Nicholas of Myra">
-  <figcaption>Saint Nicholas of Myra, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
+  <figcaption>Saint Nicholas of Myra, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Nicholas_Fresco_from_Protaton_Church.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This portrait of Saint Nicholas of Myra, preserved in the Protaton at Karyes as part of Manuel Panselinos's comprehensive decorative programme, confronts the viewer with an image of such concentrated psychological force and such consummate technical mastery that it demands to be considered alongside the portrait of John the Baptist as one of the supreme achievements of physiognomic art in the entire Byzantine tradition. Where the Baptist's face communicates the burning intensity of prophetic vocation and desert asceticism, the face of Nicholas speaks of something altogether different — of a life lived in the sustained exercise of pastoral authority, of an old age arrived at through decades of episcopal governance, theological controversy, and practical compassion — and Panselinos renders this different mode of sanctity with a specificity and a depth that make of this fragment one of the most arresting and humanly compelling images in the Protaton cycle.
@@ -555,10 +555,9 @@ In this respect, the portrait of Saint Nicholas stands as the most humanisticall
 
 ### Four Holy Figures
 
-<figure>
-  <img src="/Images/ManuelPanselinos/manuelpanselinos-16.jpg" alt="Four Holy Figures">
-  <figcaption>Four Holy Figures, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Four Holy Figures, 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece.
 
 This composition presents one of the most thematically and iconographically diverse groupings in the entire Protaton cycle, bringing together within a single horizontal register figures drawn from four distinct categories of Christian sanctity: the Palestinian monastic founder, the Athonite institutional organiser, the Egyptian desert hermit in his most extreme manifestation, and the chief of the Apostles. The theological coherence of this grouping, which might appear at first glance somewhat heterogeneous, reveals itself upon reflection as a carefully considered statement about the nature and sources of monastic authority — a statement of particular relevance within the specific sacred and institutional context of the Protaton, the governing church of Mount Athos, where the apostolic, the patristic, the cenobitic, and the eremitic traditions of Christian holiness converged and were held in a sustained and productive tension.
 
@@ -579,8 +578,8 @@ Considered as a whole, this fresco represents one of the most theologically refl
 The frescoes of the *Chapel of Saint Euthymios*, attached to the basilica of *Saint Demetrios in Thessaloniki*, constitute the second pillar of his oeuvre and the crucial link between his name and the city of his birth. Dated by an inscription to 1302–1303 and commissioned by the protostrator Michael Glabas Tarchaneiotes together with his wife Maria Palaiologina, the small three-aisled basilica is decorated with an unusually ambitious narrative cycle. The programme comprises scenes from the Twelve Great Feasts, the miracles and teachings of Christ, and the life (*synaxarion*) of Saint Euthymios the Great, the founder of cenobitic monasticism, unfolded as a continuous narrative rather than divided into discrete panels.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/ManuelPanselinos/manuelpanselinos-17.jpg" alt="The basilica of Saint Demetrios in Thessaloniki">
-  <figcaption>The basilica of Saint Demetrios, Thessaloniki, Greece.</figcaption>
+  <img src="/Images/ManuelPanselinos/manuelpanselinos-25.jpg" data-zoom-src="/Images/ManuelPanselinos/manuelpanselinos-25-zoom.jpg" alt="The basilica of Saint Demetrios in Thessaloniki">
+  <figcaption>The basilica of Saint Demetrios, Thessaloniki, Greece. Photo: <a href="https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%94%CE%B7%CE%BC%CE%B7%CF%84%CF%81%CE%AF%CE%BF%CF%85,_%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7_3785-464.jpg">C messier</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The frescoes are celebrated for the psychological intensity of their faces, the liveliness of movement, the sense of space and volume, and the skill with which numerous figures are united into homogeneous compositions. The stylistic identity of these paintings with the Protaton, recognised by Xyngopoulos and many since, is the principal argument linking the master to Thessaloniki and the chief reason the chapel is often attributed to him or his workshop. Whether by his own hand or that of a close collaborator, the chapel demonstrates the same fusion of classicism and pathos. Its secure date and documented patronage make it an indispensable fixed point in the chronology. It is, with the Protaton, the most important securely datable monument of his circle.
@@ -589,7 +588,7 @@ The frescoes are celebrated for the psychological intensity of their faces, the 
 
 <figure>
   <img src="/Images/ManuelPanselinos/manuelpanselinos-07.jpg" alt="The Healing of Terebon">
-  <figcaption>The Healing of Terebon, 1302-03, Saint Euthymius Chapel, basilica of Saint Demetrios, Thessaloniki.</figcaption>
+  <figcaption>The Healing of Terebon, 1302-03, Saint Euthymius Chapel, basilica of Saint Demetrios, Thessaloniki. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Euthymius_Chapel,_Thessaloniki_Fresco_1302-1303.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Chapel of Saint Euthymios (*Parekklesion tou Hagiou Euthymiou*) in Thessaloniki, attached to the southern flank of the great basilica of Saint Demetrios, was decorated with frescoes dated to approximately 1303, and is attributed by the scholarly tradition either directly to Manuel Panselinos or to his immediate workshop and closest associates working within the fully developed idiom of the Macedonian School. The programme of this chapel — smaller and more intimate in scale than the Protaton cycle, and dedicated to a specific monastic saint rather than to the general devotional needs of a large monastic community — would naturally have included narrative scenes drawn from the life of Saint Euthymios the Great alongside more conventional sacred imagery, and it is within this hagiographic cycle that the scene here depicted most plausibly belongs.

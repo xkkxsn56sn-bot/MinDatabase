@@ -214,7 +214,7 @@ At the core of Margarito's surviving oeuvre stand his images of the enthroned Vi
 
 <figure>
   <img src="/Images/Margarito/margarito-05.jpg" alt="Margarito d'Arezzo, Madonna di Montelungo, c. 1250: the Virgin in a dark dotted mantle sits frontally on a throne with red cushions, holding the blessing Christ Child, flanked by four small saints on a gold ground.">
-  <figcaption>Enthroned Virgin and Child flanked by four small saints on a gold ground, c. 1250, tempera and gold on panel, 127 x 57 cm, Arezzo, Museo Nazionale d'Arte Medievale e Moderna.</figcaption>
+  <figcaption>Enthroned Virgin and Child flanked by four small saints on a gold ground, c. 1250, tempera and gold on panel, 127 x 57 cm, Arezzo, Museo Nazionale d'Arte Medievale e Moderna. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Margaritone_d%27arezzo,_madonna_col_bambino,_tavola,_1250_circa,_57x127_cm.,_Museo_Statale_d%27Arte_Medievale_e_Moderna,_Arezzo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel known as the Madonna di Montelungo is among the most important surviving works of Margarito d'Arezzo. It is the most concentrated statement of his conception of the enthroned Virgin. Painted in tempera and gold on a tall vertical panel, it is now in the Museo Nazionale d'Arte Medievale e Moderna in Arezzo. Along the lower edge, beneath the Virgin's feet, runs the painter's signature, legible in the form
@@ -245,7 +245,7 @@ The Montelungo Madonna thus holds a central place in the reconstruction of Marga
 
 <figure>
   <img src="/Images/Margarito/margarito-03.jpg" alt="Margarito d'Arezzo, Madonna and Child Enthroned with Four Saints, c. 1240–1245: the crowned Virgin, in a dark mantle patterned with small gold motifs, holds the blessing Christ Child on a throne with red cushions, flanked by four small saints on a gold ground.">
-  <figcaption>Madonna and Child Enthroned with Four Saints, 1240-45, tempera and gold on panel, 97.3 × 49.9 × 1.3 cm, Washington DC, National Gallery of Art, Samuel H. Kress Collection.</figcaption>
+  <figcaption>Madonna and Child Enthroned with Four Saints, 1240-45, tempera and gold on panel, 97.3 × 49.9 × 1.3 cm, Washington DC, National Gallery of Art, Samuel H. Kress Collection. Image: <a href="https://commons.wikimedia.org/wiki/File:National_gallery_in_washington_d.c.,_margaritone_da_arezzo,_madonna_in_trono_con_bambino,_1270_circa.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Among the signed panels of Margarito d'Arezzo, the *Madonna and Child Enthroned with Four Saints* in the National Gallery of Art in Washington holds a special place. It is one of only three enthroned Virgins generally recognized as belonging to his own hand or his immediate orbit. With the Montelungo Madonna in Arezzo and the London dossal, it forms the core of the painter's Marian output. It is also one of the principal Duecento Italian paintings in an American collection. The panel is painted in tempera and gold on a tall vertical support, and like the Montelungo image its outline rises at the top to receive the Virgin's nimbus. It repeats, with significant variations, a compositional scheme that Margarito and his workshop evidently regarded as a model. The panel therefore offers a valuable opportunity to observe how a single devotional formula could be reformulated within one master's practice.
@@ -275,8 +275,8 @@ Seen beside the Montelungo Madonna, the Washington panel shows both the consiste
 ### Margarito d'Arezzo's London Dossal and the Legenda Aurea
 
 <figure>
-  <img src="/Images/Margarito/margarito-02.jpg" alt="Margarito d'Arezzo, The Virgin and Child Enthroned, with Narrative Scenes, probably 1263–4: the crowned Virgin holding the Christ Child sits on a lion-headed throne within a mandorla, flanked by eight small narrative scenes in two registers on a gold ground, in its original frame.">
-  <figcaption>The Virgin and Child Enthroned, with Narrative Scenes, probably 1263–4, egg tempera and gold on wood, 92.1 × 183.1 cm, London, National Gallery (NG564).</figcaption>
+  <img src="/Images/Margarito/margarito-13.jpg" data-zoom-src="/Images/Margarito/margarito-13-zoom.jpg" alt="Margarito d'Arezzo, The Virgin and Child Enthroned, with Narrative Scenes, probably 1263–4: the crowned Virgin holding the Christ Child sits on a lion-headed throne within a mandorla, flanked by eight small narrative scenes in two registers on a gold ground, in its original frame.">
+  <figcaption>The Virgin and Child Enthroned, with Narrative Scenes, probably 1263–4, egg tempera and gold on wood, 92.1 × 183.1 cm, London, National Gallery (NG564). Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Margaritone_d%27arezzo_madonna_and_child_enthroned_with_narrative_scenes_london_ng.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The most ambitious and best-studied of Margarito's enthroned Virgins is the London dossal, *The Virgin and Child Enthroned, with Scenes of the Nativity and the Lives of the Saints*. It is one of the earliest paintings in the National Gallery's collection. Executed in egg tempera on wood, probably poplar, it measures 92.1 by 183.1 centimetres. It retains its thirteenth-century engaged frame, made in one piece with the panel and decorated with raised roundels. The painting is signed along the base, beneath the Virgin's feet. The inscription is now partly abraded, but it has been transcribed as
@@ -471,8 +471,8 @@ The Vatican panel is representative of the group and can be described precisely 
 ### The Portrait as Icon: Margarito d'Arezzo's Saint Francis in Arezzo
 
 <figure>
-  <img src="/Images/Margarito/margarito-04.jpg" alt="Margarito d'Arezzo, Saint Francis, Arezzo, Museo Nazionale d'Arte Medievale e Moderna: the saint stands frontally on a gold ground in a brown habit with a knotted cord, showing the stigma on his raised right hand and holding a red book, with his name inscribed beside his head.">
-  <figcaption>Saint Francis, from the convent of Sargiano, 1260–75, tempera and gold on panel, Arezzo, Museo Nazionale d'Arte Medievale e Moderna.</figcaption>
+  <img src="/Images/Margarito/margarito-14.jpg" alt="Margarito d'Arezzo, Saint Francis, Arezzo, Museo Nazionale d'Arte Medievale e Moderna: the saint stands frontally on a gold ground in a brown habit with a knotted cord, showing the stigma on his raised right hand and holding a red book, with his name inscribed beside his head.">
+  <figcaption>Saint Francis, from the convent of Sargiano, 1260–75, tempera and gold on panel, Arezzo, Museo Nazionale d'Arte Medievale e Moderna. Image: <a href="https://commons.wikimedia.org/wiki/File:Margaritone_d%27arezzo_st_francis_arezzo_museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel from the Franciscan convent of Sargiano, near Arezzo, presents Saint Francis full-length and frontally on a gold ground. It is the most famous of Margarito's signed images of the saint and one of the clearest statements of the type his workshop made its own. The panel entered the Aretine collection in 1872, after the suppression of the convent. Its support is tall and narrow, and the figure occupies nearly its entire height, from the nimbus touching the upper edge to the bare feet resting on a dark red strip at the base.
@@ -505,7 +505,7 @@ The Sargiano Saint Francis thus embodies the most original achievement of Margar
 
 <figure>
   <img src="/Images/Margarito/margarito-08.jpg" alt="Margarito d'Arezzo or workshop, Saint Francis from Ganghereto, Arezzo, Museo Nazionale d'Arte Medievale e Moderna: the saint stands frontally in a dark grey habit with a pointed cowl and knotted white cord, showing the stigma on his raised right hand and holding a red-bound book, with the signature along the base.">
-  <figcaption>Margarito d'Arezzo (or workshop), Saint Francis, from the convent of Ganghereto (Terranuova Bracciolini), 1260–85, tempera on panel, Arezzo, Museo Nazionale d'Arte Medievale e Moderna.</figcaption>
+  <figcaption>Margarito d'Arezzo (or workshop), Saint Francis, from the convent of Ganghereto (Terranuova Bracciolini), 1260–85, tempera on panel, Arezzo, Museo Nazionale d'Arte Medievale e Moderna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Margaritone_d%27arezzo_(bottega),_s._francesco,_1260-1285_ca._da_conv._ganghereto_a_terranuova_bracciolini.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel from the Franciscan convent of Ganghereto, near Terranuova Bracciolini in the Valdarno, is the second of the two images of Saint Francis by Margarito or his workshop preserved in Arezzo. Vasari himself records a Saint Francis by the painter at Ganghereto, which gives the panel an early place in the literature on the artist. The saint stands full-length and frontally, filling the tall, narrow panel. Along the dark red band at the base, split into groups of letters by his bare feet, runs the signature, legible as
@@ -532,7 +532,7 @@ Whatever its position in the series, the Ganghereto Saint Francis is a powerful 
 
 <figure>
   <img src="/Images/Margarito/margarito-09.jpg" alt="Margarito d'Arezzo, Saint Francis, c. 1250, Siena, Pinacoteca Nazionale: the saint stands frontally on a red ground in a dark habit with a knotted white cord, showing the stigmata on his hands and bare feet and holding a red book with gold ornament, with the signature along the base.">
-  <figcaption>Saint Francis, c. 1250, tempera on panel, Siena, Pinacoteca Nazionale.</figcaption>
+  <figcaption>Saint Francis, c. 1250, tempera on panel, Siena, Pinacoteca Nazionale. Image: <a href="https://commons.wikimedia.org/wiki/File:2_Margaritone_d%27Arezzo,_St._Francis,_Siena,_Pinacoteca.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Saint Francis in the Pinacoteca Nazionale of Siena is one of the signed panels outside Arezzo through which the diffusion of Margarito's Franciscan type can be followed. Generally dated around 1250, it presents the saint full-length and frontally, in the familiar formula of the series. Along the lower edge, divided by the bare feet, runs the signature, legible as
@@ -559,7 +559,7 @@ The Siena Saint Francis is thus one of the most eloquent witnesses to the series
 
 <figure>
   <img src="/Images/Margarito/margarito-10.jpg" alt="Margarito d'Arezzo, Saint Francis, Castiglion Fiorentino, Pinacoteca Comunale: the saint stands frontally on a gold ground in a dark habit with a knotted white cord, holding a small red cross in his right hand and a red book with gold ornament in his left, with stigmata on his hands and bare feet and the signature along the base.">
-  <figcaption>Saint Francis, 1240-60, tempera and gold on panel, Castiglion Fiorentino, Pinacoteca Comunale.</figcaption>
+  <figcaption>Saint Francis, 1240-60, tempera and gold on panel, Castiglion Fiorentino, Pinacoteca Comunale. Image: <a href="https://commons.wikimedia.org/wiki/File:4a_Margaritone_d%27Arezzo,_St._Francis,_1240-60,_Castiglion_Fiorentino,_Pinacoteca_Communale.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Saint Francis in the Pinacoteca Comunale of Castiglion Fiorentino is one of the most distinctive panels of Margarito's Franciscan series. It presents the saint full-length and frontally against a gold ground, in the familiar formula of the workshop, but with a significant variation. In place of the raised, open hand that displays the stigma, the saint holds a small red cross in his right hand, while his left carries the book. Along the lower edge, divided into groups of letters by the bare feet, runs the signature, legible as
@@ -586,7 +586,7 @@ The Castiglion Fiorentino Saint Francis is therefore a valuable witness to the f
 
 <figure>
   <img src="/Images/Margarito/margarito-11.jpg" alt="Margarito d'Arezzo, Saint Francis, Montepulciano, Museo Civico: the saint stands frontally on a silvery ground in a brown habit with a pointed cowl and knotted white cord, holding a red cross and a decorated book, with stigmata on his hands and feet, his name inscribed in red beside the head and the signature along the base.">
-  <figcaption>Saint Francis from the convent of Saint Francis, 1240–60, tempera and silver leaf with mecca glaze on panel, Montepulciano, Museo Civico Pinacoteca Crociani.</figcaption>
+  <figcaption>Saint Francis from the convent of Saint Francis, 1240–60, tempera and silver leaf with mecca glaze on panel, Montepulciano, Museo Civico Pinacoteca Crociani. Image: <a href="https://commons.wikimedia.org/wiki/File:4b_Margaritone_d%27Arezzo,_St._Francis,_1240-60,_Motepulciano,_Museo_Civico.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Saint Francis in the civic museum of Montepulciano is one of the most complete panels of Margarito's Franciscan series. It is also one whose modern history is best recorded. It was rediscovered in 1925 in a storeroom of the town's communal archive, during the review conducted by Luigi Dami, and was placed in the civic museum the following year. The panel presents the saint full-length and frontally, in the variant in which he holds a cross as well as the book. It carries both the identifying inscription and the painter's signature:
@@ -617,7 +617,7 @@ The Montepulciano Saint Francis is therefore a particularly rich example of Marg
 
 <figure>
   <img src="/Images/Margarito/margarito-06.jpg" alt="Margarito d'Arezzo, Saint Francis, Vatican City, Pinacoteca Vaticana: the saint stands frontally on a worn gold ground in a dark habit with a pointed cowl and knotted cord, raising his right hand to show the stigma and holding a red book, with losses in the lower part of the panel.">
-  <figcaption>Saint Francis, 1240–60, tempera and gold on fir wood, 127.2 × 53.9 × 6 cm, Vatican City, Pinacoteca Vaticana, inv. MV.40002.0.0.</figcaption>
+  <figcaption>Saint Francis, 1240–60, tempera and gold on fir wood, 127.2 × 53.9 × 6 cm, Vatican City, Pinacoteca Vaticana, inv. MV.40002.0.0. Image: <a href="https://commons.wikimedia.org/wiki/File:3_Margaritone_d%27Arezzo,_St._Francis,_Vatican,_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Saint Francis in the Pinacoteca Vaticana is among the best-documented panels of Margarito's Franciscan series. The Vatican Museums catalogue it as a signed *ancona* in tempera and gold on a fir support, measuring 127.2 by 53.9 by 6 centimetres. Before entering the Pinacoteca founded by Pius X in 1909, it was kept in the Vatican Library. The panel presents the saint full-length and frontally on a gold ground, in the type with the raised, open right hand that Margarito's workshop repeated in Arezzo and Siena. Its presence in the papal collections makes it one of the most widely seen of the painter's works.
@@ -638,10 +638,9 @@ The Vatican Saint Francis is therefore a significant witness to the diffusion an
 
 ### The Roman Francis: The Saint Francis of San Francesco a Ripa and the Legacy of Margarito d'Arezzo
 
-<figure>
-  <img src="/Images/Margarito/margarito-12.jpg" alt="Saint Francis attributed to Margarito d'Arezzo or a follower, Rome, San Francesco a Ripa: the saint stands frontally on a gold ground in a dark brown habit with a pointed cowl and knotted cord, holding a red cross and an open book inscribed with the Gospel words Qui vult venire post me, with stigmata on his hands and feet, in a gilded Baroque frame.">
-  <figcaption>Margarito d'Arezzo (attributed) or follower, Saint Francis, 1275–85, tempera and gold on panel, 123 × 50 cm, Rome, San Francesco a Ripa, Chapel of Saint Francis.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Margarito d'Arezzo (attributed) or follower, Saint Francis, 1275–85, tempera and gold on panel, 123 × 50 cm, Rome, San Francesco a Ripa, Chapel of Saint Francis.
 
 The panel of Saint Francis in the Roman church of San Francesco a Ripa, in Trastevere, holds a place apart in Margarito's Franciscan series because of the site in which it is preserved. The church stands on the site of the Benedictine hospice of San Biagio, where Francis was repeatedly given hospitality during his stays in Rome. It became the first Franciscan church in the city. The panel is displayed at the altar of the Chapel of Saint Francis, a space traditionally identified with the saint's cell and preserved within the Baroque rebuilding of the complex. There it stands at the centre of the reliquary cabinet of 1696. Its setting, surrounded by relics and associated with the saint's own presence, has long encouraged its reputation as a "true portrait" of Francis.
 
@@ -683,7 +682,7 @@ The central group of the Vertighe dossal, with its Child turned towards his moth
 
 <figure>
   <img src="/Images/Margarito/margarito-01.jpg" alt="Painted cross attributed to Margarito d'Arezzo from the Pieve di Santa Maria, Arezzo: the living Christ with open eyes and a white and blue loincloth is shown on the cross between the mourning Virgin and Saint John, with a blessing Christ in a medallion above, a red titulus, and a fragment of the Denial of Peter at the foot.">
-  <figcaption>Margarito d'Arezzo (attributed), Painted Cross (Christus Triumphans), 1250–60 (or 1260s), tempera and gold on shaped panel, Arezzo, Pieve di Santa Maria.</figcaption>
+  <figcaption>Margarito d'Arezzo (attributed), Painted Cross (Christus Triumphans), 1250–60 (or 1260s), tempera and gold on shaped panel, Arezzo, Pieve di Santa Maria. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Margaritone_d%27arezzo,_croce_della_pieve_di_arezzo,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The painted cross from the Pieve di Santa Maria in Arezzo is the principal surviving work by Margarito outside the genres of the enthroned Virgin and the image of Saint Francis. The *Dizionario Biografico degli Italiani* considers it one of his most significant and expressive works and assigns it to his mature phase. The cross carries no visible signature, so its attribution rests on stylistic grounds, notably its affinity with other works of the painter. Painted for the Pieve, the principal parish church of the city, it occupied a place of the highest liturgical prominence. It is one of the key witnesses to the development of the Tuscan painted cross in the middle decades of the thirteenth century.

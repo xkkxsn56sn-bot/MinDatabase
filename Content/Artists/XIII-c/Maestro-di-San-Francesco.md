@@ -306,7 +306,7 @@ The cause of death, like the date and place of birth, must remain entirely specu
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-01.jpg" alt="San Francesco e due angeli - Museo della Porziuncola at Santa Maria degli Angeli in Assisi">
-  <figcaption>Portrait of Saint Francis with two angels, c. 1255, tempera and gold leaf on panel, 107 x 57 cm, Museo della Porziuncola at Santa Maria degli Angeli in Assisi.</figcaption>
+  <figcaption>Portrait of Saint Francis with two angels, c. 1255, tempera and gold leaf on panel, 107 x 57 cm, Museo della Porziuncola at Santa Maria degli Angeli in Assisi. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_St._Francis._Saint_Francis_and_Angels,_13th_cent._,_Museo_della_Porziuncola,_Assisi.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Panel of *Saint Francis with Two Angels*, now in the Museo della Porziuncula in the complex of Santa Maria degli Angeli near Assisi, stands as the earliest autograph work attributed to the Maestro di San Francesco and the work that gave him his art-historical name. The panel depicts Saint Francis in full length, his body turned slightly toward the left, his right hand raised in a gesture of blessing and his left holding an open Gospel codex inscribed with the text: **Hic lectus michi fuit et viventi et morienti** (This was my bed when I was living and when I was dying). The saint bears the five stigmata, the wounds of Christ's Passion impressed upon his body on La Verna in 1224, visible in the right side of his chest, the palms of his hands, and, presumably, his feet, making this one of the earliest surviving images in which all five stigmata are depicted. Two small flanking angels, each half the height of the central figure, face toward Francis with expressions of reverent devotion, their presence elevating the private devotional image to a quasi-official hagiographic statement about the supernatural dignity of the poverello.
@@ -323,7 +323,7 @@ The Lamentation, in which the body of Christ is mourned by the Virgin (who swoon
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-04.jpg" alt="Crucifix of London - National Gallery, London">
-  <figcaption>Crucifix of London, 1265-70, tempera and gold leaf on panel, 91.8x 70.6 cm, National Gallery, London.</figcaption>
+  <figcaption>Crucifix of London, 1265-70, tempera and gold leaf on panel, 91.8x 70.6 cm, National Gallery, London. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_St_Francis._Crucifix_London_NG.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Crucifix in the National Gallery, London (NG6361, ca. 1265–70), is the only autograph work by the Maestro di San Francesco in a British public collection and one of the most important thirteenth-century Italian paintings in the United Kingdom. Acquired by the National Gallery in 1965 with contributions from the Art Fund and an anonymous donor, the work is executed in egg tempera on wood, almost certainly poplar, and measures 91.8 × 70.6 cm. It retains its original thirteenth-century Umbrian frame, an exceptional circumstance of preservation that makes it among the most physically intact of all surviving Duecento painted crosses: the carved and gilded mouldings of the frame belong to the same moment of production as the painted surface and testify to the integrated character of the original object as it would have been seen by its first audiences. The cross is currently displayed in Room 65 of the National Gallery as part of the permanent collection.
@@ -342,14 +342,14 @@ The dating of the London Crucifix to approximately 1265–70, proposed by the Na
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-02.jpg" alt="The Lamentation over the Dead Christ - Galleria Nazionale dell'Umbria, Perugia">
-  <figcaption>The Lamentation over the Dead Christ (part of a double sided polyptych), c. 1272, tempera and gold leaf on panel, 54 x 48,5 cm, Galleria Nazionale dell'Umbria, Perugia.</figcaption>
+  <figcaption>The Lamentation over the Dead Christ (part of a double sided polyptych), c. 1272, tempera and gold leaf on panel, 54 x 48,5 cm, Galleria Nazionale dell'Umbria, Perugia. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:2_Master_of_Saint_Francis,_Double-sided_Polyptych._Lamentation._c.1272._National_Gallery_of_Umbria,_Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ### The Deposition of the Dead Christ
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-03.jpg" alt="The Deposition of the Dead Christ - Galleria Nazionale dell'Umbria, Perugia">
-  <figcaption>The Deposition of the Dead Christ (part of a double sided polyptych), c. 1272, tempera and gold leaf on panel, 54 x 48,5 cm, Galleria Nazionale dell'Umbria, Perugia.</figcaption>
+  <figcaption>The Deposition of the Dead Christ (part of a double sided polyptych), c. 1272, tempera and gold leaf on panel, 54 x 48,5 cm, Galleria Nazionale dell'Umbria, Perugia. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:1_Master_of_Saint_Francis,_Double-sided_Polyptych._Deposition._c.1272._National_Gallery_of_Umbria,_Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panels of the double-sided polyptych from the high altar of San Francesco al Prato in Perugia (ca. 1272) constitute one of the most remarkable and complex surviving monuments of Duecento Italian painting, and their scholarly reconstruction, pursued successively by [Garrison](/scholars.html#garrison-edward) and others, represents one of the most significant achievements of twentieth-century Italian art history. [Dillian Gordon](/scholars.html#gordon-dillian-rosalind)'s landmark 1982 study in the Burlington Magazine demonstrated that the surviving panels, dispersed at the time of writing across the Galleria Nazionale dell'Umbria in Perugia, the Museo del Tesoro di San Francesco in Assisi, the Metropolitan Museum of Art in New York (Robert Lehman Collection), the National Gallery of Art in Washington (Kress Collection), and a private collection in Brussels (formerly Stoclet collection, now in the Galleria Nazionale dell'Umbria, to which it was donated in 2001 according to the ICCD catalogue record), constituted less than half of what was originally a monumental double-sided altarpiece designed to stand on the high altar of San Francesco al Prato.
@@ -364,7 +364,7 @@ Donal Cooper's 2001 study in the Journal of the Warburg and Courtauld Institutes
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-05.jpg" alt="Saints Bartholomew and Simon">
-  <figcaption>Saints Bartholomew and Simon, c. 1272, tempera and gold leaf on panel, 47.6 x 22.9 cm, Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>Saints Bartholomew and Simon, c. 1272, tempera and gold leaf on panel, 47.6 x 22.9 cm, Metropolitan Museum of Art, New York. Background darkened for this page. Image: <a href="https://www.metmuseum.org/art/collection/search/459046">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The panel housed at the Metropolitan Museum of Art in New York is the oldest Italian painting in the entire Lehman Collection, and represents one of the surviving fragments of what was likely the most important Italian polyptych of the third quarter of the 13th century.
@@ -389,8 +389,8 @@ A final work of particular significance is the Processional Crucifix (ca. 1272),
 ### Painted Cross
 
 <figure>
-  <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-06.jpg" alt="Painted Cross">
-  <figcaption>Painted Cross (The crucified Christ and St. Francis kneeling; cimbrium: Christ giving the sign of blessing, the Virgin Mary in prayer between two angels; pediments: the Virgin Mary and St. John the Evangelist in mourning), c. 1272, tempera on panel, 489 x 352 x 13 cm, Galleria Nazionale dell'Umbria, Perugia.</figcaption>
+  <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-09.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-09-zoom.jpg" alt="Painted Cross">
+  <figcaption>Painted Cross (The crucified Christ and St. Francis kneeling; cimbrium: Christ giving the sign of blessing, the Virgin Mary in prayer between two angels; pediments: the Virgin Mary and St. John the Evangelist in mourning), c. 1272, tempera on panel, 489 x 352 x 13 cm, Galleria Nazionale dell'Umbria, Perugia. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Crusifix_Maestro_di_San_Francesco._Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Painted Cross by the Master of St. Francis (1272) is one of the most monumental and iconographically significant works of 13th-century Italian painting; it is currently housed at the National Gallery of Umbria in Perugia. The work was created in 1272 in tempera on poplar panel and measures 489 × 352 cm, with a thickness of 13 cm and a weight of approximately 260 kg. It comes from the church of San Francesco al Prato in Perugia, where it was originally hung at the end of the second bay, aligned with the high altar. It is exceptional for the 13th century in that it bears an explicit date, with reference to the pontificate of Gregory X (1271–1276), information that was quite rare for the time. It represents the artistic peak of the anonymous artist, active between Assisi and Perugia from about 1255 to 1280.
@@ -412,14 +412,14 @@ The work represents the culmination of the career of the Master of Saint Francis
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-08.jpg" alt="Bifrontal Processional Cross - recto">
-  <figcaption>Bifrontal Processional Cross - The Crucified Christ and St. Francis kneeling; cornice: the Virgin Mary with two angels; side panels: the Virgin Mary and St. John the Evangelist in mourning (recto), c. 1272, tempera on panel, 129 x 77 cm, Galleria Nazionale dell'Umbria, Perugia.</figcaption>
+  <figcaption>Bifrontal Processional Cross - The Crucified Christ and St. Francis kneeling; cornice: the Virgin Mary with two angels; side panels: the Virgin Mary and St. John the Evangelist in mourning (recto), c. 1272, tempera on panel, 129 x 77 cm, Galleria Nazionale dell'Umbria, Perugia. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_San_Francesco,_Croce_processionale_bifacciale,_1270-1280,_tempera_su_tavola,_cm_128,5x78._Perugia,_Galleria_Nazionale_dell%E2%80%99Umbria_recto.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ### Bifrontal Processional Cross (verso)
 
 <figure>
-  <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-07.jpg" alt="Bifrontal Processional Cross - verso">
-  <figcaption>Bifrontal Processional Cross - The Crucified Christ; panels: the Sorrowful Virgin Mary and Saint John the Evangelist (verso), c. 1272, tempera on panel, 129 x 77 cm, Galleria Nazionale dell'Umbria, Perugia.</figcaption>
+  <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-10.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-10-zoom.jpg" alt="Bifrontal Processional Cross - verso">
+  <figcaption>Bifrontal Processional Cross - The Crucified Christ; panels: the Sorrowful Virgin Mary and Saint John the Evangelist (verso), c. 1272, tempera on panel, 129 x 77 cm, Galleria Nazionale dell'Umbria, Perugia. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_San_Francesco,_Croce_processionale_bifacciale,_1270-1280,_tempera_su_tavola,_cm_128,5x78._Perugia,_Galleria_Nazionale_dell%E2%80%99Umbria,_verso.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This is the double-sided processional cross by the Master of St. Francis, datable to about 1270–1272 and housed in the National Gallery of Umbria in Perugia—one of the most important works of 13th-century Umbrian painting.

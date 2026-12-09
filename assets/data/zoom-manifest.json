@@ -4987,6 +4987,13 @@
       "sha256": "431f404d002daf34e5109904bb6944d1ad78c25286f155482c30e504082478b6"
     },
     {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-10-zoom.jpg",
+      "width": 1748,
+      "height": 3000,
+      "bytes": 673458,
+      "sha256": "db8c74e4718e0f57ff34811f573b31d37c5342d188682e99e9462f88c99b2977"
+    },
+    {
       "path": "Images/Guariento-di-Arpo/guariento-di-arpo-10-zoom.jpg",
       "width": 3000,
       "height": 2499,
@@ -5104,6 +5111,13 @@
       "height": 2198,
       "bytes": 1255852,
       "sha256": "1bec733e5900047ce5b69088e20f354348ce872d494c25c937c315b416e1eaa5"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-10-zoom.jpg",
+      "width": 1652,
+      "height": 2316,
+      "bytes": 974021,
+      "sha256": "fc8eaf5317354c13196687d44cd0dc34188dc4e14fd6c25352ba66ca421b906c"
     },
     {
       "path": "Images/Guido-di-Graziano/guido-di-graziano-10-zoom.jpg",
@@ -8445,6 +8459,13 @@
       "sha256": "9a9bf9d01cd4ad09f03a756a9630331eb6d7d9925d16609ac519cf2354d36b41"
     },
     {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-08-zoom.jpg",
+      "width": 1950,
+      "height": 1375,
+      "bytes": 872278,
+      "sha256": "99449bad4408963f33598e3666383df74045470ad22ee686a62174b1b7e22d8e"
+    },
+    {
       "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-02-zoom.jpg",
       "width": 1218,
       "height": 1959,
@@ -8746,6 +8767,20 @@
       "sha256": "bcb67f259b0fb0dc82f8aa3d4208ff8ba655ffdcdf3e30b882043b62e6dbcca6"
     },
     {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-09-zoom.jpg",
+      "width": 1240,
+      "height": 1723,
+      "bytes": 313715,
+      "sha256": "ca178390050e6130fa0a75bc0cf6b29ba86744fa324500e39adf2a78ae170030"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-10-zoom.jpg",
+      "width": 1607,
+      "height": 2400,
+      "bytes": 492845,
+      "sha256": "5fea0519dcc97f86f5be7b6e7909b647883d0992a14d366150d58f0ecf4c9192"
+    },
+    {
       "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-10-zoom.jpg",
       "width": 1800,
       "height": 1600,
@@ -8912,6 +8947,41 @@
       "height": 1640,
       "bytes": 825525,
       "sha256": "176ca7c88c074edc06525dd7c494c455ed834d2729769367ba42ecc2abc24d8c"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-09-zoom.jpg",
+      "width": 2968,
+      "height": 3000,
+      "bytes": 3146035,
+      "sha256": "a9226aaf6b8ef1e0d195936f3ff392fcbb78ef16c166277f4277b1b810a93fa6"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-10-zoom.jpg",
+      "width": 2910,
+      "height": 3000,
+      "bytes": 3067974,
+      "sha256": "57750c0602cdf213c654500ca0414027a01a27b9731775f23ee9a6ae590dd86a"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-11-zoom.jpg",
+      "width": 2500,
+      "height": 2790,
+      "bytes": 2221111,
+      "sha256": "47a7a5350eab6b7aa32104d9faec1f45b359a49034e9e6f6cf8bf3a8dbefa9de"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-12-zoom.jpg",
+      "width": 2460,
+      "height": 2800,
+      "bytes": 2325368,
+      "sha256": "3f427ad8c7a16aeb389f191a8416ffe40a06167359bda4ba2314848079c84d3d"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-13-zoom.jpg",
+      "width": 3000,
+      "height": 2001,
+      "bytes": 2396818,
+      "sha256": "db51465e93d8a58a477e567615c48864bbc742720e511711492c8898ec91bc72"
     },
     {
       "path": "Images/Maestro-di-Vico/maestro-di-vico-10-zoom.jpg",
@@ -9187,6 +9257,20 @@
       "sha256": "0f1842f88debdb4be37198181df5bd930c71113782593681684e911fd67e5a24"
     },
     {
+      "path": "Images/ManuelPanselinos/manuelpanselinos-18-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1643222,
+      "sha256": "72fcfcff97d460f6ffc15448f25e75b94ce85ec1ad771cbdc4eccd20ef25087c"
+    },
+    {
+      "path": "Images/ManuelPanselinos/manuelpanselinos-25-zoom.jpg",
+      "width": 3000,
+      "height": 2131,
+      "bytes": 1611688,
+      "sha256": "3c87c72eb1f10ae904d96989fda22289ca58218f75dfd5bcd5b3fc97e11cd956"
+    },
+    {
       "path": "Images/Marco-Berlinghieri/marco-berlinghieri-01-zoom.jpg",
       "width": 2090,
       "height": 2576,
@@ -9206,6 +9290,13 @@
       "height": 2546,
       "bytes": 1430452,
       "sha256": "3957dd02badddd7dad7e83a48a77683ac5ac4dfd28411c4fcbf735d2278582ae"
+    },
+    {
+      "path": "Images/Margarito/margarito-13-zoom.jpg",
+      "width": 3000,
+      "height": 1533,
+      "bytes": 1675094,
+      "sha256": "36f0c41f33be7898db9c5ad57e6ad376e7a4b2186ed9a6595a051496b2fb34f2"
     },
     {
       "path": "Images/Marino-di-Elemosina/marino-di-elemosina-01-zoom.jpg",
@@ -12342,6 +12433,20 @@
       "height": 1260,
       "bytes": 363679,
       "sha256": "b7418d14c5d0a0b57f1409bac5a08873f79c9c1cf5c81d7441a9657776453997"
+    },
+    {
+      "path": "Images/Rinaldo-da-Siena/rinaldo-da-siena-14-zoom.jpg",
+      "width": 2070,
+      "height": 3000,
+      "bytes": 1717100,
+      "sha256": "ab23f752134da91fcd1aca8332108d3ec135fe63455185932be79ed72ddde198"
+    },
+    {
+      "path": "Images/Rinaldo-da-Siena/rinaldo-da-siena-15-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1191863,
+      "sha256": "7d414a8816015c7061d36a636c58f9b446a73eb74b2f6ddc086147372a88b2ed"
     },
     {
       "path": "Images/Saint-Ambrose/saint-ambrose-02-zoom.jpg",
