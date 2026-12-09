@@ -242,14 +242,9 @@ Pages 2 to 4 contain the genealogy of Christ from Matthew 1:2–17, written in f
 
 The opening page and the genealogy prepare the Chi-Rho page on p. 5, where the narrative of the birth of Christ begins. The first five pages thus form a decorated sequence that introduces Matthew.
 
-The photograph reproduced here comes from the multispectral campaign of 2010, whose colour composites were published by the Chapter of Lichfield Cathedral with a Creative Commons licence.
+The page is not reproduced here, because the photographs of 2010 are published for non-commercial use only. It can be seen in the digital edition of the Lichfield Cathedral manuscripts at the [University of Oklahoma](https://lichfield.ou.edu/).
 
 ### The Opening of Matthew
-
-<figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p001.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p001-zoom.jpg" alt="A manuscript page so worn and stained that its surface is mottled dark brown, with pale blotches and streaks. In the upper half, faint traces of ornament: several small roundels and discs with spiral and cross patterns scattered across the page. At the left, the outline of a tall rectangular letter drawn in greenish lines. In the lower half, three rows of large display capitals in faded red and brown, set in framed bands. A line of small later writing runs across the top margin.">
-  <figcaption>Lichfield Gospels, p. 1, opening of Matthew, «Lib(er generationis)», first half or middle of the 8th century, with the inscription «+ Wynsige presul» at the top. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
-</figure>
 
 The page is dark and mottled, its surface stained by damp and darkened by long exposure. Pale blotches and streaks run across it, and in many places the vellum has lost its finish.
 
@@ -316,14 +311,9 @@ The empty space of the framed page, left around the closing words of the Gospel,
 
 The entries at the top have been read and edited since the nineteenth century, from the edition of Evans and Rhŷs (1893) to that of Jenkins and Owen (1983–1984). The 2010 imaging has made the faded parts of the writing more legible.
 
-The photograph reproduced here comes from the multispectral campaign of 2010.
+The page is not reproduced here; it can be seen in the digital edition at the University of Oklahoma.
 
 ### The End of Matthew
-
-<figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p141.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p141-zoom.jpg" alt="A manuscript page on brownish vellum with a rectangular frame of black and red interlace. Inside the frame, at the top, ten lines of small, dense handwriting in brown ink; below them nine lines of large rounded Insular script ending with the word FINIT followed by a flourish; below again, about ten lines of small, crowded later writing, some in capitals. In the margins outside the frame, short entries marked with crosses at the top left and top right and a few words at the right.">
-  <figcaption>Lichfield Gospels, p. 141, end of Matthew (28:19–20), with the record of Gelhi's purchase and the «Surexit» memorandum above the text and a list of names below it. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
-</figure>
 
 The page is framed by a band of black and red interlace, like the framed pages of the genealogy. The frame encloses the whole written area, and all the entries, original and added, stand within it.
 
@@ -343,12 +333,7 @@ The page shows how a Gospel book could serve as an archive. The space within the
 
 ### The End of Matthew: the Gelhi and Surexit Entries
 
-<figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p141-d01.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p141-d01-zoom.jpg" alt="Detail of a manuscript page: inside a frame of black and red interlace, ten lines of small brown handwriting in an Insular minuscule, the first four beginning with the words «Ostenditur hic quod emit» and the fifth with «Surexit»; crosses mark names within the lines. Below, the first line of a larger rounded script. Above the frame, a short entry between crosses at the left and another at the right.">
-  <figcaption>Lichfield Gospels, p. 141, the record of Gelhi's purchase and the «Surexit» memorandum, 9th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010); detail.</figcaption>
-</figure>
-
-The detail shows the upper part of the framed page. The first entry begins «Ostenditur hic quod emit + Gelhi + filius Arihtiud hoc euangelium de Cingal», with the name of the buyer marked by crosses.
+In the upper part of the framed page, the first entry begins «Ostenditur hic quod emit + Gelhi + filius Arihtiud hoc euangelium de Cingal», with the name of the buyer marked by crosses.
 
 The entry continues over four lines: Gelhi gave a horse for the book and offered it «deo et sancti Teliaui super altare». The last line repeats the name of Gelhi and gives that of the witness Cincenn son of Gripiud.
 
@@ -424,14 +409,9 @@ The page number 143 is written in a modern hand in the upper right corner. In th
 
 The colours of the page have survived better than those of the opening of Matthew. The deep reds and violets of the letter fillings remain, with the yellow and black of the ornament.
 
-The photograph reproduced here comes from the multispectral campaign of 2010.
+The page is not reproduced here; it can be seen in the digital edition at the University of Oklahoma.
 
 ### The Opening of Mark
-
-<figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p143.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p143-zoom.jpg" alt="A manuscript page on pale brown vellum. At the left, a tall initial formed of vertical shafts filled with panels of interlace and animal ornament in yellow, red and black, ending at top and bottom in clusters of spiral terminals; a diagonal stroke links the shafts to a large rounded terminal with spirals at mid-height. To the right, inside a frame of fine interlace, four rows of large display capitals: the first row with tall letters filled with dark red, the next rows with black angular letters on bands of red and violet. The number 143 in the upper right corner and a few words of later writing in the right margin.">
-  <figcaption>Lichfield Gospels, p. 143, opening of Mark, «Initium evangelii», first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
-</figure>
 
 The initial occupies the left third of the page. It is built of vertical shafts, filled with panels of interlace and animal ornament, and linked by a diagonal stroke that forms the N of *INI*.
 
@@ -515,14 +495,9 @@ The symbols follow the attribution of Jerome: the man for Matthew, the lion for 
 
 The page is drawn largely in outline, with little colour. Its restraint contrasts with the dense ornament of the carpet page that follows it.
 
-The photograph reproduced here comes from the multispectral campaign of 2010.
+The page is not reproduced here; it can be seen in the digital edition at the University of Oklahoma.
 
 ### The Four Evangelist Symbols
-
-<figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p219.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p219-zoom.jpg" alt="A manuscript page on grey-brown vellum. A rectangular frame of fine interlace between red bands encloses a field divided into four equal compartments by a cross of broad red bands. In each compartment a winged figure drawn in brown outline on the bare vellum: at top left a winged man seen frontally, with fair hair and a short red garment; at top right an upright winged lion with a spotted body; at bottom left a winged calf with a spotted body, leaping, its horned head turned to face the viewer; at bottom right a winged eagle seen frontally, its body dotted, its head turned to the side. The number 219 in the upper right corner.">
-  <figcaption>Lichfield Gospels, p. 219, the four evangelist symbols, first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
-</figure>
 
 The page is divided by a cross of broad red bands into four equal compartments. The cross reaches the frame on all four sides, so that the symbols are set in the four quarters of the Cross.
 
@@ -552,14 +527,9 @@ The ornament of the Lichfield page is close to that of the Lindisfarne Gospels, 
 
 The decorative motifs, interlaced birds and quadrupeds, have been compared with the ornament of a cross shaft from Aberlady in East Lothian, in the Northumbrian sphere. Such comparisons place the page within the shared repertory of Insular art in the eighth century.
 
-The photograph reproduced here comes from the multispectral campaign of 2010.
+The page is not reproduced here; it can be seen in the digital edition at the University of Oklahoma.
 
 ### The Cross-Carpet Page
-
-<figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p220.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p220-zoom.jpg" alt="A manuscript page almost entirely covered with ornament. Within a rectangular frame of red bands, a large cross with stepped outlines: a vertical shaft running nearly the full height and a horizontal arm across the upper middle, with a square at the crossing; red bands outline the cross and divide the field around it into panels. Every area, inside and outside the cross, is filled with dense interlace of long-necked birds and ribbon-like animals in cream, pink and red on a dark ground; in the upper corners the birds stand in rows with their necks interlaced. Outside the frame, stepped ornaments at the four corners, two interlace knots above and two below, and on the right side two knots and a lozenge.">
-  <figcaption>Lichfield Gospels, p. 220, the cross-carpet page, first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
-</figure>
 
 The whole field within the frame is covered with ornament. At its centre is a large cross, outlined in red bands, with a vertical shaft running almost the full height of the field and a horizontal arm crossing it in the upper part. The outlines of the cross are stepped at every turn.
 
@@ -589,14 +559,9 @@ The text of Luke continues on the following pages and stops at 3:9 on p. 236, th
 
 Below the frame of the page runs a line of later writing, one of the entries added to the book in the course of its use.
 
-The photograph reproduced here comes from the multispectral campaign of 2010.
+The page is not reproduced here; it can be seen in the digital edition at the University of Oklahoma.
 
 ### The Opening of Luke
-
-<figure>
-  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p221.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p221-zoom.jpg" alt="A manuscript page on pale brown vellum. At the upper left, a large initial Q: its bowl is a rectangular panel framed in black and yellow, filled with four roundels of spiral ornament, with interlace panels on its sides; its tail descends as a diagonal and vertical band filled with ornament, ending at the bottom in a large terminal filled with spirals. A border of interlaced animals in red and yellow runs around the text area. To the right, four rows of large display capitals in black, the letters filled with dark red and violet. Below the frame, a line of later writing.">
-  <figcaption>Lichfield Gospels, p. 221, opening of Luke, «Quoniam quidem», first half or middle of the 8th century. Lichfield, Cathedral Library, MS 1. Image: © 2010 The Chapter of Lichfield Cathedral (University of Kentucky imaging), <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, via the Internet Archive (ChadGospels-2010).</figcaption>
-</figure>
 
 The initial Q occupies the upper left of the page. Its bowl is a rectangular panel, framed in black and yellow, filled with four roundels of spiral ornament arranged around a central knot.
 

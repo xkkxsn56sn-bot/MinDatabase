@@ -133,11 +133,6 @@ The gate is the first monument in Milan to carry a narrative of the city's recen
 
 ## The Slab of the Consuls
 
-<figure>
-  <img src="/Images/Anselmo/anselmo-08.jpg" data-zoom-src="/Images/Anselmo/anselmo-08-zoom.jpg" alt="A rectangular stone slab mounted on a grey wall, covered with twenty-three lines of incised Latin text in Romanesque capitals, beginning with a cross and the words ANNO DNICE INCAR.">
-  <figcaption>Girardus de Mastegnianega, slab of the consuls from the Porta Romana, 1171, stone, 101 × 60 × 8.5 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 772. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 The slab of the consuls is the documentary key to the Porta Romana. Its text records two dates: the return of the Milanese to their city and the beginning of the walls.
 
 The first sentence reads: in the year of the Lord's incarnation 1167, on Thursday, the fifth day before the kalends of May, the Milanese entered the city. The fifth day before the kalends of May is 27 April, which in 1167 fell on a Thursday.

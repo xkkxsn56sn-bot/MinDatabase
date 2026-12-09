@@ -983,13 +983,6 @@
       "sha256": "602ae417c34fa26f22a710973844189cd9a267aba3a2fa774ee9120da7b7af58"
     },
     {
-      "path": "Images/Anselmo/anselmo-08-zoom.jpg",
-      "width": 1224,
-      "height": 1632,
-      "bytes": 608075,
-      "sha256": "f3eff019fa524da5a34189fa8829dec9898953037889b18fda1cec9b956c6bcf"
-    },
-    {
       "path": "Images/Anselmo/anselmo-12-zoom.jpg",
       "width": 2576,
       "height": 1142,
@@ -4959,27 +4952,6 @@
       "sha256": "db36509c2f57c18d7c3017a56b0df0d5bbf1a6a68d6c2df313467117dce93658"
     },
     {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-18-zoom.jpg",
-      "width": 1528,
-      "height": 1138,
-      "bytes": 462547,
-      "sha256": "36d586d6e0d4ba5beb180ba3ab9c1cc9980d5e7454e2da6ab86e6b4976ea86f6"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-19-zoom.jpg",
-      "width": 973,
-      "height": 1200,
-      "bytes": 363695,
-      "sha256": "98e0ebc3fec76344723348e486065901795091d09cfb909f0e8e90e65fd85de5"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-20-zoom.jpg",
-      "width": 983,
-      "height": 1200,
-      "bytes": 372831,
-      "sha256": "684e4f0f49b2b8a93ca3182aba0da1a300e24ede24ec20b5939c7c6bc2d8d716"
-    },
-    {
       "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-21-zoom.jpg",
       "width": 2425,
       "height": 3000,
@@ -5211,60 +5183,11 @@
       "sha256": "796cd27264ca210e75e87711bc9b7f70fefe15eb8734d9f76a528ae59aa21051"
     },
     {
-      "path": "Images/Lichfield-Gospels/lichfield-gospels-p001-zoom.jpg",
-      "width": 1350,
-      "height": 1755,
-      "bytes": 323454,
-      "sha256": "6f431e323bd58a9bb11a39448eed03fadabfb24960e81e33b7b445dcac8d68f2"
-    },
-    {
       "path": "Images/Lichfield-Gospels/lichfield-gospels-p005-zoom.jpg",
       "width": 1239,
       "height": 1638,
       "bytes": 1090054,
       "sha256": "0101becaeb75342b57513d42e32b33ec85a232fbb9abc0b35838485b8c4420bf"
-    },
-    {
-      "path": "Images/Lichfield-Gospels/lichfield-gospels-p141-d01-zoom.jpg",
-      "width": 1230,
-      "height": 500,
-      "bytes": 142207,
-      "sha256": "cf1d7699a73f17713c128163381739857be7229839fc322156180a69ca21fad7"
-    },
-    {
-      "path": "Images/Lichfield-Gospels/lichfield-gospels-p141-zoom.jpg",
-      "width": 1335,
-      "height": 1770,
-      "bytes": 477262,
-      "sha256": "4e5fbd015ab127e236218cf10c69f5a45c4b28d7fae44133b1421d2beb3900a1"
-    },
-    {
-      "path": "Images/Lichfield-Gospels/lichfield-gospels-p143-zoom.jpg",
-      "width": 1416,
-      "height": 1746,
-      "bytes": 515220,
-      "sha256": "86eb39791336a252f215888fcee5a18ea9b9c49a2bfa174b5f58412aef6e3695"
-    },
-    {
-      "path": "Images/Lichfield-Gospels/lichfield-gospels-p219-zoom.jpg",
-      "width": 1335,
-      "height": 1767,
-      "bytes": 401899,
-      "sha256": "be142cedf4a239eb44739678670c0a4da03bc6675b6a106809d3072e8c60bf9c"
-    },
-    {
-      "path": "Images/Lichfield-Gospels/lichfield-gospels-p220-zoom.jpg",
-      "width": 1365,
-      "height": 1730,
-      "bytes": 577233,
-      "sha256": "7f43e5a671b5c3273309e45876cf0b5377b7a570a85bfe949ed0230cc065d9e2"
-    },
-    {
-      "path": "Images/Lichfield-Gospels/lichfield-gospels-p221-zoom.jpg",
-      "width": 1404,
-      "height": 1755,
-      "bytes": 473169,
-      "sha256": "a51d5660d2f3f759c59d756b8904afceb4d6523464ab877c0bb45600b506e435"
     },
     {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f010r-zoom.jpg",
@@ -10298,27 +10221,6 @@
       "height": 2576,
       "bytes": 934066,
       "sha256": "c043805b03785be4ccba7c22c65574e71de6c9b2b97055b9970ec86d7c08a794"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-17-zoom.jpg",
-      "width": 903,
-      "height": 1480,
-      "bytes": 253680,
-      "sha256": "25dde2acf67929daf9b364bd9cd71cf29451760944557650ea0415074517ccb7"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-18-zoom.jpg",
-      "width": 849,
-      "height": 1477,
-      "bytes": 226743,
-      "sha256": "20d21c7244fe428e1c2183c696fec40d684ff7ab7b64c5aeebe18e4d875b1ebc"
-    },
-    {
-      "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-19-zoom.jpg",
-      "width": 834,
-      "height": 1490,
-      "bytes": 227032,
-      "sha256": "ac99f20347ad9eaa4fb786818cc37af5acb81a41abf0bf58f2e66f4eb643f9c3"
     },
     {
       "path": "Images/Nicolo-di-Giacomo/nicolo-di-giacomo-20-zoom.jpg",
