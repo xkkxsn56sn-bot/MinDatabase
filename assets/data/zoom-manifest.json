@@ -1620,6 +1620,20 @@
       "sha256": "f2530febb02db32b40f7beff96776085cbabe95bfe91f66f9f84222baac25983"
     },
     {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-07-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1067393,
+      "sha256": "3c5cdb79c58be4505fedf9bca731fa0af5a1595f2217bdc3bc6cf91c2f2a6332"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-08-zoom.jpg",
+      "width": 2434,
+      "height": 3000,
+      "bytes": 2936093,
+      "sha256": "d8cbf6fca246a9de6ad947bcb14a0af901c122a19f26ecebd7015899ab204d1b"
+    },
+    {
       "path": "Images/Bonino-da-Campione/bonino-da-campione-01-zoom.jpg",
       "width": 2542,
       "height": 3000,
