@@ -52,8 +52,8 @@ meta:
         value: "Caccini's monument to Giovanni Gualberto (1580); Butteri's recognition of the relics (November 1580); Allori's frescoes in the left transept (1581)"
       - label: "1598–1602"
         value: "Domenico Cresti's frescoes in the nave and dome"
-      - label: "October 1810"
-        value: "Napoleonic suppression; the community briefly re-established in December 1825"
+      - label: "1810"
+        value: "Napoleonic suppression of the Vallombrosan houses"
       - label: "1866"
         value: "Second suppression, under the Italian state"
       - label: "October 1870"
@@ -224,7 +224,7 @@ Flemish naturalism, absorbed by Ghirlandaio during the mid-fifteenth-century dif
 
 ## Preservation and Conservation
 
-The history of the preservation and conservation of the Badia a Passignano is inseparable from the turbulent institutional history of the complex itself, marked by periods of active monastic occupation alternating with episodes of abandonment, private ownership, and official neglect. The first great crisis of preservation came with the Napoleonic suppression of religious orders in October 1810, which expelled the Vallombrosan community from Passignano and interrupted the continuous care and maintenance that active monastic habitation provides. The community was briefly re-established in December 1825 but definitively suppressed again in 1866 under the legislation of the newly unified Italian state, which transferred the property to the Italian royal government.
+The history of the preservation and conservation of the Badia a Passignano is inseparable from the turbulent institutional history of the complex itself, marked by periods of active monastic occupation alternating with episodes of abandonment, private ownership, and official neglect. The first great crisis of preservation came with the Napoleonic suppression of religious orders in 1810, which expelled the Vallombrosan community from Passignano and interrupted the continuous care and maintenance that active monastic habitation provides. The community was later re-established but definitively suppressed again in 1866 under the legislation of the newly unified Italian state, which transferred the property to the Italian royal government.
 
 Following the auction of the complex by the Italian government in October 1870, the abbey passed into the hands of a Polish aristocratic family, who undertook a thoroughgoing transformation of its architectural character, adding neo-Gothic crenellations, faux towers, pointed windows in the façade, and other historicist elements that fundamentally altered the external silhouette of the complex, giving it the castle-like appearance that it retains to this day. These neo-medieval additions, while today forming an integral part of the complex's visible identity, represent a significant layer of alteration that has complicated the reading of the original medieval and Renaissance fabric, and their conservation raises specific methodological questions about the relative value to be accorded to successive phases of a building's history.
 
