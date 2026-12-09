@@ -39,7 +39,7 @@ meta:
       - label: "2 September 1301 – 19 February 1302"
         value: "Cimabue documented on the apse mosaic of Pisa cathedral, chiefly for the Saint John the Evangelist"
       - label: "1 November 1301"
-        value: "Contract with Cimabue and frate Enrico, master of the hospital of Santa Chiara, for the high altarpiece"
+        value: "Cimabue and Giovanni, jointly bound, contract with frate Enrico, master of the hospital of Santa Chiara, to paint the panel for the high altar of Santo Spirito"
       - label: "5 November 1301"
         value: "Cimabue and Nuccolo receive the first 40 lire"
 
@@ -57,7 +57,7 @@ meta:
   - title: "STYLE AND FORMATION"
     list:
       - "Pisan-Lucchese painting of the late thirteenth century, with Byzantine types"
-      - "In the fresco: three figures under round arches on columns, a scheme noted by Marcheselli in relation to the compartments of the early polyptychs"
+      - "In the fresco: three figures under round arches on columns, an arrangement that Marcheselli finds worth noting beside the contract of 1301"
       - "Associated with Cimabue, Vincino da Pistoia and the painters of the cathedral works of Pisa"
 
   - title: "PATRONAGE AND SETTING"
@@ -68,7 +68,7 @@ meta:
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The contract of 1301, published by Fontana (1878) and Bellosi (1998), is the first known document of an altarpiece with a predella"
+      - "The contract of 1301, published by Fontana (1878) and Bellosi (1998), has been valued as the earliest known document of an altarpiece with a predella"
       - "The payments of the Opera published by Tanfani Centofanti (1897)"
       - "Studied by Caleca (1979), Concioni, Ferri and Ghilarducci (1994) and Marcheselli (2024)"
       - "Related pages on the site: Cimabue"
@@ -98,7 +98,7 @@ On 1 November 1301 Giovanni and Cimabue contracted to paint, within a year, a pa
 
 Nothing is known of his life beyond the documents. No source records a wealthy family, a long apprenticeship, exile from Lucca or membership of a guild. His name itself contains a patronymic: he was Giovanni, son of Apparecchiato.
 
-The first rewriting of this entry corrected those errors but, without the text of the contract, it omitted details that the contract does contain: the dedication of the altar to the Holy Spirit and the cross of gilded silver in the central tabernacle. It also called Vincino "di Vanni", whereas the documents identify him as Vincino di Giovanni da Pistoia. The present version rests on the study and the documentary appendix published by Marcheselli in 2024.
+The first rewriting of this entry corrected those errors but, without the text of the contract, it omitted details that the contract does contain: the dedication of the altar to the Holy Spirit and the cross, painted in gilded silver, for the central tabernacle. It also called Vincino "di Vanni", whereas the documents identify him as Vincino di Giovanni da Pistoia. The present version rests on the study and the documentary appendix published by Marcheselli in 2024.
 
 The account that follows treats the payments of 1299–1300 and the fresco, the hospital of Santa Chiara and the contract of 1301, and the circle of painters around Pisa cathedral. The catalogue examines the fresco and its three figures, the lost altarpiece, and Cimabue's Saint John in the cathedral apse.
 
@@ -112,17 +112,17 @@ In 1300 Giovanni d'Apparecchiato was paid for a Madonna and Child for the door o
 
 The fresco now in the Palazzo dell'Opera shows the Madonna and Child enthroned between the two Saints John under three arches. Antonino Caleca, in 1979, attributed it to Giovanni and Vincino because its subject corresponds to the payment of December 1299, and Enzo Carli, in 1994, supposed that it had been moved from the Camposanto to its present place.
 
-Marcheselli considers this a hypothesis still to be tested. The subject is a common one, and no document records the removal of the fresco from the Camposanto. The fresco is therefore an attributed work, not a documented one.
+Marcheselli considers this a hypothesis still to be tested: no document records the removal of the fresco from the Camposanto. The fresco is therefore an attributed work, not a documented one.
 
 The attribution had already appeared earlier: [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto), in *Arte pisana* (1904), recorded Giovanni's work in the Opera. The fresco is published on Wikimedia Commons under the names of Vincino and Giovanni and the date 1299.
 
-Marcheselli also notes a feature of the fresco relevant to the history of the altarpiece: the three figures stand under separate arches divided by columns. It is the arrangement that the contract of 1301 would describe with the word *colonnellis*, the small columns dividing the compartments of a panel.
+Marcheselli also notes a feature of the fresco relevant to the history of the altarpiece: the three figures stand under separate arches divided by columns. The contract of 1301 asks for *colonnellis*, a word that may mean the small columns dividing the compartments of a panel or buttresses at its sides; if the first sense is right, the fresco shows a comparable arrangement.
 
 The roof of the Camposanto and the Madonna for its door are lost. If the attribution of the fresco is correct, it is the only surviving trace of Giovanni's hand, painted with a partner whose share cannot be separated from his own.
 
 ## The Hospital of Santa Chiara and the Contract of 1301
 
-The hospital of Santa Chiara was founded at Pentecost 1257, after a procession from the church of San Francesco, on the initiative of Pope Alexander IV, who entrusted the foundation to the Franciscan friar Mansueto. It stood near the Piazza del Duomo and became the principal hospital of Pisa.
+The hospital of Santa Chiara was founded at Pentecost 1257, after a procession from the church of San Francesco, Its foundation was one of the conditions imposed on Pisa for the lifting of the excommunication of 1241, and Pope Alexander IV, who favoured the Franciscans, entrusted it to the Franciscan friar Mansueto Tanganelli. It stood near the cathedral and was run by the Augustinian order.
 
 Its church had a high altar dedicated to the Holy Spirit. Marcheselli connects the dedication with the foundation at Pentecost, commemorated every year with a solemn mass at which the rectors of the dependent hospitals offered a candle, and with the indulgences granted for the feast.
 
@@ -130,13 +130,13 @@ From 1287 to his death in 1319 the hospital was governed by frate Enrico del fu 
 
 On 1 November 1301, in the hospital, Cimabue, *Magister Cenni dictus Cimabu pictor condam Pepi de Florentia*, of the parish of Sant'Ambrogio in Florence, and Giovanni called Nuccolo bound themselves jointly to paint with their own hands, within a year, a panel for the high altar of Santo Spirito.
 
-The panel was to have *colonnellis, tabernaculis et predula*, small columns, tabernacles and a predella, and to show the majesty of the Virgin, the apostles, angels and other figures as the master of the hospital should decide. A cross of gilded silver was to be placed in the central tabernacle.
+The panel was to have *colonnellis, tabernaculis et predula*, small columns, tabernacles and a predella. Marcheselli notes that *tabernaculum* is hard to interpret: it may mean a niche, or a gable above the compartments. The panel was to be painted with *storiis* of the divine majesty of the Blessed Virgin Mary, with the apostles, angels and other figures, as the master of the hospital or another person duly appointed by it should decide; scholars differ on whether *storiis* means narrative scenes or simply images. A cross, painted in gilded silver, was to be placed at the central tabernacle; Marcheselli reads it as the image of a cross, probably in the upper register.
 
 The images of the Virgin, the apostles and the saints, in the columns, the predella and the main fields, were to be made with good, pure florin gold; the parts above the columns, in the tabernacles, with the angels, were to be made with good gilded silver. The panel was to be as long as the altar and as high as the master should decide.
 
-The painters were to install the panel at their own expense, fixed firmly on the altar. The price was 105 lire of Pisan pennies: 40 within a month, the rest at the end of the year or at completion, with a penalty of double the price for default. On 5 November 1301 they acknowledged receipt of the first 40 lire.
+The painters were to install the panel at their own expense, fixed firmly on the altar, as the master should think fit. The price was 105 lire of Pisan pennies: 40 within a month, the rest at the end of the year, or earlier if the panel were finished. If the painters failed, they would owe a penalty equal to the price, with damages and costs; if the hospital failed to pay, it would owe double the price. Whenever they received any part of the price, the painters were to give a suitable guarantor for the money and the panel. The deed was drawn up in the hospital before two witnesses. On 5 November 1301 the painters acknowledged receipt of 40 lire from frate Enrico, out of the 105, before two other witnesses.
 
-The contract was published by G. Fontana in *Due documenti inediti riguardanti Cimabue* (1878) and by [Luciano Bellosi](/scholars.html#bellosi-luciano) in his monograph on Cimabue (1998). It is the first known document of an altarpiece with a predella, and the reconstructions proposed for it differ widely, from a single register with gables to a structure of several registers.
+The contract was published by G. Fontana in *Due documenti inediti riguardanti Cimabue* (1878) and by [Luciano Bellosi](/scholars.html#bellosi-luciano) in his monograph on Cimabue (1998). It has been valued by art historians as the earliest document of an altarpiece with a predella, and the reconstructions proposed for it differ widely, from a single register with gables to a structure of several registers.
 
 ## Cimabue, Vincino and the Painters of the Cathedral
 
@@ -144,7 +144,7 @@ Cimabue was in Pisa in 1301 for the apse mosaic of the cathedral. The documents 
 
 The contract of Santa Chiara was made during these months. Marcheselli observes that Cimabue and Nuccolo must already have enjoyed some reputation in Pisa, and that their collaboration is not surprising: both worked for the cathedral works, and their paths had probably crossed there.
 
-Vincino da Pistoia, Giovanni's partner in 1299, completed the apse mosaic in 1320, according to an inscription reported by Vasari. The three painters belonged to the same network of artists, mostly from neighbouring cities, who worked for the cathedral and from there for the other churches of Pisa.
+A painter Vincino completed the apse mosaic, in 1320 according to an inscription reported by Vasari; Marcheselli asks, with a question mark, whether he is the Vincino da Pistoia who worked with Giovanni in 1299. The three painters belonged to the same network of artists, mostly from neighbouring cities, who worked for the cathedral and from there for the other churches of Pisa.
 
 The network included Vanni di Bindo, called Piastra, a painter from Siena who in 1305 received from frate Enrico the commission for a second polyptych for Santa Chiara, *cum colonnellis et bredula*, with five saints. His contract asked for a panel *ad modum tabule*, after the model of an existing one, perhaps the altarpiece of Cimabue and Nuccolo.
 
@@ -152,7 +152,7 @@ It also included Cagnasso, who had worked with Cimabue on the mosaics of the cat
 
 Marcheselli argues that frate Enrico, by turning to the painters of the cathedral, encouraged the experiments with the polyptych that were then under way in Pisa. The contracts of 1301 and 1305 record two of the earliest of these experiments.
 
-A third polyptych for the church of Santa Chiara, commissioned in 1402 from Giovanni di Pietro da Napoli and Martino di Bartolomeo, survives in the Museo Nazionale di San Matteo. Its contract replaced the cross of 1301 with a Trinity, and named the apostles for the predella, perhaps following the earlier altarpiece.
+A third polyptych for the church of Santa Chiara, commissioned in 1402 from Giovanni di Pietro da Napoli and Martino di Bartolomeo, partly survives in the Museo Nazionale di San Matteo. Its contract replaced the cross of 1301 with a Trinity, and named the apostles for the predella, perhaps following the earlier altarpiece.
 
 Of Giovanni d'Apparecchiato nothing is known after November 1301. Whether he completed the altarpiece with Cimabue, who is not recorded after 1302, cannot be said.
 
@@ -173,11 +173,11 @@ The fresco is in the Palazzo dell'Opera della Primaziale, the building of the ca
 
 Its attribution rests on a payment of 24 December 1299, when the Opera paid Nuccolo and Vincino da Pistoia for a Madonna and Child between Saint John the Baptist and Saint John the Evangelist, together with the painting of the lower part of the roof of the Camposanto.
 
-Caleca (1979) identified the fresco with the painting of the payment; Carli (1994) supposed that it had been moved from the Camposanto. Marcheselli regards both points as hypotheses still to be tested, since the subject is common and no document records the move.
+Caleca (1979) identified the fresco with the painting of the payment; Carli (1994) supposed that it had been moved from the Camposanto. Marcheselli regards both points as hypotheses still to be tested; no document records the move.
 
 The division of work between Vincino and Giovanni, if both painted it, cannot be established. The three figures share a single design, and no source assigns any part of the fresco to one painter or the other.
 
-Marcheselli notes the arrangement of the figures under separate arches divided by columns. It anticipates the structure that the contract of 1301 would describe, with *colonnellis* dividing the compartments of the altarpiece of Santa Chiara.
+Marcheselli notes the arrangement of the figures under separate arches divided by columns. The contract of 1301 asks for *colonnellis*, which may mean columns dividing the compartments of the altarpiece of Santa Chiara; if so, the fresco shows a comparable scheme.
 
 The fresco has suffered losses, especially in the lower part of the Virgin's mantle and in the ground of the side bays, and its colours are faded. The faces, the haloes, the inscriptions and the architecture remain legible.
 
