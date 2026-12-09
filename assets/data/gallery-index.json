@@ -27639,9 +27639,9 @@
   "url": "/Content/Codex/Book-of-Durrow.html"
  },
  {
-  "src": "/Images/Book-of-Durrow/book-of-durrow-f085v.jpg",
-  "alt": "A carpet page with a narrow border of plaitwork ending in small coiled knots at the four corners. The field is filled with fifteen large interlaced rings in red and green, set in five rows of three on a dark ground and joined to one another by bands of yellow interlace. The central ring is pale, without colour, and encloses an equal-armed cross of fine interlace.",
-  "caption": "Book of Durrow, fol. 85v, carpet page with interlaced rings, before Mark. Dublin, Trinity College Library, MS 57. Image: The Board of Trinity College Dublin, CC BY 4.0.",
+  "src": "/Images/Book-of-Durrow/book-of-durrow-f085v-alt.jpg",
+  "alt": "A carpet page with a narrow border of plaitwork ending in small coiled knots at the four corners. The field is filled with fifteen large interlaced rings in red and green, set in five rows of three on a dark ground and joined to one another by bands of yellow interlace. The central ring is pale, without colour, and encloses an equal-armed cross of fine interlace. The edge of the facing page shows at the right.",
+  "caption": "Book of Durrow, fol. 85v, carpet page with interlaced rings, before Mark. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, CC BY 4.0, via Wikimedia Commons.",
   "entry": "Book of Durrow",
   "section": "Codex",
   "century": "VII",
@@ -27711,9 +27711,18 @@
   "url": "/Content/Codex/Book-of-Durrow.html"
  },
  {
-  "src": "/Images/Book-of-Durrow/book-of-durrow-f248r.jpg",
-  "alt": "A worn carpet page filled with a single continuous step-fret pattern: broad yellow bands with narrow reserved channels interlock in a diagonal lattice over a brownish-red ground, leaving small stepped crosses and lozenges at regular intervals. Only a plain ruled line encloses the field. The vellum is abraded and repaired with stitching at the edges, and a small hole interrupts the pattern near the lower centre.",
-  "caption": "Book of Durrow, fol. 248r, carpet page with step-fret pattern. Dublin, Trinity College Library, MS 57. Image: The Board of Trinity College Dublin, CC BY 4.0.",
+  "src": "/Images/Book-of-Durrow/book-of-durrow-f248r-alt.jpg",
+  "alt": "A worn carpet page filled with a single continuous step-fret pattern: broad yellow bands with narrow reserved channels interlock in a diagonal lattice over a brownish-red ground, leaving small stepped crosses and lozenges at regular intervals. Only a plain ruled line encloses the field. The vellum is abraded and repaired with stitching at the edges, and a small hole interrupts the pattern near the lower centre. The edge of the facing page shows at the left.",
+  "caption": "Book of Durrow, fol. 248r, carpet page with step-fret pattern. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, CC BY 4.0, via Wikimedia Commons.",
+  "entry": "Book of Durrow",
+  "section": "Codex",
+  "century": "VII",
+  "url": "/Content/Codex/Book-of-Durrow.html"
+ },
+ {
+  "src": "/Images/Book-of-Durrow/book-of-durrow-f247v.jpg",
+  "alt": "A worn, creased manuscript page with the upper left corner broken away and a stitched repair at the left edge. Text in brown Insular script fills two columns. The left column has short lines, several opening with enlarged initials. The right column has a few lines at the top, with orange stains across them and a small mark like a cross beside them, then a blank space and, lower down, a short inscription of two lines beginning with a large round letter. The edge of the facing carpet page shows at the right.",
+  "caption": "Book of Durrow, fol. 247v, the colophon naming Columba the scribe. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, CC BY 4.0, via Wikimedia Commons.",
   "entry": "Book of Durrow",
   "section": "Codex",
   "century": "VII",

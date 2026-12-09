@@ -2138,6 +2138,13 @@
       "sha256": "65e43204e63d2fb19cc7f8bdf747a6fcabf668c1d944d83bfd3a27f3ddd8ccb4"
     },
     {
+      "path": "Images/Book-of-Durrow/book-of-durrow-f085v-alt-zoom.jpg",
+      "width": 2204,
+      "height": 3000,
+      "bytes": 2129244,
+      "sha256": "bfd21dacf992b419299ff41a617bef75a25bb563d8e4c48877a616d09c045e63"
+    },
+    {
       "path": "Images/Book-of-Durrow/book-of-durrow-f086r-zoom.jpg",
       "width": 1200,
       "height": 2040,
@@ -2199,6 +2206,20 @@
       "height": 2576,
       "bytes": 1117549,
       "sha256": "ca63fe75034b2633a461bc4a58704389f5e5d446ad027be81f2e955f2804f1f9"
+    },
+    {
+      "path": "Images/Book-of-Durrow/book-of-durrow-f247v-zoom.jpg",
+      "width": 2181,
+      "height": 3000,
+      "bytes": 1763799,
+      "sha256": "cc7f7e0166c052b70cec41c81f5ff6a53277c182d2871d253c56e6201ad499a1"
+    },
+    {
+      "path": "Images/Book-of-Durrow/book-of-durrow-f248r-alt-zoom.jpg",
+      "width": 2249,
+      "height": 3000,
+      "bytes": 1942238,
+      "sha256": "5a269f34d446a25d6f3d454cfdf6ffb3c3233e7a88bef5dd1bf0f611437fb43a"
     },
     {
       "path": "Images/Book-of-Kells/book-of-kells-f007v-zoom.jpg",

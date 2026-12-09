@@ -292,8 +292,8 @@ The eagle stands frontally, its wings folded and hanging at its sides, its head 
 The border is broad, a regular plaitwork of flat ribbons in red and yellow, with a panel of green at each corner to mark the turn. A line of red writing, now largely faded, shows faintly in the field above the bird. The page is among the best preserved in the book.
 
 <figure>
-  <img src="/Images/Book-of-Durrow/book-of-durrow-f085v.jpg" alt="A carpet page with a narrow border of plaitwork ending in small coiled knots at the four corners. The field is filled with fifteen large interlaced rings in red and green, set in five rows of three on a dark ground and joined to one another by bands of yellow interlace. The central ring is pale, without colour, and encloses an equal-armed cross of fine interlace.">
-  <figcaption>Book of Durrow, fol. 85v, carpet page with interlaced rings, before Mark. Dublin, Trinity College Library, MS 57. Image: The Board of Trinity College Dublin, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <img src="/Images/Book-of-Durrow/book-of-durrow-f085v-alt.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f085v-alt-zoom.jpg" alt="A carpet page with a narrow border of plaitwork ending in small coiled knots at the four corners. The field is filled with fifteen large interlaced rings in red and green, set in five rows of three on a dark ground and joined to one another by bands of yellow interlace. The central ring is pale, without colour, and encloses an equal-armed cross of fine interlace. The edge of the facing page shows at the right.">
+  <figcaption>Book of Durrow, fol. 85v, carpet page with interlaced rings, before Mark. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The carpet page that follows, fol. 85v, faces the opening of Mark on fol. 86r. Its position in the present binding, and its facing page, show that it belongs to Mark, not to Luke.
@@ -388,8 +388,8 @@ Of the four Gospel openings, this is the most monumental, and it stands opposite
 ## The Last Carpet Page: Fol. 248r
 
 <figure>
-  <img src="/Images/Book-of-Durrow/book-of-durrow-f248r.jpg" alt="A worn carpet page filled with a single continuous step-fret pattern: broad yellow bands with narrow reserved channels interlock in a diagonal lattice over a brownish-red ground, leaving small stepped crosses and lozenges at regular intervals. Only a plain ruled line encloses the field. The vellum is abraded and repaired with stitching at the edges, and a small hole interrupts the pattern near the lower centre.">
-  <figcaption>Book of Durrow, fol. 248r, carpet page with step-fret pattern. Dublin, Trinity College Library, MS 57. Image: The Board of Trinity College Dublin, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <img src="/Images/Book-of-Durrow/book-of-durrow-f248r-alt.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f248r-alt-zoom.jpg" alt="A worn carpet page filled with a single continuous step-fret pattern: broad yellow bands with narrow reserved channels interlock in a diagonal lattice over a brownish-red ground, leaving small stepped crosses and lozenges at regular intervals. Only a plain ruled line encloses the field. The vellum is abraded and repaired with stitching at the edges, and a small hole interrupts the pattern near the lower centre. The edge of the facing page shows at the left.">
+  <figcaption>Book of Durrow, fol. 248r, carpet page with step-fret pattern. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The book ends with a carpet page that has nothing after it. The others are thresholds between a symbol and a text; this one is terminal, an ornamental seal on the completed book. It stands on a recto, reached from the end of John on the facing verso.
@@ -435,6 +435,11 @@ Alexander, in *Insular Manuscripts, 6th to the 9th Century* (1978, no. 6), summa
 The evidence does not decide between these places, and the mobility of scribes, painters and books within the Columban federation may make a single place of birth the wrong question. The most defensible formulation remains a Columban origin in the second half of the seventh century, in Ireland, Iona or Northumbria. Some recent accounts, including the review of Meehan's book in the *Irish Times*, move the date to the late seventh or early eighth century.
 
 ## The Colophon
+
+<figure>
+  <img src="/Images/Book-of-Durrow/book-of-durrow-f247v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f247v-zoom.jpg" alt="A worn, creased manuscript page with the upper left corner broken away and a stitched repair at the left edge. Text in brown Insular script fills two columns. The left column has short lines, several opening with enlarged initials. The right column has a few lines at the top, with orange stains across them and a small mark like a cross beside them, then a blank space and, lower down, a short inscription of two lines beginning with a large round letter. The edge of the facing carpet page shows at the right.">
+  <figcaption>Book of Durrow, fol. 247v, the colophon naming Columba the scribe. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 Near the end of the book, on fol. 247v, a subscription asks the reader to remember Columba the scribe, who wrote the Gospel in the space of twelve days. In the usual reading it is addressed to a priest Patrick. The text has been partly erased and written over, and at some point it was altered so as to imply that the writer was Colum Cille himself.
 
