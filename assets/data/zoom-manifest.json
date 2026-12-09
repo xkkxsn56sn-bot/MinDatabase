@@ -1634,6 +1634,20 @@
       "sha256": "f2530febb02db32b40f7beff96776085cbabe95bfe91f66f9f84222baac25983"
     },
     {
+      "path": "Images/Bernardo-Daddi/bernardo-daddi-22-zoom.jpg",
+      "width": 3000,
+      "height": 2958,
+      "bytes": 1679097,
+      "sha256": "649ee35821f7f6824934255e660ae6ae95527e4a15d4ecdec049f0adc63c163c"
+    },
+    {
+      "path": "Images/Bernardo-Daddi/bernardo-daddi-23-zoom.jpg",
+      "width": 1500,
+      "height": 1726,
+      "bytes": 990013,
+      "sha256": "5c5fab991b0151645d95f4af60d2c6af08447d2198197669d5e8db2a7eb8242f"
+    },
+    {
       "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-07-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -4553,6 +4567,20 @@
       "sha256": "81a3c057e91f42a3f1f6ba81bd02edf9307e2c49ee182217374500320ea9433d"
     },
     {
+      "path": "Images/Giovanni-di-Agostino/giovanni-di-agostino-27-zoom.jpg",
+      "width": 2261,
+      "height": 3000,
+      "bytes": 1344375,
+      "sha256": "9ab9eaac772b537bf4fe30abcdad91d3592a7b0f773cebb2eb5e6718beca8339"
+    },
+    {
+      "path": "Images/Giovanni-di-Agostino/giovanni-di-agostino-28-zoom.jpg",
+      "width": 2041,
+      "height": 3000,
+      "bytes": 1359599,
+      "sha256": "ec08e55769dc0112f315e7c6b04ba472fdab73d407b504757c07af7f6e72d0a8"
+    },
+    {
       "path": "Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-02-zoom.jpg",
       "width": 2576,
       "height": 2243,
@@ -7141,6 +7169,34 @@
       "height": 2000,
       "bytes": 1508132,
       "sha256": "93286dd93a71a333fe3986e67a0f0ddb8a5d0f50de8b5b0e0e03d38ee68f8c69"
+    },
+    {
+      "path": "Images/Maestro-Croce-Trevi/maestro-croce-trevi-16-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1112795,
+      "sha256": "15e702a08f4c7f3663660750d49cfabf48fb0872cefa953d5df22a22fb20a522"
+    },
+    {
+      "path": "Images/Maestro-Croce-Trevi/maestro-croce-trevi-19-zoom.jpg",
+      "width": 3000,
+      "height": 2785,
+      "bytes": 2434291,
+      "sha256": "21c8bc69c859854bf76dbb51221ba23d6ef1ec2542a654872d317310b5f92e32"
+    },
+    {
+      "path": "Images/Maestro-Croce-Trevi/maestro-croce-trevi-20-zoom.jpg",
+      "width": 3000,
+      "height": 2400,
+      "bytes": 1906570,
+      "sha256": "57c28355402184a29ad589899bb97e5c0a3364750fd87b1f23c75c751843e612"
+    },
+    {
+      "path": "Images/Maestro-Croce-Trevi/maestro-croce-trevi-24-zoom.jpg",
+      "width": 1508,
+      "height": 2070,
+      "bytes": 997460,
+      "sha256": "79e8e33df59676dda1bf28a640e69b21538a65e02c5abb9e9eb7aeb8ed10e626"
     },
     {
       "path": "Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg",
@@ -14325,11 +14381,137 @@
       "sha256": "ac01ef12a7f5dc3b625a329ecee521dd889dca4cffb0588b9f660aacffa3891b"
     },
     {
-      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-20-zoom.jpg",
-      "width": 1925,
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-32-zoom.jpg",
+      "width": 1437,
       "height": 3000,
-      "bytes": 2924964,
-      "sha256": "b33840e93ab43c0efb0e8492f05f7de6f4ca57b4c85778704697d6d3a8c266b7"
+      "bytes": 1111308,
+      "sha256": "30c63bbdcd26cc3bf0f191c17dbd35bac01dee92c468170ab21fb460c0e87efd"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-33-zoom.jpg",
+      "width": 2414,
+      "height": 3000,
+      "bytes": 1505664,
+      "sha256": "709a01c2b3190c53fb97cda78a16d38b48c5b571cdde1d4bf895227f10795ef3"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-35-zoom.jpg",
+      "width": 1909,
+      "height": 3000,
+      "bytes": 1863952,
+      "sha256": "5f7dc942890beb9272e82fb9142c73cb067c2162ae085c37bcd79f9f41a9f2c7"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-36-zoom.jpg",
+      "width": 3000,
+      "height": 1488,
+      "bytes": 1127643,
+      "sha256": "03b508b4dc654e76226da88719c411099d4babca6e1dca39b55f8a3a652c3991"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-37-zoom.jpg",
+      "width": 2828,
+      "height": 2096,
+      "bytes": 1161943,
+      "sha256": "2db726f543250928d70b567f151783f92f153a3c97f3b92ae1704db99d236151"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-39-zoom.jpg",
+      "width": 1879,
+      "height": 2160,
+      "bytes": 1003268,
+      "sha256": "8b07ee932d767d3303d48e61c57c5503eecfc1ed69790946bf20cf1be6ae61a4"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-40-zoom.jpg",
+      "width": 1483,
+      "height": 1795,
+      "bytes": 612482,
+      "sha256": "852f9a5b4df0a564c9160590a8591cc5303280b234ed7fd2abaacbda94052d79"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-41-zoom.jpg",
+      "width": 1901,
+      "height": 1555,
+      "bytes": 691544,
+      "sha256": "69585478cb51d95d128d87793941a5095dd0142c338eb6d480e5aeff1877cc6c"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-42-zoom.jpg",
+      "width": 2040,
+      "height": 2106,
+      "bytes": 1011832,
+      "sha256": "7f4e5b1c43dde97b5d73d927147db92eb28a176ab51e71c38edd838a6826165c"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-43-zoom.jpg",
+      "width": 3000,
+      "height": 1819,
+      "bytes": 1193811,
+      "sha256": "2e7ced57c97a6e7a95be7899d80f448f7d633515fabbc62a9519af42d8e9f168"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-45-zoom.jpg",
+      "width": 1531,
+      "height": 2366,
+      "bytes": 588614,
+      "sha256": "3b27d0fd84dd579ceaa8a67ad9e6bccc9a3cc741ac5e4b0086e305833378ad2c"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-46-zoom.jpg",
+      "width": 3000,
+      "height": 2945,
+      "bytes": 1591096,
+      "sha256": "5610e73ce36524fef685ed3e1351b58d9d8de5be3bf62fa61b2e5decbb60a785"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-47-zoom.jpg",
+      "width": 2137,
+      "height": 3000,
+      "bytes": 1256301,
+      "sha256": "9a7b19d8609480f640565ebd05e03f8e9d8660410ad5a3eb9fd46df4f67df986"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-48-zoom.jpg",
+      "width": 1806,
+      "height": 2816,
+      "bytes": 1170197,
+      "sha256": "114a966cab552223591f57b95197462f900fd9a3c1656ef5b41332534d98ff76"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-49-zoom.jpg",
+      "width": 2497,
+      "height": 2145,
+      "bytes": 1397649,
+      "sha256": "36befd4caa5777dbd746dedf5a3ef2cf56e0b41f62cca978334bbc2127bb60ae"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-52-zoom.jpg",
+      "width": 1377,
+      "height": 3000,
+      "bytes": 831031,
+      "sha256": "1a0797bcc9ec26d27033b09f41e78bebfeaf66734c2707f4ec82a1ec49707bb0"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-53-zoom.jpg",
+      "width": 1509,
+      "height": 3000,
+      "bytes": 1021004,
+      "sha256": "dc88b8134a7614b192ecdb56dae173da42682102a3d87cbcbb58813e4e519335"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-54-zoom.jpg",
+      "width": 1481,
+      "height": 3000,
+      "bytes": 1085314,
+      "sha256": "99e5a7a15bcec70c98b679600ab13a3e4e3ba4b29230c90ff52afa18a0a37cb8"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-55-zoom.jpg",
+      "width": 1430,
+      "height": 3000,
+      "bytes": 1147981,
+      "sha256": "e853e2c0f07c3773da7bba7fda4bae7ba6a523ab306c79361bf369a6fa3f08f1"
     },
     {
       "path": "Images/Wiligelmo/wiligelmo-08-zoom.jpg",

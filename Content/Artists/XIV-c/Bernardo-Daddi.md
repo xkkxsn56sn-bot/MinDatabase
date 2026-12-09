@@ -227,7 +227,7 @@ The modern scholarly recovery of Daddi's importance began in earnest with the gr
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-01.jpg" alt="Triptych with Virgin and Child between Saint Matthew the Evangelist and Saint Nicholas of Bari">
-  <figcaption>Triptych with Virgin and Child between Saint Matthew the Evangelist and Saint Nicholas of Bari, 1328, tempera and gold leaf on panel, 144 x 194 cm, Galleria degli Uffizi, Florence.</figcaption>
+  <figcaption>Triptych with Virgin and Child between Saint Matthew the Evangelist and Saint Nicholas of Bari, 1328, tempera and gold leaf on panel, 144 x 194 cm, Galleria degli Uffizi, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_daddi,_madonna_col_bambino_tra_i_ss._matteo_e_nicola_di_bari,_1328.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Bernardo Daddi’s triptych, commissioned in 1328 by the Franciscan tertiary Fra Niccolò dei Mazinghi di Campi for the Florentine church of Ognissanti, where it remained until 1864 before entering the Galleria degli Uffizi. The inscription woven into the painted border of the central panel reads as follows:
@@ -260,7 +260,7 @@ Bernardo Daddi's work thus configures a perfect balance between the solid plasti
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-02.jpg" alt="Bigallo Triptych">
-  <figcaption>Bigallo Triptych, 1333, tempera and gold leaf on panel, 89 x 97 cm, Museo del Bigallo, Florence.</figcaption>
+  <figcaption>Bigallo Triptych, 1333, tempera and gold leaf on panel, 89 x 97 cm, Museo del Bigallo, Florence. Image: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_Daddi_-_Triptych_-_WGA05851.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This is a remarkably elaborate portable triptych — small in physical dimensions yet monumental in its iconographic ambition. The work is organized as a central panel with two hinged lateral wings that could be folded shut for transport or private devotion, a format characteristic of refined Trecento devotional objects intended for either an intimate chapel or confraternity use. The Bigallo provenance connects it to the Compagnia del Bigallo (later merged with the Compagnia della Misericordia), one of Florence's great charitable confraternities.
@@ -349,7 +349,7 @@ The date of 1333 places it five years after the Uffizi triptych discussed previo
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-03.jpg" alt="The Coronation of the Virgin">
-  <figcaption>The Coronation of the Virgin, c. 1340–1345, tempera and gold leaf on wood, 111.7 × 75.5 cm, National Gallery, London. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (background modified).</figcaption>
+  <figcaption>The Coronation of the Virgin, c. 1340–1345, tempera and gold leaf on wood, 111.7 × 75.5 cm, National Gallery, London. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_daddi,_incoronazione_della_vergine,_1340_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel is a single-field devotional picture of exceptional refinement, representing the culmination of Daddi's mature style in the last decade of his career. Unlike the triptych formats examined previously, the composition is concentrated into a single upright panel enclosed within a magnificent carved and gilded Gothic frame of pointed ogival profile. The frame is deeply moulded, its surfaces entirely covered in gold leaf, and rises to a sharply pointed apex surmounted by a fleur-de-lis finial — the emblematic flower of Florence, here consecrating the sacred space above. The frame's bold geometric mouldings — concentric arches stepping inward toward the painted surface — create a powerful sense of depth and recession even before the eye reaches the figures themselves, drawing the viewer ceremonially into the sacred event.
@@ -392,7 +392,7 @@ It stands as one of the supreme achievements of Florentine panel painting in the
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-04.jpg" alt="The Assumption of the Virgin">
-  <figcaption>The Assumption of the Virgin, 1337-39, tempera and gold leaf on wood, 108 × 136,8 cm, The Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>The Assumption of the Virgin, 1337-39, tempera and gold leaf on wood, 108 × 136,8 cm, The Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/458998">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 Before entering the composition itself, the shape of this panel demands attention, for it carries iconographic and architectural meaning of its own. The work is not a rectangular altarpiece but a triangular gable panel — pointed at the apex, broad at the base, its gilded frame following the angular profile precisely. This format identifies it immediately as a *cimasa* — the crowning pinnacle element positioned above the central panel of a large polyptych altarpiece. Removed from its original altarpiece context, likely sometime after the medieval period, it now exists as an independent work, but it was designed to be read from below, its triangular apex rising above the main devotional image like a visual exclamation mark, crowning the entire altarpiece programme with the supreme mystery of the Virgin's glorification. The triangular form itself, converging upward to a point, is an intrinsic compositional arrow directing the viewer's gaze — and theological imagination — toward Heaven.
@@ -448,7 +448,7 @@ Together with the National Gallery Coronation, this panel reveals how systematic
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-05.jpg" alt="Christ Enthroned with Saints">
-  <figcaption>Christ Enthroned with Saints, c. 1325, tempera and gold leaf on wood, 19,1 x 22,9 cm, The Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>Christ Enthroned with Saints, c. 1325, tempera and gold leaf on wood, 19,1 x 22,9 cm, The Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/436068">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This extraordinary small-scale work demands to be understood not merely as a painting but as a hybrid sacred object — a *tavola reliquiario* (reliquary panel) in which painted devotional imagery and physically embedded sacred relics are fused into a single unified artefact. At only 19.1 × 22.9 cm it fits comfortably in two hands — a portable reliquary designed for intimate private or institutional veneration, its diminutive scale belied by the theological complexity and artistic ambition of its programme. It is among the earliest surviving works by Daddi, and one of the most unusual objects in his entire catalogue.
@@ -519,7 +519,7 @@ The work also reveals how thoroughly Byzantine devotional traditions — the ico
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-06.jpg" alt="The Polyptych of Santa Reparata (San Pancrazio)">
-  <figcaption>The Polyptych of Santa Reparata (San Pancrazio) (Madonna and Child Enthroned with Angels, Saint Pancras, Saint Zenobius, Saint John the Evangelist, Saint John the Baptist, Saint Minias, Saint Reparata, Saint Joachim Expelled from the Temple, Saint Joachim Comforted by the Angel, Meeting of Saint Anne and Saint Joachim at the Golden Gate, Birth of the Virgin Mary, Presentation of the Virgin Mary at the Temple, Annunciation, Nativity of Christ), 1330-38, tempera and gold leaf on wood, Galleria degli Uffizi, Florence.</figcaption>
+  <figcaption>The Polyptych of Santa Reparata (San Pancrazio) (Madonna and Child Enthroned with Angels, Saint Pancras, Saint Zenobius, Saint John the Evangelist, Saint John the Baptist, Saint Minias, Saint Reparata, Saint Joachim Expelled from the Temple, Saint Joachim Comforted by the Angel, Meeting of Saint Anne and Saint Joachim at the Golden Gate, Birth of the Virgin Mary, Presentation of the Virgin Mary at the Temple, Annunciation, Nativity of Christ), 1330-38, tempera and gold leaf on wood, Galleria degli Uffizi, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_daddi,_polittico_di_s._reparata,_1335_ca.,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Among the large altarpieces of Bernardo Daddi (Florence, c. 1290–1348), the dismembered ensemble that the Uffizi displays under the name *Polittico di San Pancrazio* occupies a place of particular importance, both for the refinement of its execution and for the complexity of its reconstruction. The gallery name is, however, something of a historical accident, and it is worth correcting at the outset. The altarpiece was not made for the church of San Pancrazio. It was executed for the high altar of the old Florentine cathedral of Santa Reparata, and only later — after that ancient church had been superseded — did the ensemble pass to the high altar of San Pancrazio, from which the familiar gallery title derives. It was there that Giorgio Vasari saw it and, characteristically for a Trecento work seen through Cinquecento eyes, misattributed it, assigning it to Agnolo Gaddi. The restoration of the work to Bernardo Daddi was the achievement of [August Schmarsow](/scholars.html#schmarsow-august), who placed it within the painter's mature, second period. For the purposes of an accurate catalogue, then, the work is most properly called the *Polyptych of Santa Reparata*, with *Polittico di San Pancrazio* retained as the conventional gallery designation; the saintly programme, as we shall see, makes the original dedication unmistakable.
@@ -552,7 +552,7 @@ It remains to state plainly the status of the reconstruction offered here. The d
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-07.jpg" alt="Saint Reparata before the Emperor Decius">
-  <figcaption>Saint Reparata before the Emperor Decius, 1338-40, tempera and gold leaf on wood, 32.4 x 40.6 cm, The Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>Saint Reparata before the Emperor Decius, 1338-40, tempera and gold leaf on wood, 32.4 x 40.6 cm, The Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/436069">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This horizontal panel is almost certainly a *predella panel* — one of a series of small narrative scenes forming the lower register of a large polyptych altarpiece, positioned beneath the main devotional images to recount the life and martyrdom of the saint depicted in the panel above. The format — horizontal, narrative, relatively small in height — is the defining characteristic of the predella, and the sophisticated spatial construction and compressed narrative energy of this panel are entirely consistent with the finest predella painting produced in Florence in the late 1330s. Its subject, *Saint Reparata*, was the patron saint of Florence and the dedicatee of the city's original cathedral (*Santa Reparata*, predecessor to Santa Maria del Fiore), making any altarpiece devoted to her a commission of particular civic and devotional significance.
@@ -611,7 +611,7 @@ Its subject — the patron saint of Florence facing the ultimate test of her fai
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-08.jpg" alt="Saint Reparata Being Prepared for Execution">
-  <figcaption>Saint Reparata Being Prepared for Execution, 1338-40, tempera and gold leaf on wood, 24.4 x 34.6 cm, The Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>Saint Reparata Being Prepared for Execution, 1338-40, tempera and gold leaf on wood, 24.4 x 34.6 cm, The Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/436070">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This panel is the direct narrative sequel to *Saint Reparata before the Emperor Decius* examined previously, and almost certainly formed part of the same predella series — the sequence of small horizontal narrative panels running along the base of a large polyptych altarpiece dedicated to Florence's patron saint. Where the preceding panel depicted the juridical confrontation between the saint and imperial power — the formal trial before Decius — this panel advances the narrative to its violent conclusion: the saint in the hands of her executioners, her head being forced downward in preparation for the sword. The two panels together trace the arc from judgment to martyrdom, from courtly ceremony to brutal action, with a narrative compression and emotional directness that are among the most powerful achievements of Florentine Trecento predella painting.
@@ -662,7 +662,7 @@ To see Reparata's head forced downward in preparation for the sword was not to w
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-09.jpg" alt="Saint Reparata Tortured with Red-Hot Irons">
-  <figcaption>Saint Reparata Tortured with Red-Hot Irons, 1338-40, tempera and gold leaf on wood, 33 x 41.9 cm, The Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>Saint Reparata Tortured with Red-Hot Irons, 1338-40, tempera and gold leaf on wood, 33 x 41.9 cm, The Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/436071">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This panel occupies the pivotal central position in the narrative arc of the Saint Reparata predella series — falling between the juridical confrontation of *Saint Reparata before Emperor Decius* and the final violence of *Saint Reparata Being Prepared for Execution*. It depicts the ordeal of torture that hagiographic tradition placed between sentence and death: the attempt by Decius's executioners to break the saint's faith through physical suffering before resorting to decapitation. According to her *passio*, Reparata endured multiple tortures — fire, boiling pitch, wild beasts — all miraculously without effect, her body protected by divine intervention even as the torments were inflicted. This panel depicts the torture with red-hot irons and fire, one of the most dramatically visual episodes in her passion narrative, and the one that most directly involves the miraculous presence of Heaven in the midst of earthly cruelty.
@@ -713,10 +713,9 @@ The torturer's iron, however hot, cannot reach it.
 
 ### Saint Reparata in Prison
 
-<figure>
-  <img src="/Images/Bernardo-Daddi/bernardo-daddi-10.jpg" alt="Saint Reparata in Prison">
-  <figcaption>Saint Reparata in Prison, 1338-40, tempera and gold leaf on wood, Private collection.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*Saint Reparata in Prison*, 1338-40, tempera and gold leaf on wood. Private collection.
 
 This panel from a private collection is a further element of the Saint Reparata predella series, its stylistic and iconographic coherence with the three Metropolitan Museum panels placing it beyond reasonable doubt as part of the same dismembered altarpiece. It depicts an episode that hagiographic tradition consistently inserted between the various torments and the final execution: the imprisonment of the saint — the period of solitary confinement in which Reparata, isolated from the world by walls and iron bars, turned wholly toward God in prayer. This interval of enforced solitude, far from breaking the martyr's spirit, typically produced in the *passio* tradition the most intense episodes of divine communion — visions, miraculous lights, angelic visitations — making the prison cell paradoxically the site of the saint's greatest spiritual freedom.
 
@@ -764,7 +763,7 @@ That stillness is the stillness of prayer — the body at rest, the soul in moti
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-11.jpg" alt="The Crucifixion">
-  <figcaption>The Crucifixion, 1325-30, tempera and gold leaf on wood, 46.4 x 28.9 cm, The Metropolitan Museum of Art, New York.</figcaption>
+  <figcaption>The Crucifixion, 1325-30, tempera and gold leaf on wood, 46.4 x 28.9 cm, The Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/438423">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This vertical devotional panel is among the earliest surviving works by Bernardo Daddi, contemporary with the reliquary panel examined previously and predating the Reparata predella series by more than a decade. Its relatively small dimensions and upright format identify it as an independent devotional panel — not a predella element or altarpiece component, but a self-contained object for private or small-chapel veneration. Thin painted decorative borders run along the left and right edges of the gold ground, suggesting the panel was designed with its own integrated framing system, the painted border substituting for or complementing a carved external frame. The gold leaf background, as in the Reparata panels, is extensively cracked and abraded, its deteriorated surface producing the now-familiar warm orange-red tonality that suffuses the composition with an atmosphere of subdued, ambient heat.
@@ -819,7 +818,7 @@ Yet the emotional specificity of the Virgin's gesture — that hand pressed agai
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-12.jpg" alt="The Crucifixion">
-  <figcaption>The Crucifixion, 1320-25, tempera and gold leaf on wood, 35.5 × 23.6 × 2.7 cm, National Gallery of Art, Washington, D.C.</figcaption>
+  <figcaption>The Crucifixion, 1320-25, tempera and gold leaf on wood, 35.5 × 23.6 × 2.7 cm, National Gallery of Art, Washington, D.C. Image: <a href="https://purl.org/nga/collection/artobject/46101">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This panel predates the Metropolitan Museum Crucifixion by approximately five years, placing it among the very earliest surviving works by Bernardo Daddi — painted when he was still forming his pictorial language in direct dialogue with the Giottesque revolution and the Italo-Byzantine tradition simultaneously. Enclosed within its original carved and gilded frame, the panel is a self-contained devotional object of exceptional ambition for its date, its compositional complexity significantly exceeding that of the slightly later Metropolitan version. Where that panel reduced the Crucifixion to its essential theological core — Christ, four angels, the Virgin, and John — this Washington panel expands the scene into a multi-figure narrative encompassing the full range of witnesses prescribed by hagiographic and scriptural tradition: the holy women supporting the fainting Virgin, Mary Magdalene at the foot of the cross, the centurion and Roman soldiers on the right, and the skull of Adam at the very base of the upright post.
@@ -872,7 +871,7 @@ What the Washington Crucifixion reveals above all is that Daddi's pictorial inte
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-13.jpg" alt="Madonna and Child with Saints and Angels">
-  <figcaption>Madonna and Child with Saints and Angels, c. 1345, tempera and gold leaf on wood, 57.1 × 30.5 × 2.6 cm, National Gallery of Art, Washington, D.C.</figcaption>
+  <figcaption>Madonna and Child with Saints and Angels, c. 1345, tempera and gold leaf on wood, 57.1 × 30.5 × 2.6 cm, National Gallery of Art, Washington, D.C. Background darkened for this page. Image: <a href="https://purl.org/nga/collection/artobject/41676">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This panel is among the last known works by Bernardo Daddi, painted approximately three years before the catastrophic Black Death of 1348 that claimed his life along with a large part of Florence's population. It represents his mature devotional style at its most refined and concentrated — a *Maestà* composition of exceptional elegance compressed into a panel of modest dimensions, its ambition entirely disproportionate to its physical scale. The elaborate carved and gilded frame is integral to the work's identity: a twisted rope or cable moulding runs along both vertical sides — an unusual decorative choice of considerable tactile energy — while scrolling acanthus foliage articulates the inner arch, the whole converging to a sharply pointed Gothic apex that directs the eye and the spirit upward toward the divine realm the gold ground represents.
@@ -921,7 +920,7 @@ It is among the last images Daddi would paint before the Black Death ended his l
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-14.jpg" alt="Saint Paul and a Group of Worshippers">
-  <figcaption>Saint Paul and a Group of Worshippers, 1333, tempera and gold leaf on wood, 233.53 × 88.8 × 5.3 cm, National Gallery of Art, Washington, D.C.</figcaption>
+  <figcaption>Saint Paul and a Group of Worshippers, 1333, tempera and gold leaf on wood, 233.53 × 88.8 × 5.3 cm, National Gallery of Art, Washington, D.C. Background darkened for this page. Image: <a href="https://purl.org/nga/collection/artobject/1">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 This panel confronts the viewer first with its sheer physical scale: at 233.5 centimetres in height, the figure of Saint Paul is depicted at virtually life-size, his presence in the room commanding and immediate in a way that small devotional panels cannot achieve. This scale identifies the work unambiguously as a lateral wing panel from a large polyptych altarpiece — one of the flanking saint panels that would have stood beside a taller central image, likely the Madonna and Child or Christ enthroned, in the main altar of a Florentine church or institutional chapel. Given the date of 1333 — Daddi's most productive and ambitious decade — this panel almost certainly formed part of one of the most significant altarpiece commissions of his career, its monumental format and exceptional quality placing it in the highest tier of his output.
@@ -978,10 +977,9 @@ The figure's psychological immediacy — that direct, intense gaze, that compose
 
 ### Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixion; the Annunciation
 
-<figure>
-  <img src="/Images/Bernardo-Daddi/bernardo-daddi-15.jpg" alt="Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixion; the Annunciation">
-  <figcaption>Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixion; the Annunciation, c. 1330, tempera and gold leaf on wood, 57.2 x 52.1 cm, Frick Museum, Pittsburgh.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*Madonna and Child with Saint Francis and a Saint-Bishop; Saints Peter and Paul; the Crucifixion; the Annunciation*, c. 1330, tempera and gold leaf on wood, 57.2 x 52.1 cm. Pittsburgh, Frick Museum.
 
 This is a portable triptych of the highest refinement — a three-panel devotional altarpiece with a central panel and two hinged lateral wings, designed for private devotion or small-chapel use. Dating to approximately 1330, it occupies the creative midpoint between the early Reliquary Panel of about 1325 and the Bigallo Triptych of 1333, and shares with both works the characteristic Daddesque fusion of architectural sophistication, chromatic brilliance, and devotional intimacy.
 
@@ -1035,10 +1033,7 @@ The twisted barley-sugar columns that divide these zones are not merely decorati
 
 ### The Coronation of the Virgin (Galleria Sabauda)
 
-<figure>
-  <img src="/Images/Bernardo-Daddi/bernardo-daddi-16.jpg" alt="The Coronation of the Virgin">
-  <figcaption>The Coronation of the Virgin, 1330s, tempera and gold leaf on wood, Galleria Sabauda, Turin.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 This panel demands to be considered first as a total object — frame and painting inseparable, the carved and gilded wood as much a part of the theological programme as the tempera within. The frame is one of the most extraordinary surviving examples of Trecento Italian altarpiece carpentry: an elaborate nested system of Gothic arches within arches, their surfaces entirely covered in densely carved and gilded acanthus scrollwork of extraordinary three-dimensional richness. This foliate decoration — spiralling, interlocking, covering every available surface between the outer and inner arches in a continuous golden carpet of carved relief — transforms the frame from a simple border into a heavenly garden, the vegetation of Paradise framing the sacred event within.
 
@@ -1081,8 +1076,8 @@ The Christ Pantocrator at the apex — absent from the London version — adds a
 ### Triptych (Nativity; Coronation of the Virgin; Crucifixion)
 
 <figure>
-  <img src="/Images/Bernardo-Daddi/bernardo-daddi-17.jpg" alt="Triptych (Nativity; Coronation of the Virgin; Crucifixion)">
-  <figcaption>Triptych (Nativity; Coronation of the Virgin; Crucifixion), 1338-40, tempera and gold leaf on poplar wood, center panel 42.2 x 21.5 cm, each wing 37.5 x 15 cm, Staatliche Museen zu Berlin.</figcaption>
+  <img src="/Images/Bernardo-Daddi/bernardo-daddi-22.jpg" data-zoom-src="/Images/Bernardo-Daddi/bernardo-daddi-22-zoom.jpg" alt="Triptych (Nativity; Coronation of the Virgin; Crucifixion)">
+  <figcaption>Triptych (Nativity; Coronation of the Virgin; Crucifixion), 1338-40, tempera and gold leaf on poplar wood, center panel 42.2 x 21.5 cm, each wing 37.5 x 15 cm, Staatliche Museen zu Berlin. Image: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_Daddi_-_Triptych_-_WGA5870.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This portable triptych is among the most ambitious in Daddi's surviving output, its three panels together constituting a complete theological programme of exceptional density and compositional richness. The format is by now familiar from the Bigallo and Frick triptychs: a central panel rising to a taller pointed gable flanked by two hinged lateral wings with lower gables, the panels separated by twisted barley-sugar spiral columns of gilded wood — the same helical shafts seen in the Frick triptych, here again serving as the structural and visual pivots of the open altarpiece.
@@ -1134,8 +1129,8 @@ The Christ Pantocrator at the apex of the central gable presides over this entir
 ### The Temptation of Saint Thomas Aquinas
 
 <figure>
-  <img src="/Images/Bernardo-Daddi/bernardo-daddi-18.jpg" alt="The Temptation of Saint Thomas Aquinas">
-  <figcaption>The Temptation of Saint Thomas Aquinas, 1338, tempera and gold leaf on poplar wood, 38,2 x 33,3 cm, Staatliche Museen zu Berlin.</figcaption>
+  <img src="/Images/Bernardo-Daddi/bernardo-daddi-23.jpg" data-zoom-src="/Images/Bernardo-Daddi/bernardo-daddi-23-zoom.jpg" alt="The Temptation of Saint Thomas Aquinas">
+  <figcaption>The Temptation of Saint Thomas Aquinas, 1338, tempera and gold leaf on poplar wood, 38,2 x 33,3 cm, Staatliche Museen zu Berlin. Image: <a href="https://commons.wikimedia.org/wiki/File:Daddi,_Bernardo_-_The_Temptation_of_St_Thomas_Aquinas_-_Gem%C3%A4ldegalerie_Berlin.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This panel depicts one of the most celebrated and psychologically compelling episodes in the legend of Saint Thomas Aquinas<a href="/endnotes.html#fn-thomas-aquinas" class="footnote"><sup>8</sup></a> — the Doctor Angelicus, the Dominican friar whose *Summa Theologiae* stands as the supreme synthesis of medieval Christian philosophy and theology. Thomas was canonized by Pope John XXII in 1323, just fifteen years before this panel was painted — a recency that made images of his life particularly charged with devotional and institutional urgency in the 1330s, as the Dominican Order celebrated and propagated the cult of its newly glorified son.
@@ -1184,7 +1179,7 @@ The red floor grounds the sacred encounter in a specific, dignified space; the g
 
 <figure>
   <img src="/Images/Bernardo-Daddi/bernardo-daddi-19.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, 1335-40, tempera on gold ground on wood panel, 96 x 61 cm, Vatican Museums, Vatican City.</figcaption>
+  <figcaption>Madonna and Child, 1335-40, tempera on gold ground on wood panel, 96 x 61 cm, Vatican Museums, Vatican City. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_Daddi_-_Madonna_and_Child_-_WGA5861.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The work is painted on a wood panel with a cusped arch at the top — a form widely adopted in Florentine Trecento devotional painting for altarpieces and private devotional images alike. The entire background is covered in burnished gold leaf, which serves not merely as a decorative ground but as a theological statement: gold denotes the divine, uncreated light of Paradise, situating the sacred figures outside ordinary time and space. The arch of the frame is itself decorated with a delicate incised pattern, reinforcing the luxurious, precious character of the object.

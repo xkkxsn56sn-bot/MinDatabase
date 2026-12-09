@@ -226,8 +226,8 @@ This capacity to “speak directly to the spectator,” to organise the sacred i
 ### Painted Cross with St. Francis (Croce di Trevi)
 
 <figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-07.jpg" alt="Painted Cross with St. Francis">
-  <figcaption>Painted Cross with St. Francis, c. 1315-20, tempera and gold on panel, 353 x 229,5 cm, Complesso Museale di S. Francesco, Trevi.</figcaption>
+  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-16.jpg" data-zoom-src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-16-zoom.jpg" alt="Painted Cross with St. Francis">
+  <figcaption>Painted Cross with St. Francis, c. 1315-20, tempera and gold on panel, 353 x 229,5 cm, Complesso Museale di S. Francesco, Trevi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_Croce_di_Trevi,_Crocifisso,_1320_circa_01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This monumental painted cross belongs to the well-established Central Italian typology of the *croce sagomata*, in which the panel is cut to follow the profile of the crucified body and is articulated into a hierarchically ordered sequence of fields running along both the vertical and the horizontal axes, so that the instrument of the Passion becomes simultaneously a devotional image and a compendium of the theology of Redemption. Executed in tempera and gold on panel and conceived on an ambitious scale, the work is here photographed *in situ* against the frescoed Gothic vaulting of the church, whose ribbed webs and painted ornament establish the ecclesiastical setting within which such crosses were traditionally suspended above the altar or the choir screen, mediating between the liturgical space of the clergy and the devotional gaze of the faithful.
@@ -244,10 +244,9 @@ Taken as a whole, the cross exemplifies the diffusion of the Giottesque naturali
 
 ### The Entombment
 
-<figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-01.jpg" alt="The Entombment">
-  <figcaption>The Entombment, 1320-30, tempera and gold on panel, 39,5 x 39,8 cm, Alana Collection, Newark.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+*The Entombment*, 1320-30, tempera and gold on panel, 39,5 x 39,8 cm. Newark, Alana Collection.
 
 A square-format panel, densely gilded and now held in a later gilt frame. Along the top runs a dark border band with a stylised foliate rinceau in red on brown; a matching darkened strip closes the composition at the bottom. These bands are the tell-tale sign that the panel was never an autonomous devotional picture but a compartment cut from a horizontal narrative structure — a dossal or gradino of Passion scenes.
 
@@ -285,12 +284,11 @@ Tempera on a gesso ground with a water-gilded field. The haloes are incised with
 
 ## The reconstruction of an altarpiece (Dossal)
 
+The work is not reproduced here; no free reproduction is available.
+
 ### 1. Crucifixion with the Virgin, St John the Evangelist and St Nicholas of Tolentino
 
-<figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-02.jpg" alt="Crucifixion with the Virgin, St John the Evangelist and St Nicholas of Tolentino">
-  <figcaption>Crucifixion with the Virgin, St John the Evangelist and St Nicholas of Tolentino, 1320-30, tempera and gold on panel, 39,1 x 35 cm, Musei Vaticani, Vatican City.</figcaption>
-</figure>
+*Crucifixion with the Virgin, St John the Evangelist and St Nicholas of Tolentino*, 1320-30, tempera and gold on panel, 39,1 x 35 cm. Vatican City, Musei Vaticani.
 
 A compartment slightly taller than wide, still carrying its original engaged framing: at the left and right edges, painted fluted colonnettes in pale blue-grey, complete with capitals at the upper corners, and a horizontal moulding closing the top. These are the divisions between compartments in the dismembered dossal — the physical evidence that this panel once stood shoulder to shoulder with the Kiss of Judas (MV.40108), the Flagellation (MV.40109) and the *Deposizione* (MV.40111) in a continuous horizontal row.
 
@@ -327,10 +325,7 @@ Moreover:
 
 ### 2. Kiss of Judas
 
-<figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-03.jpg" alt="Kiss of Judas">
-  <figcaption>Kiss of Judas, 1320-30, tempera and gold on panel, 33,8 x 34,3 cm, Musei Vaticani, Vatican City.</figcaption>
-</figure>
+*Kiss of Judas*, 1320-30, tempera and gold on panel, 33,8 x 34,3 cm. Vatican City, Musei Vaticani.
 
 A single square field, packed to bursting and read left to right: a wall of soldiery, the kiss at the centre, and two apostles peeling away at the right. There is no ground line, no landscape beyond a token; the gold does all the spatial work. The density is the point — Christ is being physically closed in on.
 
@@ -362,14 +357,11 @@ About condition: a coarse craquelure across the whole surface. The gold is worn 
 
 ### 3. Flagellation
 
-<figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-04.jpg" alt="Flagellation">
-  <figcaption>Flagellation, 1320-30, tempera and gold on panel, 35,5 x 34 cm, Musei Vaticani, Vatican City.</figcaption>
-</figure>
+*Flagellation*, 1320-30, tempera and gold on panel, 35,5 x 34 cm. Vatican City, Musei Vaticani.
 
 This is the only interior in the group so far, and the painter builds it properly: Pilate's praetorium as a shallow architectural box, seen in the oblique, reverse-splayed projection of the pre-perspectival Trecento. A dark coffered ceiling or entablature overhead, its beams picked out in red and gold mouldings, canting inward from both sides. Behind, a plain brown-ochre wall. Below, a pale tiled pavement ruled with red lines, receding.
 
-On the back wall, upper left and upper right, hang two wavy dark-and-gold objects. They read most plausibly as coiled cords or scourges hanging ready on the wall — the instruments of the scene, waiting. Without better images this remains uncertain; they could equally be furled hangings.
+On the back wall, upper left and upper right, hang two wavy dark-and-gold objects. They read most plausibly as coiled cords or scourges hanging ready on the wall — the instruments of the scene, waiting. Without a closer look this remains uncertain; they could equally be furled hangings.
 
 Christ is bound to a tall dark shaft, blue-black flecked with gold, rising from a moulded base on the pavement to meet the ceiling beam.
 
@@ -391,10 +383,7 @@ The surface is heavy, with wide-meshed craquelure, worst in the flesh of Christ 
 
 ### 4. The Entombment
 
-<figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-05.jpg" alt="The Entombment">
-  <figcaption>The Entombment, 1320-30, tempera and gold on panel, 36,6 x 34,9 cm, Musei Vaticani, Vatican City.</figcaption>
-</figure>
+*The Entombment*, 1320-30, tempera and gold on panel, 36,6 x 34,9 cm. Vatican City, Musei Vaticani.
 
 The panel preserves telling evidence in its framing. Along the left edge runs a fluted colonnette with capital and base, consistent with the framing system seen in the Crucifixion, while the right edge instead carries a dark band decorated with a chevron or zigzag ornament. That asymmetry is potentially significant for reconstruction: if the chevron corresponds to an outer terminal moulding, the panel would most plausibly have occupied the far right end of the dossal sequence, exactly where an Entombment would be expected as a closing scene. The point remains a working hypothesis, but it is a testable one, since it can be checked against the edge treatments of the other surviving compartments.
 
@@ -416,10 +405,7 @@ Condition: craquelure throughout, heavy abrasion, the gold reduced to bole, the 
 
 ### 5. The Resurrection
 
-<figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-06.jpg" alt="The Resurrection">
-  <figcaption>The Resurrection, 1320-30, tempera and gold on panel, 34,1 x 33,4 cm, Musei Vaticani, Vatican City.</figcaption>
-</figure>
+*The Resurrection*, 1320-30, tempera and gold on panel, 34,1 x 33,4 cm. Vatican City, Musei Vaticani.
 
 [Federico Zeri](/scholars.html#zeri-federico) catalogued the ensemble as "Cinque tavole con storie della Passione di Cristo provenienti da un dossale smembrato."
 
@@ -450,8 +436,8 @@ Iconographically, the image belongs to the Western Resurrection type, with Chris
 ### The overall reconstruction
 
 <figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-12.jpg" alt="The Poldi Pezzoli diptych">
-  <figcaption>The Poldi Pezzoli diptych, c. 1320, tempera and gold on panel, Museo Poldi Pezzoli, Milan.</figcaption>
+  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-19.jpg" data-zoom-src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-19-zoom.jpg" alt="The Poldi Pezzoli diptych">
+  <figcaption>The Poldi Pezzoli diptych, c. 1320, tempera and gold on panel, Museo Poldi Pezzoli, Milan. Photo: <a href="https://commons.wikimedia.org/wiki/File:4156_-_Maestro_della_Croce_di_Trevi,_Crocifissione_e_Annunciazione_(1320_ca.)_-_Museo_Poldi_Pezzoli,_Milano._Foto_di_Giovanni_Dall%27Orto,_10_Mag_2025.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/">CC BY-SA 2.5 it</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The object is a small folding diptych of two cusped wings, each organised vertically, and the programme now reads coherently as a single devotional whole in which a Marian and ecclesial wing faces a Passion wing.
@@ -468,7 +454,7 @@ Now, let's examine the diptych panel by panel.
 
 <figure>
   <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-10.jpg" alt="The Annunciation and Madonna Enthroned with Child and Saints">
-  <figcaption>The Annunciation and Madonna Enthroned with Child and Saints, c. 1320, tempera and gold on panel, 23 x 18 cm, Museo Poldi Pezzoli, Milan.</figcaption>
+  <figcaption>The Annunciation and Madonna Enthroned with Child and Saints, c. 1320, tempera and gold on panel, 23 x 18 cm, Museo Poldi Pezzoli, Milan. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_dittico_poldi_pezzoli,_annunciazione_e_madonna_in_trono_con_santi,_1310_ca._(umbria).JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This second valve, the pendant to the Crucifixion within the same small folding diptych, is organised into two superimposed registers divided by a red groundline studded with punched dots, and it juxtaposes the moment of the Incarnation above with its enthroned consequence below, so that the beholder reads the panel vertically as a compressed meditation upon the mystery of the Word made flesh and its unfolding in the communion of the saints; despite the pervasive craquelure, the abrasion of the gold, and the losses along the margins, the two scenes retain their full legibility and display the same Umbrian idiom, at once Giottesque in its volumes and archaizing in its sumptuous gilding, that unites the whole ensemble under the several conventional names by which this early-Trecento master has been catalogued.
@@ -486,8 +472,8 @@ Taken together, the likeliest reconstruction is Catherine of Alexandria crowned 
 ### The Stigmatization of St. Francis
 
 <figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-11.jpg" alt="The Stigmatization of St. Francis">
-  <figcaption>The Stigmatization of St. Francis, c. 1320, tempera and gold on panel, 7.8 x 8.2 cm, Museo Poldi Pezzoli, Milan.</figcaption>
+  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-22.jpg" alt="The Stigmatization of St. Francis">
+  <figcaption>The Stigmatization of St. Francis, c. 1320, tempera and gold on panel, 7.8 x 8.2 cm, Museo Poldi Pezzoli, Milan. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_dittico_poldi_pezzoli,_stimmate_di_s._francesco_e_flagellazione,_1310_ca._(umbria).JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel resolves the question of how the diptych was crowned: measuring scarcely eight centimetres on a side and cut, like the Flagellation, into a tall cusped triangle with broad unpainted wooden margins, it is manifestly one of the gable-pinnacles that crowned the small folding complex, the twin and counterpart of the triangular Flagellation, so that the two Passion-and-devotional cusps surmounted the two principal registers of the diptych. Its subject is the Stigmatization of Saint Francis, the defining vision of the founder's life, and despite the severe abrasion of the gilding, the flaking that has scarred the ground, and the losses along the edges, the essential elements of the episode are legible and disposed with the economy that the miniature triangular field imposed upon the painter.
@@ -504,7 +490,7 @@ With this panel the programme of the little tabernacle comes into focus as a coh
 
 <figure>
   <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-08.jpg" alt="The Crucifixion">
-  <figcaption>The Crucifixion, c. 1320, tempera and gold on panel, 23.3 x 17.8 cm, Museo Poldi Pezzoli, Milan.</figcaption>
+  <figcaption>The Crucifixion, c. 1320, tempera and gold on panel, 23.3 x 17.8 cm, Museo Poldi Pezzoli, Milan. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_dittico_poldi_pezzoli,_crocifissione,_1310_ca._(umbria).JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This diminutive panel, measuring scarcely more than twenty centimetres in height and executed in tempera and gold upon a single wooden support, condenses into an intimate devotional format the full iconographic apparatus of the Crucifixion, and its heavily crackled gold ground, fractured across the entire surface into the fine reticulated web characteristic of aged gilding on gesso, testifies both to the antiquity of the object and to the fragility of the medium; despite the losses and abrasions that have compromised portions of the field, the composition remains legible in all its essential parts and reveals the assured hand of a painter working within the Umbrian Trecento tradition to which the Maestro della Croce di Trevi belongs.
@@ -522,8 +508,8 @@ Considered as a whole, the little panel exemplifies the transmission of the monu
 ### The Flagellation (right side, above)
 
 <figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-09.jpg" alt="The Flagellation">
-  <figcaption>The Flagellation, c. 1320, tempera and gold on panel, 8 x 8.8 cm, Museo Poldi Pezzoli, Milan.</figcaption>
+  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-23.jpg" alt="The Flagellation">
+  <figcaption>The Flagellation, c. 1320, tempera and gold on panel, 8 x 8.8 cm, Museo Poldi Pezzoli, Milan. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_dittico_poldi_pezzoli,_stimmate_di_s._francesco_e_flagellazione,_1310_ca._(umbria).JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This exceptionally small triangular panel, executed in tempera and gold upon a wooden support whose thick, unpainted margins are preserved intact around a gabled or cuspidate field, belongs to the same devotional ensemble as the Crucifixion we have been considering, and its diminutive dimensions, scarcely larger than the palm of a hand, confirm that it functioned as the terminal element of a diptych. The triangular format, dictated by the architectural logic of the Gothic gable it was made to fill, compresses the scene of the Flagellation into a tightly framed group of three figures set against a gold ground now much abraded, and despite the extensive losses, the flaking of the gilding, and the darkening of the lower zone, the essential narrative remains entirely legible and betrays the same Umbrian sensibility, poised between Giottesque naturalism and a lingering devotional pathos, that characterises the master to whom the whole complex is assigned.
@@ -537,8 +523,8 @@ Considered within the larger programme to which it belongs, this small Flagellat
 ### Devotional diptych with Christ mocked, Flagellation and Crucifixion
 
 <figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-13.jpg" alt="Devotional diptych with Christ mocked, Flagellation and Crucifixion">
-  <figcaption>Devotional diptych with Christ mocked, Flagellation and Crucifixion, 1325-30, tempera and gold on panel, 45.5 x 58 cm, Palazzo Cini, Venice.</figcaption>
+  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-20.jpg" data-zoom-src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-20-zoom.jpg" alt="Devotional diptych with Christ mocked, Flagellation and Crucifixion">
+  <figcaption>Devotional diptych with Christ mocked, Flagellation and Crucifixion, 1325-30, tempera and gold on panel, 45.5 x 58 cm, Palazzo Cini, Venice. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tr%C3%A9sors_de_Venise006a.jpg">Finoskov</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This devotional diptych, arranged as two vertically hinged panels of comparable dimensions, unfolds a compressed Passion cycle that moves the beholder from the humiliation and torture of Christ on the left wing toward the culminating drama of Golgotha on the right, the whole set against the continuous, burnished gold ground characteristic of Umbrian panel painting in the first third of the Trecento and articulated by the fine craquelure that now webs its surface.
@@ -556,8 +542,8 @@ Taken as a whole, the diptych exemplifies the compressed narrative economy and e
 ### The Flagellation (recto)
 
 <figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-14.jpg" alt="The Flagellation">
-  <figcaption>The Flagellation (recto), 1335-40, tempera and gold on canvas, 31.5 x 23.5 cm, Palazzo Citterio, Milan.</figcaption>
+  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-24.jpg" data-zoom-src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-24-zoom.jpg" alt="The Flagellation">
+  <figcaption>The Flagellation (recto), 1335-40, tempera and gold on canvas, 31.5 x 23.5 cm, Palazzo Citterio, Milan. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_dittico_poldi_pezzoli_o_del_dittico_cini,_flagellazione,_spoleto,_1300-35_ca.jpg">Francesco Bini (Sailko)</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel presents one of the most frequently depicted episodes of the Passion, the Flagellation of Christ, staged with the compact intensity and the emphatic gestural rhetoric characteristic of central Italian painting of the second quarter of the Trecento. Against a burnished gold ground, whose upper margin is closed by a finely tooled band of punched dots, the composition is organized in two clearly differentiated zones: an architectural setting confined to the left, which serves both as a spatial anchor and as the tribunal from which the judgment is observed, and the broad expanse of gold on the right, before which the drama of the scourging itself unfolds.
@@ -568,10 +554,7 @@ At the heart of the panel stands Christ, isolated and frontal, his slender body 
 
 ### The Flagellation (verso)
 
-<figure>
-  <img src="/Images/Maestro-Croce-Trevi/maestro-croce-trevi-15.jpg" alt="The Flagellation">
-  <figcaption>The Flagellation (verso), 1335-40, tempera and gold on canvas, 31.5 x 23.5 cm, Palazzo Citterio, Milan.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The verso is scarcely less informative than the front, for it preserves a painted decorative scheme that presupposes a double-faced function for the object. A geometric frame of orange-red bands, punctuated at the four corners by dark blue-green squares and enclosing a pale central field, articulates the back in a manner recalling Cosmatesque paneling, so that the whole would have been intended for viewing in the round, as one might expect of a small processional or devotional artifact rather than of a fixed altarpiece element. The central field is now gravely compromised by staining, extensive brown areas of loss, and the small dark perforations of insect activity, yet across it there survives, in ink, the underlined inscription "Baronzio Giovanni," together with inventory or collection numbers ("2170" toward the left). This name records an older attribution to the Riminese painter Giovanni Baronzio, a designation superseded by the present ascription to the Maestro della Croce di Trevi, and its persistence on the reverse offers a valuable trace of the work's earlier critical fortune and of the shifting attributional history through which panels of this kind have so often passed.
 
