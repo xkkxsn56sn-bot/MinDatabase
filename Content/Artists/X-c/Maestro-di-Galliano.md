@@ -105,8 +105,8 @@ scholars:
 The *Maestro di Galliano*, known in Italian art historical scholarship also as the *Magister Gallianensis*, is a conventional designation assigned by modern critics to an anonymous painter of extraordinary accomplishment active in the Lombard region of northern Italy at the very turn of the eleventh century, roughly between the years 995 and 1015 CE. He is known exclusively through the monumental fresco cycle adorning the apse, triumphal arch, and parts of the nave of the *Basilica of San Vincenzo at Galliano*, a hamlet today forming part of the commune of Cantù in the province of Como, Lombardy. His works constitute the most significant surviving ensemble of Ottonian-influenced monumental painting on Italian soil, and they have attracted sustained scholarly attention since the pioneering studies of [Pietro Toesca](/scholars.html#toesca-pietro) in the early twentieth century.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Maestro-Galliano/maestro-galliano-04.jpg" alt="Basilica of San Vincenzo at Galliano">
-  <figcaption>Basilica of San Vincenzo, Galliano, Cantù.</figcaption>
+  <img src="/Images/Maestro-Galliano/maestro-galliano-05.jpg" data-zoom-src="/Images/Maestro-Galliano/maestro-galliano-05-zoom.jpg" alt="The basilica of San Vincenzo at Galliano seen from below a grassy slope: a plain gabled façade of rough stone with a cross and a small round window near the top and a portal under a brick arch, a round-arched window set in a patch of plaster at the left, the high nave wall with its row of small windows, and at the right the baptistery with its slab-covered roof, partly hidden by a tree.">
+  <figcaption>Basilica of San Vincenzo, Galliano, Cantù. Photo: <a href="https://commons.wikimedia.org/wiki/File:Basilica_di_San_Vincenzo_(Galliano),_esterno_01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ## Origins and Identity

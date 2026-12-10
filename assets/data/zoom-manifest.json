@@ -3734,6 +3734,132 @@
       "sha256": "4c258a587aacdcce2d21fdf617ef5a0cfc1e80df0842cc4995fce7f4315b10bf"
     },
     {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-02-zoom.jpg",
+      "width": 1878,
+      "height": 2542,
+      "bytes": 1039293,
+      "sha256": "9aeacbab56cfa9e8e20ca992f34fd76fea979c851c274783327e4cd262616a34"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-03-zoom.jpg",
+      "width": 1232,
+      "height": 2832,
+      "bytes": 727384,
+      "sha256": "9447c42e12510f761bed4a20737739de8328be6dd298bdc52e0563fd0fbae49d"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-04-zoom.jpg",
+      "width": 1395,
+      "height": 3000,
+      "bytes": 899730,
+      "sha256": "45a1692a3b274e75a8ecbb10d8a5d42e33c1bbcf4d11b23b5112a29e1a77f9a1"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-06-zoom.jpg",
+      "width": 1809,
+      "height": 2016,
+      "bytes": 903429,
+      "sha256": "312505c229902f4c7d136323c77a55494fc7326a987d108287c332bb0440a263"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-07-zoom.jpg",
+      "width": 3000,
+      "height": 1024,
+      "bytes": 783827,
+      "sha256": "7578c733f51ba43a1267b047be90341bf20e1b1005bbbcd094a18d300519dfc8"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-09-zoom.jpg",
+      "width": 2748,
+      "height": 2741,
+      "bytes": 1679187,
+      "sha256": "ce3fb6815b881f8eeae5b60ad54bba979614d98fa7ac22a5cf0a6ae44f9300bd"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-10-zoom.jpg",
+      "width": 2985,
+      "height": 3000,
+      "bytes": 2451667,
+      "sha256": "83a0ed8e49c0fe51f6236dadf3f51da54c6c53fa93419f868049dd1973bbd0b4"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-12-zoom.jpg",
+      "width": 3000,
+      "height": 1238,
+      "bytes": 1117915,
+      "sha256": "148ddf00b708bce007e5948a9b067c09a9f65fdaf23167414153b8070dd12e09"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-15-zoom.jpg",
+      "width": 2868,
+      "height": 2972,
+      "bytes": 1897355,
+      "sha256": "aa470abb62b1300273ac7a74eef2765c4ce9cd6782db78c446ca2938aa4faa9b"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-16-zoom.jpg",
+      "width": 2863,
+      "height": 2759,
+      "bytes": 2103023,
+      "sha256": "bcd91fe8af250d9c929122aefa18fbce19a5a60d2eb5f2f01b129757014cb66e"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-17-zoom.jpg",
+      "width": 3000,
+      "height": 1999,
+      "bytes": 1949414,
+      "sha256": "0416295ec76dd0d5154506efc6e8761ba6d70d359e91e7289f17b90f6b25481d"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-18-zoom.jpg",
+      "width": 3000,
+      "height": 1718,
+      "bytes": 1882877,
+      "sha256": "f07c19172283a46a82e997695398cc3d378a82be6b7557a94a565afe7b062a37"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-19-zoom.jpg",
+      "width": 3000,
+      "height": 1999,
+      "bytes": 1985759,
+      "sha256": "423afea4fa3e1cf360a49dcbeb026414d24b3acf9c2393d6b05cabdca1424179"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-20-zoom.jpg",
+      "width": 3000,
+      "height": 2055,
+      "bytes": 1973004,
+      "sha256": "a2d862374a7aa53f1f966f915dd0f090847124f44b1539a3fedc591032fb2dc5"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-21-zoom.jpg",
+      "width": 1346,
+      "height": 3000,
+      "bytes": 953774,
+      "sha256": "9309d6b2952217a68c9555fc798576a30715b365d01784f672ab233552384606"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-22-zoom.jpg",
+      "width": 1279,
+      "height": 3000,
+      "bytes": 1040322,
+      "sha256": "e554363930eda5a5f190c306220b127c406fac597ff20417aaa0b955829e833f"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-23-zoom.jpg",
+      "width": 1342,
+      "height": 3000,
+      "bytes": 965703,
+      "sha256": "9633dc9f213510b7394559d18947e450451ab5cd1918c24a2e6cb1d7d30b0670"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-24-zoom.jpg",
+      "width": 1185,
+      "height": 3000,
+      "bytes": 955422,
+      "sha256": "fc6e7b69f9f1e01d9374f2cbedbcdc899f4903a5c1b3d052890d8088906117a8"
+    },
+    {
       "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-27-zoom.jpg",
       "width": 2132,
       "height": 2698,
@@ -3769,11 +3895,32 @@
       "sha256": "509db8fa990d3f950db63b2939addbb73f5f23b2bc0a682a99c516d1b064864b"
     },
     {
-      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-35-zoom.jpg",
-      "width": 1758,
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-34-zoom.jpg",
+      "width": 2479,
+      "height": 657,
+      "bytes": 711339,
+      "sha256": "124643c43a91ac0ba4db1bb676634e39186dd6107cbcd983673ce841de6ad99d"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-36-zoom.jpg",
+      "width": 2452,
       "height": 3000,
-      "bytes": 2720467,
-      "sha256": "ca11db5e93fa325dfdbf2547da16af56d1827e29bd847e02aa80c3ddadf934ee"
+      "bytes": 1414234,
+      "sha256": "e802263bcc47984fed94f3a9c9933930a58023f68f346f824c75df7dc6879d70"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-37-zoom.jpg",
+      "width": 1557,
+      "height": 2526,
+      "bytes": 924297,
+      "sha256": "9d34cdef6dd0427676011262cb0442fc6a60de75b8249e911a5c7a0266aaf6d9"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-44-zoom.jpg",
+      "width": 3000,
+      "height": 2629,
+      "bytes": 1632942,
+      "sha256": "980d06c1aeb3c1e0fbea1bdb3b833706480ce7a25507734d69041d7b74729837"
     },
     {
       "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-45-zoom.jpg",
@@ -3781,6 +3928,69 @@
       "height": 3000,
       "bytes": 1364694,
       "sha256": "738d42335522f64b70e63b5486fc9e7a4b39f543f8e3faceb8dda3f5996c8e9b"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-46-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1405853,
+      "sha256": "f6c3a383fd7609e50b9c13aad71d67e8f43eaa7a0cd51001010c19a2d1023227"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-47-zoom.jpg",
+      "width": 2554,
+      "height": 2864,
+      "bytes": 2032304,
+      "sha256": "4cb7aee1dfd865add69eed4f05dec178882cb73fdc84407199a083039efcf740"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-48-zoom.jpg",
+      "width": 1585,
+      "height": 3000,
+      "bytes": 1054273,
+      "sha256": "9d69734f3848d5d43fb4f01e07839c308c4f205f8f1e0b8ad4230dfd2970f065"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-49-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1601944,
+      "sha256": "aad335980716cc85e8d532d77f873b2d88a7c3e96e999cbf5ed24dfdb092389d"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-50-zoom.jpg",
+      "width": 1972,
+      "height": 2982,
+      "bytes": 1063964,
+      "sha256": "7599802776a65dee0d25766ce046110f3f952c1ee6c11f162f1a3951fccec5e0"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-51-zoom.jpg",
+      "width": 958,
+      "height": 3000,
+      "bytes": 611947,
+      "sha256": "ce79c260463664855b08cca3825fd8bf64ce39ff47373bb0b51384131d209407"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-52-zoom.jpg",
+      "width": 1604,
+      "height": 2304,
+      "bytes": 867918,
+      "sha256": "f8d4b790984e491dbb21534287f1a72d9a671728db37128490c56a68295c4e69"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-53-zoom.jpg",
+      "width": 1508,
+      "height": 2272,
+      "bytes": 772566,
+      "sha256": "2e393302b60797b790020f018193d191ff836d5e2c9ec88ac1722ce9b2929621"
+    },
+    {
+      "path": "Images/Dalmasio-degli-Scannabecchi/dalmasio-degli-scannabecchi-55-zoom.jpg",
+      "width": 3000,
+      "height": 2800,
+      "bytes": 2181980,
+      "sha256": "4d54dfd33cd9ecc2ddd1867186e28e6d88e39e2693885f5ffa72005eef0ebd9e"
     },
     {
       "path": "Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01-zoom.jpg",
@@ -8037,6 +8247,13 @@
       "height": 3000,
       "bytes": 977235,
       "sha256": "d88d7444d0581f4d6cb49d5860f0cc01eee0facdd590fdbe8b42e3f399e09fc1"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-05-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1595489,
+      "sha256": "c5dbf76e2452d67a7e4f906b24fe34ae2f1b23a1014b100756b946299bbde9a2"
     },
     {
       "path": "Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg",
