@@ -133,8 +133,8 @@ scholars:
 To write the biography of the *Master of Fossa* is, in the strict sense, to write the biography of a body of works rather than of a man. No document names him. No inscription records his hand. Not a single archival trace — no matricola, no contract, no receipt for pigment or gold — survives to give him a baptismal name, a family, a workshop address, or a date of death. He belongs to that large and haunting category of medieval Italian personalities whom modern connoisseurship has reconstructed entirely from style: an artistic identity assembled by the eye, held together by the recurrence of a manner across panels, frescoes, and painted sculpture, and christened, according to the standard convention of art history, after the place where the work that first defined him happened to be preserved. That place is Fossa, a small village in the Aterno valley a few kilometres south-east of L'Aquila, in the Abruzzo; the work is a carved and painted wooden tabernacle of the Virgin and Child that stood, until 1979, in the isolated Cistercian church of Santa Maria ad Cryptas.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-04.jpg" alt="church of Santa Maria ad Cryptas">
-  <figcaption>church of Santa Maria ad Cryptas, Fossa.</figcaption>
+  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-11.jpg" data-zoom-src="/Images/Maestro-di-Fossa/maestro-di-fossa-11-zoom.jpg" alt="church of Santa Maria ad Cryptas">
+  <figcaption>church of Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_01.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The convention "Maestro di Fossa" — Master of Fossa — is therefore a critical label and not a name. It is worth insisting on this at the outset, because the anonymity is not incidental to the subject; it is the subject's defining condition and the source of nearly every interpretive difficulty that attends him. The region in which he worked, the old Duchy of Spoleto and its Apennine hinterland, is almost uniquely poor in written records for the fourteenth century. Fires, neglect, and above all a long series of catastrophic earthquakes have destroyed the archives that elsewhere in Italy allow us to attach names to hands. As [Alessandro Delpriori](/scholars.html#delpriori-alessandro) has observed, the roster of artistic personalities active in Spoleto and the Valnerina in the Trecento is largely a collection of "Masters" who do not yet have — and perhaps never will have — a documentary identity or historical substance beyond their pictures. The Master of Fossa is the greatest of them.
@@ -148,8 +148,8 @@ The object from which the master takes his name is a *tabernacolo mariano* — a
 ### Madonna di Fossa
 
 <figure>
-  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-01.jpg" alt="Madonna di Fossa">
-  <figcaption>Madonna di Fossa, 1330-40, carved and painted wood, 153 × 60 × 30 cm, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila.</figcaption>
+  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-08.jpg" data-zoom-src="/Images/Maestro-di-Fossa/maestro-di-fossa-08-zoom.jpg" alt="Madonna di Fossa">
+  <figcaption>Madonna di Fossa, 1330-40, carved and painted wood, 153 × 60 × 30 cm, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scultore_abruzzese_e_maestro_di_fossa,_madonna_di_fossa,_1300-50_ca,_dalla_chiesa_di_s.m._ad_cryptas_di_Fossa_(AQ)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is the celebrated *Madonna di Fossa*, the eponymous work from which the anonymous sculptor-painter conventionally designated the Maestro di Fossa takes his name, and it stands today among the most refined testimonies of fourteenth-century Abruzzese wood sculpture preserved in the Museo Nazionale d'Abruzzo (MuNDA) at L'Aquila.
@@ -160,12 +160,9 @@ The Virgin is presented frontally and crowned as *Regina Caeli*, her long blonde
 
 The figural group is set within a tabernacle of triangular, rhomboidal plan whose painted interior functions as a compressed sacred architecture: the upper register is animated by a delicate Gothic arcading silhouetted against a deep starry sky, the intermediate zone is closed by a sumptuous red-and-silver damask cloth of honour serving as a *dorsale* behind the Virgin, and the lower portion suggests a Cosmatesque bench upon which she appears to be seated, so that the whole reads as a portable shrine in miniature.
 
-It is essential to recognise, however, that this case was originally furnished with two painted wings, folding shutters bearing six scenes from the life of Christ likewise assigned to the Maestro di Fossa (from the left we see the Annunciation, the Adoration of the Magi, and the Presentation in the Temple. On the right we have the Crucifixion, the Flagellation, and the Kiss of Judas); these panels were stolen in January 1979, and of them only the *Presentation in the Temple* has since been recovered and now belongs to the museum. A telling material consequence of the original tabernacle setting is that the back of the Virgin has been cut away flush, a truncation so severe that it distorts the disposition of the arm and the hand resting upon the Child's shoulder, a peculiarity that continues to document the work's function as an enshrined cult image displayed to the faithful on feast days when the shutters were opened.
+It is essential to recognise, however, that this case was originally furnished with two painted wings, folding shutters bearing six scenes from the life of Christ likewise assigned to the Maestro di Fossa (on the left wing were the Annunciation, the Adoration of the Magi, and the Presentation in the Temple; on the right, the Crucifixion, the Flagellation, and the Kiss of Judas); these panels were stolen in January 1979, and of them only the *Presentation in the Temple* has since been recovered and now belongs to the museum. A telling material consequence of the original tabernacle setting is that the back of the Virgin has been cut away flush, a truncation so severe that it distorts the disposition of the arm and the hand resting upon the Child's shoulder, a peculiarity that continues to document the work's function as an enshrined cult image displayed to the faithful on feast days when the shutters were opened.
 
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-06.jpg" alt="Madonna di Fossa (before theft)">
-  <figcaption>Madonna di Fossa (before theft), 1330-40, carved and painted wood, from the Catalogo Generale dei Beni Culturali.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 In terms of attribution and dating, the sculpture is generally placed in the fourth to fifth decade of the fourteenth century, consistent with the conventional dating of circa 1330–1340, and it is ascribed to the hand of the anonymous master active across southern Umbria and Abruzzo in the first half of the century. The critical reconstruction of this artistic personality owes much to [Giovanni Previtali](/scholars.html#previtali-giovanni), whose studies traced the presence of a Trecento Umbrian sculptural current bearing upon the Abruzzese material, while the group's compositional model has been plausibly connected to the Madonna of the funerary monument of Philippe de Courtenay in the Lower Basilica of San Francesco at Assisi, a comparison that situates the *Madonna di Fossa* firmly along the cultural axis linking Abruzzo to Umbria and to the wider currents of transalpine Gothic taste.
 
@@ -178,8 +175,8 @@ It is worth registering here a persistent confusion in the popular and touristic
 ### Christ blessing
 
 <figure>
-  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-02.jpg" alt="Christ blessing">
-  <figcaption>Christ blessing, 1330-40, carved and painted wood, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila.</figcaption>
+  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-09.jpg" data-zoom-src="/Images/Maestro-di-Fossa/maestro-di-fossa-09-zoom.jpg" alt="Christ blessing">
+  <figcaption>Christ blessing, 1330-40, carved and painted wood, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scultore_abruzzese_e_maestro_di_fossa,_madonna_di_fossa,_1300-50_ca,_dalla_chiesa_di_s.m._ad_cryptas_di_Fossa_(AQ)_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This gable is the painted cusp (*cuspide*) that crowns the wooden tabernacle of the so-called **Madonna di Fossa**, and the half-length figure enthroned within it is Christ in the guise of the Redeemer, presented frontally and in majesty.
@@ -199,8 +196,8 @@ The Maestro di Fossa manner registers a decisive stylistic renewal: the faces of
 ### Presentation at the Temple
 
 <figure>
-  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-03.jpg" alt="Presentation at the Temple">
-  <figcaption>Presentation at the Temple, first half of the 14th century, tempera on panel, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila.</figcaption>
+  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-10.jpg" data-zoom-src="/Images/Maestro-di-Fossa/maestro-di-fossa-10-zoom.jpg" alt="Presentation at the Temple">
+  <figcaption>Presentation at the Temple, first half of the 14th century, tempera on panel, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scultore_abruzzese_e_maestro_di_fossa,_madonna_di_fossa,_1300-50_ca,_dalla_chiesa_di_s.m._ad_cryptas_di_Fossa_(AQ),_sportello_con_presentazione_al_tempio_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel is the single surviving fragment from the pair of painted wings that once closed over the wooden tabernacle of the Madonna di Fossa, and it depicts the Presentation of Christ in the Temple.
@@ -220,8 +217,8 @@ The artist's manner here shows a slender canon, with refined and expressive head
 ### Madonna di San Silvestro
 
 <figure>
-  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-05.jpg" alt="Madonna di San Silvestro">
-  <figcaption>Madonna and Child Enthroned (Madonna di San Silvestro), c. 1345, carved and painted wood with gilding and applied metal leaf, 155 × 49 × 25 cm, from the church of San Silvestro, L'Aquila, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila.</figcaption>
+  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-12.jpg" data-zoom-src="/Images/Maestro-di-Fossa/maestro-di-fossa-12-zoom.jpg" alt="Madonna di San Silvestro">
+  <figcaption>Madonna and Child Enthroned (Madonna di San Silvestro), c. 1345, carved and painted wood with gilding and applied metal leaf, 155 × 49 × 25 cm, from the church of San Silvestro, L'Aquila, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_maestro_San_Silvestro_1.jpg">clairity</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is the elegant, fully Gothic counterpart to the Concanelle group — the Madonna di San Silvestro, a work often called **the supreme masterpiece of Abruzzese wooden sculpture**.
@@ -235,8 +232,8 @@ The traditional label "Maestro di Fossa" rests on Costanza Gradara's 1921 readin
 ### St Michael the Archangel with Two Donors
 
 <figure>
-  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-07.jpg" alt="St Michael the Archangel with Two Donors">
-  <figcaption>St Michael the Archangel with Two Donors, 1335-45, fresco with gold dust and powdered lapis lazuli, crypt of the church of San Ponziano, Spoleto.</figcaption>
+  <img src="/Images/Maestro-di-Fossa/maestro-di-fossa-13.jpg" data-zoom-src="/Images/Maestro-di-Fossa/maestro-di-fossa-13-zoom.jpg" alt="St Michael the Archangel with Two Donors">
+  <figcaption>St Michael the Archangel with Two Donors, 1335-45, fresco with gold dust and powdered lapis lazuli, crypt of the church of San Ponziano, Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simboli_magici_nell%27afresco_dell%27Arcangelo_Michele_(Chiesa_di_San_Ponziano,_Spoleto).jpg">Albarubescens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fresco fills the conch of the right apsidiole, its curved field closed above by a triple polychrome border of stars, lozenges, rosettes and dogtooth motifs that follows the arc of the vault. Against a deep green-to-blue ground the archangel stands frontal and hieratic, occupying almost the full height of the semidome, his great wings spread symmetrically and graded from pale gold at the shoulders through ochre to a burning red at the pinions — the effect produced by the gold dust and lapis lazuli that the sources single out as the fresco's costliest and most conspicuous material feature, and which lends the plumage its unusual chromatic brilliance. The face is broad, pale and impassive beneath a crown of blond curls and a wide incised nimbus worked with radiating strokes; the gaze is level and remote, in keeping with the courtly rather than martial conception of the figure.

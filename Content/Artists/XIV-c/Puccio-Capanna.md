@@ -239,7 +239,7 @@ What follows organises every work ever attributed to Puccio Capanna, with the st
 
 <figure>
   <img src="/Images/Puccio-Capanna/puccio-capanna-01.jpg" alt="St Stanislaus Raises a Dead Man">
-  <figcaption>St Stanislaus Raises a Dead Man, 1330-40, fresco, Lower Basilica of San Francesco, Assisi.</figcaption>
+  <figcaption>St Stanislaus Raises a Dead Man, 1330-40, fresco, Lower Basilica of San Francesco, Assisi. Image: <a href="https://commons.wikimedia.org/wiki/File:Puccio_capanna,_storie_di_san_stanislao,_1330_circa,_basilica_inferiore_di_assisi.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The scene belongs to the small fresco complex painted in the blind arch of the third bay of the left aisle of the Lower Church, the recess occupied since around 1300 by the *cantoria* (singing gallery) built after the demolition of the choir screen and faced with reused Cosmatesque panels. The niche above the tribune carries a *Coronation of the Virgin* at the centre, flanked by two narrative scenes from the life of St Stanislaus of Szczepanów — the miracle reproduced here and, on the opposite side, the *Martyrdom*, with a *Crucifixion* below it. The dedication is not casual: an altar to St Stanislaus in this position is already recorded in the bull of indulgences issued by Alexander IV in 1256, three years after Innocent IV<a href="/endnotes.html#fn-innocent-iv" class="footnote"><sup>3</sup></a> canonised the Cracovian bishop at Assisi itself in 1253. The site is thus the principal Italian monument of the saint's cult, and the cycle is one of the three earliest surviving narrative cycles devoted to him.
@@ -278,7 +278,7 @@ The attribution to Puccio Capanna derives from Fra Ludovico da Pietralunga (16th
 
 <figure>
   <img src="/Images/Puccio-Capanna/puccio-capanna-03.jpg" alt="Martyrdom of St Stanislas">
-  <figcaption>Martyrdom of St Stanislas, 1330-40, fresco, Lower Basilica of San Francesco, Assisi.</figcaption>
+  <figcaption>Martyrdom of St Stanislas, 1330-40, fresco, Lower Basilica of San Francesco, Assisi. Image: <a href="https://commons.wikimedia.org/wiki/File:Puccio_Capanna_-_Martyrdom_of_St_Stanislas_-_WGA04046.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The scene belongs to a small cycle painted in the chapel that the Lower Church devoted to the bishop-martyr of Kraków, and its presence in the Franciscan mother church is not incidental. Innocent IV had canonised Stanislaus at San Francesco itself in 1253, and Alexander IV granted indulgences in 1256 to those visiting the basilica on the saint's feast; the bull refers to an altar dedicated to him that had been commissioned by the chapter of Kraków Cathedral, and this became the Cappella di San Stanislao around 1300. The fresco is therefore the visual terminus of a Polish–Umbrian devotional relationship nearly a century old at the time of painting.
@@ -297,7 +297,7 @@ The state of preservation is uneven. Extensive lacunae disfigure the right half,
 
 <figure>
   <img src="/Images/Puccio-Capanna/puccio-capanna-04.jpg" alt="Crucifixion">
-  <figcaption>Crucifixion, c. 1340, fresco, Sala Capitolare (former Chapter Room, now Cappella delle Reliquie), Sacro Convento, Assisi.</figcaption>
+  <figcaption>Crucifixion, c. 1340, fresco, Sala Capitolare (former Chapter Room, now Cappella delle Reliquie), Sacro Convento, Assisi. Image: <a href="https://commons.wikimedia.org/wiki/File:Puccio_Capanna_-_Crucifixion_-_WGA04048.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The fresco occupies the full lunette of an end wall in the chapter room of the papal palace annexed to the basilica — a square hall with cross vaults springing from a central pier, built between 1228 and 1239 under Gregory IX and reached through a door in the right transept of the Lower Church. The function of the room conditions the image entirely. A chapter house was the space of communal assembly, of profession and correction, and the painter has accordingly abandoned narrative for a devotional and institutional formula: not the historical Calvary with its executioners and crowd, but a Crucifixion presided over by a symmetrical assembly of intercessors, in which the friars gathered beneath saw their own Order ranged at the foot of the Cross.
@@ -317,8 +317,8 @@ Condition is poor. A large lacuna interrupts the lower centre, further losses af
 ### The Crucifixion (attr.)
 
 <figure>
-  <img src="/Images/Puccio-Capanna/puccio-capanna-02.jpg" alt="The Crucifixion">
-  <figcaption>The Crucifixion, c. 1330, tempera and gold leaf on panel, 17.8 x 14.0 cm, North Carolina Museum of Art, Raleigh.</figcaption>
+  <img src="/Images/Puccio-Capanna/puccio-capanna-08.jpg" data-zoom-src="/Images/Puccio-Capanna/puccio-capanna-08-zoom.jpg" alt="The Crucifixion">
+  <figcaption>The Crucifixion, c. 1330, tempera and gold leaf on panel, 17.8 x 14.0 cm, North Carolina Museum of Art, Raleigh. Image: <a href="https://commons.wikimedia.org/wiki/File:The_Crucifixion_by_Puccio_Capanna,_c._1325-30,_North_Carolina_Museum_of_Art.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel belongs to the category of small-format devotional painting produced in central Italy in the second quarter of the Trecento, objects intended for private meditation at close range rather than for liturgical display. It has been reconstructed as the central compartment of one wing of a diptych, its companion being a Madonna and Child enthroned with angels in the Vatican Pinacoteca, framed by eight subsidiary compartments with female saints and the Annunciation. If that pairing holds, the Crucifixion functioned as the Passion counterweight to an Incarnational image — the standard bipartite devotional logic of the period.
@@ -336,8 +336,8 @@ The panel's condition shows a fine overall craquelure, localised abrasion in the
 ### Madonna and Child with the Crucifixion, Angels and Saints (attr.)
 
 <figure>
-  <img src="/Images/Puccio-Capanna/puccio-capanna-05.jpg" alt="Votive tablet with the Madonna and Child enthroned among angels on the left, the Crucifixion on the right, and small compartments with saints around them">
-  <figcaption>Madonna and Child with the Crucifixion, Angels and Saints (votive tablet - attr.), 1335–45, tempera on parchment, 33.5 × 48.5 x 2 cm, Galleria Nazionale dell'Umbria, Perugia.</figcaption>
+  <img src="/Images/Puccio-Capanna/puccio-capanna-05.jpg" data-zoom-src="/Images/Puccio-Capanna/puccio-capanna-05-zoom.jpg" alt="Votive tablet with the Madonna and Child enthroned among angels on the left, the Crucifixion on the right, and small compartments with saints around them">
+  <figcaption>Madonna and Child with the Crucifixion, Angels and Saints (votive tablet - attr.), 1335–45, tempera on parchment, 33.5 × 48.5 x 2 cm, Galleria Nazionale dell'Umbria, Perugia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Puccio_capanna,_tavoletta_votiva_con_madonna_col_bambino,_angeli,_santi_e_la_crocifissione,_1335-45_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The tablet is a small, horizontally disposed devotional field of remarkable iconographic density: within an area barely larger than a sheet of writing paper, more than thirty figures are distributed across a compartmental scheme of the kind normally reserved for painted altarpieces many times its size. The technical evidence is the most interesting thing about it. Parchment prepared and gessoed as though it were wood, then mounted on a wooden support, places the object at the intersection of two workshop traditions — panel painting and illumination — and accounts for the frequent suggestion that it served as the back or covering of a tabernacle rather than as an independent picture.
@@ -375,8 +375,8 @@ The state of preservation is poor. The surface is heavily abraded and darkened b
 ### Madonna and Child Enthroned with Angels, the Annunciation and Saints
 
 <figure>
-  <img src="/Images/Puccio-Capanna/puccio-capanna-06.jpg" alt="Madonna and Child Enthroned with Angels, the Annunciation and Saints">
-  <figcaption>Madonna and Child Enthroned with Angels, the Annunciation and Saints, c. 1330, tempera and gold on board, golden frame, 36.5 x 24 cm, Pinacoteca Vaticana, Vatican City.</figcaption>
+  <img src="/Images/Puccio-Capanna/puccio-capanna-06.jpg" data-zoom-src="/Images/Puccio-Capanna/puccio-capanna-06-zoom.jpg" alt="Madonna and Child Enthroned with Angels, the Annunciation and Saints">
+  <figcaption>Madonna and Child Enthroned with Angels, the Annunciation and Saints, c. 1330, tempera and gold on board, golden frame, 36.5 x 24 cm, Pinacoteca Vaticana, Vatican City. Photo: <a href="https://commons.wikimedia.org/wiki/File:Puccio_capanna,_madonna_col_bambino_tra_angeli,_annunciazione_e_sante,_1330_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is the surviving wing of a small two-panel devotional work, and its counterpart is the Raleigh panel which has been reconstructed as the central compartment of the opposite wing of the same diptych, this Vatican panel being the one that survives intact, with its enthroned Madonna and Child with attending angels at the centre and eight smaller compartments around it containing female saints and the Annunciation. The two halves thus articulated the standard bipartite structure of Trecento private devotion — Incarnation confronting Passion — with the Marian wing preserved in full and the Christological wing reduced to its central field.
@@ -408,8 +408,8 @@ The technical repertory is the standard one of the Assisan and central Italian w
 ### Annunciation
 
 <figure>
-  <img src="/Images/Puccio-Capanna/puccio-capanna-07.jpg" alt="Annunciation">
-  <figcaption>Annunciation, 1330-40, fresco, Monastero di San Giuseppe (ex chiesa di Sant'Apollinare), Assisi.</figcaption>
+  <img src="/Images/Puccio-Capanna/puccio-capanna-07.jpg" data-zoom-src="/Images/Puccio-Capanna/puccio-capanna-07-zoom.jpg" alt="Annunciation">
+  <figcaption>Annunciation, 1330-40, fresco, Monastero di San Giuseppe (ex chiesa di Sant'Apollinare), Assisi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Assisi,_san_giuseppe,_annunciazione_di_puccio_capanna.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The scene occupies the left-hand portion of the wall raised behind the *tramezzo* that divides the public nave from the monastic choir, immediately above the grille through which the enclosed community followed the divine office. It forms part of a sequence in which the Annunciation stands at the left and a Crucifixion at the centre; both were severely compromised by the later insertion of the wooden ceiling beams, which caused extensive loss of the *intonachino* and the destruction of the upper half of each narrative. A beam-head is still visible at the top edge of the present photograph, and the surviving painting reads as an irregular island of original plaster set within an expanse of modern white *intonaco*. The consequence for the reading of the image is decisive: the entire upper register — the head and shoulders of the angel, the descending dove, the celestial segment, and any *titulus* or scroll bearing the *Ave gratia plena* — is irrecoverably lost. What remains is the lower half of a two-figure composition, preserved to roughly the height of the Virgin's shoulders on the right and to the angel's forearm on the left.

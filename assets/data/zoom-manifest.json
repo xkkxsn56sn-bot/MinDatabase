@@ -2460,6 +2460,48 @@
       "sha256": "581b265e640f36ad86617648a6a8f75fa6b4e998ce9ddd5965707e7d845a9208"
     },
     {
+      "path": "Images/Camaino-di-Crescentino/camaino-di-crescentino-01-zoom.jpg",
+      "width": 2772,
+      "height": 2305,
+      "bytes": 1402348,
+      "sha256": "1e8ed2b03f542a702d4c3b1f460a1562bf2af32b06a3327976d8b86e564b47c4"
+    },
+    {
+      "path": "Images/Camaino-di-Crescentino/camaino-di-crescentino-03-zoom.jpg",
+      "width": 3000,
+      "height": 2355,
+      "bytes": 1199507,
+      "sha256": "d50a91fb5879e6ddf30e0ef2624682d488d8df590764302654ecaba868388ca9"
+    },
+    {
+      "path": "Images/Camaino-di-Crescentino/camaino-di-crescentino-05-zoom.jpg",
+      "width": 3000,
+      "height": 1084,
+      "bytes": 462611,
+      "sha256": "545fc63be0e03b454f349fedaa900fb21c1ad2fa1870577956450260e8382594"
+    },
+    {
+      "path": "Images/Camaino-di-Crescentino/camaino-di-crescentino-06-zoom.jpg",
+      "width": 1166,
+      "height": 3000,
+      "bytes": 531236,
+      "sha256": "4beafa88687c9f8fcfc439b3589e569a12b6c00a8711c028a39fa56c726f8df0"
+    },
+    {
+      "path": "Images/Camaino-di-Crescentino/camaino-di-crescentino-07-zoom.jpg",
+      "width": 1166,
+      "height": 3000,
+      "bytes": 479548,
+      "sha256": "dbf4f646add20a69116a267d85ebb42a6e83b0c56f6269dd399717fbea51990a"
+    },
+    {
+      "path": "Images/Camaino-di-Crescentino/camaino-di-crescentino-09-zoom.jpg",
+      "width": 1078,
+      "height": 3000,
+      "bytes": 490704,
+      "sha256": "1cbe65486f3b0ec3d15157d8153393c3dd40e0954af528dc970ffb6c2842f862"
+    },
+    {
       "path": "Images/Cappella-Bardi/cappella-bardi-01-zoom.jpg",
       "width": 1594,
       "height": 1549,
@@ -4474,6 +4516,41 @@
       "height": 1219,
       "bytes": 545030,
       "sha256": "a4949b8e91da602e841c55520258ff9e7dcc6463587b792f74e9be9f20d02800"
+    },
+    {
+      "path": "Images/Gano-di-Fazio/gano-di-fazio-02-zoom.jpg",
+      "width": 2021,
+      "height": 3000,
+      "bytes": 1355447,
+      "sha256": "35c28b32ff72a470c7b9cd5b2d00ab7cfe45c874e7f2cfdc60d4457756d97da0"
+    },
+    {
+      "path": "Images/Gano-di-Fazio/gano-di-fazio-03-zoom.jpg",
+      "width": 1695,
+      "height": 3000,
+      "bytes": 1518597,
+      "sha256": "5801af267de6a37e659c89570d72ae2c3bb959adeb3bca9a08fb1ca9be511f84"
+    },
+    {
+      "path": "Images/Gano-di-Fazio/gano-di-fazio-04-zoom.jpg",
+      "width": 1515,
+      "height": 3000,
+      "bytes": 864822,
+      "sha256": "d7029ac60cc1ed95ca0fe384317c7cdafef70691db9acac1cb72f8ef3fafe97a"
+    },
+    {
+      "path": "Images/Gano-di-Fazio/gano-di-fazio-06-zoom.jpg",
+      "width": 2288,
+      "height": 3000,
+      "bytes": 1388918,
+      "sha256": "72552028885ede535ad93a52a384b56757e22d508219c0314924eb17add04a21"
+    },
+    {
+      "path": "Images/Gano-di-Fazio/gano-di-fazio-07-zoom.jpg",
+      "width": 3000,
+      "height": 1339,
+      "bytes": 555782,
+      "sha256": "7694c44c7edf2bed77f4b2721d6b2a7feda81ec3ce11b03932393e24f15c414b"
     },
     {
       "path": "Images/Georgios-Kalliergis/georgios-kalliergis-12-zoom.jpg",
@@ -8081,6 +8158,20 @@
       "sha256": "3a20e27ce2f6415b6afae6a71c8ff9cda5a9e6fdd63b3479488674ef57266bd8"
     },
     {
+      "path": "Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-01-zoom.jpg",
+      "width": 1298,
+      "height": 3000,
+      "bytes": 433597,
+      "sha256": "3c8bbb29e62430e877acce88f2e9df104a0b787a03ce777f2be50fb385c2ae6b"
+    },
+    {
+      "path": "Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-02-zoom.jpg",
+      "width": 2246,
+      "height": 3000,
+      "bytes": 518536,
+      "sha256": "8af594861be4364851b50131295c135edcc8811860c827eb12cfeb5ee3e6817c"
+    },
+    {
       "path": "Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-10-zoom.jpg",
       "width": 1128,
       "height": 2920,
@@ -9187,6 +9278,48 @@
       "sha256": "b728c66fa160973f059b5321c28a108156d0d9dc12ad7b47123e196c22c80855"
     },
     {
+      "path": "Images/Maestro-di-Fossa/maestro-di-fossa-08-zoom.jpg",
+      "width": 1035,
+      "height": 3000,
+      "bytes": 545890,
+      "sha256": "b4c5bfb2f0d1da0bd7844f39434da642bb4bcae503a5019051b247c80af0236c"
+    },
+    {
+      "path": "Images/Maestro-di-Fossa/maestro-di-fossa-09-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1025580,
+      "sha256": "37d5134a7fde1caa9fd5925b6e04c96ee8fd1fb62d39b2d5bf3e8cfed1363fb8"
+    },
+    {
+      "path": "Images/Maestro-di-Fossa/maestro-di-fossa-10-zoom.jpg",
+      "width": 1968,
+      "height": 2832,
+      "bytes": 1175907,
+      "sha256": "c7ca1b317f9ce0c48da1a94d6a8fd928f99a16379cb15745cd0b9348b11630de"
+    },
+    {
+      "path": "Images/Maestro-di-Fossa/maestro-di-fossa-11-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1416955,
+      "sha256": "9819c17de0825646784b5f36e335cae5a62f056d876ba52d81a0b3519ba56b26"
+    },
+    {
+      "path": "Images/Maestro-di-Fossa/maestro-di-fossa-12-zoom.jpg",
+      "width": 1319,
+      "height": 3000,
+      "bytes": 680845,
+      "sha256": "5293e643aab7ab8f27ea0e0b30a703d913d4df5f4e3442e889a643197f97554b"
+    },
+    {
+      "path": "Images/Maestro-di-Fossa/maestro-di-fossa-13-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1368165,
+      "sha256": "fe51520a7e3ceea65d0d276c5a55c00fa9e5ccb7281310772b1fb6475370ac69"
+    },
+    {
       "path": "Images/Maestro-di-Panzano/maestro-di-panzano-01-zoom.jpg",
       "width": 2576,
       "height": 2042,
@@ -9423,6 +9556,27 @@
       "height": 1200,
       "bytes": 440735,
       "sha256": "0e70ed7867d978004a47f1e25caad9355795f38e6cf93645b0fd91de65e81c5b"
+    },
+    {
+      "path": "Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-08-zoom.jpg",
+      "width": 3000,
+      "height": 1996,
+      "bytes": 1515386,
+      "sha256": "24230d35f682fce5b5d8ffd2f8e56bbfa0e671c7325919161d36150fb7ea526d"
+    },
+    {
+      "path": "Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-09-zoom.jpg",
+      "width": 2202,
+      "height": 2828,
+      "bytes": 1315950,
+      "sha256": "3ee9ca0e2087b1a48111bf2015687e9a44106d330eb291823e21b60a3567a869"
+    },
+    {
+      "path": "Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-10-zoom.jpg",
+      "width": 1685,
+      "height": 3000,
+      "bytes": 1289591,
+      "sha256": "7d64dc7b043c04a2b48c5230ea8e265ef17b8e383cff2edcb8c17dc71c6cac60"
     },
     {
       "path": "Images/Maestro-di-Santa-Cecilia/maestro-di-santa-cecilia-15-zoom.jpg",
@@ -12440,6 +12594,34 @@
       "height": 2112,
       "bytes": 797578,
       "sha256": "3b59bfce679c296585e74ca63098b2ba3b19e3a6834d289e8f85f9864103049b"
+    },
+    {
+      "path": "Images/Puccio-Capanna/puccio-capanna-05-zoom.jpg",
+      "width": 3000,
+      "height": 2106,
+      "bytes": 1529120,
+      "sha256": "df0a708bb1903646f4d7b8585dbbeab687c73803b4c9c955eae5d1c94a85c277"
+    },
+    {
+      "path": "Images/Puccio-Capanna/puccio-capanna-06-zoom.jpg",
+      "width": 1794,
+      "height": 2664,
+      "bytes": 999012,
+      "sha256": "4b742c9275102ddb1f1169b47f8eca7319800f0f9f91487882b9b92fd132f526"
+    },
+    {
+      "path": "Images/Puccio-Capanna/puccio-capanna-07-zoom.jpg",
+      "width": 2360,
+      "height": 1646,
+      "bytes": 623313,
+      "sha256": "a9ecf2f7101b67a9fd57b04f489f84d9332d5fab959e794e1362fcdf9977483a"
+    },
+    {
+      "path": "Images/Puccio-Capanna/puccio-capanna-08-zoom.jpg",
+      "width": 2316,
+      "height": 3000,
+      "bytes": 3075614,
+      "sha256": "42b54d96406dd844d540f0d6d3681c7845f9aa30254d7da8fa1dc6ec446b8f12"
     },
     {
       "path": "Images/Puccio-di-Simone/puccio-di-simone-01-zoom.jpg",

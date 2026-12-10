@@ -277,8 +277,8 @@ console.log(
   "\n--- 10. verticali estreme e orizzontali larghe presenti nel set ---"
 );
 ok(
-  index.some((f) => f.src.includes("maestro-santa-caterina-gualino-06")),
-  "la verticale peggiore (211x800) e' nell'indice"
+  index.some((f) => f.src.includes("maestro-guglielmo-06")),
+  "la verticale peggiore (174x800) e' nell'indice"
 );
 ok(
   index.some((f) => f.src.includes("solsternus-06")),

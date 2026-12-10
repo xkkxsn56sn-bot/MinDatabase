@@ -130,8 +130,8 @@ This essay proceeds accordingly. It is grounded in the specialist Italian-langua
 The abbey of San Ponziano stands outside the medieval walls of Spoleto, along the road toward Colle Ciciano, amid woods and olive groves and close to the city cemetery and the palaeochristian church of San Salvatore. The site is one of the most ancient sacred places of the city. Tradition holds it to be the spot where Ponziano — a young Spoletan of good family, martyred, according to the *passio*, in 175 under Marcus Aurelius — was buried after his decapitation, or where his severed head is said to have rolled to rest. In historical terms the area was certainly an early-Christian cemetery; an inscription in the crypt commemorates the matron Procula, a *spectabilis foemina* who, probably in the sixth century, is said to have rediscovered the place where the martyr's remains had been laid by the matron Sincleta, and to have raised an altar there.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-01.jpg" alt="church of San Ponziano">
-  <figcaption>church of San Ponziano, Spoleto.</figcaption>
+  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-08.jpg" data-zoom-src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-08-zoom.jpg" alt="church of San Ponziano">
+  <figcaption>church of San Ponziano, Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:07_San_Ponziano.JPG">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
   </figure>
 
 By the central Middle Ages the site had become a flourishing Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> nunnery. Its existence is documented before the year 1000 and securely attested by 1078, from the obituary note of the abbess Gerlenda contained in the great Atlantic Bible of San Ponziano — the so-called Bibbia atlantica, now preserved in the Biblioteca Guarneriana at San Daniele del Friuli. On 28 January 1080 the bishop Rodulfus consecrated three altars of the church. The community held extensive properties and dependencies at Spoleto, Perugia and Montefalco. The church in its present Romanesque form was raised between the end of the twelfth and the beginning of the thirteenth century; papal privileges accumulate through the thirteenth (Innocent IV<a href="/endnotes.html#fn-innocent-iv" class="footnote"><sup>2</sup></a>, 1251–52; Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>3</sup></a>, 1290) and into the fourteenth century (the indulgences granted in 1301 by Cardinal Napoleone Orsini). In 1392, during the civil strife that convulsed Spoleto, the Benedictine nuns considered abandoning their peripheral site for the safety of the walls but ultimately remained; in 1521 the Benedictines were succeeded by Poor Clares<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>4</sup></a>, prepared for the transition by Clarisses from Santa Maria di Monteluce at Perugia, and the community passed under the spiritual care of the Observant Friars Minor<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>5</sup></a>. The adoption of strict papal enclosure led the nuns to reserve the choir and the crypt for their own exclusive use, walling up and interdicting the crypt's access to the laity — a fact of considerable importance for the survival and the invisibility of its medieval frescoes.
@@ -175,8 +175,8 @@ The core of the master's identity, and the origin of his name, lies in the fresc
 ### The central apse: the *Crucifixion with the animula*
 
 <figure>
-  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-02.jpg" alt="Crucifixion with the two Marys and the animula carried to heaven">
-  <figcaption>Crucifixion with the two Marys and the animula carried to heaven, 1325-35, fresco, crypt of San Ponziano, Spoleto.</figcaption>
+  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-09.jpg" data-zoom-src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-09-zoom.jpg" alt="Crucifixion with the two Marys and the animula carried to heaven">
+  <figcaption>Crucifixion with the two Marys and the animula carried to heaven, 1325-35, fresco, crypt of San Ponziano, Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:04b_Crocifissione_con_due_Marie_e_l%E2%80%99animula_portata_in_cielo.JPG">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The scene occupies the small semicircular apse at the east end of the crypt's central aisle, a space whose ribbed pointed vault and narrow splayed window are integral to the composition. The painter has treated the entire architectural cell as a single decorative field: the ribs and the arch soffit carry bands of imitation *cosmatesco* ornament — chequered lozenges, four-petalled rosettes set in circles, stellate motifs and interlocking triangles in red ochre, yellow ochre, white and black — while a knotted guilloche frames the apse opening. This kind of painted marble-and-mosaic simulation is a Spoletan/Umbrian habit of the first half of the Trecento and here serves to dignify a very modest architectural setting.
@@ -193,21 +193,13 @@ A significant contextual observation from the local literature: two holes in the
 
 ### The wooden statue of St Pontianus
 
-<figure>
-  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-04.jpg" alt="The wooden statue of St Pontianus">
-  <figcaption>The statue of St Pontianus, carved and painted wood, 1325–1330, from the crypt of San Ponziano; Museo Nazionale del Ducato di Spoleto.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The figure is a full-length recumbent martyr, laid out fully supine, the arms brought across the body and the hands placed one over the other upon the breast. The gesture is that of a corpse composed for burial rather than that of a northern *gisant*, which conventionally presents the deceased as though asleep and vertically conceived; here there is no such ambiguity, and the body is unequivocally dead. A long robe of martyr's red covers the figure, carved in deep, regular, near-parallel ridges that run the length of the torso and legs, with a whitish or gilt lining turning back at the shoulder and again at the hem. The fold system is graphic and repetitive rather than naturalistic: the carver thinks in incised channels rather than in the weight and fall of cloth, a linear conception wholly consistent with a sculptor who was also, and perhaps primarily, a painter. At the far end the shod feet project, retaining traces of green polychromy.
 
 The head, however, is the decisive element. It was carved as a separate piece and is displayed detached, lying beyond the shoulders, and — as the local literature is careful to insist — this separation is not damage but original: the statue was sculpted with the head severed from the body from the outset.
 
 That single fact reorganises the entire object. What is at issue is not a mutilated statue of a saint but a deliberate representation of the decapitated corpse, an unusually literal and almost forensic image for central Italy in the 1320s and 1330s, and one that answers directly to local hagiography: Pontianus was beheaded on the Tessino bridge, thereafter known as the Ponte Sanguinario, and his head is said to have leapt a considerable distance uphill to the site on which the church dedicated to him was subsequently raised.
-
-<figure>
-  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-05.jpg" alt="The head of St Pontianus">
-  <figcaption>The head of St Pontianus, 1325–30, carved and painted wood, from the crypt of San Ponziano; Museo Nazionale del Ducato di Spoleto.</figcaption>
-</figure>
 
 The severed head may further be understood, in functional terms, as a sculptural double of the relic. The monastery preserves the skull of St Pontianus, which is still carried in procession each 14 January and displayed until the following Sunday for the celebration of the martyr-patron's feast. A carved head resting apart from a carved body, in the very crypt where the cult was localised, would have rendered the reliquary skull legible to pilgrims in both its presence and its absence. This reading is a hypothesis.
 
@@ -232,11 +224,11 @@ A further work reported in the abbey — a panel **Crucifix**, formerly in the r
 ### Madonna enthroned with the Child (attributed)
 
 <figure>
-  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-03.jpg" alt="Madonna enthroned with the Child">
-  <figcaption>Madonna enthroned with the Child, 1325–35, fresco, crypt of San Ponziano, Spoleto.</figcaption>
+  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-10.jpg" data-zoom-src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-10-zoom.jpg" alt="Madonna enthroned with the Child">
+  <figcaption>Madonna enthroned with the Child, 1325–35, fresco, crypt of San Ponziano, Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:03b_Madonna_in_Trono_con_Bambino.JPG">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The field is bounded above by a broad horizontal band carrying a chequered ornament of opposed triangles in black and white, interrupted at the centre by a lozenge and terminating at either end in a chevron — precisely the repertoire of simulated inlay used on the apse ribs and soffit — and a related band of lozenges and triangles closes the composition at the base. A vertical border with a meander in green survives at the left edge, marking the boundary with the adjoining field.
+The field is bounded above by a broad horizontal band carrying a chequered ornament of opposed triangles in black and white, interrupted at the centre by a lozenge and terminating at either end in a chevron — precisely the repertoire of simulated inlay used on the apse ribs and soffit — and a related band of lozenges and triangles closes the composition at the base. A vertical border with a meander in green survives at the left edge, marking the boundary with the adjoining field; the photograph reproduced here shows it only in part.
 
 Within this frame the picture is set against a deep blue ground, now much darkened by the deterioration of the azurite, against which the whole apparatus of the throne is silhouetted. The throne is conceived not as a seat but as a full architectural tabernacle: two slender marble colonnettes with foliate capitals and moulded bases carry a segmental gabled arch, cusped at the intrados, whose underside is turned toward the viewer so that the structure is understood as seen from slightly below. Behind the Virgin's shoulders the back panel is filled with a dense diaper of black and gold triangular motifs, simulating either a figured textile or inlay work. The seat itself is a marble bench with a polychrome geometric intarsia along its edge, and a red patterned cushion is visible at the left, its foreshortening handled with some confidence.
 
@@ -250,10 +242,7 @@ The lower third has suffered: heavy abrasion and whitish calcareous deposit have
 
 ### Madonna and Child
 
-<figure>
-  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-06.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, 1325–30, detached fresco (halos originally gilded, gilding lost), from the church of the Trinità, Spoleto; Museo Nazionale del Ducato di Spoleto, Spoleto.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The fragment preserves a half-length devotional group within an irregular field whose upper contour rises to a broad, slightly asymmetrical arch — the surviving outline of the original painted compartment rather than a cut imposed at the moment of detachment. It is now mounted on a neutral modern support, visible as a pale speckled surround, and the losses characteristic of a detached wall painting are everywhere apparent: hundreds of small white lacunae scattered across the surface, densest in the lower half, where the ground has parted from the paint film in a fine, granular pattern.
 
@@ -271,10 +260,7 @@ The ground behind the figures is a warm brick red, worked with a large-scale inc
 
 ### Madonna di Belfiore (attributed)
 
-<figure>
-  <img src="/Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-07.jpg" alt="Madonna di Belfiore">
-  <figcaption>Madonna di Belfiore, c. 1310, carved and painted wood, from the parish church of San Niccolò at Belfiore di Foligno; Museo Nazionale del Ducato di Spoleto.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The proposal that the master was also a carver of statues — not merely the polychromist of others' carvings but the intagliatore himself — is the boldest and most consequential claim of the recent literature, and it deserves careful statement.
 

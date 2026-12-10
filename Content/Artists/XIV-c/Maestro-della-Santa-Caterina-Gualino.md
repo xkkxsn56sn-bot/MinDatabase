@@ -56,7 +56,7 @@ meta:
     list:
       - "Saint Catherine of Alexandria, 1335–40, Private Collection, Turin"
       - "Enthroned Madonna with Christ Child, first half of the 14th century, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila"
-      - "A second Enthroned Madonna and Child, also at the Museo Nazionale d'Abruzzo (MuNDA), L'Aquila"
+      - "A second Enthroned Madonna and Child, c. 1340, formerly De Carlo collection, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila"
       - "Enthroned Madonna with Christ, first half of the 14th century, Basilica Cattedrale di Santa Maria Assunta, Teramo"
       - "Madonna and Child, 1320-30, Collezione Cerruti, Rivoli, Turin"
       - "Madonna and Child, 1315-45, National Museums of Scotland, Edinburgh (attributed)"
@@ -147,22 +147,19 @@ Previtali's method here was pure Morellian-Longhian connoisseurship: he grouped 
 
 ### Saint Catherine of Alexandria
 
-<figure>
-  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-04.jpg" alt="Saint Catherine of Alexandria">
-  <figcaption>Saint Catherine of Alexandria, 1335–40, carved polychromed wood, 139 x 31 cm, Private Collection, Turin.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
-This is the eponymous work of the whole group, and it carries a distinct historiographical weight: it was around this sculpture that Giovanni Previtali undertook one of the rare reconstructions of an anonymous medieval woodcarver among the many who populated the churches of central and southern Italy. Everything subsequently gathered under the master's name — the Teramo Madonna, the Cerruti tabernacle, the Abruzzese group at the MuNDA — has been measured against it, with the result that its qualities have tended to be read as diagnostic rather than merely particular. For most of the twentieth century, moreover, the piece was known chiefly through old photographs of the kind reproduced here rather than in its present condition, a discrepancy that should condition any account of its appearance.
+This is the eponymous work of the whole group, and it carries a distinct historiographical weight: it was around this sculpture that Giovanni Previtali undertook one of the rare reconstructions of an anonymous medieval woodcarver among the many who populated the churches of central and southern Italy. Everything subsequently gathered under the master's name — the Teramo Madonna, the Cerruti tabernacle, the Abruzzese group at the MuNDA — has been measured against it, with the result that its qualities have tended to be read as diagnostic rather than merely particular. For most of the twentieth century, moreover, the piece was known chiefly through old photographs rather than in its present condition, a discrepancy that should condition any account of its appearance.
 
 Strictly frontal and without contrapposto or torsion, the figure resolves into a single narrow vertical, its proportions the most extreme in the master's surviving production: at 139 cm high and only 31 wide, it reads as a slender shaft, and the carver has done nothing to soften the effect — no projecting elbow, no displaced hip, no drapery cast outward to broaden the outline. The body is nowhere described beneath the cloth; it is inferred solely from the fall of the fabric. What animates the composition instead is a purely graphic event: the wide V opened at the chest where the mantle parts, and the long cascade of narrow parallel folds descending from it to the ground.
 
-A white veil surmounted by a finely decorated crown covers the saint's head, and a long mantle, opening at the front to disclose the tunic beneath, wraps her figure; one hand holds the martyr's palm, the other gathers a fold of the mantle. The crown, rather than a nimbus, signals her rank — Catherine's royal birth was a fixed element of her legend, and the attribute here functions as a badge of status as much as of sanctity. It should be said plainly, however, that in the photograph reproduced the palm is not visible: the left hand closes on empty space at waist level, as though gripping a slender shaft that no longer survives. Whether the attribute was lost, detached during this photographic campaign, or later reinstated cannot be determined from the photograph.
+A white veil surmounted by a finely decorated crown covers the saint's head, and a long mantle, opening at the front to disclose the tunic beneath, wraps her figure; one hand holds the martyr's palm, the other gathers a fold of the mantle. The crown, rather than a nimbus, signals her rank — Catherine's royal birth was a fixed element of her legend, and the attribute here functions as a badge of status as much as of sanctity. It should be said plainly, however, that in the photograph of the state catalogue the palm is not visible: the left hand closes on empty space at waist level, as though gripping a slender shaft that no longer survives. Whether the attribute was lost, detached during that photographic campaign, or later reinstated cannot be determined from the photograph.
 
 The veil rewards attention as a piece of carving in its own right. Descending from beneath the crown in two symmetrical lappets that frame the face closely and terminate at the shoulders, it functions almost as an aedicule for the head, isolating the physiognomy and concentrating the viewer's eye exactly where the master's hand is most recognisable. That physiognomy is a long, narrow oval: a high, unbroken forehead, thin brows lifted into shallow arcs, elongated almond eyes set close beside a fine and sharply ridged nose, and a small, softly closed mouth, carried on a long cylindrical neck. It is not the record of an individual sitter but a type, recurring with only minor inflection across the master's Madonnas.
 
 The two garments are handled in deliberate contrast. Broad, soft masses govern the mantle, which passes over both shoulders, closes at the throat, and is caught up over the right forearm into a heavy, curving swathe, while on the left it falls in a single unbroken plane. The tunic, conversely, is reduced to a dense screen of thin, closely spaced vertical channels running the full height of the figure and pooling only slightly at the hem. This opposition of mass to line — and above all its restraint, the refusal of the agitated, deeply undercut drapery favoured by much Italian wood sculpture of the period — underlies the recurrent characterisation of the master's manner as French in inflection; Previtali himself described the artist's activity in terms of a sophisticated *francesizzante* elegance.
 
-What the photograph shows is, in effect, an unrestored state: the flesh retains its modelling and much of its surface, while the drapery has suffered extensive flaking and loss of the paint layer, exposing ground and bare wood in broad patches down the front of the tunic. That state is now historical. A subsequent restoration recovered the surviving original polychromy — found to be in good condition, notably in the flesh tones, of a luminous tenderness — beneath a thick accumulation of dirt, as the cleaning test at the base of the neck records. The appearance transmitted by the older photographic record is therefore distinct from the object as it now exists.
+What the catalogue photograph shows is, in effect, an unrestored state: the flesh retains its modelling and much of its surface, while the drapery has suffered extensive flaking and loss of the paint layer, exposing ground and bare wood in broad patches down the front of the tunic. That state is now historical. A subsequent restoration recovered the surviving original polychromy — found to be in good condition, notably in the flesh tones, of a luminous tenderness — beneath a thick accumulation of dirt, as the cleaning test at the base of the neck records. The appearance transmitted by the older photographic record is therefore distinct from the object as it now exists.
 
 The statue's early fortune is bound up with a single, persistent misattribution. Exhibited in 1957 at the celebrated *Mostra di sculture lignee medioevali* at the Museo Poldi Pezzoli in Milan, it was there assigned to a Sienese hand — a judgment fixed verbatim in the Italian state catalogue (code 0100211697):
 
@@ -177,8 +174,8 @@ Its provenance runs through the collection of the industrialist and financier Ri
 ### Enthroned Madonna with Christ Child
 
 <figure>
-  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-01.jpg" alt="Enthroned Madonna with Christ Child">
-  <figcaption>Enthroned Madonna with Christ Child, first half of the 14th century, carved polychromed wood, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila.</figcaption>
+  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-01.jpg" data-zoom-src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-01-zoom.jpg" alt="Enthroned Madonna with Christ Child">
+  <figcaption>Enthroned Madonna with Christ Child, first half of the 14th century, carved polychromed wood, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_Santa_Caterina_Gualino-Madonna.jpg">clairity</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The group belongs to the long-lived typology of the *Sedes Sapientiae*, in which the Virgin functions simultaneously as mother and as architectural throne for the incarnate Word. Here, however, the seat itself is almost entirely suppressed: only a bare rectangular block emerges at the Virgin's proper left, so that the mass of the drapery, rather than any articulated piece of furniture, carries the weight of the composition. The result is a rigorously columnar figure, conceived frontally and read from a single privileged viewpoint — a conception entirely consistent with the sculpture's original destination, since groups of this kind were as a rule enclosed within a wooden tabernacle with painted hinged shutters, opened for the principal feasts and closed for the rest of the liturgical year. The MuNDA itself notes that, like the Master's other Madonnas, this Marian group was in all likelihood housed within such a shuttered tabernacle.
@@ -194,8 +191,8 @@ The state of conservation conditions any reading of the work. The gesso ground a
 ### Enthroned Madonna with Christ
 
 <figure>
-  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-02.jpg" alt="Enthroned Madonna with Christ">
-  <figcaption>Enthroned Madonna with Christ, first half of the 14th century, carved polychromed wood, Basilica Cattedrale di Santa Maria Assunta, Teramo.</figcaption>
+  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-02.jpg" data-zoom-src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-02-zoom.jpg" alt="Enthroned Madonna with Christ">
+  <figcaption>Enthroned Madonna with Christ, first half of the 14th century, carved polychromed wood, Basilica Cattedrale di Santa Maria Assunta, Teramo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_lignea_medievale.jpg">Viaggiamocela</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This group is generally regarded as the summit of the anonymous master's surviving production. It is displayed in the *cappellone* of the cathedral, though its origin lies in an unidentified locality within the province of Teramo — a provenance gap that should be borne in mind, since it deprives us of the original architectural and devotional setting.
@@ -212,10 +209,7 @@ The question of the master's formation remains genuinely open, and the Teramo Ma
 
 ### Madonna and Child
 
-<figure>
-  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-03.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, 1320-30, carved polychromed wood, 136 x 40 x 34 cm, Collezione Cerruti, Rivoli, Turin.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Among the works gathered around this anonymous personality, the Cerruti group is the one that most completely preserves the original conception of the type, and it should be read first of all as a piece of furniture rather than as a statue. The Virgin is carved almost in the round, but she remains physically bound to a rectangular plank that rises behind and beside her, its surface gilded and painted; and along both vertical edges of that plank survive the iron pintles — three on either side, still in place — that once carried hinged shutters. What we are looking at, therefore, is the fixed core of a *tabernacolo a sportelli*: a small portable shrine whose painted wings closed over the sculpture for most of the year and were opened for the Marian feasts — the same arrangement posited elsewhere in this group, but here it is not inferred, only materially attested by the surviving hardware. The consequence for interpretation is considerable: the object was designed for a controlled, ceremonial disclosure, and its frontality is not a formal limitation but a functional premise.
 
@@ -233,10 +227,7 @@ The reference to the Master of the Santa Caterina Gualino has not been contested
 
 ### Madonna and Child (National Museums of Scotland)
 
-<figure>
-  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-05.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, 1315-45, carved poplar wood with gesso and bearing traces of pigment and gilding, 133 x 38 cm, National Museums of Scotland, Edinburgh.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Of all the sculptures gathered under this conventional name, the Edinburgh Madonna is the one we know best and, paradoxically, the one that has done most to unsettle the category to which it belongs. Acquired in 1950 from the collection of the recently deceased Sir Michael Sadler, it is the only Madonna and Child by the artist outside Italy, and one of very few anywhere in public ownership. It is displayed in the Art of Living gallery at the National Museum of Scotland, and it has been the subject of a sustained interdisciplinary campaign whose results bear directly on how the object should now be described.
 
@@ -252,12 +243,27 @@ Previtali's group, first proposed in 1965, was expanded by him over the followin
 
 The name remains indispensable as a critical shorthand, and no positive disproof has been offered; but the technical evidence has neither confirmed the single hand nor supplied a means of confirming it. For the Edinburgh Madonna in particular — whose facial type diverges from the canonical one — the responsible formulation is *attributed to*, with the current state of the debate stated rather than suppressed.
 
+### Madonna and Child (former De Carlo collection)
+
+The work is not reproduced here; no free reproduction is available.
+
+Madonna and Child, c. 1340, carved, painted and gilded wood, c. 116 × 38 × 30 cm. L'Aquila, Museo Nazionale d'Abruzzo (MuNDA).
+
+This Madonna belonged to Carlo De Carlo and later to Luciano Barberis Canonico. Its entry in the Italian state catalogue (code 0100211776), compiled in 2007, records it on deposit at the offices of Vitale Barberis Canonico S.p.A. at Prativero, Trivero (Valdilana, Biella). The Italian state later acquired it by exercising its right of pre-emption. According to Lucia Arbace (2019), it has been on display at the MuNDA since the museum's new seat opened on 19 December 2015.
+
+The Virgin sits enthroned, with the Child standing on her knees. With her left hand she holds him at the level of his chest, and with her right she supports his small foot. She wears a tunic and a long mantle that also covers her head. The Child wears a tunic, faces the viewer and raises his right hand in blessing.
+
+The catalogue describes both the carving and the polychromy as in fair condition. It dates the work to about 1340, in the second quarter of the fourteenth century, on stylistic grounds. At about 116 cm high, the figure is smaller than the Madonnas in Edinburgh and Rivoli. Arbace notes that its form and size are very close to those of the Madonna from Sant'Omero, which stands on the same platform in the centre of the museum's medieval room.
+
+The sculpture belonged to the collector and antiquarian Carlo De Carlo, who sold it to a Roman collector and later bought it back. It was shown in Florence in 2001, in the exhibition *Un tesoro rivelato. Capolavori dalla Collezione Carlo De Carlo*. The catalogue records its purchase in the same year. The Italian state placed it under protection by a decree of 18 February 2002, the same date as the decree for the *Saint Catherine*.
+
+According to the catalogue, the style points unequivocally to the master, and Luciano Bellosi confirmed the attribution orally. The entry also records that De Carlo owned three works by the master: the *Saint Catherine* that gives him his name, this Madonna, and a second Madonna and Child. It names that second Madonna as the closest comparison, though of higher quality, and refers to Previtali's illustrations of it in *Studi sulla scultura gotica in Italia* (Turin, 1991), figs. 1, 2 and 4. Angelo Tartuferi (2001, p. 49) is cited for comparison. Arbace compares it, down to the ornament of the dress, with the Madonna that was the centrepiece of the Florence exhibition of 1961 and appears on the dust jacket of Previtali's *Studi*.
+
+The technical study published in 2023 by National Museums Scotland and the Isabella Stewart Gardner Museum examined it at the MuNDA as the "Di Carlo" Madonna, with a height of 116 cm and a width of 35 cm. A 3D model has been published on Europeana.
+
 ### Saint Agnes
 
-<figure>
-  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-06.jpg" alt="Saint Agnes">
-  <figcaption>Saint Agnes, c. 1315, carved, polychromed and gilded poplar wood, 131.4 x 27.3 x 18.7 cm, Isabella Stewart Gardner Museum, Boston.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 This is the best-preserved surface in the group and, for that reason alone, the most instructive. Where the Aquila Madonna has been reduced to bare wood and the Edinburgh figure to islands of pigment, the Boston *Saint Agnes* still carries a substantially legible polychrome scheme, and it is here that one can begin to grasp what these objects were meant to look like.
 
