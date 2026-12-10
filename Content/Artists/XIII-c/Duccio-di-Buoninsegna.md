@@ -202,22 +202,22 @@ The technical investigations employing scientific analysis, infrared reflectogra
 ### Maestà (central panel)
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-01.jpg" alt="Maestà (central panel)">
-  <figcaption>Maestà (central panel), 1308-11, tempera and gold on panel, 214 x 435 cm, Museo dell'Opera del Duomo, Siena.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-07.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-07-zoom.jpg" alt="Maestà (central panel)">
+  <figcaption>Maestà (central panel), 1308-11, tempera and gold on panel, 214 x 435 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_054.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ### Maestà (Virtual reconstruction of the front section)
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02.jpg" alt="Maestà (Ricostruzione virtuale della parte anteriore)">
-  <figcaption>Maestà (Virtual reconstruction of the front section), 1308-11, tempera and gold on panel, 370 x 450 cm.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02-zoom.jpg" alt="Maestà (Ricostruzione virtuale della parte anteriore)">
+  <figcaption>Maestà (Virtual reconstruction of the front section), 1308-11, tempera and gold on panel, 370 x 450 cm. Image: <a href="https://commons.wikimedia.org/wiki/File:Maest_0_duccio_1308-11_siena_duomo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ### Maestà (Virtual reconstruction of the back section)
 
 <figure>
   <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-03.jpg" alt="Maestà (Ricostruzione virtuale della parte posteriore)">
-  <figcaption>Maestà (Virtual reconstruction of the back section), 1308-11, tempera and gold on panel, 370 x 450 cm.</figcaption>
+  <figcaption>Maestà (Virtual reconstruction of the back section), 1308-11, tempera and gold on panel, 370 x 450 cm. Image: <a href="https://commons.wikimedia.org/wiki/File:Maest_001_duccio_siena_duomo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The monumental double-sided altarpiece commissioned for Siena cathedral's high altar represents Duccio's supreme achievement and one of the most ambitious artistic undertakings of the medieval period. The front face, depicting the Madonna and Child enthroned in majesty surrounded by saints and angels, measures approximately 214 × 435 cm for the central panel alone, with additional predella panels and pinnacles bringing the total original height to nearly 5 meters.
@@ -241,8 +241,8 @@ The subsequent dismantling of the Maestà, beginning in the sixteenth century an
 ### Virgin and Child enthroned, surrounded by angels (the Rucellai Madonna)
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04.jpg" alt="Madonna Rucellai">
-  <figcaption>Virgin and Child enthroned, surrounded by angels (known as the Rucellai Madonna), c. 1285, tempera and gold on panel, 450 x 290 cm, Galleria degli Uffizi, Florence.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04-zoom.jpg" alt="Madonna Rucellai">
+  <figcaption>Virgin and Child enthroned, surrounded by angels (known as the Rucellai Madonna), c. 1285, tempera and gold on panel, 450 x 290 cm, Galleria degli Uffizi, Florence. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_-_Rucellai_Madonna.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The monumental panel commissioned by the Compagnia dei Laudesi for the Dominican church of Santa Maria Novella represents Duccio's most significant Florentine work and demonstrates his capacity to compete with Florentine masters on their home territory. The composition, measuring approximately 450 × 290 cm, depicts the Virgin and Child enthroned and surrounded by six angels in an arrangement closely paralleling contemporary Florentine Maestà compositions by Cimabue while introducing distinctively Sienese characteristics. The Virgin, seated on an elaborate throne rendered with architectural detail, holds the Christ Child who turns toward her in an intimate gesture while maintaining the frontal orientation appropriate to devotional imagery. The surrounding angels, kneeling in adoration with varied gestures and individualized facial features, create a celestial court emphasizing the Virgin's queenly status and divine motherhood.
@@ -254,8 +254,8 @@ The work's attribution history illuminates broader issues of artistic identity a
 ### Stained Glass Window
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05.jpg" alt="Stained Glass Window">
-  <figcaption>Stained Glass Window, attributed to Duccio, 1287-88, stained glass, about 6 m in diameter, Museo dell'Opera del Duomo, Siena (a copy now fills the apse).</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05-zoom.jpg" alt="Stained Glass Window">
+  <figcaption>Stained Glass Window, attributed to Duccio, 1287-88, stained glass, about 6 m in diameter, Museo dell'Opera del Duomo, Siena (a copy now fills the apse). Photo: <a href="https://commons.wikimedia.org/wiki/File:Original_rose_window_of_the_Duomo_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016_(2).jpg">José Luiz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The great circular window made for the cathedral's apse is attributed to Duccio. The documents show that work on it was in hand in 1287-1288 but do not name its designer. The attribution was proposed by Carli in 1946. According to the Treccani *Enciclopedia dell'Arte Medievale*, it is hard to dispute, given the close affinities with the Rucellai Madonna and the Crevole Madonna, although it has been disputed; White (1979) even gave the window to Cimabue. The window, about 6 meters in diameter, shows three scenes of the Virgin in its central vertical band: from the bottom, her Burial, her Assumption and her Coronation. The four Evangelists sit at their desks in the corner fields, and Saints Bartholomew, Ansanus, Crescentius and Savinus stand in the side fields. Ornamental borders fill the rest of the circular format. If the design is Duccio's, it required translation of his characteristic figure style and chromatic sophistication into the distinct medium of colored glass, where light transmission rather than surface reflection creates visual effects and where the lead caming dividing individual glass pieces imposes structural constraints on design possibilities. In that case the collaboration between the designer providing the cartoon (full-scale preparatory drawing) and specialized glaziers executing the actual glass cutting, leading, and installation exemplifies the division of labor common in medieval artistic production, with different crafts contributing specialized expertise to collaborative projects.
@@ -266,7 +266,7 @@ Made for the circular opening of the apse (the *occhio*) and visible throughout 
 
 <figure>
   <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-06.jpg" alt="Madonna and Child with Saints">
-  <figcaption>Madonna and Child with Saints, 1300s, tempera and gold on panel, 128 x 234 cm, Pinacoteca Nazionale, Siena.</figcaption>
+  <figcaption>Madonna and Child with Saints, 1300s, tempera and gold on panel, 128 x 234 cm, Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_The-Madonna-and-Child-with-Saints-138.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 It is a polyptych with five main panels, featuring the Madonna enthroned at the center, holding the blessing Child, surrounded by saints such as Agnes, John the Evangelist, John the Baptist, and Mary Magdalene; above them are patriarchs, prophets, and angels, culminating with Christ at the top. The structure reflects the typical Sienese style of the time, with overlapping panels creating a hierarchical and devotional effect, emphasizing the centrality of the Virgin. The gold of the background, stamped and engraved, lends a sacred and luminous aura, while the vivid colors—ultramarine blue for the Madonna’s mantle, intense reds—enhance the Byzantine solemnity fused with Gothic elegance.

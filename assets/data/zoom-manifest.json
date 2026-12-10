@@ -3699,6 +3699,34 @@
       "sha256": "738d42335522f64b70e63b5486fc9e7a4b39f543f8e3faceb8dda3f5996c8e9b"
     },
     {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02-zoom.jpg",
+      "width": 1902,
+      "height": 1800,
+      "bytes": 1091244,
+      "sha256": "3c842c0328f16f1e9ffedbbf758c1781c5e3f73454ffcf2efd492e9e34587ba2"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04-zoom.jpg",
+      "width": 2129,
+      "height": 3000,
+      "bytes": 2013050,
+      "sha256": "f87ec555a3e4103e42cdfb090a92a7bc1e5cf7e2d5d1476fbf81f16d4ab5cc67"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 2618943,
+      "sha256": "a22e224c37dbb0618bf097d1cd8708c62e141c52f58cab28c13d0d71da3d7785"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-07-zoom.jpg",
+      "width": 3000,
+      "height": 1484,
+      "bytes": 1134827,
+      "sha256": "a3fca4f90aa695d4e05379ab307ba825f051dceefe66881324b3c365375208dd"
+    },
+    {
       "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-01-zoom.jpg",
       "width": 1956,
       "height": 2140,
@@ -4511,11 +4539,109 @@
       "sha256": "b7dc535f8ad48657a770ef428f857111392f9f19d6e6476ee317f9c7071b19ce"
     },
     {
+      "path": "Images/Giotto/giotto-01-zoom.jpg",
+      "width": 2277,
+      "height": 3000,
+      "bytes": 975152,
+      "sha256": "986581f092d43ab849d23fbfe2220d5650473c5472a68d6ad6726f1d9eeef26d"
+    },
+    {
       "path": "Images/Giotto/giotto-02-zoom.jpg",
       "width": 2141,
       "height": 3000,
       "bytes": 2829614,
       "sha256": "40516a64e5d3f02232303eca92bccde5fec9b4c5330e42a7d7fcc279cf985f56"
+    },
+    {
+      "path": "Images/Giotto/giotto-07-zoom.jpg",
+      "width": 1165,
+      "height": 2126,
+      "bytes": 683918,
+      "sha256": "7d8ffe72bf6e46c33ab9f76e50f92b6a72a429f6d057a287e5cb4c8ca0a3738d"
+    },
+    {
+      "path": "Images/Giotto/giotto-08-zoom.jpg",
+      "width": 1975,
+      "height": 3000,
+      "bytes": 910164,
+      "sha256": "44e0bd59219c7c02ae11feb963e64697b4dd719c65df1048851fe9be5e5dd289"
+    },
+    {
+      "path": "Images/Giotto/giotto-10-zoom.jpg",
+      "width": 3000,
+      "height": 1667,
+      "bytes": 2397757,
+      "sha256": "10c1ace56144883805a378020e0b7143ea13c48ea716d3a8fd986c45156436ca"
+    },
+    {
+      "path": "Images/Giotto/giotto-11-zoom.jpg",
+      "width": 2500,
+      "height": 1657,
+      "bytes": 1556479,
+      "sha256": "85e03fab0d8b739d22c9123e7a064056117272c43a61a31d4c4b1c9c35781b5f"
+    },
+    {
+      "path": "Images/Giotto/giotto-14-zoom.jpg",
+      "width": 3000,
+      "height": 2598,
+      "bytes": 3377490,
+      "sha256": "1c820a33be797e4c57e43cc6cf781fdaa36cfed80da4c29f2c8739b1765204f8"
+    },
+    {
+      "path": "Images/Giotto/giotto-53-zoom.jpg",
+      "width": 1944,
+      "height": 3000,
+      "bytes": 2796268,
+      "sha256": "2cd39f265d61f5f141e5e310384569977721f18636ef7b34d0017ec622b4e833"
+    },
+    {
+      "path": "Images/Giotto/giotto-56-zoom.jpg",
+      "width": 1633,
+      "height": 3000,
+      "bytes": 1249307,
+      "sha256": "502d24123c8c08bdf1454a113c2a9dc512a5aae14a91fc7a49ce572692e2cf2d"
+    },
+    {
+      "path": "Images/Giotto/giotto-58-zoom.jpg",
+      "width": 3000,
+      "height": 1357,
+      "bytes": 845926,
+      "sha256": "10955227493d65437eb0e1ed81f22a53720e594bdabad6a6e5f07f252a5e0834"
+    },
+    {
+      "path": "Images/Giotto/giotto-59-zoom.jpg",
+      "width": 1951,
+      "height": 3000,
+      "bytes": 1442908,
+      "sha256": "772e6b4bb9b54e3d2430d83280e351cdc5bd8302eec3de76aace049b1e8251b0"
+    },
+    {
+      "path": "Images/Giotto/giotto-60-zoom.jpg",
+      "width": 2384,
+      "height": 1026,
+      "bytes": 424754,
+      "sha256": "e74c9dbb05ed791fe93bd4a2253f4ccda2060a3882cc4bcf8d57a3eb02b2a403"
+    },
+    {
+      "path": "Images/Giotto/giotto-61-zoom.jpg",
+      "width": 1536,
+      "height": 2500,
+      "bytes": 1138032,
+      "sha256": "d58478e894ec888b81aa83ce2377712e75da93e65d29aa41b92acc4f5f29114f"
+    },
+    {
+      "path": "Images/Giotto/giotto-62-zoom.jpg",
+      "width": 1598,
+      "height": 3000,
+      "bytes": 1424490,
+      "sha256": "fee70b85f5ae2eb839cbac72639625d0e352491a4048f9196c6bbec1e71c9415"
+    },
+    {
+      "path": "Images/Giotto/giotto-63-zoom.jpg",
+      "width": 2243,
+      "height": 3000,
+      "bytes": 1259179,
+      "sha256": "1346a1a313135f691a1fe0ae80b3cd47117bac0b12210cd9e55423dba71714e9"
     },
     {
       "path": "Images/Giovanni-Pisano/giovanni-pisano-30-zoom.jpg",
@@ -13625,6 +13751,20 @@
       "sha256": "7710efd4be436d81337abba99d085d5b31411a97c9f82e5d12a28cf2318688d9"
     },
     {
+      "path": "Images/Santa-Chiara-Assisi/santa-chiara-assisi-01-zoom.jpg",
+      "width": 1712,
+      "height": 2288,
+      "bytes": 930216,
+      "sha256": "e6c12b7a8f018c9cd937c70df99f07a53c03695f9b85d9cd440d9002578edf8f"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-02-zoom.jpg",
+      "width": 3000,
+      "height": 1995,
+      "bytes": 1927374,
+      "sha256": "72c70a50622b3ef0db90e4df6da7d30781f4ef21891f48e44266b60a8d101432"
+    },
+    {
       "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-01-zoom.jpg",
       "width": 1000,
       "height": 1283,
@@ -14897,6 +15037,27 @@
       "height": 2134,
       "bytes": 451230,
       "sha256": "a27938ca584e95de0c530074a811f44cb4656fc0b02ef1b6cb82a0438005a2b8"
+    },
+    {
+      "path": "Images/Varie/brunelleschi-01-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 610982,
+      "sha256": "3df4c5556af37592b92d71a6d94b333e5cb1cc9d9efd34f5a65d802336821947"
+    },
+    {
+      "path": "Images/Varie/maestro-espressionista-santa-chiara-01-zoom.jpg",
+      "width": 1884,
+      "height": 1887,
+      "bytes": 970781,
+      "sha256": "1a32a797fa2b257cc05d9c27de92be8c9c49577286208195b28f1a061947a3b8"
+    },
+    {
+      "path": "Images/Varie/masaccio-01-zoom.jpg",
+      "width": 1028,
+      "height": 2073,
+      "bytes": 621356,
+      "sha256": "d2a62aa5a103b25939c40706c3d7fd9b5a8274b7486fcb9346292e8f916ba139"
     },
     {
       "path": "Images/Vigoroso-da-Siena/vigoroso-da-siena-10-zoom.jpg",

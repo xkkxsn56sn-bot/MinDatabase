@@ -152,8 +152,8 @@ scholars:
 Few medieval churches wear their paradoxes as openly as the *Basilica di Santa Chiara* in Assisi. Raised in pink and white stone at the south-eastern edge of the hill town, its façade gazes across the Umbrian valley towards the great double church of San Francesco at the opposite end of the settlement, so that the two most important Franciscan shrines in the world seem to converse across the rooftops. Yet where the Basilica di San Francesco overwhelms with its frescoed surfaces, Santa Chiara today confronts the visitor with bare, whitewashed walls, fragmentary paintings, and an austerity that is partly the intended expression of a mendicant ideal and partly the accidental residue of eighteenth-century intervention and nineteenth-century earthquake. It is at once a memorial church built in haste over the tomb of a newly canonised saint, a working monastery that has never ceased to be inhabited by an enclosed community, and a repository of thirteenth- and fourteenth-century Umbrian painting whose most important works remain contested in date and authorship.
 
 <figure>
-  <img src="/Images/Santa-Chiara-Assisi/santa-chiara-assisi-01.jpg" alt="Basilica di Santa Chiara ad Assisi">
-  <figcaption>Basilica di Santa Chiara, Assisi.</figcaption>
+  <img src="/Images/Santa-Chiara-Assisi/santa-chiara-assisi-01.jpg" data-zoom-src="/Images/Santa-Chiara-Assisi/santa-chiara-assisi-01-zoom.jpg" alt="Basilica di Santa Chiara ad Assisi">
+  <figcaption>Basilica di Santa Chiara, Assisi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Chiara_Assisi2.jpg">Gunnar Bach Pedersen</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 This essay attempts a critical account of the basilica, moving from its historical and institutional origins through its construction, architecture, and decoration to its relics, its restorations, and its place in art-historical scholarship. Throughout, I have tried to keep distinct four registers of knowledge that are too often blurred in the literature: what the documents actually record; what scholars have come to accept as consensus; what remains genuinely contested; and what belongs to tradition, hagiography, or legend. The distinction matters especially here, because Santa Chiara sits at the meeting point of devotion and art history, and because much that is repeated confidently in guidebooks dissolves, on inspection, into pious tradition or unverifiable attribution.
@@ -218,7 +218,7 @@ Among the objects preserved in the basilica, none carries greater devotional wei
 
 <figure>
   <img src="/Images/Varie/crocifisso-san-damiano-ignoto-01.jpg" alt="Crocifisso di San Damiano">
-  <figcaption>Crocifisso di San Damiano, date debated, tempera on walnut wood with glued cloth, 190 x 120 x 12 cm, Assisi, Basilica di Santa Chiara.</figcaption>
+  <figcaption>Crocifisso di San Damiano, date debated, tempera on walnut wood with glued cloth, 190 x 120 x 12 cm, Assisi, Basilica di Santa Chiara. Image: <a href="https://commons.wikimedia.org/wiki/File:Cruz_de_San_Damiano,_1200_(c.),_mosteiro_de_Santa_Clara_de_Assis,_Assis,_It%C3%A1lia_-_Image_115775.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross is a *croce dipinta* of the type known as an "icon cross," in which the central figure of Christ is surrounded by smaller figures — the Virgin and John the Evangelist, Mary Magdalene, Mary of Cleophas and the centurion, and, in the upper register, ascending Christ and angels — who participate in the meaning of the image. Its iconography belongs to the *Christus triumphans* tradition: Christ is shown wounded but not suffering, upright and serene, victorious over death rather than collapsing beneath it. The physical description most often repeated gives the work a height of about 190 centimetres, a width of about 120, and a thickness of about 12 centimetres, painted on walnut wood to which cloth (linen) was glued, though at least one source gives larger dimensions (210 × 130).
@@ -250,8 +250,8 @@ The same master is credited with the large painted cross above the high altar. I
 The frescoes of the transept and apse present an even thornier tangle of attribution. The right transept and the vault cells above the crossing carry paintings associated with the anonymous "Maestro Espressionista di Santa Chiara," a painter of the circle of Giotto active in Umbria between the late thirteenth century and the early decades of the fourteenth. The very construct of this "Expressionist Master" is unstable: scholars have variously identified him with Palmerino di Guido, an assistant of Giotto documented between 1301 and 1321, or with his son, and the dating of the transept frescoes has swung between the very end of the thirteenth century and the first years of the fourteenth, depending on how their evident borrowings from the Franciscan cycle at San Francesco are interpreted.
 
 <figure>
-  <img src="/Images/Varie/maestro-espressionista-santa-chiara-01.jpg" alt="La volta con le Sante in gloria">
-  <figcaption>La volta con le Sante in gloria, first quarter of the 14th century, fresco, Assisi, Basilica di Santa Chiara.</figcaption>
+  <img src="/Images/Varie/maestro-espressionista-santa-chiara-01.jpg" data-zoom-src="/Images/Varie/maestro-espressionista-santa-chiara-01-zoom.jpg" alt="La volta con le Sante in gloria">
+  <figcaption>La volta con le Sante in gloria, first quarter of the 14th century, fresco, Assisi, Basilica di Santa Chiara. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Assisi,_santa_chiara,_interno,_maestro_espressionista_di_santa_Chiara,_volta_con_sante_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In his 2002 volume, [Alessandro Tomei](/scholars.html#tomei-alessandro) argued for a substantially Giottesque paternity for much of the right-transept decoration, with collaborators including a personality close to the Expressionist Master, and proposed the reign of the first Franciscan pope, Nicholas IV (1288–1292), as a *terminus post quem* for the Old Testament (Genesis) cycle in the transept.
