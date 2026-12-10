@@ -929,7 +929,10 @@ The illuminated openings, in the order of the book, are the Advent frontispiece 
 
 ### The Advent Frontispiece of the d'Estaing Missal (Clm 10072)
 
-The work is not reproduced here; no free reproduction is available.
+<figure>
+  <img src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-27.jpg" data-zoom-src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-27-zoom.jpg" alt="Opening page of a large missal with a four-compartment frontispiece in a gold interlace frame: the Annunciation; Christ enthroned in judgment above crowds of the blessed and the rising dead; a dark cave crowded with patriarchs and prophets holding scrolls; and a hell-mouth full of demons and the damned. Below, a red rubric opens the order of the missal according to the Roman curia and a large initial A with figures begins the Advent Introit. At the foot, two golden lions flank a shield azure strewn with gold fleurs-de-lis within a red border; the painted signature DE BONONIA F is legible on the frame beside the shield's point.">
+  <figcaption>Nicolò di Giacomo da Bologna, Advent frontispiece with the initial A (<em>Ad te levavi</em>), signed "NICOLAU(S) DE BONONIA F(ECIT)", 1374. Missal of Cardinal Pierre d'Estaing, Munich, Bayerische Staatsbibliothek, Clm 10072, fol. 8r (pencil foliation). Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00108467?page=22">Bayerische Staatsbibliothek, Munich</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
 This is the missal's gateway: the opening of the Temporale on the first Sunday of Advent. The rubric is legible on the page — "Incipit ordo missalis secundum consuetudinem Romane curie. Dominica prima de adventu" — and beneath it the great initial A begins the year's first Introit, *Ad te levavi animam meam*, with a crowd of the faithful lifting eyes and hands inside the letter: the psalm verb painted as a congregation.
 
@@ -945,7 +948,10 @@ In the Annunciation, the dove dives on its gold ray past Gabriel's raised hand w
 
 ### The Painted Litany before the Canon, I (Clm 10072, fol. 170v)
 
-The work is not reproduced here; no free reproduction is available.
+<figure>
+  <img src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-28.jpg" data-zoom-src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-28-zoom.jpg" alt="Full page of a missal divided into seven rows of gold-framed narrative compartments, each row keyed to a red marginal petition beginning with P: scenes of the Annunciation and Visitation, the Nativity with the annunciation to the shepherds, the Circumcision and Presentation, the Adoration of the Magi, Christ among the elders, the paralytic of Capernaum lowered on his bed through the opened roof toward Christ, beside the painted signature NICOLAUS DE BONONIA F, and the Baptism of Christ among further episodes, all on gold and blue grounds.">
+  <figcaption>Nicolò di Giacomo da Bologna, pictorial litany of the mysteries of Christ, first page, signed "NICOLAU(S) DE BONONIA ·F·", 1374. Missal of Cardinal Pierre d'Estaing, Munich, BSB, Clm 10072, fol. 170v. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00108467?page=347">Bayerische Staatsbibliothek, Munich</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
 The key to the opening is written in red in the margins, row by row: "P(er) adventum tuum, libera nos, Domine… P(er) incarnationem tuam… P(er) nativitatem tuam… P(er) circumcisionem tuam… P(er) apparitionem tuam… P(er) sapientiam tuam… P(er) baptismum tuum, libera nos, Domine". These are the deprecations of the litany — "by thy coming, deliver us, O Lord" — each petition answered by pictures: the prayer the priest knew by heart, turned into a wall of images at the threshold of the consecration.
 
@@ -961,7 +967,10 @@ The opening runs on a double system. The left margin carries the petitions of th
 
 ### The Painted Litany before the Canon, II (Clm 10072, fol. 171r)
 
-The work is not reproduced here; no free reproduction is available.
+<figure>
+  <img src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-29.jpg" data-zoom-src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-29-zoom.jpg" alt="Full page of a missal divided into seven rows of gold-framed narrative compartments keyed to red marginal petitions: the Transfiguration; the Entry into Jerusalem and the betrayal; the Last Supper and the way of the cross; the Crucifixion and Deposition; the Resurrection with sleeping soldiers and the Marys at the tomb; the Ascension watched by the apostles; Pentecost in an arcaded room; and at the foot the Last Judgment with the dead rising from a stormy sea and the earth, all on gold and blue grounds. The folio number 171 in Roman numerals stands at the top corner.">
+  <figcaption>Nicolò di Giacomo da Bologna, pictorial litany of the mysteries of Christ, second page, 1374. Missal of Cardinal Pierre d'Estaing, Munich, BSB, Clm 10072, fol. 171r. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00108467?page=348">Bayerische Staatsbibliothek, Munich</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
 The facing page carries the litany from Tabor to Doomsday, its petitions again in red at the margins: "P(er) transfigurationem tuam… P(er) passionem et crucem tuam… P(er) mortem et sepulturam tuam… P(er) resurrectionem tuam… P(er) ascensionem tuam… P(er) emissionem Spiritus Sancti Paracliti… In die iudicii, libera nos, Domine".
 
@@ -977,7 +986,10 @@ The left margin of this page carries the continuation of the miracle series begu
 
 ### The Te igitur of the d'Estaing Missal (Clm 10072, fol. 172r)
 
-The work is not reproduced here; no free reproduction is available.
+<figure>
+  <img src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-30.jpg" data-zoom-src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-30-zoom.jpg" alt="Page of a missal opening the Canon of the Mass. In the historiated initial at the top left, God the Father, red-mantled on a golden throne beneath a canopy, blesses and holds an open book among ranks of angels. The large Gothic text of the Te igitur follows, with small gold crosses painted into the lines at the words hec dona, hec munera; a red rubric marks the Commemoratio pro vivis. In the right column, after the rubric Infra actionem, the Communicantes lists the names of the Virgin, the apostles and the martyr-popes in gold and pink decorated initials. Acanthus with gold besants frames the upper margins; folio number 172 at the top corner.">
+  <figcaption>Nicolò di Giacomo da Bologna, opening of the Canon (<em>Te igitur</em>), 1374. Missal of Cardinal Pierre d'Estaing, Munich, BSB, Clm 10072, fol. 172r. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00108467?page=350">Bayerische Staatsbibliothek, Munich</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
 Folio 172r opens the Canon of the Mass, and after the pictorial storm of the litany on the facing pages it is a page of deliberate sobriety: one historiated initial, the great prayer in a larger module of Bartolomeo de' Bartoli's script, and the quiet gold of decorated capitals. The hierarchy is liturgical. The louder pages prepare; this page is the sanctuary itself, where the celebrant lowered his voice, and the decoration lowers its voice with him.
 
@@ -991,7 +1003,10 @@ The decoration around the prayer shows the workshop's quieter registers: the aca
 
 ### The Easter Page of the d'Estaing Missal (Clm 10072)
 
-The work is not reproduced here; no free reproduction is available.
+<figure>
+  <img src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-31.jpg" data-zoom-src="/Images/Nicolo-di-Giacomo/nicolo-di-giacomo-31-zoom.jpg" alt="Missal page with two text columns. At the head of the right column a red rubric opens Easter Sunday with its station at Saint Mary Major; below it a large initial R on gold holds the risen Christ in a red mantle with a cross-banner, pointing upward over a pink sarcophagus on which a white-clad angel sits, with two haloed Marys at the left, one carrying an ointment jar, and sleeping armoured soldiers below; an inverted bearded mask hides in the pink acanthus under the letter, and a gold panel beside it carries the continuing display letters of the Introit. Lower down, an initial D on blue holds the Magdalene in red raising her hand to the risen Christ. The left column, framed by tall blue filigree panels, carries the priest's communion prayers ending with the Placeat; gold besants and acanthus edge the margins.">
+  <figcaption>Nicolò di Giacomo da Bologna, Easter Sunday opening with the initials R (<em>Resurrexi</em>) and D (<em>Deus qui hodierna die</em>), 1374. Missal of Cardinal Pierre d'Estaing, Munich, BSB, Clm 10072, fol. 176v. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00108467?page=359">Bayerische Staatsbibliothek, Munich</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
 This page is the missal's hinge, and its two columns belong to two different worlds. On the left, framed by tall panels of blue filigree penwork, the Order of Mass comes to its end with the priest's communion prayers — "Sanguis Domini nostri Ihesu Christi custodiat animam meam in vitam eternam", "Quod ore sumpsimus", "Corpus tuum, Domine, quod sumpsi", and finally the "Placeat tibi, sancta Trinitas", the celebrant's last bow before leaving the altar. On the right, a red rubric starts the year's highest feast: "Dominica resurrectionis. Statio ad sanctam Mariam maiorem. Introitus" — Easter Sunday, with the Roman stational church named in the curial manner proper to a missal "secundum consuetudinem Romane curie". Where the Ordo ends, Easter begins; the page design states the book's architecture at a glance.
 
