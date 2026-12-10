@@ -1033,7 +1033,10 @@ The twisted barley-sugar columns that divide these zones are not merely decorati
 
 ### The Coronation of the Virgin (Galleria Sabauda)
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Bernardo-Daddi/bernardo-daddi-24.jpg" alt="Gabled panel in a carved and gilded Gothic frame with crockets: in a medallion at the top, Christ in a pink tunic and blue mantle, blessing; below, under a pointed arch on a gold ground with a red and blue striped canopy, Christ in a blue mantle sets a crown on the head of the Virgin, who sits beside him in a pale robe with her hands crossed on her breast; at each side, tiers of haloed saints and angels; twisted columns at the sides of the arch.">
+  <figcaption>The Coronation of the Virgin, 1330s, tempera and gold leaf on wood. Turin, Musei Reali, Galleria Sabauda, inv. 25. Photo: Su concessione del MiC-Musei Reali; Beni Culturali Standard (BCS).</figcaption>
+</figure>
 
 This panel demands to be considered first as a total object — frame and painting inseparable, the carved and gilded wood as much a part of the theological programme as the tempera within. The frame is one of the most extraordinary surviving examples of Trecento Italian altarpiece carpentry: an elaborate nested system of Gothic arches within arches, their surfaces entirely covered in densely carved and gilded acanthus scrollwork of extraordinary three-dimensional richness. This foliate decoration — spiralling, interlocking, covering every available surface between the outer and inner arches in a continuous golden carpet of carved relief — transforms the frame from a simple border into a heavenly garden, the vegetation of Paradise framing the sacred event within.
 
