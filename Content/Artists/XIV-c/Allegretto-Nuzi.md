@@ -894,9 +894,10 @@ The Philadelphia diptych is one of the most refined and intense examples of Alle
 
 ### The Crucifixion with the Virgin, Saint John the Evangelist, Mary Magdalene and Two Angels, 1345–50
 
-The work is not reproduced here; no free reproduction is available.
-
-Allegretto Nuzi (attr.), The Crucifixion, c. 1345–50, tempera and gold on panel, 58.42 × 23.5 cm (unframed), 77.47 × 40.64 cm (framed), Richmond, Virginia Museum of Fine Arts, Arthur and Margaret Glasgow Fund, inv. 59.4.
+<figure data-no-download>
+  <img src="/Images/Allegretto-Nuzi/allegretto-nuzi-50.jpg" alt="Gabled panel by Allegretto Nuzi on gold ground in a frame with crockets: Christ dead on the Cross between two small mourning angels; Mary Magdalene in red kneels and embraces the foot of the Cross on a rocky ground; the Virgin in a dark mantle over a red gown stands on the left with hands joined, and Saint John in a red mantle over a green tunic stands on the right with head bowed; in the gable a pelican feeds its young in a green nest above the red titulus">
+  <figcaption>Allegretto Nuzi (attr.), The Crucifixion, c. 1345–50, tempera and gold on panel, 58.42 × 23.5 cm (unframed), 77.47 × 40.64 cm (framed). Virginia Museum of Fine Arts, Richmond. Arthur and Margaret Glasgow Fund, 59.4. Photo: Travis Fullerton © Virginia Museum of Fine Arts.</figcaption>
+</figure>
 
 This small Crucifixion, dated by the museum to about 1345–50, is a work whose authorship has been debated for almost a century. It is presented here under the name of Allegretto Nuzi, an attribution first proposed by Bernard Berenson in 1936 and maintained by him in 1968. More recently, the National Gallery of Art's catalogue has included the Richmond Crucifixion among the works on which the initial phase of Allegretto's career can be reconstructed, works in which the Florentine stylistic component, essentially derived from Maso di Banco, is fused with elements revealing his familiarity with the art of the Lorenzetti. If this attribution is accepted, the panel belongs to the years immediately surrounding Allegretto's documented presence in Florence in 1346. Its modest dimensions and its composition suggest that it was intended for private devotion, perhaps as the wing of a diptych, although the present frame, with its crockets and finial, gives it the appearance of an independent gabled panel.
 
