@@ -301,8 +301,6 @@ In his right hand, raised across his chest, he holds a short ochre object that l
 
 The lower half of the panel is badly damaged. The paint has flaked away in large patches, exposing the preparatory layers in ochre and grey. Below that is an area of neutral fill. In the middle of the damaged zone, a small light rectangle with traces of green and red may be the edge of a book, another traditional attribute of Benedict as author of the rule. It is too fragmentary to be sure.
 
-To the right of the niche a polychrome wooden sculpture is displayed in the museum. It is not part of the niche. It reminds us that the fresco is now seen in a museum setting, not in its original church.
-
 Stylistically, Benedict is the counterpart of Blaise. Blaise is frontal and hieratic; Benedict is turned and more narrative, as if caught in thought or about to speak. Both share the broad, firm modelling and the intense faces that mark the painter's hand, and together they frame the niche with two strong personalities.
 
 In the programme, Benedict represents the monastic community that commissioned the niche and prayed before it. His presence, facing the patron bishop, shows the abbey's two identities: its dedication to Blaise and its Benedictine rule. In 1345, under an abbot named Pietro, these two saints would have looked out at the monks from the walls of their own church.
