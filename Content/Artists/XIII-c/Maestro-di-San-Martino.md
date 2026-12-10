@@ -196,8 +196,8 @@ The date and cause of the Maestro di San Martino's death are not recorded in any
 ### Madonna and Child
 
 <figure>
-  <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-01.jpg" alt="Madonna with child">
-  <figcaption>Madonna and Child, c. 1270, tempera on panel, 162 x 125 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-01.jpg" data-zoom-src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-01-zoom.jpg" alt="Madonna with child">
+  <figcaption>Madonna and Child, c. 1270, tempera on panel, 162 x 125 cm, Museo Nazionale di San Matteo, Pisa. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_ofi_san_martino_Madonna_with_Child_san_matteo_pisa.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The *Madonna di San Martino*, the painter's eponymous masterpiece and the work from which his conventional scholarly designation derives, is a large polyptych panel in tempera and gold on wood measuring approximately 162 by 125 centimetres, now conserved in the Museo Nazionale e Civico di San Matteo in Pisa. It was originally made for the church of San Martino in Cinzica, a parish church located in the Kinzica district of Pisa south of the Arno, and its iconographic programme reflects the dual dedication of that institution to the Virgin Mary and to Saint Martin of Tours. The central field of the panel presents the Virgin Mary enthroned in majesty (*Maestà*), holding the Christ Child on her left arm in the Byzantine *Hodegetria* mode, a compositional type that the painter inherited from Giunta Pisano and transformed through his characteristic *strigilature luminose*.
@@ -210,7 +210,7 @@ These narrative scenes include the Annunciation to Joachim, the Dream of Joachim
 
 <figure>
   <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-02.jpg" alt="Saint Anne Enthroned with the Infant Mary and Two Angels">
-  <figcaption>Saint Anne Enthroned with the Infant Mary and Two Angels, c. 1270, tempera on panel, 125 x 75 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <figcaption>Saint Anne Enthroned with the Infant Mary and Two Angels, c. 1270, tempera on panel, 125 x 75 cm, Museo Nazionale di San Matteo, Pisa. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_sant%27anna_con_la_vergine_bambina.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel depicting *Sant'Anna in trono con Maria bambina e due angeli*, now also in the Museo Nazionale di San Matteo in Pisa, was attributed to the Maestro di San Martino on the basis of its evident formal affinities with the eponymous altarpiece by Khovoshinsky and [Salmi](/scholars.html#salmi-mario) in 1912, and this attribution has been consistently maintained by subsequent scholarship. The work depicts Saint Anne, the mother of the Virgin, a figure of great importance to the Marian cult and to the devotional life of thirteenth-century Italy, seated on a throne of Byzantine type and holding the infant Mary on her lap. Two angels flank the throne, their figures rendered in the characteristic stylistic mode of the Maestro, with flowing drapery marked by the golden strigilature that distinguish his hand from those of his contemporaries.
@@ -220,8 +220,8 @@ The iconographic type of the enthroned Saint Anne with the infant Virgin has its
 ### Crucifix
 
 <figure>
-  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-01.jpg" alt="Crucifix">
-  <figcaption>Crucifix, 1250-60, tempera on poplar panel, 90 x 62 cm, Hermitage Museum, Saint Petersburg.</figcaption>
+  <img src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-01.jpg" data-zoom-src="/Images/Ugolino-di-Tedice/ugolino-di-tedice-01-zoom.jpg" alt="Crucifix">
+  <figcaption>Crucifix, 1250-60, tempera on poplar panel, 90 x 62 cm, Hermitage Museum, Saint Petersburg. Photo: <a href="https://commons.wikimedia.org/wiki/File:36852-StPetersburg-Hermitage_-_27764209061.jpg">xiquinhosilva</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The painted Crucifix in the State Hermitage Museum in Saint Petersburg is the only work in the corpus of the Maestro di San Martino / Ugolino di Tedice that bears a signature, the inscription *Ugolinus*, and is therefore the keystone of the entire edifice of critical attribution and biographical reconstruction that scholars have built around this painter. The work is executed closely in the style of Giunta Pisano and demonstrates that the painter received his formation in direct contact with the greatest Pisan master of the previous generation, absorbing Giunta's characteristic system of fine, expressive brushwork for the articulation of the suffering Christ's body and drapery.
@@ -231,21 +231,21 @@ The figure of the crucified Christ is rendered in the *Christus patiens* mode, t
 ### Cristo Benedicente
 
 <figure>
-  <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-03.jpg" alt="Cristo Benedicente">
-  <figcaption>Cristo Benedicente, tempera on panel, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-03.jpg" data-zoom-src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-03-zoom.jpg" alt="Cristo Benedicente">
+  <figcaption>Cristo Benedicente, tempera on panel, Museo Nazionale di San Matteo, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Christo_Benedicente_Pisa_San_Matteo_inv1579.JPG">Mbergeot</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The small panel depicting the *Cristo Benedicente*, now in the Museo Nazionale di San Matteo in Pisa, was identified by Roberto Longhi as the upper portion of a dismembered crucifix, and its attribution to the Maestro di San Martino has been accepted by most subsequent critics as secure. The work depicts Christ in the act of benediction with his right hand, while his left hand is occupied by a book or scroll, and the figure is rendered against a gold ground in a frontal, iconic mode that reflects the hieratic conventions of the Byzantine pantocrator type.
+The small panel depicting the *Cristo Benedicente*, now in the Museo Nazionale di San Matteo in Pisa, was identified by Roberto Longhi as the upper portion of a dismembered crucifix, and its attribution to the Maestro di San Martino has been accepted by most subsequent critics as secure. The work depicts Christ in the act of benediction with his right hand, while his left hand rests on the edge of his mantle, and the figure is rendered against a gold ground in a frontal, iconic mode that reflects the hieratic conventions of the Byzantine pantocrator type.
 
 Despite the conventionality of the iconographic schema, the face of Christ is animated by the same psychological depth and warm, modulated colorism that distinguishes the painter's Marian images, and the drapery is marked by the fine luminous strigilature that are his hallmark. The work is modest in scale but notable for the quality of its execution, and it testifies to the range of formats and devotional functions for which the painter's panels were produced in the context of thirteenth-century Pisan religious life.
 
 ### Monk before Saint Francis
 
 <figure>
-  <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-04.jpg" alt="Monk before Saint Francis">
-  <figcaption>Monk before Saint Francis, c. 1285, tempera and silver on panel with horizontal grain, Philadelphia Museum of Art, Johnson Collection, Philadelphia.</figcaption>
+  <img src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-05.jpg" data-zoom-src="/Images/Maestro-di-San-Martino/maestro-di-san-martino-05-zoom.jpg" alt="Monk before Saint Francis">
+  <figcaption>Monk before Saint Francis, c. 1285, tempera and silver on panel with horizontal grain, Philadelphia Museum of Art, Johnson Collection, Philadelphia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_montelabate_(attr.),_san_francesco_d%27assisi_e_un_devoto,_1285_ca._(umbria).JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The small panel depicting a monk kneeling before Saint Francis, now in the Johnson Collection of the Philadelphia Museum of Art (attributed by the museum curator to a Master of Montelabate), was attributed to the Maestro di San Martino by Roberto Longhi, who identified it as a chronologically advanced work in the painter's career. The subject of the panel, a devotee or friar in a posture of prayer before the founder of the Franciscan order, places it within the context of the extraordinary proliferation of Franciscan devotional imagery in thirteenth-century central Italy, a proliferation that was closely linked to the mendicant orders' cultivation of new forms of affective piety.
 
-Saint Francis is depicted in the hieratic, frontalized mode of the sacred image, his stigmata visible on hands and feet, while the kneeling monk is rendered with a touch of individualizing naturalism that suggests the work may have served as a votive altarpiece recording a specific act of devotion. The attribution to the Maestro di San Martino is supported by the characteristic treatment of drapery and by the warm, gold-suffused colorism of the flesh tones, though the small scale of the panel and its partial preservation make stylistic judgment more difficult than for the Pisan panels. The work's present location in Philadelphia, far from its original context in central Italy, is the result of the dispersal of Duecento and Trecento panel paintings through the art market of the nineteenth and early twentieth centuries, when collectors and dealers associated with figures such as Wilhelm von Bode and Herbert Horne assembled the American collections that still constitute some of the richest repositories of early Italian painting outside Italy.
+Saint Francis is depicted in the hieratic, frontalized mode of the sacred image, his stigmata visible on his raised hand, while the kneeling monk is rendered with a touch of individualizing naturalism that suggests the work may have served as a votive altarpiece recording a specific act of devotion. The attribution to the Maestro di San Martino is supported by the characteristic treatment of drapery and by the warm, gold-suffused colorism of the flesh tones, though the small scale of the panel and its partial preservation make stylistic judgment more difficult than for the Pisan panels. The work's present location in Philadelphia, far from its original context in central Italy, is the result of the dispersal of Duecento and Trecento panel paintings through the art market of the nineteenth and early twentieth centuries, when collectors and dealers associated with figures such as Wilhelm von Bode and Herbert Horne assembled the American collections that still constitute some of the richest repositories of early Italian painting outside Italy.

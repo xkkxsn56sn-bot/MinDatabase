@@ -224,8 +224,8 @@ The display of the Santa Trinita Maestà in the Uffizi's medieval galleries, pos
 ### Madonna and Child Enthroned with Angels and Prophets (Santa Trinita Maestà)
 
 <figure>
-  <img src="/Images/Cimabue/cimabue-01.jpg" alt="Santa Trinita Maestà">
-  <figcaption>Madonna and Child Enthroned with Angels and Prophets (Santa Trinita Maestà), c. 1290–1300 according to the Uffizi, 1280–90 according to the Fondazione Zeri catalogue, tempera on panel, 384 × 223 cm, Galleria degli Uffizi, Florence.</figcaption>
+  <img src="/Images/Cimabue/cimabue-01.jpg" data-zoom-src="/Images/Cimabue/cimabue-01-zoom.jpg" alt="Santa Trinita Maestà">
+  <figcaption>Madonna and Child Enthroned with Angels and Prophets (Santa Trinita Maestà), c. 1290–1300 according to the Uffizi, 1280–90 according to the Fondazione Zeri catalogue, tempera on panel, 384 × 223 cm, Galleria degli Uffizi, Florence. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_033.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 At the center stands the figure of the Madonna in Majesty, seated on a slender ivory throne decorated with carvings, gemstones, and mosaic motifs that evoke the religious architecture of Tuscany from that era. The throne is depicted in “herringbone” perspective, with curved and diagonal steps that create an effect of depth innovative for Italian art, guiding the gaze toward the interior of the sacred space.
@@ -264,8 +264,8 @@ The work is linked to the Franciscan Basilica of Santa Croce and clearly reflect
 ### San Domenico Crucifix
 
 <figure>
-  <img src="/Images/Cimabue/cimabue-03.jpg" alt="Crucifix">
-  <figcaption>Crucifix, 1265-71, tempera and gold on panel, 336 x 267 cm, church of San Domenico, Arezzo.</figcaption>
+  <img src="/Images/Cimabue/cimabue-03.jpg" data-zoom-src="/Images/Cimabue/cimabue-03-zoom.jpg" alt="Crucifix">
+  <figcaption>Crucifix, 1265-71, tempera and gold on panel, 336 x 267 cm, church of San Domenico, Arezzo. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_027.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The work is a painted cross with the dying Christ at the center, leaning to the left in dramatic agony, while on either side of the horizontal beam appear half-length figures of the Virgin Mary on the left and Saint John the Evangelist on the right, both in a gesture of mourning with their hands over their faces. Above Christ’s head is the titulus crucis bearing the Latin inscription *Hic est Iesus Nazarenus Rex Iudeorum*, and a small medallion depicts Christ blessing with his hand raised. The contoured structure emphasizes the volume of Christ’s body, which occupies the entire width of the cross, breaking with Byzantine rigidity to achieve greater anatomical dynamism.
@@ -281,8 +281,8 @@ This work, among the first attributed with certainty to Cimabue, anticipates the
 ### The Madonna and Child in Majesty Surrounded by Angels (Maestà)
 
 <figure>
-  <img src="/Images/Cimabue/cimabue-04.jpg" alt="Maestà">
-  <figcaption>The Madonna and Child in Majesty Surrounded by Angels (Maestà), 1275-90, tempera and gold on panel, 427 x 280 cm, Louvre Museum, Paris.</figcaption>
+  <img src="/Images/Cimabue/cimabue-04.jpg" data-zoom-src="/Images/Cimabue/cimabue-04-zoom.jpg" alt="Maestà">
+  <figcaption>The Madonna and Child in Majesty Surrounded by Angels (Maestà), 1275-90, tempera and gold on panel, 427 x 280 cm, Louvre Museum, Paris. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant_en_majest%C3%A9_entour%C3%A9s_de_six_anges_-_Cimabue_-_Mus%C3%A9e_du_Louvre_Peintures_INV_254_;_MR_159.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 At the center of the composition stands the figure of the Madonna, seated on a throne tilted at an angle in an intuitive perspective that suggests spatial depth without resorting to true Renaissance perspective. Mary wears a deep blue mantle—revealed in all its vivid cobalt hue following the recent restoration—with angular, linear folds that hint at a barely perceptible volume, while she holds the Infant Christ in a protective gesture, slipping her slender fingers into his robe; the Virgin’s face appears serious and pensive, turned toward the viewer, lacking the seraphic sweetness of the artist’s later works.
@@ -298,8 +298,8 @@ Originally from the church of San Francesco in Pisa, the work was looted by Napo
 ### The Virgin and Child Enthroned with Two Angels
 
 <figure>
-  <img src="/Images/Cimabue/cimabue-05.jpg" alt="The Virgin and Child Enthroned with Two Angels">
-  <figcaption>The Virgin and Child Enthroned with Two Angels, 1280-85, tempera and gold on poplar panel, 25,6 x 20,8 cm, National Gallery, London.</figcaption>
+  <img src="/Images/Cimabue/cimabue-08.jpg" data-zoom-src="/Images/Cimabue/cimabue-08-zoom.jpg" alt="The Virgin and Child Enthroned with Two Angels">
+  <figcaption>The Virgin and Child Enthroned with Two Angels, 1280-85, tempera and gold on poplar panel, 25,6 x 20,8 cm, National Gallery, London. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_The_Virgin_and_Child_Enthroned_with_Two_Angels.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 At the center of the composition, the Virgin Mary is seated on a curved, three-dimensional throne that rises from the golden background with a sense of depth that is innovative compared to traditional Byzantine models. On her left knee, she holds the Baby Jesus, dressed in a sheer white tunic over a pink gown, while her right hand tenderly supports him, creating an intimate and human gesture that emphasizes the mother-child bond. On either side of the throne, two angels (likely Michael and Gabriel) with long feathered wings and pink-and-gold robes adorned with imperial loroi (brown squares with pearly black borders) present the sacred couple to the viewer, turning their heads slightly toward her in a gesture of offering and reverence.
@@ -313,8 +313,8 @@ This small *Maestà*, rare for Cimabue (known for large altarpieces such as thos
 ### The Mocking of Christ
 
 <figure>
-  <img src="/Images/Cimabue/cimabue-06.jpg" alt="The Mocking of Christ">
-  <figcaption>The Mocking of Christ, 1280-85, tempera and gold on poplar panel, 25,6 x 20,3 x 1,2 cm, Louvre Museum, Paris.</figcaption>
+  <img src="/Images/Cimabue/cimabue-06.jpg" data-zoom-src="/Images/Cimabue/cimabue-06-zoom.jpg" alt="The Mocking of Christ">
+  <figcaption>The Mocking of Christ, 1280-85, tempera and gold on poplar panel, 25,6 x 20,3 x 1,2 cm, Louvre Museum, Paris. Image: <a href="https://commons.wikimedia.org/wiki/File:La_D%C3%A9rision_du_Christ_-_Cimabue_-_Mus%C3%A9e_du_Louvre_Peintures_RFML.PE.2023.33.1_-_apr%C3%A8s_restauration.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Christ stands at the center of the scene, wrapped in a red robe and a blue cloak, his eyes uncovered in the Byzantine style—unlike contemporary Northern European depictions, which show him seated and blindfolded—conveying an expression of serene and passive suffering. Around him, a compact group of tormentors in colorful robes and armor crowds together in a whirlwind of intertwined gestures: one strikes him with a long cane from the left, another is poised to slap him, pulling his arm back, while anonymous hands pull at his shoulder, cross his chest, and feign tearing off his halo. Two sheathed swords, symmetrically positioned on the left and right, serve as compositional elements that guide the gaze toward Christ’s sorrowful face, accentuating the dynamic chaos of the group through tangled chains of limbs that invite the viewer to decipher roles and actions.
@@ -330,8 +330,8 @@ Here, Cimabue excels at condensing a choral crowd into a tiny format, with dense
 ### The Flagellation of Christ
 
 <figure>
-  <img src="/Images/Cimabue/cimabue-07.jpg" alt="The Flagellation of Christ">
-  <figcaption>The Flagellation of Christ, 1280-85, tempera and gold on poplar panel, 24,7 x 20 cm, The Frick Collection, New York.</figcaption>
+  <img src="/Images/Cimabue/cimabue-07.jpg" data-zoom-src="/Images/Cimabue/cimabue-07-zoom.jpg" alt="The Flagellation of Christ">
+  <figcaption>The Flagellation of Christ, 1280-85, tempera and gold on poplar panel, 24,7 x 20 cm, The Frick Collection, New York. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_-_Flagellation.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The scene is small in scale and highly symmetrical: at the center stands a marble column that runs vertically across the entire panel, dividing the image into two mirror-image halves. Behind this column rise two tall urban buildings on either side and, lower down, a shorter structure, which function as a sort of architectural “backdrop” framing the flagellation. The space is constructed with a reverse perspective typical of Byzantine iconography, yet already showing an attention to a certain three-dimensionality, with volumes and shading that depart from purely frontal models.

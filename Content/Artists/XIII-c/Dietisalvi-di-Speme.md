@@ -219,8 +219,8 @@ Dietisalvi di Speme's historical significance extends beyond purely aesthetic co
 ### Madonna di San Bernardino
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01.jpg" alt="Madonna di San Bernardino">
-  <figcaption>Madonna di San Bernardino, 1262, tempera and gold on panel, 142 x 100 cm, Pinacoteca Nazionale, Siena.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01-zoom.jpg" alt="Madonna di San Bernardino">
+  <figcaption>Madonna di San Bernardino, 1262, tempera and gold on panel, 142 x 100 cm, Pinacoteca Nazionale, Siena. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0252_-_Attr._a_Guido_da_Siena_o_Dietisalvi_di_Speme,_Madonna_col_Bambino_e_due_angeli_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work was commissioned by the Confraternity of the Blessed Ever-Virgin Mary, as attested by a document from 1655 that recorded the panel’s original inscription: Ista tabula est Fraternitatis Beate Mariae Semper Virginis qua fecit fieri in AD MCCLXII. The panel was thus housed in the church of the Compagnia di Santa Maria degli Angeli, which over the centuries became the church of San Bernardino, from which the work takes its current name. In 1783, following the dissolution of the confraternity, it entered the collections of Abbot Ciaccheri, then passed to the Municipal Library, and finally, in 1816, was acquired by the current National Art Gallery.
@@ -239,7 +239,7 @@ The attribution is far from settled among critics. For a long time, the work was
 
 <figure>
   <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-02.jpg" alt="Madonna del Voto">
-  <figcaption>Madonna del Voto, 1267-68, tempera and gold on panel, 122 x 70 cm, Cattedrale di Siena.</figcaption>
+  <figcaption>Madonna del Voto, 1267-68, tempera and gold on panel, 122 x 70 cm, Cattedrale di Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_Speme_Madonna.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The work was created during a period of exceptional civic and religious fervor in Siena. Following the victory at the Battle of Montaperti (1260), in which the Sienese defeated the Florentines, the city sought to dedicate its triumph to the Virgin Mary, commissioning the construction of a new altar in the Cathedral. In 1262, plans were initiated to build the altar in the third bay of the left aisle, and by 1267 final approval was granted and, most likely, the panel was completed. The work was intended to be part of a larger ensemble, probably a polyptych, of which only this central panel remains today.
@@ -257,7 +257,7 @@ The work is not documented in its current location prior to 1420, when it was pl
 
 <figure>
   <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-03.jpg" alt="Madonna Galli-Dunn">
-  <figcaption>Madonna Galli-Dunn, c. 1262, tempera and gold on panel, 120 x 70 cm, Pinacoteca Nazionale, Siena.</figcaption>
+  <figcaption>Madonna Galli-Dunn, c. 1262, tempera and gold on panel, 120 x 70 cm, Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_Speme_Madonna2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The work depicts the Madonna and Child Enthroned with Angels, an iconographic scheme known as the Maestà, which was the dominant visual motif for Marian devotion in 13th-century Siena. Compared to Coppo di Marcovaldo’s Madonna (dated 1261), Dietisalvi introduces several significant innovations: the more pronounced lateral spread of Mary’s legs and the Child’s clothing, which abandons the attire of the “little philosopher” in favor of a more informal tunic, cinched at the waist by a knotted cord. Jesus blesses in the Greek manner, with his little finger raised, and crosses his legs, in a manner similar to Guido da Siena’s Maestà di San Domenico.
@@ -275,8 +275,8 @@ Despite the overall compositional flair, the folds of the drapery reveal a certa
 ### Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04.jpg" alt="Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi, 1264">
-  <figcaption>Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi, 1264, tempera on panel, 36,4 x 24,2 cm, Archivio di Stato, Siena.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04-zoom.jpg" alt="Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi, 1264">
+  <figcaption>Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi, 1264, tempera on panel, 36,4 x 24,2 cm, Archivio di Stato, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_Tavoletta_di_biccherna_del_camarlengo_Ildebrandino_Pagliaresi,_1264.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The scene depicts the camarlengo Ildebrandino Pagliaresi standing behind a desk, set within an arched architectural structure that clearly alludes to the Biccherna office. On the table lie an open book, a bag of money, and scattered coins, while the Pagliaresi family coat of arms is visible nearby—elements that immediately define the administrative role of the figure depicted.
@@ -293,8 +293,8 @@ From a stylistic point of view, critics place it outside the strictly Byzantine-
 ### Madonna col Bambino in trono
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05.jpg" alt="Madonna col Bambino in trono">
-  <figcaption>Madonna col Bambino in trono, 1270-80, tempera on panel, 198 x 122 cm, Museo Nazionale d'Arte Medievale e Moderna, Arezzo.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05-zoom.jpg" alt="Madonna col Bambino in trono">
+  <figcaption>Madonna col Bambino in trono, 1270-80, tempera on panel, 198 x 122 cm, Museo Nazionale d'Arte Medievale e Moderna, Arezzo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_madonna_col_bambino_in_trono,_1270-80_ca._da_s._francesco,_arezzo,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The composition follows the iconographic canon of the 13th-century Maestà of Byzantine origin: the Virgin is depicted in a frontal, solemn pose, seated on a throne, with the Child resting on her lap or left arm. The background is in pure gold, in accordance with the tradition of 13th-century Sienese painting, which lends the scene a transcendent and supernatural character, removing the figures from any realistic spatial context. The almost monumental dimensions of the panel—nearly two meters in height—were functional to its placement in the church, where the sacred image was meant to be visible and venerated from a distance.

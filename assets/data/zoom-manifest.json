@@ -2908,6 +2908,48 @@
       "sha256": "f4aa291729a95735a171aa1281310bafc229c5bc742df44147b59edda5c93245"
     },
     {
+      "path": "Images/Cimabue/cimabue-01-zoom.jpg",
+      "width": 1731,
+      "height": 3000,
+      "bytes": 1486621,
+      "sha256": "964b522c850c752c9113a3514661767ce03c23bb31f90d0ab8d3551e896f49b4"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-03-zoom.jpg",
+      "width": 2024,
+      "height": 2468,
+      "bytes": 338258,
+      "sha256": "abf6c827944ab44d6bfa9faa44eeb3e725648a482621d97d541517dc037f77ac"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-04-zoom.jpg",
+      "width": 1989,
+      "height": 3000,
+      "bytes": 2226957,
+      "sha256": "f301a07fb611be571f3678c6ed2a0a99d6079e509be40b2679c3f94eedf0e4c8"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-06-zoom.jpg",
+      "width": 2362,
+      "height": 3000,
+      "bytes": 2455244,
+      "sha256": "ace0e85ae1a2a645854448e0bea2884ce7a84431f52a6333f4a0946b8a473338"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-07-zoom.jpg",
+      "width": 2053,
+      "height": 2587,
+      "bytes": 2009529,
+      "sha256": "8d5262d6cd339d4885598454116661c42672e921715a81467707225e2559dc22"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-08-zoom.jpg",
+      "width": 2388,
+      "height": 3000,
+      "bytes": 2097861,
+      "sha256": "a51a9b4cb10eca9346fd2ab21ffc9ffd60514587664e91ed4c18dbd682a661cf"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-01-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -3741,6 +3783,27 @@
       "sha256": "738d42335522f64b70e63b5486fc9e7a4b39f543f8e3faceb8dda3f5996c8e9b"
     },
     {
+      "path": "Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01-zoom.jpg",
+      "width": 1524,
+      "height": 2165,
+      "bytes": 1086563,
+      "sha256": "5931ea6a334fa53ba58cba4f73df9fde5cd9919dbb823db75eeb171c813748a2"
+    },
+    {
+      "path": "Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04-zoom.jpg",
+      "width": 1419,
+      "height": 2097,
+      "bytes": 624519,
+      "sha256": "1734acbaaf1cb3e528cac3d753c7395440667cb4b29e2fd6480782dd57d3f2a5"
+    },
+    {
+      "path": "Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05-zoom.jpg",
+      "width": 1650,
+      "height": 2316,
+      "bytes": 909708,
+      "sha256": "faff4d8445816be3590f5936bfff2dd9e0f6d4aa093e8d1e18f48b7c8e0ddfc9"
+    },
+    {
       "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02-zoom.jpg",
       "width": 1902,
       "height": 1800,
@@ -4273,6 +4336,48 @@
       "sha256": "b8b2ba576bb92b8cc9ba49fee368ab53c67e03ea37c0e226f571cd8ec2e104b5"
     },
     {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-02-zoom.jpg",
+      "width": 2224,
+      "height": 3000,
+      "bytes": 711199,
+      "sha256": "8e05f687b77999fc7da2ba4e67eeda204d9142fadacd038ca75824859f6706ba"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-03-zoom.jpg",
+      "width": 1679,
+      "height": 2120,
+      "bytes": 560029,
+      "sha256": "e9f488a726525c5be7166b6441a09bf649734a790bcdf23c3bb988c34856bfe9"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-05-zoom.jpg",
+      "width": 1459,
+      "height": 2441,
+      "bytes": 1377807,
+      "sha256": "1145e80814d430db061bf433ef6e1df54d846b03e81bbf00b06ea4ed1235f70c"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-06-zoom.jpg",
+      "width": 3000,
+      "height": 2873,
+      "bytes": 1977073,
+      "sha256": "403f706fb9961d81dcb6a27e8b84db4154f95f70f96f7acf16b085b44cc00f2f"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-07-zoom.jpg",
+      "width": 1949,
+      "height": 2682,
+      "bytes": 1009843,
+      "sha256": "10f50263c2f2e246b71b5579e22c719bd00f5074c87f81a38a0c1b203562ee39"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-08-zoom.jpg",
+      "width": 1691,
+      "height": 2645,
+      "bytes": 1179152,
+      "sha256": "b24188cdccdfd4b8bc7d0d491743e67f67adc714d86f23f72d7d6f89ece307eb"
+    },
+    {
       "path": "Images/Filippo-Rusuti/filippo-rusuti-01-zoom.jpg",
       "width": 2576,
       "height": 1999,
@@ -4551,6 +4656,34 @@
       "height": 1339,
       "bytes": 555782,
       "sha256": "7694c44c7edf2bed77f4b2721d6b2a7feda81ec3ce11b03932393e24f15c414b"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-08-zoom.jpg",
+      "width": 2260,
+      "height": 2728,
+      "bytes": 898011,
+      "sha256": "ac47ccda0d32ee24ba9e421e2832508ff6159c8b3791756f6c850f5d31feccf6"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-09-zoom.jpg",
+      "width": 3000,
+      "height": 2527,
+      "bytes": 1476607,
+      "sha256": "8b9889c3b1907f25b3b2cb637cc54e48b7e66d7511068bcfb346e1a863f8274d"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-10-zoom.jpg",
+      "width": 3000,
+      "height": 2138,
+      "bytes": 1254138,
+      "sha256": "eb2dd3d62273df4272eaed666f716f97d9466dc410ba757249d4ae2b4207bc90"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-11-zoom.jpg",
+      "width": 1225,
+      "height": 3000,
+      "bytes": 930181,
+      "sha256": "5f6680a42499f54cda05ffedccef1081d2c2431298ed0202dd1330d50435dede"
     },
     {
       "path": "Images/Georgios-Kalliergis/georgios-kalliergis-12-zoom.jpg",
@@ -5419,6 +5552,34 @@
       "height": 2560,
       "bytes": 1064101,
       "sha256": "31347e02f9dd1f21e067360f5d296340ad7d4f22e43d760de6304a99c6f8aae9"
+    },
+    {
+      "path": "Images/Giunta-Pisano/giunta-pisano-05-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1564443,
+      "sha256": "cc8a3fc41f8abddd7bce4146c6f967b29e495d98d36e5412b6da86b8c3ba38a0"
+    },
+    {
+      "path": "Images/Giunta-Pisano/giunta-pisano-06-zoom.jpg",
+      "width": 1588,
+      "height": 2104,
+      "bytes": 957023,
+      "sha256": "ec4546efcc90e579ff488cf9a866e7470466ffe9d0260a0cd761dc8a69b8e8b3"
+    },
+    {
+      "path": "Images/Giunta-Pisano/giunta-pisano-07-zoom.jpg",
+      "width": 2842,
+      "height": 2224,
+      "bytes": 1954306,
+      "sha256": "d4034d1889dbfe4b47bda6531aae263cc3f8fc226f4255bbe2777f1e38d8a7bc"
+    },
+    {
+      "path": "Images/Giunta-Pisano/giunta-pisano-09-zoom.jpg",
+      "width": 2024,
+      "height": 2461,
+      "bytes": 479004,
+      "sha256": "717c0817434cc9844a08b8d75cbfd57aaaaf7500e3effbc20ae35b059e793563"
     },
     {
       "path": "Images/Godescalc-Evangelistary/godescalc-evangelistary-context-ada-gospels-zoom.jpg",
@@ -7850,6 +8011,34 @@
       "sha256": "79e8e33df59676dda1bf28a640e69b21538a65e02c5abb9e9eb7aeb8ed10e626"
     },
     {
+      "path": "Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-02-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 682264,
+      "sha256": "5d0abdf3ad8034ce68a2ed8192885607776e56943042ecc8261297b831957c6b"
+    },
+    {
+      "path": "Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-04-zoom.jpg",
+      "width": 1156,
+      "height": 3000,
+      "bytes": 1373039,
+      "sha256": "9fdd4a02aa4e9866824012869a8b0765863128ed53450540a76669ab8c0bb998"
+    },
+    {
+      "path": "Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-05-zoom.jpg",
+      "width": 1151,
+      "height": 3000,
+      "bytes": 1262211,
+      "sha256": "4dabc9051bca29c05d4a4b29344ad303818e3c16b4b43bd16431dd9edf100318"
+    },
+    {
+      "path": "Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-07-zoom.jpg",
+      "width": 2207,
+      "height": 3000,
+      "bytes": 977235,
+      "sha256": "d88d7444d0581f4d6cb49d5860f0cc01eee0facdd590fdbe8b42e3f399e09fc1"
+    },
+    {
       "path": "Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg",
       "width": 1666,
       "height": 2576,
@@ -8156,6 +8345,34 @@
       "height": 2636,
       "bytes": 1708351,
       "sha256": "3a20e27ce2f6415b6afae6a71c8ff9cda5a9e6fdd63b3479488674ef57266bd8"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-01-zoom.jpg",
+      "width": 1698,
+      "height": 1556,
+      "bytes": 560285,
+      "sha256": "9801e1a8325f489fca487093a6c5c25cad2f287ec70646215bfb410d7ab81672"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-02-zoom.jpg",
+      "width": 1502,
+      "height": 2177,
+      "bytes": 638205,
+      "sha256": "e0c471cbc1ad929742ec7ace290a47c47250c4060936b884d18864b13a15b0c6"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-03-zoom.jpg",
+      "width": 2271,
+      "height": 2704,
+      "bytes": 1542630,
+      "sha256": "f1f46e5a3f8ac2984dfdeddbb672cd556f4755ec725e8ce15385bb341f4a155e"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-04-zoom.jpg",
+      "width": 2033,
+      "height": 3000,
+      "bytes": 1287784,
+      "sha256": "3318f1e1f78cbad45958b90f99c6c11b36707ea2d7c27b86b1f9b561a592553b"
     },
     {
       "path": "Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-01-zoom.jpg",
@@ -9486,6 +9703,27 @@
       "height": 2400,
       "bytes": 492845,
       "sha256": "5fea0519dcc97f86f5be7b6e7909b647883d0992a14d366150d58f0ecf4c9192"
+    },
+    {
+      "path": "Images/Maestro-di-San-Martino/maestro-di-san-martino-01-zoom.jpg",
+      "width": 1471,
+      "height": 1839,
+      "bytes": 1144121,
+      "sha256": "50ce57d4e89121165d6b6523b555210659d56f36fc825f6d9416d71d7d206360"
+    },
+    {
+      "path": "Images/Maestro-di-San-Martino/maestro-di-san-martino-03-zoom.jpg",
+      "width": 2633,
+      "height": 3000,
+      "bytes": 1340919,
+      "sha256": "8a0f312a59638cfe07ab19a017a32d1eeee159583e133553a29fcd8b3306d8d3"
+    },
+    {
+      "path": "Images/Maestro-di-San-Martino/maestro-di-san-martino-05-zoom.jpg",
+      "width": 2400,
+      "height": 1650,
+      "bytes": 644879,
+      "sha256": "b160c9c0bd9b3802a002915bac91011d187d8455a1c1056c808308eb42b5eccc"
     },
     {
       "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-10-zoom.jpg",

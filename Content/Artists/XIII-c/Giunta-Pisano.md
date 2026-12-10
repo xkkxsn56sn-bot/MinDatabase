@@ -188,7 +188,7 @@ Three signed monumental crosses survive, and they constitute the documentary and
 
 <figure>
   <img src="/Images/Giunta-Pisano/giunta-pisano-02.jpg" alt="Painted crucifix by Giunta Pisano, 1230s, showing the dead Christ with closed eyes and gently curved body on a dark cross with gold borders; half-length mourning figures of the Virgin and Saint John in the lateral terminals, a red titulus panel above, and a blessing Christ in a roundel at the summit. Museo della Basilica di Santa Maria degli Angeli, Assisi.">
-  <figcaption>Crucifix of Santa Maria degli Angeli, 1230s, tempera and gold on panel, 174 x 131 cm, Assisi, Museo della Basilica of Santa Maria degli Angeli.</figcaption>
+  <figcaption>Crucifix of Santa Maria degli Angeli, 1230s, tempera and gold on panel, 174 x 131 cm, Assisi, Museo della Basilica of Santa Maria degli Angeli. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano_-_Crucifix_-_WGA09628.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The painted crucifix preserved in the museum of the basilica of Santa Maria degli Angeli, at the foot of Assisi, occupies a singular position in the history of Italian painting: it is, on the prevailing chronology, the earliest surviving cross to bear the name of its maker. The fragmentary signature at the base, reconstructed as
@@ -222,8 +222,8 @@ Seen whole, the crucifix of Santa Maria degli Angeli is best understood as the t
 ### Crucifix of San Ranierino: The Neo-Hellenistic Maturity of the First Signed Master
 
 <figure>
-  <img src="/Images/Giunta-Pisano/giunta-pisano-03.jpg" alt="Painted crucifix by Giunta Pisano, c. 1240-50, showing the dead Christ with closed eyes, his body arched to the left against a dark cross with gold borders; half-length mourning Virgin and Saint John in the lateral terminals, a red INRI tablet above, and a blessing Christ in a roundel at the summit. Museo Nazionale di San Matteo, Pisa.">
-  <figcaption>Crucifix of San Ranierino, c. 1240-50, tempera and gold on panel, 185 x 135 cm, Pisa, Museo Nazionale di San Matteo.</figcaption>
+  <img src="/Images/Giunta-Pisano/giunta-pisano-08.jpg" alt="Painted crucifix by Giunta Pisano, c. 1240-50, showing the dead Christ with closed eyes, his body arched to the left against a dark cross with gold borders; half-length mourning Virgin and Saint John in the lateral terminals, a red INRI tablet above, and a blessing Christ in a roundel at the summit. Museo Nazionale di San Matteo, Pisa.">
+  <figcaption>Crucifix of San Ranierino, c. 1240-50, tempera and gold on panel, 185 x 135 cm, Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_pisano,_crocifisso_di_san_ranieri.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The crucifix known as that of San Ranierino, now in the Museo Nazionale di San Matteo in Pisa, is the only one of Giunta Pisano's three surviving signed crosses to remain in his native city, and it carries the plainest of his signatures:
@@ -251,8 +251,8 @@ Taken whole, the San Ranierino crucifix is the testament of Giunta's maturity an
 ### Crucifix of San Domenico: The Learned Hand and the Monumental Pathos of the Duecento
 
 <figure>
-  <img src="/Images/Giunta-Pisano/giunta-pisano-04.jpg" alt="Monumental painted crucifix by Giunta Pisano, mid-thirteenth century, showing the dead Christ with closed eyes, his body dramatically arched to the left against a dark cross with red and gold patterned borders; a richly ornamented loincloth at his hips, framed half-length figures of the mourning Virgin and Saint John in the lateral terminals. Basilica di San Domenico, Bologna.">
-  <figcaption>Crucifix of San Domenico, 1250-55, tempera and gold on panel, 336 x 285 cm, Bologna, Basilica di San Domenico.</figcaption>
+  <img src="/Images/Giunta-Pisano/giunta-pisano-09.jpg" data-zoom-src="/Images/Giunta-Pisano/giunta-pisano-09-zoom.jpg" alt="Monumental painted crucifix by Giunta Pisano, mid-thirteenth century, showing the dead Christ with closed eyes, his body dramatically arched to the left against a dark cross with red and gold patterned borders; a richly ornamented loincloth at his hips, framed half-length figures of the mourning Virgin and Saint John in the lateral terminals. Basilica di San Domenico, Bologna.">
+  <figcaption>Crucifix of San Domenico, 1250-55, tempera and gold on panel, 336 x 285 cm, Bologna, Basilica di San Domenico. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The crucifix of the basilica of San Domenico in Bologna is the largest, the most famous, and the most consequential of Giunta Pisano's three surviving signed crosses, and it bears the proudest signature in early Italian painting:
@@ -288,8 +288,8 @@ Beyond the four signatures, Giunta's oeuvre is a matter of attribution, and here
 ### Saint Francis and Four Posthumous Miracles: Giunta Pisano or the Master of the Treasury?
 
 <figure>
-  <img src="/Images/Giunta-Pisano/giunta-pisano-05.jpg" alt="Rectangular gold-ground dossal, mid-thirteenth century, attributed to the Master of the Treasury of Saint Francis or to Giunta Pisano, showing Saint Francis standing frontally at the centre in a dark habit, holding a red cross and an open book, flanked by four scenes of his posthumous miracles at his tomb and altar. Museo del Tesoro della Basilica di San Francesco, Assisi.">
-  <figcaption>Master of the Treasury of Saint Francis (a close follower of Giunta Pisano), Saint Francis and Four Posthumous Miracles, 1250-60, tempera and gold on panel, 111.5 × 154.5 cm, Assisi, Museo del Tesoro.</figcaption>
+  <img src="/Images/Giunta-Pisano/giunta-pisano-05.jpg" data-zoom-src="/Images/Giunta-Pisano/giunta-pisano-05-zoom.jpg" alt="Rectangular gold-ground dossal, mid-thirteenth century, attributed to the Master of the Treasury of Saint Francis or to Giunta Pisano, showing Saint Francis standing frontally at the centre in a dark habit, holding a red cross and an open book, flanked by four scenes of his posthumous miracles at his tomb and altar. Museo del Tesoro della Basilica di San Francesco, Assisi.">
+  <figcaption>Master of the Treasury of Saint Francis (a close follower of Giunta Pisano), Saint Francis and Four Posthumous Miracles, 1250-60, tempera and gold on panel, 111.5 × 154.5 cm, Assisi, Museo del Tesoro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frama_AssSC040.JPG">Frama</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The painting is a rectangular dossal of horizontal format in tempera and gold on panel, showing Saint Francis standing rigidly frontal at the centre, displaying the stigmata, holding a red cross and an open book. The open book bears the text of Matthew 19:21 ("If you wish to be perfect, go, sell your possessions and give to the poor… and follow me"), one of the scriptural foundations of the Franciscan Rule.
@@ -348,8 +348,8 @@ The panel is catalogued here as the work of the Master of the Treasury of Saint 
 ### Saint Francis and Four Posthumous Miracles in the Vatican Pinacoteca: The Giuntesque Formula at One Remove
 
 <figure>
-  <img src="/Images/Giunta-Pisano/giunta-pisano-01.jpg" alt="Rectangular gold-ground dossal, thirteenth century, by a follower of Giunta Pisano, showing Saint Francis standing frontally in a dark habit with a red cross and an open book, flanked by four scenes of his posthumous miracles set at his tomb and altar, framed by dark ornamental bands with red lozenges. Pinacoteca Vaticana, Vatican Museums.">
-  <figcaption>Saint Francis of Assisi and four post-mortem miracles. On the left: Healing of the child with the twisted neck; Healing of the cripple Bartolomeo di Narni; on the right: Liberation of the demon; Healing of the crippled Niccolò da Foligno, 1260-70, tempera and gold on poplar panel, 67 x 86.5 cm, Città del Vaticano, Musei Vaticani, inv. MV.40023.0.0.</figcaption>
+  <img src="/Images/Giunta-Pisano/giunta-pisano-07.jpg" data-zoom-src="/Images/Giunta-Pisano/giunta-pisano-07-zoom.jpg" alt="Rectangular gold-ground dossal, thirteenth century, by a follower of Giunta Pisano, showing Saint Francis standing frontally in a dark habit with a red cross and an open book, flanked by four scenes of his posthumous miracles set at his tomb and altar, framed by dark ornamental bands with red lozenges. Pinacoteca Vaticana, Vatican Museums.">
+  <figcaption>Saint Francis of Assisi and four post-mortem miracles. On the left: Healing of the child with the twisted neck; Healing of the cripple Bartolomeo di Narni; on the right: Liberation of the demon; Healing of the crippled Niccolò da Foligno, 1260-70, tempera and gold on poplar panel, 67 x 86.5 cm, Città del Vaticano, Musei Vaticani, inv. MV.40023.0.0. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano._St_Francisc.1260-70._Vatican._Pinacoteca.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The small dossal of Saint Francis with four posthumous miracles in the Vatican Pinacoteca (inv. MV.40023.0.0) is the third and least celebrated member of the family of Franciscan dossals that gathers around the name of Giunta Pisano — alongside the gabled panel of Francis with six miracles in Pisa and the rectangular panel of Francis with four miracles in the Museo del Tesoro at Assisi. Painted in tempera and gold on poplar and measuring only 67 by 86.5 centimetres, it is by a considerable margin the smallest of the three, a work of intimate rather than monumental scale; and it is also the one whose attribution to Giunta himself commands the least support.
@@ -385,8 +385,8 @@ Seen whole, the Vatican dossal is best understood not as a diminished Giunta but
 ### Saint Francis and Six Stories in Pisa: The Gabled Dossal and the Question of Giunta's Narrative Art
 
 <figure>
-  <img src="/Images/Giunta-Pisano/giunta-pisano-06.jpg" alt="Gabled (cuspidate) gold-ground dossal, mid-thirteenth century, attributed to Giunta Pisano, showing Saint Francis standing frontally in a dark habit with a white knotted cord, raising his right hand to display the stigma and holding a red-bound book, two angels beside his head in the gable, flanked by six scenes of miracles at his tomb and altar. Museo Nazionale di San Matteo, Pisa.">
-  <figcaption>St. Francis and Six Stories from his Life, 1250-60, tempera and gold on panel, 155 x 132.5 cm, Pisa, Museo Nazionale di San Matteo.</figcaption>
+  <img src="/Images/Giunta-Pisano/giunta-pisano-06.jpg" data-zoom-src="/Images/Giunta-Pisano/giunta-pisano-06-zoom.jpg" alt="Gabled (cuspidate) gold-ground dossal, mid-thirteenth century, attributed to Giunta Pisano, showing Saint Francis standing frontally in a dark habit with a white knotted cord, raising his right hand to display the stigma and holding a red-bound book, two angels beside his head in the gable, flanked by six scenes of miracles at his tomb and altar. Museo Nazionale di San Matteo, Pisa.">
+  <figcaption>St. Francis and Six Stories from his Life, 1250-60, tempera and gold on panel, 155 x 132.5 cm, Pisa, Museo Nazionale di San Matteo. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano._St._Francisc_and_six_stories_from_his_life._Ca._1250-60._Museo_San_Matteo,_Pisa.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The dossal of Saint Francis with six stories in the Museo Nazionale di San Matteo is the Pisan member of the small family of Franciscan dossals bound to the name of Giunta Pisano, and in several respects it is the head of that family: the largest of the three panels after the Assisi Treasury dossal in surface, the only one of cuspidate form, and the one with the longest attributional pedigree. It comes from the church of San Francesco in Pisa, and its early historiography is entangled with a celebrated ghost: an old Florentine tradition, recorded in Renaissance sources and repeated in both editions of Vasari, spoke of a Saint Francis in San Francesco at Pisa as a work of Cimabue.

@@ -152,8 +152,8 @@ The date and cause of death of Gentile da Rocca are entirely unknown to scholars
 ### The Virgin Mary Enthroned, Nursing the Child
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-01.jpg" alt="The Virgin Mary Enthroned, Nursing the Child">
-  <figcaption>The Virgin Mary Enthroned, Nursing the Child, 1283, tempera on panel, 169 x 145 x 3 cm, Museo nazionale d'Abruzzo, L'Aquila.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-08.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-08-zoom.jpg" alt="The Virgin Mary Enthroned, Nursing the Child">
+  <figcaption>The Virgin Mary Enthroned, Nursing the Child, 1283, tempera on panel, 169 x 145 x 3 cm, Museo nazionale d'Abruzzo, L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gentile_da_rocca,_madonna_del_latte,_1283,_da_s.m._ad_cryptas_a_fossa_(AQ).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work by Gentile da Rocca housed at the National Museum of Abruzzo (MuNDA) in L'Aquila is a wooden tabernacle with two doors—a triptych painted in tempera on wood—originating from the Church of Santa Maria ad Cryptas in Fossa, a hamlet of L'Aquila. It is one of the most valuable examples of medieval Abruzzo painting: it is the artist’s only signed and dated panel, featuring an inscription in red Gothic letters on a gold background that bears the date 1283 and the name Gentile da Rocca, establishing it as a true cornerstone of medieval artistic production.
@@ -175,7 +175,7 @@ The scholar [Lucia Arbace](/scholars.html#arbace-lucia) has observed that Gentil
 
 <figure>
   <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-02.jpg" alt="The Last Supper">
-  <figcaption>The Last Supper, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa.</figcaption>
+  <figcaption>The Last Supper, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa. Image: <a href="https://commons.wikimedia.org/wiki/File:Derni%C3%A8re_C%C3%A8ne_-Gentile_da_Rocca.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Gentile da Rocca’s fresco of the Last Supper in the church of Santa Maria ad Cryptas in Fossa (L’Aquila) is one of the most intense and theologically profound works in the entire pictorial cycle, which dates from between 1264 and 1283. The entire cycle includes Old Testament scenes, the Marian cycle, stories of saints, the cycle of the Months, and eschatological subjects, creating a veritable medieval pictorial encyclopedia spread across the walls of the building’s single nave.
@@ -190,18 +190,18 @@ This Last Supper has been described as “a particularly sad representation”, 
 #### Christ Pantocrator
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-03.jpg" alt="Christ Pantocrator">
-  <figcaption>Christ Pantocrator, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-09.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-09-zoom.jpg" alt="Christ Pantocrator">
+  <figcaption>Christ Pantocrator, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_37.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-At the very center of the composition stands Christ Pantocrator (“Almighty”), seated on a throne facing the viewer, in accordance with the strictest Byzantine iconographic tradition. The Lord wears a green tunic covered by a crimson-purple cloak; in medieval iconography, these colors symbolize human and divine nature, respectively. The golden cruciform nimbus (a cross inscribed within a circle) distinguishes him from all other figures—it is the exclusive sign of Christ’s divinity in medieval painting. His right hand is raised in a gesture of blessing according to the Greek rite, with the index and middle fingers extended and the other fingers curved to form the initials IC XC (Iesus Christus); his left hand likely held the Book of the Gospels, which is no longer legible today due to gaps in the plaster.
+At the very center of the composition stands Christ Pantocrator (“Almighty”), seated on a throne facing the viewer, in accordance with the strictest Byzantine iconographic tradition. The Lord wears a green tunic covered by a crimson-purple cloak; in medieval iconography, these colors symbolize human and divine nature, respectively. The golden cruciform nimbus (a cross inscribed within a circle) distinguishes him from all other figures—it is the exclusive sign of Christ’s divinity in medieval painting. His right hand is raised in a gesture of blessing according to the Greek rite, with the index and middle fingers extended and the other fingers curved to form the initials IC XC (Iesus Christus); his left hand is raised with the palm open.
 
 On either side of Christ are four figures with golden halos, two on each side, in a posture of reverence and adoration. According to sources, to the left of Christ are Saint John the Baptist and Saint Paul, while to the right are Saint Peter and Saint John the Evangelist. Their robes are rendered with linear drapery reminiscent of the classical tradition, but the solemn frontal orientation of the faces, the rigid symmetry, and the two-dimensionality of the figures betray the strong Byzantine-Cassinese influence of Gentile da Rocca’s workshop—a school that, according to Matthiae, was led by artisans associated with the Abbey of Montecassino.
 The gestures of the hands open toward Christ express both presentation and supplication, placing these saints in the role of intercessors before the divine Judge.
 
 The two additional faces—visible but lacking fully discernible bodies—are figures that partially protrude from behind the complete figures, with their heads emerging beyond the shoulders or profiles of their companions. This compositional technique, sometimes called “stirrup figures” or more technically overlapping, is a typically medieval device of Byzantine origin: the painter suggests the presence of a larger group—the heavenly court, angels, or additional saints—without having to paint each figure in full. This is not a technical limitation, but a deliberate iconographic choice: the number of those present exceeds that of the fully depicted figures, alluding to the innumerable multitude of celestial beings.
 
-The curved band at the top of the scene contains three tondos/medallions: the one on the left, with a dark disk, represents the Moon (or a nocturnal celestial body); the one on the right, a second celestial body; while in the center stands a face within a circle, likely Sol (the Sun). The presence of the Sun and Moon in the Pantocrator scene is an ancient iconographic motif, already present in early Christian and Byzantine crucifixions: the two celestial bodies symbolize Christ’s cosmic dominion over all creation—day and night, time and eternity.
+The curved band at the top of the scene contains two tondos/medallions: the one on the left, with a dark disk, represents the Moon (or a nocturnal celestial body); the one on the right, a face within a circle, is likely Sol (the Sun). The presence of the Sun and Moon in the Pantocrator scene is an ancient iconographic motif, already present in early Christian and Byzantine crucifixions: the two celestial bodies symbolize Christ’s cosmic dominion over all creation—day and night, time and eternity.
 
 The Pantocrator is placed in the large lunette that separates the nave from the apse area, a position hierarchically equivalent to the apse in the great Byzantine and Norman basilicas. The style displays that synthesis of Byzantine rigor and local Abruzzese sensibility typical of Gentile da Rocca: the color fields are flat and delimited by bold outlines, but a certain softness in the treatment of the drapery already foreshadows the pre-Gothic openings that characterize the narrative scenes of the same cycle. The polychromy—ochre, minium red, sage green, white—is still perfectly legible and attests to the quality of the craftsmen involved in the project and the durability of the pigments applied dry onto the plaster.
 
@@ -210,8 +210,8 @@ This system was widely used in 13th-century Abruzzo cycles and in Italian painti
 #### The Creation of Adam
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-04.jpg" alt="Creation of Adam">
-  <figcaption>The Creation of Adam, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-10.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-10-zoom.jpg" alt="Creation of Adam">
+  <figcaption>The Creation of Adam, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_39.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the scene of the Creation of Adam, Gentile da Rocca depicts the Creator in the act of shaping or animating the male figure, following the biblical iconographic tradition of the plasma dei, the potter God who shapes man from clay. Here, God retains the same youthful, beardless appearance already seen in the previous cosmogonic scenes—a figurative consistency that the scholar Matthiae interpreted as an expression of the “author’s creative and original spirit.” The depiction of Eve follows immediately, with the female figure extracted from the side of the sleeping Adam, according to the account in the Book of Genesis (Gen 2:21–22), a compositional scheme common to both Western and Eastern medieval painting traditions.
@@ -232,8 +232,8 @@ The codex *Vita et miracula s. Petri Coelestini* explicitly names a "Magister Ge
 ### Madonna and Child known as Madonna di Ambro
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-06.jpg" alt="Madonna and Child known as Madonna di Ambro">
-  <figcaption>Madonna and Child known as Madonna di Ambro, first half of the 13th century, tempera and gold canvas mounted on panel, 179 × 66 × 4.5 cm, Museo nazionale d'Abruzzo, L'Aquila.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-11.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-11-zoom.jpg" alt="Madonna and Child known as Madonna di Ambro">
+  <figcaption>Madonna and Child known as Madonna di Ambro, first half of the 13th century, tempera and gold canvas mounted on panel, 179 × 66 × 4.5 cm, Museo nazionale d'Abruzzo, L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_di_ambito_benedettino,_madonna_de_ambro,_1200-50_ca,_da_s.m._a_grajano,_fontecchio_(AQ)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna di Ambro (or Madonna de Ambro) is one of the most significant medieval icons in Abruzzo. It is housed at the National Museum of Abruzzo (MuNDA) in L'Aquila, dates to the first half of the 13th century, and is traditionally associated with the Umbrian-Abruzzese artistic tradition of the same period as Gentile da Rocca.

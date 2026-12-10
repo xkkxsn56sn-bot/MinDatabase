@@ -161,8 +161,8 @@ The Master's documented activity in two distinct locations within Spoleto itself
 ### The Last Supper and Christ in the Garden of Gethsemane
 
 <figure>
-  <img src="/Images/Maestro-Palazze/image-1.jpg" alt="The Last Supper and Christ in the Garden of Gethsemane">
-  <figcaption>The Last Supper and Christ in the Garden of Gethsemane, 1290-1300, fresco transferred to canvas, 235 x 256 cm, Worcester Art Museum, Worcester, MA.</figcaption>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-01.jpg" data-zoom-src="/Images/Maestro-Palazze/maestro-palazze-01-zoom.jpg" alt="The Last Supper and Christ in the Garden of Gethsemane">
+  <figcaption>The Last Supper and Christ in the Garden of Gethsemane, 1290-1300, fresco transferred to canvas, 235 x 256 cm, Worcester Art Museum, Worcester, MA. Photo: <a href="https://commons.wikimedia.org/wiki/File:Medieval_painting,_Worcester_Art_Museum_-_IMG_7499.JPG">Daderot</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work depicts, within a single narrative panel, The Last Supper and Christ in the Garden of Gethsemane, in a large fresco fragment (approximately 235 × 256 cm) removed from the monastery of Santa Maria inter Angelos near Spoleto and now in the Worcester Art Museum; it is attributed to the Master of the Palazze and dates to around 1300. The painting was part of the Christological cycle intended for the upper oratory of the Poor Clares, where the images served as a visual aid to the liturgy that the nuns could only hear, not see directly.
@@ -203,8 +203,8 @@ The style of the fresco—sharp figures, densely pleated drapery, strong lineari
 ### Crucifixion
 
 <figure>
-  <img src="/Images/Maestro-Palazze/image-2.jpg" alt="Crucifixion">
-  <figcaption>Crucifixion, 1290-1300, fresco transferred to canvas, 294.3 x 203.5 cm, Worcester Art Museum, Worcester, MA.</figcaption>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-02.jpg" data-zoom-src="/Images/Maestro-Palazze/maestro-palazze-02-zoom.jpg" alt="Crucifixion">
+  <figcaption>Crucifixion, 1290-1300, fresco transferred to canvas, 294.3 x 203.5 cm, Worcester Art Museum, Worcester, MA. Photo: <a href="https://commons.wikimedia.org/wiki/File:Medieval_painting,_Worcester_Art_Museum_-_IMG_7500.JPG">Daderot</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Crucifixion is part of the cycle at Santa Maria inter Angelos in Spoleto, and it preserves very well the devotional and narrative character typical of late 13th-century Umbrian painting.
@@ -226,8 +226,8 @@ From a historical-artistic perspective, this Crucifixion is valuable because it 
 ### Madonna and Child with Saints Francis and Clare
 
 <figure>
-  <img src="/Images/Maestro-Palazze/image-3.jpg" alt="Madonna and Child with Saints Francis and Clare">
-  <figcaption>Madonna and Child with Saints Francis and Clare, 1290-1300, fresco transferred to canvas, Museo Nazionale del Ducato di Spoleto, Spoleto.</figcaption>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-03.jpg" data-zoom-src="/Images/Maestro-Palazze/maestro-palazze-03-zoom.jpg" alt="Madonna and Child with Saints Francis and Clare">
+  <figcaption>Madonna and Child with Saints Francis and Clare, 1290-1300, fresco transferred to canvas, Museo Nazionale del Ducato di Spoleto, Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_Palazze._Spoleto.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work is a fragment of a fresco that was detached and transferred to a movable support, dating from the late 13th century. The scene depicts the Virgin and Child at the center, flanked by Saint Francis and Saint Clare, and is one of the most important examples of the decoration of the monastery of Santa Maria inter Angelos, known as “delle Palazze.”
@@ -246,8 +246,8 @@ The work has come down to us in a fragmentary and heavily worn state, with exten
 ### Derision of Christ
 
 <figure>
-  <img src="/Images/Maestro-Palazze/image-4.jpg" alt="Derision of Christ">
-  <figcaption>Derision of Christ, 1290-1300, fresco transferred to canvas, 308 x 189 cm, Museo Nazionale del Ducato di Spoleto, Spoleto.</figcaption>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-04.jpg" data-zoom-src="/Images/Maestro-Palazze/maestro-palazze-04-zoom.jpg" alt="Derision of Christ">
+  <figcaption>Derision of Christ, 1290-1300, fresco transferred to canvas, 308 x 189 cm, Museo Nazionale del Ducato di Spoleto, Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_Palazze._Spoleto_3.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Mocking of Christ is a fresco that has been detached and transferred to canvas, dating from between 1290 and 1300, measuring approximately 308 x 189 cm. It is one of the most eloquent works in the ancient cycle of Santa Maria inter Angelos, as it combines narrative intensity, religious drama, and a style that remains strongly Umbrian and 13th-century in character.
@@ -274,18 +274,17 @@ From a historical-artistic perspective, the painting belongs to an important tra
 
 ### Last Judgment
 
-<figure>
-  <img src="/Images/Maestro-Palazze/image-5.jpg" alt="Last Judgment">
-  <figcaption>Last Judgment, 1290-1300, fresco transferred to canvas, Glencairn Museum, Bryn Athyn, PA.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Last Judgment, 1290-1300, fresco transferred to canvas, Glencairn Museum, Bryn Athyn, PA.
 
 The Last Judgment clearly encapsulates the catechetical and meditative function of the images in the Palazze cycle, transforming the eschatological theme into an orderly, solemn, and highly legible vision. The composition is structured in overlapping registers and built with an almost architectural symmetry.
 
-At the top, Christ the Judge dominates, inscribed within a mandorla, while groups of angels and instruments of the Passion are arranged on either side; at the bottom, the realm of the saved is clearly separated from that of the damned or the excluded, according to an immediate visual logic that is theologically clear. The entire scene seems conceived as a grand cosmic scheme, where each area of space corresponds to a spiritual condition.
+At the top, Christ the Judge dominates, inscribed within a mandorla, while groups of angels and angels sounding trumpets are arranged on either side; at the bottom, the realm of the saved is clearly separated from that of the damned or the excluded, according to an immediate visual logic that is theologically clear. The entire scene seems conceived as a grand cosmic scheme, where each area of space corresponds to a spiritual condition.
 
 Christ is the absolute focal point of the image: he sits facing forward within the mandorla and opens his arms in a gesture that combines authority and welcome. His face is stern but not terrifying; the pose conveys more majesty than terror, consistent with a conception of judgment that emphasizes divine kingship. The mandorla isolates him from the rest of the composition and renders him a timeless presence, situated between heaven and history.
 
-On either side of the mandorla appear angels with the instruments of the Passion, arranged in horizontal sequences that balance the verticality of Christ. This presence links the Last Judgment to Christ’s redemptive death, reminding us that the judge is also the one who suffered for humanity. The reference to the Passion reinforces the image’s liturgical meaning and expands its devotional function.
+On either side of the mandorla appear angels sounding long trumpets, arranged in horizontal sequences that balance the verticality of Christ. Their call announces the resurrection of the dead and the opening of the Judgment, and gives the scene its sense of solemn proclamation.
 
 In the lower left register appears a large female figure with a wide cloak, likely the Virgin or a personification of the triumphant Church, around whom the saved gather. Her monumentality, surpassing that of the other figures, confers upon the group a strong intercessory and protective quality. The open gesture of the cloak and the gathered arrangement of the figures suggest welcome and fulfillment, in contrast to the fate of the damned.
 
@@ -301,16 +300,15 @@ It is precisely this clarity that makes the work particularly effective on a dev
 
 ### Annunciation
 
-<figure>
-  <img src="/Images/Maestro-Palazze/image-6.jpg" alt="Annunciation">
-  <figcaption>Annunciation, 1290-1300, fresco transferred to canvas, Glencairn Museum, Bryn Athyn, PA.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Annunciation, 1290-1300, fresco transferred to canvas, Glencairn Museum, Bryn Athyn, PA.
 
 The Annunciation is a scene of exceptional importance because it ideally concludes the Marian-Christological cycle preserved in part in Spoleto and in part in the United States, capturing a key moment in the Clarian and Franciscan devotion of the ancient monastery.
 
 The scene is constructed with great binary clarity: the Virgin on the left and the announcing angel on the right, separated by an empty space in the middle that becomes the very locus of the mystery. This distance is not a mere formal interval, but the visual sign of the divine’s irruption into history. The composition is therefore essential and frontal, almost liturgical, and allows for an immediate understanding of the episode’s meaning.
 
-Mary is depicted seated, with her head bowed and a hand gesture suggesting listening, humility, and contemplation. Her body does not expand into the space but remains compressed within a firm and measured outline, in accordance with a still-iconic conception of the sacred figure. Her expression is composed and inward-looking: the artist emphasizes not so much theatrical astonishment as spiritual openness to the announcement.
+Mary is depicted standing, with her head bowed and a hand gesture suggesting listening, humility, and contemplation. Her body does not expand into the space but remains compressed within a firm and measured outline, in accordance with a still-iconic conception of the sacred figure. Her expression is composed and inward-looking: the artist emphasizes not so much theatrical astonishment as spiritual openness to the announcement.
 
 The angel on the right appears with an eloquent hand gesture and open wings, which balance the Virgin’s more contemplative presence. His movement introduces dynamism into the scene, yet without disrupting its overall harmony. His features are delicate, almost adolescent, and the color of his robe helps distinguish the messenger’s celestial dimension from Mary’s more stable, earthly form.
 

@@ -232,8 +232,8 @@ The absence of evidence for extensive travel should not, however, be equated wit
 ### Painted Cross (Pisa)
 
 <figure>
-  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-02.jpg" alt="Painted Cross">
-  <figcaption>Painted Cross, c. 1250, tempera on panel, 270 x 200 cm, church of San Martino, Pisa.</figcaption>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-02.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-02-zoom.jpg" alt="Painted Cross">
+  <figcaption>Painted Cross, c. 1250, tempera on panel, 270 x 200 cm, church of San Martino, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_tedice,_crocifisso_di_san_martino,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work is a shaped cross mounted on a wooden frame, constructed from several joined planks and reinforced on the back with horizontal crossbars. The shape features elongated cross arms, a rectangular upper panel, and a narrow lower extension, following the model of monumental Tuscan crucifixes in the Giuntesca tradition. The surface is entirely prepared with plaster and glue, gilded with gold leaf, and then painted in tempera, with extensive use of decorative punching and engraving in the halos and inner frames. The continuous gold background creates an abstract and luminous field that highlights the figures and the small side scenes, emphasizing the image’s liturgical and devotional function.
@@ -249,13 +249,13 @@ The cross, now located in the nave of San Martino, was likely intended for a pro
 ### Painted Cross (Vicopisano)
 
 <figure>
-  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-03.jpg" alt="Painted Cross">
-  <figcaption>Painted Cross, c. 1250, tempera on panel, church of San Giovanni alla Vena, Vicopisano.</figcaption>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-03.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-03-zoom.jpg" alt="Painted Cross">
+  <figcaption>Painted Cross, c. 1250, tempera on panel, church of San Giovanni alla Vena, Vicopisano. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:02_Enrico_di_Tedice,_Croce_dipinta,_meta_del_XIII_secolo,_Vicopisano,_San_Giovanni_alla_Vena.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The support consists of wooden planks joined together to form the typical “T-shaped” silhouette of 13th-century crucifixes: a vertical body with a barely visible base, protruding horizontal arms, and an upper cornice culminating in a circular clipeus. The surface is prepared with plaster and animal glue and painted in tempera, a protein-based binder (egg or animal glue) that allows for light, dry tones, particularly suited to the crisp lines of the Pisan school. Originally, the cross must have been extensively gilded and adorned with geometric or phytomorphic ornamental motifs, now preserved only in fragments along the edges. Its function was liturgical and processional: although not monumental in size, its dimensions allowed for its use in celebrations and rogation processions, as well as its placement on an altar as a focal point of devotion.
 
-Christ’s head is inscribed within a large circular clipeus, an element that lends the figure an almost iconic aura and evokes the Byzantine tradition still very strong in the Tyrrhenian area. Within the clipeus, now heavily eroded, Christ was likely depicted with a cruciform nimbus and probably a crown of thorns, in keeping with the already Gothic sensibility toward suffering; the head, slightly tilted, signaled the transition to the dead Christ and the dramatic pathos introduced by Giunta. Immediately above, in the rectangular cymatium, the tablet of the titulus crucis is recognizable, bearing the customary inscription *IHS NAZARENUS REX IUDEORUM* arranged in multiple lines, painted in red on a dark background. On either side of the cornice, within small panels, figures can be glimpsed seated on thrones or standing, perhaps adoring angels or a small Maiestas Domini, following a pattern well attested in Pisan crucifixes of the time.
+Christ’s head, slightly tilted and framed by a large circular nimbus, signaled the transition to the dead Christ and the dramatic pathos introduced by Giunta. Above the cymatium a circular clipeus, now heavily eroded, completed the cross, an element that evokes the Byzantine tradition still very strong in the Tyrrhenian area. Immediately above, in the rectangular cymatium, the tablet of the titulus crucis is recognizable, bearing the customary inscription *IHS NAZARENUS REX IUDEORUM* arranged in multiple lines, painted in red on a dark background. On either side of the cornice, within small panels, figures can be glimpsed seated on thrones or standing, perhaps adoring angels or a small Maiestas Domini, following a pattern well attested in Pisan crucifixes of the time.
 
 The horizontal arms feature two figurative panels at their ends, now heavily worn, which originally depicted the Sorrowing Virgin on the left and St. John the Evangelist on the right. Of the Virgin, the silhouette of the dark mantle and the gesture of the hand raised to the face, as a sign of grief—a motif taken directly from the Giuntesque tradition—are still discernible; of John, parts of the light-colored robe and the outline of the book, alluding to his Gospel, remain. The relationship between the large figure of the Crucified Christ and the small side panels is balanced in such a way as to focus attention on the center, leaving to the mourners the narrative and emotional role of guiding the faithful’s gaze. The color scheme, though fragmentary, suggests a palette of intense blues and reds, enlivened by touches of white lead on the folds to define the volume of the garments.
 
@@ -266,13 +266,13 @@ The cross of San Giovanni alla Vena, which the *Dizionario Biografico degli Ital
 ### Madonna and Child, Two Angels, and Scenes from the Passion
 
 <figure>
-  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-04.jpg" alt="Madonna and Child, Two Angels, and Scenes from the Passion">
-  <figcaption>Madonna and Child, Two Angels, and Scenes from the Passion, c. 1250, tempera and gold on panel, 110 x 71 cm, Museo Nazionale del Bargello, Florence.</figcaption>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-08.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-08-zoom.jpg" alt="Madonna and Child, Two Angels, and Scenes from the Passion">
+  <figcaption>Madonna and Child, Two Angels, and Scenes from the Passion, c. 1250, tempera and gold on panel, 110 x 71 cm, Museo Nazionale del Bargello, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_tedice,_madonna_col_bambino_in_trono,_due_angeli_e_storie_della_passione,_1250_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the center, Mary sits on a monumental throne, draped in a dark blue cloak edged in red that falls around her body in the rigid, solemn poses typical of the Pisan Byzantine style. The Child, blessing with his right hand, rests on his mother’s left knee, while she solemnly points to him, emphasizing his theological role as Savior. Two angels on either side, in symmetrical positions, watch over the sacred pair: the one on the right in reverence, the one on the left perhaps in adoration, with golden robes and stylized wings that accentuate the sacredness of the image.
 
-Below and on either side of the throne, four episodes from the Passion of Christ unfold, arranged in narrative panels to reinforce the link between the Nativity and Redemption, a common theme in medieval devotion. From right to left (or top to bottom): the Kiss of Judas, the Flagellation, the Carrying of the Cross, and the Lamentation over the Dead Christ, featuring stylized figures with dramatic gestures and vivid colors against a punched-gold background. These scenes, rendered with an emerging Gothic linearity, reflect influences from Lucca and Pisa, showcasing Enrico’s mastery in condensing complex narratives into small spaces.
+On the right side of the throne, four episodes from the Passion of Christ unfold, arranged in narrative panels to reinforce the link between the Nativity and Redemption, a common theme in medieval devotion. From top to bottom: the Kiss of Judas, the Flagellation, the Carrying of the Cross, and the Deposition from the Cross, featuring stylized figures with dramatic gestures and vivid colors against a punched-gold background. These scenes, rendered with an emerging Gothic linearity, reflect influences from Lucca and Pisa, showcasing Enrico’s mastery in condensing complex narratives into small spaces.
 
 The surface is dominated by shaped and punched gold, which creates effects of divine light and illusory depth, while the tempera defines sharp contours and saturated colors (reds, blues, greens), typical of 13th-century Italian panel painting. The Greek inscriptions *MP ΘY* (Mother of God) on the sides of the Virgin’s halo and *IC XC* on the Child confirm the Byzantine iconographic origin, adapted to local tastes with greater narrative emphasis.
 Enrico di Tedice, known for his crucifixes and altarpieces (such as the one at San Giovanni alla Vena in Vicopisano), represents the transition from rigid Byzantinism to narrative Gothic in Tuscany, influenced by the schools of Lucca and Siena. This work, likely intended for an altar or private devotion, exemplifies how the Enthroned Madonna became a vehicle for contemplating the Passion, stimulating popular piety in the 13th century. Its preservation at the Bargello makes it a key reference point for the study of pre-Giottesque painting.
@@ -280,8 +280,8 @@ Enrico di Tedice, known for his crucifixes and altarpieces (such as the one at S
 ### Deposition from the Cross
 
 <figure>
-  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-05.jpg" alt="Deposition from the Cross">
-  <figcaption>Deposition from the Cross, c. 1250, tempera and gold on panel, 57.5 x 35 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-05.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-05-zoom.jpg" alt="Deposition from the Cross">
+  <figcaption>Deposition from the Cross, c. 1250, tempera and gold on panel, 57.5 x 35 cm, Museo Nazionale di San Matteo, Pisa. Image: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_Tedice._Deposizione._1260s,_57,5x35cm,_Muzeo_nazionale_di_San_Matteo,_Pisa.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 At the center of the composition, the lifeless body of Christ dominates, having been taken down from the cross in a moment of intense emotional pathos, typical of the theme of the Deposition within the context of the Passion. Christ is depicted as *Christus patiens*, with his head reclined on his right shoulder, his eyes closed, and his body slightly bent, expressing suffering and death through a pale complexion and realistic anatomical details such as the wounds on his feet (pierced by a single nail, echoing the crosses of Giunta Pisano) and rivulets of blood flowing from his hands and side. On either side, mourning figures—including the Virgin Mary, St. John the Evangelist, and likely Mary of Cleophas or other Marys at the foot of the cross—surround the body, with expressive gestures of grief: hands raised in despair, faces contorted with pain, arranged in a symmetrical rhythm that guides the gaze toward the Savior. This composition derives from the Byzantine tradition as interpreted by the Pisan school, emphasizing the human drama of Christ’s sacrifice.
@@ -294,8 +294,8 @@ This work is part of the rich collection of painted crosses at the Museum of San
 ### Madonna and Child with Two Angels
 
 <figure>
-  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-06.jpg" alt="Madonna and Child with Two Angels">
-  <figcaption>Madonna and Child with Two Angels, c. 1250, fresco, 139 x 115 cm, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-06.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-06-zoom.jpg" alt="Madonna and Child with Two Angels">
+  <figcaption>Madonna and Child with Two Angels, c. 1250, fresco, 139 x 115 cm, Museo Nazionale di San Matteo, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_tedice,_madonna_col_bambino,_1250_ca,_da_s._sebastiano_in_bianchi.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work depicts the Virgin at half length within a lunette, in a frontal and solemn pose, holding the Child on her left arm and pointing to him with her right hand; the Child blesses with his right hand and holds a scroll in his left. Two small half-length angels in the upper corners serve as a heavenly retinue for the mother-son pair. The ICCD catalogue entry identifies the type as the Byzantine Hodegetria, connected with a celebrated icon venerated in Constantinople, adapted here to the Italian context. The figures are stylized in rigid poses, with slow gestures and wide eyes, creating an effect of sacred presence and timelessness that invites devotional contemplation.
@@ -310,8 +310,8 @@ Enrico di Tedice emerges as a key figure in the pre-Cimabue Pisan school of pain
 ### Madonna and Child
 
 <figure>
-  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-07.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, c. 1250, tempera on panel, Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-07.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-07-zoom.jpg" alt="Madonna and Child">
+  <figcaption>Madonna and Child, c. 1250, tempera on panel, Museo Nazionale di San Matteo, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_tedice,_madonna_col_bambino,_1250-1300_ca.,_da_s.michele_in_borgo_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work depicts the Madonna and Child, a classic motif in 13th-century Italian medieval painting, attributed to Enrico di Tedice, a Pisan painter active around the middle of the 13th century. Created around 1250 using tempera on wood, it comes from the church of San Michele in Borgo in Pisa and is now housed in the National Museum of San Matteo. The panel shows evident signs of wear and residual gilding that accentuate its archaic appearance.
