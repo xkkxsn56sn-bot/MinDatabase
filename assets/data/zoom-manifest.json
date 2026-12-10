@@ -213,6 +213,76 @@
       "sha256": "db5390b8c4c2c91a902d10d66806594d76d513b797355d8e3413cbe90ed1c771"
     },
     {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-39-zoom.jpg",
+      "width": 3000,
+      "height": 1772,
+      "bytes": 1115678,
+      "sha256": "6502ae439caa1adb44fedeb215dcdab89c9b50cddcd167a565529ee94a180a32"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-41-zoom.jpg",
+      "width": 2952,
+      "height": 2568,
+      "bytes": 1502666,
+      "sha256": "8618f0619a65a9cd11f2c410262c58dba54d536568c084a026338a65c3d6aecb"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-42-zoom.jpg",
+      "width": 1296,
+      "height": 2168,
+      "bytes": 670184,
+      "sha256": "edccb9e424880749c2f46a93af5314e88825d707888d24d081f6bf2b4b39bf36"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-43-zoom.jpg",
+      "width": 1552,
+      "height": 1972,
+      "bytes": 689674,
+      "sha256": "af04208a95ec32762ade88904108bf8f4a990e4ac705f4d514de43f71193b68a"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-44-zoom.jpg",
+      "width": 1320,
+      "height": 2192,
+      "bytes": 689270,
+      "sha256": "a9e05a99d9474e791e9691ecbaec5157b4112081e7a4ad0fcd6fd82b9c8c8d6c"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-45-zoom.jpg",
+      "width": 1300,
+      "height": 2646,
+      "bytes": 828450,
+      "sha256": "637637737d1fe06c102b3b9a7d388a1cc8eb48babe48f0d19b8a8974cb1bfbe3"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-46-zoom.jpg",
+      "width": 2388,
+      "height": 2244,
+      "bytes": 1030829,
+      "sha256": "ffa3d21e5f9d68e9bea2d6a8d846d068bbe8bd1f409023aa0fb33a22c0fa1cda"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-47-zoom.jpg",
+      "width": 1536,
+      "height": 2000,
+      "bytes": 772296,
+      "sha256": "6b9408c523f6c9336b6e6c4162be70eac4298e7d6d5d4f852a57f3f5984114e6"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-48-zoom.jpg",
+      "width": 1272,
+      "height": 2908,
+      "bytes": 520459,
+      "sha256": "e26eb6c87c4c09b0672ba0ef926034cd84fafba6499bf951beeb8e7b5cc64bd5"
+    },
+    {
+      "path": "Images/Allegretto-Nuzi/allegretto-nuzi-49-zoom.jpg",
+      "width": 2307,
+      "height": 3000,
+      "bytes": 1972356,
+      "sha256": "795f4393796230c2f1c08d5a9ded3c9a9fddb259775c5531cacb6956a974127d"
+    },
+    {
       "path": "Images/Ambrogio-Lorenzetti/ambrogio-lorenzetti-01-zoom.jpg",
       "width": 1629,
       "height": 3000,
@@ -14542,32 +14612,39 @@
       "sha256": "e462a7c8488cd043a02d819dba8c205c0242bac98e9c94c51f87624fefd41db7"
     },
     {
-      "path": "Images/Tino-di-Camaino/tino-di-camaino-23-zoom.jpg",
-      "width": 2370,
-      "height": 3000,
-      "bytes": 1355956,
-      "sha256": "d238d16aaee02eda766c2e82e3e25d16a6be41bf1739356c1c0ed7cce2acabcd"
+      "path": "Images/Tino-di-Camaino/tino-di-camaino-31-zoom.jpg",
+      "width": 1264,
+      "height": 2520,
+      "bytes": 585559,
+      "sha256": "23c1c655e4b5528e08ee350c8e7535cee09846f207181f4af103ef461fb2b9e3"
     },
     {
-      "path": "Images/Tino-di-Camaino/tino-di-camaino-28-zoom.jpg",
-      "width": 1940,
+      "path": "Images/Tino-di-Camaino/tino-di-camaino-32-zoom.jpg",
+      "width": 2440,
       "height": 3000,
-      "bytes": 677365,
-      "sha256": "ddaf76ed17403da7309155b011db257f2ab3025cf5676cd4d9b8dec0f73cd217"
+      "bytes": 1205538,
+      "sha256": "d71db64f119921a336d1247f3b9bcbe42b7e18b0dfda2cfd02a20528edc2eed1"
     },
     {
-      "path": "Images/Tino-di-Camaino/tino-di-camaino-29-zoom.jpg",
-      "width": 1315,
-      "height": 3000,
-      "bytes": 1006603,
-      "sha256": "91c3e103023081784e7e9b6dc5b13b334beee139ecff7a068d1ded5f7f1cea42"
+      "path": "Images/Tino-di-Camaino/tino-di-camaino-33-zoom.jpg",
+      "width": 1272,
+      "height": 2723,
+      "bytes": 463939,
+      "sha256": "c2621cf31f5941e464891f53977ef0563990e99ed84c996b38b36743a9a9e3fe"
     },
     {
-      "path": "Images/Tino-di-Camaino/tino-di-camaino-30-zoom.jpg",
-      "width": 2700,
-      "height": 1579,
-      "bytes": 549269,
-      "sha256": "cd5960f0c4ae47fc4560ecdd88e5d9e810795ac1357f9b2b80bfc72f4cc8def5"
+      "path": "Images/Tino-di-Camaino/tino-di-camaino-34-zoom.jpg",
+      "width": 930,
+      "height": 2748,
+      "bytes": 442088,
+      "sha256": "c97da445810117702de3e950052842702e1e28484b92898039b4655eaab3261d"
+    },
+    {
+      "path": "Images/Tino-di-Camaino/tino-di-camaino-35-zoom.jpg",
+      "width": 1599,
+      "height": 3000,
+      "bytes": 1030670,
+      "sha256": "69a4f46935c1644ef5642482117a1226f196fde341d307a4d4e5f1a155fe6beb"
     },
     {
       "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-01-zoom.jpg",
