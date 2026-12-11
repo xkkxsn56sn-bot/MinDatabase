@@ -151,10 +151,9 @@ In modern historiography, especially after Bologna’s 1969 study and subsequent
 
 ## Major works and iconography
 
-<figure>
-  <img src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-05.jpg" alt="Madonna and Child between Saints Francis and Clare">
-  <figcaption>Madonna and Child between Saints Francis and Clare, 1345, tempera and gold on panel, church of Santa Chiara, Naples.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Madonna and Child between Saints Francis and Clare, 1345. Tempera and gold on panel. Naples, church of Santa Chiara.
 
 The panel has a typically Gothic lunette shape, with a pure gold background that envelops the three figures in an aura of solemn sacredness. Dominating the center is the crowned Madonna, dressed in a dark—almost bluish-black—mantle, worn by time, which recalls the iconographic tradition of the Virgin in Majesty. She holds the Baby Jesus on her left arm, dressed in a bright orange-red robe, a color traditionally associated with divinity and royalty in 14th-century iconography. The Child is depicted frontally, with a solemn, almost adult expression, in accordance with the medieval convention that favored the depiction of Christ as Puer Senex rather than as a naturalistic infant.
 
@@ -163,8 +162,8 @@ On the left stands Saint Clare of Assisi, founder of the Order of Poor Clares, r
 Inscriptions in Gothic script, probably dedications or liturgical invocations, a recurring element in 14th-century Franciscan devotional panels, are still partially legible on the gold background. The composition is strictly symmetrical, with the figures of the saints arranged symmetrically with respect to the central axis of the Madonna, creating a formal balance that betrays the influence of the Giotto tradition.
 
 <figure>
-  <img src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-02.jpg" alt="Ottana polyptych depicting Saints Francis and Nicholas and their respective stories">
-  <figcaption>Ottana polyptych depicting Saints Francis and Nicholas and their respective stories, 1339-44, tempera and gold on wooden panel, 172 x 229 cm, church of San Nicola, Ottana, Nuoro.</figcaption>
+  <img src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-02.jpg" data-zoom-src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-02-zoom.jpg" alt="Ottana polyptych depicting Saints Francis and Nicholas and their respective stories">
+  <figcaption>Ottana polyptych depicting Saints Francis and Nicholas and their respective stories, 1339-44, tempera and gold on wooden panel, 172 x 229 cm, church of San Nicola, Ottana, Nuoro. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_tempere_francescane,_polittico_di_ottana_con_i_ss._francesco,_nicola_e_storie_rispettive,_1339-44,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The polyptych of San Nicola at Ottana (Nuoro), often called the "Pala di Ottana", is widely regarded as the capital work of the Maestro delle Tempere Francescane and as one of the most important fourteenth-century panel paintings in Sardinia. 
@@ -187,8 +186,8 @@ The settings alternate between urban architectural spaces—with well-defined Go
 The Ottana Altarpiece is the first certain document of a Sardinian court commission directed towards continental artistic offerings. It testifies to the vitality of the Mediterranean circuits that connected Barcelona, Naples, and Sardinia in the 14th century, and confirms the strategic role of the Franciscan order as a vector of cultural and artistic models updated towards the island periphery. The work is preserved in the former Romanesque cathedral of San Nicola in Ottana (Nuoro, Sardinia), consecrated in 1160, and is still today the absolute jewel of that building.
 
 <figure>
-  <img src="/Images/Maestro-delle-Tempere-Francescane/image.jpg" alt="Madonna and Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity (triptych)">
-  <figcaption>Madonna and Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity (triptych), second quarter of the 14th century, tempera on wooden panel, 138 x 149 cm, Museo Diocesano Tursi-Lagonegro.</figcaption>
+  <img src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-06.jpg" data-zoom-src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-06-zoom.jpg" alt="Madonna and Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity (triptych)">
+  <figcaption>Madonna and Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity (triptych), second quarter of the 14th century, tempera on wooden panel, 138 x 149 cm, Museo Diocesano Tursi-Lagonegro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_tempere_francescane,_madonna_col_bambino_tra_i_ss._giovanni_battista_ed_evangelista,_1350_ca.,_dall%27episcopio_di_tursi_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The triptych "Madonna with Child, Saint John the Baptist, Saint John the Evangelist, Annunciation, Trinity", originally in the chapel of the icon in the church of San Nicola at Colobraro and now in the Museo Diocesano of Tursi-Lagonegro, ranks among the most important medieval works in Basilicata.
@@ -200,18 +199,15 @@ The cornice above the central panel bears a representation of the Holy Trinity, 
 The right door presents Saint John the Evangelist once more, this time in his conventional youthful guise, holding the Gospel firmly in his hands. Above him is the Virgin of the Annunciation, whose scene is completed by the saluting Archangel Gabriel on the facing door, according to the Beni Culturali catalogue entry. The left door, in its lower register, portrays the Forerunner, Saint John the Baptist, or Prodromos, standing in a wilderness from which sparse plants and delicate twigs spring forth. At his feet, prominently painted, lies an axe: a direct allusion to the Baptist's own words as recorded in Matthew 3:10, "the axe is already laid at the root of the trees."
 
 <figure>
-  <img src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-03.jpg" alt="Madonna of Humility with Saint Dominic and a donor">
-  <figcaption>Madonna of Humility with Saint Dominic and a donor, c. 1330-55, tempera on wooden panel, Museo Nazionale di Capodimonte, Naples.</figcaption>
+  <img src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-03.jpg" data-zoom-src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-03-zoom.jpg" alt="Madonna of Humility with Saint Dominic and a donor">
+  <figcaption>Madonna of Humility with Saint Dominic and a donor, c. 1330-55, tempera on wooden panel, Museo Nazionale di Capodimonte, Naples. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_dell%27Umilt%C3%A0_con_san_Domenico_e_donatore,_Maestro_delle_Tempere_francescane_001.jpg">Mentnafunangann</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Capodimonte panel is compositionally notable for the striking contrast in scale between its secondary figures. Saint Dominic, the founder of the Order of Preachers and an obvious reference to Dominican patronage, is rendered in a significantly larger scale than the donor, who kneels at the edge of the composition in a posture of supplication. This hierarchical scaling (scala gerarchica) was a conventional device in medieval devotional painting, subordinating the mortal patron visually to the sacred figures while still asserting his presence and piety before the Virgin. The donor's diminutive size effectively communicates his spiritual unworthiness and dependence on Dominic's intercession.
 
 The prominent role of Saint Dominic as intercessor strongly suggests this panel was either commissioned by a Dominican institution or by a lay confraternity with close ties to the Order of Preachers. In 14th-century devotional practice, the donor's image embedded within the sacred scene was not mere vanity: it was a perpetual visual prayer, ensuring that the patron's soul would be continually interceded for before the Virgin. The Madonna dell'Umiltà type was particularly favored by Dominican patrons, as the theme of holy humility aligned directly with the spiritual charism of the order. Naples, with its powerful Dominican presence centered on San Domenico Maggiore, was fertile ground for this iconographic tradition.
 
-<figure>
-  <img src="/Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-04.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, c. 1330-50, tempera on wooden panel, 37 x 20 cm, Private collection.</figcaption>
-</figure>
+Madonna and Child, c. 1330–50. Tempera on panel, 37 × 20 cm. Private collection.
 
 This remarkable panel painting on wood is organized into two distinct zones. The lower register presents a Madonna and Child set against a vivid blue ground enriched with gilded Angevin lilies, while the upper section depicts the Virgin Annunciate — identifiable by the lectern bearing an open book, her hands folded across her chest, and the descending dove of the Holy Spirit. This upper scene strongly suggests that the panel originally formed one half of a diptych, its counterpart presumably showing the Archangel Gabriel delivering the Annunciation.
 

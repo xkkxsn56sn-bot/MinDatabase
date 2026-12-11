@@ -172,8 +172,8 @@ The death of Francesco Traini is not documented. The last notice of him is of 3 
 ### Saint Dominic Altarpiece
 
 <figure>
-  <img src="/Images/Francesco-Traini/francesco-traini-01.jpg" alt="Saint Dominic Altarpiece">
-  <figcaption>Saint Dominic Altarpiece, 1344-45, tempera and gold on panel, Central panel: 175 × 74 cm; each wing: 163 × 93 cm (ensemble: 175 × 260 cm), Museo Nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Francesco-Traini/francesco-traini-01.jpg" data-zoom-src="/Images/Francesco-Traini/francesco-traini-01-zoom.jpg" alt="Saint Dominic Altarpiece">
+  <figcaption>Saint Dominic Altarpiece, 1344-45, tempera and gold on panel, Central panel: 175 × 74 cm; each wing: 163 × 93 cm (ensemble: 175 × 260 cm), Museo Nazionale di San Matteo, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Francesco_di_traino,_san_domenico_e_sue_storie,_1344-45,_da_s._caterina_a_pisa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is the only signed and documented work by Traini, and the anchor around which his entire catalogue has been constructed. The Dizionario Biografico (s.v. *Traini, Francesco*, 2019) records him as a Pisan painter with notices from 1315 to 1348, and describes the polyptych with St Dominic and stories of the saint, painted for Santa Caterina, as his only certain work (signed and documented, 1344–45). The base inscription reads, in substance:
@@ -219,8 +219,8 @@ The polyptych shows a stylistic unevenness that criticism has noted. The Diziona
 ### Madonna and Child with Saint Anne (attr.)
 
 <figure>
-  <img src="/Images/Francesco-Traini/francesco-traini-02.jpg" alt="Madonna and Child with Saint Anne">
-  <figcaption>Madonna and Child with Saint Anne, 1340-45, tempera on panel, 84.9 × 56 cm (frame 101.3 × 76.5 × 14.6 cm), Princeton University Art Museum, Princeton.</figcaption>
+  <img src="/Images/Francesco-Traini/francesco-traini-02.jpg" data-zoom-src="/Images/Francesco-Traini/francesco-traini-02-zoom.jpg" alt="Madonna and Child with Saint Anne">
+  <figcaption>Madonna and Child with Saint Anne, 1340-45, tempera on panel, 84.9 × 56 cm (frame 101.3 × 76.5 × 14.6 cm), Princeton University Art Museum, Princeton. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_Saint_Anne,_by_Francesco_Traini,_Italian,_1340-1345,_tempera_on_wood_panel,_pastiglia_-_Princeton_University_Art_Museum_-_DSC06644.jpg">Daderot</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is not an autonomous devotional picture but the central panel of a dismembered polyptych. Princeton's record states that the original location has recently been identified as a Benedictine convent church dedicated to Saint Paul the Hermit at Pugnano, near Pisa, and that an eighteenth-century description written before the dismemberment permits a partial reconstruction: half-length figures of Saint Gregory the Great (location unknown) and Saint Paul (Musée des Beaux-Arts, Nancy) were among the four panels flanking the centre, while a Saint Benedict and a Saint Michael (Nationalmuseum, Stockholm) stood on the upper tier. According to the Dizionario Biografico the polyptych was reconstructed by [Joseph Polzer](/scholars.html#polzer-joseph) (1971), and its provenance from San Paolo a Pugnano was traced by Linda Pisani, "Un nuovo polittico di Francesco Traini: provenienza, ricostruzione, cronologia e ricezione," *Nuovi Studi* 13 (2007), pp. 7–14 — cited by Princeton in note 1 of the provenance.
@@ -244,8 +244,8 @@ For the punch-work, the reference is [Erling Skaug](/scholars.html#skaug-erling)
 ### The Virgin and Child (attr.)
 
 <figure>
-  <img src="/Images/Francesco-Traini/francesco-traini-03.jpg" alt="The Virgin and Child">
-  <figcaption>The Virgin and Child, c. 1345, tempera and gold on panel, 48 x 42 cm, Museo Nacional del Prado, Madrid.</figcaption>
+  <img src="/Images/Francesco-Traini/francesco-traini-03.jpg" data-zoom-src="/Images/Francesco-Traini/francesco-traini-03-zoom.jpg" alt="The Virgin and Child">
+  <figcaption>The Virgin and Child, c. 1345, tempera and gold on panel, 48 x 42 cm, Museo Nacional del Prado, Madrid. Image: <a href="https://commons.wikimedia.org/wiki/File:Francesco_Traini,_Madonna_and_Child,_1345,_Prado,_Madrid.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 A small, nearly square panel with an engaged cusped Gothic arch in gilded gesso relief springing across the top, its spandrels gilded and now heavily abraded; the bare wood shows along the left and right edges, and the whole surface carries a dense craquelure. The Prado's reading is that the small size, particularly suited to private devotion, reflects the growth of the cult of the Virgin. That is sound as far as it goes, but the possibility remains open that the panel functioned as the centre of a small portable ensemble rather than as a free-standing image; the relief arch is exactly the kind of element that survives from a dismantled micro-architecture, and the condition of the edges is consistent with a panel separated from something. The Prado record makes no claim either way, so this should be flagged as an open question rather than asserted.
@@ -267,8 +267,8 @@ This is Matthew 11:28 — "Come to me, all you who labour and are burdened, and 
 ### The Virgin and Child (attr.?)
 
 <figure>
-  <img src="/Images/Francesco-Traini/francesco-traini-04.jpg" alt="The Virgin and Child">
-  <figcaption>The Virgin and Child, c. 1325, tempera and gold on panel, 63.5 x 51.5 x 3 cm (with microclimate frame: 66.8 x 60.5 cm), Louvre Abu Dhabi.</figcaption>
+  <img src="/Images/Francesco-Traini/francesco-traini-04.jpg" data-zoom-src="/Images/Francesco-Traini/francesco-traini-04-zoom.jpg" alt="The Virgin and Child">
+  <figcaption>The Virgin and Child, c. 1325, tempera and gold on panel, 63.5 x 51.5 x 3 cm (with microclimate frame: 66.8 x 60.5 cm), Louvre Abu Dhabi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Francesco_traini,_madonna_col_bambino,_pisa_1325_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Louvre Abu Dhabi states plainly that this was painted as a panel of a now dismantled polyptych — not, as with the Prado picture, an image made for private devotion. That is legible in the object itself. Across the top runs a moulded, gilded engaged arch, with a trefoiled inner profile incised into the gold at the left, and the spandrels filled with pastiglia rinceaux — scrolling foliage in raised gesso, gilded. The upper edge shows a broad band of exposed raw wood where the gilded moulding or an original batten has been lost, and the metal fittings visible at top centre and lower left are modern museum mounts. The panel has been separated from its structure and its lateral compartments, and nothing is currently known — or at least published on the museum's record — about what those were.

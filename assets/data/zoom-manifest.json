@@ -129,6 +129,27 @@
       "sha256": "304cece446c168d8a786a2ab4eaebe6857c25663f098fc4c95deae4ec637d38d"
     },
     {
+      "path": "Images/Agostino-di-Giovanni/agostino-di-giovanni-01-zoom.jpg",
+      "width": 1912,
+      "height": 3000,
+      "bytes": 490237,
+      "sha256": "67ff76303d0dda555407ff3a9fe00cb3a941e7dc9c39dc5b7459417988069a55"
+    },
+    {
+      "path": "Images/Agostino-di-Giovanni/agostino-di-giovanni-02-zoom.jpg",
+      "width": 1106,
+      "height": 3000,
+      "bytes": 534580,
+      "sha256": "b4f577a0b7c50a418ad49a3bf4f26e9e0b6d247289dd6ec8e4808b375b84064c"
+    },
+    {
+      "path": "Images/Agostino-di-Giovanni/agostino-di-giovanni-07-zoom.jpg",
+      "width": 1488,
+      "height": 3000,
+      "bytes": 922740,
+      "sha256": "c4481e3ff9634f83bb25432ebbdc1781576919f29a15f1912bdf9ad23f0e05da"
+    },
+    {
       "path": "Images/Alberto-Sozio/alberto-sozio-04-zoom.jpg",
       "width": 1833,
       "height": 896,
@@ -4770,6 +4791,34 @@
       "sha256": "5895a5f903e8c515b8230f0001368cb30d20b54ef73cd3494efee7ba82aa593f"
     },
     {
+      "path": "Images/Francesco-Traini/francesco-traini-01-zoom.jpg",
+      "width": 3000,
+      "height": 2558,
+      "bytes": 1413517,
+      "sha256": "0ac88066bf2975fea88da25c557191b9bfd01869aefbf73ab566c9ab5c79fb84"
+    },
+    {
+      "path": "Images/Francesco-Traini/francesco-traini-02-zoom.jpg",
+      "width": 1991,
+      "height": 3000,
+      "bytes": 1408687,
+      "sha256": "74bcc63ca28dc9893bc8f7b1c6241c2288f268449ce653fdf3da501ec383ba0e"
+    },
+    {
+      "path": "Images/Francesco-Traini/francesco-traini-03-zoom.jpg",
+      "width": 2340,
+      "height": 2667,
+      "bytes": 2500027,
+      "sha256": "65c724a91f7c2b8b3f9b596e4cd56725a8558db76a6db9d4b119acdd907315f6"
+    },
+    {
+      "path": "Images/Francesco-Traini/francesco-traini-04-zoom.jpg",
+      "width": 2381,
+      "height": 3000,
+      "bytes": 1597735,
+      "sha256": "79947f25931e08d64247bd83a0ca1293509a12c098fec4369d4481e139e74dfb"
+    },
+    {
       "path": "Images/Francescuccio-Ghissi/francescuccio-ghissi-05-zoom.jpg",
       "width": 2424,
       "height": 2988,
@@ -5860,6 +5909,34 @@
       "height": 2160,
       "bytes": 1029585,
       "sha256": "91f4145fee07d3c0812c0f31ae2acfa8d455b5cf266754fbfcdbcf800ab6d96f"
+    },
+    {
+      "path": "Images/Giuliano-da-Rimini/giuliano-da-rimini-01-zoom.jpg",
+      "width": 2883,
+      "height": 2685,
+      "bytes": 1485774,
+      "sha256": "372e41b52f90381794ade5d862403d1c6c767d5f81100036051278a622d764f7"
+    },
+    {
+      "path": "Images/Giuliano-da-Rimini/giuliano-da-rimini-02-zoom.jpg",
+      "width": 2996,
+      "height": 1995,
+      "bytes": 1603269,
+      "sha256": "fc50384e6766b1904d12c79f1cd208b37e175c30483e05faeac98af75abd9639"
+    },
+    {
+      "path": "Images/Giuliano-da-Rimini/giuliano-da-rimini-03-zoom.jpg",
+      "width": 1998,
+      "height": 1089,
+      "bytes": 714064,
+      "sha256": "19a75d4d9992c5512861d09f87e8ab7914f5aafae50106952353a9f47b56de91"
+    },
+    {
+      "path": "Images/Giuliano-da-Rimini/giuliano-da-rimini-04-zoom.jpg",
+      "width": 3000,
+      "height": 2351,
+      "bytes": 1476536,
+      "sha256": "29500dec9abcfffb0c45b6135ed5e83038e1dece7bb47027d0c52361ec8693de"
     },
     {
       "path": "Images/Giunta-Pisano/giunta-pisano-05-zoom.jpg",
@@ -8298,6 +8375,13 @@
       "sha256": "79e8e33df59676dda1bf28a640e69b21538a65e02c5abb9e9eb7aeb8ed10e626"
     },
     {
+      "path": "Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-05-zoom.jpg",
+      "width": 1455,
+      "height": 1629,
+      "bytes": 370429,
+      "sha256": "643c494f564fe3c7f92e48d767a1d5cbec9f2a7f0bded0f9a53c94f888076cb5"
+    },
+    {
       "path": "Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-02-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -8982,6 +9066,20 @@
       "height": 3000,
       "bytes": 1394669,
       "sha256": "817064ccb28342d5d5dc245aba5169258c7747dd31a9bd769eaab73d6319147c"
+    },
+    {
+      "path": "Images/Maestro-del-Dittico-Sterbini/maestro-del-dittico-sterbini-03-zoom.jpg",
+      "width": 1990,
+      "height": 1047,
+      "bytes": 452950,
+      "sha256": "fc2fa77df385b7994776b011cf31b65b939ab91d0dba521cab8489deb89cc218"
+    },
+    {
+      "path": "Images/Maestro-del-Dittico-Sterbini/maestro-del-dittico-sterbini-06-zoom.jpg",
+      "width": 2752,
+      "height": 1620,
+      "bytes": 812340,
+      "sha256": "6c1799ee389e364337e11816870d2acb9397e6b2c4170ecaca7e785196d5ed29"
     },
     {
       "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-10-zoom.jpg",
@@ -9803,11 +9901,53 @@
       "sha256": "e54851f25274e447992b1d027f5dca288f0c33b41276376b3d236ab1d2830036"
     },
     {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-02-zoom.jpg",
+      "width": 2160,
+      "height": 1976,
+      "bytes": 804159,
+      "sha256": "e26a02427ff73ad116477c57b4b5dfd724d54ca7bc039b60b8f71b403dc52f33"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-03-zoom.jpg",
+      "width": 1732,
+      "height": 1824,
+      "bytes": 931143,
+      "sha256": "aaba4edb122b5467112ff20f06e2ae82e28ae19f8f90659bbda023e91674269e"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-06-zoom.jpg",
+      "width": 3000,
+      "height": 2648,
+      "bytes": 1648652,
+      "sha256": "85faf7fcaf39d5998857879e500b2646953fe3d2fc1541e272e5cbc5ce500eee"
+    },
+    {
       "path": "Images/Maestro-di-Campodonico/maestro-di-campodonico-09-zoom.jpg",
       "width": 3000,
       "height": 1720,
       "bytes": 1111053,
       "sha256": "b728c66fa160973f059b5321c28a108156d0d9dc12ad7b47123e196c22c80855"
+    },
+    {
+      "path": "Images/Maestro-di-Cesi/maestro-di-cesi-06-zoom.jpg",
+      "width": 2904,
+      "height": 3000,
+      "bytes": 1689333,
+      "sha256": "7bb1b442dca3c29c553d2e4ac4895866676957f6ba25a15d8e62b1e3c7f14bd3"
+    },
+    {
+      "path": "Images/Maestro-di-Cesi/maestro-di-cesi-07-zoom.jpg",
+      "width": 1935,
+      "height": 2050,
+      "bytes": 1018310,
+      "sha256": "baa6239f59ef284f913b67a317638e235d3fd6eca546a03a460342c9079bd87a"
+    },
+    {
+      "path": "Images/Maestro-di-Cesi/maestro-di-cesi-08-zoom.jpg",
+      "width": 1840,
+      "height": 2800,
+      "bytes": 982822,
+      "sha256": "a4842adb1bab66d582bd158c15e1c8eaabf006a3afdc208a4ed03cc9322fd1ef"
     },
     {
       "path": "Images/Maestro-di-Faenza/maestro-di-faenza-05-zoom.jpg",

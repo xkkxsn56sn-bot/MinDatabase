@@ -175,21 +175,13 @@ The two scholars who most extended Previtali's edifice were Corrado Fratini and 
 
 ### Crucifix
 
-<figure>
-  <img src="/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-01.jpg" alt="Crucifix">
-  <figcaption>Crucifix, 1324–32, carved and polychromed wood, from the collegiate church of Santa Maria, Visso; Museo civico diocesano, Visso.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 This monumental *Christus patiens* belongs to the small but coherent group of carved crucifixes produced in the Spoletan orbit during the second quarter of the fourteenth century, and it is from this work that its anonymous author takes his conventional name. Christ is shown dead upon the cross, the head fallen onto the right shoulder, the eyes closed, the body suspended in a shallow curve from the outstretched arms — an image conceived less as an anatomical study of suffering than as an object of contemplative devotion, calibrated for the liturgical space of a rural collegiate church and for the affective piety of the communities of the upper Nera valley.
 
 The sculptural language is distinctive and has been described with some precision in the critical literature. Giovanni Previtali, who first isolated the group, drew attention to its deliberate refusal of monumental scale and to a modelling that is enveloping, soft and convex — a surface worked without deep hollows, sharp undercutting or violent contrasts of light and shade. The result is a body defined by continuous, rounded volumes rather than by incisive carving: the ribcage is indicated more than dissected, the abdomen swells gently, and the loincloth falls in broad, unagitated folds. Previtali explicitly compared this handling to the softly modelled, French-inflected Marian statues gathered under the name of the Master of the Madonna of Spoleto Cathedral, and it is within that stylistic constellation — Spoleto, Fossa, Scurcola Marsicana — that the Visso Crucifix must be situated.
 
 Decisive for the character of the work is the fact that carving and painting are not successive and independent operations but complementary phases of a single creative process. As in the polychrome Madonnas of the same milieu, the gesso preparation smooths and softens the carved form, while the pictorial surface — flesh tones, blood, the chromatic and possibly metallic treatment of the perizoma — completes the modelling rather than merely covering it. The image therefore stands at the intersection of two disciplines that modern connoisseurship has habitually separated, and it is precisely this integration that has driven the attributional debate around it.
-
-<figure>
-  <img src="/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-02.jpg" alt="Crucifix">
-  <figcaption>Crucifix (cropped).</figcaption>
-</figure>
 
 That debate turns on a question of identity. Corrado Fratini, noting the striking homogeneity between the painted surface of the Visso Crucifix and the pictorial idiom of the painted Cross of Trevi, proposed identifying the Master of the Visso Crucifix with the Master of the Cross of Trevi — a single artistic personality operating with what he termed an "operative bivalence" across sculpture and panel painting. Alessandro Delpriori has taken up and developed this proposal in *La scuola di Spoleto* (2015), where the Visso Crucifix is examined at length. [Cristiana Pasqualetti](/scholars.html#pasqualetti-cristiana), while accepting the evidence of homogeneity, has argued that the phenomenon is better explained by the concept of a *polyvalent workshop* than by the fusion of two conventional names into one artist — a distinction of real methodological consequence, since it displaces the question from individual authorship to the organisation of labour in Appenninic workshops of the period.
 
@@ -201,12 +193,9 @@ The catalogue of the Master of the Cross of Visso is small, entirely unsigned, a
 
 ### The Crucifix of San Salvatore a Campi
 
-<figure>
-  <img src="/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-03.jpg" alt="The Crucifix of San Salvatore a Campi">
-  <figcaption>The Crucifix of San Salvatore a Campi, 1330-40, carved and polychromed wood (corpus); tempera on panel (painted terminal tablets), from the church of San Salvatore, Campi di Norcia; Museo Diocesano, Spoleto.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
-This crucifix belongs to the coherent group of carved *Christus patiens* figures produced in the Spoletan orbit during the second quarter of the fourteenth century and gathered by criticism under the conventional name of the Master of the Visso Crucifix — a nucleus that comprises, alongside the eponymous work at Visso, the crucifixes of San Domenico in Spoleto, of Preci, and this one from San Salvatore at Campi. Displayed against a dark ground, the sculpture retains an unusual completeness: the three-dimensional carved body of the dead Christ is set upon a cross whose polylobed terminals preserve their painted decoration, so that the object stands materially at the intersection of the two techniques — carving and panel painting — whose interdependence is the central problem of this workshop.
+This crucifix belongs to the coherent group of carved *Christus patiens* figures produced in the Spoletan orbit during the second quarter of the fourteenth century and gathered by criticism under the conventional name of the Master of the Visso Crucifix — a nucleus that comprises, alongside the eponymous work at Visso, the crucifixes of San Domenico in Spoleto, of Preci, and this one from San Salvatore at Campi. The sculpture retains an unusual completeness: the three-dimensional carved body of the dead Christ is set upon a cross whose polylobed terminals preserve their painted decoration, so that the object stands materially at the intersection of the two techniques — carving and panel painting — whose interdependence is the central problem of this workshop.
 
 The corpus itself exemplifies the sculptural language first characterised by Giovanni Previtali: a modelling that is soft, enveloping and convex, worked without deep hollows, sharp undercutting or violent chiaroscuro. The dead Christ hangs in a shallow, quiet curve, the head fallen onto the right shoulder, the eyes closed, the ribcage indicated rather than dissected, the abdomen gently swelling. The perizoma falls across the hips in broad, calligraphically ordered folds, its white surface catching the light against the darker flesh — a passage in which the painted finish completes the carved form rather than merely covering it. Thin runnels of blood at the side wound and along the arms are painted, not carved; here again the pictorial layer is doing descriptive work that the chisel has deliberately left understated. The overall effect is grave and tender rather than dramatic, calibrated for the affective, contemplative piety of a rural community in the upper Nera valley and for the modest scale of a Benedictine pieve.
 
@@ -219,11 +208,11 @@ The work's later history is bound up with the fragility of its region. Removed f
 ### The Crucifix of San Domenico, Spoleto
 
 <figure>
-  <img src="/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-04.jpg" alt="The Crucifix of San Domenico, Spoleto: carved and painted figure of the dead Christ, without its cross">
-  <figcaption>The Crucifix of San Domenico, 1330-40, carved and polychromed wood (corpus), church of San Domenico, Spoleto.</figcaption>
+  <img src="/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-05.jpg" data-zoom-src="/Images/Maestro-Croce-di-Visso/maestro-croce-di-visso-05-zoom.jpg" alt="The Crucifix of San Domenico, Spoleto: carved and painted figure of the dead Christ, on a modern cross">
+  <figcaption>The Crucifix of San Domenico, 1330-40, carved and polychromed wood (corpus), church of San Domenico, Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:03_Cappella_di_sinistra.jpg">Silvio sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This crucifix is one of the small, coherent series of carved *Christus patiens* figures produced in the Spoletan orbit in the second quarter of the fourteenth century and assembled by criticism under the conventional name of the Master of the Visso Crucifix — a nucleus comprising the eponymous crucifix at Visso, this example from San Domenico in Spoleto, the crucifix of Campi di Norcia, and that of Preci. Unlike the Visso and Campi pieces, which retain the polylobed cross with its painted terminal tablets, the San Domenico corpus survives as a sculpture alone, without its medieval cross, which is lost. The photograph shows the figure by itself against a dark ground, not the original devotional object in its entirety.
+This crucifix is one of the small, coherent series of carved *Christus patiens* figures produced in the Spoletan orbit in the second quarter of the fourteenth century and assembled by criticism under the conventional name of the Master of the Visso Crucifix — a nucleus comprising the eponymous crucifix at Visso, this example from San Domenico in Spoleto, the crucifix of Campi di Norcia, and that of Preci. Unlike the Visso and Campi pieces, which retain the polylobed cross with its painted terminal tablets, the San Domenico corpus survives as a sculpture alone, without its medieval cross, which is lost. The photograph shows the corpus as it is displayed today in the church, on a modern cross.
 
 The corpus embodies the sculptural language first isolated by Giovanni Previtali: a modelling that is soft, enveloping and convex, worked without deep hollows, aggressive undercutting or violent contrasts of light and shade. Christ hangs dead from outstretched arms, the head fallen forward and to the right, the eyes closed, the long hair descending in a heavy lock over the right shoulder — a formula of quiet, interiorised suffering rather than muscular agony. The torso is rendered in continuous rounded volumes, the ribs indicated with restraint beneath a smooth abdomen; here, if anything, the note of pathos is a little more insistent than in the companion pieces, the fallen head and the slack, elongated limbs pressing the affective register that suited the meditative piety these images were made to serve.
 

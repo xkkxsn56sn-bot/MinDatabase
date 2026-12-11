@@ -131,8 +131,8 @@ The two sons prolong and complicate the story. Giovanni d'Agostino, born shortly
 ## The Tarlati monument: the one secure masterpiece
 
 <figure>
-  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-01.jpg" alt="Funerary Monument (Cenotaph) of Bishop Guido Tarlati">
-  <figcaption>Agostino di Giovanni and Agnolo di Ventura, Funerary Monument (Cenotaph) of Bishop Guido Tarlati, signed and dated 1330. Marble, with stucco integrations from the 1783 restoration by Angiolo Bini; height c. 13 m. Arezzo, Cathedral of Saints Peter and Donatus, left aisle (transferred in 1783 from the original site in the Chapel of the Blessed Sacrament).</figcaption>
+  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-01.jpg" data-zoom-src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-01-zoom.jpg" alt="Funerary Monument (Cenotaph) of Bishop Guido Tarlati">
+  <figcaption>Agostino di Giovanni and Agnolo di Ventura, Funerary Monument (Cenotaph) of Bishop Guido Tarlati, signed and dated 1330. Marble, with stucco integrations from the 1783 restoration by Angiolo Bini; height c. 13 m. Arezzo, Cathedral of Saints Peter and Donatus, left aisle (transferred in 1783 from the original site in the Chapel of the Blessed Sacrament). Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agostino_di_giovanni_e_agnolo_di_ventura,_cenotafio_del_vescovo_guido_tarlati,_1330,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The funerary monument of Guido Tarlati, bishop and lord of Arezzo, in that city's cathedral is the single fixed point of Agostino's oeuvre: it is signed, it is dated, and it is documented. Its inscription reads
@@ -172,8 +172,8 @@ Beyond the Tarlati tomb, Agostino's oeuvre is entirely a matter of attribution, 
 ### Annunciate Virgin
 
 <figure>
-  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-02.jpg" alt="Annunciate Virgin">
-  <figcaption>Agostino di Giovanni (and Stefano Accolti?), Annunciate Virgin, 1321, polychrome wood; inscription on the base: "A[NNO] D[OMINI] MCCCXXI AGUSTINUS HO[N]DA[M] GIOVAN[N]I E STEFANUS ACOLT[I] DE SEN[IS]", Pisa, Museo Nazionale di San Matteo.</figcaption>
+  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-02.jpg" data-zoom-src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-02-zoom.jpg" alt="Annunciate Virgin">
+  <figcaption>Agostino di Giovanni (and Stefano Accolti?), Annunciate Virgin, 1321, polychrome wood; inscription on the base: "A[NNO] D[OMINI] MCCCXXI AGUSTINUS HO[N]DA[M] GIOVAN[N]I E STEFANUS ACOLT[I] DE SEN[IS]", Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agostino_di_giovanni_e_stefano_accolti,_annunciata,_1321.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The most important modern addition to the secure end of the spectrum is a wooden sculpture: the polychrome *Annunciate Virgin* in the Museo Nazionale di San Matteo in Pisa. A cleaning in the mid-twentieth century revealed an inscription on the base recording the date 1321 and naming, in a much-discussed formula, an "Agustinus (c)hondam Giovanni" together with a "Stefanus Acolti," both "de Se[nis]." The *Enciclopedia dell'Arte Medievale* treats this as a decisive acquisition for the reconstruction of Agostino's career, identifying the statue as his earliest known work and one in which he already appears fully in command of his means, and using it to anchor a hypothetical catalogue that runs from the Pisan *Annunciata* through the Tarlati tomb to the Cino monument.
@@ -191,8 +191,8 @@ There is, however, genuine scholarly disagreement here, and it must be reported 
 ### Funerary Monument of Cino dei Sinibaldi
 
 <figure>
-  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-03.jpg" alt="Funerary Monument of Cino dei Sinibaldi">
-  <figcaption>Agostino di Giovanni (attributed; Cellino di Nese, contractor), Funerary Monument of Cino dei Sinibaldi (Cino da Pistoia), documented 1337–1339, Marble, Pistoia, Cathedral of San Zeno.</figcaption>
+  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-07.jpg" data-zoom-src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-07-zoom.jpg" alt="Funerary Monument of Cino dei Sinibaldi">
+  <figcaption>Agostino di Giovanni (attributed; Cellino di Nese, contractor), Funerary Monument of Cino dei Sinibaldi (Cino da Pistoia), documented 1337–1339, Marble, Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_senese,_monumento_di_cino_da_pistoia,_1337_circa_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Few Trecento tombs celebrate the life of the mind as candidly as this one. The monument honours not a bishop or a knight but a professor: Cino dei Sinibaldi, the jurist and Stilnovist poet, friend of Dante and teacher of Bartolus, who died in 1336/7. Its programme is accordingly built around the act of teaching, stated twice over. On the front of the sarcophagus, carried on foliate corbels, a continuous relief unfolds a university lecture: the master at his raised desk on the left, and before him two crowded benches of students — some bent over their books, some disputing, one turning to his neighbour — rendered with an almost documentary relish for the furniture and postures of the medieval schoolroom. Above, on the chest itself, the lesson is restated in the round: Cino sits enthroned in his *cathedra* beside a small columnar lectern, his right hand raised in the gesture of exposition, while four standing pupils, scrolls and books in hand, attend on either side. Two spiral colonnettes with acanthus capitals frame the group and carry a broad trilobed arch beneath a crocketed gable, its spandrels ornamented with rosettes — a light, airy canopy that turns the wall into a lecture hall. The humanist epigraph on the slab beneath, hailing Cino as an eminent interpreter of the law and praeceptor of Bartolus, is a later addition, as is the small plaque recording the twentieth-century recomposition of his remains.
@@ -204,8 +204,8 @@ The attribution to Agostino, of the greater part of the work, is now widely acce
 ### Saint Elizabeth of Hungary (attr.)
 
 <figure>
-  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-04.jpg" alt="Saint Elizabeth of Hungary">
-  <figcaption>Saint Elizabeth of Hungary, second quarter of the 14th century, marble, Siena, Pinacoteca Nazionale.</figcaption>
+  <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-06.jpg" alt="Saint Elizabeth of Hungary">
+  <figcaption>Saint Elizabeth of Hungary, second quarter of the 14th century, marble, Siena, Pinacoteca Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agostino_di_giovanni,_santa_elisabetta_d%27ungheria.JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The saint stands frontally, a compact, columnar presence entirely characteristic of the sculptor to whom the work is attributed. She wears the dress of the pious widow — the close wimple binding cheeks and chin, the long veil falling over the shoulders — beneath a heavy mantle that envelops the whole figure; the knotted cord that appears among the folds at her feet marks her as a Franciscan tertiary, the order's most beloved lay saint. Her right hand, brought before the breast, cups a cluster of rounded forms, most naturally read as the bread of her charity — or as the roses of her famous miracle, the two attributes that Trecento iconography used almost interchangeably for the Landgravine of Thuringia, canonized in 1235. The left hand descends to gather the hem of the mantle, generating the deep diagonal cascade of folds that animates the figure's right flank.
@@ -216,7 +216,7 @@ The carving displays exactly the qualities that scholarship has isolated as Agos
 
 <figure>
   <img src="/Images/Agostino-di-Giovanni/agostino-di-giovanni-05.jpg" alt="Saint Francis">
-  <figcaption>Saint Francis, second quarter of the 14th century, marble, Siena, Pinacoteca Nazionale.</figcaption>
+  <figcaption>Saint Francis, second quarter of the 14th century, marble, Siena, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agostino_di_giovanni,_san_francesco.JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The founder of the Friars Minor is presented with the utmost economy of means: a standing, block-like figure in the habit of his order, the cowl lying in heavy folds about the shoulders, the tunic bloused over the knotted cord that falls in a long vertical down the centre of the body — its knots, the visible sign of the vows, carved with almost diagrammatic care. The bare feet emerging from beneath the hem complete the iconography of evangelical poverty. In his left hand Francis clasps a book, the Rule or the Gospels, against his side; the right rises in a gesture that hovers between blessing and address, the open palm turned outward as though to display itself — an ambiguity the sculptor may well have intended, since the shown hand is also the stigmatized hand, and the wound, if it was ever indicated, would have been entrusted to paint now lost together with the rest of the original polychromy. The head is among the most individualized passages of the carving: tonsured, short-bearded, with broad cheekbones and small deep-set eyes, it aims at the recognizable "portrait" physiognomy that Tuscan art had fixed for the saint since the Duecento, yet translates it into the simplified, planar idiom characteristic of the master.
