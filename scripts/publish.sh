@@ -21,7 +21,8 @@
 #                           ogni data-zoom-src, quindi lo zoom va caricato prima
 #    2 indice galleria      prima dei controlli: il check 13 legge
 #                           assets/data/gallery-index.json
-#    3 controlli            i sette di validate.yml + npm ci / npm test; il
+#    3 controlli            i sette di validate.yml, validate_asset_versions
+#                           e il suo test + npm ci / npm test; il
 #                           primo errore ferma tutto (check_zoom_r2 deve dare N/N)
 #    4 commit dei contenuti senza trailer
 #    5 notizie              update_push_notices.py sul range del push, con la
@@ -310,15 +311,17 @@ run_check validate_content_indexes      python3 scripts/validate_content_indexes
 run_check validate_scholars_frontmatter python3 scripts/validate_scholars_frontmatter.py
 run_check validate_reachability         python3 scripts/validate_reachability.py
 run_check validate_nav_consistency      python3 scripts/validate_nav_consistency.py
+run_check validate_asset_versions       python3 scripts/validate_asset_versions.py
 run_check check_zoom_r2                 python3 scripts/check_zoom_r2.py
 zl="$(grep -E '^[0-9]+/[0-9]+ zoom ok' "$TMPD/check.log" | head -1)"
 za="${zl%%/*}"; zb="${zl#*/}"; zb="${zb%% *}"
 [ -n "$zl" ] && [ "$za" = "$zb" ] || fail "check_zoom_r2 non da' N/N: ${zl:-nessun conteggio}"
 run_check test_update_push_notices      python3 scripts/test_update_push_notices.py
 run_check test_validate_content_indexes python3 scripts/test_validate_content_indexes.py
+run_check test_validate_asset_versions  python3 scripts/test_validate_asset_versions.py
 run_check "npm ci"                      npm ci --no-audit --no-fund
 run_check "npm test"                    npm test
-ok "7 controlli Python + npm test passati; zoom $za/$zb"
+ok "9 controlli Python + npm test passati; zoom $za/$zb"
 
 # --- 4 commit dei contenuti ----------------------------------------------------
 step "4 commit"
