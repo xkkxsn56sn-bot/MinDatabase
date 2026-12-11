@@ -6,10 +6,10 @@ Verifica che le pagine con la navigazione scritta a mano abbiano lo stesso
 menu di _includes/nav.html.
 
 Contesto: cinque layout usano {% include nav.html %} e restano allineati da
-soli. Tre pagine di primo livello (artists.html, codices.html, papers.html)
-non passano da Jekyll e replicano il menu nel proprio markup: se una voce
-viene aggiunta o rimossa dalla include, quelle tre restano indietro senza
-che nulla lo segnali.
+soli. Quattro pagine di primo livello (artists.html, codices.html,
+papers.html, gallery.html) non passano da Jekyll e replicano il menu nel
+proprio markup: se una voce viene aggiunta, rimossa o spostata nella
+include, quelle quattro restano indietro senza che nulla lo segnali.
 
 Il confronto e' sul nome del file di destinazione e sull'etichetta, non sulla
 forma del link: la include scrive {{ '/index.html' | relative_url }}, le
@@ -33,7 +33,7 @@ REPO = Path(__file__).resolve().parent.parent
 INCLUDE = REPO / "_includes" / "nav.html"
 
 # Pagine che replicano il menu invece di usare la include.
-INLINE_PAGES = ["artists.html", "codices.html", "papers.html"]
+INLINE_PAGES = ["artists.html", "codices.html", "papers.html", "gallery.html"]
 
 NAV_OPEN = re.compile(r'<nav[^>]*aria-label="Main navigation"[^>]*>', re.I)
 LINK = re.compile(r'<a\s+[^>]*href="([^"]*)"[^>]*>(.*?)</a>', re.I | re.S)

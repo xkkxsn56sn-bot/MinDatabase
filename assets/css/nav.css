@@ -16,13 +16,17 @@ nav[aria-label="Main navigation"] {
 nav[aria-label="Main navigation"] a {
   color: var(--nav-fg);
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 500;
   padding: 0.5rem 0.8rem;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
   border-radius: 4px;
   white-space: nowrap;
+}
+
+nav[aria-label="Main navigation"] a.nav-home {
+  font-weight: 700;
 }
 
 nav[aria-label="Main navigation"] a:hover {

@@ -84,12 +84,17 @@
         text-decoration: none;
         margin: 0 0.85rem;
         font-size: 1.02rem;
+        font-weight: 500;
         white-space: nowrap;
       }
 
       nav a:hover {
         color: var(--gold);
         text-decoration: underline;
+      }
+
+      nav a.nav-home {
+        font-weight: 700;
       }
 
       main {
@@ -718,14 +723,14 @@
       </p>
     </header>
 
-    <nav>
-      <a href="index.html">Home</a>
+    <nav aria-label="Main navigation">
+      <a class="nav-home" href="index.html">Home</a>
       <a href="artists.html">Artists</a>
       <a href="churches.html">Churches</a>
       <a href="codices.html">Codices</a>
       <a href="papers.html">Papers</a>
-      <a href="glossary/">Glossary</a>
       <a href="gallery.html">Gallery</a>
+      <a href="glossary/">Glossary</a>
     </nav>
 
     <main>
