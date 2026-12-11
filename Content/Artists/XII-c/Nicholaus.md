@@ -100,8 +100,8 @@ scholars:
 The inscriptions, however, are the only evidence. No contract, no payment, no death date and no burial place has come down to us. The Dizionario Biografico degli Italiani, more cautious, speaks of at least four monumental inscriptions with his name, and of other inscriptions without the name that reveal his presence through the form of their letters. Nicholaus is a figure built from inscriptions, and the inscriptions are themselves works of rhetoric, composed to praise and to be read.
 
 <figure>
-  <img src="/Images/Nicholaus/nicholaus-05.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-05-zoom.jpg" alt="The white and pink marble west front of a large cathedral under a blue sky, with three gables crowned by galleries of small arches, and its long south flank with a loggia of shops at ground level. At the centre a tall projecting porch rises in three storeys: at the bottom a round-arched doorway on columns resting on crouching lions, above it a loggia with a statue of the Virgin, and at the top a gable filled with figures.">
-  <figcaption>Ferrara Cathedral, the west front and the south flank. The lower storey of the porch, with its lions, belongs to the campaign of Nicholaus (inscription of 1135); the loggia and the gable above were added in the thirteenth century. Photo: almusaiti (Flickr), <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Nicholaus/nicholaus-33.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-33-zoom.jpg" alt="The white and pink marble west front of a large cathedral under a blue sky, with three gables crowned by galleries of small arches, and its long south flank with a loggia of shops at ground level, where a woman cycles past. At the centre a tall projecting porch rises in three storeys: at the bottom a round-arched doorway on columns resting on crouching lions, above it a loggia with a statue of the Virgin, and at the top a gable filled with figures.">
+  <figcaption>Ferrara Cathedral, the west front and the south flank. The lower storey of the porch, with its lions, belongs to the campaign of Nicholaus (inscription of 1135); the loggia and the gable above were added in the thirteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara_Cathedral_05.jpg">almusaiti</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 His work is closely tied to the architecture it decorates. He made the portal the centre of the façade: a porch projecting from the wall on columns resting on lions or griffins, jambs carved with figures of prophets, a lunette with a great image and a lintel with narrative scenes. At Ferrara and Verona this type reached its full form, and it remained the standard north Italian portal for the rest of the century.
@@ -191,7 +191,7 @@ His critical fortune passed through three phases: antiquarian legend, which made
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-12.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-12-zoom.jpg" alt="The upper storeys of a cathedral porch in white marble. Under a triangular gable with Christ enthroned in a mandorla among angels and the elect, a frieze shows rows of standing figures, angels weighing souls and naked figures led away to the right. Below, a loggia of three pointed arches with quatrefoils encloses a crowned statue of the Virgin and Child; at the sides, two relief lunettes show Abraham holding souls in his lap and devils tormenting the damned.">
-  <figcaption>Ferrara Cathedral, the upper storeys of the porch with the Last Judgement, thirteenth century. They were added above the porch of Nicholaus and are not his work. Photo: Alain Rouiller, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Ferrara Cathedral, the upper storeys of the porch with the Last Judgement, thirteenth century. They were added above the porch of Nicholaus and are not his work. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrare_2010_47_(8196220852).jpg">Alain Rouiller</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The porch of Ferrara Cathedral projects from the centre of the west front, and in its present form it rises in three storeys. Only the lowest, with the round arch on columns resting on lions and the carved portal behind it, belongs to the campaign of Nicholaus. The two upper storeys, with the loggia and the gable, were added in the thirteenth century, when the front was raised and given its Gothic galleries.
@@ -214,7 +214,7 @@ The overall view of the front, reproduced in the introduction, shows the porch i
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-06.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-06-zoom.jpg" alt="A round-arched portal seen from below, framed by several mouldings in white and pink marble carved with cables and lattice. In the lunette a mounted knight in mail with a raised sword spears a dragon under his horse's hooves, within a border of foliage. Below, a lintel is divided into eight small arched panels with scenes: the Annunciation, the Visitation, the Nativity, the Annunciation to the Shepherds, the Adoration of the Magi, the Presentation, the Flight into Egypt and the Baptism.">
-  <figcaption>Nicholaus, the lunette with Saint George and the dragon and the lintel with scenes of the Infancy of Christ, c. 1135. Ferrara Cathedral, main portal. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the lunette with Saint George and the dragon and the lintel with scenes of the Infancy of Christ, c. 1135. Ferrara Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_nicholaus,_lunetta_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lunette of the main portal of Ferrara shows Saint George, patron of the cathedral and of the city, killing the dragon. He rides a galloping horse from left to right, his sword raised, while his lance pierces the dragon lying under the horse's hooves. The scene fills the semicircle, framed by a border of foliage and by several moulded arches of white and pink marble.
@@ -237,7 +237,7 @@ The lintel and the jambs were completed, according to the Enciclopedia dell'Arte
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-07.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-07-zoom.jpg" alt="A close view of a stone relief: a young knight in a mail hauberk with a round face and a halo rides a galloping horse, his sword raised in his right hand, while his lance pierces a winged dragon lying under the horse. Letters of an inscription run along the curved border above him.">
-  <figcaption>Nicholaus, Saint George, detail of the lunette, c. 1135, with part of the signature on its border. Ferrara Cathedral, main portal. Photo: Nicola Quirico, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, Saint George, detail of the lunette, c. 1135, with part of the signature on its border. Ferrara Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nicolaus,_San_Giorgio_che_uccide_il_drago,_dettaglio,_1135,_Duomo_di_Ferrara.jpg">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail of the lunette shows Saint George from close at hand: a young man with a round face and a halo, in a mail hauberk drawn with a fine lattice of rings, his sword raised in his right hand. The horse's head, with its bridle and studded harness, turns towards the dragon, whose winged body lies along the bottom of the field.
@@ -260,7 +260,7 @@ The photograph, taken at close range, also shows the state of the stone: cracks,
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-08.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-08-zoom.jpg" alt="The left jamb of a portal: several marble shafts carved with lattice, zigzag and spiral patterns, between which two pier edges carry small standing figures of prophets holding long inscribed scrolls, set among panels with animals and flowers. At the top right, part of a carved lintel with two embracing women under an arch.">
-  <figcaption>Nicholaus, the left jamb of the main portal with prophets holding scrolls, c. 1135. Ferrara Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the left jamb of the main portal with prophets holding scrolls, c. 1135. Ferrara Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_nicholaus,_stipiti_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The jambs of the Ferrara portal are formed by a series of mouldings, shafts and pier edges, set at an angle to the door. The shafts are carved with lattices, zigzags, spirals and foliage, in white and pink marble; on the edges of the piers between them stand small figures of prophets, each holding a long scroll inscribed with a prophecy.
@@ -269,7 +269,7 @@ On the left jamb, a bearded prophet with a scroll stands on a pier edge, set amo
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-09.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-09-zoom.jpg" alt="The right jamb of a portal: marble shafts carved with spirals and zigzags, the edges of the piers carrying small figures of a winged angel and of bearded prophets with scrolls, set among panels with beasts. At the left a small crouching figure at the corner of a capital; at the right a column of the porch and an inscription on a plaque.">
-  <figcaption>Nicholaus, the right jamb of the main portal with the angel of the Annunciation and prophets, c. 1135. Ferrara Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the right jamb of the main portal with the angel of the Annunciation and prophets, c. 1135. Ferrara Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_nicholaus,_stipiti_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 On the right jamb, the figures include the angel of the Annunciation, winged and holding a scroll, and other prophets. The Annunciation is thus divided between the angel on the jambs and the Virgin on the lintel, binding the two parts of the portal together.
@@ -288,7 +288,7 @@ The richness of the jambs, with their alternation of colours and patterns, gives
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-10.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-10-zoom.jpg" alt="A crouching lion of pink veined marble at the foot of a portal column, holding a ram's head between its paws. On its back a squatting bearded man in a short tunic, his hand at his cheek, supports the base of a column on his shoulders. At the left, carved jambs with small figured panels.">
-  <figcaption>Lion and telamon at the foot of the porch of Ferrara Cathedral, right side: a modern replica of the group of the workshop of Nicholaus (c. 1135). Photo: Sailko, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Lion and telamon at the foot of the porch of Ferrara Cathedral, right side: a modern replica of the group of the workshop of Nicholaus (c. 1135). Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_modern_replica,_leone_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The columns of the porch of Ferrara rest on crouching lions, on whose backs squat small telamons supporting the bases of the columns. The lion in the first photograph, of pink veined marble, holds a ram's head between its paws; the telamon above it, a bearded man in a short tunic, sits with his legs crossed and his hand at his cheek.
@@ -297,7 +297,7 @@ According to the description of the photograph on Wikimedia Commons, the whole g
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-11.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-11-zoom.jpg" alt="A crouching lion of pink veined marble with open jaws, holding a ram under its paws, at the foot of a porch column, lit by low sunlight. On its back a squatting youth with curly hair and a heavy pleated garment raises both arms to support the base of the column.">
-  <figcaption>Lion with a ram and a telamon at the foot of the porch of Ferrara Cathedral, left side: a modern copy of the group of the workshop of Nicholaus (c. 1135). Photo: Alain Rouiller, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Lion with a ram and a telamon at the foot of the porch of Ferrara Cathedral, left side: a modern copy of the group of the workshop of Nicholaus (c. 1135). Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrare_547_(8196222136).jpg">Alain Rouiller</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second photograph shows the left-hand group in low sunlight: a lion with open jaws, its mane in heavy curls, a ram held under its paws, and on its back a youth with curly hair, in a heavy pleated garment, raising both arms to support the column. Wikimedia Commons classes this group too among the modern copies of medieval originals. Both groups therefore reproduce the composition of Nicholaus's porch, not its original carving.
@@ -316,7 +316,7 @@ The lions and telamons are among the most visible parts of the portal, at the he
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-17.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-17-zoom.jpg" alt="The pale stone west front of a Romanesque church under a blue sky, with a central gable and lower sloping side wings, a large wheel window, and a tall striped bell tower at the right. In the centre a small projecting porch on two columns frames a wooden door; on both sides of the door the wall is covered by panels of reliefs.">
-  <figcaption>Verona, basilica of San Zeno Maggiore, the west front, with the porch and portal of Nicholaus (c. 1138) and the reliefs at the sides of the door. Photo: Andrea Bertozzi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Verona, basilica of San Zeno Maggiore, the west front, with the porch and portal of Nicholaus (c. 1138) and the reliefs at the sides of the door. Photo: <a href="https://commons.wikimedia.org/wiki/File:Basilica_di_San_Zeno_01.jpg">Andrea Bertozzi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The basilica of San Zeno Maggiore in Verona was rebuilt after the earthquake of 1117, and an inscription of 1178 places the end of the work in 1138. The west front, of pale stone, has a high central gable with a great wheel window, lower sloping wings and pilasters; the striped bell tower stands at the right. At the centre, a small porch projects from the wall on two columns, and at the sides of the door the wall is covered with panels of reliefs.
@@ -325,7 +325,7 @@ The porch, the portal and the reliefs belong to the campaign of Nicholaus. They 
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-18.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-18-zoom.jpg" alt="A close view of a projecting porch on a stone church front. The gable shows a blessing hand in a roundel; the arch is lined with small square reliefs of animals and the Lamb; standing saints are carved at the sides. Squatting telamons sit on the capitals of the two columns. Under the arch a painted lunette shows a bishop between soldiers on foot and on horseback, above a frieze of small arched scenes; at the bottom left and right, panels of reliefs with biblical figures.">
-  <figcaption>Nicholaus, the porch of San Zeno Maggiore, Verona, c. 1138: the gable with the hand of God, the arch with the Lamb, the two Saints John, telamons on the capitals and the lunette of Saint Zeno. Photo: NorbertNagel, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the porch of San Zeno Maggiore, Verona, c. 1138: the gable with the hand of God, the arch with the Lamb, the two Saints John, telamons on the capitals and the lunette of Saint Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Zeno_Maggiore_-_Verona_-_Romanesque_porch_and_lunette_-_2026_-_05.jpg">NorbertNagel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The porch, seen at closer range, has a single storey. Its gable carries the hand of God blessing in a roundel; its arch is lined with small square reliefs of animals and the Lamb of God at the top; the two Saints John, the Baptist and the Evangelist, stand at its sides. On the capitals of the two columns squat small telamons; the columns themselves rest on lions.
@@ -344,7 +344,7 @@ The colour of the stones, with the alternation of white and pink marble on the a
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-13.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-13-zoom.jpg" alt="A painted stone lunette under an arch. At the centre a bishop with a green mitre, a halo and a crozier stands frontally, blessing, with a dark devil under his feet. At the left a crowd of foot soldiers with red caps receives a banner with a cross; at the right mounted knights with lances and shields advance. Inscriptions run along the arch, and below a frieze of small arcades shows scenes with figures, a cauldron, oxen and a cart.">
-  <figcaption>Nicholaus, Saint Zeno giving the banner to the people of Verona, with the signature on the arch and miracles of the saint below, c. 1138. Verona, San Zeno Maggiore, lunette of the main portal. Photo: Zairon, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, Saint Zeno giving the banner to the people of Verona, with the signature on the arch and miracles of the saint below, c. 1138. Verona, San Zeno Maggiore, lunette of the main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Verona_Basilica_di_San_Zeno_Maggiore_Portal_Tympanon_1.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lunette of San Zeno shows the patron of Verona, Bishop Zeno, standing frontally at the centre, with mitre, halo and crozier, blessing, while he treads on a dark devil. At the left a crowd of foot soldiers with red caps receives from him a banner with a cross; at the right a group of mounted knights with lances and shields advances towards him. The whole relief keeps a vivid polychromy, in red, green, blue and gold.
@@ -367,7 +367,7 @@ The polychromy of the lunette is a precious survival. Most Romanesque sculpture 
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-14.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-14-zoom.jpg" alt="A stone relief under a small arch flanked by towers and columns: a man in a pointed cap and a long garment sits on a chair, warming his hands before a fire. The inscription below reads IANOARIUS.">
-  <figcaption>Nicholaus and workshop, January warming himself at the fire, from the cycle of the Months, c. 1138. Verona, San Zeno Maggiore, main portal. Photo: Retogenes, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus and workshop, January warming himself at the fire, from the cycle of the Months, c. 1138. Verona, San Zeno Maggiore, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Verona_San_Zeno-1.jpg">Retogenes</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The consoles of the porch of San Zeno carry the cycle of the Months, each shown in an arched niche with its name inscribed below. January, IANOARIUS, is a man in a pointed cap and a long garment, sitting on a chair and warming his hands before a fire.
@@ -390,7 +390,7 @@ The name inscribed below the niche, in large capitals, follows the practice of t
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-15.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-15-zoom.jpg" alt="A tall panel of marble reliefs in two columns, weathered and stained. Scenes include, from the top, the Creation of Eve from the side of the sleeping Adam, the Fall with Adam and Eve beside the tree, the Expulsion and the Labour, with standing saints at the sides; at the bottom a horseman with a hunting horn and a stag pursued by hounds.">
-  <figcaption>Nicholaus and workshop, the reliefs at the right of the main door, with scenes from Genesis and the hunt of Theodoric, c. 1138. Verona, San Zeno Maggiore, west front. Photo: MM, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus and workshop, the reliefs at the right of the main door, with scenes from Genesis and the hunt of Theodoric, c. 1138. Verona, San Zeno Maggiore, west front. Photo: <a href="https://commons.wikimedia.org/wiki/File:VeronaSZenoMaggScultureDx2.jpg">MM</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the right of the door of San Zeno, a series of marble panels in two columns illustrates scenes from Genesis and, at the bottom, the hunt of Theodoric. The Genesis scenes include the creation of Eve from the side of the sleeping Adam, the Fall, the Expulsion and the Labour; standing saints are carved at the sides of some panels.
@@ -413,7 +413,7 @@ The reliefs were the subject of an article on the marble reliefs of the San Zeno
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-16.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-16-zoom.jpg" alt="A tall panel of marble reliefs in two columns: the Betrayal and the Crucifixion at the top, then the Flight into Egypt and the Baptism of Christ, the Presentation in the Temple, the Annunciation, Visitation and Nativity, and at the bottom two combats of mounted and armed men, with a standing figure between them.">
-  <figcaption>Guglielmo, the reliefs at the left of the main door, with scenes of the life of Christ and combats, signed by him, c. 1138. Verona, San Zeno Maggiore, west front. Photo: MM, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Guglielmo, the reliefs at the left of the main door, with scenes of the life of Christ and combats, signed by him, c. 1138. Verona, San Zeno Maggiore, west front. Photo: <a href="https://commons.wikimedia.org/wiki/File:VeronaSZenoMaggScultureSx2.jpg">MM</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the left of the door, a second series of panels illustrates the life of Christ: from the top, the Betrayal and the Crucifixion, the Flight into Egypt and the Baptism, the Presentation in the Temple, the Annunciation, the Visitation and the Nativity, and at the bottom two combats of horsemen and armed men.
@@ -436,7 +436,7 @@ The two series at the sides of the door of San Zeno are among the most important
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-19.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-19-zoom.jpg" alt="A two-storey porch projecting from a stone cathedral front. The lower storey is a deep round arch on columns resting on crouching griffins, framing a portal with many carved mouldings, a painted lunette and tall standing figures on the outer jambs; above, a second arch on columns rising from small lions shelters a large clock face. A bronze statue of an angel stands at the right.">
-  <figcaption>Nicholaus, the porch of Verona Cathedral (Santa Maria Matricolare), c. 1139: the lower storey on griffins, the upper on lions, with the lunette, the prophets of the jambs and the two paladins. Photo: Andrea Bertozzi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the porch of Verona Cathedral (Santa Maria Matricolare), c. 1139: the lower storey on griffins, the upper on lions, with the lunette, the prophets of the jambs and the two paladins. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_Verona_AB3.jpg">Andrea Bertozzi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The porch of Verona Cathedral, Santa Maria Matricolare, is the most ambitious of the porches of Nicholaus. It has two storeys: the lower, a deep round arch in red and white marble on columns resting on crouching griffins, frames the portal; the upper, a second arch on columns rising from small lions, shelters a loggia, now occupied by a large clock.
@@ -459,7 +459,7 @@ The signature repeats almost word for word the formula of Ferrara: *Artificem gn
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-20.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-20-zoom.jpg" alt="A painted stone lunette with a blue ground. The Virgin sits frontally on a throne holding the Child; at the left an angel announces the birth to three shepherds with their sheep, goats and dog; at the right a kneeling king offers a gift and two crowned kings on horses approach. The inscription HIC DOMINUS MAGNUS LEO CRISTUS CERNITUR AGNUS runs around the arch. Below, a lintel with three crowned half-figures in roundels inscribed FIDES, CARITAS, SPES.">
-  <figcaption>Nicholaus, the lunette with the Virgin and Child, the Annunciation to the Shepherds and the Magi, and the lintel with Faith, Charity and Hope, c. 1139. Verona Cathedral, main portal. Photo: Jakub Hałun, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the lunette with the Virgin and Child, the Annunciation to the Shepherds and the Magi, and the lintel with Faith, Charity and Hope, c. 1139. Verona Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:20110719_Verona_Cathedral_2892.jpg">Jakub Hałun</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lunette of Verona Cathedral keeps a vivid polychromy, with a blue ground. At the centre the Virgin sits frontally on a throne, holding the Child on her knees. At the left an angel flies down to announce the birth to three shepherds, who look up and gesture in surprise, with their sheep, goats and dog at their feet. At the right a king kneels and offers a gift, and two crowned kings approach on horseback.
@@ -482,7 +482,7 @@ The lunette is protected by the deep arch of the porch, which explains the survi
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-21.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-21-zoom.jpg" alt="The left jamb of a portal seen at an angle. At the far left a tall standing warrior with a helmet holds a long shield; to the right, between shafts carved with spirals and zigzags, four small prophets stand on pier edges holding scrolls inscribed ECCE EGO MITTAM ANGELUM and VIRGO CONCIPIET ET PARIET FILIUM.">
-  <figcaption>Nicholaus, the left jamb of the main portal with the paladin traditionally identified as Roland and four prophets, c. 1139. Verona Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the left jamb of the main portal with the paladin traditionally identified as Roland and four prophets, c. 1139. Verona Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_verona,_protiro_maggiore_opera_di_nicholaus,_1139,_02_orlando.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 On the outermost faces of the jambs of Verona Cathedral stand two large armed figures. On the left, a warrior with a pointed helmet and a long shield holds a sword, on whose blade is carved the name DURINDARDA, the Italian form of Durendal, the sword of Roland. The inscription is not legible in this photograph.
@@ -491,7 +491,7 @@ Beside him, on the jamb, four small prophets stand on the edges of the piers, ho
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-22.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-22-zoom.jpg" alt="The right jamb of a portal seen at an angle. Four small prophets stand on pier edges between spiral and zigzag shafts, holding scrolls inscribed VENIET DESIDERATUS CUNCTIS GENTIBUS and ECCE SEXTUS VENIT; at the far right a tall standing figure with long hair, bareheaded, holds a long shield.">
-  <figcaption>Nicholaus, the right jamb of the main portal with four prophets and the figure traditionally called Oliver, c. 1139. Verona Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the right jamb of the main portal with four prophets and the figure traditionally called Oliver, c. 1139. Verona Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_verona,_protiro_maggiore_opera_di_nicholaus,_1139,_03_uliviero.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 On the right jamb, four more prophets hold their scrolls, among them *Veniet desideratus cunctis gentibus*, "the desired of all nations shall come" (Haggai 2:8 in the Vulgate). At the far right stands the second armed figure, bareheaded, with long hair and a long shield, traditionally called Oliver.
@@ -510,7 +510,7 @@ The jambs show again the alternation of white and pink marble, with shafts carve
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-23.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-23-zoom.jpg" alt="A deep round-arched doorway with several stepped mouldings set in a wall of grey stone. On each side, marble columns and carved white jambs stand behind protective glass panels; at the right a lintel-like cornice and foliate capitals project over the jambs. Through the arch, steps lead into darkness.">
-  <figcaption>The Porta dello Zodiaco at the head of the Scalone dei Morti, Sacra di San Michele, with the carved jambs of Nicholaus (c. 1120s) under protective glass. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta dello Zodiaco at the head of the Scalone dei Morti, Sacra di San Michele, with the carved jambs of Nicholaus (c. 1120s) under protective glass. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_dello_zodiaco_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Porta dello Zodiaco opens at the head of the Scalone dei Morti, the great staircase that climbs through the substructures of the abbey of the Sacra di San Michele, on Monte Pirchiriano, to the church. It is a deep round arch with stepped mouldings, set in the grey stone wall; its jambs, of white marble, are carved on their faces and now protected by glass panels.
@@ -533,7 +533,7 @@ The glass panels that now protect the jambs show the fragility of the marble, ex
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-24.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-24-zoom.jpg" alt="A close view of a white marble jamb carved with a vine scroll that encloses a bird, a lion's mask, fruits and a winged beast. Along its two edges run lines of capital letters, among them QUIS BONUS EXI and COMIXTOS.">
-  <figcaption>Nicholaus, the inhabited vine scroll of the Porta dello Zodiaco, with the verses Hoc opus intendat quisquis bonus exit et intrat and Flores cum beluis comixtos cernitis on its edges. Sacra di San Michele. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the inhabited vine scroll of the Porta dello Zodiaco, with the verses Hoc opus intendat quisquis bonus exit et intrat and Flores cum beluis comixtos cernitis on its edges. Sacra di San Michele. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_dello_zodiaco_11.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The inner faces of the jambs of the Porta dello Zodiaco are carved with vine scrolls that enclose birds, lions, winged beasts, fruits and flowers. The scrolls follow closely the model of the Modena portals, and they are one of the clearest links between Nicholaus and the workshop of Wiligelmo.
@@ -542,7 +542,7 @@ Along the edges of the carved face run lines of capital letters. On the left edg
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-26.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-26-zoom.jpg" alt="A white marble jamb carved with a vine scroll forming roundels: at the top a winged beast, in the middle a large rosette, at the bottom a crouching lion. Along the edges, letters read ENDAT QUIS BO and BELUIS COM.">
-  <figcaption>Nicholaus, the lower part of the same jamb, with the verses on its edges. Sacra di San Michele, Porta dello Zodiaco. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the lower part of the same jamb, with the verses on its edges. Sacra di San Michele, Porta dello Zodiaco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_dello_zodiaco_12.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lower part of the same jamb shows a winged beast, a large rosette and a crouching lion in the roundels of the scroll. The inscriptions continue: …[INT]ENDAT QUIS BO[NUS]… on the left, …BELUIS COM[IXTOS]… on the right. The two photographs together confirm both verses on the stone, and the spelling *comixtos* with a single *m*.
@@ -551,7 +551,7 @@ The verse *Flores cum beluis comixtos cernitis*, "you see flowers mingled with b
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-25.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-25-zoom.jpg" alt="A white marble jamb carved with a vine scroll enclosing a bird, a naked youth, a rosette and fruits, set between a capital of acanthus leaves at the left and a carved cornice and figured capitals above and at the right.">
-  <figcaption>Nicholaus, an inner face of a jamb of the Porta dello Zodiaco with an inhabited vine scroll, next to reused capitals and cornices. Sacra di San Michele. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, an inner face of a jamb of the Porta dello Zodiaco with an inhabited vine scroll, next to reused capitals and cornices. Sacra di San Michele. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_dello_zodiaco_18.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Another face of a jamb shows a scroll with a bird, a naked youth, a rosette and fruits. Beside it, capitals of acanthus and carved cornices of different dates are set together, some of them reused from earlier buildings.
@@ -566,7 +566,7 @@ The scrolls of the Sacra show the qualities of Nicholaus as an ornamental sculpt
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-27.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-27-zoom.jpg" alt="A white marble jamb seen from below, carved with panels framed by braided bands: from the top an eagle, a winged horse, a knotted triangle and a youth holding a sword. Along the edges, inscriptions read ORION, DELTOTON, PEGASUS and SERPENS.">
-  <figcaption>Nicholaus, the jamb of the constellations of the Porta dello Zodiaco, with the eagle, Pegasus, the Triangle and Orion, named on its edge. Sacra di San Michele. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the jamb of the constellations of the Porta dello Zodiaco, with the eagle, Pegasus, the Triangle and Orion, named on its edge. Sacra di San Michele. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_dello_zodiaco_30.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 One jamb of the Porta dello Zodiaco carries the constellations, each in a panel framed by braided bands. From the top, the photograph shows an eagle, a winged horse, a knotted triangle and a youth holding a sword. Along the edge of the jamb runs a line of names: …PUS · ORION · DELTOTON · PEGASUS · EL…, and on the other edge …SERPENS….
@@ -589,7 +589,7 @@ The zodiac jamb opposite, with the signs from Aries to Pisces, is not illustrate
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-29.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-29-zoom.jpg" alt="A stone lintel with two arched panels under an inscription. At the left the Virgin and Joseph present the Child to the bearded Simeon over an altar; at the right the Virgin holding the Child rides a donkey led by Joseph. Small towers rise between the arches. The upper border reads OFFERTUR DEUS ATQUE FUGIT, the lower + HOC OPUS INTENDA.">
-  <figcaption>Nicholaus, the lintel of the south portal of Piacenza Cathedral, left part: the Presentation in the Temple and the Flight into Egypt, c. 1122–1130. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the lintel of the south portal of Piacenza Cathedral, left part: the Presentation in the Temple and the Flight into Egypt, c. 1122–1130. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_(Piacenza),_portale_destro,_architrave_03.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lintel of the south portal of Piacenza Cathedral is carved with scenes of the life of Christ under a row of arches, between small domed towers. At the left, the Presentation in the Temple shows the Virgin and Joseph giving the Child to the bearded Simeon over an altar; next, the Flight into Egypt shows the Virgin with the Child on a donkey, led by Joseph.
@@ -598,14 +598,14 @@ Along the upper border runs an inscription that names the scenes. It begins *Off
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-30.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-30-zoom.jpg" alt="A stone lintel with arched panels under an inscription: at the left an angel and John the Baptist baptise Christ, who stands in rippling water with a dove above him; at the right a grinning devil sits beside Christ, who holds a book. The upper border reads SIC FONTE LAVATUR TEMPTATUR TRIPLICI, the lower NDAT QUIS QUIS BON.">
-  <figcaption>Nicholaus, the lintel of the south portal of Piacenza Cathedral, central part: the Baptism and the first Temptation of Christ, c. 1122–1130. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the lintel of the south portal of Piacenza Cathedral, central part: the Baptism and the first Temptation of Christ, c. 1122–1130. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_(Piacenza),_portale_destro,_architrave_02.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the central part, the Baptism shows Christ standing in rippling water, John the Baptist laying his hand on his head and an angel holding his garment, with the dove of the Holy Spirit above. Next, a grinning devil sits beside Christ, who holds a book, in the first of the Temptations. The upper border continues: *sic fonte lavatur, temptatur triplici*, "thus he is washed in the font, he is tempted threefold". The lower border continues: …*ndat quisquis bon*….
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-31.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-31-zoom.jpg" alt="A stone lintel with arched panels: Christ stands on a mountain beside a tower, with a devil crouching at his side, and again stands on a rock beside a second devil. The upper border reads TRIPLICI DEUS ARTE DOLI SINI, the lower BONUS EXIT ET INTRA.">
-  <figcaption>Nicholaus, the lintel of the south portal of Piacenza Cathedral, right part: the second and third Temptations, c. 1122–1130. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus, the lintel of the south portal of Piacenza Cathedral, right part: the second and third Temptations, c. 1122–1130. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_(Piacenza),_portale_destro,_architrave_01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the right part, the second and third Temptations show Christ standing on a mountain and on a rock, beside a tower, with devils crouching at his side. The upper border reads *triplici Deus arte doli sini*…, "God is tempted with threefold art of deceit…", and the lower border ends …*bonus exit et intra[t]*.
@@ -622,7 +622,7 @@ According to the Dizionario Biografico, the south portal of Piacenza belongs to 
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-32.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-32-zoom.jpg" alt="A stone capital carved with two figures in short garments, a youth and a bearded man, walking away with anxious faces, each raising a hand to the side of his head.">
-  <figcaption>Nicholaus and workshop, a capital of the south portal of Piacenza Cathedral with two clothed figures moving away in shame, identified as Adam and Eve, c. 1122–1130. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Nicholaus and workshop, a capital of the south portal of Piacenza Cathedral with two clothed figures moving away in shame, identified as Adam and Eve, c. 1122–1130. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_(Piacenza),_portale_destro,_due_personaggi_vestiti_si_allontanano_con_espressioni_colpevoli_(Adamo_ed_Eva%3F)_02.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 A capital of the south portal of Piacenza shows two figures in short garments, a youth and a bearded man, walking away with anxious faces, each raising a hand to the side of his head. The title of the photograph on Wikimedia Commons identifies them as Adam and Eve, clothed after the Fall, moving away with guilty expressions.
@@ -645,7 +645,7 @@ The scene of the Fall on the capital of a portal set the history of sin at the e
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-28.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-28-zoom.jpg" alt="A stone lintel with two arched panels under small towers: at the left the crowned Virgin sits holding the Child, under a star; at the right three bearded kings in crowns bring gifts, the first kneeling.">
-  <figcaption>Workshop of Wiligelmo, the lintel of the north portal of Piacenza Cathedral with the Adoration of the Magi, c. 1122–1130, for comparison with the south portal of Nicholaus. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, the lintel of the north portal of Piacenza Cathedral with the Adoration of the Magi, c. 1122–1130, for comparison with the south portal of Nicholaus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_(Piacenza),_architrave_del_portale_sinistro_con_scene_della_vita_di_Cristo_01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lintel of the north portal of Piacenza Cathedral shows, under a row of arches with small towers, the crowned Virgin seated with the Child, under a star, and the three Magi bringing their gifts, the first kneeling. According to the Dizionario Biografico, this portal is the work of sculptors of Wiligelmic culture, working at Piacenza beside Nicholaus.

@@ -134,8 +134,8 @@ No source — documentary or epigraphic — records the date or place of *Theodo
 Nothing whatsoever is documented about the family of Theodoros Apseudes, and this silence is itself historically informative. In contrast to his patron St. Neophytos, whose parents Athanasios and Eudoxia, peasant background, and seven siblings are recorded in the saint's own writings, Apseudes left no autobiographical trace beyond his professional signature. The surname "Apseudes" (Ἀψευδής), meaning "the truthful" or "one who does not lie," is itself the only personal datum we possess, and scholars have not been able to attach it securely to any known Byzantine family. It is unclear whether the name was a genuine patronymic, a nickname, or even a quasi-professional sobriquet expressing the painter's claim to fidelity in representing sacred prototypes. The signature at Lagoudera, if the very lacunose inscription beneath the Baptism scene indeed belongs to him, may have identified the painter as a monk or hieromonk, but the name is entirely lost in that text. The Enkleistra<a href="/endnotes.html#fn-enkleistra" class="footnote"><sup>1</sup></a> signature, by contrast, gives the name clearly but offers no indication of monastic status, family, or origin. This ambiguity has left open the question of whether Apseudes was a layman heading a secular workshop or a monastic painter. The matter bears on his family circumstances, since a monastic vocation would imply a renunciation of family ties that Byzantine sources often noted. Given the high social standing implied by his Constantinopolitan training and aristocratic patronage, some scholars have speculated that he came from an educated or artisanal urban milieu rather than a peasant background. Such speculation, however, rests entirely on the sophistication of his art rather than on any record of kin or household.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-01.jpg" alt="The exterior of the Enkleistra">
-  <figcaption>The exterior of the Enkleistra, Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-01.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-01-zoom.jpg" alt="The exterior of the Enkleistra">
+  <figcaption>The exterior of the Enkleistra, Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophytos_Monastery_Cyprus_01.jpg">Nikodem Nijaki</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The social context in which Apseudes operated can be reconstructed with somewhat greater confidence than his domestic circumstances, even though direct evidence remains absent. He belonged to the world of itinerant high-status Byzantine artists who moved among imperial, aristocratic, and ecclesiastical patrons across the empire and its peripheries. Such painters, the most famous near-contemporary example being Eulalios, occupied an ambiguous social position, prized for their skill yet rarely accorded the kind of named recognition that Apseudes himself secured. His ability to command pigments as costly as lapis lazuli, cinnabar, gold, and silver leaf — all identified by [Kakoulli](/scholars.html#kakoulli-ioanna) and [Fischer](/scholars.html#fischer-christian) in their scientific analyses of the Enkleistra — implies access to long-distance trade networks and well-funded commissions. This in turn situates him within a privileged artistic economy linked to Constantinople and to wealthy provincial patrons. The presence of trained assistants in both his documented projects further indicates that he headed an organized workshop rather than working as a solitary craftsman. His personal life, family obligations, and ultimate fate are entirely lost to the record, in keeping with the general anonymity of Byzantine artisans. We do not know whether he married, had children, or maintained a fixed residence in any one city. The fact that he worked in Cyprus across at least a nine-year span suggests either prolonged residence on the island or repeated journeys to it. Whether his household, if any, accompanied him is unknowable. The reconstruction of his "family" must therefore remain a reconstruction of his professional and social milieu rather than of his blood relations.
@@ -209,8 +209,8 @@ The decorative program is celebrated above all for its "daring" and intensely pe
 ### The Hospitality of Abraham
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-02.jpg" alt="The Hospitality of Abraham">
-  <figcaption>The Hospitality of Abraham, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-02.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-02-zoom.jpg" alt="The Hospitality of Abraham">
+  <figcaption>The Hospitality of Abraham, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophyto_Visite_des_3_anges_%C3%A0_Abraham_et_Sarah.jpg">Croquemort Nestor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This fresco belongs to the famous 1183 campaign at the Enkleistra, the rock-cut hermitage that St. Neophytos himself commissioned and whose iconographic programme he is recorded to have personally directed. An inscription on the north wall of the saint's cell names Apseudes as the painter and dates the work **in the year 6691 from Adam** (1183), making this one of the rare Byzantine murals whose author is securely known by name. The work is executed in the so-called "rococo" or classicizing court style associated with late Comnenian Constantinople — elegant, attenuated figures, mobile draperies animated by fine linear highlights, and expressive, slightly melancholic faces with large almond eyes.
@@ -236,8 +236,8 @@ The surface shows extensive diagonal cracking and losses of plaster running thro
 ### Christ Pantokrator
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-03.jpg" alt="Christ Pantokrator">
-  <figcaption>Christ Pantokrator, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-03.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-03-zoom.jpg" alt="Christ Pantokrator">
+  <figcaption>Christ Pantokrator, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophytos_Christ_Pantocrator.jpg">Croquemort Nestor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This bust-length image of Christ belongs to the same 1183 campaign carried out by Apseudes in the "classic court" or "rococo" Comnenian manner that characterizes the earliest layer of decoration at the Enkleistra. The Pantokrator ("Ruler of All," from παντοκράτωρ) is one of the central images of the Byzantine programme — typically placed in a dominant position such as the conch of an apse, a dome, or the principal wall of the saint's cell, so that Christ presides visually over the space and its liturgy.
@@ -255,8 +255,8 @@ The surface is heavily affected by plaster loss and a network of cracks, most pr
 ### The Crucifixion
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-04.jpg" alt="The Crucifixion">
-  <figcaption>The Crucifixion, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-04.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-04-zoom.jpg" alt="The Crucifixion">
+  <figcaption>The Crucifixion, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophytos_Crucifixion.jpg">Croquemort Nestor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This is one of several Crucifixion scenes painted within the rock-cut Enkleistra complex — the Stylianou survey and the Mango–Hawkins study note that the subject recurs in different chambers of the hermitage, including a Crucifixion set directly above St. Neophytos's own tomb. The composition follows the standard Komnenian "Lifeless Christ" (νεκρός) type that had become normative by the late twelfth century, replacing the earlier triumphant, open-eyed Christ with a pathos-laden image of the dead Saviour, His body sagging in a gentle S-curve, head fallen to one side, eyes closed.
@@ -280,8 +280,8 @@ As with the Pantokrator and the Philoxenia, the painting belongs to Apseudes's 1
 ### Jesus before Pilate
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-05.jpg" alt="Jesus before Pilate">
-  <figcaption>Jesus before Pilate, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-05.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-05-zoom.jpg" alt="Jesus before Pilate">
+  <figcaption>Jesus before Pilate, 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophytos_J%C3%A9sus_devant_Pilate.jpg">Croquemort Nestor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This scene belongs to the Passion cycle of the 1183 campaign, set within an arched niche framed by a brick-red border with white voussoirs (a fragment of an adjoining scene, in lighter golden tones, is visible at the upper left, belonging to a different panel of the cycle). The composition follows the standard Byzantine iconography for the "Christ before Pilate" episode (John 18–19; Matthew 27), built around the confrontation between Christ and the Roman governor inside the praetorium, flanked by soldiers on one side and the accusing crowd on the other.
@@ -301,8 +301,8 @@ The fresco shares the elegant, "rococo" Komnenian manner of the Pantokrator, Phi
 ### The Agony in the Garden (Christ's Prayer at Gethsemane)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-06.jpg" alt="The Agony in the Garden (Christ's Prayer at Gethsemane)">
-  <figcaption>The Agony in the Garden (Christ's Prayer at Gethsemane), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-06.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-06-zoom.jpg" alt="The Agony in the Garden (Christ's Prayer at Gethsemane)">
+  <figcaption>The Agony in the Garden (Christ's Prayer at Gethsemane), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophytos_J%C3%A9sus_et_ses_disciples.jpg">Croquemort Nestor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel, set within the same red-bordered system of arched niches as the other scenes of the 1183 campaign, depicts the Gethsemane episode of the Passion narrative (Matthew 26:36–46; Mark 14:32–42; Luke 22:39–46). Two surviving Greek inscriptions allow the subject to be identified with confidence, and the composition follows the long-standing Byzantine convention of compressing several successive moments of a single episode into one image by repeating the protagonist.
@@ -322,8 +322,8 @@ The fresco displays the elongated, expressive figure types and finely modulated 
 ### The Washing of the Feet (Niptēr)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-07.jpg" alt="The Washing of the Feet (Niptēr)">
-  <figcaption>The Washing of the Feet (Niptēr), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-07.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-07-zoom.jpg" alt="The Washing of the Feet (Niptēr)">
+  <figcaption>The Washing of the Feet (Niptēr), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophytos_Lavement_des_pieds_des_disciples.jpg">Croquemort Nestor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel depicts the scene from John 13:1–17, set on the eve of the Passion, in which Christ washes the feet of His disciples as an act of humility and as a model for their future ministry. Two surviving inscriptions, transcribed below, place the identification of this scene beyond doubt and even pinpoint the precise moment of the dialogue being illustrated.
@@ -349,8 +349,8 @@ The fresco shares the elongated figure types, richly varied drapery, and lively,
 ### The Anastasis (The Resurrection)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-08.jpg" alt="The Anastasis (The Resurrection)">
-  <figcaption>The Anastasis (The Resurrection), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-08.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-08-zoom.jpg" alt="The Anastasis (The Resurrection)">
+  <figcaption>The Anastasis (The Resurrection), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agios_Neophytos_R%C3%A9surrection_et_descente_aux_enfers.jpg">Croquemort Nestor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In Byzantine art, "the Resurrection" is conventionally represented not as the moment of Christ rising from the tomb (the Western convention) but as the **Anastasis** — Christ's triumphant descent into Hades between His death and Resurrection, where He shatters the gates of the underworld and draws out the righteous dead of the Old Testament, beginning with Adam. This panel follows that iconography closely, and several of its details correspond to the standard Komnenian formula for the scene.
@@ -372,8 +372,8 @@ The figure of Christ here is markedly more animated than in the Pantokrator — 
 ### The Betrayal of Christ (The Kiss of Judas)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-09.jpg" alt="The Betrayal of Christ (The Kiss of Judas)">
-  <figcaption>The Betrayal of Christ (The Kiss of Judas), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-09.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-09-zoom.jpg" alt="The Betrayal of Christ (The Kiss of Judas)">
+  <figcaption>The Betrayal of Christ (The Kiss of Judas), 1183, fresco, Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:157Zypern_Agios_Neophytos_Fresko_(14067906056).jpg">Rüdiger Stehn</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel depicts the arrest of Christ in the Garden (Matthew 26:47–56; Mark 14:43–50; Luke 22:47–53; John 18:1–11), one of the most dramatically charged subjects in the Passion cycle. The composition is built around the central embrace of Christ and Judas, surrounded by a swirling, weapon-bristling crowd — a deliberate contrast between Christ's composed stillness and the violent agitation of those around Him, a hallmark of Komnenian narrative painting.
@@ -392,10 +392,7 @@ The *Bema* of the Enkleistra contains the most theologically audacious elements 
 
 ### St. Neophytos Between the Archangels Michael and Gabriel (Bema)
 
-<figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-10.jpg" alt="St. Neophytos Between the Archangels Michael and Gabriel (Bema)">
-  <figcaption>St. Neophytos Between the Archangels Michael and Gabriel (Bema), 1183, fresco, Bema of the Enkleistra of the Monastery of St. Neophytos, near Tala, Paphos, Cyprus.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Unlike the narrative Passion scenes from the saint's Cell, this panel from the Bema is a devotional, allegorical portrait rather than a Gospel episode — and it is one of the most personal and unusual images in the entire Byzantine tradition, since it was painted, at the saint's own direction, while Neophytos himself was still living.
 
@@ -414,8 +411,8 @@ The frescoes of the church of the **Panagia tou Arakou**, situated in the Pitsil
 The iconographic cycle includes the Nativity, the Presentation/Meeting in the Temple, the Baptism, the Ascension in the vault, the Pentecost, and the Dormition of the Virgin, together with the seven Cypriot saints depicted in the semi-cylindrical apse. The eponymous image, the Panagia Arakiotissa on the south wall beneath the Dormition, is one of the earliest known examples of the iconographic type of the Virgin of the Passion, in which the Christ Child shrinks from the instruments of his coming Passion borne by angels. This innovative image, executed in Apseudes's calligraphic and emotionally restrained manner, exerted a profound influence on later Eastern Christian and post-Byzantine art. The two portable despotic icons of Christ and the Virgin Arakiotissa from the church, now in the Byzantine Museum of the Archbishop Makarios III Foundation in Nicosia, are attributed to the same painter.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-19.jpg" alt="The exterior of the church Panagia tou Arakou">
-  <figcaption>The exterior of the church Panagia tou Arakou, Lagoudera village, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-21.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-21-zoom.jpg" alt="The exterior of the church Panagia tou Arakou">
+  <figcaption>The exterior of the church Panagia tou Arakou, Lagoudera village, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B1%CE%BD%CE%B1%CE%B3%CE%B9%CE%B1_%CF%84%CE%BF%CF%85_%CE%91%CF%81%CE%B1%CE%BA%CE%B1_-_panoramio.jpg">ppupos</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The attribution of the Lagoudera frescoes to Apseudes is a matter of scholarly debate that must be stated with precision. The frescoes themselves bear no surviving signature of the painter; the December 1192 inscription names only the donor, Leon Authentes. The identification of the Lagoudera master as Theodoros Apseudes rests on stylistic grounds and is supported by [David Winfield](/scholars.html#winfield-david), who directed the Dumbarton Oaks conservation campaign at both the Enkleistra and Lagoudera between 1968 and 1973, and by Sophocles Sophocleous, who regards the two ensembles as belonging to the same cycle of works by the same hand and entourage.
@@ -431,8 +428,8 @@ The current scholarly consensus is cautious:
 ### The Interior of the Church of Panagia tou Arakou — Overview of the Iconographic Programme
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-20.jpg" alt="The Interior of the Church of Panagia tou Arakou — Overview of the Iconographic Programme">
-  <figcaption>The Interior of the Church of Panagia tou Arakou — Overview of the Iconographic Programme, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-20.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-20-zoom.jpg" alt="The Interior of the Church of Panagia tou Arakou — Overview of the Iconographic Programme">
+  <figcaption>The Interior of the Church of Panagia tou Arakou — Overview of the Iconographic Programme, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Panagia_tou_Arakos,_interior,_wall_paintings,_Lagoudera,_Cyprus_-_General_view_of_dome,_pendentives,_and_iconostasis_-_MSBZ004_BF_T_Lag_A_1_2_-_Dumbarton_Oaks.jpg">David Winfield, Dumbarton Oaks</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 What follows is a systematic analysis of each decorative zone visible in the overview photograph, moving from the summit of the dome downward to the iconostasis. The fundamental scholarly reference for the entire programme remains the Winfield monograph (2003), the result of fieldwork carried out from 1968 to 1973 under the joint auspices of Dumbarton Oaks and the Department of Antiquities of Cyprus — a study that revealed not only the iconographic content but also the technical grammar of the Byzantine system of wall painting, including the modular system of proportion and the chronological sequence of the giornate, demonstrating that the programme was executed by Apseudes with three or four assistants between March/April and December 1192. The Winfields' reports also documented the materials used throughout: ultramarine, vermilion, gold leaf, and silver, sourced locally in the Troodos valley.
@@ -486,8 +483,8 @@ The decorative scheme of Lagoudera achieves a synthesis that the Winfield study 
 ### The Arakiotissa (Virgin of the Passion)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-11.jpg" alt="The Arakiotissa (Virgin of the Passion)">
-  <figcaption>The Arakiotissa (Virgin of the Passion), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-11.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-11-zoom.jpg" alt="The Arakiotissa (Virgin of the Passion)">
+  <figcaption>The Arakiotissa (Virgin of the Passion), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus. Image: <a href="https://commons.wikimedia.org/wiki/File:Arakiotissa_Lagoudera.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This fresco is one of the most celebrated survivals of late Komnenian painting anywhere in the Byzantine world — Lagoudera preserves, almost intact, the most complete twelfth-century painted programme to survive from this period, at a moment when virtually everything comparable in Constantinople itself was destroyed in 1204. A brief note on attribution: unlike the Enkleistra at Paphos, where Apseudes's name is recorded in an inscription, the Lagoudera paintings carry no signature — the attribution to Apseudes (or his workshop) rests on stylistic comparison with the dated 1183 Enkleistra cycle, a connection widely accepted but technically a scholarly hypothesis rather than a documented fact.
@@ -509,8 +506,8 @@ The fluid, almost calligraphic drapery, the emotionally charged faces, and above
 ### St. Hypatius (of Gangra)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-12.jpg" alt="St. Hypatius (of Gangra)">
-  <figcaption>St. Hypatius (of Gangra), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-12.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-12-zoom.jpg" alt="St. Hypatius (of Gangra)">
+  <figcaption>St. Hypatius (of Gangra), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Panagia_tou_Arakos,_bema,_sanctuary,_walls,_wall_paintings,_Lagoudera,_Cyprus_-_North_recess,_lunette,_St._Hypatius_-_MSBZ004_BF_T_Lag_D_1_1_-_Dumbarton_Oaks.jpg">Byzantine Institute, Dumbarton Oaks</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel belongs to the series of individual saints set within arched niches in the upper zones of the church — most likely part of the ring of bishop-saints and Church Fathers that, together with the prophets in the dome drum and the evangelists in the spherical triangles, forms the doctrinal "frame" surrounding the central Christological and Marian scenes for which Lagoudera is most famous. The overall cycle includes the Lord surrounded by the Hetoimasia (Throne of Preparation), angels in medallions, prophets, the Annunciation, and the Evangelists, within which series of individually framed saints such as this one are integrated.
@@ -527,28 +524,25 @@ The handling of Hypatius's face — with its deeply lined brow, heavy-lidded eye
 
 ### A Saint of the Great Schema (identified as St. Simeon Thaumaturgos)
 
-<figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-13.jpg" alt="A Saint of the Great Schema (identified as St. Simeon Thaumaturgos)">
-  <figcaption>A Saint of the Great Schema (identified as St. Simeon Thaumaturgos), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
-This bust-length portrait belongs to the same series of individually framed saints — alongside St. Hypatius and others — that populates the upper zones of the church, complementing the central Christological and Marian cycle with a "company of witnesses" drawn from across the sanctified history of the Church. Unlike the Hypatius panel, no clearly legible identifying inscription is visible in this photograph, so the identification as "St. Simeon Thaumaturgos" (Symeon the Wonderworker) rests on the title given in the caption rather than on a legible inscription — though the iconographic details are entirely consistent with a venerated monastic ascetic of this type.
+This bust-length portrait belongs to the same series of individually framed saints — alongside St. Hypatius and others — that populates the upper zones of the church, complementing the central Christological and Marian cycle with a "company of witnesses" drawn from across the sanctified history of the Church. Unlike the Hypatius panel, no clearly legible identifying inscription is visible in the available photographs, so the identification as "St. Simeon Thaumaturgos" (Symeon the Wonderworker) rests on the title given in the caption rather than on a legible inscription — though the iconographic details are entirely consistent with a venerated monastic ascetic of this type.
 
 The saint is shown as an elderly man with a deeply lined, weathered face, ruddy cheeks, sunken eyes beneath heavy brows, and a long, full white beard rendered in fine curling strokes — one of the most vividly individualized "old man" portraits in the cycle, comparable in its psychological intensity to the apostles of the Enkleistra's Passion scenes but even more starkly observed. His halo is a large plain gold disc with a white outer rim.
 
 Most distinctive is his black cowl (koukoulion), which covers the head and shoulders and is densely decorated with small white crosses arranged in rows, interspersed with horizontal dotted bands. This is the koukoulion of the "Great Schema" (megaloschema) — the habit of the highest grade of Orthodox monastic profession, sometimes called the polystavrion - many-crossed (garment) - for precisely this cross-covered pattern. Wearing the Great Schema marks a monk as having attained the most rigorous, lifelong level of ascetic commitment, and such figures were frequently venerated as "wonderworkers" (thaumatourgoi) — a status the epithet in the painting's title directly reflects. Beneath the cowl, the saint wears a brown monastic mantle (mandyas).
 
-In his hands — visible at the lower right — he holds a closed book with an ornate cover: a red and gold binding decorated with a central diamond/lozenge motif edged with small white dots (imitating pearls or jewels) and flanking rectangular cartouches. This is most likely the Gospels, or possibly a monastic typikon (rule), the conventional attribute of a monastic founder or teacher whose authority derives from both Scripture and the transmitted ascetic tradition.
+At the lower right he holds a closed book with an ornate cover: a red and gold binding decorated with a central diamond/lozenge motif edged with small white dots (imitating pearls or jewels) and flanking rectangular cartouches. This is most likely the Gospels, or possibly a monastic typikon (rule), the conventional attribute of a monastic founder or teacher whose authority derives from both Scripture and the transmitted ascetic tradition.
 
 At the lower left, a projecting block of stone or brick is visible, part of the physical fabric of the wall/niche rather than the painted scene — possibly a structural feature or the edge of an adjacent architectural element. A fragment of a red border and a few Greek letters appear at the lower right, indicating the edge of an adjoining inscription or panel belonging to a neighbouring figure in the same series.
 
-The intensity of the facial modelling — the deep furrows of the brow, the asymmetrical, almost confrontational gaze, the wiry texture of the beard — exemplifies the heightened naturalism that distinguishes the 1192 Lagoudera saints from the slightly more formal types at the 1183 Enkleistra. The surface is otherwise well preserved, with the grey-green background largely intact and only minor surface wear.
+The intensity of the facial modelling — the deep furrows of the brow, the asymmetrical, almost confrontational gaze, the wiry texture of the beard — exemplifies the heightened naturalism that distinguishes the 1192 Lagoudera saints from the slightly more formal types at the 1183 Enkleistra.
 
 ### St. Cyprian (of Carthage)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-14.jpg" alt="St. Cyprian (of Carthage)">
-  <figcaption>St. Cyprian (of Carthage), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-14.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-14-zoom.jpg" alt="St. Cyprian (of Carthage)">
+  <figcaption>St. Cyprian (of Carthage), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Panagia_tou_Arakos,_bema,_sanctuary,_walls,_wall_paintings,_Lagoudera,_Cyprus_-_South_recess,_lunette,_St._Cyprian_-_MSBZ004_BF_T_Lag_D_2_1_-_Dumbarton_Oaks.jpg">Byzantine Institute, Dumbarton Oaks</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This full-length standing portrait belongs to the same series of framed hierarch-saints as St. Hypatius, set within an arched, red-bordered niche against the deep grey-green ground used throughout this part of the church's decoration. Fragments of adjacent scenes in different, warmer tones are visible at the upper corners, confirming this figure's place within a continuous sequence of panels.
@@ -572,8 +566,8 @@ The drapery is handled with the same fluid, deeply creased folds and the rich, v
 ### St. Symeon the God-Receiver (Theodochos) and St. John the Baptist (Prodromos)
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-15.jpg" alt="St. Symeon the God-Receiver (Theodochos) and St. John the Baptist (Prodromos)">
-  <figcaption>St. Symeon the God-Receiver (Theodochos) and St. John the Baptist (Prodromos), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-15.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-15-zoom.jpg" alt="St. Symeon the God-Receiver (Theodochos) and St. John the Baptist (Prodromos)">
+  <figcaption>St. Symeon the God-Receiver (Theodochos) and St. John the Baptist (Prodromos), 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Panagia_tou_Arakos,_nave,_north_bay_under_dome,_wall_paintings,_Lagoudera,_Cyprus_-_North_wall,_east_of_door,_St._Simeon_holding_Christ_Child_and_St._John_the_Baptist_-_MSBZ004_BF_T_Lag_F_3_1_-_Dumbarton_Oaks.jpg">Byzantine Institute, Dumbarton Oaks</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This panel presents two full-length saints side by side against a deep blue ground, each identified by inscription and each shown with the principal attribute that defines his role in salvation history — together forming a meaningful pairing of figures whose significance lies in recognizing and proclaiming the identity of Christ.
@@ -590,12 +584,11 @@ The contrast between Symeon's smooth, golden, almost serene rendering and John's
 
 ### St. Simeon the Elder, Archimandrite
 
-<figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-16.jpg" alt="St. Simeon the Elder, Archimandrite">
-  <figcaption>St. Simeon the Elder, Archimandrite, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
-This bust-length portrait belongs to the same series of individually framed monastic saints as the figure previously identified as St. Simeon Thaumaturgos, and the two share the same iconographic type — both wear the Great Schema cowl with its characteristic cross-studded pattern, both are shown as elderly ascetics of exceptional austerity. The close framing of this photograph allows a level of detail in the facial modelling that makes this one of the most remarkable individual heads in the entire Lagoudera cycle.
+St. Simeon the Elder, Archimandrite, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.
+
+This bust-length portrait belongs to the same series of individually framed monastic saints as the figure previously identified as St. Simeon Thaumaturgos, and the two share the same iconographic type — both wear the Great Schema cowl with its characteristic cross-studded pattern, both are shown as elderly ascetics of exceptional austerity. The facial modelling makes this one of the most remarkable individual heads in the entire Lagoudera cycle.
 
 The legible inscription fragments at the left edge — ΝΕ above and ΧΗ below — are remnants of either this figure's own label or that of an adjacent saint in the series, too partial here to reconstruct with full confidence. The identification as "St. Simeon the Elder, the Archimandrite" — an early Byzantine monastic figure venerated for his authority over a community of monks — rests on the title given in the caption. The epithet "Archimandrite" (Ἀρχιμανδρίτης, from ἀρχι- "chief" and μάνδρα "fold/monastery") designates the superior of a monastery or group of monasteries, a rank above hegumenos and below bishop, here signalling a figure whose sanctity was inseparable from his role as a monastic leader and rule-giver.
 
@@ -603,17 +596,17 @@ This is among the most psychologically intense portraits in the cycle, and one o
 
 As with the Simeon Thaumaturgos figure, the saint wears the pointed black koukoulion of the megaloschema, densely covered with small white cross-pattée forms arranged in rows with horizontal dotted bands between them — the polystavrion pattern identifying him as a monk of the highest degree of profession. The cowl frames the face tightly, emphasizing its gauntness and severity.
 
-Beneath the cowl he wears the brown monastic mandyas (cloak), its folds suggested by bold, dark angular strokes that give the garment a deliberately austere, unornamented quality — a stark contrast to the richly jewelled vestments of the bishop-saints (Hypatius, Cyprian) elsewhere in the same series, underscoring the distinction between the episcopal and monastic expressions of sanctity.
+Beneath the cowl he wears the brown monastic mandyas (cloak), its folds suggested by bold, dark angular strokes that give the garment a deliberately austere quality — a stark contrast to the richly jewelled vestments of the bishop-saints (Hypatius, Cyprian) elsewhere in the same series, underscoring the distinction between the episcopal and monastic expressions of sanctity.
 
-In his right hand he holds a very slender vertical staff — a thin rod or possibly a stylus-like object. This could represent either a simple walking-staff (a standard attribute of an elder monk signifying years of ascetic endurance) or, given his rank as Archimandrite, a pastoral staff signifying his authority as a superior of monks. Its extreme slenderness here, rendered in a single thin ochre line, suggests the former reading — the walking-staff of a solitary elder — rather than the more elaborate crozier that would mark a bishop.
+The object in his right hand cannot be identified with certainty.
 
 The grey-green background is consistent with the other individual saint panels in this series. The surface is generally well preserved in this area of the wall, with fine cracking but no major losses visible within the halo or face; only the lower portion of the figure and his garment show minor abrasion. The red border of the adjacent composition and a fragment of the halo of a neighbouring figure are visible at the lower right edge.
 
 ### The Prophet-King David
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-17.jpg" alt="The Prophet-King David">
-  <figcaption>The Prophet-King David, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-17.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-17-zoom.jpg" alt="The Prophet-King David">
+  <figcaption>The Prophet-King David, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Panagia_tou_Arakos,_nave,_center_bay,_drum,_wall_paintings,_Lagoudera,_Cyprus_-_Prophet_David_-_MSBZ004_BF_T_Lag_E_23_1_-_Dumbarton_Oaks.jpg">David Winfield, Dumbarton Oaks</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This full-length standing figure belongs to the series of Old Testament prophets placed in the drum of the dome or in the upper zones of the church — witnesses to the coming of Christ whose prophetic texts, held on scrolls, "speak" across time toward the Marian and Christological images at the heart of Lagoudera's iconographic programme.
@@ -643,8 +636,8 @@ The elaborate patterning of David's vestments — with their dense checkerboard 
 ### The Prophet Elisha
 
 <figure>
-  <img src="/Images/TheodoreApseudes/theodoreapseudes-18.jpg" alt="The Prophet Elisha">
-  <figcaption>The Prophet Elisha, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus.</figcaption>
+  <img src="/Images/TheodoreApseudes/theodoreapseudes-18.jpg" data-zoom-src="/Images/TheodoreApseudes/theodoreapseudes-18-zoom.jpg" alt="The Prophet Elisha">
+  <figcaption>The Prophet Elisha, 1192, fresco, church of Panagia tou Arakou, Lagoudera, Cyprus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Panagia_tou_Arakos,_nave,_center_bay,_drum,_wall_paintings,_Lagoudera,_Cyprus_-_Prophet_Elisha_-_MSBZ004_BF_T_Lag_E_16_1_-_Dumbarton_Oaks.jpg">David Winfield, Dumbarton Oaks</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This full-length figure belongs to the same series of Old Testament prophets as the Prophet-King David and occupies a corresponding position within the church's upper zone. The architectural lattice screen (dark, star-patterned grille) at the left edge is the same element visible in the adjacent David panel, confirming these figures as part of a continuous sequence set against the same blue-purple ground.

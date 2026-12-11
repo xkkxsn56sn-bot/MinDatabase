@@ -224,13 +224,13 @@ It is likely that he succumbed to age‑related illness or to the physical toll 
 ### Reliefs on the parapet (The image depicts four separate scenes: The Last Supper, Judas' kiss and the arrest, Jesus before Pontius Pilate, and Jesus carrying the cross)
 
 <figure>
-  <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-01.jpg" alt="Reliefs on the parapet (The image depicts four separate scenes: The Last Supper, Judas' kiss and the arrest, Jesus before Pontius Pilate, and Jesus carrying the cross)">
-  <figcaption>Reliefs on the parapet (The image depicts four separate scenes: The Last Supper, Judas' kiss and the arrest, Jesus before Pontius Pilate, and Jesus carrying the cross), 1175-84, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena.</figcaption>
+  <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-01.jpg" data-zoom-src="/Images/Anselmo-da-Campione/anselmo-da-campione-01-zoom.jpg" alt="Reliefs on the parapet (The image depicts four separate scenes: The Last Supper, Judas' kiss and the arrest, Jesus before Pontius Pilate, and Jesus carrying the cross)">
+  <figcaption>Reliefs on the parapet (The image depicts four separate scenes: The Last Supper, Judas' kiss and the arrest, Jesus before Pontius Pilate, and Jesus carrying the cross), 1175-84, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anselmo_da_campione_e_aiuti,_pontile_del_duomo_di_modena,_1160-80_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-05.jpg" alt="Reliefs on the parapet (The image depicts the Last Supper)">
-  <figcaption>Reliefs on the parapet (The Last Supper), 1175-84, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena.</figcaption>
+  <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-06.jpg" data-zoom-src="/Images/Anselmo-da-Campione/anselmo-da-campione-06-zoom.jpg" alt="Reliefs on the parapet (The image depicts the Last Supper)">
+  <figcaption>Reliefs on the parapet (The Last Supper), 1175-84, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_Duomo_di_Modena_018.jpg">Mattis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Anselmo da Campione’s pontile in Modena Cathedral is one of the great narrative masterpieces of Emilian Romanesque sculpture: carved in marble and dating from between 1175 and 1184, it depicts four continuous scenes from the Passion of Christ, to be viewed from left to right. The sequence includes the Last Supper, Judas’s kiss and the arrest, Christ before Pontius Pilate, and finally Jesus carrying the cross.
@@ -260,7 +260,7 @@ The work demonstrates the ability of Romanesque sculpture to blend narrative, sy
 
 <figure>
   <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-03.jpg" alt="Marble pulpit with a seated blessing figure holding a book, the eagle and the winged ox, and standing figures">
-  <figcaption>Pulpit, 1208-25, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena.</figcaption>
+  <figcaption>Pulpit, 1208-25, marble, Cattedrale Metropolitana di Santa Maria Assunta e San Geminiano, Modena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena_duomo_pontile.jpg">Icco80</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the left panel, Christ is depicted seated on a throne, set within a slightly concave niche and separated from the other panels by slender columns that define the composition’s rhythm. The figure, depicted in full frontal view, with his right hand raised in a gesture of blessing and a scroll or book in his left, echoes the Byzantine type of the Pantocrator, but rendered with Lombard plasticity, broad volumes, and drapery with deep, rhythmic folds. The architectural throne, with hints of foreshortening, emphasizes Christ’s regal dignity and presents him as judge and teacher, in direct relation to the liturgical space below from which the deacon proclaimed the Gospel.
@@ -279,13 +279,13 @@ Research and restoration work have revealed *traces of polychromy*: the backgrou
 ### Figures of Saints and Apostles
 
 <figure>
-  <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-02.jpg" alt="Figures of Saints and Apostles">
-  <figcaption>Figures of Saints and Apostles, late 12th or early 13th century, red marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano.</figcaption>
+  <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-02.jpg" data-zoom-src="/Images/Anselmo-da-Campione/anselmo-da-campione-02-zoom.jpg" alt="Figures of Saints and Apostles">
+  <figcaption>Figures of Saints and Apostles, late 12th or early 13th century, red marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano. Photo: <a href="https://commons.wikimedia.org/wiki/File:IMG_4607_Milano_-_Duomo_-_Figure_di_santi_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-04.jpg" alt="Figures of Saints and Apostles">
-  <figcaption>Figures of Saints and Apostles, late 12th or early 13th century, red marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano.</figcaption>
+  <figcaption>Figures of Saints and Apostles, late 12th or early 13th century, red marble, Cattedrale Metropolitana della Natività della Beata Vergine Maria, Milano. Photo: <a href="https://commons.wikimedia.org/wiki/File:IMG_4609_Milano_-_Duomo_-_Figure_di_santi_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The two images show two rectangular marble reliefs, arranged symmetrically along an interior wall, featuring rows of four standing saints/apostles within architectural niches supported by small columns. Each slab is arranged as a continuous frieze: a base with small plinths, four frontal figures in very shallow high relief, columns with Corinthian or composite capitals, and round arches surmounted by a decorated band.

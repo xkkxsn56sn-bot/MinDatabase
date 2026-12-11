@@ -1130,6 +1130,27 @@
       "sha256": "fb6954df1ab2ac54df59f11c9d384e4dd09857b3df641f08671db684782705e6"
     },
     {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-01-zoom.jpg",
+      "width": 2923,
+      "height": 1028,
+      "bytes": 805348,
+      "sha256": "9eca9cbb255ed7b78e9ee8acf78a5abbec1ecce0577f6f964e7836bc7f8ebb92"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-02-zoom.jpg",
+      "width": 1793,
+      "height": 1123,
+      "bytes": 598319,
+      "sha256": "9774d3a5bf249eae1fadbd0cb6334a0bfcf2ed49ef70b8e8264d61279541b28b"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-06-zoom.jpg",
+      "width": 3000,
+      "height": 1227,
+      "bytes": 732290,
+      "sha256": "db70e3bf3c80c1d9e11efb2e589f260c133e7305189de74ef2ade619aa133c58"
+    },
+    {
       "path": "Images/Anselmo/anselmo-07-zoom.jpg",
       "width": 1021,
       "height": 1611,
@@ -5764,6 +5785,41 @@
       "sha256": "31347e02f9dd1f21e067360f5d296340ad7d4f22e43d760de6304a99c6f8aae9"
     },
     {
+      "path": "Images/Gislebertus/gislebertus-04-zoom.jpg",
+      "width": 2431,
+      "height": 2519,
+      "bytes": 1693079,
+      "sha256": "f1f24c935022fbda6054df8cef5b1c46dd1ee2d0ce607ea20442954023244a38"
+    },
+    {
+      "path": "Images/Gislebertus/gislebertus-10-zoom.jpg",
+      "width": 3000,
+      "height": 1790,
+      "bytes": 1690136,
+      "sha256": "a4917bc13be8b1a692ffe6d8f30a0dd5a6da442da2df5e113749a3dcdbf767a6"
+    },
+    {
+      "path": "Images/Gislebertus/gislebertus-11-zoom.jpg",
+      "width": 3000,
+      "height": 2106,
+      "bytes": 1958267,
+      "sha256": "f71a01e4f4781f3b3d587aca8c3eaeda2922c0909cd4876cecd3c43644e84386"
+    },
+    {
+      "path": "Images/Gislebertus/gislebertus-12-zoom.jpg",
+      "width": 2160,
+      "height": 2160,
+      "bytes": 1330032,
+      "sha256": "e4b3fd19bb2087cf1075d34ca863f82443dc730084fbe757d82612b1753e3c8a"
+    },
+    {
+      "path": "Images/Gislebertus/gislebertus-13-zoom.jpg",
+      "width": 2160,
+      "height": 2160,
+      "bytes": 1029585,
+      "sha256": "91f4145fee07d3c0812c0f31ae2acfa8d455b5cf266754fbfcdbcf800ab6d96f"
+    },
+    {
       "path": "Images/Giunta-Pisano/giunta-pisano-05-zoom.jpg",
       "width": 3000,
       "height": 2250,
@@ -6329,27 +6385,6 @@
       "height": 2576,
       "bytes": 2453802,
       "sha256": "725968f719fda15dcad1eb4c1c101e4f1d4dc09626ac219f268502592966639e"
-    },
-    {
-      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-06-zoom.jpg",
-      "width": 1091,
-      "height": 1590,
-      "bytes": 443720,
-      "sha256": "a7c9119115de216ba1e1afde35099c6f44833039b61d9fae7a342688baa0ee73"
-    },
-    {
-      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-07-zoom.jpg",
-      "width": 1034,
-      "height": 1549,
-      "bytes": 461777,
-      "sha256": "90e7ad8b91957e52d8eb9577d1a5d2160fa402049a73405a3cb3d7c6d818d8f4"
-    },
-    {
-      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-08-zoom.jpg",
-      "width": 1081,
-      "height": 1574,
-      "bytes": 422983,
-      "sha256": "01f2d9dd34d40fa847c906a7559f9e59a477988b8fbff354d8063425c2a0e973"
     },
     {
       "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-09-zoom.jpg",
@@ -9943,6 +9978,13 @@
       "sha256": "b160c9c0bd9b3802a002915bac91011d187d8455a1c1056c808308eb42b5eccc"
     },
     {
+      "path": "Images/Maestro-di-San-Pietro-in-Villore/maestro-di-san-pietro-in-villore-04-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1184405,
+      "sha256": "960c6d3d327d37bc8f26663629c661c0a16860cf507b85e91d7bc9f55f3a516f"
+    },
+    {
       "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-10-zoom.jpg",
       "width": 1800,
       "height": 1600,
@@ -11469,13 +11511,6 @@
       "sha256": "e913f546f5a71f7b759a6eac782edfc0ba4ed24ddb97a84d11c6b97695b0c4a0"
     },
     {
-      "path": "Images/Nicholaus/nicholaus-05-zoom.jpg",
-      "width": 1984,
-      "height": 2130,
-      "bytes": 1186071,
-      "sha256": "834f3a37e93d1f72b386d2f6b33a26a4fea60428ab68f0fb4fd70dfd640b3e7d"
-    },
-    {
       "path": "Images/Nicholaus/nicholaus-06-zoom.jpg",
       "width": 1600,
       "height": 1200,
@@ -11663,6 +11698,13 @@
       "height": 1717,
       "bytes": 812115,
       "sha256": "8ea3f92e714172c1573aa427a3aca5d46f8c1c60304c805750f78ff963c8d6f5"
+    },
+    {
+      "path": "Images/Nicholaus/nicholaus-33-zoom.jpg",
+      "width": 1697,
+      "height": 1820,
+      "bytes": 1076112,
+      "sha256": "276ec77e0bd95f69ff61ded6628fadeb46ba8de44042ff5ab0989294216ad37b"
     },
     {
       "path": "Images/Nicola-Pisano/nicola-pisano-20-zoom.jpg",
@@ -15576,6 +15618,125 @@
       "height": 2576,
       "bytes": 435069,
       "sha256": "e462a7c8488cd043a02d819dba8c205c0242bac98e9c94c51f87624fefd41db7"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-01-zoom.jpg",
+      "width": 3000,
+      "height": 2115,
+      "bytes": 1999173,
+      "sha256": "bd73ea2d1883ca54b124e9738454b48dd42fdb009b36e24a558e751289f1a5cc"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-02-zoom.jpg",
+      "width": 3000,
+      "height": 2228,
+      "bytes": 1655100,
+      "sha256": "fe024eb9c024d9e2a7d7e4ce90c7fc320d74c43df54a7025786081e31794cc0f"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-03-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1929025,
+      "sha256": "c3f9c87c7528b5681ed3f055f6ce517132f638c9cfb15a053d16d75e2afe619e"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-04-zoom.jpg",
+      "width": 2618,
+      "height": 3000,
+      "bytes": 1950813,
+      "sha256": "fe5759d73002ac578f872aeec81bc6dd2e8bb1519e4105bca0461fc30a8d3d2a"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-05-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2594473,
+      "sha256": "c98829d3e40a5cd988166939d4b908bd1d99e4128406e60f88d7725bece21e4b"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-06-zoom.jpg",
+      "width": 2768,
+      "height": 3000,
+      "bytes": 2841784,
+      "sha256": "11cf6d173c3083c374c1e3220973938f79afa3b1c0ab78574e571e5dfb6f448c"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-07-zoom.jpg",
+      "width": 2846,
+      "height": 3000,
+      "bytes": 2448685,
+      "sha256": "b6f0f28fa180a24b4d055da6184018eca8af2b34a9ef8afeee72e432c8f6a803"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-08-zoom.jpg",
+      "width": 2486,
+      "height": 3000,
+      "bytes": 2433356,
+      "sha256": "3df898b178c65cf44f238f9a4704810bbc07ad3b165f66eb851ff63056cb6c6b"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-09-zoom.jpg",
+      "width": 1676,
+      "height": 2028,
+      "bytes": 1277057,
+      "sha256": "1779d48e11016583fa5ac1128fe22b74926fdf5b3db8e91275a92db20a1c6e44"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-11-zoom.jpg",
+      "width": 2220,
+      "height": 3000,
+      "bytes": 2099527,
+      "sha256": "3da7f6a7b4f974071f759ae95132dd21f2be31274ee863ba548e3889c96d06ba"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-12-zoom.jpg",
+      "width": 1373,
+      "height": 1105,
+      "bytes": 605224,
+      "sha256": "ac6bb721571e1b7d944f961eba2d9ce16fa4c4122d351befc706c27b2b08fe74"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-14-zoom.jpg",
+      "width": 925,
+      "height": 1757,
+      "bytes": 650527,
+      "sha256": "9f390a8027dc292c9ce92834f5e8f2fea5bb858b6dcf9b25b421fa4a3a10dd08"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-15-zoom.jpg",
+      "width": 1124,
+      "height": 1706,
+      "bytes": 877408,
+      "sha256": "51a75bb83e5fe59160c5b34bd14e59d44b3a2f6208d8a3c36a5ea4278b454e91"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-17-zoom.jpg",
+      "width": 871,
+      "height": 1750,
+      "bytes": 600438,
+      "sha256": "734cc65509bb0891e85f94ec9a11f464c5fb1dadda495ebf5cbbcfe9989ca670"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-18-zoom.jpg",
+      "width": 758,
+      "height": 1752,
+      "bytes": 555632,
+      "sha256": "5ce9abd55b4fb4b22ef2d5d8c62b41889fc1b0141c7383dd80f67180ea874abb"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-20-zoom.jpg",
+      "width": 1799,
+      "height": 1754,
+      "bytes": 1360731,
+      "sha256": "d40c0c81c5cdc030a70b878320e14d74dd53f65c29512e1ad8ff172a682cdf52"
+    },
+    {
+      "path": "Images/TheodoreApseudes/theodoreapseudes-21-zoom.jpg",
+      "width": 2048,
+      "height": 1360,
+      "bytes": 587854,
+      "sha256": "bfe2744c0da3689de76a41f6d0ab2b6040b0bc19660a52988dcc2c8ba2d37bb9"
     },
     {
       "path": "Images/Tino-di-Camaino/tino-di-camaino-31-zoom.jpg",

@@ -57,7 +57,7 @@ meta:
       - "The Temptation of Eve, fragment of the lintel of the north portal, Autun, Musée Rolin"
       - "Historiated capitals of the nave and choir, several now in the salle capitulaire: the Dream of the Magi, the Adoration of the Magi, the Flight into Egypt, the Suicide of Judas, the Triumph of the Virtues over the Vices"
       - "The Death of Cain, historiated capital, Cathedral of Saint-Lazare, Autun"
-      - "God's Reproach of Adam, historiated capital, Autun, Musée Rolin"
+      - "God's Reproach of Adam, historiated capital, Cathedral of Saint-Lazare, Autun (salle capitulaire)"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
@@ -146,8 +146,8 @@ The building did not survive the centuries unchanged. A rapid initial constructi
 The west tympanum of Saint-Lazare is one of the supreme achievements of Romanesque monumental sculpture, and its physical scale is part of its argument: the tympanum measures 6.40 metres across its base, according to Grivot and Zarnecki, and — as Fernand Auberjonois recorded in the documentation surrounding the Grivot–Zarnecki campaign — it was assembled from twenty-nine separate blocks fitted together, so heavy that its lintel, made of two pieces, required a central supporting column, or trumeau. The subject is the Last Judgment, organised around the towering central figure of Christ enthroned within a mandorla borne aloft by four elongated angels. Christ's frontal immobility — arms extended, the whole figure rigidly symmetrical — is deliberately set against the agitated, attenuated, flame-like figures that surround him, a contrast between the impassivity of the divine judge and the frantic motion of the judged that is among the tympanum's most studied effects.
 
 <figure>
-  <img src="/Images/Gislebertus/gislebertus-01.jpg" alt="Last Judgment Tympanum">
-  <figcaption>The Last Judgment Tympanum, second quarter of the twelfth century, Autun limestone, width at the base 640 cm, Cathedral of Saint-Lazare, Autun, central portal of the West facade of the Cathedral of St. Lazare, Autun.</figcaption>
+  <img src="/Images/Gislebertus/gislebertus-11.jpg" data-zoom-src="/Images/Gislebertus/gislebertus-11-zoom.jpg" alt="Last Judgment Tympanum">
+  <figcaption>The Last Judgment Tympanum, second quarter of the twelfth century, Autun limestone, width at the base 640 cm, Cathedral of Saint-Lazare, Autun, central portal of the West facade of the Cathedral of St. Lazare, Autun. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Portail_principal_-_02.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The composition divides, as the theme demands, into the saved on Christ's right and the damned on his left, the division reinforced by the very geometry of the field. To the left (the viewer's left, Christ's right), the apostles and the elect occupy a zone of relative order; an enthroned female figure, generally identified as the Virgin, presides above, and the blessed ascend toward the heavenly Jerusalem, some hoisted by angels, their heads appearing under an arcade of the celestial city, with Saint Peter overseeing the ascent.
@@ -239,8 +239,8 @@ The question of attribution attaches to the capitals as acutely as to the tympan
 Among all the sculptures of Saint-Lazare, none has exerted a stronger modern fascination than the fragment known as the Temptation of Eve, now the signal treasure of the Musée Rolin in Autun. Carved in the local limestone, the surviving relief — preserved in two blocks, together roughly 72 centimetres high and originally about 1.3 metres across the lintel — shows Eve nude and reclining, her body extended horizontally, her legs and lower body in profile while her torso turns toward the viewer, her head resting pensively on one hand as, with the other reaching behind her back, she plucks the fruit from a branch bent toward her by the clawed hand of the tempter at the right. Amid the sinuous foliage, a single leaf modestly veils her. The figure is celebrated as the first large-scale nude in monumental European sculpture since antiquity; its deep carving — projecting, in contemporary description, more than five inches from the ground, so that it is almost a figure in the round — and its serpentine grace invited comparison, in the effusions of twentieth-century critics, with El Greco and Gauguin (a parallel drawn by [Arthur Kingsley Porter](/scholars.html#porter-arthur-kingsley)) and with Cézanne (the comparison behind Malraux's "Romanesque Cézanne").
 
 <figure>
-  <img src="/Images/Gislebertus/gislebertus-02.jpg" alt="The Temptation of Eve">
-  <figcaption>The Temptation of Eve, c. 1130, north doorway lintel in Autun limestone, 72 x 131 x 32 cm, Autun, Musée Rolin.</figcaption>
+  <img src="/Images/Gislebertus/gislebertus-10.jpg" data-zoom-src="/Images/Gislebertus/gislebertus-10-zoom.jpg" alt="The Temptation of Eve">
+  <figcaption>The Temptation of Eve, c. 1130, north doorway lintel in Autun limestone, 72 x 131 x 32 cm, Autun, Musée Rolin. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Mus%C3%A9e_Rolin_-_Tentation_d%27%C3%88ve.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Eve is a fragment of a lost whole, and its reconstruction depends on documents as much as on stones. It belonged to the lintel of the north (or lateral) portal of the cathedral — the portal that served as the principal everyday entrance for the faithful — whose tympanum depicted the Resurrection of Lazarus, the patron's defining miracle. A crucial piece of evidence is a text of 24 June 1482, discovered in the diocesan archives in the nineteenth century, describing that portal: in the tympanum, the story of the resurrection of Saint Lazarus in large stone images; below it, images of Adam and Eve; and on the pillar dividing the portal, a small mitred figure representing Lazarus as bishop, with further images "in the old style" beneath.
@@ -261,7 +261,7 @@ A further and much-discussed strand of interpretation, developed by Seidel among
 
 <figure>
   <img src="/Images/Gislebertus/gislebertus-08.jpg" alt="God's Reproach of Adam">
-  <figcaption>God's Reproach of Adam, historiated capital in Autun limestone, 1125–1130, Musée Rolin, Autun.</figcaption>
+  <figcaption>God's Reproach of Adam, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_chapiteau_4.jpg">Christophe.Finot</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0/">CC BY-SA 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The capital retains the Corinthian-derived architecture typical of the Autun workshop: large acanthus volutes unfurl at the upper corners, while slender fluted stems rise from the base to frame the figural scene, so that the sacred narrative appears to grow organically out of the vegetal order of the capital itself. At the left stands the Creator, identified by a cruciform nimbus whose segments are enlivened with delicately incised ornament — a decorative refinement characteristic of the finest Autun carving.
@@ -271,8 +271,8 @@ Draped in long, close-pleated robes whose parallel folds fall in the nervous lin
 ### The Death of Cain
 
 <figure>
-  <img src="/Images/Gislebertus/gislebertus-09.jpg" alt="The Death of Cain">
-  <figcaption>The Death of Cain: Lamech Slaying Cain, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun.</figcaption>
+  <img src="/Images/Gislebertus/gislebertus-12.jpg" data-zoom-src="/Images/Gislebertus/gislebertus-12-zoom.jpg" alt="The Death of Cain">
+  <figcaption>The Death of Cain: Lamech Slaying Cain, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun. Photo: <a href="https://commons.wikimedia.org/wiki/File:La_mort_de_Cain_(salle_capitulaire,_Autun).jpg">Seudo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The capital condenses one of the rarest narratives of the Romanesque repertoire — the apocryphal death of Cain at the hands of his descendant Lamech — into a single, densely woven field in which figures and foliage are inseparable actors in the drama. The composition is organised around a central vegetal axis: a sinuous stem rises through the middle of the basket, unfurling into the broad, deeply undercut acanthus leaves that are the hallmark of the Autun workshop, and it is within this thicket that the fatal misrecognition takes place.
@@ -287,7 +287,7 @@ The moral architecture of the scene would not have been lost on a twelfth-centur
 
 <figure>
   <img src="/Images/Gislebertus/gislebertus-07.jpg" alt="The Dream of the Magi">
-  <figcaption>The Dream of the Magi, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire).</figcaption>
+  <figcaption>The Dream of the Magi, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_chapiteau_2.jpg">Christophe.Finot</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0/">CC BY-SA 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Dream of the Magi is justly the most celebrated of the Autun capitals, and among the most tender inventions of Romanesque art. The problem the sculptor set himself was one of narrative economy: how to show three kings, asleep in one bed, at the very instant of angelic visitation, within the compass of a single capital. The solution is of luminous simplicity. The three Magi lie together beneath a single coverlet, only their crowned heads emerging in a gently rising diagonal, stacked one above the other so that the eye reads them at a glance as one body of sleep interrupted. The coverlet itself is a tour de force of carving: its fine parallel striations spread across the whole face of the capital in a great fan, at once bed-linen, compositional field, and rhythmic ground against which the drama unfolds — the sculptor has even distinguished the patterned border and the texture of the cloth, refinements that, in the capital's original position high on its pier, would have been all but invisible from the pavement below.
@@ -298,7 +298,7 @@ Above the sleepers, the angel descends on a single outspread wing, its feathers 
 
 <figure>
   <img src="/Images/Gislebertus/gislebertus-06.jpg" alt="Adoration of the Magi">
-  <figcaption>Adoration of the Magi, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire).</figcaption>
+  <figcaption>Adoration of the Magi, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_chapiteau_1.jpg">Christophe.Finot</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0/">CC BY-SA 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Adoration unfolds across the face of the capital as a procession of gifts moving toward the enthroned Virgin, who occupies the place of honour at the right beneath a canopy of carved architecture — a turreted, arched structure whose crisply pierced masonry stands both for the house at Bethlehem and, in the visual shorthand of the period, for the dignity of the new dwelling of God among men.
@@ -313,7 +313,7 @@ The sequence of postures — kneeling, turning, standing — reads almost cinema
 
 <figure>
   <img src="/Images/Gislebertus/gislebertus-03.jpg" alt="Flight into Egypt">
-  <figcaption>The Flight into Egypt, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire).</figcaption>
+  <figcaption>The Flight into Egypt, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_chapiteau_3.jpg">Christophe.Finot</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0/">CC BY-SA 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Of all the Autun capitals, the Flight into Egypt is the one in which the workshop's union of narrative charm and hieratic gravity is most complete. The ass moves in steady profile from left to right, its legs caught mid-stride, its long ears pricked forward, the harness and the fringed saddle-cloth described with the carver's habitual delight in texture. Upon it, in radical contrast to the animal's lateral motion, the Virgin sits in absolute frontality: haloed by a great double-ringed nimbus, her veiled head slightly inclined, she gazes out of the scene and directly at the beholder with the grave, wide-eyed serenity that connoisseurs since Denise Jalabert have compared to the face of the Eve of Autun. She does not clutch the Child in maternal anxiety; rather she steadies him with one arm as he stands — himself frontal, himself haloed — upright before her, one small hand raised. In her other hand she holds a sphere, so that the group, in the very midst of its flight from Herod, composes itself into an image of the Virgin as throne of Wisdom, the *Sedes Sapientiae*: the fugitives are simultaneously an enthroned icon, and the journey to Egypt becomes a triumphal progress of the true King.
@@ -323,8 +323,8 @@ At the right, Joseph leads the way, his staff over his shoulder, hauling on the 
 ### The Suicide of Judas (The Hanging of Judas)
 
 <figure>
-  <img src="/Images/Gislebertus/gislebertus-04.jpg" alt="Suicide of Judas">
-  <figcaption>The Suicide of Judas, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire).</figcaption>
+  <img src="/Images/Gislebertus/gislebertus-04.jpg" data-zoom-src="/Images/Gislebertus/gislebertus-04-zoom.jpg" alt="Suicide of Judas">
+  <figcaption>The Suicide of Judas, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun,_Judas.JPG">Cancre</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Among the moralising capitals of Saint-Lazare, none is more pitiless than the Hanging of Judas. The traitor hangs at the centre of the field, naked, his body a limp vertical of dead weight: the head has fallen heavily to one side, the mouth gapes, the arms dangle useless along the flanks, the feet trail without purchase on the ground. He is suspended from the fork of a slender tree that rises behind him and breaks into foliage at the top of the capital — but the sculptor has made the mechanics of the death emphatically diabolical. At either side crouches a winged demon, shaggy-bodied and grimacing, and each grips one of the taut cords from which the corpse swings, hauling with the braced, squatting effort of workmen at a windlass.
@@ -338,8 +338,8 @@ Set against the Weighing of Souls on the west tympanum, where demons cheat at th
 ### The Triumph of the Virtues over the Vices
 
 <figure>
-  <img src="/Images/Gislebertus/gislebertus-05.jpg" alt="The Triumph of the Virtues over the Vices">
-  <figcaption>The Triumph of the Virtues over the Vices (Charity over Avarice, Patience over Wrath), historiated capital in Autun limestone, 1125–1130. Cathedral of Saint-Lazare, Autun (salle capitulaire).</figcaption>
+  <img src="/Images/Gislebertus/gislebertus-13.jpg" data-zoom-src="/Images/Gislebertus/gislebertus-13-zoom.jpg" alt="The Triumph of the Virtues over the Vices">
+  <figcaption>The Triumph of the Virtues over the Vices (Charity over Avarice, Patience over Wrath), historiated capital in Autun limestone, 1125–1130. Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Deux_vertus_et_deux_vices_(salle_capitulaire,_Autun).jpg">Seudo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Where the narrative capitals of Saint-Lazare compress events into drama, this capital compresses doctrine into diagram. A central tree — its trunk rising the full height of the basket before breaking into the workshop's familiar drilled cones and feathered acanthus — divides the field into two symmetrical halves, and upon this vegetal axis the sculptor has hung a fourfold moral architecture: four figures at the four corners, the Vices crouched below, the Virtues erect above, each of the standing figures resting its weight upon the head of the sin it has mastered. The scheme descends from the tradition of Prudentius's *Psychomachia*, the late-antique allegorical poem of the soul's battle, but in the form that Cluniac art had given it: not the melee of combat, but its aftermath — the Virtue as victor standing upon the vanquished, in the immemorial posture of triumph that Romanesque carvers knew equally from images of Christ treading the beasts.
