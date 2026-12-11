@@ -15039,6 +15039,13 @@
       "sha256": "fe569c595b97e6a326a9ae3940d001cf97e7473775aa85c795aa9f2e626a6cf0"
     },
     {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-24-zoom.jpg",
+      "width": 1188,
+      "height": 2291,
+      "bytes": 534424,
+      "sha256": "f394a8242a17d99aa0798dcf25b02e9e52662d862a96582055f45dbd740bf21c"
+    },
+    {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-28-zoom.jpg",
       "width": 1266,
       "height": 1700,
@@ -15046,11 +15053,53 @@
       "sha256": "a2b2f14a680d2a782ac9f83f896b0c8ca43645bab2d1fb0a1d839684dc49f205"
     },
     {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-42-zoom.jpg",
-      "width": 3000,
-      "height": 2603,
-      "bytes": 2244372,
-      "sha256": "28e88dd75a305681988162f85813e093509d88631b83c97b93cdf1601f4d38e8"
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-29-zoom.jpg",
+      "width": 1710,
+      "height": 3000,
+      "bytes": 899338,
+      "sha256": "a273cdb98067dd092c535e82c7faed045b35992b181d6c09d175c737a71c18fc"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-30-zoom.jpg",
+      "width": 1948,
+      "height": 2803,
+      "bytes": 1241025,
+      "sha256": "5e38b07d2b75605139f3936e021ad4d5987887dbbd808a403744906e283b2e64"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-31-zoom.jpg",
+      "width": 2148,
+      "height": 2974,
+      "bytes": 903415,
+      "sha256": "fd9c01eb0f9583429c437e8a685544ecdf7464a134cdcb944fd2396f4cf082ea"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-32-zoom.jpg",
+      "width": 2302,
+      "height": 2712,
+      "bytes": 966554,
+      "sha256": "b1c44c5f4fc65c9e43168c71dfb0a448be97f7a8557a818a2236094fe6032946"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-33-zoom.jpg",
+      "width": 1928,
+      "height": 3000,
+      "bytes": 1232899,
+      "sha256": "cbaf4ca6b27f06903f35b927493c99f044159fac8fc7af7d0eb318d2a74f7f6f"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-34-zoom.jpg",
+      "width": 1845,
+      "height": 3000,
+      "bytes": 1183678,
+      "sha256": "e068411eddfbd0eb4d0ee307545ccada2931adf40fa35f5f7602adbd122e23d3"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-35-zoom.jpg",
+      "width": 1962,
+      "height": 2403,
+      "bytes": 1343143,
+      "sha256": "e0e74f63a97e5c395d745ae8c0eea5f68838cf6ab37959af3cd10b9e808f9ae0"
     },
     {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-43-zoom.jpg",
@@ -15058,13 +15107,6 @@
       "height": 1799,
       "bytes": 1095510,
       "sha256": "a4a378170d6de0e26bb859d15c62fd7f0cb3b9a141a7f207ecdcd6071a1dd91f"
-    },
-    {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-44-zoom.jpg",
-      "width": 1280,
-      "height": 1223,
-      "bytes": 368303,
-      "sha256": "29bf32b80899f63720f5568ca93753e86588937acc80723cc71e16f3b42b9b3a"
     },
     {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-46-zoom.jpg",
@@ -15088,32 +15130,11 @@
       "sha256": "91ec756db47362c1743718247ac6639e41b53d2a5d59837d9d46e2d05a248c49"
     },
     {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-49-zoom.jpg",
-      "width": 2611,
-      "height": 3000,
-      "bytes": 3455630,
-      "sha256": "01340abbd56f7b6e4ff6edfcf9d1af45e186f3c95dcdfba8eb417e7bac5d4152"
-    },
-    {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-50-zoom.jpg",
-      "width": 1609,
-      "height": 3000,
-      "bytes": 1750636,
-      "sha256": "1dc8515189cbe232b8a7047782c33b8e4c6473d61548b2e7f78ab093806a2df7"
-    },
-    {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-52-zoom.jpg",
-      "width": 2453,
-      "height": 3000,
-      "bytes": 2007377,
-      "sha256": "6728d10143cabaf2e88d72b50846851ae9c709605ade822377409bad19a93945"
-    },
-    {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-53-zoom.jpg",
-      "width": 1090,
-      "height": 1280,
-      "bytes": 399500,
-      "sha256": "b71f6c0f95bdf0d21acc9d275ceef6420b7da21aa59c2490556fe80f4dc10806"
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-56-zoom.jpg",
+      "width": 1547,
+      "height": 1872,
+      "bytes": 600432,
+      "sha256": "b5434a42e8a50f7a6f1524d36de2d6cd49b567efaebebaf35431a2dde3bf8d2f"
     },
     {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-57-zoom.jpg",
@@ -15121,6 +15142,174 @@
       "height": 3000,
       "bytes": 1875534,
       "sha256": "218f34ae34b51ddd06049ed81e6649061b04002e405a5e2f7ea92437aa8ae0dd"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-58-zoom.jpg",
+      "width": 2019,
+      "height": 3000,
+      "bytes": 900196,
+      "sha256": "db157b7e21f1edf0832ec3f0973d2cc76b23aa0504672d41ce025f5a88eb7a04"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-59-zoom.jpg",
+      "width": 2129,
+      "height": 3000,
+      "bytes": 1416773,
+      "sha256": "a640ea77b226c6e0e1891ec611ce57a974027e29a746c80933d59ad2afa11058"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-60-zoom.jpg",
+      "width": 2124,
+      "height": 2112,
+      "bytes": 1115483,
+      "sha256": "5523102338b38df94aa724d15a16a050f59ee6ce54755b9ff6f351e82b721cc6"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-61-zoom.jpg",
+      "width": 2044,
+      "height": 1944,
+      "bytes": 1487265,
+      "sha256": "ec880c3de78488c89feb467084e664d5adb53d0197ff4bfbeca04747cd060fe0"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-62-zoom.jpg",
+      "width": 2956,
+      "height": 1904,
+      "bytes": 1707567,
+      "sha256": "c8772074a2e036b8e0cc21c3b8e314af64e2d8f9cb66750231bd85045f6af4cd"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-63-zoom.jpg",
+      "width": 960,
+      "height": 3000,
+      "bytes": 871877,
+      "sha256": "1043630d4135dd27125658a7500e4ab3fc7397f46490c565c5b626a906445728"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-64-zoom.jpg",
+      "width": 2544,
+      "height": 2044,
+      "bytes": 1357046,
+      "sha256": "5642b8b3ffe824070cdcc710ccd5ed3bb34cad1a18452f95ad9cfc4df11b06b4"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-65-zoom.jpg",
+      "width": 1408,
+      "height": 3000,
+      "bytes": 1084454,
+      "sha256": "b936a34c376c33fd1b7da36d2a9c15846ee99a0ac08f4f3ad434a691454a2c92"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-66-zoom.jpg",
+      "width": 2544,
+      "height": 1992,
+      "bytes": 1158673,
+      "sha256": "354d7e2b8f0c163b3a9d320ef5076ccffb1e6f0d29f5337495edabc33d35663c"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-67-zoom.jpg",
+      "width": 2661,
+      "height": 3000,
+      "bytes": 1543083,
+      "sha256": "330fd210eb064d71b9e619222c038f1d775fb95f9138ae5aff560513b19585bd"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-68-zoom.jpg",
+      "width": 1937,
+      "height": 3000,
+      "bytes": 1357242,
+      "sha256": "e9b2518b45665a6567a2fe621db901af6d12585eb651f1d92dda752d61b5b7fb"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-69-zoom.jpg",
+      "width": 1035,
+      "height": 3000,
+      "bytes": 698580,
+      "sha256": "c44380ed60f3f8190f367e347516e743010be808738120ed3340187d892d6d63"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-70-zoom.jpg",
+      "width": 2231,
+      "height": 3000,
+      "bytes": 1316979,
+      "sha256": "e3d57a22082e034f0182fa26247845ee3fc63d677993622f85fdd229a624d7c3"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-71-zoom.jpg",
+      "width": 2977,
+      "height": 3000,
+      "bytes": 2136310,
+      "sha256": "3237427df653344ced2e447f4f6df7d20a1231b51b38cd41013d36e4f5ca7bac"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-72-zoom.jpg",
+      "width": 3000,
+      "height": 1280,
+      "bytes": 964298,
+      "sha256": "23397387e5122583e4e894f594aaa1fe79640747c12ef0f089b8380fd2f07d5b"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-73-zoom.jpg",
+      "width": 2364,
+      "height": 2104,
+      "bytes": 1234272,
+      "sha256": "e517883b3bc31f81593dc40454c08f9d4a5cd476ef9f57acaf452cf432ec41ff"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-75-zoom.jpg",
+      "width": 3000,
+      "height": 2051,
+      "bytes": 1436542,
+      "sha256": "d5b85b4625b54d9947ed1c93ab54417df0370ca08850d76f8e82ef5c7844ece6"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-76-zoom.jpg",
+      "width": 1973,
+      "height": 3000,
+      "bytes": 1579470,
+      "sha256": "4a629e2c589990ec719a956712b7262deb500094e1dd06f2ec579ef1f0ff779c"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-79-zoom.jpg",
+      "width": 3000,
+      "height": 2600,
+      "bytes": 1885208,
+      "sha256": "aea7d5ad81762034f330415a14e626b46c59a56e9864c5e4dd22145fb903a0f6"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-80-zoom.jpg",
+      "width": 1876,
+      "height": 1744,
+      "bytes": 779155,
+      "sha256": "8b609d994d29e7a6fe96a105eb995daf5ee93322326d211b40a716d0c2d2a973"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-81-zoom.jpg",
+      "width": 2336,
+      "height": 3000,
+      "bytes": 2245321,
+      "sha256": "e5b87421e2a274718ec0cebeb92da9d49f7bdeca4555ab606501c7d99bdd70dd"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-82-zoom.jpg",
+      "width": 1684,
+      "height": 1940,
+      "bytes": 869672,
+      "sha256": "ae4e2c17eae35bf8d6cd4539fbe02256a8e878a13a106b7e095f70c0ff1701cc"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-83-zoom.jpg",
+      "width": 1856,
+      "height": 1872,
+      "bytes": 930241,
+      "sha256": "d80f778ff9753f23f06b709c5de424ade4e3b3ad8c574ff90dc6850e4c126a29"
+    },
+    {
+      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-84-zoom.jpg",
+      "width": 2716,
+      "height": 1358,
+      "bytes": 468871,
+      "sha256": "c206a22d29cb500cf9a1e2d5d4f0baf2452cb86e24099ec6256f62626b7d6064"
     },
     {
       "path": "Images/Solsternus/solsternus-01-zoom.jpg",
