@@ -234,8 +234,8 @@ Florence's position as the dominant artistic center of late thirteenth and early
 ### Crucifix with the Sorrowful (1288)
 
 <figure>
-  <img src="/Images/Deodato-Orlandi/deodato-orlandi-01.jpg" alt="Crucifix with the Sorrowful">
-  <figcaption>Crucifix with the Sorrowful, 1288, tempera and gold on panel, Museo nazionale di Villa Guinigi, Lucca.</figcaption>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-01.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-01-zoom.jpg" alt="Crucifix with the Sorrowful">
+  <figcaption>Crucifix with the Sorrowful, 1288, tempera and gold on panel, Museo nazionale di Villa Guinigi, Lucca. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_crocifisso_dalla_cappella_della_villa_reale_a_marlia,_1288,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the center stands the figure of the crucified Christ, depicted lifeless with a poignant and intense expression; his body is arched in a dramatic pose that accentuates the pathos of the Passion, reflecting the influence of Cimabue. On the side panels of the horizontal arm of the cross, the sorrowful Virgin Mary on the left and Saint John the Evangelist on the right express deep sorrow, with gestures and gazes turned toward the Redeemer; in the upper frieze, God the Father reigns supreme, blessing the scene, a symbol of divine authority. This composition derives from the Lucca tradition of crosses painted on a damascened gold background, but Orlandi simplifies the scheme by eliminating complex Gospel scenes to focus on the emotional intensity of the mourners.
@@ -247,8 +247,8 @@ Deodato Orlandi emerges as a Lucca painter sensitive to Central Italian trends, 
 ### Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico
 
 <figure>
-  <img src="/Images/Deodato-Orlandi/deodato-orlandi-02.jpg" alt="Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico">
-  <figcaption>Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico, 1301, tempera and gold on poplar panel, 71,5 x 206 cm, Museo nazionale di San Matteo, Pisa.</figcaption>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-02.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-02-zoom.jpg" alt="Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico">
+  <figcaption>Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico, 1301, tempera and gold on poplar panel, 71,5 x 206 cm, Museo nazionale di San Matteo, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_madonna_col_bambino_tra_i_ss._pietro,_paolo,_jacopo_e_domenico,_1301,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the center is the Virgin, shown half-length (as the Treccani *Dizionario Biografico* also records), holding the Child on her left arm. The infant Christ, in a pale violet tunic, blesses with his right hand and turns his head to the side, while the Virgin inclines her head towards him. On either side of the Virgin are the four saints, also half-length: on the left, Saint Dominic with a branch of lilies, a symbol of his purity, and a book, and Saint James the Greater (Jacopo) with the pilgrim’s scallop shell on his shoulder and a scroll; on the right, Saint Peter with the keys and a book, and Saint Paul with the sword and a book. The ensemble reflects Dominican and Petrine iconography, with a devotional emphasis on hierarchical and patronal figures, typical of ecclesiastical commissions from Lucca.
@@ -265,7 +265,7 @@ The work likely comes from the Convent of San Matteo in Soarta in Pisa.
 
 <figure>
   <img src="/Images/Deodato-Orlandi/deodato-orlandi-03.jpg" alt="Madonna col bambino">
-  <figcaption>Madonna col bambino, 1300s, tempera and gold on poplar panel, 88,2 x 41,2 cm, Louvre Museum, Paris.</figcaption>
+  <figcaption>Madonna col bambino, 1300s, tempera and gold on poplar panel, 88,2 x 41,2 cm, Louvre Museum, Paris. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_Louvre_1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The painting depicts the Madonna full-length, seated on a throne whose back is covered by a red cloth with rosettes, while holding on her lap the infant Christ, who blesses with his right hand and holds a small scroll in his left. Two angels appear behind the throne in the upper corners, against a gold ground, typical of the Italo-Gothic style, which symbolizes the celestial and divine realm, creating an aura of sacredness and familial intimacy. The Fondazione Zeri catalogue describes the work as a Madonna and Child enthroned with angels. The Virgin’s face is gentle and idealized, with a light veil under her dark mantle framing her features, while the Child appears more mature and regal, reflecting the Byzantine influence filtered through the Lucca school.
@@ -281,8 +281,8 @@ This Madonna exemplifies the role of sacred painting as a devotional tool, invit
 ### Crucifix with the Sorrowful (1301)
 
 <figure>
-  <img src="/Images/Deodato-Orlandi/deodato-orlandi-04.jpg" alt="Crucifix with the Sorrowful">
-  <figcaption>Crucifix with the Sorrowful, 1301, tempera and gold on poplar panel, 295 x 192 cm, Museo del Conservatorio di Santa Chiara, San Miniato.</figcaption>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-04.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-04-zoom.jpg" alt="Crucifix with the Sorrowful">
+  <figcaption>Crucifix with the Sorrowful, 1301, tempera and gold on poplar panel, 295 x 192 cm, Museo del Conservatorio di Santa Chiara, San Miniato. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_croce_dipinta,_1301,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This painted, sculpted cross follows the typical style of the 13th-century Croce dolorosa, with Christ depicted as dead on the cross, his body slumped in a poignantly dramatic pose that reflects the innovative trends of late 13th-century Central Italian art, influenced by masters such as Cimabue. On either side of the horizontal beam, in the side panels, are the sorrowful Virgin Mary on the left and Saint John the Evangelist on the right, both in poses expressing suffering; in the upper frieze is God the Father giving his blessing (or, in some accounts, Christ the Judge), while decorative elements such as red and white phytomorphic arabesques on a blue background frame the central composition. The cross is adorned at the center with geometric lozenge motifs; Christ wears a relief halo and a diaphanous white loincloth, and the background is rich in gold, enhancing the devotional solemnity typical of late 13th-century Lucca production in transition toward the 14th century. This work is one of Orlandi’s reliably dated pieces, essential for determining the development of his style and for chronological comparisons with contemporary crosses, such as Giotto’s cross in Santa Maria Novella.

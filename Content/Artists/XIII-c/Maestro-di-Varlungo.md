@@ -178,8 +178,8 @@ The Master of Varlungo's activity is attested, on the basis of the attributed co
 ### Madonna Enthroned with the Infant Jesus and Two Angels
 
 <figure>
-  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-01.jpg" alt="Madonna Enthroned with the Infant Jesus and Two Angels">
-  <figcaption>Madonna Enthroned with the Infant Jesus and Two Angels (Maestà di Stia), c. 1290, tempera and gold on panel, 160 x 74 cm, Pieve di Santa Maria Assunta, Stia.</figcaption>
+  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-06.jpg" data-zoom-src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-06-zoom.jpg" alt="Madonna Enthroned with the Infant Jesus and Two Angels">
+  <figcaption>Madonna Enthroned with the Infant Jesus and Two Angels (Maestà di Stia), c. 1290, tempera and gold on panel, 160 x 74 cm, Pieve di Santa Maria Assunta, Stia. Image: <a href="https://commons.wikimedia.org/wiki/File:Vergine_con_Bambino,_Cimabue_o_Giotto.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Madonna Enthroned with the Child and Two Angels by the Master of Varlungo, housed in the parish church of Santa Maria Assunta in Stia (Arezzo), is one of the most significant works of late 13th-century Tuscan painting, also known as the Maestà of Stia. It represents a pivotal moment of transition between the Byzantine tradition and the new proto-Gothic elements that Cimabue and the young Giotto were introducing into Florentine art.
@@ -197,8 +197,8 @@ From a stylistic point of view, the work was long attributed to an artist close 
 ### Madonna and Child
 
 <figure>
-  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-02.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, 1285-99, tempera and gold on panel, 115 x 50 cm, church of San Pietro a Varlungo, Florence.</figcaption>
+  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-02.jpg" data-zoom-src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-02-zoom.jpg" alt="Madonna and Child">
+  <figcaption>Madonna and Child, 1285-99, tempera and gold on panel, 115 x 50 cm, church of San Pietro a Varlungo, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_pietro_a_varlungo,_int.,_madonna_del_maestro_di_varlungo,_1290-1300_ca._03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
  This is the painter’s eponymous work, the one upon which Evelyn Sandberg-Vavalà reconstructed the anonymous Florentine master and on which Roberto Longhi and subsequent critics have based their catalogue. The work is executed in tempera and gold on wood and is notable for its fragmentary condition: as can be seen in the image, the painting has not survived in its original integrity.
@@ -222,8 +222,8 @@ This Madonna and Child from Varlungo is described by the CEI as a “fundamental
 ### Crucifix with the Virgin, Saint John the Evangelist, Isaiah, Jeremiah, and Christ in Benediction
 
 <figure>
-  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-03.jpg" alt="Crucifix with the Virgin, Saint John the Evangelist, Isaiah, Jeremiah, and Christ in Benediction">
-  <figcaption>Crucifix with the Virgin, Saint John the Evangelist, Isaiah, Jeremiah, and Christ in Benediction, 1285-90, tempera and gold on panel, 245 × 186 cm, Museo Stefano Bardini, Florence.</figcaption>
+  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-03.jpg" data-zoom-src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-03-zoom.jpg" alt="Crucifix with the Virgin, Saint John the Evangelist, Isaiah, Jeremiah, and Christ in Benediction">
+  <figcaption>Crucifix with the Virgin, Saint John the Evangelist, Isaiah, Jeremiah, and Christ in Benediction, 1285-90, tempera and gold on panel, 245 × 186 cm, Museo Stefano Bardini, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_varlungo,_crocefissione,_1275-1299.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the center of the panel dominates the figure of the Crucified Christ in the Christus patiens pose—that is, the Suffering Christ—a depiction already established in Italian painting of the late 13th century as an alternative to the more triumphant Christus triumphans. The body is slightly curved to the right, with the arms outstretched along the horizontal beams of the cross and the head tilted toward the right shoulder, the eyes closed in death.
@@ -244,8 +244,8 @@ The cross by the Master of Varlungo belongs to the great period of Tuscan panel 
 ### Madonna and Child Enthroned with Angels
 
 <figure>
-  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-04.jpg" alt="Madonna and Child Enthroned with Angels">
-  <figcaption>Madonna and Child Enthroned with Angels, 1285-90, tempera and silver on panel, Overall: 130.2 x 82.9 cm; painted surface: 127.6 x 71.1 cm, Metropolitan Museum of Art, New York.</figcaption>
+  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-04.jpg" data-zoom-src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-04-zoom.jpg" alt="Madonna and Child Enthroned with Angels">
+  <figcaption>Madonna and Child Enthroned with Angels, 1285-90, tempera and silver on panel, Overall: 130.2 x 82.9 cm; painted surface: 127.6 x 71.1 cm, Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/437023">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The panel is typical of that generation of single-panel altarpieces that preceded the flourishing of multi-panel Gothic polyptychs, and its vertical, elongated format—with a silver-gilt rather than gold-gilt background, an unusual feature—immediately distinguishes it within the context of 13th-century Tuscan production.
@@ -265,8 +265,8 @@ The Ragghianti Foundation describes the Master of Varlungo as a Cimabuesque pain
 ### Madonna and Child Enthroned with Angels
 
 <figure>
-  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-05.jpg" alt="Madonna and Child Enthroned with Angels">
-  <figcaption>Madonna and Child Enthroned with Angels, 1300-10, tempera and gold on panel, 154 x 74 cm, Propositura del Santissimo Nome di Gesù, Pratovecchio.</figcaption>
+  <img src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-07.jpg" data-zoom-src="/Images/Maestro-di-Varlungo/maestro-di-varlungo-07-zoom.jpg" alt="Madonna and Child Enthroned with Angels">
+  <figcaption>Madonna and Child Enthroned with Angels, 1300-10, tempera and gold on panel, 154 x 74 cm, Propositura del Santissimo Nome di Gesù, Pratovecchio. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_varlungo,_madonna_col_bambino_in_trono_e_angeli,_1300_ca.,_pratovecchio,_s.._nome_di_ges%C3%B9_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Pratovecchio’s Madonna and Child Enthroned with Angels is one of the latest and most iconographically significant panels by the Master of Varlungo, with a history of relocations that reflects the vicissitudes of the religious communities of the Casentino region.

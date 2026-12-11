@@ -242,22 +242,22 @@ The continuing influence of Pietro's artistic legacy on contemporary art histori
 Pietro Cavallini's most celebrated surviving masterpiece, the mosaic cycle depicting scenes from the life of the Virgin Mary in Santa Maria in Trastevere (1291-1296), represents the pinnacle of medieval mosaic art whilst simultaneously pointing toward Renaissance developments in naturalistic representation. Commissioned by Bertoldo Stefaneschi, these six magnificent scenes demonstrate Pietro's revolutionary approach to traditional religious iconography through unprecedented attention to spatial logic, psychological characterisation, and naturalistic detail. The Birth of the Virgin establishes an intimate domestic setting where Saint Anne reclines in an elegant bedchamber whilst servants attend to the newborn Mary with touching human tenderness, creating a sense of familial warmth that transforms traditional religious narrative into emotionally accessible human drama. The sophisticated architectural setting, with its convincing perspective and luxurious furnishings, demonstrates Pietro's mastery of spatial representation, while the psychological interaction between figures creates narrative engagement that surpasses conventional Byzantine approaches to religious storytelling.
 
 <figure>
-  <img src="/Images/Cavallini/Annunciazione.jpg" alt="Annunciazione mosaic by Pietro Cavallini">
-  <figcaption>Annunciazione, 1296, mosaic, Basilica di Santa Maria in Trastevere, Roma.</figcaption>
+  <img src="/Images/Cavallini/cavallini-01.jpg" data-zoom-src="/Images/Cavallini/cavallini-01-zoom.jpg" alt="Annunciazione mosaic by Pietro Cavallini">
+  <figcaption>Annunciazione, 1296, mosaic, Basilica di Santa Maria in Trastevere, Roma. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Cavallini,_Annunciazione,_1291._Santa_Maria_in_Trastevere,_Roma_-FG2.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *Annunciation* within the same cycle showcases Pietro's ability to infuse traditional iconographic requirements with unprecedented emotional depth and spatial sophistication. The Virgin Mary's response to the angelic message displays psychological complexity that makes the miraculous event comprehensible in human terms whilst maintaining appropriate spiritual dignity. The architectural framework provides convincing three-dimensional space that enhances narrative clarity whilst the subtle colour harmonies create atmospheric effects that were revolutionary in mosaic technique. The successful integration of naturalistic observation with symbolic requirements established new standards for religious art that influenced subsequent developments throughout Italy. The technical mastery evident in the precise placement of tesserae to achieve unprecedented modelling effects demonstrates Pietro's transformation of traditional mosaic technique into a medium capable of sophisticated pictorial expression.
 
 <figure>
-  <img src="/Images/Cavallini/Nativita.jpg" alt="Natività mosaic by Pietro Cavallini">
-  <figcaption>Natività, 1296, mosaic, Basilica di Santa Maria in Trastevere, Roma.</figcaption>
+  <img src="/Images/Cavallini/cavallini-02.jpg" data-zoom-src="/Images/Cavallini/cavallini-02-zoom.jpg" alt="Natività mosaic by Pietro Cavallini">
+  <figcaption>Natività, 1296, mosaic, Basilica di Santa Maria in Trastevere, Roma. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_maria_in_trastevere,_mosaici_di_pietro_cavallini,_03_nativit%C3%A0.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *Nativity* scene within the Santa Maria in Trastevere cycle demonstrates Pietro's innovative approach to traditional Christmas iconography through enhanced attention to human emotion and environmental detail. The intimate relationship between the Holy Family is rendered with unprecedented psychological authenticity whilst maintaining reverent spiritual tone appropriate to the sacred subject matter. The architectural and landscape elements create convincing spatial context that enhances narrative credibility whilst supporting rather than competing with the central religious message. The successful balance between naturalistic observation and spiritual significance established Pietro's reputation as an artist capable of enhancing religious devotion through artistic innovation. The continued effectiveness of these mosaics as objects of prayer and contemplation demonstrates Pietro's success in creating art that functions simultaneously as aesthetic achievement and spiritual inspiration.
 
 <figure>
-  <img src="/Images/Cavallini/Giudizio.jpg" alt="Giudizio Universale fresco by Pietro Cavallini">
-  <figcaption>Giudizio Universale, c. 1293, fresco, 320 x 400 cm, Basilica di Santa Cecilia in Trastevere, Roma.</figcaption>
+  <img src="/Images/Cavallini/cavallini-03.jpg" data-zoom-src="/Images/Cavallini/cavallini-03-zoom.jpg" alt="Giudizio Universale fresco by Pietro Cavallini">
+  <figcaption>Giudizio Universale, c. 1293, fresco, 320 x 400 cm, Basilica di Santa Cecilia in Trastevere, Roma. Image: <a href="https://commons.wikimedia.org/wiki/File:Cavallini_-_Last_Judgment_(fragment),_c._1300.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Last but not least, Pietro's fragmentary but magnificent *Last Judgement* fresco in Santa Cecilia in Trastevere (c. 1293) represents his most ambitious attempt to transform traditional eschatological imagery through revolutionary approaches to figure representation and spatial organisation. The surviving group of seated Apostles displays unprecedented individualisation and psychological presence, with each figure rendered as a distinct personality rather than conventional religious type. The sculptural solidity achieved through sophisticated use of light and shadow creates convincing three-dimensional effects that were revolutionary in contemporary fresco technique. The spatial clarity and atmospheric perspective evident in the composition established new standards for large-scale religious narrative painting that profoundly influenced subsequent artistic development. The emotional impact achieved through naturalistic representation enhanced the spiritual effectiveness of traditional religious imagery whilst demonstrating art's capacity to serve both aesthetic and devotional functions.
@@ -270,7 +270,7 @@ The attributed apse paintings at San Giorgio al Velabro, though fragmentary and 
 
 <figure>
   <img src="/Images/Cavallini/Crocifissione.jpg" alt="Crucifixion fresco by Pietro Cavallini">
-  <figcaption>Crocifissione, 1308-10, fresco, San Domenico Maggiore, Naples.</figcaption>
+  <figcaption>Crocifissione, 1308-10, fresco, San Domenico Maggiore, Naples. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Cavallini_-_Crucifixion_-_WGA04596.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Pietro's work in Naples, including decorative programmes for San Domenico Maggiore (1308) and Santa Maria Donnaregina (1317), demonstrates his ability to adapt his Roman-developed techniques to meet the specific requirements of Angevin court culture. These projects required collaboration with local artists including [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html) whilst maintaining the high standards of artistic quality expected by sophisticated international patrons. The integration of French Gothic influences with Pietro's established Roman style created synthetic approaches that influenced southern Italian artistic development throughout the fourteenth century. The successful completion of these challenging commissions established Pietro's reputation as an artist of European significance, capable of working effectively across cultural boundaries whilst maintaining artistic authenticity and technical excellence.
@@ -279,10 +279,9 @@ The attributed mosaic of Mary with Saints Sebastian and Chrysogonus in San Criso
 
 The possible attribution of the illustrated Clement Bible to Pietro or his workshop suggests his involvement in manuscript illumination, a medium that would have required adaptation of his large-scale techniques to intimate scale whilst maintaining comparable standards of artistic quality. This hypothetical connection to manuscript production would indicate Pietro's participation in the full range of medieval artistic practice whilst demonstrating the versatility that characterised leading artists of his era. The scholarly uncertainty surrounding this attribution reflects both the collaborative nature of medieval artistic production and the difficulty of maintaining clear distinctions between individual contributions within workshop contexts. The continuing investigation of Pietro's possible involvement in manuscript illumination contributes to a broader understanding of how major artists engaged with diverse media and formats during the late medieval period.
 
-<figure>
-  <img src="/Images/Cavallini/Bocciata.jpg" alt="Madonna della Bocciata fresco by Pietro Cavallini">
-  <figcaption>Madonna della Bocciata, 1277-80, fresco, Grotte Vaticane, Città del Vaticano.</figcaption>
-</figure>
+Madonna della Bocciata, 1277-80, fresco, Vatican Grottoes, Vatican City.
+
+The work is not reproduced here; no free reproduction is available.
 
 The *Madonna della Bocciata*, preserved in the Vatican Grottoes beneath Saint Peter's, occupies a central place in discussions of Pietro Cavallini's Roman production because it condenses, on a relatively intimate scale, many of the formal and spiritual innovations that define his mature language. Even where attributional debates have periodically resurfaced in modern scholarship, the fresco has generally been read within the Cavallinian orbit on the basis of its volumetric construction, chromatic softness, and the monumental calm of the Virgin's figure. Rather than relying on the linear abstraction typical of stricter Byzantine formulae, the image develops a plastic conception of form in which flesh tones are gradually modulated and drapery is articulated through weight, fold depth, and directional light.
 

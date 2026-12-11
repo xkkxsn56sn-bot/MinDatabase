@@ -2775,6 +2775,27 @@
       "sha256": "57e4855e88bc41c47685c1d5801f3f8a4ee163c83d16969608dd6b18ad5110b6"
     },
     {
+      "path": "Images/Cavallini/cavallini-01-zoom.jpg",
+      "width": 3000,
+      "height": 2087,
+      "bytes": 2161863,
+      "sha256": "5fe76e61af07b3c12bf5d0f3862eba556668644211e52beb86f47e8cea6c1965"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-02-zoom.jpg",
+      "width": 1639,
+      "height": 1244,
+      "bytes": 595565,
+      "sha256": "807353974cdf4579b6360cd66927cbdba816ea80e6efad8562e8277e427e143c"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-03-zoom.jpg",
+      "width": 2458,
+      "height": 447,
+      "bytes": 317099,
+      "sha256": "483743a48d040bd1bcab57b55ae3eee74c4a0602a643b8bce85285d9926876d6"
+    },
+    {
       "path": "Images/Chiara-da-Montefalco/chiara-da-montefalco-02-zoom.jpg",
       "width": 1243,
       "height": 1752,
@@ -4012,6 +4033,27 @@
       "height": 2800,
       "bytes": 2181980,
       "sha256": "4d54dfd33cd9ecc2ddd1867186e28e6d88e39e2693885f5ffa72005eef0ebd9e"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-01-zoom.jpg",
+      "width": 2096,
+      "height": 3000,
+      "bytes": 659732,
+      "sha256": "289940ddbcf5771765d6a2adc16745358153261ac72d8207610c320df4876beb"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-02-zoom.jpg",
+      "width": 3000,
+      "height": 1076,
+      "bytes": 699045,
+      "sha256": "629ff3277c65a423a5490ba238a9749c34b2f989e07b608cea401cb32ce49a03"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-04-zoom.jpg",
+      "width": 1995,
+      "height": 3000,
+      "bytes": 513759,
+      "sha256": "44d369896c75be827c74d64615dc583ebee21746c5b21674f575609e3ec614fd"
     },
     {
       "path": "Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01-zoom.jpg",
@@ -8641,6 +8683,27 @@
       "sha256": "8af594861be4364851b50131295c135edcc8811860c827eb12cfeb5ee3e6817c"
     },
     {
+      "path": "Images/Maestro-Tressa/maestro-tressa-01-zoom.jpg",
+      "width": 3000,
+      "height": 1530,
+      "bytes": 2268077,
+      "sha256": "f4a4bd25a89296c78c8c5868cd76d46a33477adfa44ac10c012359765188b8f6"
+    },
+    {
+      "path": "Images/Maestro-Tressa/maestro-tressa-02-zoom.jpg",
+      "width": 2160,
+      "height": 3000,
+      "bytes": 1740710,
+      "sha256": "bcb2b01022fb613fc27454785d30f974972c25bfce15c2f540354122daf7329d"
+    },
+    {
+      "path": "Images/Maestro-Tressa/maestro-tressa-03-zoom.jpg",
+      "width": 2004,
+      "height": 2459,
+      "bytes": 1389078,
+      "sha256": "771ef79aa14a1beb35f61c024a241ecfb332181ef66e9562a248eaecfcedf85e"
+    },
+    {
       "path": "Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-10-zoom.jpg",
       "width": 1128,
       "height": 2920,
@@ -9747,6 +9810,27 @@
       "sha256": "b728c66fa160973f059b5321c28a108156d0d9dc12ad7b47123e196c22c80855"
     },
     {
+      "path": "Images/Maestro-di-Faenza/maestro-di-faenza-05-zoom.jpg",
+      "width": 2244,
+      "height": 1772,
+      "bytes": 1013938,
+      "sha256": "c7c816b61a4064de6d83d18ca31ed9524cccf5c3471cfc682ec2e564d0de07d2"
+    },
+    {
+      "path": "Images/Maestro-di-Faenza/maestro-di-faenza-06-zoom.jpg",
+      "width": 2304,
+      "height": 1900,
+      "bytes": 1052791,
+      "sha256": "564463def953bd928864da61f743dbdaf697c04e039224643db02d2868ffe1d9"
+    },
+    {
+      "path": "Images/Maestro-di-Faenza/maestro-di-faenza-07-zoom.jpg",
+      "width": 2316,
+      "height": 1912,
+      "bytes": 1259492,
+      "sha256": "5cf822b65ff31f50b415327c3c11c0c46fa447741808cece625f40ba6a2af3fa"
+    },
+    {
       "path": "Images/Maestro-di-Fossa/maestro-di-fossa-08-zoom.jpg",
       "width": 1035,
       "height": 3000,
@@ -10209,6 +10293,41 @@
       "sha256": "db51465e93d8a58a477e567615c48864bbc742720e511711492c8898ec91bc72"
     },
     {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-02-zoom.jpg",
+      "width": 1388,
+      "height": 2869,
+      "bytes": 537378,
+      "sha256": "7d190dd59572454e6e2ea3aebce20a237a0d77f644cfd86f72928af79f1e8b7c"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-03-zoom.jpg",
+      "width": 1389,
+      "height": 1726,
+      "bytes": 241293,
+      "sha256": "1df9ac534164765948849f955f62f8cfc8f6950c3ca9ae7f1dff1f75e2e2af6e"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-04-zoom.jpg",
+      "width": 1942,
+      "height": 3000,
+      "bytes": 1739314,
+      "sha256": "7b3aacd826b0b8686f57135f04f263839333c32e70c0074ec2ce6c9cea749e1b"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-06-zoom.jpg",
+      "width": 1651,
+      "height": 3000,
+      "bytes": 1365824,
+      "sha256": "5d6fdb89c50d50d0ac8247c0c3e2539e5e2a2b1db314d5e1337beae0ee0632ec"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-07-zoom.jpg",
+      "width": 1616,
+      "height": 3000,
+      "bytes": 1158075,
+      "sha256": "5aa38e69a15100e87b7ebfa60f7669ca83736d865cda4b12e977d9aaf0f7d746"
+    },
+    {
       "path": "Images/Maestro-di-Vico/maestro-di-vico-10-zoom.jpg",
       "width": 1513,
       "height": 3000,
@@ -10431,6 +10550,34 @@
       "height": 3000,
       "bytes": 447637,
       "sha256": "a47875edbcd5c728ae217bdd4f74149016370a2724c3b9271c0b537c6ecbd56b"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-04-zoom.jpg",
+      "width": 3000,
+      "height": 2377,
+      "bytes": 1349012,
+      "sha256": "87dfbefcf2f9beeaa3c7a8cb4ddb4d33e8a1d90f79fbd660937d3ca496b931bb"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-05-zoom.jpg",
+      "width": 2337,
+      "height": 3000,
+      "bytes": 3001073,
+      "sha256": "0976c9d32275165dcc29a8fa4633246ec8d29cf476760574fef44dd2e8d99034"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-06-zoom.jpg",
+      "width": 3000,
+      "height": 2769,
+      "bytes": 2149523,
+      "sha256": "737fcd917fdf76c64efd7065c15cb2a24f1be0c1cdc6bf7eb84a0cc3eb4d149b"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-07-zoom.jpg",
+      "width": 1900,
+      "height": 3000,
+      "bytes": 799925,
+      "sha256": "20e756a86e896b2c7d35613d22926551ea285be9386f216a21e050745976ffef"
     },
     {
       "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-01-zoom.jpg",

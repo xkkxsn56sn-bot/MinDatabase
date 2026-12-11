@@ -148,33 +148,9 @@ The hypothesis of a journey to Rome is more speculative but supported by the dis
 
 Corso di Buono is presumed to have died shortly after his last documented appearance in 1295, likely in the closing years of the thirteenth century or the very dawn of the fourteenth. No specific record of his burial exists, but as a prominent citizen and guild rector, he would have been interred with due ceremony, possibly in his local parish church in Florence. His death marked the end of a specific chapter in Florentine art, one that had bridged the gap between the medieval and the proto-Renaissance. He left behind a widow, Lore, but seemingly no school of followers distinct enough to carry his specific name into the new century, as the tidal wave of Giotto’s style soon eclipsed the generation of the 1290s. The cause of his death is unknown, lost to the silence that covers the end of most medieval lives, but his disappearance from the records coincides with a period of political turbulence and transition in the city. He died as a "Man of the Duecento," his work complete before the full flowering of the Trecento.
 
-### Saint John the Evangelist
-
-<figure>
-  <img src="/Images/Corso-di-Buono/corso-di-buono-01.jpg" alt="Saint John the Evangelist">
-  <figcaption>Saint John the Evangelist, 1284, fresco, church of San Lorenzo, Montelupo Fiorentino.</figcaption>
-</figure>
-
-### Corso di Buono's signature
-
-<figure>
-  <img src="/Images/Corso-di-Buono/corso-di-buono-02.jpg" alt="Corso di Buono's signature">
-  <figcaption>Corso di Buono's signature, 1284, fresco, 80 x 52 cm, church of San Lorenzo, Montelupo Fiorentino.</figcaption>
-</figure>
-
-### Christ Pantocrator among cherubs
-
-<figure>
-  <img src="/Images/Corso-di-Buono/corso-di-buono-03.jpg" alt="Christ Pantocrator among cherubs">
-  <figcaption>Christ Pantocrator among cherubs, 1284, fresco, 303 cm length, church of San Lorenzo, Montelupo Fiorentino.</figcaption>
-</figure>
-
 ### The Miracle of Saint John the Evangelist
 
-<figure>
-  <img src="/Images/Corso-di-Buono/corso-di-buono-04.jpg" alt="The Miracle of St. John the Evangelist">
-  <figcaption>The Miracle of Saint John the Evangelist (Saint John the Evangelist raises two children from the dead using the seamless robe of Jesus Christ), 1284, fresco, church of San Lorenzo, Montelupo Fiorentino.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The Church of San Lorenzo, also known as the Priory of San Lorenzo, is one of the oldest buildings in Montelupo Fiorentino, with construction dating back to the 13th century. Corso di Buono’s frescoes were created after the Ghibellines had been expelled from Florence in 1267, according to the Enciclopedia Dantesca, and they bear witness to the parish community’s commitment to promoting sacred art. A painter active in the province of Florence, Corso di Buono is also documented as rector of the Painters' Guild in 1295; **this cycle is his only confirmed work**, and it links him to the Cimabuean tradition, characterized by monumental figures and vivid colors on an implicit gold background.
 

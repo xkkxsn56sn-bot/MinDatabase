@@ -168,10 +168,7 @@ The date of death of the Maestro di Faenza is unknown, and no source records the
 
 ### Crucifixion and Ascension of St. John the Evangelist
 
-<figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-01.jpg" alt="Crucifixion and Ascension of St. John the Evangelist">
-  <figcaption>Crucifixion and Ascension of St. John the Evangelist, c. 1280, tempera on panel, 35 x 28 cm, Pinacoteca Comunale di Faenza.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The composition is arranged across two overlapping registers separated by a red frame that appears to be supported by small, foreshortened corbels, creating an effect of depth that was unusual for the time.
 
@@ -196,8 +193,8 @@ The style of the Faenza panel, however, appears more mature than that of the Bol
 ### Nativity of Christ
 
 <figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-03.jpg" alt="Nativity of Christ">
-  <figcaption>Nativity of Christ, 1275-85, tempera and gold on panel, 22 x 27.5 cm, Pinacoteca Nazionale di Bologna.</figcaption>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-05.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-05-zoom.jpg" alt="Nativity of Christ">
+  <figcaption>Nativity of Christ, 1275-85, tempera and gold on panel, 22 x 27.5 cm, Pinacoteca Nazionale di Bologna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel preserved at the Pinacoteca Nazionale in Bologna is one of the most significant works by the painter conventionally known as the Master of Faenza. The work measures just 22 × 27.5 cm and is a rare example of a small-format panel painting from central-northern Italy in the late 13th century, likely intended for private devotion or as an altar frontal.
@@ -224,13 +221,13 @@ From a technical and stylistic standpoint, the panel reveals a training deeply r
 ### Deposition from the Cross
 
 <figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-04.jpg" alt="Deposition from the Cross">
-  <figcaption>Deposition from the Cross, 1275-85, tempera and gold on panel, 21 x 25 cm, Pinacoteca Nazionale di Bologna.</figcaption>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-06.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-06-zoom.jpg" alt="Deposition from the Cross">
+  <figcaption>Deposition from the Cross, 1275-85, tempera and gold on panel, 21 x 25 cm, Pinacoteca Nazionale di Bologna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Descent from the Cross is one of the most representative works in the oeuvre of the Master of Faenza, a painter active between approximately 1260 and 1280 in the Emilia-Romagna region. The panel measures 21 × 25 cm, is executed in tempera on wood, and belongs to a cycle of panels—along with the Nativity, the Entombment of Christ, and the lost Stripping of Christ—which Luciano Cuppini has proposed interpreting as fragments of a single six-panel altarpiece, with the Faenza panel at the center.
 
-The scene unfolds before a large black cross that stands out horizontally in the upper band, a dominant element that compresses the pictorial space downward. On the left side, a stylized architectural element—a tower with an arched opening—emerges, representing Jerusalem, depicted according to the Italo-Byzantine convention of indicating urban space with an emblematic building. The gold background unifies the composition within a timeless sacred dimension, while the decorative band at the base of the cross’s pedestal features refined ornamentation that punctuates the space.
+The scene unfolds before a large black cross that stands out horizontally in the upper band, a dominant element that compresses the pictorial space downward. On the right side, a stylized architectural element—a tower with an arched opening—emerges, representing Jerusalem, depicted according to the Italo-Byzantine convention of indicating urban space with an emblematic building. The gold background unifies the composition within a timeless sacred dimension, while the decorative band at the base of the cross’s pedestal features refined ornamentation that punctuates the space.
 
 At the top appear three mourning angels, depicted in half-length, in the upper corners and at the center, with lowered wings and faces contorted with grief: their presence, situated between the cross and the upper edge of the panel, amplifies the cosmic dimension of the mourning.
 
@@ -238,42 +235,42 @@ At the very center of the composition lies the body of Christ, slightly detached
 
 Christ’s arms are still outstretched in the crucified position, but the body bends softly to the left, supported by the surrounding figures. This compositional scheme—the body sliding from the cross, held by multiple hands—derives directly from the Italo-Byzantine models of the Kathairesis, the Deposition as codified by medieval Greek iconography.
 
-The elderly figure with a long white beard supporting Christ from behind, with his arms encircling him under the armpits, is traditionally identified as Joseph of Arimathea, the wealthy member of the Sanhedrin who obtained permission from Pilate to receive the body. The other figure assisting with the deposition, visible on the right side, can be interpreted as Nicodemus, the Pharisee who brought ointments for the burial according to the Gospel of John.
+The elderly figure with a long white beard supporting Christ from behind, with his arms encircling him under the armpits, is traditionally identified as Joseph of Arimathea, the wealthy member of the Sanhedrin who obtained permission from Pilate to receive the body. The other figure assisting with the deposition, visible on the left side, can be interpreted as Nicodemus, the Pharisee who brought ointments for the burial according to the Gospel of John.
 
 Both figures bear a golden halo, indicating their sanctity in medieval Christian tradition.
 The figure in a pink tunic who devoutly approaches Christ’s face, almost resting his cheek against that of the dead Master, is Saint John the Evangelist, recognizable by the youthfulness of his beardless face and by the gesture of extreme tenderness that iconographic tradition reserves for him as the beloved disciple. This type of physical contact—faces side by side as if in an embrace—appears in the Deposition as a variation on the motif of the “farewell kiss,” of clear Byzantine origin (philema), and is one of the most emotionally charged elements of the entire scene.
 
 In the lower central area, kneeling on the step of the cross, a figure in a red robe with a halo bends toward Christ’s feet. The most likely identification is with Mary Magdalene, traditionally associated with the anointing of Jesus’ feet and her presence on Calvary. The figure appears to be gathering or touching the base of the cross, in a gesture of prostration and grief that recalls the iconography of the Penitent Magdalene.
-On the right side of the composition, two female figures emerge.
+On the left side of the composition, two female figures emerge.
 
-The one closest to the center, wrapped in a gray-blue cloak, leaning forward to support Christ’s legs, can be identified as one of the pious women (mulieres) present on Calvary, perhaps Mary of Cleophas or Mary Salome. The taller, isolated figure on the far right, wearing a red cloak and blue veil, standing upright in dignified and restrained grief, is the Virgin Mary: her separation from the central group expresses the inner drama of the Mother who helplessly witnesses the deposition of her Son. The red of the cloak is unusual compared to the tradition of the blue maphorion, but it appears in some 13th-century examples from the Emilia region as a chromatic variant of royal mourning.
+The one closest to the center, wrapped in a gray-blue cloak, leaning forward to support Christ’s legs, can be identified as one of the pious women (mulieres) present on Calvary, perhaps Mary of Cleophas or Mary Salome. The taller, isolated figure on the far left, wearing a red cloak and blue veil, standing upright in dignified and restrained grief, is the Virgin Mary: her separation from the central group expresses the inner drama of the Mother who helplessly witnesses the deposition of her Son. The red of the cloak is unusual compared to the tradition of the blue maphorion, but it appears in some 13th-century examples from the Emilia region as a chromatic variant of royal mourning.
 
 From a stylistic point of view, the Deposition shares with the other panels of the Bolognese cycle the same halo decoration (with geometric engravings on a gold background), the same dimensions, and an identical color scheme based on the contrast between the black/dark blue of the garments and the reds, pinks, and whites of the figures. The figures feature sharp contours, drapery with calligraphic lines, and faces rendered using the technique of dark, highlighted flesh tones typical of the Greek manner. The emotional intensity of the composition—exceptional given the panel’s small size—testifies to the painter’s maturity, capable of condensing the entire theology of Redemption into just a few square centimeters.
 
 ### The Entombment of Christ
 
 <figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-02.jpg" alt="The Entombment of Christ">
-  <figcaption>The Entombment of Christ, 1275-85, tempera on panel, 20.7 x 25 cm, Pinacoteca Nazionale di Bologna.</figcaption>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-07.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-07-zoom.jpg" alt="The Entombment of Christ">
+  <figcaption>The Entombment of Christ, 1275-85, tempera on panel, 20.7 x 25 cm, Pinacoteca Nazionale di Bologna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Entombment of Christ is the third panel of the Master of Faenza’s Bolognese cycle, closely linked to the Descent from the Cross and the Nativity due to their identical dimensions and the decoration of the halos. According to the reconstruction proposed by Luciano Cuppini, this panel—together with the Deposition, the Stripping (stolen in 1963), and the Nativity—originally formed part of a single six-panel altarpiece, with the Faenza panel at the center. The panel is catalogued in Jadranka Bentini, Gian Piero Cammarota and Daniela Scaglietti Kelescian (eds), *Pinacoteca Nazionale di Bologna: Catalogo generale, 1. Dal Duecento a Francesco Francia* (Venice: Marsilio, 2004), pp. 48–51. The title follows the Fondazione Zeri, which catalogues the panel as *Deposizione di Cristo nel sepolcro*. The panel is also known as the Lamentation.
 
-The scene belongs to the Greek iconographic type of the *Threnos* (funeral lament), known in the West also as Lamentatio or Lamentation, which has no direct counterpart in the canonical Gospels but developed between the 11th and 12th centuries in Byzantine iconography before spreading to Italy through Eastern models. The episode depicts the moment between the deposition from the cross and the burial: Christ’s body already lies on the white sarcophagus, but has not yet been sealed in the tomb. At the top of the panel, two angels in flight soar on opposite sides—one on the left in white robes, one on the right in dark robes—both leaning downward in a gesture of cosmic grief. This angelic presence, typical of 13th-century Italo-Byzantine Threnos, extends the mourning from the human to the celestial realm.
+The scene belongs to the Greek iconographic type of the *Threnos* (funeral lament), known in the West also as Lamentatio or Lamentation, which has no direct counterpart in the canonical Gospels but developed between the 11th and 12th centuries in Byzantine iconography before spreading to Italy through Eastern models. The episode depicts the moment between the deposition from the cross and the burial: Christ’s body already lies on the white sarcophagus, but has not yet been sealed in the tomb. At the top of the panel, two angels in flight soar on opposite sides—one on the left in dark robes, one on the right in white robes—both leaning downward in a gesture of cosmic grief. This angelic presence, typical of 13th-century Italo-Byzantine Threnos, extends the mourning from the human to the celestial realm.
 
 At the center of the composition, the body of Christ lies horizontally on the lid of the white sarcophagus that occupies the lower register of the panel. As in the Deposition, the complexion is olive-greenish, rendered using the technique of a dark underpainting highlighted with white, a pictorial convention of Greek origin to indicate death and the transfiguration of the flesh. His ribs are prominent, his belly sunken, his arms lying limp along his body. The red loincloth is still wrapped around his hips, an iconographic gesture that maintains the visual connection with the crucifixion that has just taken place. The body lies on a *sindon* (white sheet) that spills over the edge of the sarcophagus.
 
-The figure on the left, wrapped in a dark mantle and wearing a halo, holds and cradles Christ’s head and presses its cheek against his face. Like the women of the scene, the figure has its head covered by the mantle. The gesture—Christ’s head held in the mourner’s arms as if in an embrace—represents the emotional climax of the composition and directly evokes the iconographic motif of the philema (farewell kiss) already seen in the Deposition.
+The figure on the right, wrapped in a dark mantle and wearing a halo, holds and cradles Christ’s head and presses its cheek against his face. Like the women of the scene, the figure has its head covered by the mantle. The gesture—Christ’s head held in the mourner’s arms as if in an embrace—represents the emotional climax of the composition and directly evokes the iconographic motif of the philema (farewell kiss) already seen in the Deposition.
 
 The mourner leans forward, the body almost stretched out over the sarcophagus to draw closer to Christ’s face, and conveys a physical and visceral pain of rare intensity given the panel’s very small dimensions.
-Behind the sarcophagus, five figures with halos stand in a close row. At the far left is a woman in a red-orange cloak, her head bowed and one hand raised to her chest. Next to her, a woman in a brown mantle tilts her head to the side. In the middle of the row, a woman in a light blue-grey *maphorion*, drawn over her head, looks down towards Christ with composed grief and raises one hand, palm outward, before her chest.
+Behind the sarcophagus, five figures with halos stand in a close row. At the far right is a woman in a red-orange cloak, her head bowed and one hand raised to her chest. Next to her, a woman in a brown mantle tilts her head to the side. In the middle of the row, a woman in a light blue-grey *maphorion*, drawn over her head, looks down towards Christ with composed grief and raises one hand, palm outward, before her chest.
 
-Further right stand two men: an old man with white hair and a long white beard, in a dark robe, and a younger man with brown hair and a short beard, in a red robe, who holds one hand open before his chest.
+Further left stand two men: an old man with white hair and a long white beard, in a dark robe, and a younger man with brown hair and a short beard, in a red robe, who holds one hand open before his chest.
 
 No inscription names any of these figures.
 
-At the far right of the composition, a figure with a halo, in a pink mantle over a dark tunic, bends over Christ’s feet, holds them in both hands and lowers its face to them, in a gesture of kissing or anointing. The gesture recalls Mary Magdalene, associated since the Gospels with the anointing of Jesus’ feet, but the figure wears no veil and its hair is short, so the identification is uncertain.
+At the far left of the composition, a figure with a halo, in a pink mantle over a dark tunic, bends over Christ’s feet, holds them in both hands and lowers its face to them, in a gesture of kissing or anointing. The gesture recalls Mary Magdalene, associated since the Gospels with the anointing of Jesus’ feet, but the figure wears no veil and its hair is short, so the identification is uncertain.
 
-In the lower left corner, on a black triangle, there are red characters, partly lost, that look like numerals. They are more probably a later inventory mark than an inscription of the painter’s time: the Fondazione Zeri catalogue gives the panel’s inventory number in the Pinacoteca as 310.
+In the lower right corner, on a black triangle, there are red characters, partly lost, that look like numerals. They are more probably a later inventory mark than an inscription of the painter’s time: the Fondazione Zeri catalogue gives the panel’s inventory number in the Pinacoteca as 310.
 
 From a stylistic perspective, the panel confirms all the characteristics already noted in the other panels of the cycle: the gold background as a sacred space, the dotted decoration of the engraved golden halos, the dark-green complexion of the faces highlighted with white, the sharp contours of the drapery with calligraphic lines, and the chromatic palette based on blue, red, white, and black. The horizontal composition with the recumbent body—typical of the Threnos—breaks the verticality of the other panels and creates an effect of pause and contemplation, as if time had stopped in the moment of mourning, before the Resurrection breaks the silence of the tomb.

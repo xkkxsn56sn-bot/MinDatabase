@@ -140,8 +140,8 @@ The iconographic program of the *Paliotto del Salvatore*, and in particular the 
 ### The Savior Blessing and Stories of the True Cross
 
 <figure>
-  <img src="/Images/Maestro-Tressa/maestro-tressa-01.jpg" alt="The Savior Blessing and Stories of the True Cross">
-  <figcaption>The Savior Blessing and Stories of the True Cross, 1215, tempera and gold leaf on panel, 98 x 198 cm, Pinacoteca Nazionale di Siena. </figcaption>
+  <img src="/Images/Maestro-Tressa/maestro-tressa-01.jpg" data-zoom-src="/Images/Maestro-Tressa/maestro-tressa-01-zoom.jpg" alt="The Savior Blessing and Stories of the True Cross">
+  <figcaption>The Savior Blessing and Stories of the True Cross, 1215, tempera and gold leaf on panel, 98 x 198 cm, Pinacoteca Nazionale di Siena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Tressa_%E2%80%94_Paliotto_del_Salvatore.jpg">Gleb Simonov</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 The work has a still archaic and solemn composition: at the center is the Blessing Redeemer within a mandorla, surrounded by the symbols of the four evangelists, while six narrative scenes are arranged on either side. The panel appears to imitate a precious liturgical object made of wrought metal, but it is actually crafted from painted wood with a refined use of gold and shades of blue that accentuate its sacred character.
@@ -179,8 +179,8 @@ The final scene completes the program with the martyrdom of Saint Alexander (and
 ### Madonna with the Big Eyes
 
 <figure>
-  <img src="/Images/Maestro-Tressa/maestro-tressa-02.jpg" alt="Madonna with the Big Eyes">
-  <figcaption>Madonna with the Big Eyes, c. 1225, tempera and gold leaf on panel, 97 x 67 cm, Museo dell'Opera del Duomo, Siena. </figcaption>
+  <img src="/Images/Maestro-Tressa/maestro-tressa-02.jpg" data-zoom-src="/Images/Maestro-Tressa/maestro-tressa-02-zoom.jpg" alt="Madonna with the Big Eyes">
+  <figcaption>Madonna with the Big Eyes, c. 1225, tempera and gold leaf on panel, 97 x 67 cm, Museo dell'Opera del Duomo, Siena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_degli_Ochi_Grossi_by_Maestro_di_Tressa_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016.jpg">José Luiz Bernardes Ribeiro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna with Large Eyes by the Master of Tressa offers a rich iconographic interpretation rooted in the Byzantine tradition and adapted to the Sienese context of the early 13th century, where the Virgin is not only a mother but also a spiritual guide for the faithful. Her central role as Odighitria – “She Who Shows the Way” – emerges from the gesture of her right hand reaching toward the Infant Jesus, presented as salvation and the way for humanity, an Eastern iconography that prioritizes didactic and devotional function over narrative aspect.
@@ -194,8 +194,8 @@ Originally part of a larger altarpiece with Marian scenes on the sides (now lost
 ### Madonna di Tressa
 
 <figure>
-  <img src="/Images/Maestro-Tressa/maestro-tressa-03.jpg" alt="Madonna di Tressa">
-  <figcaption>Madonna di Tressa, 1230-40, tempera and gold leaf on panel, 75.5 x 56.5 cm, Museo Diocesano di Siena. </figcaption>
+  <img src="/Images/Maestro-Tressa/maestro-tressa-03.jpg" data-zoom-src="/Images/Maestro-Tressa/maestro-tressa-03-zoom.jpg" alt="Madonna di Tressa">
+  <figcaption>Madonna di Tressa, 1230-40, tempera and gold leaf on panel, 75.5 x 56.5 cm, Museo Diocesano di Siena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_tressa,_dossale_da_s._mari_a_tressa,_1230-1240_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna of Tressa is a seminal work by the Master of Tressa, a Sienese painter active in the first half of the 13th century. It dates to around 1230–1240 and is executed in tempera and gold leaf on wood; its current dimensions are 75.5 × 56.5 cm due to later trimming. Originally from the church of Santa Maria in Tressa, outside Porta San Marco in Siena, and now housed in the Diocesan Museum of Siena, it represents one of the earliest examples of 13th-century Sienese painting, with evident Byzantine and Romanesque influences, but also hints at innovations from Lucca, such as those of *Berlinghiero Berlinghieri*. The work, likely conceived as an altarpiece (perhaps for Siena Cathedral), now displays a worn gold ground and extensive gaps: the Virgin on the throne is truncated at the midpoint of her legs, while the six side panels depicting scenes from Mary’s life are mutilated by about two-thirds, rendering some figures partial yet still recognizable.
@@ -213,8 +213,8 @@ The damage has preserved mainly the upper parts, allowing identification through
 ### Madonna and Child with Angels and Saints
 
 <figure>
-  <img src="/Images/Maestro-Tressa/maestro-tressa-04.jpg" alt="Madonna and Child with Angels and Saints">
-  <figcaption>Madonna and Child with Angels and Saints, c. 1240, tempera and gold leaf on panel, 93 x 52 cm, Chigi Saracini Collection, Siena. </figcaption>
+  <img src="/Images/Maestro-Tressa/maestro-tressa-05.jpg" alt="Madonna and Child with Angels and Saints">
+  <figcaption>Madonna and Child with Angels and Saints, c. 1240, tempera and gold leaf on panel, 93 x 52 cm, Chigi Saracini Collection, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_Tressa._Madonna_and_Child_with_Angels_and_saints._1225-1250._93x52cm_Chigi_-Saracini_Collection,_Siena..jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The composition is strictly frontal: the Virgin sits high upon a tiered wooden throne, with the Marriage of Christ symbolically evoked by her outstretched hand holding the Child. The original background is silver, now darkened or repainted—a rare feature that lends the image special value and, moreover, explains why so few such silver backgrounds have survived. The rendering of the folds, the stylized drapery, and the frontal composition recall the Sienese tradition of the first half of the 13th century, influenced by Lucchese models (Berlinghiero Berlinghieri) and featuring a more sculptural articulation of the body compared to the older Madonnas by the Master of Tressa.

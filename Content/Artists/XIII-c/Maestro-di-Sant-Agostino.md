@@ -162,10 +162,7 @@ Chronological restraint ultimately benefits the essay. It permits the paintings 
 
 ### The Crucified Christ with the Virgin, Saint John, and Angels
 
-<figure>
-  <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-01.jpg" alt="Fragmentary fresco of Christ on the cross between the mourning Virgin and Saint John, with three angels collecting his blood and the sun and moon above">
-  <figcaption>Crucifixion, second half of the thirteenth century, detached fresco mounted on a support, 232.2 × 299 cm, Fabriano, Pinacoteca Civica “Bruno Molajoli”; formerly in the convent of Sant’Agostino, Fabriano.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The *Crucifixion* attributed to the Maestro di Sant’Agostino constructs a concentrated image of suffering through the relationship between Christ’s suspended body and the figures gathered around him. The cross establishes the principal vertical and horizontal axes, giving the composition an immediately recognizable structure. Against this stable framework, the inclination of Christ’s head and the curvature of his torso introduce bodily vulnerability. The image’s expressive force emerges from this opposition between the rigidity of the support and the yielding form of the body.
 
@@ -215,10 +212,7 @@ The fresco’s enduring strength lies in its concentration. Through a suffering 
 
 ### The Rule and the Formation of Community
 
-<figure>
-  <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-02.jpg" alt="Fragmentary fresco of Saint Augustine in episcopal robes blessing gathered hermits beside an open Rule, beneath ornate arches and medieval buildings">
-  <figcaption>Saint Augustine Giving the Rule to the Hermits, second half of the thirteenth century, detached fresco mounted on a support, 238.6 × 290.3 cm, Fabriano, Pinacoteca Civica “Bruno Molajoli”; formerly in the convent of Sant’Agostino, Fabriano.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 *Saint Augustine Giving the Rule to the Hermits* presents religious authority through a carefully organized encounter between an episcopal saint and a closely gathered community. Despite extensive losses, the surviving image retains a remarkably clear structure. Augustine occupies the right-hand portion of the composition, beneath an imposing architectural canopy, while the hermits assemble to the left. Between them, an open book establishes the central point of exchange. The scene’s meaning emerges from the relationship among these elements: the saint’s blessing, the community’s attentive gestures, and the written Rule that gives their encounter an enduring significance.
 
@@ -230,7 +224,7 @@ Several attendants appear behind Augustine. Their presence gives his action a ce
 
 The open book is essential to the painting’s visual argument. Its pale surface stands out against the darker garments and architectural recesses, drawing attention toward the space between Augustine and the hermits. Although its inscription is damaged, the surviving lettering makes the object recognizable as a written text rather than a purely symbolic accessory.
 
-The conventional title identifies this text as the Rule. The museum describes it as an open book displayed on a pedestal before the religious gathering. The photograph supports an emphasis on presentation and reception, although damage prevents the precise relationship between the book, its support, and the surrounding hands from being reconstructed with complete confidence.
+The conventional title identifies this text as the Rule. The museum describes it as an open book displayed on a pedestal before the religious gathering. Published photographs support an emphasis on presentation and reception, although damage prevents the precise relationship between the book, its support, and the surrounding hands from being reconstructed with complete confidence.
 
 Its placement is particularly consequential. Augustine’s authority is associated with a text that can continue to govern communal life beyond the moment represented. The image thus joins personal sanctity to written observance. The hermits receive more than a blessing: they acknowledge a shared framework through which their religious identity is constituted.
 
@@ -244,7 +238,7 @@ The contrast between the two architectural zones is especially effective. The le
 
 The twisted column at the far left introduces a strong vertical accent, anchoring the surviving composition. Across the adjoining framework, repeated capitals and geometric forms create a measured rhythm. This ornamental articulation guides the eye through the image and provides a structured counterpart to the closely packed heads below.
 
-The urban buildings should not, however, be treated as a securely identifiable view of medieval Fabriano. The photograph offers no sufficient basis for such an identification. Their significance is more securely understood through their pictorial function: they situate the encounter within a settled, organized world, giving religious community an architectural setting of permanence and dignity.
+The urban buildings should not, however, be treated as a securely identifiable view of medieval Fabriano. Published photographs offer no sufficient basis for such an identification. Their significance is more securely understood through their pictorial function: they situate the encounter within a settled, organized world, giving religious community an architectural setting of permanence and dignity.
 
 The fresco’s expressive strength resides largely in the coordination of heads and hands. The hermits’ faces are closely juxtaposed, yet variations in beard, age, and inclination prevent the group from becoming mechanically repetitive. Some faces appear more directly frontal, while others turn sharply toward the saint. These differences enliven the gathering without disrupting its shared direction.
 
@@ -254,7 +248,7 @@ Augustine’s inclined head corresponds to this movement. His gesture is formall
 
 The large eyes and clearly delineated facial features contribute to the image’s legibility. Their treatment privileges recognizable expression and direction over minute anatomical description. At the fresco’s monumental scale, these emphatic features would have helped communicate the scene across an architectural interior. Their apparent simplicity is therefore compatible with considerable expressive purpose.
 
-In the supplied photograph, earthy browns, warm ochres, muted greens, pale cream tones, and dark recesses establish the principal chromatic relationships. These observations concern the painting’s photographed appearance; they do not establish the exact condition or composition of its original pigments.
+In published photographs, earthy browns, warm ochres, muted greens, pale cream tones, and dark recesses establish the principal chromatic relationships. These observations concern the painting’s photographed appearance; they do not establish the exact condition or composition of its original pigments.
 
 The hermits’ brown garments create a relatively unified field, visually binding the group together. Against this subdued mass, Augustine’s vestments display a more elaborate surface of geometric divisions and decorative motifs. The distinction makes his office visible through the contrast between collective simplicity and ceremonial richness.
 
@@ -278,10 +272,7 @@ Even in this condition, the principal relationships remain unusually strong. Aug
 
 ### Ascetic Sanctity and Divine Recognition in Medieval Fabriano
 
-<figure>
-  <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-03.jpg" alt="Fragmentary fresco of Saint William of Malavalle in a brown habit, holding an object beneath a trilobed arch, flanked by plants, with a divine hand above">
-  <figcaption>Saint William of Malavalle, second half of the thirteenth century, detached fresco mounted on a support, 292 × 219.9 cm, Fabriano, Pinacoteca Civica “Bruno Molajoli”; formerly in the convent of Sant’Agostino, Fabriano.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The fresco presents Saint William of Malavalle as a solitary, monumental figure beneath an elaborate architectural enclosure. Its composition privileges sustained contemplation over narrative action. The saint does not participate in an unfolding episode; instead, his presence, clothing, attribute, and relationship to the surrounding forms establish an image of exemplary religious life.
 
@@ -297,7 +288,7 @@ The brown habit envelops the saint’s body in a broad, relatively continuous ma
 
 This restraint gives the figure an appropriate visual economy. The clothing does not invite attention to bodily display. Instead, it gathers the body into a concentrated form, allowing the exposed features to carry the principal expressive emphasis. The pale face and hands emerge clearly from the darker surrounding fabric. The contrast with the elaborate setting is consequential. William’s relatively simple dress appears within an architectural and ornamental framework of considerable richness. The painting distinguishes ascetic appearance from the honour accorded to the saint. His garment communicates religious restraint; the surrounding decoration gives his presence ceremonial dignity.
 
-The object held against William’s chest is a conspicuous but unresolved element. Its surviving surface appears pale and patterned, and the saint supports it with both hands. Damage and the ambiguity of its form prevent a secure identification from the photograph alone. The museum proposes two possibilities: a scriptural roll wrapped in a cloth decorated with vegetal motifs, or a jug. These should remain alternatives rather than being converted into a definite identification.
+The object held against William’s chest is a conspicuous but unresolved element. Its surviving surface appears pale and patterned, and the saint supports it with both hands. Damage and the ambiguity of its form prevent a secure identification from photographs alone. The museum proposes two possibilities: a scriptural roll wrapped in a cloth decorated with vegetal motifs, or a jug. These should remain alternatives rather than being converted into a definite identification.
 
 The uncertainty affects iconographic interpretation, but it does not prevent a formal reading. The object brings the hands together and occupies the transition between the face and the lower body. Its lighter surface interrupts the dark habit, making it a secondary center of attention. The figure’s inwardly drawn arms give the act of holding a measured, deliberate character. If the object represents a wrapped text, it would introduce an association with sacred learning or scriptural devotion. If it is a vessel, its meaning would require a different explanation. Neither possibility should govern the analysis conclusively. What remains visually secure is the prominence accorded to an object that the saint holds close to his body.
 
@@ -317,7 +308,7 @@ The columns reinforce this function. Their dark shafts and elaborate foliage cap
 
 The crowning ornamental band is especially striking. Interlacing curves enclose stylized leaves and floral forms against a dark ground, punctuated by small pale accents. Its repeated units create continuity across a surface interrupted by substantial losses. The richness of this surviving passage demonstrates the importance of decorative rhythm to the fresco’s overall effect.
 
-In the image, the painting’s appearance is governed by brown, ochre, muted green, reddish tones, pale accents, and a dark background. The saint’s habit connects him chromatically with the architecture, while his face, beard, hands, and attribute remain conspicuous. These observations concern the photographed surface, not the original pigments or their present chemical condition. Extensive losses affect the figure, the surrounding architecture, and the ornamental register. Missing areas interrupt the chest, parts of the garment, the lower field, and portions of the frame. The pale material surrounding these fragments should not be interpreted as an intentionally empty background.
+In published photographs, the painting’s appearance is governed by brown, ochre, muted green, reddish tones, pale accents, and a dark background. The saint’s habit connects him chromatically with the architecture, while his face, beard, hands, and attribute remain conspicuous. These observations concern the photographed surface, not the original pigments or their present chemical condition. Extensive losses affect the figure, the surrounding architecture, and the ornamental register. Missing areas interrupt the chest, parts of the garment, the lower field, and portions of the frame. The pale material surrounding these fragments should not be interpreted as an intentionally empty background.
 
 Despite these interruptions, the composition preserves its principal hierarchy. The face remains the expressive center; the hands and object provide a concentrated secondary focus; the arch, plants, and ornament establish a dignified enclosure. The saint’s presence remains intelligible because the painter coordinated these relationships with considerable clarity.
 

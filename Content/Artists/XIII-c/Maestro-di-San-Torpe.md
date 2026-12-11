@@ -179,7 +179,7 @@ Modern art historical scholarship, beginning with Roberto Longhi's fundamental r
 
 <figure>
   <img src="/Images/MaestroTorpe/maestrotorpe-01.jpg" alt="Saint John the Evangelist">
-  <figcaption>Saint John the Evangelist, 1310-20, tempera on gold ground on wood panel, 53,3 x 38,4 cm, Lindenau Museum, Altenburg.</figcaption>
+  <figcaption>Saint John the Evangelist, 1310-20, tempera on gold ground on wood panel, 53,3 x 38,4 cm, Lindenau Museum, Altenburg. Image: <a href="https://commons.wikimedia.org/wiki/File:2_Memmo_di_Filippuccio_or_Master_San_Torpe._San_Giovanni_Evangelista_1310-20s_Lindenau_Museum,_Altenburg.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The painting depicts Saint John the Evangelist, identifiable through the customary iconographic attributes that medieval tradition assigns to him: the eagle, his tetramorph symbol, rendered in dark, almost raven-black tones and positioned at the left margin of the composition, and the bound codex that the saint holds in his hands, alluding to his role as author of the Gospel and the Book of Revelation. The representation of the figure as a young and beardless man equally responds to a well-established iconographic convention, by which John is understood to be the youngest of the apostles.
@@ -201,8 +201,8 @@ The Lindenau-Museum in Altenburg, Thuringia, holds one of the most significant c
 ### Madonna and Child
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-02.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, c. 1320, tempera on wood, gold background, 60 x 38.3 cm, Uffizi Gallery, Florence.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-07.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-07-zoom.jpg" alt="Madonna and Child">
+  <figcaption>Madonna and Child, c. 1320, tempera on wood, gold background, 60 x 38.3 cm, Uffizi Gallery, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_madonna_col_bambino,_1320_ca._(uffizi)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel, shaped in a pointed Gothic arch with a cusped summit — a formal solution that had by this date largely supplanted the rectangular format in Tuscan devotional painting — presents the half-length figures of the Virgin and the Christ Child against a burnished gold ground, whose surface, though worn in places, continues to radiate the theological luminosity inherent to the convention. The ogival profile of the support is not a merely decorative choice: it participates actively in the compositional and symbolic structure of the image, directing the eye upward and framing the sacred figures within an architecturally suggestive space that anticipates the Gothic tabernacle form.
@@ -221,7 +221,7 @@ In its overall character, the Uffizi Madonna and Child reveals the Master of San
 
 <figure>
   <img src="/Images/MaestroTorpe/maestrotorpe-03.jpg" alt="Virgin and Child">
-  <figcaption>Virgin and Child, c. 1325, tempera and gold on wood, 53.7 x 35.9 cm, Seattle Art Museum, Seattle.</figcaption>
+  <figcaption>Virgin and Child, c. 1325, tempera and gold on wood, 53.7 x 35.9 cm, Seattle Art Museum, Seattle. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro-San-Torp%C3%A8_Madonna_Seattle.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Seattle Virgin and Child represents, within the known corpus of the Master of San Torpè, one of the works in which the Byzantine substratum of the painter's formation asserts itself with particular clarity, even as it is mediated through the more recent formal developments of the Tuscan school. Executed approximately five years after the Uffizi Madonna, the panel reveals a personality that does not evolve in a linear direction toward greater naturalism, but rather negotiates, with considerable sophistication, between inherited iconic convention and the new pictorial sensibility of the early Trecento.
@@ -243,8 +243,8 @@ In the context of the Master's development, the Seattle panel occupies an intere
 ### The Blessing Christ
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-04.jpg" alt="The Blessing Christ">
-  <figcaption>The Blessing Christ (cropped panel), c. 1310, tempera on wood panel, Musée du Petit Palais, Avignon.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-04.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-04-zoom.jpg" alt="The Blessing Christ">
+  <figcaption>The Blessing Christ (cropped panel), c. 1310, tempera on wood panel, Musée du Petit Palais, Avignon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_cristo_benedicente,_pisa_1310_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel preserved in Avignon presents a number of material and art historical complexities that must be addressed from the outset, as they are integral to any serious formal reading of the image. The work is universally described as a cropped panel — that is, a fragment sawn from a larger compositional ensemble, almost certainly a polyptych or multi-register altarpiece of which it constituted either the central field or, more plausibly given its dimensions and the semicircular arch that frames the figure, an upper pinnacle or apex compartment. The evidence for this is unambiguous: the area surrounding the painted arch is occupied by a flat blue-grey field of markedly different character from the gold ground within, almost certainly a later addition applied after the panel was separated from its original structure, intended to regularise the silhouette of the fragment for autonomous presentation. Several zones of loss in the gold ground — visible as dark rectangular lacunae — further attest to the complex material history of the support and to the vicissitudes it has undergone across seven centuries. These conditions of preservation must be held in mind throughout the analysis, as they inevitably affect the legibility of certain passages and the overall visual impact of the composition.
@@ -264,7 +264,7 @@ The Musée du Petit Palais in Avignon, whose collections were formed largely thr
 ### Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-05.jpg" alt="Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle">
+  <img src="/Images/MaestroTorpe/maestrotorpe-05.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-05-zoom.jpg" alt="Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle">
   <figcaption>Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle, 1310-20, tempera and gold foil on wood panel transferred on canvas, 50 × 39,4 cm, North Carolina Museum of Art, Raleigh, NC. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_Saint_Bartholomew_and_Saint_John_the_Baptist_by_the_master_of_San_Torp%C3%A9.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
@@ -289,8 +289,8 @@ Considered as a whole, the Raleigh panel represents a significant expansion of t
 ### The Witness of John the Baptist
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-06.jpg" alt="The Witness of John the Baptist">
-  <figcaption>The Witness of John the Baptist, 1310-20, tempera on gold ground on panel, 61 x 66.4 cm, Saint Louis Art Museum, Saint Louis, MO.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-06.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-06-zoom.jpg" alt="The Witness of John the Baptist">
+  <figcaption>The Witness of John the Baptist, 1310-20, tempera on gold ground on panel, 61 x 66.4 cm, Saint Louis Art Museum, Saint Louis, MO. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_San_Torp%C3%A8_-_The_Witness_of_John_the_Baptist_-_46-1941_-_Saint_Louis_Art_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel in Saint Louis marks a decisive departure from the devotional and iconic mode that characterises the previously considered works of the Master of San Torpè, and confronts the observer with an entirely different order of pictorial challenge: that of narrative painting, with its demands of compositional structure, spatial organisation, figural interaction, and psychological differentiation across a group of multiple protagonists. That the Master proves fully equal to this challenge is among the most significant revelations afforded by the Saint Louis panel, which must be regarded as one of the most compositionally sophisticated and dramatically compelling works attributable to his hand.
