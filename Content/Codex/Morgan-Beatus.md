@@ -244,10 +244,9 @@ The pictorial cycle of the Morgan Beatus unfolds across the whole codex, from pr
 
 ### The Matthew Page of the Morgan Beatus
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f001v.jpg" alt="The Matthew Page of the Morgan Beatus">
-  <figcaption>Author and Witness beneath the Horseshoe Arch: The Matthew Page of the Morgan Beatus (MS M.644, fol. 1v).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 1v.
 
 The opening image of the Evangelist cycle presents its figures within a monumental horseshoe arch — the Islamic-inflected form that runs through the whole of Maius's architectural vocabulary — framed by a band of white interlace and carried on marbled columns with stylized foliate capitals. Two yellow birds, one grasping a sprig, perch on the imposts at either side, flanking the composition like heraldic sentinels. The upper lunette is divided into flat registers of blue, orange, and green, against which appears the half-length symbol of Matthew: a nimbed, winged man holding a slender staff, leaning over a parapet ornamented with interlaced motifs, as though surveying the scene below from a celestial balcony.
 
@@ -263,10 +262,9 @@ The page announces the visual grammar of the entire codex: saturated orange grou
 
 ### The Gospel Displayed: The Angel Page of Mark
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f002r.jpg" alt="The Gospel Displayed: The Angel Page of Mark">
-  <figcaption>The Gospel Displayed: The Angel Page of Mark of the Morgan Beatus (MS M.644, fol. 2r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 2r.
 
 The second surviving leaf of the cycle introduces the complementary half of Maius's two-page scheme: where the portrait pages stage an encounter between author and witness, the facing pages exhibit the Gospel itself. Within the same architectural frame — horseshoe arch, marbled columns, and the pair of attendant birds — two nimbed angels stand on either side of a slender column, together supporting an open book. Their crossed legs, a small mannerism that animates the otherwise ceremonial symmetry, lend the pair the air of courtiers at ease in the presence of the object they display. In the lunette above, the symbol of Mark appears in half-length: a winged, human-bodied hybrid holding an open book, presiding over the exhibition below.
 
@@ -280,10 +278,9 @@ The leaf is also the pivot of the cycle's codicological puzzle. As the manuscrip
 
 ### The Priestly Evangelist: The Luke Page
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f002v.jpg" alt="The Priestly Evangelist: The Luke Page">
-  <figcaption>The Priestly Evangelist: The Luke Page of the Morgan Beatus (MS M.644, fol. 2v).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 2v.
 
 The Luke portrait repeats the ceremonial formula of the Matthew page and, in doing so, confirms that Maius conceived the cycle as a liturgy in images rather than a series of individual author portraits. Beneath the horseshoe arch with its drawn curtains, a cross-nimbed figure holding an open book sits enthroned on a cushioned bench with footstool; before him stands his companion, scroll in hand, in the attitude of address. The same calculated ambiguity governs the pair — Christ receiving the Evangelist's testimony, or Luke himself enthroned as author — and the same flat, saturated grounds and wide-eyed faces carry the composition. Above, in the lunette, the symbol of Luke keeps watch; the framing birds resume their station on the capitals.
 
@@ -297,10 +294,9 @@ Unlike the Matthew opening, the Luke unit survives intact: portrait on the verso
 
 ### Zacharias at the Threshold: The Angel Page of Luke
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f003r.jpg" alt="Zacharias at the Threshold: The Angel Page of Luke">
-  <figcaption>Zacharias at the Threshold: The Angel Page of Luke of the Morgan Beatus (MS M.644, fol. 3r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 3r.
 
 The angel page of Luke completes the intact central opening of the cycle. Two nimbed angels stand within the arch, each supporting an open book, while the winged, human-bodied symbol of Luke leans from the lunette above; the attendant birds flank the frame. The composition holds to the ceremonial symmetry of the Mark page, the angels serving as honour guard and lectern at once, presenting the Gospel to the reader as a cult object.
 
@@ -312,10 +308,9 @@ As on the other angel pages, the displayed book speaks its own incipit — but h
 
 ### The Eagle's Flight: The John Page
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f003v.jpg" alt="The Eagle's Flight: The John Page">
-  <figcaption>The Eagle's Flight: The John Page of the Morgan Beatus (MS M.644, fol. 3v).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 3v.
 
 The final portrait of the cycle belongs, fittingly for a commentary on the Apocalypse, to John. The architecture of the page is by now familiar — horseshoe arch, curtains, throne with footstool, the symbol in the lunette, the two birds at their posts — but the Morgan catalogue registers a quiet inversion of the established roles: here it is the standing figure who holds the open book, while the nimbed, enthroned figure holds the furled scroll and addresses him. Whether one reads the seated figure as Christ commissioning the seer or as John enthroned in authority, the exchange of attributes subtly distinguishes this page from its predecessors, as though the visionary's book were still in the making, passing between revelation and record.
 
@@ -329,10 +324,9 @@ Within the economy of the prefatory cycle the verse carries particular weight, f
 
 ### In Principio Erat Verbum: The Angel Page of John
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f004r.jpg" alt="In Principio Erat Verbum: The Angel Page of John">
-  <figcaption>In Principio Erat Verbum: The Angel Page of John of the Morgan Beatus (MS M.644, fol. 4r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 4r.
 
 The cycle closes with the angel page of John, and Maius marks the conclusion with a discreet heightening of ceremony. The two angels within the arch bear decorated nimbi and carry, besides the book, staves of office — the insignia of a heavenly honour guard — while the winged, human-bodied symbol of John presides from the lunette, open book in hand. The framing apparatus of columns and birds completes the series for the last time.
 
@@ -344,10 +338,9 @@ Where Mark's page cried out from the desert and Luke's began in the Temple, John
 
 ### The Earth Encircled by Fish: The Mappa Mundi
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f033v-034r.jpg" alt="The Earth Encircled by Fish: The Mappa Mundi">
-  <figcaption>The Earth Encircled by Fish: The Mappa Mundi of the Morgan Beatus (MS M.644, fols. 33v–34r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fols. 33v–34r.
 
 Spread across a full opening of the codex, the map of the world — the earliest surviving witness of the entire Beatus cartographic tradition — transforms geography into theology. Its placement is exegetical rather than ornamental: the map illustrates the prologue to Book II of the commentary, which recounts the apostles' dispersal to evangelize the nations, so that the world is presented here not as a physical curiosity but as the theatre of the Gospel's diffusion — a visual gloss on the *sortes apostolorum*, the allotment of the earth among the Twelve. The format is emphatically rectangular, the inhabited world enclosed on all four sides by a broad band of ocean, its surface now a mottled olive-gold, teeming with blue fish that swim in orderly procession around the frame. Rectangular islands, several still bearing their labels, are set into this circumfluent sea like gems into a border.
 
@@ -364,8 +357,8 @@ The Morgan map is one of the earliest surviving Beatus world maps and a document
 ### The Wheel of Heaven: The Adoration of the Lamb
 
 <figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f087r.jpg" alt="The Wheel of Heaven: The Adoration of the Lamb">
-  <figcaption>The Wheel of Heaven: The Adoration of the Lamb in the Morgan Beatus (MS M.644, fol. 87r).</figcaption>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f087r-alt.jpg" alt="The Wheel of Heaven: The Adoration of the Lamb">
+  <figcaption>The Wheel of Heaven: The Adoration of the Lamb in the Morgan Beatus (MS M.644, fol. 87r). Image: <a href="https://commons.wikimedia.org/wiki/File:Morgan_Beatus,_Adoration_of_the_Lamb.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 If a single page justifies the epithet *archipictor* that his pupil Emeterius bestowed on Maius, it is this one. The vision of Revelation 5:8–14 is resolved into a great rotal composition: a vast circle, bordered by a green band strewn with white eight-pointed stars, floats free of any architectural frame on the open parchment, as though the page itself had opened onto heaven. At its centre, within a smaller medallion of deep crimson ringed in gold, stands the white Lamb, cross-staff at its shoulder — the still point of the design, from which the entire celestial court radiates.
@@ -401,8 +394,8 @@ Chromatically the page is among the most refined in the codex. Maius abandons th
 ### MULIER AMICTA SOLE: The Woman, the Dragon
 
 <figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f152v.jpg" alt="MULIER AMICTA SOLE: The Woman, the Dragon">
-  <figcaption>MULIER AMICTA SOLE: The Woman, the Dragon, and the War in Heaven (MS M.644, fol. 152v).</figcaption>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f152v-153r.jpg" alt="MULIER AMICTA SOLE: The Woman, the Dragon">
+  <figcaption>MULIER AMICTA SOLE: The Woman, the Dragon, and the War in Heaven (MS M.644, fols. 152v–153r). Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Morgan_Beatus.jpg">manuscript_nerd</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 For the twelfth chapter of the Apocalypse — the most dramatic sustained narrative in John's book — Maius deploys his signature device at its most ambitious: the page is divided into broad horizontal bands of colour, star-strewn indigo, ochre, violet-grey, slate blue, and orange, which serve not as landscape but as a chromatic firmament through which a single continuous vision unfolds. Across and against these bands, three distinct moments of the chapter coexist in one synoptic field, each anchored by its inscription, so that the miniature must be read the way the commentary itself proceeds: episode by episode, around the coiling body of a single adversary.
@@ -433,11 +426,6 @@ The condition of the leaf is more worn than that of the Adoration page: the pigm
 
 ### Cast Down to Earth: The Fall of the Dragon and His Angels
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f153r.jpg" alt="Cast Down to Earth: The Fall of the Dragon and His Angels">
-  <figcaption>Cast Down to Earth: The Fall of the Dragon and His Angels (MS M.644, fol. 153r).</figcaption>
-</figure>
-
 The recto completes the vision begun on fol. 152v, and the very fabric of the page declares its continuity: the interlace frame closes the miniature on three sides only, opening toward the gutter, while the banded firmament — indigo sown with white stars, yellow, grey, slate blue, violet — carries the same chromatic architecture across the spread. Here Maius gathers the remaining episodes of Revelation 12 into a single downward cascade, so that the page reads from heaven to earth, from the throne at its summit to the sprawled bodies at its base: a vertical theology of the Fall.
 
 At the upper right, the chapter's moment of rescue: within a panel of deep blue, a nimbed figure sits enthroned in majesty, and before him an angel presents a small orant figure — the male child of the Woman, caught up to God and to his throne (Rev. 12:5) — while further nimbed attendants flank the scene. At the upper left, a company of winged angels, seated and standing in their own compartment of blue and yellow, completes the heavenly court; a smaller angel below them plunges already toward the lower registers, anticipating the direction the whole page is about to take. Between these two groups, the field of stars is invaded by the poem's most sinister instrument: the Dragon's tail, patterned with the same silk-like rosettes as its body on the facing verso, snakes horizontally across the starry band — the tail that drew after it the third part of the stars of heaven (Rev. 12:4), its sweep literally threading between the white eight-pointed blossoms it has come to harvest.
@@ -449,8 +437,8 @@ Read as Maius designed it, the opening of fols. 152v–153r is among the great n
 ### The Four Winds Restrained: The Angel with the Seal of the Living God
 
 <figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f115v.jpg" alt="The Four Winds Restrained: The Angel with the Seal of the Living God">
-  <figcaption>The Four Winds Restrained: The Angel with the Seal of the Living God (MS M.644, fol. 115v).</figcaption>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f115v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f115v-alt-zoom.jpg" alt="The Four Winds Restrained: The Angel with the Seal of the Living God">
+  <figcaption>The Four Winds Restrained: The Angel with the Seal of the Living God (MS M.644, fol. 115v). Image: <a href="https://commons.wikimedia.org/wiki/File:Magius_(Meister_der_Schule_von_Távara)_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 With the sixth seal opened and the sky unstitched, the Apocalypse grants the earth a reprieve — "Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God" — and Maius turns that reprieve into one of the most original cosmological images of the codex. The page abandons the horizontal band-structure of the preceding seal miniatures for something closer to the mappa mundi: a view of the whole inhabited earth, its scalloped edge pressed on every side by a dark encircling sea through which blue fish swim in silent procession. The reader who has travelled from fol. 33v recognises the schema at once — this is the world-disk of the map, now become the stage of the drama; the border of braided interlace encloses ocean, and ocean encloses the earth that is, for a moment, spared.
@@ -471,10 +459,9 @@ The leaf has suffered more than its neighbours — a long diagonal crease with a
 
 ### A Multitude No Man Could Number: The Sealed of Israel and the Palm-Bearers before the Lamb
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f117v-118r.jpg" alt="A Multitude No Man Could Number: The Sealed of Israel and the Palm-Bearers before the Lamb">
-  <figcaption>A Multitude No Man Could Number: The Sealed of Israel and the Palm-Bearers before the Lamb (MS M.644, fols. 117v–118r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fols. 117v–118r.
 
 For the great doxology that closes the seventh chapter — the interlude between the sixth seal and the seventh — Maius unfolds his most expansive compositional idea: a single miniature stretched across the entire opening, its three registers running unbroken over the gutter, so that the two pages cease to be pages at all and become one continuous field of vision, framed on the outer edges by bands of knotted interlace. If the sixth seal showed the world ending, this spread shows what the ending is *for*: the liturgy of the redeemed, laid out with the breadth of a processional frieze.
 
@@ -498,10 +485,9 @@ The spread has not passed through its millennium unscathed — long creases cros
 
 ### Fire upon the Earth: The Seven Trumpet Angels and the Angel with the Censer
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f133v.jpg" alt="Fire upon the Earth: The Seven Trumpet Angels and the Angel with the Censer">
-  <figcaption>Fire upon the Earth: The Seven Trumpet Angels and the Angel with the Censer (MS M.644, fol. 133v).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 133v.
 
 The seventh seal opens onto silence — *silentium in caelo quasi media hora* — and out of that silence Maius builds the page that launches the second great cycle of the codex. The miniature illustrates Revelation 8:1–5 as a single vertical event in four zones, from the enthroned Lord at the summit to the bombarded earth at the base, framed by borders of running palmette-scroll in white, green, and red: heaven's stillness at the top of the page, and at the bottom the first noise of the world's punishment.
 
@@ -531,10 +517,9 @@ The lowest zone receives the cast fire, and it is one of Maius's most startling 
 
 ### The Locusts of the Abyss: The Fifth Trumpet and the Angel of Perdition
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f142v.jpg" alt="The Locusts of the Abyss: The Fifth Trumpet and the Angel of Perdition">
-  <figcaption>The Locusts of the Abyss: The Fifth Trumpet and the Angel of Perdition (MS M.644, fol. 142v).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fol. 142v.
 
 At the fifth trumpet the pit is opened, and Maius — who has spent the seals cycle perfecting his liturgies of order — is at last unleashed upon disorder. The page is given over entirely to the plague of Revelation 9:1–11: no throne, no medallion, no sanctuary, only a field of banded colour — yellow, green, salmon, ochre — across which four monstrous locusts rampage diagonally, scattering their human prey toward the corners. The frame itself seems to register the change of key: in place of interlace or trellis, a rippling wave-scroll of palmettes in orange, white, and slate runs around the miniature like agitated water.
 
@@ -558,10 +543,7 @@ The leaf is in fine condition, its saturated bands and scale-patterns largely in
 
 ### The Book, the Reed, and the Measured Temple: John between the Mighty Angel and the Sanctuary
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f146r.jpg" alt="The Book, the Reed, and the Measured Temple: John between the Mighty Angel and the Sanctuary">
-  <figcaption>The Book, the Reed, and the Measured Temple: John between the Mighty Angel and the Sanctuary (MS M.644, fol. 146r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Between the sixth and seventh trumpets the Apocalypse turns inward, and its seer becomes an actor in his own vision: he eats the book, he takes the reed, he measures the temple. Maius devotes fol. 146r to this interlude of Revelation 10–11, compressing three moments into two superimposed scenes, and produces one of the most quietly programmatic pages of the codex — the page in which the visionary is commissioned, equipped, and set to work, as though the manuscript were pausing to depict its own making.
 
@@ -595,10 +577,9 @@ The page's deeper wit lies in its economy of instruments. Book and reed are the 
 
 ### The Thrones and the Lake of Fire: The Last Judgment
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f219v-220r.jpg" alt="The Thrones and the Lake of Fire: The Last Judgment">
-  <figcaption>The Thrones and the Lake of Fire: The Last Judgment (MS M.644, fols. 219v–220r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fols. 219v–220r.
 
 For the judgment of Revelation 20, Maius returns a final time to his grandest format — the miniature spread across a full opening — and puts the format itself to work as theology: the verso is heaven's tribunal, the recto is damnation, and the gutter between them is the sentence. No other design in the codex makes the physical act of reading so complicit in its meaning; the eye must cross from the thrones to the fire, and the crossing *is* the judgment.
 
@@ -620,10 +601,9 @@ The opening has paid for its importance: this is among the most worn of the grea
 
 ### The City and the River: The Heavenly Jerusalem and the Water of Life
 
-<figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f222v-223r.jpg" alt="The City and the River: The Heavenly Jerusalem and the Water of Life">
-  <figcaption>The City and the River: The Heavenly Jerusalem and the Water of Life (MS M.644, fols. 222v–223r).</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Morgan Beatus, MS M.644, fols. 222v–223r.
 
 The codex's visionary narrative ends where the Apocalypse ends — in a city and a river — and Maius closes his cycle with a facing pair of miniatures that are also a pair of opposed pictorial systems: on the verso, the most rigorously diagrammatic page of the manuscript; on the recto, one of its most fluent. Together they form the architectural and the organic faces of beatitude.
 

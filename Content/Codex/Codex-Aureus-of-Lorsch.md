@@ -165,8 +165,8 @@ To these must be added the physical and archival scholarship of [Charles Rufus M
 The abbey of Lorsch, on the plain between the Rhine and the Odenwald near Worms, was founded in 764 by the Frankish count Cancor and his mother Williswinda, with the involvement of Chrodegang of Metz. In 765 it received from Italy the relics of the martyr St Nazarius, whose patronage it thereafter bore; the community moved to its permanent site and the church was consecrated in the following years. In 772 the monastery was transferred to Charlemagne, becoming a royal abbey (*Reichskloster*) and, in the words of the Heidelberg project that has reconstructed its library, "a central economic and administrative base in the Carolingian dominion on the Middle and Upper Rhine." It remained an imperial abbey until 1232, when it passed to the archbishopric of Mainz.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-context-torhalle.jpg" alt="The Königshalle (Kingshall) of Lorsch Abbey">
-  <figcaption>The 9th-century Torhalle (Königshalle) of Lorsch Abbey. Photo: Armin Kübelbeck, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-context-torhalle-alt.jpg" data-zoom-src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-context-torhalle-alt-zoom.jpg" alt="The Königshalle (Kingshall) of Lorsch Abbey">
+  <figcaption>The 9th-century Torhalle (Königshalle) of Lorsch Abbey. Photo: <a href="https://commons.wikimedia.org/wiki/File:Kloster_Lorsch_06.jpg">Armin Kübelbeck</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The decisive moment for the history of books at Lorsch came under its fourth abbot, Richbod (784–804), a member of the circle of Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>2</sup></a> who was trained at Charlemagne's court and who between 791 and 793 also held the archbishopric of Trier. Richbod built up the scriptorium and, with it, a school and a library; his successor Adalung (804–837) — who from 808 was simultaneously abbot of Saint-Vaast at Arras — expanded the collection still further, before growth tailed off under Abbot Samuel (837–856). According to the four surviving library catalogues (Vatican, BAV, Pal. lat. 1877, and Pal. lat. 57), compiled between about 830 and 860, roughly five hundred codices had been gathered at Lorsch by the middle of the ninth century. The library held treasures of late antiquity, including the fifth- or sixth-century "Vergilius Palatinus" (Pal. lat. 1631) and a palimpsest (Pal. lat. 24) whose lower script reaches back to the fourth century, and it preserved unique texts such as books 41–45 of Livy (now Vienna, ÖNB, Cod. 15).
@@ -213,10 +213,9 @@ In the related Harley and Soissons Gospels the tympana of the canon arcades are 
 
 ### Saint Luke the Evangelist with His Symbol, the Winged Ox
 
-<figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f-i-v.jpg" alt="Full-page miniature from the Codex Aureus of Lorsch: Saint Luke seated on a cushioned throne holding an open book, a lectern beside him, while his symbol, a gold-haloed winged ox clasping a codex, hovers in the blue lunette of an ornamented arch">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. Iv. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. Iv. Court School of Charlemagne ("Ada group"), c. 810.
 
 The full-page evangelist portrait that opens the Vatican portion of the Lorsch Gospels presents Saint Luke enthroned beneath a monumental round arch, in a composition that divides the page into two superimposed realms. In the lunette above, the evangelist's apocalyptic symbol — the winged ox — hovers against a deep blue ground streaked with white, its wings spread in a great tawny fan of feathers. The creature is nimbed in burnished gold and clasps a jewelled codex between its forelegs, a visual assertion that the beast itself is a bearer of the Gospel. The arch that frames it is edged with a dark band of interlace and gemmed ornament, and at its apex an orange-red medallion encloses a golden foliate motif; from the spandrels spring slender vine scrolls bearing leaves and pendant buds, animating the upper margins of the page.
 
@@ -226,12 +225,11 @@ The painterly modelling of the drapery, the atmospheric rose and ochre washes of
 
 ### Incipit of the Argumentum to the Gospel of Luke
 
-<figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f001r.jpg" alt="Folio from the Codex Aureus of Lorsch: the preface to the Gospel of Luke written in gold uncial letters in two columns, opening with a red rubric, the whole enclosed in a decorative frame of red, blue, green and gold palmette bands resembling precious textile">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 1r. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
-Facing the portrait of Luke across the opening, this page demonstrates that in the Lorsch Gospels the written word itself was conceived as an object of splendour. The entire folio is treated as an ornamental field: a rectangular frame of densely packed polychrome bands — imbricated palmette and feather motifs in vermilion, blue, green and gold, punctuated at the corners and midpoints by pale green medallions — encloses two columns of text, which are in turn divided by vertical bars of foliate ornament sprinkled with small blue blossoms. The effect is that of a precious textile or a leaf of enamelled metalwork, an aesthetic wholly consonant with the goldsmith's sensibility that pervades the manuscript.
+Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 1r. Court School of Charlemagne ("Ada group"), c. 810.
+
+Facing the portrait of Luke across the opening, fol. 1r demonstrates that in the Lorsch Gospels the written word itself was conceived as an object of splendour. The entire folio is treated as an ornamental field: a rectangular frame of densely packed polychrome bands — imbricated palmette and feather motifs in vermilion, blue, green and gold, punctuated at the corners and midpoints by pale green medallions — encloses two columns of text, which are in turn divided by vertical bars of foliate ornament sprinkled with small blue blossoms. The effect is that of a precious textile or a leaf of enamelled metalwork, an aesthetic wholly consonant with the goldsmith's sensibility that pervades the manuscript.
 
 The text is written throughout in gold uncial, the chrysography from which the codex takes its name, laid directly onto the unstained parchment so that the letters glimmer against the warm tone of the vellum. The opening rubric, set off in red-orange capitals
 
@@ -247,10 +245,9 @@ Pages such as this reveal the deliberate rhythm of the codex, in which framed pr
 
 ### Saint John the Evangelist with His Symbol, the Eagle
 
-<figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f067v.jpg" alt="Full-page miniature from the Codex Aureus of Lorsch: Saint John seated frontally on a cushioned throne in a gold patterned mantle, dipping his pen into an inkstand beside an open book, while his symbol, a red eagle with a gold halo, descends with spread wings against a blue sky streaming with white rays, framed by an ornamented arch with drawn curtains">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 67v. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 67v. Court School of Charlemagne ("Ada group"), c. 810.
 
 The portrait of Saint John, prefacing the fourth Gospel, is the counterpart to the Luke page and the more theatrical of the two Vatican miniatures. Within the lunette, the eagle of the Apocalypse descends with wings flung wide, its vermilion plumage set against a blue field from which white rays stream outward in all directions — a luminous burst that transforms the upper zone into an epiphany of divine inspiration rather than a mere heraldic display of the evangelist's symbol. The bird's head, ringed by a golden nimbus, bends sharply downward toward the writer below, and its talons come to rest almost upon the crown of his radiate halo, so that celestial messenger and human author are joined in a single vertical axis. The framing arch is built up of polychrome bands imitating mosaic or inlaid stone, and from its haunches spring ivy scrolls punctuated by blue palmette blossoms, spreading into the upper corners of the page.
 
@@ -258,14 +255,13 @@ The earthly zone is staged as a chamber revealed: knotted curtains, suspended fr
 
 The miniature captures him in the very act of composition: with his right hand he reaches across to dip his pen into the inkstand that rests on a stand at his left, a blue acanthus cup borne on a slender jewelled colonnette, while his left arm steadies the open codex propped against his knee. His bare feet rest on a casket-like footstool set upon a stepped dais, and behind the throne a range of soft mauve and rose washes suggests a receding, atmospheric distance.
 
-Even more than the Luke portrait, this page displays the Court School's assimilation of late antique illusionism — the painterly flesh, the plausible still-life of writing implements, the space-creating curtains — harnessed to a hieratic frontal scheme of thoroughly medieval solemnity. It is the last of the great figural pages of the codex before the incipit of John's Gospel.
+Even more than the Luke portrait, fol. 67v displays the Court School's assimilation of late antique illusionism — the painterly flesh, the plausible still-life of writing implements, the space-creating curtains — harnessed to a hieratic frontal scheme of thoroughly medieval solemnity. It is the last of the great figural pages of the codex before the incipit of John's Gospel.
 
 ### Incipit of the Argumentum to the Gospel of John
 
-<figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f068r.jpg" alt="Folio from the Codex Aureus of Lorsch: the preface to the Gospel of John written in gold uncial letters in two columns, framed and divided by vermilion and purple bands decorated with rows of dark stylised trees, with an enlarged initial H opening the text">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 68r. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
+
+Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 68r. Court School of Charlemagne ("Ada group"), c. 810.
 
 The recto facing the portrait of John completes the second of the two great openings preserved in the Vatican volume, and answers the evangelist's image with a page of pure calligraphic splendour. As on the corresponding leaf of Luke, the folio is conceived as a single ornamental object: a rectangular frame encloses two columns of text separated by a broad central bar, but the decorative vocabulary is deliberately varied. Here the bands are grounded in vermilion and dusky purple, and along their length march rows of dark, stylised candelabra-trees — slender stems sprouting paired volutes and budding tips, evoking at once acanthus candelabra of Roman ornament and abstracted trees of life. Small clasps of contrasting colour articulate the corners and midpoints, and delicate gold finials sprout from the frame's outer edges. Set beside the palmette borders of fol. 1r, the page shows the Court School's ornamental repertoire being deployed in calculated alternation, so that no two prefatory frames in the codex read identically.
 
@@ -286,8 +282,8 @@ Read together with the eagle page opposite, the opening enacts a progression fro
 ### The Golden Incipit of the Gospel of John
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f070v.jpg" alt="Incipit page from the Codex Aureus of Lorsch: the words Incipit Evangelium Secundum Iohannem in red capitals on a burnished gold field, framed by borders of gold lozenges, interlace and corner acanthus rosettes">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 70v. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f070v-alt.jpg" alt="Incipit page from the Codex Aureus of Lorsch: the words Incipit Evangelium Secundum Iohannem in red capitals on a burnished gold field, framed by borders of gold lozenges, interlace and corner acanthus rosettes">
+  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 70v. Court School of Charlemagne ("Ada group"), c. 810. Image: <a href="https://commons.wikimedia.org/wiki/File:Codexaureus_27.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 With this opening the codex reaches the climax of its decorative programme for the fourth Gospel: two facing pages on which ornament and script fuse into a single act of veneration. Both folios are conceived on the same principle — a field of burnished gold leaf, framed in vermilion and enclosed by broad ornamental borders, carrying nothing but monumental letters — so that the opening confronts the reader like a pair of goldsmith's plaques, or the twin faces of a reliquary laid open on the altar.
@@ -301,8 +297,8 @@ disposed in four widely spaced lines of red-orange capitals across the gold grou
 Openings such as this stand behind the entire tradition of the medieval incipit page, and in the Lorsch Gospels they articulate the book's deepest ambition: to make the Gospel text itself the treasure that its ivory covers and golden script proclaim it to be.
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f071r.jpg" alt="Opening page of the Gospel of John from the Codex Aureus of Lorsch: In Principio Erat Verbum in red capitals on burnished gold, within a red inner frame and jewelled ornamental border">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 71r. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-f071r-alt.jpg" alt="Opening page of the Gospel of John from the Codex Aureus of Lorsch: In Principio Erat Verbum in red capitals on burnished gold, within a red inner frame and jewelled ornamental border">
+  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Biblioteca Apostolica Vaticana, Pal. lat. 50, fol. 71r. Court School of Charlemagne ("Ada group"), c. 810. Image: <a href="https://commons.wikimedia.org/wiki/File:Codexaureus_28.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The recto answers with the opening words of the Gospel itself, the passage that medieval exegesis prized above all others:
@@ -318,8 +314,8 @@ Seven lines of red capitals, contracted with the *nomina sacra*, descend the gol
 ### Saint Matthew the Evangelist with His Symbol, the Winged Man
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-p026.jpg" alt="Evangelist portrait from the Codex Aureus of Lorsch: the bearded Saint Matthew seated on a cushioned throne in blue tunic and red mantle, holding an open book and raising a pen, while in the arched lunette above his symbol, a red-winged angel, bends over an open codex on a lectern, pen in hand, framed by columns and flowering stems">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1, p. 26. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-p026-alt.jpg" alt="Evangelist portrait from the Codex Aureus of Lorsch: the bearded Saint Matthew seated on a cushioned throne in blue tunic and red mantle, holding an open book and raising a pen, while in the arched lunette above his symbol, a red-winged angel, bends over an open codex on a lectern, pen in hand, framed by columns and flowering stems">
+  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1, p. 26. Court School of Charlemagne ("Ada group"), c. 810. Image: <a href="https://commons.wikimedia.org/wiki/File:Codexaureus_17.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 With this page the reunited series of the four Lorsch evangelists can be opened at its beginning: the portrait of Matthew, first of the great figural leaves of the codex, preserved in the Alba Iulia portion of the divided manuscript. The compositional scheme is the one that governs all four portraits — evangelist enthroned beneath an arch, his apocalyptic creature in the lunette above — yet the page has a character of its own, softer in palette and more painterly in touch than its Vatican companions, its rose, mauve and slate-blue harmonies evoking the faded frescoes of a late antique wall.
@@ -333,8 +329,8 @@ The page thus establishes at the outset the codex's governing theme: the Gospel 
 ### Saint Mark the Evangelist with His Symbol, the Winged Lion
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-p148.jpg" alt="Evangelist portrait from the Codex Aureus of Lorsch: Saint Mark in a purple mantle seated on a cushioned throne, turning with pen raised beside his ear toward an open book on a tall lectern, while above him under a feathered arch his symbol, a gold-haloed winged lion, plunges through a violet sky clasping an open book">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1, p. 148. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-p148-alt.jpg" alt="Evangelist portrait from the Codex Aureus of Lorsch: Saint Mark in a purple mantle seated on a cushioned throne, turning with pen raised beside his ear toward an open book on a tall lectern, while above him under a feathered arch his symbol, a gold-haloed winged lion, plunges through a violet sky clasping an open book">
+  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1, p. 148. Court School of Charlemagne ("Ada group"), c. 810. Image: <a href="https://commons.wikimedia.org/wiki/File:Codexaureus_21.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The portrait of Mark, prefacing the second Gospel in the Alba Iulia volume, is perhaps the most dramatically conceived of the four Lorsch evangelists — a page in which the moment of inspiration is rendered not as serene attendance but as urgent event. In the lunette, the winged lion plunges downward through a sky of deep violet streaked with restless blue and purple flourishes, its shaggy brown body foreshortened in flight, its blue wings beating behind it. Haloed in gold, the beast grips an open book in its forepaws and lowers its muzzle to it, as though roaring the Gospel into being: an image of the *vox clamantis in deserto*, the voice crying in the wilderness with which Mark's text opens. At the apex of the feather-scaled archivolt a small blue medallion encloses a standing figure, continuing the series of enigmatic miniature busts and figures that crown each portrait's arch, while spiralling stems with gold-centred rosettes climb the margins to either side.
@@ -348,8 +344,8 @@ Where Matthew waits and Luke displays, Mark hearkens: the page translates into C
 ### Maiestas Domini: Christ Enthroned amid the Four Living Creatures
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-p036.jpg" alt="Maiestas Domini page from the Codex Aureus of Lorsch: Christ seated frontally on a cushioned throne within a blue medallion, right hand raised in blessing, a gold-bound book on his knee, encircled by a ring with eight half-length angels and four blue roundels holding the eagle, lion, ox and winged man, all set on a purple field inscribed with gold capitals and framed by jewelled ornamental borders">
-  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1, p. 36. Court School of Charlemagne ("Ada group"), c. 810.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-p036-alt.jpg" alt="Maiestas Domini page from the Codex Aureus of Lorsch: Christ seated frontally on a cushioned throne within a blue medallion, right hand raised in blessing, a gold-bound book on his knee, encircled by a ring with eight half-length angels and four blue roundels holding the eagle, lion, ox and winged man, all set on a purple field inscribed with gold capitals and framed by jewelled ornamental borders">
+  <figcaption>Codex Aureus of Lorsch (Lorsch Gospels), Alba Iulia, Biblioteca Documentară Batthyáneum (branch of the National Library of Romania, Bucharest), Ms R II 1, p. 36. Court School of Charlemagne ("Ada group"), c. 810. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Codexaureus_19.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Set at the threshold of Matthew's Gospel, the Maiestas Domini is the theological keystone of the entire codex: the one page on which the four witnesses of the evangelist portraits are gathered around their common source. It is also the most sumptuous painting in the Alba Iulia volume, conceived not as an architectural stage but as a cosmic diagram — circle within rectangle, the eternal enclosed by the ornamental splendour of the book itself.

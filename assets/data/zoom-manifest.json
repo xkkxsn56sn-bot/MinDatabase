@@ -2355,11 +2355,11 @@
       "sha256": "bfd21dacf992b419299ff41a617bef75a25bb563d8e4c48877a616d09c045e63"
     },
     {
-      "path": "Images/Book-of-Durrow/book-of-durrow-f086r-zoom.jpg",
-      "width": 1200,
-      "height": 2040,
-      "bytes": 600518,
-      "sha256": "921011d7ab91ed8f0addaa54001d61e5ae8018ad0202032760af6c45b096f60b"
+      "path": "Images/Book-of-Durrow/book-of-durrow-f086r-alt-zoom.jpg",
+      "width": 2187,
+      "height": 3000,
+      "bytes": 1904660,
+      "sha256": "89e7b69328038a2125a4f6a2927a101e6a010a868478ad7810349f7d1ddf7c05"
     },
     {
       "path": "Images/Book-of-Durrow/book-of-durrow-f115r-zoom.jpg",
@@ -2992,6 +2992,34 @@
       "sha256": "a51a9b4cb10eca9346fd2ab21ffc9ffd60514587664e91ed4c18dbd682a661cf"
     },
     {
+      "path": "Images/Codex-Amiatinus/codex-amiatinus-context-jarrow-dedication-alt-zoom.jpg",
+      "width": 1770,
+      "height": 1210,
+      "bytes": 522471,
+      "sha256": "d0280dcb9aff4ceadd685e9a82dd908ab85747ba4a7da04732bf8b13a45162b6"
+    },
+    {
+      "path": "Images/Codex-Amiatinus/codex-amiatinus-f0002v-0003r-alt-zoom.jpg",
+      "width": 1872,
+      "height": 1200,
+      "bytes": 779541,
+      "sha256": "d9bba5684d3715ef0129c41adde78e4aab9c1aa343d39006aa9af62e5c986ee3"
+    },
+    {
+      "path": "Images/Codex-Amiatinus/codex-amiatinus-f0005r-alt-zoom.jpg",
+      "width": 1475,
+      "height": 2052,
+      "bytes": 435539,
+      "sha256": "8e019d664270e56ffe177482da9e48eb34cfc98051d930cfa530c7b4f5e7f6d4"
+    },
+    {
+      "path": "Images/Codex-Amiatinus/codex-amiatinus-f0796v-alt-zoom.jpg",
+      "width": 1623,
+      "height": 2479,
+      "bytes": 1315425,
+      "sha256": "d69eba3d200c22dbbbd8e5995b4aa0396e35d75ee8b170dff71f5d9576cbb88a"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Echternach/codex-aureus-of-echternach-01-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -3158,6 +3186,13 @@
       "height": 2599,
       "bytes": 1213280,
       "sha256": "83d1727a6bb2edf05d49181bd16eec9c07ce2d2adfdc9f58d8121210ebb1aa81"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Lorsch/codex-aureus-of-lorsch-context-torhalle-alt-zoom.jpg",
+      "width": 3000,
+      "height": 2553,
+      "bytes": 1954249,
+      "sha256": "eda963701f8d2b323a933975cf2c51cf1694987dad883abc261a4671e51c0d51"
     },
     {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-binding-zoom.jpg",
@@ -11656,6 +11691,13 @@
       "height": 3000,
       "bytes": 1058899,
       "sha256": "5706d8d2f3c4c733dff810756eb805de3a5d03cfcbe69c6d358c4fd2f1053e73"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f115v-alt-zoom.jpg",
+      "width": 1576,
+      "height": 2112,
+      "bytes": 528939,
+      "sha256": "50567f7b556a149779d7f2b67be720b8e36cc41df79bcf1bba9a3cbbdc7311cb"
     },
     {
       "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-01-zoom.jpg",

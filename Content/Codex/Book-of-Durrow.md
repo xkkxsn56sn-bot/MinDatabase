@@ -147,7 +147,7 @@ Powell found that the leaves vary considerably in thickness but have very smooth
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f115r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f115r-zoom.jpg" alt="A text page of a manuscript with twenty-five lines of large rounded Insular majuscule in brown ink, heavily stained in the upper half. Several lines begin with enlarged black initials outlined in red dots, and short red flourishes fill the ends of lines. Small notes in a later hand run down the left margin. The edge of the facing page shows at the left.">
-  <figcaption>Book of Durrow, fol. 115r, Mark 13:18–27 ("Orate vero ut hieme non fiat"), with red-dotted initials at the sections. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 115r, Mark 13:18–27 ("Orate vero ut hieme non fiat"), with red-dotted initials at the sections. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.115r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 On the basis of Powell's findings, the commentary to the facsimile of 1960 proposed a reconstruction of the original order of the decorated leaves. One of its consequences concerns the cross-carpet page now at fol. 1v, which has been considered as the lost carpet page of Matthew rather than as a frontispiece to the whole book. The present order, followed in this entry, is that of the 1954 binding.
@@ -164,14 +164,14 @@ The Gospel text is the Vulgate of Jerome. It is accompanied by the full prefator
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f018v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f018v-zoom.jpg" alt="A manuscript page of twenty-six lines of large Insular majuscule in brown ink, without decoration, with a large brown water stain across the lower half and a lighter one along the bottom edge. The gutter and the edge of the facing page show at the right.">
-  <figcaption>Book of Durrow, fol. 18v, argumentum of Luke ("Lucas Syrus natione") in the prefatory matter. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 18v, argumentum of Luke ("Lucas Syrus natione") in the prefatory matter. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.18v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *argumenta* stand together in the prefatory matter rather than each before its own Gospel. On fol. 18v the prologue to Luke tells how Luke, after Matthew had written in Judaea and Mark in Italy, wrote his Gospel "in the regions of Achaia" at the prompting of the Holy Spirit. Like the rest of the prefatory text, it is written in the same majuscule as the Gospels, without decoration.
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f124r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f124r-zoom.jpg" alt="A manuscript page with a list in four narrow columns: names on the left of each pair, short Latin explanations on the right, linked by tall wavy brackets in red and black. A faded border of interlace in pale orange and green runs along the right and lower edges, with a dark green stain at the lower right.">
-  <figcaption>Book of Durrow, fol. 124r, list of Hebrew names with their interpretations, at the end of Mark. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 124r, list of Hebrew names with their interpretations, at the end of Mark. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.124r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 A list of Hebrew names with their meanings stands at the end of Mark, before the symbol of Luke. The names are arranged in columns with their Latin interpretations, joined by tall brackets in red and black. Behind the list, a faint border of interlace in orange and green shows through from the decorated page on the other side of the leaf.
@@ -180,7 +180,7 @@ A similar list closes the prefatory matter to Matthew on fol. 20v. The last line
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f020v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f020v-zoom.jpg" alt="A stained manuscript page of text in large Insular majuscule. Nine lines at the top end the preceding prologue; a row of red flourishes follows; then a new section opens with an enlarged initial E and continues for fifteen lines. The left margin is darkened by damp stains, and a brown stain spreads across the middle of the lower text.">
-  <figcaption>Book of Durrow, fol. 20v, end of the argumentum of Matthew and beginning of the list of Hebrew names. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 20v, end of the argumentum of Matthew and beginning of the list of Hebrew names. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.20v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 [Françoise Henry](/scholars.html#henry-francoise) contrasted the comparatively straightforward Vulgate of Durrow with the "mixed" Irish text of books such as the Book of Armagh. The contrast matters for the question of origin, since a good Vulgate text is often taken to point to the Northumbrian houses, which had access to Italian exemplars, while mixed texts are typical of Irish books. The argument is not decisive: good Vulgate texts also circulated in Ireland.
@@ -203,7 +203,7 @@ The book opens with a pair of facing pages: a carpet page with a cross on the le
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f001v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f001v-zoom.jpg" alt="A carpet page inlaid in a larger modern leaf. A broad border of interlaced rings in red and yellow, wider at the top and bottom, surrounds a field of red, yellow and green interlace and grey fret. At the centre stands a yellow cross with two horizontal arms, built from square units, each junction marked by a small chequered square. Large white patches show where the paint has flaked away.">
-  <figcaption>Book of Durrow, fol. 1v, carpet page with a double-armed cross. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 1v, carpet page with a double-armed cross. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_fol.1v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The carpet page on fol. 1v is built on three frames. The outer border, broad above and below and narrower at the sides, carries a chain of interlocking rings through which flat bands of red and yellow pass in regular alternation. Within it runs a narrower frame of yellow and red plaitwork, and then a fine linear border around the central field.
@@ -216,7 +216,7 @@ The page is badly damaged. Large losses of paint appear as white patches across 
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f002r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f002r-zoom.jpg" alt="A badly worn page inlaid in modern vellum. A broad border of small red and yellow diamonds on a dark ground surrounds a pale field divided by a cross with an interlaced shaft. In the four quarters, drawn in outline with little colour: a standing man in a chequered cloak at the upper left, an eagle at the upper right, a lion with a frontal face at the lower left, and a calf reduced to a triangle with horns at the lower right. Holes and a tear cross the border and the lower right quarter.">
-  <figcaption>Book of Durrow, fol. 2r, the four evangelist symbols around a cross. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 2r, the four evangelist symbols around a cross. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_fol.2r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 On fol. 2r the four symbols are disposed in the quarters of a cross whose shaft is filled with interlace. The Man stands at the upper left in a chequered cloak; the Eagle at the upper right; the Lion at the lower left, its face turned frontally to the viewer; and the Calf at the lower right, reduced to a triangle of dotted hide under a horned head. The page is one of the earliest surviving statements in Insular painting of the four symbols as a unity around the cross.
@@ -229,7 +229,7 @@ The page is more damaged than any other in the book. The paint of the field has 
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f003v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f003v-zoom.jpg" alt="A carpet page inlaid in modern vellum. A border of interlaced roundels linked by crossing bands in red, yellow and green surrounds a dark field filled with spiral ornament: two large circles at the centre, each containing three smaller spiral roundels, and four further spiral roundels in the corners, all joined by broad curving bands in orange and yellow that end in trumpet shapes.">
-  <figcaption>Book of Durrow, fol. 3v, carpet page with spiral ornament. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 3v, carpet page with spiral ornament. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_fol.3v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The carpet page on fol. 3v is the book's fullest statement of the spiral style. Its central field abandons interlace for curvilinear ornament: two great circles at the centre, each filled with three smaller roundels of spirals, and four spiral roundels in the corners, all joined by broad tapering bands in orange and yellow that swell into trumpet shapes where they meet. Small lentoid and triangular fillers occupy the gaps, and at several points the bands end in green animal heads with open jaws.
@@ -240,7 +240,7 @@ The border sets a different system against the field: a chain of interlaced roun
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f004r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f004r-zoom.jpg" alt="A stained manuscript page of text. At the upper left a tall decorated initial N with interlace panels and spiral terminals, followed by the large display letters OVUM OBUS on a field of red dots. Below, twenty lines of Insular majuscule in brown ink, with red flourishes at the start of the first lines and a smaller decorated P halfway down. A later note in a cursive hand runs across the top margin.">
-  <figcaption>Book of Durrow, fol. 4r, opening of Jerome's letter to Pope Damasus, "Novum opus". Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 4r, opening of Jerome's letter to Pope Damasus, "Novum opus". Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_fol.4r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Facing the spiral page, fol. 4r opens Jerome's letter to Pope Damasus, *Novum opus facere me cogis ex veteri*, the dedication that introduces the Vulgate Gospels. It is the first decorated opening of the book. The initial N stands in the left margin, its shafts filled with interlace and ending in spiral scrolls; a lobed element attached to the upper shaft carries a small roundel of interlace.
@@ -253,7 +253,7 @@ The hierarchy of initials is already complete on this page: a major initial, dis
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f021v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f021v-zoom.jpg" alt="A worn manuscript page with a broad frame of yellow ribbon interlace coiling into spirals, some filled with green, on a dark ground. In the plain central field stands a frontal figure with a large oval face, straight hair cut at the brow and falling to the shoulders, wrapped from neck to ankles in a bell-shaped cloak of red, yellow and green chequers and fine lattice panels, with no arms shown; two small feet in pointed shoes turn outward below. The edge of the facing text page shows at the right.">
-  <figcaption>Book of Durrow, fol. 21v, the Man, symbol of Matthew. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 21v, the Man, symbol of Matthew. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.21v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The symbol of Matthew, the Man, stands alone in the field of fol. 21v. The page is often described as a portrait of the evangelist, but the figure carries no book, no pen and no halo; it is the man of the four living creatures, not an author portrait of the late-antique type. The true evangelist portrait enters Insular painting only with the Lindisfarne Gospels and their Mediterranean models.
@@ -264,7 +264,7 @@ The cloak has been compared with the millefiori and cloisonné of contemporary m
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f022r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f022r-zoom.jpg" alt="A manuscript text page. At the upper left a tall decorated initial combining L and I, with spiral terminals and interlace in yellow and black, followed by the display letters BER GENERA on a field of red dots. Below, about twenty lines of large Insular majuscule in brown ink, with some enlarged letters outlined in red dots and red flourishes in the margin. A faded line of red script runs above the initial, and the upper right corner of the leaf has been repaired.">
-  <figcaption>Book of Durrow, fol. 22r, opening of Matthew, "Liber generationis". Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 22r, opening of Matthew, "Liber generationis". Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.22r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Gospel opens on fol. 22r with *Liber generationis Iesu Christi*, "The book of the generation of Jesus Christ". The first letters, L and I, are joined in a tall initial with spiral terminals and panels of interlace; the rest of LIBER GENERA follows in display capitals on a ground of red dots. A faded red title, *Evangelium secundum Mattheum*, runs above.
@@ -273,7 +273,7 @@ The genealogy that follows is written in the regular majuscule of the book, with
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f024v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f024v-zoom.jpg" alt="A clean manuscript page with twenty-two lines of large, rounded Insular majuscule in brown ink, evenly spaced, without decoration; a light brown stain crosses the upper lines. The gutter and the edge of the facing page show at the right.">
-  <figcaption>Book of Durrow, fol. 24v, Matthew 2:9–15, the Magi and the flight into Egypt. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 24v, Matthew 2:9–15, the Magi and the flight into Egypt. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.24v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Fol. 24v shows the ordinary text page of the Gospels: Matthew 2:9–15, from the star standing over the place where the child was to the flight into Egypt, in twenty-two lines of majuscule without decoration. The script is broad and even, with few abbreviations; the bow of each letter is open and the stroke heavy, and the regularity of the hand over hundreds of pages is itself a measure of the scribe's training.
@@ -282,7 +282,7 @@ Fol. 24v shows the ordinary text page of the Gospels: Matthew 2:9–15, from the
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f084v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f084v-zoom.jpg" alt="A manuscript page with a broad frame of tight plaitwork in red and yellow on a dark ground, with green panels at the four corners. In the plain central field stands an eagle, frontal, with folded wings hanging at the sides and the head turned in profile to the right: a round yellow head with a green eye and a hooked beak, a body covered with small scales in red, green, yellow and white, wing feathers drawn in fine brown lines, and two yellow legs with black talons. A faint line of red writing shows above the bird.">
-  <figcaption>Book of Durrow, fol. 84v, the Eagle, symbol of Mark. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 84v, the Eagle, symbol of Mark. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.84v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Mark is introduced by the Eagle, and with it the most consequential iconographic choice of the book. In Jerome's arrangement, which became canonical in the West, the eagle belongs to John and the lion to Mark; Durrow follows the older order transmitted by Irenaeus, in which Mark receives the eagle and John the lion. The same distribution governs fol. 2r, and it has been one of the principal arguments in the discussion of the book's textual and artistic affiliations.
@@ -293,7 +293,7 @@ The border is broad, a regular plaitwork of flat ribbons in red and yellow, with
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f085v-alt.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f085v-alt-zoom.jpg" alt="A carpet page with a narrow border of plaitwork ending in small coiled knots at the four corners. The field is filled with fifteen large interlaced rings in red and green, set in five rows of three on a dark ground and joined to one another by bands of yellow interlace. The central ring is pale, without colour, and encloses an equal-armed cross of fine interlace. The edge of the facing page shows at the right.">
-  <figcaption>Book of Durrow, fol. 85v, carpet page with interlaced rings, before Mark. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 85v, carpet page with interlaced rings, before Mark. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.85v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The carpet page that follows, fol. 85v, faces the opening of Mark on fol. 86r. Its position in the present binding, and its facing page, show that it belongs to Mark, not to Luke.
@@ -305,8 +305,8 @@ Fifteen large rings, alternately red and green, are set in five rows of three on
 The centre is the one interruption. In place of a coloured ring stands a pale roundel, outlined in red dots, enclosing an equal-armed cross of fine interlace. The cross is no larger than the rings around it, only quieter, and it emerges by subtraction rather than emphasis. Where fol. 1v declares its cross by mass, fol. 85v requires the viewer to resolve the field before the sign appears.
 
 <figure>
-  <img src="/Images/Book-of-Durrow/book-of-durrow-f086r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f086r-zoom.jpg" alt="A page opening the Gospel of Mark: a very large initial combining the letters I and N runs down the left side, filled with interlace and ending in spirals and trumpet patterns in yellow, orange and black, followed by the words INITIUM EVANGELII IHU XPI in display letters on panels of red dots. The text continues below in large Insular majuscule, with lines of red dots running from the initial to the text.">
-  <figcaption>Book of Durrow, fol. 86r, opening of Mark, "Initium evangelii". Dublin, Trinity College Library, MS 57. Public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Book-of-Durrow/book-of-durrow-f086r-alt.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f086r-alt-zoom.jpg" alt="A page opening the Gospel of Mark: a very large initial combining the letters I and N runs down the left side, filled with interlace and ending in spirals and trumpet patterns in yellow, orange and black, followed by the words INITIUM EVANGELII IHU XPI in display letters on panels of red dots. The text continues below in large Insular majuscule, with lines of red dots running from the initial to the text.">
+  <figcaption>Book of Durrow, fol. 86r, opening of Mark, "Initium evangelii". Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.86r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Mark opens on fol. 86r with *Initium evangelii Iesu Christi*. The first two letters, I and N, are combined in a monogram that runs down most of the left side of the page, its shafts filled with interlace and its ends swelling into spirals and trumpet patterns. The rest of the words follows in display capitals on panels of red dots, and lines of dots lead the eye from the initial to the text.
@@ -319,7 +319,7 @@ The page also appears, for comparison, in the entry on the [Codex Usserianus Pri
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f124v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f124v-zoom.jpg" alt="A manuscript page with a broad frame of ribbon interlace in orange, yellow and green on a dark ground. In the plain field a small calf walks to the right, its pale pink body covered in red dots, with green and yellow spirals marking the shoulder and haunch, legs banded in green and brown, small horns and an almond eye. Writing from the other side of the leaf shows through. Below the frame, two lines in a seventeenth-century hand end with the date 1633.">
-  <figcaption>Book of Durrow, fol. 124v, the Calf, symbol of Luke, with the note of Conall Mageoghegan, 1633. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 124v, the Calf, symbol of Luke, with the note of Conall Mageoghegan, 1633. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.124v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Calf of Luke is the one symbol on which the two traditions agree. It stands in profile in the upper half of a large empty field, small in relation to the space around it, without ground line or shadow. The isolation is deliberate: the symbol is a sign, not an animal in a landscape.
@@ -332,7 +332,7 @@ At the foot of the page two lines in a seventeenth-century hand end with the dat
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f125v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f125v-zoom.jpg" alt="A carpet page with a border of ribbon interlace in red, yellow and green, ending in small knots at the corners. At the centre a tall panel of broad interlace in orange, yellow, green and white on a dark ground. Around it, in mirrored pairs, eight smaller panels of fine pale ornament: step patterns, lattices and star-shaped interlace, with four small knots at the corners of the central panel. The edge of the facing page with a decorated initial shows at the right.">
-  <figcaption>Book of Durrow, fol. 125v, carpet page before Luke. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 125v, carpet page before Luke. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.125v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The carpet page before Luke, fol. 125v, is the most architectural of the group. A border of broad ribbon interlace, outlined in red dots, runs around the whole field and ends at the corners in small knots that project beyond the rectangle.
@@ -343,7 +343,7 @@ The contrast of scale is the argument of the page: the eye is drawn first to the
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f126r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f126r-zoom.jpg" alt="A manuscript text page. At the top a large decorated Q, filled with spirals in green, orange and yellow, followed by the display letters UONIAM and QUIDEM MUL on a field of red dots; then ten lines of Insular majuscule. Below, a second decorated initial, a tall F with spiral ends, opens a new passage with display letters on red dots, followed by three more lines of text. The edge of the facing carpet page shows at the left.">
-  <figcaption>Book of Durrow, fol. 126r, opening of Luke, "Quoniam quidem multi". Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 126r, opening of Luke, "Quoniam quidem multi". Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.126r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Luke opens on fol. 126r with *Quoniam quidem multi conati sunt ordinare narrationem*, the dedication to Theophilus. The page has two decorated initials: a large Q at the top, its bowl filled with spirals in green, orange and yellow, and, after ten lines of text, a tall F that opens the narrative proper, *Fuit in diebus Herodis regis*. Both are followed by display letters on fields of red dots.
@@ -354,7 +354,7 @@ The double opening marks the structure of Luke's first chapter, which begins wit
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f191v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f191v-zoom.jpg" alt="A manuscript page with a frame of two kinds: above and below, five interlaced roundels in red, yellow and green on a dark ground; at the sides, fine pale interlace dotted with red. In the plain field a lion walks to the right, its body covered with small diamonds in red and green within yellow contour bands, its pale head dotted with red, with a yellow eye, open jaws showing pointed teeth, and a long tail curling over its back into a spiral. Writing from the other side of the leaf shows through, including lines in red.">
-  <figcaption>Book of Durrow, fol. 191v, the Lion, symbol of John. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 191v, the Lion, symbol of John. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.191v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Lion of John, the last of the symbols, completes the Irenaean scheme. It walks to the right in strict profile, with no ground line. The treatment is more energetic than that of the calf: the head is thrust forward, the jaws parted to show small pointed teeth, and the long tail rises over the back to end in a tight spiral.
@@ -365,7 +365,7 @@ The frame sets two systems against each other. Above and below, five interlaced 
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f192v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f192v-zoom.jpg" alt="A carpet page in five horizontal bands. Four broad bands, two above and two below, are filled with long-bodied animals in orange, yellow and white with green details, their bodies drawn out into ribbons and interlaced, small heads with round eyes and open jaws. In the middle band, two narrow vertical panels of larger interlaced animals flank a square of plain vellum holding a circle of interlace in orange, green and yellow, with a small cross at its centre and three small roundels of fret.">
-  <figcaption>Book of Durrow, fol. 192v, carpet page with animal interlace, before John. Dublin, Trinity College Library, MS 57. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 192v, carpet page with animal interlace, before John. Dublin, Trinity College Library, MS 57. Image: <a href="https://commons.wikimedia.org/wiki/File:Book_of_Durrow_folio_192v.png">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The carpet page before John, fol. 192v, is the only one built from animals. Four broad horizontal bands, two above and two below, are filled with long-bodied quadrupeds whose bodies are drawn out into ribbons and woven through one another in continuous sequence. Only the small pointed heads with round eyes, the open jaws and the spiral joints allow them to be read as animals; the eye oscillates between interlace and procession.
@@ -378,7 +378,7 @@ The yellow of this page glitters in high-resolution photographs and has sometime
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f193r.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f193r-zoom.jpg" alt="A manuscript page opening the Gospel of John. A very tall initial combining I and N fills the left side, its shafts filled with interlace in yellow, black and orange and ending at top and bottom in clusters of spirals. To the right, the display letters PRIN CIPIO ERAT and VERBUM ET VERBUM ERAT APUD DEUM in panels of red dots, followed by eight lines of Insular majuscule. The edge of the facing animal carpet page shows at the left.">
-  <figcaption>Book of Durrow, fol. 193r, opening of John, "In principio erat verbum". Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 193r, opening of John, "In principio erat verbum". Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.193r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 John opens on fol. 193r with *In principio erat verbum*. The initial I and N are again combined into a monogram, here the tallest initial in the book, running almost the full height of the written area; the shafts are filled with interlace, and the ends burst into clusters of spirals. The display letters PRIN CIPIO ERAT follow in three panels of red dots, then VERBUM ET VERBUM ERAT APUD DEUM in two more lines, before the text settles into the body script.
@@ -389,7 +389,7 @@ Of the four Gospel openings, this is the most monumental, and it stands opposite
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f248r-alt.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f248r-alt-zoom.jpg" alt="A worn carpet page filled with a single continuous step-fret pattern: broad yellow bands with narrow reserved channels interlock in a diagonal lattice over a brownish-red ground, leaving small stepped crosses and lozenges at regular intervals. Only a plain ruled line encloses the field. The vellum is abraded and repaired with stitching at the edges, and a small hole interrupts the pattern near the lower centre. The edge of the facing page shows at the left.">
-  <figcaption>Book of Durrow, fol. 248r, carpet page with step-fret pattern. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 248r, carpet page with step-fret pattern. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.248r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The book ends with a carpet page that has nothing after it. The others are thresholds between a symbol and a text; this one is terminal, an ornamental seal on the completed book. It stands on a recto, reached from the end of John on the facing verso.
@@ -438,7 +438,7 @@ The evidence does not decide between these places, and the mobility of scribes, 
 
 <figure>
   <img src="/Images/Book-of-Durrow/book-of-durrow-f247v.jpg" data-zoom-src="/Images/Book-of-Durrow/book-of-durrow-f247v-zoom.jpg" alt="A worn, creased manuscript page with the upper left corner broken away and a stitched repair at the left edge. Text in brown Insular script fills two columns. The left column has short lines, several opening with enlarged initials. The right column has a few lines at the top, with orange stains across them and a small mark like a cross beside them, then a blank space and, lower down, a short inscription of two lines beginning with a large round letter. The edge of the facing carpet page shows at the right.">
-  <figcaption>Book of Durrow, fol. 247v, the colophon naming Columba the scribe. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 247v, the colophon naming Columba the scribe. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.247v.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Near the end of the book, on fol. 247v, a subscription asks the reader to remember Columba the scribe, who wrote the Gospel in the space of twelve days. In the usual reading it is addressed to a priest Patrick. The text has been partly erased and written over, and at some point it was altered so as to imply that the writer was Colum Cille himself.

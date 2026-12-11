@@ -217,8 +217,8 @@ The Amiatinus is unintelligible apart from the institution that produced it. Ben
 ### Stone, Parchment, and the Authority of a Date
 
 <figure>
-  <img src="/Images/Codex-Amiatinus/codex-amiatinus-context-jarrow-dedication.jpg" alt="The Jarrow Dedication Inscription and the Epigraphy of Northumbrian Romanitas">
-  <figcaption>The Jarrow Dedication Inscription and the Epigraphy of Northumbrian Romanitas.</figcaption>
+  <img src="/Images/Codex-Amiatinus/codex-amiatinus-context-jarrow-dedication-alt.jpg" data-zoom-src="/Images/Codex-Amiatinus/codex-amiatinus-context-jarrow-dedication-alt-zoom.jpg" alt="The Jarrow Dedication Inscription and the Epigraphy of Northumbrian Romanitas">
+  <figcaption>The Jarrow Dedication Inscription and the Epigraphy of Northumbrian Romanitas. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jarrow,_St._Paul's_Church,_AD_685_Dedication_Stone_situated_above_the_western_tower_arch_-_geograph.org.uk_-_7632003.jpg">Michael Garlick</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The inscription illustrated here is the dedication stone of the church of St Paul at Jarrow, Tyne and Wear, where it is set into the fabric above the chancel arch.
@@ -282,8 +282,8 @@ On Bede's involvement, the position of the field has shifted decisively over the
 ### A Palimpsest of Intentions
 
 <figure>
-  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0001v.jpg" alt="The Dedication Page of the Codex Amiatinus (fol. 1v) and the Rewriting of a Gift">
-  <figcaption>The Dedication Page of the Codex Amiatinus (fol. 1v) and the Rewriting of a Gift.</figcaption>
+  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0001v-alt.jpg" alt="The Dedication Page of the Codex Amiatinus (fol. 1v) and the Rewriting of a Gift">
+  <figcaption>The Dedication Page of the Codex Amiatinus (fol. 1v) and the Rewriting of a Gift. Image: <a href="https://commons.wikimedia.org/wiki/File:Codex_Amiatinus_(dedication_page).jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The opening leaf of the Codex Amiatinus carries no image, no diagram, and no biblical text. It carries twelve lines of verse beneath a drawn arch, set in a field of blank parchment so generous that the written area occupies barely a third of the page. The Roman numeral I in the upper left corner belongs to the refoliation of 1876 and is a modern intrusion. Everything else on the leaf is early eighth century, with one crucial exception, and that exception is the reason this is the most consequential single page in the manuscript.
@@ -375,8 +375,8 @@ Its contents are as follows. The dedicatory verses stand under an arch (fol. I/1
 ### The Restorer of Scripture
 
 <figure>
-  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0005r.jpg" alt="The Ezra Miniature of the Codex Amiatinus and the Earliest Image of a Library">
-  <figcaption>The Ezra Miniature of the Codex Amiatinus and the Earliest Image of a Library, fol. 5r.</figcaption>
+  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0005r-alt.jpg" data-zoom-src="/Images/Codex-Amiatinus/codex-amiatinus-f0005r-alt-zoom.jpg" alt="The Ezra Miniature of the Codex Amiatinus and the Earliest Image of a Library">
+  <figcaption>The Ezra Miniature of the Codex Amiatinus and the Earliest Image of a Library, fol. 5r. Image: <a href="https://commons.wikimedia.org/wiki/File:CodxAmiatinusFolio5rEzra.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The most celebrated page shows a venerable figure seated on a low stool, writing in a large open codex on his knees. He wears the jewelled breastplate and dress of a Jewish high priest. Behind him stands an open *armarium*, a book-cupboard, whose shelves display **nine** bound volumes with their covers visible — among the earliest surviving depictions in Western art of both a bookcase and a set of bookbindings. The volumes are shown recumbent, laid flat on their shelves, not ranged upright as in later libraries; the fore-edge of the lowest volume is presented to the viewer, and the covers of the others are seen face-on. Their tooled red bindings are the earliest visual evidence we possess for what a decorated codex cover of the late antique or early medieval Mediterranean looked like. That the cupboard is given a pediment, converting it into a shrine or aedicula, makes an argument about the status of its contents: Scripture is housed as a cult object is housed.
@@ -405,8 +405,8 @@ The honest summary is that we do not know who the figure was originally meant to
 ### The Camp of Israel
 
 <figure>
-  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0002v-0003r.jpg" alt="The Tabernacle Diagram of the Codex Amiatinus and the Diagram as Exegesis">
-  <figcaption>The Tabernacle Diagram of the Codex Amiatinus and the Diagram as Exegesis, fol. 2v-3r.</figcaption>
+  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0002v-0003r-alt.jpg" data-zoom-src="/Images/Codex-Amiatinus/codex-amiatinus-f0002v-0003r-alt-zoom.jpg" alt="The Tabernacle Diagram of the Codex Amiatinus and the Diagram as Exegesis">
+  <figcaption>The Tabernacle Diagram of the Codex Amiatinus and the Diagram as Exegesis, fol. 2v-3r. Image: <a href="https://commons.wikimedia.org/wiki/File:Zeltheiligtum_(Codex_Amiatinus).png">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Tabernacle diagram spreads across a bifolium and presents the Mosaic sanctuary in plan, with its courts, furnishings, and the disposition of the tribes. Its interest lies partly in its relationship to Bede's own exegetical writing: *De tabernaculo* is precisely a commentary on the meaning of the sanctuary, and the coincidence of a major Bedan treatise with a major Amiatinus image is one of the strongest circumstantial arguments for his involvement in the book. As noted, Wander's work indicates that the diagram's details track Cassiodorus's Josephus rather than Exodus, which places it in the Vivarium orbit.
@@ -482,8 +482,8 @@ The parchment is cockled and stained, particularly along the outer margins and a
 ### The Hinge of the Pandect
 
 <figure>
-  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0796v.jpg" alt="The Maiestas Domini of the Codex Amiatinus">
-  <figcaption>The Maiestas Domini of the Codex Amiatinus, fol. 796v.</figcaption>
+  <img src="/Images/Codex-Amiatinus/codex-amiatinus-f0796v-alt.jpg" data-zoom-src="/Images/Codex-Amiatinus/codex-amiatinus-f0796v-alt-zoom.jpg" alt="The Maiestas Domini of the Codex Amiatinus">
+  <figcaption>The Maiestas Domini of the Codex Amiatinus, fol. 796v. Image: <a href="https://commons.wikimedia.org/wiki/File:Amiatinus_Maiestas_Domini.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Of the three major paintings in the Codex Amiatinus, this is the only one that does not belong to the prefatory quire. The Ezra miniature and the Tabernacle bifolium stand at the front of the volume, among the diagrams and canon divisions that constitute its scholarly apparatus. The *Maiestas Domini* stands some eight hundred folios into the book, at the head of the New Testament, and is followed by seven pages of canon tables.

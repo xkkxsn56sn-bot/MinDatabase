@@ -111,7 +111,7 @@ The *Codex Usserianus Primus*, Dublin, Trinity College Library, MS 55, is a ruin
 
 <figure>
   <img src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-f149v.jpg" data-zoom-src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-f149v-zoom.jpg" alt="A damaged parchment leaf with irregular edges. At the top, six lines of brown text in Irish half-uncial ending with AMEN and a row of dots. Below, two bands of red zigzag and black dots, then a square frame of the same pattern. In the frame, a large cross with flaring ends, washed in orange-red and outlined in black dots, with a curl at the top of the upright; the Greek letters alpha and omega hang below the arms; on either side of the cross, three lines read EXPLICIT SECUNDUM LUCANUM and INCIPIT SECUNDUM MARCUM.">
-  <figcaption>Codex Usserianus Primus, fol. 149v: end of Luke, cross with alpha and omega, and the colophons of Luke and Mark. Dublin, Trinity College Library, MS 55. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Codex Usserianus Primus, fol. 149v: end of Luke, cross with alpha and omega, and the colophons of Luke and Mark. Dublin, Trinity College Library, MS 55. Image: <a href="https://commons.wikimedia.org/wiki/File:Codex_Usserianus_Primus_folio_149v.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The first tradition is textual. The book contains the four Gospels in a Latin translation older than Jerome's Vulgate, an Old Latin or *Vetus Latina* text. It is the only substantial Irish witness to the Latin Bible before the Vulgate, and almost everything that can be said about the Gospel text in Ireland before the Vulgate's arrival rests on it.
@@ -217,7 +217,7 @@ What is new is the technique. The cross is drawn with the pen and outlined in do
 
 <figure>
   <img src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-durrow-f086r.jpg" data-zoom-src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-durrow-f086r-zoom.jpg" alt="A page of an illuminated manuscript opening the Gospel of Mark: a very large initial combining the letters I and N, filled with interlace and ending in spirals and trumpet patterns in yellow, orange and black, followed by the words INITIUM EVANGELII on panels filled with red dots. The text continues below in large Irish majuscule, with red dots outlining the first letters of each line.">
-  <figcaption>Book of Durrow, fol. 86r, opening of Mark, second half of the seventh century. Dublin, Trinity College Library, MS 57. Photo: Trinity College Dublin, Digital Collections, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Book of Durrow, fol. 86r, opening of Mark, second half of the seventh century. Dublin, Trinity College Library, MS 57. Photo: <a href="https://commons.wikimedia.org/wiki/File:IE_TCD_MS_57_f.86r.jpg">Trinity College Dublin, Digital Collections</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The opening of Mark in the Book of Durrow shows how far the technique had travelled within a few generations. The red dots that outline a single cross in the Usserianus Primus now surround the great initial, fill the panels behind the first words and outline the first letters of each line, turning the empty parchment into pattern.
@@ -230,7 +230,7 @@ Both claims need qualification. "Earliest" applies only to what survives, in a b
 
 <figure>
   <img src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-garland-f022r.jpg" data-zoom-src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-garland-f022r-zoom-v2.jpg" alt="A worn manuscript page dominated by large decorated letters with tall shafts filled with pale colour, framed by dense interlace at the top and bottom and along the left edge. In a panel between the letters stands a small frontal figure with a halo, large eyes and hands crossed over a book.">
-  <figcaption>Garland of Howth (Codex Usserianus Secundus), fol. 22r, decorated initial page with a haloed figure. Dublin, Trinity College Library, MS 56. Public domain, via Wikipedia.</figcaption>
+  <figcaption>Garland of Howth (Codex Usserianus Secundus), fol. 22r, decorated initial page with a haloed figure. Dublin, Trinity College Library, MS 56. Image: <a href="https://en.wikipedia.org/wiki/File:Garland_of_Howth,_folio_22r.jpg">Wikipedia</a>, public domain.</figcaption>
 </figure>
 
 The second Ussher Gospel book at Trinity, the Garland of Howth (MS 56), known as the Codex Usserianus Secundus, is later and richly decorated, with large initial pages filled with interlace and figures. Its text is mixed, and it shares with the Usserianus Primus the rare reading *conservator salutis* at Luke 2:11. The two books have been bound together in scholarship by their shared name and their shared textual tradition; the second is described in its own entry.
@@ -241,7 +241,7 @@ The book is named after James Ussher (1581–1656), Church of Ireland archbishop
 
 <figure>
   <img src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-ussher.jpg" data-zoom-src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-ussher-zoom.jpg" alt="Oil portrait of an elderly man with grey hair, moustache and pointed beard, wearing a black skullcap, a large white ruff and the white sleeves and black chimere of an Anglican bishop, against a dark red curtain.">
-  <figcaption>James Ussher, archbishop of Armagh, portrait after Sir Peter Lely. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>James Ussher, archbishop of Armagh, portrait after Sir Peter Lely. Image: <a href="https://commons.wikimedia.org/wiki/File:James_Ussher_by_Sir_Peter_Lely.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The history of Ussher's library is well documented. After his death in 1656 the library passed to his heirs, who considered selling it abroad. Cromwell forbade its export, and in 1657 the army in Ireland agreed to find £2,500 to buy it for a library in Dublin. The books were kept in Dublin Castle from about 1658 to 1661, when some were lost, and at the Restoration they were granted to Trinity College in 1661, nominally as a gift of Charles II.

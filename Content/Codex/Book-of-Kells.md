@@ -280,7 +280,7 @@ That incompleteness is itself of interest. Together with the unfinished passages
 
 <figure>
   <img src="/Images/Book-of-Kells/book-of-kells-f114r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f114r-zoom.jpg" alt="Christ standing frontally under an arch with his arms held out, gripped by two smaller figures on either side; the arch frames three lines of large script, and two cross-shaped panels stand on the columns.">
-  <figcaption>The Arrest of Christ, Dublin, Trinity College Library, MS 58, fol. 114r. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The Arrest of Christ, Dublin, Trinity College Library, MS 58, fol. 114r. Image: <a href="https://commons.wikimedia.org/wiki/File:KellsFol114rArrestOfChrist.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This is one of only two full-page narrative miniatures drawn from the Gospel text to survive in the codex, its counterpart being the Temptation of Christ on fol. 202v. This page belongs to the Gospel of Matthew and the Temptation to that of Luke; both interrupt the text at a point of doctrinal weight rather than following any regular decorative scheme, which has led to the reasonable inference that the manuscript's original programme envisaged a fuller Christological cycle, either abandoned or lost.
@@ -341,7 +341,7 @@ Beyond its technical accomplishment, the page performs a specific theological op
 
 <figure>
   <img src="/Images/Book-of-Kells/book-of-kells-f033r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f033r-zoom.jpg" alt="A page of pure ornament: a rectangular frame with stepped corners enclosing eight panels of interlace arranged around a cross of gold bands, with circular medallions of spiral ornament where the bands meet.">
-  <figcaption>The Carpet Page, Dublin, Trinity College Library, MS 58, fol. 33r. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The Carpet Page, Dublin, Trinity College Library, MS 58, fol. 33r. Image: <a href="https://commons.wikimedia.org/wiki/File:KellsFol033rCarpetPage.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This is the only carpet page in the codex, and its uniqueness is one of the manuscript's most persistent puzzles. In the Insular tradition established by the Lindisfarne Gospels and the Book of Durrow, the cross-carpet page is a recurrent structural element, placed before each Gospel as a threshold between text and text. In Kells the type appears once only, immediately preceding the Chi-Rho page on fol. 34r, and its solitary status has generated two competing explanations: either the decorative programme was left incomplete, consistent with the unfinished passages elsewhere in the codex, or the designer deliberately reserved the form for this single position, at the threshold of the Incarnation narrative.
