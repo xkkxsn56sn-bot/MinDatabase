@@ -10,35 +10,35 @@
   // (the validator and the sort script rely on it); a section may gather
   // several keys. `aliases` are extra anchors kept for old links (#c-viii, #c-ix).
   const SECTIONS = [
-    { id: "c-vii", title: "VII Century · Insular Art", keys: ["VII Century"] },
+    { id: "c-vii", title: "Insular Art", keys: ["VII Century"] },
     {
       id: "c-viii-ix",
-      title: "VIII–IX Century · Carolingian Art",
+      title: "Carolingian Art",
       keys: ["VIII Century", "IX Century"],
       aliases: ["c-viii", "c-ix"],
     },
     {
       id: "c-x",
-      title: "X Century · Ottonian and Mozarabic Art",
+      title: "Ottonian and Mozarabic Art",
       keys: ["X Century"],
     },
-    { id: "c-xi", title: "XI Century · Early Romanesque", keys: ["XI Century"] },
+    { id: "c-xi", title: "Early Romanesque", keys: ["XI Century"] },
     {
       id: "c-xii",
-      title: "XII Century · Romanesque and Byzantine Art",
+      title: "Romanesque and Byzantine Art",
       keys: ["XII Century"],
     },
     {
       id: "c-xiii",
       // "maniera\u00A0greca": no line break between the two words.
       title: [
-        "XIII Century · From the ",
+        "From the ",
         { em: "maniera\u00A0greca" },
         " to Gothic",
       ],
       keys: ["XIII Century"],
     },
-    { id: "c-xiv", title: "XIV Century · Gothic Art", keys: ["XIV Century"] },
+    { id: "c-xiv", title: "Gothic Art", keys: ["XIV Century"] },
   ];
 
   function centuryToId(centuryName) {
