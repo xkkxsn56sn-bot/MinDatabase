@@ -130,13 +130,16 @@
         color: rgba(244, 241, 232, 0.92);
       }
 
-      /* La nota pareggia l'altezza della card con "Latest Files", che le sta
-         accanto solo nel layout a tre colonne. Sotto i 1440px la prima colonna
-         della griglia si stringe fino a collassare (34px a 1280 e a 768: e' un
-         difetto preesistente della griglia dell'header), e li' il paragrafo
-         diventerebbe una colonna di caratteri alta duemila pixel. Quindi:
-         nascosta per difetto, mostrata solo dove e' stata misurata. */
-      .julian-date-panel__note {
+      /* Il blocco del mese pareggia l'altezza della card con "Latest Files",
+         che le sta accanto solo nel layout a tre colonne. Sotto i 1440px la
+         prima colonna della griglia si stringe fino a collassare (34px a 1280
+         e a 768: e' un difetto preesistente della griglia dell'header), e li'
+         la figura diventerebbe una striscia illeggibile. Quindi: nascosto per
+         difetto, mostrato da 1280 in su e nella fascia 601-1279, dove le due
+         card stanno affiancate a 420px (regola nella media query di quella
+         fascia). L'attributo hidden, tolto dallo script solo quando il mese
+         ha i suoi dati, lo tiene spento anche li'. */
+      .julian-date-panel__month {
         display: none;
         margin-top: 0.9rem;
         padding-top: 0.75rem;
@@ -148,8 +151,7 @@
            piu' alto invece di inseguire l'altezza con la lunghezza del testo.
            Serve scavalcare anche align-self: start della card, altrimenti
            resta l'unica a non stirarsi. Tutto dentro questa media query:
-           sotto i 1280 si passa a due colonne, la nota non c'e' e le altezze
-           devono restare quelle di prima. */
+           sotto i 1280 vale la media query della fascia intermedia. */
         .header-shell {
           align-items: stretch;
         }
@@ -158,27 +160,80 @@
           align-self: stretch;
         }
 
-        .julian-date-panel__note {
+        .julian-date-panel__month {
           display: block;
+        }
+
+        .julian-date-panel__month[hidden] {
+          display: none;
         }
       }
 
-      .julian-date-panel__note-label {
+      .julian-date-panel__month-label {
         font-size: 0.68rem;
         letter-spacing: 0.12em;
         text-transform: uppercase;
         color: rgba(201, 169, 97, 0.88);
-        margin-bottom: 0.4rem;
+        margin-bottom: 0.5rem;
       }
 
-      .julian-date-panel__note-text {
-        font-size: 0.64rem;
-        line-height: 1.55;
-        color: rgba(244, 241, 232, 0.75);
+      .julian-date-panel__month-figure {
+        margin: 0;
+      }
+
+      /* Le foto hanno proporzioni diverse (lastre strette, cavaliere largo):
+         la cornice ha altezza fissa e l'immagine ci sta dentro intera, cosi'
+         il riquadro non cambia altezza da un mese all'altro. 200px e non di
+         piu': con 300 il riquadro superava di 240px la card accanto. */
+      .julian-date-panel__month-frame {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 200px;
+      }
+
+      .julian-date-panel__month-frame img {
+        display: block;
+        max-width: 100%;
+        max-height: 100%;
+        width: auto;
+        height: auto;
+        border: 1px solid rgba(201, 169, 97, 0.45);
+      }
+
+      .julian-date-panel__month-text {
+        margin-top: 0.55rem;
+        font-size: 0.7rem;
+        line-height: 1.5;
+        color: rgba(244, 241, 232, 0.82);
         text-align: left;
         text-wrap: pretty;
         -webkit-hyphens: auto;
         hyphens: auto;
+      }
+
+      .julian-date-panel__month-cycle,
+      .julian-date-panel__month-credit {
+        margin-top: 0.45rem;
+        font-size: 0.6rem;
+        line-height: 1.45;
+        color: rgba(244, 241, 232, 0.62);
+        text-align: left;
+      }
+
+      .julian-date-panel__month-credit {
+        margin-top: 0.25rem;
+      }
+
+      .julian-date-panel__month-cycle a,
+      .julian-date-panel__month-credit a {
+        color: rgba(201, 169, 97, 0.95);
+        text-decoration: none;
+      }
+
+      .julian-date-panel__month-cycle a:hover,
+      .julian-date-panel__month-credit a:hover {
+        text-decoration: underline;
       }
 
       header h1 {
@@ -827,8 +882,12 @@
           max-width: none;
         }
 
-        .julian-date-panel__note {
+        .julian-date-panel__month {
           display: block;
+        }
+
+        .julian-date-panel__month[hidden] {
+          display: none;
         }
       }
 
@@ -924,18 +983,22 @@
             Loading...
           </p>
 
-          <div class="julian-date-panel__note">
-            <p class="julian-date-panel__note-label">Why two dates?</p>
-            <p class="julian-date-panel__note-text">
-              The Julian calendar, introduced by Caesar in 46 BC, counts every
-              fourth year as a leap year, which overestimates the solar year by
-              about eleven minutes. By the sixteenth century the accumulated
-              error had displaced the equinox by ten days, and in 1582 Gregory
-              XIII corrected it by suppressing those days and refining the leap
-              rule. The gap has since widened to thirteen days &mdash; the
-              medieval sources on this site date their events by the older
-              reckoning.
-            </p>
+          <div class="julian-date-panel__month" id="julian-month" hidden>
+            <p class="julian-date-panel__month-label">The Months of Ferrara</p>
+            <figure class="julian-date-panel__month-figure">
+              <div class="julian-date-panel__month-frame">
+                <img id="julian-month-image" src="" alt="" width="341" height="600" decoding="async">
+              </div>
+              <figcaption>
+                <p class="julian-date-panel__month-text" id="julian-month-text"></p>
+                <p class="julian-date-panel__month-cycle">
+                  <a href="/Content/Artists/XIII-c/Maestro-dei-Mesi.html">Maestro dei Mesi</a>,
+                  Months from the Porta dei Mesi of Ferrara Cathedral, c. 1225&ndash;1230,
+                  red Verona marble. Ferrara, Museo della Cattedrale.
+                </p>
+                <p class="julian-date-panel__month-credit" id="julian-month-credit"></p>
+              </figcaption>
+            </figure>
           </div>
         </aside>
 
@@ -1360,6 +1423,139 @@
         };
       }
 
+      // I Mesi del Maestro dei Mesi di Ferrara, uno per mese giuliano
+      // (indice 0 = gennaio). Aprile usa la stessa lastra di marzo.
+      const JULIAN_MONTH_SLABS = [
+        {
+          image: "/Images/Home-Mesi/mesi-01.jpg",
+          width: 341,
+          height: 600,
+          name: "January: Janus",
+          text: "Janus, the two-faced god of beginnings, sits indoors in a heavy cloak with a large jug on his knee. His older face looks back to the year that has ended, and his younger face looks forward to the new one.",
+          alt: "A marble relief of a seated man with two heads facing in opposite directions, wrapped in a heavy cloak and holding a large jug on his knee.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_01_giano_bifronte_(anno_vecchio_e_anno_nuovo)_gennaio,_1225-1230_ca._01.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-02.jpg",
+          width: 330,
+          height: 600,
+          name: "February: Pruning",
+          text: "A young man stands beside a tree with a large curved knife, the tool for pruning trees and vines. Behind him, sausages hang from a rod above a cauldron over the fire.",
+          alt: "A marble relief of a young man holding a large curved knife beside a thin tree, with sausages hanging and a cauldron over a stack of logs at the right.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_02_cucina_di_gennaio_e_potatura_di_febbraio,_1225-1230_ca._01.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-03.jpg",
+          width: 355,
+          height: 600,
+          name: "March",
+          text: "March and April share one slab. March is the bearded man at the right, with wild, flame-like hair, who raises a horn to his mouth like the stormy wind of the month.",
+          alt: "A marble relief of two standing men: at the left a young man crowned with flowers, at the right a bearded man with upswept hair raising a horn to his mouth.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_03-04_marzo_e_aprile,_1225-1230,_02.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-03.jpg",
+          width: 355,
+          height: 600,
+          name: "April",
+          text: "March and April share one slab. April is the young man at the left, crowned with flowers and holding a small bunch of blossoms, with one foot raised as if in a dance.",
+          alt: "A marble relief of two standing men: at the left a young man crowned with flowers, at the right a bearded man with upswept hair raising a horn to his mouth.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_03-04_marzo_e_aprile,_1225-1230,_02.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-05.jpg",
+          width: 492,
+          height: 600,
+          name: "May: The Horseman",
+          text: "May is a young man on horseback, the only figure of the cycle carved entirely in the round. The museum identifies him as May, the month of knights.",
+          alt: "A marble statue of a young man riding a horse, seen from the side against a black background.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_cavaliere_(maggio),_1225-30_ca._(ferrara,_museo_della_cattedrale)_01.jpg\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-06.jpg",
+          width: 353,
+          height: 600,
+          name: "June: Gemini",
+          text: "No slab with the labour of June survives. This is one of the two slabs of the sign of Gemini: a twin picking cherries, whose head and upper body are lost.",
+          alt: "A damaged marble relief of a headless standing figure in a pleated tunic with traces of red and blue paint, holding a small round fruit.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_05_gemello_che_raccoglie_la_le_ciliegie_(maggio),_1225-1230_ca..JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-07.jpg",
+          width: 385,
+          height: 600,
+          name: "July: Threshing",
+          text: "A peasant leads two horses over a heap of sheaves of wheat and raises a stick to urge them on. The horses trample the ears to separate the grain from the straw.",
+          alt: "A marble relief of a young man raising a stick and holding the reins of horses whose front legs sink into a large sheaf of wheat.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_07_trebbiatura_del_grano_(luglio),_1225-1230_ca._01.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-08.jpg",
+          width: 354,
+          height: 600,
+          name: "August: The Cooper",
+          text: "A barefoot cooper stands beside a large wooden tub under a fig tree, preparing barrels for the vintage. His hands, and the tool he once held, are broken off.",
+          alt: "A marble relief of a barefoot man in a belted tunic beside a large hooped wooden tub, with a fig tree behind him.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_08_preparazione_della_botte_(agosto),_1225-1230_ca._01.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-09.jpg",
+          width: 410,
+          height: 600,
+          name: "September: The Vintage",
+          text: "A vintner cuts bunches of grapes from a vine and lays them in a large wicker basket.",
+          alt: "A marble relief of a man in a close-fitting cap cutting grapes from a vine, beside a round wicker basket full of grapes.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:2016_ferrara_236.jpg\">Sansa55</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-10.jpg",
+          width: 336,
+          height: 600,
+          name: "October: The Lily",
+          text: "The October slab is lost. This slab, the Lily, shows no human figure, only a tall lily rising from a clump of leaves, and its meaning is still uncertain.",
+          alt: "A tall marble relief of a single lily plant, with long curving leaves and trumpet-shaped flowers at the top.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_giglio,_1220-1240_ca._0.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-11.jpg",
+          width: 317,
+          height: 600,
+          name: "November: Pulling Turnips",
+          text: "A man in a long hooded garment bends over to pull turnips from the ground, among their broad leaves. His face is broken away.",
+          alt: "A damaged marble relief of a man bending deeply forward in a long hooded garment, reaching down to a cluster of turnips.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_11_raccolta_delle_rape_(novembre),_1225-1230_ca._01.JPG\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+        {
+          image: "/Images/Home-Mesi/mesi-12.jpg",
+          width: 297,
+          height: 600,
+          name: "December: Capricorn",
+          text: "No slab for December survives. This is the sign of Capricorn: a goat suckling a small child who kneels beneath it, under the branches of a rose bush.",
+          alt: "A marble relief of a goat standing in profile while a small child kneels beneath it and drinks from its udder, under a rose bush.",
+          credit: "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Maestro_dei_mesi,_01_capricorno_che_allatta_un_fanciullo_(dicembre-gennaio),_1225-1230_ca._01.jpg\">Sailko</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons.",
+        },
+      ];
+
+      function renderJulianMonthSlab(month) {
+        const block = document.getElementById("julian-month");
+        const image = document.getElementById("julian-month-image");
+        const text = document.getElementById("julian-month-text");
+        const credit = document.getElementById("julian-month-credit");
+        const slab = JULIAN_MONTH_SLABS[month - 1];
+
+        if (!block || !image || !text || !credit || !slab) {
+          return;
+        }
+
+        image.src = slab.image;
+        image.width = slab.width;
+        image.height = slab.height;
+        image.alt = slab.alt;
+        text.textContent = slab.text;
+        credit.innerHTML = slab.credit;
+        block.hidden = false;
+      }
+
       function renderJulianDatePanel() {
         const julianDateValue = document.getElementById("julian-date-value");
         const lunarPhaseValue = document.getElementById("lunar-phase-value");
@@ -1371,6 +1567,7 @@
         const julianDateParts = getCurrentJulianDateParts();
         julianDateValue.textContent = formatJulianDate(julianDateParts);
         lunarPhaseValue.textContent = getCurrentLunarPhaseLabel();
+        renderJulianMonthSlab(julianDateParts.month);
       }
 
       function todayIsoDate() {
