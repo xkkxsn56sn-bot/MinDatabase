@@ -14,38 +14,24 @@
         border-radius: 8px;
         box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
         margin-bottom: 2rem;
+        position: relative;
+      }
+
+      .century-anchor {
+        position: absolute;
+        top: 0;
       }
 
       main {
         max-width: 1200px;
-        margin: 0 auto;
+        margin: 2rem auto 0;
         padding: 0 1rem 2rem;
-      }
-
-      .century-nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 0.5rem;
-        margin: 1rem 0 2rem;
-      }
-
-      .century-nav a {
-        display: inline-block;
-        padding: 0.35rem 0.75rem;
-        border: 1px solid #d6c6a3;
-        border-radius: 999px;
-        text-decoration: none;
-        font-size: 0.9rem;
-      }
-
-      .century-nav a:hover {
-        background: #f9f3e7;
       }
 
       .century-section h2 {
         margin-top: 0;
         margin-bottom: 1rem;
+        text-align: center;
       }
 
       ul {
@@ -100,11 +86,6 @@
       <a href="gallery.html">Gallery</a>
       <a href="glossary/">Glossary</a>
     </nav>
-    <nav
-      class="century-nav"
-      id="century-nav"
-      aria-label="Jump to century"
-    ></nav>
     <main>
       <div id="century-sections"></div>
       <noscript>
