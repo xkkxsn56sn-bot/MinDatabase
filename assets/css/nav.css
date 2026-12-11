@@ -16,6 +16,8 @@ nav[aria-label="Main navigation"] {
 nav[aria-label="Main navigation"] a {
   color: var(--nav-fg);
   text-decoration: none;
+  font-family: "Noto Serif", Georgia, "Times New Roman", serif;
+  font-size: 0.92rem;
   font-weight: 500;
   padding: 0.5rem 0.8rem;
   min-height: 44px;
