@@ -198,9 +198,9 @@ The four evangelist symbols — the Man (Matthew), the Lion (Mark), the Calf/Ox 
 
 ### Matthew the Evangelist
 
-<figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f028v.jpg" alt="Saint Matthew seated frontally inside an arched frame, holding a small red book against his chest, with a halo around his curly head; beasts' heads and interlace fill the columns and arch, and a border of interlace with stepped corners and round projections surrounds the page.">
-  <figcaption>Book of Kells, fol. 28v, portrait of Saint Matthew. Colour plate from E. Sullivan, <em>The Book of Kells</em> (London: The Studio, 1914), pl. V. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7">Internet Archive</a>, public domain.</figcaption>
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f028v-alt.jpg" alt="Saint Matthew seated frontally inside an arched frame, holding a small red book at waist height, with a halo around his curly head; beasts' heads and interlace fill the columns and arch, and a border of interlace with stepped corners and round projections surrounds the page.">
+  <figcaption>Portrait of Saint Matthew, Dublin, Trinity College Library, MS 58, fol. 28v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 28v, reproduced with permission.</figcaption>
 </figure>
 
 The portrait of Matthew occupies the recto-facing verso preceding the *Liber generationis* incipit, and belongs to the prefatory apparatus that the Kells master conceived for each Gospel: symbol page, evangelist portrait, decorated incipit. Only two of the four author portraits survive in the codex — Matthew on fol. 28v and John on fol. 291v — the leaves bearing Mark and Luke having been lost, a lacuna that gives the present folio disproportionate weight in any reconstruction of the manuscript's original programme.
@@ -217,9 +217,9 @@ Typologically, the image descends from the late antique author portrait transmit
 
 ### John the Evangelist
 
-<figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f291v.jpg" alt="Saint John seated frontally on a cushioned throne, holding a red book in his raised left hand and a quill in his right, with a large round halo; the figure sits in a stepped frame with four cross-shaped panels of interlace, and small beasts at the outer corners.">
-  <figcaption>Book of Kells, fol. 291v, portrait of Saint John. Colour plate from E. Sullivan, <em>The Book of Kells</em> (London: The Studio, 1914), pl. XVIII. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7">Internet Archive</a>, public domain.</figcaption>
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f291v-alt.jpg" alt="Saint John seated frontally on a cushioned throne, holding a red book in his raised left hand and a quill in his right, with a large round halo; the figure sits in a stepped frame with four cross-shaped panels of interlace, and small beasts at the outer corners.">
+  <figcaption>Portrait of Saint John, Dublin, Trinity College Library, MS 58, fol. 291v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 291v, reproduced with permission.</figcaption>
 </figure>
 
 The portrait of John immediately precedes the *In principio erat uerbum* incipit on fol. 292r, and forms with it the culminating decorative statement of the codex. It is the second and last of the surviving evangelist portraits, its companion on fol. 28v representing Matthew; the corresponding leaves for Mark and Luke are lost. Of the two survivors, the John page is by some distance the more complex, both formally and iconographically, and it is the only image in the manuscript in which the frame is explicitly inhabited by a second figure.
@@ -236,9 +236,9 @@ Technically the page depends on the same restricted palette as the rest of the c
 
 ### The Virgin and Child
 
-<figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f007v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f007v-zoom.jpg" alt="The Virgin seated on a throne, holding the Child on her lap, with four angels around her, inside a frame of interlace with stepped corners; at the lower right a small panel with six heads in profile.">
-  <figcaption>The Virgin and Child, Dublin, Trinity College Library, MS 58, fol. 7v. Public domain, via Wikimedia Commons.</figcaption>
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f007v-alt.jpg" alt="The Virgin seated on a throne, holding the Child on her lap, with four angels around her, inside a frame of interlace with stepped corners; at the lower right a small panel with six heads in profile.">
+  <figcaption>The Virgin and Child, Dublin, Trinity College Library, MS 58, fol. 7v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 7v, reproduced with permission.</figcaption>
 </figure>
 
 Positioned within the prefatory quires, facing the *Breves causae* of Matthew on fol. 8r, this miniature holds a singular place in the history of Western manuscript illumination: it is the earliest surviving representation of the Virgin and Child in a Western codex. Its presence in a Gospel book is anomalous — the page belongs to no established Insular prefatory scheme — and its function has been variously explained as a devotional image, as a statement of the Incarnation prefacing the genealogical opening of Matthew, or as a reflection of contemporary Marian cult within the Columban familia.
@@ -257,9 +257,9 @@ Stylistically the page has long been associated with the hand conventionally des
 
 ### Christ Enthroned
 
-<figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f032v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f032v-zoom.jpg" alt="Christ seated frontally under an arch, holding a red book, with two peacocks above his head and two pairs of small figures in the side panels, inside a frame of interlace with roundels on each side.">
-  <figcaption>Christ Enthroned, Dublin, Trinity College Library, MS 58, fol. 32v. Public domain, via Wikimedia Commons.</figcaption>
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f032v-alt.jpg" alt="Christ seated frontally under an arch, holding a red book, with two peacocks above his head and two pairs of small figures in the side panels, inside a frame of interlace with roundels on each side.">
+  <figcaption>Christ Enthroned, Dublin, Trinity College Library, MS 58, fol. 32v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 32v, reproduced with permission.</figcaption>
 </figure>
 
 The Christ Enthroned page precedes the Carpet Page (fol. 33r) and the *Christi autem generatio* monogram page at fol. 34r within the opening quire of Matthew.
@@ -297,9 +297,9 @@ One further feature deserves note: the faint English annotation across the upper
 
 ### The Temptation of Christ
 
-<figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f202v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f202v-zoom.jpg" alt="Christ in half-figure above the gable of a temple shaped like a shrine, with a black winged devil on the right, crowds of heads on the left and at the bottom, and a small figure in a doorway at the centre.">
-  <figcaption>The Temptation of Christ, Dublin, Trinity College Library, MS 58, fol. 202v. Public domain, via Wikimedia Commons.</figcaption>
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f202v-alt.jpg" alt="Christ in half-figure above the gable of a temple shaped like a shrine, with a black winged devil on the right, crowds of heads on the left and at the bottom, and a small figure in a doorway at the centre.">
+  <figcaption>The Temptation of Christ, Dublin, Trinity College Library, MS 58, fol. 202v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 202v, reproduced with permission.</figcaption>
 </figure>
 
 The second of the two surviving full-page narrative miniatures, this folio stands within the Gospel of Luke, facing the text of the third temptation (Luke 4:9–13), in which the devil sets Christ upon the pinnacle of the Temple and challenges him to cast himself down. It is by common consent the most intellectually complex image in the codex: densely populated, iconographically layered, and organised around a structure that is simultaneously architecture, ornament and ecclesiological argument.
@@ -320,9 +320,9 @@ The condition is generally good, though the pigments show localised abrasion, pa
 
 ### The Chi Rho Monogram
 
-<figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f034r.jpg" alt="A whole page filled by the large letters XPI, covered in spirals and interlace, with small human heads and animals hidden in the ornament and the words h generatio at the lower right.">
-  <figcaption>The Chi Rho Monogram, Dublin, Trinity College Library, MS 58, fol. 34r. Public domain, via Wikimedia Commons.</figcaption>
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f034r-alt.jpg" alt="A whole page filled by the large letters XPI, covered in spirals and interlace, with small human heads and animals hidden in the ornament and the words h generatio at the lower right.">
+  <figcaption>The Chi Rho Monogram, Dublin, Trinity College Library, MS 58, fol. 34r. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 34r, reproduced with permission.</figcaption>
 </figure>
 
 The *Christi autem generatio* page is the most celebrated single folio of the codex and, by wide agreement, the culminating achievement of Insular ornament. It marks the point in Matthew 1:18 where, after the genealogy, the narrative of the Incarnation properly begins: "Now the generation of Christ was in this wise." The illuminator has responded by expanding the nomen sacrum XPI to fill almost the entire page, so that the remaining words — *h generatio*, in small ornamental majuscule at the lower right — are reduced to a residue at the foot of the design, and the sacred name becomes not a word to be read but an object to be contemplated.
