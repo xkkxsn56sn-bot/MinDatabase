@@ -143,7 +143,7 @@ The historical crystallisation of the acheiropoieton tradition in the sixth cent
 
 <figure class="figure--right figure--right-400">
   <img src="/Images/Acheropoieta/acheropoieta-01.jpg" alt=" Abgar V of Edessa receiving the Mandylion from Thaddeus">
-  <figcaption> Abgar V of Edessa receiving the Mandylion from Addai (Thaddeus), after 944, encaustic painting, Saint Catherine's Monastery, Saint Catherine, Mount Sinai, Egypt</figcaption>
+  <figcaption> Abgar V of Edessa receiving the Mandylion from Addai (Thaddeus), after 944, encaustic painting, Saint Catherine's Monastery, Saint Catherine, Mount Sinai, Egypt. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Abgarwithimageofedessa10thcentury.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Syriac chronicler Evagrius Scholasticus<a href="/endnotes.html#fn-evagrius-scholasticus" class="footnote"><sup>3</sup></a> records in 594 that during the Persian siege of Edessa in 544, the city was saved through the power of the sacred image, a narrative that testifies to the *palladion* function — the city-protecting role — that acheiropoieta were called upon to fulfill.
@@ -198,10 +198,7 @@ In the Latin West, the stylistic impact of acheiropoieta on panel painting and i
 
 The Veronica image gave rise in the thirteenth and fourteenth centuries to an important devotional print culture — among the earliest uses of mechanical reproduction for a sacred image — in which small-scale representations of the Holy Face were produced in huge numbers for distribution to pilgrims, presaging by almost two centuries Gutenberg's invention of the printing press and anticipating in a remarkable way Walter Benjamin's later reflections on the "aura" of the original sacred object in an age of mechanical reproduction.
 
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Acheropoieta/acheropoieta-02.jpg" alt="Légende du Saint-Voult">
-  <figcaption>Légende du Saint-Voult, Vatican City, BAV, MS Pal. Lat. 1988, fol. 1r</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 In the illuminated manuscript tradition, acheiropoieta appear as frontispieces and devotional images inserted at the beginning of Books of Hours and psalters, where their frontal intensity creates a direct visual address to the reader-viewer that reinforces the devotional engagement of the textual material that follows; the *Volto Santo* illuminated manuscript for the Rapondi brothers (c. 1400–1405) is an exceptionally sophisticated example of this integration, in which the narrative miniatures surrounding the miraculous image employ the full resources of the International Gothic style — bright, jewel-like color, elegant figure drawing, complex spatial recession — to frame and legitimize the hieratic acheiropoieton model at their center.
 
@@ -252,8 +249,8 @@ The Lucchese tradition of dressing the Volto Santo in actual vestments — robes
 ### Mandylion of Edessa
 
 <figure>
-  <img src="/Images/Acheropoieta/Mandylion-Edessa.jpg" alt="Mandylion of Edessa">
-  <figcaption>Mandylion of Edessa, egg tempera on linen fabric mounted on a poplar wood panel, Saint Bartholomew’s Church of the Armenians, Genoa</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-03.jpg" alt="Mandylion of Edessa">
+  <figcaption>Mandylion of Edessa, egg tempera on linen fabric mounted on a poplar wood panel, Saint Bartholomew’s Church of the Armenians, Genoa. Image: <a href="https://commons.wikimedia.org/wiki/File:Holy_Face_-_Genoa.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The **Mandylion of Edessa** stands as the founding monument of the acheiropoieton tradition in Christian art, and its history unfolds across several centuries of extraordinary devotional intensity. The cloth — a linen *tetradiplon*, as the sources call the folded cloth, bearing a faint, dimly luminous impression of Christ's bearded face — was venerated in Edessa from at least the early sixth century, its miraculous origin described in a range of texts from Evagrius Scholasticus to the later *Narratio de imagine Edessena*, composed to celebrate its translation to Constantinople.
@@ -271,8 +268,8 @@ On the reverse of the panel, fragments of Persian and Arab fabrics dating from t
 ### Mandylion of Edessa (Vatican copy)
 
 <figure>
-  <img src="/Images/Acheropoieta/Mandylion-Edessa-Vatican.jpg" alt="Mandylion of Edessa in Vatican">
-  <figcaption>Mandylion of Edessa (Vatican copy), Saint Peter's Basilica, Vatican City.</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-05.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-05-zoom.jpg" alt="Mandylion of Edessa in Vatican">
+  <figcaption>Mandylion of Edessa (Vatican copy), Saint Peter's Basilica, Vatican City. Photo: <a href="https://commons.wikimedia.org/wiki/File:39bMandylion.jpg">Wolfgang M.</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This image is generally identified as the Vatican copy of the Mandylion of Edessa (also known as the Holy Shroud of the Face), an icon of extraordinary antiquity and veneration, which was preserved in the church of San Silvestro in Capite in Rome before being transferred to the Vatican.
@@ -293,8 +290,8 @@ The Vatican version is documented in Rome only from 1517. Scholars debate whethe
 ### The Lateran Acheropita
 
 <figure>
-  <img src="/Images/Acheropoieta/Lateran-acheropita.jpg" alt="Lateran acheropita">
-  <figcaption>Lateran Acheropita, 5th or 6th–7th century, wax painting on linen canvas mounted on a wooden panel, 143.5 × 56.8 cm, Sancta Sanctorum, Arcibasilica Papale di San Giovanni in Laterano, Rome.</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-04.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-04-zoom.jpg" alt="Lateran acheropita">
+  <figcaption>Lateran Acheropita, 5th or 6th–7th century, wax painting on linen canvas mounted on a wooden panel, 143.5 × 56.8 cm, Sancta Sanctorum, Arcibasilica Papale di San Giovanni in Laterano, Rome. Photo: <a href="https://commons.wikimedia.org/wiki/File:Immagine_acheropita_entro_altare_argenteo_di_Innocenzo_III,_1198-1216_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Acheropita that can be seen today is not the original painted surface—dated to the mid-5th century or to the 6th–7th century—but rather a complex layering of materials accumulated over more than a thousand years of restorations and devotional additions.
@@ -321,13 +318,10 @@ The Acheropita of the Lateran was the “palladium” of Rome throughout the Mid
 
 ### The Veil of Veronica
 
-<figure>
-  <img src="/Images/Acheropoieta/vatican-veronica.jpg" alt="Veil of Veronica">
-  <figcaption>Veil of Veronica, Saint Peter's Basilica, Vatican City.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The Veil of Veronica — also known as the *Sudarium Christi* or *Volto Santo* — is the most venerated relic preserved in St. Peter’s Basilica in the Vatican, considered an acheropita (an image not made by human hands).
-What is visible is the current reliquary case, which houses the original cloth. The reliquary consists of a multi-layered rectangular structure: an outer layer of rock crystal slabs arranged in a grid, separated by thin gilded metal frames, forming a sort of window with transparent panels.
+The original cloth is kept in the current reliquary case. The reliquary consists of a multi-layered rectangular structure: an outer layer of rock crystal slabs arranged in a grid, separated by thin gilded metal frames, forming a sort of window with transparent panels.
 
 In the center is an inner frame of gold-plated metal richly decorated with gilded leaf motifs (stylized acanthus leaves), granulation borders, and polychrome gemstones—rubies, amethysts, emeralds, citrines, and white crystals—set symmetrically along the four sides. The 1350 document already described the presence of a reliquary with two rock crystal plates, “of a size compatible with the veil,” which was later replaced in the mid-16th century and updated again to its current form.
 
@@ -348,7 +342,7 @@ The relic is considered one of the three most important in the Basilica, along w
 
 <figure>
   <img src="/Images/Acheropoieta/volto-santo-lucca.webp" alt="Volto Santo di Lucca">
-  <figcaption>Volto Santo of Lucca, polychrome wood covered in carbon black, 265 x 224 cm, cathedral of San Martino, Lucca.</figcaption>
+  <figcaption>Volto Santo of Lucca, polychrome wood covered in carbon black, 265 x 224 cm, cathedral of San Martino, Lucca. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Volto_santo_di_lucca,_780-820_dc_ca._(dopo_il_restauro_del_2025),_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *Volto Santo* of Lucca is perhaps the most important three-dimensional acheiropoieton in the Western tradition, a life-size wooden crucifix of extraordinary iconic power that has been venerated in the Cathedral of San Martino in Lucca since at least the early ninth century. According to the *Legenda Vultus Sancti*, a hagiographic account composed in the late ninth or early tenth century and subsequently elaborated through the twelfth century, the crucifix was carved by Nicodemus, the biblical figure who assisted at Christ's burial (John 19:39), and subsequently transported miraculously by sea to the Italian coast, arriving unmanned at the port of Luni before being conveyed to Lucca in a cart drawn by untamed oxen — a typical acheiropoieton legend motif in which human agency is systematically excluded from the image's arrival.

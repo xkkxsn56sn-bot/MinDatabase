@@ -3,6 +3,20 @@
   "bucket": "mindatabase-zoom",
   "files": [
     {
+      "path": "Images/Acheropoieta/acheropoieta-04-zoom.jpg",
+      "width": 2080,
+      "height": 2280,
+      "bytes": 1301985,
+      "sha256": "02bfe8ef66b18cff3ca7aa7786e4ddc46ec6bd9102bc761598f58ce3dc25555f"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-05-zoom.jpg",
+      "width": 1316,
+      "height": 2060,
+      "bytes": 853614,
+      "sha256": "d7ff3bca5c9859b4f7848b7a0def71e036ab18e485502e394f76bf20e0d12b44"
+    },
+    {
       "path": "Images/Adelricus/adelricus-10-zoom.jpg",
       "width": 2000,
       "height": 2358,
@@ -3718,6 +3732,20 @@
       "height": 2576,
       "bytes": 1413737,
       "sha256": "aa6f824f3283efe7d569fa0cb0bd6741887d88825b181cc445807b5dcd2ddf1c"
+    },
+    {
+      "path": "Images/Columba/columba-12-zoom.jpg",
+      "width": 2456,
+      "height": 3000,
+      "bytes": 1634352,
+      "sha256": "38f5551a8b41a4d3e2cbd91a9ccc27363c07c247e139943c4e2c1f0186784d1f"
+    },
+    {
+      "path": "Images/Columba/columba-13-zoom.jpg",
+      "width": 3000,
+      "height": 2490,
+      "bytes": 972199,
+      "sha256": "077544f9977e926be12256a6c9dd855bc7f47588e49c73e79597ce6df24bdba5"
     },
     {
       "path": "Images/Coppo/coppo-10-zoom.jpg",
@@ -11880,6 +11908,34 @@
       "height": 2112,
       "bytes": 528939,
       "sha256": "50567f7b556a149779d7f2b67be720b8e36cc41df79bcf1bba9a3cbbdc7311cb"
+    },
+    {
+      "path": "Images/Nerezi/nerezi-04-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1962650,
+      "sha256": "645d7955c69a1188e3353fbe6146e981539b387a6f06580de8ca762dbf104259"
+    },
+    {
+      "path": "Images/Nerezi/nerezi-05-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1811588,
+      "sha256": "74f7423db4c405d8a33f49fd2c3ba7b39366ca7ca0ecac906ae4ba5d0b8a652c"
+    },
+    {
+      "path": "Images/Nerezi/nerezi-06-zoom.jpg",
+      "width": 3000,
+      "height": 1996,
+      "bytes": 2013952,
+      "sha256": "6197c248fdc60cf3ed7df8694f208c795554c4b00aa418cb387f621279c8d370"
+    },
+    {
+      "path": "Images/Nerezi/nerezi-07-zoom.jpg",
+      "width": 3000,
+      "height": 1310,
+      "bytes": 499186,
+      "sha256": "9a210c880773c3b7f5c54a32f17f6c1669c3cf1a6802865f6927fc8e4c97c178"
     },
     {
       "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-01-zoom.jpg",

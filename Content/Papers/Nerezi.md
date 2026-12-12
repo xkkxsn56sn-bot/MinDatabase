@@ -137,8 +137,8 @@ Perched at roughly six hundred metres above sea level on the southern slopes of 
 What makes Nerezi extraordinary within the broader cartography of Byzantine monumental art is, above all, a fortuitous combination of historical accident and artistic ambition. The painted decoration of the capital Constantinople — which must once have provided the yardstick against which all provincial Byzantine painting measured itself — was effectively annihilated, first by the Latin sack of 1204, then by centuries of Ottoman conversion of churches into mosques. Nerezi, isolated on a Macedonian hillside and largely unknown to western scholarship until the 1920s, thus became by default the principal surviving witness to what the art of Komnenian Constantinople actually looked like at the height of the dynasty's cultural achievement. Scholars from [Nikolai Okunev](/scholars.html#okunev-nikolai-lvovich) to [Ida Sinkević](/scholars.html#sinkevic-ida) have therefore treated it not as a peripheral monument but as a displaced metropolitan masterpiece: Constantinopolitan in vocabulary, refinement, and iconographic ambition, yet miraculously preserved far from the city that inspired it.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Nerezi/nerezi-01.jpg" alt="Church of Saint Panteleimon at Nerezi" loading="lazy" decoding="async" />
-  <figcaption>The church of Saint Panteleimon at Nerezi.</figcaption>
+  <img src="/Images/Nerezi/nerezi-05.jpg" data-zoom-src="/Images/Nerezi/nerezi-05-zoom.jpg" alt="Church of Saint Panteleimon at Nerezi" loading="lazy" decoding="async" />
+  <figcaption>The church of Saint Panteleimon at Nerezi. Photo: <a href="https://commons.wikimedia.org/wiki/File:South_facade_of_Saint_Panteleimon_church.jpg">zavar_vera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The programme of the frescoes encompasses the full canonical repertoire of Middle Byzantine monumental decoration — Pantokrator in the dome, Evangelists in the squinches, the great Christological feasts on the nave walls, hierarchs and warrior saints in the lower zones, narrative scenes of the patron saint's *vita* in the narthex — yet it transcends that repertoire decisively in the Passion cycle, and most especially in the Lamentation (*Threnos*) and the Deposition from the Cross. These two compositions introduced into Byzantine art an affective vocabulary unprecedented in its intensity: the weeping Virgin pressing her cheek to the face of her dead Son, the Beloved Disciple contorted by grief, the angels wailing in a cold empyrean. This emotional grammar would pass, through a complex chain of transmission, into the Italian painting of the late thirteenth and early fourteenth centuries, making Nerezi one of the deepest roots of the proto-Renaissance.
@@ -159,8 +159,8 @@ The foundation of the Church of Saint Panteleimon is one of the most precisely d
 The political and cultural context of the 1160s is indispensable for reading the monument. Manuel I's reign represented the apex of the Komnenian second renaissance: the emperor pursued an ambitious foreign policy on all frontiers, engaged in protracted negotiations with Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>2</sup></a> over Church union, and presided over a court celebrated for its theological sophistication and its patronage of the arts. The concentration at Nerezi of unusually learned iconographic choices — the Hymnographers' cycle, the Eucharistic imagery in the bema, the patristic portraits in the bishop-saint frieze — reflects the theological preoccupations of a court that debated Christological subtleties with scholarly rigour. Ida Sinkević argues persuasively that Alexios's documented presence at the Church Council of Constantinople in 1166, alongside his brothers John, Andronikos, and Isaac, indicates a patron well integrated into the intellectual life of the Komnenian court and capable of commissioning a programme of corresponding depth.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Nerezi/nerezi-04.jpg" alt="Saint Panteleimon">
-  <figcaption>Master of Nerezi, Saint Panteleimon, c. 1164, fresco, church of Saint Panteleimon, Nerezi, North Macedonia.</figcaption>
+  <img src="/Images/Nerezi/nerezi-04.jpg" data-zoom-src="/Images/Nerezi/nerezi-04-zoom.jpg" alt="Saint Panteleimon">
+  <figcaption>Master of Nerezi, Saint Panteleimon, c. 1164, fresco, church of Saint Panteleimon, Nerezi, North Macedonia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gorno_Nerezi,_Saint_Panteleimon_church_-_Saint_Pantaleon_-_48618016873.jpg">zavar_vera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The monastery's life during the Byzantine centuries after 1164 and through the period of Serbian domination of Macedonia in the thirteenth and fourteenth centuries is poorly documented. The church's survival into the Ottoman period was assisted by its relative remoteness from the main centres of urban life, and there is no evidence of conversion to a mosque or of deliberate iconoclastic destruction. The decisive catastrophe was instead natural: a severe earthquake in 1555 brought down the central dome and badly damaged the apse, destroying the upper-zone fresco decoration — including, in all probability, much of the original Dodekaorton cycle — that had once completed the programme. Local masters rebuilt the dome and repainted the lost areas in a competent post-Byzantine style that survives in the upper vaults to this day, representing, in its own right, a significant document of sixteenth-century Macedonian fresco painting.
@@ -238,8 +238,8 @@ Formally, the correspondences between Nerezi and the Italian masters are indeed 
 ### The Deposition from the Cross
 
 <figure>
-  <img src="/Images/Nerezi/nerezi-02.jpg" alt="The Deposition from the Cross">
-  <figcaption>The Deposition from the Cross, c. 1164, fresco, church of Saint Panteleimon, Nerezi, North Macedonia.</figcaption>
+  <img src="/Images/Nerezi/nerezi-06.jpg" data-zoom-src="/Images/Nerezi/nerezi-06-zoom.jpg" alt="The Deposition from the Cross">
+  <figcaption>The Deposition from the Cross, c. 1164, fresco, church of Saint Panteleimon, Nerezi, North Macedonia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gorno_Nerezi,_Saint_Panteleimon_church_-_Descent_from_the_Cross.jpg">zavar_vera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fresco of the Deposition from the Cross (or Descent from the Cross) is considered one of the absolute masterpieces of medieval Byzantine painting; it was created around 1164 in the Church of Saint Panteleimon in Nerezi, a village near Skopje in present-day North Macedonia.
@@ -262,8 +262,8 @@ The Nerezi frescoes are not, as was long believed, the work of an isolated maste
 ### The Lamentation over the Dead Christ
 
 <figure>
-  <img src="/Images/Nerezi/nerezi-03.jpg" alt="The Lamentation over the Dead Christ">
-  <figcaption>The Lamentation over the Dead Christ, c. 1164, fresco, church of Saint Panteleimon, Nerezi, North Macedonia.</figcaption>
+  <img src="/Images/Nerezi/nerezi-07.jpg" data-zoom-src="/Images/Nerezi/nerezi-07-zoom.jpg" alt="The Lamentation over the Dead Christ">
+  <figcaption>The Lamentation over the Dead Christ, c. 1164, fresco, church of Saint Panteleimon, Nerezi, North Macedonia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gorno_Nerezi,_Saint_Panteleimon_church_-_Frescoes_of_the_north_wall.jpg">zavar_vera</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Threnos, a Greek term meaning “funeral lament”, is the direct narrative counterpart to the Deposition and occupies the north wall of the naos of the Church of Saint Panteleimon, immediately adjacent to it. This work is universally recognized as one of the defining moments in the history of emotional expression in medieval painting, both Eastern and Western.

@@ -110,7 +110,7 @@ It is signed at its foot: CUIUS DOCTA MANUS ME PINXIT IUNTA PISANUS, "Giunta of 
 
 <figure>
   <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-01.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-01-zoom.jpg" alt="A large painted cross hanging on a pale wall. Christ, dead, with closed eyes and his head fallen on his right shoulder, hangs with his body swung in a deep arc to the left against a dark blue cross; his abdomen bulges and his legs descend in a long curve to the crossed feet. He wears a dark patterned loincloth. The apron beside the body is filled with a lattice of gold lozenges on a dark ground. In the terminals of the arms, the half-length figures of the Virgin, wiping her tears with her veil, and of Saint John. At the top, a dark titulus panel with faint letters. The frame is studded with raised gilt bosses.">
-  <figcaption>Giunta Pisano, painted cross, tempera and gold on panel. Bologna, Basilica of San Domenico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Giunta Pisano, painted cross, tempera and gold on panel. Bologna, Basilica of San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giunta_pisano,_crocifisso_di_s._domenico,_1250_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross is undated, and its date is the central question of its critical history. Cesare Brandi, who studied it after the restoration, placed it at the end of Giunta's career, around the middle of the century, and his reading became the traditional one. Miklós Boskovits moved it to the 1230s; Angelo Tartuferi, in his monograph of 1991, made it the earliest of Giunta's surviving works, perhaps painted before 1230.
@@ -153,7 +153,7 @@ Today the cross hangs in the tenth chapel on the left side of the basilica, form
 
 <figure>
   <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-05.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-05-zoom.jpg" alt="The interior of a church: a large painted cross hangs on a pale plastered wall between a tall window at the left and a painted fragment with a checkered border and a coat of arms at the right. Below the cross, a gilt ornament and an iron railing with gilt finials enclose an altar.">
-  <figcaption>Giunta Pisano's cross in the Basilica of San Domenico, Bologna, in its present setting. Photo: Zairon, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Giunta Pisano's cross in the Basilica of San Domenico, Bologna, in its present setting. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bologna_Basilica_patriarcale_di_San_Domenico_Interno_Crocifisso.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ## IV · The Cross
@@ -164,7 +164,7 @@ Its design is reduced to essentials. The upright and the arms are painted dark b
 
 There are no narrative scenes. The Romanesque crosses of Tuscany had filled the panel beside the body with episodes of the Passion; Giunta suppressed them, so that nothing competes with the body of Christ. Tartuferi notes that the central panel is wider than in Giunta's other crosses, a feature he reads as archaic.
 
-The body of Christ swings in a deep arc to the left: the head falls on the right shoulder, the torso bends, the abdomen bulges outward over the edge of the upright, and the legs descend in a long returning curve to the feet, crossed and nailed with a single nail.
+The body of Christ swings in a deep arc to the left: the head falls on the right shoulder, the torso bends, the abdomen bulges outward over the edge of the upright, and the legs descend in a long returning curve to the feet, each pierced by its own nail.
 
 The anatomy is drawn in strong, almost geometric divisions: the ribs as parallel curves, the abdomen in three swelling lobes, the arms as long smooth cylinders. The tripartite abdomen and the hair divided into four locks are among the features that Tartuferi links to Berlinghiero of Lucca.
 
@@ -176,7 +176,7 @@ At the foot of the cross, below the feet, is the signature: CUIUS DOCTA MANUS ME
 
 <figure>
   <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-02.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-02-zoom.jpg" alt="Close view of the head and chest of the dead Christ on a painted cross. The head, with closed eyes and a long nose, lies on the right shoulder within a gold halo marked with a dark cross and edged with raised bosses; dark wavy hair falls in strands on both sides, and a dark beard curls at the chin. The chest below is broad and smooth, modelled in warm ochre with green shadows.">
-  <figcaption>Giunta Pisano, painted cross, the head of Christ. Bologna, Basilica of San Domenico. Photo: from L. Bellosi, <i>Cimabue</i>, 1998, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giunta Pisano, painted cross, the head of Christ. Bologna, Basilica of San Domenico. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano_-_Crucifix.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The head of Christ lies on his right shoulder, within a gold halo marked with a cross and edged with raised bosses. The eyes are closed, the face long, the nose long and thin; a dark beard curls at the chin, and the hair falls in wavy strands over both shoulders.
@@ -194,18 +194,18 @@ The detail shows the quality of the painting at close range: the fine modelling 
 ## VI · The Mourners
 
 <figure>
-  <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-03.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-03-zoom.jpg" alt="The left end of the crossbar of a painted cross. In the terminal, on a gold ground framed by a frame with raised gilt bosses, the half-length Virgin in a dark blue mantle striated with gold lines inclines her head and wipes her tears with a white veil held in one hand, raising the other hand. Beside her, on a blue band, the left hand of Christ, pierced by a nail, with drops of blood.">
-  <figcaption>Giunta Pisano, painted cross, the Virgin in the left terminal. Bologna, Basilica of San Domenico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-03.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-03-zoom.jpg" alt="The left end of the crossbar of a painted cross. In the terminal, on a gold ground framed by a frame with raised gilt bosses, the half-length Virgin in a dark blue mantle striated with gold lines inclines her head and wipes her tears with a white veil held in one hand, raising the other hand. Beside her, on a blue band, the right hand of Christ, pierced by a nail, with drops of blood.">
+  <figcaption>Giunta Pisano, painted cross, the Virgin in the left terminal. Bologna, Basilica of San Domenico. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giunta_pisano,_crocifisso_di_s._domenico,_1250_ca._03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-04.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-04-zoom.jpg" alt="The right end of the crossbar of a painted cross. On a blue band, the right hand of Christ, pierced by a nail, with drops of blood. In the terminal, on a gold ground, the half-length Saint John, young, with an inclined head and a sad expression, in a blue tunic and a brown mantle striated with gold, holds a book wrapped in a fold of his mantle. A loss of paint crosses his left arm.">
-  <figcaption>Giunta Pisano, painted cross, Saint John in the right terminal. Bologna, Basilica of San Domenico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-04.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-04-zoom.jpg" alt="The right end of the crossbar of a painted cross. On a blue band, the left hand of Christ, pierced by a nail, with drops of blood. In the terminal, on a gold ground, the half-length Saint John, young, with an inclined head and a sad expression, in a blue tunic and a brown mantle striated with gold, holds a book wrapped in a fold of his mantle. A loss of paint crosses his left arm.">
+  <figcaption>Giunta Pisano, painted cross, Saint John in the right terminal. Bologna, Basilica of San Domenico. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giunta_pisano,_crocifisso_di_s._domenico,_1250_ca._06.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Virgin and Saint John appear in the terminals of the arms, as half-length figures on a gold ground. They replace the full-length mourners of the older crosses and the narrative scenes beside the body.
 
-The Virgin, at the left, inclines her head and wipes her tears with a white veil held in her right hand, raising her left hand in a gesture of grief. Her dark blue mantle is striated with fine gold lines, the chrysography of Byzantine icons.
+The Virgin, at the left, inclines her head and wipes her tears with a white veil held in her left hand, raising her right hand in a gesture of grief. Her dark blue mantle is striated with fine gold lines, the chrysography of Byzantine icons.
 
 Tartuferi reads the graphic subtlety of this Virgin alongside the work of the Lucchese painter Berlinghiero, while its courtly Byzantine accents point back to Pisan culture of the first quarter of the thirteenth century, visible also in the sculpture of the architrave of the Pisa Baptistery.
 
@@ -219,12 +219,12 @@ The terminals are framed by mouldings set with raised gilt bosses, which run aro
 
 <figure>
   <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-06.jpg" alt="A painted cross on a black ground. At the top a roundel with a bust of Christ and a red titulus inscribed IHS NAZARENUS REX IUDEORUM. Christ, dead, with closed eyes and inclined head, hangs with a slightly curved body in a white striped loincloth. In the terminals, the half-length Virgin and Saint John. At the foot, a fragment of inscription.">
-  <figcaption>Giunta Pisano, painted cross, signed. Assisi, Santa Maria degli Angeli. Photo: Web Gallery of Art, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giunta Pisano, painted cross, signed. Assisi, Santa Maria degli Angeli. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano_-_Crucifix_-_WGA09628.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-07.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-07-zoom.jpg" alt="A painted cross displayed in a museum against a brick wall. At the top a roundel with a bust of Christ and a red titulus with the letters INRI. Christ, dead, with closed eyes and inclined head, hangs with his body curved to the left in a white loincloth. In the terminals, the half-length Virgin and Saint John, both grieving. Below the crossed feet, an inscription with the words PISANUS and ME FECIT. A stone statue of a bishop stands at the left.">
-  <figcaption>Giunta Pisano, painted cross from San Ranierino, signed. Pisa, Museo Nazionale di San Matteo. Photo: Miguel Hermoso Cuesta, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Giunta Pisano, painted cross from San Ranierino, signed. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crucifijo_de_Giunta_Pisano_(Pisa).JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The three signed crosses share a design: the dead Christ on a dark upright, the mourners in the terminals, a titulus at the top, and no narrative scenes. The crosses of Assisi and Pisa also preserve a roundel at the top with the bust of Christ; the Bologna cross has none in its present state.
@@ -245,7 +245,7 @@ None of these chronologies rests on documents. The only fixed date in Giunta's c
 
 <figure>
   <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-08.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-08-zoom.jpg" alt="A painted cross on a black ground. At the top a roundel with a bust of Christ blessing and a red titulus with three lines of gold letters. Christ, dead, with closed eyes and inclined head, hangs with his body swung in a deep arc to the left, in a pink loincloth; his legs descend to crossed feet with streams of blood. The apron is filled with a red and gold pattern of quatrefoils. In the terminals, the grieving Virgin and Saint John, each resting a cheek on one hand.">
-  <figcaption>Cimabue, painted cross, c. 1265–1270, tempera and gold on panel. Arezzo, San Domenico. Photo: Senet, perspective correction by Paolo Villa, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Cimabue, painted cross, c. 1265–1270, tempera and gold on panel. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20,_2010-Perspective_correction,_crop_and_blackframe_with_GIMP_by_Paolo_Villa_2019.jpg">Senet, perspective correction by Paolo Villa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 [Cimabue](/Content/Artists/XIII-c/Cimabue.html)'s cross for the church of San Domenico in Arezzo, datable around 1265–1270, is his first interpretation of the dead Christ. It was made, like Giunta's cross in Bologna, for a Dominican church.
