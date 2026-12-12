@@ -7192,20 +7192,6 @@
       "sha256": "4e75e9a5cf4668de6cbdda37de77a0811c78442d40e4a41f971fa1dd2d7be7bf"
     },
     {
-      "path": "Images/Lippo-Memmi/lippo-memmi-37-zoom.jpg",
-      "width": 716,
-      "height": 1500,
-      "bytes": 276964,
-      "sha256": "c945f77b44ae43abc87a949623556289358c42421470e7018bfcba552c05f97c"
-    },
-    {
-      "path": "Images/Lippo-Memmi/lippo-memmi-38-zoom.jpg",
-      "width": 685,
-      "height": 1500,
-      "bytes": 255888,
-      "sha256": "0b8ca8d694dac23cced4987059557116a3894b2cdcc1967c06b710e77f86ed9b"
-    },
-    {
       "path": "Images/Lippo-Memmi/lippo-memmi-39-zoom.jpg",
       "width": 1391,
       "height": 2220,
@@ -7430,13 +7416,6 @@
       "sha256": "d2c83399384c4cc37a63d70231ad3d04073ecfef3e3b0bb90e979053082c2aa6"
     },
     {
-      "path": "Images/Lippo-Memmi/lippo-memmi-79-zoom.jpg",
-      "width": 700,
-      "height": 1500,
-      "bytes": 311734,
-      "sha256": "09594f4e1dfc698dd5eb34e2eda41c73576abb932eb494c972a0244de9c69195"
-    },
-    {
       "path": "Images/Lippo-Memmi/lippo-memmi-80-zoom.jpg",
       "width": 1576,
       "height": 2770,
@@ -7463,6 +7442,34 @@
       "height": 2271,
       "bytes": 1875349,
       "sha256": "4309d58d04ea0b9a0482dff821ad7bae20014eef1a0398f7719712a5366f302c"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-85-zoom.jpg",
+      "width": 1566,
+      "height": 3000,
+      "bytes": 1007547,
+      "sha256": "55bb4d8c84a8ba27c831a6383509691b0735ccef68bcffd899da8ad7e93c9564"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-86-zoom.jpg",
+      "width": 1462,
+      "height": 3000,
+      "bytes": 1543407,
+      "sha256": "6a09397ce5db8e7c2d27830b32f94e91d0579fa4cb38b6a68dea1b072ac33b27"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-87-zoom.jpg",
+      "width": 1447,
+      "height": 3000,
+      "bytes": 1494648,
+      "sha256": "0e59d4eb0040c125d48b05cb9d79f2c5ed3bce99b4d23083ab1a7b9738fe430c"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-88-zoom.jpg",
+      "width": 1447,
+      "height": 3000,
+      "bytes": 943497,
+      "sha256": "5a8f3b369fcb0ef6bad08153e62d5450e06bf18ea24d1c75691b92702ceadc1a"
     },
     {
       "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-06-zoom.jpg",
