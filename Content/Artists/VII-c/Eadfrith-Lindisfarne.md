@@ -141,7 +141,7 @@ The attribution of the Lindisfarne Gospels to Eadfrith depends on a note written
 
 <figure>
   <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f259r.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f259r-zoom.jpg" alt="A manuscript page with two columns of large rounded Insular majuscule script in black, each line with a small reddish-brown gloss written between the lines. At the top of the right column the Gospel text ends, followed by EXPLICIT LIBER SECUNDUM IOHANNEM in large red-brown display capitals. Below, a long note in small brown minuscule fills the rest of the column, with each paragraph marked by a cross, and further notes in the right margin.">
-  <figcaption>The end of the Gospel of John with the colophon of Aldred, c. 950–970, naming Eadfrith, Æthelwald, Billfrith and Aldred. Lindisfarne Gospels, fol. 259r. London, British Library, Cotton MS Nero D IV. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The end of the Gospel of John with the colophon of Aldred, c. 950–970, naming Eadfrith, Æthelwald, Billfrith and Aldred. Lindisfarne Gospels, fol. 259r. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Cotton_MS_Nero_D_IV.djvu?page=528">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 According to the colophon, Eadfrith, bishop of the church of Lindisfarne, wrote the book in the beginning for God and Saint Cuthbert and all the saints whose relics are on the island; Æthelwald, bishop of the people of Lindisfarne, pressed and bound it; Billfrith the anchorite forged the ornaments on its outside and adorned it with gold, gems and gilded silver; and Aldred, an unworthy and most wretched priest, glossed it in English with the help of God and Saint Cuthbert. A short Latin line at the end gathers the four names: *Eadfrith, Oethilwald, Billfrith, Aldred hoc evangelium Deo et Cuthberhto construxerunt*, "Eadfrith, Æthelwald, Billfrith and Aldred made this Gospel book for God and Cuthbert".
@@ -276,7 +276,7 @@ The figure of Eadfrith, as it emerges from this scholarship, is limited to what 
 
 <figure>
   <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-02.jpg" data-zoom-src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-02-zoom.jpg" alt="A small stone castle with tall chimneys and a flag on top of a steep rocky crag, rising from a green grassy mound under a wide sky with long clouds. A dry-stone wall runs across the foreground.">
-  <figcaption>Holy Island of Lindisfarne, with the castle on Beblowe Crag (sixteenth century, converted in 1901). Photo: Matthew Hunt, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Holy Island of Lindisfarne, with the castle on Beblowe Crag (sixteenth century, converted in 1901). Photo: <a href="https://commons.wikimedia.org/wiki/File:LindisfarneCastleHolyIsland.jpg">Matthew Hunt</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Lindisfarne, or Holy Island, lies off the coast of Northumberland and is reached from the mainland by a causeway at low tide. The monastery founded there by Aidan in 635 was the centre of the Northumbrian mission and the see of its bishops. Nothing remains above ground of the buildings of Eadfrith's time: the ruins of the priory belong to the Benedictine cell refounded from Durham in the twelfth century, and the castle on its crag, visible from far across the flat island, was built in the sixteenth century.
@@ -297,7 +297,7 @@ The castle on Beblowe Crag was built in the 1550s as a fort to defend the harbou
 
 <figure>
   <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01.jpg" data-zoom-src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01-zoom.jpg" alt="A large dark grey stone slab set into a stone floor, with a fine crack running across it. Near the top the name CUTHBERTUS is inlaid in gilded letters of Insular form.">
-  <figcaption>The tomb of Saint Cuthbert in the feretory of Durham Cathedral. Photo: Rob Farrow, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The tomb of Saint Cuthbert in the feretory of Durham Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Durham_Cathedral_-_Shrine_of_St_Cuthbert_-_geograph.org.uk_-_7303866.jpg">Rob Farrow</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The body of Cuthbert has rested in Durham since 995, and the simple slab inscribed CUTHBERTUS marks its place behind the high altar of the cathedral. According to Symeon of Durham, the relics of the bishops of Lindisfarne, among them Eadfrith, were kept with the saint's body. When the tomb was opened in 1827, the objects found with Cuthbert, among them his wooden coffin of 698 and his pectoral cross, documented the art of the community in Eadfrith's time.
@@ -320,7 +320,7 @@ For the history of the Lindisfarne Gospels, the tomb of Cuthbert is the final po
 
 <figure>
   <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f010r.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f010r-zoom.jpg" alt="A manuscript page with a large round arch on five columns. The arch and the columns are filled with tiny interlaced birds in blue, yellow and red; the capitals and bases are stepped panels of yellow knotwork. Under the arch the heading CANON PRIMUS IN QUO QUATTUOR in red and black, and four small arches labelled MAT MAR LUC IOH above four columns of Roman numerals. A red stamp of the British Museum is near the bottom.">
-  <figcaption>The first canon table, Lindisfarne Gospels, fol. 10r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The first canon table, Lindisfarne Gospels, fol. 10r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Cotton_MS_Nero_D_IV.djvu?page=30">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The canon tables, devised by Eusebius of Caesarea in the fourth century, list in parallel columns the passages common to two, three or four Gospels. In the Lindisfarne Gospels they fill sixteen pages and are framed by arcades, following a Mediterranean tradition. The first canon, which lists the passages common to all four evangelists, is headed *Canon primus in quo quattuor*, with the names of Matthew, Mark, Luke and John in the small arches above the columns of numbers.
@@ -341,7 +341,7 @@ The red stamp of the British Museum, applied in the nineteenth century to mark t
 
 <figure>
   <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f011r.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f011r-zoom.jpg" alt="A manuscript page with a large round arch on five columns filled with interlaced birds in blue, red and yellow, with yellow knotwork capitals and bases. The heading CANON PRIMUS IN QUO QUATTUOR in red and black, four small green arches with the names of the evangelists, columns of Roman numerals, and at the bottom FINIT CANON PRIMUS IN QUO QUATTUOR in green and black letters between the columns.">
-  <figcaption>The end of the first canon table, Lindisfarne Gospels, fol. 11r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The end of the first canon table, Lindisfarne Gospels, fol. 11r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Cotton_MS_Nero_D_IV.djvu?page=32">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The second page of the first canon repeats the arcade with variations: the small arches are painted green, the colours of the birds change, and the end of the canon is marked by the words *Finit canon primus in quo quattuor* written between the columns. The pairing of the two pages shows how the decoration was varied within a fixed scheme, so that no two arcades are identical.
@@ -364,7 +364,7 @@ Through the parchment of fol. 11r, the arcade of the following page can be seen 
 
 <figure>
   <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f026v.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f026v-zoom.jpg" alt="A manuscript page entirely covered by ornament within a stepped green frame with projecting knotwork motifs at the corners and in the middle of each side. A cross with rounded, arched ends, outlined in red, is set in a field of dense interlace. Its arms are filled with green and red interlace with five small white roundels; the background panels are packed with interlaced birds and beasts in blue, pink, yellow and brown.">
-  <figcaption>Carpet page before the Gospel of Matthew, Lindisfarne Gospels, fol. 26v, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Carpet page before the Gospel of Matthew, Lindisfarne Gospels, fol. 26v, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Cotton_MS_Nero_D_IV.djvu?page=63">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The carpet page before Matthew is a cross set in a field of interlace. The arms of the cross, which end in rounded arches, are outlined in red and filled with green and red interlace, with small white roundels at the centre and at the ends of the arms. The background is packed with interlaced birds and beasts in blue, pink, yellow and brown, whose bodies are stretched into ribbons and knotted with one another.
@@ -387,7 +387,7 @@ The carpet page faces the opening of the Gospel of Matthew on fol. 27r, with its
 
 <figure>
   <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f029r.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f029r-zoom.jpg" alt="A manuscript page dominated by huge interlocking letters XP at the top, filled with spirals, interlace and small roundels in pink, red, yellow and green, outlined with rows of red dots; one letter ends in a bird's head. Below, the rest of the words in large decorated capitals filled with colour within a frame of red dots and interlace. Small reddish-brown Old English words are written between the lines and in the right margin.">
-  <figcaption>The Chi-Rho page, opening of the account of the birth of Christ, Matthew 1:18, Lindisfarne Gospels, fol. 29r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The Chi-Rho page, opening of the account of the birth of Christ, Matthew 1:18, Lindisfarne Gospels, fol. 29r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:LindisfarneChiRiho.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The account of Christ's birth in Matthew begins with the words *Christi autem generatio sic erat*, "Now the birth of Christ was in this way". In the Lindisfarne Gospels these words receive a full ornamental page, almost as elaborate as the opening of the Gospel itself. The monogram of Christ, the Greek letters chi and rho (XP), fills the upper half of the page, followed by the letters I, *autem* and *generatio* built into a decorated block.
@@ -410,7 +410,7 @@ At the top of the page and between the lines, Aldred's gloss gives the Old Engli
 
 <figure>
   <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f139r.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f139r-zoom.jpg" alt="A manuscript page with a huge decorated initial Q at the left, its bowl filled with spirals and its tail extending down the page and filled with interlace. To the right, the words QUONIAM QUIDEM MULTI CONATI SUNT ORDINARE NARRATIONEM in decorated capitals on grounds of red dots, inside a frame of interlaced birds. At the lower right corner of the frame a cat's head looks inwards, its body formed by a band containing a row of birds.">
-  <figcaption>The opening of the Gospel of Luke, *Quoniam quidem multi*, Lindisfarne Gospels, fol. 139r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The opening of the Gospel of Luke, *Quoniam quidem multi*, Lindisfarne Gospels, fol. 139r, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:Lindisfarne_Gospels_folio_139r.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Gospel of Luke opens with the words *Quoniam quidem multi conati sunt ordinare narrationem*, "Forasmuch as many have taken in hand to set forth in order a declaration". The initial Q is enormous: its bowl is filled with spirals and its tail runs down the full height of the text, filled with interlace and birds. The other letters are set in panels on grounds of red dots, within a frame of interlaced birds.
@@ -432,8 +432,8 @@ Aldred's gloss runs between the lines of the large letters, translating each wor
 ### The Evangelist Matthew and the Ezra of the Codex Amiatinus
 
 <figure>
-  <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f025v.jpg" alt="San Matteo in Lindisfarne Gospels">
-  <figcaption>Portrait of Saint Matthew the Evangelist, Lindisfarne Gospels, fol. 25v, c. 715–720. London, British Library, Cotton MS Nero D IV.</figcaption>
+  <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f025v.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f025v-zoom.jpg" alt="Evangelist portrait: Matthew sits on a bench writing in a book; above him a winged man blows a trumpet, and a bearded figure with a halo looks out from behind a red curtain.">
+  <figcaption>Portrait of Saint Matthew the Evangelist, Lindisfarne Gospels, fol. 25v, c. 715–720. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Cotton_MS_Nero_D_IV.djvu?page=61">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Matthew sits on a cushioned bench, turned in three-quarter view, writing in an open book on his knees with a pen; his feet rest on a footstool. He is bearded and haloed, dressed in a tunic and mantle whose folds are drawn as patterns of lines in purple, red and green. The figure is set on the bare parchment, within a rectangular frame.
@@ -454,7 +454,7 @@ For Eadfrith, if the colophon is correct, the image had a personal meaning. The 
 
 <figure>
   <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-03.jpg" data-zoom-src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-03-zoom.jpg" alt="A painted page within a dark green border dotted with white. An old bearded man with a gold halo, in a green tunic and purple mantle, sits on a stool writing in a large book on his knees, his feet on a footstool. Behind him stands a tall red book cupboard with open doors and a gabled top, its shelves holding red-bound books. A small table with an inkwell stands beside him, and writing tools lie on the floor.">
-  <figcaption>The scribe Ezra, Codex Amiatinus, fol. 5r, Wearmouth-Jarrow, before 716. Florence, Biblioteca Medicea Laurenziana, Amiatino 1. Photo: Gennadii Saus i Segura, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The scribe Ezra, Codex Amiatinus, fol. 5r, Wearmouth-Jarrow, before 716. Florence, Biblioteca Medicea Laurenziana, Amiatino 1. Image: <a href="https://commons.wikimedia.org/wiki/File:Codex_Amiantinus._Firenze,_Biblioteca_Medicea_Laurenziana,_Amiat.1,_fol._5r.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Above the image, a couplet explains the subject: *Codicibus sacris hostili clade perustis / Esdra Deo fervens hoc reparavit opus*, "When the sacred books had been burnt in the ravages of war, Ezra, zealous for God, restored this work". Ezra, the scribe and priest who according to tradition restored the books of the Law after the Babylonian exile, is shown as the model of the copyist of Scripture.

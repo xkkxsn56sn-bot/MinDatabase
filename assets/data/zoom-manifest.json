@@ -6940,6 +6940,13 @@
       "sha256": "ba28eb1819e82bd1bbf1536418c6c4bcc2814e7fc8bc2d333d935b7afb7c89c9"
     },
     {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f025v-zoom.jpg",
+      "width": 2089,
+      "height": 3000,
+      "bytes": 1112007,
+      "sha256": "8ba99afb94a726c898085cdfa54944e863862f3f0b2e2be25214f188df73959c"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f026v-zoom.jpg",
       "width": 1235,
       "height": 1845,
@@ -6954,11 +6961,32 @@
       "sha256": "60822bb8ee6162c1527575b06d15debdfd89cf07ebfd7595b6c813f8626b99da"
     },
     {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f093v-zoom.jpg",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 946503,
+      "sha256": "cd09a1139453bbe7fe87298fc702b1cac8992ac3cec56132a27188bda010d570"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f137v-zoom.jpg",
+      "width": 2198,
+      "height": 3000,
+      "bytes": 953496,
+      "sha256": "d10f49166765bab06e97d5442c0947c161b1170bc954deb08000cd6f504e9575"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f139r-zoom.jpg",
       "width": 1865,
       "height": 2576,
       "bytes": 1215276,
       "sha256": "e5a813eabd505b5db69a13feab10ad24f345ddb907213183619f200dce4616f2"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f209v-zoom.jpg",
+      "width": 2111,
+      "height": 3000,
+      "bytes": 1017108,
+      "sha256": "822f1ceab73b9f521fb041abcf547e0c4512a88fb432132646c602d792a04742"
     },
     {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f259r-zoom.jpg",
@@ -14556,11 +14584,11 @@
       "sha256": "8f7d3547f380cce24252a3e673243d47dab1fe624858650af9e5dc0cb57b99ef"
     },
     {
-      "path": "Images/Saint-Cuthbert/saint-cuthbert-08-zoom.jpg",
-      "width": 1932,
-      "height": 2576,
-      "bytes": 934533,
-      "sha256": "5f20cb69d3e0c9b56ec5530ec297f4d87d6750a688498d615ac13099fc512937"
+      "path": "Images/Saint-Cuthbert/saint-cuthbert-07-zoom.jpg",
+      "width": 1169,
+      "height": 1644,
+      "bytes": 723537,
+      "sha256": "3c0d4c3c322963ac7538036194d173c410af8f37f6e0518528ce553ebc730769"
     },
     {
       "path": "Images/Saint-Cuthbert/saint-cuthbert-09-zoom.jpg",

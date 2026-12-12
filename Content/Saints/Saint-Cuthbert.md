@@ -166,7 +166,7 @@ In 995, under the threat of a new Danish invasion, Bishop Aldhun took the body t
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-11.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-11-zoom.jpg" alt="The long north side of a great Romanesque cathedral of honey-coloured sandstone seen across a lawn under a cloudy blue sky. A tall square central tower with paired Gothic windows rises over the crossing, above a transept front with a large traceried window; two square western towers with pinnacles stand at the right, and the eastern end with two slender spires and a rose window at the left. Trees, a road and a few parked vans are in the foreground.">
-  <figcaption>Durham Cathedral from the north, begun 1093; central tower of the fifteenth century. Photo: Benjamin Smith, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Durham Cathedral from the north, begun 1093; central tower of the fifteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Durham_-_Cathedral_-_Exterior_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In 1083 Bishop William of Saint-Calais replaced the community of married clerks with Benedictine monks, and in 1093 he began the present cathedral. On 29 August 1104 the body was translated into a new shrine behind the high altar. The coffin was opened in the presence of the monks and of a sceptical abbot, and the body was again declared incorrupt.
@@ -189,7 +189,7 @@ The most famous book of the coffin is the St Cuthbert Gospel, a small copy of th
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-10.jpg" alt="A small worn parchment page with the opening of the Gospel of John in large rounded uncial letters in brown ink, beginning IN PRINCIPIO ERAT VERBUM, with the first letters IN in red. A second paragraph begins with a large F. At the top, two lines of small faded later writing; the edges of the page are darkened and the lower edge is torn.">
-  <figcaption>The opening of the Gospel of John, St Cuthbert Gospel, fol. 1r, Wearmouth-Jarrow, c. 710–730. London, British Library, Add MS 89000. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The opening of the Gospel of John, St Cuthbert Gospel, fol. 1r, Wearmouth-Jarrow, c. 710–730. London, British Library, Add MS 89000. Image: <a href="https://commons.wikimedia.org/wiki/File:St_Cuthbert_Gospel_-_f.1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Gospel was written at Wearmouth-Jarrow, the monastery of Bede, in the same uncial script as the Codex Amiatinus. Its script is now dated to about 710–730, after Cuthbert's death; it was probably made to be placed in the coffin. It went to Stonyhurst College in 1769, and was bought by the British Library in 2012 for nine million pounds (Add MS 89000).
@@ -200,7 +200,7 @@ The embroidered stole and maniple are the finest Anglo-Saxon needlework to survi
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-02.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-02-zoom.jpg" alt="A painted page within a broad border of gold acanthus scrolls on a dark red ground. On the left a crowned king in a short white tunic and dark cloak bows his head and holds out a closed book with a gold cover. On the right, under a pointed arch and in front of a tall church building with a red tiled roof, a saint with a gold halo, in a dark red chasuble, raises his right hand and holds a small book in his left.">
-  <figcaption>King Æthelstan presenting the book to Saint Cuthbert, frontispiece of Bede's Lives of Cuthbert, c. 934. Cambridge, Corpus Christi College, MS 183, fol. 1v. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>King Æthelstan presenting the book to Saint Cuthbert, frontispiece of Bede's Lives of Cuthbert, c. 934. Cambridge, Corpus Christi College, MS 183, fol. 1v. Image: <a href="https://commons.wikimedia.org/wiki/File:Athelstan.png">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The oldest surviving image of Cuthbert is the frontispiece of a book given to his shrine by King Æthelstan. The manuscript, now in the Parker Library of Corpus Christi College, Cambridge (MS 183), contains Bede's prose and metrical Lives of the saint, a mass and office for his feast, and lists of bishops, kings and genealogies.
@@ -223,7 +223,7 @@ For the community the picture was a record of a contract. The king honours the s
 
 <figure>
   <img src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f259r.jpg" data-zoom-src="/Images/Lindisfarne-Gospels/lindisfarne-gospels-f259r-zoom.jpg" alt="A manuscript page with two columns of large rounded Insular majuscule script in black, each line with a small reddish-brown gloss written between the lines. At the top of the right column the Gospel text ends; below it, written in a small hand, runs a long note in Old English.">
-  <figcaption>The end of the Gospel of John with the colophon of Aldred, c. 950–970, naming Eadfrith, Æthelwald, Billfrith and Aldred. Lindisfarne Gospels, fol. 259r. London, British Library, Cotton MS Nero D IV. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The end of the Gospel of John with the colophon of Aldred, c. 950–970, naming Eadfrith, Æthelwald, Billfrith and Aldred. Lindisfarne Gospels, fol. 259r. London, British Library, Cotton MS Nero D IV. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Cotton_MS_Nero_D_IV.djvu?page=528">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The greatest work of art connected with Cuthbert is a book that does not show him at all. The Lindisfarne Gospels, now in the British Library (Cotton MS Nero D IV), were written and painted at Lindisfarne in the generation after his death, and were kept with his body for nine centuries.
@@ -246,7 +246,7 @@ The book shows what the cult of Cuthbert could produce within a generation of hi
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-03.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-03-zoom.jpg" alt="A small manuscript page held open, with a framed picture on a bright red ground. A bishop with a gold mitre, a blue chasuble over a white alb and a crosier in his left hand stands frontally on a gold panel and raises his right hand in blessing. At his feet a monk in a dark brown habit lies stretched on the ground and kisses his foot.">
-  <figcaption>Cuthbert as bishop, with a monk at his feet, frontispiece to Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 1v. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Cuthbert as bishop, with a monk at his feet, frontispiece to Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 1v. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Yates_Thompson_MS_26_f.1v.png">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The fullest picture cycle of Cuthbert's life is in a small book made at Durham in the last quarter of the twelfth century, now in the British Library as Yates Thompson MS 26. It contains Bede's prose Life and other texts about the saint, with a framed miniature for almost every chapter.
@@ -261,7 +261,7 @@ The image is a deliberate contrast with the hermit of the Life that follows. In 
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-04.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-04-zoom.jpg" alt="A small manuscript page with a framed picture. On a blue ground scattered with white stars, a young man with a gold halo, in a red mantle over a white tunic, kneels on a green bank with his hands raised in prayer, in front of a gold panel. Above him, from a band of red and green clouds, the hand of God reaches down. Along the bottom a blue river with white wavy lines flows out of the frame toward the next page.">
-  <figcaption>Cuthbert praying on the bank of the Tyne (chapter 3), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 10v. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Cuthbert praying on the bank of the Tyne (chapter 3), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 10v. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Yates_Thompson_MS_26_f.10v.png">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The third chapter tells an episode of Cuthbert's youth. The monks of a monastery near the mouth of the Tyne were bringing timber down the river on rafts when a wind drove them out to sea. The brothers prayed from the shore, while a crowd of peasants on the other bank mocked them. Cuthbert, still a layman, rebuked the crowd, knelt and prayed, and the wind turned and brought the rafts safely to land.
@@ -270,7 +270,7 @@ The painter spread the story across two facing pages. On the left, Cuthbert knee
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-05.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-05-zoom.jpg" alt="A small manuscript page with a framed picture on a pink ground. At the top, small boats crowded with men are tossed on high blue waves outlined in white. Below, two figures in dark red habits stand with raised hands beside a group of buildings with a round tower, a domed roof and a tiled façade. A blue river enters from the left edge of the page.">
-  <figcaption>The rafts driven out to sea and the brothers praying at the monastery (chapter 3), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 11r. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The rafts driven out to sea and the brothers praying at the monastery (chapter 3), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 11r. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Yates_Thompson_MS_26_f.11r.png">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 On the right-hand page the river reaches the sea. The rafts, drawn as small boats crowded with men, are tossed on high waves at the top of the picture; below, two brothers stand praying in front of the buildings of their monastery. The continuous river joins the two pages into a single scene, so that the prayer on the left and its answer on the right are read together.
@@ -279,7 +279,7 @@ On the right-hand page the river reaches the sea. The rafts, drawn as small boat
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-06.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-06-zoom.jpg" alt="A small manuscript page with a framed picture. On a blue ground scattered with white stars and a gold panel, a monk in a black habit with a hood, leaning on a long staff, raises his right hand as he speaks. Facing him stands a crowd of laymen in red, blue and green robes, with bare heads and anxious faces, some holding their hands to their chins.">
-  <figcaption>Cuthbert preaching to the people (chapter 9), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 22v. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Cuthbert preaching to the people (chapter 9), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 22v. Image: <a href="https://commons.wikimedia.org/wiki/File:BL_Yates_Thompson_MS_26_f.22v.png">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 As prior of Melrose, Bede says, Cuthbert went out to preach in the villages of the hills, often staying away a week or a month, choosing the remote places that other teachers avoided. The people came to him to confess, because they believed he could read their hearts.
@@ -291,8 +291,8 @@ The setting is reduced to three bands: a starry blue sky, a gold panel and a str
 In the book the preaching scene stands among the chapters of Cuthbert's years at Melrose, between his entry into the monastery and his move to Lindisfarne. For the monks of Durham, who served the parishes of the saint's lands, the image was a model of their own pastoral work: the monk who leaves the cloister to teach the people of the hills.
 
 <figure>
-  <img src="/Images/Saint-Cuthbert/saint-cuthbert-07.jpg" alt="A framed picture with a broad brown border with gold patches and a thin red outer line. A monk in a grey-black habit, with a staff in his left hand, stands on swirling foam at the right and points down with his right hand at a long red beam that rises diagonally out of the green sea-foam. On the left three monks in black hoods, in the prow of a white boat with red planking, watch him with startled faces. Blue waves with white lines run along the bottom.">
-  <figcaption>Cuthbert finds a beam brought by the sea for his building on Farne (chapter 21), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 45v. Image: British Library, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Saint-Cuthbert/saint-cuthbert-07.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-07-zoom.jpg" alt="A framed picture with a broad brown border with gold patches and a thin red outer line. A monk in a grey-black habit, with a staff in his left hand, stands on swirling foam at the right and points down with his right hand at a long red beam that rises diagonally out of the green sea-foam. On the left three monks in black hoods, in the prow of a white boat with red planking, watch him with startled faces. Blue waves with white lines run along the bottom.">
+  <figcaption>Cuthbert finds a beam brought by the sea for his building on Farne (chapter 21), Bede's prose Life of Saint Cuthbert, Durham, last quarter of the twelfth century. London, British Library, Yates Thompson MS 26, fol. 45v. Image: <a href="https://commons.wikimedia.org/wiki/File:Cuthbert_discovers_piece_of_timber_-_Life_of_St._Cuthbert_(late_12th_C),_f.45v_-_BL_Yates_Thompson_MS_26.jpg">British Library</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The twenty-first chapter belongs to the years on Farne. Cuthbert wanted to build a small shelter by the shore, and asked the brothers to bring him a beam twelve feet long. They forgot. When they came back, the sea had brought to the very spot a beam of exactly the length he had asked for.
@@ -307,7 +307,7 @@ The style belongs to English painting of the last decades of the twelfth century
 
 <figure>
   <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01.jpg" data-zoom-src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01-zoom.jpg" alt="A large dark grey stone slab set into a stone floor, with a fine crack running across it. Near the top the name CUTHBERTUS is inlaid in gilded letters of Insular form.">
-  <figcaption>The tomb of Saint Cuthbert in the feretory of Durham Cathedral. Photo: Rob Farrow, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The tomb of Saint Cuthbert in the feretory of Durham Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Durham_Cathedral_-_Shrine_of_St_Cuthbert_-_geograph.org.uk_-_7303866.jpg">Rob Farrow</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The shrine of Cuthbert stood in the feretory, a raised space behind the high altar of Durham Cathedral, from the translation of 1104 to the Dissolution. Nothing of it survives. Its appearance is known from the *Rites of Durham*, a description of the cathedral before the Reformation written down in 1593 by a former member of the household.
@@ -318,10 +318,7 @@ Around the shrine were cupboards with relics and gifts: crosses, images, rings a
 
 Today the place of the grave is marked by a plain slab of dark stone in the floor of the feretory, inscribed only CUTHBERTUS in gilded letters. It marks the grave in which the body was laid after the destruction of the shrine, and is still a place of pilgrimage.
 
-<figure>
-  <img src="/Images/Saint-Cuthbert/saint-cuthbert-08.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-08-zoom.jpg" alt="A large painted panel in a deep gilded frame hanging from the Gothic vault of a cathedral, seen from below at an angle. On a gold ground with raised rays, Christ, young and beardless, with a cross-halo, sits with open arms in a red tunic and a blue mantle lined with ermine, his feet on a green winged wheel. Two red seraphs flank him. In the corners, on blue wings, are an eagle, an angel, an ox and a lion, each with a book. The names of the twelve apostles run along the blue side of the frame.">
-  <figcaption>Sir Ninian Comper, tester over the shrine of Saint Cuthbert, with Christ in majesty and the symbols of the evangelists, 1949–1950. Durham Cathedral, feretory. Photo: Tilman2007, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Above the slab hangs a tester, a painted and gilded canopy, designed by the architect Sir Ninian Comper and made in 1949–1950. It weighs about half a tonne and hangs on pulleys like the medieval cover described in the *Rites*. Comper based it on what he believed the cover of the sixteenth century would have looked like.
 
@@ -335,7 +332,7 @@ The coffin fragments, the cross, the comb, the altar and the embroideries are no
 
 <figure>
   <img src="/Images/Saint-Cuthbert/saint-cuthbert-09.jpg" data-zoom-src="/Images/Saint-Cuthbert/saint-cuthbert-09-zoom.jpg" alt="A tall bronze statue with a green patina, of a seated, hooded man with long hair and a gaunt face, his hands folded over his knees, his body rising from a rough stump-like base; it stands on a large flat stone on a lawn. Behind it are the red sandstone ruins of a priory church, with a single tall arch spanning the gap between two towers, a tree seen through the arch, and walls of grey stone.">
-  <figcaption>Fenwick Lawson, Cuthbert of Farne, bronze, 2000, in front of the ruins of the priory church. Lindisfarne, Holy Island. Photo: Nilfanion, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Fenwick Lawson, Cuthbert of Farne, bronze, 2000, in front of the ruins of the priory church. Lindisfarne, Holy Island. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lindisfarne_Priory_8.JPG">Nilfanion</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Nothing visible survives of the monastery of Aidan and Cuthbert on Lindisfarne. Its churches were of wood, and the site was abandoned in 875. Excavations have found only fragments: grave-markers with names and crosses in Insular script, now in the museum on the island, and traces of buildings under the later priory.
