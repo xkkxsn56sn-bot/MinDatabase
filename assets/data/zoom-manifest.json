@@ -1690,6 +1690,83 @@
       "sha256": "cdd7e73f629ba4f8f5bef44b9438b68fb08003972e7200ccfb7e311c7051feb3"
     },
     {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-01-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1619706,
+      "sha256": "5b4312980ca6d5cd4b1147333dc7d042900b35a01ddecc110d003f33e4f3845b"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-02-zoom.jpg",
+      "width": 2362,
+      "height": 2715,
+      "bytes": 1642059,
+      "sha256": "9b80e2fc7f5b34686a1a66ec31bb2b8ec714815e8260002155e128695f7fbf37"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-03-zoom.jpg",
+      "width": 3000,
+      "height": 2325,
+      "bytes": 2153603,
+      "sha256": "1a9db3f7e81f546f5938abd4f6f576b24035b840fe13c89acc5c846caf62be13"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-05-zoom.jpg",
+      "width": 2560,
+      "height": 1920,
+      "bytes": 1418143,
+      "sha256": "7304af57b21d1132257c399a2671f530d638b89f988261715f5cc8f4802ca8d4"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-09-zoom.jpg",
+      "width": 1792,
+      "height": 3000,
+      "bytes": 1422249,
+      "sha256": "f40cf432e421b9944c1ff6a74bd9794b353d89179098c8fcc9fb06d1f7da69f1"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-11-zoom.jpg",
+      "width": 1912,
+      "height": 3000,
+      "bytes": 782956,
+      "sha256": "65644df1d8a6a5f7b06b6c60e772916002a2681d6b5321ece243227c2124850b"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-12-zoom.jpg",
+      "width": 3000,
+      "height": 2460,
+      "bytes": 1348516,
+      "sha256": "cca579d9075f951b9f783921212fbf91d97acef60075939105c10f010ea25fd3"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-13-zoom.jpg",
+      "width": 2202,
+      "height": 3000,
+      "bytes": 1487826,
+      "sha256": "2a251d2bcbb953914538c44c84de86018c2687d36dfe183035424c8fe5cb9563"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-14-zoom.jpg",
+      "width": 2272,
+      "height": 1704,
+      "bytes": 829645,
+      "sha256": "184194b91e2e10224934af8bfe446ed079a5375ae869fea8a1abed194edaa0a3"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-15-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1734166,
+      "sha256": "0c38502760590649ac90cc52a878d3a60fe906e39e8b089d2331ecc43fbf42ec"
+    },
+    {
+      "path": "Images/Battistero-and-Camposanto-Pisa/battistero-and-camposanto-pisa-16-zoom.jpg",
+      "width": 1801,
+      "height": 3000,
+      "bytes": 1086256,
+      "sha256": "ca2921bfe9f502625120c87bdd6fc21c03022028d44249f683eb00af839b8571"
+    },
+    {
       "path": "Images/Benedetto-Antelami/benedetto-antelami-10-zoom.jpg",
       "width": 3000,
       "height": 1688,
@@ -2479,6 +2556,69 @@
       "height": 2576,
       "bytes": 626385,
       "sha256": "581b265e640f36ad86617648a6a8f75fa6b4e998ce9ddd5965707e7d845a9208"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-01-zoom.jpg",
+      "width": 3000,
+      "height": 1091,
+      "bytes": 1009968,
+      "sha256": "a49b8bb4bbfadebeed5d9def727628ca42a5d3aa713700f2a182839baa3fd1c6"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-02-zoom.jpg",
+      "width": 3000,
+      "height": 2329,
+      "bytes": 1728355,
+      "sha256": "5c93082f3c2bb730e6ee43fef1547a29e17b7bccd542767ffa1eb6f5273b9439"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-03-zoom.jpg",
+      "width": 3000,
+      "height": 1388,
+      "bytes": 1005823,
+      "sha256": "65c2a2c370042acd54a83696f8ebed68d31d1157d1d1a692419ffe6cae93e2c2"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-05-zoom.jpg",
+      "width": 2915,
+      "height": 2146,
+      "bytes": 1561151,
+      "sha256": "3e8040d30fc8fa2a65c4e2bf41a67c94df90c333f688c962aab50bfb479c4d07"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-06-zoom.jpg",
+      "width": 2801,
+      "height": 3000,
+      "bytes": 1765557,
+      "sha256": "563613b99b445a592220a5d2d812bf6d83ee5a980aa260ae5e4d7726f5dbfb3d"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-07-zoom.jpg",
+      "width": 2614,
+      "height": 3000,
+      "bytes": 1837980,
+      "sha256": "07112982252ea466e50ce4ee1e556c99cff35ecf326caf0515d4dbfbd6c5ee15"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-08-zoom.jpg",
+      "width": 2632,
+      "height": 3000,
+      "bytes": 1586358,
+      "sha256": "3b86c7876f88ae38b0b2f2ee3f96e08f6dd71339cd93f19c6c16d941803f341b"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-09-zoom.jpg",
+      "width": 2396,
+      "height": 3000,
+      "bytes": 1662885,
+      "sha256": "99223e1622ef76c64dce9791bd3fba0864892e484edbe4443465e2cdee078db3"
+    },
+    {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-10-zoom.jpg",
+      "width": 2400,
+      "height": 2656,
+      "bytes": 1201620,
+      "sha256": "ed474c4b2a6232803a2bf60d3526fb37423d030c807379ea257c4d777f9ddf2d"
     },
     {
       "path": "Images/Camaino-di-Crescentino/camaino-di-crescentino-01-zoom.jpg",
