@@ -912,8 +912,8 @@ The panel's place in Andrea's catalogue depends on the whole group of small Cruc
 ### The Cleveland Crucifixion
 
 <figure>
-  <img src="/Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-20.jpg" alt="Small devotional panel attributed to Andrea da Firenze showing Christ crucified against punched gold with blood streaming from his wounds, the star-spangled Virgin in blue at left, St John with a book at right, and the red-cloaked Magdalene kneeling and reaching up to Christ's bleeding feet, tempera and gold on walnut, c. 1360s, Cleveland Museum of Art">
-  <figcaption>Andrea di Bonaiuto (attributed), the Crucifixion, 1360s. Tempera and gold on walnut, 31 × 13.4 cm. Cleveland, The Cleveland Museum of Art, Holden Collection, 1916.776. Image: The Cleveland Museum of Art, Open Access (CC0).</figcaption>
+  <img src="/Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-20.jpg" data-zoom-src="/Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-20-zoom.jpg" alt="Small devotional panel attributed to Andrea da Firenze showing Christ crucified against punched gold with blood streaming from his wounds, the star-spangled Virgin in blue at left, St John with a book at right, and the red-cloaked Magdalene kneeling and reaching up to Christ's bleeding feet, tempera and gold on walnut, c. 1360s, Cleveland Museum of Art">
+  <figcaption>Andrea di Bonaiuto (attributed), the Crucifixion, 1360s. Tempera and gold on walnut, 31 × 13.4 cm. Cleveland, The Cleveland Museum of Art, Holden Collection, 1916.776. Image: <a href="https://clevelandart.org/art/1916.776">The Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The field is a precinct of worked gold. Vertical bands of large punched rosettes run up both edges like embroidered orphreys, framing the scene as a textile frames a relic; the haloes are ringed with bold punches, and at the summit the titulus survives as a red tablet with gold letters, cut by the upper edge.

@@ -829,6 +829,13 @@
       "sha256": "aa8b124a19ead3a2acdde367c2185b4d0dff1741a8fa16e4bd93b764b9ce44ea"
     },
     {
+      "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-20-zoom.jpg",
+      "width": 1159,
+      "height": 3000,
+      "bytes": 1341487,
+      "sha256": "8458f40b49da1a57b9db3a4fa11f87570fb5d9358c14574391226c862d8d28d1"
+    },
+    {
       "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-40-zoom.jpg",
       "width": 2576,
       "height": 2444,
@@ -1627,13 +1634,6 @@
       "sha256": "62269941d0938563085def2478b4453432209347e1506fe5f6c30557ac10f768"
     },
     {
-      "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-08-zoom.jpg",
-      "width": 1726,
-      "height": 2576,
-      "bytes": 1289538,
-      "sha256": "7acd142c48679380a35755d0625c46505cdaa5b87f47fdaaad19698ca32cf278"
-    },
-    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-09-zoom.jpg",
       "width": 1425,
       "height": 2576,
@@ -1695,6 +1695,13 @@
       "height": 1681,
       "bytes": 2152342,
       "sha256": "f8d5a17c3a51128aa0fbbfdfc0990dcb0b4b59265c02e9663a23fd80dc215db3"
+    },
+    {
+      "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-18-zoom.jpg",
+      "width": 2078,
+      "height": 3000,
+      "bytes": 1382618,
+      "sha256": "8b914f9bfa5bac586f332b7c285820ad80adc0e681c20f494277780df8b93f57"
     },
     {
       "path": "Images/Bartolomeo-da-Camogli/bartolomeo-da-camogli-01-zoom.jpg",
@@ -12155,13 +12162,6 @@
       "sha256": "72ef06a68f9d27cb1f2920e399a1a07e61b8c2ab41228c6e01f864a6f2ee8d90"
     },
     {
-      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-15-zoom.jpg",
-      "width": 695,
-      "height": 1080,
-      "bytes": 268762,
-      "sha256": "5714f771eaac6cb07c971217ddc655f26b693c42a129a0b725571985421c80d8"
-    },
-    {
       "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-16-zoom.jpg",
       "width": 1627,
       "height": 2576,
@@ -13226,13 +13226,6 @@
       "sha256": "96e7c0ee027aedb32cb6a5af855d439cc1e9a2cdbc00e7c49a8289ea0a8ec9d9"
     },
     {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-06-zoom.jpg",
-      "width": 1591,
-      "height": 2542,
-      "bytes": 1687013,
-      "sha256": "7337b3bc93e3ae7f46270a55ad12576c6a58b8867935b78507323b182e9105e4"
-    },
-    {
       "path": "Images/Paolo-Veneziano/paolo-veneziano-07-zoom.jpg",
       "width": 2576,
       "height": 2146,
@@ -13364,6 +13357,13 @@
       "height": 3000,
       "bytes": 1613064,
       "sha256": "8bb75a4566600a3a7c5040bb8820762a0d706c2a367b96c36b874153a5cce4e6"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-28-zoom.jpg",
+      "width": 1273,
+      "height": 2048,
+      "bytes": 1042449,
+      "sha256": "4b89db3db8188e4d8db038988561170e730b2aa43d55c6e37abcea1656cdd256"
     },
     {
       "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-01-zoom.jpg",
