@@ -173,7 +173,7 @@ This identification gains credibility from Escalada's known Mozarabic connection
 
 The work is not reproduced here; no free reproduction is available.
 
-Morgan Beatus, MS M.644, fol. 1v: the opening of the Gospel of Matthew, with the inscription "HEC MATHEUS GENUS HOMINEM GENERALITER IMPLET".
+Morgan Beatus, MS M.644, fol. 1v: a page referring to the Gospel of Matthew, with the inscription "HEC MATHEUS GENUS HOMINEM GENERALITER IMPLET".
 
 The relationship between Maius and his patron Abbot Victor would have been structured by the conventions of medieval monastic culture and artistic commissioning. While the specific terms of their agreement are not documented, such arrangements typically involved discussions of iconographic program, textual content, and perhaps timeline expectations. The patron would have specified the texts to be included—in this case, the Commentary on the Apocalypse by Beatus of Liébana, excerpts from Isidore of Seville, and St. Jerome's Commentary on Daniel. Whether Victor exercised direct oversight of Maius's artistic choices or granted him considerable creative freedom remains unknown, though the innovative features of the Morgan Beatus suggest a degree of artistic autonomy.
 
