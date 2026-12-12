@@ -152,12 +152,12 @@ In the *Decameron* Buonamico is characteristically the accomplice of Bruno rathe
 
 ... the one named Bruno and the other Buffalmacco, men much given to merriment, but for the rest shrewd and astute, who kept company with Calandrino because they often [drew great amusement] from his ways and his simple-mindedness.
 
-### Bruno and Buffalmacco in Boccaccio's Own Hand: The Autograph Decameron, Fol. 84v
+### Bruno and Buffalmacco in Boccaccio's Own Hand: The Autograph Decameron, Fol. 83v
 
 <figure>
 
-  <img src="/Images/Buonamico-Buffalmacco/buonamico-buffalmacco-04.jpg" alt="Medieval parchment manuscript page written in brown ink in two dense columns of small Gothic cursive script. In the upper half of the left column, a few lines of red text mark the heading of a new story, followed by a large red initial F decorated with fine blue pen flourishes. Smaller initials appear below it, one blue and one red. The pages are slightly stained and the inner edge of the binding is visible at the right.">
-  <figcaption>Giovanni Boccaccio, Decameron, autograph, c. 1370; Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Ms. Ham. 90, fol. 84v (Day VIII, tale 3). Public Domain Mark 1.0.</figcaption>
+  <img src="/Images/Buonamico-Buffalmacco/buonamico-buffalmacco-04.jpg" data-zoom-src="/Images/Buonamico-Buffalmacco/buonamico-buffalmacco-04-zoom.jpg" alt="Medieval parchment manuscript page written in brown ink in two dense columns of small Gothic cursive script. In the upper half of the left column, a few lines of red text mark the heading of a new story, followed by a large red initial F decorated with fine blue pen flourishes. Smaller initials appear below it, one blue and one red. The pages are slightly stained and the inner edge of the binding is visible at the right.">
+  <figcaption>Giovanni Boccaccio, Decameron, autograph, c. 1370; Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Ms. Ham. 90, fol. 83v (Day VIII, tale 3). Image: <a href="http://resolver.staatsbibliothek-berlin.de/SBB0000A07E00000000">Staatsbibliothek zu Berlin – Preußischer Kulturbesitz</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 The tales in which the pair figure are among the most celebrated comic inventions of medieval Italian prose. In the story of the *elitropia* (VIII, 3), Bruno and Buffalmacco persuade the credulous Calandrino that a common stone found in the Mugnone confers invisibility, and then pelt him with rocks all the way home as he imagines himself unseen.

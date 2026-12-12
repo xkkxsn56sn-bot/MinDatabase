@@ -170,8 +170,8 @@ Whether his cessation of activity was caused by death, by the dissolution of the
 ### The Wise and Foolish Virgins
 
 <figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-01.jpg" alt="The Wise and Foolish Virgins">
-  <figcaption>The Wise and Foolish Virgins, 1090-1110, fresco transferred on canvas, 325 x 315 x 320 cm, Museu Nacional d'Art de Catalunya, Barcelona.</figcaption>
+  <img src="/Images/Maestro-Pedret/maestro-pedret-11.jpg" data-zoom-src="/Images/Maestro-Pedret/maestro-pedret-11-zoom.jpg" alt="Four of the Wise Virgins in ochre and red robes standing beneath an inscription, beside a splayed window, in the apsidiole of Sant Quirze de Pedret reassembled at the MNAC.">
+  <figcaption>The Wise and Foolish Virgins, 1090-1110, fresco transferred on canvas, 325 x 315 x 320 cm, Museu Nacional d'Art de Catalunya, Barcelona. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Absidiole_laterali_di_sant_quirze_de_pedret,_1090-1110_ca.,_09.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The image depicts a very solemn and stylized Romanesque scene, featuring female figures in frontal poses, arranged within an apse niche and organized in a symmetrical pattern. The colors are vivid yet subdued, with a predominance of reds, ochres, blues, and blacks, and the composition retains the solemn character typical of 12th-century Catalan painting.
@@ -184,30 +184,7 @@ The scene is often linked to the parable of the Wise and Foolish Virgins, althou
 
 ### Mural decoration of the central apse: The Apocalypse
 
-<figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-02.jpg" alt="The Apocalypse">
-  <figcaption>The Apocalypse, 1090-1110, fresco, 700 x 529 x 775 cm, Museu Diocesà i Comarcal de Solsona.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-03.jpg" alt="The Apocalypse">
-  <figcaption>The Apocalypse, 1090-1110, fresco, 700 x 529 x 775 cm, Museu Diocesà i Comarcal de Solsona.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-04.jpg" alt="The Apocalypse">
-  <figcaption>The Apocalypse, 1090-1110, fresco, 700 x 529 x 775 cm, Museu Diocesà i Comarcal de Solsona.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-05.jpg" alt="The Apocalypse">
-  <figcaption>The Apocalypse, 1090-1110, fresco, 700 x 529 x 775 cm, Museu Diocesà i Comarcal de Solsona.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-06.jpg" alt="The Apocalypse">
-  <figcaption>The Apocalypse, 1090-1110, fresco, 700 x 529 x 775 cm, Museu Diocesà i Comarcal de Solsona.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The work is organized into a continuous narrative cycle illustrating episodes from the Book of Revelation, with a hierarchical arrangement typical of the Romanesque style: Christ in the central mandorla dominates the scene, surrounded by angels, the four living creatures, and the twenty-four elders, while apocalyptic visions such as the seven seals, the trumpets, and the beasts unfold on either side. The figures are stylized, with slender bodies and solemn faces, framed by arches and geometric mandorlas that create a rhythmic and symmetrical pattern, emphasizing divine order against eschatological chaos.
 
@@ -224,8 +201,8 @@ The work, removed from the church of Pedret (Cercs, Berguedà) and restored, bea
 ### The Virgin and Child in Majesty and the Adoration of the Magi
 
 <figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-07.jpg" alt="The Virgin and Child in Majesty and the Adoration of the Magi">
-  <figcaption>The Virgin and Child in Majesty and the Adoration of the Magi, c. 1100, fresco, Metropolitan Museum of Art, The Cloisters, New York.</figcaption>
+  <img src="/Images/Maestro-Pedret/maestro-pedret-07.jpg" data-zoom-src="/Images/Maestro-Pedret/maestro-pedret-07-zoom.jpg" alt="The Virgin and Child in Majesty and the Adoration of the Magi">
+  <figcaption>The Virgin and Child in Majesty and the Adoration of the Magi, c. 1100, fresco, Metropolitan Museum of Art, The Cloisters, New York. Photo: <a href="https://commons.wikimedia.org/wiki/File:%27The_Virgin_and_Child_in_Majesty_and_the_Adoration_of_the_Maji%27,_Romanesque_fresco_by_the_Master_of_Pedret_from_the_apse_of_the_Church_of_Saint_Joan_at_Tredos,_Lleida,_Spain,_c._1100.jpg">wmpearl</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fresco cycle originally adorning the apse of the monastic church of Santa Maria de Cap d'Aran near Tredòs in the Vall d'Aran was detached in the early twentieth century and subsequently acquired by the Metropolitan Museum of Art in New York, where it was installed as a centrepiece of the medieval collection at The Cloisters. The composition of the hemicycle is organized around the majestic figure of the *Theotokos* — the Virgin and Child in Majesty — enthroned at the summit of the apse in a position that, in most Romanesque programmes, would have been occupied by Christ Pantocrator, a choice that reflects the strong Marian devotional culture of the Pyrenean monasteries that patronized the workshop.
@@ -237,8 +214,8 @@ In the cylinder of the apse below the hemicycle, fragmentary remains of figures 
 ### Epiphany of Christ
 
 <figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-08.jpg" alt="Epiphany of Christ">
-  <figcaption>Epiphany of Christ, 1080-1100, fresco, 700 x 410 x 210 cm, Museu Nacional d'Art de Catalunya, Barcelona.</figcaption>
+  <img src="/Images/Maestro-Pedret/maestro-pedret-08.jpg" data-zoom-src="/Images/Maestro-Pedret/maestro-pedret-08-zoom.jpg" alt="Epiphany of Christ">
+  <figcaption>Epiphany of Christ, 1080-1100, fresco, 700 x 410 x 210 cm, Museu Nacional d'Art de Catalunya, Barcelona. Photo: <a href="https://commons.wikimedia.org/wiki/File:(Barcelona)_Absis_de_Santa_Maria_d%27Aneu_-_Museu_Nacional_d%27Art_de_Catalunya.jpg">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The frescoes that originally decorated the central apse of the three-naved church of Santa Maria d'Àneu, in the upper Noguera Pallaresa valley, were removed and transferred to the Museu Nacional d'Art de Catalunya in Barcelona during the great campaign of rescue and preservation organized by the Junta de Museus between 1919 and 1923. The frescoes employ the traditional dry fresco technique, enriched with tempera highlights to create effects of relief and brilliance. The color palette is vast and sophisticated: carmine, cinnabar, red and yellow ochre, sienna, blue, black, and white, often mixed to achieve harmonious tones and depth. The imposing dimensions  envelop the entire apse basin and the cylinder, creating a visual immersion for the faithful during the liturgy.
@@ -250,8 +227,8 @@ This programme, which has no precise iconographic parallel in surviving Romanesq
 ### Apostles from Àger: Thaddeus and James
 
 <figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-09.jpg" alt="Two standing frontal apostles with haloes and the inscriptions TADEVS and S. IACOBVS: Thaddeus in an ochre robe at left, James in a star-strewn blue mantle at right raising his hand in blessing, against a blue and green ground; the lower part of the surface is largely lost.">
-  <figcaption>Apostles from Àger: Thaddeus and James, late 11th – first quarter of the 12th century, fresco transferred on canvas, 280 × 144.5 × 4.5 cm, Museu Nacional d'Art de Catalunya, Barcelona.</figcaption>
+  <img src="/Images/Maestro-Pedret/maestro-pedret-09.jpg" data-zoom-src="/Images/Maestro-Pedret/maestro-pedret-09-zoom.jpg" alt="Two standing frontal apostles with haloes and the inscriptions TADEVS and S. IACOBVS: Thaddeus in an ochre robe at left, James in a star-strewn blue mantle at right raising his hand in blessing, against a blue and green ground; the lower part of the surface is largely lost.">
+  <figcaption>Apostles from Àger: Thaddeus and James, late 11th – first quarter of the 12th century, fresco transferred on canvas, 280 × 144.5 × 4.5 cm, Museu Nacional d'Art de Catalunya, Barcelona. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:(Barcelona)_Apostles_from_%C3%80ger_-_Museu_Nacional_d%27Art_de_Catalunya.jpg">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fragmentary but extremely fine painted remains preserved from the collegiate church of Sant Pere d'Àger, the foundation of the Catalan nobleman Arnau Mir de Tost, are today housed at the Museu Nacional d'Art de Catalunya in Barcelona and represent the most historically documented of all the sites associated with the master's activity. Of the original apsidal decoration, which must have been among the grandest of all the programmes executed by the workshop given the architectural ambition of the collegiate building, only a representation of the *Apostles Thaddeus and James* has survived in a condition adequate for stylistic analysis. The two apostles are presented in a standing, frontal posture of hieratic authority, rendered with a formal grandeur and a quality of facial characterization that belong unmistakably to the master's own hand rather than to a workshop assistant, suggesting that this commission received the personal attention of the leading artist.
@@ -261,8 +238,8 @@ The faces of the two figures are among the most compelling in the entire Pedret 
 ### The Apse of Sant Pere de Burgal
 
 <figure>
-  <img src="/Images/Maestro-Pedret/maestro-pedret-10.jpg" alt="Apse of Sant Pere de Burgal reassembled at the MNAC: in the lower register the seated Virgin holding a chalice between apostles and saints, one holding a key and one the Lamb, with a damaged scene in the vault above.">
-  <figcaption>Apse of Sant Pere de Burgal (lower register with the seated Virgin between apostles and saints), end of the 11th to first quarter of the 12th century in the museum's dating (after 1095 in Castiñeiras), fresco transferred on canvas, Museu Nacional d'Art de Catalunya, Barcelona, from the Benedictine monastery of Sant Pere de Burgal, Escaló.</figcaption>
+  <img src="/Images/Maestro-Pedret/maestro-pedret-10.jpg" data-zoom-src="/Images/Maestro-Pedret/maestro-pedret-10-zoom.jpg" alt="Apse of Sant Pere de Burgal reassembled at the MNAC: in the lower register the seated Virgin holding a chalice between apostles and saints, one holding a key and one the Lamb, with a damaged scene in the vault above.">
+  <figcaption>Apse of Sant Pere de Burgal (lower register with the seated Virgin between apostles and saints), end of the 11th to first quarter of the 12th century in the museum's dating (after 1095 in Castiñeiras), fresco transferred on canvas, Museu Nacional d'Art de Catalunya, Barcelona, from the Benedictine monastery of Sant Pere de Burgal, Escaló. Photo: <a href="https://commons.wikimedia.org/wiki/File:Absis_de_Sant_Pere_del_Burgal,_11th_c._fresco.jpg">Sharon Mollerus</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The paintings at Sant Pere de Burgal are dated differently: after 1095 for Manuel Castiñeiras, in whose entry the argument for the date does not appear; the last decades of the eleventh century, if the donor is Countess Lucía, for Barral i Altet; and the end of the eleventh to the first quarter of the twelfth century for the Museu Nacional d'Art de Catalunya, while Alcolea i Gil, who places the master's work between the end of the eleventh century and the beginning of the twelfth, states no separate date for the cycle. On the later of these dates the Master of Pedret had already reached full artistic maturity and was working in close connection with other cycles in the Àneu region and the Berguedà-Pallars area. This context reflects the widespread circulation of iconographic models and Lombard and Provençal influences within the Catalan Pyrenean valleys, with a particular focus on Gregorian liturgy and visual theology.

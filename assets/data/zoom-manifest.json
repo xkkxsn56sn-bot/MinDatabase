@@ -2579,6 +2579,13 @@
       "sha256": "65c2a2c370042acd54a83696f8ebed68d31d1157d1d1a692419ffe6cae93e2c2"
     },
     {
+      "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-04-zoom.jpg",
+      "width": 2122,
+      "height": 3000,
+      "bytes": 1689283,
+      "sha256": "04fd86c383843a681cb0dc9631ab4c214891ecf9bf0b5fd3cd60bc8d2d57a12c"
+    },
+    {
       "path": "Images/Buonamico-Buffalmacco/buonamico-buffalmacco-05-zoom.jpg",
       "width": 2915,
       "height": 2146,
@@ -8907,6 +8914,41 @@
       "sha256": "3318f1e1f78cbad45958b90f99c6c11b36707ea2d7c27b86b1f9b561a592553b"
     },
     {
+      "path": "Images/Maestro-Pedret/maestro-pedret-07-zoom.jpg",
+      "width": 2592,
+      "height": 1319,
+      "bytes": 1189279,
+      "sha256": "a20714369507bbac259faef96c95b40a539ac29e8f318c8068d922f9094d5130"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-08-zoom.jpg",
+      "width": 2411,
+      "height": 3000,
+      "bytes": 2490775,
+      "sha256": "1b87f517c96f1f3313b8e17942e869ca19308788b946eec444c4938a8168cb4b"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-09-zoom.jpg",
+      "width": 1635,
+      "height": 3000,
+      "bytes": 2083649,
+      "sha256": "0bdedf2c5e28a817e37f8576e42e7c7528a07e59638888578eafbbb317dc2623"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-10-zoom.jpg",
+      "width": 2079,
+      "height": 2314,
+      "bytes": 1253149,
+      "sha256": "a7f874d17b095f4a93f69ac45b42fc219299b5a4e6ca1fed75219d82c199b721"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-11-zoom.jpg",
+      "width": 2908,
+      "height": 3000,
+      "bytes": 2401143,
+      "sha256": "71d0a756c793ce2f54b38765c35bef93088a698d5f6a241972de9fd07af78f67"
+    },
+    {
       "path": "Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-01-zoom.jpg",
       "width": 1298,
       "height": 3000,
@@ -14148,6 +14190,48 @@
       "height": 2000,
       "bytes": 1191863,
       "sha256": "7d414a8816015c7061d36a636c58f9b446a73eb74b2f6ddc086147372a88b2ed"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-03-zoom.jpg",
+      "width": 2408,
+      "height": 3000,
+      "bytes": 736639,
+      "sha256": "dc8a7455dcdd14db496edc58c937f281dc174fdf1499f53b194a2d1e263fc2a1"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-06-zoom.jpg",
+      "width": 2096,
+      "height": 1899,
+      "bytes": 1338056,
+      "sha256": "b5c1efc4ad47eccc9288b77558cd97e05f323270b8e48330cfa42c2dee45cf1e"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-07-zoom.jpg",
+      "width": 2228,
+      "height": 3000,
+      "bytes": 1495912,
+      "sha256": "680cabdc5b46940205579415f8e7eb6dc03541129995b52b343b0e9b5033ff9b"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-08-zoom.jpg",
+      "width": 2037,
+      "height": 1700,
+      "bytes": 1535772,
+      "sha256": "5a9eb78b6442c4f1a60cb0bb872f399f2ac45570d19e79d331f25f516ff48066"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-09-zoom.jpg",
+      "width": 3000,
+      "height": 1780,
+      "bytes": 1268825,
+      "sha256": "9f89f7efcfab683748ed548adf01cd99f0731a34c6ddae801a0a46c4b0386f5b"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-10-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1280593,
+      "sha256": "13a395db0c126bf828083330ab577b7e73fda5c62c998f3cd0ac07ba505d8688"
     },
     {
       "path": "Images/Saint-Ambrose/saint-ambrose-02-zoom.jpg",
