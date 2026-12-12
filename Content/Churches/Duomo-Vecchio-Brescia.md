@@ -1112,13 +1112,13 @@ Fabio Scirea has announced a study of the paintings of the crypt. It will be pub
 ### A Painted Vault in the Crypt
 
 <figure>
-  <img src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-32.jpg" data-zoom-src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-32-zoom.jpg" alt="Colour photograph looking up into the cells of a cross vault. Painted figures appear in the cells: in the lower cell a frontal figure with a pale face and a halo, seated or standing, and in the side cells figures with pink and grey robes. The ribs carry painted bands of red and ochre ornament. The surface is worn and stained.">
+  <img src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-32.jpg" data-zoom-src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-32-zoom.jpg" alt="Colour photograph looking up into the cells of a cross vault. In the lower cell a winged figure with a halo holds a round object in each hand; a large patch of plain plaster replaces much of its body. In the side cells are figures with pink and grey robes. The ribs carry painted bands of red and ochre ornament.">
   <figcaption>Painted vault in the crypt of San Filastrio. Brescia, Rotonda. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_brescia_cripta4.JPG">Stefano Bolognini</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This* photograph shows a painted vault of the crypt of San Filastrio. Figures are painted in the cells of the vault. The ribs carry bands of ornament. The surface is worn and stained. The photograph is taken from below.
 
-In the lower cell a frontal figure appears with a halo. Its face is pale and its body is wrapped in a robe. Its hands are not clearly visible. In the side cells are other figures in pink and grey robes. Parts of their wings or draperies can be seen.
+In the lower cell a winged figure with a halo faces the viewer. It holds a round object in each hand. Much of its body is lost, and the gap is filled with plain plaster. In the side cells are other figures in pink and grey robes. Parts of their wings or draperies can be seen.
 
 This vault is probably the vault of the bay in front of the central apse. Its paintings show Saints Apollonio, Gaudenzio and Filastrio with the Archangel Michael, according to the descriptions of the church. The figures shown here may belong to this cycle. The identification of each figure needs to be checked on site. The photograph does not show the inscriptions, if any.
 
@@ -1572,19 +1572,19 @@ This detail is one of the most moving images of the tomb. It shows the human sid
 ### A Figure in Prayer with its Face Raised
 
 <figure>
-  <img src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-52.jpg" data-zoom-src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-52-zoom.jpg" alt="Colour photograph of a marble relief detail. A figure in a pleated robe with a tonsured or capped head joins its hands in prayer and raises its face upwards. Beside it on the left is a large head with an open mouth. Above are other heads, partly cut by the frame. The marble is reddish with darker veins.">
+  <img src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-52.jpg" data-zoom-src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-52-zoom.jpg" alt="Colour photograph of a marble relief detail. A figure with a capped head raises its face upwards and holds one open hand before its chest. Its robe has bands of small drilled holes. On the left is a large carved form with a dark opening. Above are other heads, partly cut by the frame. The marble is reddish with darker veins.">
   <figcaption>Tomb of Bishop Berardo Maggi, detail with a figure in prayer. Brescia, Rotonda. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sarcofago_Berardo_Maggi_by_Stefano_Bolognini_particolare24.JPG">Stefano Bolognini</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows a figure in prayer. It joins its hands and raises its face upwards. It wears a robe with fine pleats. Beside it is a large head with an open mouth. Above are other heads.
+*This* detail shows a figure in prayer. It holds one open hand before its chest and raises its face upwards. Its robe has a band of small drilled holes at the neck and down the front. Beside it is a large head with an open mouth. Above are other heads.
 
-The figure is described on Wikimedia Commons as part of the Peace. Its raised face and joined hands express devotion. Its robe has a border. Its head may be tonsured or covered by a cap. It looks towards something above it.
+The figure is described on Wikimedia Commons as part of the Peace. Its raised face and lifted hand express devotion. Its robe has a border. Its head may be tonsured or covered by a cap. It looks towards something above it.
 
 The large head beside it is difficult to read. Its mouth is open. It may belong to another figure of the crowd. It may also be the head of an animal. The relationship between the two figures is not clear.
 
 The Evangelists at the corners of the bier have human bodies and the heads of their symbols. Their heads are turned upwards. Archetti and Stroppa have seen in this posture a sign that the tomb was seen from above. A figure with a raised face could therefore belong to this group. Its place on the tomb needs to be checked on site.
 
-The pleats of the robe are carved with care. They fall in straight lines. The hands are well shaped. The face is calm and attentive. The sculptor has given the figure dignity.
+The details of the robe are carved with care. Fine incised lines cover the chest. The hand is well shaped. The face is calm and attentive. The sculptor has given the figure dignity.
 
 The tomb of Maggi is crowded with figures. Many of them are small and close together. Photographs often show only parts of them. The identification of each detail requires a careful comparison with the whole tomb. The laser survey of De Paoli and his colleagues provides a complete record.
 

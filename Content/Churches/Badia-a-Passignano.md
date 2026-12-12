@@ -150,15 +150,15 @@ The large *Last Supper* by Ghirlandaio<a href="../../../painters.html#ghirlandai
 The artistic history of the Badia a Passignano constitutes a rich record of Florentine and Tuscan painterly culture spanning roughly three centuries, from the late fifteenth century to the early seventeenth, and encompassing artists of widely differing formation, technique, and stylistic allegiance. The most celebrated name associated with the abbey is undoubtedly Domenico Ghirlandaio, whose *Last Supper* of 1476 in the refectory stands as the earliest of his three treatments of this compositional theme and as a foundational document of Renaissance Florentine painting.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Badia-a-Passignano/badia-a-passignano-01.jpg" alt="The Last Supper">
-  <figcaption>Domenico Ghirlandaio (1449-1494), The Last Supper, 1476, fresco, Badia di San Michele Arcangelo, Passignano.</figcaption>
+  <img src="/Images/Badia-a-Passignano/badia-a-passignano-06.jpg" alt="The Last Supper">
+  <figcaption>Domenico Ghirlandaio (1449-1494), The Last Supper, 1476, fresco, Badia di San Michele Arcangelo, Passignano. Image: <a href="https://commons.wikimedia.org/wiki/File:Ghirlandaio_a_passignano.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Ghirlandaio, trained in the workshop tradition of mid-fifteenth-century Florence and deeply influenced by Flemish naturalism in his rendering of facial types, fabric, and still-life detail, brought to Passignano a compositional strategy that extended the actual architectural space of the refectory into a fictive room populated by the figures of Christ and the Apostles. The fresco was executed in collaboration with his brother Davide Ghirlandaio, who played a significant role in the decorative execution of the broader refectory programme, including the lunettes painted by Bernardo di Stefano Rosselli<a href="../../../painters.html#bernardo-di-stefano-rosselli" class="footnote"><sup>7</sup></a>, a Florentine painter trained in the circle of Ghirlandaio who contributed the flanking Old Testament scenes of the *Expulsion from Paradise* and *Cain and Abel*.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Badia-a-Passignano/badia-a-passignano-02.jpg" alt="Expulsion from Paradise and Cain and Abel">
-  <figcaption>Bernardo di Stefano Rosselli (c. 1450–1526), Expulsion from Paradise and Cain and Abel, 1474, fresco, Badia di San Michele Arcangelo, Passignano.</figcaption>
+  <img src="/Images/Badia-a-Passignano/badia-a-passignano-07.jpg" data-zoom-src="/Images/Badia-a-Passignano/badia-a-passignano-07-zoom.jpg" alt="Expulsion from Paradise and Cain and Abel">
+  <figcaption>Bernardo di Stefano Rosselli (c. 1450–1526), Expulsion from Paradise and Cain and Abel, 1474, fresco, Badia di San Michele Arcangelo, Passignano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Domenico_ghirlandaio,_ultima_cena,_1476,_01_con_lunette_di_bernardo_di_stefano_rosselli_del_1474.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Alessandro Allori<a href="../../../painters.html#allori-alessandro" class="footnote"><sup>8</sup></a>, one of the most accomplished Florentine Mannerist painters and a devoted pupil of Agnolo Bronzino, contributed extensively to the interior decoration of the church of San Michele Arcangelo, completing frescoes in 1581 that depicted episodes from the life of Giovanni Gualberto in the left transept, as well as an altarpiece for the Badia now deposited at the Galleria degli Uffizi.
@@ -166,8 +166,8 @@ Alessandro Allori<a href="../../../painters.html#allori-alessandro" class="footn
 Allori's formation under Bronzino gave him a refined linear control, an extraordinary command of complex multi-figure compositions, and a subtle palette derived from the court aesthetic of the Medici, all of which are visibly operative in the Passignano frescoes. The actual execution of the decorative programme designed by Allori in the transept was partly entrusted to his pupil and associate Giovanni Maria Butteri, who completed the scene of the recognition of the relics of San Giovanni Gualberto in November 1580.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Badia-a-Passignano/badia-a-passignano-03.jpg" alt="Episodes from the life of Giovanni Gualberto">
-  <figcaption>Alessandro Allori (1535–1607), Episodes from the life of Giovanni Gualberto, 1581, fresco, Badia di San Michele Arcangelo, Passignano.</figcaption>
+  <img src="/Images/Badia-a-Passignano/badia-a-passignano-08.jpg" data-zoom-src="/Images/Badia-a-Passignano/badia-a-passignano-08-zoom.jpg" alt="Episodes from the life of Giovanni Gualberto">
+  <figcaption>Alessandro Allori (1535–1607), Episodes from the life of Giovanni Gualberto, 1581, fresco, Badia di San Michele Arcangelo, Passignano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alessandro_allori,_Ricognizione_delle_reliquie_di_San_Giovanni_Gualberto,_1581,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Domenico Cresti<a href="../../../painters.html#cresti-domenico" class="footnote"><sup>9</sup></a>, universally known as *il Passignano* because of his birth in the hamlet adjacent to the abbey around 1559, represents the most intimate artistic bond between the complex and a single painter: he directed the decorative campaigns of 1598 to 1602, producing frescoes for the nave and dome of the church that display the vigorous late Mannerist style he had refined during his formative years in Florence and his important stay in Venice.
@@ -177,8 +177,8 @@ Cresti's Venetian experience is directly legible in his Passignano frescoes, whi
 The early eighteenth century brought the Sienese painter Giuseppe Nicola Nasini<a href="../../../painters.html#nasini-giuseppe-nicola" class="footnote"><sup>10</sup></a> to Passignano, where he executed a series of *Apostles* that reflect the formal classicism and decorative warmth characteristic of his Roman-trained manner. Collectively, the artists who worked at Passignano constitute a representative cross-section of Central Italian painting over two centuries, their successive interventions creating a visual sequence that encodes the stylistic transformations from High Renaissance naturalism through Mannerist refinement to the exuberant drama of the late Cinquecento and the measured classicism of the Settecento.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Badia-a-Passignano/badia-a-passignano-04.jpg" alt="Eternal Father with playing angels">
-  <figcaption>Domenico Cresti (1559–1638), Eternal Father with playing angels, 1601, fresco, Cappella Maggiore, Badia di San Michele Arcangelo, Passignano.</figcaption>
+  <img src="/Images/Badia-a-Passignano/badia-a-passignano-09.jpg" data-zoom-src="/Images/Badia-a-Passignano/badia-a-passignano-09-zoom.jpg" alt="Eternal Father with playing angels">
+  <figcaption>Domenico Cresti (1559–1638), Eternal Father with playing angels, 1601, fresco, Cappella Maggiore, Badia di San Michele Arcangelo, Passignano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_abbaziale_di_s._michele_a_passignano,_int.,_cappella_maggiore,_volta_del_passignano_1601,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ## Religious Art and Church Furnishings
@@ -192,8 +192,8 @@ The marble funerary monument and sculpted effigy of San Giovanni Gualberto, carv
 The reliquary of San Giovanni Gualberto, preserved in the abbey's church since his death in 1073, constitutes perhaps the most spiritually charged object in the entire complex, drawing generations of the faithful to Passignano and sustaining the abbey's status as a pilgrimage destination throughout the Middle Ages and beyond. The system of altarpieces that once enriched the lateral chapels of the church included the important painting by Alessandro Allori executed in 1580, now conserved on deposit at the Galleria degli Uffizi in Florence, a work that demonstrates the high quality of the patronage relationships that the abbey maintained with leading Florentine artists throughout the Cinquecento.
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Badia-a-Passignano/badia-a-passignano-05.jpg" alt="funerary monument and sculpted effigy of San Giovanni Gualberto">
-  <figcaption>Giovanni Battista Caccini (1556-1613), Funerary monument and effigy of Saint John Gualbert, 1580, marble, Saint John Gualbert chapel, Badia di San Michele Arcangelo, Passignano.</figcaption>
+  <img src="/Images/Badia-a-Passignano/badia-a-passignano-10.jpg" data-zoom-src="/Images/Badia-a-Passignano/badia-a-passignano-10-zoom.jpg" alt="funerary monument and sculpted effigy of San Giovanni Gualberto">
+  <figcaption>Giovanni Battista Caccini (1556-1613), Funerary monument and effigy of Saint John Gualbert, 1580, marble, Saint John Gualbert chapel, Badia di San Michele Arcangelo, Passignano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_abbaziale_di_s._michele_a_passignano,_int.,_cappella_di_s.g._gualberto,_santo_giacente_di_gb_caccini,_1580,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The choir stalls, the liturgical furniture of the sacristy, and the furnishings of the chapter house, though substantially modified in later periods, preserve residual elements of medieval and Renaissance craftsmanship that document the continuity of skilled woodworking within the Vallombrosan tradition. The kitchen of the monastery, which has remained virtually unchanged since the eighteenth century, represents an unusual survival of the practical domestic furnishings of monastic life, including its large fireplace, stone worktops, and terracotta flooring, and constitutes a material record of the daily routine that regulated the lives of the community alongside their liturgical and intellectual pursuits.

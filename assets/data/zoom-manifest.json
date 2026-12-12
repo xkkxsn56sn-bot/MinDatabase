@@ -1557,6 +1557,34 @@
       "sha256": "538c2fc7b996421f688e7e4c20bfb5b575c443d98da5cea9da5f78217d2dab6b"
     },
     {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-07-zoom.jpg",
+      "width": 2472,
+      "height": 850,
+      "bytes": 503682,
+      "sha256": "157a278a7495a66b2d0cda7975ea073d4535bac3abbd57c57b176fc79b168ec2"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-08-zoom.jpg",
+      "width": 1951,
+      "height": 1654,
+      "bytes": 670176,
+      "sha256": "13f194598b883eb769ac7b879ed92b9940c8654026c4bac920f01e2a87da991e"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-09-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1536801,
+      "sha256": "3f969713cd1438c5c7cb64e0c82618fb3947710909d0fa51bfc403d5e7a49c54"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-10-zoom.jpg",
+      "width": 2435,
+      "height": 2296,
+      "bytes": 1382141,
+      "sha256": "659f4ad51020699e109da0256c122dc199c45c11cc1c1d5d3fa37a688cddc5b0"
+    },
+    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-01-zoom.jpg",
       "width": 1720,
       "height": 2450,
@@ -2724,6 +2752,34 @@
       "height": 2576,
       "bytes": 925734,
       "sha256": "e7c6af1eb0de016cf711cb0791e6b595dd3122c1b4e104b4ebba4d83c647ee91"
+    },
+    {
+      "path": "Images/Cappella-Palatina/cappella-palatina-02-zoom.jpg",
+      "width": 3000,
+      "height": 1999,
+      "bytes": 2657282,
+      "sha256": "57e6efa97a2cbb96c0290d2b60ab7b53479a917f4d636de76a93a6e6290b1745"
+    },
+    {
+      "path": "Images/Cappella-Palatina/cappella-palatina-03-zoom.jpg",
+      "width": 2117,
+      "height": 2392,
+      "bytes": 1200690,
+      "sha256": "7a62f1efe8c56cd278ae4746990f5be70df6035dc71a58de89cc7c695eb89835"
+    },
+    {
+      "path": "Images/Cappella-Palatina/cappella-palatina-04-zoom.jpg",
+      "width": 3000,
+      "height": 2198,
+      "bytes": 2701682,
+      "sha256": "ac32f335607c498bc6ff94d85085c28d0ac872dd65819d8e3dd789778d72d8ec"
+    },
+    {
+      "path": "Images/Cappella-Palatina/cappella-palatina-05-zoom.jpg",
+      "width": 3000,
+      "height": 1639,
+      "bytes": 1624367,
+      "sha256": "f0b20aca9a0da7a56631c8b0a9211f7f67178d716734a30373f30b11ad125967"
     },
     {
       "path": "Images/Cappella-Peruzzi/cappella-peruzzi-02-zoom.jpg",
@@ -6583,34 +6639,6 @@
       "sha256": "39c86dda431cc9cde36b666f031f264dacf512ffce34e9166e7d3933e88066fc"
     },
     {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-08-zoom.jpg",
-      "width": 1784,
-      "height": 2576,
-      "bytes": 1219898,
-      "sha256": "1959c3961534956c82b833515ef3c072c3911b70e61d58a69f78f81321ba77a9"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-09-zoom.jpg",
-      "width": 1763,
-      "height": 2576,
-      "bytes": 1340475,
-      "sha256": "f489a8d3c08113a52363345958f5d94acdc76660f15b3ff0ba6a025cde4b6da7"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-10-zoom.jpg",
-      "width": 1763,
-      "height": 2576,
-      "bytes": 1317079,
-      "sha256": "f48b8a9b33cfaf87b7668a2f73b2915a8c4bcfc84fb9d5f187049401446d4210"
-    },
-    {
-      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-11-zoom.jpg",
-      "width": 1763,
-      "height": 2576,
-      "bytes": 1377200,
-      "sha256": "6a52064bf5fb66e09df8e8cd08c104b9963c78dfd23535ab78bcb397fae09ebc"
-    },
-    {
       "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-12-zoom.jpg",
       "width": 1062,
       "height": 1800,
@@ -6679,6 +6707,34 @@
       "height": 861,
       "bytes": 767345,
       "sha256": "bed1a37ae708de6127e9c19145d348d35199d8d991836149c3c8191cada1f369"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-25-zoom.jpg",
+      "width": 2007,
+      "height": 3000,
+      "bytes": 1855449,
+      "sha256": "a1f19b221afb905aad1a2fceac859d69b5d70db222b825a65c3f42c3b5acaa21"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-26-zoom.jpg",
+      "width": 2068,
+      "height": 3000,
+      "bytes": 1863564,
+      "sha256": "88ac379f149dd647df1d8237cc9377c516ccabe6686fd1dba621cb3e4aa6ca93"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-27-zoom.jpg",
+      "width": 2057,
+      "height": 3000,
+      "bytes": 1810090,
+      "sha256": "d588af9f644f3ffb478ae5831af9543fff4640a7724e04c39e43f77cbf3c49ae"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-28-zoom.jpg",
+      "width": 2052,
+      "height": 3000,
+      "bytes": 1908185,
+      "sha256": "3e1fc9a77db702345ae7001c6fb9e4bf13314d6715fc130d16b1abb6dc9496a2"
     },
     {
       "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-01-zoom.jpg",

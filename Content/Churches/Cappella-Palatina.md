@@ -191,8 +191,8 @@ The Cappella Palatina must be understood not in isolation but as part of a broad
 ### Mantle of Roger II
 
 <figure>
-  <img src="/Images/Cappella-Palatina/cappella-palatina-01.jpg" alt="Mantle of Roger II">
-  <figcaption>Mantle of Roger II, 1133/34 (Norman Sicily, Italy), textiles, patterned samite (kermes dye), gold and silk embroidery, pearls, gold with cellular enamel, rubies, spinels, sapphires, garnets, glass, tablet weave, 146 x 345 cm, Kunsthistorisches Museum, Vienna.</figcaption>
+  <img src="/Images/Cappella-Palatina/cappella-palatina-05.jpg" data-zoom-src="/Images/Cappella-Palatina/cappella-palatina-05-zoom.jpg" alt="Mantle of Roger II">
+  <figcaption>Mantle of Roger II, 1133/34 (Norman Sicily, Italy), textiles, patterned samite (kermes dye), gold and silk embroidery, pearls, gold with cellular enamel, rubies, spinels, sapphires, garnets, glass, tablet weave, 146 x 345 cm, Kunsthistorisches Museum, Vienna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Austria-03366_-_Coronation_Mantle_(32936320465).jpg">Dennis G. Jarvis</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The most celebrated surviving product of this workshop is the Coronation Mantle of Roger II, now in the Imperial Treasury of Vienna, whose embroidered Arabic inscription of 1133–1134 represents a direct parallel to the Kufic inscriptions that appear in the opus sectile work of the Cappella Palatina, confirming that the same trilingual royal program extended across all media of royal artistic production. The existence of this textile workshop, which employed Muslim craftsmen and used Arabic as its official language, attests to the cultural conditions that made the Islamic painted ceiling of the Cappella Palatina possible — namely, the sustained presence of skilled Muslim artisans within the Norman court environment.
@@ -244,8 +244,8 @@ The international framework within which the Cappella Palatina's conservation is
 ### Mosaics of Christ Pantocrator (Dome)
 
 <figure>
-  <img src="/Images/Cappella-Palatina/cappella-palatina-02.jpg" alt="Mosaics of Christ Pantocrator (Dome)">
-  <figcaption>Mosaics of Christ Pantocrator (Dome), 1143, mosaic, Cappella Palatina, Palermo.</figcaption>
+  <img src="/Images/Cappella-Palatina/cappella-palatina-02.jpg" data-zoom-src="/Images/Cappella-Palatina/cappella-palatina-02-zoom.jpg" alt="Mosaics of Christ Pantocrator (Dome)">
+  <figcaption>Mosaics of Christ Pantocrator (Dome), 1143, mosaic, Cappella Palatina, Palermo. Photo: <a href="https://commons.wikimedia.org/wiki/File:1140_wurde_die_Capella_Palatina_in_Palermo_geweiht._19.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The mosaic of the Christ Pantocrator that adorns the dome of the Palatine Chapel in Palermo is one of the most extraordinary medieval mosaic cycles in Europe, a supreme example of the fusion of Byzantine art, Norman culture, and royal patronage. The dome mosaics date back to 1143, the date of the inscription at the base of the dome in which Roger II of Sicily names himself as patron of the building, and are considered the oldest in the entire complex.
@@ -265,8 +265,8 @@ The golden light of the mosaic background transforms the dome into a source of d
 ### Mosaics of Christ Pantocrator (Apse)
 
 <figure>
-  <img src="/Images/Cappella-Palatina/cappella-palatina-03.jpg" alt="Mosaics of Christ Pantocrator (Apse)">
-  <figcaption>Mosaics of Christ Pantocrator (Apse), 1143, mosaic, Cappella Palatina, Palermo.</figcaption>
+  <img src="/Images/Cappella-Palatina/cappella-palatina-03.jpg" data-zoom-src="/Images/Cappella-Palatina/cappella-palatina-03-zoom.jpg" alt="Mosaics of Christ Pantocrator (Apse)">
+  <figcaption>Mosaics of Christ Pantocrator (Apse), 1143, mosaic, Cappella Palatina, Palermo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ita05122_01.jpg">Gorup de Besanez</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The mosaic of the Christ Pantocrator in the apse of the Palatine Chapel in Palermo is the second of three depictions of the Pantocrator found in the chapel—the first being in the dome, the third on the wall behind the throne—and occupies the position of greatest liturgical significance within the building.
@@ -286,8 +286,8 @@ The Madonna in the lower part of the apse dates to a 17th-century restoration, b
 ### Mosaics of Christ Pantocrator with Saints Peter and Paul
 
 <figure>
-  <img src="/Images/Cappella-Palatina/cappella-palatina-04.jpg" alt="Mosaics of Christ Pantocrator with Saints Peter and Paul">
-  <figcaption>Mosaics of Christ Pantocrator with Saints Peter and Paul, after 1143, mosaic, Cappella Palatina, Palermo.</figcaption>
+  <img src="/Images/Cappella-Palatina/cappella-palatina-04.jpg" data-zoom-src="/Images/Cappella-Palatina/cappella-palatina-04-zoom.jpg" alt="Mosaics of Christ Pantocrator with Saints Peter and Paul">
+  <figcaption>Mosaics of Christ Pantocrator with Saints Peter and Paul, after 1143, mosaic, Cappella Palatina, Palermo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Palatina_(24683504517).jpg">Andrea Schaffer</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The mosaic of Christ in Majesty between Saints Peter and Paul is located on the upper wall above the royal throne of Roger II in the Palatine Chapel in Palermo. It is the third Christ Pantocrator in the building—following those in the dome and the apse—and constitutes the most explicit iconographic and political focal point of the chapel’s entire decorative program. The dating of this panel is disputed: the section above the throne is generally attributed to the reign of William II (1166–1189), and thus postdates the consecration of 1140.

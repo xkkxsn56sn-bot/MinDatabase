@@ -135,7 +135,7 @@ The relative chronology of the two surviving chapels is a separate and livelier 
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-08.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-08-zoom.jpg" alt="View of the chapel interior toward the altar: a tall narrow room with a pointed rib vault, frescoed side walls with large areas of loss, and at the end a tall two-light stained-glass window. On the window wall, painted niches hold a friar-bishop above and Saint Clare below on the left, and a fragmentary female saint on the right. On the altar stands the gabled panel of Saint Francis with scenes of his life.">
-  <figcaption>Florence, Santa Croce, Bardi Chapel, view toward the window wall with the altar and the dossal of Saint Francis. Photo: gaspa, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Florence, Santa Croce, Bardi Chapel, view toward the window wall with the altar and the dossal of Saint Francis. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_croce,_cappella_bardi_00.jpg">gaspa</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The chapel itself is a single Gothic bay, tall and narrow, closed by a rib vault and lit from the east by lancet windows above the altar. Figures published at the time of the recent restoration give its height as about twelve metres against a width of little more than four and a depth of about five and a half; these dimensions derive from press materials rather than from a published survey and are recorded here with that caveat. The proportions matter more than the numbers. The room is a vertical shaft of space, and Giotto's response to it — stacking two broad horizontal fields and a lunette on each side wall, so that the narrative reads as a calm architecture of rectangles rising to the pointed crown — is itself an act of design. The painted framing system, with its fictive cosmatesque bands and its continuous moulded cornices, binds the six interior scenes into a single envelope; the restorers of 2022–26, who recovered its logic and re-presented it in a lightened, legible tone, describe the effect as that of a great ciborium erected around the worshipper.
@@ -146,7 +146,7 @@ On the altar stands — or stood, until the restoration required its temporary r
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-10.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-10-zoom.jpg" alt="A tall gabled panel on a gold ground: Saint Francis stands frontally in a brown habit with a knotted cord, blessing and holding a book, his hands and feet marked with the stigmata; two angels fill the gable above him. Around him, twenty small rectangular scenes of his life and miracles are arranged in rows down both sides and across the bottom. Stained-glass windows of the church show behind.">
-  <figcaption>Saint Francis and Twenty Stories from His Life (Bardi dossal), c. 1245–50. Tempera and gold on panel. Florence, Santa Croce, photographed outside the chapel. Photo: Xosema, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Saint Francis and Twenty Stories from His Life (Bardi dossal), c. 1245–50. Tempera and gold on panel. Florence, Santa Croce, photographed outside the chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Florencia_-_Firenze_-_Basilica_de_la_Santa_Cruz_-_Basilica_di_Santa_Croce_-_Pala_Bardi_-_Retablo_de_San_Francisco_-_01.jpg">Xosema</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The dedication of the chapel to Saint Francis himself, rather than to a secondary Franciscan devotion, completes the claim of precedence noted earlier: the Bardi had secured not merely a chapel but the chapel, and the decoration they paid for treats its subject with corresponding gravity.
@@ -159,43 +159,43 @@ The textual foundation of the cycle is Bonaventure<a href="/endnotes.html#fn-bon
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-02.jpg" alt="A lunette fresco divided by a tall building into two groups: at the left the father of Francis, in a yellow robe and holding his son's clothes, is held back by a man, with the citizens of Assisi behind him; at the right the bishop wraps the young Francis, who raises his hands in prayer, in his mantle while clerics look on.">
-  <figcaption>Giotto, Saint Francis Renouncing His Worldly Goods, c. 1325. Fresco, lunette. Florence, Santa Croce, Bardi Chapel, left wall. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giotto, Saint Francis Renouncing His Worldly Goods, c. 1325. Fresco, lunette. Florence, Santa Croce, Bardi Chapel, left wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_Life_of_Saint_Francis_-_2._Renunciation_of_Wordly_Goods_-_WGA09303.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-03.jpg" alt="A lunette fresco: under a classical pediment, the pope sits enthroned at the left among cardinals and hands the Rule to Saint Francis, who kneels before him with his companions behind; standing figures close the scene at both ends. Lost areas in the upper part are filled with a neutral tone.">
-  <figcaption>Giotto, The Approval of the Franciscan Rule, c. 1325: Innocent III in the materials of the 2026 restoration, Honorius III in earlier criticism. Fresco, lunette. Florence, Santa Croce, Bardi Chapel, right wall. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giotto, The Approval of the Franciscan Rule, c. 1325: Innocent III in the materials of the 2026 restoration, Honorius III in earlier criticism. Fresco, lunette. Florence, Santa Croce, Bardi Chapel, right wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_Life_of_Saint_Francis_-_5._Confirmation_of_the_Rule_-_WGA09311.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The middle register turns on presence. At Arles, while Anthony of Padua preaches to the friars assembled in chapter, Francis — absent in the body, hundreds of miles away — appears at the centre of the room with arms extended in the form of the cross, visible to one friar alone. Giotto stages the miracle inside a single boxed interior whose rear wall, it now emerges, originally carried a painted crucifix: the lead-mapping campaign of the recent restoration recovered its ghost beneath the surface, invisible to the naked eye, so that the cruciform saint once appeared against the image of the Crucified himself. Opposite, before the Sultan of Egypt, Francis offers to walk through fire to prove the truth of the Gospel while the Sultan's own priests withdraw from the challenge; the enthroned ruler presides from the centre, caught between the fire the saint is ready to enter and the sages who decline it. The pairing could not be more pointed: the word of Francis among those who believe, and among those who do not.
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-04.jpg" alt="A fresco of a chapter house seen as an open box with three arches: friars in dark habits sit on benches in front, Saint Anthony stands preaching under the left arch, and at the centre Saint Francis appears with his arms spread in the form of a cross.">
-  <figcaption>Giotto, The Apparition of Saint Francis at the Chapter of Arles, c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, left wall. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giotto, The Apparition of Saint Francis at the Chapter of Arles, c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, left wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_Life_of_Saint_Francis_-_3._Apparition_at_Arles_-_WGA09305.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-05.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-05-zoom.jpg" alt="A fresco of a palace hall: the Sultan sits enthroned at the centre on a tall throne, gesturing to the left, where his priests turn away and leave; at the right Saint Francis and a companion stand beside a blazing fire. Lost areas at the edges are filled with a neutral tone.">
-  <figcaption>Giotto, Saint Francis before the Sultan (The Trial by Fire), c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, right wall. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giotto, Saint Francis before the Sultan (The Trial by Fire), c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, right wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto,_cappella_bardi,_la_prova_del_fuoco_1328_450x280_copia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The lowest register is the emotional centre of the chapel and the part of the cycle that posterity has most loved. In the Death and Ascension, the saint's body lies on its bier surrounded by the grieving community: friars kiss the wounded hands and feet, others throw up their arms or press their faces close, a kneeling layman — traditionally identified with the sceptical knight Jerome of Bonaventure's account — probes the wound in the side, and above, almost unnoticed by the mourners, the soul is borne to heaven by angels. Vasari already singled out the weeping friars for praise. Facing it, the Visions of Fra Agostino and of Bishop Guido compress into one field the two supernatural attestations of the death: the dying friar Agostino, far away, suddenly speaks to announce that he will follow Francis, while the bishop of Assisi, absent on pilgrimage, sees the saint appear to him.
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-06.jpg" alt="A long horizontal fresco: the dead Saint Francis lies on a bier, surrounded by friars who bend over him and kiss his hands and feet; clerics in white stand at the left and friars at the right; above, angels carry the soul to heaven. A large loss around the bier is filled with a neutral tone.">
-  <figcaption>Giotto, The Death and Ascension of Saint Francis, c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, left wall. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giotto, The Death and Ascension of Saint Francis, c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, left wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_Life_of_Saint_Francis_-_4._Death_and_Ascension_of_St_Francis_-_WGA09307.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-07.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-07-zoom.jpg" alt="A horizontal fresco in two parts, largely lost at the centre: at the left the dying friar Agostino raises himself on his bed among his brothers; at the right the bishop of Assisi lies asleep in his bed. A group of friars survives in the middle of a large area of neutral fill.">
-  <figcaption>Giotto, The Visions of Fra Agostino and of Bishop Guido of Assisi, c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, right wall. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giotto, The Visions of Fra Agostino and of Bishop Guido of Assisi, c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, right wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_Life_of_Saint_Francis_-_7._Vision_of_the_Ascension_of_St_Francis_-_WGA09315.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ## The Stigmatization above the Entrance
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-01.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-01-zoom.jpg" alt="A large square fresco: on a rocky mountain Saint Francis kneels at the left with both hands raised toward a crucified seraph with six red wings flying above at the upper centre; a small church with a rose window stands at the right, and a tree grows on the rock at the upper left.">
-  <figcaption>Giotto, The Stigmatization of Saint Francis, c. 1325. Fresco. Florence, Santa Croce, transept wall above the entrance arch of the Bardi Chapel. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giotto, The Stigmatization of Saint Francis, c. 1325. Fresco. Florence, Santa Croce, transept wall above the entrance arch of the Bardi Chapel. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto._Stigmatization_of_Saint_Francis._Bardi_Chapel.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The seventh scene stands apart, and its apartness is the point. On the transept wall above the chapel's entrance arch, facing outward into the church, Giotto painted the Stigmatization of Saint Francis on La Verna: a field of roughly four metres square in which the kneeling saint, alone on the mountain, receives the wounds of Christ from the crucified seraph that plunges toward him on a diagonal of light. In the spandrels beside the arch appear two busts traditionally identified as Adam and Eve, the first parents whose fall the new *alter Christus* answers. The placement converts the scene into a frontispiece. Before entering the room where the saint's earthly life unfolds in historical time, the visitor is shown the one event that lifts that life out of history: the miracle, dated by the sources to 1224, two years before his death, in which Francis was conformed bodily to the Crucified. Bonaventure, in the *Legenda maior*, made the seal of the stigmata the keystone of his whole interpretation of Francis, and the chapel's designers made it the keystone of the architecture of images — literally overhead as one passes beneath.
@@ -208,7 +208,7 @@ Seen from the crossing today, the ensemble reads as its designers intended: the 
 
 <figure>
   <img src="/Images/Cappella-Bardi/cappella-bardi-09.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-09-zoom.jpg" alt="The transept wall above the entrance arch of the chapel, seen from below: a framed fresco of Saint Francis receiving the stigmata, with the seraph above and a church at the right, between painted cosmatesque bands; below, the top of the pointed arch with roundels holding busts in the spandrels; above, a two-light stained-glass window with standing saints.">
-  <figcaption>Florence, Santa Croce, the transept wall above the entrance to the Bardi Chapel, with the Stigmatization and the busts in the spandrels of the arch. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/2.5/deed.en">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Florence, Santa Croce, the transept wall above the entrance to the Bardi Chapel, with the Stigmatization and the busts in the spandrels of the arch. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_bardi_10.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/deed.en">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ## Rethinking Assisi: The Mature Giotto and the Franciscan Narrative
