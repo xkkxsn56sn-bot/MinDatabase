@@ -8648,11 +8648,25 @@
       "sha256": "d88d7444d0581f4d6cb49d5860f0cc01eee0facdd590fdbe8b42e3f399e09fc1"
     },
     {
+      "path": "Images/Maestro-Galliano/maestro-galliano-03-zoom.jpg",
+      "width": 1999,
+      "height": 3000,
+      "bytes": 1158424,
+      "sha256": "17511d7a192899464144f1615089ca0185061fcf5ae31267a30096e45dabd0d8"
+    },
+    {
       "path": "Images/Maestro-Galliano/maestro-galliano-05-zoom.jpg",
       "width": 3000,
       "height": 2000,
       "bytes": 1595489,
       "sha256": "c5dbf76e2452d67a7e4f906b24fe34ae2f1b23a1014b100756b946299bbde9a2"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-06-zoom.jpg",
+      "width": 2459,
+      "height": 2425,
+      "bytes": 1091595,
+      "sha256": "4e4a710ac58a758d750625854b345e7d3f190e652a24b8cdb1c79f91d048f3f8"
     },
     {
       "path": "Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg",
@@ -10991,6 +11005,13 @@
       "height": 3000,
       "bytes": 799925,
       "sha256": "20e756a86e896b2c7d35613d22926551ea285be9386f216a21e050745976ffef"
+    },
+    {
+      "path": "Images/Maius/maius-05-zoom.jpg",
+      "width": 1576,
+      "height": 2112,
+      "bytes": 528939,
+      "sha256": "50567f7b556a149779d7f2b67be720b8e36cc41df79bcf1bba9a3cbbdc7311cb"
     },
     {
       "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-01-zoom.jpg",

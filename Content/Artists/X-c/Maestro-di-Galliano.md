@@ -174,8 +174,8 @@ As with the painter's birth and family, no documents record the date or circumst
 ### The Theophany (Christ in Majesty)
 
 <figure>
-  <img src="/Images/Maestro-Galliano/maestro-galliano-01.jpg" alt="Theophany (Christ in Majesty)">
-  <figcaption>Theophany (Christ in Majesty), 1000-07, fresco, Basilica of San Vincenzo, Galliano, Cantù.</figcaption>
+  <img src="/Images/Maestro-Galliano/maestro-galliano-06.jpg" data-zoom-src="/Images/Maestro-Galliano/maestro-galliano-06-zoom.jpg" alt="Theophany (Christ in Majesty)">
+  <figcaption>Theophany (Christ in Majesty), 1000-07, fresco, Basilica of San Vincenzo, Galliano, Cantù. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abside_della_Basilica_di_San_Vincenzo_-_Cant%C3%B9.jpg">Capricornis crispus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the center of the apse semicircle, a *Maiestas Domini* unfolds in commanding fashion: Christ stands frontally within a polychrome mandorla, clothed in imperial robes, his right arm raised in address and his left hand bearing an open book. Converging toward him at diminished scale, the prophets Jeremiah and Ezekiel prostrate themselves in reverence, while behind them the archangels Gabriel and Michael preside over processions of martyr saints bearing crosses and crowns. The fresco's right portion has been almost entirely lost, along with the Savior's face and much of the book's text — details recoverable today only through nineteenth-century watercolor documentation.
@@ -188,7 +188,7 @@ Stylistically, the cycle stands among the finest achievements of Romanesque monu
 
 <figure>
   <img src="/Images/Maestro-Galliano/maestro-galliano-02.jpg" alt="The Torture of Saint Vincent with Molten Lead">
-  <figcaption>The Torture of Saint Vincent with Molten Lead, 1000-07, fresco, Basilica of San Vincenzo, Galliano, Cantù.</figcaption>
+  <figcaption>The Torture of Saint Vincent with Molten Lead, 1000-07, fresco, Basilica of San Vincenzo, Galliano, Cantù. Image: <a href="https://commons.wikimedia.org/wiki/File:11th_century_unknown_painters_-_The_Martyrdom_of_St_Vincent_-_WGA19742.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The scene depicting the torture of Saint Vincent with molten lead occupies the entire section between the north and east windows. The composition is dominated by the saint’s recumbent body, with his feet together and arms outstretched, in a typological allusion to the Crucifixion of Christ. Surrounding him are several torturers intent on inflicting his martyrdom, working to hold the protagonist still and to heat a vessel containing molten lead, which is then poured over his body; in the upper right, there was originally a group of Christians, now recognizable as a single figure extending his arms toward the saint. The scene is set within a well-constructed setting, featuring rocks and civil architecture in the background, while an explanatory inscription appears on the frame below.
@@ -198,8 +198,8 @@ The narrative nature of the theme allowed the artists working on this entire ser
 ### Ariberto of Intimiano presents the model of the basilica
 
 <figure>
-  <img src="/Images/Maestro-Galliano/maestro-galliano-03.jpg" alt="Ariberto of Intimiano presents the model of the basilica">
-  <figcaption>Ariberto of Intimiano presents the model of the basilica, 1000-07, fresco, Basilica of San Vincenzo, Galliano, Cantù.</figcaption>
+  <img src="/Images/Maestro-Galliano/maestro-galliano-03.jpg" data-zoom-src="/Images/Maestro-Galliano/maestro-galliano-03-zoom.jpg" alt="Ariberto of Intimiano presents the model of the basilica">
+  <figcaption>Ariberto of Intimiano presents the model of the basilica, 1000-07, fresco, Basilica of San Vincenzo, Galliano, Cantù. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ariberto_da_Intimiano_offre_il_modello_della_chiesa_di_San_Vincenzo_in_Galliano_02.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The southernmost section of the fresco cycle, executed no later than 1007 alongside the rest of the program, portrays Ariberto da Intimiano, the basilica's patron. Originally identified by inscriptions that have since disappeared, he stands in three-quarter profile dressed in the canonical vestments of a subdeacon — long white robes, an ochre upper vestment, and red shoes — turning toward the enthroned Christ in Majesty within the apse semicircle and presenting a model of the building he commissioned.
