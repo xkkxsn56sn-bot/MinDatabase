@@ -72,6 +72,28 @@ html[data-theme="dark"] body {
   color: var(--text-main-dark);
 }
 
+/* Sfondo pergamena. Va su html, dove il tema mette il colore di fondo: body ha
+   8px di margine e un'immagine solo li' lascerebbe una cornice liscia. body
+   diventa trasparente per non coprirla (il colore sotto e' lo stesso). */
+html[data-theme="light"] {
+  background-image: url("/assets/images/bg/parchment-01.png");
+  background-repeat: repeat;
+  background-size: 480px 480px;
+}
+
+html[data-theme="dark"] {
+  background-image:
+    linear-gradient(rgba(17, 17, 17, 0.72), rgba(17, 17, 17, 0.72)),
+    url("/assets/images/bg/parchment-01.png");
+  background-repeat: repeat;
+  background-size: 480px 480px;
+}
+
+html[data-theme] body {
+  background-color: transparent;
+  background-image: none;
+}
+
 /* Optional but recommended so the content area follows the theme too */
 .entry {
   background-color: transparent;

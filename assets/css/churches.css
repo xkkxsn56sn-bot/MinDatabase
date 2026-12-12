@@ -31,6 +31,7 @@ html[data-theme="dark"] {
 body {
   margin: 0;
   background:
+    url("/assets/images/bg/parchment-01.png") 0 0 / 480px 480px repeat,
     radial-gradient(
       circle at 12% 6%,
       rgba(156, 106, 63, 0.14),
@@ -42,6 +43,26 @@ body {
   font-family: "Cormorant Garamond", "Noto Serif", Georgia, serif;
   font-size: clamp(1.02rem, 0.2vw + 0.98rem, 1.1rem);
   line-height: 1.62;
+}
+
+html[data-theme="dark"] body {
+  background:
+    linear-gradient(rgba(17, 17, 17, 0.72), rgba(17, 17, 17, 0.72)),
+    url("/assets/images/bg/parchment-01.png") 0 0 / 480px 480px repeat,
+    radial-gradient(
+      circle at 12% 6%,
+      rgba(156, 106, 63, 0.14),
+      transparent 36%
+    ),
+    radial-gradient(circle at 88% 12%, rgba(106, 47, 31, 0.1), transparent 34%),
+    linear-gradient(180deg, var(--bg) 0%, var(--panel-soft) 100%);
+}
+
+@media print {
+  body,
+  html[data-theme="dark"] body {
+    background-image: none;
+  }
 }
 
 .churches-page {

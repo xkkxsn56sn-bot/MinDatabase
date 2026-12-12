@@ -34,6 +34,7 @@
         color: var(--folio-ink);
         font-family: "Cormorant Garamond", Georgia, serif;
         background:
+          url("/assets/images/bg/parchment-01.png") 0 0 / 480px 480px repeat,
           radial-gradient(
             circle at 12% 8%,
             rgba(161, 121, 73, 0.2),
@@ -54,6 +55,7 @@
 
       body[data-theme="museum"] {
         background:
+          url("/assets/images/bg/parchment-01.png") 0 0 / 480px 480px repeat,
           radial-gradient(
             circle at 14% 8%,
             rgba(122, 164, 178, 0.18),
@@ -414,6 +416,13 @@
         .scholar-entry p:not(.dates):first-of-type::first-letter {
           font-size: 2.05rem;
           margin-right: 0.3rem;
+        }
+      }
+
+      @media print {
+        body,
+        body[data-theme="museum"] {
+          background-image: none;
         }
       }
     </style>

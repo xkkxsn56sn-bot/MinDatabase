@@ -31,11 +31,13 @@
 
       body {
         font-family: "Georgia", "Times New Roman", serif;
-        background: linear-gradient(
-          135deg,
-          var(--parchment) 0%,
-          var(--dark-parchment) 100%
-        );
+        background:
+          url("/assets/images/bg/parchment-01.png") 0 0 / 480px 480px repeat,
+          linear-gradient(
+            135deg,
+            var(--parchment) 0%,
+            var(--dark-parchment) 100%
+          );
         color: var(--text);
         line-height: 1.6;
         min-height: 100vh;
@@ -716,6 +718,12 @@
         .gallery-grid {
           grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
           gap: 1rem;
+        }
+      }
+
+      @media print {
+        body {
+          background-image: none;
         }
       }
     </style>

@@ -20,6 +20,9 @@ body {
     "Cormorant Garamond", "Noto Serif", Georgia, "Times New Roman", serif;
   font-size: clamp(1.03rem, 0.18vw + 0.98rem, 1.13rem);
   background: var(--parchment);
+  background-image: url("/assets/images/bg/parchment-01.png");
+  background-repeat: repeat;
+  background-size: 480px 480px;
   color: var(--text);
   line-height: 1.66;
   margin: 0;
@@ -225,5 +228,11 @@ a:hover {
 
   .newsletter-form button {
     width: 100%;
+  }
+}
+
+@media print {
+  body {
+    background-image: none;
   }
 }
