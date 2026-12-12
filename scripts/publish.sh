@@ -445,10 +445,10 @@ import hashlib, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 before, site, dry = sys.argv[1], sys.argv[2], sys.argv[3] == "1"
 root = Path("_site")
-changed = subprocess.run(["git", "diff", "--name-only", f"{before}..HEAD"],
+changed = subprocess.run(["git", "-c", "core.quotepath=false", "diff", "--name-only", f"{before}..HEAD"],
                          capture_output=True, text=True, check=True).stdout.split("\n")
 if dry:  # in prova contano anche le modifiche non committate
-    changed += subprocess.run(["git", "diff", "--name-only", "HEAD"],
+    changed += subprocess.run(["git", "-c", "core.quotepath=false", "diff", "--name-only", "HEAD"],
                               capture_output=True, text=True, check=True).stdout.split("\n")
 PERMALINK = re.compile(r"^permalink:\s*[\"']?([^\"'\s]+)", re.M)
 def target(src):
