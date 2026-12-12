@@ -7115,6 +7115,20 @@
       "sha256": "b342cc03ba32ee5e204f415e75e2eb5feb4e91fc3507e9228ab1319a9c95ff9f"
     },
     {
+      "path": "Images/Lippo-Memmi/lippo-memmi-24-zoom.jpg",
+      "width": 1643,
+      "height": 1739,
+      "bytes": 573060,
+      "sha256": "51c49b4fb08b7fe4810602b2e11f6aba6c7641ec13cf062dc006410b0bb5af07"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-25-zoom.jpg",
+      "width": 1752,
+      "height": 1739,
+      "bytes": 577587,
+      "sha256": "254d58220e7e9c1d8d4175f531eda6f89efc48779eb8497ae05b3038c5d8d505"
+    },
+    {
       "path": "Images/Lippo-Memmi/lippo-memmi-26-zoom.jpg",
       "width": 769,
       "height": 857,
@@ -7178,13 +7192,6 @@
       "sha256": "4e75e9a5cf4668de6cbdda37de77a0811c78442d40e4a41f971fa1dd2d7be7bf"
     },
     {
-      "path": "Images/Lippo-Memmi/lippo-memmi-36-zoom.jpg",
-      "width": 1151,
-      "height": 2576,
-      "bytes": 891410,
-      "sha256": "8f9448d3e64ef2dbb066a9f2e859fcc9f31ae04929f7b62f5be627a5ad7ea717"
-    },
-    {
       "path": "Images/Lippo-Memmi/lippo-memmi-37-zoom.jpg",
       "width": 716,
       "height": 1500,
@@ -7204,20 +7211,6 @@
       "height": 2220,
       "bytes": 521641,
       "sha256": "09fa1407b98c8820496bcec77af329ea84ca9f8935d29b484babd53c1c201476"
-    },
-    {
-      "path": "Images/Lippo-Memmi/lippo-memmi-40-zoom.jpg",
-      "width": 1174,
-      "height": 2576,
-      "bytes": 1315117,
-      "sha256": "0e1a1e96c902d804c2246c2f1b1fe0546a45b44d07dc7a235440cce2d1dbedc6"
-    },
-    {
-      "path": "Images/Lippo-Memmi/lippo-memmi-41-zoom.jpg",
-      "width": 789,
-      "height": 1818,
-      "bytes": 220423,
-      "sha256": "c0416af3f9913307cd7bdb27d4997fee7f98d15f887b7e4ea6995851950f7a73"
     },
     {
       "path": "Images/Lippo-Memmi/lippo-memmi-42-zoom.jpg",
@@ -7274,13 +7267,6 @@
       "height": 3000,
       "bytes": 2164191,
       "sha256": "f726e10b5b3ff6600745b82c69c7d1637d28c18f71cf0a38854c7c101dc64f7c"
-    },
-    {
-      "path": "Images/Lippo-Memmi/lippo-memmi-51-zoom.jpg",
-      "width": 3000,
-      "height": 2306,
-      "bytes": 3223072,
-      "sha256": "41edcaf8e13e71cbb894c88e167d8348d566eef7135596a36e8fa9bfde45dbd5"
     },
     {
       "path": "Images/Lippo-Memmi/lippo-memmi-52-zoom.jpg",
@@ -7463,6 +7449,20 @@
       "height": 2720,
       "bytes": 1436677,
       "sha256": "121a3c3b7d0bd0e30bb3c8843b7bf391d41ca4db1c1591d56f833857723741dd"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-83-zoom.jpg",
+      "width": 1373,
+      "height": 3000,
+      "bytes": 1295395,
+      "sha256": "70d72e75c0007e4d2b0b083b3476e5df0032de97dbd93eaca81b7777876b70a3"
+    },
+    {
+      "path": "Images/Lippo-Memmi/lippo-memmi-84-zoom.jpg",
+      "width": 3000,
+      "height": 2271,
+      "bytes": 1875349,
+      "sha256": "4309d58d04ea0b9a0482dff821ad7bae20014eef1a0398f7719712a5366f302c"
     },
     {
       "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-06-zoom.jpg",
@@ -9675,6 +9675,27 @@
       "height": 1634,
       "bytes": 664485,
       "sha256": "996149643d03089c5cb091fc62c2e3a50cf9346fbedbbd8fd37c0f6cfd654e7d"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-01-zoom.jpg",
+      "width": 3000,
+      "height": 2681,
+      "bytes": 1797160,
+      "sha256": "9f60fe34a2217b8bde5f32aa8b74409d792a7f1683a26ba4ad9982d3fb03ca66"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-02-zoom.jpg",
+      "width": 1837,
+      "height": 1566,
+      "bytes": 544726,
+      "sha256": "3c6007b6cad5a2e4d5145a5cddfeecdaf7353d7deba79eb0f14bad25f1c51f64"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-04-zoom.jpg",
+      "width": 1516,
+      "height": 2271,
+      "bytes": 655082,
+      "sha256": "bed5ec7ddeec4b8c3362b3c8b435625dc6694fa836c6d6d8581c52bd40b960be"
     },
     {
       "path": "Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-02-zoom.jpg",
