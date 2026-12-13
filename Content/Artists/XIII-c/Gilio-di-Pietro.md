@@ -123,7 +123,7 @@ At the head of this series stands a small panel by a painter known only from the
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-02.jpg" data-zoom-src="/Images/Gilio-di-Pietro/gilio-di-pietro-02-zoom.jpg" alt="A tall wooden board. The upper part is painted: on the left, on a red ground, an inscription in pale Gothic capitals; on the right, on a black ground within a red frame, a monk in a white habit with a hood, tonsured, sits on a red chair and holds up an open book with writing, beside a red lectern. A parchment strap with iron nails runs across the board below the painting and another, shorter, across the inscription. The lower half of the board is bare brown wood.">
-  <figcaption>Gilio di Pietro, cover of the Biccherna register with the camarlengo don Ugo, monk of San Galgano, July–December 1258, tempera on panel, 35 × 24 cm. Siena, Archivio di Stato, Tavolette di Biccherna, no. 1. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Gilio di Pietro, cover of the Biccherna register with the camarlengo don Ugo, monk of San Galgano, July–December 1258, tempera on panel, 35 × 24 cm. Siena, Archivio di Stato, Tavolette di Biccherna, no. 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_01,_gilio_di_pietro,_don_ugo_monaco_di_s._galgano_camarlingo,_lug-dic_1258,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cover is a board of wood about 35 cm high and 24 cm wide. Only its upper part is painted. The lower half is bare wood, and a strap of parchment fixed with iron nails runs across the board below the painting; a second, shorter strap crosses the inscription. These are the remains of the fastenings that held the register closed.
@@ -146,7 +146,7 @@ This combination of a single figure, a large inscription and a bare lower board 
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-03.jpg" data-zoom-src="/Images/Gilio-di-Pietro/gilio-di-pietro-03-zoom.jpg" alt="The painted upper part of the board seen close up. On the left, on red, lines of Gothic capitals in pale paint, crossed by a parchment strap with nails; on the right, the seated monk in white holding up an open book with a few lines of writing, on a black ground, beside a red lectern.">
-  <figcaption>Gilio di Pietro, cover of the Biccherna register, 1258, detail of the inscription and of the camarlengo don Ugo. Siena, Archivio di Stato, Tavolette di Biccherna, no. 1. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Gilio di Pietro, cover of the Biccherna register, 1258, detail of the inscription and of the camarlengo don Ugo. Siena, Archivio di Stato, Tavolette di Biccherna, no. 1. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_01,_gilio_di_pietro,_don_ugo_monaco_di_s._galgano_camarlingo,_lug-dic_1258,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The inscription identifies the register, not the painter or the camarlengo. It begins along the top of the board with LIBER CAMERARII, "the book of the camarlengo", and continues in the left field with the name of the podestà and the semester.
@@ -169,7 +169,7 @@ The book that don Ugo holds carries a second, smaller inscription, written as if
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-06.jpg" data-zoom-src="/Images/Gilio-di-Pietro/gilio-di-pietro-06-zoom.jpg" alt="The roofless nave of a great Gothic church seen from the entrance, with tall pointed arches on clustered piers of grey stone and red brick on both sides, a gravel floor, and at the far end a wall with a round window and two rows of three narrow pointed windows, open to a cloudy sky.">
-  <figcaption>The nave of the abbey church of San Galgano, begun c. 1224. Chiusdino (Siena). Photo: Spike, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The nave of the abbey church of San Galgano, begun c. 1224. Chiusdino (Siena). Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Galgano_Abbey_interior_03.jpg">Spike</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Don Ugo was a monk of San Galgano, a Cistercian abbey in the valley of the Merse, some thirty kilometres south-west of Siena. The abbey grew from the hermitage of Galgano Guidotti, a knight who renounced arms and died there in 1181. The Cistercians settled near his chapel early in the thirteenth century.
@@ -192,7 +192,7 @@ Nothing connects Gilio himself with San Galgano. He was paid by the Biccherna, o
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-04.jpg" data-zoom-src="/Images/Gilio-di-Pietro/gilio-di-pietro-04-zoom.jpg" alt="A tall wooden board with its upper part painted. On the left, on a cream ground, an inscription in black Gothic capitals. On the right, in an arched niche with a dark blue ground, a monk in a white hooded habit leans over a large brown table and spreads white coins across it with his right hand, holding a small object in his left. Below the table is a green ground; the lower half of the board is bare wood.">
-  <figcaption>Attributed to Guido da Siena, cover of the Biccherna register with the camarlengo don Bartolomeo, monk of San Galgano, January–June 1276, tempera on panel. Siena, Archivio di Stato, Tavolette di Biccherna, no. 6. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Attributed to Guido da Siena, cover of the Biccherna register with the camarlengo don Bartolomeo, monk of San Galgano, January–June 1276, tempera on panel. Siena, Archivio di Stato, Tavolette di Biccherna, no. 6. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_06,_guido_da_siena,_don_bartolomeo_monaco_di_san_galgano_camarlingo,_gen-giu_1276,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The covers that followed Gilio's kept its formula and changed its details. A cover of 1276, attributed to Guido da Siena, shows how far the type had moved in less than twenty years.
@@ -214,8 +214,8 @@ Seen in this sequence, Gilio's panel is a beginning. It is plainer than what fol
 ## The Master of Saints Cosmas and Damian
 
 <figure>
-  <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-05.jpg" alt="A worn panel with much of its paint lost, showing the Virgin half-length, her head inclined to the left, in a dark blue mantle with a gold-edged border over her brow, holding the Child on her left arm as he feeds at her breast. Her face is olive-green with large eyes and a small mouth. In the lower right corner a small standing female saint in red. The gold ground is largely abraded.">
-  <figcaption>Master of Saints Cosmas and Damian, Madonna and Child (Madonna del latte), 1250s–1260s according to the catalogue Cimabue a Pisa (c. 1270–1274 according to the Fondazione Zeri), tempera and gold on panel. Pisa, new church of Santi Cosma e Damiano, from the destroyed church of the same name. Image: public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-05.jpg" data-zoom-src="/Images/Gilio-di-Pietro/gilio-di-pietro-05-zoom.jpg" alt="A worn panel with much of its paint lost, showing the Virgin half-length, her head inclined to the left, in a dark blue mantle with a gold-edged border over her brow, holding the Child on her left arm as he feeds at her breast. Her face is olive-green with large eyes and a small mouth. In the lower right corner a small standing female saint in red. The gold ground is largely abraded.">
+  <figcaption>Master of Saints Cosmas and Damian, Madonna and Child (Madonna del latte), 1250s–1260s according to the catalogue Cimabue a Pisa (c. 1270–1274 according to the Fondazione Zeri), tempera and gold on panel. Pisa, new church of Santi Cosma e Damiano, from the destroyed church of the same name. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_Santi-Cosma-e-Damiano_Madonna_eponima.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 In 1949 [Edward B. Garrison](/scholars.html#garrison-edward) gathered a small group of Madonnas painted in the manner of Giunta Pisano and gave their author a conventional name, the Master of Saints Cosmas and Damian, from the panel in the Pisan church of that dedication. He gave him as his own the Pisan panel and the Madonna dei Mantellini in the church of San Niccolò al Carmine in Siena, and placed in the same group Madonnas in Pisa, in Palermo and in the Fogg Art Museum at Cambridge, Massachusetts.
@@ -238,7 +238,7 @@ This entry therefore treats the works of the Master of Saints Cosmas and Damian 
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-07.jpg" alt="A painted cross on a black background. Christ hangs dead, his head with a gold halo bowed on his right shoulder, his body curved strongly to the left, with a patterned loincloth. The arms of the cross end in panels with the half-length mourning Virgin on the left and Saint John on the right; a panel with an inscription is at the top. The field behind Christ's body is filled with a diamond lattice pattern.">
-  <figcaption>Giunta Pisano, crucifix, 1250–1254, tempera and gold on panel. Bologna, basilica of San Domenico. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giunta Pisano, crucifix, 1250–1254, tempera and gold on panel. Bologna, basilica of San Domenico. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano_-_Crucifix_-_WGA09627.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The comparison with Giunta Pisano is part of the Bellosi hypothesis, not of the documents. It is nonetheless useful for placing Gilio's generation. In the decades around 1250, the most influential painter in Tuscany was Giunta, the Pisan master of the painted crucifix.
