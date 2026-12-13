@@ -212,7 +212,7 @@ No other work can be given to him on the evidence of the literature. The painter
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-03.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-03-zoom.jpg" alt="The end wall of a transept with Baroque gilded stucco. In the upper half, inside a stucco frame, a fresco of a tree with Christ crucified at the foot of a green trunk and many round scenes on white scroll-bands that run diagonally from the trunk; at the right of this field a damaged fresco of a horseman. A marble prophet with a tablet sits at the left of the frame. Below a cornice, the lower part of the same tree with branches, round scenes and a row of standing saints in brown habits and a figure in red, and a white plaque with an inscription at the centre. At the right a large wooden vestibule with a fanlight and bronze statues covers part of the wall.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, c. 1347, fresco. Bergamo, Santa Maria Maggiore, end wall of the right transept. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, c. 1347, fresco. Bergamo, Santa Maria Maggiore, end wall of the right transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_giottesco,_albero_della_vita,_1347,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Tree of Life fills the end wall of the right transept of Santa Maria Maggiore. The regional catalogue gives its dimensions as about 360 by 690 centimetres. It is painted in fresco, with finishing passages a secco, most of which are now lost.
@@ -235,7 +235,7 @@ The wall shows, in one view, the whole history of the painting: the fourteenth-c
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-04.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-04-zoom.jpg" alt="The lower part of the fresco below a gilded meander cornice. A green trunk rises at the centre and divides into branches with round scenes: at the left an Annunciation in a double Gothic shrine and a Nativity with a golden manger and shepherds; at the right a Circumcision and an enthroned Virgin with a Magus. On a sandy ground stand, from left, a nun praying, a friar raising a scroll, a hooded figure in brown, Saint Bonaventure kneeling with a book and scroll beside a red cardinal's hat, a small kneeling man in red, a young saint in red and green, and two friars raising scrolls. At the centre below, a white plaque with fourteen lines of capitals.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the lower field, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the lower field, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_giottesco,_albero_della_vita,_1347,_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lower field shows the roots of the tree and the first branches. The trunk rises at the centre from a sandy ground broken by low cut stumps, and divides into branches that climb towards the upper field.
@@ -258,7 +258,7 @@ The field is damaged by losses and stains, and by nails driven into the plaster,
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-05.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-05-zoom.jpg" alt="Three standing haloed figures on a grey-green ground above a sandy strip. At the left a nun in a dark habit and white wimple, hands joined, looking up with an anguished face. In the centre Saint Francis, tonsured, in a brown habit with a cord, raising in his right hand an unrolled scroll inscribed in Gothic letters EGO STIGMATA DNI YHU IN CORPORE MEO PORTO, his mouth open. At the right a figure wrapped in a brown-red mantle drawn over the head, one hand at the breast, looking upwards. A gilded candlestick crosses the foot of the image.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, Saint Clare, Saint Francis and the Virgin, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: Fabrizio Garrisi, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, Saint Clare, Saint Francis and the Virgin, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:L%27albero_della_vita,_XIV_sec.,_particolare,_Santa_Maria_Maggiore_Bergamo_-FG1.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The three figures at the left of the lower field stand on the sandy ground at the foot of the tree. Each has a gilded halo, now worn, and each looks upwards towards the trunk.
@@ -281,7 +281,7 @@ A gilded candlestick of the modern altar furniture crosses the foot of the image
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-06.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-06-zoom.jpg" alt="A tonsured friar with a gilded halo, in a brown habit, holds a red book against his body and raises with his right hand a large pale scroll, its upper edge inscribed in Gothic letters IESUM CRISTUM PREDICAMUS CRUCIFIXUM. Behind him the green trunk of the tree divides into branches; at the upper left a round scene of the Nativity with the Virgin and Child, a golden manger and shepherds; at the upper right a round scene of the Circumcision. At the right of the friar a broad red cardinal's hat lies on the ground. The plaster is stained and worn, with nails in it.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, Saint Bonaventure, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: Richard Mortel, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, Saint Bonaventure, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Basilica_of_Santa_Maria_Maggiore,_12th-14th_centuries,_Bergamo_(37).jpg">Richard Mortel</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Saint Bonaventure kneels at the centre of the lower field, at the foot of the trunk. He is the author of the text the fresco illustrates, and he is placed where the tree grows from the ground, as if the image grew from his book.
@@ -304,7 +304,7 @@ The scroll and the book together state the programme of the fresco: Bonaventure 
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-07.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-07-zoom.jpg" alt="At the lower left a small kneeling man in a long red gown lined with white and a red hood, hands joined, in profile. Beside him a young saint with curly hair and a gilded halo, in a green tunic and a red-orange mantle, his hands clasped at his waist, looking up. At the right two tonsured friars with gilded haloes in brown habits, each raising a pale scroll above his head; the outer scroll is inscribed in Gothic letters VESTIGIA EIUS SECUTUS EST PES MEUS. At the upper left, part of a round scene with a priest holding a child.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the donor, Saint John the Evangelist and two Franciscan saints, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: Fabrizio Garrisi, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the donor, Saint John the Evangelist and two Franciscan saints, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:L%27albero_della_vita,_XIV_sec.,_particolare,_Santa_Maria_Maggiore_Bergamo_-FG3.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The right half of the lower field holds the donor, Saint John the Evangelist and two saints of the Franciscan order. They answer the group of Clare, Francis and the Virgin on the other side of the trunk.
@@ -327,7 +327,7 @@ The juxtaposition of the small donor and the large saints states the hierarchy o
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-08.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-08-zoom.jpg" alt="A round scene on a blue ground set on a green branch. At the left, an old priest with a white head-cloth and a pink mantle holds the legs of the Child and bends to circumcise him; a bearded man stands behind. The Virgin, haloed, in a dark red mantle, holds the Child, who clings to her face; Joseph, haloed, with white hair, in a yellow mantle, stands at the right. A boy in green kneels below and holds out a basin. Above at the right, part of another round scene with the Virgin seated on a turned wooden chair. At the left, part of a pale scroll; at the top, a branch scroll with red letters.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the Circumcision, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: Fabrizio Garrisi, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>), via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the Circumcision, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:L%27albero_della_vita,_XIV_sec.,_particolare,_Santa_Maria_Maggiore_Bergamo_-FG4.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Circumcision is one of the roundels of the lowest branch at the right of the trunk. It is the best preserved of the scenes of the Infancy and shows the painter's narrative manner at close range.
@@ -350,7 +350,7 @@ The roundel is about 82 centimetres in diameter, a size at which the painter cou
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-09.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-09-zoom.jpg" alt="A pale rectangular painted plaque framed in yellow, ruled with fine lines, with fourteen lines of black classicising capitals beginning VENERABILIS VIR DNVS FRATER BONAVENTVRA and ending DEPINGERE FECIT ANNO A NATIVITATE DNI MCCCXLVII. At its sides, fragments of painted ornament in red, ochre and grey.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the inscription below Saint Bonaventure, probably repainted in the seventeenth century. Bergamo, Santa Maria Maggiore. Photo: Richard Mortel, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the inscription below Saint Bonaventure, probably repainted in the seventeenth century. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Basilica_of_Santa_Maria_Maggiore,_12th-14th_centuries,_Bergamo_(36).jpg">Richard Mortel</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The inscription is painted on a rectangular plaque at the centre of the foot of the fresco, below Saint Bonaventure. It is framed in yellow and ruled with fine guide lines, on which fourteen lines of black capitals are written.
@@ -373,7 +373,7 @@ The plaque is the most legible part of the lower field. It has become, for later
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-10.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-10-zoom.jpg" alt="The upper part of the fresco inside a white and gilded stucco frame. At the centre a green trunk; at its foot Christ crucified, his arms stretched along the lowest branches, his head bowed, with a white loincloth. White scroll-bands with Gothic writing run diagonally from the trunk on both sides, with round scenes between them: several Crucifixions, a Deposition with a ladder, a Lamentation over the dead Christ, and higher up the Virgin and Christ enthroned and crowds of saints and angels. At the right edge, standing and half-length figures with scrolls outside the tree. At the left a carved prophet holds a tablet.">
-  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the upper field, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: Rollroboter, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro dell'Albero della Vita, Tree of Life, the upper field, c. 1347, fresco. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bergano_Santa_Maria_Maggiore_Fresko.JPG">Rollroboter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The upper field is enclosed in the stucco frame of 1661, above the cornice that divides the fresco. It shows the crucified Christ and the branches of the Passion and the glorification.
@@ -414,7 +414,7 @@ The Last Supper is therefore counted among the disputed attributions, not among 
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-11.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-11-zoom.jpg" alt="A tall panel with a gabled top on a black ground. At the centre Christ crucified on a green tree trunk, from which twelve branches with leafy orange borders spread, six on each side, each carrying four round gold-ground scenes. At the top, the Virgin and Christ enthroned above rows of saints and angels in choir stalls; above the cross a pelican in its nest. At the foot, two writing figures with scrolls on each side of the trunk and, along the bottom, small scenes of the creation and fall of Adam and Eve.">
-  <figcaption>Pacino di Bonaguida, Tree of Life, c. 1305–1310, tempera and gold on panel. Florence, Galleria dell'Accademia. Photo: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Pacino di Bonaguida, Tree of Life, c. 1305–1310, tempera and gold on panel. Florence, Galleria dell'Accademia. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_buonaguida,_albero_della_vita,_00.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel of Pacino di Bonaguida in the Galleria dell'Accademia at Florence is the closest surviving parallel to the Bergamo fresco. It was painted about 1305–1310, a generation earlier than the Bergamo fresco.
@@ -437,7 +437,7 @@ Pacino's panel also helps to imagine the lost or damaged parts of the Bergamo tr
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-12.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-12-zoom.jpg" alt="The end wall of a refectory under a wooden roof. At the centre a large fresco of the Tree of Life: Christ crucified on a tree whose scroll-like branches carry round medallions with prophets holding scrolls; at its foot the mourning women and Saint John at the left, a Franciscan embracing the cross, a seated friar writing, and standing saints and a bishop at the right. At the sides, four scenes: Saint Francis receiving the stigmata, a bishop and friars serving at a table, a hermit in a rocky landscape, and a supper with a woman at Christ's feet. Along the bottom, the Last Supper with Christ and the apostles at a long table.">
-  <figcaption>Taddeo Gaddi, Tree of Life with the Last Supper and four scenes, mid-fourteenth century, fresco. Florence, Santa Croce, former refectory. Photo: Armin Kleiner, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Taddeo Gaddi, Tree of Life with the Last Supper and four scenes, mid-fourteenth century, fresco. Florence, Santa Croce, former refectory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Taddeo_Gaddi,_Arbor_vitae,_c1330-40_or_-60,_Santa_Croce_Refectory,_Florence.jpg">Armin Kleiner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Taddeo Gaddi's fresco on the end wall of the refectory of Santa Croce at Florence is the most famous monumental Tree of Life of the fourteenth century. It is close in date to the Bergamo fresco, though the dates proposed for it vary.

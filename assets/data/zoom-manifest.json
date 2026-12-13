@@ -11350,18 +11350,18 @@
       "sha256": "b0d44175f524c7e2a39769c3fde7e1e68694f711a2e32252d804c328e4819ef4"
     },
     {
-      "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-08-zoom.jpg",
-      "width": 1870,
-      "height": 2063,
-      "bytes": 719249,
-      "sha256": "dc0b5f43c097f42824561497992442b67d8c62ef6a5676b9f8361716e747290d"
-    },
-    {
       "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-09-zoom.jpg",
       "width": 1596,
       "height": 535,
       "bytes": 378375,
       "sha256": "4227cd3ca7c26102426553cc319aea7ec19c006b4b2e7ec1486582fb1f9e1ab4"
+    },
+    {
+      "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-10-zoom.jpg",
+      "width": 3000,
+      "height": 2806,
+      "bytes": 1689636,
+      "sha256": "17a9f111b294cc326e489418bcaa0376943cc6af6d174eda4f85856b933957e8"
     },
     {
       "path": "Images/Meo-da-Siena/meo-da-siena-10-zoom.jpg",
@@ -13254,20 +13254,6 @@
       "sha256": "3089360f2ce3643dc2cbab0ef03613e44224f9c9412bf2f10298441df6d83e6e"
     },
     {
-      "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-03-zoom.jpg",
-      "width": 1660,
-      "height": 2576,
-      "bytes": 1425860,
-      "sha256": "12f0e22ef53e077f5958b8d9d0495faceb204199b2a659cedcd402def86624ce"
-    },
-    {
-      "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-04-zoom.jpg",
-      "width": 2461,
-      "height": 2576,
-      "bytes": 1526437,
-      "sha256": "a54a194acf1c6fd159684cfce25fea07a49e21cf1caac14ba212f533958435aa"
-    },
-    {
       "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-05-zoom.jpg",
       "width": 2576,
       "height": 2426,
@@ -13294,6 +13280,20 @@
       "height": 2576,
       "bytes": 1500313,
       "sha256": "525a791cdef6c37cfee25cd5d426e542fd5867cfc28f1f6ea97c48f418f8728a"
+    },
+    {
+      "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-11-zoom.jpg",
+      "width": 2872,
+      "height": 3000,
+      "bytes": 2461276,
+      "sha256": "fac33081ec14bf54e2a542c6147b4c6094ee9f48d6f7a97c37b110140953876c"
+    },
+    {
+      "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-12-zoom.jpg",
+      "width": 1715,
+      "height": 3000,
+      "bytes": 2595959,
+      "sha256": "cc18036422ca94f292e37a9c214bed16583bf9cd41237fd0a2c46ce00b477686"
     },
     {
       "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-56-zoom.jpg",
@@ -13588,34 +13588,6 @@
       "height": 2423,
       "bytes": 1687523,
       "sha256": "e2c1c2674c4e4e0ed5d13f92d027584d89060c98514dea9e2ddb1f1480351f78"
-    },
-    {
-      "path": "Images/Primo-Maestro-della-Beata-Chiara-da-Montefalco/primo-maestro-della-beata-chiara-da-montefalco-01-zoom.jpg",
-      "width": 1243,
-      "height": 1752,
-      "bytes": 470545,
-      "sha256": "32d08b356e7636ef89b747ec4da7bcd1048b2497f0789eab5affef5bb4dd8479"
-    },
-    {
-      "path": "Images/Primo-Maestro-della-Beata-Chiara-da-Montefalco/primo-maestro-della-beata-chiara-da-montefalco-02-zoom.jpg",
-      "width": 1244,
-      "height": 1757,
-      "bytes": 648280,
-      "sha256": "62b64a3911badae2326bc147516d621c6ffc22587850a19798ff096592301e49"
-    },
-    {
-      "path": "Images/Primo-Maestro-della-Beata-Chiara-da-Montefalco/primo-maestro-della-beata-chiara-da-montefalco-04-zoom.jpg",
-      "width": 1243,
-      "height": 1759,
-      "bytes": 505003,
-      "sha256": "fca427c276fad413d6c31053af6cf5d4531d237de72a4cabca2e17449806620e"
-    },
-    {
-      "path": "Images/Primo-Maestro-della-Beata-Chiara-da-Montefalco/primo-maestro-della-beata-chiara-da-montefalco-08-zoom.jpg",
-      "width": 1242,
-      "height": 1757,
-      "bytes": 501243,
-      "sha256": "2e4d352822bdfd4783a18aa2f197aa62f452b2bdf7908c595b26ec932c5fefb3"
     },
     {
       "path": "Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-11-zoom.jpg",
@@ -16432,13 +16404,6 @@
       "sha256": "cb35f159e96966a9fff63f13648775af46bafbcc8b2d7de69c2b924c8fbd1001"
     },
     {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-22-zoom.jpg",
-      "width": 1232,
-      "height": 2576,
-      "bytes": 799226,
-      "sha256": "660d95e5885ac0ebca350431a7f744379f8f7bdf3e0071f3396a7a10d3d315ee"
-    },
-    {
       "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-24-zoom.jpg",
       "width": 2576,
       "height": 1698,
@@ -16472,27 +16437,6 @@
       "height": 2576,
       "bytes": 875908,
       "sha256": "658d035ad180100d6bc26a9bc4bef94a12a6f026beec4cdf91c0164180ced30e"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-31-zoom.jpg",
-      "width": 1459,
-      "height": 2250,
-      "bytes": 792369,
-      "sha256": "7d1a8e5e483c01426400431ce4605435c0f8bf9102dbcaf10c8bb9e35faee99b"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-32-zoom.jpg",
-      "width": 2250,
-      "height": 2134,
-      "bytes": 1318052,
-      "sha256": "11ab60e80edcfacef3dffa9af19e0e362b8e01447e15f4000c96bb1c6e5b8898"
-    },
-    {
-      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-38-zoom.jpg",
-      "width": 1406,
-      "height": 2000,
-      "bytes": 735600,
-      "sha256": "9a0d03aae46a2126b9dc1aedb3ba138f8a8a9dbe1120b8c1dba7cc1dc67d7efd"
     },
     {
       "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-39-zoom.jpg",
@@ -16549,6 +16493,41 @@
       "height": 1312,
       "bytes": 1474269,
       "sha256": "25944f355433c11a38aba732dbd38719f2867c258b2373d7bd2b43971fde0e2b"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-53-zoom.jpg",
+      "width": 1160,
+      "height": 2368,
+      "bytes": 516314,
+      "sha256": "0095e42ffc55ff14156819c00913bd69bc6ab218606cf2887a80b0a04d7ee1c4"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-54-zoom.jpg",
+      "width": 1489,
+      "height": 3000,
+      "bytes": 899615,
+      "sha256": "b6a27732aef4905e374c0ef6b2a57e855d329690d73ba16be0aa4a29ed1b5774"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-55-zoom.jpg",
+      "width": 1147,
+      "height": 2023,
+      "bytes": 761608,
+      "sha256": "e34fff000a32002086886a22048044185e51deb96df3c1740b45c6cdec658721"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-56-zoom.jpg",
+      "width": 1445,
+      "height": 3000,
+      "bytes": 1242346,
+      "sha256": "6f134d6bd338032d079519b39981e76d3f7f3b42df1b93227ad6e7423863f538"
+    },
+    {
+      "path": "Images/Ugolino-di-Nerio/ugolino-di-nerio-57-zoom.jpg",
+      "width": 1663,
+      "height": 1585,
+      "bytes": 522869,
+      "sha256": "8858f37200425d943039e64e9a2e774fe9dbe6b124793f0feae254663947280b"
     },
     {
       "path": "Images/Ugolino-di-Tedice/ugolino-di-tedice-01-zoom.jpg",
