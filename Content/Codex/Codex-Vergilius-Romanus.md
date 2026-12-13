@@ -161,16 +161,13 @@ The study of the miniatures developed with the history of late antique art in th
 
 Debate has centred on three questions: the date of the manuscript, its place of origin and the number of painters. Rosenthal's analysis of the hands and of the iconography, Wright's codicological study and Henig's proposal of a British origin represent three different approaches, and none of them has closed the discussion. The manuscript remains a point of reference for any study of late antique book production.
 
-The digitisation of the manuscript by the Vatican Library has changed the conditions of study. High-resolution images of every page are now available online, allowing the miniatures, the script and the corrections to be examined in detail without handling the fragile original, and most of the images reproduced on this page derive from this campaign through their publication on Wikimedia Commons.
+The digitisation of the manuscript by the Vatican Library has changed the conditions of study. High-resolution images of every page are now available online, allowing the miniatures, the script and the corrections to be examined in detail without handling the fragile original. The two miniatures reproduced on this page are taken instead from the black-and-white collotypes published by Stephan Beissel in 1893.
 
 ## Catalogue Entry
 
 ### Tityrus and Meliboeus (Eclogue I, fol. 1r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f001r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f001r-zoom.jpg" alt="Upper half of a parchment page with an unframed painting. At the left a young shepherd sits under a tree playing a long pipe, with the heads of cattle looking out behind the trunk; in the centre a second shepherd stands with his arm raised, leading a goat; at the right a bushy tree with more animals. Below, lines of text in large capitals, the first in red. A round library stamp is printed in the centre.">
-  <figcaption>First painter, Tityrus and Meliboeus, Eclogue I, Vergilius Romanus, fol. 1r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The first page of the manuscript, as it survives, opens the first *Eclogue*. Above the text, without a frame, a young shepherd sits under a tree and plays a long pipe; a second shepherd stands in front of him, raising his hand as he speaks, and leads a goat by the horn. Behind the trees, cattle look out at the scene. A small inscription above the seated figure names him *Tityrus*.
 
@@ -180,15 +177,15 @@ This is the only miniature by the first painter of the codex. Its figures are dr
 
 The absence of a frame is significant. The picture shares the page with the text and grows out of it, in the manner of illustrations in ancient rolls, rather than standing as an independent panel. Every other surviving miniature of the codex is framed, and the difference marks the distance between the two painters.
 
-The page has suffered. The colours are worn, parts of the drawing have faded, and a round library stamp of the Vatican has been printed in the middle of the scene. The reproduction shown here, taken from a printed source, also exaggerates the warmth of the parchment. The image nevertheless remains the best witness to the classical strand in the manuscript.
+The page has suffered. The colours are worn, parts of the drawing have faded, and a round library stamp of the Vatican has been printed in the middle of the scene. The page nevertheless remains the best witness to the classical strand in the manuscript.
 
 For historians of art, the comparison between this page and the following miniatures is one of the clearest documents of the change in style at the end of antiquity. Within a single book, made at one time for one patron, the classical and the post-classical ways of painting stand side by side.
 
 ### Portrait of Virgil at the Head of Eclogue II (fol. 3v)
 
 <figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f003v.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f003v-zoom.jpg" alt="Parchment page with two lines of brown capitals at the top, then a framed picture on a pink ground: a young man in a white toga sits frontally on a cushioned chair holding a small red book; an orange lectern stands at the left and an orange round box with a lock and ring at the right. Below the frame the words POETA and CORYDON in red, and four lines of brown capitals with POE in red in the margin.">
-  <figcaption>Second painter, Portrait of Virgil, at the head of Eclogue II, Vergilius Romanus, fol. 3v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f003v-alt.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f003v-alt-zoom.jpg" alt="Black-and-white photograph of a manuscript miniature with two lines of capitals above it. Within a double frame a young man in a toga sits frontally on a cushioned chair holding a small book; a lectern stands at the left and a round box with a lock and ring at the right.">
+  <figcaption>Second painter, Portrait of Virgil, at the head of Eclogue II, Vergilius Romanus, fol. 3v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Black-and-white collotype by Danesi, Rome, published by Stephan Beissel, <em>Vaticanische Miniaturen</em> (Freiburg im Breisgau, 1893), pl. II B. Image: <a href="https://archive.org/details/vaticanischemini00beis/page/n74/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
 The first of the three author portraits stands between the end of the first *Eclogue* and the beginning of the second. At the top of the page run the last two lines of the first poem, *et iam summa procul villarum culmina fumant / maioresque cadunt altis de montibus umbrae*, "and now the rooftops of the farms smoke in the distance, and longer shadows fall from the high mountains", the famous evening close of the dialogue between Tityrus and Meliboeus.
@@ -205,10 +202,7 @@ The leaf is one of the best preserved of the manuscript, its colours fresh and i
 
 ### Portrait of Virgil before Eclogue IV (fol. 9r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f009r.jpg" alt="Parchment page with eleven lines of large capitals in brown ink, with speakers' names in red in the margin. Below, a framed rectangular picture: a young man in a white toga sits frontally on a chair holding a small book, with a red round box with a lock and chain at the left and a red lectern at the right, on a pink ground.">
-  <figcaption>Second painter, Portrait of Virgil, at the end of Eclogue III, Vergilius Romanus, fol. 9r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The page carries the last lines of the third *Eclogue*, a singing contest between Damoetas and Menalcas judged by Palaemon, whose names appear in red abbreviations in the left margin: *DAM*, *MEN*, *PAL*. Below the text, in a framed rectangle, the painter placed a portrait of the poet, which introduces the fourth *Eclogue* on the following page.
 
@@ -224,10 +218,7 @@ The page also shows the layout of the text. The verses are written in rustic cap
 
 ### Portrait of Virgil at the Head of Eclogue VI (fol. 14r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f014r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f014r-zoom.jpg" alt="Parchment page with a line of capitals at the top, then a framed picture on an ochre ground: a young man in a white toga sits frontally on a cushioned chair holding a small red book; at the left an orange round box with a silver lock and a chain; at the right an orange lectern on a stand. Below, a line of red capitals and lines of brown capitals.">
-  <figcaption>Second painter, Portrait of Virgil, at the head of Eclogue VI, Vergilius Romanus, fol. 14r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 This is the best preserved and most frequently reproduced of the three author portraits. At the top of the page runs the last line of the fifth *Eclogue*; below it the painter placed the portrait, and under the portrait begins the sixth *Eclogue*, introduced by a line in red capitals: *Faunorum satyrorum et silenorum delectatio*, a short summary of the poem.
 
@@ -243,10 +234,7 @@ The portrait of Virgil on fol. 14r has become one of the emblematic images of th
 
 ### Herding Scene from the Georgics (Georgics III, fol. 44v)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f044v.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f044v-zoom.jpg" alt="Square miniature in a red and gold frame on an ochre ground sprinkled with small plants. At the lower left a laurel-crowned shepherd sits on a pink rock playing a long pipe; at the right a second crowned shepherd stands adjusting his cloak. Between them goats, a leaping black horse, a dog with a collar, sheep and a mare with her foal; at the top a dark conical hut with a hanging flask and a red flower.">
-  <figcaption>Second painter, Herdsmen and their animals, Georgics III, Vergilius Romanus, fol. 44v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The third book of the *Georgics* is devoted to livestock: horses and cattle in the first part, sheep and goats in the second. The miniature on fol. 44v, one of two facing pictures, gathers the animals and their keepers in a single pastoral scene on an ochre ground sprinkled with small plants.
 
@@ -262,10 +250,7 @@ The picture does not illustrate a single passage but evokes the theme of the boo
 
 ### Herdsman, Horses and Fighting Bulls (Georgics III, fol. 45r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f045r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f045r-zoom.jpg" alt="Square miniature in a red and gold frame on an ochre ground with small plants. At the right a laurel-crowned herdsman sits on a pink rock holding a crook and stretching out his hand; at the upper left two horses leap; in the centre a seated dog with a collar and a red flower; at the bottom a red bull and a black bull lock horns; at the lower right a dark conical hut.">
-  <figcaption>Second painter, Herdsman with horses and fighting bulls, Georgics III, Vergilius Romanus, fol. 45r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The second miniature of the *Georgics*, facing the first, shows a single herdsman seated at the right on a pink rock, crowned with laurel and holding a curved crook. He stretches out his open hand towards the animals in front of him: two horses leaping at the upper left and a dog with a collar sitting in the centre.
 
@@ -283,10 +268,7 @@ Together, fols 44v and 45r offer the most complete picture of the second painter
 
 ### Iris Appears to Turnus (Aeneid IX, fol. 74v)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f074v.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f074v-zoom.jpg" alt="Square miniature in a gold frame on a pale ground. At the left an armed warrior with a crested helmet, scale armour, spear and a large purple shield sits under a leafy tree. At the right a winged female figure with a halo flies towards him beneath a rainbow, holding a pink veil and reaching out to him. Above at the left a small building with a gable; below, flowers and a quiver of arrows.">
-  <figcaption>Second painter, Iris appears to Turnus, Aeneid IX, Vergilius Romanus, fol. 74v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 A winged female figure with a halo flies through the air beneath a rainbow, a pink veil streaming from her hand, and reaches out to a warrior who sits under a tree. The warrior wears a crested helmet and scale armour and holds a spear, his large purple shield resting beside him. Flowers grow in the field, and a quiver lies on the ground.
 
@@ -302,10 +284,7 @@ The image of a divine messenger appearing to a seated hero belongs to a long tra
 
 ### The Prizes for the Funeral Games of Anchises (Aeneid V, fol. 76v)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f076v.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f076v-zoom.jpg" alt="Square miniature in a gold frame. Under a purple curtain hung in swags, three identical haloed figures in golden Phrygian helmets and purple mantles sit frontally on thrones, each holding a spear and pointing with the right hand. At the left a round tower and a doorway, and a young man in a short tunic sacrificing a goat. On the pink floor in front lie palm branches and two golden crowns.">
-  <figcaption>Second painter, The prizes for the funeral games of Anchises, with the presiding Trojans and a sacrifice, Aeneid V, Vergilius Romanus, fol. 76v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Three figures sit side by side on thrones with cushions, under a purple curtain hung in swags. They are identical: each wears a golden Phrygian helmet and a purple mantle over a light tunic, each holds a spear, each points with the right hand, and each has a halo. They face the viewer frontally, like images on a coin or in a ceremonial picture.
 
@@ -321,10 +300,7 @@ The haloed figures in Phrygian helmets, the Trojans of the poem, resemble the ru
 
 ### The Trojan Fleet in the Storm (Aeneid I, fol. 77r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f077r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f077r-zoom.jpg" alt="Square miniature in a gold frame. Two ships with sails and oars carry helmeted warriors with round shields on a purple sea full of green sea monsters and fish; in the leading ship a figure raises both arms to the sky. Above, in a grey sky streaked with rain, two wind figures blow horns from the corners and a winged figure in red brandishes a fiery torch.">
-  <figcaption>Second painter, The Trojan fleet in the storm, Aeneid I, Vergilius Romanus, fol. 77r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Two ships sail on a purple sea, crowded with helmeted warriors carrying round shields in orange, green and red. In the leading ship a figure in a golden helmet raises both arms to the sky. Above, in a grey sky streaked with rain, two wind figures blow from the upper corners through long horns, and between them a winged figure in red brandishes a fiery torch.
 
@@ -340,10 +316,7 @@ The storm at sea was a familiar subject in ancient art, and the wind figures blo
 
 ### Opening of the Aeneid (fol. 78r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f078r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f078r-zoom.jpg" alt="Parchment page with eighteen lines of large capitals within a painted frame of purple and olive-green panels edged with gold scrolls. The first three lines are written in red, the rest in brown. At the top, above the frame, two lines in a later cursive hand and the name Jehan Courtoys; the folio number 78 at the upper right.">
-  <figcaption>Opening of the Aeneid, Arma virumque cano, within a painted frame, Vergilius Romanus, fol. 78r, late fifth or early sixth century, with fifteenth-century additions. Ink and pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The *Aeneid* begins on fol. 78r with its famous first line, *Arma virumque cano, Troiae qui primus ab oris*, "I sing of arms and the man who first from the shores of Troy". The first three lines are written in red capitals, the following fifteen in brown, filling the eighteen lines of the page.
 
@@ -360,8 +333,8 @@ This page is the clearest example of the decorative principle of the *Vergilius 
 ### The Banquet of Dido and Aeneas (Aeneid I, fol. 100v)
 
 <figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f100v.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f100v-zoom.jpg" alt="Square miniature in a red and gold frame. Under a green curtain hung in swags, three haloed figures recline on a purple couch behind a semicircular cushion: in the centre a crowned woman in an orange mantle, at the left a man in a white tunic, at the right a man in a red Phrygian helmet drinking from a cup. In front, a round table with a fish on a plate; two young servants with jugs and cups stand at the sides.">
-  <figcaption>Second painter, The banquet of Dido and Aeneas, Aeneid I, Vergilius Romanus, fol. 100v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f100v-alt.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f100v-alt-zoom.jpg" alt="Black-and-white photograph of a square miniature in a dark frame. Under a curtain hung in swags, three haloed figures recline on a couch behind a semicircular cushion: in the centre a crowned woman, at the left a man in a light tunic, at the right a man in a helmet drinking from a cup. In front, a round table with a fish on a plate; two young servants with jugs and cups stand at the sides.">
+  <figcaption>Second painter, The banquet of Dido and Aeneas, Aeneid I, Vergilius Romanus, fol. 100v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Black-and-white collotype by Danesi, Rome, published by Stephan Beissel, <em>Vaticanische Miniaturen</em> (Freiburg im Breisgau, 1893), pl. I. Image: <a href="https://archive.org/details/vaticanischemini00beis/page/n72/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
 At the end of the first book of the *Aeneid*, Dido receives Aeneas and his companions in her palace at Carthage with a royal banquet. The miniature shows three haloed figures reclining on a purple couch behind a semicircular cushion, the *stibadium* of late antique dining: in the centre a crowned woman in an orange mantle, Dido; at the left a man in a white tunic; at the right a man in a red Phrygian helmet who drinks from a cup.
@@ -378,10 +351,7 @@ The banquet is the moment at which the tragedy of Dido begins, when Aeneas tells
 
 ### Sinon before Priam and the Wooden Horse (Aeneid II, fol. 101r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f101r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f101r-zoom.jpg" alt="Square miniature in a red and gold frame. Behind a crenellated white brick wall, a row of Trojans and two women look down. At the lower left a haloed bearded king in a long striped robe and purple mantle, surrounded by soldiers with spears and large shields, points at a naked young man with his arms bound behind his back who stands before him. At the right a tall harnessed horse stands against the wall.">
-  <figcaption>Second painter, Sinon brought before Priam, with the wooden horse, Aeneid II, Vergilius Romanus, fol. 101r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The second book of the *Aeneid* is the story of the fall of Troy, told by Aeneas at Dido's banquet. The miniature on fol. 101r, which faces the banquet scene, illustrates its first great episode: the Greek Sinon, left behind by his companions, is brought before King Priam with his hands bound, and with a false story persuades the Trojans to take the wooden horse into the city.
 
@@ -397,10 +367,7 @@ The facing position of this picture and the banquet of Dido on fol. 100v shows t
 
 ### The Storm and the Cave (Aeneid IV, fol. 106r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f106r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f106r-zoom.jpg" alt="Square miniature in a red and gold frame on a green ground with trees and streaks of rain. At the upper left a figure in a cloak sits on a rock under a large round red hat, holding a spear; beside him a seated warrior with a red-crested helmet, spear and orange shield. At the left two saddled horses stand. At the lower right, inside a white-edged cave, a woman in an orange mantle and a man in a purple mantle and helmet sit side by side, the woman's hand on his chest, with a spear and shield beside them.">
-  <figcaption>Second painter, The storm during the hunt: Dido and Aeneas in the cave, Aeneid IV, Vergilius Romanus, fol. 106r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 In the fourth book of the *Aeneid* Dido and Aeneas ride out to hunt with the Carthaginians and Trojans. Juno sends a storm; the company scatters for shelter, and Dido and the Trojan leader take refuge in the same cave, where, with Earth and Juno as witnesses and lightning as the marriage torches, their union takes place. Virgil calls that day the first cause of death and ruin.
 
@@ -416,10 +383,7 @@ The miniature is one of the most intimate of the cycle. The couple in the cave, 
 
 ### Ascanius Shoots the Stag of Silvia (Aeneid VII, fol. 163r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f163r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f163r-zoom.jpg" alt="Square miniature in a red and gold frame on an ochre ground, much worn. At the left a group of young men with spears and shields; the foremost, in a white tunic and purple cloak, draws a bow and aims upward. A white stag with branching antlers leaps across the top of the picture, wounded, with red marks on its flank. At the right a young man in a green tunic and orange cloak holds a purple shield above his head and looks up. A striped quiver lies on the ground; two small roundels with busts are painted at the upper left.">
-  <figcaption>Second painter, Ascanius shooting the stag of Silvia, Aeneid VII, Vergilius Romanus, fol. 163r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The seventh book of the *Aeneid* tells how war broke out between the Trojans and the Latins. The Fury Allecto, sent by Juno, drives the hounds of Ascanius onto the track of a tame stag that belongs to Silvia, daughter of the royal herdsman Tyrrhus. Ascanius shoots it, the wounded animal flees home, and the outraged countrymen take up arms: the first blood of the war.
 
@@ -435,10 +399,7 @@ The episode is a small one in the narrative of the *Aeneid*, but it is the cause
 
 ### Trojans and Latins in Battle (Aeneid, fol. 188v)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f188v.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f188v-zoom.jpg" alt="Square miniature in a gold frame on a pale pink ground. Two armies face each other with raised spears and large oval shields. At the front of the left group a warrior in scale armour, a gold helmet and a purple cloak draws a bow; at the front of the right group a warrior in scale armour and a gold helmet stretches out his arm, behind men with crested helmets and red, green and purple shields. Arrows fly between them, and a striped quiver lies on the ground.">
-  <figcaption>Second painter, Two armies facing each other with archers, Aeneid, Vergilius Romanus, fol. 188v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 Two armies face each other across an empty space. Each is a dense group of warriors in helmets, with spears raised above their heads and large oval shields in orange, purple, green and red. At the front of each group stands a leader in scale armour and a gold helmet: the one at the left draws a bow, the one at the right stretches out his arm towards his opponents.
 
@@ -454,10 +415,7 @@ The armour, scale corselets, plumed helmets, oval shields, is that of the late R
 
 ### The Council of the Gods, Left Half (Aeneid X, fol. 234v)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f234v.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f234v-zoom.jpg" alt="Square miniature in a gold frame. Under a rainbow arch, against a sky full of red crosses with a red sun at the upper left and a crescent moon at the upper right, five haloed figures sit on thrones: in the centre a bearded, bare-chested god holding a sceptre and a globe; at the left a helmeted goddess with a spear and shield and a young figure with a caduceus; at the right a bearded figure with a staff and a veiled goddess with a sceptre.">
-  <figcaption>Second painter, The council of the gods, left half, with Jupiter at the centre, Aeneid X, Vergilius Romanus, fol. 234v, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The tenth book of the *Aeneid* opens with a council of the gods on Olympus, summoned by Jupiter to end the war between Trojans and Latins. Venus pleads for the Trojans, Juno answers for Turnus, and Jupiter declares that he will leave the outcome to fate. The miniature shows the assembly enthroned beneath the vault of heaven.
 
@@ -473,10 +431,7 @@ The image of Jupiter enthroned, bare-chested with sceptre and globe, derives fro
 
 ### The Council of the Gods, Right Half (Aeneid X, fol. 235r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f235r.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f235r-zoom.jpg" alt="Square miniature in a gold frame. Under a rainbow arch, against a sky of red stars with a red sun at the upper left and a crescent moon at the upper right, five haloed figures sit on thrones: in the centre a bearded, bare-chested god holding a trident and a dolphin; at the left a figure in an orange mantle holding arrows, with a laurel-crowned youth behind; at the right a veiled figure and a helmeted warrior in scale armour with a spear.">
-  <figcaption>Second painter, The council of the gods, right half, with Neptune at the centre, Aeneid X, Vergilius Romanus, fol. 235r, late fifth or early sixth century. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The council of the gods at the beginning of the tenth book is painted across two facing pages. On fol. 234v Jupiter presides among the gods of the left half; on fol. 235r the assembly continues with a second group of five deities under the same rainbow and the same starry sky, so that the two pictures form a single image across the opening of the book.
 
@@ -492,10 +447,7 @@ The double council is the most ambitious composition of the *Vergilius Romanus*.
 
 ### For Comparison: the Vergilius Vaticanus (Vat. lat. 3225, fol. 1r)
 
-<figure>
-  <img src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f001r-alt.jpg" data-zoom-src="/Images/Codex-Vergilius-Romanus/codex-vergilius-romanus-f001r-alt-zoom.jpg" alt="A badly damaged parchment page. A broad dark red frame divides most of the page into six rectangular fields in two columns, each with a faded painted scene: traces of buildings, figures, trees and a dark cave-like shape can be made out, but most of the paint has flaked away. A large initial S is visible at the lower left, the right edge of the leaf is torn, and a round library stamp is printed below.">
-  <figcaption>Six scenes in a framed grid, Vergilius Vaticanus, fol. 1r, c. 400, for comparison. Pigments on parchment. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3225. Image: public domain, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The *Vergilius Vaticanus* (Vat. lat. 3225) is the other surviving illustrated manuscript of Virgil from late antiquity, and the natural point of comparison for the Roman Vergil. It is usually dated around 400, a century or so earlier, and its fragments, about seventy-six leaves from the *Georgics* and the *Aeneid*, preserve some fifty miniatures. Like the *Vergilius Romanus*, it is written in rustic capitals.
 
@@ -507,4 +459,4 @@ The best preserved miniatures of the Vatican Vergil, not shown here, are painted
 
 The two codices also differ in format. The Vatican Vergil is smaller and taller, about 22 by 20 centimetres, and its miniatures are set within the column of text, while those of the Roman Vergil are large, square and often occupy most of a page. The difference reflects two conceptions of the illustrated book, one closer to the ancient roll with its pictures among the lines, the other to the monumental codex.
 
-David H. Wright, who studied both manuscripts, saw in them the two ends of a development: the Vatican Vergil as the last expression of the classical illustrated book, the Roman Vergil as a witness to the design of the early medieval codex. The fol. 1r of the Vatican Vergil, damaged as it is, stands here as a reminder of the tradition from which the Roman Vergil departed.
+David H. Wright, who studied both manuscripts, saw in them the two ends of a development: the Vatican Vergil as the last expression of the classical illustrated book, the Roman Vergil as a witness to the design of the early medieval codex. The fol. 1r of the Vatican Vergil, damaged as it is, is a reminder of the tradition from which the Roman Vergil departed.
