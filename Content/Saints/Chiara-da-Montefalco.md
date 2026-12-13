@@ -252,10 +252,7 @@ Chiara da Montefalco's importance lies less in what she wrote, which is nothing,
 
 ### The Cappella di Santa Croce (Montefalco, Santuario di Santa Chiara della Croce)
 
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-01.jpg" alt="Interior of a small Gothic chapel entirely covered with frescoes. A rib vault with decorated bands and the symbols of the Evangelists rises above the end wall, which shows a large Crucifixion with angels and crowds of riders and mourners; the side walls carry painted tabernacles and scenes in several registers.">
-  <figcaption>Primo Maestro della Beata Chiara da Montefalco and a second painter, decoration of the Cappella di Santa Croce, 1333. Fresco. Montefalco, Santuario di Santa Chiara della Croce. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The Cappella di Santa Croce is what survives of the church that Chiara built for her community in 1303. The letter of Bishop Niccolò of Spoleto that sent the blessed first stone, dated 4 June 1303, dedicates the building to God, the Virgin, the Holy Cross and Saint Catherine. Only the apse remains, a square bay with a rib vault, now enclosed within the later sanctuary. It was in this space that Chiara chose to be carried on a portable bed on the morning of 17 August 1308, and in which she died.
 
@@ -275,24 +272,11 @@ The frescoes have survived in good condition. Since the translation of 1430 the 
 
 ### The Crucifixion, with the Patron Jean d'Amiel, end wall (Montefalco, Cappella di Santa Croce)
 
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-02.jpg" data-zoom-src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-02-zoom.jpg" alt="Large fresco in a pointed lunette above an altar. Christ hangs dead on a tall cross inscribed INRI, surrounded by six grieving angels on clouds. Below, at left, the fainting Virgin is supported by the holy women beside soldiers with lances and a red banner and a rider on a brown horse; at the centre the Magdalene in green embraces the foot of the cross, with a small kneeling cleric beside her; at right a rider on a white horse raises his hand, Saint John sits grieving, and a group of soldiers and elders stands behind. An inscription runs along the lower edge.">
-  <figcaption>Primo Maestro della Beata Chiara da Montefalco, <em>The Crucifixion</em>, with the patron Jean d'Amiel, 1333. Fresco, end wall of the Cappella di Santa Croce. Montefalco, Santuario di Santa Chiara della Croce. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The Crucifixion fills the lunette of the end wall above the altar. Christ hangs dead on a tall cross bearing the titulus INRI, his head fallen onto his right shoulder, his body long and pale against the deep blue ground. Six angels surround him on stylised clouds, each with a different gesture of grief: one flies in with arms flung wide, another clasps its hands, another covers its face. Below, about forty-five figures crowd the foreground on either side of the cross.
 
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-03.jpg" alt="Detail of a fresco: the Magdalene, with long loose red-gold hair and a green mantle, kneels and embraces the foot of the cross, pressing her face to Christ's bloodied feet. Beside her kneels a small cleric in a black cape with his hands joined. A rider and a man with a lance stand at left; part of an inscription is visible at the bottom.">
-  <figcaption>Detail of the Crucifixion: the Magdalene at the foot of the cross and the kneeling patron Jean d'Amiel. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
-
 At the centre the Magdalene, in a green mantle with her long hair loose, kneels and embraces the foot of the cross, pressing her face against Christ's bleeding feet. Beside her, much smaller than any other figure, kneels the patron, Jean d'Amiel, in the dress of a canon with a black cape, his hands joined. His scale follows the convention for donors, but his position is significant: he kneels in the same place as the Magdalene, the model of penitent love, at the point where the blood of Christ reaches the ground.
-
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-04.jpg" alt="Detail of a fresco: a bearded rider in a golden mail tunic on a white horse raises his right hand towards the cross, with helmeted soldiers holding lances and a shield behind him. Below the horse, Saint John, young, with golden hair and a halo, sits on the ground in a red mantle over a green tunic, his head resting on his hand. The small kneeling patron appears at the left edge, and part of the inscription runs along the bottom.">
-  <figcaption>Detail of the Crucifixion: the centurion on horseback and Saint John. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
 
 On the left the Virgin has fainted and is held up by the holy women, while soldiers with lances and a red banner and a rider on a brown horse look up at the cross. On the right a bearded rider on a white horse, in a golden tunic, raises his hand towards Christ: the centurion who recognised him as the Son of God. Beneath the horse Saint John sits on the ground, his head resting on his hand, in an attitude of withdrawn grief. Behind, a group of elders in heavy mantles stands apart. The composition sets the response of faith on the right against the indifference or hostility of the crowd.
 
@@ -306,21 +290,13 @@ The fresco also shows the language with which the cult was presented. It is not 
 
 ### Chiara, Giovanna and Christ with the Cross, right wall (Montefalco, Cappella di Santa Croce)
 
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-05.jpg" data-zoom-src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-05-zoom.jpg" alt="Frescoed side wall of a chapel. At the top, in a lunette, Christ blesses between two angels. Below, a painted Gothic tabernacle with a pointed gable frames the Virgin and Child enthroned between two archangels, and underneath, Christ carrying a large cross before a kneeling nun, with a second nun holding a palm at right. To the upper left a tall woman in a grey mantle walks with a small girl praying behind her; to the upper right the Virgin before a patterned cloth lowers the Christ Child towards a little nun. Lower left, a bishop in a cave holding a cross, with a verse inscription; lower right, a bishop's head at a barred window and other small scenes.">
-  <figcaption>Primo Maestro della Beata Chiara da Montefalco, right wall of the Cappella di Santa Croce, with the painted tabernacle over the former tomb of Chiara, 1333. Fresco. Montefalco, Santuario di Santa Chiara della Croce. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The right wall is the wall of the tomb. Chiara's body was placed here after her death, in a separate tomb above the floor, under the painted Gothic tabernacle that occupies the centre of the wall. The paintings around it are the earliest narrative images of Chiara, and the only ones made in the building where she lived and died. At the top, in the lunette, Christ blesses between two adoring angels; the lower part of the wall carries scenes from the legend of Saint Blaise, one of the chapel's patron saints.
 
 The upper register shows two episodes of Chiara's childhood. At the left, Giovanna, her elder sister and the founder of the first reclusorium, walks forward in a long grey mantle, holding a lily, while the small Chiara, in a simple red dress, follows her with her hands joined in supplication. The scene shows the child asking to be admitted into her sister's community, the event with which the hagiography begins her religious life. Giovanna does not look back at her.
 
 At the right, the Virgin, seated before a cloth of honour patterned with gold, holds the Christ Child, who reaches down towards the little Chiara, already in a nun's habit and with a halo. The scene corresponds to the visions of her childhood recorded in the Vita and in the depositions, in which the Virgin allowed her to play with the infant Jesus. It is traditionally known as *La Madonna fa giocare Chiara con Gesù Bambino*. The two scenes together set the beginning of Chiara's vocation between her sister and the Virgin.
-
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-06.jpg" alt="Detail of a fresco: Christ, with long hair and a halo, wearing a dark red robe, carries a large red cross on his shoulder and bends towards a kneeling haloed nun in a white veil, who grasps the arm of the cross with both hands. At the right stands a second haloed nun in a brown habit holding a palm branch.">
-  <figcaption>Detail of the right wall: Christ with the cross appears to Chiara, with Blessed Giovanna. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
 
 Below the Virgin and Child, within the tabernacle and therefore directly above the place of the tomb, is the principal image of Chiara's spirituality. Christ, in a long dark red robe like a pilgrim's, comes forward bowed under a large red cross. He leans towards Chiara, who kneels at the left and grasps the arm of the cross with both hands, as if to take it from him. At the right stands Giovanna, haloed, in the brown habit of the community, holding a palm. The scene is catalogued as *Christ planting the Cross in the heart of Chiara*.
 
@@ -332,19 +308,11 @@ The painting of the right wall is the work of the Primo Maestro, whose figures, 
 
 ### The Death of Chiara, left wall (Montefalco, Cappella di Santa Croce)
 
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-07.jpg" data-zoom-src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-07-zoom.jpg" alt="Frescoed side wall of a chapel. In the lunette, Christ in a mandorla, among angels, raises his hand; at left a bishop in a red cope presents a kneeling tonsured cleric with a bundle above him, at right a crowned female saint presents the same cleric holding a red shield with a white cross, with a small chapel above. A painted inscription runs below. In the lower register, at left, a nun sits up in bed among nuns and friars; in the centre, under a deep window, Christ as the Man of Sorrows; at right an angel descends as an executioner raises his sword over a crowned saint among a crowd before a city.">
-  <figcaption>Second painter of the Cappella di Santa Croce, left wall, with Christ in judgement and the patron Jean d'Amiel, the Death of Chiara, the Ecce Homo and the Martyrdom of Saint Catherine, 1333. Fresco. Montefalco, Santuario di Santa Chiara della Croce. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 The left wall is by a second painter, distinct from the Primo Maestro, and is organised in two registers. In the lunette Christ appears in a mandorla among angels, as judge, and the patron Jean d'Amiel kneels twice before him. At the left he is presented by Saint Blaise, in a bishop's red cope; at the right by Saint Catherine of Alexandria, crowned. Above him appear objects associated with his office and gift, including a bundle and a small building, and in the right-hand scene he holds a red shield with a white cross, inscribed *scutum fidei*. Leonine verses in the band below celebrate his virtues.
 
 The lower register is divided by the deep window of the apse. Under the window is the Ecce Homo, Christ as the Man of Sorrows with crossed arms. At the right is the martyrdom of Saint Catherine, one of the dedicatees of the church: an angel descends from the sky as the executioner raises his sword over the kneeling saint, before a crowd and the walls of a city. At the left is the death of Chiara, the scene that makes the chapel a memorial of the event that took place within it.
-
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-08.jpg" alt="Detail of a fresco: in a room with a coffered ceiling of red and orange panels, a haloed nun in a dark habit and white veil sits upright in a bed with her hands folded, looking upwards. Two friars stand by her, one holding a red book; a crowd of veiled nuns presses in at the right, and a nun kneels in the foreground beside the bed, with another woman at its foot.">
-  <figcaption>Detail of the left wall: the Death of Chiara. Photo: Santuario di Santa Chiara della Croce, Montefalco, for educational use only.</figcaption>
-</figure>
 
 Chiara sits upright in bed, in her dark habit and white veil, her hands folded in her lap and her face raised. The room is shown as a box with a coffered ceiling of red and orange panels. Two friars stand by her, one holding a red book; a crowd of nuns presses in at the right, with their hands joined or raised; a nun kneels in the foreground with her back to the viewer, and another woman crouches at the foot of the bed.
 
@@ -360,7 +328,7 @@ Painted in the room in which Chiara died, the scene had a function that no later
 
 <figure>
   <img src="/Images/Simone-Martini/simone-martini-71.jpg" alt="Small gold-ground panel showing the body of Christ being lowered from the cross by two men on a ladder, while the Virgin and Saint John reach up to receive him; a man removes the nails from the feet with pincers; on the right mourners raise their arms, among them a woman in a grey mantle and hood; at the bottom a small donor kneels beside a skull at the foot of the cross.">
-  <figcaption>Simone Martini, <em>The Deposition</em>, panel of the Orsini polyptych, tempera and gold on wood, 24 × 15 cm. Antwerp, Koninklijk Museum voor Schone Kunsten. Photo: Koninklijk Museum voor Schone Kunsten Antwerpen, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Simone Martini, <em>The Deposition</em>, panel of the Orsini polyptych, tempera and gold on wood, 24 × 15 cm. Antwerp, Koninklijk Museum voor Schone Kunsten. Image: <a href="https://commons.wikimedia.org/wiki/File:Simone_Martini_-_Deposition_-_WGA21451.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The small Passion polyptych painted by Simone Martini for Cardinal Napoleone Orsini, and kept by him in his chapel at Avignon, is catalogued in the entry on <a href="/Content/Artists/XIV-c/Simone-Martini.html">Simone Martini</a>. It is reproduced here because one of its panels has been connected with the cult of Chiara. In the Deposition, some scholars have wished to recognise Chiara among the mourners, and the entry on Orsini in the *Dizionario Biografico degli Italiani* records the proposal with caution: *si è voluto vedere*, "it has been wished to see".
@@ -383,7 +351,7 @@ The identification remains a hypothesis, and it should be presented as such. Its
 
 <figure>
   <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-09.jpg" data-zoom-src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-09-zoom.jpg" alt="Fragment of a fresco on a pillar, surrounded by bare plaster. Above, the lower part of a larger figure in a red and blue robe stands on a ledge. Below, a painted inscription reads TA CLARA DE MONTE FALCHO, and under it, in a framed field with a mottled blue ground, the half-length figure of a nun in a black veil and white wimple, with a faint halo, holds a red heart in her right hand; a white lily rises at the right.">
-  <figcaption>Lombard painter, <em>Saint Chiara of Montefalco</em>, late fifteenth or early sixteenth century (?). Fresco fragment, pillar of the nave. Milan, Santa Maria Incoronata. Photo: Giovanni Dall'Orto, free use with attribution, via Wikimedia Commons.</figcaption>
+  <figcaption>Lombard painter, <em>Saint Chiara of Montefalco</em>, late fifteenth or early sixteenth century (?). Fresco fragment, pillar of the nave. Milan, Santa Maria Incoronata. Photo: <a href="https://commons.wikimedia.org/wiki/File:1566_-_Milano_-_S._Maria_Incoronata_-_S._Chiara_da_Montefalco_-_Foto_Giovanni_Dall%27Orto,_24-Sept-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fragment on a pillar of the nave of Santa Maria Incoronata in Milan shows how the image of Chiara had changed by the end of the Middle Ages. The church was built from the 1450s as two parallel naves for the Augustinian hermits, and the fresco belongs to the decoration of the pillars carried out in the following decades. It is reproduced here as a later point of comparison for the fourteenth-century images of Montefalco, outside the chronological range of the catalogue.
