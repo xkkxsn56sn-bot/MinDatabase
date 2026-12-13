@@ -9439,6 +9439,34 @@
       "sha256": "bc8b9ed117be0cb68416b4dc9d25baa3eaf50a7ae40707a5ee9a9c7e539fea4b"
     },
     {
+      "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-11-zoom.jpg",
+      "width": 1625,
+      "height": 3000,
+      "bytes": 1027057,
+      "sha256": "e98efbef8c205473968da9dc12ab01bbc3361ba4cbada355f7149e6e67a99060"
+    },
+    {
+      "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-12-zoom.jpg",
+      "width": 839,
+      "height": 3000,
+      "bytes": 572041,
+      "sha256": "6616ecff384934a94690166b0f79644e6780decfef3b73a845bde1950c554cef"
+    },
+    {
+      "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-13-zoom.jpg",
+      "width": 972,
+      "height": 3000,
+      "bytes": 681152,
+      "sha256": "ba31e022ea646f1c712b2ac4bbb081226fa6b5c19ce7f331e56010639559a2b4"
+    },
+    {
+      "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-14-zoom.jpg",
+      "width": 913,
+      "height": 3000,
+      "bytes": 682120,
+      "sha256": "823d62ad8e1b9e98e5513562f30e037c80dbbef1112a891ee162cb0a6dc83704"
+    },
+    {
       "path": "Images/Maestro-del-Dossale-di-Yale/maestro-del-dossale-di-yale-15-zoom.jpg",
       "width": 2746,
       "height": 1855,
@@ -11287,20 +11315,6 @@
       "sha256": "47bda050a066770da0fc8145f4221b11a0935f09634d3b1915117e7fc1146036"
     },
     {
-      "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-05-zoom.jpg",
-      "width": 2576,
-      "height": 1077,
-      "bytes": 553663,
-      "sha256": "135acea101ac2a4af55fce0f5d111eab95c3c731a502478727f2796556015b15"
-    },
-    {
-      "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-06-zoom.jpg",
-      "width": 1759,
-      "height": 2576,
-      "bytes": 896232,
-      "sha256": "4cb80b03c7cd51f2c0a382df66c69ad327b5cea00e7d29c2c8f4ab18bc3d0379"
-    },
-    {
       "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-07-zoom.jpg",
       "width": 1912,
       "height": 2576,
@@ -11434,6 +11448,13 @@
       "sha256": "bf7b77534afd3b5a69d8a2d178d042ae75f07d363b856056ce10c5a14cc88400"
     },
     {
+      "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-27-zoom.jpg",
+      "width": 946,
+      "height": 1728,
+      "bytes": 651456,
+      "sha256": "3fef29215b43f5dde734645f9a0ecc13a7991bb283c32a80df43b21032d21b42"
+    },
+    {
       "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-28-zoom.jpg",
       "width": 2576,
       "height": 1433,
@@ -11446,6 +11467,20 @@
       "height": 1769,
       "bytes": 746802,
       "sha256": "2f3f435cff4c61ef80ecb311d36a8e866b5ccbcea5441b2bb941a24619f0b1b9"
+    },
+    {
+      "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-30-zoom.jpg",
+      "width": 3000,
+      "height": 1254,
+      "bytes": 898594,
+      "sha256": "a66b2216c37e6eb5df4628012fcabf63732b1fb80ecc5a9c552a0aeb61b8c3f8"
+    },
+    {
+      "path": "Images/Meliore-di-Jacopo/meliore-di-jacopo-31-zoom.jpg",
+      "width": 2049,
+      "height": 3000,
+      "bytes": 1426754,
+      "sha256": "fa6af93b8de86a814c60506a287313b7e9eca39735e37bfc975dbaf69bf6f895"
     },
     {
       "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-01-zoom.jpg",
