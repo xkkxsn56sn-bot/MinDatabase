@@ -15333,20 +15333,6 @@
       "sha256": "126475d1ace5baca7fd1fcc336031da9904cc69c9c6acc70ed7a1a06071aa519"
     },
     {
-      "path": "Images/Simone-Martini/simone-martini-05-zoom.jpg",
-      "width": 3000,
-      "height": 2306,
-      "bytes": 3223072,
-      "sha256": "41edcaf8e13e71cbb894c88e167d8348d566eef7135596a36e8fa9bfde45dbd5"
-    },
-    {
-      "path": "Images/Simone-Martini/simone-martini-06-zoom.jpg",
-      "width": 3000,
-      "height": 1194,
-      "bytes": 1435280,
-      "sha256": "a5c0d4c1ad18bda4d2737e9cdcafc5ad2f5ecb155330539e148a264b2dae2689"
-    },
-    {
       "path": "Images/Simone-Martini/simone-martini-07-zoom.jpg",
       "width": 1500,
       "height": 1096,
@@ -15408,13 +15394,6 @@
       "height": 3000,
       "bytes": 1944136,
       "sha256": "0b6ff0e90d1b14a4027047517d0fe1cc4b4da19d01c41d98014f61322606d44f"
-    },
-    {
-      "path": "Images/Simone-Martini/simone-martini-31-zoom.jpg",
-      "width": 1561,
-      "height": 750,
-      "bytes": 468136,
-      "sha256": "3f0dc5df1edfab647818994a1140ff9156d9756fbc03b8675ea814d429429d34"
     },
     {
       "path": "Images/Simone-Martini/simone-martini-35-zoom.jpg",
@@ -15585,13 +15564,6 @@
       "sha256": "b9d60ab7ace8917c681c56cd5f359929f011149e7af1a947d246e7dfdb401d18"
     },
     {
-      "path": "Images/Simone-Martini/simone-martini-73-zoom.jpg",
-      "width": 1985,
-      "height": 3000,
-      "bytes": 1778051,
-      "sha256": "31a61712212aed8bb840fe6e4a0a2caa00b26ad1c93da73e5dd62d7662703275"
-    },
-    {
       "path": "Images/Simone-Martini/simone-martini-74-zoom.jpg",
       "width": 2037,
       "height": 3000,
@@ -15646,6 +15618,34 @@
       "height": 1800,
       "bytes": 1201204,
       "sha256": "dac7a98ca732aed79884e4a7e83d3fccfdd67271479460e9ce7b91168d3e1012"
+    },
+    {
+      "path": "Images/Simone-Martini/simone-martini-85-zoom.jpg",
+      "width": 3000,
+      "height": 2271,
+      "bytes": 1875349,
+      "sha256": "4309d58d04ea0b9a0482dff821ad7bae20014eef1a0398f7719712a5366f302c"
+    },
+    {
+      "path": "Images/Simone-Martini/simone-martini-86-zoom.jpg",
+      "width": 3000,
+      "height": 1194,
+      "bytes": 702390,
+      "sha256": "410c4af61af3df5611ed3ad82dcd7a1ccfff83ca13933758fe1b07f4276ee806"
+    },
+    {
+      "path": "Images/Simone-Martini/simone-martini-87-zoom.jpg",
+      "width": 1801,
+      "height": 2717,
+      "bytes": 1116342,
+      "sha256": "20f70d603fa91c7afcd02d3848e8041d4183e4a616cf2176aea9f6e5bc86cdc8"
+    },
+    {
+      "path": "Images/Simone-Martini/simone-martini-90-zoom.jpg",
+      "width": 1180,
+      "height": 1900,
+      "bytes": 674516,
+      "sha256": "7b3aaa2660140864c55af53c2b7e1d1463765e8148b12b989a319540ecefc273"
     },
     {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-11-zoom.jpg",
