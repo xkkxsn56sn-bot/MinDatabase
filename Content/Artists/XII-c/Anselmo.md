@@ -112,7 +112,7 @@ Beyond his signature, his reliefs and Natoli's will, nothing is known of Anselmu
 
 <figure>
   <img src="/Images/Anselmo/anselmo-07.jpg" data-zoom-src="/Images/Anselmo/anselmo-07-zoom.jpg" alt="Engraving of a narrow street leading to a tall gate tower with a pitched roof. A Gothic tabernacle with statues is set high in the wall of the tower, above a barred window; below, a wide round arch of large stones opens onto a second arch and a view of buildings beyond.">
-  <figcaption>The medieval Porta Romana of Milan before its demolition, engraving. Unknown author, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The medieval Porta Romana of Milan before its demolition, engraving. Image: <a href="https://commons.wikimedia.org/wiki/File:Milano_Porta_Romana_medioevale.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 In 1162 Frederick Barbarossa took Milan after a long siege and ordered its destruction. The inhabitants were dispersed among villages outside the city. In 1167, with the support of the cities of the newly formed Lombard League, they returned and began to rebuild.
@@ -222,7 +222,7 @@ The relief belongs to the decoration of the gate built after 1167, and its date 
 
 <figure>
   <img src="/Images/Anselmo/anselmo-12.jpg" data-zoom-src="/Images/Anselmo/anselmo-12-zoom.jpg" alt="A long stone relief mounted on a wooden wall. At the left two men carry on a pole a gabled shrine containing an image of the Virgin and Child, with the word IDEA inscribed below; behind them follow a cross-bearer, a cleric with a book, a bishop in mitre with a crosier raising his hand in blessing, and four men in long robes, one bearded.">
-  <figcaption>Procession of the icon of the Virgin "Idea", relief from Santa Maria Beltrade, twelfth century, stone. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: Carlo Dell'Orto, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Procession of the icon of the Virgin "Idea", relief from Santa Maria Beltrade, twelfth century, stone. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_Museo_d%27arte_antica_(Milan)_44.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The reliefs of the Porta Romana belong to a group of Milanese sculptures of the later twelfth century. The procession of the icon "Idea" from the church of Santa Maria Beltrade, also in the Castello Sforzesco, shows the same short figures in a row and the same use of inscriptions.
@@ -231,7 +231,7 @@ The Idea relief represents the procession of the Purification, in which the cler
 
 <figure>
   <img src="/Images/Anselmo/anselmo-13.jpg" data-zoom-src="/Images/Anselmo/anselmo-13-zoom.jpg" alt="A marble pulpit in a dim Romanesque church, raised on a portico of arches carried by columns with carved capitals, its arches decorated with interlace, animals and figures. On the upper chest of smooth slabs an inscription begins GUILIELMUS DE POMO SUPERSTES. Through the columns a carved sarcophagus with standing figures is visible.">
-  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo, 1196–1201, above the late Roman "sarcophagus of Stilicho". Milan, Sant'Ambrogio. Photo: Andrzej Otrębski, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo, 1196–1201, above the late Roman "sarcophagus of Stilicho". Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The pulpit of Sant'Ambrogio is the other point of comparison. According to the regional catalogue, it was rebuilt after the collapse of the earlier pulpit in 1196 by Guglielmo da Pomo, whose inscription records the work; it was finished by 1201. The rebuilding reused carved parts of the older pulpit and other marbles of the basilica.

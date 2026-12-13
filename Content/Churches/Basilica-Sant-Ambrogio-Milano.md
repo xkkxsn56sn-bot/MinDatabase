@@ -118,7 +118,7 @@ The basilica of Sant'Ambrogio stands in the west of Milan, outside the circuit o
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-01.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-01-zoom.jpg" alt="A brick atrium with round arches on stone columns on three sides, opening onto the façade of a church. The façade has two storeys: below, a portico of three arches; above, a loggia of three arches rising to a gable. On the left, a tall square bell tower with pilaster strips and arched friezes; on the right, a lower and plainer tower.">
-  <figcaption>The atrium and the façade of Sant'Ambrogio, with the canons' bell tower (left) and the monks' bell tower (right). Milan. Photo: Radosław Botev, <a href="https://creativecommons.org/licenses/by/3.0/pl/deed.en">CC BY 3.0 PL</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The atrium and the façade of Sant'Ambrogio, with the canons' bell tower (left) and the monks' bell tower (right). Milan. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sant%27Ambrogio_(Milan)_-_Atrium.jpg">Radosław Botev</a>, <a href="https://creativecommons.org/licenses/by/3.0/pl/deed.en">CC BY 3.0 PL</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The church seen today is not the church of Ambrose. It is a Romanesque building of the eleventh and twelfth centuries, raised on the foundations of the early Christian basilica and preserving its plan and its orientation with only a slight shift. Before it stands an atrium with porticoes on four sides; between the atrium and the church is a narthex, the deep porch whose capitals and portal carry the richest sculpture of the building.
@@ -155,7 +155,7 @@ The chapel of San Vittore in Ciel d'Oro, a small funerary chapel that Ambrose's 
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-02.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-02-zoom.jpg" alt="Mosaic of a standing man on a dark blue ground framed by red bands, with the inscription AMBROSIUS above his head. He has short dark hair and a short beard, and wears a white tunic with dark stripes and a brown mantle.">
-  <figcaption>Ambrose, mosaic, late fifth century. Milan, Sant'Ambrogio, chapel of San Vittore in Ciel d'Oro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Ambrose, mosaic, late fifth century. Milan, Sant'Ambrogio, chapel of San Vittore in Ciel d'Oro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sacello_di_san_vittore_in_ciel_d%27oro,_mosaici_del_450-500_dc_ca._09_ambrogio_2.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ## Monks, Canons and the Carolingian Church
@@ -176,7 +176,7 @@ The regional catalogue places a restructuring of the apse area at the end of the
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-07.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-07-zoom.jpg" alt="A fragmentary mural painting on a white wall beside a stone pier. At the top, a bust of a man with a beard inside a circular gold halo and a ring of green and white; below, a panel with symmetrical green and gold leaves on a red ground; then a damaged panel with the lower part of a standing figure; at the bottom, a large stylised plant with gold leaves and a curled stem.">
-  <figcaption>Fragment of mural painting near the apse, dated to the tenth century in the description of the photograph. Milan, Sant'Ambrogio. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Fragment of mural painting near the apse, dated to the tenth century in the description of the photograph. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:9856_-_Milano_-_Sant%27Ambrogio_-_Abside_-_Affresco_sec._X_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007_(1).jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 By the end of the first millennium Sant'Ambrogio had become, in Riva's words, a civic institution and a church equal in importance to the cathedral. It held the tomb of the patron of the city and the most precious altar of the diocese; and it was served by two communities, each with its own claims. This was the church that the eleventh century would rebuild.
@@ -199,7 +199,7 @@ The Romanesque church is built in brick, with stone used for the piers, the capi
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-04.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-04-zoom.jpg" alt="Old black-and-white photograph of a square in front of low houses with tiled roofs. Behind them rise the octagonal tower of a church, with two tiers of small open arcades below a low pointed roof, a smaller tower at the left, and a tall square bell tower at the right with arched openings at the top.">
-  <figcaption>Sant'Ambrogio from the east, with the octagonal tower over the crossing and the canons' bell tower, photograph published in C. A. Cummings, <i>A History of Architecture in Italy</i>, 1901. Internet Archive Book Images, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+  <figcaption>Sant'Ambrogio from the east, with the octagonal tower over the crossing and the canons' bell tower, photograph published in C. A. Cummings, <i>A History of Architecture in Italy</i>, 1901. <a href="https://commons.wikimedia.org/wiki/File:A_history_of_architecture_in_Italy_from_the_time_of_Constantine_to_the_dawn_of_the_renaissance_(1901)_(14597370520).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
 Seen from the east, the church shows its octagonal tower over the presbytery, ringed by two tiers of small open arcades, and the tall square tower of the canons beyond. The photograph published by Charles Cummings in 1901 shows the basilica among the low houses that still surrounded it before the urban changes of the twentieth century.
@@ -208,7 +208,7 @@ Seen from the east, the church shows its octagonal tower over the presbytery, ri
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-05.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-05-zoom.jpg" alt="A tall square brick bell tower against a blue sky, its faces divided into storeys by friezes of small arches and into vertical panels by slender pilaster strips of alternating brick and white stone. Small square putlog holes dot the walls. At the top, a belfry with three arched openings on each face under a low tiled roof, crowned by a gilded ball and a weathervane.">
-  <figcaption>The bell tower of the canons, begun in 1128, completed in the nineteenth century. Milan, Sant'Ambrogio. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The bell tower of the canons, begun in 1128, completed in the nineteenth century. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:0039_-_Milano_-_Sant%27Ambrogio_-_Campanile_dei_canonici_-_sec_XII-1889_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The canons' bell tower, to the left of the façade, is one of the most famous Romanesque towers of Lombardy. According to the regional catalogue, in 1128 Archbishop Anselm V of Pusterla gave the canons a new bell tower, and the tower was built between 1128 and 1144. It remained unfinished, however, until the nineteenth century, when the last storeys were completed.
@@ -217,7 +217,7 @@ The tower is square and very tall. Its faces are divided horizontally into store
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-06.jpg" alt="A rectangular marble slab set into a brick wall, carved with ten lines of Latin text in capital letters with many abbreviations, beginning with a cross and the words IN NOMINE SANCTAE TRINITATIS.">
-  <figcaption>Inscription with the decree of Archbishop Anselm on the feast of Gervasius and Protasius, 1098, in the outer wall of the atrium. Milan, Sant'Ambrogio. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Inscription with the decree of Archbishop Anselm on the feast of Gervasius and Protasius, 1098, in the outer wall of the atrium. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:0054_-_Milano_-_Sant%27Ambrogio_-_Lapide_all%27ingresso_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Set into the outer wall of the atrium, to the right of the main gate, is a marble slab with an inscription dated 1098. Vincenzo Forcella published it in his corpus of the inscriptions of the churches of Milan (vol. III, 1890, p. 276), and his reading of the stone is followed here:
@@ -230,7 +230,7 @@ The monks' tower, on the right, is lower and plainer. Its walls of brick are les
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-02.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-02-zoom.jpg" alt="The exterior of a brick church complex seen from a paved square with white bollards and tram rails. In the centre the gabled façade of the church with a loggia of arches; at the left a tall bell tower; at the right a lower square tower. In the foreground at the right, the long outer wall of the atrium with large round arches, partly blocked, and a gate. Branches of a tree hang in front at the right.">
-  <figcaption>Sant'Ambrogio from the square, with the outer wall of the atrium, the façade and the two bell towers. Milan. Photo: Novellón, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Sant'Ambrogio from the square, with the outer wall of the atrium, the façade and the two bell towers. Milan. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Ambrosio_00.jpg">Novellón</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 From the square the basilica presents a closed front: the long outer wall of the atrium, with large round arches partly walled up, hides the church behind it. Only the gable of the façade, with its loggia, and the two towers rise above the roofs of the porticoes. The church is reached through a gate in the wall of the atrium, which opens on the courtyard in front of the façade.
@@ -239,7 +239,7 @@ The façade itself is a screen of two storeys. Below, the three arches of the na
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-03.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-03-zoom.jpg" alt="Wood engraving of the basilica seen from above the roofs: the gabled façade with its loggia of arches, the low roof of the atrium in front, the octagonal tower behind, a tall square bell tower at the left and a lower bell tower at the right. In the foreground, houses with tiled roofs and an arcaded building where two people stand.">
-  <figcaption>J. Weber (engraver), Sant'Ambrogio, from G. Strafforello, <i>La patria. Geografia dell'Italia. Provincia di Milano</i>, Turin 1894, published by Orell Füssli. Public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>J. Weber (engraver), Sant'Ambrogio, from G. Strafforello, <i>La patria. Geografia dell'Italia. Provincia di Milano</i>, Turin 1894. Image: <a href="https://commons.wikimedia.org/wiki/File:Milano_Basilica_di_Sant%E2%80%99Ambrogio.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The engraving published in Gustavo Strafforello's geography of Italy in 1894 shows the basilica from above the roofs of the quarter: the façade with its loggia, the octagonal tower, the canons' tower on the left and the monks' tower on the right, with the low roofs of the atrium in front. It is a document of the appearance of the church at the end of the nineteenth century, after the great restoration campaign.
@@ -284,7 +284,7 @@ For Riva, the independence of the narthex from the other three arms is confirmed
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-08.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-08-zoom.jpg" alt="A tall Romanesque portal seen from the narthex, its wooden doors open on the dark nave of the church, with rows of pews leading to the altar under a ciborium and the gold apse mosaic. The doorway is framed by marble jambs carved with dense interlace and square panels, by a lintel with a lamb in a central roundel between other roundels with animals among vine scrolls, and by an arch carved with scrolls, roundels and birds. At the right, the half-column of a pier carved with animals.">
-  <figcaption>The central portal of the narthex, with the lamb on the lintel, late eleventh to early twelfth century; through the door, the nave, the ciborium and the apse mosaic. Milan, Sant'Ambrogio. Photo: Chabe01, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The central portal of the narthex, with the lamb on the lintel, late eleventh to early twelfth century; through the door, the nave, the ciborium and the apse mosaic. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Basilique_Sant_Ambrogio_-_Milan_(IT25)_-_2022-09-03_-_9.jpg">Chabe01</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The central portal is the culmination of the sculpture of the narthex. It consists of jambs carved with interlace and geometric panels, a lintel with a row of roundels among vine scrolls, and an archivolt carved in the same manner. Above the lintel, the tympanum is filled with plain brick. Through the open doors the eye passes directly down the nave to the ciborium and the apse.
@@ -329,7 +329,7 @@ The animals obey the structure of the capital. Whether facing each other or back
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-10.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-10-zoom.jpg" alt="A stone capital at the top of a pier, below brick arches. On the front face, two rams with curled horns and finely striated fleece lie back to back, their heads turned outward, separated by a processional cross on a twisted staff. The corner capitals on either side are carved with interlace, pine cones and leaves.">
-  <figcaption>Capital with two rams and a processional cross, late eleventh to early twelfth century. Milan, Sant'Ambrogio, narthex. Photo: Giovanni Dall'Orto, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Capital with two rams and a processional cross, late eleventh to early twelfth century. Milan, Sant'Ambrogio, narthex. Photo: <a href="https://commons.wikimedia.org/wiki/File:9973_-_Milano_-_Sant%27Ambrogio_-_Cortile_-_Capitello_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross is the key to the programme. Riva recalls that the cult of the cross expanded in Milan between the eleventh and twelfth centuries, from the institution of the feast of the Exaltation of the Cross in 1053 through the years of the Pataria and the preaching of Arialdo, to the First Crusade, for which Milan raised its own expedition under Archbishop Anselm of Bovisio. The Milanese chronicler Landulf the Elder describes the processions of the clergy preceded by three lighted crosses.
@@ -344,7 +344,7 @@ The ram, leader of the flock, was for Christian exegetes an image of the leaders
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-09.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-09-zoom.jpg" alt="A stone capital at the top of a pier, below brick arches. On the front face a winged quadruped with a bird's head and a scaly body, a griffin, stands over a smaller animal lying beneath it and seizes it. The corner capitals are carved with pine cones and leaves in interlaced frames.">
-  <figcaption>Capital with a griffin seizing an animal, late eleventh to early twelfth century. Milan, Sant'Ambrogio, atrium. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Capital with a griffin seizing an animal, late eleventh to early twelfth century. Milan, Sant'Ambrogio, atrium. Photo: <a href="https://commons.wikimedia.org/wiki/File:9972_-_Milano_-_Sant%27Ambrogio_-_Cortile_-_Capitello_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross is carried even by the animals of the flock. Riva reads the ox and the deer that seem to embrace the half-column of the pier, their bodies almost merging with the stone, as an image of the faithful who are compared in the New Testament to the living stones of the church: "like living stones be yourselves built into a spiritual house". The animals cling to the column as Christians cling to the cross, which Ambrose compared to the mast to which Ulysses was bound to resist the sirens.
@@ -355,14 +355,14 @@ Not all the animals are benign. On the capitals of the western side of the narth
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-14.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-14-zoom.jpg" alt="Another stone capital with the same subject: a winged griffin with a bird's head and scaly body stands over a smaller animal and seizes it; on the right corner capital, a pine cone and leaves; on the left, a worn carving.">
-  <figcaption>Capital with a griffin seizing an animal, late eleventh to early twelfth century. Milan, Sant'Ambrogio, atrium. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Capital with a griffin seizing an animal, late eleventh to early twelfth century. Milan, Sant'Ambrogio, atrium. Photo: <a href="https://commons.wikimedia.org/wiki/File:9979_-_Milano_-_Sant%27Ambrogio_-_Cortile_-_Capitello_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The griffin seizing an animal, which appears on more than one capital of the atrium, belongs to this repertory of predators. The winged monster with a bird's head and a lion's body stands over its prey, its scales and feathers rendered in fine striations. Edoardo Arslan traced such compositions to Islamic ivories, Sasanian textiles, Fatimid bronzes and Lombard brooches; Riva accepts the derivations but asks why such models were taken up in eleventh-century Milan, and answers with their meaning.
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-13.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-13-zoom.jpg" alt="A stone capital at the top of a pier. On the front face a centaur, with a human head and torso and the body of a horse, gallops to the left, raising one arm towards an animal at the upper left and holding a staff in the other hand. The corner capitals are carved with spiral volutes and interlace.">
-  <figcaption>Capital with a centaur, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: Giovanni Dall'Orto, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Capital with a centaur, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:9977_-_Milano_-_Sant%27Ambrogio_-_Cortile_-_Capitello_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The centaur belongs to the same moral world. On the capital to the left of the portal, Riva describes a contrast between two kinds of music: on one side the just man who plays the cithara, on the other the centaur who plays the horn. It is the contrast between *musica bona* and *musica mala*, between the two roads that lie before every soul, the road to damnation and the road to salvation.
@@ -383,21 +383,21 @@ The positive images multiply as the visitor approaches the church. On the capita
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-11.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-11-zoom.jpg" alt="A stone capital at the top of a pier, below brick arches. The front face is carved with an intricate symmetrical pattern of stems that knot and branch into pointed leaves and trefoils. The corner capitals show a volute with acanthus on the left and interlaced stems and leaves on the right.">
-  <figcaption>Capital with interlaced stems and leaves, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Capital with interlaced stems and leaves, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:9974_-_Milano_-_Sant%27Ambrogio_-_Cortile_-_Capitello_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Most of the capitals of the atrium and narthex are vegetal. They derive from the Corinthian capital, with its volutes and leaves, but transform it into a dense web of ribbons, stems and foliage. Jane McKinne classified their types: Corinthianising capitals, capitals with one volute or two, with a central knot, with heads at the corners. Arslan admired their richness and their attention to rhythm and symmetry, which he considered characteristic of a distinct Milanese school.
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-12.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-12-zoom.jpg" alt="A stone capital at the top of a pier. The front face is carved with interlaced stems forming loops filled with pointed leaves around a central knot. The left corner capital ends in a large spiral volute; the right corner capital has interlaced stems and, at its lower corner, a projecting lion's head.">
-  <figcaption>Capital with interlace, a volute and a lion's head at the corner, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: Giovanni Dall'Orto, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Capital with interlace, a volute and a lion's head at the corner, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:9975_-_Milano_-_Sant%27Ambrogio_-_Cortile_-_Capitello_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Among the leaves appear pine cones, set at the centre of the capital or at its corners, and heads of animals projecting from the corners, like the lion's head on one of the capitals shown here. Riva notes that three identical capitals with a central pine cone flanked by two others set obliquely seem to have been made in series by the nineteenth-century restorers; the originals are distinguished by their irregular ribbons and their shallow relief.
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-15.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-15-zoom.jpg" alt="A stone capital at the top of a pier. The front face is carved with a symmetrical vine of curling stems and vine leaves spreading from a central stem. The left corner capital shows a pine cone and a fan-shaped leaf in an interlaced frame; the right corner capital is worn, with a large curl.">
-  <figcaption>Capital with vine scrolls, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: Giovanni Dall'Orto, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Capital with vine scrolls, late eleventh to early twelfth century. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:9980_-_Milano_-_Sant%27Ambrogio_-_Cortile_-_Capitello_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The vine is the most frequent plant. Riva recalls that the Church was founded by Christ, who is the vine, and by the apostles, who are the branches; the vine scrolls of the capitals and of the portal, with birds and animals feeding on the grapes, are images of the Church and of the Eucharist. Doves drinking from a chalice and animals feeding appear on other capitals of the narthex with the same meaning.
@@ -450,7 +450,7 @@ This alignment is the result of a long history. The sarcophagus has stood in its
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-16.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-16-zoom.jpg" alt="A ciborium standing over an altar in a Romanesque church: four columns of dark red porphyry with white capitals carry arches framed by gilded stucco ornament, under a gable with a haloed figure standing in the centre, holding a book, between two figures bending towards him with raised hands. Below, the altar with gold panels and a central cross. Behind, arches with alternating bands of brick and white stone.">
-  <figcaption>The ciborium over the golden altar, columns of the fourth to sixth century, stucco gables of the ninth century. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The ciborium over the golden altar, columns of the fourth to sixth century, stucco gables of the ninth century. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ciborio_di_sant%27ambrogio,_con_stucchi_del_IX_secolo,_09.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The ciborium is a canopy that stands over the high altar and the tomb of Ambrose. It rests on four columns of red Egyptian porphyry, set on bases of granite and crowned by capitals of white marble. The regional catalogue dates the columns, capitals and bases to the fourth to sixth centuries: they are reused pieces of late antiquity, perhaps from the early Christian basilica itself.
@@ -461,7 +461,7 @@ Each gable carries a scene. On the side towards the nave, Christ enthroned hands
 
 <figure>
   <img src="/Images/Sant-Ambrogio/sant-ambrogio-17.jpg" data-zoom-src="/Images/Sant-Ambrogio/sant-ambrogio-17-zoom.jpg" alt="Close view from below of a corner of the ciborium: two gables meeting at a corner decorated with a gilded palmette and a carved eagle; on the left gable a haloed standing figure with a book and a bowing figure; on the right gable a bearded figure with other figures. The arches below are framed by dense gilded stucco ornament of leaves and interlace, carried on capitals over porphyry columns.">
-  <figcaption>The ciborium, two of the stucco gables and the ornament of the arches, ninth century. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The ciborium, two of the stucco gables and the ornament of the arches, ninth century. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ciborio_di_sant%27ambrogio,_con_stucchi_del_IX_secolo,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The arches below the gables are framed by bands of stucco ornament: leaves, palmettes, interlace and knots, gilded and painted. Eagles stand at the corners above the capitals. The figures of the gables are in high relief, almost detached from the ground, and their drapery falls in long parallel folds.
@@ -478,7 +478,7 @@ The ciborium joins the two themes of the basilica: the universal Church, in the 
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-03.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-03-zoom.jpg" alt="The back of a rectangular altar covered with silver-gilt plates: in the centre a pair of doors with four medallions framed by enamel and gems; on either side a panel of six square reliefs with scenes of the life of Ambrose.">
-  <figcaption>Wolvinius, golden altar, back, 824–859, silver gilt, gold, enamels and gems. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, back, 824–859, silver gilt, gold, enamels and gems. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The golden altar stands under the ciborium, directly over the tomb. It was commissioned by Archbishop Angilbert II, who held the see from 824 to 859, and it is signed on the back by Wolvinius, *magister phaber*. It is a wooden chest covered on all four sides with plates of gold and silver gilt, enamels and gems.
@@ -493,7 +493,7 @@ The regional catalogue distinguishes the hand of Wolvinius, on the back, with it
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-17.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-17-zoom.jpg" alt="The semi-dome of an apse covered in gold mosaic, with Christ enthroned between two young martyrs and two flying archangels, three medallions below the throne, and scenes in buildings at the two ends.">
-  <figcaption>Apse mosaic with Christ enthroned between Saints Protasius and Gervasius and scenes of Ambrose at Tours and Milan. Milan, Sant'Ambrogio. Photo: Dominik Matus, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Apse mosaic with Christ enthroned between Saints Protasius and Gervasius and scenes of Ambrose at Tours and Milan. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:CEMS_-_Trip_to_Milan_78.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The apse is covered with a mosaic of Christ enthroned, blessing, with an open book inscribed EGO SUM LUX MUNDI, between the archangels Michael and Gabriel and the martyrs Protasius and Gervasius. Below the throne three medallions show Marcellina, Satyrus and Saint Candida; at the two ends of the apse, Ambrose appears at the burial of Martin in Tours and asleep at the altar in Milan.
@@ -506,7 +506,7 @@ The altar, the ciborium and the mosaic form a single ensemble around the tomb. T
 
 <figure>
   <img src="/Images/Anselmo/anselmo-13.jpg" data-zoom-src="/Images/Anselmo/anselmo-13-zoom.jpg" alt="A marble pulpit in a dim Romanesque church, raised on a portico of arches carried by columns with carved capitals, its arches decorated with interlace, animals and figures. On the upper chest of smooth slabs an inscription begins GUILIELMUS DE POMO SUPERSTES. Through the columns a carved sarcophagus with standing figures is visible.">
-  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo, 1196–1201, above the late Roman "sarcophagus of Stilicho". Milan, Sant'Ambrogio. Photo: Andrzej Otrębski, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo, 1196–1201, above the late Roman "sarcophagus of Stilicho". Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The pulpit of Sant'Ambrogio is the only medieval pulpit preserved in a church of Milan. The regional catalogue describes its unusual structure: the upper chest, made of smooth marble slabs joined by plain marble pilasters, does not stand on the ground but on a richly carved portico, carried by seven columns with decorated capitals.

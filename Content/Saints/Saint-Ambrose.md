@@ -151,7 +151,7 @@ The relics were placed in the new basilica, and Ambrose prepared his own tomb be
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-02.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-02-zoom.jpg" alt="Mosaic of a standing man on a dark blue ground framed by red bands, with the inscription AMBROSIUS above his head. He has short dark hair, a short beard and moustache and slightly uneven eyes. He wears a long white tunic with two dark vertical stripes and a brown mantle over his shoulders, with a small cross hanging at his chest, and holds a fold of the mantle with his right hand.">
-  <figcaption>Ambrose, mosaic, late fifth century. Milan, Sant'Ambrogio, chapel of San Vittore in Ciel d'Oro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Ambrose, mosaic, late fifth century. Milan, Sant'Ambrogio, chapel of San Vittore in Ciel d'Oro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sacello_di_san_vittore_in_ciel_d%27oro,_mosaici_del_450-500_dc_ca._09_ambrogio_2.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The oldest surviving image of Ambrose is in the small chapel of San Vittore in Ciel d'Oro, attached to the basilica. The chapel was the burial place of the martyr Victor, and Ambrose buried his brother Satyrus there, beside the martyr, around 378.
@@ -174,7 +174,7 @@ Later images of Ambrose kept the beard and the frontal pose of this mosaic, but 
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-03.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-03-zoom.jpg" alt="The back of a rectangular altar covered with silver-gilt plates, seen through a glass case under a white altar cloth. In the centre, a pair of doors with four large medallions framed by bands of enamel and gems; on either side, a panel divided into six square reliefs in three rows of two. A Latin inscription runs along the top.">
-  <figcaption>Wolvinius, golden altar, back, 824–859, silver gilt, gold, enamels and gems. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, back, 824–859, silver gilt, gold, enamels and gems. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The golden altar of Sant'Ambrogio is the most important work of Carolingian goldsmithing in Italy. It was commissioned by Angilbert II, archbishop of Milan from 824 to 859, for the high altar of the basilica, above the tomb of Ambrose and the two martyrs.
@@ -197,7 +197,7 @@ Its historiography runs from the studies of S. Tatum (1944) and of Carlo Bascap�
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-04.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-04-zoom.jpg" alt="Two small silver-gilt doors with four medallions framed by enamel and gems. Above, the archangels Michael and Gabriel standing with outstretched hands, labelled SCS MICHAEL and SCS GABRIEL. Below left, a haloed bishop places a crown on the head of a man presenting a model of the altar, with the inscription DOMNUS ANGILBERTUS. Below right, the same bishop crowns a man bowing before him, with the name Wolvinius and the word PHABER. Small enamel busts sit in the corners.">
-  <figcaption>Wolvinius, golden altar, the doors of the fenestella: the archangels Michael and Gabriel; Ambrose crowning Angilbert and Wolvinius. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, the doors of the fenestella: the archangels Michael and Gabriel; Ambrose crowning Angilbert and Wolvinius. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_arcangeli_e_scene_di_omaggio_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The doors at the centre of the back carry four medallions. In the upper two stand the archangels Michael and Gabriel, named by inscriptions, with their hands opened towards the viewer as if guarding the opening below.
@@ -220,7 +220,7 @@ The central doors divide the back into two halves, each with six scenes. The lif
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-05.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-05-zoom.jpg" alt="Silver-gilt relief in an enamelled frame: a baby lies in a cradle between a woman at the left and a bearded man with a small boy at the right; a swarm of bees with three hives above fills the space over the cradle. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, the miracle of the bees. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, the miracle of the bees. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_06_miracolo_delle_api.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The twelve scenes follow the *Vita* of Paulinus closely, with one exception. Each carries a Latin inscription beginning *Ubi*, "where", in the manner of a caption: here Ambrose is ordained, here he preaches, here he dies.
@@ -233,21 +233,21 @@ The bees promised the honeyed eloquence of the future preacher, and they became 
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-06.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-06-zoom.jpg" alt="Silver-gilt relief: a young man on a galloping horse rides to the right towards a tall tree with broad leaves, with a walled city with towers on hills behind him at the left. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Ambrose leaves for Aemilia and Liguria. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Ambrose leaves for Aemilia and Liguria. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_07_partenza_di_ambrogio_per_la_liguria.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene shows Ambrose as a young official, riding out of a walled city towards his province. The inscription names Aemilia and Liguria, the province he governed from Milan. He rides bareheaded, in a short tunic and cloak, without a halo: he is not yet a saint. The young Ambrose of these first scenes is beardless and wears lay dress. The altar shows a career that begins in the world, at the service of the emperor, and is turned towards the Church by signs he cannot resist: the bees in the cradle, the Spirit on the road.
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-07.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-07-zoom.jpg" alt="Silver-gilt relief: a man on a rearing horse turns back towards a walled city at the right, while a hand of God emerging from a radiant arc at the upper left sends a broad beam of breath towards him. A plant grows at the left. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Ambrose, fleeing, is turned back by the Spirit. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Ambrose, fleeing, is turned back by the Spirit. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_13_Ambrogio_richiamato_a_Milano_dall%27angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third scene illustrates Ambrose's flight after his election. Paulinus tells that he left Milan at night, meaning to go to Pavia, and at dawn found himself at the Porta Romana of Milan. The relief shows him turning back on his horse towards the city, while the hand of God, from a radiant arc, blows upon him. The inscription speaks of the fugitive returned by the breath of the Spirit.
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-08.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-08-zoom.jpg" alt="Silver-gilt relief: a naked man stands in a hexagonal font, water pouring over his head from a vessel held by a bearded man at the right, while a tonsured cleric at the left lays his hand on his head. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, the baptism of Ambrose. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, the baptism of Ambrose. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_14_battesimo_del_santo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fourth scene is his baptism. Ambrose stands naked in a hexagonal font, and a bearded bishop pours water over his head while a cleric lays his hand on him. The inscription stresses that he was baptised by a catholic bishop: Paulinus records that Ambrose insisted on it, so that no Arian should have a part in his baptism.
@@ -258,7 +258,7 @@ The baptism closes the first half of the narrative. In four scenes the altar has
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-09.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-09-zoom.jpg" alt="Silver-gilt relief: three standing figures. At the left a bishop raises his right hand in blessing and holds a scroll; in the centre Ambrose, haloed, frontal, holds a book; at the right a cleric holds a small object. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Ambrose ordained bishop on the eighth day. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Ambrose ordained bishop on the eighth day. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_04_ordinazione_vescovile.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fifth scene shows the ordination. Ambrose, now with a halo, stands frontally with a book, between a bishop who blesses him and a cleric. The inscription reads UBI OCTAVO DIE ORDINATUR EPISCOPUS, "where on the eighth day he is ordained bishop", following Paulinus's account of the rapid passage from baptism to the episcopate.
@@ -267,7 +267,7 @@ The scene is the axis of the narrative. Before it, Ambrose is a layman marked by
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-10.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-10-zoom.jpg" alt="Silver-gilt relief: at the left a haloed bishop raises his hand as he speaks, while a winged angel close behind him leans towards his ear; at the right three men listen, one gesturing towards the bishop. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Ambrose preaching, inspired by an angel. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Ambrose preaching, inspired by an angel. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_12_ambrogio_predica_ispirato_dall%27angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The sixth scene shows Ambrose preaching while an angel speaks into his ear. Paulinus tells that an Arian, hostile to Ambrose, saw an angel whispering to him as he preached, and was converted. The relief puts the angel close behind the bishop, and the listeners at the right, one of whom points to him. The inscription reads UBI PREDICAT ANGELO LOQUENTE AMBROSIUS.
@@ -278,12 +278,12 @@ The angel also answers the accusation of the Arians. The inspiration of Ambrose'
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-11.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-11-zoom.jpg" alt="Silver-gilt relief: Ambrose, haloed, stands at an altar with his hand on an open book, his eyes closed, while a cleric behind him touches his shoulder and another reads from a book; a crown-shaped lamp hangs above the altar. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Ambrose falls asleep at the altar and goes to Tours. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Ambrose falls asleep at the altar and goes to Tours. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_05_ambrogio_portato_a_tours_mentre_dorme_sull%27altare.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-12.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-12-zoom.jpg" alt="Silver-gilt relief: Ambrose, haloed, bends over a shrouded body laid in a sarcophagus, while two clerics at the back, one holding a book and a processional cross, assist. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Ambrose buries Saint Martin. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Ambrose buries Saint Martin. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_11_ambrogio_presenzia_i_Funerali_di_San_Martino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The seventh and eighth scenes form a pair, and they do not come from Paulinus. They tell the legend of Ambrose at the funeral of Martin of Tours, first recorded by Gregory of Tours in the late sixth century. During mass, Ambrose fell asleep at the altar; the clergy waited, then woke him, and he told them that he had been at Tours, burying his brother Martin.
@@ -296,7 +296,7 @@ The legend is impossible in time: Martin died in November 397, seven months afte
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-13.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-13-zoom.jpg" alt="Silver-gilt relief: Ambrose, haloed, stands behind an altar with four round hosts on it, placing his foot on the foot of a man at the left who raises his hand in pain; a cleric at the right holds a chalice. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Ambrose heals Nicentius by treading on his foot. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Ambrose heals Nicentius by treading on his foot. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_02_guarigione_di_uno_zoppo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The ninth scene illustrates one of the more curious miracles of the *Vita*. Paulinus tells of Nicentius, a former tribune and notary who suffered so badly in his feet that he rarely appeared in public. Coming to the altar to receive communion, he had his foot trodden on by Ambrose and cried out in pain; from then on, he was healed.
@@ -307,21 +307,21 @@ The choice of this miracle is telling. It takes place at the altar, during the l
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-14.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-14-zoom.jpg" alt="Silver-gilt relief: Ambrose, haloed, lies in bed under a heavy coverlet, while Christ, with a cross halo, stands at the right and raises his hand towards him. Shoes lie under the bed. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, Christ comes to the dying Ambrose. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, Christ comes to the dying Ambrose. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_03_cristo_visita_ambrogio_malato.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The last three scenes tell of his death. In the tenth, Ambrose lies in bed and Christ stands beside him. Paulinus reports that Bassianus, bishop of Lodi, praying with Ambrose in his last days, saw the Lord Jesus coming to him and smiling at him; a few days later Ambrose died.
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-15.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-15-zoom.jpg" alt="Silver-gilt relief: a haloed man lies in bed while a large winged angel bends over him from behind, raising a hand to his head. Shoes lie under the bed. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, an angel wakes Honoratus of Vercelli. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, an angel wakes Honoratus of Vercelli. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_09_apparizione_dell%27angelo_a_s._ambrogio_(viatico_del_vescovo_onorato).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the eleventh, an angel bends over a sleeping bishop. Paulinus tells that Honoratus, bishop of Vercelli, resting in an upper room of the house, heard three times a voice saying: get up, hurry, he is about to depart. He came down and gave Ambrose the body of the Lord, and Ambrose died. The relief turns the voice into an angel; the inscription names Honoratus and the viaticum.
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-16.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-16-zoom.jpg" alt="Silver-gilt relief: Ambrose lies dead in bed under a richly patterned coverlet, while above him an angel flies towards a hand of God emerging from radiant arcs at the upper right, carrying a small haloed figure, the soul; a bearded haloed man sits at the right, his head resting on his hand in grief. An inscription runs along the bottom.">
-  <figcaption>Wolvinius, golden altar, the soul of Ambrose carried to heaven. Milan, Sant'Ambrogio. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wolvinius, golden altar, the soul of Ambrose carried to heaven. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_di_s._ambrogio,_824-859_ca.,_retro_di_vuolvino,_storie_di_sant%27ambrogio_10_morte_e_anima_di_ambrogio_portata_in_cielo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The last scene shows the death itself. Ambrose lies under a rich coverlet; above, an angel carries his soul, a small haloed figure, towards the hand of God; at the foot of the bed a bearded saint rests his head on his hand in grief. The inscription reads UBI ANIMA IN CELUM DUCITUR CORPORE IN LECTO POSITO, "where the soul is carried to heaven, the body lying in the bed".
@@ -334,7 +334,7 @@ The narrative ends with the soul carried to heaven, beside the doors that opened
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-17.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-17-zoom.jpg" alt="The semi-dome of an apse covered in gold mosaic. In the centre Christ enthroned, blessing, holds an open book inscribed EGO SUM LUX MUNDI; two flying archangels, Michael and Gabriel, hold crowns above two young martyrs standing beside the throne, Protasius at the left and Gervasius at the right. Below the throne, three medallions with Marcellina, Satyrus and Candida. At the left edge, a scene in a building labelled with the name of Tours, with Saint Martin laid in a tomb; at the right edge, a scene in a building labelled Mediolanum, with Ambrose at the altar. Palm trees separate the scenes. Inscriptions run along the bottom.">
-  <figcaption>Apse mosaic with Christ enthroned between Saints Protasius and Gervasius and scenes of Ambrose at Tours and Milan. Milan, Sant'Ambrogio. Photo: Dominik Matus, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Apse mosaic with Christ enthroned between Saints Protasius and Gervasius and scenes of Ambrose at Tours and Milan. Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:CEMS_-_Trip_to_Milan_78.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The apse of the basilica is covered with a large mosaic of Christ enthroned. He sits on a jewelled throne, blessing, with an open book inscribed EGO SUM LUX MUNDI, "I am the light of the world". The archangels Michael and Gabriel fly towards him, and the two martyrs of the basilica, Protasius and Gervasius, stand at his sides.
@@ -357,7 +357,7 @@ Its message joins the three themes of the cult of Ambrose: the martyrs he discov
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-20.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-20-zoom.jpg" alt="A marble impost block with a moulded cornice. A Latin inscription runs along the cornice: AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. Below, a frieze of small, stocky figures in a row: at the left a bishop in a low mitre, labelled AMBROSIUS, reaches out to a figure holding a staff; to the right, a long line of men, women and children in pleated tunics, some carrying bundles, stand side by side.">
-  <figcaption>Anselmus, Saint Ambrose driving out the Arians, impost relief from the Porta Romana, 1171, marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Anselmus, Saint Ambrose driving out the Arians, impost relief from the Porta Romana, 1171, marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:2124_-_Milano,_Castello_sforzesco_-_Fregio_di_Porta_Romana_(1171)_-_Foto_Giovanni_Dall%27Orto_-_14-Feb-2008.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the high Middle Ages Ambrose became the symbol of the city of Milan, and the image of the bishop changed with it. The first step is the relief from the Porta Romana, carved in 1171, when the Milanese rebuilt their walls after the destruction of the city by Frederick Barbarossa. It is discussed on the site's page on [Anselmo](/Content/Artists/XII-c/Anselmo.html).
@@ -372,7 +372,7 @@ The scourge entered the official image of the saint soon after. On the coins of 
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-18.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-18-zoom.jpg" alt="A marble tabernacle set into a brick wall, with five statues under a row of Gothic arches. In the centre the Virgin, crowned and enthroned, holds the Child. At the left a young deacon holds a gridiron and a book; beside him a bishop kneels, offering a model of a walled city with towers. At the right a standing bishop in mitre holds a crosier and a book, and a friar holds a book.">
-  <figcaption>Workshop of Giovanni di Balduccio, Madonna and Child with Saints Lawrence, Ambrose, Eustorgius and Peter Martyr, c. 1336–1338, marble copies of the originals now in the Castello Sforzesco. Milan, Porta Ticinese. Photo: Giovanni Dall'Orto, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Giovanni di Balduccio, Madonna and Child with Saints Lawrence, Ambrose, Eustorgius and Peter Martyr, c. 1336–1338, marble copies of the originals now in the Castello Sforzesco. Milan, Porta Ticinese. Photo: <a href="https://commons.wikimedia.org/wiki/File:5906_-_Milano_-_Porta_Ticinese_-_Bottega_di_Giov._di_Balduccio_-_Madonna_e_Santi_-_Foto_Giovanni_Dall%27Orto_27-Feb-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Visconti also placed the saint on the gates of their new walls. After Azzone rebuilt the walls of Milan around 1329, tabernacles with statues of the Virgin and the patron saints of each quarter were set over the gates. The series was designed by the Pisan sculptor [Giovanni di Balduccio](/Content/Artists/XIV-c/Giovanni-di-Balduccio.html), working in Milan on the Arca of Saint Peter Martyr in Sant'Eustorgio, and executed largely by his workshop.
@@ -381,7 +381,7 @@ On the Porta Ticinese, Ambrose kneels before the Virgin and offers her the model
 
 <figure>
   <img src="/Images/Saint-Ambrose/saint-ambrose-19.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-19-zoom.jpg" alt="A narrow panel with a gold ground showing a bearded bishop standing frontally, in a white mitre decorated with jewels and a gold cope patterned with black rosettes, holding a three-thonged scourge in his right hand and a crosier in his left.">
-  <figcaption>Carlo Braccesco, Saint Ambrose, from the Four Doctors of the Church, 1480–1499, tempera and gold on panel, 44 × 15 cm. Venice, Ca' d'Oro, Galleria Giorgio Franchetti. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Carlo Braccesco, Saint Ambrose, from the Four Doctors of the Church, 1480–1499, tempera and gold on panel, 44 × 15 cm. Venice, Ca' d'Oro, Galleria Giorgio Franchetti. Photo: <a href="https://commons.wikimedia.org/wiki/File:Carlo_braccesco,_quattro_dottori_della_chiesa,_03_ambrogio.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 By the end of the Middle Ages the scourge had become Ambrose's standard attribute, even outside Milan. A small panel by Carlo Braccesco, one of four with the Latin Doctors of the Church, shows him in mitre and gold cope with the crosier in one hand and the scourge, with three thongs, in the other. The series was published by [Federico Zeri](/scholars.html#zeri-federico) in 1955. Braccesco worked in Liguria and Lombardy in the last quarter of the fifteenth century, long after the Romanesque period; the panel marks the end point of the image that began at the Porta Romana. The scourge, a medieval invention, became the sign by which every viewer recognised the bishop of Milan.
