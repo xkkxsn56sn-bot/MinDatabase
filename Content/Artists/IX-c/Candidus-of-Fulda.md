@@ -93,7 +93,7 @@ The decades around 800 were also a period of acute internal tension. Ratgar was 
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-06.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-06-zoom.jpg" alt="A wide paved square under a blue sky. At the left rises a large Baroque church of pale sandstone with a two-tower facade, a central pediment and two low domed side chapels. At the right, beyond a cypress and a terrace wall, stands a smaller medieval church of reddish stone with a round tower with a tall conical roof and a square tower with a pyramidal roof.">
-  <figcaption>Fulda, the cathedral square with the Baroque cathedral (left), built on the site of the Ratgar basilica, and St Michael’s Church (right). Photo: Verum, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Fulda, the cathedral square with the Baroque cathedral (left), built on the site of the Ratgar basilica, and St Michael’s Church (right). Photo: <a href="https://commons.wikimedia.org/wiki/File:Domplatz_Fulda_2016.jpg">Verum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 This sequence of building, conflict, reform and commemoration is not merely background. It is the very subject of Candidus's surviving book, and the buildings it describes are the only places in which we can locate his activity as a painter.
@@ -185,7 +185,7 @@ The *Neue Deutsche Biographie* states that Eigil commissioned Candidus to paint 
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-02.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-02-zoom.jpg" alt="A large altar of black marble with white veining set in a white vaulted chapel. Black columns with white Corinthian capitals frame a white alabaster relief of a bishop kneeling before soldiers, one of whom swings a sword. Above the cornice a coat of arms flanked by putti and a cross; at the sides two large white angels. The front of the altar table, covered with a purple cloth, is a second relief of a bishop rising from a tomb while angels lift the lid. Iron candlesticks stand on either side.">
-  <figcaption>Johann Neudecker the Elder (reliefs), tomb altar of Saint Boniface, early eighteenth century. Black marble and alabaster. Fulda Cathedral, crypt of Boniface. Photo: Harvey Kneeslapper, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Johann Neudecker the Elder (reliefs), tomb altar of Saint Boniface, early eighteenth century. Black marble and alabaster. Fulda Cathedral, crypt of Boniface. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grab_St._Bonifatius.jpg">Harvey Kneeslapper</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ### The iconography: a reconstruction, not a record
@@ -240,7 +240,7 @@ Here too a popular error needs correction. Some modern accounts describe St Mich
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-08.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-08-zoom.jpg" alt="Low vaulted crypt with plastered walls. In the centre a short thick stone column with a broad capital carved with two large spiral volutes supports the springing of the vault. At the right, against the curved wall, a small rectangular altar of rough stone blocks stands on a step beneath an arched niche closed by an iron grille. Faint traces of red painted lines on the vault.">
-  <figcaption>Fulda, St Michael’s Church, the crypt with its central column, 820–822. Photo: Qwertzu111111, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Fulda, St Michael’s Church, the crypt with its central column, 820–822. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crypt_of_St._Michael_(Fulda).jpg">Qwertzu111111</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The surviving Carolingian crypt of St Michael's is sometimes associated in popular literature with Candidus's painting. There is no evidence for this. The *Vita Aegil* attributes to Candidus only the painting of the west apse of the Salvator basilica; it does not claim any painting at St Michael's, either in the crypt or in the upper church. Nor do the crypts of the main basilica, built by Racholf, offer any secure link to Candidus's hand. Any attribution of wall painting in these spaces to him is unfounded.

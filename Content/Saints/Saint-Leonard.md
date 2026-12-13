@@ -175,7 +175,7 @@ The study of Leonard is therefore a study of how a saint without a documented li
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-03.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-03-zoom.jpg" alt="The east end of a Romanesque church of pale granite under a blue sky. Semicircular radiating chapels with tiled roofs, arched windows and engaged columns step up towards the apse; behind them rises a tall bell tower in several stages, with arched openings, gables at the corners of the upper stage and a pointed stone spire topped by a cross.">
-  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the east end with the radiating chapels and the bell tower, eleventh–twelfth century. Photo: Jochen Jahnke, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the east end with the radiating chapels and the bell tower, eleventh–twelfth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:F09.St.-L%C3%A9onard-de-Noblat.0010.JPG">Jochen Jahnke</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The collegiate church of Saint-Léonard-de-Noblat stands at the centre of the town that grew around the saint's tomb. The view from the east shows the chevet, with its radiating chapels set around the apse and stepping up towards the choir, and behind it the bell tower that dominates the town and the surrounding country.
@@ -194,7 +194,7 @@ In 1998 the collegiate church was inscribed on the UNESCO World Heritage List as
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-04.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-04-zoom.jpg" alt="A tall stone church with a high gabled end wall and a single arched window, joined to a long two-storey building of stone and brick with small windows. In the foreground a low stone wall and a vaulted gateway with a dark wooden door, under a clear sky.">
-  <figcaption>The hermitage and church of San Leonardo al Lago, near Siena, twelfth–fourteenth century. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The hermitage and church of San Leonardo al Lago, near Siena, twelfth–fourteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:MonteriggioniSanLeonardoAlLago5.jpg">LigaDue</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The hermitage of San Leonardo al Lago stands on a wooded hill near Siena, in the territory of Monteriggioni, close to the former lake that gave it its name. It belonged to the Augustinian hermits, the community connected with the nearby hermitage of Lecceto, one of the centres of the eremitic movement in the Sienese countryside.
@@ -213,7 +213,7 @@ The hermitage has had a long and varied later history, and the fabric shows trac
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-05.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-05-zoom.jpg" alt="A fresco in a pointed arch framed by bands of geometric ornament. In the centre a flight of steps leads up to an open temple with columns and a domed lantern, where a high priest receives a small girl in white; at the left a group of women led by an older woman in a dark mantle, at the right bearded men. Below, a painted frieze with three small half-figures of female saints, one labelled Maria Magdalena; on the pilaster at the left a standing female saint and medallions with virtues.">
-  <figcaption>Lippo Vanni, The Presentation of the Virgin in the Temple, c. 1360–1370. Fresco. Monteriggioni, San Leonardo al Lago, presbytery. Photo: LigaDue, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Lippo Vanni, The Presentation of the Virgin in the Temple, c. 1360–1370. Fresco. Monteriggioni, San Leonardo al Lago, presbytery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lippo_Vanni,_Presentazione_al_Tempio,_1360-1370.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The presbytery of San Leonardo al Lago is decorated with a cycle of the life of the Virgin by the Sienese painter Lippo Vanni, painted around 1360–1370. The fresco of the Presentation of the Virgin in the Temple fills one of the lunettes under the vault, framed by bands of geometric ornament.
@@ -232,7 +232,7 @@ Lippo Vanni was one of the leading Sienese painters and illuminators of the thir
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-01.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-01-zoom.jpg" alt="A horizontal painted panel with a gold ground. In the centre the Virgin, in a dark blue mantle, sits enthroned nursing the Child, with two angels above. At the left stands a young tonsured saint in a red dalmatic holding a book and raising his hand, with an inscription beside his head; at the right Saint Peter in a pink mantle holding keys. At both sides small narrative scenes in three registers, including a figure behind a grille and an upside-down crucifixion. The panel is cracked horizontally and damaged at the bottom.">
-  <figcaption><a href="/Content/Artists/XIII-c/Maestro-del-Dossale-di-Yale.html">Maestro del Dossale di Yale</a>, Virgin and Child Enthroned between Saints Leonard and Peter, with Scenes from the Life of Saint Peter, c. 1265–1270. Tempera and gold on panel, 106 × 160 cm. New Haven, Yale University Art Gallery. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption><a href="/Content/Artists/XIII-c/Maestro-del-Dossale-di-Yale.html">Maestro del Dossale di Yale</a>, Virgin and Child Enthroned between Saints Leonard and Peter, with Scenes from the Life of Saint Peter, c. 1265–1270. Tempera and gold on panel, 106 × 160 cm. New Haven, Yale University Art Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_Heiligen_Magdalena_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The dossal at Yale is the most important early Italian image of Saint Leonard. It was painted in Florence in the second half of the thirteenth century by an anonymous painter now known as the Maestro del Dossale di Yale, and it was probably made for the church of San Leonardo in Arcetri, on the hill south of Florence.
