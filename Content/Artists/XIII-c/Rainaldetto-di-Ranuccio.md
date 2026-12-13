@@ -220,7 +220,7 @@ The catalogue that follows examines the Fabriano cross as a whole and in eight d
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-04.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-04-zoom.jpg" alt="A painted cross on a black background. Christ hangs dead with his head fallen forward, his body curving to the right, his greenish flesh drawn with clear lines, in a pale pink loincloth with red stripes, his feet crossed on a small patterned panel. A large halo with a red cross stands behind his head. At the ends of the arms, the Virgin in red and a dark mantle at the left and Saint John in red and pink at the right. Two vertical bands of geometric ornament border the field beside the body. At the top, three lines of white letters on red; at the foot, a pale plaque with three lines of black letters.">
-  <figcaption>Rainaldetto di Ranuccio, painted cross, signed, c. 1260, tempera on panel, 154 × 120 cm. Fabriano, Pinacoteca Civica Bruno Molajoli. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, painted cross, signed, c. 1260, tempera on panel, 154 × 120 cm. Fabriano, Pinacoteca Civica Bruno Molajoli. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross of Fabriano is one of the two works signed by Rainaldetto di Ranuccio and the one that gives his name, his father's name and his city. The museum catalogues it as tempera on panel, 154 by 120 centimetres, of the second half of the thirteenth century, and records its provenance as unknown; Garrison dated it about 1260.
@@ -243,7 +243,7 @@ The photograph, published on Wikimedia Commons, is the source of the details tha
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-05.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-05-zoom.jpg" alt="Detail of the top of a painted cross. Within a worn moulded frame, a red panel carries three lines of white Gothic capitals separated by thin white lines, reading EGO SUM REX followed by an abbreviated word, POPULUM QUI DE, and MORTE REDEMI. Below, the top of the vertical shaft, dark, framed by a red band with white palmettes.">
-  <figcaption>Rainaldetto di Ranuccio, the cimasa with the inscription EGO SUM REX R[E]G[U]M POPULUM QUI DE MORTE REDEMI. Detail of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the cimasa with the inscription EGO SUM REX R[E]G[U]M POPULUM QUI DE MORTE REDEMI. Detail of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cimasa of the Fabriano cross does not carry the usual titulus, *Iesus Nazarenus Rex Iudeorum*, or an image such as the Ascension or Christ blessing. It carries instead a sentence spoken by Christ himself, in three lines of white letters on a red ground.
@@ -266,7 +266,7 @@ The moulding of the frame around the cimasa is worn, showing the preparation and
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-06.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-06-zoom.jpg" alt="Detail of the crossbar of a painted cross. Christ's head, with red-brown hair and a short beard, falls forward on his breast before a large halo with red cross arms. His arms stretch along a dark blue band framed by red borders with palmettes, the hands open with bleeding wounds. At the left end the Virgin, in red with a dark mantle, raises a hand to her face; at the right end Saint John, in red and pink, holds a hand to his breast. Below, the tops of two bands of geometric ornament.">
-  <figcaption>Rainaldetto di Ranuccio, the head of Christ, the arms and the mourners in the terminals. Detail of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the head of Christ, the arms and the mourners in the terminals. Detail of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the upper part of the cross: the head of Christ, his arms stretched along the crossbar and the two mourners in the terminals. It shows the relation between the great dead Christ and the small grieving figures at the ends of the arms.
@@ -289,7 +289,7 @@ The surface of the crossbar is in good condition, with fine craquelure. The grou
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-07.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-07-zoom.jpg" alt="Detail of the left terminal of a painted cross. On a worn brownish ground within a moulded frame, the Virgin stands full-length, her head inclined to the right and resting on her hand, in a long red dress and a dark brown mantle that covers her head and falls over her shoulders. A ring of white dots outlines her halo. Her other hand rests on her breast. At the right, the end of the dark crossbar framed by a red band with palmettes.">
-  <figcaption>Rainaldetto di Ranuccio, the Virgin, left terminal of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the Virgin, left terminal of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The left terminal shows the Virgin, the mother of Christ, standing at the foot of the cross. She is the first of the two witnesses of the Crucifixion named in the Gospel of John.
@@ -312,7 +312,7 @@ The figure shows the restraint of Rainaldetto's art. The gesture is simple, the 
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-08.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-08-zoom.jpg" alt="Detail of the right terminal of a painted cross. On a worn brownish ground within a moulded frame, Saint John stands full-length, young and beardless, his head inclined to the left against his raised hand, in a red tunic and a pale pink mantle draped over his shoulder and around his body, his other hand lowered. A ring of white dots outlines his halo. At the left, the end of the dark crossbar with the fingers of Christ's hand.">
-  <figcaption>Rainaldetto di Ranuccio, Saint John the Evangelist, right terminal of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, Saint John the Evangelist, right terminal of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The right terminal shows Saint John the Evangelist, the disciple whom Jesus loved, who stood with the Virgin at the foot of the cross. He balances the Virgin on the opposite terminal.
@@ -335,7 +335,7 @@ The pairing of the Virgin in red and dark brown and of John in red and pink give
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-09.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-09-zoom.jpg" alt="Detail of the centre of a painted cross. The head of the dead Christ, with red-brown hair and a short beard, falls forward on his breast, the eyes closed, before a large dark halo with a red cross decorated with dark almond shapes. The greenish body is drawn with clear lines marking the chest, the ribs and the abdomen; a small wound shows on his side. The arms stretch along a dark blue band with red borders. At the sides, two vertical bands of geometric ornament in black, white, red and blue.">
-  <figcaption>Rainaldetto di Ranuccio, the head and body of Christ. Detail of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the head and body of Christ. Detail of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the centre of the cross: the head of the dead Christ, his halo and the upper part of his body. It is the image on which the viewer's meditation was meant to rest.
@@ -358,7 +358,7 @@ The detail shows the painter's control of drawing. The lines that define the hai
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-10.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-10-zoom.jpg" alt="Detail of the lower body of Christ on a painted cross. The greenish abdomen and hips bend to the right; a pale pink and white loincloth with red stripes is knotted at the hip, with a long hanging end at the left, and falls in folds to the thigh. On either side, vertical bands of geometric ornament with black crosses, red and blue lozenges and white grounds, turning at the bottom to frame the body. At the right edge, the dark cross and a narrow red border.">
-  <figcaption>Rainaldetto di Ranuccio, the loincloth of Christ and the ornamental bands of the tabellone. Detail of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the loincloth of Christ and the ornamental bands of the tabellone. Detail of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the lower part of the body of Christ, his loincloth and the bands of geometric ornament that frame the *tabellone*. It shows two of the most characteristic features of Rainaldetto's crosses.
@@ -381,7 +381,7 @@ The detail shows the balance between the pale, curving body and the rigid geomet
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-11.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-11-zoom.jpg" alt="Detail of the foot of a painted cross. Christ's legs descend and cross at the feet, which rest on a small panel patterned with a diamond lattice and small crosses; each foot shows a wound ringed with red, from which thin streams of blood run. Below the panel, on the dark blue shaft framed by red borders with palmettes, two red streams of blood descend in wavy lines.">
-  <figcaption>Rainaldetto di Ranuccio, the feet of Christ and the streams of blood. Detail of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the feet of Christ and the streams of blood. Detail of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the lower part of the cross, where the legs of Christ cross at the feet. The feet are placed one over the other and pierced, according to the type of the three nails that spread in the thirteenth century.
@@ -404,7 +404,7 @@ The surface is darkened in the lower part of the panel, and the moulded edges ar
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-12.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-12-zoom.jpg" alt="Detail of the bottom of a painted cross. On the dark blue shaft, two red wavy streams of blood descend. Below, a pale rectangular plaque framed by thin red lines carries three lines of black Gothic letters, partly damaged, reading NALDICTVS RA, CI DE SPOL and INSIT HO. The worn wooden edges of the cross frame the plaque.">
-  <figcaption>Rainaldetto di Ranuccio, the signature [RAI]NALDICTUS RA[N]UCI DE SPOL[ETO] [P]INSIT HO[C]. Detail of the painted cross of Fabriano. Photo: Iatfabriano, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the signature [RAI]NALDICTUS RA[N]UCI DE SPOL[ETO] [P]INSIT HO[C]. Detail of the painted cross of Fabriano. Detail. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:%E2%80%9CCroce_dipinta%E2%80%9D_-_Rainaldetto_di_Ranuccio_da_Spoleto.jpg">Iatfabriano</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the foot of the cross with the signature of the painter, the most important document of his identity. It is written in three lines of black Gothic letters on a pale plaque framed by thin red lines.
@@ -427,7 +427,7 @@ The signature, together with the date April 1265 of the Bologna cross, makes Rai
 
 <figure data-no-download>
   <img src="/Images/Rainaldetto/rainaldetto-15.jpg" alt="A painted cross on a black background. Christ hangs dead, his head fallen on his right shoulder and his greenish body curving to the left, in a pink loincloth knotted at the side, his feet crossed on a small green patterned panel with three streams of blood below. A large halo with a decorated cross stands behind his head. In the terminals, the Virgin in a dark blue mantle over red at the left and Saint John in pink at the right. A band of geometric ornament in white, red and blue frames the body. At the top, three lines of white letters on red and, above them, a small arched panel with a blessing figure.">
-  <figcaption>Rainaldetto di Ranuccio, painted cross, signed and dated April 1265, tempera on panel, 224 × 141.5 cm. Bologna, Pinacoteca Nazionale, inv. 1328. Photo: su concessione del Ministero della Cultura – Archivio Fotografico dei Musei Nazionali di Bologna-Direzione regionale Musei nazionali Emilia-Romagna. Ulteriore riproduzione o duplicazione con qualsiasi mezzo vietata (further reproduction or duplication by any means is prohibited).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, painted cross, signed and dated April 1265, tempera on panel, 224 × 141.5 cm. Bologna, Pinacoteca Nazionale, inv. 1328. Background darkened for this page. Photo: su concessione del Ministero della Cultura – Archivio Fotografico dei Musei Nazionali di Bologna-Direzione regionale Musei nazionali Emilia-Romagna. Ulteriore riproduzione o duplicazione con qualsiasi mezzo vietata (further reproduction or duplication by any means is prohibited).</figcaption>
 </figure>
 
 The second signed cross of Rainaldetto is in the Pinacoteca Nazionale of Bologna, inv. 1328. The museum catalogues it as a shaped cross with the Saviour, the Mourning Virgin and Saint John, by Rinaldo di Ranuccio, signed and dated 1265.
@@ -464,7 +464,7 @@ The Bologna cross confirms the character of Rainaldetto's art as it appears at F
 
 <figure data-no-download>
   <img src="/Images/Rainaldetto/rainaldetto-16.jpg" alt="Detail of the top of a painted cross on a black background. In a small arched panel, a half-length figure in red and gold blesses with his right hand and holds a red book, against a dark blue sky with white stars. Below, on the gilded crossbar, a red band carries three lines of white Gothic letters, partly damaged at the upper edge; the last line reads MAGIST RAINALDO RANUCII PINSIT H OPUS. At the bottom, the top of the shaft with a red border of palmettes around a black field.">
-  <figcaption>Rainaldetto di Ranuccio, the cimasa with the blessing figure and the inscription. Detail of the painted cross of Bologna, 1265. Bologna, Pinacoteca Nazionale, inv. 1328. Photo: su concessione del Ministero della Cultura – Archivio Fotografico dei Musei Nazionali di Bologna-Direzione regionale Musei nazionali Emilia-Romagna. Ulteriore riproduzione o duplicazione con qualsiasi mezzo vietata (further reproduction or duplication by any means is prohibited).</figcaption>
+  <figcaption>Rainaldetto di Ranuccio, the cimasa with the blessing figure and the inscription. Detail of the painted cross of Bologna, 1265. Bologna, Pinacoteca Nazionale, inv. 1328. Background darkened for this page. Photo: su concessione del Ministero della Cultura – Archivio Fotografico dei Musei Nazionali di Bologna-Direzione regionale Musei nazionali Emilia-Romagna. Ulteriore riproduzione o duplicazione con qualsiasi mezzo vietata (further reproduction or duplication by any means is prohibited).</figcaption>
 </figure>
 
 The detail shows the upper part of the Bologna cross, with the small arched panel of the cimasa, the crossbar that carries the inscription and the top of the shaft below. The photograph comes from the Archivio Fotografico of the Musei Nazionali di Bologna and shows the inscription, which cannot be read in the photograph of the whole cross. The gold of the frame is worn and cracked, and in many places the dark preparation shows through the thin layer of gilding. The red band of the inscription has lost some of its paint along its upper edge and at its right end, where the letters are partly damaged. The rest of the surface is well preserved, and the colours of the painted figure remain bright and clear.
@@ -487,7 +487,7 @@ Below the crossbar, the top of the shaft shows a black field framed by a red bor
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-13.jpg" alt="A painted cross on a black background. Christ hangs dead with his head fallen on his right shoulder, his body curving to the side, in a white loincloth with blue stripes, his feet crossed. At the ends of the arms, half-length figures of the Virgin and Saint John grieving. At the top, a small medallion and a red panel with the titulus IHS NASARENUS REX IUDEORUM. At the foot, the damaged signature of the painter.">
-  <figcaption>Giunta Pisano, painted cross, signed, second quarter of the thirteenth century, tempera on panel, for comparison. Assisi, Santa Maria degli Angeli, Museo della Porziuncola. Photo: Web Gallery of Art, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Giunta Pisano, painted cross, signed, second quarter of the thirteenth century, tempera on panel, for comparison. Assisi, Santa Maria degli Angeli, Museo della Porziuncola. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano_-_Crucifix_-_WGA09628.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) in Santa Maria degli Angeli, near Assisi, now in the Museo della Porziuncola, is one of the crosses through which Giunta's model of the *Christus patiens* reached Umbria. It is signed at its foot by the painter.
@@ -510,7 +510,7 @@ Giunta's crosses are discussed in detail in his own entry.
 
 <figure>
   <img src="/Images/Simeone-e-Machilone/simeone-e-machilone-10.jpg" data-zoom-src="/Images/Simeone-e-Machilone/simeone-e-machilone-10-zoom.jpg" alt="A painted cross hanging on wires against a grey wall. Christ hangs dead on a deep blue cross, his head with closed eyes fallen on his right shoulder, his body curving slightly, in a pink-white striped loincloth, his feet crossed. A pale ornamental band borders the field beside his body. At the ends of the arms, the Virgin in red and blue at the left and Saint John in pink at the right, both raising a hand to the face. At the top, a medallion of Christ above a red band with white letters. At the foot, a small kneeling woman in a dark mantle above a plaque with four lines of writing.">
-  <figcaption>Simeone and Machilone, painted cross, signed and dated 1257, tempera on panel, for comparison. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini, inv. 2465. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Simeone and Machilone, painted cross, signed and dated 1257, tempera on panel, for comparison. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini, inv. 2465. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simeone_e_machilone,_croce_dipinta,_1258_(spoleto)_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross of [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), signed and dated 1257, is the immediate Spoletan precedent for Rainaldetto's crosses. It was painted a few years before the Fabriano cross, by the leading painters of his city.
@@ -533,7 +533,7 @@ The photograph is reused from the entry on Simeone and Machilone, where the Barb
 
 <figure>
   <img src="/Images/Rainaldetto/rainaldetto-14.jpg" data-zoom-src="/Images/Rainaldetto/rainaldetto-14-zoom.jpg" alt="A painted cross on a black background with a gold ground. Christ hangs dead with his head bowed and his body curving strongly to the side, in a golden loincloth, his legs crossed and his feet nailed. The tabellone beside the body is filled with a pattern of red and blue stars. At the ends of the arms, the Virgin in blue and dark mantle and Saint John in pink, full-length. At the top, a medallion with Christ blessing above a panel with the Virgin between two angels and a red titulus. At the feet, a small kneeling Saint Francis. At the foot, an inscription with a date.">
-  <figcaption>Maestro di San Francesco, painted cross, dated 1272, tempera and gold on panel, for comparison. Perugia, Galleria Nazionale dell'Umbria. Photo: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di San Francesco, painted cross, dated 1272, tempera and gold on panel, for comparison. Perugia, Galleria Nazionale dell'Umbria. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Crusifix_Maestro_di_San_Francesco._Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross of the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html), dated 1272 by its inscription and now in the Galleria Nazionale dell'Umbria in Perugia, is the comparison the Pinacoteca of Bologna cites for Rainaldetto. The anonymous master painted the nave of the Lower Church of San Francesco at Assisi.
