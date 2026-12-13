@@ -441,7 +441,7 @@ The photographs are by Sailko on Wikimedia Commons. They show the cross from the
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-01.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-01-zoom.jpg" alt="Twelfth-century painted cross from the monastery of Santa Maria a Rosano: a living, open-eyed Christ in a blue loincloth stands against a gold ground, arms outstretched along a blue crossbar, flanked by six small Passion and Resurrection scenes in two columns, with mourning figures in the arm terminals and the Denial of Peter on the lower shaft, the whole cross displayed on a moulded stone corbel against a black background">
-  <figcaption>Maestro di Rosano, painted cross with Christ triumphant and scenes of the Passion and the Resurrection, c. 1129–1134, tempera and gold on chestnut panel, 253 × 230 cm (Fondazione Zeri). Rignano sull'Arno (Florence), monastery of Santa Maria a Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di Rosano, painted cross with Christ triumphant and scenes of the Passion and the Resurrection, c. 1129–1134, tempera and gold on chestnut panel, 253 × 230 cm (Fondazione Zeri). Rignano sull'Arno (Florence), monastery of Santa Maria a Rosano. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>

@@ -269,7 +269,7 @@ The catalogue that follows presents the cross as a whole and in detail, the mona
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-01.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-01-zoom.jpg" alt="Twelfth-century painted cross from the monastery of Santa Maria a Rosano: a living, open-eyed Christ in a blue loincloth stands against a gold ground, arms outstretched along a blue crossbar, flanked by six small Passion and Resurrection scenes in two columns, with mourning figures in the arm terminals and the Denial of Peter on the lower shaft, the whole cross displayed on a moulded stone corbel against a black background">
-  <figcaption>Maestro di Rosano, painted cross with Christ triumphant and scenes of the Passion and the Resurrection, c. 1129–1134, tempera and gold on chestnut panel, 253 × 230 cm (Fondazione Zeri). Rignano sull'Arno (Florence), monastery of Santa Maria a Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di Rosano, painted cross with Christ triumphant and scenes of the Passion and the Resurrection, c. 1129–1134, tempera and gold on chestnut panel, 253 × 230 cm (Fondazione Zeri). Rignano sull'Arno (Florence), monastery of Santa Maria a Rosano. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the cross as it now hangs behind the high altar of the monastery church, set on a moulded stone corbel. It is the cross reduced at top and bottom in the early modern period: the cimasa above the head is lost, and the foot ends with the scene of the Denial of Peter, without its caption.
@@ -292,7 +292,7 @@ The detail entries that follow examine the cross part by part. They are based on
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-02.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-02-zoom.jpg" alt="Detail of the upper part of a painted cross. Christ's head, with a long face, large dark eyes, a long straight nose, a greenish beard and long locks of hair on the shoulders, is set in a raised gold halo with a cross of jewelled bands. His arms are stretched along a deep blue band framed by red lines and borders of rosettes and lilies. At the left end, the Virgin and Saint John grieving; at the right end, two holy women.">
-  <figcaption>Maestro di Rosano, the head of Christ, the arms and the terminals with the mourners. Detail of the painted cross of Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro di Rosano, the head of Christ, the arms and the terminals with the mourners. Detail of the painted cross of Rosano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the upper part of the cross: the head of Christ, the arms stretched along the crossbar and the two terminals with the mourners. It is the part of the cross that the eye reaches first, and the one in which the triumphant character of the image is clearest.
@@ -315,7 +315,7 @@ The detail allows the head of Christ to be compared with the heads in the scenes
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-03.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-03-zoom.jpg" alt="The left half of a painted cross. At the end of the arm, the Virgin and Saint John stand together grieving. Christ's right arm stretches along a blue band with a pierced hand. Below, three scenes are stacked beside the blue loincloth of Christ: the Capture with Judas kissing Christ and Peter attacking Malchus, the Descent into Limbo with Christ grasping Adam, and Emmaus with Christ dressed as a pilgrim beside two disciples and a city.">
-  <figcaption>Maestro di Rosano, the left side of the cross, with the Virgin and Saint John and the scenes of the Capture of Christ, the Descent into Limbo and Emmaus. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di Rosano, the left side of the cross, with the Virgin and Saint John and the scenes of the Capture of Christ, the Descent into Limbo and Emmaus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the left half of the cross, as seen by the viewer: the terminal with the Virgin and Saint John, Christ's right arm along the crossbar, and the column of three scenes beside his body. It gives the relation between the parts that the details separate.
@@ -338,7 +338,7 @@ The scenes of this column are examined in a separate entry. The colour of the ca
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-04.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-04-zoom.jpg" alt="Detail of the left terminal of a painted cross. On a worn gold ground the Virgin, in a dark red mantle over a deep blue robe, wipes her eyes with her veil and holds the hand of Saint John, who stands beside her in an orange-red mantle over a blue tunic, his hand raised to his cheek. A horizontal crack crosses their faces. At the right, the ornamental border of the crossbar.">
-  <figcaption>Maestro di Rosano, the Virgin and Saint John, left terminal of the painted cross of Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro di Rosano, the Virgin and Saint John, left terminal of the painted cross of Rosano. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The left terminal shows the Virgin and Saint John, the two witnesses of the Crucifixion named in the Gospel of John. They stand side by side on the gold ground, turned slightly towards each other and towards the centre of the cross.
@@ -361,7 +361,7 @@ The figures show the painter's concern for the human body and for expression. Th
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-05.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-05-zoom.jpg" alt="Three stacked scenes on a gold ground with gold captions on dark green bands. Top: Judas in red embraces and kisses Christ amid a crowd with spears and torches, while Peter with a halo seizes Malchus and a red lantern lies on the ground. Middle: Christ in a dark mantle with a cross-staff grasps the wrist of Adam, an old man in red and blue, before a crowd of heads framed by rocks, with broken doors and flames under his feet. Bottom: Christ dressed as a pilgrim with a red hat, staff and bag meets two disciples beside a walled city.">
-  <figcaption>Maestro di Rosano, the Capture of Christ, the Descent into Limbo and the meeting at Emmaus, left column of the painted cross of Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro di Rosano, the Capture of Christ, the Descent into Limbo and the meeting at Emmaus, left column of the painted cross of Rosano. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The left column holds the three scenes in which Christ appears alive or risen. Each is framed in gold and set above a band of dark green carrying its verse caption in gold capitals.
@@ -384,7 +384,7 @@ The three scenes show the painter's narrative skill: crowded compositions with c
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-06.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-06-zoom.jpg" alt="The right half of a painted cross. Christ's left arm stretches along a blue band to an open pierced hand. At the end of the arm, two holy women stand in mourning, one in red with folded hands, the other in green and blue holding a jar. Below, three scenes are stacked beside the blue loincloth: the Deposition with a ladder, the Entombment under a canopy and the Holy Women with an angel at the tomb.">
-  <figcaption>Maestro di Rosano, the right side of the cross, with two holy women and the scenes of the Deposition, the Entombment and the Holy Women at the Sepulchre. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di Rosano, the right side of the cross, with two holy women and the scenes of the Deposition, the Entombment and the Holy Women at the Sepulchre. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the right half of the cross, as seen by the viewer: Christ's left arm along the crossbar, the terminal with two holy women and the column of three scenes beside his body.
@@ -407,7 +407,7 @@ The terminal and the *tabellone* show the stepped outline of the panel, with the
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-07.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-07-zoom.jpg" alt="Three stacked scenes on a gold ground with gold captions on red bands. Top: below a blue cross, Joseph of Arimathea on a ladder lowers the body of Christ, the Virgin at the right holds his head, John in green supports him at the left, and Nicodemus kneels to draw the nails from the feet. Middle: under a dark canopy on a column, the body wrapped in a white shroud is laid down by several men while the Virgin presses her cheek to his face. Bottom: three women with jars approach an angel with red wings seated on a red stone beside the open door of the tomb with grave cloths.">
-  <figcaption>Maestro di Rosano, the Deposition, the Entombment and the Holy Women at the Sepulchre, right column of the painted cross of Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro di Rosano, the Deposition, the Entombment and the Holy Women at the Sepulchre, right column of the painted cross of Rosano. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The right column holds the three scenes of the dead or absent body of Christ. Each is set above a red band carrying its verse caption in gold capitals.
@@ -430,7 +430,7 @@ The three scenes, read together, move from the body taken down, to the body laid
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-08.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-08-zoom.jpg" alt="Detail of the right terminal of a painted cross. On a worn gold ground two women stand side by side. The first, in a red mantle over an ochre dress, with a red veil, holds her hands folded before her and inclines her head. The second, in a green veil, a dark red mantle and a deep blue dress, rests her cheek on her hand and holds a small jar. The wood around them is bare and pierced with small holes.">
-  <figcaption>Maestro di Rosano, two holy women, right terminal of the painted cross of Rosano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro di Rosano, two holy women, right terminal of the painted cross of Rosano. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The right terminal shows two holy women, the women who according to the Gospels watched the Crucifixion from a distance. They balance the Virgin and Saint John on the opposite terminal.
@@ -453,7 +453,7 @@ The Fondazione Zeri records the Virgin, Saint John and the Holy Women among the 
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-09.jpg" alt="Detail of the foot of a painted cross, above a modern moulded stone corbel. On a gold ground, beneath a skyline of red and green towers, two men in red and blue robes stand at the left under arches, one gesturing, while a woman in red stands at the open door of a small house with a red roof at the right; a red cock is perched on the roof. Below, the stone corbel with fluting and a carved rosette.">
-  <figcaption>Maestro di Rosano, the Denial of Peter, foot of the painted cross of Rosano, above the modern stone corbel. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro di Rosano, the Denial of Peter, foot of the painted cross of Rosano, above the modern stone corbel. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The scene on the foot of the cross is the Denial of Peter, the seventh scene of the programme. Its caption, which ran beneath it, was lost when the lower part of the panel was cut away in the early modern period.
@@ -476,7 +476,7 @@ The scene shows the painter's freehand architecture, which the restoration found
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-14.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-14-zoom.jpg" alt="The entrance of a monastery seen from the street. A plastered enclosure wall under a tiled roof has a round-arched stone doorway closed by an iron gate. Behind it rise the plain stone gable of a church with a small round window and a tall square bell tower of grey stone with round-arched openings on several storeys. At the right, a tall white monastery building with stone quoins and a clock.">
-  <figcaption>Rignano sull'Arno, monastery of Santa Maria a Rosano, the enclosure, the gable of the church and the Romanesque bell tower. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Rignano sull'Arno, monastery of Santa Maria a Rosano, the enclosure, the gable of the church and the Romanesque bell tower. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monastero_di_Santa_Maria_a_Rosano_(Rignano_sull'Arno)_01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the monastery of Santa Maria a Rosano from the street, as the visitor approaches it. A plastered enclosure wall, covered by a tiled roof, closes the space in front of the church; a round-arched stone doorway with an iron gate leads through it.
@@ -499,7 +499,7 @@ The photograph complements the views of the interior and of the crypt that follo
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-10.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-10-zoom.jpg" alt="The interior of a Romanesque church seen from the nave. Rows of square stone piers carry round arches under a wooden roof. Steps and iron railings lead up to a raised presbytery; below it an arched opening gives onto a lit crypt with an altar. At the back, in the apse beneath a semi-dome painted with a figure in a black habit among angels, the painted cross hangs lit on the white wall behind the altar.">
-  <figcaption>Rignano sull'Arno, monastery of Santa Maria a Rosano, the church, with the raised presbytery, the crypt and the painted cross behind the high altar. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Rignano sull'Arno, monastery of Santa Maria a Rosano, the church, with the raised presbytery, the crypt and the painted cross behind the high altar. Photo: <a href="https://commons.wikimedia.org/wiki/File:Rignano,_monastero_di_santa_maria_a_rosano,_chiesa,_interno_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the interior of the monastery church, the setting for which the cross was painted. The view looks from the nave towards the apse, where the cross hangs behind the high altar.
@@ -522,7 +522,7 @@ The church thus preserves the relation between the cross and its liturgical sett
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-11.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-11-zoom.jpg" alt="A Romanesque crypt seen through a stone arch. Slender columns of grey stone with simple capitals carry low groin vaults. Wooden benches stand in the aisles. At the back a small apse with a narrow window holds an altar whose front is inlaid with geometric marble patterns. In the stone floor in the foreground is a round slab with a star.">
-  <figcaption>Rignano sull'Arno, monastery of Santa Maria a Rosano, the crypt beneath the presbytery. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Rignano sull'Arno, monastery of Santa Maria a Rosano, the crypt beneath the presbytery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Rignano,_monastero_di_santa_maria_a_rosano,_chiesa,_interno,_cripta_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The crypt lies beneath the raised presbytery of the church. It is entered through a stone arch, seen in the foreground of the photograph, and opens into a hall of low vaults on slender columns.
@@ -545,7 +545,7 @@ The photograph shows the crypt as it appears today, restored and in use. Its qui
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-12.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-12-zoom.jpg" alt="A painted cross on a pale wall. At the top, a rounded cimasa with the apostles seated in a row under a canopy, above a double titulus in white letters. Christ stands upright with open eyes and a gold halo set with bosses, his arms along a dark blue band, in a long grey translucent loincloth knotted with a gold band. At the ends of the arms, two standing figures. Beside the body, three scenes on each side, among them a group of sleeping apostles, a boat and Christ rising from the tomb.">
-  <figcaption>Painted cross of San Frediano, first painting c. 1110–1120, repainting c. 1130–1140 attributed to the Maestro di Rosano, tempera and gold on panel, for comparison. Pisa, church of San Frediano. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Painted cross of San Frediano, first painting c. 1110–1120, repainting c. 1130–1140 attributed to the Maestro di Rosano, tempera and gold on panel, for comparison. Pisa, church of San Frediano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anonimo_pisano,_Croce_di_San_Frediano,_1150_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross of San Frediano in Pisa is the comparison most closely bound up with the Master of Rosano. It has its own entry, the [Maestro della Croce di San Frediano](/Content/Artists/XII-c/Maestro-della-Croce-di-San-Frediano.html), where its history and its two painted campaigns are discussed.
@@ -568,7 +568,7 @@ If the attribution of the second campaign is accepted, the Master of Rosano work
 
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-13.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-13-zoom.jpg" alt="A heavily worn painted cross on a stand, lit against a wall with a blue light strip. Christ stands upright and frontal with large staring eyes, a long nose and a dark beard, in a gold halo, his arms stretched along a crossbar where most of the paint is lost to bare wood. He wears a pale blue loincloth with a large gold knot. Beside the body, fragments of small scenes with figures in red and blue on gold. At the top, a damaged cimasa with a bust of Christ and two angels.">
-  <figcaption>Pisan painter, painted cross with Christ triumphant, c. 1100–1120, tempera and gold on panel, from San Paolo all'Orto, for comparison. Pisa, Museo Nazionale di San Matteo. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pisan painter, painted cross with Christ triumphant, c. 1100–1120, tempera and gold on panel, from San Paolo all'Orto, for comparison. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_pisano,_cristo_trionfante_in_croce,_1100-1120_ca.,_da_s.paolo_all'orto_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross from the church of San Paolo all'Orto in Pisa, now in the Museo Nazionale di San Matteo, is generally placed around 1100–1120 and is considered by many the earliest known Tuscan painted cross. Boskovits placed it, with the first campaign of San Frediano, before Rosano.
@@ -591,7 +591,7 @@ Boskovits considered the San Paolo all'Orto cross perhaps by the same hand as re
 
 <figure>
   <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-02.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg" alt="A large painted wooden cross in a glass case against a red damask. Christ stands upright with open eyes and outstretched arms, in a long white loincloth, his halo set with stones. At the top a small panel shows Christ in a mandorla above the Virgin and apostles, with red and blue bands of inscription below it. The arms end in panels with Evangelist symbols and scrolls. Beside his body stand the Virgin with a holy woman at the left and Saint John with a holy woman at the right; below them small scenes of the Passion fill the panel.">
-  <figcaption>Guglielmo, painted cross, signed and dated 1138, tempera and gold on panel, 299 × 214 cm; the figure of Christ is a repainting of about fifty years later; for comparison. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Guglielmo, painted cross, signed and dated 1138, tempera and gold on panel, 299 × 214 cm; the figure of Christ is a repainting of about fifty years later; for comparison. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
 
 The cross of Sarzana, signed by Guglielmo and dated 1138 in a Latin inscription in verse, is the earliest painted cross with a secure date, and Rosano's nearest dated contemporary. If Rosano dates from 1129–1134, it precedes Sarzana by only a few years.
@@ -614,7 +614,7 @@ The two crosses, roughly contemporary, show two different schools of the early T
 
 <figure>
   <img src="/Images/Maestro-Croce-432/maestro-croce-432-02.jpg" data-zoom-src="/Images/Maestro-Croce-432/maestro-croce-432-02-zoom.jpg" alt="A large painted wooden cross on a gold ground, hanging against a grey wall. Christ stands upright with open eyes and outstretched arms, his head in a raised gold halo pierced by three holes, wearing a deep blue loincloth tied with a gold knot. Above, a titulus in gold letters on blue bands. On the left arm the Virgin and Saint John, on the right a single holy woman. Beside the body, three small scenes on each side, and below the feet a damaged scene with a group of figures.">
-  <figcaption>Maestro della Croce 432, painted cross with Christ triumphant, the mourners and stories of the Passion and the Redemption, second half of the twelfth century, tempera and gold on panel, 276 × 231 cm, for comparison. Florence, Gallerie degli Uffizi, inv. 1890 no. 432. Photo: Francesco Bini, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 432, painted cross with Christ triumphant, the mourners and stories of the Passion and the Redemption, second half of the twelfth century, tempera and gold on panel, 276 × 231 cm, for comparison. Florence, Gallerie degli Uffizi, inv. 1890 no. 432. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_432,_cocifisso_triumphans_e_storie_di_ges%C3%B9,_1180-1200_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross no. 432 of the Uffizi, painted in the second half of the twelfth century, is the closest structural relative of Rosano among the surviving crosses. Its painter has his own entry, the [Maestro della Croce 432](/Content/Artists/XII-c/Maestro-della-Croce-432.html).
