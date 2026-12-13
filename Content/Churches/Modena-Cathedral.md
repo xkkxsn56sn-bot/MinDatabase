@@ -136,7 +136,7 @@ bibliography:
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-01.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-01-zoom.jpg" alt="The white stone west façade of a Romanesque cathedral under a blue sky, crossed by overhead tram wires. A tall central gable with a large rose window is flanked by lower side gables. A gallery of small arches on slender columns runs across the whole front. In the centre a projecting porch on two columns resting on lions frames the main door, with a loggia above; two smaller doors open at the sides. Long horizontal relief friezes are set into the wall on both sides of the porch and above the side doors. At the left rises a tall bell tower with an octagonal spire.">
-  <figcaption>Modena Cathedral, the west façade: Lanfranco's arcaded front with Wiligelmo's Genesis reliefs and main portal, the rose window and side doors added by the Campionese masters, and the Ghirlandina at the left. The small slab with Enoch and Elijah holding the foundation inscription is set into the wall to the left of the porch. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Modena Cathedral, the west façade: Lanfranco's arcaded front with Wiligelmo's Genesis reliefs and main portal, the rose window and side doors added by the Campionese masters, and the Ghirlandina at the left. The small slab with Enoch and Elijah holding the foundation inscription is set into the wall to the left of the porch. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_Modena_20.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the west front from the square, in strong light under a deep blue sky. The façade is divided into three parts by two tall buttresses that rise to the roof, and the central part, corresponding to the nave, is raised above the two lower side parts, corresponding to the aisles. The whole front is faced with pale stone, in large regular blocks, and its outline is crowned by two small open turrets at the top of the central gable.
@@ -161,7 +161,7 @@ The cathedral of 1099 was not the first church on the site. Since late antiquity
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-38.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-38-zoom.jpg" alt="A wide sheet of parchment, stained and creased, displayed against a red background. It is covered with lines of tall, narrow cursive script with long upward strokes. At the lower left a monogram formed of letters arranged around a cross, with further signatures beside it; at the lower right a dark round wax seal is attached to the sheet.">
-  <figcaption>Diploma of Charlemagne granting immunity to the church of Modena, Gondreville, 26 September 782 (facsimile). The original is in Modena, Archivio Capitolare. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Diploma of Charlemagne granting immunity to the church of Modena, Gondreville, 26 September 782 (facsimile). The original is in Modena, Archivio Capitolare. Photo: <a href="https://commons.wikimedia.org/wiki/File:Privilegio_di_carlo_magno_alla_chiesa_di_modena,_782_(facsimile).JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The charter is a single broad sheet of parchment, wider than it is tall, as was usual for royal diplomas of the Carolingian chancery. It is shown here in a facsimile mounted against a red ground, with its folds, stains and the slight curling of its edges reproduced from the original.
@@ -201,7 +201,7 @@ The date of the foundation is given twice in the stones of the building itself. 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-29.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-29-zoom.jpg" alt="A rectangular marble slab set into a stone wall. In the centre a smooth tablet is carved with twelve lines of large Roman capitals. At either side stands a bearded prophet in a long mantle, holding the tablet with one hand and raising the other; the names ENOC and ELIA are carved on the base beneath them.">
-  <figcaption>Wiligelmo, Enoch and Elijah holding the foundation inscription of the cathedral, with the couplet naming the sculptor, 1099. Modena Cathedral, west façade. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, Enoch and Elijah holding the foundation inscription of the cathedral, with the couplet naming the sculptor, 1099. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Iscrizione_facciata_duomo_di_modena.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The slab is set into the wall of the façade, to the left of the main portal, at a height at which it can be read from the square. It is a single block of marble, framed by a narrow raised border, with the tablet of the inscription at the centre and a standing figure at either side.
@@ -230,7 +230,7 @@ The apse inscription names Lanfranco as *princeps*, *rector* and *magister* of t
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-02.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-02-zoom.jpg" alt="A curved stone apse wall built of large pale blocks. In the upper part a rectangular marble plaque carries fourteen lines of inscription in Roman capitals, the last two in a different, more cursive lettering. Below it a round-headed window with an iron grille is framed by a carved arch of acanthus scrolls with a small bird and flowers, and a carved head with flowing hair in the lunette above the opening.">
-  <figcaption>The foundation inscription composed by the canon Aimo, naming Lanfranco as master of the work, 1099, with the addition of the massarius Bozzalino (thirteenth century). Modena Cathedral, main apse. Photo: Username.Ruge, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The foundation inscription composed by the canon Aimo, naming Lanfranco as master of the work, 1099, with the addition of the massarius Bozzalino (thirteenth century). Modena Cathedral, main apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena_Cathedral_outside.jpg">Username.Ruge</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows part of the curved wall of the main apse, built of large, carefully squared blocks of pale stone laid in regular courses. Small holes, the putlog holes of the medieval scaffolding, open at intervals in the wall.
@@ -279,7 +279,7 @@ The inscription also preserves the pope's words to the citizens. As he left the 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-03.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-03-zoom.jpg" alt="A large area of pale stone wall covered with sixteen long lines of carved inscription in Romanesque capitals with many abbreviations and ligatures, running across several blocks. An iron bracket projects from the wall at the top left.">
-  <figcaption>Inscription recording the consecration of the cathedral by Pope Lucius III on 12 July 1184. Modena Cathedral, exterior wall. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Inscription recording the consecration of the cathedral by Pope Lucius III on 12 July 1184. Modena Cathedral, exterior wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_Modena_27.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The inscription is carved directly on the stone blocks of the exterior wall, across several courses, without a separate plaque. Its sixteen long lines run across the joints between the blocks, so that the text forms part of the wall itself.
@@ -314,7 +314,7 @@ Wiligelmo's Genesis is carved on four slabs, set into the façade at the height 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-28.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-28-zoom.jpg" alt="A long stone relief under a cornice and a row of small arches. At the left the bearded Creator, with an open book, sits in an almond-shaped glory held up by two kneeling angels. Next the Creator with a halo touches the head of the naked Adam. In the centre the Creator draws Eve from the side of Adam, who lies asleep with his legs drawn up. At the right Adam and Eve stand naked beside a tree, Eve holding a fruit, Adam raising his hand to his throat.">
-  <figcaption>Wiligelmo, the first slab of Genesis: the Creator in glory, the Creation of Adam, the Creation of Eve and the Fall, c. 1099–1110. Modena Cathedral, west façade, above the left side door. Photo: Szeder László, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the first slab of Genesis: the Creator in glory, the Creation of Adam, the Creation of Eve and the Fall, c. 1099–1110. Modena Cathedral, west façade, above the left side door. Photo: <a href="https://commons.wikimedia.org/wiki/File:IT-MO-Modena085.jpg">Szeder László</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first slab is set above the left side door of the façade. It is crowned by a cornice carved with a dense band of foliage and divided into compartments by small round arches on slender columns with leafy capitals. The figures stand under the arches as under the arcades of a Roman sarcophagus.
@@ -331,7 +331,7 @@ The first slab opens with the Creator, seated in a mandorla held by two angels a
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-26.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-26-zoom.jpg" alt="A long stone relief seen from below and to one side. At the left the naked Adam and Eve, covering themselves with leaves, stand before the haloed Creator, who points at them and holds a scroll. Next an angel with large wings drives them out; they walk away bowed. At the right Eve, now clothed, bends with a hoe, and Adam, clothed, works the ground beside a tree.">
-  <figcaption>Wiligelmo, the second slab of Genesis: the Reproach, the Expulsion and the Labour of Adam and Eve, c. 1099–1110. Modena Cathedral, west façade, left of the main portal. Photo: Szeder László, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the second slab of Genesis: the Reproach, the Expulsion and the Labour of Adam and Eve, c. 1099–1110. Modena Cathedral, west façade, left of the main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:IT-MO-Modena043.jpg">Szeder László</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second slab is set to the left of the main portal, and the photograph shows it from below and from the side, so that the depth of the relief can be clearly seen. Some figures are carved almost in the round, standing free of the background.
@@ -348,7 +348,7 @@ On the second slab the Creator confronts Adam and Eve, who cover themselves with
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-24.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-24-zoom.jpg" alt="A long stone relief under a cornice and small arches. At the left Abel, holding a lamb, stands beside an inscription; next a small Creator blesses from a round glory above a kneeling figure. In the centre Cain, holding a sheaf of grain, offers it. Then Cain swings a club at Abel, who falls to his knees. At the right the haloed Creator lays his hand on the shoulder of Cain, who looks up.">
-  <figcaption>Wiligelmo, the third slab of Genesis: the offerings of Cain and Abel, the murder of Abel and God questioning Cain, c. 1099–1110. Modena Cathedral, west façade, right of the main portal. Photo: Mattis, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the third slab of Genesis: the offerings of Cain and Abel, the murder of Abel and God questioning Cain, c. 1099–1110. Modena Cathedral, west façade, right of the main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_Duomo_di_Modena_002.jpg">Mattis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third slab is set to the right of the main portal, beneath a cornice of foliage and an arcade of small arches. The lower edge of the photograph shows the red marble of the base on which the slab rests, and at the left the mane of one of the lions of the porch.
@@ -365,7 +365,7 @@ The third slab tells the story of Cain and Abel. Abel offers a lamb and Cain a s
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-25.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-25-zoom.jpg" alt="A long stone relief under a cornice and small arches. At the left a bearded archer in a pointed cap draws a large bow and shoots an arrow at a man half hidden among the branches of a tree. In the centre an ark is represented as a two-storey building of arches, with two heads looking out of the upper openings. At the right four men stand together, talking and pointing, one of them bearded and holding his cloak.">
-  <figcaption>Wiligelmo, the fourth slab of Genesis: Lamech kills Cain, the Ark of Noah, and Noah and his sons leaving the Ark, c. 1099–1110. Modena Cathedral, west façade, above the right side door. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the fourth slab of Genesis: Lamech kills Cain, the Ark of Noah, and Noah and his sons leaving the Ark, c. 1099–1110. Modena Cathedral, west façade, above the right side door. Photo: <a href="https://commons.wikimedia.org/wiki/File:Uccisione_di_Caino_e_l%27Arca_di_No%C3%A8_di_Wiligelmo.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fourth slab is set above the right side door of the façade, under a cornice of foliage and an arcade of small arches with leafy capitals. It completes the cycle that began with the Creation on the first slab.
@@ -386,7 +386,7 @@ The style of the slabs is consistent throughout. The figures are short and heavy
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-13.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-13-zoom.jpg" alt="The upper part of a round-arched portal. A broad carved archivolt is filled with scrolling vines inhabited by small human figures, animals and birds, set between bands of interlace and lattice ornament. Below, a long lintel is carved with vine scrolls bearing bunches of grapes, with a large mask with leafy hair at the centre and small figures among the leaves. Above the door a lunette is closed by an iron grille in front of round glass panes. Small crouching figures sit at the springing of the arch.">
-  <figcaption>Wiligelmo and workshop, the main portal: archivolt with inhabited vine scrolls and lintel with a foliate mask, c. 1099–1110. Modena Cathedral, west façade. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo and workshop, the main portal: archivolt with inhabited vine scrolls and lintel with a foliate mask, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dettaglio_dell%E2%80%99architrave_del_portale_della_facciata_del_duomo_di_modena_2.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the upper part of the main portal, under the deep arch of the porch. The archivolt, the lintel and the capitals of the jambs are carved from a pale, fine-grained marble that contrasts with the larger, plainer blocks of the arch above.
@@ -407,7 +407,7 @@ The inhabited scroll, a motif of Roman decorative art, became in Wiligelmo's han
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-15.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-15-zoom.jpg" alt="The upper part of a round-arched portal. The archivolt is carved with interlacing bands forming roundels that enclose small figures and animals. A long lintel below is divided into six panels of small figures under an inscription: a bishop on horseback, a ship with a sail, a saint healing a young woman before a crowned figure, a ruler offering a cup, a group riding, and a funeral with a body laid out before a building. A grilled lunette fills the arch.">
-  <figcaption>Workshop of Wiligelmo (Maestro di San Geminiano), the lintel of the Porta dei Principi with the life of Saint Geminianus, and the archivolt with inhabited interlace, c. 1106–1110. Modena Cathedral, south side. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo (Maestro di San Geminiano), the lintel of the Porta dei Principi with the life of Saint Geminianus, and the archivolt with inhabited interlace, c. 1106–1110. Modena Cathedral, south side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_34.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the upper part of the Porta dei Principi, on the south side of the cathedral facing the Piazza Grande. The portal is framed by a broad archivolt and a long lintel, and the lunette above the door is closed by a grille of square panes.
@@ -426,7 +426,7 @@ The archivolt is carved with interlacing bands that form roundels inhabited by a
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-22.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-22-zoom.jpg" alt="A stone relief in a narrow rectangular frame under the inscription IOHANNES BAPTISTA. A long-haired, bearded man in a garment of shaggy hide raises one hand and holds before him a tablet inscribed ECCE AGNUS DEI ECCE QUI TOLLIT PECCATA MUNDI. His bare feet rest on a ledge.">
-  <figcaption>Workshop of Wiligelmo (Maestro dell'Agnus Dei), Saint John the Baptist, c. 1106–1110. Modena Cathedral, Porta dei Principi, underside of the lintel. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo (Maestro dell'Agnus Dei), Saint John the Baptist, c. 1106–1110. Modena Cathedral, Porta dei Principi, underside of the lintel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_12.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The relief is carved on the underside of the lintel of the Porta dei Principi, in a narrow rectangular frame. It can be seen only by looking up from the threshold, and the figure is designed to be read from below.
@@ -443,7 +443,7 @@ The figure of the Baptist, in his garment of hide, holds a tablet with the words
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-21.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-21-zoom.jpg" alt="A stone relief of a winged angel in a long girdled robe, seen from below, stretching both arms upwards to hold the rim of a large disc above his head. His face is turned upwards. The inscription IOHANNES BAPTISTA runs along the frame below him.">
-  <figcaption>Workshop of Wiligelmo, an angel raising the roundel of the Lamb of God, c. 1106–1110. Modena Cathedral, Porta dei Principi, underside of the lintel. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, an angel raising the roundel of the Lamb of God, c. 1106–1110. Modena Cathedral, Porta dei Principi, underside of the lintel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_11.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The relief shows a single angel, carved on the underside of the lintel of the Porta dei Principi, and photographed from below in the shadow of the doorway. The figure stands upright in a narrow frame, with the inscription IOHANNES BAPTISTA running along its lower edge.
@@ -458,7 +458,7 @@ The figure is carved in high relief, with the pupils drilled and the hair render
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-20.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-20-zoom.jpg" alt="A long stone relief seen from below. Two winged angels fly horizontally towards each other, their bodies stretched out and their robes swirling, holding between them a circular frame in which an animal is carved upside down.">
-  <figcaption>Workshop of Wiligelmo, two angels carrying the roundel with the Lamb of God, c. 1106–1110. Modena Cathedral, Porta dei Principi, underside of the lintel. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, two angels carrying the roundel with the Lamb of God, c. 1106–1110. Modena Cathedral, Porta dei Principi, underside of the lintel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_10.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The relief is carved on the underside of the lintel of the Porta dei Principi, and the photograph shows it from directly below. Two angels fly horizontally towards each other along the narrow surface, their bodies fully stretched.
@@ -475,7 +475,7 @@ Two angels fly towards each other, holding the roundel of the Lamb between them,
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-23.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-23-zoom.jpg" alt="A stone relief of a young, beardless saint standing in an arched niche between two columns, his head turned upwards. He holds an open book inscribed IN PRINCIPIO ERAT VERBUM ET VERBUM. A zigzag band decorates the frame at the right.">
-  <figcaption>Workshop of Wiligelmo, Saint John the Evangelist with the opening words of his Gospel, c. 1106–1110. Modena Cathedral, Porta dei Principi, jamb. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, Saint John the Evangelist with the opening words of his Gospel, c. 1106–1110. Modena Cathedral, Porta dei Principi, jamb. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_13.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The relief is carved on the jamb of the Porta dei Principi, in an arched niche between two small columns with leafy capitals. A band of zigzag ornament runs along the frame at the right.
@@ -490,7 +490,7 @@ The figure belongs to the series of apostles on the jambs of the Porta dei Princ
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-19.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-19-zoom.jpg" alt="A stone relief of a standing figure in a long mantle in an arched niche with a scalloped arch between two small towers. He holds a large closed book against his chest with one hand. The head is worn.">
-  <figcaption>Workshop of Wiligelmo, an apostle in a niche, c. 1106–1110. Modena Cathedral, Porta dei Principi, jamb. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, an apostle in a niche, c. 1106–1110. Modena Cathedral, Porta dei Principi, jamb. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_1.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The relief is carved on the jamb of the Porta dei Principi and photographed in the half-light of the doorway. The figure stands in an arched niche whose scalloped arch rests on two small columns and is flanked by two small towers.
@@ -511,7 +511,7 @@ The portal was badly damaged by the bombing of 13 May 1944, which destroyed its 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-04.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-04-zoom.jpg" alt="A semicircular stone archivolt set into a brick arch, with a plain plastered lunette below. Along the archivolt, knights on horseback in mail armour with lances and shields ride towards the centre from both sides. At the top a castle with towers rises from water; in it stand a woman and a man, and wooden siege towers stand at either side. A man with a pick attacks the left tower. Inscriptions along the upper edge name the figures. The underside of the arch is carved with large leaves.">
-  <figcaption>Workshop of Wiligelmo, the archivolt of the Porta della Pescheria with the siege of a castle by Arthur and his knights, early twelfth century. Modena Cathedral, north side. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, the archivolt of the Porta della Pescheria with the siege of a castle by Arthur and his knights, early twelfth century. Modena Cathedral, north side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The archivolt of the Porta della Pescheria is a single semicircular band of stone, set into a brick arch on the north side of the cathedral. Below it the lunette is plain and plastered, and its underside is carved with large acanthus leaves in deep relief.
@@ -528,7 +528,7 @@ The archivolt of the Porta della Pescheria tells a story of rescue. At the top s
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-06.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-06-zoom.jpg" alt="A detail of a stone archivolt. At the left a knight in mail armour with a hood rides a horse, holding a lance; to his right a bearded rider without armour, in a short tunic, gallops with a long lance. The inscription ISDERNUS is carved above them, and the beginning of another name at the right.">
-  <figcaption>The Porta della Pescheria, detail: the knight Isdernus (Yder) and a mounted companion. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, detail: the knight Isdernus (Yder) and a mounted companion. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_02,1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the left end of the archivolt, where the story begins. The curve of the stone band and the brick of the arch behind it are visible at the top, and the acanthus leaves of the underside at the bottom.
@@ -543,7 +543,7 @@ The contrast between the armoured knight and the bareheaded rider gives the scen
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-07.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-07-zoom.jpg" alt="A detail of a stone archivolt with the inscription ARTUS DE BRETANI carved above a knight in a mail hauberk and pointed helmet, riding a horse and holding a lance with a pennant. At the left another rider's lance points towards him.">
-  <figcaption>The Porta della Pescheria, detail: Artus de Bretania, King Arthur, with his lance and pennant. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, detail: Artus de Bretania, King Arthur, with his lance and pennant. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_02,2_art%C3%B9_dei_britanni.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the knight named ARTUS DE BRETANI in the inscription carved above him: Arthur of Brittany, King Arthur. The name is cut in clear capitals separated by points along the upper edge of the archivolt.
@@ -558,7 +558,7 @@ Arthur is not distinguished from the other knights by a crown or by any royal si
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-08.jpg" alt="A detail of a stone archivolt with inscriptions along its upper edge. At the left a bearded man in a short tunic swings a pick; in the centre a tall wooden tower built of crossed beams; at the right a veiled woman with a sad face looks out from behind a wall of stone above stylised waves.">
-  <figcaption>The Porta della Pescheria, detail: Burmaltus with his pick, a siege tower and Winlogee (Guinevere) within the walls of the castle. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, detail: Burmaltus with his pick, a siege tower and Winlogee (Guinevere) within the walls of the castle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_03,1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the centre-left of the archivolt, from the man with the pick to the castle. The inscription A·BURMALTUS runs along the upper edge, followed by WINLOGEE.
@@ -577,7 +577,7 @@ The knights wear mail hauberks, conical helmets and kite-shaped shields, the equ
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-16.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-16-zoom.jpg" alt="A tall, narrow photograph of a carved portal jamb next to a wooden door, with a red metal prop in front. On the inner face, a column of small arched niches each holds a figure at work, with abbreviated names of months above: a man reaping, a man threshing, a man treading grapes in a vat, a man with a barrel, and others. The outer face is carved with dense vine scrolls inhabited by birds and animals.">
-  <figcaption>The Porta della Pescheria, left jamb: Labours of the Months in arched niches and inhabited vine scroll, early twelfth century. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, left jamb: Labours of the Months in arched niches and inhabited vine scroll, early twelfth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_04_mesi_sugli_stipiti_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the left jamb of the Porta della Pescheria, tall and narrow, beside the old wooden door. A red metal prop stands in front of it, part of the works of consolidation carried out on the portal.
@@ -592,7 +592,7 @@ The cycle of the months, distributed on the two jambs, shows the year of labour 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-17.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-17-zoom.jpg" alt="A tall photograph of the right jamb of a portal beside a dark wooden door. On its inner face a column of small arched niches each contains a figure; the outer face is carved with dense foliage scrolls with birds and animals. At the bottom right a crouching stone lion supports a column; at the top, part of a lintel carved with animals.">
-  <figcaption>The Porta della Pescheria, right jamb with the remaining Months and vine scroll, the lion at the base of the porch and, above, part of the lintel with animal fables. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, right jamb with the remaining Months and vine scroll, the lion at the base of the porch and, above, part of the lintel with animal fables. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_04_mesi_sugli_stipiti_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the right jamb of the Porta della Pescheria, with the dark wooden door at the left and a column of the porch at the right. A metal prop stands in front of the jamb, as on the left side.
@@ -609,7 +609,7 @@ The jambs carry the Labours of the Months, each in its own arched niche with its
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-11.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-11-zoom.jpg" alt="A pale stone lion lying on a rectangular base beside a column, its head turned to the viewer with open mouth, round drilled eyes and a curly mane. Between its forepaws it holds a sheep or ram. A column base rests on its back. A rusty drainpipe runs down the wall at the left.">
-  <figcaption>The Porta della Pescheria, stylophore lion holding a ram. Photo: Szeder László, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, stylophore lion holding a ram. Photo: <a href="https://commons.wikimedia.org/wiki/File:IT-MO-Modena039.jpg">Szeder László</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows one of the two lions that support the columns of the porch of the Porta della Pescheria. The lion lies on a rectangular base, and the column rests on a moulded base set on its back.
@@ -624,7 +624,7 @@ Lions holding their prey, placed at the doors of churches, were guardians and wa
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-12.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-12-zoom.jpg" alt="A worn stone lion lying on a rectangular base in front of a column, its head lowered and turned forwards, its mane carved in long incised strands. A column base sits on its back; its forepaws rest on the base. A hole has been made in its flank.">
-  <figcaption>The Porta della Pescheria, stylophore lion. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, stylophore lion. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_della_peschiera_9.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the second lion of the Porta della Pescheria, crouching on a rectangular base in front of a column. A moulded column base sits on its back, and the shaft of the column rises above it.
@@ -643,7 +643,7 @@ The columns of the porch rest on two crouching lions. One holds a ram between it
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-18.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-18-zoom.jpg" alt="A large projecting porch of pinkish red and white marble against the striped stone wall of a church. A deep round arch with a frieze of rosettes covers a portal with many concentric mouldings carved with cables and zigzags, framing a tall wooden door with a grilled lunette above. Pairs of slender columns, some knotted, stand at the sides, and two large red marble lions lie on bases in front.">
-  <figcaption>Campionese masters, the Porta Regia, first half of the thirteenth century. Modena Cathedral, south side. Photo: Warburg, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Campionese masters, the Porta Regia, first half of the thirteenth century. Modena Cathedral, south side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_K._Modena.2.JPG">Warburg</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the Porta Regia, on the south side of the cathedral facing the Piazza Grande. The porch projects from the wall, whose striped masonry of pale and darker stone can be seen at the sides.
@@ -664,7 +664,7 @@ The door shows the taste of the Campionesi for coloured marble and rich architec
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-30.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-30-zoom.jpg" alt="The east end of a dark church interior. A raised platform runs across the width of the church on slender columns; its parapet is a continuous carved frieze of many small painted figures, with a curved projecting pulpit at the left. Below the platform three lit arches open into a crypt with gilded iron grilles. Above, behind a colonnade, the apse is painted with saints and ornament.">
-  <figcaption>The pontile and its ambo, with the crypt below and the raised presbytery above. Modena Cathedral, interior. Photo: Mattis, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The pontile and its ambo, with the crypt below and the raised presbytery above. Modena Cathedral, interior. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_Duomo_di_Modena_016.jpg">Mattis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the east end of the nave, where the pontile crosses the whole width of the church in front of the raised presbytery. The interior is dim, and the light falls on the painted reliefs of the parapet and on the lit crypt below.
@@ -681,7 +681,7 @@ The pontile stretches across the nave in front of the raised presbytery. It is c
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-31.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-31-zoom.jpg" alt="A long painted marble relief on a parapet. At the left Christ kneels to wash the feet of Peter, who sits with his foot in a basin. In the centre a long table covered with a white cloth with deep folds; behind it the apostles sit in a row with gold haloes, in red, green and blue robes, with names carved above them. Christ in the middle gives a morsel to Judas, and John leans on his breast. At the right begins another scene with soldiers and an axe.">
-  <figcaption>Anselmo da Campione and workshop, the pontile: the Washing of the Feet and the Last Supper, c. 1160–1184, with modern recovery of the original colours. Modena Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Anselmo da Campione and workshop, the pontile: the Washing of the Feet and the Last Supper, c. 1160–1184, with modern recovery of the original colours. Modena Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anselmo_da_campione_e_aiuti,_pontile_del_duomo_di_modena,_1160-80_ca._04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the central part of the parapet of the pontile, framed below by a band of ornament with interlace and a meander, and above by a moulded cornice. Two columns with figured capitals support it from below.
@@ -698,7 +698,7 @@ The frieze begins with the Washing of the Feet: Christ kneels before Peter, who 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-32.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-32-zoom.jpg" alt="A painted marble relief on a parapet divided by red marble columns. At the left the end of the table of the Last Supper. Next, Judas kisses Christ among soldiers with axes and spears, while Peter cuts the ear of a kneeling servant. Then Christ stands before the seated Pilate. Then Christ is tied to a column and whipped. At the right a man carries a large cross. Below, carved capitals with figures crown the columns of the platform.">
-  <figcaption>Anselmo da Campione and workshop, the pontile: the Betrayal, Christ before Pilate, the Flagellation and the Way to Calvary, c. 1160–1184. Modena Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Anselmo da Campione and workshop, the pontile: the Betrayal, Christ before Pilate, the Flagellation and the Way to Calvary, c. 1160–1184. Modena Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anselmo_da_campione_e_aiuti,_pontile_del_duomo_di_modena,_1160-80_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the right-hand part of the parapet of the pontile, divided by slender red marble columns into compartments. The figures stand against a gold ground, and the colours of their robes, red, green, blue and ochre, have been recovered by cleaning.
@@ -717,7 +717,7 @@ The pontile was dismantled in 1592 and its slabs dispersed, some of them reused 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-33.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-33-zoom.jpg" alt="A curved marble pulpit projecting from a parapet, carved with panels separated by small columns. In the centre Christ sits enthroned, blessing and holding a book, with the letters A and omega and an inscription above. At the left the winged angel and the winged lion with books; at the right the winged ox and the eagle. At the right edge part of the parapet with Christ washing Peter's feet. The pulpit rests on columns with carved capitals.">
-  <figcaption>Campionese masters, the ambo of the pontile: Christ enthroned among the symbols of the Evangelists, c. 1208–1225. Modena Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Campionese masters, the ambo of the pontile: Christ enthroned among the symbols of the Evangelists, c. 1208–1225. Modena Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anselmo_da_campione_e_aiuti,_pontile_del_duomo_di_modena,_1160-80_ca.,_ambone_coi_simbolio_degli_evangelisti_del_1208-1225_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the front of the ambo, the curved pulpit that projects from the left end of the pontile. It is carved with panels separated by small columns, and rests on two columns with carved capitals.
@@ -734,7 +734,7 @@ At the left end of the pontile projects the ambo, from which the Gospel was read
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-34.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-34-zoom.jpg" alt="A curved marble relief with a blue starry ground. In two panels separated by a column, four seated saints with haloes write in books: at the left Jerome and Ambrose, at the right Augustine and Gregory, with their names carved above. Angels fly down head first to touch their heads, and doves bend towards their ears. At the right edge the winged lion of Mark.">
-  <figcaption>Campionese masters, the ambo of the pontile: the Doctors of the Church, Jerome, Ambrose, Augustine and Gregory, inspired by angels and doves, c. 1208–1225. Modena Cathedral. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Campionese masters, the ambo of the pontile: the Doctors of the Church, Jerome, Ambrose, Augustine and Gregory, inspired by angels and doves, c. 1208–1225. Modena Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anselmo_da_campione_e_aiuti,_pontile_del_duomo_di_modena,_1160-80_ca.,_ambone_coi_simbolio_degli_evangelisti_del_1208-1225_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the side faces of the ambo, carved with the four Doctors of the Latin Church. The figures are set against a blue ground scattered with gold stars, under a cornice inscribed with their names.
@@ -761,7 +761,7 @@ The *Relatio de innovatione ecclesie sancti Geminiani ac de translatione eius be
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-36.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-36-zoom.jpg" alt="A manuscript page with a coloured drawing in a frame of orange lattice and blue bands. At the left bishops in mitres with crosiers and tonsured clergy stand in a group. At the right a woman in a green mantle with a staff, labelled Matildis comitissa, gestures towards them, accompanied by two women in white veils and a group of men. A line of red text runs above the frame and another line of text below.">
-  <figcaption>The Relatio, Matilda of Canossa receives the bishops for the translation of Saint Geminianus, c. 1200–1210 (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Relatio, Matilda of Canossa receives the bishops for the translation of Saint Geminianus, c. 1200–1210 (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_relatio_de_innovatione_ecclesie_sancti_geminiani...,_1200-10_ca.,_(facsimile)_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The page is shown in facsimile, with the drawing framed by a broad border of orange lattice between blue bands. Above the frame a line of script gives the date of the translation of the body of Saint Geminianus, 30 April 1106.
@@ -778,7 +778,7 @@ Above the first miniature a rubric gives the date of the translation: *Anno domi
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-37.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-37-zoom.jpg" alt="A manuscript drawing in two registers in a frame of orange lattice and blue bands. In the upper register Matilda, Lanfranco in a cap and a bishop in a mitre lift a long green slab diagonally, while another bishop holds a chalice and figures watch at the sides; labels name them. In the lower register armed men in mail with swords and spears stand on either side, guarding the tomb.">
-  <figcaption>The Relatio, the opening of the tomb of Saint Geminianus, with Matilda, Lanfranco and the bishops above and the armed guards of the tomb below, c. 1200–1210 (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Relatio, the opening of the tomb of Saint Geminianus, with Matilda, Lanfranco and the bishops above and the armed guards of the tomb below, c. 1200–1210 (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_relatio_de_innovatione_ecclesie_sancti_geminiani...,_1200-10_ca.,_(facsimile)_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The drawing is divided into two registers within a frame of orange lattice and blue bands. Above it a line of script records the dedication of the altar and the consecration in October 1106.

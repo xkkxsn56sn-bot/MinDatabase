@@ -98,7 +98,7 @@ scholars:
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-01.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-01-zoom.jpg" alt="The white stone west façade of a Romanesque cathedral under a blue sky. A tall central gable with a large rose window is flanked by lower side gables; a gallery of small arches runs across the front. In the centre a projecting porch on two columns resting on lions frames the main door; long horizontal relief friezes are set into the wall on both sides of the porch and above the two side doors. At the left rises a tall bell tower.">
-  <figcaption>Modena Cathedral, the west façade, begun in 1099: Lanfranco's arcaded front with Wiligelmo's four Genesis slabs and main portal; the rose window and the side doors were added by the Campionese masters in the thirteenth century. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Modena Cathedral, the west façade, begun in 1099: Lanfranco's arcaded front with Wiligelmo's four Genesis slabs and main portal; the rose window and the side doors were added by the Campionese masters in the thirteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_Modena_20.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Nothing else is known of him. No document gives his birthplace, his training, his family or his death, and the long narrative of the rebuilding of the cathedral, the *Relatio*, names the architect Lanfranco but not the sculptor. His name is Germanic in form, like many names in eleventh-century Italy, and proves nothing about where he came from. Everything else that is said about Wiligelmo is drawn from the sculpture itself and from the history of the building on which he worked.
@@ -117,14 +117,14 @@ Three texts frame everything that can be said about Wiligelmo. The first is the 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-02.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-02-zoom.jpg" alt="A curved stone apse wall built of large pale blocks. In the upper part a rectangular marble plaque carries fourteen lines of inscription in Roman capitals, the last two in different lettering. Below it a round-headed window is framed by a carved arch of acanthus scrolls.">
-  <figcaption>The inscription on the main apse naming Lanfranco as master of the work, composed by the canon Aimo, with a thirteenth-century addition naming the massarius Bozzalino. Modena Cathedral. Photo: Username.Ruge, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The inscription on the main apse naming Lanfranco as master of the work, composed by the canon Aimo, with a thirteenth-century addition naming the massarius Bozzalino. Modena Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena_Cathedral_outside.jpg">Username.Ruge</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third text is the *Relatio de innovatione ecclesie sancti Geminiani*, preserved in the codex O.II.11 of the Archivio Capitolare of Modena. It tells how the clergy and people decided to rebuild the church of their patron, how they sought and found an architect, *Lanfrancus mirabilis artifex, mirificus edificator*, how the excavation began on 23 May 1099 and the foundations were laid on 9 June, and how the body of Saint Geminianus was translated to the crypt on 30 April 1106 in the presence of Matilda of Canossa, before the consecration of the altar by Pope Paschal II on 8 October of the same year. The text is usually attributed to a member of the cathedral clergy who witnessed the events, perhaps Aimo himself.
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-36.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-36-zoom.jpg" alt="A manuscript page with a coloured drawing in a frame of orange lattice and blue bands. At the left bishops in mitres with crosiers stand in a group; at the right a woman in a green mantle, labelled Matildis comitissa, gestures towards them, with attendants.">
-  <figcaption>Matilda of Canossa receives the bishops for the translation of Saint Geminianus, drawing in the Relatio de innovatione ecclesie sancti Geminiani, c. 1200–1210 (facsimile). Modena, Archivio Capitolare, O.II.11. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Matilda of Canossa receives the bishops for the translation of Saint Geminianus, drawing in the Relatio de innovatione ecclesie sancti Geminiani, c. 1200–1210 (facsimile). Modena, Archivio Capitolare, O.II.11. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_relatio_de_innovatione_ecclesie_sancti_geminiani...,_1200-10_ca.,_(facsimile)_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *Relatio* is silent about the sculptor. Some scholars have drawn from this silence the conclusion that Wiligelmo arrived after the beginning of the work; others have pointed out that the text is concerned with the architect, the relics and the consecration, not with the decoration. The coloured drawings that illustrate it, with Lanfranco directing the builders and Matilda receiving the bishops, were long dated to the early thirteenth century; a recent proposal places them earlier. They show the dignity accorded to the architect, not to the sculptor.
@@ -203,7 +203,7 @@ The sculpture of Modena has itself changed over the centuries. The Campionese ma
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-29.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-29-zoom.jpg" alt="A rectangular marble slab set into a stone wall. In the centre a smooth tablet is carved with twelve lines of large Roman capitals. At either side stands a bearded prophet in a long mantle holding the tablet; the names ENOC and ELIA are carved on the base.">
-  <figcaption>Wiligelmo, Enoch and Elijah holding the foundation inscription of the cathedral, with the couplet naming the sculptor, 1099. Modena Cathedral, west façade, left of the main portal. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, Enoch and Elijah holding the foundation inscription of the cathedral, with the couplet naming the sculptor, 1099. Modena Cathedral, west façade, left of the main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Iscrizione_facciata_duomo_di_modena.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The slab is set into the wall of the façade to the left of the main portal, at a height where it can be read from the square. Two prophets stand at its sides and hold between them a tablet inscribed with twelve lines of large capitals; their names, ENOC and ELIA, are carved on the base beneath their feet. It is the only work at Modena that can be given to Wiligelmo on the authority of a document, and the point from which every other attribution to him begins.
@@ -242,7 +242,7 @@ The couplet is the most discussed line of Romanesque epigraphy in Italy. It is n
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-28.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-28-zoom.jpg" alt="A long stone relief under a cornice and a row of small arches. At the left the Creator, with an open book, sits in an almond-shaped glory held by two angels. Next he touches the head of the naked Adam; in the centre he draws Eve from the side of the sleeping Adam; at the right Adam and Eve stand beside a tree, Eve holding a fruit.">
-  <figcaption>Wiligelmo, the first slab of Genesis: the Creator in glory, the Creation of Adam, the Creation of Eve and the Fall, c. 1099–1110. Modena Cathedral, west façade, above the left side door. Photo: Szeder László, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the first slab of Genesis: the Creator in glory, the Creation of Adam, the Creation of Eve and the Fall, c. 1099–1110. Modena Cathedral, west façade, above the left side door. Photo: <a href="https://commons.wikimedia.org/wiki/File:IT-MO-Modena085.jpg">Szeder László</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first slab is now set above the left side door of the façade, where the Campionese masters moved it when they opened the door in the thirteenth century; originally it stood closer to the main portal. It is a long relief under a cornice of small arches, divided into four scenes that run from left to right: the Creator in glory, the creation of Adam, the creation of Eve and the Fall. It is the only one of the four slabs with four scenes; the others have three, for thirteen scenes in all.
@@ -265,7 +265,7 @@ The slab has been compared by modern critics with the archaic sculpture of early
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-26.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-26-zoom.jpg" alt="A long stone relief seen from below. At the left the naked Adam and Eve, covering themselves with leaves, stand before the haloed Creator, who holds a scroll. Next an angel with large wings drives them out; at the right Eve bends with a hoe and Adam works the ground beside a tree.">
-  <figcaption>Wiligelmo, the second slab of Genesis: the Reproach, the Expulsion and the Labour of Adam and Eve, c. 1099–1110. Modena Cathedral, west façade, left of the main portal. Photo: Szeder László, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the second slab of Genesis: the Reproach, the Expulsion and the Labour of Adam and Eve, c. 1099–1110. Modena Cathedral, west façade, left of the main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:IT-MO-Modena043.jpg">Szeder László</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second slab stands to the left of the main portal, in its original position or close to it. It shows the consequences of the Fall in three scenes: the Creator reproaching Adam and Eve, the expulsion from paradise and the labour of the first parents. The movement of the narrative runs again from left to right, towards the main door of the church.
@@ -288,7 +288,7 @@ The theme of labour links the Genesis cycle to the sculpture of the north door, 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-24.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-24-zoom.jpg" alt="A long stone relief under small arches. At the left Abel holds a lamb, and the Creator blesses from a round glory; in the centre Cain offers a sheaf of grain; then Cain swings a club at Abel, who falls; at the right the haloed Creator lays his hand on the shoulder of Cain.">
-  <figcaption>Wiligelmo, the third slab of Genesis: the offerings of Cain and Abel, the murder of Abel and God questioning Cain, c. 1099–1110. Modena Cathedral, west façade, right of the main portal. Photo: Mattis, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the third slab of Genesis: the offerings of Cain and Abel, the murder of Abel and God questioning Cain, c. 1099–1110. Modena Cathedral, west façade, right of the main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_Duomo_di_Modena_002.jpg">Mattis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third slab stands to the right of the main portal, symmetrical to the second. It tells the story of the first two brothers in three scenes: the offerings of Cain and Abel, the murder of Abel and God questioning Cain. It is the most dramatic of the four slabs, and the one in which Wiligelmo's art of gesture is most intense.
@@ -311,7 +311,7 @@ Arturo Carlo Quintavalle has read the punishment of Cain as an allusion to the s
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-25.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-25-zoom.jpg" alt="A long stone relief under small arches. At the left a bearded archer in a pointed cap shoots an arrow at a man half hidden among the branches of a tree. In the centre an ark in the form of a two-storey arcaded building with heads at the openings. At the right four men stand together, talking and pointing.">
-  <figcaption>Wiligelmo, the fourth slab of Genesis: Lamech kills Cain, the Ark, and Noah and his sons leaving the Ark, c. 1099–1110. Modena Cathedral, west façade, above the right side door. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, the fourth slab of Genesis: Lamech kills Cain, the Ark, and Noah and his sons leaving the Ark, c. 1099–1110. Modena Cathedral, west façade, above the right side door. Photo: <a href="https://commons.wikimedia.org/wiki/File:Uccisione_di_Caino_e_l%27Arca_di_No%C3%A8_di_Wiligelmo.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fourth slab, now above the right side door, closes the cycle with three scenes: the death of Cain at the hand of Lamech, the ark and Noah and his sons leaving the ark. With the first slab, it was moved by the Campionese masters when they opened the side doors, so that the cycle now begins and ends above the two lateral entrances.
@@ -334,7 +334,7 @@ The order of the slabs on the façade has been changed, and their original arran
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-13.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-13-zoom.jpg" alt="The upper part of a round-arched portal. A broad archivolt is filled with scrolling vines inhabited by small human figures, animals and birds. Below, a lintel is carved with vine scrolls bearing grapes, with a large leafy mask at the centre.">
-  <figcaption>Wiligelmo and workshop, the main portal: archivolt with inhabited vine scrolls and lintel with a foliate mask, c. 1099–1110. Modena Cathedral, west façade. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo and workshop, the main portal: archivolt with inhabited vine scrolls and lintel with a foliate mask, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dettaglio_dell%E2%80%99architrave_del_portale_della_facciata_del_duomo_di_modena_2.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The main portal of Modena is the centre of the façade and, according to many scholars, the first part of it to be carved. It is set in a projecting porch of two storeys, whose front columns rest on Roman lions, reused from an ancient monument. The doorway itself is framed by jambs, a lintel and an archivolt, all carved; twisted columns stand beside the jambs. The structure is simple, but its surfaces are covered with sculpture.
@@ -345,14 +345,14 @@ On the lintel, a large mask with leafy hair sits at the centre, and from it spri
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-09.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-09-zoom.jpg" alt="A tall carved stone panel. In the lower half a kneeling man in a short belted tunic, seen from behind with his head bowed, raises both arms to support a ledge on his shoulders. Above, a dense vine scroll with deeply drilled leaves encloses a small four-legged creature and a bird.">
-  <figcaption>Wiligelmo, a kneeling telamon at the foot of a jamb of the main portal, supporting the inhabited vine scroll, c. 1099–1110. Modena Cathedral, west façade. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, a kneeling telamon at the foot of a jamb of the main portal, supporting the inhabited vine scroll, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wiligelmo,_telamone,_1099-1106,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the foot of each jamb, a telamon supports the inhabited scroll above him. On one side a man kneels, seen from behind, his head bowed under the ledge he holds with raised arms. His short tunic is belted at the waist, and his bare feet press against the base of the panel. The weight he bears is shown by the curve of his back and the strain of his arms.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-10.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-10-zoom.jpg" alt="A tall carved stone panel. In the lower half a stocky man in a short tunic, standing barefoot with his knees bent, holds a beam on his head with both hands. Above, a deeply undercut vine scroll encloses a winged creature attacking a crouching figure.">
-  <figcaption>Wiligelmo, a standing telamon at the foot of the opposite jamb of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, a standing telamon at the foot of the opposite jamb of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wiligelmo,_telamone,_1099-1106,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 On the other side a stocky man stands with his knees bent, holding the ledge on his head with both hands. His belly swells under his tunic, and his feet are planted wide apart. The two telamons, one kneeling and one standing, form a pair of variations on the same theme, the human figure bearing the weight of the architecture. Figures of this kind, of antique origin, became common in Romanesque sculpture; they were not invented by Wiligelmo.
@@ -367,7 +367,7 @@ The portal thus brings together the antique and the Christian, the decorative an
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-19.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-19-zoom.jpg" alt="A carved stone panel lit by warm evening light. Under a beaded arch on spiral columns, between two small towers, stands a bearded prophet with long wavy hair, holding a closed scroll against his body. The name MICHEAS is carved above the arch.">
-  <figcaption>Wiligelmo and workshop, the prophet Micah, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: Chiara Salazar Chiesa, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo and workshop, the prophet Micah, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Decorazione_Portale_Centrale,_Profeta.JPG">Chiara Salazar Chiesa</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The inner faces of the jambs of the main portal are carved with a series of prophets, each standing in a niche under an arch, with his name carved on a band above. The niches are framed by small columns and, in the spandrels, by little towers and domed buildings, images of the heavenly city. The prophets face those who pass through the door, and they announce the Christ whom the faithful are about to meet at the altar.
@@ -376,21 +376,21 @@ Micah, MICHEAS, is shown here in the warm light of evening, which gives the ston
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-20.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-20-zoom.jpg" alt="A carved stone panel. Under an arch with a scalloped moulding, between two small domed towers, stands a beardless prophet with short fringed hair and large inlaid eyes, holding a closed book against his chest. The name IEREMIAS is carved above.">
-  <figcaption>Wiligelmo and workshop, the prophet Jeremiah, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: FrDr, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo and workshop, the prophet Jeremiah, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena_200_21.jpg">FrDr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Jeremiah, IEREMIAS, is shown as a young man without a beard, with short hair cut in a fringe and large eyes inlaid with a dark material. He holds a closed book against his chest. His face has the broad, square features and the open, intent gaze of Wiligelmo's figures; the folds of his mantle end in small drilled curls along the hem.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-21.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-21-zoom.jpg" alt="A carved stone panel. Under an arch between two small towers stands a bearded prophet with long wavy hair, turning slightly to the left, holding a book and gathering his mantle with his other hand; the hem falls in drilled folds. The name ISAIAS is carved above.">
-  <figcaption>Wiligelmo and workshop, the prophet Isaiah, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: Klaus Graf, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo and workshop, the prophet Isaiah, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena_2013_009.jpg">Klaus Graf</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Isaiah, ISAIAS, is bearded, with long wavy hair, and turns slightly to one side. He holds a book and gathers his mantle with his other hand, so that it falls in a heavy mass of folds. His figure fills the niche, and his feet, bare, project over the base. The contrast between the heavy body and the narrow frame of the niche gives the figure its monumental character.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-22.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-22-zoom.jpg" alt="A carved stone panel. Under an arch on columns carved with palmettes stands a beardless prophet with cropped hair, raising one finger towards heaven and holding an unrolled scroll; his garments end in rows of drilled folds. The name EZECHIEL is carved above.">
-  <figcaption>Wiligelmo and workshop, the prophet Ezekiel, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: FrDr, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo and workshop, the prophet Ezekiel, from the jambs of the main portal, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena_200_23.jpg">FrDr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Ezekiel, EZECHIEL, also beardless, raises one finger towards heaven and holds an unrolled scroll in his other hand. The columns of his niche are carved with palmettes. His garments end in rows of drilled folds, a technique that gives the edges of the drapery a lively, broken outline and appears throughout the sculpture of the portal.
@@ -405,7 +405,7 @@ The scheme of prophets under arches on the jambs of a portal was repeated at Cre
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-08.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-08-zoom.jpg" alt="A marble relief set into a stone wall below two carved corbel heads. A naked winged boy with curly hair leans with crossed legs on a long torch held upside down, its flame touching the ground; in one hand he holds a wreath. At the right a long-necked bird with a long beak stands facing him.">
-  <figcaption>Wiligelmo, a winged genius leaning on an inverted torch, with a wreath and a bird, c. 1099–1110. Modena Cathedral, west façade. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo, a winged genius leaning on an inverted torch, with a wreath and a bird, c. 1099–1110. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Genio_funerario_di_Wiligelmo.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Among the reliefs of the façade attributed to Wiligelmo are two winged genii, each leaning on a torch held upside down. The one shown here stands with crossed legs, his body turned in a graceful curve, and holds a wreath in one hand; the flame of his torch touches the ground. At his right a long-necked bird with a long beak stands facing him. Above, two carved heads serve as corbels for the arcade of the façade.
@@ -428,7 +428,7 @@ The genii are among the works that have most impressed modern viewers of Modena,
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-11.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-11-zoom.jpg" alt="A rectangular marble relief set into a stone wall. Two stags stand facing each other with their bodies seen in profile, sharing a single head shown frontally at the centre, with large branching antlers. Small incised plant scrolls fill the background.">
-  <figcaption>Workshop of Wiligelmo, two stags with a single head, early twelfth century. Modena Cathedral, west façade. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, two stags with a single head, early twelfth century. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cervi_facciata_duomo_di_modena_2.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Besides the great cycles, the façade of Modena carries a number of smaller reliefs set into the masonry: animals, fantastic creatures and ornamental panels. They are usually attributed to the workshop of Wiligelmo, and they show the range of its repertory. One of them shows two stags facing each other, their bodies in profile, sharing a single head shown frontally at the centre, crowned by great branching antlers.
@@ -439,7 +439,7 @@ The stag had a rich meaning in medieval symbolism. According to the bestiaries, 
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-12.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-12-zoom.jpg" alt="A carved stone relief at the corner of a building, below a cornice carved with scale ornament. Two lions and a creature with a human face stand interlaced with the long necks and tails of serpent-like beasts; on the return face of the corner a further figure can be seen.">
-  <figcaption>Workshop of Wiligelmo, a corner relief with lions and hybrid creatures entwined by serpents, early twelfth century. Modena Cathedral, west façade. Photo: Manesti, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, a corner relief with lions and hybrid creatures entwined by serpents, early twelfth century. Modena Cathedral, west façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_modena_estero_particolare_facciata.JPG">Manesti</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At a corner of the façade, under a cornice carved with scale ornament, a relief shows two lions and a creature with a human face, interlaced with the long necks and tails of serpent-like beasts. The relief continues round the corner, where a further figure can be seen on the return face. The figures are carved in high relief, with sharp detail in the manes and the scales.
@@ -456,7 +456,7 @@ Together with the genii, the stags and the beasts show that Wiligelmo's façade 
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-15.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-15-zoom.jpg" alt="A carved stone block on a pedestal in a museum. At the left a long-haired figure in a pleated garment sits hugging her knees and looks out. At the right a second figure is shown upside down, his legs raised against the upper edge of the block and his head and long hair at the bottom.">
-  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), the Antipodes, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), the Antipodes, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_metope_di_modena,_gli_antipodi,_1100-1150_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Eight sculptures once stood at the summits of the buttresses that rise along the nave of Modena Cathedral, high under the eaves. They have been called metopes since the twentieth century, after the sculpted panels of Greek temples, by critics who admired their archaic beauty. They were removed from the building in 1948 and in the following years, replaced by copies, and the originals are now in the Museo Lapidario of the Musei del Duomo, where they can be seen at close range.
@@ -467,21 +467,21 @@ The relief known as the Antipodes shows, at the left, a long-haired figure in a 
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-16.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-16-zoom.jpg" alt="A carved stone block on a pedestal. A naked youth with long straight hair sits with his legs crossed and holds the neck of a dragon whose winged body coils in a great loop beside him, its head turned towards its own clawed foot.">
-  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), a youth with a dragon, traditionally identified as one of the Psylli, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), a youth with a dragon, traditionally identified as one of the Psylli, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_metope_di_modena,_l%27adolescente_col_drago_(psillo),_1100-1150_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Another metope shows a naked youth with long hair, sitting with his legs crossed and holding the neck of a dragon whose winged body coils in a great loop beside him. It is traditionally identified as one of the Psylli, a people of Libya who, according to Pliny and other ancient writers, were immune to the bites of serpents. The youth handles the monster calmly, as if unafraid.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-17.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-17-zoom.jpg" alt="A carved stone block on a pedestal. A naked bearded man with very long hair falling to his waist reclines with one leg folded under him, against a ground with two large leaf rosettes; one of his feet is raised behind his back.">
-  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), the man with long hair, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), the man with long hair, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_metope_di_modena,_l%27uomo_dai_capelli_lunghi,_1100-1150_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 A third shows a naked bearded man with very long hair falling to his waist, reclining with one leg folded under him, against a ground with large leaf rosettes. One of his feet is raised behind his back in an unnatural pose. The figure has been read as one of the hairy wild men of medieval geography, or as a figure of contortion and excess.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-18.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-18-zoom.jpg" alt="A carved stone block on a pedestal. A large figure with long hair and a heavy pleated skirt is curled tightly into the block, knees drawn up to the upper edge and head pressed against them, filling the whole field.">
-  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), the great girl, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of the Metopes (attributed to Wiligelmo by Quintavalle), the great girl, early twelfth century. Modena, Musei del Duomo, Museo Lapidario. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_metope_di_modena,_la_grande_fanciulla,_1100-1150_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 A fourth, known as the great girl, shows a large figure with long hair and a heavy pleated skirt curled tightly into the block, with her knees drawn up to the upper edge and her head pressed against them. The figure fills the whole field, as if confined by the stone, and has been read as one of the giants of the edges of the world.
@@ -494,7 +494,7 @@ The metopes are among the most original works of Romanesque sculpture in Italy. 
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-15.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-15-zoom.jpg" alt="The upper part of a round-arched portal. The archivolt is carved with interlacing bands forming roundels. A long lintel is divided into six panels of small figures under an inscription: a bishop on horseback, a ship, a saint healing a young woman, a ruler offering a cup, a group riding, and a funeral.">
-  <figcaption>Workshop of Wiligelmo (Maestro di San Geminiano), the Porta dei Principi: lintel with the life of Saint Geminianus and archivolt with inhabited interlace, c. 1106–1110. Modena Cathedral, south side. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo (Maestro di San Geminiano), the Porta dei Principi: lintel with the life of Saint Geminianus and archivolt with inhabited interlace, c. 1106–1110. Modena Cathedral, south side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_34.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Porta dei Principi, on the south side of the cathedral towards the Piazza Grande, was carved in the years after the translation of 1106 by sculptors of Wiligelmo's workshop. It repeats the structure of the main portal, with carved jambs, a lintel and an archivolt within a porch resting on lions, but it is dedicated to the patron saint of the city. Its lintel tells the story of Saint Geminianus in six scenes, from his journey to the East to his funeral, following the *Vita* of the saint.
@@ -505,14 +505,14 @@ The sculpture of the portal has been attributed by Roberto Salvini to two master
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-13.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-13-zoom.jpg" alt="A carved stone panel in shallow focus. Under an arch, a bearded saint with a fringe of curly hair and inlaid eyes holds a cross-staff and a large bunch of keys, looking upwards.">
-  <figcaption>Workshop of Wiligelmo, Saint Peter, from the jambs of the Porta dei Principi, c. 1106–1110. Modena Cathedral, south side. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, Saint Peter, from the jambs of the Porta dei Principi, c. 1106–1110. Modena Cathedral, south side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_7.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The jambs carry the twelve apostles, Saint Geminianus and a deacon, each in a small arched niche with his name carved above. Saint Peter, shown here, holds the keys of the kingdom of heaven and a cross-staff, and looks upwards with large inlaid eyes. His figure is smaller and more slender than the prophets of the main portal, and his drapery is cut in finer, more linear folds.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-14.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-14-zoom.jpg" alt="A carved stone panel in a plain rectangular frame. A bearded man with large dark inlaid eyes, barefoot, holds before him a tablet inscribed QUICUMQUE BAPTIZATI SUMUS IN XPO IHU.">
-  <figcaption>Workshop of Wiligelmo, Saint Paul with the words of Romans 6:3, Quicumque baptizati sumus in Christo Iesu, underside of the lintel of the Porta dei Principi, c. 1106–1110. Modena Cathedral, south side. Photo: Mongolo1984, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, Saint Paul with the words of Romans 6:3, Quicumque baptizati sumus in Christo Iesu, underside of the lintel of the Porta dei Principi, c. 1106–1110. Modena Cathedral, south side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_Regia_8.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 On the underside of the lintel, at the sides of the angels holding the Lamb of God, stand Saint Paul and Saint John the Baptist. Paul holds a tablet inscribed with the words of the Letter to the Romans, *Quicumque baptizati sumus in Christo Iesu*, "All of us who were baptised into Christ Jesus" (Romans 6:3); John the Baptist, on the other side, holds the words *Ecce agnus Dei, ecce qui tollit peccata mundi*. With the Lamb between them, the two figures form a programme on baptism and on Christ the Lamb of God.
@@ -527,21 +527,21 @@ The Porta dei Principi completes the programme of the cathedral on the side faci
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-04.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-04-zoom.jpg" alt="A semicircular stone archivolt set into a brick arch. Knights on horseback with lances and shields ride towards the centre from both sides, where a castle rises from water with a woman and a man inside; a man with a pick attacks a wooden tower. Inscriptions along the upper edge name the figures.">
-  <figcaption>Workshop of Wiligelmo, the archivolt of the Porta della Pescheria with the siege of a castle by Arthur and his knights, early twelfth century. Modena Cathedral, north side. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of Wiligelmo, the archivolt of the Porta della Pescheria with the siege of a castle by Arthur and his knights, early twelfth century. Modena Cathedral, north side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Porta della Pescheria, on the north side of the cathedral, takes its name from the fish market that once stood nearby. It is the door of the market quarter, and its sculpture is the most surprising of the cathedral. Its archivolt shows knights attacking a castle surrounded by water, in which a woman is held prisoner; inscriptions name the figures: Artus de Bretania, Isdernus, Galvaginus, Galvariun, Che, Carrado, Burmaltus, Mardoc and Winlogee.
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-07.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-07-zoom.jpg" alt="A detail of a stone archivolt with the inscription ARTUS DE BRETANI above a knight in a mail hauberk and pointed helmet, riding a horse and holding a lance with a pennant.">
-  <figcaption>The Porta della Pescheria, detail: Artus de Bretania, King Arthur. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, detail: Artus de Bretania, King Arthur. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_02,2_art%C3%B9_dei_britanni.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 They are Arthur, Yder, Gawain, Kay and Guinevere, heroes of the Breton legend. At the centre of the archivolt, in a castle with towers, stand Winlogee and Mardoc, her captor. From the left, Arthur and his companions ride against the castle, where the giant Burmaltus defends a barbican with a pick; from the right, Gawain and others attack the knight Carrado. The scene represents the rescue of the abducted queen, an episode known in later Arthurian romances.
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-08.jpg" alt="A detail of a stone archivolt: at the left a bearded man in a short tunic swings a pick; in the centre a tall wooden tower of crossed beams; at the right a veiled woman looks out from behind a stone wall above stylised waves.">
-  <figcaption>The Porta della Pescheria, detail: Burmaltus with his pick, a siege tower and Winlogee (Guinevere) within the walls of the castle. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, detail: Burmaltus with his pick, a siege tower and Winlogee (Guinevere) within the walls of the castle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_03,1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The date of the archivolt is one of the long debates of medieval scholarship. If it was carved in the first decades of the twelfth century, as many believe, it is older than the *Historia regum Britanniae* of Geoffrey of Monmouth, completed around 1136, and shows that tales of Arthur were circulating orally in Italy. Others have dated it later, after the diffusion of Geoffrey's work. Quintavalle has argued that the names derive from a tradition independent of Geoffrey and that the archivolt belongs to the first campaign of the cathedral.
@@ -550,7 +550,7 @@ The sculptor of the archivolt is sometimes called the Master of Arthur or the Ma
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-16.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-16-zoom.jpg" alt="A tall, narrow view of a carved portal jamb beside a wooden door. On the inner face a column of small arched niches each holds a figure at work, with names of months above; the outer face is carved with dense vine scrolls inhabited by birds and animals.">
-  <figcaption>The Porta della Pescheria, left jamb: Labours of the Months in arched niches and inhabited vine scroll, early twelfth century. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Porta della Pescheria, left jamb: Labours of the Months in arched niches and inhabited vine scroll, early twelfth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_04_mesi_sugli_stipiti_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The jambs of the portal carry the Labours of the Months in small arched niches, with the names of the months above: the work of every season, reaping, threshing, treading grapes, cutting wood. The cycle begins at the foot of one jamb and continues on the other. The outer faces of the jambs are carved with inhabited vine scrolls, as on the main portal.
@@ -565,7 +565,7 @@ The archivolt is the earliest dated image of the Arthurian legend, if the early 
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-23.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-23-zoom.jpg" alt="A semicircular stone lunette under a carved archivolt of vine scrolls and lattice. At the centre Christ sits enthroned, blessing and holding an open book, between two standing angels holding staffs and discs; four roundels contain the winged man, the eagle, the winged lion and the winged ox. Two lines of inscription run along the lintel below.">
-  <figcaption>Wiligelmo or his workshop, the lunette of the portal with Christ in Majesty, angels and the symbols of the Evangelists, and the lintel inscription recording the collapse of 1117. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo or his workshop, the lunette of the portal with Christ in Majesty, angels and the symbols of the Evangelists, and the lintel inscription recording the collapse of 1117. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_wiligelmo,_lunetta_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The abbey of San Silvestro at Nonantola, east of Modena, was one of the greatest Benedictine houses of northern Italy, founded in the eighth century. Its church has a portal whose lunette shows Christ in Majesty, seated, blessing and holding an open book, between two standing angels with staffs and discs; four roundels in the corners contain the symbols of the Evangelists, the winged man and the eagle above, the winged lion and the winged ox below. The names of Mark and Luke are carved beside their symbols.
@@ -600,55 +600,55 @@ The portal of Nonantola shows the reach of the workshop of Wiligelmo beyond Mode
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-24.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-24-zoom.jpg" alt="A stone panel with a short-legged man in a belted tunic and pointed shoes, his head bowed under a ledge which he holds up with both hands.">
-  <figcaption>Followers of Wiligelmo, a telamon at the foot of the right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, a telamon at the foot of the right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_01,_telamone.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The right jamb of the portal of Nonantola is carved with a series of small panels, one above the other, illustrating the Infancy of Christ. At its foot, a telamon in a belted tunic and pointed shoes bends his head under the ledge he holds up with both hands, as on the jambs of the main portal of Modena. The panels above him tell the story from the Annunciation to the warning given to Joseph.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-25.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-25-zoom.jpg" alt="A stone panel under two small arches. At the left a winged angel holding a book points towards a veiled woman with a halo who raises her hand. Inscriptions above and below read S MARIA ELISABET and GABRIEL MARIA.">
-  <figcaption>Followers of Wiligelmo, the Annunciation, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the Annunciation, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_02_annunciazione.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-26.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-26-zoom.jpg" alt="A stone panel under two small arches. Two haloed women in long veils and mantles stand facing each other, one older, one wearing a crown-like headdress. The inscription below reads S MARIA ELISABET.">
-  <figcaption>Followers of Wiligelmo, the Visitation, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the Visitation, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_03_visitazione.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the Annunciation, the angel Gabriel, holding a book, points towards Mary, who raises her hand in surprise; in the Visitation, Mary and Elizabeth, both haloed, stand face to face, one wearing a crown-like headdress. Each scene stands under two small arches, with the names of the figures carved on the bands between the panels: GABRIEL MARIA, S MARIA ELISABET.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-27.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-27-zoom.jpg" alt="A stone panel in two registers. Above, a veiled woman lies on a bed under two small arches; below, a woman in a tall headdress bathes a haloed child in a basin. The inscription reads XPC LAVATUR.">
-  <figcaption>Followers of Wiligelmo, the Virgin resting and the Bath of the Child, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the Virgin resting and the Bath of the Child, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_04_cristo_lavato.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-28.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-28-zoom.jpg" alt="A stone panel under two small arches with rosettes. The heads of an ox and an ass bend over a swaddled child with a cross halo, lying in a manger carved with a band of leaves. The inscription below reads PRESEPIUM.">
-  <figcaption>Followers of Wiligelmo, the Child in the manger with the ox and the ass, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the Child in the manger with the ox and the ass, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_05_presepio.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Nativity is divided into two panels. In the first, the Virgin rests on her bed above, while below a woman bathes the Child in a basin, with the inscription XPC LAVATUR, "Christ is washed"; the bath of the Child, drawn from apocryphal tradition, was a common scene in Byzantine and Western art. In the second, the ox and the ass bend their heads over the swaddled Child in the manger, with the inscription PRESEPIUM, "the manger".
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-29.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-29-zoom.jpg" alt="A stone panel in two registers. Above, under an arch, an angel leans down from the sky over two kneeling shepherds who point downwards, on either side of a plant. Below, a flock of sheep with inlaid eyes fills the field. Inscriptions read MAGI AD XPM and PASTORES.">
-  <figcaption>Followers of Wiligelmo, the Annunciation to the Shepherds, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the Annunciation to the Shepherds, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_06_annuncio_ai_pastori.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-30.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-30-zoom.jpg" alt="A stone panel under two small arches with a rosette between them. At the left three Magi in pointed caps, one kneeling and offering a bowl; at the right the Virgin, seated, holds the Child, who blesses. Inscriptions read S MARIA IOSEPH S SIMEON and MAGI AD XPM.">
-  <figcaption>Followers of Wiligelmo, the Adoration of the Magi, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the Adoration of the Magi, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_07,_adorazione_dei_magi.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the Annunciation to the Shepherds, an angel leans down from the sky over two kneeling shepherds, and below them a flock of sheep with inlaid eyes fills a separate panel, with the inscription PASTORES. In the Adoration of the Magi, the three kings in pointed caps, one kneeling and offering a bowl, approach the Virgin seated with the Child, who blesses them; the inscription reads MAGI AD XPM, "the Magi to Christ".
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-31.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-31-zoom.jpg" alt="A stone panel under two small arches. The Virgin, at the left, and Joseph, bending forward with a pair of doves, present the Child, held by a bearded old man at the right. Inscriptions read TEMPLUM DOMINI and S MARIA IOSEPH S SIMEON.">
-  <figcaption>Followers of Wiligelmo, the Presentation in the Temple, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the Presentation in the Temple, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_08_presentazione_al_tempio,_maria_giuseppe_e_simeone.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-32.jpg" alt="A stone panel under two small arches. A winged angel speaks to a bearded old man who holds a scroll and raises his hand to his beard. The inscription above reads ANGELUS ALLOQUITUR IOSEPH.">
-  <figcaption>Followers of Wiligelmo, the angel speaking to Joseph, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Followers of Wiligelmo, the angel speaking to Joseph, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_09_angelo_parla_a_giuseppe.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the Presentation in the Temple, under the inscription TEMPLUM DOMINI, the Virgin and Joseph, who carries the offering of doves, present the Child to the old Simeon; the names S MARIA IOSEPH S SIMEON are carved below. In the last panel, an angel speaks to Joseph, an old man with a scroll who raises his hand to his beard: ANGELUS ALLOQUITUR IOSEPH, "the angel speaks to Joseph", the warning to flee into Egypt.
@@ -663,7 +663,7 @@ The cycle of Nonantola is one of the most complete Infancy cycles of Romanesque 
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-33.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-33-zoom.jpg" alt="A tall, narrow marble figure carved on a jamb. A bearded prophet with long braided hair and a halo stands frontally, holding a book and a long scroll covered with lines of capitals beginning DIC SCE DANIHEL.">
-  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Daniel, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Daniel, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_profeti,_quattro_profeti_dall%27antica_facciata_del_duomo_di_cremona,_1007-1017_ca.,_daniele_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cathedral of Cremona was founded in 1107, according to a slab with Enoch and Elijah holding an inscribed tablet, which repeats the scheme of the foundation slab of Modena. The inscription dates the beginning of the building to the seventh day before the Kalends of September, under Pope Paschal II, in the fifteenth indiction, that is 26 August 1107. The slab shows how quickly the model of Modena was adopted in the cities of the Po valley.
@@ -672,21 +672,21 @@ From the portal of the old façade of Cremona, damaged in the earthquake of 1117
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-34.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-34-zoom.jpg" alt="A tall, narrow marble figure carved on a jamb beside a column resting on a small crouching figure. A prophet with a very long rippling beard and a halo holds a book and points to a scroll with a short inscription.">
-  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Ezekiel, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Ezekiel, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_profeti,_quattro_profeti_dall%27antica_facciata_del_duomo_di_cremona,_1007-1017_ca.,_ezechiele_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Ezekiel has a very long rippling beard and holds a book and a scroll with a short inscription; beside him a column rests on a small crouching figure. His face is long, with large eyes and a straight nose, and his mantle falls in parallel folds to his bare feet.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-35.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-35-zoom.jpg" alt="A tall, narrow marble figure carved on a jamb. A bearded prophet with long hair and a halo, his mantle falling in chevron folds, holds a long scroll inscribed in capitals; the name IEREMIAS is carved on the base.">
-  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Jeremiah, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Jeremiah, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_profeti,_quattro_profeti_dall%27antica_facciata_del_duomo_di_cremona,_1007-1017_ca.,_geremia_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Jeremiah, whose name is carved on the base, holds a long scroll inscribed with a text that, in the medieval tradition, was attributed to him, the passage of Baruch on God appearing on earth. His mantle falls in chevron folds over his legs, and his figure leans slightly, as if moving towards the door.
 
 <figure>
   <img src="/Images/Wiligelmo/wiligelmo-36.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-36-zoom.jpg" alt="A tall, narrow marble figure carved on a jamb. A bearded prophet with a halo raises his right hand in speech and holds a long scroll inscribed ECCE VIRGO CONCIPIET ET PARIET FILIUM ET VOCABITUR NOMEN EIUS EMANUEL.">
-  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Isaiah with the words of Isaiah 7:14, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Wiligelmo or the Master of the Prophets, the prophet Isaiah with the words of Isaiah 7:14, from the portal of the old façade, c. 1107–1117. Cremona Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_profeti,_quattro_profeti_dall%27antica_facciata_del_duomo_di_cremona,_1007-1017_ca.,_isaia_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Isaiah raises his right hand in speech and holds a scroll with the prophecy of the Virgin birth: *Ecce virgo concipiet et pariet filium et vocabitur nomen eius Emmanuel*, "Behold, a virgin shall conceive and bear a son, and shall call his name Emmanuel" (Isaiah 7:14). The prophecy, the most quoted of all the Old Testament announcements of Christ, sets the theme of the series.
