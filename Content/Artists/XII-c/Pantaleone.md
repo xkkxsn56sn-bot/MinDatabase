@@ -227,14 +227,14 @@ What survives is still the largest figured pavement of medieval Italy and the fu
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-18.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-18-zoom.jpg" alt="The stone façade of a church with a gabled centre and lower sloping sides, a large Gothic rose window with radiating tracery, and below it an ornate Baroque portal with columns, a coat of arms and statues of angels; two narrow pointed windows at the sides; people stand in the paved square in front.">
-  <figcaption>Otranto, cathedral of Santa Maria Annunziata, west front, with the Renaissance rose window and the Baroque portal. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Otranto, cathedral of Santa Maria Annunziata, west front, with the Renaissance rose window and the Baroque portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_01.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cathedral was consecrated in 1088. Its west front, rebuilt after the collapse of 1481, carries a rose window of the late fifteenth century and a Baroque portal. Behind it lies a basilica with a nave and two aisles on ancient columns, and a large crypt.
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-02.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-02-zoom.jpg" alt="The nave of a church seen from the entrance towards the altar, with rows of wooden benches and columns with capitals on either side. Down the centre of the floor runs the trunk of a mosaic tree, light brown on white, with branches, leaves and animals, among them a large bird and a griffin; a chequered panel of red and white lies at the left.">
-  <figcaption>Pantaleone (named), floor mosaic of the nave, 1163–1165, looking towards the altar. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic of the nave, 1163–1165, looking towards the altar. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_09.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The trunk of the tree runs down the centre of the nave, between the benches. The view shows the scale of the floor and the way the scenes are set among the branches on either side of the trunk.
@@ -243,14 +243,14 @@ The trunk of the tree runs down the centre of the nave, between the benches. The
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-07.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-07-zoom.jpg" alt="Two large pink elephants face each other at the foot of the mosaic tree, their trunks curled and their ears marked with round patterns; above them the trunk of the tree rises between panels with a cat, a camel-like animal and other figures; at the left a figure among spiral branches.">
-  <figcaption>Pantaleone (named), floor mosaic, the two elephants carrying the tree of the nave. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, the two elephants carrying the tree of the nave. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_22.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The tree of the nave rises from the backs of two elephants, set back to back near the entrance. They are drawn in pink stone with dark contours, their trunks curled and their ears patterned. The elephant was known in the West from bestiaries and from rare live specimens; here it carries the whole floor.
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-05.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-05-zoom.jpg" alt="Close view of a small mosaic animal like a cat or lynx walking to the right, its body in pink and orange tesserae with dark outlines, pointed ears and dark paws, beside the end of a branch.">
-  <figcaption>Pantaleone (named), floor mosaic, a cat near the elephants. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, a cat near the elephants. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_18.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Between the elephants and the first scenes, small animals fill the ground. The close view shows the technique: irregular tesserae of white stone for the ground, pink and orange for the body, dark stones for the contour.
@@ -267,14 +267,14 @@ The months are set in twelve roundels in three rows, on either side of the trunk
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-15.jpg" alt="A crowned figure in a dark tunic rides to the right on a horned animal, raising one arm, with a club beside him and the label REX ARTVRVS; a spotted beast leaps up at the animal's head from the left; a naked figure at the left edge, another at the upper right, and the label ABEL at the right edge.">
-  <figcaption>Pantaleone (named), floor mosaic, King Arthur fighting the monstrous cat, with the label ABEL at the right. Otranto, cathedral, nave. Photo: Vers75, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, King Arthur fighting the monstrous cat, with the label ABEL at the right. Otranto, cathedral, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Otrante_Arthur_chasse.jpg">Vers75</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Arthur rides to the right, crowned, raising a club or sceptre, while the spotted cat leaps at his mount. The horns of the animal and parts of the crown were reworked in the nineteenth century. At the left edge of the view is one of the figures of Adam and Eve, after the Fall.
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-25.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-25-zoom.jpg" alt="Cain, in a short tunic, raises a club to strike Abel, who falls forward with blood streaming; the labels CAYN and ABEL and the words VBI E ABEL FRATER TVUS; at the left, the two brothers making their offerings.">
-  <figcaption>Pantaleone (named), floor mosaic, Cain and Abel. Otranto, cathedral, nave. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/deed.en">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, Cain and Abel. Otranto, cathedral, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Prete_pantaleone,_mosaico_del_pavimento_del_duomo_di_otranto,_1163-1166,_02_uccisione_di_abele.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/deed.en">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Cain strikes Abel with a club, and blood runs from Abel's head. Above them God's question is written in full: VBI EST ABEL FRATER TVVS. At the left the brothers bring their offerings. The sequence continues the story of the Fall that begins with Adam and Eve beside Arthur.
@@ -283,56 +283,56 @@ Cain strikes Abel with a club, and blood runs from Abel's head. Above them God's
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-06.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-06-zoom.jpg" alt="A lion with a ridged mane and long fangs, labelled LEONE, bites the tail of a long brown creature; other animals below.">
-  <figcaption>Pantaleone (named), floor mosaic, a lion labelled LEONE. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, a lion labelled LEONE. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_20.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-17.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-17-zoom.jpg" alt="A horned goat or ibex in orange tesserae with a dark beard stands among the branches of the tree, holding a leafy twig in its mouth.">
-  <figcaption>Pantaleone (named), floor mosaic, a goat among the branches. Otranto, cathedral. Photo: Benjamin Smith, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, a goat among the branches. Otranto, cathedral. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Otranto_-_Cattedrale_di_Santa_Maria_Annunziata_-_01.jpg">original</a>.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-08.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-08-zoom.jpg" alt="Two men in short tunics swing long staffs over their heads between branches that end in large spirals; a reddish animal leaps at the left; a large round fruit lies at the bottom; a Greek-key border runs at the left edge.">
-  <figcaption>Pantaleone (named), floor mosaic, two figures with staffs among the branches. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, two figures with staffs among the branches. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_23.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-03.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-03-zoom.jpg" alt="A large tawny beast bites the arm of a naked man who holds a long club; above, a grey figure upside down carries two bags on a cord, and a spotted animal leaps across the top; a red plant stands at the right.">
-  <figcaption>Pantaleone (named), floor mosaic, a beast attacking a man, with other figures. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, a beast attacking a man, with other figures. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_15.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-09.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-09-zoom.jpg" alt="Close detail: a spotted beast leaps down from the upper left; below it a grey figure upside down with a red cord holds two bags; at the right an orange creature in a red frame.">
-  <figcaption>Pantaleone (named), floor mosaic, detail of the same area. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, detail of the same area. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_25.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-10.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-10-zoom.jpg" alt="Vertical detail: the upside-down figure with the bags above, and below it the tawny beast biting the man with the club.">
-  <figcaption>Pantaleone (named), floor mosaic, detail with the man and the beast. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, detail with the man and the beast. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_26.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The meaning of many of these figures is uncertain. Fights between men and beasts, acrobats and creatures with bags or instruments belong to the repertory of fantastic and comic images that fill the margins of Romanesque art. The close views show how the restorers' tesserae, sharper and more regular, can sometimes be distinguished from the old ones.
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-14.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-14-zoom.jpg" alt="A naked man rides a reddish horse-like animal and blows a long horn; facing him, a long-haired figure in a yellow garment rides a spotted grey beast and blows another horn; their two tails are twisted together between them.">
-  <figcaption>Pantaleone (named), floor mosaic, two riders blowing horns. Otranto, cathedral. Photo: Patrice78500, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, two riders blowing horns. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaique_de_la_cathedrale_d%27Otrante_-_Adam_et_Eve.jpg">Patrice78500</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Pantaleone/pantaleone-12.jpg" alt="A young man with a bare torso and a short skirt stands frontally among branches, raising both hands; he holds a forked tool in his left hand.">
-  <figcaption>Pantaleone (named), floor mosaic, a young man among branches. Otranto, cathedral. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Pantaleone/pantaleone-12.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-12-zoom.jpg" alt="A young man with a bare torso and a short skirt stands frontally among branches, raising both hands; he holds a forked tool in his left hand.">
+  <figcaption>Pantaleone (named), floor mosaic, a young man among branches. Otranto, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_30.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ### The Right Aisle
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-04.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-04-zoom.jpg" alt="Two orange goats with long horns stand on the branches of a tree, eating leaves; above them, figures in tunics and the label SAMVEL.">
-  <figcaption>Pantaleone (named), floor mosaic, goats on the tree and the label SAMVEL. Otranto, cathedral, right aisle. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, goats on the tree and the label SAMVEL. Otranto, cathedral, right aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_17.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-13.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-13-zoom.jpg" alt="At the left a naked man stands holding a branch; at the right a naked ape-like figure with raised arms holds over its head a large disc of coloured marble pieces arranged in triangles around a dark blue centre.">
-  <figcaption>Pantaleone (named), floor mosaic, a naked figure and a figure holding a disc of coloured marbles (Atlas?). Otranto, cathedral, right aisle. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, a naked figure and a figure holding a disc of coloured marbles (Atlas?). Otranto, cathedral, right aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_31.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The right aisle carries Samuel and a figure holding up a disc, often identified as Atlas bearing the world. The disc is made of pieces of coloured marble in triangles, a technique different from the rest of the floor; whether it is original or a later insertion has to be checked.
@@ -341,31 +341,31 @@ The right aisle carries Samuel and a figure holding up a disc, often identified 
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-11.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-11-zoom.jpg" alt="A section of floor beside the trunk of a tree: at the top the labels INFERNVS and SATANAS above a bound naked figure and a crowned, horned demon with serpents; below, naked damned figures entwined by serpents, with a beast-headed demon at the right; at the left edge, part of the patriarchs.">
-  <figcaption>Pantaleone (named), floor mosaic, Hell and Satan, with the damned. Otranto, cathedral, left aisle. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, Hell and Satan, with the damned. Otranto, cathedral, left aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_27.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-22.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-22-zoom.jpg" alt="Close view of the labels INFERNVS and SATANAS: at the left a hairy figure, at the right a crowned figure with a long forked moustache and a broad body.">
-  <figcaption>Pantaleone (named), floor mosaic, Infernus and Satanas. Otranto, cathedral, left aisle. Photo: Benjamin Smith, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, Infernus and Satanas. Otranto, cathedral, left aisle. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Otranto_-_Cattedrale_di_Santa_Maria_Annunziata_-_05.jpg">original</a>.</figcaption>
 </figure>
 
 Hell is shown as a figure, INFERNVS, bound and devoured, beside a crowned Satan. Below them the damned are tangled with serpents. On the other side of the tree, the patriarchs receive the saved: the left aisle sets the two ends of human history on either side of one trunk.
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-19.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-19-zoom.jpg" alt="Two bearded men seated on stools, labelled ABRAHAM and YSAAC, with IACOB beside them, each holding small naked souls on their laps; a leaping animal above and red and green branches below.">
-  <figcaption>Pantaleone (named), floor mosaic, Abraham, Isaac and Jacob receiving the souls of the saved. Otranto, cathedral, left aisle. Photo: Holger Uwe Schmitt, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, Abraham, Isaac and Jacob receiving the souls of the saved. Otranto, cathedral, left aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Ein_Gesamtkunstwerk_aus_10_Millionen_Mosaiksteinen_bedeckt_die_Bodenfl%C3%A4chen_der_Kathedrale%22_29.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-23.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-23-zoom.jpg" alt="Close view of the head of Abraham with the label ABRAHAM: a long face with large dark-outlined eyes, a straight nose and a curved moustache over a beard, made of small tesserae in orange, cream and grey.">
-  <figcaption>Pantaleone (named), floor mosaic, head of Abraham. Otranto, cathedral, left aisle. Photo: Benjamin Smith, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, head of Abraham. Otranto, cathedral, left aisle. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Otranto_-_Cattedrale_di_Santa_Maria_Annunziata_-_06.jpg">original</a>.</figcaption>
 </figure>
 
 The patriarchs sit on stools and hold the souls on their laps, the image of the "bosom of Abraham" of the parable of Lazarus. The close view shows the drawing of a head: dark contours for the eyes and nose, a single curve for the moustache, and a fill of small warm tesserae.
 
 <figure>
   <img src="/Images/Pantaleone/pantaleone-24.jpg" data-zoom-src="/Images/Pantaleone/pantaleone-24-zoom.jpg" alt="A crouching figure in olive-green tesserae with a small face, raising one arm over its head, drawn with dark contours beside a straight band; the leg of a wooden bench covers part of the floor at the right.">
-  <figcaption>Pantaleone (named), floor mosaic, a crouching figure. Otranto, cathedral. Photo: Benjamin Smith, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pantaleone (named), floor mosaic, a crouching figure. Otranto, cathedral. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Otranto_-_Cattedrale_di_Santa_Maria_Annunziata_-_09.jpg">original</a>.</figcaption>
 </figure>
 
 **Name:** Pantaleone, presbyter.
