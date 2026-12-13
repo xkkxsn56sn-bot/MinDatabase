@@ -227,7 +227,7 @@ Botticelli set the miracles in an idealised Florence of classical palaces, porti
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-06.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-06-zoom.jpg" alt="A long horizontal gold-ground panel with a border of blue and red ornament and raised gilt bosses. At the centre an old bearded bishop in a white mitre, red cope and pink tunic sits enthroned on a red cushion, holding a white crosier, with a large raised gilt halo; the red letters ZANOBIUS stand beside his head. At his left a young deacon in an orange dalmatic holds a book; at his right a young deacon in blue and white holds a censer. At each side, two framed scenes with the bishop among clerics and lay people, figures lying on the ground and a black demon leaving a man.">
-  <figcaption>Maestro del Bigallo, dossal of San Zanobi with Saints Eugenius and Crescentius and four scenes, c. 1230–1250, tempera and gold on panel, 109 × 274 cm. Florence, Museo dell'Opera del Duomo, inv. 9152. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo, dossal of San Zanobi with Saints Eugenius and Crescentius and four scenes, c. 1230–1250, tempera and gold on panel, 109 × 274 cm. Florence, Museo dell'Opera del Duomo, inv. 9152. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_dossale_di_san_zanobi,_1225-50_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The dossal of the Maestro del Bigallo is the earliest surviving image of Zenobius and the most important. It is a long, low panel, 109 by 274 centimetres according to the catalogue of the Fondazione Zeri, painted in tempera on a gold ground. [Miklós Boskovits](/scholars.html#boskovits-miklos) dated it about 1230, within the episcopate of Giovanni da Velletri (1205–1230); the catalogue of the Fondazione Zeri and the national catalogue place it in 1240–1250.
@@ -250,7 +250,7 @@ The dossal establishes the image of Zenobius that later painters would follow: t
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-07.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-07-zoom.jpg" alt="Detail of the gold-ground panel: an old bishop with a grey beard and a white mitre, framed by a large raised and fluted gilt halo, sits frontally on a throne with turned wooden supports and red cushions. He wears a red cope over a pink tunic and holds a long white crosier with a spiral head; his feet in gold shoes rest on a blue footstool. Beside his head, red letters ZANO BIUS. At the left, beside the throne, black letters in Gothic script in several lines. Raised gilt bosses and ornamental bands above and below.">
-  <figcaption>Maestro del Bigallo, dossal of San Zanobi, Zenobius enthroned, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, dossal of San Zanobi, Zenobius enthroned, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_dossale_di_san_zanobi,_1225-50_ca._05.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Zenobius sits frontally on a wooden throne with turned supports and two large red cushions. He is an old man with a grey beard and a lined face, his eyes looking out at the viewer, under a white mitre and a large gilt halo modelled in raised gesso.
@@ -273,7 +273,7 @@ The deacons stand at each side: at the left a young deacon in an orange dalmatic
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-08.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-08-zoom.jpg" alt="A scene on a gold ground within a red border with white dots. At the centre-left an old bishop in a white mitre, red cope and pink tunic sits on a folding wooden stool, looking to the right. Behind him stand two young clerics, one holding a crosier. Before him stands a small boy in a light blue tunic and dark hose, his hands joined at his waist. At the right stand a woman in a white head-cloth and dark mantle, another woman in a white veil and red mantle, and a young man in a red cloak. A broad band of loss crosses all the figures at mid-height.">
-  <figcaption>Maestro del Bigallo, dossal of San Zanobi, a boy brought before the bishop, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, dossal of San Zanobi, a boy brought before the bishop, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_dossale_di_san_zanobi,_1225-50_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The upper scene at the left of the dossal shows Zenobius seated on a folding stool, the seat of a bishop giving judgement or receiving visitors. Two young clerics stand behind him, one holding his crosier.
@@ -296,7 +296,7 @@ The red border with white dots, repeated in all four scenes, frames each episode
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-09.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-09-zoom.jpg" alt="A scene on a gold ground within a red border with white dots. A boy in a blue tunic lies on the ground at the centre. At the left stand two women in white veils, the nearer in a dark blue mantle and ochre dress, stretching out her hand towards the boy; a damaged figure stands at the far left. At the right an old bishop in a white mitre and red cope bends forward and stretches his hand over the boy, followed by a cleric in black and white with a crosier, a deacon in an ochre patterned dalmatic holding a book, and other men.">
-  <figcaption>Maestro del Bigallo, dossal of San Zanobi, the raising of a dead boy, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, dossal of San Zanobi, the raising of a dead boy, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_dossale_di_san_zanobi,_1225-50_ca._03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lower scene at the left shows a boy in a blue tunic lying dead on the ground between two groups. At the left stand two women; at the right Zenobius, followed by his clergy, bends forward and stretches his hand over the child.
@@ -319,7 +319,7 @@ In Florence the miracle was located in Borgo degli Albizi, where a plaque on Pal
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-10.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-10-zoom.jpg" alt="A scene on a gold ground within a double red border with white dots. At the left an old bishop in a white mitre, red cope and pink tunic stretches his hand towards a young man in red lying on the ground with his eyes closed. Behind the bishop stand three clerics, one holding a crosier and one a book. At the right stand three young men in red, blue and dark cloaks over tunics and hose. A band of loss crosses all the figures at mid-height.">
-  <figcaption>Maestro del Bigallo, dossal of San Zanobi, the raising of the messenger of Saint Ambrose, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, dossal of San Zanobi, the raising of the messenger of Saint Ambrose, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_dossale_di_san_zanobi,_1225-50_ca._07.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The upper scene at the right shows a young man in a red tunic lying on the ground with his eyes closed, between Zenobius and his clergy at the left and three young men at the right.
@@ -342,7 +342,7 @@ The double border of this scene, with an inner red frame and the outer band of t
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-11.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-11-zoom.jpg" alt="A scene on a gold ground within a red border with white dots. At the centre an old bishop in a white mitre and red cope stretches his right hand towards a young man in a blue tunic and black hose, whose hands are bound behind him with red cords; a small black winged demon flies out above his head. Behind the bishop stand a bearded man in red, a deacon in an ochre dalmatic with a book, and a cleric in black and white with a crosier. At the right stand a woman in a white head-cloth and red dress, another figure in dark blue, and young men, one in a blue tunic pointing.">
-  <figcaption>Maestro del Bigallo, dossal of San Zanobi, the exorcism of a possessed young man, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, dossal of San Zanobi, the exorcism of a possessed young man, c. 1230–1250. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_dossale_di_san_zanobi,_1225-50_ca._08.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The lower scene at the right shows an exorcism. Zenobius stretches out his right hand towards a young man in a blue tunic, and a small black winged demon flies out of him above his head.
@@ -365,7 +365,7 @@ The four scenes of the dossal, the boy entrusted to the bishop, his raising, the
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-12.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-12-zoom.jpg" alt="A long horizontal panel with four scenes set in a street of classical palaces and a portico with orange columns. At the left a young man in pink turns away from a girl in yellow and a group of women. Next, a young man kneels half-naked over a large bronze basin and a bishop pours water on his head among clerics. Under the portico a woman bends over a basin while a bishop baptises her. At the right a bearded man in a cope kneels before a pope seated under a green canopy, while bishops place a mitre on his head.">
-  <figcaption>Sandro Botticelli, Four Scenes from the Early Life of Saint Zenobius, c. 1500, tempera on wood, 66.7 × 149.2 cm. London, National Gallery, NG3918. Photo: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Sandro Botticelli, Four Scenes from the Early Life of Saint Zenobius, c. 1500, tempera on wood, 66.7 × 149.2 cm. London, National Gallery, NG3918. Image: <a href="https://commons.wikimedia.org/wiki/File:San_Zenobius_London.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The first of Botticelli's four panels shows the early life of Zenobius in four scenes, read from left to right. The panel measures 66.7 by 149.2 centimetres and is in the National Gallery, London, which acquired it with the Mond Bequest in 1924.
@@ -388,7 +388,7 @@ The scenes follow the legend of Lorenzo of Amalfi and its successors: the refusa
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-13.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-13-zoom.jpg" alt="A long horizontal panel set in a square between a grey classical building at the left and a pink palace with a loggia at the right, with hills and cypresses in the distance. At the left a bishop kneels beside a bier on which a young man rises from a blue sheet, among weeping clerics with processional crosses. In the centre a bishop kneels beside a dead young man lying on the ground next to an open coffin of relics, with horses and a kneeling man. At the right a cleric in white sprinkles a woman sitting up on a green mat while men stagger back in amazement; in the loggia behind, a bishop in bed hands something to a cleric.">
-  <figcaption>Sandro Botticelli, Three Miracles of Saint Zenobius, c. 1500, tempera on wood. New York, The Metropolitan Museum of Art. Photo: The Metropolitan Museum of Art, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>).</figcaption>
+  <figcaption>Sandro Botticelli, Three Miracles of Saint Zenobius, c. 1500, tempera on wood. New York, The Metropolitan Museum of Art. Image: <a href="https://www.metmuseum.org/art/collection/search/435729">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The New York panel shows three miracles in a single square of an imagined Florence. At the left rises a grey classical building, at the right a pink palace with a loggia, and between them the view opens onto hills and cypresses.
@@ -410,8 +410,8 @@ The panel is in the Metropolitan Museum of Art, which publishes its image as pub
 ### Giovanni del Biondo, the Panel of San Zanobi
 
 <figure>
-  <img src="/Images/Saint-Zanobi/saint-zanobi-14.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-14-zoom.jpg" alt="A tall Gothic panel with a pointed gable and pinnacles, hung on a grey stone pillar of the cathedral. In a roundel at the top Christ blesses, holding a book. In the main field an old bishop in a white mitre and a white cope patterned with gold stars sits enthroned, holding a crosier and a red book; two small figures stand at either side of his head, and at his feet two kneeling deacons in green and orange, one holding a book. Below, a predella with two small scenes, coats of arms at the sides, and a carved gilt and blue bracket.">
-  <figcaption>Giovanni del Biondo (attributed), San Zanobi enthroned with Saints Eugenius and Crescentius, c. 1380, tempera and gold on panel, 240 × 110 cm. Florence, Santa Maria del Fiore. Photo: public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Saint-Zanobi/saint-zanobi-20.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-20-zoom.jpg" alt="A tall Gothic panel with a pointed gable and pinnacles, hung on a grey stone pillar of the cathedral. In a roundel at the top Christ blesses, holding a book. In the main field an old bishop in a white mitre and a white cope patterned with gold stars sits enthroned, holding a crosier and a red book; two small figures stand at either side of his head, and at his feet two kneeling deacons in green and orange, one holding a book. Below, a predella with two small scenes, coats of arms at the sides, and a carved gilt and blue bracket.">
+  <figcaption>Giovanni del Biondo (attributed), San Zanobi enthroned with Saints Eugenius and Crescentius, c. 1380, tempera and gold on panel, 240 × 110 cm. Florence, Santa Maria del Fiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Smf,_san_zanobi_by_giovanni_del_biondo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel of San Zanobi hangs on the first pillar on the left of the nave of Santa Maria del Fiore. The Opera del Duomo attributes it to Giovanni del Biondo and dates it about 1380; it measures 240 by 110 centimetres.
@@ -434,7 +434,7 @@ The photograph shows the panel in its setting on the pillar, with its nineteenth
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-15.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-15-zoom.jpg" alt="A long bronze relief in a moulded bronze frame. At the left children play among trees on a hillside. In the centre a woman kneels with outstretched arms before a small standing child, and a bishop kneels in prayer before them; crowds of standing figures in long draped robes fill both sides. In the background, buildings, a classical temple and the walls and towers of a city rise in very low relief against hills.">
-  <figcaption>Lorenzo Ghiberti, shrine of San Zanobi, the raising of a child, 1432–1442, bronze. Florence, Santa Maria del Fiore, chapel of San Zanobi. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Lorenzo Ghiberti, shrine of San Zanobi, the raising of a child, 1432–1442, bronze. Florence, Santa Maria del Fiore, chapel of San Zanobi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lorenzo_ghiberti,_arca_di_san_zanobi,_1432-35_ca.,_miracolo_del_bambino_resuscitato_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In 1432 the Opera del Duomo commissioned [Lorenzo Ghiberti](/endnotes.html#fn-lorenzo-ghiberti) to make a bronze shrine for the relics of Zenobius. The work was completed in 1442 and placed in the chapel of San Zanobi in Santa Maria del Fiore, where it remains.
@@ -457,7 +457,7 @@ The bronze is darkened, and the relief is seen in the low light of the chapel. T
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-16.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-16-zoom.jpg" alt="A fresco of a bishop enthroned within a painted triumphal arch against a blue wall sown with gold lilies. The old bishop, in a jewelled mitre, red cope and green-backed throne, raises his right hand in blessing and holds a crosier; two young deacons in dalmatics stand at either side with joined hands. Above, in a lunette, the Virgin and Child with two kneeling angels in fictive white relief on gold. Two medallions with heads of Roman emperors flank the arch. At the left, part of a lion and a distant view of the cathedral dome; at the lower right, a marble doorframe cuts into the fresco.">
-  <figcaption>Domenico Ghirlandaio, Saint Zanobi enthroned between Saints Eugenius and Crescentius, c. 1482–1484, fresco. Florence, Palazzo Vecchio, Sala dei Gigli. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Domenico Ghirlandaio, Saint Zanobi enthroned between Saints Eugenius and Crescentius, c. 1482–1484, fresco. Florence, Palazzo Vecchio, Sala dei Gigli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Domenico_ghirlandaio,_sala_dei_gigli,_Apoteosi_di_san_Zanobi_tra_i_santi_Eugenio_e_Crescenzione,_1482-84_ca,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Domenico Ghirlandaio painted Zenobius enthroned on a wall of the Sala dei Gigli in Palazzo Vecchio, the seat of the government of Florence, about 1482–1484. The room takes its name from the gold lilies of France that cover its blue walls.
@@ -479,8 +479,8 @@ The fresco is the last of the great images of Zenobius before Botticelli's panel
 ### The Column of San Zanobi
 
 <figure>
-  <img src="/Images/Saint-Zanobi/saint-zanobi-17.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-17-zoom.jpg" alt="A tall marble column with grey and white veining standing on a round stepped base inside an iron railing in a Florentine square. It carries a conical capital and a stone cross with trilobed ends; an iron ring of leaves surrounds the top of the shaft. Behind it rise the façades of houses with green shutters and restaurant umbrellas; at the right edge, part of the marble cathedral.">
-  <figcaption>The column of San Zanobi, fourteenth century. Florence, Piazza San Giovanni. Photo: Chabe01, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Saint-Zanobi/saint-zanobi-21.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-21-zoom.jpg" alt="A tall marble column with grey and white veining on a round stepped base inside a low iron railing, in the square between the cathedral and the Baptistery of Florence. It carries a conical capital and a stone cross with trilobed ends; an iron ring of leaves surrounds the top of the shaft. On the left rises the marble façade of the cathedral, with a bronze door and a mosaic in the lunette above it; on the right, the green and white marble wall of the Baptistery with a bronze door behind a railing. A few small figures cross the square at the lower left.">
+  <figcaption>The column of San Zanobi, fourteenth century. Florence, Piazza San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Piazza_san_giovanni,_colonna_di_san_zanobi_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The column of San Zanobi stands in Piazza San Giovanni, on the north side of the Baptistery, near the cathedral. It marks the place where, according to the legend, the elm flowered when the saint's bier touched it.
@@ -495,7 +495,7 @@ The column stands on the route between San Lorenzo and the cathedral, the route 
 
 The monument is one of several columns that marked sacred places in medieval Florence. Its cross and its inscription made it both a memorial of the miracle and a sign of the sanctity of the square in front of the cathedral.
 
-The photograph shows the column in its present setting, among the houses of the square, with the cathedral at the right edge.
+The photograph shows the column in its present setting, between the façade of the cathedral on the left and the wall of the Baptistery on the right.
 
 The column is still the place where the city remembers its bishop each year, as it has done since the fourteenth century.
 
@@ -503,12 +503,12 @@ The column is still the place where the city remembers its bishop each year, as 
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-18.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-18-zoom.jpg" alt="Close view of the upper part of a veined marble column below a dark metal ring, carved with many lines of worn Gothic capitals beginning with the words ANNO AB INCARNATIONE DOMINI. Yellow houses with shutters in the background.">
-  <figcaption>The column of San Zanobi, the inscription, first part. Florence, Piazza San Giovanni. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>The column of San Zanobi, the inscription, first part. Florence, Piazza San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Colonna_di_s._zanobi,_v,_03_iscrizione.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-19.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-19-zoom.jpg" alt="Close view of the same marble column from another side, with the Baptistery's green and white marble at the left, carved with worn Gothic capitals including the words S(AN)CTI LAURENTII, ZENOBII, ULMUS ARBOR and CUM CRUCE IN SIGNO NOTABILI.">
-  <figcaption>The column of San Zanobi, the inscription, second part. Florence, Piazza San Giovanni. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>The column of San Zanobi, the inscription, second part. Florence, Piazza San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Colonna_di_s._zanobi,_v,_04_iscrizione.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The upper part of the shaft is carved with a long inscription in Gothic capitals that runs around the column. The letters are worn, and the marble is veined, so that the text is difficult to read on the spot.

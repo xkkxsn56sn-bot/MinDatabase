@@ -215,7 +215,7 @@ The anonymity of the master, and the uncertainty of his dates, make him a constr
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-08.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-08-zoom.jpg" alt="A painted cross on a gold ground hanging on a pale plastered wall. At the top a roundel with the bust of Christ holding a book; below it a rectangular field with the Virgin, hands raised, between two angels in red. The letters IC XC on a blue panel above the head of Christ. Christ, alive, with open eyes and an upright body, his arms stretched along a blue band, wears a green knotted loincloth. In the terminals, two angels; beside the body, the Virgin in dark blue and Saint John in pink. At the foot, a cock on a brown mound and a small figure in red; the lower part of the foot is worn to the wood.">
-  <figcaption>Maestro del Bigallo, painted crucifix, c. 1225–1249, tempera and gold on panel, 179 × 121 cm. Florence, Museo del Bigallo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, c. 1225–1249, tempera and gold on panel, 179 × 121 cm. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The crucifix of the Bigallo is the work that gives the master his name. It hangs in the Museo del Bigallo on Piazza San Giovanni, in the building of the old confraternity, and comes from the oratory of the Bigallo.
@@ -238,7 +238,7 @@ The cross is the touchstone of the master's style. Its figure types, its ornamen
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-09.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-09-zoom.jpg" alt="The top of a painted cross: a roundel with the bust of a bearded Christ in a green mantle holding a red book with gold studs; below it a rectangular field with a red border, in which the Virgin in a blue-green mantle raises her hands, between two angels in red cloaks with long wings, each holding a staff. Below, a blue panel with the white letters IC XC, flanked by bands of red and black lozenges, and the top of the halo of the crucified Christ.">
-  <figcaption>Maestro del Bigallo, painted crucifix, the top with Christ, the Virgin and angels. Florence, Museo del Bigallo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, the top with Christ, the Virgin and angels. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._02_cimasa_con_cristo_risorto_e_madonna_tra_angeli.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The top of the cross is divided into two fields. Above, a roundel holds the bust of Christ, bearded, in a green mantle, holding a red book studded with gold. It is the image of Christ in glory, above the crucified Christ below.
@@ -261,12 +261,12 @@ The detail shows the master's figure style at small scale: frontal faces with la
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-10.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-10-zoom.jpg" alt="The left end of the crossbar of a painted cross. In a rectangular terminal with a red border on a gold ground, a winged angel in an ochre tunic and pink cloak raises one hand to his breast. Beside him, on a dark blue band bordered with red and black lozenges, the left arm of Christ with the open hand pierced by a nail and drops of blood. Below, the top of the head of the Virgin in a dark veil.">
-  <figcaption>Maestro del Bigallo, painted crucifix, the left terminal with an angel. Florence, Museo del Bigallo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, the left terminal with an angel. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._03_angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-11.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-11-zoom.jpg" alt="The right end of the crossbar of a painted cross. The right arm of Christ, with the hand pierced by a nail and drops of blood, on a dark blue band bordered with lozenges. In the terminal, within a red border, a winged angel in an ochre tunic and pink cloak holds a thin staff and raises his hand. Below, the head of Saint John. A painted blue wall with gold stars at the right edge.">
-  <figcaption>Maestro del Bigallo, painted crucifix, the right terminal with an angel. Florence, Museo del Bigallo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, the right terminal with an angel. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._07_angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 At the ends of the crossbar two angels stand in rectangular terminals framed in red. They are half-length figures, with wings rising behind their shoulders, wearing ochre tunics and pink cloaks.
@@ -289,7 +289,7 @@ The two details show the care with which the master painted the secondary figure
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-12.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-12-zoom.jpg" alt="Close view of the head and chest of the crucified Christ on a painted cross. The head is upright within a large crackled gold halo marked with a red cross; the face is long and olive-coloured, with open dark eyes looking ahead, a long thin nose, a small red mouth and a short beard; long hair falls in strands on the shoulders. The chest is modelled in olive tones. Above, the letters IC XC on a blue panel; at the sides, bands of red and black lozenges.">
-  <figcaption>Maestro del Bigallo, painted crucifix, the head of Christ. Florence, Museo del Bigallo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, the head of Christ. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The head of Christ is upright, set against a large gilded halo marked with a red cross. His eyes are open and look straight ahead, his mouth is closed, and his face shows no sign of suffering.
@@ -312,7 +312,7 @@ The head is the clearest example of the master's facial type, which recurs in th
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-13.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-13-zoom.jpg" alt="The middle of a painted cross. At the centre, the torso and green loincloth of Christ, knotted at the waist, with red and black stripes, and the upper legs. At the left, in a panel framed in red on gold, the Virgin in a dark blue mantle with a gold star on the shoulder and a red veil, one hand at her breast and the other extended. At the right, Saint John in a blue tunic and pink cloak, one hand at his breast, looking out with a sad expression. Losses run across the Virgin's mantle and John's robe.">
-  <figcaption>Maestro del Bigallo, painted crucifix, the Virgin and Saint John. Florence, Museo del Bigallo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, the Virgin and Saint John. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._06_dolenti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Virgin and Saint John stand in the side panels of the cross, beside the body of Christ, on a gold ground framed in red. They are full-length figures, smaller than Christ but larger than the figures of the terminals.
@@ -335,7 +335,7 @@ The detail shows the master's drawing of drapery: long folds traced in parallel 
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-14.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-14-zoom.jpg" alt="The foot of a painted cross. The feet of Christ, side by side, each pierced by a nail, rest on a dark blue panel, with streams of blood running down. Below, on a brown rocky mound, a cock with a red crest crows. At the right, on the gold ground, a small figure in a long red robe raises one arm. The left side and the lower part of the foot are lost, showing the bare wood.">
-  <figcaption>Maestro del Bigallo, painted crucifix, the foot with the cock of Peter's denial. Florence, Museo del Bigallo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, the foot with the cock of Peter's denial. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._08_gallo_del_tradimento_di_pietro.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The feet of Christ rest side by side on a dark blue panel, each pierced by its own nail. Blood runs from the wounds in thin red streams down the panel. The four nails, two in the hands and two in the feet, belong to the older type of the Crucifixion.
@@ -358,7 +358,7 @@ The detail shows the master's narrative economy: a few elements, the feet, the b
 
 <figure>
   <img src="/Images/Saint-Zanobi/saint-zanobi-06.jpg" data-zoom-src="/Images/Saint-Zanobi/saint-zanobi-06-zoom.jpg" alt="A long horizontal gold-ground panel with a border of blue and red ornament and raised gilt bosses. At the centre an old bearded bishop in a white mitre, red cope and pink tunic sits enthroned on a red cushion, holding a white crosier, with a large raised gilt halo; the red letters ZANOBIUS stand beside his head. At his left a young deacon in an orange dalmatic holds a book; at his right a young deacon in blue and white holds a censer. At each side, two framed scenes with the bishop among clerics and lay people.">
-  <figcaption>Maestro del Bigallo, dossal of San Zanobi with Saints Eugenius and Crescentius and four scenes, c. 1230–1250, tempera and gold on panel, 109 × 274 cm. Florence, Museo dell'Opera del Duomo, inv. 9152. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo, dossal of San Zanobi with Saints Eugenius and Crescentius and four scenes, c. 1230–1250, tempera and gold on panel, 109 × 274 cm. Florence, Museo dell'Opera del Duomo, inv. 9152. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_dossale_di_san_zanobi,_1225-50_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The dossal of San Zanobi is the master's principal work and the earliest securely placed. It is a long, low panel, 109 by 274 centimetres, showing the bishop enthroned between his deacons with four scenes of his miracles.
@@ -404,7 +404,7 @@ The history of the cross before it entered the Roman collections is not known. I
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-16.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-16-zoom.jpg" alt="A painted cross on a grey background. At the top a roundel with the bust of Christ in green and blue; below it the Virgin with raised hands between two angels in red. The letters IC XC on a blue panel. Christ, dead, with closed eyes and head bowed to his right, his body slightly curved, wears a green loincloth. In the terminals, two angels in pink; beside the body, the Virgin in dark blue and Saint John in pink and blue. The lower part of the cross is largely lost, showing the bare wood, with traces of a cock and a mound.">
-  <figcaption>Maestro del Bigallo, painted crucifix, c. 1235–1245, tempera on panel, 191 × 127.2 cm. Chicago, The Art Institute of Chicago, A. A. Munger Collection, 1936.120. Photo: The Art Institute of Chicago, public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>).</figcaption>
+  <figcaption>Maestro del Bigallo, painted crucifix, c. 1235–1245, tempera on panel, 191 × 127.2 cm. Chicago, The Art Institute of Chicago, A. A. Munger Collection, 1936.120. Image: <a href="https://www.artic.edu/artworks/22527">The Art Institute of Chicago</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
 The crucifix in the Art Institute of Chicago is the largest of the master's crosses, 191 by 127.2 centimetres. The museum dates it about 1240, between 1235 and 1245, and considers it his latest known work. It came to Chicago with the A. A. Munger Collection.
@@ -427,7 +427,7 @@ The Chicago cross shows the master at the end of his known career, adapting his 
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-17.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-17-zoom.jpg" alt="A tall panel with an arched top formed by a large silver-gilt halo. The Virgin, seen to below the waist, wears a dark blue mantle with white stars on the head and shoulders, over a red dress; her face is pale and severe, with large dark eyes, a long thin nose and a small mouth. On her lap the Child, in a brown robe over a red tunic, blesses with his right hand and holds a scroll; his head is large and adult-like. The Virgin's long-fingered hands hold him at the side and below.">
-  <figcaption>Maestro del Bigallo (attributed), Madonna and Child, c. 1215–1220, tempera on panel. Fiesole, cathedral of San Romolo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo (attributed), Madonna and Child, c. 1215–1220, tempera on panel. Fiesole, cathedral of San Romolo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_madonna_del_duomo_di_fiesole,_1215-20_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna in the cathedral of Fiesole is the earliest work attributed to the master, dated about 1215–1220. The attribution is tentative: the panel is placed by scholars slightly before the dossal of San Zanobi and the crosses.
@@ -450,12 +450,12 @@ If the attribution is correct, the Madonna of Fiesole shows the master at the be
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-18.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-18-zoom.jpg" alt="A tall panel with an arched top formed by a gilded halo with radiating ridges. The Virgin in a blue mantle with small gold crosses sits on a throne with red cushions, holding the Child, who blesses, in a red and gold robe. At each side of her head, a small standing saint: at the left a deacon in red with a book, at the right a young saint in white and red holding a small cross. The lower half of the panel, with the Virgin's dress and the throne, is largely lost to the bare preparation.">
-  <figcaption>Maestro del Bigallo (attributed), Madonna and Child enthroned with two saints, later 1230s, tempera and gold on panel. Certaldo, Museo di Arte Sacra, from Santa Maria a Bagnano. Photo: from A. Tartuferi, <i>Il Maestro del Bigallo e la pittura della prima metà del Duecento agli Uffizi</i>, Florence 2007, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo (attributed), Madonna and Child enthroned with two saints, later 1230s, tempera and gold on panel. Certaldo, Museo di Arte Sacra, from Santa Maria a Bagnano. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_madonna_del_museo_d%27arte_sacra_di_certaldo.JPG">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-19.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-19-zoom.jpg" alt="The upper part of the same Madonna: the Virgin's face, pale and grave, framed by a blue mantle with gold crosses and a red veil, within a large gilded halo with radiating ridges. The Child, with a small gold halo, blesses with his right hand; his robe is red and gold. At the left a small saint in pink holds a book; at the right a young saint in white and red holds a small cross and raises his hand.">
-  <figcaption>Maestro del Bigallo (attributed), Madonna and Child enthroned with two saints, the upper part. Certaldo, Museo di Arte Sacra. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo (attributed), Madonna and Child enthroned with two saints, the upper part. Certaldo, Museo di Arte Sacra. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_madonna_in_trono_col_bambino_e_due_santi,_1240-45_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna from the church of Santa Maria a Bagnano, now in the Museo di Arte Sacra of Certaldo, is attributed to the master and placed in the later 1230s. The attribution is made with caution because of the panel's poor condition.
@@ -501,12 +501,12 @@ After the sale of the Hann collection at Christie's in New York in 1980 it was w
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-22.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-22-zoom.jpg" alt="Black-and-white photograph of a tall panel with a large halo at the top. The Virgin, in a dark mantle sown with small white dots, sits frontally on a throne with large round cushions and a base with tiers of leaf ornament, her feet on a footstool. On her lap the Child, in a light robe, blesses and holds a scroll. At the upper corners two winged angels stretch out their hands towards her.">
-  <figcaption>Maestro del Bigallo, Madonna and Child enthroned with two angels, c. 1245–1255, tempera on panel, 118 × 58.5 cm. Florence, Villa La Pietra (New York University), Acton collection. Photo: from A. Tartuferi, <i>Il Maestro del Bigallo e la pittura della prima metà del Duecento agli Uffizi</i>, Florence 2007, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo, Madonna and Child enthroned with two angels, c. 1245–1255, tempera on panel, 118 × 58.5 cm. Florence, Villa La Pietra (New York University), Acton collection. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_madonna_in_trono_col_bambino_e_due_angeli,_collezione_acton,_villa_la_pietra,_firenze.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-23.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-23-zoom.jpg" alt="Black-and-white photograph of the upper part of a panel: the head of the Virgin with large eyes and a long nose, in a veil with a cross on the forehead, within a large halo with radiating ridges; a star on her shoulder. Below, the Child with a dark face and curly hair, in a light robe, within a small halo, held by the Virgin's long-fingered hand.">
-  <figcaption>Maestro del Bigallo (group), Madonna and Child enthroned with two saints, detail. Florence, Conservatorio delle Montalve, La Quiete. Photo: from A. Tartuferi, <i>Il Maestro del Bigallo e la pittura della prima metà del Duecento agli Uffizi</i>, Florence 2007, public domain, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Maestro del Bigallo (group), Madonna and Child enthroned with two saints, detail. Florence, Conservatorio delle Montalve, La Quiete. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_col_Bambino_in_trono_e_due_santi_(Maestro_del_Bigallo,_convento_delle_Montalve),_dettaglio_01.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Two further Madonnas of the master's group are known chiefly from the photographs published by Tartuferi in his monograph of 2007. Both are reproduced here from that book, in black and white.
@@ -529,7 +529,7 @@ The black-and-white photographs, taken before or during the recent studies of th
 
 <figure>
   <img src="/Images/Maestro-Bigallo/maestro-bigallo-21.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-21-zoom.jpg" alt="A tall panel with a projecting halo at the top, shown against a red wall. The Virgin, with a long grave face, in a dark blue-black mantle with gold highlights over a red dress, sits frontally holding the Child, who wears an orange-red robe and blesses. Two faint angels appear at the upper corners. The ground is dark red and worn, with a patterned field behind the throne.">
-  <figcaption>Maestro del Bigallo (attributed), Madonna and Child enthroned with two angels, c. 1275, tempera on panel, 118.5 × 57 cm. São Paulo, Museu de Arte de São Paulo, MASP.01261. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro del Bigallo (attributed), Madonna and Child enthroned with two angels, c. 1275, tempera on panel, 118.5 × 57 cm. São Paulo, Museu de Arte de São Paulo, MASP.01261. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo_(attr.),_maest%C3%A0,_1275_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Museu de Arte de São Paulo (MASP) owns a Madonna and Child enthroned with two angels attributed to the Maestro del Bigallo. It is painted in tempera on panel, measures 118.5 by 57 centimetres and bears the inventory number MASP.01261.

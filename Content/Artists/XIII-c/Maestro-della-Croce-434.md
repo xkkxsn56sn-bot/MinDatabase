@@ -236,7 +236,7 @@ The importance of the group does not depend on the solution of these questions. 
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-10.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-10-zoom.jpg" alt="A large painted cross on a gold ground against a black background. Christ hangs dead, his head bowed on his right shoulder and his eyes closed, within a raised gold halo with radiating ribs set with stones. His golden-brown body sways to the left, with strongly marked ribs and abdomen, and a long pale blue loincloth falls to his knees. His arms are stretched along a dark blue band with patterned borders, blood running from the hands. On either side of the body, four small scenes of the Passion and the Resurrection are set one above the other. The ends of the arms and the top of the cross are cut off.">
-  <figcaption>Maestro della Croce 434, painted cross with Christus patiens and eight stories of the Passion and the Resurrection, second quarter of the thirteenth century (c. 1240–1245 in the literature), tempera and gold on panel, 247 × 202 cm. Florence, Gallerie degli Uffizi, inv. 1890 no. 434. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross with Christus patiens and eight stories of the Passion and the Resurrection, second quarter of the thirteenth century (c. 1240–1245 in the literature), tempera and gold on panel, 247 × 202 cm. Florence, Gallerie degli Uffizi, inv. 1890 no. 434. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_434,_uffizi.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross is seen whole, against a neutral background. Its outline is that of a narrative painted cross: a long shaft, widened beside the body of Christ into a broad rectangular panel for the scenes, a crossbar on which the arms are stretched, a short upper shaft and a lower shaft on which the feet are nailed. The panels that once closed the ends of the arms and the top of the cross are lost, and the Uffizi note that they may have carried other figures.
@@ -489,7 +489,7 @@ The panel came to the Accademia di Belle Arti of Florence in 1863 as a gift of t
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-21.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-21-zoom.jpg" alt="A large gabled panel with a white frame, worn and cracked, set in a dark metal support. At the centre Saint Francis stands frontally on a gold ground, in a dark brown habit with a white knotted cord, his right hand raised showing a wound, his left holding a red book. His head is set in a large gold halo in relief, with radiating ribs. On each side four scenes are set one above the other, the top ones triangular under the slopes of the gable: on the left the saint before the pope, a preaching, a healing and a miracle at an altar; on the right the stigmata, the funeral of the saint and two miracles.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories of his life and miracles, c. 1250–1260, tempera and gold on panel, 160 × 133 cm. Pistoia, Museo Civico, from the church of San Francesco. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories of his life and miracles, c. 1250–1260, tempera and gold on panel, 160 × 133 cm. Pistoia, Museo Civico, from the church of San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel shows Saint Francis standing at full length at the centre, frontal and nearly life-size, and eight small scenes of his life and miracles on either side. It came from the church of San Francesco in Pistoia and is now in the Museo Civico. It is attributed to a collaboration between the Maestro della Croce 434 and the Maestro di Santa Maria Primerana, and dated about 1250–1260.
@@ -512,7 +512,7 @@ The division of the work between two painters is a hypothesis of the literature,
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-22.jpg" alt="Detail of a gabled panel. Saint Francis, frontal, in a dark habit, his head with a tonsure and a short beard set in a large gold halo with radiating ribs in relief. His large eyes look straight ahead. His right hand is raised, palm outwards, showing a dark wound; his left holds a red book with a blue and white edge, decorated with small crosses. A white cord with knots hangs from his waist. In the borders at the sides, small painted busts.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, detail of the saint. Pistoia, Museo Civico. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, detail of the saint. Pistoia, Museo Civico. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_storie_della_sua_vita_(dettaglio),_pistoia,_museo_civico.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The detail shows the upper part of the central figure: the head, the halo, the hands and the book. Francis looks straight at the viewer, frontal and motionless, like the saints of Byzantine icons. The image is not a portrait in a modern sense but an icon of the saint, made to be venerated.
@@ -535,7 +535,7 @@ The detail is reproduced from a printed photograph, and it shows the figure with
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-23.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-23-zoom.jpg" alt="A triangular scene under the slope of a gable, on a gold ground, much cracked. On the right a pope in a red mantle sits on a throne, wearing a tall white mitre, with two other mitred figures behind him; he raises one hand and holds a book with the other. On the left Saint Francis, in a dark habit, kneels before him, his hands on the book. At the far left, a small building and a tower. Above, on the frame, two dark holes where the wood is exposed.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the saint before the pope. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the saint before the pope. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._03_consegna_della_regola.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first scene on the left, in the triangle under the slope of the gable, shows Francis kneeling before the pope. The pope sits on a throne on the right, with two other mitred figures behind him, and Francis kneels before him with his hands on a book. The file of the photograph names the scene as the giving of the Rule.
@@ -558,7 +558,7 @@ The approval of the Rule became one of the standard scenes of the Franciscan cyc
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-24.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-24-zoom.jpg" alt="A square scene on a gold ground. At the centre a tall pulpit, its front decorated with two birds in green roundels, on which stand three friars in dark habits; the middle one, Saint Francis, raises his hand. Below the pulpit, between its legs, an altar with a pink cloth and a red book. On the left a group of women with white head-cloths and red and blue mantles; on the right a group of men, one bearded in blue. Towers frame the scene at both sides.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, a preaching. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, a preaching. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._04_predicazione_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene on the left shows Francis preaching from a pulpit. He stands at the centre between two friars, raising his right hand, and below him, on either side, the people listen: women on the left, men on the right. The file of the photograph names the scene as a preaching.
@@ -581,7 +581,7 @@ The scene is one of the most ambitious compositions of the panel, with a buildin
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-25.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-25-zoom.jpg" alt="A square scene on a gold ground. On the left, before a tall pink tower, a man in a purple robe carries a girl in a light blue dress on his shoulders and raises his hand; a woman in purple kneels with raised hands. On the right three friars stand behind a red chest or tomb with a lock, on which lie two red books. Under the domed canopy above, red and blue. In front of the chest, a girl in light blue lies on the ground, her head on her hand.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, a healing of a girl. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, a healing of a girl. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._05_guarigione_di_una_bambina_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third scene on the left shows a miracle of healing. A girl lies on the ground before a red chest, behind which stand three friars; on the left, a man carries a girl on his shoulders and a woman kneels with raised hands. The file of the photograph names the scene as the healing of a girl.
@@ -604,7 +604,7 @@ The scene is the first of the miracles on the left side. With the following one,
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-26.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-26-zoom.jpg" alt="A square scene on a gold ground. On the left, before a green tower, a young man in a pink tunic and dark leggings carries a staff and a pouch; beside him a man in a black hat and cloak. In front of them a man in pink kneels with raised hands before an altar covered with a pink patterned cloth, on which stand a book, a chalice and two cruets, under a pink canopy. Behind the altar three friars, one raising his hands, one bowing.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, a miracle of a cripple. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, a miracle of a cripple. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._06_miracolo_dello_storpio_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The last scene on the left shows a miracle at an altar. A man kneels with raised hands before an altar covered with a patterned cloth, under a canopy, and behind the altar three friars pray. On the left stand two men, one with a staff and a pouch, one in a black hat and cloak. The file of the photograph names the scene as the miracle of the cripple.
@@ -627,7 +627,7 @@ The scene closes the left side of the panel. The four scenes on this side thus s
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-27.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-27-zoom.jpg" alt="A triangular scene under the slope of a gable, on a gold ground. Saint Francis, in a dark habit, kneels among ochre rocks with a dark cave behind him, his face turned up to the upper left, where a small red seraph with spread wings appears. On the right a pink chapel with a tower, and two small trees with dark blue leaves at either side. Above, on the frame, a dark hole where the wood is exposed.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the stigmata. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the stigmata. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._07_stimmate.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first scene on the right, in the triangle under the slope of the gable, shows the stigmata. Francis kneels among the rocks of La Verna and looks up towards a small red seraph in the upper left. Behind him a dark cave opens in the rock, and on the right a small pink chapel stands at the foot of the mountain.
@@ -650,7 +650,7 @@ The repetition of the stigmata in the Pistoia panel and in the Uffizi panel show
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-28.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-28-zoom.jpg" alt="A square scene on a gold ground. Saint Francis lies dead on a bier covered with a red cloth patterned with small figures, in his dark habit, his head on a cushion, his hands crossed. On the left clerics in white and pink vestments, one holding an open book with letters, one swinging a censer, one holding a tall staff. Behind the bier two friars with palms or candles. On the right a crowd of friars in dark habits. Above, damaged figures of angels. Towers at both sides.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the funeral of the saint. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the funeral of the saint. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._08_esequie_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene on the right shows the funeral of Francis. The saint lies dead on a bier covered with a red cloth, surrounded by clerics, friars and a crowd. The file of the photograph names the scene as the funeral rites.
@@ -673,7 +673,7 @@ The scene is one of the best preserved and most crowded of the panel, and it sho
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-29.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-29-zoom.jpg" alt="A square scene on a gold ground. On the left a man in a pink tunic sits on a green rock beside blue water, holding two crutches, and stretches his bare leg towards a friar in a dark habit, who bends and touches it. On the right the same man in pink, with light blue hose and black boots, walks away carrying the two crutches over his shoulder. Behind, an orange crenellated building and a tower.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the healing of a lame man. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the healing of a lame man. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._08_miracolo_dello_zoppo_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third scene on the right shows the healing of a lame man. On the left a man sits on a rock, holding two crutches, and stretches out his leg to a friar, who bends and touches it. On the right the same man walks away, carrying his crutches over his shoulder. The file of the photograph names the scene as the miracle of the lame man.
@@ -696,7 +696,7 @@ The scene is very well preserved, with bright colours and clear drawing. The pin
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-30.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-30-zoom.jpg" alt="A square scene on a gold ground. On the left, before a pink tower, a woman in a white dress with long loose red hair throws back her head, and two small black winged demons fly from her mouth; two men in blue and purple hold her. On the right, under a light blue canopy, several friars stand behind an altar covered with a red cloth, on which lie a book, a chalice, a host and two cruets; one raises his hand.">
-  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the deliverance of a possessed woman. Pistoia, Museo Civico. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 and Maestro di Santa Maria Primerana, Saint Francis and eight stories, the deliverance of a possessed woman. Pistoia, Museo Civico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_maestro_di_santa_maria_primerana,_san_francesco_e_sue_storie,_1250-60_ca._09_liberazione_di_un%27indemoniata_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The last scene on the right shows the deliverance of a possessed woman. On the left a woman with long loose hair throws back her head, and two small black demons fly from her mouth; two men hold her. On the right, behind an altar, a group of friars prays. The file of the photograph names the scene as the deliverance of a possessed woman.
@@ -719,7 +719,7 @@ The scene is well preserved in its figures, and the dramatic movement of the wom
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-31.jpg" alt="A painted cross on a gold ground against a black background. Christ, alive, with open eyes, his head inclined, hangs on a dark blue cross with red borders, wearing a long pink knotted loincloth. At the top Christ blesses, holding an open book, between two angels in jewelled robes; below, a red titulus. At the ends of the arms, small winged symbols of the Evangelists. Beside the body stand the Virgin in a dark mantle and Saint John in pink, and below them two small scenes: the Capture of Christ and the holy women at the tomb. At the foot, small figures beside the feet.">
-  <figcaption>Workshop of the Berlinghieri and Maestro della Croce 434 (attributed), painted cross, c. 1235–1245, tempera and gold on panel. Tereglio (Coreglia Antelminelli, Lucca), Santa Maria Assunta. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of the Berlinghieri and Maestro della Croce 434 (attributed), painted cross, c. 1235–1245, tempera and gold on panel. Tereglio (Coreglia Antelminelli, Lucca), Santa Maria Assunta. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Bonaventura_berlinghieri_e_maestro_del_crocifisso_434,_crocifisso_di_tereglio,_chiesa_di_santa_maria_assunta.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross of Tereglio hangs in the parish church of Santa Maria Assunta at Tereglio, a village in the hills of the Serchio valley north of Lucca. It is a large *Christus triumphans*, one of the most complete of the painted crosses connected with the Berlinghieri workshop. According to local tradition it came from the church of San Martino at Bori, or Alborio, a village destroyed in the fourteenth century.
@@ -742,7 +742,7 @@ The cross was restored in 1998, when extensive repaintings were removed. The par
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-32.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-32-zoom.jpg" alt="A small painted cross, worn, against a black background. Christ, alive, with open eyes and a frontal face, hangs with outstretched arms on a dark band, his halo worn. His body is pale brown with ribs drawn in parallel curves; he wears a dark blue loincloth with red lines falling to the knees. Beside the body, on a pale ground where the silver has gone: on the left a cock on top of a tower; on the right a building with a blue dome and, below it, Saint Peter with a halo, in profile. The feet are nailed side by side.">
-  <figcaption>Maestro della Croce 434, painted cross with Saint Peter and the cock, c. 1230–1240, tempera on panel, originally on a silver ground, 89 × 69 cm. Fiesole, Museo Bandini. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross with Saint Peter and the cock, c. 1230–1240, tempera on panel, originally on a silver ground, 89 × 69 cm. Fiesole, Museo Bandini. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_degli_uffizi,_crocifisso_con_pentimento_di_pietro,_1230-1240.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The small cross of the Museo Bandini at Fiesole is the earliest of the painter's crosses. It measures only 89 × 69 cm, and it is a *Christus triumphans*: Christ is alive, with open eyes, his face frontal, his body upright, his feet nailed side by side. It was painted on a silver ground, now lost, which gave the image a cold, metallic light.
@@ -765,7 +765,7 @@ The story of the cross and of its restoration is told in the paper [The Bandini 
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-33.jpg" alt="A painted cross against a black background. Christ hangs dead, crowned with thorns, his head bowed within a gold halo, blood running from his hands, side and feet; he wears a light blue loincloth. Beside him, painted in a later style on clouds, two angels: the one on the left catches the blood from his side in a chalice. At the top God the Father, with a white beard, blesses and holds an open book. At the ends of the arms the Virgin in blue and Saint John in red. At the foot Mary Magdalene with a jar of ointment. A titulus in gold letters below God the Father.">
-  <figcaption>Maestro della Croce 434, painted cross, c. 1240–1245, repainted in the age of the Counter-Reformation. Florence, Villa La Quiete, from San Jacopo di Ripoli. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, painted cross, c. 1240–1245, repainted in the age of the Counter-Reformation. Florence, Villa La Quiete, from San Jacopo di Ripoli. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_e_pittore_del_XVII_sec,_crocifisso_di_villa_la_quiete.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross is kept at Villa La Quiete, on the hills north of Florence, the house of the Montalve, a community of women founded in Florence in the seventeenth century. It came from the convent of San Jacopo di Ripoli in Florence, and it is dated to about 1240–1245.
@@ -788,7 +788,7 @@ The cross is discussed in the paper [The Bandini Crucifix](/Content/Papers/The-B
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-34.jpg" alt="A small arched panel, dark and worn. The Virgin is shown half-length and frontal, wrapped in a dark mantle with small gold stars on the head and shoulders, her face with large dark eyes framed by a large gold halo. Before her, at the centre, the Child is shown frontally, with curly hair and a gold halo, in a dark red robe.">
-  <figcaption>Maestro della Croce 434 or Coppo di Marcovaldo, Madonna and Child, c. 1230, tempera and gold on panel. Rosano (Rignano sull'Arno), monastery of Santa Maria. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434 or Coppo di Marcovaldo, Madonna and Child, c. 1230, tempera and gold on panel. Rosano (Rignano sull'Arno), monastery of Santa Maria. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_o_coppo,_madonna_di_rosano,_monastero_di_santa_maria.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Madonna of Rosano is kept in the monastery of Santa Maria at Rosano, in the Arno valley east of Florence, an ancient community of Benedictine nuns. It is a small panel with an arched top, and it shows the Virgin and Child in half-length. It is dated to about 1230.
@@ -811,7 +811,7 @@ The arched top of the panel, the half-length figures and the stars on the mantle
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-35.jpg" alt="A rectangular gold-ground panel with a red border, cracked. The Virgin, half-length, in a dark blue mantle with gold stars on her head and shoulders and gold patterned cuffs, holds the Child on her right arm and raises her left hand towards him. The Child, in a dark green tunic and a gold-streaked orange mantle, presses his cheek against hers and puts his arm around her neck; his bare feet show below. Beside her head, the faded Greek letters of her name.">
-  <figcaption>Maestro della Croce 434, Madonna and Child, c. 1230, tempera and gold on panel. Location unknown. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Croce 434, Madonna and Child, c. 1230, tempera and gold on panel. Location unknown. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_madonna_col_bambino,_ubicazione_ignota.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 This Madonna is listed among the works of the Maestro della Croce 434 with the date of about 1230, and its present location is unknown. It is reproduced from a photograph published in the literature. The panel is rectangular, with a red border, and shows the Virgin and Child in half-length on a gold ground.
@@ -832,9 +832,9 @@ The location of the panel is not published. Its inclusion in the painter's work 
 
 ### Madonna Enthroned with Seventeen Stories of the Virgin, Moscow
 
-<figure data-no-download>
-  <img src="/Images/Maestro-Croce-434/maestro-croce-434-38.jpg" alt="A tall gold-ground panel with a red border. At the centre the Virgin, in a dark blue mantle over a red dress, sits on a throne with a large red cushion and holds the Child, dressed in orange, who presses his cheek against hers. Her halo is ringed with small round inserts, and two angels fly above it. Two columns of small scenes of the life of the Virgin run down the sides, and a row of scenes fills the bottom.">
-  <figcaption>Circle of Coppo di Marcovaldo, according to the museum, or Maestro della Croce 434, according to part of the literature, Madonna and Child Enthroned with Seventeen Stories of the Virgin, 1275–1280 (museum dating), tempera and gold on panel, 246 × 138 cm. Moscow, Pushkin State Museum of Fine Arts, inv. 2700. Photo: <a href="https://italian-art.pushkinmuseum.art/canvas/8-14_century/c/coppo_di_marcovaldo/madonna_and_child_enthroned/index.php?lang=en">Pushkin State Museum of Fine Arts</a>.</figcaption>
+<figure>
+  <img src="/Images/Maestro-Croce-434/maestro-croce-434-39.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-39-zoom.jpg" alt="A tall gold-ground panel with a red border. At the centre the Virgin, in a dark blue mantle over a red dress, sits on a throne with a large red cushion and holds the Child, dressed in orange, who presses his cheek against hers. Her halo is ringed with small round inserts, and two angels fly above it. Two columns of small scenes of the life of the Virgin run down the sides, and a row of scenes fills the bottom.">
+  <figcaption>Circle of Coppo di Marcovaldo, according to the museum, or Maestro della Croce 434, according to part of the literature, Madonna and Child Enthroned with Seventeen Stories of the Virgin, 1275–1280 (museum dating), tempera and gold on panel, 246 × 138 cm. Moscow, Pushkin State Museum of Fine Arts, inv. 2700. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cerchia_di_coppo_di_marcovaldo,_maest%C3%A0.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The large panel in the Pushkin Museum in Moscow shows the Virgin enthroned with the Child at the centre and seventeen small scenes of her life around her. It measures 246 × 138 cm and is painted in tempera and gold on wood. The museum catalogues it under inv. 2700, as the work of the circle of Coppo di Marcovaldo, and dates it 1275–1280.
@@ -857,7 +857,7 @@ Whether the panel belongs to the Maestro della Croce 434 or to the circle of Cop
 
 <figure>
   <img src="/Images/Maestro-Croce-434/maestro-croce-434-37.jpg" data-zoom-src="/Images/Maestro-Croce-434/maestro-croce-434-37-zoom.jpg" alt="A painted cross on a gold ground against a black background. Christ, alive, upright and frontal, with open eyes and a gold halo set with stones, stands on a dark blue cross with patterned borders, his arms outstretched, wearing a green knotted loincloth. At the top the Virgin, with arms crossed, between two angels; below, a red titulus. At the ends of the arms the symbols of the Evangelists. Beside the body the Virgin in dark blue and Saint John in red. At the foot two small figures beside the feet and, below, a red band with the inscription BRLINGERI ME PINXIT.">
-  <figcaption>Berlinghiero, painted cross (Christus triumphans), c. 1210–1220, tempera and gold on panel, 174.7 × 140.5 cm, for comparison. Lucca, Museo Nazionale di Villa Guinigi, inv. 226, from the monastery of Santa Maria degli Angeli. Image: The Yorck Project, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Berlinghiero, painted cross (Christus triumphans), c. 1210–1220, tempera and gold on panel, 174.7 × 140.5 cm, for comparison. Lucca, Museo Nazionale di Villa Guinigi, inv. 226, from the monastery of Santa Maria degli Angeli. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Berlinghiero_Berlinghieri_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross of Berlinghiero, from the monastery of Santa Maria degli Angeli in Lucca and now in the Museo Nazionale di Villa Guinigi, is the signed work from which the study of Lucchese painting of the thirteenth century starts. At the foot it bears the inscription BERLINGERIUS ME PINXIT, "Berlinghiero painted me". It is dated around 1210–1220.

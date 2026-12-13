@@ -8480,6 +8480,13 @@
       "sha256": "4c4b527b21a9531d3f26e65a79fc359e766e496cc03d57ccad3038966b12d2da"
     },
     {
+      "path": "Images/Maestro-Croce-434/maestro-croce-434-39-zoom.jpg",
+      "width": 1431,
+      "height": 2533,
+      "bytes": 1400083,
+      "sha256": "37fdd35f189509ea8bc053a26fdecb4f0aa798300a31295e1efc883a572acc30"
+    },
+    {
       "path": "Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-10-zoom.jpg",
       "width": 2056,
       "height": 2932,
@@ -10795,6 +10802,13 @@
       "height": 1640,
       "bytes": 825525,
       "sha256": "176ca7c88c074edc06525dd7c494c455ed834d2729769367ba42ecc2abc24d8c"
+    },
+    {
+      "path": "Images/Maestro-di-Santa-Primerana/maestro-di-santa-primerana-12-zoom.jpg",
+      "width": 1000,
+      "height": 1640,
+      "bytes": 500233,
+      "sha256": "ed079ef274dbe367a33b31900f0825700630a784f338aa977d9b2e97be023f76"
     },
     {
       "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-09-zoom.jpg",
@@ -14997,13 +15011,6 @@
       "sha256": "7bdc87a8a648b62f258cd7f27c22b2c3087c2041cd54a931e8f1eaa47f6cbce2"
     },
     {
-      "path": "Images/Saint-Zanobi/saint-zanobi-14-zoom.jpg",
-      "width": 960,
-      "height": 1280,
-      "bytes": 355247,
-      "sha256": "117a6e7fc02533e1528a52e646cca83a2636c64ddc5ee63582bf8bba5599fc38"
-    },
-    {
       "path": "Images/Saint-Zanobi/saint-zanobi-15-zoom.jpg",
       "width": 2576,
       "height": 884,
@@ -15018,13 +15025,6 @@
       "sha256": "1570fc1f259cce19d9033ced3b943500fd90459b953abfbf1b4751dac31a55da"
     },
     {
-      "path": "Images/Saint-Zanobi/saint-zanobi-17-zoom.jpg",
-      "width": 1166,
-      "height": 2576,
-      "bytes": 661591,
-      "sha256": "a423a69817d099350e55799a1769ce2a1a8875959afcf6a9ebfc12a8eb0a6a61"
-    },
-    {
       "path": "Images/Saint-Zanobi/saint-zanobi-18-zoom.jpg",
       "width": 1932,
       "height": 2576,
@@ -15037,6 +15037,20 @@
       "height": 2576,
       "bytes": 815926,
       "sha256": "e5ff21e4dfc57b478772164846fb3a8193b25bc9b99448a15a40e671c67018ba"
+    },
+    {
+      "path": "Images/Saint-Zanobi/saint-zanobi-20-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 604485,
+      "sha256": "670d98afd5a059d65413bcd138fa1c87838d8549241771949018252830e34114"
+    },
+    {
+      "path": "Images/Saint-Zanobi/saint-zanobi-21-zoom.jpg",
+      "width": 1962,
+      "height": 3000,
+      "bytes": 1104490,
+      "sha256": "93bc44d80a3dc7d9cfaa3ee5f4d5eb4bc78747260579ece41d4d9171eb4a1121"
     },
     {
       "path": "Images/San-Domenico-Crucifix/san-domenico-crucifix-01-zoom.jpg",
