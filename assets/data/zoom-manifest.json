@@ -14738,6 +14738,20 @@
       "sha256": "f35340a1cd180cbcd2b5d6c4c92cd86dce246101dbd37ca82e2c5662c0d22296"
     },
     {
+      "path": "Images/Saint-Savin/saint-savin-33-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1485578,
+      "sha256": "f7669e84e181799b90fb10d055c08fcb8e21a6a0504e22a0430e7f0f0510ddce"
+    },
+    {
+      "path": "Images/Saint-Savin/saint-savin-34-zoom.jpg",
+      "width": 2100,
+      "height": 1400,
+      "bytes": 898255,
+      "sha256": "4124d12b38d10652c7574eae0b41501170916cf2f7cf0c73235eaf462102a6d7"
+    },
+    {
       "path": "Images/Saint-Zanobi/saint-zanobi-06-zoom.jpg",
       "width": 2576,
       "height": 1156,
@@ -16068,20 +16082,6 @@
       "sha256": "4edbc09f4043035799fd697ef02224a6c885d3c1177568af00025d50bde7ca8f"
     },
     {
-      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-10-zoom.jpg",
-      "width": 2048,
-      "height": 1588,
-      "bytes": 608715,
-      "sha256": "34aa151ca7462c1ac30e4f904b0e2feda8aa520fdd031c4e049632960eb9d55c"
-    },
-    {
-      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-11-zoom.jpg",
-      "width": 1024,
-      "height": 578,
-      "bytes": 90997,
-      "sha256": "e21dacf4e4c2b7b4b43a6c37ed0ae12a77766cfbe7290a6b3687e39369d4bc45"
-    },
-    {
       "path": "Images/Spoleto-Cathedral/spoleto-cathedral-12-zoom.jpg",
       "width": 1631,
       "height": 2576,
@@ -16101,6 +16101,13 @@
       "height": 983,
       "bytes": 215915,
       "sha256": "578f75db3b83e520938c055b0f00062441cc47a90bdd912e4aea562f7da0a99c"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-15-zoom.jpg",
+      "width": 1307,
+      "height": 3000,
+      "bytes": 926722,
+      "sha256": "4352d448485e800610f4a64faec53098372b0735e7f9065a2b35463fd4bf9541"
     },
     {
       "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-11-zoom.jpg",
