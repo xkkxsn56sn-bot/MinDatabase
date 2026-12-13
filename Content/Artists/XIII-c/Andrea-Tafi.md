@@ -188,7 +188,7 @@ The copy reproduced here is that of the first volume of the edition of 1568 digi
 
 <figure>
   <img src="/Images/Andrea-Tafi/andrea-tafi-01.jpg" data-zoom-src="/Images/Andrea-Tafi/andrea-tafi-01-zoom.jpg" alt="A black and white woodcut. In an oval frame set in an elaborate architectural surround, the bust of an old man with a long, wavy white beard, curly hair and a lined forehead, seen in three-quarter view, looking to the right. Above the frame, a seated female figure in classical dress draws on a tablet; at the sides, herms and hanging trophies of painters' tools, compasses and brushes. On a tablet below: ANDREA TAFI PITTORE FIORENTINO.">
-  <figcaption>Portrait of Andrea Tafi, woodcut, from Giorgio Vasari, <em>Le vite de' più eccellenti pittori, scultori, et architettori</em>, Florence, Giunti, 1568, vol. I, p. 107. Image: public domain, via the Internet Archive (levitedepiveccel01vasa).</figcaption>
+  <figcaption>Portrait of Andrea Tafi, woodcut, from Giorgio Vasari, <em>Le vite de' più eccellenti pittori, scultori, et architettori</em>, Florence, Giunti, 1568, vol. I, p. 107. Detail. Image: <a href="https://archive.org/details/levitedepiveccel01vasa/page/107/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
 The portrait shows the bust of an old man in three-quarter view, turned to the right. His long beard falls in wavy locks over his chest, his hair is thick and curly, and his forehead is lined. His eyes are deep-set under heavy brows, and his expression is grave.

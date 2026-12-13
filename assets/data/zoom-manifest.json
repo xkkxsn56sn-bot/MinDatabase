@@ -3874,20 +3874,6 @@
       "sha256": "492862fd94312e1ef06af99daa981e5e7901d210224db0e39608b95967316b3b"
     },
     {
-      "path": "Images/Coppo/coppo-19-zoom.jpg",
-      "width": 1256,
-      "height": 2390,
-      "bytes": 960140,
-      "sha256": "637503d40963dc6ba88de85701dd2cd2e2bf872da37e513b9d9d069ff1808455"
-    },
-    {
-      "path": "Images/Coppo/coppo-20-zoom.jpg",
-      "width": 2023,
-      "height": 2576,
-      "bytes": 478303,
-      "sha256": "f3b217a9d03688a9ae584cc369c2b7b25cd41fccf49ab4fbf2e8b8c9c56e378b"
-    },
-    {
       "path": "Images/Coppo/coppo-21-zoom.jpg",
       "width": 2278,
       "height": 2576,
@@ -4019,6 +4005,13 @@
       "height": 1705,
       "bytes": 1188841,
       "sha256": "b9fcd7a2440a02778e5d7065a1635a722e46042e7d25f8564330b9b72d7d47fb"
+    },
+    {
+      "path": "Images/Coppo/coppo-40-zoom.jpg",
+      "width": 1618,
+      "height": 3000,
+      "bytes": 1193895,
+      "sha256": "58d63ac190e20a89a6ca7881dbfe29b37b4acca854f871e56f844064a3804a21"
     },
     {
       "path": "Images/Dagulf/dagulf-13-zoom.jpg",
@@ -11105,13 +11098,6 @@
       "sha256": "49e06979e72b6849ba03a5dce8c9f6abf6e5aac890d529e05d7618c75644c7cf"
     },
     {
-      "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-05-zoom.jpg",
-      "width": 2000,
-      "height": 853,
-      "bytes": 508519,
-      "sha256": "0448fa3c13ada6375d1abbc53f46aabbd3aeda8a522b814d92c016d3513d2abd"
-    },
-    {
       "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-06-zoom.jpg",
       "width": 2576,
       "height": 1932,
@@ -11119,11 +11105,11 @@
       "sha256": "c2e5705b6fd62b1822b8a504254985997f62e157251543014c2dadb5b473f39d"
     },
     {
-      "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-07-zoom.jpg",
-      "width": 408,
-      "height": 541,
-      "bytes": 89216,
-      "sha256": "0f1842f88debdb4be37198181df5bd930c71113782593681684e911fd67e5a24"
+      "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-08-zoom.jpg",
+      "width": 3000,
+      "height": 1300,
+      "bytes": 800005,
+      "sha256": "a1262f62230d2f196cac1b867b173ff3e59c86ed5a2d26f6231bdfe418ae0542"
     },
     {
       "path": "Images/ManuelPanselinos/manuelpanselinos-18-zoom.jpg",

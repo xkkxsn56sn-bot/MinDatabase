@@ -162,7 +162,7 @@ Of Giovanni d'Apparecchiato nothing is known after November 1301. Whether he com
 
 <figure>
   <img src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-02.jpg" data-zoom-src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-02-zoom.jpg" alt="A wall fresco with three figures under three round arches on red columns with foliate capitals, against a blue ground. At the centre the Virgin in a blue mantle and white veil sits on a throne holding the Child in red, with the letters MP and ΘY beside her head. At the left Saint John the Baptist, bearded, in a fur garment and red mantle, holds an unrolled scroll inscribed EGO VOX CLAMANTIS IN DESERTO; at the right Saint John the Evangelist, young, in a red mantle, holds a book, with a red shield painted beside his feet. A border of grey leaf ornament surrounds the scene; above it, a later painted frieze with putti and roundels.">
-  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between Saint John the Baptist and Saint John the Evangelist, probably 1299, fresco. Pisa, Palazzo dell'Opera della Primaziale. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between Saint John the Baptist and Saint John the Evangelist, probably 1299, fresco. Pisa, Palazzo dell'Opera della Primaziale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vincino_di_Vanni_e_Giovanni_d%27Apparecchiato,_madonna_col_bambino_tra_i_ss._giovanni_battista_ed_evangelista,_1299,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fresco shows three figures under three round arches carried on red columns with foliate capitals. The arches stand against a dark blue ground, and below them a lower field of green and ochre suggests a wall behind the figures. A border of grey leaf ornament encloses the scene.
@@ -185,7 +185,7 @@ The fresco has suffered losses, especially in the lower part of the Virgin's man
 
 <figure>
   <img src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-04.jpg" data-zoom-src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-04-zoom.jpg" alt="The central bay of the fresco: under a round green arch on red columns, the Virgin, in a dark blue mantle and a white veil, with a gold halo, sits on a wooden throne with a yellow cushion. She inclines her head and holds on her left arm the Child, in a red tunic and mantle, who reaches towards her face and holds a scroll. The letters MP and ΘY stand beside her head. The lower part of her mantle is worn. Above, a later frieze with a winged putto and scrolls of foliage.">
-  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between the two Saints John, the Virgin and Child. Pisa, Palazzo dell'Opera della Primaziale. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between the two Saints John, the Virgin and Child. Pisa, Palazzo dell'Opera della Primaziale. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vincino_di_Vanni_e_Giovanni_d%27Apparecchiato,_madonna_col_bambino_tra_i_ss._giovanni_battista_ed_evangelista,_1299,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Virgin sits in the central bay on a wooden throne with a yellow cushion, whose ends project at the sides. She wears a dark blue mantle over a white veil, and her head, under a large gilded halo, inclines towards her son.
@@ -208,7 +208,7 @@ The detail shows the qualities and the limits of the painting: a sensitive treat
 
 <figure>
   <img src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-05.jpg" data-zoom-src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-05-zoom.jpg" alt="The left bay of the fresco: under a round green arch, Saint John the Baptist, bearded and long-haired, with a gold halo, stands in a fur garment under a red mantle with an orange knot. He raises his right hand to his breast and holds with the left an unrolled scroll inscribed in capitals EGO VOX CLAMANTIS IN DESERTO. The letters S IOHS BAPT stand beside his head. The lower part of the figure is darkened and worn.">
-  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between the two Saints John, Saint John the Baptist. Pisa, Palazzo dell'Opera della Primaziale. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between the two Saints John, Saint John the Baptist. Pisa, Palazzo dell'Opera della Primaziale. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vincino_di_Vanni_e_Giovanni_d%27Apparecchiato,_madonna_col_bambino_tra_i_ss._giovanni_battista_ed_evangelista,_1299,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Saint John the Baptist stands in the left bay under a round arch. He is bearded, with long dark hair, and wears a garment of fur under a red mantle knotted at the waist with an orange tie. His name is written beside his head: S. IOHS BAPT.
@@ -231,7 +231,7 @@ The Baptist, with his heavier forms and stronger features, is the most monumenta
 
 <figure>
   <img src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-06.jpg" data-zoom-src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-06-zoom.jpg" alt="The right bay of the fresco: under a round green arch, Saint John the Evangelist, young and beardless, with a gold halo and inclined head, stands in a long red mantle over a blue tunic, holding a closed book with both hands. The letters S IOHS EVG stand beside his head. At the lower left, a red shield without visible charge. Above, a later frieze with a winged putto and a roundel with a half-length figure.">
-  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between the two Saints John, Saint John the Evangelist. Pisa, Palazzo dell'Opera della Primaziale. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons (detail).</figcaption>
+  <figcaption>Vincino da Pistoia and Giovanni d'Apparecchiato (attributed), Madonna and Child between the two Saints John, Saint John the Evangelist. Pisa, Palazzo dell'Opera della Primaziale. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vincino_di_Vanni_e_Giovanni_d%27Apparecchiato,_madonna_col_bambino_tra_i_ss._giovanni_battista_ed_evangelista,_1299,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Saint John the Evangelist stands in the right bay under a round arch. He is young and beardless, with short hair, and inclines his head to the left, towards the Virgin. His name is written beside his halo: S. IOHS EVG.
@@ -272,7 +272,7 @@ Frate Enrico was not a papal rector but the *magister* of the hospital, and the 
 
 <figure>
   <img src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-03.jpg" data-zoom-src="/Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-03-zoom.jpg" alt="A mosaic of a young saint with curly hair and a halo, standing on a gold ground in a brown mantle over a blue tunic, holding a closed green book with both hands, his head inclined. At the left, part of the throne of Christ with a lion; at the lower left, a serpent; at the right, an ornamental border.">
-  <figcaption>Cimabue, Saint John the Evangelist, 1301–1302, mosaic. Pisa, cathedral, apse. Photo: The Yorck Project, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Cimabue, Saint John the Evangelist, 1301–1302, mosaic. Pisa, cathedral, apse. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The apse of Pisa cathedral is decorated with a mosaic of Christ enthroned between the Virgin and Saint John the Evangelist. The documents of the Opera record Cimabue on this work between 2 September 1301 and 19 February 1302, chiefly for the figure of Saint John.

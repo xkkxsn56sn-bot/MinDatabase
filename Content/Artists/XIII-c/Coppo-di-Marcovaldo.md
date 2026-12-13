@@ -279,7 +279,7 @@ Coppo remains the first named painter of Florence, and the most important before
 
 <figure>
   <img src="/Images/Coppo/coppo-10.jpg" data-zoom-src="/Images/Coppo/coppo-10-zoom.jpg" alt="A tall gold-ground panel in a wooden frame, set into a wall painted with lilies, above the words SALVE REGINA. The Virgin sits frontally on a throne draped with a patterned cloth, in a dark mantle covered with lines of gold and a white veil. On her left knee sits the Child, in a red tunic with a blue sash knotted at the waist, holding a red scroll and reaching up to her veil; she holds his bare foot in her right hand. Two small angels stand in the upper corners. Her red shoes rest on a footstool patterned with diamonds. Along the lower edge runs an inscription.">
-  <figcaption>Coppo di Marcovaldo, Madonna and Child enthroned with two angels (Madonna del Bordone), signed and dated 1261, the faces repainted by a Sienese painter about 1300, tempera and gold on panel, 225 × 125 cm. Siena, Santa Maria dei Servi. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo, Madonna and Child enthroned with two angels (Madonna del Bordone), signed and dated 1261, the faces repainted by a Sienese painter about 1300, tempera and gold on panel, 225 × 125 cm. Siena, Santa Maria dei Servi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo,_madonna_col_bambino_in_trono,_1261,_con_facce_ridipinte_da_artista_senese_nel_xiv_secolo,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The panel is seen in its present setting in the church of Santa Maria dei Servi in Siena, set into a wall painted with lilies, above the words *Salve Regina*, the opening of the antiphon to the Virgin. It is a tall rectangular panel with a narrow frame, and it shows the Virgin enthroned with the Child, in a composition that fills almost the whole surface.
@@ -302,7 +302,7 @@ The panel is the starting point of every study of Coppo. Its date and signature 
 
 <figure>
   <img src="/Images/Coppo/coppo-11.jpg" data-zoom-src="/Images/Coppo/coppo-11-zoom.jpg" alt="Detail of the upper part of the panel. The Virgin, with a long face, a long thin nose, half-closed eyes and a small red mouth, wears a white veil and a dark mantle edged with a dotted border. The Child, with short curly hair and large eyes, looks up at her and reaches out his hand. Two small angels in pink and red, with jewelled garments and large wings, stand in the upper corners. Behind them the high back of the throne, hung with a pink patterned cloth and topped with lilies.">
-  <figcaption>Coppo di Marcovaldo, Madonna del Bordone, detail of the upper part with the repainted faces. Siena, Santa Maria dei Servi. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo, Madonna del Bordone, detail of the upper part with the repainted faces. Siena, Santa Maria dei Servi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo,_madonna_col_bambino_in_trono,_1261,_con_facce_ridipinte_da_artista_senese_nel_xiv_secolo,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the upper half of the panel: the heads of the Virgin and the Child, the two angels and the back of the throne. It is the part of the panel most changed by the later repainting, and it shows the meeting of two styles, the Florentine of 1261 and the Sienese of about 1300.
@@ -319,7 +319,7 @@ The back of the throne, hung with a pink cloth patterned with small motifs and t
 
 <figure>
   <img src="/Images/Coppo/coppo-12.jpg" data-zoom-src="/Images/Coppo/coppo-12-zoom.jpg" alt="Detail of the lap of the Virgin. The Child, in a red tunic striated with gold and a blue sash, holds a red scroll; his bare legs hang down and the Virgin's hand holds his foot. Under him lies a large pale yellow cloth folded into sharp, angular curves, with dark shadows and ornamental bands. To the left, the dark mantle of the Virgin with gold striations and a small gold sunburst.">
-  <figcaption>Coppo di Marcovaldo, Madonna del Bordone, detail of the Child and the cloth on the Virgin's lap. Siena, Santa Maria dei Servi. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo, Madonna del Bordone, detail of the Child and the cloth on the Virgin's lap. Siena, Santa Maria dei Servi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo,_madonna_col_bambino_in_trono,_1261,_con_facce_ridipinte_da_artista_senese_nel_xiv_secolo,_04_tessuto_accartocciato.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the lower part of the Child and the cloth on which he sits, on the Virgin's lap. The cloth is pale yellow, crossed by ornamental bands, and folded into sharp, curving shapes, with deep dark shadows between the folds. The file of the photograph calls it a crumpled cloth.
@@ -336,7 +336,7 @@ At the left the dark mantle of the Virgin is covered with lines of gold that con
 
 <figure>
   <img src="/Images/Coppo/coppo-13.jpg" data-zoom-src="/Images/Coppo/coppo-13-zoom.jpg" alt="Detail of the lower part of the panel. The dark mantle of the Virgin falls over her knees and legs in broad folds covered with lines of gold, with small sunbursts at the knees; the underdress shows dark red. Her red shoes, decorated with dots and small crosses, rest on a footstool patterned with diamonds. At the sides, red cushions and the base of the throne with palmettes and scrolls. Along the lower frame, a damaged inscription in gold letters.">
-  <figcaption>Coppo di Marcovaldo, Madonna del Bordone, detail of the lower part with the inscription. Siena, Santa Maria dei Servi. Photo: Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo, Madonna del Bordone, detail of the lower part with the inscription. Siena, Santa Maria dei Servi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo,_madonna_col_bambino_in_trono,_1261,_con_facce_ridipinte_da_artista_senese_nel_xiv_secolo,_06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the lower half of the panel: the Virgin's knees and legs, her feet on the footstool, the base of the throne and, on the lower frame, the inscription. It is the part of the panel least affected by the repainting, and it shows Coppo's painting of 1261.
@@ -353,7 +353,7 @@ The detail shows the importance of the lower part of the panel for the study of 
 
 <figure>
   <img src="/Images/Coppo/coppo-14.jpg" data-zoom-src="/Images/Coppo/coppo-14-zoom.jpg" alt="A tall gold-ground panel in a frame studded with small gilded rosettes. The Virgin, crowned with a tall crown of leaves and gems over a white veil, sits on a throne with a curved back hung with a pink cloth, and with red and blue cushions. She wears a dark mantle covered with lines of gold. The Child sits on her right knee, in a blue tunic and a red mantle striated with gold, holding a red scroll and raising his hand. She holds his bare foot. Her head is set in a large halo carved in relief with radiating ribs. In the upper corners, two half-length angels with blue, white and red wings hold long staffs.">
-  <figcaption>Coppo di Marcovaldo (attributed), Madonna and Child enthroned with two angels, c. 1265–1270, tempera and gold on panel. Orvieto, Museo dell'Opera del Duomo, from Santa Maria dei Servi. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), Madonna and Child enthroned with two angels, c. 1265–1270, tempera and gold on panel. Orvieto, Museo dell'Opera del Duomo, from Santa Maria dei Servi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_%28attr.%29,_maest%C3%A0_di_orvieto,_da_s.m._dei_servi,_1265-70_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna of Orvieto comes from the church of Santa Maria dei Servi in Orvieto and is now in the Museo dell'Opera del Duomo. Like the Madonna del Bordone, it was painted for a church of the Servites, and it repeats the composition of the Siena panel: the Virgin enthroned, the Child on her knee, and two angels above. It is attributed to Coppo and dated around 1265–1270.
@@ -376,7 +376,7 @@ The Madonna of Orvieto shows Coppo's work for the Servites beyond Siena. The ord
 
 <figure>
   <img src="/Images/Coppo/coppo-15.jpg" data-zoom-src="/Images/Coppo/coppo-15-zoom.jpg" alt="Detail of a half-length angel on a cracked gold ground. He has curly brown hair, a long nose and large dark eyes, and his head, tilted to the side, is set in a punched halo. He wears a pink mantle over a blue tunic, with a dark jewelled band on his chest, raises his right hand to his breast and holds a long red staff topped with a lily. His large wings are blue and white above and red and dark below. Below him, the curved back of the throne, dark and studded with dots.">
-  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the angel on the left. Orvieto, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the angel on the left. Orvieto, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_%28attr.%29,_maest%C3%A0_di_orvieto,_da_s.m._dei_servi,_1265-70_ca._02_angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The angel on the left appears in half-length above the back of the throne, his head tilted towards the Virgin. He has curly brown hair, a long face with a long nose and large dark eyes, and red cheeks. His head is set in a halo whose border is punched with small dots.
@@ -393,7 +393,7 @@ The face of the angel, with its greenish shadows, its pink cheeks and its large 
 
 <figure>
   <img src="/Images/Coppo/coppo-16.jpg" data-zoom-src="/Images/Coppo/coppo-16-zoom.jpg" alt="Detail of a half-length angel on a cracked gold ground, turned to the left. He has curly brown hair bound with a ribbon, a long nose and large eyes looking up, and a punched halo. He wears a pink mantle over a blue tunic with a dark jewelled band, raises his left hand to his breast and holds a long red staff. His wings are blue and white above, red and dark below. Below him, the curved dark back of the throne with a lily finial, and the pink patterned cloth.">
-  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the angel on the right. Orvieto, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the angel on the right. Orvieto, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_%28attr.%29,_maest%C3%A0_di_orvieto,_da_s.m._dei_servi,_1265-70_ca._03_angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The angel on the right mirrors the angel on the left. He appears in half-length above the back of the throne, turned towards the Virgin, his head slightly tilted, his eyes looking up. His hair is bound with a ribbon, and his head is set in a punched halo.
@@ -410,7 +410,7 @@ The two angels, with their bright colours and their jewelled costumes, are among
 
 <figure>
   <img src="/Images/Coppo/coppo-17.jpg" data-zoom-src="/Images/Coppo/coppo-17-zoom.jpg" alt="Detail of the Child seated on the Virgin's lap. He has dark curly hair, large eyes and a halo set with small dark gems, and raises his right hand. He wears a blue tunic and a red mantle covered with lines of gold and small gold sunbursts, and holds a red scroll tied with white string. His bare foot rests in the Virgin's hand. Under him lies a pale yellow cloth with ornamental bands and red crosses. At the right, the dark mantle of the Virgin with gold lines and a red tassel.">
-  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the Child. Orvieto, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the Child. Orvieto, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_%28attr.%29,_maest%C3%A0_di_orvieto,_da_s.m._dei_servi,_1265-70_ca._04_ges%C3%B9_bambuino_con_piccolo_filosofo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the Child seated on the Virgin's knee. He is not a baby but a small boy, with a large head, dark curly hair and large eyes, and his halo is set with small dark gems. He raises his right hand towards his mother and looks up at her.
@@ -427,7 +427,7 @@ The face of the Child, with its greenish shadows and its large dark eyes, is gra
 
 <figure>
   <img src="/Images/Coppo/coppo-18.jpg" data-zoom-src="/Images/Coppo/coppo-18-zoom.jpg" alt="Detail of the head of the Virgin. Her long face, with a long nose, large brown eyes and a small red mouth, is modelled in greenish shadows and pink lights, with small losses on the forehead and cheek. She wears a white veil over a blue cap edged with gold, and a tall crown of red and blue leaves set with red and green gems. Her head is set in a large gold halo carved with radiating ribs. At the left, the Child raises his hand.">
-  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the face of the Virgin. Orvieto, Museo dell'Opera del Duomo. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), Madonna of Orvieto, detail of the face of the Virgin. Orvieto, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_%28attr.%29,_maest%C3%A0_di_orvieto,_da_s.m._dei_servi,_1265-70_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the head of the Virgin, the most important part of the panel for the study of Coppo. Her face is long, with a long straight nose, large brown eyes under arched brows and a small red mouth. It is modelled with greenish shadows and pink lights, in the Byzantine technique of painting flesh over a green underlayer.
@@ -443,8 +443,8 @@ At the left the Child raises his hand towards his mother's face, and the two hea
 ### The Madonna of Santa Maria Maggiore, Florence
 
 <figure>
-  <img src="/Images/Coppo/coppo-19.jpg" data-zoom-src="/Images/Coppo/coppo-19-zoom.jpg" alt="A tall gold-ground panel. At the centre the Virgin, enthroned, in a dark mantle over a gold garment, with a large gold halo in relief rising above the top of the panel, holds the Child, who blesses and is dressed in green and gold. Her head and the upper bodies are partly in relief. Two angels in pink robes with jewelled bands stand at her sides, and red cushions flank the throne. In the side borders, standing apostles; at the corners, gilded bosses and rosettes. Below, two scenes: the Annunciation on the left and the holy women at the tomb with an angel seated on the sarcophagus on the right.">
-  <figcaption>Coppo di Marcovaldo (attributed), Madonna and Child enthroned with angels, the Annunciation, the holy women at the tomb and apostles, c. 1250–1260, tempera and gold on panel, partly in relief, 250 × 123 cm. Florence, Santa Maria Maggiore. Image: public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Coppo/coppo-40.jpg" data-zoom-src="/Images/Coppo/coppo-40-zoom.jpg" alt="A tall gold-ground panel. At the centre the Virgin, enthroned, in a dark mantle over a gold garment, with a large gold halo in relief rising above the top of the panel, holds the Child, who blesses and is dressed in green and gold. Her head and the upper bodies are partly in relief. Two angels in pink robes with jewelled bands stand at her sides, and red cushions flank the throne. In the side borders, standing apostles; at the corners, gilded bosses and rosettes. Below, two scenes: the Annunciation on the left and the holy women at the tomb with an angel seated on the sarcophagus on the right.">
+  <figcaption>Coppo di Marcovaldo (attributed), Madonna and Child enthroned with angels, the Annunciation, the holy women at the tomb and apostles, c. 1250–1260, tempera and gold on panel, partly in relief, 250 × 123 cm. Florence, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anonimo_fiorentino,_madonna_reliquiario_di_santa_maria_maggiore,_xiii_sec.,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna of Santa Maria Maggiore is a large panel in the church of the same name in Florence. It shows the Virgin enthroned with the Child at the centre, two angels at her sides, figures of apostles in the borders and two scenes below. It was given to Coppo by Douglas in 1903 and by Sirén in 1922; most later scholars have rejected the attribution, and Tartuferi has proposed Salerno for some of its parts. The Zeri catalogue still lists it under Coppo, around 1250–1260.
@@ -466,8 +466,8 @@ The panel is one of the most unusual works associated with Coppo. Its relief, it
 ### The Painted Cross of San Gimignano
 
 <figure>
-  <img src="/Images/Coppo/coppo-20.jpg" data-zoom-src="/Images/Coppo/coppo-20-zoom.jpg" alt="A painted cross on a gold ground against a black background. Christ hangs dead, his head bowed on his right shoulder within a raised halo with radiating ribs, his eyes closed, his body pale and swaying, with a swollen abdomen divided into segments, in a white and blue loincloth knotted at the waist. Beside the body, three small scenes on each side. At the ends of the arms, the Virgin and Saint John on the left, three holy women on the right. At the top, a roundel with Christ blessing, and below it the Virgin standing among angels and apostles; then a red titulus. The feet are nailed side by side on a dark blue panel.">
-  <figcaption>Coppo di Marcovaldo (attributed), painted cross with six stories of the Passion, c. 1250–1260, tempera and gold on panel, 292 × 245 cm. San Gimignano, Pinacoteca Civica (Palazzo Comunale), from the convent of Santa Chiara. Image: public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Coppo/coppo-41.jpg" alt="A painted cross on a gold ground against a black background. Christ hangs dead, his head bowed on his right shoulder within a raised halo with radiating ribs, his eyes closed, his body pale and swaying, with a swollen abdomen divided into segments, in a white and blue loincloth knotted at the waist. Beside the body, three small scenes on each side. At the ends of the arms, the Virgin and Saint John on the left, three holy women on the right. At the top, a roundel with Christ blessing, and below it the Virgin standing among angels and apostles; then a red titulus. The feet are nailed side by side on a dark blue panel.">
+  <figcaption>Coppo di Marcovaldo (attributed), painted cross with six stories of the Passion, c. 1250–1260, tempera and gold on panel, 292 × 245 cm. San Gimignano, Pinacoteca Civica (Palazzo Comunale), from the convent of Santa Chiara. Image: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_Marcovaldo._crusifix.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The cross is kept in the Pinacoteca Civica of San Gimignano, in the Palazzo Comunale, and comes from the convent of the Poor Clares of Santa Chiara in the town. It is a large cross, 292 × 245 cm according to the Italian national catalogue, with Christ dead on the cross and six stories of the Passion beside his body.
@@ -490,7 +490,7 @@ If it is Coppo's, the cross is one of his earliest works, painted before or arou
 
 <figure>
   <img src="/Images/Coppo/coppo-21.jpg" data-zoom-src="/Images/Coppo/coppo-21-zoom.jpg" alt="A large painted cross against a black background. Christ hangs dead, his head bowed within a raised gold halo with radiating ribs and a red band set with gems; his body is pale green and gold, his hips swaying, his long legs crossed at the feet, which are nailed to a dark panel above a small rocky mound. He wears a deep blue loincloth with sharp folds lit with white. Beside the body, three small scenes on each side. The ends of the arms and the top of the cross are cut off.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross with six stories of the Passion, 1274–1275, tempera and gold on panel. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross with six stories of the Passion, 1274–1275, tempera and gold on panel. Pistoia, Cathedral of San Zeno. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The cross stands in the cathedral of San Zeno in Pistoia, the city where Coppo worked from 1265. It is generally identified with the large cross that the commune commissioned from Coppo and his son Salerno in 1274, when it released Salerno from prison for the purpose. It is the second documented work of the painter and the last that can be connected with him.
@@ -513,7 +513,7 @@ The division of the cross between Coppo and Salerno has been discussed since Bac
 
 <figure>
   <img src="/Images/Coppo/coppo-22.jpg" data-zoom-src="/Images/Coppo/coppo-22-zoom.jpg" alt="Detail of the head and chest of Christ. The head, bowed on the right shoulder, has a long thin nose, closed eyes, a deep line between the brows, a small mouth and a brown beard; the hair falls on the shoulder. A crack in the wood runs across the face. The halo is carved in relief with radiating ribs and crossed by a red band set with round and square bosses. The chest is pale green and gold, modelled in soft shadows. Behind the arms, the dark blue crossbar with borders of red diamonds. Below, the tops of two scenes.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, detail of the head of Christ. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, detail of the head of Christ. Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The head of Christ is bowed on his right shoulder, and the face, turned down, is drawn with long lines: a long thin nose, closed eyes under heavy lids, a deep line between the brows and a small mouth. The brown beard follows the jaw, and the hair falls on the shoulder.
@@ -530,7 +530,7 @@ Behind the arms the crossbar is painted dark blue, with borders of small red dia
 
 <figure>
   <img src="/Images/Coppo/coppo-23.jpg" data-zoom-src="/Images/Coppo/coppo-23-zoom.jpg" alt="A small scene on a gold ground. At the centre Judas, in a pink mantle, embraces and kisses Christ, who wears a blue mantle over a dark red tunic. Around them a crowd of soldiers and men with spears, a torch and a lantern. At the right Saint Peter, with a halo and a white beard, in a brown mantle, raises a knife to the ear of a young man.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Kiss of Judas. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Kiss of Judas. Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_03_bacio_di_giuda.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first scene on the left shows the arrest of Christ in the garden. At the centre Judas, in a pink mantle, embraces Christ and kisses him, the sign by which he betrayed him to the soldiers. Christ, in a blue mantle over a dark red tunic, stands still and lets himself be kissed.
@@ -547,7 +547,7 @@ The scene is close to the body of Christ on the cross, whose abdomen fills the r
 
 <figure>
   <img src="/Images/Coppo/coppo-24.jpg" data-zoom-src="/Images/Coppo/coppo-24-zoom.jpg" alt="A small scene on a gold ground. On the left Christ, with a halo, in a blue mantle over a red tunic, is led by a group of men. On the right, before a building with towers and a tiled roof, two elderly men with white head-cloths sit on a bench: the one in red tears the neck of his robe with both hands; the one in pink behind him points at Christ.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, Christ before Caiaphas. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, Christ before Caiaphas. Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_04_cristo_davanti_ai_sommi_sacerdoti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first scene on the right shows Christ before the high priest. On the left Christ, with a halo, stands among the men who have brought him, his hands lowered. On the right two elderly men with white head-cloths sit on a bench before a building with towers.
@@ -564,7 +564,7 @@ The scene is one of the best preserved of the cross, and its colours, the red an
 
 <figure>
   <img src="/Images/Coppo/coppo-25.jpg" data-zoom-src="/Images/Coppo/coppo-25-zoom.jpg" alt="A small scene on a gold ground. Christ, naked except for a small loincloth, his hands bound, stands before a tall red column between two men in short tunics, one brown, one blue, who raise scourges over their heads. Behind them, pink towers and walls. To the right, the deep blue loincloth of Christ on the cross, with its heavy folds.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Flagellation, beside the loincloth of Christ. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Flagellation, beside the loincloth of Christ. Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_05_flagellazione.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene on the left shows the Flagellation. Christ stands frontally before a tall red column, his hands bound in front of him, naked except for a small loincloth. Two men in short tunics, one in brown, one in blue, stand on either side and raise their scourges high over their heads.
@@ -581,7 +581,7 @@ The loincloth is one of the most impressive passages of the cross. Its folds are
 
 <figure>
   <img src="/Images/Coppo/coppo-26.jpg" data-zoom-src="/Images/Coppo/coppo-26-zoom.jpg" alt="A small scene on a gold ground before a tall rock. The dead Christ lies on a pink shroud. The Virgin, in a dark mantle, bends over his head and presses her face to his. Behind her, a woman in red raises her hands to her face, and another woman bends forward. Saint John bends over the body, and an old man in a red mantle kneels at the feet. A man in black at the right gestures. Below the scene, a later inscription in brown letters with the year 1726.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Lamentation over the dead Christ. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Lamentation over the dead Christ. Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_06_sepoltura_e_compianto.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene on the right shows the Lamentation over the dead Christ before his burial. The body of Christ lies stretched on a pink shroud in front of a tall rock, and the mourners bend over him. The file of the photograph calls the scene the burial and the lamentation.
@@ -598,7 +598,7 @@ Below the scene a later inscription in brown letters records a work done in 1726
 
 <figure>
   <img src="/Images/Coppo/coppo-27.jpg" data-zoom-src="/Images/Coppo/coppo-27-zoom.jpg" alt="A small scene on a gold ground. A grey cross with the letters IC XC stands at the centre. Joseph of Arimathea, with a halo and a white beard, in a red and white mantle, lowers the body of Christ, whose head is embraced by the Virgin in a dark mantle. On the left a woman in red holds and kisses the hand of Christ; on the right Saint John presses the other hand to his face. Below, a man kneels on a ladder and draws the nail from the feet with pincers. Behind, towers and walls. In the lower right corner, a later scratched inscription.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Deposition. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the Deposition. Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_07_deposizione.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third scene on the left shows the Deposition from the cross. A grey cross with the letters IC XC, the abbreviation of the name of Jesus Christ, stands at the centre. Joseph of Arimathea, with a white beard and a halo, in a red and white mantle, holds the body of Christ, which is being lowered from the cross.
@@ -615,7 +615,7 @@ In the lower right corner, beside the scene, a later hand has scratched an inscr
 
 <figure>
   <img src="/Images/Coppo/coppo-28.jpg" data-zoom-src="/Images/Coppo/coppo-28-zoom.jpg" alt="A small scene on a gold ground. On the left three holy women, in dark, grey and red mantles, the one in front holding a jar of ointment. At the centre an angel with large red and dark wings, in a pink and blue robe, sits on a stone sarcophagus whose lid lies askew, and points to the empty tomb, in which the white shroud lies. Behind rises a tall green and grey rock. Above the scene, a later inscription with the year 1726.">
-  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the holy women at the tomb. Pistoia, Cathedral of San Zeno. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo and Salerno di Coppo, painted cross, the holy women at the tomb. Pistoia, Cathedral of San Zeno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_e_salerno_di_coppo,_crocifisso_con_storie_della_passione,_1275,_08_marie_al_sepolcro.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The last scene on the right shows the holy women at the tomb on Easter morning. On the left three women stand together, in dark, grey and red mantles; the one in front holds a jar of ointment, with which they had come to anoint the body. In the centre an angel sits on the tomb and announces the Resurrection.
@@ -632,7 +632,7 @@ Boskovits gave this scene and the Lamentation to Coppo himself. Above the scene 
 
 <figure>
   <img src="/Images/Coppo/coppo-35.jpg" data-zoom-src="/Images/Coppo/coppo-35-zoom.jpg" alt="A fragment of a wall painting set into a pale plastered pillar within a stone frame. The Virgin, in a dark blue mantle sprinkled with small dark motifs over a pink dress, with a white veil and a large gold halo, holds the Child on her right arm and turns her head towards him, looking out at the viewer. The Child, in a grey-white tunic and an orange mantle, with a gold halo, looks up at her and reaches out to her neckline with one hand, holding a fold of his mantle with the other; his bare foot shows below. Above, a painted frieze with pink acanthus leaves on a dark ground and a pale disc at the centre, edged by a red band. The edges of the painting are irregular and much of the surface is worn.">
-  <figcaption>Salerno di Coppo (attributed), the Virgin and Child, fresco, last quarter of the thirteenth century. Pistoia, Cathedral of San Zeno, last pillar of the left aisle. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Salerno di Coppo (attributed), the Virgin and Child, fresco, last quarter of the thirteenth century. Pistoia, Cathedral of San Zeno, last pillar of the left aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Salerno_di_coppo,_madonna_col_bambino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The fresco is painted on the last pillar of the left aisle of the cathedral of Pistoia, the church for which Coppo and Salerno painted their cross in 1274. Only a fragment survives: the Virgin and Child, framed above by a painted frieze, set into a pale plaster that fills the areas where the painting is lost. The irregular outline of the fragment follows the edges of the surviving paint.
@@ -655,7 +655,7 @@ Whoever painted it, the fresco belongs to the generation that followed Coppo in 
 
 <figure>
   <img src="/Images/Coppo/coppo-29.jpg" data-zoom-src="/Images/Coppo/coppo-29-zoom.jpg" alt="A horizontal panel on a dark ground. At the centre Saint Michael sits frontally on a throne, crowned, with large dark green wings, in a pink robe and a dark jewelled band crossing his body; he holds a long staff and a disc with a red double cross. On each side three scenes are stacked: on the left an angel and a figure on a mountain, a combat with a dragon, and a bishop receiving a group of men; on the right a group of figures before a seated Christ, archers shooting at a bull on a mountain, and an angel appearing to a sleeping bishop.">
-  <figcaption>Coppo di Marcovaldo or Maestro di Vico l'Abate, Saint Michael enthroned with six stories of his legend, c. 1255–1265, tempera on panel. San Casciano in Val di Pesa, museum, from Sant'Angelo a Vico l'Abate. Image: public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo or Maestro di Vico l'Abate, Saint Michael enthroned with six stories of his legend, c. 1255–1265, tempera on panel. San Casciano in Val di Pesa, museum, from Sant'Angelo a Vico l'Abate. Image: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_St_Michael_and_his_legend_1250-60_san_casciano_val_di_pesa_museum_of_sacred_art.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The panel comes from the church of Sant'Angelo at Vico l'Abate, near San Casciano in Val di Pesa, and is now in the museum of San Casciano. It shows Saint Michael enthroned at the centre and six stories of his legend at the sides. It is attributed to Coppo in part of the literature and to the anonymous Maestro di Vico l'Abate in the Zeri catalogue, which dates it around 1255–1265.
@@ -678,7 +678,7 @@ The panel shows the variety of images commissioned from Florentine painters in t
 
 <figure>
   <img src="/Images/Coppo/coppo-30.jpg" data-zoom-src="/Images/Coppo/coppo-30-zoom.jpg" alt="A view of part of the mosaic dome of the Baptistery of Florence. In the upper band, the apostles sit enthroned in a row, with angels behind them, on a gold ground; at the upper left, the edge of the great mandorla of Christ. Below, the Hell: at the centre a huge green horned Satan seated among serpents, devouring a sinner; around him demons torment naked sinners on a dark ground with flames; at the left, black winged demons drive a crowd of clothed damned towards him. Below the mosaic, a marble gallery with small mosaic panels of bishop saints between windows.">
-  <figcaption>Coppo di Marcovaldo (attributed), the Hell, part of the Last Judgement in the mosaics of the dome, second half of the thirteenth century. Florence, Baptistery of San Giovanni. Photo: Dimitris Kamaras, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), the Hell, part of the Last Judgement in the mosaics of the dome, second half of the thirteenth century. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Hell,_Battistero_di_San_Giovanni,_Florence_%2826071639413%29.jpg">Dimitris Kamaras</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the Hell in its place on the dome of the Baptistery of Florence. The dome is covered with mosaics on a gold ground, begun in the first half of the thirteenth century and continued for several decades. On the western side, above the main altar, three of its eight segments are occupied by the Last Judgement, dominated by the enormous figure of Christ the Judge in a mandorla, whose edge is visible at the upper left.
@@ -701,7 +701,7 @@ The Hell is included here as an attribution. If it is Coppo's design, it would s
 
 <figure>
   <img src="/Images/Coppo/coppo-31.jpg" data-zoom-src="/Images/Coppo/coppo-31-zoom.jpg" alt="Detail of the left part of the Hell. At the far left a dark demon with bat wings. A dense crowd of clothed men and women, many covering their faces with their hands, stumbles to the right; among them a woman in a black veil and an old man in a grey tunic, whose hand is seized by a demon. At the top, dark and green demons carry naked sinners; at the right, a great red rock, serpents, a monster with a human face in its belly, and the green arm and leg of Satan.">
-  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of the damned driven towards Satan. Florence, Baptistery of San Giovanni. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of the damned driven towards Satan. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_%28attr.%29,_inferno,_dal_1225,_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the left part of the Hell, where the damned arrive from the Judgement. A dense crowd of men and women, still clothed, stumbles towards the right, pushed by a dark demon with bat wings at the far left. Many of them cover their faces with their hands, in a gesture of shame and despair.
@@ -718,7 +718,7 @@ The detail shows the narrative energy of the Hell. Every figure is in movement, 
 
 <figure>
   <img src="/Images/Coppo/coppo-32.jpg" data-zoom-src="/Images/Coppo/coppo-32-zoom.jpg" alt="Detail of the right part of the Hell, on a dark ground with flames. At the left, the green horned head of Satan with serpents coming from his ears and a serpent swallowing a sinner. In the centre, pale blue and green demons carry, hang and beat naked sinners; a group of heads huddles in the flames; one sinner is stretched on a rack. At the right, demons pull ropes; beside a standing figure in a long robe is the inscription GIUDA. At the far right, a band of wavy stripes.">
-  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of the torments of the damned. Florence, Baptistery of San Giovanni. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of the torments of the damned. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_%28attr.%29,_inferno,_dal_1225,_06.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the right part of the Hell, beyond Satan. On a dark brown ground, lit by flames, demons torment the naked damned in many ways: they carry them on their backs, hang them upside down, beat them, stretch them on a rack, roast them in the fire. At the left the horned head of Satan and his serpents close the scene.
@@ -735,7 +735,7 @@ The detail shows the variety of the torments invented by the designer. Each grou
 
 <figure>
   <img src="/Images/Coppo/coppo-33.jpg" data-zoom-src="/Images/Coppo/coppo-33-zoom.jpg" alt="Closer detail of the right part of the Hell. Pale blue demons with wild hair blow horns and carry sinners over their shoulders; a sinner hangs upside down by the feet; a demon with a green face holds a sinner in his arms. A group of heads in the flames, a sinner bent backwards, a body stretched on a rack held by red demons, green demons pulling ropes, and serpents. The mosaic tesserae are clearly visible.">
-  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of the demons and the damned. Florence, Baptistery of San Giovanni. Photo: Dimitris Kamaras, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of the demons and the damned. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Hell,_Battistero_di_San_Giovanni,_Florence_%2826071708943%29.jpg">Dimitris Kamaras</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows, at closer range, the central and right part of the torments. The mosaic tesserae can be seen one by one: small cubes of stone and glass, laid in lines that follow the contours of the bodies and the movement of the flames.
@@ -752,7 +752,7 @@ The closer view shows the skill of the mosaicists in translating a painter's des
 
 <figure>
   <img src="/Images/Coppo/coppo-34.jpg" data-zoom-src="/Images/Coppo/coppo-34-zoom.jpg" alt="Detail of the head of Satan. A huge green face with large horns, wide staring eyes, a hooked nose and a curling white moustache devours a naked sinner whose legs hang from his mouth. From his ears come two serpents with gaping jaws, each swallowing a sinner head first, whose legs kick in the air. Below, his green body with round swellings, his arms holding sinners, and more serpents.">
-  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of Satan. Florence, Baptistery of San Giovanni. Photo: Dimitris Kamaras, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Coppo di Marcovaldo (attributed), the Hell, detail of Satan. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Satan,_Battistero_di_San_Giovanni,_Florence_%2826071598463%29.jpg">Dimitris Kamaras</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The detail shows the head of Satan, the centre of the Hell. His face is enormous and green, with large curving horns, wide staring eyes under heavy brows, a hooked nose and a curling white moustache. From his mouth hang the legs of a naked sinner, whom he is devouring.
@@ -769,7 +769,7 @@ The face of Satan, with its bold drawing in lines of green, blue and white tesse
 
 <figure>
   <img src="/Images/Coppo/coppo-36.jpg" data-zoom-src="/Images/Coppo/coppo-36-zoom.jpg" alt="A mosaic scene on a gold ground. At the lower left a young man lies asleep on a bed, wrapped in a red blanket over a gold-striated garment, below a building with a tiled roof, windows and an open arcade, set on a base with a zigzag frieze. Above, a dark red sun with a face and rays, a grey-blue moon with a face, and eleven eight-pointed silver stars. At the right, sheaves of wheat: a tall central sheaf standing upright, with the other sheaves bowing towards it on either side. At the far right a column and part of a figure from the next scene.">
-  <figcaption>Tuscan mosaicists, circle of Coppo di Marcovaldo (attributed), the Dreams of Joseph, from the stories of Joseph, c. 1270–1300. Florence, Baptistery of San Giovanni, dome. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Tuscan mosaicists, circle of Coppo di Marcovaldo (attributed), the Dreams of Joseph, from the stories of Joseph, c. 1270–1300. Florence, Baptistery of San Giovanni, dome. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_di_giuseppe,_1250-1330_ca.,_01,_sogni_di_giuseppe,_ambito_di_coppo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The scene is the first of the stories of Joseph in the dome of the Baptistery, in the northern segment. It shows the two dreams that Joseph, the favourite son of Jacob, told to his family, as narrated in the book of Genesis (37:5–11). Both dreams are shown together in a single field, with the dreamer asleep at the left and the content of his dreams painted beside him on the gold ground.
@@ -792,7 +792,7 @@ The scene is given by some catalogues to the circle of Coppo, on the grounds of 
 
 <figure>
   <img src="/Images/Coppo/coppo-37.jpg" data-zoom-src="/Images/Coppo/coppo-37-zoom.jpg" alt="A mosaic scene on a gold ground, framed by columns. At the left, a group of young men in short tunics, cloaks and bound leggings stands crowded together. At the centre, the boy Joseph, in a long red robe striated with gold, raises his hands as he speaks. At the right, under a domed canopy on columns, an old bearded man with a halo, Jacob, sits in a gold-striated mantle and points at the boy; behind him a woman with a halo and a veil raises her hand to her breast. A crack runs through the gold ground.">
-  <figcaption>Tuscan mosaicists, circle of Coppo di Marcovaldo (attributed), Joseph tells his dreams to his parents, from the stories of Joseph, c. 1270–1300. Florence, Baptistery of San Giovanni, dome. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Tuscan mosaicists, circle of Coppo di Marcovaldo (attributed), Joseph tells his dreams to his parents, from the stories of Joseph, c. 1270–1300. Florence, Baptistery of San Giovanni, dome. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_di_giuseppe,_1250-1330_ca.,_02_giuseppe_racconta_i_sogni,_ambito_di_coppo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The second scene of the stories of Joseph shows the boy telling his dreams to his father. According to Genesis, when Joseph told the dream of the sun, the moon and the stars, his father rebuked him, saying: "Shall I and thy mother and thy brethren indeed come to bow down ourselves to thee to the earth?" (37:10). His brothers envied him, but his father kept the matter in mind.
@@ -815,7 +815,7 @@ The scene sets up the drama of the following episodes. The father's favour and t
 
 <figure>
   <img src="/Images/Coppo/coppo-38.jpg" data-zoom-src="/Images/Coppo/coppo-38-zoom.jpg" alt="A mosaic scene on a gold ground. At the left, between columns, the boy Joseph in a long red robe striated with gold stretches out his hands as he speaks. Before him a large group of young men in short tunics, cloaks and leggings stands crowded together, some looking at him, some turning away. Behind them rise trees with stylised leaves and two tall rocks. At the right, sheep and a goat graze among rocks, and a striped curtain hangs at the edge.">
-  <figcaption>Tuscan mosaicists, circle of Coppo di Marcovaldo (attributed), Joseph tells his dreams to his brothers, from the stories of Joseph, c. 1270–1300. Florence, Baptistery of San Giovanni, dome. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Tuscan mosaicists, circle of Coppo di Marcovaldo (attributed), Joseph tells his dreams to his brothers, from the stories of Joseph, c. 1270–1300. Florence, Baptistery of San Giovanni, dome. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_di_giuseppe,_1250-1330_ca.,_03_giuseppe_racconta_i_sogni_ai_fratelli,_ambito_di_coppo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The third scene of the stories of Joseph shows the boy telling his dreams to his brothers. Genesis says that when he told them the dream of the sheaves, they hated him even more and said: "Shalt thou indeed reign over us?" (37:8). The scene closes the first group of three in the northern segment of the dome.
@@ -838,7 +838,7 @@ The three first scenes of Joseph, with their clear compositions and their emphas
 
 <figure>
   <img src="/Images/Coppo/coppo-39.jpg" data-zoom-src="/Images/Coppo/coppo-39-zoom.jpg" alt="A mosaic scene on a gold ground. At the left the angel Gabriel strides forward, with large green and red wings, a halo and curly hair, in a pale blue tunic and a pink mantle whose end flutters behind him; he raises his right hand towards the Virgin. At the right the Virgin stands before a throne under an arch with a tiled roof, in a dark mantle over a red robe striated with gold, her hand on her breast; her halo is set with pearls. Above, a small disc from which rays descend towards her. At the left edge, a fluted column.">
-  <figcaption>Tuscan mosaicists, Coppo di Marcovaldo (attributed), the Annunciation, from the stories of the Virgin and Christ, c. 1275–1300. Florence, Baptistery of San Giovanni, dome. Photo: Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Tuscan mosaicists, Coppo di Marcovaldo (attributed), the Annunciation, from the stories of the Virgin and Christ, c. 1275–1300. Florence, Baptistery of San Giovanni, dome. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_di_maria_e_ges%C3%B9,_1250-1330_ca.,_01_annunciazione,_attr._a_coppo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Annunciation is the first scene of the stories of the Virgin and Christ in the dome of the Baptistery, in the northern segment, followed by the Visitation and the Nativity. It shows the angel Gabriel announcing to the Virgin that she will conceive the Son of God, as told in the Gospel of Luke (1:26–38).
