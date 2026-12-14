@@ -227,7 +227,10 @@ The reference to the Master of the Santa Caterina Gualino has not been contested
 
 ### Madonna and Child (National Museums of Scotland)
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-07.jpg" alt="Polychrome wooden statue of the Virgin enthroned, seen slightly from the left against a dark background: she wears a tall openwork crown with fleur-de-lis finials and a veil banded with blue, and holds the Child seated on her left knee; much of the paint is lost, leaving islands of blue on the mantle and crimson on the tunics over gesso and bare wood.">
+  <figcaption>Madonna and Child, 1315-45, carved poplar wood with gesso and bearing traces of pigment and gilding, 133 x 38 cm, National Museums of Scotland, Edinburgh. Image © National Museums Scotland.</figcaption>
+</figure>
 
 Of all the sculptures gathered under this conventional name, the Edinburgh Madonna is the one we know best and, paradoxically, the one that has done most to unsettle the category to which it belongs. Acquired in 1950 from the collection of the recently deceased Sir Michael Sadler, it is the only Madonna and Child by the artist outside Italy, and one of very few anywhere in public ownership. It is displayed in the Art of Living gallery at the National Museum of Scotland, and it has been the subject of a sustained interdisciplinary campaign whose results bear directly on how the object should now be described.
 
