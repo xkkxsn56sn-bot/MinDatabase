@@ -146,6 +146,11 @@ The script is Insular majuscule, the formal book hand of the Insular world. It i
 
 The pages are ruled with a stylus for twenty lines, and the ruling is guided by prickings at both sides of the page. Roger Powell, who rebound the book, observed that the ruled lines are of uneven length and often run into the margins, whereas in the Lindisfarne Gospels they end exactly at the edge of the text.
 
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p043.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p043-zoom.jpg" alt="A sepia photograph of a manuscript page of text: twenty lines of large, rounded majuscule script in dark ink, filling the page from edge to edge. A few larger initials stand out within the lines, one of them a large round letter near the middle of the page and another at the start of a line lower down. The vellum is mottled with stains, and the lines run unevenly towards the right edge.">
+  <figcaption>Lichfield Gospels, p. 43, Matthew 10:27–35, a page of the main text in Insular majuscule. Photograph published in 1887. Lichfield, Cathedral Library, MS 1. Image: Scrivener 1887, public domain.</figcaption>
+</figure>
+
 The text was studied in detail by Lemuel Hopkin-James in *The Celtic Gospels* (1934). He counted 1,920 places in Matthew where the Lichfield text departs from the Vulgate as edited by Wordsworth and White, and 1,354 departures in Mark from the Clementine Vulgate.
 
 Many of these readings are Old Latin. In the Lord's Prayer (Matthew 6:9–13) and in «Come unto me, all ye that labour» (Matthew 11:28–30), the Lichfield text is entirely Old Latin but for a single word in each passage. These are passages a scribe knew by heart, and his own usage is likely to have entered the copy.
@@ -155,6 +160,11 @@ No other manuscript agrees closely with Lichfield in the choice and number of it
 The scribe used abbreviations that W. M. Lindsay, in *Early Welsh Script* (1912), found in no other book he examined, for *nostri* and *qui*. The other abbreviations of the main text also occur in the Welsh marginalia of the same manuscript, in the Hereford Gospels and in other Welsh books.
 
 The text therefore links Lichfield with Wales and the Welsh border rather than with Northumbria or Ireland. A Pater noster added on p. 217, at the end of Mark, shows that the book was read and supplemented in later use.
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p217.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p217-zoom.jpg" alt="A sepia photograph of a stained manuscript page. At the top, three lines of majuscule script, the third shorter. Below, a block of twelve lines of large majuscule script opens with a framed initial filled with interlace; the last line ends in long flourishes. Under it, a short line of small writing marked with crosses. In the lower part of the page, five lines of small, cursive later writing; a narrow column of small writing runs down the right margin.">
+  <figcaption>Lichfield Gospels, p. 217, the Pater noster added at the end of Mark, with later entries at the foot of the page. Photograph published in 1887. Lichfield, Cathedral Library, MS 1. Image: Scrivener 1887, public domain.</figcaption>
+</figure>
 
 ## The Marginalia and the Welsh Sojourn
 
@@ -224,7 +234,12 @@ The book was rebound more than once in the following centuries, and the margins 
 
 Bishops of Lichfield still take their oath of obedience upon the book at their installation. The manuscript has been shown to the public in the cathedral since the late twentieth century.
 
-The book was photographed in 1912, 1929 and 1962, and these campaigns record the condition of the pages before later damage. In 2010 a team from the University of Kentucky, led by Brent Seales, photographed every page under multispectral light; the images were released by the Chapter of Lichfield Cathedral under a Creative Commons licence for non-commercial use.
+The earliest published photographs of the book are three plates in Frederick Henry Ambrose Scrivener's edition of 1887. It was photographed again in 1912, 1929 and 1962, and these campaigns record the condition of the pages before later damage. In 2010 a team from the University of Kentucky, led by Brent Seales, photographed every page under multispectral light; the images were released by the Chapter of Lichfield Cathedral under a Creative Commons licence for non-commercial use.
+
+<figure>
+  <img src="/Images/Lichfield-Gospels/lichfield-gospels-p005-alt.jpg" data-zoom-src="/Images/Lichfield-Gospels/lichfield-gospels-p005-alt-zoom.jpg" alt="A sepia photograph of a decorated manuscript page. In the upper half, a large monogram: a tall letter X whose left stroke sweeps down the left side of the page, and beside it the letters P and I, all filled with dense spiral and interlace ornament. Below, three lines of large display capitals in horizontal bands, the third smaller. A narrow border of interlace runs down the right side and along the foot of the text panel. The vellum is blotched with dark stains.">
+  <figcaption>Lichfield Gospels, p. 5, the Chi-Rho page, as photographed for Scrivener's edition of 1887. Lichfield, Cathedral Library, MS 1. Image: Scrivener 1887, public domain.</figcaption>
+</figure>
 
 Later work by Bill Endres, with Reflectance Transformation Imaging, made visible the dry-point writing scratched into the vellum without ink, including personal names in Old English. The imaging has turned the book into one of the best documented manuscripts of its period.
 
@@ -617,4 +632,4 @@ On this site, the Lichfield Gospels can be read with the [Book of Durrow](/Conte
 
 **Binding:** Roger Powell, 1961–1962.
 
-**Bibliography:** J. G. Evans and J. Rhŷs, *The Text of the Book of Llan Dâv*, Oxford, 1893; W. M. Lindsay, *Early Welsh Script*, Oxford, 1912; H. Savage, «The Story of the St Chad Gospels», *Transactions of the Birmingham Archaeological Society* 41, 1915, pp. 5–21; L. Hopkin-James, *The Celtic Gospels: their story and their text*, Oxford, 1934; E. A. Lowe, *Codices Latini Antiquiores*, II, 1935, no. 159; R. Powell, «The Lichfield St Chad's Gospels: Repair and Rebinding, 1961–1962», *The Library* 20, 1965, pp. 259–265; C. Nordenfalk, *Celtic and Anglo-Saxon Painting*, New York, 1977; J. J. G. Alexander, *Insular Manuscripts, 6th to the 9th Century*, London, 1978, no. 21; W. Stein, *The Lichfield Gospels*, PhD dissertation, University of California, Berkeley, 1980; D. Brown, *The Lichfield Gospels*, London, 1982; D. Jenkins and M. E. Owen, «The Welsh Marginalia in the Lichfield Gospels», *Cambridge Medieval Celtic Studies* 5, 1983, and 7, 1984; R. D. Stevick, «The 4 × 3 Crosses in the Lindisfarne and Lichfield Gospels», *Gesta* 25.2, 1986, pp. 171–184; G. Henderson, *From Durrow to Kells*, London, 1987; P. James, «The Lichfield Gospels: the question of provenance», *Parergon* n.s. 13.2, 1996, pp. 51–61; M. P. Brown, *The Lindisfarne Gospels: Society, Spirituality and the Scribe*, London, 2003; W. Rodwell, J. Hawkes, E. Howe and R. Cramp, «The Lichfield Angel: a spectacular Anglo-Saxon painted sculpture», *Antiquaries Journal* 88, 2008, pp. 48–108.
+**Bibliography:** F. H. A. Scrivener, *Codex S. Ceaddae Latinus*, Cambridge, 1887; J. G. Evans and J. Rhŷs, *The Text of the Book of Llan Dâv*, Oxford, 1893; W. M. Lindsay, *Early Welsh Script*, Oxford, 1912; H. Savage, «The Story of the St Chad Gospels», *Transactions of the Birmingham Archaeological Society* 41, 1915, pp. 5–21; L. Hopkin-James, *The Celtic Gospels: their story and their text*, Oxford, 1934; E. A. Lowe, *Codices Latini Antiquiores*, II, 1935, no. 159; R. Powell, «The Lichfield St Chad's Gospels: Repair and Rebinding, 1961–1962», *The Library* 20, 1965, pp. 259–265; C. Nordenfalk, *Celtic and Anglo-Saxon Painting*, New York, 1977; J. J. G. Alexander, *Insular Manuscripts, 6th to the 9th Century*, London, 1978, no. 21; W. Stein, *The Lichfield Gospels*, PhD dissertation, University of California, Berkeley, 1980; D. Brown, *The Lichfield Gospels*, London, 1982; D. Jenkins and M. E. Owen, «The Welsh Marginalia in the Lichfield Gospels», *Cambridge Medieval Celtic Studies* 5, 1983, and 7, 1984; R. D. Stevick, «The 4 × 3 Crosses in the Lindisfarne and Lichfield Gospels», *Gesta* 25.2, 1986, pp. 171–184; G. Henderson, *From Durrow to Kells*, London, 1987; P. James, «The Lichfield Gospels: the question of provenance», *Parergon* n.s. 13.2, 1996, pp. 51–61; M. P. Brown, *The Lindisfarne Gospels: Society, Spirituality and the Scribe*, London, 2003; W. Rodwell, J. Hawkes, E. Howe and R. Cramp, «The Lichfield Angel: a spectacular Anglo-Saxon painted sculpture», *Antiquaries Journal* 88, 2008, pp. 48–108.
