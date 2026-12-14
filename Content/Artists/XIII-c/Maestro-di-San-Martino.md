@@ -65,7 +65,7 @@ meta:
       - "Monk before Saint Francis: attributed to the Maestro di San Martino by Longhi; attributed by the museum curator to a Master of Montelabate"
       - "Madonna from San Biagio in Cisanello: attributed to the Maestro by some scholars, including Cuppini; Carli later expressed reservations on stylistic grounds"
       - "Miniatures in the Exultet 3 scroll, Pisa: a possible attribution, proposed by Carli in 1958"
-      - "Date of the Madonna di San Martino: placed by various scholars between the 1250s and the 1290s"
+      - "Date of the Madonna di San Martino: placed by various scholars between the 1250s and the 1290s; in the last decade of the century in the Enciclopedia dell'Arte Medievale"
       - "Priority between the Madonna di San Martino and Cimabue's Maestà for San Francesco in Pisa: still debated"
 
   - title: "STYLE AND FORMATION"
