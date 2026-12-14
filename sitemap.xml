@@ -1,0 +1,54 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%}
+  Sitemap del sito. Sostituisce quella di jekyll-sitemap 1.4.0: il plugin
+  non genera la sua se nella radice esiste gia' un sitemap.xml
+  (file_exists? in lib/jekyll/jekyll-sitemap.rb). Stesse tre parti del
+  modello del plugin, nello stesso ordine: documenti delle collezioni,
+  pagine HTML, file statici .htm/.html/.xhtml/.pdf.
+
+  Unica differenza voluta: le schede di Content/ ricevono <lastmod> dalla
+  data dell'ultimo commit, la stessa della riga «Last updated»
+  (_data/last_updated.json, scritto da scripts/build_last_updated.py prima
+  della build, chiave = page.path). Una scheda senza data resta senza
+  <lastmod>. Un last_modified_at nel front matter, se c'e', prevale.
+{%- endcomment -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign collections = site.collections | where_exp: 'collection', 'collection.output != false' -%}
+{%- for collection in collections -%}
+{%- assign docs = collection.docs | where_exp: 'doc', 'doc.sitemap != false' -%}
+{%- for doc in docs %}
+<url>
+<loc>{{ doc.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
+{%- if doc.last_modified_at or doc.date %}
+<lastmod>{{ doc.last_modified_at | default: doc.date | date_to_xmlschema }}</lastmod>
+{%- endif %}
+</url>
+{%- endfor -%}
+{%- endfor -%}
+{%- assign pages = site.html_pages | where_exp: 'doc', 'doc.sitemap != false' | where_exp: 'doc', 'doc.url != "/404.html"' -%}
+{%- for node in pages -%}
+{%- assign entry_date = site.data.last_updated[node.path] %}
+<url>
+<loc>{{ node.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
+{%- if node.last_modified_at %}
+<lastmod>{{ node.last_modified_at | date_to_xmlschema }}</lastmod>
+{%- elsif entry_date %}
+<lastmod>{{ entry_date }}</lastmod>
+{%- endif %}
+</url>
+{%- endfor -%}
+{%- assign static_exts = ".htm .html .xhtml .pdf" | split: " " -%}
+{%- assign static_files = site.static_files | where_exp: 'file', 'file.sitemap != false' | where_exp: 'file', 'file.name != "404.html"' -%}
+{%- for file in static_files -%}
+{%- if static_exts contains file.extname %}
+<url>
+<loc>{{ file.path | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
+<lastmod>{{ file.modified_time | date_to_xmlschema }}</lastmod>
+</url>
+{%- endif -%}
+{%- endfor %}
+</urlset>
