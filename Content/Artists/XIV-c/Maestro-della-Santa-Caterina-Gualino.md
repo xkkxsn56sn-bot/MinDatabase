@@ -59,7 +59,7 @@ meta:
       - "A second Enthroned Madonna and Child, c. 1340, formerly De Carlo collection, Museo Nazionale d'Abruzzo (MuNDA), L'Aquila"
       - "Enthroned Madonna with Christ, first half of the 14th century, Basilica Cattedrale di Santa Maria Assunta, Teramo"
       - "Madonna and Child, 1320-30, Collezione Cerruti, Rivoli, Turin"
-      - "Madonna and Child, 1315-45, National Museums of Scotland, Edinburgh (attributed)"
+      - "Madonna and Child, 1315-45, National Museums Scotland, Edinburgh (attributed)"
       - "Saint Agnes, c. 1315, Isabella Stewart Gardner Museum, Boston (attributed)"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
@@ -225,11 +225,11 @@ The iconographic crux lies at the centre of the composition, where the Virgin's 
 
 The reference to the Master of the Santa Caterina Gualino has not been contested. The sculpture is described as a hieratic wooden figure attributed to the master and dated 1320–30, kept among the earliest works of the collection in the *camera della Torre* of the Villa Cerruti, alongside Starnina's *Madonna dell'Umiltà* and Sassetta's *Sant'Agostino* — a room whose acquisitions may have been advised by [Federico Zeri](/scholars.html#zeri-federico). Other accounts of the collection likewise refer the sculpture to the master, described as active in Umbria and Abruzzo in the opening decades of the Trecento, and note the piquancy of its presence in a Turinese collection, given that the master's conventional name derives from another great Turinese collector, Riccardo Gualino.
 
-### Madonna and Child (National Museums of Scotland)
+### Madonna and Child (National Museums Scotland)
 
 <figure data-no-download>
   <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-07.jpg" alt="Polychrome wooden statue of the Virgin enthroned, seen slightly from the left against a dark background: she wears a tall openwork crown with fleur-de-lis finials and a veil banded with blue, and holds the Child seated on her left knee; much of the paint is lost, leaving islands of blue on the mantle and crimson on the tunics over gesso and bare wood.">
-  <figcaption>Madonna and Child, 1315-45, carved poplar wood with gesso and bearing traces of pigment and gilding, 133 x 38 cm, National Museums of Scotland, Edinburgh. Image © National Museums Scotland.</figcaption>
+  <figcaption>Madonna and Child, 1315-45, carved poplar wood with gesso and bearing traces of pigment and gilding, 133 x 38 cm, National Museums Scotland, Edinburgh. Image © National Museums Scotland.</figcaption>
 </figure>
 
 Of all the sculptures gathered under this conventional name, the Edinburgh Madonna is the one we know best and, paradoxically, the one that has done most to unsettle the category to which it belongs. Acquired in 1950 from the collection of the recently deceased Sir Michael Sadler, it is the only Madonna and Child by the artist outside Italy, and one of very few anywhere in public ownership. It is displayed in the Art of Living gallery at the National Museum of Scotland, and it has been the subject of a sustained interdisciplinary campaign whose results bear directly on how the object should now be described.
