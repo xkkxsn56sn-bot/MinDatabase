@@ -176,18 +176,13 @@ No colophon, dated subscription or external document fixes the book in time. Eve
 
 The mainstream view is Lowe's. In *Codices Latini Antiquiores* he dated the script to the beginning of the seventh century and judged that the book was written in an Irish centre, not at Bobbio, despite four features that might have suggested otherwise: Roman cursive influence in the script, the form of the omission signs, the type of parchment, and the likeness to the two Bobbio manuscripts in the Ambrosiana. Colker's catalogue and the later literature follow his date in rounded forms: around 600, the first half of the seventh century.
 
-<figure data-no-download>
-  <img src="/Images/Codex-Usserianus-Primus/codex-usserianus-primus-context-orosius-f001v.jpg" alt="A damaged parchment page with a decorated frame: bands of red and yellow saltire crosses at top and bottom, twisted cables at the sides, and four roundels with six-petalled rosettes in the corners. In the centre a large circle of concentric rings encloses a rosette of large petals, partly lost. Patches of repair parchment cover parts of the page.">
-  <figcaption>Orosius, *Historiae adversus paganos*, from Bobbio, fol. 1v, first half of the seventh century. Milan, Biblioteca Ambrosiana, D 23 sup. Photo: Veneranda Biblioteca Ambrosiana, via Biblissima.</figcaption>
-</figure>
-
 Against this stands the view of David Dumville, in *A Palaeographer's Review: The Insular System of Scripts in the Early Middle Ages* (1999), that there is little in the manuscript to prevent a fifth-century date and a Continental origin. The parchment, the omission signs, the sparing abbreviation, the *scriptio continua* and the half-uncial base are all at home in the late-antique Mediterranean.
 
 The difficulty is one of method. A book that reproduces late-antique habits may be late-antique, or it may be an early copy made where late-antique models had been received and new conventions not yet formed. The two hypotheses predict much the same evidence. What can be said is that Lowe weighed the counter-evidence explicitly, that the Old Irish glosses attest early Irish use, and that published opinion has not moved decisively to Dumville's view.
 
 The Bobbio question deserves a separate word, because it is often repeated in Italian accounts. Bobbio was founded by Columbanus around 612–614 and became one of the great libraries of the West. The likeness between the script of the codex and that of the Bobbio Basil and Orosius is real; Lowe recorded it. But no medieval note, inventory or ex-libris connects the book with Bobbio, and the likeness has a simpler explanation, which Lowe anticipated: the Irish scribes who founded Bobbio carried their habits with them.
 
-The Bobbio Orosius also has a decorated page, a frame with roundels and a great central rosette, which Nordenfalk discussed in the same essay of 1947 among the earliest examples of Insular decoration. Its forms are different from those of folio 149v, but the two books belong to the same world of early Irish book-making, at home and abroad.
+The Bobbio Orosius also has a decorated page, a frame with roundels and a great central rosette, which Nordenfalk discussed in the same essay of 1947 among the earliest examples of Insular decoration. Its forms are different from those of folio 149v, but the two books belong to the same world of early Irish book-making, at home and abroad. The page is not reproduced here; no free reproduction is available.
 
 The text, finally, points away from Bobbio, as the next section shows. On present evidence the most defensible formulation is an Irish origin in the early seventh century, with a fifth-century Continental origin as a reasoned minority view.
 

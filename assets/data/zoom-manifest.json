@@ -1970,6 +1970,13 @@
       "sha256": "5c5fab991b0151645d95f4af60d2c6af08447d2198197669d5e8db2a7eb8242f"
     },
     {
+      "path": "Images/Bernardo-Daddi/bernardo-daddi-25-zoom.jpg",
+      "width": 1759,
+      "height": 3000,
+      "bytes": 1288537,
+      "sha256": "899df2c089fccf0e65b040cace60e8d01456b3a55889e24e17b6a25da1f8608d"
+    },
+    {
       "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-07-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -7311,13 +7318,6 @@
       "sha256": "5a8f3b369fcb0ef6bad08153e62d5450e06bf18ea24d1c75691b92702ceadc1a"
     },
     {
-      "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-06-zoom.jpg",
-      "width": 868,
-      "height": 1100,
-      "bytes": 264559,
-      "sha256": "61e23bc6457451c29251101a0c396110e571b436c6e03188cb705251af8c3382"
-    },
-    {
       "path": "Images/Lippo-di-Dalmasio-degli-Scannabecchi/lippo-di-dalmasio-degli-scannabecchi-25-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -10109,6 +10109,13 @@
       "height": 2000,
       "bytes": 743011,
       "sha256": "e54851f25274e447992b1d027f5dca288f0c33b41276376b3d236ab1d2830036"
+    },
+    {
+      "path": "Images/Maestro-della-Madonna-di-Perugia/maestro-della-madonna-di-perugia-12-zoom.jpg",
+      "width": 1915,
+      "height": 3000,
+      "bytes": 1221293,
+      "sha256": "f7158b908728c3ec314799a5e4761b767ca5404c818e717b9cd4f96294472aa3"
     },
     {
       "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-02-zoom.jpg",
@@ -16857,6 +16864,13 @@
       "height": 3000,
       "bytes": 1147981,
       "sha256": "e853e2c0f07c3773da7bba7fda4bae7ba6a523ab306c79361bf369a6fa3f08f1"
+    },
+    {
+      "path": "Images/Vitale-da-Bologna/vitale-da-bologna-56-zoom.jpg",
+      "width": 1672,
+      "height": 3000,
+      "bytes": 1377495,
+      "sha256": "a31f3b534381613cf36832ae186d3f7046d1bf986c431c02434bcecb6be4f75f"
     },
     {
       "path": "Images/Wiligelmo/wiligelmo-08-zoom.jpg",

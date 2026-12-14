@@ -178,7 +178,7 @@ The bibliography recorded by the national catalogue includes Boskovits (1973), S
 
 ### The Maestà of Valdiponte
 
-<figure>
+<figure data-no-download>
   <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-01.jpg" data-zoom-src="/Images/Marino-di-Elemosina/marino-di-elemosina-01-zoom.jpg" alt="A tall gabled panel on a gold ground, cut at the bottom. At the centre the Virgin, seated and turned slightly to the right, wears a dark green mantle with dense gold striations over a violet dress; she holds the Child, in a pink tunic, on her left knee, and he reaches up to touch the edge of her veil. Behind her, two angels in red and violet hold up a red cloth patterned with small gold flowers. Below them, at each side, an angel in pale blue with hands crossed on the breast. At the lower left Saint Paul, bald and bearded, in a pink mantle, holds a large sword; at the lower right a monk saint in a dark habit holds a red book, his figure much damaged.">
   <figcaption>Marino (Marino d'Elemosina), Madonna and Child enthroned with Saint Paul, a monk saint and four angels, signed, c. 1313 (Boskovits) or c. 1295. Tempera and gold on panel, 233.5 × 151 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 14, from San Paolo di Valdiponte. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission.</figcaption>
 </figure>
@@ -201,9 +201,9 @@ The panel combines the solemn type of the Maestà with an intimate exchange betw
 
 ### The Maestà of Valdiponte: the Virgin and Child
 
-<figure>
+<figure data-no-download>
   <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-02.jpg" alt="Detail of a panel. The Virgin in a dark green mantle with gold striations and gold borders, her long pale face inclined, holds the Child in a pink tunic on her left knee; he reaches up to touch her veil and rests his other hand on her breast; she holds his bare foot in her hand. Behind, a red cloth with small gold flowers and parts of two angels.">
-  <figcaption>Marino, the Virgin and Child, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+  <figcaption>Marino, the Virgin and Child, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission.</figcaption>
 </figure>
 
 The detail shows the central group. The Virgin's mantle, dark green and almost black, is covered with fine striations of gold that radiate along its folds, a technique derived from Byzantine chrysography; the national catalogue records that the green is a lake glazed over silver leaf.
@@ -218,9 +218,9 @@ The contrast between the dark mantle and the pink tunic, both enriched with gold
 
 ### The Maestà of Valdiponte: the Angels and the Cloth of Honour
 
-<figure>
+<figure data-no-download>
   <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-03.jpg" data-zoom-src="/Images/Marino-di-Elemosina/marino-di-elemosina-03-zoom.jpg" alt="Detail of the upper part of a gabled panel on a gold ground. At the centre the head of the Virgin with a dark green and gold mantle and a large halo; the Child in pink reaches up to her veil. At the left and right two angels with red hair and haloes, in red and violet robes, hold up a red cloth patterned with small gold and blue flowers that hangs behind the Virgin. Fragments of green wings appear behind them.">
-  <figcaption>Marino, the upper angels holding the cloth of honour, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+  <figcaption>Marino, the upper angels holding the cloth of honour, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission.</figcaption>
 </figure>
 
 The detail shows the upper part of the panel, beneath the gable. At each side an angel holds up one end of the cloth of honour, raising it with one hand above his head and supporting it with the other, so that it falls behind the Virgin.
@@ -235,9 +235,9 @@ The Virgin's head, at the centre, rises above the angels, framed by her great ha
 
 ### The Maestà of Valdiponte: Saint Paul and the Signature
 
-<figure>
+<figure data-no-download>
   <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-04.jpg" alt="Detail of a panel. Saint Paul at half length on a gold ground, bald with a fringe of red hair, a red beard and a halo, wearing a red tunic and a pink mantle; he holds a large sword upright against his shoulder with one hand and a book under his arm. Above him the hem of a pale blue angel's robe.">
-  <figcaption>Marino, Saint Paul with the signed sword, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+  <figcaption>Marino, Saint Paul with the signed sword, detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission.</figcaption>
 </figure>
 
 Saint Paul, the titular saint of the abbey, stands at the lower left at the Virgin's right hand. He is shown with his traditional features: a bald forehead with a fringe of hair, a long beard and a lean, intense face.
@@ -252,9 +252,9 @@ Placing the signature on the sword of the patron saint associated the painter's 
 
 ### The Maestà of Valdiponte: the Monk Saint
 
-<figure>
+<figure data-no-download>
   <img src="/Images/Marino-di-Elemosina/marino-di-elemosina-05.jpg" alt="Detail of a panel. A monk saint with a tonsure and a halo, an old lined face and a dark habit, holds a red book; the lower part of his figure is largely lost, with patches of bare preparation and dark paint. At the left the dark green mantle of the Virgin.">
-  <figcaption>Marino, the monk saint (Peter Celestine for Boskovits), detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission; detail.</figcaption>
+  <figcaption>Marino, the monk saint (Peter Celestine for Boskovits), detail of the Maestà of Valdiponte. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: Björn Goldecker, <a href="https://www.kunstbeziehung.de/work.php?wCode=5de8a4c0b9fea">kunstbeziehung.de</a>, by permission.</figcaption>
 </figure>
 
 The monk saint stands at the lower right, at the Virgin's left hand. He is old, with a tonsured head, a lined face and deep-set eyes, and he looks out at the viewer with a stern expression.
