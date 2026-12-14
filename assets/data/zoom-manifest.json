@@ -14745,13 +14745,6 @@
       "sha256": "372905ec3b2d75431c2f1c2bf9f8611e44d4dfb294c49d8065b9697fe64667c7"
     },
     {
-      "path": "Images/Saint-Savin/saint-savin-31-zoom.jpg",
-      "width": 1200,
-      "height": 764,
-      "bytes": 282477,
-      "sha256": "9af222593ad3d1613b92f0679fa8d7d06112b3efeccbdc6a864e384b6a1d6360"
-    },
-    {
       "path": "Images/Saint-Savin/saint-savin-32-zoom.jpg",
       "width": 1932,
       "height": 2576,
@@ -16059,13 +16052,6 @@
       "height": 2576,
       "bytes": 378744,
       "sha256": "10e2dd143be0badbbf8662f37b6ec1cdc4a646086b962454d7bb36cb2870d2fe"
-    },
-    {
-      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-04-zoom.jpg",
-      "width": 1024,
-      "height": 768,
-      "bytes": 248969,
-      "sha256": "6c030d981d8ac607a0bee578535ccf0913285f68b9764fafd35975dd80cd5ad0"
     },
     {
       "path": "Images/Spoleto-Cathedral/spoleto-cathedral-05-zoom.jpg",

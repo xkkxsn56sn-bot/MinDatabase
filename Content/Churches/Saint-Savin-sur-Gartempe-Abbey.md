@@ -358,7 +358,7 @@ The Giving of the Law, at the eastern end of the vault and near the choir, close
 ### The Vestibule: Christ of the Parousia and the Apocalypse
 
 <figure>
-  <img src="/Images/Saint-Savin/saint-savin-31.jpg" data-zoom-src="/Images/Saint-Savin/saint-savin-31-zoom.jpg" alt="A wall painting. At the left a haloed man sits on a chest, raising one hand to his face. Above him, within an arc of heaven, a building with towers shelters a small golden chest. In the centre a haloed woman, with wings at her back, sits on a globe holding a haloed child, whom an angel lifts upward. At the right a great red dragon with several heads and a long coiling tail rears towards her, spewing a white stream.">
+  <img src="/Images/Saint-Savin/saint-savin-31.jpg" alt="A wall painting. At the left a haloed man sits on a chest, raising one hand to his face. Above him, within an arc of heaven, a building with towers shelters a small golden chest. In the centre a haloed woman, with wings at her back, sits on a globe holding a haloed child, whom an angel lifts upward. At the right a great red dragon with several heads and a long coiling tail rears towards her, spewing a white stream.">
   <figcaption>The Woman clothed with the Sun and the Dragon, with the Ark of the Covenant in the Temple and John the Evangelist (Apocalypse 11–12), c. 1100. Wall painting. Saint-Savin-sur-Gartempe, vestibule of the tower-porch. Image: <a href="https://commons.wikimedia.org/wiki/File:Woman_and_the_Dragon,_Saint-Savin-sur-Gartempe.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
