@@ -266,7 +266,10 @@ The technical study published in 2023 by National Museums Scotland and the Isabe
 
 ### Saint Agnes
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-08.jpg" alt="Polychrome wooden statue of a standing female saint, seen from the front against a grey background, on a carved wall bracket gilded and painted red and blue: she wears a gilded crown over a white veil, with long hair framing a pale face, and a long ivory mantle flecked with dark motifs and lined in blue; in both hands she holds before her chest a red disc with the gilded Lamb.">
+  <figcaption>Attributed to Master of Saint Catherine Gualino (active 14th century), <em>Saint Agnes</em>, about 1315. Polychromed and gilded poplar, 131.4 x 27.3 x 18.7 cm (51 3/4 x 10 3/4 x 7 3/8 in.) <a href="https://www.gardnermuseum.org/">Isabella Stewart Gardner Museum</a>, Boston (S30s37). Reproduced with permission.</figcaption>
+</figure>
 
 This is the best-preserved surface in the group and, for that reason alone, the most instructive. Where the Aquila Madonna has been reduced to bare wood and the Edinburgh figure to islands of pigment, the Boston *Saint Agnes* still carries a substantially legible polychrome scheme, and it is here that one can begin to grasp what these objects were meant to look like.
 
