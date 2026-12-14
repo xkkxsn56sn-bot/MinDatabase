@@ -30,7 +30,8 @@
 #                           modified). Sta PRIMA della build perche' la homepage
 #                           legge /assets/data/push_notices.json dal sito: se
 #                           venisse dopo, servirebbe un secondo deploy
-#    6 build Jekyll         _config.yml,_config.production.yml in _site
+#    6 build Jekyll         _config.yml,_config.production.yml in _site, dopo
+#                           build_last_updated.py (_data/last_updated.json)
 #    7 push su GitHub
 #    8 deploy               wrangler deploy --config wrangler.site.toml (uno solo)
 #    9 verifica live        le pagine toccate dal push devono coincidere byte
@@ -70,7 +71,7 @@ while [ "$#" -gt 0 ]; do
     -m|--message)
       [ "$#" -ge 2 ] || { echo "-m vuole un messaggio" >&2; exit 2; }
       MSG="$2"; shift ;;
-    -h|--help) sed -n '2,56p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+    -h|--help) sed -n '2,59p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
     *) echo "Opzione sconosciuta: $1" >&2; exit 2 ;;
   esac
   shift
@@ -406,6 +407,11 @@ fi
 
 # --- 6 build Jekyll ------------------------------------------------------------------
 step "6 build Jekyll"
+# Date «Last updated» delle schede: ultimo commit di ogni .md (il commit del
+# passo 4 e' gia' fatto). File in .gitignore, letto dai layout.
+python3 scripts/build_last_updated.py > "$TMPD/last_updated.log" 2>&1 \
+  || { sed 's/^/     /' "$TMPD/last_updated.log"; fail "build_last_updated.py"; }
+sed 's/^/     /' "$TMPD/last_updated.log"
 JEKYLL_ENV=production bundle exec jekyll build --config _config.yml,_config.production.yml --destination ./_site > "$TMPD/build.log" 2>&1 \
   || { tail -30 "$TMPD/build.log" | sed 's/^/     | /'; fail "jekyll build"; }
 grep -E "done in|Destination" "$TMPD/build.log" | sed 's/^ */     /'

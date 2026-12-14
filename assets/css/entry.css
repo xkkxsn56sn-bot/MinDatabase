@@ -903,6 +903,23 @@ html[data-theme="dark"] .entry__rights-note {
   color: var(--text-muted-dark);
 }
 
+/* Data dell'ultimo commit della scheda (_includes/last-updated.html), sopra la
+   navigazione finale: piccola, colore secondario, stesso carattere del testo */
+.entry__updated {
+  max-width: 46rem;
+  margin: 1rem auto 0;
+  padding: 0 2rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+html[data-theme="dark"] .entry__updated {
+  color: var(--text-muted-dark);
+}
+
 .entry__nav-footer {
   display: flex;
   justify-content: center;

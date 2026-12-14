@@ -1,0 +1,12 @@
+{%- comment -%}
+  Data dell'ultimo commit che ha toccato il file .md della scheda, scritta da
+  scripts/build_last_updated.py in _data/last_updated.json (non committato).
+  Una sola definizione, usata da entry.html e papers-entry.html. Se la scheda
+  non e' nel file (non ancora committata, git assente, build senza lo script)
+  la riga non compare.
+  Forma: "Last updated: 14 December 2026" (giorno senza zero, mese per esteso).
+{%- endcomment -%}
+{%- assign last_updated = site.data.last_updated[page.path] -%}
+{%- if last_updated %}
+      <p class="entry__updated">Last updated: <time datetime="{{ last_updated }}">{{ last_updated | date: "%-d %B %Y" }}</time></p>
+      {% endif -%}

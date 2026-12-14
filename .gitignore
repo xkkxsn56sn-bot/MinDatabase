@@ -5,6 +5,8 @@ __pycache__/
 .vscode/
 .DS_Store
 _site/
+# Date «Last updated» delle schede: prodotto della build (scripts/build_last_updated.py)
+_data/last_updated.json
 .jekyll-cache/
 .jekyll-metadata
 .sass-cache/
