@@ -500,12 +500,12 @@ After the sale of the Hann collection at Christie's in New York in 1980 it was w
 ### The Madonnas of the Acton Collection and of La Quiete
 
 <figure>
-  <img src="/Images/Maestro-Bigallo/maestro-bigallo-22.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-22-zoom.jpg" alt="Black-and-white photograph of a tall panel with a large halo at the top. The Virgin, in a dark mantle sown with small white dots, sits frontally on a throne with large round cushions and a base with tiers of leaf ornament, her feet on a footstool. On her lap the Child, in a light robe, blesses and holds a scroll. At the upper corners two winged angels stretch out their hands towards her.">
+  <img src="/Images/Maestro-Bigallo/maestro-bigallo-22.jpg" alt="Black-and-white photograph of a tall panel with a large halo at the top. The Virgin, in a dark mantle sown with small white dots, sits frontally on a throne with large round cushions and a base with tiers of leaf ornament, her feet on a footstool. On her lap the Child, in a light robe, blesses and holds a scroll. At the upper corners two winged angels stretch out their hands towards her.">
   <figcaption>Maestro del Bigallo, Madonna and Child enthroned with two angels, c. 1245–1255, tempera on panel, 118 × 58.5 cm. Florence, Villa La Pietra (New York University), Acton collection. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_madonna_in_trono_col_bambino_e_due_angeli,_collezione_acton,_villa_la_pietra,_firenze.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Maestro-Bigallo/maestro-bigallo-23.jpg" data-zoom-src="/Images/Maestro-Bigallo/maestro-bigallo-23-zoom.jpg" alt="Black-and-white photograph of the upper part of a panel: the head of the Virgin with large eyes and a long nose, in a veil with a cross on the forehead, within a large halo with radiating ridges; a star on her shoulder. Below, the Child with a dark face and curly hair, in a light robe, within a small halo, held by the Virgin's long-fingered hand.">
+  <img src="/Images/Maestro-Bigallo/maestro-bigallo-23.jpg" alt="Black-and-white photograph of the upper part of a panel: the head of the Virgin with large eyes and a long nose, in a veil with a cross on the forehead, within a large halo with radiating ridges; a star on her shoulder. Below, the Child with a dark face and curly hair, in a light robe, within a small halo, held by the Virgin's long-fingered hand.">
   <figcaption>Maestro del Bigallo (group), Madonna and Child enthroned with two saints, detail. Florence, Conservatorio delle Montalve, La Quiete. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_col_Bambino_in_trono_e_due_santi_(Maestro_del_Bigallo,_convento_delle_Montalve),_dettaglio_01.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 

@@ -760,7 +760,7 @@ This photograph shows the manuscript as an object. Most images of the cross poem
 ### The Year and the Signs of the Zodiac
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-23.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-23-zoom.jpg" alt="Miniature: in a central medallion on a green ground, the bust of a bearded crowned man flanked by two stylised stars; around it twelve red-outlined arcs, each holding a sign of the zodiac and, in most, the bust of a man.">
+  <img src="/Images/Rhabanus/rhabanus-23.jpg" alt="Miniature: in a central medallion on a green ground, the bust of a bearded crowned man flanked by two stylised stars; around it twelve red-outlined arcs, each holding a sign of the zodiac and, in most, the bust of a man.">
   <figcaption>Montecassino scriptorium, The Year (Annus) with the signs of the zodiac, De rerum naturis X, 12, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 270. Photo: <a href="https://commons.wikimedia.org/wiki/File:Representation_of_the_twelve_months_of_the_year,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -783,7 +783,7 @@ The miniature shows how the encyclopedia was made visual. The text speaks of tim
 ### The Heavens with Sun, Moon and Zodiac
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-24.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-24-zoom.jpg" alt="Miniature: a wheel divided into an inner circle with the busts of the Sun, with rays, and the Moon, with a crescent on her head, and an outer ring of twelve compartments with the signs of the zodiac, among them the fishes, the ram, the bull, the twins, the crab and the archer.">
+  <img src="/Images/Rhabanus/rhabanus-24.jpg" alt="Miniature: a wheel divided into an inner circle with the busts of the Sun, with rays, and the Moon, with a crescent on her head, and an outer ring of twelve compartments with the signs of the zodiac, among them the fishes, the ram, the bull, the twins, the crab and the archer.">
   <figcaption>Montecassino scriptorium, The heavens with the Sun, the Moon and the zodiac, De rerum naturis IX, 3, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 235. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sky_sun_moon_and_signs_of_zodiac,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -806,7 +806,7 @@ The wheel of the heavens is one of the most famous images of the book. It joins 
 ### The Sun on His Chariot
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-25.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-25-zoom.jpg" alt="Miniature in a round medallion on a blue ground: a red figure with a green halo and rays raises his right hand and holds a globe and a torch, above the heads of horses in green, red and blue; the letters SOL are written at the right.">
+  <img src="/Images/Rhabanus/rhabanus-25.jpg" alt="Miniature in a round medallion on a blue ground: a red figure with a green halo and rays raises his right hand and holds a globe and a torch, above the heads of horses in green, red and blue; the letters SOL are written at the right.">
   <figcaption>Montecassino scriptorium, The Sun on his chariot, De rerum naturis IX, 9, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 239. Photo: <a href="https://commons.wikimedia.org/wiki/File:Allegorical_representation_of_the_Sun_Miniature,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -829,7 +829,7 @@ The miniature is one of the strongest images in the book. Its colours are intens
 ### The Sibyls
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-26.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-26-zoom.jpg" alt="Miniature: two groups of women in tunics and turbans seated on a long decorated bench; in each group the two front figures write in large open books with pens.">
+  <img src="/Images/Rhabanus/rhabanus-26.jpg" alt="Miniature: two groups of women in tunics and turbans seated on a long decorated bench; in each group the two front figures write in large open books with pens.">
   <figcaption>Montecassino scriptorium, The Sibyls, De rerum naturis XV, 3, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 379. Photo: <a href="https://commons.wikimedia.org/wiki/File:Teaching_scene,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -852,7 +852,7 @@ The Sibyls belong to the part of the encyclopedia that deals with pagan religion
 ### The Kinds of Monks
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-27.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-27-zoom.jpg" alt="Miniature: on the left a hooded monk with a staff sits on a folding stool and points; in the centre a standing hooded monk answers with a gesture; on the right a monk with a staff stands in front of a rocky cave; all wear brown cowls over blue garments; a red heading and lines of text above and below.">
+  <img src="/Images/Rhabanus/rhabanus-27.jpg" alt="Miniature: on the left a hooded monk with a staff sits on a folding stool and points; in the centre a standing hooded monk answers with a gesture; on the right a monk with a staff stands in front of a rocky cave; all wear brown cowls over blue garments; a red heading and lines of text above and below.">
   <figcaption>Montecassino scriptorium, The kinds of monks, De rerum naturis IV, 6, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 70. Photo: <a href="https://commons.wikimedia.org/wiki/File:Investiture_of_a_Benedictine_Monk,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -875,7 +875,7 @@ The later copy in the Vatican, Pal. lat. 291, repeats the same composition. This
 ### The Musicians
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-28.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-28-zoom.jpg" alt="Miniature: on the left a bearded man dances while striking two green cymbals; in the centre a seated young man plays a triangular stringed instrument; on the right a seated man plays a lute-like instrument; between the first two stands a small stringed instrument in a frame; text in Beneventan script to the right.">
+  <img src="/Images/Rhabanus/rhabanus-28.jpg" alt="Miniature: on the left a bearded man dances while striking two green cymbals; in the centre a seated young man plays a triangular stringed instrument; on the right a seated man plays a lute-like instrument; between the first two stands a small stringed instrument in a frame; text in Beneventan script to the right.">
   <figcaption>Montecassino scriptorium, Musicians, De rerum naturis XVIII, 4, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 446. Photo: <a href="https://commons.wikimedia.org/wiki/File:Musicians_from_the_%22De_rerum_naturis%22_manuscript,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -898,7 +898,7 @@ The scene belongs to the part of the encyclopedia that deals with the arts. Musi
 ### Two Men at a Meal
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-29.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-29-zoom.jpg" alt="Miniature: two bearded men in green and ochre robes, wearing red and white caps, sit on either side of a table covered with a green cloth and set with loaves, bowls and a knife; one raises a cup, the other points; above them a building with two arches, red walls and battlements.">
+  <img src="/Images/Rhabanus/rhabanus-29.jpg" alt="Miniature: two bearded men in green and ochre robes, wearing red and white caps, sit on either side of a table covered with a green cloth and set with loaves, bowls and a knife; one raises a cup, the other points; above them a building with two arches, red walls and battlements.">
   <figcaption>Montecassino scriptorium, Two men at a meal, De rerum naturis, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132. Photo: <a href="https://commons.wikimedia.org/wiki/File:Table_of_the_wealthy,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -921,7 +921,7 @@ Such buildings appear in many miniatures of the book. They mark the scene as tak
 ### The Vine Dresser
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-30.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-30-zoom.jpg" alt="Miniature: a young man in a yellow tunic with bare legs holds a vine with green bunches of grapes and yellow leaves and cuts it with a curved knife; at the right edge the foot of another figure; text in Beneventan script at the left.">
+  <img src="/Images/Rhabanus/rhabanus-30.jpg" alt="Miniature: a young man in a yellow tunic with bare legs holds a vine with green bunches of grapes and yellow leaves and cuts it with a curved knife; at the right edge the foot of another figure; text in Beneventan script at the left.">
   <figcaption>Montecassino scriptorium, A vine dresser, De rerum naturis, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132. Photo: <a href="https://commons.wikimedia.org/wiki/File:Harvesting_grapes,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -944,7 +944,7 @@ The picture shows the gap between text and image noted by Cavallo. The text give
 ### The Glass Blower
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-31.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-31-zoom.jpg" alt="Miniature: a man in a green tunic sits on a red stool and blows through a long pipe into the opening of a yellow brick furnace with orange flames coming out of its openings; a cup stands on the furnace roof; a bowl and a bundle of wood on the ground; text in Beneventan script at the right.">
+  <img src="/Images/Rhabanus/rhabanus-31.jpg" alt="Miniature: a man in a green tunic sits on a red stool and blows through a long pipe into the opening of a yellow brick furnace with orange flames coming out of its openings; a cup stands on the furnace roof; a bowl and a bundle of wood on the ground; text in Beneventan script at the right.">
   <figcaption>Montecassino scriptorium, A glass blower at his furnace, De rerum naturis XVII, 10, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 429. Photo: <a href="https://commons.wikimedia.org/wiki/File:Glass_blower,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -967,7 +967,7 @@ Pictures of crafts like this are among the best-known pages of the book. They gi
 ### The Blacksmith
 
 <figure>
-  <img src="/Images/Rhabanus/rhabanus-32.jpg" data-zoom-src="/Images/Rhabanus/rhabanus-32-zoom.jpg" alt="Miniature: a man in a short red tunic with bare legs raises a hammer with both hands over a red-hot piece of iron on an anvil set on a green block; part of another figure at the left edge.">
+  <img src="/Images/Rhabanus/rhabanus-32.jpg" alt="Miniature: a man in a short red tunic with bare legs raises a hammer with both hands over a red-hot piece of iron on an anvil set on a green block; part of another figure at the left edge.">
   <figcaption>Montecassino scriptorium, A blacksmith at his anvil, De rerum naturis XIV, 25, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 366. Photo: <a href="https://commons.wikimedia.org/wiki/File:Blacksmith_beating_iron,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 

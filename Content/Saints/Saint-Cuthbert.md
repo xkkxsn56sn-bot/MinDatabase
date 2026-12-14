@@ -306,7 +306,7 @@ The style belongs to English painting of the last decades of the twelfth century
 ## The Shrine at Durham
 
 <figure>
-  <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01.jpg" data-zoom-src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01-zoom.jpg" alt="A large dark grey stone slab set into a stone floor, with a fine crack running across it. Near the top the name CUTHBERTUS is inlaid in gilded letters of Insular form.">
+  <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01.jpg" alt="A large dark grey stone slab set into a stone floor, with a fine crack running across it. Near the top the name CUTHBERTUS is inlaid in gilded letters of Insular form.">
   <figcaption>The tomb of Saint Cuthbert in the feretory of Durham Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Durham_Cathedral_-_Shrine_of_St_Cuthbert_-_geograph.org.uk_-_7303866.jpg">Rob Farrow</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

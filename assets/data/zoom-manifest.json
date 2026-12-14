@@ -304,13 +304,6 @@
       "sha256": "1b733194ed3f5783232062da8e85fb2d457f1d57d5dd77b16f0cfcd049a4bb77"
     },
     {
-      "path": "Images/Alberto-Sozio/alberto-sozio-14-zoom.jpg",
-      "width": 516,
-      "height": 1306,
-      "bytes": 282159,
-      "sha256": "fe2aef104d240ab55aba95f8d704deb26be8a351baaa6aed170c2de08c1e0364"
-    },
-    {
       "path": "Images/Allegretto-Nuzi/allegretto-nuzi-04-zoom.jpg",
       "width": 1616,
       "height": 3000,
@@ -1697,13 +1690,6 @@
       "sha256": "21d17dfb216384a70200e1a09c52fcfb6e76734972187de7d9a5de8422167692"
     },
     {
-      "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-07-zoom.jpg",
-      "width": 659,
-      "height": 1230,
-      "bytes": 254080,
-      "sha256": "62269941d0938563085def2478b4453432209347e1506fe5f6c30557ac10f768"
-    },
-    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-09-zoom.jpg",
       "width": 1425,
       "height": 2576,
@@ -1751,13 +1737,6 @@
       "height": 2250,
       "bytes": 707265,
       "sha256": "cbe4b3f182a76259df7c615c4fee0280a1b894a420cd260039bb7d60bd8fa3fb"
-    },
-    {
-      "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-16-zoom.jpg",
-      "width": 994,
-      "height": 657,
-      "bytes": 245600,
-      "sha256": "756ec5fdfbbed94d6cbdbee11e3c67777e90369638e6bf92b0d840fc047e8bbe"
     },
     {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-17-zoom.jpg",
@@ -2467,13 +2446,6 @@
       "sha256": "9181e63f0ed14e70933dc238d4368e32e86adf6b88e18cd4019a8a9a7af424f1"
     },
     {
-      "path": "Images/Book-of-Dimma/book-of-dimma-context-shrine-reproduction-zoom.jpg",
-      "width": 1409,
-      "height": 1553,
-      "bytes": 831819,
-      "sha256": "60a5755ca7dc55de776a9dbc6312b63b351d9ef59377180854218a7f70a796d4"
-    },
-    {
       "path": "Images/Book-of-Dimma/book-of-dimma-p030-zoom.jpg",
       "width": 1500,
       "height": 1946,
@@ -2803,25 +2775,11 @@
       "sha256": "1cbe65486f3b0ec3d15157d8153393c3dd40e0954af528dc970ffb6c2842f862"
     },
     {
-      "path": "Images/Cappella-Bardi/cappella-bardi-01-zoom.jpg",
-      "width": 1594,
-      "height": 1549,
-      "bytes": 583637,
-      "sha256": "c2030652d5a4497cd8de0f1deb6ffeb1d4f5098499aa64aafc52a1dac6c95963"
-    },
-    {
       "path": "Images/Cappella-Bardi/cappella-bardi-05-zoom.jpg",
       "width": 3000,
       "height": 1918,
       "bytes": 2006378,
       "sha256": "72458c2fce1fd152b984a257ebde97a5cc290f931db7ed678af8b776800b34d4"
-    },
-    {
-      "path": "Images/Cappella-Bardi/cappella-bardi-07-zoom.jpg",
-      "width": 1332,
-      "height": 770,
-      "bytes": 195014,
-      "sha256": "fdadde783c7c546674d79490f00517cab78bff2420eea2bd7941622adcd52aa7"
     },
     {
       "path": "Images/Cappella-Bardi/cappella-bardi-08-zoom.jpg",
@@ -3102,13 +3060,6 @@
       "height": 447,
       "bytes": 317099,
       "sha256": "483743a48d040bd1bcab57b55ae3eee74c4a0602a643b8bce85285d9926876d6"
-    },
-    {
-      "path": "Images/Chiara-da-Montefalco/chiara-da-montefalco-09-zoom.jpg",
-      "width": 1037,
-      "height": 1468,
-      "bytes": 531303,
-      "sha256": "5fb2cd6170601d39be37c1aa023185dc2d3602782653edf7aaeb83def1380549"
     },
     {
       "path": "Images/Chiesa-Castelseprio/chiesa-castelseprio-01-zoom.jpg",
@@ -4812,13 +4763,6 @@
       "sha256": "3acda60319ed673145a6c18edb167f27dcc523a2ff7123122835e931b6440b7e"
     },
     {
-      "path": "Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01-zoom.jpg",
-      "width": 1408,
-      "height": 1000,
-      "bytes": 445354,
-      "sha256": "a7a6a1c1ab509ca781e843d6574805ba4d2f3735bfbf9d211c3a5865e885231d"
-    },
-    {
       "path": "Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-02-zoom.jpg",
       "width": 2048,
       "height": 1323,
@@ -5804,13 +5748,6 @@
       "height": 2298,
       "bytes": 456840,
       "sha256": "371716a19cbb012bbc8b94ed740fabac929f205b8e6d91988fecad2030078e19"
-    },
-    {
-      "path": "Images/Giovanni-di-Nicola-da-Pisa/giovanni-di-nicola-da-pisa-01-zoom.jpg",
-      "width": 1225,
-      "height": 457,
-      "bytes": 184060,
-      "sha256": "56ea1bab0a4d20460d20b3686caff6ebecb3d40333a6d8b69ee99d2579461155"
     },
     {
       "path": "Images/Giovanni-di-Nicola-da-Pisa/giovanni-di-nicola-da-pisa-02-zoom.jpg",
@@ -6912,13 +6849,6 @@
       "sha256": "7e13d35c8f1249e18b6bb613785ef16ca9bac9f2b9d88160139b5639839db322"
     },
     {
-      "path": "Images/Lippo-Memmi/lippo-memmi-01-zoom.jpg",
-      "width": 1434,
-      "height": 673,
-      "bytes": 468661,
-      "sha256": "f09a5fda053120222b13b4c2a46d698e4cb23831753d1d65ba501d8b9be9d16e"
-    },
-    {
       "path": "Images/Lippo-Memmi/lippo-memmi-03-zoom.jpg",
       "width": 3000,
       "height": 2605,
@@ -6961,13 +6891,6 @@
       "sha256": "5fe003c6c9f0b3b0ecc852a21ee58207dcf38553b9dd3a27aedc284ddc412c59"
     },
     {
-      "path": "Images/Lippo-Memmi/lippo-memmi-09-zoom.jpg",
-      "width": 725,
-      "height": 1500,
-      "bytes": 278884,
-      "sha256": "14575b86407ba26623e09e3a4d34960a2bdc5dcdfd7d7343f85f1dbd0cc96137"
-    },
-    {
       "path": "Images/Lippo-Memmi/lippo-memmi-10-zoom.jpg",
       "width": 750,
       "height": 1614,
@@ -6987,13 +6910,6 @@
       "height": 1717,
       "bytes": 1236300,
       "sha256": "07d8a60da56c826b9adf6e831613e7d159a6dbbe1f8e9cedc1e04134ece3c9a6"
-    },
-    {
-      "path": "Images/Lippo-Memmi/lippo-memmi-14-zoom.jpg",
-      "width": 1300,
-      "height": 1491,
-      "bytes": 449176,
-      "sha256": "9b46791bde1c60397dda2b06d1d45b882a6ae10ba1c1471087b1bece1e0a548c"
     },
     {
       "path": "Images/Lippo-Memmi/lippo-memmi-15-zoom.jpg",
@@ -7085,13 +7001,6 @@
       "height": 857,
       "bytes": 150302,
       "sha256": "32b43fd4fac7531fc1110f9f0971036d9d1d9dd6f61fb0a82394c1d9eabaf238"
-    },
-    {
-      "path": "Images/Lippo-Memmi/lippo-memmi-28-zoom.jpg",
-      "width": 805,
-      "height": 1203,
-      "bytes": 343028,
-      "sha256": "4005ca7c9405b359c81c17a124af56753072912086c73c52468b32c52e408457"
     },
     {
       "path": "Images/Lippo-Memmi/lippo-memmi-29-zoom.jpg",
@@ -7927,20 +7836,6 @@
       "sha256": "78520ad3e04cbacc0925d3ca5f2fcf98fd1bbb2dda9e4d190369167dc9108107"
     },
     {
-      "path": "Images/Maestro-Bigallo/maestro-bigallo-22-zoom.jpg",
-      "width": 696,
-      "height": 1440,
-      "bytes": 271527,
-      "sha256": "4e68665177cac0e773c2d65fb84ee9a0c493fcec97fd1955cd0fd6a064cd4e1c"
-    },
-    {
-      "path": "Images/Maestro-Bigallo/maestro-bigallo-23-zoom.jpg",
-      "width": 1059,
-      "height": 1325,
-      "bytes": 528380,
-      "sha256": "674bc8a33dbefde2a9651028d98a9b3112e8dc2333c7199b50c22ee5c28185d3"
-    },
-    {
       "path": "Images/Maestro-Cattura/maestro-cattura-10-zoom.jpg",
       "width": 3000,
       "height": 1383,
@@ -7953,13 +7848,6 @@
       "height": 3000,
       "bytes": 1665299,
       "sha256": "0e369892234a403e8c48a62da905a9663c5a826f13f2fb60f78770f0fa7b6bc2"
-    },
-    {
-      "path": "Images/Maestro-Cattura/maestro-cattura-19-zoom.jpg",
-      "width": 1164,
-      "height": 1552,
-      "bytes": 575327,
-      "sha256": "edafa1a92761fef54f51192539dc5b1ebc43fc6795a6dbfee18ebefe47abbd93"
     },
     {
       "path": "Images/Maestro-Cattura/maestro-cattura-20-zoom.jpg",
@@ -8030,13 +7918,6 @@
       "height": 2250,
       "bytes": 2003913,
       "sha256": "e773965c8474950a6fb231eae27ee68573b53b5a0e22c96c10e2e1545214972d"
-    },
-    {
-      "path": "Images/Maestro-Consolo/maestro-consolo-21-zoom.jpg",
-      "width": 1600,
-      "height": 738,
-      "bytes": 370325,
-      "sha256": "f03fba01a703b0532086e25f57f45c31dcfa3b7b61fa6c56b2dcfe0d1cf85eff"
     },
     {
       "path": "Images/Maestro-Cosma-Damiano/maestro-cosma-damiano-06-zoom.jpg",
@@ -8207,13 +8088,6 @@
       "sha256": "389da43780084598023971276ccf5437bd653436fa06e6138345ec7efc51f24b"
     },
     {
-      "path": "Images/Maestro-Croce-432/maestro-croce-432-18-zoom.jpg",
-      "width": 1177,
-      "height": 1442,
-      "bytes": 219380,
-      "sha256": "b44dbf69b0995e0ed5238c60001428d8f2313128826ffd4dfa128356c16e8aaf"
-    },
-    {
       "path": "Images/Maestro-Croce-432/maestro-croce-432-19-zoom.jpg",
       "width": 2001,
       "height": 2576,
@@ -8226,6 +8100,13 @@
       "height": 2576,
       "bytes": 820811,
       "sha256": "a1fbae46af83bfbdb60324a27aaa92cd7d477bc3736523bbd993223fb8a56fb3"
+    },
+    {
+      "path": "Images/Maestro-Croce-432/maestro-croce-432-21-zoom.jpg",
+      "width": 2504,
+      "height": 3000,
+      "bytes": 777387,
+      "sha256": "7ab2ca61f28641d2a093a3371c21fe0f2ae2e379cdc7aee65495deb87f180e51"
     },
     {
       "path": "Images/Maestro-Croce-434/maestro-croce-434-10-zoom.jpg",
@@ -10566,34 +10447,6 @@
       "sha256": "6c2e555db5f71e9f9efe63eb8782b6fd29afd0ddf724075dfb5ce192d2ee59f9"
     },
     {
-      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-19-zoom.jpg",
-      "width": 848,
-      "height": 1234,
-      "bytes": 424770,
-      "sha256": "0513ec731023f485a086424c1367c463e44f7459fecb5f295c4f244d47490e5d"
-    },
-    {
-      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-21-zoom.jpg",
-      "width": 1415,
-      "height": 734,
-      "bytes": 318238,
-      "sha256": "49738604571a61bc0e946d65a2036f072442ab9d7774f9dd8cf3e8a7471d559e"
-    },
-    {
-      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-24-zoom.jpg",
-      "width": 1600,
-      "height": 1200,
-      "bytes": 448845,
-      "sha256": "86cb4ea970d9c13ff12b98e26e95cb41480e2e2b1ea6ab4f76f4bfb1d864f93f"
-    },
-    {
-      "path": "Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-25-zoom.jpg",
-      "width": 1600,
-      "height": 1200,
-      "bytes": 440735,
-      "sha256": "0e70ed7867d978004a47f1e25caad9355795f38e6cf93645b0fd91de65e81c5b"
-    },
-    {
       "path": "Images/Maestro-di-San-Ponziano/maestro-di-san-ponziano-08-zoom.jpg",
       "width": 3000,
       "height": 1996,
@@ -11441,25 +11294,11 @@
       "sha256": "c2379bc506d8f54b65c04b32e2079c79bdd37b1e43aec0aa28da38a7881af17c"
     },
     {
-      "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-06-zoom.jpg",
-      "width": 1158,
-      "height": 583,
-      "bytes": 267777,
-      "sha256": "7dcc5c428bb8715e383beefc994e48d786db6d9c34289de9c62b68d137e52678"
-    },
-    {
       "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-07-zoom.jpg",
       "width": 1998,
       "height": 2576,
       "bytes": 757466,
       "sha256": "b0d44175f524c7e2a39769c3fde7e1e68694f711a2e32252d804c328e4819ef4"
-    },
-    {
-      "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-09-zoom.jpg",
-      "width": 1596,
-      "height": 535,
-      "bytes": 378375,
-      "sha256": "4227cd3ca7c26102426553cc319aea7ec19c006b4b2e7ec1486582fb1f9e1ab4"
     },
     {
       "path": "Images/Memmo-di-Filippuccio/memmo-di-filippuccio-10-zoom.jpg",
@@ -11712,20 +11551,6 @@
       "height": 1200,
       "bytes": 546700,
       "sha256": "949742008463c7b529ba15ebebe362092b6587a2b7110e8ebe56ea31c7c5c143"
-    },
-    {
-      "path": "Images/Modena-Cathedral/modena-cathedral-06-zoom.jpg",
-      "width": 1245,
-      "height": 1065,
-      "bytes": 308285,
-      "sha256": "91a402b8246ad7f5fd33711abda1a66dbe8bed3a24f25625ff4103734b22a807"
-    },
-    {
-      "path": "Images/Modena-Cathedral/modena-cathedral-07-zoom.jpg",
-      "width": 1204,
-      "height": 887,
-      "bytes": 238741,
-      "sha256": "294ecff0e0d63375e5bef5520a668ef59ee7793894b13f8d340fa3a9df7524cb"
     },
     {
       "path": "Images/Modena-Cathedral/modena-cathedral-11-zoom.jpg",
@@ -12078,13 +11903,6 @@
       "sha256": "96c8eb9039dd33f35f644719909f5adbb8e47eba14988337cc307759a927d146"
     },
     {
-      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-07-zoom.jpg",
-      "width": 1086,
-      "height": 1600,
-      "bytes": 316426,
-      "sha256": "897e213dea2f08677eaa6d3148b59949b42ee1c7675c95ea5e50903d76028cdd"
-    },
-    {
       "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-08-zoom.jpg",
       "width": 1464,
       "height": 2576,
@@ -12099,13 +11917,6 @@
       "sha256": "9942e8aa86aaa30d84ede9872c515af346c36d234396aaf380de00b8a5100278"
     },
     {
-      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-10-zoom.jpg",
-      "width": 1024,
-      "height": 938,
-      "bytes": 369876,
-      "sha256": "2cf99276613f0d363700ef61a4eee19e162e0dbc6ebadb89f945847a5c1651f2"
-    },
-    {
       "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-11-zoom.jpg",
       "width": 1161,
       "height": 2576,
@@ -12118,20 +11929,6 @@
       "height": 1840,
       "bytes": 905438,
       "sha256": "f464cb194f4c8c7e72f39d48c67d369a3420af15e8c1a086217052e9836aa6bb"
-    },
-    {
-      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-13-zoom.jpg",
-      "width": 1035,
-      "height": 1200,
-      "bytes": 304650,
-      "sha256": "123021eeb0b1fa6254fb7f7c7c22ef4d3869fb3f97c467319dfc8b45e917e301"
-    },
-    {
-      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-14-zoom-v2.jpg",
-      "width": 500,
-      "height": 1260,
-      "bytes": 251433,
-      "sha256": "72ef06a68f9d27cb1f2920e399a1a07e61b8c2ab41228c6e01f864a6f2ee8d90"
     },
     {
       "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-16-zoom.jpg",
@@ -12155,39 +11952,11 @@
       "sha256": "e913f546f5a71f7b759a6eac782edfc0ba4ed24ddb97a84d11c6b97695b0c4a0"
     },
     {
-      "path": "Images/Nicholaus/nicholaus-06-zoom.jpg",
-      "width": 1600,
-      "height": 1200,
-      "bytes": 452041,
-      "sha256": "e2006dab02446ebf05da783f61803e60c75c95a09e0412b4d6407633e5cf0a87"
-    },
-    {
       "path": "Images/Nicholaus/nicholaus-07-zoom.jpg",
       "width": 2576,
       "height": 1697,
       "bytes": 933974,
       "sha256": "502a5312edbc40f7ac73838c90d2813e984c82462d3ea4e24a8ea8486d1db097"
-    },
-    {
-      "path": "Images/Nicholaus/nicholaus-08-zoom.jpg",
-      "width": 1200,
-      "height": 1600,
-      "bytes": 509205,
-      "sha256": "8794623c02caaf9bb2bfa056aad175c2c7e9c1c0a08a1668e10d467fd10df23c"
-    },
-    {
-      "path": "Images/Nicholaus/nicholaus-09-zoom.jpg",
-      "width": 1200,
-      "height": 1600,
-      "bytes": 474032,
-      "sha256": "516dee5048b29698d825d9b4253a93f0ce9ee05c59833c5458e950638a8f430b"
-    },
-    {
-      "path": "Images/Nicholaus/nicholaus-10-zoom.jpg",
-      "width": 1600,
-      "height": 1200,
-      "bytes": 462480,
-      "sha256": "fba056ca8e3f06c8c57c4e13868f23399f09eab7cd3bd466b5c956709aa99434"
     },
     {
       "path": "Images/Nicholaus/nicholaus-11-zoom.jpg",
@@ -12827,13 +12596,6 @@
       "sha256": "eaa9fb5c214636c451afba529f7c3d69ab9c0d5ea012ea24d600981a6acbe70d"
     },
     {
-      "path": "Images/Orcagna/orcagna-25-zoom.jpg",
-      "width": 1253,
-      "height": 1500,
-      "bytes": 534197,
-      "sha256": "ea32959cc03566acf9a653a6a18a4bec9ff95b6011c5a078b5aff7de7127f824"
-    },
-    {
       "path": "Images/Orcagna/orcagna-26-zoom.jpg",
       "width": 3000,
       "height": 1779,
@@ -13219,20 +12981,6 @@
       "sha256": "68ed65474cc609f592d92d7b4f6372c5e1a354de5c8a6feada1000e5a5cdc49c"
     },
     {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-10-zoom.jpg",
-      "width": 1500,
-      "height": 559,
-      "bytes": 257327,
-      "sha256": "969403ebd2e50cc5b2e177a245878f74c1ae91f3eeb7bfa32ced4096ae06b2e0"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-12-zoom.jpg",
-      "width": 1319,
-      "height": 770,
-      "bytes": 313878,
-      "sha256": "eb98f854c83c2c5b43c917b70e87ba5c13cba61cb58dd803dc3552619f23a427"
-    },
-    {
       "path": "Images/Paolo-Veneziano/paolo-veneziano-13-zoom.jpg",
       "width": 1735,
       "height": 2576,
@@ -13252,41 +13000,6 @@
       "height": 1652,
       "bytes": 667803,
       "sha256": "d9f99fe27337d369b78180c141e21d35e5c8c9390b6a8cc7d6c8dc6a56e09159"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-16-zoom.jpg",
-      "width": 1175,
-      "height": 1500,
-      "bytes": 547874,
-      "sha256": "4fa25187bd075363f0552561e6abc75b4419caafa32a1cca685e8ba935dae98e"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-17-zoom.jpg",
-      "width": 1407,
-      "height": 948,
-      "bytes": 631400,
-      "sha256": "c1f9f4eb1c2a41cb69527eedbd1c7b949cdd5a03900f694c7cca4bde604249bc"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-18-zoom.jpg",
-      "width": 1500,
-      "height": 938,
-      "bytes": 761310,
-      "sha256": "9e2c9bd85f428590f9692c488dbc540eb45651bc2cc4e94fa860614248d8471f"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-19-zoom.jpg",
-      "width": 1500,
-      "height": 948,
-      "bytes": 699830,
-      "sha256": "d4651a73d414118f4cc2b244ed336033173acf44cd4abfb908dae3efb2c57ed9"
-    },
-    {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-20-zoom.jpg",
-      "width": 1500,
-      "height": 955,
-      "bytes": 677361,
-      "sha256": "6f743694a2ac9d351d3e216c0ac6646e767d9371a3cb840093f0d54bbb590c49"
     },
     {
       "path": "Images/Paolo-Veneziano/paolo-veneziano-21-zoom.jpg",
@@ -13779,13 +13492,6 @@
       "sha256": "103f4585cf8790c36fbf7aa5553affaad7f6fd28ae19a4f7b5c18f9f352cd0ad"
     },
     {
-      "path": "Images/Puccio-di-Simone/puccio-di-simone-07-zoom.jpg",
-      "width": 1600,
-      "height": 1119,
-      "bytes": 603141,
-      "sha256": "87a43f63c1e929ff2f39c1bd503b6f018b86e4876ea5556ffcb9482c101b7223"
-    },
-    {
       "path": "Images/Puccio-di-Simone/puccio-di-simone-08-zoom.jpg",
       "width": 2048,
       "height": 1117,
@@ -13828,13 +13534,6 @@
       "sha256": "8692e93ddf8459095db1faef6d588ce44cafe8bae7ab7bf31ccd3174758da78e"
     },
     {
-      "path": "Images/Puccio-di-Simone/puccio-di-simone-15-zoom.jpg",
-      "width": 1000,
-      "height": 535,
-      "bytes": 237810,
-      "sha256": "9969df2e16ccdba7675955bf078e8fa1ca8031591e8ad5e3fb077be6c2a00db5"
-    },
-    {
       "path": "Images/Puccio-di-Simone/puccio-di-simone-16-zoom.jpg",
       "width": 1294,
       "height": 2576,
@@ -13847,13 +13546,6 @@
       "height": 1843,
       "bytes": 884343,
       "sha256": "0f7422d2aa54a5fd616239ac6c715e9a07fb5f7bac3730ced3b58bbd0f045b67"
-    },
-    {
-      "path": "Images/Puccio-di-Simone/puccio-di-simone-18-zoom.jpg",
-      "width": 729,
-      "height": 1280,
-      "bytes": 256214,
-      "sha256": "3edf66f7d5dbf3f962b57933c30ac54f9227a52885f734b6592ce1cf252de806"
     },
     {
       "path": "Images/Puccio-di-Simone/puccio-di-simone-19-zoom.jpg",
@@ -13882,6 +13574,13 @@
       "height": 3000,
       "bytes": 1405018,
       "sha256": "d8951e17d91929304ac62ac5381d2a0568e42b6b5c5ced7dbd177cb3160db640"
+    },
+    {
+      "path": "Images/Puccio-di-Simone/puccio-di-simone-25-zoom.jpg",
+      "width": 3000,
+      "height": 2078,
+      "bytes": 1429029,
+      "sha256": "ce44762e66f4984b5432d52bc0950d079f71df9fac816f83a77a557b17edca35"
     },
     {
       "path": "Images/Rainaldetto/rainaldetto-04-zoom.jpg",
@@ -14248,76 +13947,6 @@
       "sha256": "0217ff3d23df41eec3e19a2db5a1865e630fc925d76a49d9bde79c2e2d37c62e"
     },
     {
-      "path": "Images/Rhabanus/rhabanus-23-zoom.jpg",
-      "width": 1260,
-      "height": 1005,
-      "bytes": 560281,
-      "sha256": "a2fe49de3cdb5897ea123354115092660eec43d1ae2ca6bee0721f417a89a9a9"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-24-zoom.jpg",
-      "width": 1260,
-      "height": 1043,
-      "bytes": 474479,
-      "sha256": "c7b98c34e785e0c8286e923c03c9d75acb266f0db65a3ffda808ef5ae9f94cc1"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-25-zoom.jpg",
-      "width": 1260,
-      "height": 1005,
-      "bytes": 452323,
-      "sha256": "5879424c8181d17053fb8620af124ab9e4af48aa2dd737541dde7f153d21745e"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-26-zoom.jpg",
-      "width": 1260,
-      "height": 1005,
-      "bytes": 442947,
-      "sha256": "bfacaa9b102c3a983fd19da3cf7141541c0b302df9e54c1af65bae2b235f7b86"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-27-zoom.jpg",
-      "width": 1260,
-      "height": 1048,
-      "bytes": 289546,
-      "sha256": "a9e94007712e6c264806404674deb12fa9609d4d44688e30b5db3247823b9a02"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-28-zoom.jpg",
-      "width": 1260,
-      "height": 1016,
-      "bytes": 395413,
-      "sha256": "0d98ef9b38d6902946927e781d81f2b3a2c22f98c2f9d7f56a9d03440f7d5949"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-29-zoom.jpg",
-      "width": 1260,
-      "height": 1081,
-      "bytes": 466227,
-      "sha256": "cbad70e06d229dee9033dec76978b2a648c448a46a3ccb52ac6f0bb28c38c953"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-30-zoom.jpg",
-      "width": 1260,
-      "height": 993,
-      "bytes": 357846,
-      "sha256": "0bd713ab5ec327a561b62dc2683417c3e3f58a8bcd5f3abd3a3db75c9debc703"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-31-zoom.jpg",
-      "width": 1260,
-      "height": 928,
-      "bytes": 430952,
-      "sha256": "4cc64abfe3b053229b9f991f9435ba3f9c32eaea056330bf4f3c76da8c19acf9"
-    },
-    {
-      "path": "Images/Rhabanus/rhabanus-32-zoom.jpg",
-      "width": 936,
-      "height": 1260,
-      "bytes": 363679,
-      "sha256": "b7418d14c5d0a0b57f1409bac5a08873f79c9c1cf5c81d7441a9657776453997"
-    },
-    {
       "path": "Images/Rinaldo-da-Siena/rinaldo-da-siena-14-zoom.jpg",
       "width": 2070,
       "height": 3000,
@@ -14486,13 +14115,6 @@
       "sha256": "53d67f7dcbe9c4f29f15967dac5c2a50353ff598844e43fb0019d6679edecafb"
     },
     {
-      "path": "Images/Saint-Ambrose/saint-ambrose-18-zoom.jpg",
-      "width": 1595,
-      "height": 764,
-      "bytes": 365768,
-      "sha256": "9a13012acc83e6f03b0f092e66ef57dab0ada896791f874ec59fcc6e6e3c55a2"
-    },
-    {
       "path": "Images/Saint-Ambrose/saint-ambrose-19-zoom.jpg",
       "width": 1223,
       "height": 2576,
@@ -14505,6 +14127,13 @@
       "height": 681,
       "bytes": 364461,
       "sha256": "f8ae6a2c965dff74954f1759d0684c8520e0d4778731136eafa447caf6fe90a6"
+    },
+    {
+      "path": "Images/Saint-Ambrose/saint-ambrose-21-zoom.jpg",
+      "width": 3000,
+      "height": 1980,
+      "bytes": 1032026,
+      "sha256": "fa46cdb2ebdeebce9d5716aabec6796e38393c316f7bc4382762a1ea38da00ce"
     },
     {
       "path": "Images/Saint-Cuthbert/saint-cuthbert-02-zoom.jpg",
@@ -14715,13 +14344,6 @@
       "height": 2576,
       "bytes": 1233547,
       "sha256": "911c2dcbe4b3507cdcc0b16c1ba34a759e3bde1a0a1c5894f0bc3c0d60c60009"
-    },
-    {
-      "path": "Images/Saint-Leonard/saint-leonard-01-zoom.jpg",
-      "width": 1600,
-      "height": 1076,
-      "bytes": 365464,
-      "sha256": "f560444bd50279a550763980d2b4e95433eae72510836c85af673dbae5799706"
     },
     {
       "path": "Images/Saint-Leonard/saint-leonard-02-zoom.jpg",
@@ -15130,13 +14752,6 @@
       "sha256": "72c70a50622b3ef0db90e4df6da7d30781f4ef21891f48e44266b60a8d101432"
     },
     {
-      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-01-zoom.jpg",
-      "width": 1000,
-      "height": 1283,
-      "bytes": 195382,
-      "sha256": "1884223dfc68374d68c79cf68959d971d7297231e9d750a2edee4474640df4a7"
-    },
-    {
       "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-cover-front-zoom.jpg",
       "width": 1000,
       "height": 1500,
@@ -15198,13 +14813,6 @@
       "height": 2174,
       "bytes": 686565,
       "sha256": "3f9da076322ca06cc44e4d979eba6fc40db4a336bf775f041c66a67689f5e257"
-    },
-    {
-      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f014r-zoom.jpg",
-      "width": 1000,
-      "height": 1287,
-      "bytes": 220370,
-      "sha256": "fd552622068d330a33daa2f6a99ddf0617aab8e3fb1292348fb35fc856d94ef4"
     },
     {
       "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f038r-zoom.jpg",
@@ -15436,13 +15044,6 @@
       "height": 2114,
       "bytes": 2364873,
       "sha256": "126475d1ace5baca7fd1fcc336031da9904cc69c9c6acc70ed7a1a06071aa519"
-    },
-    {
-      "path": "Images/Simone-Martini/simone-martini-07-zoom.jpg",
-      "width": 1500,
-      "height": 1096,
-      "bytes": 792316,
-      "sha256": "c095f5135c242aee489eddef1b0641df4fef08d12cf1696f0e5d4782c61f3be1"
     },
     {
       "path": "Images/Simone-Martini/simone-martini-08-zoom.jpg",
@@ -15753,6 +15354,13 @@
       "sha256": "7b3aaa2660140864c55af53c2b7e1d1463765e8148b12b989a319540ecefc273"
     },
     {
+      "path": "Images/Simone-Martini/simone-martini-91-zoom.jpg",
+      "width": 3000,
+      "height": 1849,
+      "bytes": 1712176,
+      "sha256": "a8aed1cf545fde4c1b110bf9b51088ad2388596da888f3841bf7e740ae2b11c2"
+    },
+    {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-11-zoom.jpg",
       "width": 1518,
       "height": 2516,
@@ -15837,25 +15445,11 @@
       "sha256": "a4a378170d6de0e26bb859d15c62fd7f0cb3b9a141a7f207ecdcd6071a1dd91f"
     },
     {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-46-zoom.jpg",
-      "width": 1280,
-      "height": 822,
-      "bytes": 206607,
-      "sha256": "46ec6fec704c22373eaf57b6b931959f787ad711ceb55334b4b6f210685744a1"
-    },
-    {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-47-zoom.jpg",
       "width": 2103,
       "height": 2576,
       "bytes": 309743,
       "sha256": "3f2e108d8be65b2a3091bae9d26446cc9ef2bd137be5d6bdcfd3fb5502eded9c"
-    },
-    {
-      "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-48-zoom.jpg",
-      "width": 1041,
-      "height": 1600,
-      "bytes": 266814,
-      "sha256": "91ec756db47362c1743718247ac6639e41b53d2a5d59837d9d46e2d05a248c49"
     },
     {
       "path": "Images/Simone-dei-Crocifissi/simone-dei-crocifissi-56-zoom.jpg",
@@ -16234,13 +15828,6 @@
       "height": 3000,
       "bytes": 1161537,
       "sha256": "650174aae5693954870a9a3fd787136b3cdf381f7bb61b4eb11e8687537b7729"
-    },
-    {
-      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-16-zoom.jpg",
-      "width": 1600,
-      "height": 1200,
-      "bytes": 1288804,
-      "sha256": "bd426027af6a50715a063fb10a7ba7e882dddc7c289cb5f6645e8cb5c2d25f5c"
     },
     {
       "path": "Images/The-Bandini-Crucifix/the-bandini-crucifix-01-zoom.jpg",
@@ -17116,20 +16703,6 @@
       "height": 2368,
       "bytes": 703841,
       "sha256": "e75f904393c88f9a2be65bbffa2c3ad4c20a73e479e83bf1cff1e0ac039f99df"
-    },
-    {
-      "path": "Images/Wiligelmo/wiligelmo-30-zoom.jpg",
-      "width": 1090,
-      "height": 1523,
-      "bytes": 321882,
-      "sha256": "53f95dc8d807dd60e77541f6cd19f9839697fe535679b8f12f3be74d03784e43"
-    },
-    {
-      "path": "Images/Wiligelmo/wiligelmo-31-zoom.jpg",
-      "width": 1088,
-      "height": 1272,
-      "bytes": 277907,
-      "sha256": "347b254b103c6db180358372d90152a733a50eed885e473e4480074fca14be30"
     },
     {
       "path": "Images/Wiligelmo/wiligelmo-33-zoom.jpg",

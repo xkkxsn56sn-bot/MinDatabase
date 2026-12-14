@@ -449,7 +449,7 @@ Like the image of Francis and Clare, this photograph is an old print. It shows t
 ### An Angel in the Left Transept
 
 <figure>
-  <img src="/Images/Maestro-Cattura/maestro-cattura-19.jpg" data-zoom-src="/Images/Maestro-Cattura/maestro-cattura-19-zoom.jpg" alt="Close view of a fresco: the bust of an angel with reddish hair bound by a blue band, large eyes and a small mouth, against a blue ground; a gold halo surrounds the head; the angel wears a white robe and a collar of brown and gold checks dotted with white, and raises one hand to the chest; brown wings appear behind; much of the plaster at the right is worn away.">
+  <img src="/Images/Maestro-Cattura/maestro-cattura-19.jpg" alt="Close view of a fresco: the bust of an angel with reddish hair bound by a blue band, large eyes and a small mouth, against a blue ground; a gold halo surrounds the head; the angel wears a white robe and a collar of brown and gold checks dotted with white, and raises one hand to the chest; brown wings appear behind; much of the plaster at the right is worn away.">
   <figcaption>Cimabue and workshop, Bust of an angel, about 1280, fresco. Assisi, Upper Church of San Francesco, left transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_busti_angelici_03.jpg">Ismoon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

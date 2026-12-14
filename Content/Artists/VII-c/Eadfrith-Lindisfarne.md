@@ -296,7 +296,7 @@ Among these stones are the grave markers of the early community, small slabs car
 The castle on Beblowe Crag was built in the 1550s as a fort to defend the harbour, partly with stone taken from the priory after the Dissolution. In 1901 it was bought by Edward Hudson, founder of the magazine Country Life, and converted into a house by the architect Edwin Lutyens; it has belonged to the National Trust since 1944. Its silhouette has become the emblem of Holy Island, though it has nothing to do with the early monastery.
 
 <figure>
-  <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01.jpg" data-zoom-src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01-zoom.jpg" alt="A large dark grey stone slab set into a stone floor, with a fine crack running across it. Near the top the name CUTHBERTUS is inlaid in gilded letters of Insular form.">
+  <img src="/Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-01.jpg" alt="A large dark grey stone slab set into a stone floor, with a fine crack running across it. Near the top the name CUTHBERTUS is inlaid in gilded letters of Insular form.">
   <figcaption>The tomb of Saint Cuthbert in the feretory of Durham Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Durham_Cathedral_-_Shrine_of_St_Cuthbert_-_geograph.org.uk_-_7303866.jpg">Rob Farrow</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

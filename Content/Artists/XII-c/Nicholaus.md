@@ -213,7 +213,7 @@ The overall view of the front, reproduced in the introduction, shows the porch i
 ### Ferrara: Saint George and the Lintel
 
 <figure>
-  <img src="/Images/Nicholaus/nicholaus-06.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-06-zoom.jpg" alt="A round-arched portal seen from below, framed by several mouldings in white and pink marble carved with cables and lattice. In the lunette a mounted knight in mail with a raised sword spears a dragon under his horse's hooves, within a border of foliage. Below, a lintel is divided into eight small arched panels with scenes: the Annunciation, the Visitation, the Nativity, the Annunciation to the Shepherds, the Adoration of the Magi, the Presentation, the Flight into Egypt and the Baptism.">
+  <img src="/Images/Nicholaus/nicholaus-06.jpg" alt="A round-arched portal seen from below, framed by several mouldings in white and pink marble carved with cables and lattice. In the lunette a mounted knight in mail with a raised sword spears a dragon under his horse's hooves, within a border of foliage. Below, a lintel is divided into eight small arched panels with scenes: the Annunciation, the Visitation, the Nativity, the Annunciation to the Shepherds, the Adoration of the Magi, the Presentation, the Flight into Egypt and the Baptism.">
   <figcaption>Nicholaus, the lunette with Saint George and the dragon and the lintel with scenes of the Infancy of Christ, c. 1135. Ferrara Cathedral, main portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_nicholaus,_lunetta_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -259,7 +259,7 @@ The photograph, taken at close range, also shows the state of the stone: cracks,
 ### Ferrara: the Prophets of the Jambs
 
 <figure>
-  <img src="/Images/Nicholaus/nicholaus-08.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-08-zoom.jpg" alt="The left jamb of a portal: several marble shafts carved with lattice, zigzag and spiral patterns, between which two pier edges carry small standing figures of prophets holding long inscribed scrolls, set among panels with animals and flowers. At the top right, part of a carved lintel with two embracing women under an arch.">
+  <img src="/Images/Nicholaus/nicholaus-08.jpg" alt="The left jamb of a portal: several marble shafts carved with lattice, zigzag and spiral patterns, between which two pier edges carry small standing figures of prophets holding long inscribed scrolls, set among panels with animals and flowers. At the top right, part of a carved lintel with two embracing women under an arch.">
   <figcaption>Nicholaus, the left jamb of the main portal with prophets holding scrolls, c. 1135. Ferrara Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_nicholaus,_stipiti_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -268,7 +268,7 @@ The jambs of the Ferrara portal are formed by a series of mouldings, shafts and 
 On the left jamb, a bearded prophet with a scroll stands on a pier edge, set among panels carved with animals, flowers and small figures. His body follows the shape of the edge, so that he seems to emerge from the architecture rather than stand in front of it.
 
 <figure>
-  <img src="/Images/Nicholaus/nicholaus-09.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-09-zoom.jpg" alt="The right jamb of a portal: marble shafts carved with spirals and zigzags, the edges of the piers carrying small figures of a winged angel and of bearded prophets with scrolls, set among panels with beasts. At the left a small crouching figure at the corner of a capital; at the right a column of the porch and an inscription on a plaque.">
+  <img src="/Images/Nicholaus/nicholaus-09.jpg" alt="The right jamb of a portal: marble shafts carved with spirals and zigzags, the edges of the piers carrying small figures of a winged angel and of bearded prophets with scrolls, set among panels with beasts. At the left a small crouching figure at the corner of a capital; at the right a column of the porch and an inscription on a plaque.">
   <figcaption>Nicholaus, the right jamb of the main portal with the angel of the Annunciation and prophets, c. 1135. Ferrara Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_nicholaus,_stipiti_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -287,7 +287,7 @@ The richness of the jambs, with their alternation of colours and patterns, gives
 ### Ferrara: Lions and Telamons
 
 <figure>
-  <img src="/Images/Nicholaus/nicholaus-10.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-10-zoom.jpg" alt="A crouching lion of pink veined marble at the foot of a portal column, holding a ram's head between its paws. On its back a squatting bearded man in a short tunic, his hand at his cheek, supports the base of a column on his shoulders. At the left, carved jambs with small figured panels.">
+  <img src="/Images/Nicholaus/nicholaus-10.jpg" alt="A crouching lion of pink veined marble at the foot of a portal column, holding a ram's head between its paws. On its back a squatting bearded man in a short tunic, his hand at his cheek, supports the base of a column on his shoulders. At the left, carved jambs with small figured panels.">
   <figcaption>Lion and telamon at the foot of the porch of Ferrara Cathedral, right side: a modern replica of the group of the workshop of Nicholaus (c. 1135). Photo: <a href="https://commons.wikimedia.org/wiki/File:Ferrara,_duomo,_modern_replica,_leone_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

@@ -574,7 +574,7 @@ The reproduction makes the design of the front legible in detail.
 ### The Shrine
 
 <figure>
-  <img src="/Images/Book-of-Dimma/book-of-dimma-context-shrine-reproduction.jpg" data-zoom-src="/Images/Book-of-Dimma/book-of-dimma-context-shrine-reproduction-zoom.jpg" alt="The silver-coloured front of a rectangular metal book shrine. A broad cross divides it into four panels: two of openwork interlace and two of openwork patterns of small crosses and squares. At the centre a small crucified Christ with two standing figures below the arms; blue stone settings on the arms of the cross. A border carries an inscription in capital letters, with round bosses at the four corners.">
+  <img src="/Images/Book-of-Dimma/book-of-dimma-context-shrine-reproduction.jpg" alt="The silver-coloured front of a rectangular metal book shrine. A broad cross divides it into four panels: two of openwork interlace and two of openwork patterns of small crosses and squares. At the centre a small crucified Christ with two standing figures below the arms; blue stone settings on the arms of the cross. A border carries an inscription in capital letters, with round bosses at the four corners.">
   <figcaption>Reproduction of the shrine of the Book of Dimma. New York, Metropolitan Museum of Art. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Book_of_Dimma%22_Shrine_MET_tem08233s1.jpg">Metropolitan Museum of Art</a>, CC0, via Wikimedia Commons.</figcaption>
 </figure>
 

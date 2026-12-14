@@ -772,7 +772,7 @@ The monastery still houses a Benedictine community. It remains a place of pilgri
 ### The Monastery of San Benedetto
 
 <figure>
-  <img src="/Images/Maestro-Consolo/maestro-consolo-21.jpg" data-zoom-src="/Images/Maestro-Consolo/maestro-consolo-21-zoom.jpg" alt="A long stone monastery built against a steep cliff. At the left, a church front with a rose window and a small bell gable rises above arcades. A long wing with many small windows and flower boxes extends to the right, resting on large arches. Behind it the grey cliff rises sharply, and wooded slopes fall to the valley at the right under a blue sky. A stone parapet runs across the foreground.">
+  <img src="/Images/Maestro-Consolo/maestro-consolo-21.jpg" alt="A long stone monastery built against a steep cliff. At the left, a church front with a rose window and a small bell gable rises above arcades. A long wing with many small windows and flower boxes extends to the right, resting on large arches. Behind it the grey cliff rises sharply, and wooded slopes fall to the valley at the right under a blue sky. A stone parapet runs across the foreground.">
   <figcaption>The monastery of San Benedetto (Sacro Speco), Subiaco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monastero_del_Sacro_Speco_(Subiaco)_(3).jpg">Cruz.croce</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

@@ -221,7 +221,7 @@ The image is the most frequently reproduced picture of Hildegard and one of the 
 ### The Cosmos as an Egg (Scivias I.3, Rupertsberg codex, fol. 14r)
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f014r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f014r-zoom.jpg" alt="Full-page miniature of an egg-shaped cosmos on a starry blue ground within a decorated frame. The outer zone is a ring of golden flames with a red star at the top; inside it lies a dark red band with white clusters, then a blue field with golden stars and a crescent moon, and at the centre a small globe of earth surrounded by wavy bands. Small heads blowing wind appear at the sides and bottom.">
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f014r.jpg" alt="Full-page miniature of an egg-shaped cosmos on a starry blue ground within a decorated frame. The outer zone is a ring of golden flames with a red star at the top; inside it lies a dark red band with white clusters, then a blue field with golden stars and a crescent moon, and at the centre a small globe of earth surrounded by wavy bands. Small heads blowing wind appear at the sides and bottom.">
   <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, The Cosmos as an Egg, Scivias I.3, fol. 14r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
@@ -273,7 +273,7 @@ The division of a single vision into several fields is a feature of the Rupertsb
 ### Ecclesia and the Orders of the Church (Scivias II.5, Rupertsberg codex)
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-01.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-01-zoom.jpg" alt="Miniature within a purple and gold frame. A tall crowned woman with a pale face fills the page; golden flame-like shapes rise from her shoulders like wings, and in her breast, held by her arms, is a group of small figures in red, blue and white. Her lower body is a column of white rocks outlined in black.">
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-01.jpg" alt="Miniature within a purple and gold frame. A tall crowned woman with a pale face fills the page; golden flame-like shapes rise from her shoulders like wings, and in her breast, held by her arms, is a group of small figures in red, blue and white. Her lower body is a column of white rocks outlined in black.">
   <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, Ecclesia and the Orders of the Church, Scivias II.5, from the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_002.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 

@@ -527,7 +527,7 @@ The sculptor has adapted the story to the shape of the arch, so that the riders 
 The archivolt of the Porta della Pescheria tells a story of rescue. At the top stands a castle surrounded by water, with wooden towers at either side; in it are a woman, Winlogee, and a man, Mardoc. From the left, knights ride to attack: Isdernus, Artus de Bretania and a third horseman, while a figure named Burmaltus defends the tower with a pick. From the right come Carrado, who fights a knight, and Galvaginus, Galvariun and Che. The names are those of Arthur, Yder, Gawain and Kay, and Winlogee is Guinevere, carried off and held in the castle.
 
 <figure>
-  <img src="/Images/Modena-Cathedral/modena-cathedral-06.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-06-zoom.jpg" alt="A detail of a stone archivolt. At the left a knight in mail armour with a hood rides a horse, holding a lance; to his right a bearded rider without armour, in a short tunic, gallops with a long lance. The inscription ISDERNUS is carved above them, and the beginning of another name at the right.">
+  <img src="/Images/Modena-Cathedral/modena-cathedral-06.jpg" alt="A detail of a stone archivolt. At the left a knight in mail armour with a hood rides a horse, holding a lance; to his right a bearded rider without armour, in a short tunic, gallops with a long lance. The inscription ISDERNUS is carved above them, and the beginning of another name at the right.">
   <figcaption>The Porta della Pescheria, detail: the knight Isdernus (Yder) and a mounted companion. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_02,1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -542,7 +542,7 @@ Above them the name ISDERNUS is carved along the edge of the archivolt, and at t
 The contrast between the armoured knight and the bareheaded rider gives the scene variety, and the diagonal lances lead the eye along the curve towards the castle. The carving is vigorous, with the horses' heads and legs rendered in high relief.
 
 <figure>
-  <img src="/Images/Modena-Cathedral/modena-cathedral-07.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-07-zoom.jpg" alt="A detail of a stone archivolt with the inscription ARTUS DE BRETANI carved above a knight in a mail hauberk and pointed helmet, riding a horse and holding a lance with a pennant. At the left another rider's lance points towards him.">
+  <img src="/Images/Modena-Cathedral/modena-cathedral-07.jpg" alt="A detail of a stone archivolt with the inscription ARTUS DE BRETANI carved above a knight in a mail hauberk and pointed helmet, riding a horse and holding a lance with a pennant. At the left another rider's lance points towards him.">
   <figcaption>The Porta della Pescheria, detail: Artus de Bretania, King Arthur, with his lance and pennant. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_02,2_art%C3%B9_dei_britanni.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

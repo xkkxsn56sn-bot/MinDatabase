@@ -494,7 +494,7 @@ The photograph reproduced here shows the scene in good light, with its colours w
 ### Comparison: Hippocrates and Galen
 
 <figure>
-  <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-16.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-16-zoom.jpg" alt="A lunette with two old bearded men in tall caps seated on either side of two lecterns, each with an open book inscribed in Latin. The man at the left, labelled GALIENUS, sits on a seat ending in an animal head; the man at the right, labelled as Hippocrates, sits on a tall wooden chair and raises his hand. Shelves with white vases and jars appear at the right. A red border with a white inscription runs around the arch.">
+  <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-16.jpg" alt="A lunette with two old bearded men in tall caps seated on either side of two lecterns, each with an open book inscribed in Latin. The man at the left, labelled GALIENUS, sits on a seat ending in an animal head; the man at the right, labelled as Hippocrates, sits on a tall wooden chair and raises his hand. Shelves with white vases and jars appear at the right. A red border with a white inscription runs around the arch.">
   <figcaption>Painter of the Translations, Hippocrates and Galen, c. 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, bay II. Photo: <a href="https://commons.wikimedia.org/wiki/File:Galenoghippokrates.jpg">Nina Aldin Thune</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

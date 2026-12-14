@@ -533,7 +533,7 @@ The Porta dei Principi completes the programme of the cathedral on the side faci
 The Porta della Pescheria, on the north side of the cathedral, takes its name from the fish market that once stood nearby. It is the door of the market quarter, and its sculpture is the most surprising of the cathedral. Its archivolt shows knights attacking a castle surrounded by water, in which a woman is held prisoner; inscriptions name the figures: Artus de Bretania, Isdernus, Galvaginus, Galvariun, Che, Carrado, Burmaltus, Mardoc and Winlogee.
 
 <figure>
-  <img src="/Images/Modena-Cathedral/modena-cathedral-07.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-07-zoom.jpg" alt="A detail of a stone archivolt with the inscription ARTUS DE BRETANI above a knight in a mail hauberk and pointed helmet, riding a horse and holding a lance with a pennant.">
+  <img src="/Images/Modena-Cathedral/modena-cathedral-07.jpg" alt="A detail of a stone archivolt with the inscription ARTUS DE BRETANI above a knight in a mail hauberk and pointed helmet, riding a horse and holding a lance with a pennant.">
   <figcaption>The Porta della Pescheria, detail: Artus de Bretania, King Arthur. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_di_wiligelmo,_porta_della_pescheria,_02_ciclo_di_art%C3%B9_02,2_art%C3%B9_dei_britanni.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -635,14 +635,14 @@ The Nativity is divided into two panels. In the first, the Virgin rests on her b
 </figure>
 
 <figure>
-  <img src="/Images/Wiligelmo/wiligelmo-30.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-30-zoom.jpg" alt="A stone panel under two small arches with a rosette between them. At the left three Magi in pointed caps, one kneeling and offering a bowl; at the right the Virgin, seated, holds the Child, who blesses. Inscriptions read S MARIA IOSEPH S SIMEON and MAGI AD XPM.">
+  <img src="/Images/Wiligelmo/wiligelmo-30.jpg" alt="A stone panel under two small arches with a rosette between them. At the left three Magi in pointed caps, one kneeling and offering a bowl; at the right the Virgin, seated, holds the Child, who blesses. Inscriptions read S MARIA IOSEPH S SIMEON and MAGI AD XPM.">
   <figcaption>Followers of Wiligelmo, the Adoration of the Magi, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_07,_adorazione_dei_magi.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the Annunciation to the Shepherds, an angel leans down from the sky over two kneeling shepherds, and below them a flock of sheep with inlaid eyes fills a separate panel, with the inscription PASTORES. In the Adoration of the Magi, the three kings in pointed caps, one kneeling and offering a bowl, approach the Virgin seated with the Child, who blesses them; the inscription reads MAGI AD XPM, "the Magi to Christ".
 
 <figure>
-  <img src="/Images/Wiligelmo/wiligelmo-31.jpg" data-zoom-src="/Images/Wiligelmo/wiligelmo-31-zoom.jpg" alt="A stone panel under two small arches. The Virgin, at the left, and Joseph, bending forward with a pair of doves, present the Child, held by a bearded old man at the right. Inscriptions read TEMPLUM DOMINI and S MARIA IOSEPH S SIMEON.">
+  <img src="/Images/Wiligelmo/wiligelmo-31.jpg" alt="A stone panel under two small arches. The Virgin, at the left, and Joseph, bending forward with a pair of doves, present the Child, held by a bearded old man at the right. Inscriptions read TEMPLUM DOMINI and S MARIA IOSEPH S SIMEON.">
   <figcaption>Followers of Wiligelmo, the Presentation in the Temple, right jamb of the portal. Nonantola, abbey church of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_portale_di_seguaci_wiligelmo,_stipite_dx,_formella_08_presentazione_al_tempio,_maria_giuseppe_e_simeone.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

@@ -187,14 +187,14 @@ The lowest register is the emotional centre of the chapel and the part of the cy
 </figure>
 
 <figure>
-  <img src="/Images/Cappella-Bardi/cappella-bardi-07.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-07-zoom.jpg" alt="A horizontal fresco in two parts, largely lost at the centre: at the left the dying friar Agostino raises himself on his bed among his brothers; at the right the bishop of Assisi lies asleep in his bed. A group of friars survives in the middle of a large area of neutral fill.">
+  <img src="/Images/Cappella-Bardi/cappella-bardi-07.jpg" alt="A horizontal fresco in two parts, largely lost at the centre: at the left the dying friar Agostino raises himself on his bed among his brothers; at the right the bishop of Assisi lies asleep in his bed. A group of friars survives in the middle of a large area of neutral fill.">
   <figcaption>Giotto, The Visions of Fra Agostino and of Bishop Guido of Assisi, c. 1325. Fresco. Florence, Santa Croce, Bardi Chapel, right wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_Life_of_Saint_Francis_-_7._Vision_of_the_Ascension_of_St_Francis_-_WGA09315.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 ## The Stigmatization above the Entrance
 
 <figure>
-  <img src="/Images/Cappella-Bardi/cappella-bardi-01.jpg" data-zoom-src="/Images/Cappella-Bardi/cappella-bardi-01-zoom.jpg" alt="A large square fresco: on a rocky mountain Saint Francis kneels at the left with both hands raised toward a crucified seraph with six red wings flying above at the upper centre; a small church with a rose window stands at the right, and a tree grows on the rock at the upper left.">
+  <img src="/Images/Cappella-Bardi/cappella-bardi-01.jpg" alt="A large square fresco: on a rocky mountain Saint Francis kneels at the left with both hands raised toward a crucified seraph with six red wings flying above at the upper centre; a small church with a rose window stands at the right, and a tree grows on the rock at the upper left.">
   <figcaption>Giotto, The Stigmatization of Saint Francis, c. 1325. Fresco. Florence, Santa Croce, transept wall above the entrance arch of the Bardi Chapel. Image: <a href="https://commons.wikimedia.org/wiki/File:Giotto._Stigmatization_of_Saint_Francis._Bardi_Chapel.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 

@@ -350,7 +350,7 @@ The triptych shows Orcagna as a painter of small devotional altarpieces, a type 
 ### A portable tabernacle with Saint Agnes and Saint Lawrence
 
 <figure>
-  <img src="/Images/Orcagna/orcagna-25.jpg" data-zoom-src="/Images/Orcagna/orcagna-25-zoom.jpg" alt="A small portable tabernacle with a steep gable and two hinged wings, open, on a black background. In the gable the crucified Christ with two seated mourners. In the centre a naked woman stands in a white building as an angel brings her a robe, and a man lies dead on the floor beside a black demon. The left wing shows a saint in a rocky wilderness, the right wing a saint on a gridiron before a loggia.">
+  <img src="/Images/Orcagna/orcagna-25.jpg" alt="A small portable tabernacle with a steep gable and two hinged wings, open, on a black background. In the gable the crucified Christ with two seated mourners. In the centre a naked woman stands in a white building as an angel brings her a robe, and a man lies dead on the floor beside a black demon. The left wing shows a saint in a rocky wilderness, the right wing a saint on a gridiron before a loggia.">
   <figcaption>Attributed to Andrea di Cione, portable tabernacle with the Crucifixion, Saint Agnes, a penitent saint and the martyrdom of Saint Lawrence, c. 1340–1345, tempera and gold on panel. Newark (Delaware), Alana Collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:3a_Andrea_di_Cione_Orcagna,_Altarpiece._1340-45._Delaware,_Alana_Collection.jpg">Polo Museale Fiorentino, exhibition L'eredità di Giotto, 2008</a>, public domain, via Wikimedia Commons; background darkened.</figcaption>
 </figure>
 
