@@ -349,7 +349,7 @@ for f in assets/data/gallery-index.json assets/data/zoom-manifest.json; do
 done
 if [ "$DRY" -eq 1 ]; then
   if [ -n "$dirty$gen_changed" ]; then
-    skip "dry-run: sarebbero committati $(printf '%s\n' $dirty $gen_changed | sed '/^$/d' | wc -l | tr -d ' ') file"
+    skip "dry-run: sarebbero committati $( { printf '%s\n' "$dirty"; printf '%s\n' $gen_changed; } | sed '/^$/d' | wc -l | tr -d ' ') file"
   else ok "niente da committare"; fi
 elif [ -n "$MSG" ] && [ -n "$dirty$gen_changed" ]; then
   commit_paths "$MSG"
