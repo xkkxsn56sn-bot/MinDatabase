@@ -145,7 +145,7 @@ kc_has(){ security find-generic-password -s "$1" -a "$2" >/dev/null 2>&1; }
 wrangler_session() {
   # 0 = sessione di `wrangler login` valida. Fuori dal repository, cosi' il
   # wrangler.toml del webhook non entra in gioco.
-  (cd "$TMPD" && "$WRANGLER" whoami 2>&1) | grep -q "You are logged in"
+  grep -q "You are logged in" <<<"$(cd "$TMPD" && "$WRANGLER" whoami 2>&1)"
 }
 
 # --- --check ---------------------------------------------------------------
@@ -227,16 +227,16 @@ fi
 # Commit da pubblicare: niente trailer.
 pending="$(git rev-list "$BEFORE..HEAD")"
 for c in $pending; do
-  if git log -1 --format=%B "$c" | grep -q -i -E "$TRAILER_RE"; then
+  if grep -q -i -E "$TRAILER_RE" <<<"$(git log -1 --format=%B "$c")"; then
     fail "il commit ${c:0:8} ha un trailer Co-Authored-By/Claude-Session: va tolto (git commit --amend o rebase) prima di pubblicare"
   fi
 done
-printf '%s' "$MSG" | grep -q -i -E "$TRAILER_RE" && fail "il messaggio passato con -m contiene un trailer"
+grep -q -i -E "$TRAILER_RE" <<<"$MSG" && fail "il messaggio passato con -m contiene un trailer"
 
 # Con le Actions ancora attive, solo push [skip notices].
 subjects="$(git log --format=%s "$BEFORE..HEAD"; printf '%s\n' "$MSG")"
 SKIP_TAG=0
-printf '%s\n' "$subjects" | grep -q -i -E '\[skip[ _-]?notices\]' && SKIP_TAG=1
+grep -q -i -E '\[skip[ _-]?notices\]' <<<"$subjects" && SKIP_TAG=1
 if [ -f .github/workflows/update-push-notices.yml ] && [ "$DRY" -eq 0 ] && [ "$SKIP_TAG" -eq 0 ]; then
   fail "le Actions sono ancora attive: senza [skip notices] la newsletter partirebbe due volte. Aggiungere il tag all'oggetto o disattivare prima i workflow"
 fi
@@ -329,7 +329,7 @@ commit_paths() { # $1 = messaggio, resto = percorsi (vuoto = tutto)
   local m="$1"; shift
   if [ "$#" -gt 0 ]; then git add -- "$@"; else git add -A; fi
   local staged; staged="$(git diff --cached --name-only)"
-  if printf '%s\n' "$staged" | grep -q -E "$FORBIDDEN_RE"; then
+  if grep -q -E "$FORBIDDEN_RE" <<<"$staged"; then
     git reset --quiet
     fail "il commit includerebbe percorsi vietati: $(printf '%s\n' "$staged" | grep -E "$FORBIDDEN_RE" | tr '\n' ' ')"
   fi
@@ -349,6 +349,8 @@ for f in assets/data/gallery-index.json assets/data/zoom-manifest.json; do
 done
 if [ "$DRY" -eq 1 ]; then
   if [ -n "$dirty$gen_changed" ]; then
+    # $gen_changed resta senza virgolette: un file per parola (vedi sotto).
+    # shellcheck disable=SC2086
     skip "dry-run: sarebbero committati $( { printf '%s\n' "$dirty"; printf '%s\n' $gen_changed; } | sed '/^$/d' | wc -l | tr -d ' ') file"
   else ok "niente da committare"; fi
 elif [ -n "$MSG" ] && [ -n "$dirty$gen_changed" ]; then
