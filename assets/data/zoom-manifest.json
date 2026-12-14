@@ -143,6 +143,76 @@
       "sha256": "304cece446c168d8a786a2ab4eaebe6857c25663f098fc4c95deae4ec637d38d"
     },
     {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-01-zoom.jpg",
+      "width": 2099,
+      "height": 3000,
+      "bytes": 1266199,
+      "sha256": "a2b42f21378fa5953e899036fd9e3936345943f347142dab129799ee04ad34fc"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-02-zoom.jpg",
+      "width": 3000,
+      "height": 1686,
+      "bytes": 1124100,
+      "sha256": "82c3450ba6e6eccbad1a96a50638911330dfac393a4d0cc473d770afb6869567"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-03-zoom.jpg",
+      "width": 1964,
+      "height": 1464,
+      "bytes": 560832,
+      "sha256": "3cc5283b75096ddc69d19715d5b1164f7f03075b90a98c053f84f30d39e8ea0a"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-04-zoom.jpg",
+      "width": 2000,
+      "height": 1436,
+      "bytes": 547738,
+      "sha256": "7b969d2bc142db664d07a9acc847d3bfff47f483cd10e1f618c66fb9cc310a18"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-05-zoom.jpg",
+      "width": 2100,
+      "height": 1580,
+      "bytes": 642282,
+      "sha256": "f32f2f1376830e0bb4575931575ee948eed819df3bf70b846777b508a6026daa"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-06-zoom.jpg",
+      "width": 2084,
+      "height": 1548,
+      "bytes": 573371,
+      "sha256": "a1afd88974fd9dea4a0e54bea4d02a91a679d92bdfc272ea2c60d521153050f1"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-07-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1009257,
+      "sha256": "4a24d65f3837006b73f1b7a5a3603fb5c62d8802b03b0846b2f1b7f1be90e329"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-08-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1813053,
+      "sha256": "32511f0f172060feeb8c5cab1d5624acda2ced7e05fe00ccbad95d7fa32aa72b"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-09-zoom.jpg",
+      "width": 1541,
+      "height": 2353,
+      "bytes": 1021380,
+      "sha256": "e4b014a5387b351b899b7d3b5df32a69a8ca08dbe8b8c7327bbe1f8d32709fc9"
+    },
+    {
+      "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-10-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1320889,
+      "sha256": "f68ec3ffd65b79cd9fdb43b0bfb8a2612676c19371be90e4d68fe86f49723767"
+    },
+    {
       "path": "Images/Agostino-di-Giovanni/agostino-di-giovanni-01-zoom.jpg",
       "width": 1912,
       "height": 3000,
