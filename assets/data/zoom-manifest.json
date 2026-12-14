@@ -1977,6 +1977,13 @@
       "sha256": "899df2c089fccf0e65b040cace60e8d01456b3a55889e24e17b6a25da1f8608d"
     },
     {
+      "path": "Images/Bernardo-Daddi/bernardo-daddi-26-zoom.jpg",
+      "width": 2010,
+      "height": 3000,
+      "bytes": 1405018,
+      "sha256": "d8951e17d91929304ac62ac5381d2a0568e42b6b5c5ced7dbd177cb3160db640"
+    },
+    {
       "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-07-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -13247,13 +13254,6 @@
       "sha256": "4b89db3db8188e4d8db038988561170e730b2aa43d55c6e37abcea1656cdd256"
     },
     {
-      "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-01-zoom.jpg",
-      "width": 1083,
-      "height": 1351,
-      "bytes": 447714,
-      "sha256": "1cffb1a993ee10ecf88ed7eb58213ab1104e029e2164acda89f81f111612fc23"
-    },
-    {
       "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-02-zoom.jpg",
       "width": 2464,
       "height": 1710,
@@ -13301,6 +13301,13 @@
       "height": 3000,
       "bytes": 2595959,
       "sha256": "cc18036422ca94f292e37a9c214bed16583bf9cd41237fd0a2c46ce00b477686"
+    },
+    {
+      "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-13-zoom.jpg",
+      "width": 1970,
+      "height": 2250,
+      "bytes": 1071475,
+      "sha256": "7c87ac596259930f0e3a9772d0a9c39b4a385384c107191d805b5595e62c4f59"
     },
     {
       "path": "Images/Pietro-Lorenzetti/pietro-lorenzetti-56-zoom.jpg",
@@ -13777,6 +13784,13 @@
       "height": 1717,
       "bytes": 728810,
       "sha256": "d260d72a7bb4a6867801de7e77a0d3fb27d241dd9b9fe8de25d816eeedf89075"
+    },
+    {
+      "path": "Images/Puccio-di-Simone/puccio-di-simone-24-zoom.jpg",
+      "width": 2010,
+      "height": 3000,
+      "bytes": 1405018,
+      "sha256": "d8951e17d91929304ac62ac5381d2a0568e42b6b5c5ced7dbd177cb3160db640"
     },
     {
       "path": "Images/Rainaldetto/rainaldetto-04-zoom.jpg",

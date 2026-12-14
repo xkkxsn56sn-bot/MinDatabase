@@ -783,7 +783,7 @@ The triptych has been restored and its gold grounds and gilded frame are bright.
 ### Bernardo Daddi, Coronation of the Virgin (London, National Gallery)
 
 <figure>
-  <img src="/Images/Puccio-di-Simone/puccio-di-simone-22.jpg" alt="Gold-ground panel with a pointed arch and twisted colonnettes. Under a Gothic canopy with a red cloth of honour patterned with gold fleurs-de-lis, Christ, seated at the right in a pink tunic and a large blue mantle, places a crown on the head of the Virgin, who sits at the left in a pale gold mantle patterned with small motifs, bowing her head with her hands crossed on her breast. They sit side by side on a red cushion patterned in gold.">
+  <img src="/Images/Puccio-di-Simone/puccio-di-simone-24.jpg" data-zoom-src="/Images/Puccio-di-Simone/puccio-di-simone-24-zoom.jpg" alt="Gold-ground panel with a pointed arch and twisted colonnettes. Under a Gothic canopy with a red cloth of honour patterned with gold fleurs-de-lis, Christ, seated at the right in a pink tunic and a large blue mantle, places a crown on the head of the Virgin, who sits at the left in a pale gold mantle patterned with small motifs, bowing her head with her hands crossed on her breast. They sit side by side on a red cushion patterned in gold.">
   <figcaption>Bernardo Daddi, <em>The Coronation of the Virgin</em>, c. 1340–1345. Tempera and gold leaf on wood, 111.7 × 75.5 cm. London, The National Gallery, NG 6599. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_daddi,_incoronazione_della_vergine,_1340_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

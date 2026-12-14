@@ -348,7 +348,7 @@ The date of 1333 places it five years after the Uffizi triptych discussed previo
 ### The Coronation of the Virgin (National Gallery)
 
 <figure>
-  <img src="/Images/Bernardo-Daddi/bernardo-daddi-03.jpg" alt="The Coronation of the Virgin">
+  <img src="/Images/Bernardo-Daddi/bernardo-daddi-26.jpg" data-zoom-src="/Images/Bernardo-Daddi/bernardo-daddi-26-zoom.jpg" alt="Gold-ground panel in a gilded frame with a pointed arch, twisted colonnettes and a moulded base. Under a Gothic canopy with a red cloth of honour patterned with gold fleurs-de-lis, Christ, seated at the right in a pink tunic and a large blue mantle, places a crown on the head of the Virgin, who sits at the left in a pale gold mantle patterned with small motifs, bowing her head with her hands crossed on her breast. They sit side by side on a red cushion patterned in gold.">
   <figcaption>The Coronation of the Virgin, c. 1340–1345, tempera and gold leaf on wood, 111.7 × 75.5 cm, National Gallery, London. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bernardo_daddi,_incoronazione_della_vergine,_1340_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
