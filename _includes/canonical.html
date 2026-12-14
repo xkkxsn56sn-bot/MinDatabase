@@ -1,0 +1,10 @@
+{%- comment -%}
+  Canonical URL of the page: the address that answers 200 without redirects
+  on www, in the same form as the sitemap (.html files, "/" for the home,
+  folders with a trailing slash, non-ASCII characters percent-encoded by
+  absolute_url). Pages left out of the sitemap (sitemap: false: 404.html and
+  the redirect stubs, which write their own canonical by hand) get none.
+{%- endcomment -%}
+{%- unless page.sitemap == false %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+{%- endunless -%}
