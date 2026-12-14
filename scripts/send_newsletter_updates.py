@@ -473,7 +473,7 @@ def main(argv: list[str] | None = None) -> int:
     # NEWSLETTER_SUBJECT resta la scorciatoia per forzare un oggetto fisso;
     # senza di essa l'oggetto si costruisce sulle notizie del giro.
     subject = (os.getenv("NEWSLETTER_SUBJECT") or "").strip() or _build_subject(notices)
-    site_base_url = (os.getenv("SITE_BASE_URL") or "https://medievalvisions.com").strip()
+    site_base_url = (os.getenv("SITE_BASE_URL") or "https://www.medievalvisions.com").strip()
     secure_mode = (os.getenv("SMTP_SECURE") or "starttls").strip().lower()
 
     campaign_date = _campaign_date()
