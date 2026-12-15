@@ -181,7 +181,7 @@ The painter was thus a borrower of rare forms. He took the nursing Virgin from R
 
 ## Critical History
 
-The Yale dossal and the small Yale triptych were bought in Florence by the American collector James Jackson Jarves, who owned them by 1859 and published them in his catalogue of 1860. Jarves's collection of early Italian paintings was bought by Yale in 1871, and the two panels have been in New Haven ever since.
+The Yale dossal and the small Yale triptych were bought in Florence by the American collector James Jackson Jarves<a href="/endnotes.html#fn-james-jackson-jarves" class="footnote"><sup>1</sup></a>, who owned them by 1859 and published them in his catalogue of 1860. Jarves's collection of early Italian paintings was bought by Yale in 1871, and the two panels have been in New Haven ever since.
 
 The early American writers judged them severely. Russell Sturgis, in 1868, called the triptych "a bad imitation of the Byzantine manner"; [Osvald Sirén](/scholars.html#siren-osvald), in his catalogue of 1916, called it "a rather poor specimen" by a painter of "very limited technical ability". Sirén grouped the dossal with the Accademia Magdalen as works of a follower of [Margaritone d'Arezzo](/Content/Artists/XIII-c/Margarito.html).
 
@@ -221,7 +221,7 @@ The presence of Saint Leonard, in the place of honour at the Virgin's right, led
 
 Palladino observed that the two saints can be reconciled. By the middle of the fourteenth century, and presumably earlier, San Leonardo in Arcetri depended on San Pier Scheraggio, one of the oldest churches of Florence, consecrated in 1068, whose prior and canons elected its rectors. The canons of Saint Peter's church may have chosen the Petrine scenes for an altar of their dependency.
 
-San Pier Scheraggio, largely demolished in the sixteenth century when the Uffizi were built over it, was the place where the priors and gonfalonieri of the commune were elected before the building of the town hall, and where Dante and Boccaccio are said to have spoken. Its Romanesque pulpit was moved to San Leonardo in Arcetri in 1782, where it still stands.
+San Pier Scheraggio, largely demolished in the sixteenth century when the Uffizi were built over it, was the place where the priors and gonfalonieri of the commune were elected before the building of the town hall, and where Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>2</sup></a> and Boccaccio<a href="/endnotes.html#fn-giovanni-boccaccio" class="footnote"><sup>3</sup></a> are said to have spoken. Its Romanesque pulpit was moved to San Leonardo in Arcetri in 1782, where it still stands.
 
 The suggestion has also been made that a nursing Virgin such as that of Yale, or this very panel, inspired Dante's references to the Madonna Lactans. The idea cannot be proved, but it reflects the rarity of the image in Florence: the Yale dossal is the only Tuscan dossal of the century with the Virgin nursing her child.
 
@@ -326,7 +326,7 @@ Like the dossal, it belonged to James Jackson Jarves, who owned it by 1859 and p
 
 Palladino attributes it to a follower of Meliore, perhaps the Master of the Yale Dossal, with a question mark. Sirén and Offner had placed it in the same workshop as the dossal, Offner calling it simply "Florentine, ca. 1270". Richter set it apart, in a group closer to Coppo; Seymour gave it to the Magdalen Master; Cannon described it as "Tuscan (perhaps Pisan)"; Tartuferi compared it with the Maestro di Santa Maria Primerana.
 
-The difficulty of attribution is due largely to its condition. The faces of all the figures, except perhaps Saint Michael, have been heavily reinforced; the Virgin's blue mantle and the dark grounds of the wings are much restored; Saint Dominic's habit has been repainted; and the figure of the Magdalen has been almost completely reconstructed. Old photographs show the losses before the restorations.
+The difficulty of attribution is due largely to its condition. The faces of all the figures, except perhaps Saint Michael, have been heavily reinforced; the Virgin's blue mantle and the dark grounds of the wings are much restored; Saint Dominic's<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>4</sup></a> habit has been repainted; and the figure of the Magdalen has been almost completely reconstructed. Old photographs show the losses before the restorations.
 
 The latest restoration took place in 1998. The original parts that survive, the Virgin's rose dress and her hand and most of the figure of Saint Michael, allow the comparison with the narrative wings of the Metropolitan and Lia triptychs, whose figures have the same large foreheads, furrowed brows, wide-open eyes and fleshy noses.
 

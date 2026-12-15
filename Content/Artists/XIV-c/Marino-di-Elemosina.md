@@ -106,11 +106,11 @@ Around the signed panel, scholars have gathered frescoes, illuminated choir book
 
 ## The Abbey of San Paolo di Valdiponte
 
-The panel comes from the abbey of San Paolo di Valdiponte, a Benedictine house on the left bank of the Tiber near Civitella Benazzone, a few kilometres north of Perugia. It stood on the high altar of the abbey church, whose titular saint, Paul, appears at the Virgin's right hand.
+The panel comes from the abbey of San Paolo di Valdiponte, a Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> house on the left bank of the Tiber near Civitella Benazzone, a few kilometres north of Perugia. It stood on the high altar of the abbey church, whose titular saint, Paul, appears at the Virgin's right hand.
 
 The abbey was later known as the Badia Celestina, and this name has long been connected with the monk saint on the panel. The connection is misleading. The name "Celestina" was given to the house only after 1585, when it passed to the canons of the Congregazione di San Giorgio in Alga, whose blue habit, *celeste*, gave it the name. There is no evidence that the abbey belonged to the Celestine congregation founded by Peter of Morrone.
 
-The monk at the lower right wears a black habit, the dress of the Benedictines, and holds a red book. [Miklós Boskovits](/scholars.html#boskovits-miklos), in his study of the Umbrian and Marchigian paintings of the Galleria Nazionale published in 1973, identified him as Saint Peter Celestine, the hermit Peter of Morrone, elected pope as Celestine V in 1294, who abdicated the same year and was canonised in 1313.
+The monk at the lower right wears a black habit, the dress of the Benedictines, and holds a red book. [Miklós Boskovits](/scholars.html#boskovits-miklos), in his study of the Umbrian and Marchigian paintings of the Galleria Nazionale published in 1973, identified him as Saint Peter Celestine, the hermit Peter of Morrone, elected pope as Celestine V<a href="/endnotes.html#fn-pope-celestine-v" class="footnote"><sup>2</sup></a> in 1294, who abdicated the same year and was canonised in 1313.
 
 On this identification Boskovits dated the panel to about 1313, the year of the canonisation, and the date has been widely adopted; the Galleria Nazionale gives "circa 1313". The national catalogue dates the panel more broadly to about 1310–1320.
 

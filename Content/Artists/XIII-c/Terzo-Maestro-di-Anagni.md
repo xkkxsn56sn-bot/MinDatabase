@@ -113,7 +113,7 @@ His name, his place of birth and the dates of his life are unknown, because no d
 
 The crypt lies beneath the presbytery of the cathedral and is dedicated to San Magno, the patron saint of Anagni, whose relics rest under its main altar. Its walls, vaults, columns and window embrasures are entirely covered with paintings, which form one of the most complete pictorial ensembles of the Middle Ages in Italy.
 
-The decoration was carried out between 1231, when the marble floor was laid, and 1255, when the lateral altars were consecrated. Recent studies prefer the earlier part of this period, during the reign of Pope Gregory IX, who was born in Anagni and favoured his native town.
+The decoration was carried out between 1231, when the marble floor was laid, and 1255, when the lateral altars were consecrated. Recent studies prefer the earlier part of this period, during the reign of Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>1</sup></a>, who was born in Anagni and favoured his native town.
 
 Within this ensemble the Third Master painted a group of four vaults with the stories of Samuel, Saul and the Ark of the Covenant. He also painted a row of four standing saints in bay II and, according to Michael Q. Smith, a Virgin and Child with saints in bay VII.
 
@@ -151,7 +151,7 @@ In 1231 Master Cosmas, a citizen of Rome, moved the altar of San Magno and laid 
 
 The same inscription names Pope Gregory IX and Bishop Alberto of Anagni, and it gives the precise date of 20 April 1231. The body of Hippolytus was shown to the people on the first of May and buried again under the altar of a small oratory built in his honour.
 
-The paintings of the crypt are not mentioned in any document, and their date must be deduced from the history of the building. Most scholars place them between the floor of 1231 and the consecration of the lateral altars by Pope Alexander IV in 1255.
+The paintings of the crypt are not mentioned in any document, and their date must be deduced from the history of the building. Most scholars place them between the floor of 1231 and the consecration of the lateral altars by Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>2</sup></a> in 1255.
 
 The programme is unusually rich and complex. It includes scenes from the Old Testament, the Apocalypse, the lives and miracles of local saints, standing figures of saints and a famous image of the physicians Hippocrates and Galen explaining the four elements.
 
@@ -193,7 +193,7 @@ Later scholars have not accepted this identification, as Smith noted in 1965. A 
 
 The stylistic comparison between Subiaco and Anagni, on the other hand, has kept its value. Smith observed that some of the paintings at Subiaco are close to the Virgin of bay VII at Anagni, a work that he gave to the Third Master.
 
-The chapel of San Gregorio also contains the famous portrait of Saint Francis, labelled Frater Franciscus, which Toesca gave to the same painter. If his view is correct, the Third Master was the author of one of the earliest images of the saint, painted in 1228 and still without a halo.
+The chapel of San Gregorio also contains the famous portrait of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a>, labelled Frater Franciscus, which Toesca gave to the same painter. If his view is correct, the Third Master was the author of one of the earliest images of the saint, painted in 1228 and still without a halo.
 
 ## The Question of Date
 
@@ -239,7 +239,7 @@ On the last pillar on the left of the nave, Toesca found the remains of a Madonn
 
 Toesca attributed this Madonna to the same painter, although he admitted that it had been altered by many restorations. He also recalled that an inscription naming Bishop Pandolfo had been found on the same pillar, which supported his dating of the paintings to the time of this bishop.
 
-In the former convent of the Capuchins at Anagni, which had belonged to Benedictine nuns in the thirteenth century, Toesca discovered fragments of a cycle of the Passion under the whitewash. He described a Last Supper and a Flagellation and gave them to the same master.
+In the former convent of the Capuchins at Anagni, which had belonged to Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>4</sup></a> nuns in the thirteenth century, Toesca discovered fragments of a cycle of the Passion under the whitewash. He described a Last Supper and a Flagellation and gave them to the same master.
 
 These attributions have not been confirmed by later research, and some of the works described by Toesca are now difficult to see. They should be treated as proposals rather than as part of the secure catalogue of the master.
 

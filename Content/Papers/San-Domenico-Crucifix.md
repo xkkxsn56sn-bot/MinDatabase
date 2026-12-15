@@ -125,13 +125,13 @@ The present version follows Tartuferi's catalogue entry (1991, pp. 32–37), whi
 
 Giunta di Capitino, called Giunta Pisano, was the leading painter of Pisa in the second quarter of the thirteenth century. His true name is known from a document of 1254 and from the fragmentary signature of the Assisi cross.
 
-Tartuferi lists the dates that can be referred to him with certainty. In 1236 he signed and dated the cross painted for Brother Elias, minister general of the Franciscans, for the basilica of San Francesco at Assisi. In May 1239 his son and an assistant are named in two documents that place the painter in Rome. In January 1241 he appears as the owner of land at Calci, near Pisa.
+Tartuferi lists the dates that can be referred to him with certainty. In 1236 he signed and dated the cross painted for Brother Elias<a href="/endnotes.html#fn-elia-cortona" class="footnote"><sup>1</sup></a>, minister general of the Franciscans, for the basilica of San Francesco at Assisi. In May 1239 his son and an assistant are named in two documents that place the painter in Rome. In January 1241 he appears as the owner of land at Calci, near Pisa.
 
-On 28 August 1254 "Juncta Capitinus pictor" is listed among the nobles of Pisa who swore fealty to Archbishop Federico Visconti. Since his son, a priest, could already act as a witness in 1239, Tartuferi places Giunta's birth at the end of the twelfth century or in the very first years of the thirteenth.
+On 28 August 1254 "Juncta Capitinus pictor" is listed among the nobles of Pisa who swore fealty to Archbishop Federico Visconti<a href="/endnotes.html#fn-federico-visconti" class="footnote"><sup>2</sup></a>. Since his son, a priest, could already act as a witness in 1239, Tartuferi places Giunta's birth at the end of the twelfth century or in the very first years of the thirteenth.
 
 The cross of 1236 is lost. Its inscription, recorded before it disappeared, read: FRATER HELIAS FIERI FECIT / IESU CHRISTE PIE / MISERERE PRECANTIS HELIE / IUNCTA PISANUS ME PINXIT / ANNO DOMINI MCCXXXVI / INDICTIONE NONA. It was probably made for the lower church, later moved above the screen of the upper church, and lost in 1624, when the screen was removed.
 
-Three signed crosses survive: one in Santa Maria degli Angeli at Assisi, one from the church of San Ranierino in Pisa, now in the Museo Nazionale di San Matteo, and the cross of San Domenico in Bologna. None is dated. A dossal with Saint Francis and four stories, in the Museo di San Matteo, completes the core of his work.
+Three signed crosses survive: one in Santa Maria degli Angeli at Assisi, one from the church of San Ranierino in Pisa, now in the Museo Nazionale di San Matteo, and the cross of San Domenico in Bologna. None is dated. A dossal with Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a> and four stories, in the Museo di San Matteo, completes the core of his work.
 
 All three crosses show the *Christus patiens*. Tartuferi stresses that Giunta did not introduce the type into Italy, as older historiography claimed; the dead Christ is already present in Pisa in the anonymous Cross no. 20 of the Museo di San Matteo. What Giunta did was simplify the image, removing the narrative scenes of the Passion, and give it a new humanity.
 
@@ -141,7 +141,7 @@ His career links Pisa with Assisi, Rome and Bologna, and with both mendicant ord
 
 The Dominicans settled in Bologna in 1219, at the church of San Nicolò delle Vigne. Dominic died there in 1221 and was buried in the church, which became the mother house of the order and the place of his cult.
 
-In 1233 the friars translated his relics to a new tomb, and in 1234 Pope Gregory IX canonised him. The church was enlarged and rebuilt in the following decades, and in 1251 it was consecrated.
+In 1233 the friars translated his relics to a new tomb, and in 1234 Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>4</sup></a> canonised him. The church was enlarged and rebuilt in the following decades, and in 1251 it was consecrated.
 
 The consecration of 1251 has been one of the supports of the traditional date of the cross, together with its supposed influence on the cross painted in 1272 by the [Master of Saint Francis](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html), now in Perugia. Tartuferi questions both arguments. A cross need not follow a consecration: Giunta's cross for Brother Elias, dated 1236, preceded by seventeen years the consecration of San Francesco at Assisi in 1253.
 
@@ -231,7 +231,7 @@ The three signed crosses share a design: the dead Christ on a dark upright, the 
 
 The cross of Santa Maria degli Angeli at Assisi carries a fragmentary signature, reconstructed by Pèleo Bacci in 1922 as [IU]NTA PISANUS [CAP]ITINI ME F[ECIT]. Its Christ is the most restrained of the three: the body inclines rather than bends, and the loincloth, white with blue stripes, falls straight. Its priority over the Pisa cross has been accepted since Bacci; Tartuferi dates it to the first half of the 1230s, close to the dossal of Saint Francis.
 
-The cross from San Ranierino in Pisa is signed IUNCTA PISANUS ME FECIT. It was found in 1793 by Alessandro Da Morrona high on a smoke-blackened wall in the kitchen of the monastery of Sant'Anna. Its Christ is the least idealised of the three, modelled in a true chiaroscuro; Boskovits and Tartuferi date it around 1240 and see in it Giunta's turn towards a neo-Hellenistic style, perhaps prompted by manuscripts illuminated in the Holy Land.
+The cross from San Ranierino in Pisa is signed IUNCTA PISANUS ME FECIT. It was found in 1793 by Alessandro Da Morrona<a href="/endnotes.html#fn-alessandro-da-morrona" class="footnote"><sup>5</sup></a> high on a smoke-blackened wall in the kitchen of the monastery of Sant'Anna. Its Christ is the least idealised of the three, modelled in a true chiaroscuro; Boskovits and Tartuferi date it around 1240 and see in it Giunta's turn towards a neo-Hellenistic style, perhaps prompted by manuscripts illuminated in the Holy Land.
 
 The place of the Bologna cross among these is the point of disagreement. In Brandi's chronology, followed by Garrison, Todini, Marques and Toscano, the sequence runs Assisi, Pisa, Bologna: the Bologna cross is the late, serene masterpiece, and its calm is the sign of a career that moved "in a lyrical rather than a dramatic sense".
 

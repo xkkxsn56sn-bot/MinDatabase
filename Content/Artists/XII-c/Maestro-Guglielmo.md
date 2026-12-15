@@ -174,7 +174,7 @@ Garrison's survey of Italian Romanesque panel painting remains the basic catalog
 
 The hypothesis of a monastic painter, proposed by Ciatti, rests on the learning of the inscription and on the practice, common in the period, of painting and illumination within religious communities. It is plausible but not demonstrated: by the twelfth century lay painters also worked in the cities of Tuscany, and Latin verse was taught in cathedral schools as well as in monasteries.
 
-The cross of Rosano, preserved in the Benedictine nunnery of Santa Maria a Rosano near Florence, has been dated by Boskovits and others to the first decades of the twelfth century. If this dating is right, it shows that the type of the Sarzana cross already existed before 1138, and that Guglielmo worked within an established tradition rather than creating it.
+The cross of Rosano, preserved in the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> nunnery of Santa Maria a Rosano near Florence, has been dated by Boskovits and others to the first decades of the twelfth century. If this dating is right, it shows that the type of the Sarzana cross already existed before 1138, and that Guglielmo worked within an established tradition rather than creating it.
 
 Other attributions to Guglielmo have not found acceptance. No other panel painting can be securely connected with his hand, and the Passionary remains a stylistic comparison. The corpus of Guglielmo is, in practice, the cross of Sarzana alone.
 

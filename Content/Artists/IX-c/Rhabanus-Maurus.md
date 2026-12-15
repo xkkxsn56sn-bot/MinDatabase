@@ -118,7 +118,7 @@ bibliography:
 
 *Hrabanus Maurus* was a monk of Fulda, abbot of that monastery and finally archbishop of Mainz. He was born around 780 and died in 856. He was one of the most learned men of the Carolingian age, and he wrote on almost every subject of sacred learning. His place in the history of art rests above all on one book, a cycle of figure poems in praise of the cross. In these poems, words, numbers and painted shapes are joined on the page to form a single work.
 
-His name appears in many forms in the sources and in modern books. He is called Hrabanus, Rabanus or Rhabanus, and the name was linked by later writers to the word for raven. Maurus was a second name given to him by his teacher [Alcuin](/endnotes.html#fn-alcuin). Magnentius, which sometimes appears before his name, refers to his birthplace, Mainz. This page keeps the spelling Rhabanus in its title, but uses Hrabanus in the text.
+His name appears in many forms in the sources and in modern books. He is called Hrabanus, Rabanus or Rhabanus, and the name was linked by later writers to the word for raven. Maurus was a second name given to him by his teacher Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>1</sup></a>. Magnentius, which sometimes appears before his name, refers to his birthplace, Mainz. This page keeps the spelling Rhabanus in its title, but uses Hrabanus in the text.
 
 Hrabanus was not a painter. The figure poems are his invention, but the surviving copies were written and painted by scribes and painters working under his direction. The same is true of his other books. The richly illustrated copies of his encyclopedia were made long after his death. This page therefore treats him as an author who designed pages, not as an artist with his own hand.
 
@@ -128,7 +128,7 @@ The page follows his life from Fulda to Mainz. It describes the figure poems, th
 
 Hrabanus was born in Mainz around 780. The year has been debated, but most scholars accept 780, a date fixed by Paul Lehmann. His parents offered him as a child to the monastery of Fulda. Fulda had been founded a few decades earlier by Sturmi, a disciple of Saint Boniface. Boniface himself was buried there after his martyrdom in 754.
 
-At Fulda the boy received his first training. The monastery still lived in the tradition of the Anglo-Saxon missionaries who had founded it. Under Abbot Baugulf, Fulda answered the call of [Charlemagne](/endnotes.html#fn-charlemagne) for the reform of learning. Baugulf sent his most promising pupil to study with Alcuin, the leading scholar of the Frankish court. Einhard, the future biographer of Charlemagne, had gone from Fulda to the court before him.
+At Fulda the boy received his first training. The monastery still lived in the tradition of the Anglo-Saxon missionaries who had founded it. Under Abbot Baugulf, Fulda answered the call of Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>2</sup></a> for the reform of learning. Baugulf sent his most promising pupil to study with Alcuin, the leading scholar of the Frankish court. Einhard, the future biographer of Charlemagne, had gone from Fulda to the court before him.
 
 [Claudio Leonardi](/scholars.html#leonardi-claudio) notes a recent suggestion that Hrabanus was already at court with Alcuin in the years 795–798. It is certain that he studied with Alcuin at Saint-Martin of Tours before Alcuin's death in 804. Alcuin gave his best pupils second names that hinted at their gifts. He called Hrabanus Maurus, after the favourite disciple of Saint Benedict. The name expressed a hope for the young monk's life.
 
@@ -158,7 +158,7 @@ Take the poem in which a figure of Christ is drawn over the grid. Christ stands 
 
 The work demanded careful planning. The poem had to be written so that the right letters fell in the right places. A shape on the grid could only work if the verses inside it scanned and made sense. Every line of the main poem had to keep its exact length. The design and the poem were made together.
 
-Colour also carries meaning. The prose explanations refer to colours and to their symbolism. In one figure, the explanation says that the cross was painted in four colours: hyacinth, purple, linen and scarlet. Perrin shows that the blue cloak of [Louis the Pious](/endnotes.html#fn-louis-pious) recalls the robe of the priests of the Old Testament. The painters followed the author's instructions closely.
+Colour also carries meaning. The prose explanations refer to colours and to their symbolism. In one figure, the explanation says that the cross was painted in four colours: hyacinth, purple, linen and scarlet. Perrin shows that the blue cloak of Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>3</sup></a> recalls the robe of the priests of the Old Testament. The painters followed the author's instructions closely.
 
 The figure poems were difficult even for their first readers. The prose explanations were part of the book from the start. They guide the reader through the shapes, the verses and the numbers. Modern editions add diagrams that show the order of reading. Perrin's French translation of 1988, based on the Amiens manuscript, included such a guide.
 
@@ -186,7 +186,7 @@ These numbers came from a long tradition. Augustine, Jerome and Isidore had all 
 
 The Carolingian age argued about images. In the East, the Byzantine Church had passed through a long crisis over the veneration of icons. The Frankish court replied with the *Libri Carolini*, a treatise written in the time of Charlemagne. Its authors refused both the destruction and the worship of images. They gave images a modest place, below the written word.
 
-Guglielmo Cavallo places Hrabanus within this debate. The West, he writes, accepted images only for their teaching function. Images helped those who could not read or could not fully understand the written word. The idea went back to Augustine and to Gregory the Great. The Carolingians restated it in their own terms.
+Guglielmo Cavallo places Hrabanus within this debate. The West, he writes, accepted images only for their teaching function. Images helped those who could not read or could not fully understand the written word. The idea went back to Augustine and to Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>4</sup></a>. The Carolingians restated it in their own terms.
 
 Hrabanus expressed this view in a verse letter of about 835. He addressed it to Boso, or Atto, of Fulda, who had been his fellow student at Tours. In it he wrote that Scripture is the perfect rule of salvation. An image, by contrast, gives only a little comfort to the eyes. Writing, he concluded, is worth more than an empty form in a picture.
 
@@ -202,7 +202,7 @@ The difference from the illustrated encyclopedia is clear. There the pictures we
 
 ## Dedications and Gifts
 
-Hrabanus gave copies of the book to many powerful people. Perrin sees these gifts as a means of winning protection and favour. Five dedications survive in the manuscripts. They are addressed to the abbey of Saint-Martin of Tours, to Archbishop [Otgar](/endnotes.html#fn-otgar) of Mainz, to Pope Gregory IV, to the abbey of Saint-Denis and to Emperor Louis the Pious. Their dates range across the author's life.
+Hrabanus gave copies of the book to many powerful people. Perrin sees these gifts as a means of winning protection and favour. Five dedications survive in the manuscripts. They are addressed to the abbey of Saint-Martin of Tours, to Archbishop Otgar<a href="/endnotes.html#fn-otgar" class="footnote"><sup>5</sup></a> of Mainz, to Pope Gregory IV, to the abbey of Saint-Denis and to Emperor Louis the Pious. Their dates range across the author's life.
 
 Perrin proposes the following dates. The dedication to Saint-Martin, in memory of Alcuin, may belong to the years 814–822. The dedication to Otgar falls between 826 and 833. The dedication to Louis the Pious belongs to 835. The dedication to Gregory IV comes from the last years of that pope, and the one to Saint-Denis from 845–847.
 
@@ -336,7 +336,7 @@ The book ends with the work of the Holy Spirit in the preacher. The preacher spe
 
 Before 2 April 842 Hrabanus gave up the abbacy of Fulda. Some sources speak of a free choice, made because of age and health. Others see it as a removal forced by Louis the German. He withdrew to the Petersberg, a small monastery near Fulda. There he lived in study for several years.
 
-In these years he wrote his great encyclopedia, *[De rerum naturis](/endnotes.html#fn-de-universo)*, On the natures of things. Gabriella Braga dates it between 842 and 845 or soon after. He dedicated it to Haymo, bishop of Halberstadt, who had been his companion in school and in the monastery. Haymo's diocese lay on the eastern frontier, and its cares left him little time for reading. Hrabanus wished to give him in a few pages what he had once read in many books.
+In these years he wrote his great encyclopedia, *De rerum naturis<a href="/endnotes.html#fn-de-universo" class="footnote"><sup>6</sup></a>*, On the natures of things. Gabriella Braga dates it between 842 and 845 or soon after. He dedicated it to Haymo, bishop of Halberstadt, who had been his companion in school and in the monastery. Haymo's diocese lay on the eastern frontier, and its cares left him little time for reading. Hrabanus wished to give him in a few pages what he had once read in many books.
 
 The work has twenty-two books, like the books of the Old Testament as counted by Jerome. It follows the *Etymologies* of Isidore of Seville, from which it takes long passages. But Hrabanus changed the order. He began not with the liberal arts but with God, the first cause, and then descended through angels, men, animals and things. To each subject he added its spiritual meaning.
 
@@ -400,7 +400,7 @@ The Montecassino encyclopedia is thus the work of a few prosperous years. It was
 
 Gabriella Braga has traced the later readers of *De rerum naturis*. In the twelfth century the work suddenly appeared in England. Before that date there is no sign of it on the island. Braga links this sudden success with the Norman conquest. Most twelfth-century copies of the encyclopedia are in fact of English origin.
 
-The English copies came from great religious houses. A fine manuscript now in the British Library, Royal 12 G XIV, bears an ownership note of the abbey of St Albans. Two volumes now in Cambridge come from the Cistercian abbey of Kirkstead, in the diocese of Lincoln. Another Oxford copy carries a note of the monastery of Reading. The book had become part of the ordinary library of an English abbey.
+The English copies came from great religious houses. A fine manuscript now in the British Library, Royal 12 G XIV, bears an ownership note of the abbey of St Albans. Two volumes now in Cambridge come from the Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>7</sup></a> abbey of Kirkstead, in the diocese of Lincoln. Another Oxford copy carries a note of the monastery of Reading. The book had become part of the ordinary library of an English abbey.
 
 In Normandy the work belonged to a great collector. Philip of Harcourt, dean of Lincoln and later bishop of Bayeux, owned a copy. He was a builder and a patron of the arts. Around 1163 he gave his whole library to the monastery of Bec. The copy of Hrabanus went with the rest.
 
@@ -410,13 +410,13 @@ A letter of Adam Marsh shows how much he valued the book. In 1245 he was at the 
 
 Through these masters the work passed to other English Franciscans. Thomas of York, whom Adam mentions in the same letter, knew the encyclopedia well. It is one of the sources of his *Sapientiale*. Scholars have called this work the first summa of metaphysics of the thirteenth century. A Carolingian book thus fed the new learning of the thirteenth century.
 
-In the fourteenth century Giovanni Boccaccio used the encyclopedia. Between 1350 and 1360 he compiled his *Genealogy of the Pagan Gods*. He cited *De rerum naturis* in twenty-six places. He called it *De originibus rerum*, the title found in the illustrated copies. Erwin Panofsky had noticed that Boccaccio used a passage on Hercules found only in those copies.
+In the fourteenth century Giovanni Boccaccio<a href="/endnotes.html#fn-giovanni-boccaccio" class="footnote"><sup>8</sup></a> used the encyclopedia. Between 1350 and 1360 he compiled his *Genealogy of the Pagan Gods*. He cited *De rerum naturis* in twenty-six places. He called it *De originibus rerum*, the title found in the illustrated copies. Erwin Panofsky had noticed that Boccaccio used a passage on Hercules found only in those copies.
 
 Braga suggests which illustrated copy Boccaccio may have seen. His friend Zanobi da Strada, a great hunter of manuscripts, lived at Montecassino between 1355 and 1357. Boccaccio himself visited the abbey. The manuscript he used may therefore have been Casin. 132. The book made under Abbot Theobald would then have served one of the founders of Italian humanism.
 
 ## The Encyclopedia at Avignon
 
-Another illustrated copy travelled further. It was made in the last quarter of the fourteenth century between the Pyrenees and Catalonia. Its surviving leaves are now divided between Berlin and New York. In the same years a copy of *De rerum naturis* appears in the papal library at Avignon. The inventories of 1375, made under Gregory XI, list it bound with a work of John Chrysostom.
+Another illustrated copy travelled further. It was made in the last quarter of the fourteenth century between the Pyrenees and Catalonia. Its surviving leaves are now divided between Berlin and New York. In the same years a copy of *De rerum naturis* appears in the papal library at Avignon. The inventories of 1375, made under Gregory XI<a href="/endnotes.html#fn-gregory-xi" class="footnote"><sup>9</sup></a>, list it bound with a work of John Chrysostom<a href="/endnotes.html#fn-john-chrysostom" class="footnote"><sup>10</sup></a>.
 
 The encyclopedia later caught the attention of Pedro de Luna. He was elected pope at Avignon in 1394 and took the name of Benedict XIII. He did not own the work when he was elected. He found it in the papal library and placed it among his own books. It even appears in the catalogue of the library that travelled with him.
 
@@ -448,7 +448,7 @@ The medieval tradition remembered him above all as an exegete and as the author 
 
 Modern writers have often called Hrabanus *Praeceptor Germaniae*, the teacher of Germany. Kottje showed that the title is modern. It first appears in a book of 1811 by F. H. C. Schwarz, on the model of the same title given to Melanchthon. Franz Brunhölzl called it an exaggeration born in modern times. It says more about the nineteenth century than about the ninth.
 
-Kottje tested the title against the manuscripts of Hrabanus's works. More than a thousand manuscripts survive. Some works spread widely in France and England, but little in northern Germany. Others were copied mainly in the Rhineland, Bavaria and around Lake Constance. Older authorities, such as Augustine, Jerome, Isidore and Bede, were read far more.
+Kottje tested the title against the manuscripts of Hrabanus's works. More than a thousand manuscripts survive. Some works spread widely in France and England, but little in northern Germany. Others were copied mainly in the Rhineland, Bavaria and around Lake Constance. Older authorities, such as Augustine, Jerome, Isidore and Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>11</sup></a>, were read far more.
 
 Hrabanus was, Kottje concludes, an influential teacher and an authority on Scripture and church life. No other Frankish scholar of his region matched him in his time. But the title of teacher of Germany claims too much. His greatness lies in his school, his books and his pupils. It does not need the inflation of later centuries.
 

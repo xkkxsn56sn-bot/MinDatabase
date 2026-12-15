@@ -136,7 +136,7 @@ The first of these verses is the link between the Sacra and Piacenza. The same h
 
 The cathedral of Ferrara is the fullest surviving work of Nicholaus. A hexameter couplet on the arch of the porch records the date: *Anno milleno centeno ter quoque deno / quinque superlatis struitur domus haec pietatis*, "in the year one thousand, one hundred, three times ten and five more, this house of piety is being built". The verb *struitur* is in the present tense: the inscription records the building in progress in 1135, not its completion. The portal must have been finished before 1141.
 
-The new cathedral was built under Bishop Landolfo, with the support of the leading citizen Guglielmo degli Adelardi, after Pope Innocent II had restored the independence of the diocese in 1133. Forged vernacular verses once claimed that "Glielmo" was the author of the church, and led some antiquarians to make the patron the architect, or even to confuse him with the Guglielmo of San Zeno.
+The new cathedral was built under Bishop Landolfo, with the support of the leading citizen Guglielmo degli Adelardi, after Pope Innocent II<a href="/endnotes.html#fn-innocent-ii" class="footnote"><sup>1</sup></a> had restored the independence of the diocese in 1133. Forged vernacular verses once claimed that "Glielmo" was the author of the church, and led some antiquarians to make the patron the architect, or even to confuse him with the Guglielmo of San Zeno.
 
 The signature runs around the lunette of Saint George: *Artificem gnarum qui sculpserit hec Nicholaum / huc concurrentes laudent per secula gentes*, "may the peoples flocking here praise through the ages Nicholaus, the skilled craftsman who carved these things". The readings of the second line vary in the literature between *hunc* and *huc*, *currentes* and *concurrentes*. The detail photograph reproduced in the catalogue shows HUC on the stone, followed by CURREN; whether an abbreviation for *con-* precedes it must be checked on the stone.
 
@@ -496,7 +496,7 @@ Beside him, on the jamb, four small prophets stand on the edges of the piers, ho
 
 On the right jamb, four more prophets hold their scrolls, among them *Veniet desideratus cunctis gentibus*, "the desired of all nations shall come" (Haggai 2:8 in the Vulgate). At the far right stands the second armed figure, bareheaded, with long hair and a long shield, traditionally called Oliver.
 
-The two figures are among the earliest images of the heroes of the *Chanson de Roland* in monumental sculpture. Their presence at a cathedral door shows how the epic of Charlemagne's paladins, fighting for the faith, could be taken into the imagery of the church, as at Modena the Breton knights of the Porta della Pescheria.
+The two figures are among the earliest images of the heroes of the *Chanson de Roland* in monumental sculpture. Their presence at a cathedral door shows how the epic of Charlemagne's<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>2</sup></a> paladins, fighting for the faith, could be taken into the imagery of the church, as at Modena the Breton knights of the Porta della Pescheria.
 
 The identification has been discussed. One minority view dated the figures to the late twelfth century and saw in them Saints Sergius and Bacchus, soldier martyrs. A study of 2021 accepts the left-hand figure as Roland, read as an allegory of fortitude, and proposes that the bareheaded right-hand figure is not Oliver but Saint Romanus, doorkeeper and martyr. The label Oliver should be used with caution.
 
@@ -517,7 +517,7 @@ The Porta dello Zodiaco opens at the head of the Scalone dei Morti, the great st
 
 The portal takes its name from the signs of the zodiac carved on one jamb, facing the constellations on the other. Inner faces carry inhabited vine scrolls, and figured capitals and cornices crown the jambs. Lines of hexameters run along the edges of the carved faces.
 
-The abbey was a great Benedictine house on the road from Italy to France, a place of pilgrimage dedicated to the archangel Michael. It was of strict papal obedience, and Christine Verzár has related the constellations to the ivory plaques of the cathedra of Saint Peter in Rome, reading the cycle as a papal allusion. The reading is an interpretation.
+The abbey was a great Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>3</sup></a> house on the road from Italy to France, a place of pilgrimage dedicated to the archangel Michael. It was of strict papal obedience, and Christine Verzár has related the constellations to the ivory plaques of the cathedra of Saint Peter in Rome, reading the cycle as a papal allusion. The reading is an interpretation.
 
 The couplet naming the sculptor, *Vos qui transitis sursum vel forte reditis, / vos legite versus quos descripsit Nicholaus*, addresses those who climb the stair and those who come down. It calls them to read the verses, and through them the images, as they pass.
 

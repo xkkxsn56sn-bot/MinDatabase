@@ -113,7 +113,7 @@ scholars:
 
 *Pacino di Bonaguida* was a Florentine painter and illuminator active from the first years of the fourteenth century to about 1340. He led one of the largest workshops in the city.
 
-He worked on panels of every size, from altarpieces to small portable tabernacles. He also illuminated choir books, devotional manuscripts and vernacular texts, including many of the earliest illustrated copies of Dante.
+He worked on panels of every size, from altarpieces to small portable tabernacles. He also illuminated choir books, devotional manuscripts and vernacular texts, including many of the earliest illustrated copies of Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>1</sup></a>.
 
 Only one of his works is signed: a polyptych with the Crucifixion and four saints, painted for the church of San Fiorenzo and now in the Galleria dell'Accademia in Florence. The rest of his large corpus rests on stylistic comparison with it.
 
@@ -121,7 +121,7 @@ Only one of his works is signed: a polyptych with the Crucifixion and four saint
 
 Pacino knew Giotto's art and borrowed from it. He used it in a smaller register, suited to private devotion and to the page.
 
-His most famous panel is the Tree of Life for the Poor Clares of Monticelli, a pictorial version of a text by Saint Bonaventure. His most ambitious book is the Laudario of the Compagnia di Sant'Agnese, made with the Master of the Dominican Effigies.
+His most famous panel is the Tree of Life for the Poor Clares of Monticelli, a pictorial version of a text by Saint Bonaventure<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>2</sup></a>. His most ambitious book is the Laudario of the Compagnia di Sant'Agnese, made with the Master of the Dominican Effigies.
 
 His clients ranged from enclosed nuns and parish priests to lay confraternities, private readers and the city of Prato. Few Florentine artists of his time reached so wide a public.
 
@@ -135,7 +135,7 @@ In the act Pacino is already an independent master. He must therefore have been 
 
 His name means «Pacino, son of Bonaguida». His father is known only from this patronymic, and nothing is known of his trade.
 
-Pacino was enrolled in the Arte dei Medici e Speziali, the guild to which Florentine painters belonged. The guild registers place him among the painters active around 1330.
+Pacino was enrolled in the Arte dei Medici e Speziali<a href="/endnotes.html#fn-guild-physicians-apothecaries" class="footnote"><sup>3</sup></a>, the guild to which Florentine painters belonged. The guild registers place him among the painters active around 1330.
 
 No document records his death. Works attributed to him and his workshop extend to about 1340, and some scholars carry the activity a few years further.
 
@@ -203,7 +203,7 @@ Pacino's workshop also designed stained glass. Panels in the Museo dell'Opera di
 
 The signed polyptych from San Fiorenzo is the foundation of Pacino's panel painting. It shows the Crucifixion between four saints in a frame of pinnacles.
 
-The Tree of Life, painted for the Poor Clares of Monticelli, is his most complex panel. It follows the *Lignum vitae* of Saint Bonaventure<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>1</sup></a>.
+The Tree of Life, painted for the Poor Clares of Monticelli, is his most complex panel. It follows the *Lignum vitae* of Saint Bonaventure.
 
 Panels from a polyptych for the church of San Procolo, with the bishop Nicholas, John the Evangelist and probably Proculus, belong to his early years. A small panel at Harvard with a miracle of Saint Proculus has been connected with the same church.
 
@@ -229,15 +229,15 @@ The Laudario of the Compagnia di Sant'Agnese was the most lavish Florentine manu
 
 The book was dismembered, and its leaves are now in many collections. About twenty-eight leaves and fragments survive.
 
-The British Library's Regia Carmina, verses addressed by the city of Prato to Robert of Anjou<a href="/endnotes.html#fn-robert-anjou" class="footnote"><sup>2</sup></a>, king of Naples, carries illustrations attributed to Pacino. It shows the workshop serving a civic and political text.
+The British Library's Regia Carmina, verses addressed by the city of Prato to Robert of Anjou<a href="/endnotes.html#fn-robert-anjou" class="footnote"><sup>4</sup></a>, king of Naples, carries illustrations attributed to Pacino. It shows the workshop serving a civic and political text.
 
-Pacino's books also included vernacular prose. Copies of Valerius Maximus in Italian and of the chronicle of Giovanni Villani<a href="/endnotes.html#fn-giovanni-villani" class="footnote"><sup>3</sup></a> have been associated with his shop.
+Pacino's books also included vernacular prose. Copies of Valerius Maximus in Italian and of the chronicle of Giovanni Villani<a href="/endnotes.html#fn-giovanni-villani" class="footnote"><sup>5</sup></a> have been associated with his shop.
 
 On the page Pacino's art reaches its greatest refinement. His miniatures are often finer than his panels.
 
 ## Dante and the Vernacular Book
 
-The workshop of Pacino produced many of the earliest illustrated copies of the *Commedia* of Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>4</sup></a>. Scholars connect about two dozen manuscripts with his circle.
+The workshop of Pacino produced many of the earliest illustrated copies of the *Commedia* of Dante. Scholars connect about two dozen manuscripts with his circle.
 
 These copies were made in the decades after the poem's completion. They answered a new demand from lay readers for the vernacular poem.
 
@@ -267,13 +267,13 @@ The city of Prato commissioned the Regia Carmina for Robert of Anjou. The book c
 
 Private households and individual devotees bought small tabernacles and diptychs. Their saints often reflect the owner's own devotion.
 
-Franciscan themes are frequent. They appear in the Tree of Life, in images of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>5</sup></a> and in the Franciscan saints of several tabernacles.
+Franciscan themes are frequent. They appear in the Tree of Life, in images of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>6</sup></a> and in the Franciscan saints of several tabernacles.
 
 The range of patrons, from nuns to a royal court, shows the reach of a workshop that worked for every level of Florentine society.
 
 ## Critical Fortune
 
-Pacino was nearly forgotten for centuries. Vasari does not give him a life.
+Pacino was nearly forgotten for centuries. Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>7</sup></a> does not give him a life.
 
 Richard Offner rebuilt his personality in the twentieth century. In the *Critical and Historical Corpus of Florentine Painting* he gathered the panels and books around the signed polyptych.
 
@@ -778,7 +778,7 @@ The small triptych is dated about 1320–1330. It shows the Crucifixion in the c
 
 On the left wing Saint Francis receives the stigmata from a seraph. The scene took place on Mount La Verna in 1224.
 
-On the right wing stands Saint Louis of Toulouse, a Franciscan bishop of the house of Anjou, canonised in 1317. His cope is patterned with the lilies of his family.
+On the right wing stands Saint Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>8</sup></a>, a Franciscan bishop of the house of Anjou, canonised in 1317. His cope is patterned with the lilies of his family.
 
 The choice of saints points to a Franciscan owner or community. Louis's recent canonisation also gave the image a contemporary note.
 
@@ -1066,7 +1066,7 @@ The background is gold leaf, and the frame is bordered in red with small white p
 
 Below the miniature a stave carries the music. The words «SPIRITO SANTO GLORIO» are written in gold on a blue band.
 
-The border of blue, red and green foliage holds medallions with half-length saints. At the top left is Saint Dominic, at the top right Saint Francis, and at the foot a kneeling figure in prayer.
+The border of blue, red and green foliage holds medallions with half-length saints. At the top left is Saint Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>9</sup></a>, at the top right Saint Francis, and at the foot a kneeling figure in prayer.
 
 ### The Commedia of Dante: History
 
@@ -1109,11 +1109,11 @@ The figures are simple and the colours few. The image tells the reader at a glan
 
 The *Regia Carmina* is a book of verses addressed by the city of Prato to Robert of Anjou, king of Naples. It is in the British Library (Royal MS 6 E IX) and dated about 1335–1340.
 
-The text is attributed to Convenevole da Prato, Petrarch's teacher. It praises the king and asks for his help for Italy and Rome.
+The text is attributed to Convenevole da Prato, Petrarch's<a href="/endnotes.html#fn-petrarch" class="footnote"><sup>10</sup></a> teacher. It praises the king and asks for his help for Italy and Rome.
 
 Its large illustrations are attributed to Pacino. They include allegorical figures and heraldic images.
 
-Robert of Anjou was the protector of the Guelph cities of Tuscany, including Florence and Prato. The book expressed a political loyalty.
+Robert of Anjou was the protector of the Guelph<a href="/endnotes.html#fn-guelphs" class="footnote"><sup>11</sup></a> cities of Tuscany, including Florence and Prato. The book expressed a political loyalty.
 
 The folio shown carries two banners: the blue banner with gold lilies of Anjou and a second banner of gold and red. A figure at the foot holds both staffs.
 

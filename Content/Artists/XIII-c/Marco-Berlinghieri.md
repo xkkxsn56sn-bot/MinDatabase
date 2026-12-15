@@ -178,7 +178,7 @@ Two features of these documents stand out. First, they show a division of labour
 **Bologna.** Another strand of evidence takes Marco to Bologna:
 
 - The *Dizionario Biografico* reports that in 1255 a *Marco da Lucca* was paid in Bologna for painting in the chapel of the podestà's palace, and that a *Marco pittore* appears in the register of Tuscan painters in Bologna, which it dates between 1253–1254 and 1259.
-- Caleca speaks of a *Marcus pictor de Luca* who painted in the Palazzo del Podestà in 1255 and a *Marcus pictor* enrolled in the Società dei Toschi in Bologna in 1259.
+- Caleca speaks of a *Marcus pictor de Luca* who painted in the Palazzo del Podestà in 1255 and a *Marcus pictor* enrolled in the Società dei Toschi<a href="/endnotes.html#fn-societa-dei-toschi" class="footnote"><sup>2</sup></a> in Bologna in 1259.
 - A recent study of the Duecento frescoes of Santo Stefano in Bologna, drawing on the published collection of Bolognese documents on painters and illuminators, says the Società dei Toschi register covers 1248 to 1259.
 
 As the *Dizionario Biografico* frankly states, identifying these Bolognese painters with Marco di Berlinghiero rests on the improbability that two painters with the same name, from the same region, worked in Bologna at the same time. That is a reasonable argument from probability, not documentary proof, and none of the Bolognese records consulted here names Marco's father.
@@ -205,7 +205,7 @@ The decoration consists of initials of several types rather than full-page minia
 
 Several initials deserve attention:
 
-- **Opening folio:** a geometric initial C encloses two bishops, identified as Chromatius and his friend Heliodorus of Altinum, the addressees of Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>2</sup></a>'s prologue to the books of Solomon.
+- **Opening folio:** a geometric initial C encloses two bishops, identified as Chromatius and his friend Heliodorus of Altinum, the addressees of Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>3</sup></a>'s prologue to the books of Solomon.
 - **Next page:** the upright of a T is formed by a crouching telamon (a supporting male figure) who holds up the crossbar on his bowed shoulders, hands on his knees. The motif has precedents in twelfth-century Lucchese and Pisan manuscripts.
 - **Proverbs, Ecclesiastes, the Song of Songs and Wisdom:** King Solomon, to whom these books were ascribed, appears in their initials as their author.
 - **Jonah:** a historiated E is split into two registers. Above, the hand of God emerges from a segment of heaven to send the prophet to preach to Nineveh; below, Jonah tries to flee by ship to Tarshish.
@@ -222,7 +222,7 @@ Violi's 2017 study, whose title announces its concern with text, images and auto
 
 ## The Camaldolese manuscript: Egerton MS 3036
 
-The second manuscript attributed to Marco is a liturgical book for the Camaldolese order now in the British Library, Egerton MS 3036. Caleca describes it as a sacramentary for the abbey of Camaldoli near Arezzo, decorated by a *Marcus pictor de Luca*, and reports that Garrison identified this *Marcus* with Marco di Berlinghiero. Accounts derived from the Grove dictionary, following Garrison's later *Studies in the History of Mediaeval Italian Painting*, date the decoration to 1240 and also call the book a sacramentary for Camaldoli. Other descriptions call it a missal. Italian scholarship on Camaldolese book culture describes it as a thirteenth-century missal used by the eighteenth-century *Annales Camaldulenses*, citing the 1979 study of the library and culture of Camaldoli by M. E. Magheri Cataluccio and A. U. Fossa.
+The second manuscript attributed to Marco is a liturgical book for the Camaldolese order<a href="/endnotes.html#fn-camaldolese-order" class="footnote"><sup>4</sup></a> now in the British Library, Egerton MS 3036. Caleca describes it as a sacramentary for the abbey of Camaldoli near Arezzo, decorated by a *Marcus pictor de Luca*, and reports that Garrison identified this *Marcus* with Marco di Berlinghiero. Accounts derived from the Grove dictionary, following Garrison's later *Studies in the History of Mediaeval Italian Painting*, date the decoration to 1240 and also call the book a sacramentary for Camaldoli. Other descriptions call it a missal. Italian scholarship on Camaldolese book culture describes it as a thirteenth-century missal used by the eighteenth-century *Annales Camaldulenses*, citing the 1979 study of the library and culture of Camaldoli by M. E. Magheri Cataluccio and A. U. Fossa.
 
 Several uncertainties surround this manuscript:
 
@@ -260,7 +260,7 @@ Beyond Villa Basilica, the literature contains no other panel painting securely,
 
 ## Style, the maniera greca and Lucchese tradition
 
-Marco's style cannot be separated from the vexed question of the Byzantine element in thirteenth-century Tuscan painting, the so-called *maniera greca* ("Greek manner") that Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>3</sup></a> later contrasted unfavourably with [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)'s art. For the Berlinghieri, this Byzantine component has been understood in different ways:
+Marco's style cannot be separated from the vexed question of the Byzantine element in thirteenth-century Tuscan painting, the so-called *maniera greca* ("Greek manner") that Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>5</sup></a> later contrasted unfavourably with [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)'s art. For the Berlinghieri, this Byzantine component has been understood in different ways:
 
 - The *Dizionario Biografico* entry on the father notes that the white highlights and refined execution of his signed crucifix are clearly Byzantine, while its calm contours and gentle face express a wholly Western poetic feeling.
 - The same work points out the Byzantine features of the Pescia dossal: its earthy tones, its iconographic details and the strong linear stylisation of the saint's figure.

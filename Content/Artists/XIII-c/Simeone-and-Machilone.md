@@ -147,7 +147,7 @@ Taken together, the inscriptions give a career of at least thirty years, from ar
 
 ## Spoleto and Its Diocese
 
-Spoleto in the thirteenth century was a city recovering from its destruction by Frederick Barbarossa in 1155. Its cathedral, rebuilt, was consecrated by Pope Innocent III in 1198, and its façade received in 1207 the mosaic signed by [Solsternus](/Content/Artists/XIII-c/Solsternus.html). The city lay between the Empire and the Papacy, and from the end of the twelfth century it was increasingly drawn into the papal orbit.
+Spoleto in the thirteenth century was a city recovering from its destruction by Frederick Barbarossa<a href="/endnotes.html#fn-barbarossa" class="footnote"><sup>1</sup></a> in 1155. Its cathedral, rebuilt, was consecrated by Pope Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>2</sup></a> in 1198, and its façade received in 1207 the mosaic signed by [Solsternus](/Content/Artists/XIII-c/Solsternus.html). The city lay between the Empire and the Papacy, and from the end of the twelfth century it was increasingly drawn into the papal orbit.
 
 The diocese of Spoleto was exceptionally large. It extended eastward and southward across the Apennines towards the central Marches and the Abruzzo. Painters based in Spoleto could find work across this territory, and the geography of the works attributed to Simeone and Machilone, from Ancona to Bugnara, follows its routes.
 
@@ -171,7 +171,7 @@ The Spoletan inheritance is visible in their faces and figures: the long oval fa
 
 Onto this base they grafted the model of Giunta Pisano. Giunta was the decisive figure in the history of the painted cross in the second quarter of the thirteenth century, the painter chiefly associated with the diffusion of the *Christus patiens*, the dead Christ with closed eyes and a body curving in an arc. His crosses for Assisi and Bologna set a model that painters throughout central Italy adopted.
 
-The Barberini cross belongs to this Giuntesque orbit. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn), in her study of the Italian painted cross (1929), proposed as its model Giunta's lost cross of 1236 for San Francesco in Assisi, commissioned by Brother Elias. Rossella Vodret, in the catalogue of Palazzo Barberini (1998), connected it instead with Giunta's cross for San Domenico in Bologna.
+The Barberini cross belongs to this Giuntesque orbit. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn), in her study of the Italian painted cross (1929), proposed as its model Giunta's lost cross of 1236 for San Francesco in Assisi, commissioned by Brother Elias<a href="/endnotes.html#fn-elia-cortona" class="footnote"><sup>3</sup></a>. Rossella Vodret, in the catalogue of Palazzo Barberini (1998), connected it instead with Giunta's cross for San Domenico in Bologna.
 
 The two proposals describe different aspects of a single relationship. Both establish that by the 1250s the Spoleto workshop knew the Pisan model of the painted cross and adapted it. The softening of Giunta's dramatic curve, observed in the Barberini cross, is the workshop's own contribution: the body bends, but less violently, and the expression is restrained.
 
@@ -391,7 +391,7 @@ At the ends of the arms the Virgin, in a blue *maphorion*, raises her hand to he
 
 The comparison with the Barberini cross explains both the Spoletan attribution and its qualification. The structure, the mourners and the cimasa are shared; the checkered border, the longer loincloth and the different handling of the anatomy point to another hand.
 
-The cross shows the diffusion of the Spoletan model in Orvieto, a city open to several currents, where Coppo di Marcovaldo also worked for the Servites. For a community of Franciscan nuns, it gave a Spoletan image of the suffering Christ for meditation.
+The cross shows the diffusion of the Spoletan model in Orvieto, a city open to several currents, where Coppo di Marcovaldo also worked for the Servites<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>4</sup></a>. For a community of Franciscan nuns, it gave a Spoletan image of the suffering Christ for meditation.
 
 ### The Processional Cross of the Pinacoteca Vaticana
 

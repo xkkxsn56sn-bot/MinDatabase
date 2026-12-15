@@ -124,7 +124,7 @@ scholars:
 
 ## Introduction
 
-*Guariento di Arpo* was the leading painter of Padua in the middle decades of the fourteenth century, and the first artist of the city to work as a true court painter. He served the Carrara lords of Padua, the Augustinian friars of the Eremitani and, at the end of his life, the doges and the government of Venice.
+*Guariento di Arpo* was the leading painter of Padua in the middle decades of the fourteenth century, and the first artist of the city to work as a true court painter. He served the Carrara lords of Padua, the Augustinian friars<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>1</sup></a> of the Eremitani<a href="/endnotes.html#fn-eremitani" class="footnote"><sup>2</sup></a> and, at the end of his life, the doges and the government of Venice.
 
 His life is known only from a handful of documents, which record his presence at a meeting of friars, the sale and purchase of land and a dispute over money after his death. Everything else about him, including the date of his birth and the order of his works, has been reconstructed from the paintings themselves.
 
@@ -170,7 +170,7 @@ This hypothesis is supported by the small scenes of the polyptych of 1344, now i
 
 A second source of his art was Venice, with its Byzantine tradition and its love of gold and ornament. Bussagli notes that Guariento's frescoes for the Carrara tomb of 1351 already show contacts with Venetian painting, as well as with the art of the Adige valley.
 
-The connection with Venice is even clearer in the panels of the angelic hierarchies. Bussagli has shown that they follow closely the iconography of the mosaics of the baptistery of San Marco, which were made between 1344 and 1354 under Doge Andrea Dandolo.
+The connection with Venice is even clearer in the panels of the angelic hierarchies. Bussagli has shown that they follow closely the iconography of the mosaics of the baptistery of San Marco, which were made between 1344 and 1354 under Doge Andrea Dandolo<a href="/endnotes.html#fn-doge-andrea-dandolo" class="footnote"><sup>3</sup></a>.
 
 These two traditions, the solid naturalism of Giotto and the precious splendour of Venice, remained the two poles of his art. The balance between them changed over the years, and his later works became more Gothic, more linear and more elegant.
 
@@ -206,7 +206,7 @@ The painter Nicoletto Semitecolo collaborated on these frescoes. According to [L
 
 In the apse Guariento painted a Last Judgment, which was completely destroyed by the bombing of 11 March 1944. It is now known only from old photographs, which show a marked Gothic character in its figures.
 
-The walls of the presbytery survived the bombing. They contain two cycles of stories, dedicated to Saint Augustine, the founder of the order, and to Saint Philip, one of the patrons of the church, which is dedicated to Saints Philip and James.
+The walls of the presbytery survived the bombing. They contain two cycles of stories, dedicated to Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>4</sup></a>, the founder of the order, and to Saint Philip, one of the patrons of the church, which is dedicated to Saints Philip and James.
 
 Below the stories runs a painted base in monochrome and imitation marble, which contains images of the seven Planets. Bussagli has argued that the figures beside them are not the Ages of Man, as Flores d'Arcais proposed, but the children of the Planets, a theme widely known in late medieval astrology.
 
@@ -214,9 +214,9 @@ The stories are set in grand architectural settings, which give monumentality to
 
 ## Venice and the Paradise
 
-In 1361 Guariento was called to Venice to paint parts of the tomb of Doge Giovanni Dolfin, who had died that year. The tomb stands in the church of Santi Giovanni e Paolo, but only fragments of the painting survive, among them small monochrome figures of the Virtues.
+In 1361 Guariento was called to Venice to paint parts of the tomb of Doge Giovanni Dolfin<a href="/endnotes.html#fn-doge-giovanni-dolfin" class="footnote"><sup>5</sup></a>, who had died that year. The tomb stands in the church of Santi Giovanni e Paolo, but only fragments of the painting survive, among them small monochrome figures of the Virtues.
 
-His greatest Venetian commission came a few years later. Doge Marco Corner, who reigned from 1365 to 1368, asked him to paint a Paradise on the main wall of the Sala del Maggior Consiglio, the hall of the great council of the Republic.
+His greatest Venetian commission came a few years later. Doge Marco Corner<a href="/endnotes.html#fn-doge-marco-corner" class="footnote"><sup>6</sup></a>, who reigned from 1365 to 1368, asked him to paint a Paradise on the main wall of the Sala del Maggior Consiglio, the hall of the great council of the Republic.
 
 The fresco showed the Coronation of the Virgin by Christ on a great Gothic throne, surrounded by the choirs of angels and by crowds of saints. At the foot of the throne sat angels playing instruments and singing, on small seats that formed a kind of footstool for the divine throne.
 
@@ -583,7 +583,7 @@ Saint Matthew is the only Evangelist of the Carrara ceiling that has come down t
 
 ### The Angel of the Principalities in Arezzo: History
 
-The panel with an armed angel in the Museo Statale d'Arte Medievale e Moderna of Arezzo is one of the panels of the Carrara ceiling that left Padua. The Fondazione Zeri records it as an angel of the order of Principalities, painted on panel and measuring 91 by 56 centimetres. It dates the work between 1345 and 1360 and identifies it as part of the dismembered decoration of the ceiling of the chapel of the Reggia Carrarese. The bibliography cites the catalogue of the Arezzo museum published in 1987. The description of the photograph on Wikimedia Commons states that it came from the Fraternita dei Laici of Arezzo.
+The panel with an armed angel in the Museo Statale d'Arte Medievale e Moderna of Arezzo is one of the panels of the Carrara ceiling that left Padua. The Fondazione Zeri records it as an angel of the order of Principalities, painted on panel and measuring 91 by 56 centimetres. It dates the work between 1345 and 1360 and identifies it as part of the dismembered decoration of the ceiling of the chapel of the Reggia Carrarese. The bibliography cites the catalogue of the Arezzo museum published in 1987. The description of the photograph on Wikimedia Commons states that it came from the Fraternita dei Laici<a href="/endnotes.html#fn-confraternity-arezzo" class="footnote"><sup>7</sup></a> of Arezzo.
 
 The order of Principalities belonged to the third hierarchy of angels, together with the Archangels and the Angels. According to medieval theology, the Principalities governed nations and kingdoms and protected their rulers. This role made them particularly suitable for a chapel built by princes, who saw their own power as part of a divine order. In the Carrara ceiling, the Principalities were represented as warriors in armour. Their image linked the heavenly hierarchy with the military power of the lords of Padua.
 
@@ -844,7 +844,7 @@ The Getty Madonna of Humility shows Guariento as a master of small devotional im
 
 The panel with the Virgin of Humility and four saints in the North Carolina Museum of Art at Raleigh and the Crucifixion in the Pinacoteca Nazionale of Ferrara once formed a small diptych. The museum of Raleigh states that its panel was the left wing and that the right wing is the Crucifixion now in Ferrara. Bussagli also mentions the two panels together and describes them as among the last works of Guariento. He notes that both are distinguished by brown tones and lively effects of light, which were a novelty in the painter's art. He follows on this point the observations of Flores d'Arcais.
 
-The Raleigh panel is painted in tempera and gold leaf on poplar wood and measures 41.6 by 23.2 centimetres. The museum dates it about 1360 and records it with the inventory number GL.60.17.17. It shows the Virgin seated on a cushion, without a throne, as a sign of humility, holding the Child close to her face. Below her stand four saints: Anthony of Padua, John the Baptist, Francis and Giles. The museum suggests that the choice of saints points to a Franciscan or Benedictine origin.
+The Raleigh panel is painted in tempera and gold leaf on poplar wood and measures 41.6 by 23.2 centimetres. The museum dates it about 1360 and records it with the inventory number GL.60.17.17. It shows the Virgin seated on a cushion, without a throne, as a sign of humility, holding the Child close to her face. Below her stand four saints: Anthony of Padua, John the Baptist, Francis and Giles. The museum suggests that the choice of saints points to a Franciscan or Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>8</sup></a> origin.
 
 The later history of the Raleigh panel is well documented. According to the museum it probably came from the church of San Gilio, or Sant'Egidio, near Ferrara, and it was in the Casa Boschini in Ferrara by 1846. It then passed to the collection of Achillito Chiesa in Milan and was sold in New York in 1926 as a work of Cristoforo da Ferrara. After passing through other collections, it was bought by the Samuel H. Kress Foundation in 1937 and given to the North Carolina Museum of Art in 1961.
 
@@ -869,7 +869,7 @@ The Child sits on his mother's lap, turned toward her, with his arms around her 
 
 In the lower part of the panel, four saints stand side by side under a row of painted arches incised in the gold. On the left stands Saint Anthony of Padua, in a brown Franciscan habit, holding a red book. Next to him stands Saint John the Baptist, with long hair, a camel-skin garment and a pink mantle, holding an unrolled scroll. The scroll carries the words of the Baptist announcing the Lamb of God. Their names are written at their feet in small red letters.
 
-To the right stands Saint Francis, in a brown habit, holding a small red cross and a book. The wound in his side can be seen through an opening in his habit. At the far right stands Saint Giles, an old monk with a long white beard, in a dark habit and hood. He holds a long staff and a red book. The four saints are painted with the same care as the Virgin, and their faces are individual and expressive.
+To the right stands Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>9</sup></a>, in a brown habit, holding a small red cross and a book. The wound in his side can be seen through an opening in his habit. At the far right stands Saint Giles, an old monk with a long white beard, in a dark habit and hood. He holds a long staff and a red book. The four saints are painted with the same care as the Virgin, and their faces are individual and expressive.
 
 The colours of the panel are dominated by the dark blue of the Virgin's mantle, the browns of the habits and the gold of the ground. The red of the books and the pink of the Baptist's mantle add notes of warmth. The faces are painted in warm, slightly brownish tones, with strong shadows that give them relief. This brown tonality is the novelty that Flores d'Arcais and Bussagli observed in Guariento's last works. It gives the panel a warm and intimate mood.
 

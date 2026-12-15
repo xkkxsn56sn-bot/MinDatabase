@@ -143,7 +143,7 @@ bibliography:
 
 ## A Name on a Cross
 
-*Ranieri di Ugolino* was a painter of Pisa in the last decades of the thirteenth century. He is known from a single work: a large painted cross that bears his signature. The cross comes from the [hospital of Santa Chiara](/endnotes.html#fn-ospedale-santa-chiara-pisa) in Pisa. It is now in the Museo Nazionale di San Matteo. No document records his life.
+*Ranieri di Ugolino* was a painter of Pisa in the last decades of the thirteenth century. He is known from a single work: a large painted cross that bears his signature. The cross comes from the hospital of Santa Chiara<a href="/endnotes.html#fn-ospedale-santa-chiara-pisa" class="footnote"><sup>1</sup></a> in Pisa. It is now in the Museo Nazionale di San Matteo. No document records his life.
 
 The signature tells almost everything that is known about him. It reads «Rainerius quondam Ugolini Pisanus me pinxit», Ranieri, son of the late Ugolino, of Pisa, painted me. His father was the painter [Ugolino di Tedice](/Content/Artists/XIII-c/Ugolino-di-Tedice.html). His uncle was, very probably, the painter [Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html). [Evelyn Sandberg Vavalà](/scholars.html#sandberg-vavala-evelyn) spoke of a family workshop that lasted at least three generations.
 
@@ -482,7 +482,7 @@ The photograph was made by the museum and is free of rights. The background has 
 
 The terminals hold four figures. At the left is the Virgin in a dark mantle, her hands clasped. At the right is Saint John, also with clasped hands. At the top is a friar in a grey habit with a book. At the bottom is Mary Magdalene, with long hair and a red mantle.
 
-The friar wears the habit of the Franciscans. He may be Saint Francis or another saint of the order. The cross may therefore have been made for a Franciscan community. The museum does not identify the saints. Their identity must remain tentative.
+The friar wears the habit of the Franciscans. He may be Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>2</sup></a> or another saint of the order. The cross may therefore have been made for a Franciscan community. The museum does not identify the saints. Their identity must remain tentative.
 
 The Magdalene holds a small object, probably her jar of ointment. Her long hair falls over her shoulders. She stands at the foot of the cross, as in many images of the Crucifixion. Her place at the bottom terminal marks her devotion to Christ. Her red mantle is the strongest colour on this face.
 

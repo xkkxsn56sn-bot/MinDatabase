@@ -114,7 +114,7 @@ Bonino worked for the most powerful lords of northern Italy. In Milan he made th
 
 The large tombs were not the work of one man. Recent studies speak of a crowded workshop, with assistants who carved many of the reliefs and statues. Scholars therefore try to separate the parts carved by Bonino from the parts left to his helpers. Their conclusions often differ. This entry reports the main opinions without choosing among them.
 
-The catalogue of Bonino has changed greatly since the nineteenth century. Writers of that time gave him many tombs in Lombardy and Venice, including the tomb of Saint Augustine in Pavia. In 1893 [Alfred Gotthold Meyer](/scholars.html#meyer-alfred-gotthold) reduced the catalogue to a small group of works with firm evidence. In the twentieth century [Costantino Baroni](/scholars.html#baroni-costantino-nicola) and Rossana Bossaglia formed the catalogue that most scholars still accept. In recent years Laura Cavazzini, Graziano Alfredo Vergani, Ettore Napione and Federica Siddi have added new works and new documents.
+The catalogue of Bonino has changed greatly since the nineteenth century. Writers of that time gave him many tombs in Lombardy and Venice, including the tomb of Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>1</sup></a> in Pavia. In 1893 [Alfred Gotthold Meyer](/scholars.html#meyer-alfred-gotthold) reduced the catalogue to a small group of works with firm evidence. In the twentieth century [Costantino Baroni](/scholars.html#baroni-costantino-nicola) and Rossana Bossaglia formed the catalogue that most scholars still accept. In recent years Laura Cavazzini, Graziano Alfredo Vergani, Ettore Napione and Federica Siddi have added new works and new documents.
 
 This entry first follows the life and works of Bonino in the order of time. It then discusses his workshop, his heirs and the history of the research. The catalogue presents his works with fifty-three images. It begins with the tomb of Bishop Lambertini in Brescia and ends with works of his circle and with attributions now abandoned. Each entry states whether the work is signed, documented or attributed.
 
@@ -190,11 +190,11 @@ The authorship of the tomb has been debated since the nineteenth century. Giusep
 
 ## Bernabò Visconti and the Equestrian Statue
 
-*Bernabò* Visconti ruled Milan from 1354 with his brothers, and from 1355 with his brother Galeazzo II alone. He was a harsh and ambitious prince, and in 1361 he was excommunicated for the first time by Pope Innocent VI. Federica Siddi calls Bonino his favourite sculptor. For Bernabò Bonino made a marble statue of the lord on horseback, life size. This statue was later placed on top of his tomb.
+*Bernabò* Visconti ruled Milan from 1354 with his brothers, and from 1355 with his brother Galeazzo II alone. He was a harsh and ambitious prince, and in 1361 he was excommunicated for the first time by Pope Innocent VI<a href="/endnotes.html#fn-innocent-vi" class="footnote"><sup>2</sup></a>. Federica Siddi calls Bonino his favourite sculptor. For Bernabò Bonino made a marble statue of the lord on horseback, life size. This statue was later placed on top of his tomb.
 
 The statue was made for the church of San Giovanni in Conca in Milan. The chronicler Pietro Azario described it before 1363. According to Azario it stood on the high altar of the church. Vergani links the statue with the conflict of 1361 between Bernabò and the archbishop Roberto Visconti. In those years Bernabò claimed to be pope and emperor in his own lands, according to sources quoted by Vergani.
 
-The statue caused a quarrel between two writers. The French scholar Jean de Hesdin wrote that in Milan he had seen an abominable idol above the altar of God, an armed man on a horse of white marble. Petrarch answered him in 1373 in a polemical work against the critics of Italy. He wrote that the statue stood not on the altar but beside it, in a private chapel. Graziano Alfredo Vergani drew attention to this exchange, after a suggestion of Ettore Napione.
+The statue caused a quarrel between two writers. The French scholar Jean de Hesdin wrote that in Milan he had seen an abominable idol above the altar of God, an armed man on a horse of white marble. Petrarch<a href="/endnotes.html#fn-petrarch" class="footnote"><sup>3</sup></a> answered him in 1373 in a polemical work against the critics of Italy. He wrote that the statue stood not on the altar but beside it, in a private chapel. Graziano Alfredo Vergani drew attention to this exchange, after a suggestion of Ettore Napione.
 
 Petrarch knew the statue well. He lived in Milan as a guest of the Visconti from 1353 to 1363, the years in which it was made. His words show that the position of the statue mattered to its viewers. For Hesdin it took the place of the body of Christ on the altar. For Petrarch it was a monument in a private chapel of the lord.
 
@@ -302,7 +302,7 @@ Siddi connects a fragment of a marble Crucifix at Rastignano, near Bologna, with
 
 ## Fortune and Criticism
 
-*Scipione* Maffei published the signature of Bonino in his Verona illustrata of 1732. In the nineteenth century the name of Bonino became a convenient label for Lombard tombs. Defendente Sacchi gave him the tomb of Saint Augustine in Pavia and the tomb of Azzone Visconti. Calvi added the tomb of Giovanni della Scala in Verona and tombs in Venice. Giuseppe Mongeri gave him the tomb of Lanfranco Settala in San Marco.
+*Scipione* Maffei published the signature of Bonino in his Verona illustrata of 1732. In the nineteenth century the name of Bonino became a convenient label for Lombard tombs. Defendente Sacchi gave him the tomb of Saint Augustine in Pavia and the tomb of Azzone Visconti<a href="/endnotes.html#fn-azzone-visconti" class="footnote"><sup>4</sup></a>. Calvi added the tomb of Giovanni della Scala in Verona and tombs in Venice. Giuseppe Mongeri gave him the tomb of Lanfranco Settala in San Marco.
 
 Giuseppe Merzario collected these opinions in his history of the Comacine masters in 1893. He reported the signatures of Cremona and Verona and the documents of the cathedral. He also repeated the attributions of Sacchi and Calvi. His book is still useful for the transcriptions of lost inscriptions. Its attributions, however, are not followed by modern scholars.
 
@@ -1456,7 +1456,7 @@ The Virgin sits on a bench on the left. She wears a crown and a mantle. The Chil
 
 The knight kneels with his hands joined. He wears a helmet with a mail hood, a coat of mail and plate armour. His sword lies on the ground. His face is hidden by the hood. He looks up at the Child.
 
-Behind the knight stand two saints. One is a bearded bishop, with a crozier and a mitre above him. The other is a friar in a habit with a hood. The regional catalogue identifies him as Saint Francis. The friar lays his hands on the knight to present him.
+Behind the knight stand two saints. One is a bearded bishop, with a crozier and a mitre above him. The other is a friar in a habit with a hood. The regional catalogue identifies him as Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>5</sup></a>. The friar lays his hands on the knight to present him.
 
 The regional catalogue records a relief of the Virgin and Child with a knight presented by Saint Francis and a bishop. It gives its inventory number as 828 and its size as 66.5 by 82.5 centimetres. Baroni called it probably a work of the school of Bonino. Meyer mentioned a fragment with the Virgin and an armed man recommended by two saints, of the same school as the sarcophagus of Regina della Scala. The relief in the photograph probably corresponds to these descriptions.
 
@@ -1527,7 +1527,7 @@ The tomb is richly decorated. The lower tier has a row of standing figures in ni
 
 The attribution to Bonino goes back to Defendente Sacchi in the nineteenth century. Magenta also wrote that Bonino was in Pavia in 1362 for the tomb. Merzario repeated this view in 1893. Charles Perkins gave the tomb to Bonino and Matteo da Campione together. Calvi gave it to Matteo da Campione alone.
 
-Other writers proposed other names. Vasari had given it to Agostino and Agnolo of Siena, which is impossible for reasons of date. Cicognara gave it to the Dalle Masegne. Carl Schnaase thought it the work of a foreign master, probably Tuscan. Meyer found no documentary basis for any of these names.
+Other writers proposed other names. Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>6</sup></a> had given it to Agostino and Agnolo of Siena, which is impossible for reasons of date. Cicognara gave it to the Dalle Masegne. Carl Schnaase thought it the work of a foreign master, probably Tuscan. Meyer found no documentary basis for any of these names.
 
 Meyer saw in the tomb a Pisan style transmitted through Giovanni di Balduccio. He noted that the eight Virtues were copied from the tomb of Saint Peter Martyr in Milan. The Thieme-Becker dictionary also rejected the attribution to Bonino. Modern scholars do not include the tomb in his catalogue. Neither the Dizionario Biografico nor the Enciclopedia dell'Arte Medievale mentions it among his works.
 

@@ -87,7 +87,7 @@ scholars:
 
 *Gilio di Pietro* is one of the first Sienese painters known by name. He appears in the documents of the Commune of Siena from 1249, the date given by Carli and Bellosi, until 1261, the year of his death. His name means Gilio, son of Pietro; Gilio is a Tuscan form of Egidio, the Latin Aegidius.
 
-Almost everything known about him comes from the account books of the Biccherna, the financial office of the Commune. These registers record payments, not biographies. They name the painter, the work and the sum, and say nothing of his birth, his family, his training or the place he came from.
+Almost everything known about him comes from the account books of the Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>1</sup></a>, the financial office of the Commune. These registers record payments, not biographies. They name the painter, the work and the sum, and say nothing of his birth, his family, his training or the place he came from.
 
 The one payment that can be tied to a surviving work was made in the second half of 1258. The Biccherna paid "Gilio pictori" five soldi "pro miniis que fecit in libro Camerarii et dictorum trium", for the minia he made in the book of the camarlengo and of the three officials. William Heywood, who published the entry in 1902, took it as the payment for the painted cover, and it is usually connected with the surviving panel. The entry is on folio 3v of the Biccherna register for that semester.
 
@@ -109,7 +109,7 @@ At the end of each semester the accounts were written up in a register. From 125
 
 According to the modern literature, the first painted cover was commissioned in 1257 from a painter named Bartolomeo. It is lost, as are the covers of the next two semesters. Gilio's cover of the second half of 1258 is therefore the oldest to survive, not the first to be made. The guide to the Archivio di Stato of 1911 still gave the cover of 1258 itself to "Bartolomeo, pittore".
 
-The camarlengo who began the practice was don Ugo, a Cistercian monk of the abbey of San Galgano. He held the office from January 1257 to December 1259, and again from June 1260 to about 1262. The commissions of the first painted covers fall within his years, and he is shown on Gilio's panel.
+The camarlengo who began the practice was don Ugo, a Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>2</sup></a> monk of the abbey of San Galgano. He held the office from January 1257 to December 1259, and again from June 1260 to about 1262. The commissions of the first painted covers fall within his years, and he is shown on Gilio's panel.
 
 The covers were made for use. They were the outer board of a register, with straps of leather or parchment to hold it closed, and only the upper part was painted. The lower half of the board was left bare, as it still is on the cover of 1258.
 

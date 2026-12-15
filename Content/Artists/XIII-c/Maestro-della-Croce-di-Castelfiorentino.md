@@ -162,7 +162,7 @@ The cross of Sant'Andrea in Chinseca, accepted by Nassar, shows the same painter
 
 Two hagiographic dossals are given to the master with little dissent: the Saint Veranus in the Pinacoteca di Brera and the Saint Nicholas at Peccioli. Each shows a standing bishop on a gold ground, blessing and holding his crozier, with three scenes from his life on either side.
 
-The type goes back to the dossals of Saint Francis, which spread the new cult of the saint of Assisi through Tuscany. The most celebrated was in San Francesco at Pisa, now in San Matteo, and [Miklós Boskovits](/scholars.html#boskovits-miklos) gave it to Giunta himself. The master applied the formula to older saints.
+The type goes back to the dossals of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a>, which spread the new cult of the saint of Assisi through Tuscany. The most celebrated was in San Francesco at Pisa, now in San Matteo, and [Miklós Boskovits](/scholars.html#boskovits-miklos) gave it to Giunta himself. The master applied the formula to older saints.
 
 The Saint Veranus very probably comes from the pieve of San Verano at Peccioli, in the Valdera, where it would have stood on the high altar. The patron of Peccioli is Veranus, bishop of Cavaillon in Provence in the sixth century, whose relics were believed to have been brought to the town.
 

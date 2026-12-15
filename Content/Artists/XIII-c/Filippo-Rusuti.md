@@ -98,7 +98,7 @@ The signature places him among the Roman masters of the last decades of the thir
 
 Nothing is known of his birth, his family or his training. The date of about 1255 often given for his birth is an estimate from the date of his work, and the date of about 1325 for his death is no more than an inference from the end of the documents. Rome is assumed to be his city because his only signed work is there and because his art belongs entirely to the Roman tradition.
 
-The façade mosaic was made for the Colonna, the baronial family that dominated Santa Maria Maggiore in these years. Cardinal Giacomo Colonna was archpriest of the basilica, and his nephew Cardinal Pietro Colonna shared in the patronage. The fortunes of the mosaic, and perhaps of its maker, were tied to the fortunes of the family.
+The façade mosaic was made for the Colonna, the baronial family that dominated Santa Maria Maggiore in these years. Cardinal Giacomo Colonna<a href="/endnotes.html#fn-giacomo-colonna" class="footnote"><sup>1</sup></a> was archpriest of the basilica, and his nephew Cardinal Pietro Colonna<a href="/endnotes.html#fn-pietro-colonna" class="footnote"><sup>2</sup></a> shared in the patronage. The fortunes of the mosaic, and perhaps of its maker, were tied to the fortunes of the family.
 
 The mosaic is now hidden from the square. In the 1740s Ferdinando Fuga built a new façade for Pope Benedict XIV, with a loggia of benedictions on the upper floor, and the medieval mosaic was enclosed behind it. It can be seen from the loggia, where the eighteenth-century arches cut across its upper edge.
 
@@ -112,11 +112,11 @@ The evidence is therefore of two kinds. On one side stand the signature and the 
 
 Santa Maria Maggiore is the greatest of the Roman churches dedicated to the Virgin. Founded in the fifth century under Pope Sixtus III, it kept its early Christian nave mosaics and triumphal arch, and its medieval patrons added to them without replacing them. The legend of its foundation, told on Rusuti's façade, made it the church that the Virgin herself had chosen.
 
-At the end of the thirteenth century the basilica was renewed. Pope Nicholas IV, the first Franciscan pope, who reigned from 1288 to 1292, rebuilt the apse and had it decorated with the mosaic of the Coronation of the Virgin signed by Torriti. The renewal of the façade belongs to the same programme, carried on by the Colonna after the pope's death.
+At the end of the thirteenth century the basilica was renewed. Pope Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>3</sup></a>, the first Franciscan pope, who reigned from 1288 to 1292, rebuilt the apse and had it decorated with the mosaic of the Coronation of the Virgin signed by Torriti. The renewal of the façade belongs to the same programme, carried on by the Colonna after the pope's death.
 
 The Colonna were closely bound to Nicholas IV and to the basilica. Giacomo Colonna, cardinal from 1278, held the office of archpriest, and his nephew Pietro was made cardinal in 1288. Their arms, a white column on a red ground, appear in the borders of the lower register of the façade, beside the scenes of the foundation legend.
 
-In 1297 the family's position collapsed. Pope Boniface VIII, in open conflict with the Colonna, deprived the two cardinals of their offices and excommunicated them, and their lands and castles were taken. They were restored only after Boniface's death, by Clement V, in the first decade of the fourteenth century.
+In 1297 the family's position collapsed. Pope Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>4</sup></a>, in open conflict with the Colonna, deprived the two cardinals of their offices and excommunicated them, and their lands and castles were taken. They were restored only after Boniface's death, by Clement V<a href="/endnotes.html#fn-clement-v" class="footnote"><sup>5</sup></a>, in the first decade of the fourteenth century.
 
 The conflict bears on the date of the mosaic. Some scholars date the upper register between 1288 and 1297, while both Colonna cardinals were in office; others, including the Fondazione Zeri catalogue, date it from about 1297 to before 1308. The question cannot be settled from documents, and the two proposals are best kept side by side.
 
@@ -168,9 +168,9 @@ Around 1320, Rusuti or his workshop is thought to have worked in Naples, at the 
 
 Pietro Cavallini was in Naples by 1308, when he is recorded in the service of King Charles II. His presence there made the Angevin capital the main centre in which the Roman pictorial tradition continued after the departure of the papacy from Rome.
 
-The most important Neapolitan work connected with Rusuti is the decoration of the nuns' choir of Santa Maria Donnaregina Vecchia, the church of the Clarissan convent rebuilt under the patronage of Queen Mary of Hungary, wife of Charles II. The choir, a great raised gallery at the west end of the church, was reserved for the enclosed nuns.
+The most important Neapolitan work connected with Rusuti is the decoration of the nuns' choir of Santa Maria Donnaregina Vecchia, the church of the Clarissan convent rebuilt under the patronage of Queen Mary of Hungary<a href="/endnotes.html#fn-mary-of-hungary" class="footnote"><sup>6</sup></a>, wife of Charles II. The choir, a great raised gallery at the west end of the church, was reserved for the enclosed nuns.
 
-The walls of the choir are covered with frescoes: the Last Judgement, scenes of the Passion, the stories of Saint Elizabeth of Hungary, Saint Clare and Saint Agnes, and figures of prophets and apostles. They are generally dated to the second decade of the fourteenth century and associated with Cavallini and his workshop.
+The walls of the choir are covered with frescoes: the Last Judgement, scenes of the Passion, the stories of Saint Elizabeth of Hungary, Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>7</sup></a> and Saint Agnes, and figures of prophets and apostles. They are generally dated to the second decade of the fourteenth century and associated with Cavallini and his workshop.
 
 [Ferdinando Bologna](/scholars.html#bologna-ferdinando), in his study of the painters of the Angevin court published in 1969, distinguished within the decoration a part that he attributed to Rusuti and his workshop, including the Last Judgement with its prophets and apostles. The attribution rests on stylistic comparison with the Santa Maria Maggiore mosaic.
 
@@ -182,7 +182,7 @@ They nevertheless complete a coherent picture. A Roman master, trained among the
 
 ## Attributions Old and New
 
-The lower register of the façade has been attributed to several hands. Giorgio Vasari, in the sixteenth century, gave the mosaics of the loggia to the Florentine [Gaddo Gaddi](/Content/Artists/XIII-c/Gaddo-Gaddi.html), and the name persisted in the literature. Modern scholarship generally sees the lower register as the work of Rusuti's followers on his designs.
+The lower register of the façade has been attributed to several hands. Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>8</sup></a>, in the sixteenth century, gave the mosaics of the loggia to the Florentine [Gaddo Gaddi](/Content/Artists/XIII-c/Gaddo-Gaddi.html), and the name persisted in the literature. Modern scholarship generally sees the lower register as the work of Rusuti's followers on his designs.
 
 The Genesis scenes at Assisi pose a different problem. The upper walls of the Upper Basilica were painted by several teams in the 1280s and 1290s, and the attribution of individual scenes depends on fine stylistic distinctions. The scenes associated with Rusuti include the Creation of Adam, the Creation of Eve and perhaps the Building of the Ark.
 
@@ -529,7 +529,7 @@ The panel is a Roman icon of the late thirteenth century presented in a Baroque 
 
 ### The Last Judgement in Santa Maria Donnaregina Vecchia: History
 
-Santa Maria Donnaregina Vecchia, in Naples, was the church of a convent of Poor Clares. After an earthquake in 1293 it was rebuilt under the patronage of Queen Mary of Hungary, wife of King Charles II of Anjou, who was buried there; her tomb, by [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html), still stands in the church.
+Santa Maria Donnaregina Vecchia, in Naples, was the church of a convent of Poor Clares. After an earthquake in 1293 it was rebuilt under the patronage of Queen Mary of Hungary, wife of King Charles II of Anjou<a href="/endnotes.html#fn-charles-ii-anjou" class="footnote"><sup>9</sup></a>, who was buried there; her tomb, by [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html), still stands in the church.
 
 The church has a great raised choir for the nuns, extending over the west part of the nave. The enclosed nuns attended the liturgy from this choir, and its walls were covered with frescoes that formed one of the largest decorative programmes of early fourteenth-century Italy.
 

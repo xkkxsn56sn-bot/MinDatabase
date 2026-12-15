@@ -114,7 +114,7 @@ scholars:
 
 ## Introduction
 
-The *Godescalc Evangelistary*, Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203, is a book of Gospel readings written for [Charlemagne](/endnotes.html#fn-charlemagne) and his queen, [Hildegard](/endnotes.html#fn-hildegard-queen), between the autumn of 781 and the spring of 783. It is the earliest securely dated manuscript of the court school of Charlemagne, the small group of luxury books made at the Frankish court between the 780s and the emperor's death in 814.
+The *Godescalc Evangelistary*, Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203, is a book of Gospel readings written for Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>1</sup></a> and his queen, Hildegard<a href="/endnotes.html#fn-hildegard-queen" class="footnote"><sup>2</sup></a>, between the autumn of 781 and the spring of 783. It is the earliest securely dated manuscript of the court school of Charlemagne, the small group of luxury books made at the Frankish court between the 780s and the emperor's death in 814.
 
 Its 127 leaves carry the Gospel text in gold and silver letters on a ground of purple. Six full-page miniatures open the volume: the four Evangelists, Christ enthroned and the Fountain of Life.
 
@@ -122,7 +122,7 @@ A poem of forty-eight lines at the end of the book records how it came to be mad
 
 Few early medieval books are so firmly anchored in history. [Florentine Mütherich](/scholars.html#mutherich-florentine) wrote that the Godescalc Evangelistary stands at the head of the Carolingian manuscripts of the national library in Paris, and indeed of all those kept elsewhere in the Old and the New World.
 
-The book was made at a turning point. Its patrons had just returned from Rome, where they had met Pope [Hadrian I](/endnotes.html#fn-hadrian-i) and had their younger son baptized and anointed as king of Italy.
+The book was made at a turning point. Its patrons had just returned from Rome, where they had met Pope Hadrian I<a href="/endnotes.html#fn-hadrian-i" class="footnote"><sup>3</sup></a> and had their younger son baptized and anointed as king of Italy.
 
 It was made for the liturgy. It contains 250 Gospel readings arranged in the order of the Church year, followed by a calendar, a table for finding the date of Easter and the dedicatory poem.
 
@@ -138,7 +138,7 @@ The phrase *opus eximium*, «outstanding work», gives the modern monograph its 
 
 Charles had been king of the Franks since October 768. In 781 he was not yet emperor, and nothing in the poem calls him so.
 
-Hildegard, his third wife, had married him about 771. She bore him nine children, among them the future king [Louis the Pious](/endnotes.html#fn-louis-pious) and Pippin, the son baptized in Rome in 781.
+Hildegard, his third wife, had married him about 771. She bore him nine children, among them the future king Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>4</sup></a> and Pippin, the son baptized in Rome in 781.
 
 The joint commission is notable. Few early medieval books name a queen beside a king as patron.
 
@@ -174,7 +174,7 @@ The next recorded stop was already in Italy. On 25 December 780 the royal family
 
 The court seems to have stayed at Pavia until at least 20 February 781. Pavia was the seat of the Lombard kingdom that Charles now ruled.
 
-On 15 March the king was at Parma. There he met [Alcuin](/endnotes.html#fn-alcuin) of York, who was returning from Rome.
+On 15 March the king was at Parma. There he met Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>5</sup></a> of York, who was returning from Rome.
 
 This meeting was to have lasting consequences. Alcuin later came to the Frankish court and became one of the leading scholars of the Carolingian renewal.
 
@@ -532,7 +532,7 @@ The poem speaks of Godescalc in the third person, but it may still have been wri
 
 Peter Orth concluded that the question cannot be settled. He judged it nonetheless quite possible that Godescalc wrote the poem.
 
-The poem reveals an experienced poet. It draws on Aldhelm, on late antique poets, on Roman inscriptions and on [Bede](/endnotes.html#fn-bede).
+The poem reveals an experienced poet. It draws on Aldhelm, on late antique poets, on Roman inscriptions and on Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>6</sup></a>.
 
 Orth thought that the poet knew how to find suitable models, Insular as well as Roman, and how to use them skilfully. His few metrical and linguistic slips occur where he departs from his models.
 
@@ -642,7 +642,7 @@ Inside each frame, the two text columns are coloured purple. The parchment remai
 
 This system was new. Crivello traced its roots to late antique books, in which individual parts of the text were sometimes set off by frames.
 
-He cited the [Vergilius Romanus](/Content/Codex/Codex-Vergilius-Romanus.html), in which the opening of the *Aeneid* is framed, and the canon tables of Gospel books. Framed purple pages also appear in the Rossano Gospels and the Rabbula Gospels in the East, and in a Gospel fragment from Ravenna and the Ashburnham Pentateuch in the West.
+He cited the [Vergilius Romanus](/Content/Codex/Codex-Vergilius-Romanus.html), in which the opening of the *Aeneid* is framed, and the canon tables of Gospel books. Framed purple pages also appear in the Rossano Gospels and the Rabbula Gospels<a href="/endnotes.html#fn-rabula" class="footnote"><sup>7</sup></a> in the East, and in a Gospel fragment from Ravenna and the Ashburnham Pentateuch in the West.
 
 The Godescalc Evangelistary extends this practice to the whole book. Every opening shows two framed pages of purple, gold and silver.
 
@@ -854,7 +854,7 @@ The display capitals often run across the whole width of the frame. On the great
 
 The dedicatory poem is written in minuscule, a small script with ascenders and descenders. Only its first line is in uncial, except for the last word.
 
-The minuscule of the poem is one of the oldest dated examples of the new script of the Carolingian age. Later called [Caroline minuscule](/endnotes.html#fn-caroline-minuscule), it became the standard book hand of Europe.
+The minuscule of the poem is one of the oldest dated examples of the new script of the Carolingian age. Later called Caroline minuscule<a href="/endnotes.html#fn-caroline-minuscule" class="footnote"><sup>8</sup></a>, it became the standard book hand of Europe.
 
 Crivello regarded the minuscule of the poem as the work of a distinct hand. It differs clearly from the uncial of the readings.
 
@@ -1254,7 +1254,7 @@ It also contains the feasts of the apostles. Peter and Paul hold the first place
 
 Most of the other saints are martyrs of Rome. They include Felix, Prisca, Agnes, Valentine, Petronilla, Gervasius and Protasius, Hippolytus and Euphemia.
 
-Two Fathers of the Church and monks are also present. Gregory the Great and Benedict of Nursia are both commemorated.
+Two Fathers of the Church and monks are also present. Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>9</sup></a> and Benedict of Nursia are both commemorated.
 
 A group of Frankish saints gives the calendar its local character. Denis, Martial, Medard, Quentin, Maximin, Martin, Remigius and Leo of Sens are named.
 
@@ -1614,7 +1614,7 @@ Crivello observed that the frames grow richer through the sequence. The frame of
 
 The frames are filled with ornament of the same families as those of the text pages. Their colours are stronger and richer.
 
-Segmented frames have Eastern precedents. Crivello compared those of a ninth-century Byzantine manuscript of the homilies of Gregory of Nazianzus (Paris, BnF, gr. 510).
+Segmented frames have Eastern precedents. Crivello compared those of a ninth-century Byzantine manuscript of the homilies of Gregory of Nazianzus<a href="/endnotes.html#fn-gregory-the-theologian" class="footnote"><sup>10</sup></a> (Paris, BnF, gr. 510).
 
 The frames also recall metalwork. Their gems and pearls imitate the jewelled covers of precious books.
 
@@ -2594,7 +2594,7 @@ The poem made this link explicit through its sources. It borrowed from verses de
 
 Crivello saw in this a deliberate programme. The king presented himself as the heir of the Christian Roman emperors, almost twenty years before his imperial coronation.
 
-The book thus anticipates the events of 800. On Christmas Day of that year, Pope Leo III crowned Charles emperor in Saint Peter's.
+The book thus anticipates the events of 800. On Christmas Day of that year, Pope Leo III<a href="/endnotes.html#fn-leo-iii" class="footnote"><sup>11</sup></a> crowned Charles emperor in Saint Peter's.
 
 ## The Mensuratio Orbis
 

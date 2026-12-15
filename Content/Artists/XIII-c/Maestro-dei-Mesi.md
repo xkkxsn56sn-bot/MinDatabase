@@ -167,7 +167,7 @@ Other slabs disappeared. Some were taken by prelates, others were reused in the 
 
 In 1931–1932, during works for the eight hundredth anniversary of the cathedral, six slabs were found in this pavement. One of them, the November, had been laid upside down.
 
-The recovered slabs joined those from the Loggia dei Merciai in the cathedral museum, which had opened in 1929. The descriptions of Scalabrini and Girolamo Baruffaldi show that the cycle once included many more scenes, now lost.
+The recovered slabs joined those from the Loggia dei Merciai in the cathedral museum, which had opened in 1929. The descriptions of Scalabrini and Girolamo Baruffaldi<a href="/endnotes.html#fn-baruffaldi" class="footnote"><sup>1</sup></a> show that the cycle once included many more scenes, now lost.
 
 In 2002 the slabs were restored and displayed in the new Museo della Cattedrale, in the former church of San Romano. They stand in a row on modern supports, without any attempt to reconstruct their original order.
 
@@ -213,7 +213,7 @@ The result is a calendar in which ancient myth, Christian time and the work of t
 
 The lunette over the main portal of San Mercuriale in Forlì shows the Dream and the Adoration of the Magi. It has been attributed to the Master of the Months since Gnudi's study of 1976.
 
-The abbey church was rebuilt after a fire of 1173 and given to the Vallombrosan monks in 1176. The portal and its lunette were added in the thirteenth century, and the catalogue of Italian heritage dates them to the first half of that century.
+The abbey church was rebuilt after a fire of 1173 and given to the Vallombrosan<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>2</sup></a> monks in 1176. The portal and its lunette were added in the thirteenth century, and the catalogue of Italian heritage dates them to the first half of that century.
 
 In the lunette, the three Magi sleep together in one bed while an angel warns them not to return to Herod. Beside them the Magi remove their crowns and kneel before the Virgin and Child, with Saint Joseph at the right.
 
@@ -448,7 +448,7 @@ At the lower left, beside the trunk, a large crayfish or crab is carved in high 
 
 The lower part of the slab is plain and slightly worn, and the trunk of the tree rises from a small mound at the bottom. Faint touches of blue are visible on the back slab beside the boy, perhaps the remains of a painted sky. The cornice at the top is broken at the left, and the edges of the slab are chipped in several places. Despite this damage, the slab is one of the best preserved of the cycle. Its colours, though faint, give a precious idea of the original appearance of the Months.
 
-The slab combines a scene of daily life with the image of a sign of the zodiac in a single, harmonious composition. The boy gathering fruit evokes the work and the pleasures of summer, while the crab marks the movement of the stars across the sky. The tree, heavy with fruit, is a joyful image of the gifts of nature in the season of plenty. The Master's eye for living things is evident in every leaf, every fruit and every claw. The slab expresses the delight in creation that runs through the whole cycle and that some scholars have compared with the spirit of Francis of Assisi.
+The slab combines a scene of daily life with the image of a sign of the zodiac in a single, harmonious composition. The boy gathering fruit evokes the work and the pleasures of summer, while the crab marks the movement of the stars across the sky. The tree, heavy with fruit, is a joyful image of the gifts of nature in the season of plenty. The Master's eye for living things is evident in every leaf, every fruit and every claw. The slab expresses the delight in creation that runs through the whole cycle and that some scholars have compared with the spirit of Francis of Assisi<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a>.
 
 ### Gemini: The Twin Picking Cherries: History
 

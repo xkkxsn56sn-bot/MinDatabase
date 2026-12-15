@@ -154,7 +154,7 @@ The fresco of the martyrdom of Saints John and Paul was detached from the crypt 
 
 The attribution of this fresco to Alberto is almost unanimous, according to Cochetti Pratesi, and she considered it perhaps his earliest work, painted close to the consecration of the church in 1174. If so, it shows the painter at work some thirteen years before the cross, and the comparison of the two shows a consistent hand.
 
-The fresco of the martyrdom of Thomas Becket, on the left wall of the upper church, is the most famous painting in Santi Giovanni e Paolo. Becket, Archbishop of Canterbury, was murdered in his cathedral on 29 December 1170 by four knights of King Henry II and canonised by Pope Alexander III in 1173. The fresco is one of the earliest representations of his martyrdom in Italy.
+The fresco of the martyrdom of Thomas Becket, on the left wall of the upper church, is the most famous painting in Santi Giovanni e Paolo. Becket, Archbishop of Canterbury, was murdered in his cathedral on 29 December 1170 by four knights of King Henry II and canonised by Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>1</sup></a> in 1173. The fresco is one of the earliest representations of his martyrdom in Italy.
 
 Its attribution and date are disputed. Gaeta (1954–1955) and Benazzi (1984) placed it shortly before the cross of 1187, and so gave it to Alberto. Cochetti Pratesi (1971) dated it to the first half of the thirteenth century, relating it to the frescoes of the chapel of Saint Gregory at the Sacro Speco of Subiaco. Boskovits (1979) argued against a date close to the canonisation of 1173. Recent guides date it around 1230.
 

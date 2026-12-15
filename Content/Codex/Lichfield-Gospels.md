@@ -188,7 +188,7 @@ If it was stolen, it was taken from its first owner before it reached Gelhi. Jam
 
 Chad, a Northumbrian trained in the Irish tradition of Lindisfarne, became bishop of the Mercians in 669 and fixed his see at Lichfield. He died on 2 March 672. Diuma, the first bishop of the Mercians from 656, had no fixed see that the sources name.
 
-Chad's tomb became the centre of a cult. According to Bede, a new church was built at Lichfield in the early eighth century and Chad's relics were translated into it. Pamela James proposed that the making of a Gospel book could have marked either this translation or the centenary of Chad's death in 772.
+Chad's tomb became the centre of a cult. According to Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>1</sup></a>, a new church was built at Lichfield in the early eighth century and Chad's relics were translated into it. Pamela James proposed that the making of a Gospel book could have marked either this translation or the centenary of Chad's death in 772.
 
 For a long time the ornament of the book, close to that of the Lindisfarne Gospels, led scholars to place it in Northumbria or to attribute it to an artist trained there. The script and the Irish elements of the text suggested Ireland or Iona, and the marginalia suggested Wales to some.
 
@@ -224,7 +224,7 @@ Stevick also studied the geometry of the cross-carpet page, comparing its constr
 
 By the second half of the tenth century the book was at Lichfield. The inscription «+ Wynsige presul» at the head of p. 1 names Wynsige, bishop of Lichfield in the 960s and 970s. At the foot of p. 4 a record concerns charges brought by Leofgar, bishop of Lichfield from 1020 to 1026, and at the foot of p. 141 is a long list of Mercian names.
 
-How the book came back from Wales is not known. It may have been given or sold to Lichfield, or taken in war. Whatever the route, it was in the hands of the bishops of Lichfield by the time of the Benedictine reform, and it stayed with the cathedral through the Middle Ages.
+How the book came back from Wales is not known. It may have been given or sold to Lichfield, or taken in war. Whatever the route, it was in the hands of the bishops of Lichfield by the time of the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>2</sup></a> reform, and it stayed with the cathedral through the Middle Ages.
 
 The fourteenth-century sacrist's roll describes the book as one of «two ancient books which are called the books of St Chad». The second volume, which probably contained the end of Luke and the Gospel of John, is not mentioned again. When and how it was lost is unknown.
 

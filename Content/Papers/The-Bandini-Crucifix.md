@@ -287,7 +287,7 @@ At Tereglio Christ hangs upright with open eyes against a gold ground. The top p
 
 The three crosses, Fiesole, Tereglio and the Uffizi, show the range of the painter: a small cross with a single motif of the Passion, a larger triumphant cross with mourners and narrative scenes, and a great historiated cross with the dead Christ. They share the drawing of the body, the large eyes and the sharp contrast of light and dark.
 
-The works now grouped under the Master's name include, besides the crosses of Fiesole, Tereglio and the Uffizi, a Madonna at Rosano, a Saint Francis receiving the stigmata in the Uffizi and a large Madonna with seventeen stories of the Virgin in the Pushkin Museum in Moscow. They are discussed in the entry on the Master of the Cross 434.
+The works now grouped under the Master's name include, besides the crosses of Fiesole, Tereglio and the Uffizi, a Madonna at Rosano, a Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> receiving the stigmata in the Uffizi and a large Madonna with seventeen stories of the Virgin in the Pushkin Museum in Moscow. They are discussed in the entry on the Master of the Cross 434.
 
 Their chronology runs from about 1230, the date proposed for the Rosano Madonna and the Bandini cross, to about 1255–1260 for the Moscow Madonna. Within this span the Bandini cross stands at the beginning, before the turn to the *Christus patiens* and the larger narrative programmes of the later works.
 

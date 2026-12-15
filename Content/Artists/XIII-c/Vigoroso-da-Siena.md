@@ -141,7 +141,7 @@ bibliography:
 
 ## A Painter from Elsewhere
 
-*Vigoroso da Siena* is known from a handful of documents and from one painting. The documents come from the account books of the Biccherna, the financial office of the Commune of Siena. They cover the years from 1276 to 1293. The painting is a dossal, or low altarpiece, signed by the painter and dated 1291. It comes from the church of the Cistercian nuns of Santa Giuliana in Perugia and is now in the Galleria Nazionale dell'Umbria.
+*Vigoroso da Siena* is known from a handful of documents and from one painting. The documents come from the account books of the Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>1</sup></a>, the financial office of the Commune of Siena. They cover the years from 1276 to 1293. The painting is a dossal, or low altarpiece, signed by the painter and dated 1291. It comes from the church of the Cistercian nuns of Santa Giuliana in Perugia and is now in the Galleria Nazionale dell'Umbria.
 
 The name «da Siena» is misleading. In 1276 Vigoroso paid the tax required to become a citizen of Siena. He was therefore not born there. He was already called «pictor», a painter, so he had finished his training before he arrived. A citizen had to be at least twenty-five years old, which places his birth before about 1252.
 
@@ -177,13 +177,13 @@ For a long time the date was read as 1280. [Francesco Santi](/scholars.html#sant
 
 The panel was not in Santa Giuliana when it was first recorded. In the eighteenth century it hung in the sacristy of the chapel of San Gregorio, in the Collegio della Sapienza in Perugia. The college was founded only in 1361. In 1879 the Nobile Collegio della Mercanzia, which still owns the panel, deposited it in the city's picture gallery. Santi proposed that it came from Santa Giuliana, because the saint appears on it.
 
-The choice of saints supports this. Saint Juliana was the patron of the monastery. The Magdalene suits a community of women. The two Saints John, on either side of the Virgin, may refer to the founder of the monastery, Cardinal John of Toledo, as [Mirko Santanicchia](/scholars.html#santanicchia-mirko) suggested in 2011. The national catalogue repeats these arguments.
+The choice of saints supports this. Saint Juliana was the patron of the monastery. The Magdalene suits a community of women. The two Saints John, on either side of the Virgin, may refer to the founder of the monastery, Cardinal John of Toledo<a href="/endnotes.html#fn-john-of-toledo" class="footnote"><sup>2</sup></a>, as [Mirko Santanicchia](/scholars.html#santanicchia-mirko) suggested in 2011. The national catalogue repeats these arguments.
 
 The panel is in poor condition. The national catalogue records many losses of paint and a surface worn by old cleanings. One restorer even scraped the paint with mechanical tools. Bellosi noted that the blessing Redeemer in the central cusp is the best preserved figure. Infrared reflectography, carried out in 1986, revealed a dark brush drawing under the paint, almost everywhere faithful to the final colours.
 
 ## The Nuns of Santa Giuliana
 
-The monastery of Santa Giuliana stood just outside the Porta Eburnea, on the western side of Perugia. Its origins go back to the 1230s, when a group of Perugian men who had entered the Cistercian abbey of Monte Acuto wished to provide for their wives and daughters. In 1253 Pope [Innocent IV](/endnotes.html#fn-innocent-iv) took the community under papal protection and confirmed its property. The founder named in the papal documents is the Cistercian cardinal John of Toledo, who died in 1257. In December 1253 the cardinal placed the monastery under the visitation of the abbot of San Galgano, near Siena.
+The monastery of Santa Giuliana stood just outside the Porta Eburnea, on the western side of Perugia. Its origins go back to the 1230s, when a group of Perugian men who had entered the Cistercian abbey of Monte Acuto wished to provide for their wives and daughters. In 1253 Pope Innocent IV<a href="/endnotes.html#fn-innocent-iv" class="footnote"><sup>3</sup></a> took the community under papal protection and confirmed its property. The founder named in the papal documents is the Cistercian cardinal John of Toledo, who died in 1257. In December 1253 the cardinal placed the monastery under the visitation of the abbot of San Galgano, near Siena.
 
 [Emanuele Zappasodi](/scholars.html#zappasodi-emanuele) has studied the buildings and paintings of the monastery. The church is a single large nave with a straight-ended presbytery. Behind the wall of the high altar lies the choir of the nuns, once linked to the church by a grille. The complex was badly damaged in the nineteenth century, when it became a military hospital. Restorations between 2005 and 2013 brought fourteenth-century frescoes back to light in the former choir.
 

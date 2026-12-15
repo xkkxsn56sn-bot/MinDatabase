@@ -166,13 +166,13 @@ The Galleria Nazionale calls the panel a dossal, an altarpiece placed above the 
 
 ## The Abbey of San Felice at Giano
 
-The abbey of San Felice stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. It was a [Benedictine monastery](/endnotes.html#fn-benedictine-order), dedicated to Saint Felix, bishop of Martana. According to the seventeenth-century historian Ludovico Iacobilli, a first community was settled there in 950. The present church dates from the late eleventh or the early twelfth century. The sources consulted do not support the date of about 1130 given in some modern summaries.
+The abbey of San Felice stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. It was a Benedictine monastery<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a>, dedicated to Saint Felix, bishop of Martana. According to the seventeenth-century historian Ludovico Iacobilli, a first community was settled there in 950. The present church dates from the late eleventh or the early twelfth century. The sources consulted do not support the date of about 1130 given in some modern summaries.
 
 The architectural historian G. Martelli, in 1957, placed the church in a group of Romanesque churches around Spoleto. They have three naves, no transept, a raised presbytery and a crypt below it. The group includes San Gregorio Maggiore in Spoleto and San Pietro at Bovara. The *Enciclopedia dell'Arte Medievale* dates the capitals of the crypt at Giano to the eleventh century. The church is thus a monument of some importance in the Romanesque architecture of Umbria.
 
 Saint Felix was believed to have been bishop of Martana, an early Christian town in the same area. His legend, or *Passio*, survives in several versions. The oldest was copied in the ninth century in a manuscript of the abbey of Farfa. This is the only link with Farfa found in the sources consulted. No document shows that the abbey of Giano depended on Farfa.
 
-Little is known of the monks at the time of the dossal. An abbot named Giacomo is documented in 1255. In 1373 Pope Gregory XI placed the abbey under the abbey of Sassovivo near Foligno. In 1450 Pope Nicholas V gave it to the [Augustinian friars](/endnotes.html#fn-augustinian-order). The monastery was suppressed in 1798.
+Little is known of the monks at the time of the dossal. An abbot named Giacomo is documented in 1255. In 1373 Pope Gregory XI<a href="/endnotes.html#fn-gregory-xi" class="footnote"><sup>2</sup></a> placed the abbey under the abbey of Sassovivo near Foligno. In 1450 Pope Nicholas V gave it to the Augustinian friars<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>3</sup></a>. The monastery was suppressed in 1798.
 
 The dossal remained in the church for more than six centuries. In 1922 the town of Giano, which owns it, deposited it in the Galleria Nazionale dell'Umbria in Perugia. It was restored in 1923 by G. Colarieti Tosti and again in 1993 by A. Landau. The inventory number 979 had been assigned in 1918. The dossal is still the property of the town of Giano.
 

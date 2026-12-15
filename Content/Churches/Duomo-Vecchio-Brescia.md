@@ -122,7 +122,7 @@ The Rotonda is a building of several layers. Under its floor lie Roman buildings
 
 The church also holds important tombs and objects. The tomb of Berardo Maggi, carved in red Verona marble, shows his funeral and the peace that he made between the parties of the city in 1298. The tomb of Bishop Lambertini, who died in 1349, is attributed to [Bonino da Campione](/Content/Artists/XIV-c/Bonino-da-Campione.html). A relief of Saint Apollonio, the early bishop of Brescia, stands near the entrance. The treasure of the Holy Crosses, the most venerated relics of the city, is kept in a chapel of the transept.
 
-No document records the building of the Rotonda. Its date and its patrons have been discussed since the eighteenth century. Scholars have placed it in the age of Charlemagne, around the year 1000, in the eleventh century and around 1100. Today most agree on two phases, in the middle of the eleventh century and in the first decades of the twelfth. The crypt is still more debated.
+No document records the building of the Rotonda. Its date and its patrons have been discussed since the eighteenth century. Scholars have placed it in the age of Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>1</sup></a>, around the year 1000, in the eleventh century and around 1100. Today most agree on two phases, in the middle of the eleventh century and in the first decades of the twelfth. The crypt is still more debated.
 
 This entry treats the medieval church, from the Roman site to the fourteenth century. The choir and transept of the late fifteenth century and the later chapels are mentioned only briefly. The paintings of Romanino, Moretto and other painters of the sixteenth century are not discussed. The catalogue follows the visitor from the old plans and views to the exterior, the interior, the presbytery and the crypt. It then turns to the mosaics, the tomb of Berardo Maggi, the tomb of Bishop Lambertini and the relief of Saint Apollonio.
 
@@ -326,7 +326,7 @@ The tomb is unfinished. Stroppa and Archetti have pointed to the rough cross, th
 
 ## The Peace of 1298 and the Programme of the Tomb
 
-*In* the late thirteenth century Brescia was torn by conflicts between parties. The Guelfs, called the party of the Church, ruled the city. The Ghibellines and other families had been driven out. In March 1298 the commune chose Bishop Berardo Maggi as its lord and as arbiter of peace. On 25 March 1298 he pronounced the sentence of peace in an assembly in front of San Pietro de Dom.
+*In* the late thirteenth century Brescia was torn by conflicts between parties. The Guelfs<a href="/endnotes.html#fn-guelphs" class="footnote"><sup>2</sup></a>, called the party of the Church, ruled the city. The Ghibellines<a href="/endnotes.html#fn-ghibellines" class="footnote"><sup>3</sup></a> and other families had been driven out. In March 1298 the commune chose Bishop Berardo Maggi as its lord and as arbiter of peace. On 25 March 1298 he pronounced the sentence of peace in an assembly in front of San Pietro de Dom.
 
 The text of the peace was preserved in the history of Camillo Maggi. After the sentence the councillors, the consuls and all men older than fourteen swore to keep it. Baldassarre Zamboni, in 1778, recognised this oath in the relief of the tomb. He rejected the idea that it showed the act of obedience of 6 March 1298, when Maggi was elected lord. Most later scholars accept his reading.
 
@@ -1745,7 +1745,7 @@ Freeman described this relief as finely chiselled. It is carved in high relief. 
 
 Stroppa has seen in the lance a banner, the orifiamma. She links it with the treasure of the Holy Crosses of Brescia. The relic of the Cross was called the Crux aurea flamma, the cross of the golden flame. The saint would thus fight under the sign of the relic of the city. The reading is attractive but needs to be checked on the relief.
 
-Saint George was the patron of knights. He was invoked as the protector of soldiers and of the dead. The Golden Legend, written in the late thirteenth century, made his story popular. Stroppa recalls that, according to Jacopo da Varazze, the saint helped the crusaders take Jerusalem. On the tomb he represents the bishop as soldier of Christ.
+Saint George was the patron of knights. He was invoked as the protector of soldiers and of the dead. The Golden Legend, written in the late thirteenth century, made his story popular. Stroppa recalls that, according to Jacopo da Varazze<a href="/endnotes.html#fn-jacopo-da-varagine" class="footnote"><sup>4</sup></a>, the saint helped the crusaders take Jerusalem. On the tomb he represents the bishop as soldier of Christ.
 
 The gable at the other end carries only a cross. It is roughly carved and has no frame. The contrast between the two gables is striking. Cupperi compared it with the sarcophagus of Stilicho in Milan. Stroppa rejected the comparison and saw in the cross a sign of an unfinished work.
 

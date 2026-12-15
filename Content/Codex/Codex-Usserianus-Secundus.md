@@ -210,7 +210,7 @@ The value of the decoration lies in its ordinary character. The Garland of Howth
 
 The book contains the four Gospels in the Vulgate order: Matthew, Mark, Luke, John. Its text is mixed: different parts descend from different kinds of exemplar, a phenomenon known as block mixture.
 
-The text of Matthew from about chapter 16 is Old Latin, the translation used before [Jerome](/endnotes.html#fn-jerome)'s revision of the late fourth century. The earlier chapters of Matthew and the other three Gospels are close to the Vulgate.
+The text of Matthew from about chapter 16 is Old Latin, the translation used before Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>1</sup></a>'s revision of the late fourth century. The earlier chapters of Matthew and the other three Gospels are close to the Vulgate.
 
 Measured against the Stuttgart Vulgate, the overall agreement of the book is 78.9%. This places it among the twenty Latin Gospel manuscripts that differ most from the standard text.
 

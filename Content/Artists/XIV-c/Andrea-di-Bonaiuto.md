@@ -133,13 +133,13 @@ scholars:
 
 Andrea di Bonaiuto, called Andrea da Firenze, is the painter of the frescoes that cover every wall and every cell of the vault of the chapter house of [Santa Maria Novella](/Content/Churches/Basilica-Santa-Maria-Novella.html), the room known since the sixteenth century as the Cappellone degli Spagnoli or Spanish Chapel. They are among the most reproduced and most discussed paintings of the fourteenth century, and among the most ambitious programmes of images produced in Europe after the Black Death.
 
-For almost three centuries the painter of these frescoes had no name. Giorgio Vasari, in the *Lives* of 1550 and 1568, gave the chapter house to the Sienese [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html), whom he called Simone Memmi, with [Lippo Memmi](/Content/Artists/XIV-c/Lippo-Memmi.html) and Taddeo Gaddi. The attribution was impossible, since Simone died in 1344, more than twenty years before the frescoes were begun, but it held until the nineteenth century.
+For almost three centuries the painter of these frescoes had no name. Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>1</sup></a>, in the *Lives* of 1550 and 1568, gave the chapter house to the Sienese [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html), whom he called Simone Memmi, with [Lippo Memmi](/Content/Artists/XIV-c/Lippo-Memmi.html) and Taddeo Gaddi. The attribution was impossible, since Simone died in 1344, more than twenty years before the frescoes were begun, but it held until the nineteenth century.
 
 The recovery began in Pisa. In 1846 the archivist [Francesco Bonaini](/scholars.html#bonaini-francesco) published a payment of 3 October 1377 to a "maestro Andrea di Firenze" for the painting of the story of Saint Ranieri in the Camposanto. [Crowe](/scholars.html#crowe-joseph-archer) and [Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista), in the 1860s, recognised the same hand in the Florentine chapter house and gave it to this Andrea da Firenze.
 
 [Gaetano Milanesi](/scholars.html#milanesi-gaetano), in his edition of Vasari of 1878, identified Andrea da Firenze with the Andrea di Bonaiuto known from the Florentine guild records and from a will of 1377. The circle was closed in the early twentieth century, when the Dominican historian [Innocenzo Taurisano](/scholars.html#taurisano-innocenzo) published the document of December 1365 by which the prior of Santa Maria Novella paid "Andrea Bonaiuti" for painting the chapter house.
 
-The painter's name must be distinguished from several homonyms. He is not Andreas de Florentia, the Servite organist and composer of the *ars nova* who died in 1415; nor Andrea di Giusto, a Florentine painter of the next century; nor the Venetian Andrea da Murano. Casual sources occasionally mix their biographies with his.
+The painter's name must be distinguished from several homonyms. He is not Andreas de Florentia, the Servite<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>2</sup></a> organist and composer of the *ars nova* who died in 1415; nor Andrea di Giusto, a Florentine painter of the next century; nor the Venetian Andrea da Murano. Casual sources occasionally mix their biographies with his.
 
 What can be known of him rests on two kinds of evidence. The documents give a career: a guild enrolment, a residence, a contract, offices, a payment and a will. The works give a style: the documented frescoes in Florence and Pisa, and a group of panels attributed to him on the basis of that style, several of them disputed.
 
@@ -151,11 +151,11 @@ His surviving work comprises the frescoes of the chapter house, the stories of S
 
 Andrea di Bonaiuto was born in Florence. No baptismal record survives. The date of about 1320 found in the literature is an estimate worked back from his enrolment in the guild, not a documented date, and the precise "March 1319" that circulates in popular sources has no basis.
 
-He enrolled in the Arte dei Medici e Speziali, the guild of physicians and apothecaries to which Florentine painters belonged, between 1343 and 1346. The *Dizionario Biografico degli Italiani* places the enrolment after 1343; the National Gallery in London records him as a member of the guild in 1346. The conventional statement that he was active from 1343 derives from this enrolment.
+He enrolled in the Arte dei Medici e Speziali<a href="/endnotes.html#fn-guild-physicians-apothecaries" class="footnote"><sup>3</sup></a>, the guild of physicians and apothecaries to which Florentine painters belonged, between 1343 and 1346. The *Dizionario Biografico degli Italiani* places the enrolment after 1343; the National Gallery in London records him as a member of the guild in 1346. The conventional statement that he was active from 1343 derives from this enrolment.
 
 He lived in the parish of Santa Maria Novella from 1351 to 1376, close to the Dominican convent whose chapter house he was to paint. In 1366 and 1367 he was one of the painters and masters summoned to give advice and drawings for the works of Florence Cathedral, then under discussion for the design of its east end.
 
-In 1374 he was enrolled in the Compagnia di San Luca, the confraternity of Florentine painters, and from September to December of the same year he served as one of the consuls of the Arte dei Medici e Speziali. The office shows that by the 1370s he was a senior and trusted member of his profession.
+In 1374 he was enrolled in the Compagnia di San Luca<a href="/endnotes.html#fn-compagnia-san-luca" class="footnote"><sup>4</sup></a>, the confraternity of Florentine painters, and from September to December of the same year he served as one of the consuls of the Arte dei Medici e Speziali. The office shows that by the 1370s he was a senior and trusted member of his profession.
 
 The decisive document for his work in Florence is dated 3 December 1365. By it the prior of Santa Maria Novella, fra Zanobi Guasconi, granted Andrea a house as payment for painting the chapter house, the work to be completed within two years from 10 January 1366. The frescoes are therefore datable to 1366–1367, with some finishing work perhaps continuing into 1368.
 
@@ -167,7 +167,7 @@ The documents thus outline the career of a respected master, enrolled in his gui
 
 ## Florence after the Black Death
 
-The plague of 1348 struck Florence with great force. Boccaccio, in the *Decameron*, spoke of more than a hundred thousand dead, and the chronicler [Matteo Villani](/scholars.html#villani-matteo) estimated that three in five of the inhabitants died. The figures are exaggerated, but the loss was immense, and it was followed by further epidemics, famines and political crises.
+The plague of 1348 struck Florence with great force. Boccaccio<a href="/endnotes.html#fn-giovanni-boccaccio" class="footnote"><sup>5</sup></a>, in the *Decameron*, spoke of more than a hundred thousand dead, and the chronicler [Matteo Villani](/scholars.html#villani-matteo) estimated that three in five of the inhabitants died. The figures are exaggerated, but the loss was immense, and it was followed by further epidemics, famines and political crises.
 
 [Millard Meiss](/scholars.html#meiss-millard), in his book of 1951 on painting in Florence and Siena after the Black Death, argued that this catastrophe changed the character of Tuscan painting. In place of the naturalism, the spatial coherence and the human warmth of Giotto and his followers, the painters of the 1350s and 1360s preferred frontal, hieratic and abstract images, insisting on the authority of the Church and on penitence.
 
@@ -179,7 +179,7 @@ Andrea di Bonaiuto belongs nevertheless to this generation. His earliest attribu
 
 Two further currents enter his style. The first is Sienese: the slender female types, the sinuous line and the love of crowded, animated narrative recall Simone Martini and his circle, probably at second hand. The second is the art of Maso di Banco, the most monumental of Giotto's followers, whose simplification of volume into broad, continuous planes modern criticism has recognised in Andrea's surfaces.
 
-The Dominicans were the most important patrons of this art. The Order of Preachers, devoted to the defence of orthodoxy, to preaching and to theological learning, had in Santa Maria Novella its great Florentine house, and its friars, Jacopo Passavanti above all, preached penitence to a city shaken by the plague.
+The Dominicans were the most important patrons of this art. The Order of Preachers, devoted to the defence of orthodoxy, to preaching and to theological learning, had in Santa Maria Novella its great Florentine house, and its friars, Jacopo Passavanti<a href="/endnotes.html#fn-jacopo-passavanti" class="footnote"><sup>6</sup></a> above all, preached penitence to a city shaken by the plague.
 
 Andrea's chapter house is the meeting point of these forces: the Orcagnesque style of the generation after the plague, the Sienese gift for narrative, and the doctrinal programme of a Dominican community that wished to represent its own mission, its saints and its teaching on the walls of the room where it met every day.
 
@@ -221,9 +221,9 @@ Andrea's reputation has changed with the recovery of his name. Once dismissed as
 
 ## Portraits, Myths and Critical Fortune
 
-No aspect of the Spanish Chapel has produced more persistent error than the belief that its frescoes contain portraits of famous people. The error begins with Vasari, who named in the Way of Salvation the poet Petrarch, "portrayed from life", and his beloved Laura, a seated woman dressed in green with a small flame at her breast, as well as a "Knight of Rhodes" standing near the emperor.
+No aspect of the Spanish Chapel has produced more persistent error than the belief that its frescoes contain portraits of famous people. The error begins with Vasari, who named in the Way of Salvation the poet Petrarch<a href="/endnotes.html#fn-petrarch" class="footnote"><sup>7</sup></a>, "portrayed from life", and his beloved Laura, a seated woman dressed in green with a small flame at her breast, as well as a "Knight of Rhodes" standing near the emperor.
 
-Later writers enlarged Vasari's list into a gallery of Florentine celebrities: [Cimabue](/Content/Artists/XIII-c/Cimabue.html), Giotto, [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), Dante, Boccaccio, Guido Cavalcanti. The list, still found in guidebooks, has no warrant in the evidence of the fourteenth century. The identifications of Petrarch and Laura rest on Vasari alone, who did not know who had painted the wall.
+Later writers enlarged Vasari's list into a gallery of Florentine celebrities: [Cimabue](/Content/Artists/XIII-c/Cimabue.html), Giotto, [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>8</sup></a>, Boccaccio, Guido Cavalcanti. The list, still found in guidebooks, has no warrant in the evidence of the fourteenth century. The identifications of Petrarch and Laura rest on Vasari alone, who did not know who had painted the wall.
 
 [Paul F. Watson](/scholars.html#watson-paul-f), in a study of 1980 published in *Memorie Domenicane*, argued that the wall is not a group portrait but an allegory: its seated figures are types representing the estates of a rightly ordered Christendom, not disguised likenesses of poets and their friends. His conclusion is now generally accepted.
 
@@ -433,7 +433,7 @@ The detail shows Andrea's imagination at its liveliest. The colours of the demon
 
 The east wall carries the most famous of the frescoes. Since the sixteenth century it has been called the *Ecclesia Militans et Triumphans*, the Church Militant and Triumphant; more recent scholarship prefers the *Via Veritatis*, the Way of Truth, or the Way of Salvation, which better describes its argument: the progress of the Christian from earthly life, through the ministry of the Church and of the Dominican Order, to the gate of Paradise.
 
-The wall is a single field organised in ascending zones. At the bottom the Church on earth, with pope and emperor enthroned before a great domed church; in the middle the Dominican saints at work, preaching, refuting heretics and hearing confession, and the worldly life of the senses; above, Saint Dominic leading the saved to the gate of Paradise; at the summit, Christ in glory.
+The wall is a single field organised in ascending zones. At the bottom the Church on earth, with pope and emperor enthroned before a great domed church; in the middle the Dominican saints at work, preaching, refuting heretics and hearing confession, and the worldly life of the senses; above, Saint Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>9</sup></a> leading the saved to the gate of Paradise; at the summit, Christ in glory.
 
 The black and white dogs at the feet of the authorities are the emblem of the wall. They are the *Domini canes*, the "hounds of the Lord", a pun on the name of the Dominicans, who wore black and white; they guard the flock of the faithful and drive away the wolves of heresy.
 
@@ -854,7 +854,7 @@ The arcade is a piece of miniature architecture. Spiral columns, painted to imit
 
 The saints are small but carefully characterised. Mark's lion, at the left end, is rendered with whiskers and a curled mane; Peter Martyr shows the wound in his head; Thomas Aquinas holds a model of a church, from which rays of light stream from his hand, an image of the doctor illuminating the Church with his teaching.
 
-Dominic, closest to the Virgin, holds his lily. On the other side John the Evangelist, Catherine with her wheel, Mary Magdalen with her ointment jar, Gregory the Great in papal tiara and Thomas Becket in episcopal vestments complete the company.
+Dominic, closest to the Virgin, holds his lily. On the other side John the Evangelist, Catherine with her wheel, Mary Magdalen with her ointment jar, Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>10</sup></a> in papal tiara and Thomas Becket in episcopal vestments complete the company.
 
 The order of the saints, as Gordon showed, follows the order of the chapels at the east end of Santa Maria Novella. The panel is thus a map of the church in the form of an altarpiece, and each saint stands for an altar where the friars said Mass.
 
@@ -1117,7 +1117,7 @@ A predella compartment in the Pinacoteca Vaticana, 19.5 by 39.5 centimetres, pai
 
 The quatrefoil format ties it to the chapter house. Half-length holy figures in mixtilinear quatrefoils on coloured grounds are the formula of the borders of the Spanish Chapel, where prophets with scrolls lean from such frames along the ribs of the vault.
 
-The museum's inventory links the panel to a second compartment, MV.40115.2.2, with Saint Augustine (?) and Saint Julian, recorded only in a black-and-white photograph. The predella thus ran to at least four quatrefoils across two sections.
+The museum's inventory links the panel to a second compartment, MV.40115.2.2, with Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>11</sup></a> (?) and Saint Julian, recorded only in a black-and-white photograph. The predella thus ran to at least four quatrefoils across two sections.
 
 Of the main tier of the altarpiece, a Virgin and Child at least with lateral saints, nothing has been identified. The predella is a fragment of a lost whole, like most of the panel works attributed to Andrea.
 

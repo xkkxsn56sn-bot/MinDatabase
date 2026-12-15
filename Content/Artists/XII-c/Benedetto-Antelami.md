@@ -225,7 +225,7 @@ Reliefs on the portal tell the story of Saint Donninus. Others show pilgrims, pr
 
 The statue of the Madonna in majesty, now in the Museo Diocesano of Fidenza, was removed from the high altar in 1568. It is 126 centimetres high and was originally painted.
 
-Di Fabio counts three enthroned Madonnas as probably by Benedetto: the one in the north lunette of the Baptistery, the one at Fidenza and one at the Cistercian abbey of Fontevivo.
+Di Fabio counts three enthroned Madonnas as probably by Benedetto: the one in the north lunette of the Baptistery, the one at Fidenza and one at the Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>3</sup></a> abbey of Fontevivo.
 
 His workshop also worked beyond Parma. Saverio Lomartire attributes to one of his sculptors a slab from Reggio Emilia Cathedral, figures in the apse at Fidenza and the lunette of Sant'Andrea at Vercelli.
 

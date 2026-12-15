@@ -93,7 +93,7 @@ scholars:
 
 ## Vasari's Andrea Tafi
 
-*Andrea Tafi* is a Florentine mosaicist of the thirteenth century known almost entirely from the *Lives* of Giorgio Vasari. No document names him, no work bears his signature, and none of the mosaics that Vasari attributed to him is given to him by modern scholarship. He is, more than most artists of his century, a figure of literary tradition.
+*Andrea Tafi* is a Florentine mosaicist of the thirteenth century known almost entirely from the *Lives* of Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>1</sup></a>. No document names him, no work bears his signature, and none of the mosaics that Vasari attributed to him is given to him by modern scholarship. He is, more than most artists of his century, a figure of literary tradition.
 
 Vasari devoted a short Life to him in both editions of the *Vite*, in 1550 and in 1568. In the second edition, printed by the Giunti in Florence, the Life occupies pages 107 to 110 of the first volume and follows those of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), [Arnolfo](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html) and Nicola and [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html); it is preceded, like all the Lives of the second edition, by a woodcut portrait in an architectural frame.
 
@@ -113,7 +113,7 @@ Andrea, Vasari concludes, lived eighty-one years and died before Cimabue, in 129
 
 Vasari's story of the journey to Venice and of the Greek master Apollonio explains, in the form of a biography, a historical fact: mosaic was not a Florentine art in the early thirteenth century, and its techniques came to Tuscany from outside, from Venice and from the Byzantine world.
 
-In the thirteenth century the great workshop of mosaic in Italy was that of San Marco in Venice, where Venetian and Greek masters were decorating the domes and vaults of the basilica. In 1218 Pope Honorius III called Venetian mosaicists to Rome to work on the apse of San Paolo fuori le Mura, a sign that their skill was sought far beyond the lagoon.
+In the thirteenth century the great workshop of mosaic in Italy was that of San Marco in Venice, where Venetian and Greek masters were decorating the domes and vaults of the basilica. In 1218 Pope Honorius III<a href="/endnotes.html#fn-pope-honorius-iii" class="footnote"><sup>2</sup></a> called Venetian mosaicists to Rome to work on the apse of San Paolo fuori le Mura, a sign that their skill was sought far beyond the lagoon.
 
 Apollonio is known only from Vasari. No document records a Greek mosaicist of that name in Florence, and the earliest mosaics of San Giovanni, those of the scarsella, are signed not by a Greek but by a Franciscan friar, Jacopo. Vasari's Apollonio is a plausible figure, but he cannot be identified with any known master.
 
@@ -131,9 +131,9 @@ The claim reverses the real direction of influence. The mosaics of San Marco did
 
 The Baptistery of San Giovanni in Florence, an octagonal Romanesque building dated by Walther Horn and Walter Paatz between about 1059 and 1150, and by Elon Danziger (2023) to a campaign begun in the 1070s and largely complete by the 1090s, received in the thirteenth century one of the largest mosaic decorations in Italy. The dome, more than twenty-five metres across, is entirely covered with mosaic: over a thousand square metres and about ten million tesserae, according to the Opera di Santa Maria del Fiore.
 
-The decoration was administered by the Arte di Calimala, the guild of the merchants of cloth, which had charge of the Baptistery. An inscription in the scarsella, the small rectangular apse, gives the date 1225 and the name of the Franciscan friar Jacopo, although Miklós Boskovits considered it later than the date it records; in 1271 the guild agreed with the canons to decorate the dome, and Giovanni Villani dates the completion of the mosaics to about 1330.
+The decoration was administered by the Arte di Calimala<a href="/endnotes.html#fn-calimala" class="footnote"><sup>3</sup></a>, the guild of the merchants of cloth, which had charge of the Baptistery. An inscription in the scarsella, the small rectangular apse, gives the date 1225 and the name of the Franciscan friar Jacopo, although Miklós Boskovits considered it later than the date it records; in 1271 the guild agreed with the canons to decorate the dome, and Giovanni Villani<a href="/endnotes.html#fn-giovanni-villani" class="footnote"><sup>4</sup></a> dates the completion of the mosaics to about 1330.
 
-Dante, baptised in San Giovanni, remembered it in the *Inferno* as «il mio bel San Giovanni», comparing the holes of the third pit of Malebolge to the basins of its font:
+Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>5</sup></a>, baptised in San Giovanni, remembered it in the *Inferno* as «il mio bel San Giovanni», comparing the holes of the third pit of Malebolge to the basins of its font:
 
 > «Non mi parean men ampi né maggiori
 > che que' che son nel mio bel San Giovanni,
@@ -154,11 +154,11 @@ None of these attributions includes Andrea Tafi. Carlo Ludovico Ragghianti propo
 
 Vasari ends the Life with an epitaph that, he says, someone composed for Andrea after his death: «Qui giace Andrea, ch'opre leggiadre e belle / Fece in tutta Toscana, ed ora è ito / A far vago lo regno delle stelle». Here lies Andrea, who made graceful and beautiful works throughout Tuscany, and has now gone to adorn the kingdom of the stars.
 
-He then names two pupils. The first is [Buonamico Buffalmacco](/Content/Artists/XIV-c/Buonamico-Buffalmacco.html), who, he writes, played many tricks on his master when he was young, and received from him the portraits of Pope Celestine IV, a Milanese, and of Innocent IV, which he later used in the paintings he made at Pisa in San Paolo a Ripa d'Arno.
+He then names two pupils. The first is [Buonamico Buffalmacco](/Content/Artists/XIV-c/Buonamico-Buffalmacco.html), who, he writes, played many tricks on his master when he was young, and received from him the portraits of Pope Celestine IV<a href="/endnotes.html#fn-celestine-iv" class="footnote"><sup>6</sup></a>, a Milanese, and of Innocent IV<a href="/endnotes.html#fn-innocent-iv" class="footnote"><sup>7</sup></a>, which he later used in the paintings he made at Pisa in San Paolo a Ripa d'Arno.
 
 The tricks are told at length in Vasari's Life of Buffalmacco. Andrea, an early riser, woke his apprentice before dawn to work; the young Buonamico fixed small candles to the backs of some thirty beetles and let them loose in his master's room at night, so that Andrea, terrified, took the moving lights for demons and gave up working before daybreak.
 
-The story belongs to the comic literature of Florence. Buffalmacco was already a character of Boccaccio's *Decameron* and of Franco Sacchetti's novellas, and the link between him and Tafi rests only on Vasari. The Buffalmacco documented as a painter, active in the first half of the fourteenth century, could hardly have been the apprentice of a master who died in 1294 at eighty-one.
+The story belongs to the comic literature of Florence. Buffalmacco was already a character of Boccaccio's<a href="/endnotes.html#fn-giovanni-boccaccio" class="footnote"><sup>8</sup></a> *Decameron* and of Franco Sacchetti's<a href="/endnotes.html#fn-sacchetti-franco" class="footnote"><sup>9</sup></a> novellas, and the link between him and Tafi rests only on Vasari. The Buffalmacco documented as a painter, active in the first half of the fourteenth century, could hardly have been the apprentice of a master who died in 1294 at eighty-one.
 
 The second pupil is Antonio d'Andrea Tafi, «discepolo, e forse figliuolo» of Andrea, a reasonable painter of whom Vasari could find no work; he was only mentioned, Vasari says, in the old book of the company of the men of design, the Florentine painters' confraternity of Saint Luke. The year 1348, sometimes given for this entry, does not appear in Vasari's text.
 
@@ -253,7 +253,7 @@ The photograph shows the dome as it appears today, after the restorations of the
 
 The detail shows the two upper registers of the dome. Around the lantern, the first register is a ring of green and gold scrolls inhabited by small figures; in its outer band, according to the Opera di Santa Maria del Fiore, fountains feed pairs of animals, deer, peacocks, rams and herons, an image of Creation and of the water of Baptism.
 
-The second register is an octagonal band of angels. In each segment stand two angels, winged, holding staffs or orbs, with the name of their order inscribed beside them. The orders, from the Seraphim and Cherubim to the Angels, follow the hierarchy described by Pseudo-Dionysius the Areopagite.
+The second register is an octagonal band of angels. In each segment stand two angels, winged, holding staffs or orbs, with the name of their order inscribed beside them. The orders, from the Seraphim and Cherubim to the Angels, follow the hierarchy described by Pseudo-Dionysius the Areopagite<a href="/endnotes.html#fn-pseudo-dionysius-areopagite" class="footnote"><sup>10</sup></a>.
 
 At the bottom of the band, above the Judgment, Christ stands frontally between two seraphim with many wings. He holds an open book whose inscription, according to the Opera di Santa Maria del Fiore, presents him as the creator of the angels, and he is flanked by the letters Alpha and Omega.
 

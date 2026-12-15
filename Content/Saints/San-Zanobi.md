@@ -163,7 +163,7 @@ The inscription dates the event to 26 January, a Thursday, in the reign of the e
 
 The elm left other relics. A crucifix in San Giovannino dei Cavalieri is said to have been carved from its wood, and an inscription added to the dossal of the Maestro del Bigallo claims that the panel itself was made from it. Both are traditions attached to the miracle.
 
-The relics remained in Santa Reparata and passed into the new cathedral of Santa Maria del Fiore, built on its site from the end of the thirteenth century. In 1432 the Opera del Duomo commissioned Lorenzo Ghiberti to make a bronze shrine for them, completed in 1442.
+The relics remained in Santa Reparata and passed into the new cathedral of Santa Maria del Fiore, built on its site from the end of the thirteenth century. In 1432 the Opera del Duomo commissioned Lorenzo Ghiberti<a href="/endnotes.html#fn-lorenzo-ghiberti" class="footnote"><sup>1</sup></a> to make a bronze shrine for them, completed in 1442.
 
 The shrine stands in the chapel of San Zanobi in the cathedral. Its reliefs show his miracles, and it remains the focus of his cult. On 26 January the Fiorita di San Zanobi, with flowers laid at the column, renews the memory of the elm each year.
 
@@ -234,7 +234,7 @@ The dossal of the Maestro del Bigallo is the earliest surviving image of Zenobiu
 
 At the centre Zenobius sits enthroned between his two deacons. At the sides, four framed scenes, two on each side, tell his miracles. The whole is enclosed in a broad border of blue and red ornament set with raised gilt bosses.
 
-The panel is a dossal, an image set on or behind an altar, of the long rectangular form common in Tuscany in the thirteenth century. Its format, with a central figure and side scenes, is that of the dossals of saints, such as those of Saint Francis, painted in the same decades.
+The panel is a dossal, an image set on or behind an altar, of the long rectangular form common in Tuscany in the thirteenth century. Its format, with a central figure and side scenes, is that of the dossals of saints, such as those of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>2</sup></a>, painted in the same decades.
 
 The work is now in the Museo dell'Opera del Duomo, inv. 9152. It was made for the altar over the relics of Zenobius in the crypt of Santa Reparata, the cathedral that preceded Santa Maria del Fiore. Its later history is unknown until the eighteenth century: it was in the collection of the Marchese Tacoli Canacci at Parma from 1786, and in the Galleria Nazionale of Parma from 1865 to 1928, before it returned to Florence and to the cathedral.
 
@@ -437,7 +437,7 @@ The photograph shows the panel in its setting on the pillar, with its nineteenth
   <figcaption>Lorenzo Ghiberti, shrine of San Zanobi, the raising of a child, 1432–1442, bronze. Florence, Santa Maria del Fiore, chapel of San Zanobi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lorenzo_ghiberti,_arca_di_san_zanobi,_1432-35_ca.,_miracolo_del_bambino_resuscitato_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-In 1432 the Opera del Duomo commissioned [Lorenzo Ghiberti](/endnotes.html#fn-lorenzo-ghiberti) to make a bronze shrine for the relics of Zenobius. The work was completed in 1442 and placed in the chapel of San Zanobi in Santa Maria del Fiore, where it remains.
+In 1432 the Opera del Duomo commissioned Lorenzo Ghiberti to make a bronze shrine for the relics of Zenobius. The work was completed in 1442 and placed in the chapel of San Zanobi in Santa Maria del Fiore, where it remains.
 
 The shrine is decorated with reliefs of the saint's miracles. The relief shown here tells the raising of a child in a single continuous composition, crowded with figures and set before a city.
 

@@ -403,7 +403,7 @@ The central panel shows the Virgin enthroned, in a dark mantle, holding the Chil
 
 At her sides stand Saint Catherine of Alexandria, a young crowned princess with the palm of martyrdom, and Saint Anthony Abbot, old and bearded, in a dark habit with his staff. The two saints, a virgin martyr and the father of monks, are often paired in Sienese devotional paintings.
 
-In the left wing stand Saint Nicholas, a bishop in a red cope and white mitre, and Saint Bartholomew, an apostle with a dark beard and a book. In the right wing stand Saint Francis, in the brown habit of the Friars Minor, and Saint Lucy, a young martyr in orange.
+In the left wing stand Saint Nicholas, a bishop in a red cope and white mitre, and Saint Bartholomew, an apostle with a dark beard and a book. In the right wing stand Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a>, in the brown habit of the Friars Minor, and Saint Lucy, a young martyr in orange.
 
 In the central gable the Crucifixion is shown with the Virgin and Saint John seated in mourning at the foot of the cross. In the gables of the wings, the angel of the Annunciation and the Virgin Annunciate face each other across the triptych, so that the Annunciation is complete only when the triptych is open.
 

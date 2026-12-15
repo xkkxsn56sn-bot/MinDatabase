@@ -127,7 +127,7 @@ The cross, the documents and the signatures of his brother and son form the evid
 
 The family, which recent studies call the Burellino, is known through three painters and a patronymic. Enrico di Tedice appears as a witness in a Pisan document of 12 October 1254 and signed the cross of San Martino; Ugolino di Tedice is recorded from 1251, when he was already of age, to 1277; Ranieri di Ugolino is recorded from 1286 to 1309 and signed a cross now in the Museo Nazionale di San Matteo.
 
-The two documents published by Lasareff were both drawn up in the archbishop's palace near the church of San Pietro in Vinculis, called San Pierino. In the first, of 15 March 1273, "Ugolino pictore q. Tedicis", the painter Ugolino son of the late Tedice, is present at a payment. In the second, of 26 July 1277, he receives a piece of land in lease from Archbishop Federico Visconti.
+The two documents published by Lasareff were both drawn up in the archbishop's palace near the church of San Pietro in Vinculis, called San Pierino. In the first, of 15 March 1273, "Ugolino pictore q. Tedicis", the painter Ugolino son of the late Tedice, is present at a payment. In the second, of 26 July 1277, he receives a piece of land in lease from Archbishop Federico Visconti<a href="/endnotes.html#fn-federico-visconti" class="footnote"><sup>1</sup></a>.
 
 These documents were published by [Péleo Bacci](/scholars.html#bacci-peleo) in 1918 and 1924–1925; the earlier record of 1251 was collected by Fanucci Lovitch in her repertory of artists active in Pisa (1991). They show that Ugolino's father Tedice was dead by 1273, and they place the painter in the circle of the archbishop, the most important ecclesiastical patron of the city.
 

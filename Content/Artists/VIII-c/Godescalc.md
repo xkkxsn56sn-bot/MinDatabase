@@ -116,7 +116,7 @@ bibliography:
 
 ## A Name in a Poem
 
-*Godescalc* is the name of the Frankish scribe who completed a sumptuous book of Gospel readings for [Charlemagne](/endnotes.html#fn-charlemagne) and his wife [Hildegard](/endnotes.html#fn-hildegard-queen). The book is now in Paris, in the Bibliothèque nationale de France, as nouvelles acquisitions latines 1203. It was made between 781 and 783. It is the earliest dated manuscript of the court school of Charlemagne. Modern scholars call it the Godescalc Evangelistary, after its scribe.
+*Godescalc* is the name of the Frankish scribe who completed a sumptuous book of Gospel readings for Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>1</sup></a> and his wife Hildegard<a href="/endnotes.html#fn-hildegard-queen" class="footnote"><sup>2</sup></a>. The book is now in Paris, in the Bibliothèque nationale de France, as nouvelles acquisitions latines 1203. It was made between 781 and 783. It is the earliest dated manuscript of the court school of Charlemagne. Modern scholars call it the Godescalc Evangelistary, after its scribe.
 
 Everything we know about Godescalc comes from a single line. At the end of the book, a poem in Latin verse praises the king and records the making of the volume. In one verse the writer names himself: «Ultimus hoc famulus studuit complere Godesscalc». The line means «Godescalc, the least of servants, strove to complete this work». No other document of the time mentions him with certainty.
 
@@ -130,7 +130,7 @@ This page is about Godescalc and the questions raised by his name. It reads the 
 
 ## The Dedicatory Poem
 
-The poem fills the last written pages of the book, folios 126v and 127r. It follows the Gospel readings, a calendar and a table for calculating the date of Easter. Unlike the rest of the book, it is written in the new [Caroline minuscule](/endnotes.html#fn-caroline-minuscule). The Bibliothèque nationale de France counts it among the earliest examples of that script in the immediate circle of Charlemagne. Ernst Dümmler edited it in 1881 among the Latin poems of the Carolingian age.
+The poem fills the last written pages of the book, folios 126v and 127r. It follows the Gospel readings, a calendar and a table for calculating the date of Easter. Unlike the rest of the book, it is written in the new Caroline minuscule<a href="/endnotes.html#fn-caroline-minuscule" class="footnote"><sup>3</sup></a>. The Bibliothèque nationale de France counts it among the earliest examples of that script in the immediate circle of Charlemagne. Ernst Dümmler edited it in 1881 among the Latin poems of the Carolingian age.
 
 The poem has two parts. The first, of sixteen lines, describes the book itself. It opens with the words «Aurea purpureis pinguntur grammata scedis», «golden letters are painted on purple pages». It then gives each material a meaning. The purple, like roses, recalls the blood of the martyrs, the gold the purity of virgins, the silver the life of married people.
 
@@ -144,7 +144,7 @@ The poem is a work of art in its own right. Its first part turns the materials o
 
 ## Rome, 781
 
-The Frankish royal annals confirm the events recalled by the poem. Charlemagne spent Christmas 780 at Pavia and went on to Rome, where he celebrated Easter on 15 April 781. On Holy Saturday, 14 April, Pope [Hadrian I](/endnotes.html#fn-hadrian-i) baptized his son Pippin in the Lateran baptistery and received him from the font as godfather. On Easter Day the pope anointed Pippin as king of Italy and his brother Louis as king of Aquitaine. The poem records only the baptism.
+The Frankish royal annals confirm the events recalled by the poem. Charlemagne spent Christmas 780 at Pavia and went on to Rome, where he celebrated Easter on 15 April 781. On Holy Saturday, 14 April, Pope Hadrian I<a href="/endnotes.html#fn-hadrian-i" class="footnote"><sup>4</sup></a> baptized his son Pippin in the Lateran baptistery and received him from the font as godfather. On Easter Day the pope anointed Pippin as king of Italy and his brother Louis as king of Aquitaine. The poem records only the baptism.
 
 The baptism was a political event. Pippin had been called Carloman until then. His new name was that of his grandfather, the first Carolingian king, who had been anointed by the pope in 754. The anointing made the two boys kings of Italy and of Aquitaine, under their father's authority. The poem records only the baptism and the role of the pope as godfather.
 
@@ -154,7 +154,7 @@ The Bibliothèque nationale de France dates the book after the return from Rome 
 
 The place of production is not stated. In 781–783 the Frankish court was itinerant. The Bibliothèque nationale de France suggests Worms, and Fabrizio Crivello considered it probable that Godescalc worked there. The argument rests on another book of the same years, written by Adam «in the city of Worms» for Charlemagne in 780. Aachen became the seat of the court only from 794, according to [Florentine Mütherich](/scholars.html#mutherich-florentine).
 
-The date matters for the history of the court. The book is nearly twenty years older than Charlemagne's coronation as emperor by Pope [Leo III](/endnotes.html#fn-leo-iii) in Rome, at Christmas 800. In the poem Charles is king and consul, never emperor. Hildegard is queen, not empress. The book belongs to the years when the king was building ties with Rome and the papacy.
+The date matters for the history of the court. The book is nearly twenty years older than Charlemagne's coronation as emperor by Pope Leo III<a href="/endnotes.html#fn-leo-iii" class="footnote"><sup>5</sup></a> in Rome, at Christmas 800. In the poem Charles is king and consul, never emperor. Hildegard is queen, not empress. The book belongs to the years when the king was building ties with Rome and the papacy.
 
 ## Scribe or Painter?
 

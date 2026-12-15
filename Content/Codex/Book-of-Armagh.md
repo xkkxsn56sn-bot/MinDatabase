@@ -135,7 +135,7 @@ scholars:
 
 ## Introduction
 
-The *Book of Armagh*, Dublin, Trinity College Library, MS 52, is a small manuscript written at Armagh in the first decade of the ninth century. It contains three works of different kinds: a dossier of texts on St Patrick, the complete New Testament and the writings of Sulpicius Severus on St Martin of Tours.
+The *Book of Armagh*, Dublin, Trinity College Library, MS 52, is a small manuscript written at Armagh in the first decade of the ninth century. It contains three works of different kinds: a dossier of texts on St Patrick, the complete New Testament and the writings of Sulpicius Severus<a href="/endnotes.html#fn-sulpicius-severus" class="footnote"><sup>1</sup></a> on St Martin of Tours.
 
 It is the only early Irish manuscript that records who wrote it, for whom and when. The scribe Ferdomnach noted that he finished the Gospel of Matthew on the feast of the evangelist, at the dictation of Torbach, heir of Patrick. Torbach was abbot of Armagh for about a year and died on 16 July 808; the date is therefore 21 September 807.
 
@@ -231,7 +231,7 @@ The books follow an unusual order: the Gospels, the Pauline epistles, the Cathol
 
 Most of the prologues to the Pauline epistles come from Pelagius; on fol. 135v the prologue to the Second Epistle to the Thessalonians is headed «Argumentum Pelagii». The transmission of Pelagian prologues is a known feature of Irish biblical manuscripts.
 
-The epistles include the apocryphal letter to the Laodiceans, preceded by a warning that Jerome did not accept it. At the end of John the text is written in the shape of a lozenge, with extracts from the *Moralia* of Gregory the Great around it. In Revelation a rectangular diagram shows the heavenly Jerusalem with its twelve gates.
+The epistles include the apocryphal letter to the Laodiceans, preceded by a warning that Jerome did not accept it. At the end of John the text is written in the shape of a lozenge, with extracts from the *Moralia* of Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>2</sup></a> around it. In Revelation a rectangular diagram shows the heavenly Jerusalem with its twelve gates.
 
 The text is mainly that of the Vulgate, mixed with Old Latin readings, especially in Acts and the Pauline epistles. In the Oxford edition of the Vulgate New Testament by John Wordsworth and Henry White the book is cited as D, the leading representative of the Irish text.
 
@@ -325,7 +325,7 @@ The annals record that in the early ninth century the abbot Diarmait, whose posi
 
 In 937, according to the Annals of the Four Masters, Donnchad, son of Flann, king of Ireland, had a shrine made for the Canon of Patrick. Shrines of this kind were made of precious metal over a wooden core; this one is lost, like most Irish book shrines.
 
-In the twelfth century Bernard of Clairvaux, in his Life of Malachy, named a book of the Gospels that had belonged to Patrick, together with the staff of Jesus, as the insignia of the see of Armagh. The book is usually identified with the Book of Armagh.
+In the twelfth century Bernard of Clairvaux<a href="/endnotes.html#fn-bernard-of-clairvaux" class="footnote"><sup>3</sup></a>, in his Life of Malachy, named a book of the Gospels that had belonged to Patrick, together with the staff of Jesus, as the insignia of the see of Armagh. The book is usually identified with the Book of Armagh.
 
 The book was also used for oaths. In 1179, according to the Four Masters, O'Regan, lord of Iveagh, died three nights after he had been expelled for violating the Canon of Patrick. Gilbert noted that some pages are much rubbed, as if often touched.
 

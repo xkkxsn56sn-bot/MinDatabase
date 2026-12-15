@@ -184,7 +184,7 @@ The modern cult continues this ecumenical character. The parish follows the Byza
   <figcaption>The iconostasis of the church of Our Lady of Damascus, Valletta. Photo: <a href="https://commons.wikimedia.org/wiki/File:Melita_Catolica_(2).jpg">Cruz.croce</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The most public modern moment came during Pope Francis's journey to Malta in April 2022, when Maltese state television reported that the icon, "known as Ta' Damaxxena," would be placed beside the altar at the papal Mass, recalling de la Valette's offering; a Greek report states that the Pope venerated it. The liturgical calendar is less well documented. The Valletta church was consecrated on the feast of the Dormition, 15 August 1951, and the coronation was tied to the anniversary of Ephesus; a website associated with the Order of Malta gives a feast day of 24 January, which I have not been able to confirm from parish sources.
+The most public modern moment came during Pope Francis's<a href="/endnotes.html#fn-francis-pope" class="footnote"><sup>1</sup></a> journey to Malta in April 2022, when Maltese state television reported that the icon, "known as Ta' Damaxxena," would be placed beside the altar at the papal Mass, recalling de la Valette's offering; a Greek report states that the Pope venerated it. The liturgical calendar is less well documented. The Valletta church was consecrated on the feast of the Dormition, 15 August 1951, and the coronation was tied to the anniversary of Ephesus; a website associated with the Order of Malta gives a feast day of 24 January, which I have not been able to confirm from parish sources.
 
 ## XIV · Historiography and Debates
 

@@ -194,7 +194,7 @@ The dates proposed range from about 1250 to about 1265. The earlier dates rest o
 
 ## The Madonna of Rosano and Other Works
 
-Garrison gave the master a second work: a Madonna and Child in the Benedictine monastery of Santa Maria at Rosano, near Rignano sull'Arno. The nuns call it the «Madonna dei Miracoli». It is a fragment of a larger enthroned Madonna, cut down with an arched top. The national catalogue gives it to the Master of Vico l'Abate, citing Ragghianti. Its data on this site came from that record: 80 × 67 cm, about 1240–1260.
+Garrison gave the master a second work: a Madonna and Child in the Benedictine monastery<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> of Santa Maria at Rosano, near Rignano sull'Arno. The nuns call it the «Madonna dei Miracoli». It is a fragment of a larger enthroned Madonna, cut down with an arched top. The national catalogue gives it to the Master of Vico l'Abate, citing Ragghianti. Its data on this site came from that record: 80 × 67 cm, about 1240–1260.
 
 Not all scholars agreed. Pietro Toesca, in 1927, had compared it with the art of [Margarito d'Arezzo](/Content/Artists/XIII-c/Margarito.html). Boskovits, in 1977, gave it to a more archaic painter, the [Maestro della Croce 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html). Tartuferi followed him in 1986 and 1990. He described the panel as cut down and repainted, and gave its size as 75 × 66 cm.
 
@@ -281,7 +281,7 @@ Dami read the top scene as Michael preparing the thrones of the blessed in parad
 
 The middle scene shows the battle against Lucifer. Michael, with a shield and spear, leads a group of angels. A dark figure lies defeated on a red ground. Small figures fall from the dark sky above. Dami called it the greatest of the victories of the archangel.
 
-The bottom scene shows Pope Gregory the Great. According to the legend, Gregory saw Michael above the Mausoleum of Hadrian in Rome during a plague. The tomb became the castle of Sant'Angelo. Dami read the scene as Gregory ordering a church of Saint Michael to be built in the Mausoleum. The pope sits at the right before a tall tower, and a group of men stand at the left before a city gate.
+The bottom scene shows Pope Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>2</sup></a>. According to the legend, Gregory saw Michael above the Mausoleum of Hadrian in Rome during a plague. The tomb became the castle of Sant'Angelo. Dami read the scene as Gregory ordering a church of Saint Michael to be built in the Mausoleum. The pope sits at the right before a tall tower, and a group of men stand at the left before a city gate.
 
 The scenes are full of movement. The figures turn and stride, and their draperies swing. The rocks of the first scene rise in curving masses. The battle scene is crossed by spears and falling bodies. Boskovits compared these convulsive movements with the stories of Coppo's cross at San Gimignano.
 
@@ -346,7 +346,7 @@ The photograph is in black and white. It comes from a scan in a book by Tartufer
 
 *Coppo's Madonna del Bordone* is the only certain work of Coppo di Marcovaldo. It is in the church of Santa Maria dei Servi in Siena. Coppo signed and dated it in 1261. It is the basis for every attribution to him. It is also the main comparison for the dossal of Saint Michael.
 
-Coppo was a Florentine painter. In February 1260 he was listed among the Florentines who were to fight against Siena. Boskovits thought that he was probably captured at the battle of Montaperti, on 4 September 1260, and taken to Siena as a prisoner. In 1261 he painted this panel for the Servites of Siena. The origin of the name «del Bordone» is discussed.
+Coppo was a Florentine painter. In February 1260 he was listed among the Florentines who were to fight against Siena. Boskovits thought that he was probably captured at the battle of Montaperti, on 4 September 1260, and taken to Siena as a prisoner. In 1261 he painted this panel for the Servites<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>3</sup></a> of Siena. The origin of the name «del Bordone» is discussed.
 
 The Virgin sits on a wide throne with a red cushion. She holds the Child on her left knee. The Child reaches up to her white veil. Two small standing angels appear in the upper corners. The inscription with the date and Coppo's name runs along the bottom.
 

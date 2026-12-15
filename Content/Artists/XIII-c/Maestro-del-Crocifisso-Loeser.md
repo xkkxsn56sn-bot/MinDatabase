@@ -165,7 +165,7 @@ Earlier scholars gave the Cortona cross to different hands. Evelyn Sandberg Vava
 
 *Boskovits* gave the Master three half-length Madonnas of the same type. The Virgin holds the Child, who turns towards her and presses his cheek against hers. The Louvre panel was given to the museum by André Pératé in 1947. The Oberlin panel was bought by the Allen Memorial Art Museum in 1945. The third Madonna was published by Alastair Smart in 1984 as an early work of Duccio.
 
-[Millard Meiss](/scholars.html#meiss-millard) published the Louvre Madonna in 1955. He considered it the work of a follower of Cimabue. In the same article he related it to the Oberlin Madonna, which he dated to about 1300. He thought both derived from a lost prototype of about 1285, probably Sienese. The Louvre and Oberlin panels both include a small figure of Saint Francis.
+[Millard Meiss](/scholars.html#meiss-millard) published the Louvre Madonna in 1955. He considered it the work of a follower of Cimabue. In the same article he related it to the Oberlin Madonna, which he dated to about 1300. He thought both derived from a lost prototype of about 1285, probably Sienese. The Louvre and Oberlin panels both include a small figure of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a>.
 
 The Madonna published by Smart has an unusual history. It was stolen in Switzerland, in 1986 according to the American court records or in 1990 according to Boskovits. In 2014 it reappeared at an auction in New York and was seized by the American authorities. After an agreement in 2015 it was offered again at auction in 2016. According to Spina's seminar of 2022 it was then in the collection of Giovanni Sarti in Paris.
 
@@ -209,7 +209,7 @@ The question cannot yet be settled. No document connects any of the works with a
 
 The panel in the Museo Diocesano shows Margherita standing, with scenes of her life around her. Below, her body lies on a bier, with the sick who come to be healed. The panel is badly damaged, especially in its lower part, which was burnt. It was restored by Leonetto Tintori in 1946–1947 and again in the 1980s. Its first recorded location, in 1634, is the house of the Franciscan tertiaries of San Girolamo in Cortona.
 
-[Joanna Cannon](/scholars.html#cannon-joanna) studied the panel in 1999 and 2002. She showed that the figure of Margherita follows that of Saint Clare in the panel of 1283 in Santa Chiara, Assisi. She dated the panel to the years after 1297 and before the approval of the Life in 1308. She described it as a Tuscan or Umbrian work. She did not propose a name for the painter.
+[Joanna Cannon](/scholars.html#cannon-joanna) studied the panel in 1999 and 2002. She showed that the figure of Margherita follows that of Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>2</sup></a> in the panel of 1283 in Santa Chiara, Assisi. She dated the panel to the years after 1297 and before the approval of the Life in 1308. She described it as a Tuscan or Umbrian work. She did not propose a name for the painter.
 
 The panel has received many attributions. Anna Maria Maetzke considered it Aretine, of 1298–1299. Bellosi first gave it to the painter of the Forteguerra Crucifixion in Viterbo. In 2003 he gave it to the late [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html). Boskovits, in 2021, gave it with a question mark to a Sienese painter of about 1295–1305.
 
@@ -545,7 +545,7 @@ The inscription reads «S(ancta) Margarita devot[a] mulier». It calls Margherit
 
 Cannon identified the red cloth with the rich fabric in which Margherita's body was dressed after death. The same cloth is held open by angels at the top of the panel. The panel thus refers twice to the body. The body was preserved in her burial church. It was the centre of the cult and of the pilgrimage.
 
-At the left stands a saint in a black mantle over a white habit, holding a book. Spina identified Saints Francis and Dominic at the sides of the bier. The figure at the left, with the black and white habit of the Dominicans, would be Saint Dominic. The figure on the other side has been lost. Their presence placed Margherita under the protection of the founders of the two great mendicant orders.
+At the left stands a saint in a black mantle over a white habit, holding a book. Spina identified Saints Francis and Dominic at the sides of the bier. The figure at the left, with the black and white habit of the Dominicans, would be Saint Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>3</sup></a>. The figure on the other side has been lost. Their presence placed Margherita under the protection of the founders of the two great mendicant orders.
 
 Below the bier, faint figures of the sick can still be seen. Spina counted three cripples. Cannon described them as the sick and the crippled who approach Margherita's shrine. They show the miracles that her body worked after death. The scene is now barely legible.
 
@@ -677,7 +677,7 @@ The photograph is offered on Wikimedia Commons in the public domain. It shows th
   <figcaption>Duccio di Buoninsegna, Rucellai Madonna, detail with an angel, 1285. Tempera and gold on panel. Florence, Galleria degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio,_madonna_rucellai,_1285,_05,1.jpg">Sailko</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows an angel of Duccio's Rucellai Madonna. The altarpiece was commissioned in 1285 by the Compagnia dei Laudesi for the church of Santa Maria Novella, Florence. It is now in the Uffizi. Six angels kneel on either side of the Virgin's throne. This angel holds the throne with both hands.
+*This* detail shows an angel of Duccio's Rucellai Madonna. The altarpiece was commissioned in 1285 by the Compagnia dei Laudesi<a href="/endnotes.html#fn-compagnia-dei-laudesi" class="footnote"><sup>4</sup></a> for the church of Santa Maria Novella, Florence. It is now in the Uffizi. Six angels kneel on either side of the Virgin's throne. This angel holds the throne with both hands.
 
 The angel's halo is decorated with fine tooled scrolls. Boskovits, as reported by Spina, compared these scrolls with the tooled scrolls along the edges of the Master's Madonnas. He saw in them a Sienese use of gold. Spina also compared the halo of Margherita with the haloes of Duccio's angels and with the hanging behind the Rucellai Virgin. The Rucellai Madonna is therefore a key work for the decoration of the group.
 

@@ -124,7 +124,7 @@ Melrose was a daughter house of Lindisfarne, and Lindisfarne a daughter house of
 
 About 660 he went with Eata to found a new monastery at Ripon, where he served as guest-master. The foundation did not last: the sub-king Alhfrith gave Ripon to Wilfrid, who followed the Roman customs, and the monks from Melrose went home rather than change. In 664 Boisil died of the plague, and Cuthbert succeeded him as prior.
 
-The same year the synod of Whitby decided for the Roman date of Easter. Lindisfarne accepted the decision; its Irish bishop Colman did not, and left. Eata became abbot of Lindisfarne and brought Cuthbert there as prior, to teach the new rule to a community divided by the change. Bede says he won them over by patience, leaving the chapter meeting when the arguments grew hot and coming back the next day to say the same things again.
+The same year the synod of Whitby decided for the Roman date of Easter. Lindisfarne accepted the decision; its Irish bishop Colman did not, and left. Eata became abbot of Lindisfarne and brought Cuthbert there as prior, to teach the new rule to a community divided by the change. Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>1</sup></a> says he won them over by patience, leaving the chapter meeting when the arguments grew hot and coming back the next day to say the same things again.
 
 In 676 he withdrew as a hermit to Inner Farne, a small island off the coast of Bamburgh. He built a cell inside a ring of stone and earth so high that he could see only the sky, with a guest-house by the landing place. There he lived for nine years, growing barley, praying, and receiving the visitors who crossed the sea to ask his advice.
 
@@ -156,7 +156,7 @@ Eleven years after his death, in 698, the monks of Lindisfarne opened the grave 
 
 The incorruption was the foundation of the cult. A saint whose body was whole was believed to be present in it, and the body of Cuthbert was treated less as a relic than as a living lord, whose property was his, whose enemies he punished and whose community he led. The anonymous Life was written in the years just after the opening, to give the new cult its story.
 
-Lindisfarne was attacked by the Vikings on 8 June 793, the first great raid on England, which Alcuin lamented in letters from the court of Charlemagne. The community survived, but in 875, when the Danish army settled in Northumbria, Bishop Eardwulf and Abbot Eadred left the island, taking with them the coffin of Cuthbert, the head of King Oswald, the bones of Aidan and other saints, and their books.
+Lindisfarne was attacked by the Vikings on 8 June 793, the first great raid on England, which Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>2</sup></a> lamented in letters from the court of Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>3</sup></a>. The community survived, but in 875, when the Danish army settled in Northumbria, Bishop Eardwulf and Abbot Eadred left the island, taking with them the coffin of Cuthbert, the head of King Oswald, the bones of Aidan and other saints, and their books.
 
 For seven years they wandered through Northumbria and Cumbria. The Durham tradition tells that they tried to cross to Ireland and that the Lindisfarne Gospels fell into the sea, to be found unharmed on the sand at Whithorn. In the early 880s they settled at Chester-le-Street, south of the Tyne, on land given by the Danish king Guthred, whose accession Cuthbert himself had chosen in a vision to Abbot Eadred.
 
@@ -169,7 +169,7 @@ In 995, under the threat of a new Danish invasion, Bishop Aldhun took the body t
   <figcaption>Durham Cathedral from the north, begun 1093; central tower of the fifteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Durham_-_Cathedral_-_Exterior_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-In 1083 Bishop William of Saint-Calais replaced the community of married clerks with Benedictine monks, and in 1093 he began the present cathedral. On 29 August 1104 the body was translated into a new shrine behind the high altar. The coffin was opened in the presence of the monks and of a sceptical abbot, and the body was again declared incorrupt.
+In 1083 Bishop William of Saint-Calais replaced the community of married clerks with Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>4</sup></a> monks, and in 1093 he began the present cathedral. On 29 August 1104 the body was translated into a new shrine behind the high altar. The coffin was opened in the presence of the monks and of a sceptical abbot, and the body was again declared incorrupt.
 
 The shrine stood for more than four centuries, the richest in the north of England. It was destroyed by the commissioners of Henry VIII in the years of the Dissolution, about 1539 to 1542. The account in the *Rites of Durham*, written in 1593, says that they found the body still whole, and that it was buried by the monks under the site of the shrine, where it lies today.
 
@@ -230,7 +230,7 @@ The greatest work of art connected with Cuthbert is a book that does not show hi
 
 What is known of their making comes from a note added at the end of the Gospel of John by the priest Aldred in the tenth century, when the community was at Chester-le-Street. Aldred writes that Eadfrith, bishop of the church of Lindisfarne, wrote the book "for God and for Saint Cuthbert and for all the saints together who are on the island".
 
-Aldred adds that Æthelwald, bishop after Eadfrith, bound it, that the anchorite Billfrith made the ornaments of gold, silver and gems for the cover, and that he, Aldred, glossed it in English. The note was written more than two centuries after the book, but most scholars accept its information on Eadfrith and Æthelwald, who were bishops of Lindisfarne in succession.
+Aldred adds that Æthelwald, bishop after Eadfrith, bound it, that the anchorite Billfrith<a href="/endnotes.html#fn-billfrith" class="footnote"><sup>5</sup></a> made the ornaments of gold, silver and gems for the cover, and that he, Aldred, glossed it in English. The note was written more than two centuries after the book, but most scholars accept its information on Eadfrith and Æthelwald, who were bishops of Lindisfarne in succession.
 
 Eadfrith was bishop from 698 to 721, and he was the bishop at whose request Bede wrote the prose Life. The Gospels are usually dated to the years around 715–720; Janet Backhouse preferred about 700, while [Michelle P. Brown](/scholars.html#brown-michelle-p), in *The Lindisfarne Gospels: Society, Spirituality and the Scribe* (2003), argued for about 715–720.
 

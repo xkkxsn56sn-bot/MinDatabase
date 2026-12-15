@@ -128,7 +128,7 @@ bibliography:
 
 *Montano d'Arezzo* was a painter from Arezzo who worked for the Angevin kings of Naples at the beginning of the fourteenth century. His dates of birth and death are not known. He appears in the registers of the royal chancery between 1305 and 1313. The documents call him «Magister Montanus pictor», master Montano the painter. One of them adds «de Aretio», from Arezzo.
 
-The documents show a painter of the first rank at court. He painted chapels for [Charles II of Anjou](/endnotes.html#fn-charles-ii-anjou) and for his son Philip, prince of Taranto. The king called him «fidelis», faithful. The prince called him «familiaris», a member of his household. In 1310 he received feudal property in return for his work.
+The documents show a painter of the first rank at court. He painted chapels for Charles II of Anjou<a href="/endnotes.html#fn-charles-ii-anjou" class="footnote"><sup>1</sup></a> and for his son Philip, prince of Taranto. The king called him «fidelis», faithful. The prince called him «familiaris», a member of his household. In 1310 he received feudal property in return for his work.
 
 None of the works named in the documents survives. The chapels in Castel Nuovo are lost. So is the crucifix that the king gave to a church at Aversa. Only one surviving painting can be linked with the documents. It is the great panel of the Madonna and Child enthroned in the abbey sanctuary of Montevergine, above Avellino.
 
@@ -144,9 +144,9 @@ The Angevin registers were destroyed in 1943, during the Second World War. The d
 
 In August 1305 two documents record payments to «Magistro Montano pictori». They concern the painting of two chapels in the Castel Nuovo, the royal castle of Naples. The king was Charles II, who reigned from 1285 to 1309. No trace of these paintings survives. The castle was rebuilt in the fifteenth century.
 
-In June 1308 Charles II paid Montano for a crucifix painted on panel. The king gave it to the church of the blessed Louis at Aversa, north of Naples. This was [Louis of Toulouse](/endnotes.html#fn-louis-toulouse), the king's son, who was canonised only in 1317. Montano was also paid for paintings in the refectory and the chapter house of the same church. In this document the king calls him «fideli nostro», our faithful.
+In June 1308 Charles II paid Montano for a crucifix painted on panel. The king gave it to the church of the blessed Louis at Aversa, north of Naples. This was Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>2</sup></a>, the king's son, who was canonised only in 1317. Montano was also paid for paintings in the refectory and the chapter house of the same church. In this document the king calls him «fideli nostro», our faithful.
 
-The document of 28 June 1310 is the most important. It was issued by [Philip of Taranto](/endnotes.html#fn-philip-i-taranto), younger brother of the new king, [Robert of Anjou](/endnotes.html#fn-robert-anjou). Philip calls «Magister Montanus de Aretio pictor» his «familiaris». He grants him feudal property for his many services. He names above all the painting of his chapel in his house in Naples and of a chapel in the church of Santa Maria di Montevergine, «where we have special devotion».
+The document of 28 June 1310 is the most important. It was issued by Philip of Taranto<a href="/endnotes.html#fn-philip-i-taranto" class="footnote"><sup>3</sup></a>, younger brother of the new king, Robert of Anjou<a href="/endnotes.html#fn-robert-anjou" class="footnote"><sup>4</sup></a>. Philip calls «Magister Montanus de Aretio pictor» his «familiaris». He grants him feudal property for his many services. He names above all the painting of his chapel in his house in Naples and of a chapel in the church of Santa Maria di Montevergine, «where we have special devotion».
 
 The last record dates from 1313. It concerns Montano's property and says nothing about his work. After that date he disappears from the sources. Nothing is known about his death. Nothing is known about his family, his workshop or his pupils.
 
@@ -170,7 +170,7 @@ The panel has been altered over the centuries. The Virgin's right hand was repai
 
 The chapel of San Pietro opens off the right arm of the transept of Naples Cathedral. It is known as the Minutolo chapel, from the family that held it. It has two rectangular bays with cross vaults. A polygonal tribune was added by Archbishop Enrico Minutolo, who died in 1412. His great tomb now fills the end of the chapel.
 
-The chapel holds the tomb of Archbishop [Filippo Minutolo](/endnotes.html#fn-filippo-minutolo), who died in 1301. [Giovanni Boccaccio](/endnotes.html#fn-giovanni-boccaccio) set a famous tale of the *Decameron* in this tomb. The first explicit record of a chapel of San Pietro dates only from 1402. In the nineteenth century the frescoes were heavily repainted. A restoration of 1960 removed the repaints.
+The chapel holds the tomb of Archbishop Filippo Minutolo<a href="/endnotes.html#fn-filippo-minutolo" class="footnote"><sup>5</sup></a>, who died in 1301. Giovanni Boccaccio<a href="/endnotes.html#fn-giovanni-boccaccio" class="footnote"><sup>6</sup></a> set a famous tale of the *Decameron* in this tomb. The first explicit record of a chapel of San Pietro dates only from 1402. In the nineteenth century the frescoes were heavily repainted. A restoration of 1960 removed the repaints.
 
 The oldest frescoes form a cycle of Saint Peter and of the apostles. The lunettes show scenes from the life of Peter: Christ appearing to Peter outside Rome, the meeting of Peter and Paul, and the false beheading of Simon Magus. Below them run the martyrdoms of the apostles. The altar wall shows the Crucifixion, with Filippo Minutolo kneeling, presented to Christ by Saint Peter and Saint Aspren. Three Doctors of the Church survive in the first vault.
 
@@ -212,7 +212,7 @@ The crucifix of Aversa, the chapels of Castel Nuovo and the chapel of Philip's h
 
 Montano came from Arezzo. In the church of San Domenico in that city hangs the early Crucifix of Cimabue. Pellini sees in Montano a deep knowledge of Cimabue. She also sees his awareness of the great works at Assisi, before and after Giotto. This training would explain the modern language that he brought to Naples.
 
-Bologna placed Montano close to the Maestro della Cattura. This anonymous painter worked in the Upper Church of San Francesco at Assisi, in the generation after Cimabue. Angelelli compares the angels of the Maestà with this master's Nativity. He compares the Virgin with this master's Saint Clare. He does not decide whether Montano himself worked at Assisi.
+Bologna placed Montano close to the Maestro della Cattura. This anonymous painter worked in the Upper Church of San Francesco at Assisi, in the generation after Cimabue. Angelelli compares the angels of the Maestà with this master's Nativity. He compares the Virgin with this master's Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>7</sup></a>. He does not decide whether Montano himself worked at Assisi.
 
 Angelelli also finds Roman elements in the Maestà. The angels' wings, with feathers alternately red and blue, follow those of Cavallini's frescoes in Santa Cecilia in Trastevere, of about 1293. The angel who blows on his censer copies a deacon of the Annibaldi monument by [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), made after 1289. The kneeling angels on the brackets of the throne recall Cimabue's Madonna now in the Louvre. The small figures at the foot of the throne recall his Maestà of Santa Trinita.
 

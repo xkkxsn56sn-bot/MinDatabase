@@ -125,7 +125,7 @@ Three scholars have shaped the modern picture. [Miklós Boskovits](/scholars.htm
 
 [Pietro Scarpellini](/scholars.html#scarpellini-pietro), in his studies of Perugian painting of 1978 and in the *Enciclopedia dell'Arte Medievale* (1998), defined the local context in which Meo worked and the painters who followed him.
 
-Meo's works were made for monastic and civic churches: the Benedictines of Montelabate and San Pietro, the confraternity church of the Misericordia, the church of San Domenico. His types were simple and repeatable, and a generation of Perugian painters adopted them.
+Meo's works were made for monastic and civic churches: the Benedictines<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> of Montelabate and San Pietro, the confraternity church of the Misericordia, the church of San Domenico. His types were simple and repeatable, and a generation of Perugian painters adopted them.
 
 His activity can be followed for about fifteen years, from the second decade of the century to about 1330, through the works attributed to him.
 
@@ -203,7 +203,7 @@ Without new documents, neither chronology can be proved, and the dates proposed 
 
 ## The Montelabate Commissions
 
-The Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> abbey of Santa Maria di Valdiponte, known as Montelabate, north of Perugia, was Meo's most important patron. The *Dizionario Biografico* notes that the abbey owned several works by him and his circle, a sign of a special relationship.
+The Benedictine abbey of Santa Maria di Valdiponte, known as Montelabate, north of Perugia, was Meo's most important patron. The *Dizionario Biografico* notes that the abbey owned several works by him and his circle, a sign of a special relationship.
 
 The high altar of the abbey church carried the polyptych that is his only signed work, now in the Galleria Nazionale.
 

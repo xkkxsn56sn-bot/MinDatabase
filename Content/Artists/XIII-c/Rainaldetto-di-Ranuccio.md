@@ -172,7 +172,7 @@ The broad field beside the body of Christ, the *tabellone*, is not filled with s
 
 The flesh of Christ is greenish and pale, the anatomy drawn with clear lines: the arch of the ribs, the divisions of the abdomen, the knees. The loincloth is pale pink and white, with red stripes, knotted at the hip with a hanging end. Below the crossed feet, which rest on a small panel patterned with lozenges, two streams of blood run down in wavy lines on the dark ground.
 
-The Maestro di San Francesco, whose cross dated 1272 is in the Galleria Nazionale dell'Umbria in Perugia, offers the closest comparison. His Christ, too, is a *Christus patiens* with a strongly curving body and a pale loincloth, his mourners stand at full length in the terminals, and a small figure of Saint Francis kneels at the feet. The Pinacoteca of Bologna notes the connection between the two painters.
+The Maestro di San Francesco, whose cross dated 1272 is in the Galleria Nazionale dell'Umbria in Perugia, offers the closest comparison. His Christ, too, is a *Christus patiens* with a strongly curving body and a pale loincloth, his mourners stand at full length in the terminals, and a small figure of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> kneels at the feet. The Pinacoteca of Bologna notes the connection between the two painters.
 
 The division of Christ's abdomen into two parts at Fabriano and three at Bologna has been read as a sign of development. The point is too fine to bear the weight of a chronology, and the relative dating of the two crosses rests on Garrison's and Giorgi's judgement of style.
 

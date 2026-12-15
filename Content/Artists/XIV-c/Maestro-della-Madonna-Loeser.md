@@ -198,13 +198,13 @@ Maginnis was cautious about further attributions. Because the master's style is 
 
 In 1989 Maginnis gave the master a further work: a panel with Saint Clare in the Georgia Museum of Art at Athens, Georgia. It came to the museum with the Samuel H. Kress study collection in 1961. Before that it was in the collections of Achillito Chiesa in Milan and Alessandro Contini Bonacossi in Florence. The museum now catalogues it under the name of the master and dates it about 1335. It is the only work that a museum exhibits today under his name.
 
-The panel shows [Clare of Assisi](/endnotes.html#fn-chiara-assisi) in three-quarter view, turned to the left and cut below the waist. She wears a grey tunic, a brown mantle and a black veil with a white edge, with a knotted cord at her waist. In her right hand she holds a horn-shaped lamp with bright flames. With her left she draws her mantle around her body. The lamp alludes to her name, Chiara, which means light.
+The panel shows Clare of Assisi<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>1</sup></a> in three-quarter view, turned to the left and cut below the waist. She wears a grey tunic, a brown mantle and a black veil with a white edge, with a knotted cord at her waist. In her right hand she holds a horn-shaped lamp with bright flames. With her left she draws her mantle around her body. The lamp alludes to her name, Chiara, which means light.
 
 The attribution of the panel has a long history. Péter published it in 1933 as a work of Pietro Lorenzetti, and [Roberto Longhi](/scholars.html#longhi-roberto), Giuseppe Fiocco, [Adolfo Venturi](/scholars.html#venturi-adolfo) and Wilhelm Suida agreed. [Frederick Mason Perkins](/scholars.html#perkins-frederick-mason) thought of a pupil of Pietro, and [Bernard Berenson](/scholars.html#berenson-bernard) of his "[Ugolino Lorenzetti](/Content/Artists/XIV-c/Bartolomeo-Bulgarini.html)". Fern Rusk Shapley catalogued it in 1966 as "attributed to Pietro Lorenzetti", noting its poor state. Frinta proposed Francesco Neri da Volterra.
 
 The panel is a fragment of a polyptych. Clare probably stood in the rightmost panel and turned towards a Madonna in the centre. The other parts are not known to survive. Its small size suggests an altarpiece for a chapel or a side altar of a Franciscan church. The catalogue *Sanctity Pictured* of 2014 compares it with the polyptych by [Ugolino di Nerio](/Content/Artists/XIV-c/Ugolino-di-Nerio.html) in Cleveland.
 
-The flaming lamp appears almost only in Sienese images of Clare. It echoes the life of the saint by [Thomas of Celano](/endnotes.html#fn-thomas-celano) and the bull of canonization of Pope [Alexander IV](/endnotes.html#fn-alexander-iv), issued in 1255. Both texts play on her name and on the image of a light set upon a candlestick. Jeryldene Wood has studied these images of Clare in Siena. The motif supports a Sienese origin for the panel.
+The flaming lamp appears almost only in Sienese images of Clare. It echoes the life of the saint by Thomas of Celano<a href="/endnotes.html#fn-thomas-celano" class="footnote"><sup>2</sup></a> and the bull of canonization of Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>3</sup></a>, issued in 1255. Both texts play on her name and on the image of a light set upon a candlestick. Jeryldene Wood has studied these images of Clare in Siena. The motif supports a Sienese origin for the panel.
 
 The Saint Clare shows the limits of the master's catalogue. Its surface is very worn, and judgements on its style must be cautious. Zeri kept it among the works of Pietro. Maginnis and the museum see in it the same hand as the Loeser Madonna. The panel thus repeats, on a small scale, the whole debate on the master.
 
@@ -495,7 +495,7 @@ The image comes from the Berlin museums and is published as public domain. It sh
 
 *This Saint Clare* is in the Georgia Museum of Art at Athens, Georgia. It came there in 1961 with the study collection of the Samuel H. Kress Foundation. Kress had bought it in 1936 from Alessandro Contini Bonacossi in Florence, and it had earlier belonged to Achillito Chiesa in Milan. It was shown at the National Gallery of Art in Washington from 1941 to 1954. Maginnis gave it to the master in 1989.
 
-Clare is shown in three-quarter view, turned to the left and cut below the waist. She wears a grey tunic, a brown mantle and a black veil with a white edge. A knotted cord serves as her belt, in imitation of [Saint Francis](/endnotes.html#fn-francis-assisi). Her face is long and pale, with a serious expression. A tooled halo surrounds her head.
+Clare is shown in three-quarter view, turned to the left and cut below the waist. She wears a grey tunic, a brown mantle and a black veil with a white edge. A knotted cord serves as her belt, in imitation of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>4</sup></a>. Her face is long and pale, with a serious expression. A tooled halo surrounds her head.
 
 In her right hand she holds a horn-shaped lamp with bright flames. The lamp is her attribute, and it alludes to her name, which means light. With her left hand she draws the edge of her mantle around her body. The gesture is a sign of modesty. The plain garments express the poverty of her order.
 
@@ -589,7 +589,7 @@ The photograph shows only a small part of the panel. The zoom shows the brushwor
 
 The Virgin sits enthroned in the centre, in a dark blue mantle. She holds the Child, dressed in red, on her lap. Two angels stand behind her. A gabled panel rises above, with a medallion of a saint. The figures stand on a gold ground.
 
-On the left stands Saint Louis of Toulouse, the Franciscan bishop, in a decorated cope. On the right stands the archangel Michael with his sword. A dragon lies at his feet. The two saints flank the throne at a smaller scale than the Virgin. The panel was made for private devotion.
+On the left stands Saint Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>5</sup></a>, the Franciscan bishop, in a decorated cope. On the right stands the archangel Michael with his sword. A dragon lies at his feet. The two saints flank the throne at a smaller scale than the Virgin. The panel was made for private devotion.
 
 Maginnis wrote that the panel clearly derives from the composition of the Milan and Dijon pictures. The shape of the painted field echoes the Poldi Pezzoli panel. The arrangement of the saints, the draped throne and the pose of the Child are modified forms of the same type. He called it at least one documented case of the master's influence on the younger generation. The case is one of composition and format.
 

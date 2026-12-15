@@ -98,7 +98,7 @@ No document names the painter. Everything known about him comes from the fresco 
 
 The inscription gives the date 1347 and names as patron Guidino de' Suardi, a nobleman of Bergamo. Both facts must be handled with care. The inscription was probably repainted in the seventeenth century, and the kneeling figure of Guidino was added a secco on a later layer of plaster. The fresco is first recorded in the account books of the basilica in 1364.
 
-The fresco follows the *Lignum vitae* of [Bonaventure of Bagnoregio](/endnotes.html#fn-bonaventure), a meditation on the life of Christ written about 1260. Bonaventure arranged the life of Christ as the twelve fruits of a tree, each fruit with four short verses. The painter turned the text into an image: twelve branches, four roundels on each, and on every branch a scroll with Bonaventure's words.
+The fresco follows the *Lignum vitae* of Bonaventure of Bagnoregio<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>1</sup></a>, a meditation on the life of Christ written about 1260. Bonaventure arranged the life of Christ as the twelve fruits of a tree, each fruit with four short verses. The painter turned the text into an image: twelve branches, four roundels on each, and on every branch a scroll with Bonaventure's words.
 
 The regional catalogue gives the fresco's dimensions as about 360 centimetres high and 690 wide. Guidino's patronage and the date 1347 rest on a repainted inscription and on a figure added later, and they cannot be taken as certain. The Last Supper of the left transept, sometimes given to the same master, is a disputed attribution.
 
@@ -244,7 +244,7 @@ The roundels of the lowest branches show the Infancy of Christ. At the left, an 
 
 At the right of the trunk are the Circumcision, an Adoration of the Magi with the Virgin enthroned, and, in the outer roundel, the Presentation in the Temple. The regional catalogue identifies the Presentation as the first roundel from the right and the Adoration of the Magi as the second.
 
-Below the branches stand eight saints and the donor. From the left they are Saint Clare, Saint Francis and the Virgin; at the centre Saint Bonaventure; at the right the donor, Saint John the Evangelist, Saint Louis of Toulouse and Saint Anthony of Padua, identified as in the regional catalogue.
+Below the branches stand eight saints and the donor. From the left they are Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>2</sup></a>, Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a> and the Virgin; at the centre Saint Bonaventure; at the right the donor, Saint John the Evangelist, Saint Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>4</sup></a> and Saint Anthony of Padua, identified as in the regional catalogue.
 
 The saints are larger than the figures of the roundels and occupy most of the height of the field. They stand on a narrow strip of ground and turn their faces upwards, towards the trunk and the crucified Christ above. Four of them raise scrolls.
 

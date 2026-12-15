@@ -123,7 +123,7 @@ The basilica of Sant'Ambrogio stands in the west of Milan, outside the circuit o
 
 The church seen today is not the church of Ambrose. It is a Romanesque building of the eleventh and twelfth centuries, raised on the foundations of the early Christian basilica and preserving its plan and its orientation with only a slight shift. Before it stands an atrium with porticoes on four sides; between the atrium and the church is a narthex, the deep porch whose capitals and portal carry the richest sculpture of the building.
 
-Two bell towers rise on either side of the façade. The lower one, on the right, belonged to the Benedictine monks who served the basilica from 784; the taller one, on the left, to the canons, who were given it by the archbishop in 1128. The two towers are the visible sign of the two communities that shared the church and its revenues for more than seven centuries.
+Two bell towers rise on either side of the façade. The lower one, on the right, belonged to the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> monks who served the basilica from 784; the taller one, on the left, to the canons, who were given it by the archbishop in 1128. The two towers are the visible sign of the two communities that shared the church and its revenues for more than seven centuries.
 
 Inside, the church keeps three of the most important works of early medieval art in northern Italy: the golden altar of Wolvinius, made under Archbishop Angilbert II between 824 and 859; the ciborium above it, with columns of porphyry and gables of painted stucco; and the mosaic of the apse, with Christ between the martyrs Gervasius and Protasius. The chapel of San Vittore in Ciel d'Oro, attached to the south aisle, preserves mosaics of the fifth century, among them the oldest surviving image of Ambrose.
 
@@ -160,7 +160,7 @@ The chapel of San Vittore in Ciel d'Oro, a small funerary chapel that Ambrose's 
 
 ## Monks, Canons and the Carolingian Church
 
-In 784 a Benedictine monastery was founded beside the basilica. The regional catalogue connects the foundation with a document of 789, confirmed by Charlemagne in 790. From then until the end of the fifteenth century the monks lived to the south of the church and shared it with a chapter of canons, the clergy who served the basilica on behalf of the archbishop.
+In 784 a Benedictine monastery was founded beside the basilica. The regional catalogue connects the foundation with a document of 789, confirmed by Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>2</sup></a> in 790. From then until the end of the fifteenth century the monks lived to the south of the church and shared it with a chapter of canons, the clergy who served the basilica on behalf of the archbishop.
 
 The coexistence of the two communities shaped the building. The monks and the canons each had their rights, their offices and their revenues, and their rivalry runs through the documents of the basilica's history. The two bell towers on either side of the façade are its most visible trace: the monks had their tower first, and the canons had to wait three centuries for theirs.
 
@@ -260,7 +260,7 @@ Traces of painting survive on the walls of the porticoes. Riva records two scene
 
 The atrium had liturgical functions. Riva recalls that atria were places of welcome, where pilgrims, beggars and the poor found shelter, because the house of the Lord is a place of peace. They were also places of waiting and exclusion: catechumens before baptism and penitents before their reconciliation stood outside the church, and the rites that admitted them took place at its doors.
 
-The atrium was restored several times. According to the regional catalogue, Francesco Maria Richini rebuilt some of its vaults and its upper arcading between 1631 and July 1632, for Cardinal Federico Borromeo; Riva dates the seventeenth-century campaign to 1630–1631. In the twentieth century Ferdinando Reggiori consolidated it after the bombing of 1943, which hit above all the outer portico.
+The atrium was restored several times. According to the regional catalogue, Francesco Maria Richini rebuilt some of its vaults and its upper arcading between 1631 and July 1632, for Cardinal Federico Borromeo<a href="/endnotes.html#fn-federico-borromeo" class="footnote"><sup>3</sup></a>; Riva dates the seventeenth-century campaign to 1630–1631. In the twentieth century Ferdinando Reggiori consolidated it after the bombing of 1943, which hit above all the outer portico.
 
 ## The Narthex
 
@@ -438,7 +438,7 @@ The last bay of the nave, before the presbytery, is covered by an octagonal towe
 
 The presbytery is raised above a crypt, which holds the relics of Ambrose, Gervasius and Protasius. The regional catalogue records that from 1863, during the nineteenth-century restoration, work was done in the choir and presbytery, and the ciborium was raised to enlarge the crypt. Behind the altar the apse opens with its mosaic.
 
-The aisles were transformed in the Renaissance. When the Cistercians took over the monastery at the end of the fifteenth century, according to the regional catalogue, the side walls were opened to create seven chapels on the north side and three on the south, and the apse of the right aisle was demolished to make way for the chapel of Santa Giustina. The nineteenth-century restorers removed some of these additions in their search for the Romanesque church.
+The aisles were transformed in the Renaissance. When the Cistercians<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>4</sup></a> took over the monastery at the end of the fifteenth century, according to the regional catalogue, the side walls were opened to create seven chapels on the north side and three on the south, and the apse of the right aisle was demolished to make way for the chapel of Santa Giustina. The nineteenth-century restorers removed some of these additions in their search for the Romanesque church.
 
 In 1123 four chapels are documented in the basilica: those of the Deposition, of San Bartolomeo, of San Giorgio and of San Satiro. The last recalls the brother of Ambrose, who was buried in the ancient chapel of San Vittore in Ciel d'Oro, where the fifth-century mosaics survive.
 

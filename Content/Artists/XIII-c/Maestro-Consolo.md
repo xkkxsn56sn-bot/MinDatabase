@@ -214,7 +214,7 @@ Conxolus's heads are round, set on fairly long necks. Eyes, nose and mouth are d
 
 His hands are long and carefully drawn. His draperies follow the movements of the body, and his flesh tones are light and rosy.
 
-Hermanin compared his figures with those of [Jacopo Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html), [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html) and [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html). Modern scholars place him in the culture that spread in Rome from the pontificate of Nicholas III (1277–1280).
+Hermanin compared his figures with those of [Jacopo Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html), [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html) and [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html). Modern scholars place him in the culture that spread in Rome from the pontificate of Nicholas III<a href="/endnotes.html#fn-nicholas-iii" class="footnote"><sup>6</sup></a> (1277–1280).
 
 [Raimond Van Marle](/scholars.html#van-marle-raimond) stressed his gift for storytelling. Every figure gestures, and every face reacts to the event.
 
@@ -646,7 +646,7 @@ The colours are deep and strong: blue, red, white and gold. The face combines By
 
 ### Saint Francis in the Chapel of Saint Gregory: History
 
-The chapel of Saint Gregory lies close to the lower church of the Sacro Speco. It was painted in 1228–1229, in the second year of the pontificate of Gregory IX, as an inscription records. The pope, formerly Cardinal Ugolino of Ostia, appears in the chapel consecrating its altar. The decoration belongs to the earlier thirteenth-century phase of the sanctuary. It is not the work of Conxolus.
+The chapel of Saint Gregory lies close to the lower church of the Sacro Speco. It was painted in 1228–1229, in the second year of the pontificate of Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>7</sup></a>, as an inscription records. The pope, formerly Cardinal Ugolino of Ostia, appears in the chapel consecrating its altar. The decoration belongs to the earlier thirteenth-century phase of the sanctuary. It is not the work of Conxolus.
 
 On the right wall, in a frame with small crosses, stands the image of Francis of Assisi. The inscription calls him FRATER FRANCISCUS. He holds a scroll with the words PAX HUIC DOMUI, «Peace to this house». He has neither halo nor stigmata. A small monk in a red habit kneels at his feet.
 
@@ -687,7 +687,7 @@ Martinus Rørbye was a Danish painter of the Golden Age of Danish art. He stayed
 
 The drawing is inscribed in pencil «St. Benedetto. 1836. Subiaco». It is partly coloured in watercolour and partly left in pencil. Rørbye also wrote colour notes on the sheet. The unfinished parts show how he worked. He coloured first the parts that interested him most.
 
-The view shows a space with painted walls and vaults, a stair at the right and a screen with a papal coat of arms. The inscription on the screen names Pope Clement XI<a href="/endnotes.html#fn-clement-xi" class="footnote"><sup>6</sup></a>. The papal arms and the inscription record a later intervention in the sanctuary. The painted vaults and walls show the medieval decoration. The image combines the old and the new parts of the building.
+The view shows a space with painted walls and vaults, a stair at the right and a screen with a papal coat of arms. The inscription on the screen names Pope Clement XI<a href="/endnotes.html#fn-clement-xi" class="footnote"><sup>8</sup></a>. The papal arms and the inscription record a later intervention in the sanctuary. The painted vaults and walls show the medieval decoration. The image combines the old and the new parts of the building.
 
 The drawing is useful as a record of the sanctuary before later restorations. It shows the arrangement of furniture, stairs and screens in the nineteenth century. Some of these elements have since changed. The painted walls appear in their nineteenth-century state. The drawing thus documents the setting in which visitors saw the frescoes.
 

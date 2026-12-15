@@ -122,7 +122,7 @@ The roof of the Camposanto and the Madonna for its door are lost. If the attribu
 
 ## The Hospital of Santa Chiara and the Contract of 1301
 
-The hospital of Santa Chiara was founded at Pentecost 1257, after a procession from the church of San Francesco, Its foundation was one of the conditions imposed on Pisa for the lifting of the excommunication of 1241, and Pope Alexander IV, who favoured the Franciscans, entrusted it to the Franciscan friar Mansueto Tanganelli. It stood near the cathedral and was run by the Augustinian order.
+The hospital of Santa Chiara was founded at Pentecost 1257, after a procession from the church of San Francesco, Its foundation was one of the conditions imposed on Pisa for the lifting of the excommunication of 1241, and Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>1</sup></a>, who favoured the Franciscans, entrusted it to the Franciscan friar Mansueto Tanganelli. It stood near the cathedral and was run by the Augustinian order<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>2</sup></a>.
 
 Its church had a high altar dedicated to the Holy Spirit. Marcheselli connects the dedication with the foundation at Pentecost, commemorated every year with a solemn mass at which the rectors of the dependent hospitals offered a candle, and with the indulgences granted for the feast.
 
@@ -144,9 +144,9 @@ Cimabue was in Pisa in 1301 for the apse mosaic of the cathedral. The documents 
 
 The contract of Santa Chiara was made during these months. Marcheselli observes that Cimabue and Nuccolo must already have enjoyed some reputation in Pisa, and that their collaboration is not surprising: both worked for the cathedral works, and their paths had probably crossed there.
 
-A painter Vincino completed the apse mosaic, in 1320 according to an inscription reported by Vasari; Marcheselli asks, with a question mark, whether he is the Vincino da Pistoia who worked with Giovanni in 1299. The three painters belonged to the same network of artists, mostly from neighbouring cities, who worked for the cathedral and from there for the other churches of Pisa.
+A painter Vincino completed the apse mosaic, in 1320 according to an inscription reported by Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>3</sup></a>; Marcheselli asks, with a question mark, whether he is the Vincino da Pistoia who worked with Giovanni in 1299. The three painters belonged to the same network of artists, mostly from neighbouring cities, who worked for the cathedral and from there for the other churches of Pisa.
 
-The network included Vanni di Bindo, called Piastra, a painter from Siena who in 1305 received from frate Enrico the commission for a second polyptych for Santa Chiara, *cum colonnellis et bredula*, with five saints. His contract asked for a panel *ad modum tabule*, after the model of the one "above the altar of Santa Chiara" of the hospital. Marcheselli reads this either as a separate altar of Saint Clare or as the high altar, in which case the model would be the altarpiece of Cimabue and Nuccolo.
+The network included Vanni di Bindo, called Piastra, a painter from Siena who in 1305 received from frate Enrico the commission for a second polyptych for Santa Chiara, *cum colonnellis et bredula*, with five saints. His contract asked for a panel *ad modum tabule*, after the model of the one "above the altar of Santa Chiara" of the hospital. Marcheselli reads this either as a separate altar of Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>4</sup></a> or as the high altar, in which case the model would be the altarpiece of Cimabue and Nuccolo.
 
 It also included Cagnasso, who had worked with Cimabue on the mosaics of the cathedral and in 1309 rented a workshop with Vanni di Bindo. These contacts show how ideas and forms passed between the painters of the cathedral and those of the hospital.
 

@@ -339,7 +339,7 @@ The Virgin sits in the central panel on a throne whose base, drawn in perspectiv
 
 The Child, naked except for a striped cloth and a pink drape, stands on his mother's lap and embraces her, pressing his cheek against hers. The gesture belongs to the type of the Madonna of tenderness, which Florentine painters of the late fourteenth century had made familiar.
 
-In the left panel stand Saint Francis, in a grey habit, his figure faded and almost lost, and Saint John the Baptist, dark-haired and bearded, in a red mantle over a hair shirt, with a reed cross. Their names are written below them in Gothic letters.
+In the left panel stand Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a>, in a grey habit, his figure faded and almost lost, and Saint John the Baptist, dark-haired and bearded, in a red mantle over a hair shirt, with a reed cross. Their names are written below them in Gothic letters.
 
 In the right panel stand a bishop saint in white vestments, with a mitre, a crozier and a red book, and Saint Lawrence, a young deacon in a red dalmatic, with the gridiron of his martyrdom and the palm. The bishop is Eufrosino, the patron of the oratory for which the triptych was painted; the inscriptions on the base name the saints of both side panels.
 

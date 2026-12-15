@@ -133,7 +133,7 @@ The labels show that the pavement was meant to be read, not only seen. They name
 
 ## Ionathas, King William and Otranto
 
-Ionathas, or Gionata, was archbishop of Otranto from about 1155 to about 1179. Castiñeiras proposes a Norman, perhaps even Welsh, origin and notes his friendship with Clemente, a judge of Taranto and a member of the royal court in Palermo. He belonged, in any case, to the Latin hierarchy that the Norman kings had established in Apulia.
+Ionathas, or Gionata<a href="/endnotes.html#fn-gionata" class="footnote"><sup>1</sup></a>, was archbishop of Otranto from about 1155 to about 1179. Castiñeiras proposes a Norman, perhaps even Welsh, origin and notes his friendship with Clemente, a judge of Taranto and a member of the royal court in Palermo. He belonged, in any case, to the Latin hierarchy that the Norman kings had established in Apulia.
 
 Ionathas has been presented as a former abbot of Casole and his commission as an assertion of Otranto's Greek heritage, but neither point is documented. The inscriptions name him as a Latin archbishop acting in the reign of a Norman king, and the content of the pavement, with its romance heroes and its royal figures, belongs to the culture of that court.
 
@@ -374,7 +374,7 @@ The patriarchs sit on stools and hold the souls on their laps, the image of the 
 
 **Work:** Floor mosaic of the cathedral of Santa Maria Annunziata, Otranto, 1163–1165: nave, aisles, presbytery and apse.
 
-**Patron:** Ionathas, archbishop of Otranto (c. 1155–1179), under William I of Sicily.
+**Patron:** Ionathas, archbishop of Otranto (c. 1155–1179), under William I of Sicily<a href="/endnotes.html#fn-william-i-sicily" class="footnote"><sup>2</sup></a>.
 
 **Restorations:** From 1872; Arthur scene reworked in the last quarter of the nineteenth century; nave lifted and relaid 1986–1992.
 

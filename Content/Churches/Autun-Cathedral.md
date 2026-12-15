@@ -128,7 +128,7 @@ scholars:
 
 *The* cathedral of Saint-Lazare stands at the top of the upper town of Autun, in southern Burgundy. Autun was founded by Augustus as Augustodunum, and two of its Roman gates still stand. The cathedral was built in the twelfth century inside the walls of the late antique citadel. Its tall stone spire, added in the fifteenth century, dominates the town and the surrounding hills. From a distance the church looks Gothic, but its interior is one of the great Romanesque buildings of Burgundy.
 
-The church was built to house the relics of Saint Lazarus, the man raised from the dead by Christ in the Gospel of John. The relics had been kept in the older cathedral of Saint-Nazaire since the tenth century. Work on the new church began about 1120, under Bishop Étienne de Bâgé. Pope [Innocent II](/endnotes.html#fn-innocent-ii) consecrated it on 28 December 1130, when it was still unfinished. The relics were carried into it in 1146.
+The church was built to house the relics of Saint Lazarus, the man raised from the dead by Christ in the Gospel of John. The relics had been kept in the older cathedral of Saint-Nazaire since the tenth century. Work on the new church began about 1120, under Bishop Étienne de Bâgé. Pope Innocent II<a href="/endnotes.html#fn-innocent-ii" class="footnote"><sup>1</sup></a> consecrated it on 28 December 1130, when it was still unfinished. The relics were carried into it in 1146.
 
 Saint-Lazare was at first a pilgrimage church, not a cathedral. For most of the twelfth century the cathedral of Autun was Saint-Nazaire, which stood a few metres to the north. Only in 1195 did the chapter begin to hold its services in Saint-Lazare for part of the year. The older church was later abandoned and finally pulled down in the eighteenth century. Saint-Lazare then became the only cathedral of the diocese.
 
@@ -174,7 +174,7 @@ The consecration did not mean that the church was finished. Such ceremonies were
 
 The relics were moved to the new church in 1146. The ceremony was led by Humbert of Bâgé, who had succeeded Étienne as bishop of Autun. The bishops of Chalon, Mâcon, Nevers, Évreux and Avranches were present. The duke of Burgundy and a count William also attended. No source places a pope or a king at the ceremony.
 
-The anonymous account dates the translation by a famous event. It says that it took place in the year when King [Louis VII](/endnotes.html#fn-louis-vii) took the cross at Vézelay, at Easter 1146. The writers of the *Gallia Christiana* fixed the day as Sunday 20 October 1146. The account also says that the porch of the church was "not yet completed". The building had taken more than a quarter of a century.
+The anonymous account dates the translation by a famous event. It says that it took place in the year when King Louis VII<a href="/endnotes.html#fn-louis-vii" class="footnote"><sup>2</sup></a> took the cross at Vézelay, at Easter 1146. The writers of the *Gallia Christiana* fixed the day as Sunday 20 October 1146. The account also says that the porch of the church was "not yet completed". The building had taken more than a quarter of a century.
 
 The lead casket of the relics bore an inscription with the date 20 October 1147. It was seen when the casket was opened in 1727 and was lost after 1794. Some scholars followed the inscription and placed the translation in 1147. Others noted that the year seemed to be written in a different hand. It may have been added in the fourteenth century, when the head was placed in a separate reliquary.
 
@@ -200,7 +200,7 @@ The crossing is covered by a dome on squinches. The original tower above it was 
 
 Grivot and Zarnecki attributed to Gislebertus the west portal, the north portal and about fifty capitals of the nave. They placed all his work at Autun between about 1125 and 1135. In their view he began with the capitals of the choir and the north portal. He then carved the west tympanum, which was ready about 1135. The nave could be vaulted only after the west wall was complete.
 
-The west tympanum shows Christ in Majesty at the Last Judgement. It is made of twenty-nine pieces of stone and is 6.40 metres wide at its base. On the lintel the dead rise from their tombs, the elect on the left and the damned on the right. To the right of Christ, Saint Michael weighs souls against a devil. The scene is a famous example of the [psychostasis](/endnotes.html#fn-psychostasis), the weighing of souls.
+The west tympanum shows Christ in Majesty at the Last Judgement. It is made of twenty-nine pieces of stone and is 6.40 metres wide at its base. On the lintel the dead rise from their tombs, the elect on the left and the damned on the right. To the right of Christ, Saint Michael weighs souls against a devil. The scene is a famous example of the psychostasis<a href="/endnotes.html#fn-psychostasis" class="footnote"><sup>3</sup></a>, the weighing of souls.
 
 The capitals of the nave and aisles show scenes from the Old and New Testaments, the lives of saints and moral themes. Others are carved with foliage, animals and monsters. Grivot and Zarnecki counted 128 foliage capitals in the nave and aisles alone, most of them carved by assistants. Some capitals still keep traces of their original paint. An analysis published by Grivot and Zarnecki found iron oxide red, azurite, ochre and white lead.
 

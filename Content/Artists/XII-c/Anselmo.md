@@ -92,7 +92,7 @@ scholars:
 
 ## The Names on the Gate
 
-*Anselmus* is one of the few Milanese sculptors of the twelfth century known by name. He signed one of the reliefs of the Porta Romana, the southern gate of the walls that Milan raised in 1171, four years after its citizens had returned to the city destroyed by Frederick Barbarossa.
+*Anselmus* is one of the few Milanese sculptors of the twelfth century known by name. He signed one of the reliefs of the Porta Romana, the southern gate of the walls that Milan raised in 1171, four years after its citizens had returned to the city destroyed by Frederick Barbarossa<a href="/endnotes.html#fn-barbarossa" class="footnote"><sup>1</sup></a>.
 
 His signature runs along the cornice above the relief of Frate Jacopo leading the troops of the Lombard League: HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER, "Anselmus, a second Daedalus, formed this work". The comparison with the mythical craftsman of antiquity was a common way of praising an artist's skill in medieval inscriptions.
 

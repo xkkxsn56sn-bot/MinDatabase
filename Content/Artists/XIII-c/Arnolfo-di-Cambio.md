@@ -143,7 +143,7 @@ The documents call him *Arnolfus* or *Arnulfus*, and in Florence *magister Arnol
 
 The necrology of Florence Cathedral names his mother: «domina Perfetta mater magistri Arnolfi». She died not long before or after her son.
 
-Giorgio Vasari called him Arnolfo di Lapo and made him the son of a German architect named Lapo. Modern scholars treat this as an invention.
+Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>1</sup></a> called him Arnolfo di Lapo and made him the son of a German architect named Lapo. Modern scholars treat this as an invention.
 
 His birthplace was Colle di Val d'Elsa, between Siena and Florence. The town later honoured him as its most famous son.
 
@@ -175,7 +175,7 @@ After 1268 there is no trace of Arnolfo for about eight years. When he reappears
 
 ## At the Angevin Court
 
-In 1277 the commune of Perugia wanted Arnolfo for a public fountain. He replied that he could not accept without the leave of Charles of Anjou<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>1</sup></a>, king of Sicily, whom he served.
+In 1277 the commune of Perugia wanted Arnolfo for a public fountain. He replied that he could not accept without the leave of Charles of Anjou<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>2</sup></a>, king of Sicily, whom he served.
 
 The Perugians wrote to the king. On 10 September 1277, from Lagopesole, Charles granted the leave and allowed Arnolfo to obtain marble in Rome.
 
@@ -203,7 +203,7 @@ In Perugia, Arnolfo was paid in 1281 for twenty-four days of work on a fountain.
 
 Its fragments, in the Galleria Nazionale dell'Umbria, show thirsty figures drinking or reaching for water. They are among his most intense works.
 
-After 1282 he made the monument of Cardinal Guillaume de Braye<a href="/endnotes.html#fn-cardinal-de-braye" class="footnote"><sup>2</sup></a> at Orvieto. Its inscription ends «Hoc opus fecit Arnolfus».
+After 1282 he made the monument of Cardinal Guillaume de Braye<a href="/endnotes.html#fn-cardinal-de-braye" class="footnote"><sup>3</sup></a> at Orvieto. Its inscription ends «Hoc opus fecit Arnolfus».
 
 The de Braye monument fixed a new form of wall tomb. Deacons draw back curtains to show the dead man, and above him the Virgin receives him.
 
@@ -213,7 +213,7 @@ These works joined the Roman tradition of mosaic and inlay with Gothic forms. Th
 
 In 1284 Arnolfo completed the ciborium over the high altar of San Paolo fuori le Mura. The inscription reads «Hoc opus fecit Arnolfus cum suo socio Petro».
 
-The companion Petrus has been identified with [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html), but the inscription suggests a subordinate. Romanini proposed Pietro di Oderisio, the author of the tomb of Clement IV<a href="/endnotes.html#fn-clement-iv" class="footnote"><sup>3</sup></a> at Viterbo.
+The companion Petrus has been identified with [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html), but the inscription suggests a subordinate. Romanini proposed Pietro di Oderisio, the author of the tomb of Clement IV<a href="/endnotes.html#fn-clement-iv" class="footnote"><sup>4</sup></a> at Viterbo.
 
 The San Paolo ciborium is a canopy on four porphyry columns, with gables, pinnacles and statues. Its forms come from Parisian Rayonnant architecture.
 
@@ -231,11 +231,11 @@ They also show him at the head of a workshop. Assistants carved the minor parts,
 
 Vasari records a marble chapel of the presepe in Santa Maria Maggiore, made by Arnolfo for Pandolfo Ipotecorvo. Pandolfo has been identified with a canon of the basilica in 1291.
 
-The presepe dates from the years 1285–1291, under Honorius IV and Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>4</sup></a>. Its surviving figures are among the first sculptural cribs in Europe.
+The presepe dates from the years 1285–1291, under Honorius IV and Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>5</sup></a>. Its surviving figures are among the first sculptural cribs in Europe.
 
 Vasari linked the presepe to a tomb of «Honorius III», a mistake for Honorius IV. The effigy of Honorius IV now in Santa Maria in Aracoeli is not by Arnolfo.
 
-Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>5</sup></a> commissioned from Arnolfo a chapel in Old Saint Peter's. It was consecrated on 6 May 1296.
+Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>6</sup></a> commissioned from Arnolfo a chapel in Old Saint Peter's. It was consecrated on 6 May 1296.
 
 In 1300 the pope declared the chapel complete and chose it for his burial. Its inscription read «Hoc opus fecit Arnolphus architectus».
 
@@ -414,7 +414,7 @@ The relief is lively and restrained at once. Each cleric has his own action and 
 
 ### The Fountain of Perugia: History
 
-In 1277 the commune of Perugia asked Arnolfo to make a public fountain. The request was made through Fra Bevignate, the director of the city's works. Arnolfo needed the leave of Charles of Anjou, who granted it on 10 September 1277. In 1281 Perugia paid Arnolfo for twenty-four days of work on the fountain. The documents call him «subtilissimus et ingeniosus magister».
+In 1277 the commune of Perugia asked Arnolfo to make a public fountain. The request was made through Fra Bevignate<a href="/endnotes.html#fn-bevignate" class="footnote"><sup>7</sup></a>, the director of the city's works. Arnolfo needed the leave of Charles of Anjou, who granted it on 10 September 1277. In 1281 Perugia paid Arnolfo for twenty-four days of work on the fountain. The documents call him «subtilissimus et ingeniosus magister».
 
 This fountain is not the Fontana Maggiore, which still stands in the centre of the square. The Fontana Maggiore was made by Nicola and Giovanni Pisano and completed in 1278. Its inscription names them as its sculptors and does not mention Arnolfo. Arnolfo's fountain stood «in pede plateae», at the foot of the square. It was demolished by 1308.
 
@@ -451,7 +451,7 @@ The fragment is small but powerful. Its pose is bold and its body full of life. 
 
 ### The de Braye Monument: History
 
-Guillaume de Braye was a French cardinal, created by Pope Urban IV. He was cardinal priest of San Marco in Rome. He died at Orvieto in 1282, while the papal court resided there. His monument was placed in the Dominican church of San Domenico. Its inscription gives the date of his death and ends with the words «Hoc opus fecit Arnolfus».
+Guillaume de Braye was a French cardinal, created by Pope Urban IV<a href="/endnotes.html#fn-urban-iv" class="footnote"><sup>8</sup></a>. He was cardinal priest of San Marco in Rome. He died at Orvieto in 1282, while the papal court resided there. His monument was placed in the Dominican church of San Domenico. Its inscription gives the date of his death and ends with the words «Hoc opus fecit Arnolfus».
 
 The monument has been dismantled and rebuilt more than once. Its parts were rearranged in 1680, when the church was altered. In 1934 most of the church was demolished, except the transept. The monument was then reassembled, with some parts missing or misplaced. Romanini proposed a reconstruction of its original form.
 
@@ -601,7 +601,7 @@ The panel joins writing and ornament. The dark letters form a pattern on the whi
 
 San Paolo fuori le Mura is one of the great basilicas of Rome. It stands over the tomb of the apostle Paul. The ciborium over its high altar was made by Arnolfo and completed in 1284. An inscription at the centre of the western gable gives the date. At its sides, in two scrolls, runs the signature «Hoc opus fecit Arnolfus cum suo socio Petro».
 
-The commission came from the Benedictine monastery that served the basilica. A double scene of donation on the western side shows the offering of the work. The ciborium marks the place of the apostle's tomb and of the main altar. It was the focus of the liturgy and of pilgrimage. Its forms had to be worthy of one of the holiest sites of Rome.
+The commission came from the Benedictine monastery<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>9</sup></a> that served the basilica. A double scene of donation on the western side shows the offering of the work. The ciborium marks the place of the apostle's tomb and of the main altar. It was the focus of the liturgy and of pilgrimage. Its forms had to be worthy of one of the holiest sites of Rome.
 
 The ciborium rests on four columns of porphyry. Above them rise four gables with trefoil arches, pinnacles and statues. In the corners stand statues of Saint Paul, Saint Peter, Saint Timothy and Saint Benedict. Reliefs show Adam and Eve, Cain and Abel and flying angels. A rose window opens in each gable.
 
