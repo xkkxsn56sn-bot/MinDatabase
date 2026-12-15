@@ -61,6 +61,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "Identity with Ugolino di Tedice: proposed by Bellosi and endorsed by a substantial part of the critical community, but not universally accepted"
+      - "Identity with Ranieri di Ugolino: proposed by Offner; still considered possible by Tartuferi (1990)"
       - "Identity with the Terzo Maestro di Anagni: held by Longhi; on balance the critical community has declined to adopt it"
       - "Monk before Saint Francis: attributed to the Maestro di San Martino by Longhi; attributed by the museum curator to a Master of Montelabate"
       - "Madonna from San Biagio in Cisanello: attributed to the Maestro by some scholars, including Cuppini; Carli later expressed reservations on stylistic grounds"
@@ -107,8 +108,12 @@ scholars:
     url: "/scholars.html#cuppini-luciano"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
+  - title: "Offner, Richard"
+    url: "/scholars.html#offner-richard"
   - title: "Salmi, Mario"
     url: "/scholars.html#salmi-mario"
+  - title: "Tartuferi, Angelo"
+    url: "/scholars.html#tartuferi-angelo"
   - title: "Toesca, Pietro"
     url: "/scholars.html#toesca-pietro"
   - title: "Venturi, Adolfo"
@@ -123,6 +128,8 @@ The most significant and broadly accepted scholarly hypothesis regarding his tru
 
 The hypothesis, while not universally accepted, has been endorsed by a substantial portion of the critical community and has significantly advanced understanding of the painter's place within the broader Pisan artistic milieu. If the identification holds, then Ugolino di Tedice was born in Pisa, presumably in the second quarter of the thirteenth century; he is documented from 1251, and his formation took place entirely within the rich, cosmopolitan culture of the city on the Arno.
 
+An older proposal by [Richard Offner](/scholars.html#offner-richard) identified the master with *[Ranieri di Ugolino](/Content/Artists/XIII-c/Ranieri-di-Ugolino.html)*. [Angelo Tartuferi](/scholars.html#tartuferi-angelo) still regarded it as possible in 1990, when he called the master "*alias*, perhaps, Ranieri di Ugolino" (p. 32 and n. 41).
+
 Pisa, at the height of its maritime and commercial power in the mid-Duecento, was a crucible of artistic innovation, uniquely positioned at the crossroads of Byzantine, Romanesque, and nascent Gothic currents. The city's ports received craftsmen, icons, illuminated codices, and luxury objects from Constantinople, the Crusader states, and the Norman south of Italy, and it was this culture of visual pluralism that fundamentally shaped the painter's sensibility. His name, Ugolino di Tedice, situates him within the social fabric of the Pisan artisanal class, and the first element of his name links him to an older Pisan nomenclature rooted in the Germanic traditions of the Lombard period. The exact date of birth remains unrecorded, as is invariably the case for artists of this period and social station, but scholarly consensus places his formative years in the 1240s and 1250s, when the artistic revolution initiated by [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) was at its most potent and generative phase.
 
 ## Family and Artistic Dynasty
@@ -131,7 +138,7 @@ The Maestro di San Martino, if identified as Ugolino di Tedice, belonged to one 
 
 The head of the family's previous generation was Tedice himself, a painter of the early Duecento whose works have not been securely identified but whose name appears in Pisan documents as evidence of artistic activity in the city. Ugolino's elder brother, *[Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html)*, was himself a practitioner of panel painting in the Byzantine mode, and while his independent corpus is small, his presence in contemporary records confirms the family's sustained engagement with the pictorial arts across the middle decades of the century.
 
-Ugolino's own contribution to the dynasty was amplified through his son, *[Ranieri di Ugolino](/Content/Artists/XIII-c/Ranieri-di-Ugolino.html)*, who continued the workshop tradition and entered the profession that his father and uncle had so vigorously shaped. This three-generational continuity, from Tedice through Enrico and Ugolino to Ranieri, represents an unusually well-documented instance of the hereditary transmission of craft knowledge in the context of medieval Pisan painting, a transmission that would have involved the sharing of cartoon designs, preparatory techniques, pigment recipes, and compositional conventions. Within the family workshop, Ugolino's mastery appears to have been pre-eminent: his only signed work, the Crucifix in the Hermitage, demonstrates a command of painterly means that surpasses anything attributable to Enrico, and the breadth of the corpus assembled by later scholarship under the conventional name confirms a prolific and sustained career.
+Ugolino's own contribution to the dynasty was amplified through his son, *Ranieri di Ugolino*, who continued the workshop tradition and entered the profession that his father and uncle had so vigorously shaped. This three-generational continuity, from Tedice through Enrico and Ugolino to Ranieri, represents an unusually well-documented instance of the hereditary transmission of craft knowledge in the context of medieval Pisan painting, a transmission that would have involved the sharing of cartoon designs, preparatory techniques, pigment recipes, and compositional conventions. Within the family workshop, Ugolino's mastery appears to have been pre-eminent: his only signed work, the Crucifix in the Hermitage, demonstrates a command of painterly means that surpasses anything attributable to Enrico, and the breadth of the corpus assembled by later scholarship under the conventional name confirms a prolific and sustained career.
 
 The family's social standing in Pisa was that of the professional artisan class, neither aristocratic nor mendicant in its institutional affiliations, yet sufficiently embedded in the civic and ecclesiastical life of the city to receive commissions from its most important religious institutions. It is likely that the family workshop was located in the working districts of Pisa south of the Arno, in the area known as *Kinzica*, the very same neighbourhood that gave its name to the church for which Ugolino's most famous panel was made.
 
