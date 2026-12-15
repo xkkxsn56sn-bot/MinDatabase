@@ -114,7 +114,7 @@ Santa Maria Maggiore stands beside the cathedral in the upper city of Bergamo. I
 
 That decoration was not a single programme. It consisted of many separate fresco panels, painted at different dates by different hands and paid for, in large part, by lay donors, who often appear in the paintings. The walls of the transepts and the apses were covered with images of saints, votive panels and narrative scenes, side by side.
 
-Several painters have been distinguished among them. In a south-western apsidiole an inscription gives the date 1336 to a Madonna enthroned with saints, the name-giving work of the *Maestro del 1336*. In the same apse, a later group of paintings of about 1360 is given to the *Maestro dell'Adorazione dei Magi*; other panels have been linked to [Pacino](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html) da Nova.
+Several painters have been distinguished among them. In a south-western apsidiole an inscription gives the date 1336 to a Madonna enthroned with saints, the name-giving work of the *Maestro del 1336*. In the same apse, a later group of paintings of about 1360 is given to the *Maestro dell'Adorazione dei Magi*; other panels have been linked to Pacino da Nova.
 
 The Tree of Life is the largest of these panels and the most complex. It occupies the end wall of the right transept, in a position visible from the crossing. Its subject, a Franciscan meditation, set it apart from the votive images around it: it was not a single devotional figure but a book to be read on the wall.
 

@@ -548,7 +548,7 @@ The photograph shows the crypt as it appears today, restored and in use. Its qui
   <figcaption>Painted cross of San Frediano, first painting c. 1110–1120, repainting c. 1130–1140 attributed to the Maestro di Rosano, tempera and gold on panel, for comparison. Pisa, church of San Frediano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anonimo_pisano,_Croce_di_San_Frediano,_1150_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The cross of San Frediano in Pisa is the comparison most closely bound up with the Master of Rosano. It has its own entry, the [Maestro della Croce di San Frediano](/Content/Artists/XII-c/Maestro-della-Croce-di-San-Frediano.html), where its history and its two painted campaigns are discussed.
+The cross of San Frediano in Pisa is the comparison most closely bound up with the Master of Rosano. It has its own entry, the Maestro della Croce di San Frediano, where its history and its two painted campaigns are discussed.
 
 The cross carries two superimposed paintings. The earlier, uncovered in the restoration of 1968–1972 (Bianchi; 1960–1972 according to the national catalogue), survives in the central Christ; the later survives in the side scenes and the cimasa. Bianchi (2017) dated the first to about 1100–1120 and the second to about 1130–1140, and considered the second very probably by the same master as Rosano.
 
@@ -608,7 +608,7 @@ Their programmes differ in arrangement. At Sarzana the mourners stand beside the
 
 The figure of Christ at Sarzana is not original: it was entirely repainted about fifty years after 1138. The comparison of the two Christs is therefore a comparison with the late twelfth century; the comparison of the scenes and mourners is with Guglielmo himself.
 
-The two crosses, roughly contemporary, show two different schools of the early Tuscan painted cross, Lucchese and Lunigianese at Sarzana, Roman-inflected and Florentine at Rosano. Guglielmo has his own entry, [Maestro Guglielmo](/Content/Artists/XII-c/Maestro-Guglielmo.html).
+The two crosses, roughly contemporary, show two different schools of the early Tuscan painted cross, Lucchese and Lunigianese at Sarzana, Roman-inflected and Florentine at Rosano. Guglielmo has his own entry, Maestro Guglielmo.
 
 ### Comparison: the Cross 432 of the Uffizi
 
@@ -617,7 +617,7 @@ The two crosses, roughly contemporary, show two different schools of the early T
   <figcaption>Maestro della Croce 432, painted cross with Christ triumphant, the mourners and stories of the Passion and the Redemption, second half of the twelfth century, tempera and gold on panel, 276 × 231 cm, for comparison. Florence, Gallerie degli Uffizi, inv. 1890 no. 432. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_432,_cocifisso_triumphans_e_storie_di_ges%C3%B9,_1180-1200_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The cross no. 432 of the Uffizi, painted in the second half of the twelfth century, is the closest structural relative of Rosano among the surviving crosses. Its painter has his own entry, the [Maestro della Croce 432](/Content/Artists/XII-c/Maestro-della-Croce-432.html).
+The cross no. 432 of the Uffizi, painted in the second half of the twelfth century, is the closest structural relative of Rosano among the surviving crosses. Its painter has his own entry, the Maestro della Croce 432.
 
 The two crosses share the same arrangement. A living *Christus triumphans* stands at the centre; the mourners stand on the terminals, the Virgin and Saint John at the left, holy women at the right; six scenes fill the *tabellone* in two columns of three; a seventh scene fills the foot.
 

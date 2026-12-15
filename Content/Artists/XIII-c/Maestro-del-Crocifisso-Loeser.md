@@ -125,7 +125,7 @@ This page describes the group as it stands after the restoration of the Cortona 
 
 Other scholars grouped the Loeser cross with different works. [Carlo Volpe](/scholars.html#volpe-carlo) in 1954 thought it might be an early work of Duccio, painted before the Rucellai Madonna. [Luciano Bellosi](/scholars.html#bellosi-luciano) in 1998 gave it to the painter of the Madonna of San Remigio in Florence. He gave the same painter the cross of Santo Stefano a Paterno and the Cortona cross. Luiz Marques in 1987 linked the Loeser cross with a small cross in the Fogg Museum, which had belonged to a collector named d'Hendecourt.
 
-Marques called the painter of these two crosses, with a question mark, the Master of the Loeser-Hendecourt Crucifixes. [Angelo Tartuferi](/scholars.html#tartuferi-angelo) rejected this grouping in 1988. He considered the language of the Loeser cross Sienese. The cross in the Fogg Museum also belonged to the group that Boskovits had gathered in 1976 around the name of Gaddo Gaddi. The names given to the painter thus changed with each new grouping.
+Marques called the painter of these two crosses, with a question mark, the Master of the Loeser-Hendecourt Crucifixes. [Angelo Tartuferi](/scholars.html#tartuferi-angelo) rejected this grouping in 1988. He considered the language of the Loeser cross Sienese. The cross in the Fogg Museum also belonged to the group that Boskovits had gathered in 1976 around the name of [Gaddo Gaddi](/Content/Artists/XIII-c/Gaddo-Gaddi.html). The names given to the painter thus changed with each new grouping.
 
 Boskovits returned to the problem in his essay on the Duccio exhibition. He regretted that the two crosses had not been shown together in Siena. He wrote that they belonged to one painter of Sienese culture. He also gave this painter three Madonnas: one in the Louvre, one published by Alastair Smart as a Duccio in 1984 and one in Oberlin. He named the painter after the two crosses.
 
@@ -191,7 +191,7 @@ The dates of the group fall between about 1285 and 1300. The two crosses and the
 
 ## Sienese or Florentine?
 
-*Several* of the works that earlier scholars compared with the Loeser cross are Florentine. In 1976 Boskovits gathered a group of paintings around the name of Gaddo Gaddi, the father of Taddeo Gaddi. The group included the Madonna of San Remigio, the cross 1345 in the Galleria dell'Accademia, the cross of Paterno and the small cross in the Fogg Museum. It is discussed on this site on the page on [Gaddo Gaddi](/Content/Artists/XIII-c/Gaddo-Gaddi.html). Boskovits did not include these works in the Master's group, because he considered them Florentine.
+*Several* of the works that earlier scholars compared with the Loeser cross are Florentine. In 1976 Boskovits gathered a group of paintings around the name of Gaddo Gaddi, the father of Taddeo Gaddi. The group included the Madonna of San Remigio, the cross 1345 in the Galleria dell'Accademia, the cross of Paterno and the small cross in the Fogg Museum. It is discussed on this site on the page on Gaddo Gaddi. Boskovits did not include these works in the Master's group, because he considered them Florentine.
 
 Tartuferi accepted the Gaddo Gaddi group in 1990. He wrote that the reference to Gaddo was only hypothetical, but that the group was stylistically homogeneous. He quoted a description of its painter as the highest and most independent voice in Florence between Cimabue and Giotto. He dated the group to the 1280s. These Florentine works are the closest parallels to the Master's crosses.
 

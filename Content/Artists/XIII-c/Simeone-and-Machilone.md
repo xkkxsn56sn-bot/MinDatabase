@@ -125,7 +125,7 @@ It also named only four scholars and referred to most of the literature anonymou
 
 The account that follows examines the four inscriptions, the city and the diocese in which the two painters worked, their sources between [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html) and [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html), the works attributed to them and to their following, and the modern recovery of their names. The catalogue then presents the works one by one, with photographs where free images exist and in words where they do not.
 
-Three further works complete the picture: the Vatican processional cross, the Maestà of Otricoli and the triptych of Rinaldo di Ranuccio in Pittsburgh, which belong to the circle of the two painters or to their following.
+Three further works complete the picture: the Vatican processional cross, the Maestà of Otricoli and the triptych of [Rinaldo di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html) in Pittsburgh, which belong to the circle of the two painters or to their following.
 
 ## The Four Inscriptions
 
@@ -193,7 +193,7 @@ A processional cross in the Pinacoteca Vaticana, inv. MV.40005, is catalogued by
 
 The Maestà of Otricoli, in the church of Santa Maria Assunta, was studied by Ranucci in 1996 in an article on the influence of Spoleto in southern Umbria. Its throne with a pale striated backrest connects it with the Spoletan corpus; the movement of the Child, who turns to look up at his mother, has been related to Coppo di Marcovaldo, and a date after 1261 is likely.
 
-The *Dizionario Biografico* records the painters related to the two Spoletans. [Ada Labriola](/scholars.html#labriola-ada) (1987) connected with them [Rinaldo di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), the Spoleto painter of the next generation, and Margarito and [Ristoro d'Arezzo](/Content/Artists/XIII-c/Restoro-di-Arezzo.html), whose signed dossal is at Santa Maria delle Vertighe near Monte San Savino. [Miklós Boskovits](/scholars.html#boskovits-miklos) (1973) related them to the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html).
+The *Dizionario Biografico* records the painters related to the two Spoletans. [Ada Labriola](/scholars.html#labriola-ada) (1987) connected with them Rinaldo di Ranuccio, the Spoleto painter of the next generation, and Margarito and [Ristoro d'Arezzo](/Content/Artists/XIII-c/Restoro-di-Arezzo.html), whose signed dossal is at Santa Maria delle Vertighe near Monte San Savino. [Miklós Boskovits](/scholars.html#boskovits-miklos) (1973) related them to the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html).
 
 [Serena Romano](/scholars.html#romano-serena) (1982) connected them with the author of two scenes in the Lower Church of San Francesco at Assisi, the Renunciation of Worldly Goods and the Dream of Innocent III. Ranucci (2004) related them to an anonymous Roman master whose panel is in the Museo Civico of Viterbo. The network extends from the Marches to Rome and from Arezzo to the Abruzzo.
 
@@ -431,7 +431,7 @@ If the elements derived from Coppo are accepted, a date after 1261 is likely, wh
 
 ### Comparison: Rinaldo di Ranuccio, the Triptych in Pittsburgh
 
-The portable triptych in the Frick Art Museum in Pittsburgh, inv. 1970.52, is attributed by the museum to Rinaldo di Ranuccio of Spoleto and dated around 1270. It serves as a comparison for the following of Simeone and Machilone. Rinaldo has his own entry, [Rainaldetto di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html).
+The portable triptych in the Frick Art Museum in Pittsburgh, inv. 1970.52, is attributed by the museum to Rinaldo di Ranuccio of Spoleto and dated around 1270. It serves as a comparison for the following of Simeone and Machilone. Rinaldo has his own entry, Rainaldetto di Ranuccio.
 
 The triptych is painted in tempera on panel and measures 127 by 104.8 centimetres when open. The museum's title records the Madonna and Child enthroned, four scenes of the Passion and Saints Anthony and Francis; the saints, who do not appear on the interior, must occupy the exterior faces of the wings.
 

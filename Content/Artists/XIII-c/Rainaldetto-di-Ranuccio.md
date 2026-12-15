@@ -176,7 +176,7 @@ The Maestro di San Francesco, whose cross dated 1272 is in the Galleria Nazional
 
 The division of Christ's abdomen into two parts at Fabriano and three at Bologna has been read as a sign of development. The point is too fine to bear the weight of a chronology, and the relative dating of the two crosses rests on Garrison's and Giorgi's judgement of style.
 
-Venturi (1915) related the Fabriano cross to one of the detached frescoes of Fabriano, to the cross of the Maestro di San Francesco of 1272, to the cross of the Maestro dei Crocifissi francescani in San Francesco at Gualdo Tadino and to the lost cross of the cathedral of Ancona. Umberto Gnoli (1923) noted both its Giuntesque character and its links with the culture of Spoleto. The *Dizionario Biografico* sums up his style in four features: soft, flat colour, decorated "carpets" as backgrounds, a detailed description of anatomy and a soft use of line.
+Venturi (1915) related the Fabriano cross to one of the detached frescoes of Fabriano, to the cross of the Maestro di San Francesco of 1272, to the cross of the [Maestro dei Crocifissi francescani](/Content/Artists/XIII-c/Maestro-dei-Crocifissi-francescani.html) in San Francesco at Gualdo Tadino and to the lost cross of the cathedral of Ancona. Umberto Gnoli (1923) noted both its Giuntesque character and its links with the culture of Spoleto. The *Dizionario Biografico* sums up his style in four features: soft, flat colour, decorated "carpets" as backgrounds, a detailed description of anatomy and a soft use of line.
 
 ## Attributions Accepted and Rejected
 

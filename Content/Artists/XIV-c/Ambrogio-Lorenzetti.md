@@ -277,7 +277,7 @@ The national catalogue lists the panel as "attributed" to Ambrogio. The inscript
 
 The panel left its church in 1983. It was kept in a deposit in Florence from 1983 to 1995. It was restored in 1934, 1963 and 1972. The surface of the Virgin's dress shows losses. The gold ground and the haloes are well preserved.
 
-The Vico l'Abate Madonna should not be confused with the dossal discussed on the page of the [Master of Vico l'Abate](/Content/Artists/XIII-c/Maestro-di-Vico-lAbate.html). That painter is a different and earlier artist. His work comes from the same area and is now in the same museum. The two works have no connection of authorship. The name "Vico l'Abate" refers only to the place where both were found.
+The Vico l'Abate Madonna should not be confused with the dossal discussed on the page of the Master of Vico l'Abate. That painter is a different and earlier artist. His work comes from the same area and is now in the same museum. The two works have no connection of authorship. The name "Vico l'Abate" refers only to the place where both were found.
 
 The photograph was taken in the museum and shows the whole panel with its frame. The background has been darkened for this page. It is large enough for a zoom. The colours are warm. The two following entries show the Child and the inscription in detail.
 

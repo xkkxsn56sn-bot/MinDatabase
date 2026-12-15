@@ -180,7 +180,7 @@ The façade was designed to be seen from the piazza below and from the steps of 
 
 ## The Mosaic of Solsternus
 
-The central pointed arch of the upper register holds the mosaic signed by Solsternus and dated 1207: a Deesis, with Christ enthroned and blessing between the Virgin and Saint John, above an inscription in two lines that names the master, praises his art, gives the date and records the operarii of the cathedral works. It is the earliest dated element of the present upper façade and one of the very few façade mosaics of the early thirteenth century still visible in Italy.
+The central pointed arch of the upper register holds the mosaic signed by [Solsternus](/Content/Artists/XIII-c/Solsternus.html) and dated 1207: a Deesis, with Christ enthroned and blessing between the Virgin and Saint John, above an inscription in two lines that names the master, praises his art, gives the date and records the operarii of the cathedral works. It is the earliest dated element of the present upper façade and one of the very few façade mosaics of the early thirteenth century still visible in Italy.
 
 Since the pointed arches belong to the later, Gothic phase of the façade, the date of 1207 marks the moment by which at least the central arch was complete; it does not prove that the whole upper façade was finished in that year. The mosaic was set up nine years after the consecration of 1198, in the first decade of papal rule over the city, and its form, a figurative mosaic on an external façade, belongs to Roman practice. Its style combines a figurative culture derived from the Sicilian mosaics of Monreale, as <a href="/scholars.html#andaloro-maria">Maria Andaloro</a> has shown, with features drawn from Roman models, such as the type of Christ based on the Lateran acheiropoieta.
 
@@ -194,7 +194,7 @@ The inscription of the mosaic names the master and the operarii, the officials o
 
 The mosaic and the pavement of the nave show that in the years around 1200 the cathedral of Spoleto was furnished with tessellated decoration of Roman type. Figurative mosaic was not a local tradition in Umbria; the region offers only isolated earlier examples. The work of Solsternus therefore represents an import, made possible by the political and ecclesiastical links between Spoleto and the papacy.
 
-The mosaic has been restored several times, and the head of Saint John was remade almost completely in 1927. Its iconography, its inscription and its style are discussed in detail in the entry on <a href="/Content/Artists/XIII-c/Solsternus.html">Solsternus</a>, which also examines the form of the master's name, written in the inscription with the letters T and E in ligature.
+The mosaic has been restored several times, and the head of Saint John was remade almost completely in 1927. Its iconography, its inscription and its style are discussed in detail in the entry on Solsternus, which also examines the form of the master's name, written in the inscription with the letters T and E in ligature.
 
 ## The Bell Tower
 
@@ -331,7 +331,7 @@ The bell tower rises at the left, a tall square tower of pale stone whose lower 
 
 The mosaic in the central arch is the only figurative image of the façade and the focus of the whole composition. Seen from the piazza, its gold ground and the frontal figure of Christ stand out clearly against the pale stone.
 
-The façade, the mosaic and their place in the history of the cathedral are discussed more fully in the entry on <a href="/Content/Artists/XIII-c/Solsternus.html">Solsternus</a>.
+The façade, the mosaic and their place in the history of the cathedral are discussed more fully in the entry on Solsternus.
 
 ### The Upper Façade, with the Rose Windows and the Mosaic
 
@@ -392,7 +392,7 @@ Beneath the figures an inscription in two lines names the master, Solsternus, wr
 
 Set up nine years after the consecration of 1198, in the first decade of papal rule over the city, the mosaic combines a figurative culture derived from the Sicilian mosaics of Monreale with Roman features, and its position on the external façade follows Roman practice.
 
-The mosaic, its inscription and its details are described in the entry on <a href="/Content/Artists/XIII-c/Solsternus.html">Solsternus</a>.
+The mosaic, its inscription and its details are described in the entry on Solsternus.
 
 ### The Central Portal
 

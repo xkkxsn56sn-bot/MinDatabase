@@ -523,7 +523,7 @@ The sarcophagus is of the type called "with city gates", with urban gateways as 
 
 The regional catalogue records three restorations of the pulpit: in 1866–1869, when its marble staircase was replaced and some columns and capitals were remade; in 1943–1949, under Ferdinando Reggiori, with cement fills, consolidation with colophony resin and a coat of wax and oil on the sarcophagus; and in 2000, under Maria Chiara Ceriotti, which removed the oily layer and the altered fills and consolidated the surfaces.
 
-Barbara Natoli has proposed that one of the reliefs of the pulpit, the so-called Last Supper or Agape, should be attributed to Anselmus, the sculptor of the Porta Romana, and inserted in a reworking of the pulpit ordered by Archbishop Galdino della Sala in 1174. Her proposal is discussed on the site's page on [Anselmo](/Content/Artists/XII-c/Anselmo.html).
+Barbara Natoli has proposed that one of the reliefs of the pulpit, the so-called Last Supper or Agape, should be attributed to Anselmus, the sculptor of the Porta Romana, and inserted in a reworking of the pulpit ordered by Archbishop Galdino della Sala in 1174. Her proposal is discussed on the site's page on Anselmo.
 
 ## Later Transformations
 

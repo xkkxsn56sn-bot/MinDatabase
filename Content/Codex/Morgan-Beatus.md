@@ -198,7 +198,7 @@ What is not in dispute is that Maius worked at San Salvador de Tábara. The Morg
 
 ## Maius the Scribe-Illuminator
 
-The Morgan Beatus is one of the earliest European manuscripts whose principal artist is known to us by name and by self-declaration. Maius (also spelled Magius, and in some older literature Maio) presents himself as both scribe and painter, an unusually complete claim of authorship. He appears to have written most of the Latin text himself; it is generally thought that a second scribe was responsible for a small portion, and that a second painter may have assisted toward the end of the book, but the undertaking was overwhelmingly his.
+The Morgan Beatus is one of the earliest European manuscripts whose principal artist is known to us by name and by self-declaration. Maius (also spelled [Magius](/Content/Artists/X-c/Maius.html), and in some older literature Maio) presents himself as both scribe and painter, an unusually complete claim of authorship. He appears to have written most of the Latin text himself; it is generally thought that a second scribe was responsible for a small portion, and that a second painter may have assisted toward the end of the book, but the undertaking was overwhelmingly his.
 
 The high esteem in which Maius was held is documented not in the Morgan manuscript but in a later one, and the distinction matters because the two are frequently conflated. In the colophon of the Tábara Beatus (Madrid, Archivo Histórico Nacional, Cod. 1097B), completed in 970, Maius's pupil Emeterius pays tribute to his late master. Williams renders the tribute: "This was Magius, priest and monk, the worthy master-painter" — the Latin arcipictore onestum, "prince of painters" or "master painter."
 

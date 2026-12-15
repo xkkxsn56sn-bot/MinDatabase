@@ -119,7 +119,7 @@ In 1717 the portal was walled up during the rebuilding of the cathedral interior
 
 What survives today is a blind arch on the south flank, a group of sculptures in the Museo della Cattedrale and the lions and griffins that stand in front of the cathedral. Eighteenth-century descriptions and the copy of the Months at Arezzo complete the picture.
 
-The Months of the portal are among the most admired works of Romanesque sculpture in Italy. Their story is told in detail on the page devoted to the [Maestro dei Mesi](/Content/Artists/XIII-c/Maestro-dei-Mesi.html), while this page follows the portal as a whole, from its construction to its destruction.
+The Months of the portal are among the most admired works of Romanesque sculpture in Italy. Their story is told in detail on the page devoted to the Maestro dei Mesi, while this page follows the portal as a whole, from its construction to its destruction.
 
 The portal joined two moments of Italian sculpture, the Romanesque of Nicholaus and the early Gothic of the Master of the Months, in a single structure. It also joined church and city, because its images of the seasons and of ordinary work looked out onto the busiest square of Ferrara.
 

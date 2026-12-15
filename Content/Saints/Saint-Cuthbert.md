@@ -136,7 +136,7 @@ At Christmas 686 he resigned and went back to Farne. He fell ill in February, an
 
 Cuthbert is known through three Lives written within forty years of his death. The first is the anonymous Life, composed by a monk of Lindisfarne between about 699 and 705. Its author had spoken with people who knew the saint, and he names many of them, with the places where the miracles happened.
 
-The second and third are by Bede, the monk of Jarrow. He wrote a Life in Latin hexameters, finished before about 716, and then a prose Life, about 721, dedicated to Bishop Eadfrith and the community of Lindisfarne. Bede followed the anonymous Life closely, but he rewrote it in a polished Latin, added episodes from witnesses still living, and sent the text to Lindisfarne to be read and corrected before he published it.
+The second and third are by Bede, the monk of Jarrow. He wrote a Life in Latin hexameters, finished before about 716, and then a prose Life, about 721, dedicated to Bishop [Eadfrith](/Content/Artists/VII-c/Eadfrith-Lindisfarne.html) and the community of Lindisfarne. Bede followed the anonymous Life closely, but he rewrote it in a polished Latin, added episodes from witnesses still living, and sent the text to Lindisfarne to be read and corrected before he published it.
 
 The two prose Lives were edited together by [Bertram Colgrave](/scholars.html#colgrave-bertram) in *Two Lives of Saint Cuthbert* (1940), still the standard edition. Colgrave showed how Bede shaped his model: he cut the place-names and many of the witnesses, gave more weight to Cuthbert's role as a bishop of the Roman obedience, and turned the hermit's life into a model for the monks of his own time.
 
@@ -236,7 +236,7 @@ Eadfrith was bishop from 698 to 721, and he was the bishop at whose request Bede
 
 Brown also read the book as part of the cult of Cuthbert. In her reading, the making of a great Gospel book by the bishop himself, as a single long act of prayer, was the monastic counterpart of the elevation of 698: the community honoured its saint with the book that would stand on the altar above his body.
 
-The decoration of the book is treated in the entry on [Eadfrith of Lindisfarne](/Content/Artists/VII-c/Eadfrith-Lindisfarne.html). It joins the ornament of Irish and Anglo-Saxon metalwork, the spirals, trumpets, interlace and birds, with evangelist portraits taken from Italian models, and with a text of the Vulgate close to that of the Codex Amiatinus.
+The decoration of the book is treated in the entry on Eadfrith of Lindisfarne. It joins the ornament of Irish and Anglo-Saxon metalwork, the spirals, trumpets, interlace and birds, with evangelist portraits taken from Italian models, and with a text of the Vulgate close to that of the Codex Amiatinus.
 
 The Gospels followed the body to Chester-le-Street and Durham, and were part of the treasure of the shrine until the Dissolution. In the seventeenth century they belonged to Sir Robert Cotton, whose library passed to the nation in 1702. They are the most famous of the treasures of Cuthbert's community and the one most widely known today.
 

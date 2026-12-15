@@ -118,13 +118,13 @@ The church is now deconsecrated and used as a shop. It keeps its architecture an
 
 ## The Painter and Marino
 
-The comparison that has dominated the study of the master is with Marino, the painter who signed the Maestà from the abbey of San Paolo di Valdiponte, now in the Galleria Nazionale dell'Umbria. Marino is identified with Marino d'Elemosina, documented in Perugia in 1309–1310, when he was paid for restoring paintings in the Palazzo dei Priori.
+The comparison that has dominated the study of the master is with Marino, the painter who signed the Maestà from the abbey of San Paolo di Valdiponte, now in the Galleria Nazionale dell'Umbria. Marino is identified with [Marino d'Elemosina](/Content/Artists/XIV-c/Marino-di-Elemosina.html), documented in Perugia in 1309–1310, when he was paid for restoring paintings in the Palazzo dei Priori.
 
 [Pietro Scarpellini](/scholars.html#scarpellini-pietro), in 1980, grouped around the signed Valdiponte panel a series of frescoes in Perugia and its contado: the Maestà delle Volte, a Madonna in the Badia di Valfabbrica, the Maestà di Piazza at Assisi, a Madonna with two angels at Pieve Pagliaccia and the Maestà of Sant'Egidio. He saw in them the work of a single current, close to Marino.
 
 [Filippo Todini](/scholars.html#todini-filippo) went further and proposed that the Maestro della Maestà delle Volte was Marino himself. He attributed to the same hand choir books made for the Dominicans of San Domenico in Perugia before 1321, so that Marino would have worked as a painter of panels and frescoes and as an illuminator.
 
-[Elvio Lunghi](/scholars.html#lunghi-elvio), returning to the group in 2015 after the restoration of several of its frescoes, found that it no longer appeared homogeneous. In his view the resemblances among the votive Madonnas of the contado reflect not a single painter but the repetition of a venerated prototype in a Perugian church, perhaps the cathedral of San Lorenzo, and perhaps a Maestà by Duccio.
+[Elvio Lunghi](/scholars.html#lunghi-elvio), returning to the group in 2015 after the restoration of several of its frescoes, found that it no longer appeared homogeneous. In his view the resemblances among the votive Madonnas of the contado reflect not a single painter but the repetition of a venerated prototype in a Perugian church, perhaps the cathedral of San Lorenzo, and perhaps a Maestà by [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
 
 Lunghi's view does not exclude a connection between the Maestà delle Volte and Marino, but it changes its meaning. Similar compositions may derive from a shared model rather than a shared hand, and the identification of anonymous painters through such similarities becomes more difficult.
 
@@ -132,7 +132,7 @@ The state of the Maestà delle Volte adds to the difficulty. A sinopia records t
 
 The case of Caleca's entry is instructive. He keeps the Maestro della Maestà delle Volte and Marino separate, notes that the identity of the Marino of the signature with the documented Marino d'Elemosina is itself uncertain, and records the confusion of Marino with the Primo maestro dei corali di San Lorenzo, an illuminator of the cathedral choir books.
 
-The prudent position keeps the conventional name for the painter of the Maestà delle Volte and treats the identification with Marino as a hypothesis. The fresco, in any case, belongs to the same Perugian current, between Siena and Assisi, as the signed Valdiponte panel described in the entry on [Marino di Elemosina](/Content/Artists/XIV-c/Marino-di-Elemosina.html).
+The prudent position keeps the conventional name for the painter of the Maestà delle Volte and treats the identification with Marino as a hypothesis. The fresco, in any case, belongs to the same Perugian current, between Siena and Assisi, as the signed Valdiponte panel described in the entry on Marino di Elemosina.
 
 ## A Civic Madonna
 

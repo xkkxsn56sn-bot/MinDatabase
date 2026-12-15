@@ -102,9 +102,9 @@ The group is small and varied. Besides the Fiesole Madonna it includes a portabl
 
 What holds the group together is a manner of painting faces. The painter takes the types of Giunta Pisano, the arched eyebrows, the long nose, the small, tight mouth and the wide eyes, and pushes them to an extreme, so that the faces acquire a strange, almost sculptural intensity. Garrison found the result naïve; later scholars have seen in it a powerful and original interpretation of the Pisan model.
 
-The painter's importance lies in his position. [Angelo Tartuferi](/scholars.html#tartuferi-angelo) has described his work as the first appearance of the art of Giunta Pisano in Florentine painting. In the middle of the thirteenth century Florence received the models of Lucca, through the [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html) and the Maestro della Croce 434, and those of Pisa, through the Primerana Master; from their meeting came the painting of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) and, later, of [Cimabue](/Content/Artists/XIII-c/Cimabue.html).
+The painter's importance lies in his position. [Angelo Tartuferi](/scholars.html#tartuferi-angelo) has described his work as the first appearance of the art of Giunta Pisano in Florentine painting. In the middle of the thirteenth century Florence received the models of Lucca, through the [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html) and the [Maestro della Croce 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html), and those of Pisa, through the Primerana Master; from their meeting came the painting of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) and, later, of [Cimabue](/Content/Artists/XIII-c/Cimabue.html).
 
-His identity is also a problem. [Miklós Boskovits](/scholars.html#boskovits-miklos) considered the group the late phase of the [Maestro della Croce 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html), and others have seen his hand in works by or close to Coppo di Marcovaldo. [Magnolia Scudieri](/scholars.html#scudieri-magnolia) and Tartuferi have kept him apart as a distinct personality of Pisan formation. The question remains open.
+His identity is also a problem. [Miklós Boskovits](/scholars.html#boskovits-miklos) considered the group the late phase of the Maestro della Croce 434, and others have seen his hand in works by or close to Coppo di Marcovaldo. [Magnolia Scudieri](/scholars.html#scudieri-magnolia) and Tartuferi have kept him apart as a distinct personality of Pisan formation. The question remains open.
 
 The present entry rests on the works themselves, on the catalogues of the institutions that keep them and on the scholarship cited. Where the sources record nothing, as for the painter's life, the entry supplies nothing; where scholars disagree, it reports their views side by side. A large cross in the Museo Bandini at Fiesole, sometimes listed among his works, is given by the museum to another painter, the Maestro di Gagliano, and is not included here.
 
@@ -148,7 +148,7 @@ The meeting was decisive for what followed. Coppo di Marcovaldo, in the 1250s an
 
 ## The Master of the Cross 434 and Coppo
 
-The relation of the Primerana Master to the [Maestro della Croce 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html) is the main question of his critical history. As early as 1907 and 1929, [Adolfo Venturi](/scholars.html#venturi-adolfo) and [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) linked works of the group with the Saint Francis of the Bardi Chapel and with the cross no. 434 of the Uffizi, so that the problem of the two painters was posed before either had received a name.
+The relation of the Primerana Master to the Maestro della Croce 434 is the main question of his critical history. As early as 1907 and 1929, [Adolfo Venturi](/scholars.html#venturi-adolfo) and [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) linked works of the group with the Saint Francis of the Bardi Chapel and with the cross no. 434 of the Uffizi, so that the problem of the two painters was posed before either had received a name.
 
 Boskovits, in 1976 and again in the *Corpus of Florentine Painting* of 1993, argued that the Primerana group represents the late phase of the Maestro della Croce 434. In his view the painter of the Uffizi cross, trained on Lucchese models, turned in his later years towards the art of Giunta and painted the Fiesole Madonna and the works around it. The proposal would join the two groups into a single career from about 1230 to about 1270.
 
@@ -408,7 +408,7 @@ The panel has been restored several times, most recently in 1981, when its surfa
 
 The panel was shown at the Uffizi in 2011–2012 and lent to the National Gallery in London for the exhibition *Saint Francis of Assisi* in 2023. These exhibitions made it known beyond Pistoia as one of the most important early images of the saint.
 
-The panel is examined in detail, scene by scene, in the entry on the [Maestro della Croce 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html). Here it is considered for the part that concerns the Primerana Master: the face of Saint Francis, and the evidence it gives for the relation between the painters.
+The panel is examined in detail, scene by scene, in the entry on the Maestro della Croce 434. Here it is considered for the part that concerns the Primerana Master: the face of Saint Francis, and the evidence it gives for the relation between the painters.
 
 The collaboration, if it is one, places the Primerana Master in the same workshop or the same circle as the Maestro della Croce 434, in the years around 1250–1260. It is the main evidence for the theory that the two were associates, and it keeps open the question, discussed above, of how close their relation was.
 

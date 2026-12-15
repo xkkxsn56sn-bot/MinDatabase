@@ -218,7 +218,7 @@ Seen in this sequence, Gilio's panel is a beginning. It is plainer than what fol
   <figcaption>Master of Saints Cosmas and Damian, Madonna and Child (Madonna del latte), 1250s–1260s according to the catalogue Cimabue a Pisa (c. 1270–1274 according to the Fondazione Zeri), tempera and gold on panel. Pisa, new church of Santi Cosma e Damiano, from the destroyed church of the same name. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dei_Santi-Cosma-e-Damiano_Madonna_eponima.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-In 1949 [Edward B. Garrison](/scholars.html#garrison-edward) gathered a small group of Madonnas painted in the manner of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and gave their author a conventional name, the Master of Saints Cosmas and Damian, from the panel in the Pisan church of that dedication. He gave him as his own the Pisan panel and the Madonna dei Mantellini in the church of San Niccolò al Carmine in Siena, and placed in the same group Madonnas in Pisa, in Palermo and in the Fogg Art Museum at Cambridge, Massachusetts.
+In 1949 [Edward B. Garrison](/scholars.html#garrison-edward) gathered a small group of Madonnas painted in the manner of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and gave their author a conventional name, the [Master of Saints Cosmas and Damian](/Content/Artists/XIII-c/Maestro-dei-Santi-Cosma-e-Damiano.html), from the panel in the Pisan church of that dedication. He gave him as his own the Pisan panel and the Madonna dei Mantellini in the church of San Niccolò al Carmine in Siena, and placed in the same group Madonnas in Pisa, in Palermo and in the Fogg Art Museum at Cambridge, Massachusetts.
 
 Garrison dated the group to 1265–1285. Bellosi later argued that the painter, a follower of Giunta, must have begun much earlier, and the catalogue *Cimabue a Pisa* dates the Pisan name-piece to the 1250s or 1260s. [Enzo Carli](/scholars.html#carli-enzo) had already noted in 1958 the link between the Siena Madonna, known as the Madonna dei Mantellini, and the panel in Pisa.
 
@@ -232,7 +232,7 @@ The difficulty is one of comparison. The cover of 1258 is a small secular image,
 
 The Madonna in Pisa shown here, the panel that gave the Master his name, makes the difference clear. Its Virgin, with her olive-green flesh, large eyes and the Child at her breast, belongs to the world of Pisan icons; the monk of the Biccherna belongs to the practical world of the Sienese office.
 
-This entry therefore treats the works of the Master of Saints Cosmas and Damian as his, not Gilio's. They are discussed in the entry on the [Master of Saints Cosmas and Damian](/Content/Artists/XIII-c/Maestro-dei-Santi-Cosma-e-Damiano.html). The only work that can be given to Gilio with confidence remains the cover of 1258.
+This entry therefore treats the works of the Master of Saints Cosmas and Damian as his, not Gilio's. They are discussed in the entry on the Master of Saints Cosmas and Damian. The only work that can be given to Gilio with confidence remains the cover of 1258.
 
 ## Giunta and the Painting of Siena around 1250
 

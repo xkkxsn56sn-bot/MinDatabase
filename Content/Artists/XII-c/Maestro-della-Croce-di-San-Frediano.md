@@ -452,7 +452,7 @@ The two crosses share a type of Christ, a type of programme and a manner of pain
 
 Bianchi based the attribution above all on the second Christ of San Frediano, known from old photographs. He found it almost identical to the Christ of Rosano. He also compared the inscriptions of Rosano with the two inscriptions of San Frediano. He found the older inscription of San Frediano closer to those of Rosano in its simplicity. From this he concluded that the first painting of San Frediano is older than Rosano.
 
-The date of Rosano is the main support for the dates of the second painting of San Frediano. If Rosano dates from 1129–1134, the second painting of San Frediano can hardly be much later. Bianchi's date of 1130–1140 for the later inscription agrees with this. Quintavalle placed Rosano and San Frediano even earlier, around 1100. The page on the [Master of Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html) discusses these dates in more detail.
+The date of Rosano is the main support for the dates of the second painting of San Frediano. If Rosano dates from 1129–1134, the second painting of San Frediano can hardly be much later. Bianchi's date of 1130–1140 for the later inscription agrees with this. Quintavalle placed Rosano and San Frediano even earlier, around 1100. The page on the Master of Rosano discusses these dates in more detail.
 
 The cross of Rosano is often called one of the oldest painted crosses of Tuscany. On the dates of Boskovits and Bianchi, the first painting of San Frediano and the cross from San Paolo all'Orto are older. Rosano would then be the third in order, not the first. The question depends on dates that are still debated. The photographs are by Sailko on Wikimedia Commons.
 
@@ -468,7 +468,7 @@ The cross of Rosano is often called one of the oldest painted crosses of Tuscany
   <figcaption>Guglielmo, the cimasa with the Ascension, the titulus and the inscription with the date 1138 and the name of the painter. Detail of the cross of Sarzana. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
 
-*The* cross of Sarzana is the oldest dated painted cross in Italy. It hangs in the cathedral of Santa Maria Assunta at Sarzana, in Liguria, near the border with Tuscany. An inscription in verse below the top panel gives the year 1138 and the name of the painter, Guglielmo. The national catalogue gives its size as 300 by 210 centimetres and the wood as oak. The page on [Guglielmo](/Content/Artists/XII-c/Maestro-Guglielmo.html) gives 299 by 214.
+*The* cross of Sarzana is the oldest dated painted cross in Italy. It hangs in the cathedral of Santa Maria Assunta at Sarzana, in Liguria, near the border with Tuscany. An inscription in verse below the top panel gives the year 1138 and the name of the painter, Guglielmo. The national catalogue gives its size as 300 by 210 centimetres and the wood as oak. The page on Guglielmo gives 299 by 214.
 
 The cross came from the old cathedral of Luni, the Roman and medieval city whose bishops moved to Sarzana. According to the national catalogue, it was later kept in the church of Sant'Andrea and then in the cathedral. After 1678 it was placed in the Casoni chapel. It was restored in 1942–1946 by Marchig and again by the Opificio delle Pietre Dure in 2001. Today it stands in a glass case against a red cloth.
 

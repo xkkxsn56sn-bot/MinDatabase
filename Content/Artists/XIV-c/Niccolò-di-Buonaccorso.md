@@ -604,7 +604,7 @@ The dead Christ lies on the ground in the foreground, his pale body marked with 
 
 At the left a woman in a yellow mantle sits on the ground with her back half turned, and Saint John the Evangelist, in a red mantle over a dark tunic, stands with his hands open and his eyes raised. At the right stands an old bearded man in a pink and yellow mantle, holding a dark jar of ointment for the anointing of the body; he is usually identified as Nicodemus or Joseph of Arimathea. Beside him a figure in green is seen from behind, turned towards the cross.
 
-The composition, with the body laid horizontally across the foreground and the mourners arranged around it, follows a type of Lamentation widespread in Sienese painting after the example of Pietro Lorenzetti. The expressive gestures, the outspread arms and the grieving faces convey intense emotion within the small format.
+The composition, with the body laid horizontally across the foreground and the mourners arranged around it, follows a type of Lamentation widespread in Sienese painting after the example of [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html). The expressive gestures, the outspread arms and the grieving faces convey intense emotion within the small format.
 
 The drawing is broader and simpler than in Niccolò's autograph works. The faces are less finely modelled, the draperies are rendered in larger, flatter areas of colour, and the gold patterns are fewer and less dense.
 

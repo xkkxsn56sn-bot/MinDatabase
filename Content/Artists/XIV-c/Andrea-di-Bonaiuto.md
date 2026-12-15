@@ -143,7 +143,7 @@ The painter's name must be distinguished from several homonyms. He is not Andrea
 
 What can be known of him rests on two kinds of evidence. The documents give a career: a guild enrolment, a residence, a contract, offices, a payment and a will. The works give a style: the documented frescoes in Florence and Pisa, and a group of panels attributed to him on the basis of that style, several of them disputed.
 
-His art belongs to the generation after the Black Death of 1348, the generation of Orcagna and his brothers, and it shares their preference for ordered, hieratic, richly ornamented images over the spatial naturalism of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Within that generation he was the painter of the most complete programme of Dominican teaching, and one of the most inventive narrators of crowds.
+His art belongs to the generation after the Black Death of 1348, the generation of [Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html) and his brothers, and it shares their preference for ordered, hieratic, richly ornamented images over the spatial naturalism of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Within that generation he was the painter of the most complete programme of Dominican teaching, and one of the most inventive narrators of crowds.
 
 His surviving work comprises the frescoes of the chapter house, the stories of Saint Ranieri at Pisa and a group of panels given to him on grounds of style. Works attributed to him in the past and now given to others, such as the triptych of Ajaccio and the Resurrection of Ognissanti, show how porous the borders of his catalogue remain.
 
@@ -171,7 +171,7 @@ The plague of 1348 struck Florence with great force. Boccaccio, in the *Decamero
 
 [Millard Meiss](/scholars.html#meiss-millard), in his book of 1951 on painting in Florence and Siena after the Black Death, argued that this catastrophe changed the character of Tuscan painting. In place of the naturalism, the spatial coherence and the human warmth of Giotto and his followers, the painters of the 1350s and 1360s preferred frontal, hieratic and abstract images, insisting on the authority of the Church and on penitence.
 
-The painter who most fully embodied this change, for Meiss, was [Andrea di Cione, called Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html), with his brothers Nardo and Jacopo. Their altarpieces, with gold grounds, ranks of rigid saints and a majestic Christ in glory, set the style of Florentine painting in the third quarter of the century.
+The painter who most fully embodied this change, for Meiss, was Andrea di Cione, called Orcagna, with his brothers Nardo and Jacopo. Their altarpieces, with gold grounds, ranks of rigid saints and a majestic Christ in glory, set the style of Florentine painting in the third quarter of the century.
 
 Later scholars have qualified the thesis. Some of the changes it describes began before 1348, and the notion of a decline after Giotto is a judgement rather than a description. The Spanish Chapel, painted almost twenty years after the plague, is better understood as a confident programme of Dominican self-representation than as an expression of anxiety.
 

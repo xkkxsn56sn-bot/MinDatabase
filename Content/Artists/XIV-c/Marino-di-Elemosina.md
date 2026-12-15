@@ -126,7 +126,7 @@ At some point the panel was cut along its lower edge and reduced from its origin
 
 Perugia around 1300 was one of the richest communes of central Italy and a frequent residence of the papacy. Its painters worked in a city open to several artistic currents: the frescoes of the basilica of San Francesco at Assisi, a few kilometres away, and the panels brought from Siena or painted in Perugia by Sienese masters.
 
-The most important Sienese work in Perugia was Duccio's Madonna with six angels, painted for the Dominicans of San Domenico around 1300–1305 and now in the Galleria Nazionale. The national catalogue relates Marino's panel to Duccio's art, especially in its iconography, and the comparison with the Perugia Madonna shows the debt clearly.
+The most important Sienese work in Perugia was [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html)'s Madonna with six angels, painted for the Dominicans of San Domenico around 1300–1305 and now in the Galleria Nazionale. The national catalogue relates Marino's panel to Duccio's art, especially in its iconography, and the comparison with the Perugia Madonna shows the debt clearly.
 
 Sienese painters also settled in the city. Meo da Siena took Perugian citizenship in 1319 and painted, among other works, a great polyptych for the abbey of Montelabate. His presence, and that of other Sienese masters, gave Perugian painting a refinement of colour and pose that can also be felt in Marino's panel.
 
@@ -279,7 +279,7 @@ The national catalogue relates Marino's Valdiponte panel to Duccio, especially i
 
 Lunghi has suggested that a venerated Maestà, perhaps by Duccio and perhaps in the cathedral of San Lorenzo, served as the prototype for the Madonnas painted in the Perugian contado. The San Domenico Madonna, though smaller and of another type, shows the Sienese manner that such a prototype would have carried.
 
-The panel is a comparison, not a work of Marino; Duccio's work as a whole is treated in the entry on [Duccio di Buoninsegna](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
+The panel is a comparison, not a work of Marino; Duccio's work as a whole is treated in the entry on Duccio di Buoninsegna.
 
 ### Duccio, Madonna and Child with Six Angels
 

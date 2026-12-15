@@ -141,7 +141,7 @@ The two forms of the name are close, but they are not identical. A *scriniarius*
 
 *The* king's poem is the only source for the purpose of the book. It presents the psalter as a personal gift from Charles to Hadrian I, pope from 772 to 795. Dümmler noted that the two men were bound by friendship. The poem asks the pope to remember the king in his prayers when he holds the book. A small psalter written entirely in gold was a suitable gift for such a request.
 
-The date of the gift is known only within limits. Hadrian died on 25 December 795, and the dedication must be earlier. Hermann and Unterkircher gave 783 as the earliest date. Unterkircher took this limit from the Bremen tradition that linked the book with Queen [Hildegard](/Content/Artists/XII-c/Hildegard-von-Bingen.html), who died in 783, and from the date of the Godescalc Evangelistary. The catalogue of the Vienna library gives 782–795.
+The date of the gift is known only within limits. Hadrian died on 25 December 795, and the dedication must be earlier. Hermann and Unterkircher gave 783 as the earliest date. Unterkircher took this limit from the Bremen tradition that linked the book with Queen Hildegard, who died in 783, and from the date of the Godescalc Evangelistary. The catalogue of the Vienna library gives 782–795.
 
 Other scholars have narrowed the range. [Elias Avery Lowe](/scholars.html#lowe-elias-avery), in the tenth volume of *Codices Latini Antiquiores* (1963), wrote only «before 795». The conservators of the Vienna library proposed in 2023 that the book was made probably between 794 and 795. Their article of 2024 in the journal *Restaurator* dates it to 793–795. The sources consulted for this page do not say who first proposed the later date.
 
@@ -197,7 +197,7 @@ Goldschmidt's identification gave the plaques a date before 795 and placed them 
 
 *The* psalter belongs to the group of manuscripts known as the court school of Charlemagne, or the Ada group. The group is named after the Ada Gospels in Trier, which were given to the abbey of Saint Maximin by Ada, said to be a sister of Charlemagne. Hermann recorded that Menzel first saw the link between the psalter and this group in 1889. Later scholars accepted it. Mütherich listed the psalter among the first books of the court school, after the [Godescalc Evangelistary](/Content/Codex/Godescalc-Evangelistary.html).
 
-The comparison with Godescalc is the closest. [Godescalc](/Content/Artists/VIII-c/Godescalc.html), like Dagulf, wrote a book in gold for the king and named himself in a dedicatory poem. Rudolf Beer compared the script of the psalter with that of the Godescalc Evangelistary. He also compared the two dedicatory poems. The two scribes therefore stand at the beginning of the court school.
+The comparison with [Godescalc](/Content/Artists/VIII-c/Godescalc.html) is the closest. Godescalc, like Dagulf, wrote a book in gold for the king and named himself in a dedicatory poem. Rudolf Beer compared the script of the psalter with that of the Godescalc Evangelistary. He also compared the two dedicatory poems. The two scribes therefore stand at the beginning of the court school.
 
 The script links Dagulf also with the Ada Gospels. Anton Chroust found the closest parallel to Dagulf's script in the first hand of the Ada Gospels. Beer, following Franz Steffens, identified this first hand with Godescalc. On this view Dagulf and Godescalc wrote in the same tradition, perhaps in the same workshop. The sources consulted for this page do not show that Dagulf wrote any other surviving book.
 

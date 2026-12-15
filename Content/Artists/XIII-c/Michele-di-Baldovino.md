@@ -150,7 +150,7 @@ The cross thus shows a Pisan painter of the first half of the century working wi
 
 ## The Catalogue of Burresi and Caleca
 
-In the catalogue of the exhibition *Cimabue a Pisa*, held in Pisa in 2005, Burresi and Caleca gave the name Michele di Baldovino a body of work. They saw a strong resemblance between the Cleveland cross and the works given by [Edward B. Garrison](/scholars.html#garrison-edward) to the Maestro della Croce di Castelfiorentino, and proposed that the two painters were one.
+In the catalogue of the exhibition *Cimabue a Pisa*, held in Pisa in 2005, Burresi and Caleca gave the name Michele di Baldovino a body of work. They saw a strong resemblance between the Cleveland cross and the works given by [Edward B. Garrison](/scholars.html#garrison-edward) to the [Maestro della Croce di Castelfiorentino](/Content/Artists/XIII-c/Maestro-della-Croce-di-Castelfiorentino.html), and proposed that the two painters were one.
 
 Garrison had grouped under that conventional name a cross from Castelfiorentino, now in the Museo Diocesano of Volterra, and a cross from the Opera del Duomo of Pisa, now in the Museo Nazionale di San Matteo. Later study added the cross of Sant'Andrea in Chinseca and the two hagiographic dossals of Saint Veranus and Saint Nicholas.
 
@@ -164,7 +164,7 @@ Such a change is not impossible. Painters of the period did adapt to new types, 
 
 The exhibition *Volterra d'Oro e di Pietra*, held at Volterra in 2006 and also edited by Burresi and Caleca, reproduced some of the works again, and the name of Michele di Baldovino entered the labels and the literature. Several panels are now published under it.
 
-Because of the catalogue of 2005, several works are discussed both under the name of Michele and under that of the [Maestro della Croce di Castelfiorentino](/Content/Artists/XIII-c/Maestro-della-Croce-di-Castelfiorentino.html). The same panels belong to both discussions, and their attribution depends on which view is accepted.
+Because of the catalogue of 2005, several works are discussed both under the name of Michele and under that of the Maestro della Croce di Castelfiorentino. The same panels belong to both discussions, and their attribution depends on which view is accepted.
 
 ## Nassar's Objections
 

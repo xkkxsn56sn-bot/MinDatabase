@@ -130,7 +130,7 @@ In 1987 a monumental cross in the Pisan manner was shown for the first time at t
 
 Restoration had brought to light fragments of an inscription on the suppedaneum. In the early 1990s [Antonino Caleca](/scholars.html#caleca-antonino) and [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) read the letters «HAEL Q[...] // [...]VINI[...]IT» as «micHAEL Quondam baldoVINI me pinxIT», "Michael, son of the late Baldovino, painted me". The painter of the Cleveland cross thus acquired a name.
 
-In their exhibition *Cimabue a Pisa*, held in 2005, Burresi and Caleca saw a strong resemblance between the Cleveland cross and the works given to the Maestro della Croce di Castelfiorentino. They proposed that the two were one painter, and they gathered under the name of Michele di Baldovino a larger catalogue of crosses and panels.
+In their exhibition *Cimabue a Pisa*, held in 2005, Burresi and Caleca saw a strong resemblance between the Cleveland cross and the works given to the Maestro della Croce di Castelfiorentino. They proposed that the two were one painter, and they gathered under the name of [Michele di Baldovino](/Content/Artists/XIII-c/Michele-di-Baldovino.html) a larger catalogue of crosses and panels.
 
 Nassar judges the attempt forced. In his view the Castelfiorentino master is clearly distinct from the painter of the Santa Bona cross, though he belongs to the same Giuntesque current and was a contemporary or a slightly younger follower. The crosses of San Piero in Vinculis and of Riglione, added by Burresi and Caleca, seem to him irreconcilable with the rest.
 
@@ -138,7 +138,7 @@ Nassar also doubts part of the reading. The name Michele is secure, because of t
 
 The debate has practical consequences. Some works, such as the Saint Nicholas dossal of Peccioli and the cross of Sant'Andrea in Chinseca, are published under the name of Michele di Baldovino, while others give them to the Castelfiorentino master. The same panels thus circulate under two names.
 
-The prudent position, followed here, keeps the conventional name for the group of Castelfiorentino and treats the identification with Michele di Baldovino as an open hypothesis. The Cleveland cross is described in the entry on [Michele di Baldovino](/Content/Artists/XIII-c/Michele-di-Baldovino.html).
+The prudent position, followed here, keeps the conventional name for the group of Castelfiorentino and treats the identification with Michele di Baldovino as an open hypothesis. The Cleveland cross is described in the entry on Michele di Baldovino.
 
 ## Pisa, Volterra and the Giuntesque Cross
 

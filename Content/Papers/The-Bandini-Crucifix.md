@@ -106,7 +106,7 @@ scholars:
 
 The Bandini Crucifix is a small painted cross of the thirteenth century in the Museo Bandini at Fiesole. It measures 89 × 69 cm, about a third of the size of the great crosses that hung over the choirs of Tuscan churches. It shows Christ alive on the cross, with his eyes open, and beside him, on the panel behind his body, Saint Peter and the cock that crowed after his denial.
 
-The cross is the work of the anonymous painter known as the Master of the Cross 434, named after the painted cross no. 434 of the Uffizi. The museum dates it to about 1230–1240, which makes it one of his earliest works and one of the oldest Florentine paintings to survive.
+The cross is the work of the anonymous painter known as the [Master of the Cross 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html), named after the painted cross no. 434 of the Uffizi. The museum dates it to about 1230–1240, which makes it one of his earliest works and one of the oldest Florentine paintings to survive.
 
 Its fame comes less from its painting than from its history. For seven centuries it lay hidden. A second cross was painted over it at the end of the thirteenth century, and in the eighteenth century the whole was repainted again and built into a rectangular altarpiece. In 1952 the restorers of the Florentine Soprintendenza removed the later layers and separated the two thirteenth-century paintings, so that each survives as a work in its own right.
 
@@ -287,7 +287,7 @@ At Tereglio Christ hangs upright with open eyes against a gold ground. The top p
 
 The three crosses, Fiesole, Tereglio and the Uffizi, show the range of the painter: a small cross with a single motif of the Passion, a larger triumphant cross with mourners and narrative scenes, and a great historiated cross with the dead Christ. They share the drawing of the body, the large eyes and the sharp contrast of light and dark.
 
-The works now grouped under the Master's name include, besides the crosses of Fiesole, Tereglio and the Uffizi, a Madonna at Rosano, a Saint Francis receiving the stigmata in the Uffizi and a large Madonna with seventeen stories of the Virgin in the Pushkin Museum in Moscow. They are discussed in the entry on the [Master of the Cross 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html).
+The works now grouped under the Master's name include, besides the crosses of Fiesole, Tereglio and the Uffizi, a Madonna at Rosano, a Saint Francis receiving the stigmata in the Uffizi and a large Madonna with seventeen stories of the Virgin in the Pushkin Museum in Moscow. They are discussed in the entry on the Master of the Cross 434.
 
 Their chronology runs from about 1230, the date proposed for the Rosano Madonna and the Bandini cross, to about 1255–1260 for the Moscow Madonna. Within this span the Bandini cross stands at the beginning, before the turn to the *Christus patiens* and the larger narrative programmes of the later works.
 
