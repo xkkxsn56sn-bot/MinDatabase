@@ -94,7 +94,7 @@ scholars:
 
 *Filippo Rusuti* is known by one inscription. Beneath the feet of Christ enthroned, in the mosaic that once covered the medieval façade of Santa Maria Maggiore in Rome, a line of tesserae reads PHILIPP(VS) RVSVTI FECIT HOC OPVS: "Filippo Rusuti made this work". It is the only work that carries his name, and everything else attributed to him is measured against it.
 
-The signature places him among the Roman masters of the last decades of the thirteenth century, the generation of Jacopo Torriti and Pietro Cavallini. Torriti signed the apse mosaics of San Giovanni in Laterano and of Santa Maria Maggiore itself; Cavallini worked in mosaic and fresco at Santa Maria in Trastevere and Santa Cecilia. Rusuti's name stands beside theirs on the façade of the same basilica in which Torriti had worked inside.
+The signature places him among the Roman masters of the last decades of the thirteenth century, the generation of [Jacopo Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html) and [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html). Torriti signed the apse mosaics of San Giovanni in Laterano and of Santa Maria Maggiore itself; Cavallini worked in mosaic and fresco at Santa Maria in Trastevere and Santa Cecilia. Rusuti's name stands beside theirs on the façade of the same basilica in which Torriti had worked inside.
 
 Nothing is known of his birth, his family or his training. The date of about 1255 often given for his birth is an estimate from the date of his work, and the date of about 1325 for his death is no more than an inference from the end of the documents. Rome is assumed to be his city because his only signed work is there and because his art belongs entirely to the Roman tradition.
 
@@ -140,7 +140,7 @@ Rusuti's upper register stands between them. The Christ is frontal and symmetric
 
 The lower register goes further in the representation of space. Its scenes are set in interiors with vaulted ceilings and curtains and in a city of towers and palaces drawn in oblique perspective. Whether this reflects the hand of a younger collaborator or a later stage of Rusuti's own development is part of the debate over the attribution of the lower register.
 
-The Roman school was also linked to Assisi. Painters from Rome worked in the Upper Basilica of San Francesco in the 1280s and 1290s, beside Cimabue and the young Giotto, and Torriti's name has long been associated with the vault and the upper scenes of the nave. Some scholars, among them [Luciano Bellosi](/scholars.html#bellosi-luciano), have recognised Rusuti's hand in part of the Genesis cycle.
+The Roman school was also linked to Assisi. Painters from Rome worked in the Upper Basilica of San Francesco in the 1280s and 1290s, beside [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and the young [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), and Torriti's name has long been associated with the vault and the upper scenes of the nave. Some scholars, among them [Luciano Bellosi](/scholars.html#bellosi-luciano), have recognised Rusuti's hand in part of the Genesis cycle.
 
 The end of the Roman school came with the departure of the papacy for Avignon in the first decade of the fourteenth century. The great Roman commissions ceased, and the painters left the city: Cavallini went to Naples, and Rusuti, by then, was in France.
 
@@ -529,7 +529,7 @@ The panel is a Roman icon of the late thirteenth century presented in a Baroque 
 
 ### The Last Judgement in Santa Maria Donnaregina Vecchia: History
 
-Santa Maria Donnaregina Vecchia, in Naples, was the church of a convent of Poor Clares. After an earthquake in 1293 it was rebuilt under the patronage of Queen Mary of Hungary, wife of King Charles II of Anjou, who was buried there; her tomb, by Tino di Camaino, still stands in the church.
+Santa Maria Donnaregina Vecchia, in Naples, was the church of a convent of Poor Clares. After an earthquake in 1293 it was rebuilt under the patronage of Queen Mary of Hungary, wife of King Charles II of Anjou, who was buried there; her tomb, by [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html), still stands in the church.
 
 The church has a great raised choir for the nuns, extending over the west part of the nave. The enclosed nuns attended the liturgy from this choir, and its walls were covered with frescoes that formed one of the largest decorative programmes of early fourteenth-century Italy.
 

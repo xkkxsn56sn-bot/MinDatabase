@@ -131,7 +131,7 @@ The church is dedicated to Saint Leolinus, a bishop venerated as a martyr. In th
 
 In the Middle Ages the pieve had fourteen dependent churches. Among them were Santa Maria in the castle of Panzano, San Pietro in Pesa, San Giorgio and San Clemente a Grignano, Sant'Andrea a Grignanello, San Niccolò a Montagliari and San Jacopo a Pietrafitta. Several of these churches have been destroyed, and others were later annexed to the pieve itself.
 
-The relationship between the pieve and its dependent churches explains part of what is seen today in San Leolino. When small churches were closed or deprived of their priests, their altarpieces were brought to the mother church. The triptych of the Maestro di Panzano comes from San Pietro in Pesa, Mariotto di Nardo's triptych from the oratory of Sant'Eufrosino, and the dossal of Saints Peter and Paul from Radda in Chianti.
+The relationship between the pieve and its dependent churches explains part of what is seen today in San Leolino. When small churches were closed or deprived of their priests, their altarpieces were brought to the mother church. The triptych of the [Maestro di Panzano](/Content/Artists/XIV-c/Maestro-di-Panzano.html) comes from San Pietro in Pesa, Mariotto di Nardo's triptych from the oratory of Sant'Eufrosino, and the dossal of Saints Peter and Paul from Radda in Chianti.
 
 Panzano lay in the Chianti, the territory of the league that Florence organised in its southern contado, along the border with Siena. Its castle and its pieve stood on the hills above the valley of the Pesa, and the pieve belonged, like most of the churches of the Chianti, to the diocese of Fiesole, to which it still belongs.
 
@@ -185,7 +185,7 @@ The same period saw the transformation of the building. The semicircular apse wa
 
 ## Restorations and Scholarship
 
-The works of art of the pieve were first catalogued by Guido Carocci, inspector of monuments in Florence, in 1888 and 1889. Carocci misread the date of Mariotto di Nardo's triptych as 1321 and gave it to Giotto or to Taddeo Gaddi; the reading of the date as 1421 and the attribution to Mariotto came later.
+The works of art of the pieve were first catalogued by Guido Carocci, inspector of monuments in Florence, in 1888 and 1889. Carocci misread the date of Mariotto di Nardo's triptych as 1321 and gave it to [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) or to Taddeo Gaddi; the reading of the date as 1421 and the attribution to Mariotto came later.
 
 Several works were restored at the end of the nineteenth century and the beginning of the twentieth. Mariotto's triptych was restored by Parrini in 1890–1891, and the dossal of Saints Peter and Paul, brought from Radda in Chianti, by the painter Parrini in 1913. The national catalogue records the return of the dossal on 27 January 1942, the year of the great restoration.
 
@@ -246,7 +246,7 @@ The dossal is a rectangular panel painted in tempera, 93.5 centimetres high and 
 
 According to the national catalogue, it came from Radda in Chianti and left its original location around 1913, when it was restored by the painter Parrini. The file name of a photograph on Wikimedia Commons gives San Pietro in Pesa as its provenance; the catalogue record is followed here.
 
-Early writers mentioned it only in general terms: Carocci in 1888, Toesca and Offner in 1927, Offner dating it around 1260. In 1930 George Martin Richter compared it with the dossal signed by Meliore and dated 1271, now in the Uffizi, and proposed a Lucchese training and a date around 1250–1255.
+Early writers mentioned it only in general terms: Carocci in 1888, Toesca and Offner in 1927, Offner dating it around 1260. In 1930 George Martin Richter compared it with the dossal signed by [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) and dated 1271, now in the Uffizi, and proposed a Lucchese training and a date around 1250–1255.
 
 Since then opinion has been divided. Offner, D'Ancona, Garrison and Ragghianti gave the dossal to Meliore di Jacopo. Sandberg-Vavalà, Sinibaldi and Brunetti, Longhi, Marcucci and Fremantle gave it to an anonymous painter close to Meliore but more archaic, with Lucchese elements.
 
@@ -324,7 +324,7 @@ The file name of the photograph reproduced here gives its provenance as the orat
 
 In 1888 Guido Carocci read the date as 1321 and gave the triptych to Giotto or Taddeo Gaddi. Bernard Berenson attributed it to Mariotto di Nardo in 1932, and later scholars, among them Miklós Boskovits and Richard Fremantle, accepted his attribution.
 
-The national catalogue describes its style as solid and sculptural, with strong chiaroscuro and the linear rhythms of the late Gothic, derived from the tradition of Orcagna. It compares the figures with the sculpture of Niccolò di Piero Lamberti and Giovanni d'Ambrogio, the masters of the Florentine cathedral workshop.
+The national catalogue describes its style as solid and sculptural, with strong chiaroscuro and the linear rhythms of the late Gothic, derived from the tradition of [Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html). It compares the figures with the sculpture of Niccolò di Piero Lamberti and Giovanni d'Ambrogio, the masters of the Florentine cathedral workshop.
 
 The triptych was restored by Parrini in 1890–1891 and by Ascoli in 1970–1973, under the Soprintendenza of Florence. Its condition is recorded as good. It is one of the last dated works of Mariotto di Nardo, who died around 1424.
 

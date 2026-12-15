@@ -116,7 +116,7 @@ Garrison gave him two crosses: the Castelfiorentino cross and a cross that came 
 
 Nothing else is known. No document names the painter, no work is signed or dated, and his place of birth and training can only be inferred from his style. Everything that can be said about him rests on the comparison of a few panels and on what is known of the churches they came from.
 
-The name is itself a kind of map. It ties the painter to Castelfiorentino and to the diocese of Volterra, while the style ties him to Pisa and to Giunta Pisano. The tension between these two places runs through the whole history of the master's study.
+The name is itself a kind of map. It ties the painter to Castelfiorentino and to the diocese of Volterra, while the style ties him to Pisa and to [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). The tension between these two places runs through the whole history of the master's study.
 
 Garrison's group was enlarged later. The two hagiographic dossals of Saint Veranus, now in Brera, and of Saint Nicholas, now at Peccioli, were added to it, together with a cross from the Pisan church of Sant'Andrea in Chinseca. With them the master became a painter of narrative as well as of crosses.
 
@@ -152,9 +152,9 @@ The Christ of Castelfiorentino follows Giunta closely. The body describes a deep
 
 The halo carries bosses in relief, applied to the panel. The same device appears on the cross from the Opera del Duomo in San Matteo, and it is one of the material links between the two crosses that Garrison gave to the same hand.
 
-Critics have also compared the master's figures with those of Enrico di Tedice, another Pisan painter of Giunta's circle. The resemblance lies in details of physiognomy and anatomy: the long faces, the forked beards, the locks of hair falling on the shoulders, the stylised muscles of the arms.
+Critics have also compared the master's figures with those of [Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html), another Pisan painter of Giunta's circle. The resemblance lies in details of physiognomy and anatomy: the long faces, the forked beards, the locks of hair falling on the shoulders, the stylised muscles of the arms.
 
-[Giorgio Vigni](/scholars.html#vigni-giorgio), writing in 1950 on the cross in San Matteo, saw in it borrowings from a cross by Coppo di Marcovaldo and from models in Lucca, and judged its author a modest artist who drew on several Pisan prototypes. [Osvald Sirén](/scholars.html#siren-osvald) had earlier placed the same cross in Giunta's own workshop.
+[Giorgio Vigni](/scholars.html#vigni-giorgio), writing in 1950 on the cross in San Matteo, saw in it borrowings from a cross by [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) and from models in Lucca, and judged its author a modest artist who drew on several Pisan prototypes. [Osvald Sirén](/scholars.html#siren-osvald) had earlier placed the same cross in Giunta's own workshop.
 
 The cross of Sant'Andrea in Chinseca, accepted by Nassar, shows the same painter on a gold ground, with the mourning Virgin and Saint John beside the body. Its Christ has the long limbs and the fallen head of the other crosses, but stands with the two feet nailed side by side, a sign that the master did not repeat a single formula.
 
@@ -172,7 +172,7 @@ The Saint Nicholas is at Peccioli because of another error. In the nineteenth ce
 
 The provenance of the Saint Veranus, as recorded in the national catalogue, supports this story. Before 1883 it belonged to the Toscanelli in Florence; it then passed to Mario Viezzoli in Genoa and, in 1943, to Count Paolo Gerli of Villa Gaeta in Milan, whose heirs gave it to the Brera in 1982.
 
-The attribution of the Brera panel has varied. [George Kaftal](/scholars.html#kaftal-george), in 1952, gave it to the Florentine school, and [Enzo Carli](/scholars.html#carli-enzo), in 1958, to Meliore. Garrison placed it with the Castelfiorentino master, and that attribution is now generally accepted; the museum catalogues the painter under the name of Maestro di San Verano.
+The attribution of the Brera panel has varied. [George Kaftal](/scholars.html#kaftal-george), in 1952, gave it to the Florentine school, and [Enzo Carli](/scholars.html#carli-enzo), in 1958, to [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html). Garrison placed it with the Castelfiorentino master, and that attribution is now generally accepted; the museum catalogues the painter under the name of Maestro di San Verano.
 
 The two dossals were made by the same hand. The bishops stand in the same frontal pose, with the same pallium marked with black crosses, the same blessing gesture and the same crozier with a scrolled head, and the scenes are built with the same tall towers and box-like rooms. Their survival as a pair, and their confusion in the nineteenth century, tell how close they are.
 
@@ -389,7 +389,7 @@ The panel was probably an altar dossal, later trimmed into the shape of a lunett
 
 Garrison gave the panel to a follower of the Castelfiorentino master, and Nassar agrees, dating it 1270–1280. Carli, in 1974, saw it as a late work of the master himself, while Caleca, in 1978, proposed Enrico di Tedice.
 
-The national catalogue now assigns it to the Maestro di San Martino, the painter of the great Virgin and Child with stories of Joachim and Anne in San Matteo, and dates it to the second half of the thirteenth century. The attribution remains open.
+The national catalogue now assigns it to the [Maestro di San Martino](/Content/Artists/XIII-c/Maestro-di-San-Martino.html), the painter of the great Virgin and Child with stories of Joachim and Anne in San Matteo, and dates it to the second half of the thirteenth century. The attribution remains open.
 
 The presence of Saint Martin is explained by the church for which the panel was made. The nursing Virgin, the type known as the Galaktotrophousa, was venerated locally, and the panel joins her to the patron of the church.
 

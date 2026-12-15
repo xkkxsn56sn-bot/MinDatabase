@@ -120,7 +120,7 @@ Several attributions remain uncertain. The painted cross of the Galleria Enrico 
 
 It also mistranslated the inscription of the Fabriano cimasa and described the mourners of the Fabriano cross as standing beside the body rather than in the terminals. Its accounts of the provenance of the Bologna cross, which seemed contradictory, are reconciled by the *Dizionario Biografico*. These points are treated below, with the evidence of the photographs of the Fabriano cross, the catalogues of the two museums and the entry of Rossi.
 
-The account that follows treats Spoleto and its tradition, the two signed crosses, the model of Giunta and the comparison with the Maestro di San Francesco, the works attributed and rejected, and the significance of the painter. The catalogue then examines the Fabriano cross part by part and the Bologna cross with its inscription, with comparisons.
+The account that follows treats Spoleto and its tradition, the two signed crosses, the model of Giunta and the comparison with the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html), the works attributed and rejected, and the significance of the painter. The catalogue then examines the Fabriano cross part by part and the Bologna cross with its inscription, with comparisons.
 
 The Fabriano cross is illustrated by a photograph published on Wikimedia Commons under a free licence, and by details cropped from it. The Bologna cross is illustrated by two photographs granted by the Archivio Fotografico of the Musei Nazionali di Bologna, which show the whole cross and its inscription.
 
@@ -152,7 +152,7 @@ At the foot of the cross, on a pale plaque, three lines in black letters give th
 
 The cross of Bologna measures 224 by 141.5 centimetres and is painted in tempera on panel. The Pinacoteca Nazionale catalogues it as inv. 1328, signed, dated 1265, by Rinaldo di Ranuccio, and records its provenance from the Attilio Rossi collection. Its title describes a shaped cross with the Saviour, the Mourning Virgin and Saint John.
 
-The museum observes that the two crosses of Bologna and Fabriano are the only works securely attributed to the painter, that he worked within the tradition of Giunta and that his art shows connections with the Maestro di San Francesco. The cross is now shown in room 3 of the Pinacoteca, among the works of the "foreign" painters in Bologna before Giotto.
+The museum observes that the two crosses of Bologna and Fabriano are the only works securely attributed to the painter, that he worked within the tradition of Giunta and that his art shows connections with the Maestro di San Francesco. The cross is now shown in room 3 of the Pinacoteca, among the works of the "foreign" painters in Bologna before [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html).
 
 The inscription of the Bologna cross reads *Ies(us) Naçarenus res Iudeor(um) / anno d(omi)ni MCCLXV d(ie) mensis aprel(is) / magist(er) Rainaldo Ranucii pinsit h(oc) opus*: "Jesus of Nazareth, King of the Jews, in the year of the Lord 1265, in the month of April, master Rainaldo son of Ranuccio painted this work". [Silvia Giorgi](/scholars.html#giorgi-silvia) (1987) read the father's name as *Ranucai* and ended the text with *h(oc)*; the photograph of the Pinacoteca shows *Ranucii* and the full formula *hoc opus*. The inscription gives the painter the title of *magister*, master, and the most precise date of his career.
 
@@ -490,7 +490,7 @@ Below the crossbar, the top of the shaft shows a black field framed by a red bor
   <figcaption>Giunta Pisano, painted cross, signed, second quarter of the thirteenth century, tempera on panel, for comparison. Assisi, Santa Maria degli Angeli, Museo della Porziuncola. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Giunta_Pisano_-_Crucifix_-_WGA09628.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The cross of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) in Santa Maria degli Angeli, near Assisi, now in the Museo della Porziuncola, is one of the crosses through which Giunta's model of the *Christus patiens* reached Umbria. It is signed at its foot by the painter.
+The cross of Giunta Pisano in Santa Maria degli Angeli, near Assisi, now in the Museo della Porziuncola, is one of the crosses through which Giunta's model of the *Christus patiens* reached Umbria. It is signed at its foot by the painter.
 
 Christ hangs dead, his head fallen on his right shoulder, his eyes closed, his body curving to the side in a pronounced arc. His anatomy is modelled with shadows that give the torso a strong relief, and his loincloth is white with blue stripes.
 
@@ -513,7 +513,7 @@ Giunta's crosses are discussed in detail in his own entry.
   <figcaption>Simeone and Machilone, painted cross, signed and dated 1257, tempera on panel, for comparison. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini, inv. 2465. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simeone_e_machilone,_croce_dipinta,_1258_(spoleto)_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The cross of [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), signed and dated 1257, is the immediate Spoletan precedent for Rainaldetto's crosses. It was painted a few years before the Fabriano cross, by the leading painters of his city.
+The cross of Simeone and Machilone, signed and dated 1257, is the immediate Spoletan precedent for Rainaldetto's crosses. It was painted a few years before the Fabriano cross, by the leading painters of his city.
 
 The two crosses share the type. In both, a dead Christ of Giunta's type hangs on a dark blue cross, his head bowed, his body curving; the mourners stand at full length in the terminals; the loincloth is pale and striped; a pale ornamental band borders the field beside the body.
 
@@ -536,7 +536,7 @@ The photograph is reused from the entry on Simeone and Machilone, where the Barb
   <figcaption>Maestro di San Francesco, painted cross, dated 1272, tempera and gold on panel, for comparison. Perugia, Galleria Nazionale dell'Umbria. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Crusifix_Maestro_di_San_Francesco._Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The cross of the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html), dated 1272 by its inscription and now in the Galleria Nazionale dell'Umbria in Perugia, is the comparison the Pinacoteca of Bologna cites for Rainaldetto. The anonymous master painted the nave of the Lower Church of San Francesco at Assisi.
+The cross of the Maestro di San Francesco, dated 1272 by its inscription and now in the Galleria Nazionale dell'Umbria in Perugia, is the comparison the Pinacoteca of Bologna cites for Rainaldetto. The anonymous master painted the nave of the Lower Church of San Francesco at Assisi.
 
 Christ hangs dead, his head bowed, his body curving strongly to the side, his legs crossed. His body is elongated and thin, its anatomy drawn with clear lines, his loincloth golden. The *tabellone* beside the body is filled with a dense pattern of red and blue stars, imitating a precious textile.
 

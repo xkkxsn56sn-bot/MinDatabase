@@ -232,7 +232,7 @@ The origin of the painter is unknown. His style shows that he was trained in Spo
 
 The study of the master depends on a few key publications. They are the catalogue of the Galleria Nazionale by Santi (1969), Todini's survey (1989), Benazzi's entry (1994) and Delpriori's book (2015). Most of these could not be consulted directly for this page. Their conclusions are known through the national catalogue, the Fondazione Zeri and later studies. The bibliography lists them with this limitation.
 
-The master nevertheless has a clear place in the history of Umbrian painting. The dossal of Giano is one of the most complete altarpieces of the thirteenth century in Umbria. Its rich programme and bright colours make it a key work for the art of Spoleto before Giotto. [Vittoria Garibaldi](/scholars.html#garibaldi-vittoria) and Delpriori showed it in the exhibition of 2018 in Spoleto. It remains the starting point for any study of the painter.
+The master nevertheless has a clear place in the history of Umbrian painting. The dossal of Giano is one of the most complete altarpieces of the thirteenth century in Umbria. Its rich programme and bright colours make it a key work for the art of Spoleto before [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). [Vittoria Garibaldi](/scholars.html#garibaldi-vittoria) and Delpriori showed it in the exhibition of 2018 in Spoleto. It remains the starting point for any study of the painter.
 
 ## Catalogue
 

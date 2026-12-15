@@ -128,13 +128,13 @@ The works given to the Maestro della Croce 434 are few, and each has its own his
 
 These works are of different kinds and of different weight for the reconstruction. The cross no. 434 is the name-piece, and the others have been grouped around it by comparison. The Uffizi Stigmata is given to him by the gallery itself. The cross of Fiesole was attributed to him by Boskovits in 1977, after its recovery from under a later painting in 1952, and the attribution was confirmed by [Angelo Tartuferi](/scholars.html#tartuferi-angelo).
 
-Other works are shared with other painters, or contested. The panel of Pistoia is given to a collaboration between the Maestro della Croce 434 and the Maestro di Santa Maria Primerana, and even this division is uncertain. The cross of Tereglio has been given to Berlinghiero, to his workshop, to Bonaventura Berlinghieri and, recently, to a collaboration between a member of the Berlinghieri family and the Maestro della Croce 434.
+Other works are shared with other painters, or contested. The panel of Pistoia is given to a collaboration between the Maestro della Croce 434 and the Maestro di Santa Maria Primerana, and even this division is uncertain. The cross of Tereglio has been given to Berlinghiero, to his workshop, to [Bonaventura Berlinghieri](/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html) and, recently, to a collaboration between a member of the Berlinghieri family and the Maestro della Croce 434.
 
 The Madonna of Rosano is given by some to the Maestro della Croce 434 and by others to the young Coppo. The Madonna with seventeen stories in Moscow is given to him by part of the literature, while the Pushkin Museum catalogues it as the work of the circle of Coppo di Marcovaldo and dates it 1275–1280, some twenty years later than the date proposed for it within his group.
 
 Two of the works have survived under later paint. The cross of Fiesole was hidden under a second thirteenth-century cross and an eighteenth-century repainting until 1952, and its story is told in the paper [The Bandini Crucifix](/Content/Papers/The-Bandini-Crucifix.html). The cross of Villa La Quiete was repainted in the age of the Counter-Reformation, and only the body of Christ keeps its medieval surface.
 
-The dates of the works are also proposed rather than known. The two Madonnas are placed around 1230, the cross of Fiesole between 1230 and 1240, the cross no. 434 and the cross of La Quiete around 1240–1245, the Stigmata between 1240 and 1250, the panel of Pistoia around 1250–1260, and the Moscow Madonna around 1255–1260. These dates rest on the comparison of the works with one another and with dated paintings, such as the Saint Francis of [Bonaventura Berlinghieri](/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html) at Pescia, of 1235.
+The dates of the works are also proposed rather than known. The two Madonnas are placed around 1230, the cross of Fiesole between 1230 and 1240, the cross no. 434 and the cross of La Quiete around 1240–1245, the Stigmata between 1240 and 1250, the panel of Pistoia around 1250–1260, and the Moscow Madonna around 1255–1260. These dates rest on the comparison of the works with one another and with dated paintings, such as the Saint Francis of Bonaventura Berlinghieri at Pescia, of 1235.
 
 The group thus covers about thirty years and several kinds of painting: small and large crosses, triumphant and suffering, half-length Madonnas, an enthroned Madonna with stories, a single scene of the stigmata, and a large panel of Saint Francis with stories of his life and miracles. Few painters of the period are known through so varied a body of work.
 
@@ -849,7 +849,7 @@ The seventeen scenes surround the central image, and they tell the life of the V
 
 The panel is a rare example of a large Marian image with a narrative cycle in thirteenth-century Tuscany. Its type, a central figure surrounded by scenes, is that of the Franciscan panels of Pescia and Pistoia, applied to the Virgin, and it anticipates the narrative altarpieces of the later century.
 
-In 2011–2012 the panel was lent to the Uffizi for the exhibition *Agli albori della pittura fiorentina. La Maestà del Museo Puškin di Mosca*, curated by Tartuferi, where it was compared with the great Maestà of Cimabue, Duccio and Giotto and shown with the panel of Pistoia.
+In 2011–2012 the panel was lent to the Uffizi for the exhibition *Agli albori della pittura fiorentina. La Maestà del Museo Puškin di Mosca*, curated by Tartuferi, where it was compared with the great Maestà of Cimabue, [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) and [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) and shown with the panel of Pistoia.
 
 Whether the panel belongs to the Maestro della Croce 434 or to the circle of Coppo, it shows the transformation of Florentine painting in the middle and second half of the century, when the large narrative panel became a central form of altar painting. Its attribution remains one of the open questions of the painter's work.
 
@@ -883,7 +883,7 @@ The cross is described in the entry on [Berlinghiero](/Content/Artists/XIII-c/Be
   <figcaption>Maestro del Bigallo, painted cross, tempera and gold on panel, for comparison. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_croce_dipinta,_1230_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html), named after a cross in the Museo del Bigallo in Florence, was the other leading painter in Florence in the second quarter of the thirteenth century. His cross in the Galleria Nazionale d'Arte Antica at Palazzo Barberini in Rome repeats the scheme of the Bigallo cross, and its attribution to the same hand is generally accepted.
+The Maestro del Bigallo, named after a cross in the Museo del Bigallo in Florence, was the other leading painter in Florence in the second quarter of the thirteenth century. His cross in the Galleria Nazionale d'Arte Antica at Palazzo Barberini in Rome repeats the scheme of the Bigallo cross, and its attribution to the same hand is generally accepted.
 
 Christ is alive, with open eyes and an upright body, on a blue cross, and wears a green knotted loincloth. At the top a roundel holds the bust of Christ, and below it the Virgin raises her hands between two angels. Angels stand in the terminals, and the Virgin and Saint John stand beside the body.
 

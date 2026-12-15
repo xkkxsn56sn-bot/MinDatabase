@@ -188,9 +188,9 @@ Bologna gave both frescoes to Montano. The link rests above all on the face of t
 
 The setting of the frescoes is uncertain. Leone de Castris linked them with the funerary chapel of Raimondo Berengario, a son of Charles II. A document of 16 March 1306 records a royal grant for building this chapel. Francesco Aceto preferred a date near 1310. He recalled that the area also held an altar of Saint Anne and perhaps royal burials.
 
-Bianco proposed a different reading. For her the two frescoes are by two painters. The Nativity is by the «possible Montano», with features learned from Cavallini. The Dormition is by an unknown follower of Cavallini, close to Cavallini's own Christ in the Camposanto Teutonico in Rome. She points, for example, to the large and long eyes of the apostles in the Dormition.
+Bianco proposed a different reading. For her the two frescoes are by two painters. The Nativity is by the «possible Montano», with features learned from [Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html). The Dormition is by an unknown follower of Cavallini, close to Cavallini's own Christ in the Camposanto Teutonico in Rome. She points, for example, to the large and long eyes of the apostles in the Dormition.
 
-Bianco also sets limits to the date. [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html) is documented in Naples from 1308. The frescoes already show his influence, so they must be later. They show nothing yet of Simone Martini, whose Saint Louis of Toulouse was probably placed on the high altar of San Lorenzo in 1317. The two frescoes therefore fall between these dates.
+Bianco also sets limits to the date. Pietro Cavallini is documented in Naples from 1308. The frescoes already show his influence, so they must be later. They show nothing yet of Simone Martini, whose Saint Louis of Toulouse was probably placed on the high altar of San Lorenzo in 1317. The two frescoes therefore fall between these dates.
 
 Leone de Castris added a panel to the group in 2005. It is a Madonna and Child enthroned, without its upper part and badly damaged, in the Museo dell'Opera of San Lorenzo. He thought it might have completed the Angevin chapel, like the panel of Montevergine. Aceto suggested that it came from the palace of Philip of Taranto; Bianco dates it to the first years of the fourteenth century and finds it Tuscan rather than Roman in character. Angelelli noted that its Child reaches towards his mother's cheek without touching it.
 
@@ -280,7 +280,7 @@ The Virgin's halo is decorated with red and green stones. These are applied orna
 
 The face of the Virgin was compared by Bologna with that of the Virgin in the Nativity of San Lorenzo Maggiore. This comparison was the basis for giving the San Lorenzo frescoes to Montano. Angelelli and Bianco also compare it with the angels in the Martyrdom of Saint Peter in the Minutolo chapel. They note the same long nose and the same structure of the face. These shared forms hold the group of works together.
 
-Bianco compares the face with Torriti's Virgin in the apse of Santa Maria Maggiore in Rome. Both have a strong shading, an oval face, a prominent chin and wide-open eyes. For her these features show the Roman side of the painter's culture. Angelelli prefers comparisons with Florentine and Sienese panels of the 1290s. He mentions Grifo di Tancredi and the early Duccio.
+Bianco compares the face with Torriti's Virgin in the apse of Santa Maria Maggiore in Rome. Both have a strong shading, an oval face, a prominent chin and wide-open eyes. For her these features show the Roman side of the painter's culture. Angelelli prefers comparisons with Florentine and Sienese panels of the 1290s. He mentions [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html) and the early [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
 
 The photograph was taken close to the panel, under strong artificial light. It shows the craquelure of the paint and the wear of the gold. The colours are vivid, with an orange cast. The applied stones are clearly visible. The zoom reveals the brushwork of the gold lines on the mantle.
 
@@ -571,7 +571,7 @@ The photograph shows the whole wall, with modern furniture. A confessional with 
 
 The body is modelled with strong shading. The muscles of the chest and belly are drawn as separate forms. A pink loincloth falls in deep folds. The panel behind the body carries a pattern of red and gold. At the ends of the arms are the mourning Virgin and Saint John.
 
-Above the cross is a red plaque with a gold inscription. It names Christ as the Nazarene, king of the Jews. A roundel at the top shows Christ blessing. The whole follows the type of the painted cross created by Giunta Pisano. Cimabue gave it a new power.
+Above the cross is a red plaque with a gold inscription. It names Christ as the Nazarene, king of the Jews. A roundel at the top shows Christ blessing. The whole follows the type of the painted cross created by [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). Cimabue gave it a new power.
 
 Pellini names this Crucifix as a source for Montano. She notes that Cimabue had left it in Arezzo. For her, Montano's origins explain his deep knowledge of Cimabue. Bologna also saw the Minutolo frescoes as Cimabuesque. The Crucifix stands at the start of the painter's training.
 

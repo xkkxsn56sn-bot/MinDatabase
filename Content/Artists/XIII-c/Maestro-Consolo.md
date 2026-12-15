@@ -226,7 +226,7 @@ Most scholars read the cycle as one campaign with several painters of the same w
 
 The date of the frescoes has been debated since the eighteenth century. [Luigi Lanzi](/scholars.html#lanzi-luigi) and Giovanni Rosini placed them in 1219.
 
-[Max Georg Zimmermann](/scholars.html#zimmermann-max-georg) thought them fourteenth-century, painted after Giotto. He explained their old-fashioned faces as a deliberate archaism.
+[Max Georg Zimmermann](/scholars.html#zimmermann-max-georg) thought them fourteenth-century, painted after [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). He explained their old-fashioned faces as a deliberate archaism.
 
 Hermanin rejected both views. He used the evidence of the inscriptions in the lower church.
 

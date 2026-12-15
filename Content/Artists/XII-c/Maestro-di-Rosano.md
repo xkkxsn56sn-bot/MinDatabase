@@ -241,7 +241,7 @@ The most responsible statement is that the cross was very probably made for the 
 
 The cross was made for enclosed nuns and remains in their church. The 2007 volume included contributions by the nuns themselves and by a Benedictine abbot on its place in Benedictine liturgy. For the community the cross was the focus of the Office, the sign of Christ's kingship and the guardian of a sacred deposit; at its return in 2006 the homily insisted that the image serves the liturgy.
 
-Its modern reception was long shaped by inaccessibility. It was shown at the Giotto exhibition in Florence in 1937 as part of the background against which Giotto was supposed to have reacted, and the mid-century syntheses passed it over. The restoration made it the subject of two monographs, the starting point of a series of studies, *Dal restauro agli studi*, and a reference point in the debates on the Gregorian reform and the material history of panel painting.
+Its modern reception was long shaped by inaccessibility. It was shown at the [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) exhibition in Florence in 1937 as part of the background against which Giotto was supposed to have reacted, and the mid-century syntheses passed it over. The restoration made it the subject of two monographs, the starting point of a series of studies, *Dal restauro agli studi*, and a reference point in the debates on the Gregorian reform and the material history of panel painting.
 
 The continuity of use that kept the cross in its church also preserved its original varnish, protecting it from the drastic cleanings to which museum objects were often subjected. Liturgical image and art-historical document are, at Rosano, the same object.
 

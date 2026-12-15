@@ -111,7 +111,7 @@ scholars:
 
 The *Porta dei Pellegrini* was the south portal of Ferrara Cathedral, opening on the long side of the church toward what is today Piazza Trento e Trieste, the main square of the city. It took its name from the pilgrims who passed through it on their way south to Rome, and it was later known as the Porta dei Mesi, the Door of the Months, from the sculptures that decorated its vault.
 
-The portal was built by Nicholaus, the sculptor and architect who signed the main portal of the cathedral in 1135, and it had the form of a deep porch on two levels, with columns resting on lions and griffins. About a century later, around 1225–1230, an anonymous sculptor known as the [Maestro dei Mesi](/Content/Artists/XIII-c/Maestro-dei-Mesi.html) added a cycle of the Months and of the signs of the zodiac inside its arch.
+The portal was built by [Nicholaus](/Content/Artists/XII-c/Nicholaus.html), the sculptor and architect who signed the main portal of the cathedral in 1135, and it had the form of a deep porch on two levels, with columns resting on lions and griffins. About a century later, around 1225–1230, an anonymous sculptor known as the [Maestro dei Mesi](/Content/Artists/XIII-c/Maestro-dei-Mesi.html) added a cycle of the Months and of the signs of the zodiac inside its arch.
 
 For five centuries the portal was one of the centres of the life of Ferrara, facing the market and the town hall. From its upper loggia a papal legate preached against a tyrant in 1255, and the statutes of the city were carved on the wall beside it.
 
@@ -195,7 +195,7 @@ Only thirteen slabs survive, and several of the scenes described by the chronicl
 
 The second campaign transformed the portal into a monumental calendar. It joined the cycle of human work with the movement of the heavens, under the eyes of Christ in the gable.
 
-The style of the Months, close to Benedetto Antelami and to French Gothic sculpture, contrasted with the older Romanesque forms of Nicholaus. The portal thus became a meeting point of two generations of sculpture.
+The style of the Months, close to [Benedetto Antelami](/Content/Artists/XII-c/Benedetto-Antelami.html) and to French Gothic sculpture, contrasted with the older Romanesque forms of Nicholaus. The portal thus became a meeting point of two generations of sculpture.
 
 ## Closure and Demolition
 
@@ -388,7 +388,7 @@ The main portal of Ferrara Cathedral, on the west façade, was signed by Nichola
 
 The main portal is framed by a two-storey porch, with columns resting on lions at the bottom and a loggia above. The loggia was rebuilt and enriched in the thirteenth century, when a relief of the Last Judgement was added around 1250. Ute Dercks has noted that this later work on the façade follows a different style from that of the Maestro dei Mesi. The two campaigns of the thirteenth century, on the façade and on the south portal, were thus carried out by different sculptors. The main portal today shows both its twelfth-century core and its later additions.
 
-The lunette of the main portal shows Saint George killing the dragon, the patron of the cathedral. The jambs carry figures of prophets, and the architrave scenes from the life of Christ. The inscription with the name of Nicholaus and the date 1135 is carved on the portal. These sculptures show the solid, clear style of Nicholaus, influenced by Wiligelmo of Modena. They give an idea of the sculpture that once decorated the south portal.
+The lunette of the main portal shows Saint George killing the dragon, the patron of the cathedral. The jambs carry figures of prophets, and the architrave scenes from the life of Christ. The inscription with the name of Nicholaus and the date 1135 is carved on the portal. These sculptures show the solid, clear style of Nicholaus, influenced by [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) of Modena. They give an idea of the sculpture that once decorated the south portal.
 
 The lions at the base of the porch carry columns on their backs, as the lions and griffins of the south portal once did. They are carved in red Verona marble, like the animals of the south portal. Their massive forms and stylised manes are typical of the Romanesque sculpture of the Po valley. They guard the entrance of the cathedral, as symbols of strength and vigilance. Their presence at the main portal helps us imagine the porch of the lost south portal.
 

@@ -161,7 +161,7 @@ A second restoration was completed in 2013, funded entirely by the Associazione 
 
 Presenting the restored cross, Tartuferi, then director of the department of medieval painting of the Uffizi, called it one of the most beautiful and important works of early Italian painting, praising the refinement of its execution, the brilliance of its colour and the quality of its drawing. He published the restoration in *Paragone* in 2014. The cleaning made the scenes legible again and recovered the intensity of the blues, reds and greens.
 
-Today the cross hangs in room A3 of the Uffizi, devoted to medieval painting, where it faces the three great Maestà of Cimabue, Duccio and Giotto. The arrangement makes visible, in a single room, the transformation of Italian painting in little more than a century, from the abstract, linear Christ of the cross no. 432 to the solid, spatial figures of Giotto.
+Today the cross hangs in room A3 of the Uffizi, devoted to medieval painting, where it faces the three great Maestà of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) and [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). The arrangement makes visible, in a single room, the transformation of Italian painting in little more than a century, from the abstract, linear Christ of the cross no. 432 to the solid, spatial figures of Giotto.
 
 ## Attribution: Pisa, Florence or the East
 
@@ -612,7 +612,7 @@ The broken gates close the cycle of the cross with an image of victory. From the
   <figcaption>Maestro di Rosano, painted cross with Passion scenes, c. 1129–1134, tempera and gold on chestnut panel, 253 × 230 cm, for comparison. Rignano sull'Arno (Florence), monastery of Santa Maria a Rosano. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The cross of the Benedictine nunnery of Santa Maria a Rosano, in the upper valley of the Arno east of Florence, is dated by Boskovits to 1129–1134, which makes it one of the oldest surviving Tuscan painted crosses. Its painter, the [Maestro di Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html), has his own entry, where its date, its restoration of 2006 and its history are discussed.
+The cross of the Benedictine nunnery of Santa Maria a Rosano, in the upper valley of the Arno east of Florence, is dated by Boskovits to 1129–1134, which makes it one of the oldest surviving Tuscan painted crosses. Its painter, the Maestro di Rosano, has his own entry, where its date, its restoration of 2006 and its history are discussed.
 
 The comparison is the most direct of all, because the cross of Rosano has the same structure as the cross no. 432. A living, open-eyed Christ in a blue loincloth stands on a gold ground, his arms stretched along a blue crossbar; mourners stand at the ends of the arms; six small scenes are arranged in two columns of three beside the body; and a seventh scene, the Denial of Peter, fills the lower shaft.
 
@@ -727,7 +727,7 @@ The comparison shows the relation and the distance between the two crosses. They
   <figcaption>Maestro della Croce 434, painted cross, c. 1240–1250, tempera and gold on panel, 247 × 202 cm, for comparison. Florence, Gallerie degli Uffizi, inv. 1890 no. 434. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_crocifisso_434,_uffizi.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The cross no. 434, which hangs in the same room of the Uffizi, is the work of another anonymous painter named after an inventory number, the [Maestro della Croce 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html). It was painted some two generations later than the cross no. 432, around the middle of the thirteenth century, and it was restored together with it in 2013.
+The cross no. 434, which hangs in the same room of the Uffizi, is the work of another anonymous painter named after an inventory number, the Maestro della Croce 434. It was painted some two generations later than the cross no. 432, around the middle of the thirteenth century, and it was restored together with it in 2013.
 
 The comparison shows the change of the painted cross in the thirteenth century. The Christ of the cross no. 434 is the *Christus patiens*: his head bowed on his shoulder, his eyes closed, his body sagging from the nails, his hips swaying to one side. He is dead, and the cross shows his suffering, not his triumph. The Christ of the cross no. 432 stands upright and alive.
 

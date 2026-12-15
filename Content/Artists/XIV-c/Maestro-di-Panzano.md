@@ -112,7 +112,7 @@ scholars:
 
 The *Maestro di Panzano* is an anonymous Sienese painter of the second half of the fourteenth century. No document records his name, no work bears his signature, and his existence as an artistic personality rests on a group of paintings that scholars have recognised as the work of a single hand. His name is a convention, taken from the place where his best-known work is kept.
 
-The convention was created by Bernard Berenson in a series of articles published in the review *Dedalo* in 1930 and 1931 under the title «Quadri senza casa: il Trecento senese», «Homeless pictures: the Sienese Trecento». In the first of them (pp. 352–362) Berenson removed a group of paintings from the catalogue of Paolo di Giovanni Fei, to whom they had been attributed, and gave them to a separate painter.
+The convention was created by Bernard Berenson in a series of articles published in the review *Dedalo* in 1930 and 1931 under the title «Quadri senza casa: il Trecento senese», «Homeless pictures: the Sienese Trecento». In the first of them (pp. 352–362) Berenson removed a group of paintings from the catalogue of [Paolo di Giovanni Fei](/Content/Artists/XIV-c/Paolo-di-Giovanni-Fei.html), to whom they had been attributed, and gave them to a separate painter.
 
 He named this painter after a triptych in the pieve of San Leolino at Panzano, in the Chianti, which shows the Virgin and Child with the mystic marriage of Saint Catherine between Saints Paul and Peter. The painter is therefore also called the Maestro del trittico di Panzano, the Master of the Panzano Triptych, the form used in the Zeri photo archive and in the American museums.
 
@@ -124,7 +124,7 @@ Federico Zeri, in his photo archive and in his catalogue of the Italian painting
 
 In 1978 Denise Boucher de Lapparent devoted a study to the painter in the *Revue du Louvre*, «Le Maître de Panzano». Her article, prompted by a panel of the mystic marriage of Saint Catherine in a Parisian collection, remains the only monographic treatment of the master.
 
-The master is thus a typical creation of twentieth-century connoisseurship: a name attached to a style, built up from works without documents, and extended or reduced as new paintings appear on the market and in museum catalogues. His catalogue is not closed, and the boundaries between his works and those of other painters of the circle of Luca di Tommè remain under discussion.
+The master is thus a typical creation of twentieth-century connoisseurship: a name attached to a style, built up from works without documents, and extended or reduced as new paintings appear on the market and in museum catalogues. His catalogue is not closed, and the boundaries between his works and those of other painters of the circle of [Luca di Tommè](/Content/Artists/XIV-c/Luca-di-Tomme.html) remain under discussion.
 
 ## The Works
 
@@ -138,7 +138,7 @@ Two folding triptychs in the Walters Art Museum in Baltimore show the painter's 
 
 Other small works complete the group: a Crucifixion with the Virgin and Saint John in the Museo d'Arte della città of Ravenna; two wings with Saints James, Anthony Abbot, Francis and Ansanus in the San Diego Museum of Art; a small Maestà with Saints John the Baptist, Anthony Abbot, Peter and Catherine in the Pinacoteca Nazionale of Siena; and a Virgin and Child with saints at Seggiano, on Monte Amiata.
 
-A triptych in the London trade, exhibited by the Matthiesen Gallery in 1996, combines the Virgin and Child enthroned among saints with the Road to Calvary, the Crucifixion and the Annunciation in roundels. The catalogue of the Yale University Art Gallery mentions a further triptych at Hearst Castle, San Simeon, in which the figures of the wings appear to be by Niccolò di Buonaccorso.
+A triptych in the London trade, exhibited by the Matthiesen Gallery in 1996, combines the Virgin and Child enthroned among saints with the Road to Calvary, the Crucifixion and the Annunciation in roundels. The catalogue of the Yale University Art Gallery mentions a further triptych at Hearst Castle, San Simeon, in which the figures of the wings appear to be by [Niccolò di Buonaccorso](/Content/Artists/XIV-c/Niccolò-di-Buonaccorso.html).
 
 Some attributions remain uncertain. Two wings with the Annunciation and saints in the Alte Pinakothek in Munich, catalogued by the museum as Florentine work of about 1400, were classed by Zeri with the Maestro di Panzano; a panel with Saints John the Baptist and Michael in the Museo Nazionale di San Matteo in Pisa, given to him by Zeri in 1961, was considered Pisan by Enzo Carli.
 
@@ -160,7 +160,7 @@ Paolo di Buonaccorso di Pace was probably the son of Buonaccorso di Pace, a pain
 
 The identification remains a hypothesis. No work signed by Paolo di Buonaccorso survives, and the document of 1374 records his association with Luca without describing his painting. The proposal has the merit of placing the anonymous master within a documented network of Sienese workshops, but it cannot be confirmed without new evidence.
 
-What is certain is the master's place in the Sienese painting of the last three decades of the fourteenth century. He belongs to the generation that followed the plague of 1348 and worked in the shadow of the great painters of the first half of the century, Simone Martini and the Lorenzetti, through the mediation of Luca di Tommè.
+What is certain is the master's place in the Sienese painting of the last three decades of the fourteenth century. He belongs to the generation that followed the plague of 1348 and worked in the shadow of the great painters of the first half of the century, [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) and the Lorenzetti, through the mediation of Luca di Tommè.
 
 ## Style
 
@@ -188,7 +188,7 @@ The triptych is painted in tempera and gold on panel. The central panel shows th
 
 It was painted for the church of San Pietro in Pesa, in the Chianti, one of the fourteen churches dependent on the pieve of San Leolino at Panzano. The dedication of the church to Saint Peter explains the presence of the two apostles, the founders of the Roman Church, at the sides of the Virgin.
 
-When San Pietro in Pesa was annexed to the pieve, its triptych was brought to San Leolino, where it is now hung on the stone wall of the nave. The pieve also houses a thirteenth-century dossal attributed to Meliore di Jacopo and Mariotto di Nardo's triptych of 1421, which reached it in the same way from other churches of its territory.
+When San Pietro in Pesa was annexed to the pieve, its triptych was brought to San Leolino, where it is now hung on the stone wall of the nave. The pieve also houses a thirteenth-century dossal attributed to [Meliore di Jacopo](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) and Mariotto di Nardo's triptych of 1421, which reached it in the same way from other churches of its territory.
 
 Bernard Berenson took the name of the painter from this triptych in 1930–1931. The work is dated on stylistic grounds to about 1385, close to the dated panel at Montalcino.
 
@@ -440,7 +440,7 @@ Christ hangs on a dark wooden cross set into a rocky mound. His body, painted in
 
 Long streams of blood run from the wounds in his hands, falling vertically against the gold ground, from the wound in his side and from his feet, down the cross to the rock at its foot, where they gather in a pool. The blood, painted in bright red, is the most striking element of the image.
 
-His loincloth, white and transparent, is knotted at the hip and falls in fine folds. The anatomy of the body, with the ribs and the swollen abdomen, is rendered with care, in the tradition of Sienese Crucifixions since Duccio.
+His loincloth, white and transparent, is knotted at the hip and falls in fine folds. The anatomy of the body, with the ribs and the swollen abdomen, is rendered with care, in the tradition of Sienese Crucifixions since [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
 
 At the left stands the Virgin, in a dark blue mantle over a red dress, her head inclined. She raises one hand with the palm turned outward and holds the other at her waist, in a gesture of grief and contemplation.
 

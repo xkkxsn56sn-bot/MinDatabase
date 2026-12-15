@@ -119,7 +119,7 @@ The question is not a technicality. On the traditional chronology the Bologna cr
 
 Several statements often repeated about the cross are not supported by the sources. It is a painted crucifix, not a dossal. No document records its relocation after the Council of Trent, and Cesare Brandi's part in its history is his study of the cross, not the direction of a restoration. Its date, about 1250–1254, is a proposal based on style, not a documented fact.
 
-The present version follows Tartuferi's catalogue entry (1991, pp. 32–37), which reviews the literature from Toesca to Toscano. It sets out what is documented of the painter, describes the cross and its parts, compares it with Giunta's other signed crosses and with Cimabue's cross in Arezzo, and presents the three chronologies proposed for it.
+The present version follows Tartuferi's catalogue entry (1991, pp. 32–37), which reviews the literature from Toesca to Toscano. It sets out what is documented of the painter, describes the cross and its parts, compares it with Giunta's other signed crosses and with [Cimabue](/Content/Artists/XIII-c/Cimabue.html)'s cross in Arezzo, and presents the three chronologies proposed for it.
 
 ## II · Giunta Pisano
 
@@ -143,7 +143,7 @@ The Dominicans settled in Bologna in 1219, at the church of San Nicolò delle Vi
 
 In 1233 the friars translated his relics to a new tomb, and in 1234 Pope Gregory IX canonised him. The church was enlarged and rebuilt in the following decades, and in 1251 it was consecrated.
 
-The consecration of 1251 has been one of the supports of the traditional date of the cross, together with its supposed influence on the cross painted in 1272 by the Master of Saint Francis, now in Perugia. Tartuferi questions both arguments. A cross need not follow a consecration: Giunta's cross for Brother Elias, dated 1236, preceded by seventeen years the consecration of San Francesco at Assisi in 1253.
+The consecration of 1251 has been one of the supports of the traditional date of the cross, together with its supposed influence on the cross painted in 1272 by the [Master of Saint Francis](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html), now in Perugia. Tartuferi questions both arguments. A cross need not follow a consecration: Giunta's cross for Brother Elias, dated 1236, preceded by seventeen years the consecration of San Francesco at Assisi in 1253.
 
 If the cross was painted in the 1230s, or before 1230 as Tartuferi proposes, it belongs to the years of the building works at San Nicolò, of the translation of the founder's relics and of the canonisation. No document connects the cross with any of these events, and the place where it first stood is not recorded.
 
@@ -235,7 +235,7 @@ The cross from San Ranierino in Pisa is signed IUNCTA PISANUS ME FECIT. It was f
 
 The place of the Bologna cross among these is the point of disagreement. In Brandi's chronology, followed by Garrison, Todini, Marques and Toscano, the sequence runs Assisi, Pisa, Bologna: the Bologna cross is the late, serene masterpiece, and its calm is the sign of a career that moved "in a lyrical rather than a dramatic sense".
 
-Boskovits (1973) placed Bologna between Assisi and Pisa, in the 1230s, on the strength of its affinities with the paintings of the Third Master of Anagni in the chapel of San Gregorio at the Sacro Speco of Subiaco, dated 1228, and with Roman painting of those years.
+Boskovits (1973) placed Bologna between Assisi and Pisa, in the 1230s, on the strength of its affinities with the paintings of the [Third Master of Anagni](/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html) in the chapel of San Gregorio at the Sacro Speco of Subiaco, dated 1228, and with Roman painting of those years.
 
 Tartuferi (1991) went further and put Bologna first. He saw it as the work closest to the Cross no. 20 of the Museo di San Matteo and to Berlinghiero, with the wider central panel as a further archaic feature, and proposed a date perhaps before 1230. In his reading Giunta's development runs exactly opposite to Brandi's: from the solemn classicism of Bologna, through Assisi, to the dramatic intensity of Pisa.
 
@@ -248,7 +248,7 @@ None of these chronologies rests on documents. The only fixed date in Giunta's c
   <figcaption>Cimabue, painted cross, c. 1265–1270, tempera and gold on panel. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20,_2010-Perspective_correction,_crop_and_blackframe_with_GIMP_by_Paolo_Villa_2019.jpg">Senet, perspective correction by Paolo Villa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-[Cimabue](/Content/Artists/XIII-c/Cimabue.html)'s cross for the church of San Domenico in Arezzo, datable around 1265–1270, is his first interpretation of the dead Christ. It was made, like Giunta's cross in Bologna, for a Dominican church.
+Cimabue's cross for the church of San Domenico in Arezzo, datable around 1265–1270, is his first interpretation of the dead Christ. It was made, like Giunta's cross in Bologna, for a Dominican church.
 
 The design is Giunta's: the body swung in a deep arc to the left, the head fallen on the shoulder, the abdomen bulging over the edge of the upright, the legs returning to crossed feet, the mourners in the terminals and an ornamental pattern beside the body. The resemblance to the Bologna cross is visible at a glance.
 
@@ -256,7 +256,7 @@ Tartuferi, however, connects Cimabue above all with Giunta's late, neo-Hellenist
 
 Cimabue changed the details. His loincloth is pink and transparent, the pattern beside the body red and gold, and his mourners, each resting a cheek on one hand, show a more intimate grief. He kept the roundel with the bust of Christ and the inscribed titulus at the top, as in Giunta's crosses at Assisi and Pisa.
 
-Through Cimabue's crosses at Arezzo and at Santa Croce in Florence, Giunta's type passed to the painters of the late thirteenth century. The dead Christ with the swinging body remained the standard image of the painted cross until Giotto replaced it with a new, vertical figure.
+Through Cimabue's crosses at Arezzo and at Santa Croce in Florence, Giunta's type passed to the painters of the late thirteenth century. The dead Christ with the swinging body remained the standard image of the painted cross until [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) replaced it with a new, vertical figure.
 
 ## IX · Critical History
 

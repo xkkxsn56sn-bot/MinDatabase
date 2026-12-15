@@ -1507,7 +1507,7 @@ The photograph shows the panel against a dark red wall. The background has been 
   <figcaption>Ambrogio Lorenzetti, polyptych from Santa Petronilla, predella with the Lamentation over the dead Christ, about 1340–1350, tempera and gold on panel. Siena, Pinacoteca Nazionale, inv. 77a. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_Compianto_su_Cristo_morto_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The predella* of the Santa Petronilla polyptych shows the Lamentation over the dead Christ. It measures 52 by 140.5 centimetres, according to the national catalogue. The catalogue lists it as inv. 77a and dates it about 1340–1350. It describes the state of the panel as mediocre. The DBI cites Piero Torriti's study of the polyptych.
+*The predella* of the Santa Petronilla polyptych shows the Lamentation over the dead Christ. It measures 52 by 140.5 centimetres, according to the national catalogue. The catalogue lists it as inv. 77a and dates it about 1340–1350. It describes the state of the panel as mediocre. The DBI cites Piero [Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html)'s study of the polyptych.
 
 The dead Christ lies on a white shroud in the foreground. The Virgin, in black, holds his head. Mourners with haloes gather around him. One kisses his feet. Another holds his hand.
 
@@ -1678,7 +1678,7 @@ The museum's records list the panel as a pinnacle from a dismantled altarpiece. 
 
 The panel came to the museum in 1917. Isabella Stewart Gardner received it as a gift from the poet John Jay Chapman and his wife Elizabeth. They gave it in memory of their son Victor. He was the first American pilot to die in the First World War. The gift therefore has a personal history.
 
-The altarpiece from which the pinnacle comes is not known. The Saint Agnes at Harvard is a pinnacle of the same type, according to Hendy. The Zeri photo archive lists the Saint Agnes under Ambrogio, with an alternative attribution to Lippo Memmi. The two pinnacles may have stood above the side panels of the same polyptych. The centre of this polyptych has not been identified.
+The altarpiece from which the pinnacle comes is not known. The Saint Agnes at Harvard is a pinnacle of the same type, according to Hendy. The Zeri photo archive lists the Saint Agnes under Ambrogio, with an alternative attribution to [Lippo Memmi](/Content/Artists/XIV-c/Lippo-Memmi.html). The two pinnacles may have stood above the side panels of the same polyptych. The centre of this polyptych has not been identified.
 
 The panel is in fair condition. The gold ground is worn, showing the red bole beneath. The white of the veil is clear. The roses are bright. The frame is dark and simple.
 
@@ -1691,7 +1691,7 @@ The image is a public-domain reproduction from the museum. The background has be
   <figcaption>Ambrogio Lorenzetti, The Crucifixion, about 1345, tempera and gold on panel. Cambridge (Massachusetts), Harvard Art Museums, Fogg Museum, inv. 1939.113. Detail cropped and background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Crucifixion,_Ambrogio_Lorenzetti,_Italy,_c._1345,_tempera_and_gold_on_panel_-_Fogg_Art_Museum,_Harvard_University_-_DSC01080.jpg">Daderot</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This panel* shows the Crucifixion. It is in the Fogg Museum of the Harvard Art Museums, inv. 1939.113. The museum dates it about 1345. It was given by Paul J. Sachs in honour of the thirtieth year of Edward W. Forbes as director of the Fogg Museum. The museum records that the panel was previously attributed to Pietro Cavallini.
+*This panel* shows the Crucifixion. It is in the Fogg Museum of the Harvard Art Museums, inv. 1939.113. The museum dates it about 1345. It was given by Paul J. Sachs in honour of the thirtieth year of Edward W. Forbes as director of the Fogg Museum. The museum records that the panel was previously attributed to [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html).
 
 Christ hangs on the cross at the top of the panel. Four blue angels fly around him and collect his blood. Below, a crowd of soldiers on horseback and on foot fills the scene. They carry red banners and lances. The crowd is dense and agitated.
 

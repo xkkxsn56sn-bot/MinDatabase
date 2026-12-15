@@ -109,7 +109,7 @@ scholars:
 
 ## Introduction
 
-*Benedetto Antelami* was a sculptor and architect active in Parma and its region from the 1170s to the early thirteenth century. He is one of the major figures of Italian sculpture before Nicola Pisano.
+*Benedetto Antelami* was a sculptor and architect active in Parma and its region from the 1170s to the early thirteenth century. He is one of the major figures of Italian sculpture before [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html).
 
 Two inscriptions carry his name. The first, on the relief of the Deposition in Parma Cathedral, is dated 1178; the second, on the north portal of the Baptistery of Parma, records that he began the building in 1196.
 
@@ -245,7 +245,7 @@ De Francovich gave the fullest answer in 1952. His monograph, *Benedetto Antelam
 
 Giulio Carlo Argan entitled his review «Benedetto Antelami architetto». [Roberto Salvini](/scholars.html#salvini-roberto), in the *Dizionario Biografico degli Italiani*, described him simply as «by profession an architect».
 
-Lomartire points out that Wiligelmo at Modena and Niccolò at Ferrara also signed as sculptors, though they directed whole buildings. The title of sculptor did not exclude a wider role.
+Lomartire points out that [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) at Modena and Niccolò at Ferrara also signed as sculptors, though they directed whole buildings. The title of sculptor did not exclude a wider role.
 
 Di Fabio adds that Benedetto chose to call himself *scultor* even in 1196, when he was responsible for the whole building. He valued above all his skill as a carver.
 
@@ -649,7 +649,7 @@ Cycles of the Months were common in medieval art. Wiligelmo's followers carved t
 
 The original placement of the statues is debated. Bruno Zanardi's observations during the restoration suggest that they were arranged in their present setting about 1250, when the painters of the interior arrived. Some scholars think they were first meant for a portal or for the exterior. Their present arrangement inside the Baptistery is not original. The question remains open.
 
-Not all the Months are by the same hand. Some are attributed to Antelami himself, others to his assistants. Zanardi has also identified a further sculpture by the Master of the Months in the Baptistery. The Master of the Months worked later at Ferrara. The Parma Months thus stand at the beginning of a regional tradition.
+Not all the Months are by the same hand. Some are attributed to Antelami himself, others to his assistants. Zanardi has also identified a further sculpture by the [Master of the Months](/Content/Artists/XIII-c/Maestro-dei-Mesi.html) in the Baptistery. The Master of the Months worked later at Ferrara. The Parma Months thus stand at the beginning of a regional tradition.
 
 The cycle links the labours of the year to the meaning of baptism. Time, work and the seasons belong to the order of creation. Baptism opens to the faithful the time of salvation. The Months inside the Baptistery place human work under the eye of God. They join daily life to the history of salvation.
 

@@ -126,7 +126,7 @@ bibliography:
 
 No work signed by Guido di Graziano survives. One small painting is linked with him by a payment. It is the cover of a Biccherna register of the first half of 1280, now in the Archivio di Stato in Siena. It shows the chamberlain of the commune, a monk of the Cistercian abbey of San Galgano, at his counting table. The link rests on the register of payments, not on a signature.
 
-The larger works now given to Guido were long grouped under an anonymous name. Scholars called their painter the Master of the Saint Peter Dossal, after a panel in the Pinacoteca Nazionale of Siena. In 1991 [Luciano Bellosi](/scholars.html#bellosi-luciano) proposed that this anonymous master was Guido di Graziano. The identification is accepted in the *Enciclopedia dell'Arte Medievale* and in the catalogue of the Duccio exhibition of 2003. It rests on style, since no document names these panels.
+The larger works now given to Guido were long grouped under an anonymous name. Scholars called their painter the Master of the Saint Peter Dossal, after a panel in the Pinacoteca Nazionale of Siena. In 1991 [Luciano Bellosi](/scholars.html#bellosi-luciano) proposed that this anonymous master was Guido di Graziano. The identification is accepted in the *Enciclopedia dell'Arte Medievale* and in the catalogue of the [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) exhibition of 2003. It rests on style, since no document names these panels.
 
 The group is small but varied. It contains the Dossal of Saint Peter and a large panel of Saint Francis with stories of his life, both in the Pinacoteca of Siena. It also contains a Madonna and Child in the pieve of San Regolo at Montaione. Bellosi added the drawings of a Treatise on the Creation of the World in the Biblioteca Comunale of Siena. [Ada Labriola](/scholars.html#labriola-ada) has given these drawings to a younger artist trained in Guido's workshop.
 
@@ -152,7 +152,7 @@ One record gives his address. In 1291 «Guidone Graziani pittore» was taxed as 
 
 Milanesi reconstructed a whole family of painters around Guido. He drew a small family tree at the end of his article. According to him, Guido had two brothers who were also painters, Guarnieri, called Neri, and Mino. Romagnoli also records that Guido was the brother of Guarnieri. A «Guarnerio Gratiani pictore» appears in the registers in 1284.
 
-Mino was the most successful of the brothers, according to Milanesi. In 1289 he painted the Virgin with saints in the council hall of the Palazzo Pubblico. Milanesi believed that Simone Martini later repaired and largely repainted this work. Mino worked in the palace again in 1293, 1298 and 1303. He was dead by 1329, according to Milanesi.
+Mino was the most successful of the brothers, according to Milanesi. In 1289 he painted the Virgin with saints in the council hall of the Palazzo Pubblico. Milanesi believed that [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) later repaired and largely repainted this work. Mino worked in the palace again in 1293, 1298 and 1303. He was dead by 1329, according to Milanesi.
 
 Milanesi also gave Guido a son. He identified him with Meo, the Sienese painter who settled in Perugia and signed a polyptych for the abbey of Montelabate. A document of 1319 calls Meo the son «of the late Guido, painter of Siena». Milanesi took this Guido to be Guido di Graziano. The *Dizionario Biografico degli Italiani* treats the identity of Meo's father as an open problem, since several Sienese painters were called Guido.
 
@@ -170,7 +170,7 @@ The panels now given to Guido di Graziano were grouped in the twentieth century.
 
 [James H. Stubblebine](/scholars.html#stubblebine-james-h) discussed the Dossal of Saint Peter in his monograph on Guido da Siena in 1964. The panel was thus studied within Guido's circle. The name Master of the Saint Peter Dossal came into use for its painter. Scholars recognized the same hand in the Saint Francis panel from Colle di Val d'Elsa. [Piero Torriti](/scholars.html#torriti-piero) catalogued both panels in the Pinacoteca in 1977.
 
-In 1991 Luciano Bellosi published a study in two parts on Sienese painting in the time of Cimabue. The second part, in *Prospettiva* 62, dealt with Rinaldo da Siena and Guido di Graziano. In it Bellosi identified the Master of the Saint Peter Dossal with Guido di Graziano. He discussed the Dossal of Saint Peter and the Saint Francis panel at length. He also gave to the same painter the Madonna of Montaione and the drawings of the Treatise on the Creation.
+In 1991 Luciano Bellosi published a study in two parts on Sienese painting in the time of Cimabue. The second part, in *Prospettiva* 62, dealt with [Rinaldo da Siena](/Content/Artists/XIII-c/Rinaldo-da-Siena.html) and Guido di Graziano. In it Bellosi identified the Master of the Saint Peter Dossal with Guido di Graziano. He discussed the Dossal of Saint Peter and the Saint Francis panel at length. He also gave to the same painter the Madonna of Montaione and the drawings of the Treatise on the Creation.
 
 The identification joins two kinds of evidence. On one side stand the documents, which name Guido but describe only lost works. On the other stand the panels, which survive but carry no name. The Biccherna cover of 1280 is the only work connected with both. It is therefore the key to the whole reconstruction.
 
@@ -178,13 +178,13 @@ The identification has been widely accepted. The *Enciclopedia dell'Arte Medieva
 
 ## Between Guido da Siena and Cimabue
 
-The *Enciclopedia dell'Arte Medievale* places Guido di Graziano among the painters linked with Guido da Siena. Guido da Siena was the leading Sienese painter of the 1270s and 1280s. His workshop shaped the art of a generation. Rinaldo da Siena, Vigoroso da Siena and Dietisalvi di Speme also show his influence. Guido di Graziano belongs to this group.
+The *Enciclopedia dell'Arte Medievale* places Guido di Graziano among the painters linked with Guido da Siena. Guido da Siena was the leading Sienese painter of the 1270s and 1280s. His workshop shaped the art of a generation. Rinaldo da Siena, [Vigoroso da Siena](/Content/Artists/XIII-c/Vigoroso-da-Siena.html) and [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html) also show his influence. Guido di Graziano belongs to this group.
 
 The same text stresses what is new in Guido di Graziano. It speaks of a new plastic sensibility, in tune with the classical spirit of Cimabue. The figures have more weight and volume than those of Guido da Siena. Faces are modelled with soft transitions of light and shade. The central Saint Peter sits firmly on a solid throne.
 
 The narrative scenes are lively and clear. Figures move against buildings painted in pink, blue and green. The buildings have towers, battlements and small windows. They form stage sets rather than real spaces. The gold ground fills the sky behind them.
 
-Bellosi set Guido in a Sienese context shaped by Cimabue. In the years from 1280 to 1295 several Sienese painters looked to Florence. Cimabue's Crucifixes and Maestà offered a new model of monumental painting. The young [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) was trained in this climate. Guido di Graziano shows the same orientation in a more traditional form.
+Bellosi set Guido in a Sienese context shaped by Cimabue. In the years from 1280 to 1295 several Sienese painters looked to Florence. Cimabue's Crucifixes and Maestà offered a new model of monumental painting. The young Duccio was trained in this climate. Guido di Graziano shows the same orientation in a more traditional form.
 
 The Saint Francis panel shows the persistence of older formats. The saint stands full length in the centre, with scenes of his life at the sides. This type of panel had been used for Saint Francis since the 1230s. Guido gave it a pointed top and frames of pointed arches. The scenes are framed like small windows in a Gothic structure.
 
@@ -396,7 +396,7 @@ The panel has a pointed gable. Small angels fill the space above the saint. The 
 
 Four small scenes stand on each side, one above the other. At the left, from the top, are the sermon to the birds, the dream of Pope Innocent III, the crucifix of San Damiano and Francis renouncing his father's goods. At the right, from the top, are Francis appearing in a chariot of fire, the stigmata, the crib at Greccio and the death of the saint. The Fondazione Zeri lists these eight subjects. The order in which they were meant to be read is not stated in the sources consulted.
 
-Panels of this type were made for Saint Francis from the 1230s onwards. The first known example, by Bonaventura Berlinghieri, is dated 1235 and stands in Pescia. They showed the saint as a model of holiness and told his life in small scenes. They served the cult of the new saint in the churches of his order. The panel from Colle di Val d'Elsa belongs to a late phase of this tradition.
+Panels of this type were made for Saint Francis from the 1230s onwards. The first known example, by [Bonaventura Berlinghieri](/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html), is dated 1235 and stands in Pescia. They showed the saint as a model of holiness and told his life in small scenes. They served the cult of the new saint in the churches of his order. The panel from Colle di Val d'Elsa belongs to a late phase of this tradition.
 
 The figure of Francis is broad and solid. His habit falls in long, heavy folds. His face is framed by a short beard and a round tonsure. The *Enciclopedia dell'Arte Medievale* links the volume of such figures with the art of Cimabue. The saint looks straight at the viewer.
 

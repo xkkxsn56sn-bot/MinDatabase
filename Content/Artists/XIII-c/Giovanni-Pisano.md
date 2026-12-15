@@ -1181,7 +1181,7 @@ Most of Giovanni's works were made for the liturgy. The pulpits were used for th
 
 Moskowitz reminds us that worshippers saw these works in changing light and over long periods of time. They listened to the Scriptures and sermons while they looked at the pulpits, in the light of candles and of the sun. The glazed and coloured background of the reliefs would have shone in this light. The statues of the façades were seen from the square, at different hours and seasons. The modern photograph, with its steady light and frontal view, gives only part of this experience.
 
-The inscriptions of the pulpits show the changing status of the artist. Giovanni signed his works with his name and his father's, and he praised his own skill in proud verses. He called himself superior to his father and complained of the envy of his critics. Earlier Italian sculptors, such as Wiligelmo at Modena, had also praised themselves in inscriptions, but Giovanni added rivalry and bitterness to pride. His inscriptions are an early sign of the new self-awareness of artists in late medieval Italy.
+The inscriptions of the pulpits show the changing status of the artist. Giovanni signed his works with his name and his father's, and he praised his own skill in proud verses. He called himself superior to his father and complained of the envy of his critics. Earlier Italian sculptors, such as [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) at Modena, had also praised themselves in inscriptions, but Giovanni added rivalry and bitterness to pride. His inscriptions are an early sign of the new self-awareness of artists in late medieval Italy.
 
 ## Conclusion
 

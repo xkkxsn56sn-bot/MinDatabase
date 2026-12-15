@@ -141,7 +141,7 @@ The cross is incomplete. The upper end of the vertical beam has been sawn off, w
 
 The cross was first published by [Osvald Sirén](/scholars.html#siren-osvald) in 1922. He considered it a work of a Florentine painter under the influence of Cimabue, with a slight Pisan or Sienese accent. He compared it with the crosses of Paterno, of the Carmine in Florence and of San Gimignano. [Roberto Longhi](/scholars.html#longhi-roberto) in 1948 noted its affinity with the cross of Paterno. Both scholars thus placed it among the followers of Cimabue.
 
-Volpe saw the cross after a cleaning, which he judged destructive. He described it as a masterpiece, Ducciesque rather than in the manner of Guido da Siena. He asked whether it might even be by Duccio himself. Later, in 1966, he withdrew this proposal. The date and the author of the cleaning are not known.
+Volpe saw the cross after a cleaning, which he judged destructive. He described it as a masterpiece, Ducciesque rather than in the manner of [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html). He asked whether it might even be by Duccio himself. Later, in 1966, he withdrew this proposal. The date and the author of the cleaning are not known.
 
 The figure of Christ hangs in a strong curve, with the head fallen on the right shoulder. The legs are crossed and pierced by a single nail. The body is long and pale, with the stomach divided into separate swellings. These features follow the cross of Cimabue in Santa Croce. The modelling, however, is softer and the colours lighter.
 
@@ -159,7 +159,7 @@ In 2004 Paola Refice began a new restoration in the laboratory of the museum in 
 
 The cross measures 222 centimetres in height, including the top roundel replaced in the restoration, and about 176 centimetres across. Other sources give 196 by 175 centimetres for the original support. The inscription on the tabellone reads HIC EST IHESUS NAZARENUS REX IUDEORUM. The halo has heart-shaped motifs like those of the Loeser cross. The punch used for the decoration is a six-petalled rosette.
 
-Earlier scholars gave the Cortona cross to different hands. Evelyn Sandberg Vavalà considered it Sienese in 1929. Others placed it in the workshop of Giunta Pisano or in Franciscan Assisi. Bellosi gave it to the Master of the San Remigio Madonna. Giura and Spina date it to about 1285–1290.
+Earlier scholars gave the Cortona cross to different hands. Evelyn Sandberg Vavalà considered it Sienese in 1929. Others placed it in the workshop of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) or in Franciscan Assisi. Bellosi gave it to the Master of the San Remigio Madonna. Giura and Spina date it to about 1285–1290.
 
 ## The Three Madonnas
 
@@ -181,7 +181,7 @@ Not all scholars accept the link. Bellosi considered the Sarti Madonna a Florent
 
 The decorative motifs point in the same direction. Boskovits compared the haloes of the two crosses with that of a Sienese cross in Grosseto. The heart-shaped motifs on a ground of crossed incised lines are very close to those of Duccio's Madonna of Crevole. The tooled scrolls of the Madonnas recall the halo of an angel in the Rucellai Madonna. These are workshop techniques rather than matters of style alone.
 
-Boskovits also raised the question of Assisi. In his view the Master's language is close to that of the painters who worked in the upper nave of San Francesco after Jacopo Torriti and before Giotto. He compared the Louvre Madonna with the scene of Joseph and his brothers in the first bay of the upper church. He did not exclude that the Master had worked in Assisi. The Cortona cross, from a Franciscan church near Umbria, made this hypothesis plausible to him.
+Boskovits also raised the question of Assisi. In his view the Master's language is close to that of the painters who worked in the upper nave of San Francesco after [Jacopo Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html) and before [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). He compared the Louvre Madonna with the scene of Joseph and his brothers in the first bay of the upper church. He did not exclude that the Master had worked in Assisi. The Cortona cross, from a Franciscan church near Umbria, made this hypothesis plausible to him.
 
 The scholars of the twentieth century often placed these works in the circle of Duccio's youth. Volpe thought the Loeser cross might be by Duccio himself. Smart gave the Sarti Madonna to Duccio. The Oberlin museum still gives its panel, with a question mark, to Duccio or an early follower. These proposals show how close the Master's works are to the early Duccio.
 
@@ -342,7 +342,7 @@ The frame is carved from the same piece of wood as the panel. It is not gilded b
 
 The frieze of daisies is the key to the panel's place on this page. Boskovits noted the same rare motif on the hem of the Virgin's cloak in the Oberlin Madonna. In 2016 he concluded that the painter of the Washington panel belonged to the circle of the Master. In 2021 he placed it close to the Master, as the work of a Sienese painter. In 2016, however, he had placed it in Florentine painting.
 
-The panel has a long history of attributions. Carlo Lasinio gave it to Cimabue, and it was sold under that name in 1835. Roberto Longhi in 1948 considered it a work of Cimabue's first stay in Pisa. Luigi Coletti placed it in the circle of the Magdalen Master. Boskovits in 1976 linked it with the Gaddo Gaddi group, and Bellosi in 1998 proposed the Florentine painter Azzo di Mazzetto.
+The panel has a long history of attributions. Carlo Lasinio gave it to Cimabue, and it was sold under that name in 1835. Roberto Longhi in 1948 considered it a work of Cimabue's first stay in Pisa. Luigi Coletti placed it in the circle of the [Magdalen Master](/Content/Artists/XIII-c/Maestro-della-Maddalena.html). Boskovits in 1976 linked it with the Gaddo Gaddi group, and Bellosi in 1998 proposed the Florentine painter Azzo di Mazzetto.
 
 The panel probably comes from Pisa. It passed through English collections and reappeared in 1934 at Patterdale Hall in the Lake District. It was then bought by the dealer Alessandro Contini Bonacossi. It entered the Kress Collection in 1948 and the National Gallery in 1952. It was restored by Mauro Pelliccioli and again by Stephen Pichetto in 1948.
 

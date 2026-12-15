@@ -100,7 +100,7 @@ Michele di Baldovino is a name read on a painted cross. No document of the thirt
 
 The cross appeared on the art market in the 1980s. It was shown for the first time in New York in 1987 and passed in a short time from a private collection to Cleveland, where it was bought with the Leonard C. Hanna Jr. Fund. It is a monumental work, 185 centimetres high and 160 wide, with twelve narrative scenes beside the body of Christ.
 
-Restoration had brought to light the remains of an inscription on the suppedaneum, the panel at the foot of the cross. Only a few letters survive, in two separated groups, and a final syllable lower down. They were evidently the end of a painter's signature, of the kind that Giunta Pisano placed on his crosses.
+Restoration had brought to light the remains of an inscription on the suppedaneum, the panel at the foot of the cross. Only a few letters survive, in two separated groups, and a final syllable lower down. They were evidently the end of a painter's signature, of the kind that [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) placed on his crosses.
 
 In the early 1990s [Antonino Caleca](/scholars.html#caleca-antonino) and [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) read the letters «HAEL Q[...] // [...]VINI[...]IT» as «micHAEL Quondam baldoVINI me pinxIT»: "Michael, son of the late Baldovino, painted me". With this reading the painter of the cross acquired a name.
 
@@ -563,7 +563,7 @@ The panel very probably comes from the pieve of San Verano at Peccioli, in the V
 
 The provenance recorded in the national catalogue confirms the link with the Toscanelli. Before 1883 the panel belonged to the Toscanelli in Florence; it then passed to Mario Viezzoli in Genoa and, in 1943, to Count Paolo Gerli of Villa Gaeta in Milan, whose heirs gave it to the Brera in 1982.
 
-Its attribution has varied. [George Kaftal](/scholars.html#kaftal-george) gave it in 1952 to the Florentine school and [Enzo Carli](/scholars.html#carli-enzo) in 1958 to Meliore. Garrison placed it with the Maestro della Croce di Castelfiorentino, and Nassar confirms that it is by the same hand as the Saint Nicholas of Peccioli.
+Its attribution has varied. [George Kaftal](/scholars.html#kaftal-george) gave it in 1952 to the Florentine school and [Enzo Carli](/scholars.html#carli-enzo) in 1958 to [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html). Garrison placed it with the Maestro della Croce di Castelfiorentino, and Nassar confirms that it is by the same hand as the Saint Nicholas of Peccioli.
 
 Since the Saint Nicholas is published under the name of Michele di Baldovino, the Saint Veranus is drawn into the same debate. Nassar dates both panels to the last years of the century, which would separate them by several decades from the Cleveland cross.
 

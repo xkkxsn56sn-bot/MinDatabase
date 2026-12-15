@@ -128,7 +128,7 @@ scholars:
 
 His life is known only from a handful of documents, which record his presence at a meeting of friars, the sale and purchase of land and a dispute over money after his death. Everything else about him, including the date of his birth and the order of his works, has been reconstructed from the paintings themselves.
 
-He grew up in the city where Giotto had painted the Scrovegni Chapel at the beginning of the century. From Giotto he learned to give his figures weight and to place them in convincing architectural spaces, but he combined these lessons with the gold grounds and rich ornament of the Venetian tradition.
+He grew up in the city where [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) had painted the Scrovegni Chapel at the beginning of the century. From Giotto he learned to give his figures weight and to place them in convincing architectural spaces, but he combined these lessons with the gold grounds and rich ornament of the Venetian tradition.
 
 His best known works are the panels painted for the ceiling of the chapel of the Carrara palace in Padua. They show the nine orders of angels described by medieval theologians, together with the Virgin, Christ and the Evangelists, and they are among the most refined images of angels in Italian art.
 
@@ -162,7 +162,7 @@ No document records his marriage, his children or the place where he was buried.
 
 The documents say nothing about the training of Guariento, and scholars have reconstructed it from his earliest works. Everyone agrees that his starting point was the art of Giotto, whose frescoes in the [Scrovegni Chapel](/Content/Churches/Cappella-degli-Scrovegni.html) had made Padua one of the centres of the new painting at the beginning of the century.
 
-The Crucifix of Bassano shows how deeply he had absorbed the lessons of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Bussagli describes it as the work of a fully formed painter of high quality, who takes up the monumental conception and the plastic solidity of Giotto's figures.
+The Crucifix of Bassano shows how deeply he had absorbed the lessons of Giotto. Bussagli describes it as the work of a fully formed painter of high quality, who takes up the monumental conception and the plastic solidity of Giotto's figures.
 
 Bussagli has also pointed to the presence in Padua of two painters from Rimini, [Giuliano da Rimini](/Content/Artists/XIV-c/Giuliano-da-Rimini.html) and Pietro da Rimini. About 1324 they worked in the church of the Eremitani, where Guariento himself would later be active, and they may have been an intermediary between Giotto and the young Paduan painter.
 

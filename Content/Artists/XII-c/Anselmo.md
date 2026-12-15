@@ -104,7 +104,7 @@ For a long time the signatures were the only evidence. Barbara Natoli, in a stud
 
 The signatures must be read carefully. The signature on the Return of the Milanese belongs to Girardus, not to Anselmus, and neither sculptor appears among the consuls named on the commemorative slab; only Girardus de Mastegnianega is named on its flank, as its maker.
 
-Anselmus of the Porta Romana must be kept distinct from Anselmo da Campione, the master of the Campionese family who worked at Modena cathedral in the later twelfth century. The two share only a name; their works, places and styles are different.
+Anselmus of the Porta Romana must be kept distinct from [Anselmo da Campione](/Content/Artists/XII-c/Anselmo-da-Campione.html), the master of the Campionese family who worked at Modena cathedral in the later twelfth century. The two share only a name; their works, places and styles are different.
 
 Beyond his signature, his reliefs and Natoli's will, nothing is known of Anselmus: neither his birth nor his family, his training or his death. An old reading of the signature as "Anselmus de Ale", which made him a native of Alzate, has been abandoned; the cornice reads *Dedalus alter*.
 
@@ -242,7 +242,7 @@ Her argument rests on the will of 1166, which places Anselmus among the men work
 
 These proposals are recent and have not yet been tested by other scholars. They suggest, however, that Anselmus was not a sculptor of a single commission but a member of the workshops active in Milan in the years of the reconstruction.
 
-Older literature often spoke of a "decline" of Milanese sculpture in the later twelfth century, measuring the Porta Romana against the classicising sculpture of Wiligelmo at Modena or of the Campionese masters. The comparison misses the purpose of the reliefs, which were made to be read quickly, in public, as civic history.
+Older literature often spoke of a "decline" of Milanese sculpture in the later twelfth century, measuring the Porta Romana against the classicising sculpture of [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) at Modena or of the Campionese masters. The comparison misses the purpose of the reliefs, which were made to be read quickly, in public, as civic history.
 
 Anselmus's style is direct and legible: figures aligned like letters in a line, inscriptions above and below, gestures reduced to the essential. The regional catalogue and the studies of Andrea von Hülsen-Esch (*Romanische Skulptur in Oberitalien*, 1994) and of Graziano Alfredo Vergani (1993) remain the basis for the study of the gate.
 
@@ -254,7 +254,7 @@ Their message was political. The commune, not the bishop or the emperor, commiss
 
 The image of Saint Ambrose driving out the heretics had the longest afterlife. It made the bishop of the fourth century into the protector of the communal city, and prepared the image of the warrior saint of the Visconti, armed with the scourge.
 
-The two signatures, Anselmus's "second Daedalus" and Girardus's "learned thumb", are early witnesses to the pride of Italian sculptors in their craft. They continue the tradition of signed sculpture opened in the Po valley by Wiligelmo at Modena and Nicholaus at Ferrara and Verona earlier in the century.
+The two signatures, Anselmus's "second Daedalus" and Girardus's "learned thumb", are early witnesses to the pride of Italian sculptors in their craft. They continue the tradition of signed sculpture opened in the Po valley by Wiligelmo at Modena and [Nicholaus](/Content/Artists/XII-c/Nicholaus.html) at Ferrara and Verona earlier in the century.
 
 The demolition of 1793 separated the reliefs from their setting. Their survival depended on the Calvi family, who built them into their house, and on the purchase of 1895 that brought them to the civic museums.
 

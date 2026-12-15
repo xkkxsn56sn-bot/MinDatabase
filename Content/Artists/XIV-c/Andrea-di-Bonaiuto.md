@@ -133,7 +133,7 @@ scholars:
 
 Andrea di Bonaiuto, called Andrea da Firenze, is the painter of the frescoes that cover every wall and every cell of the vault of the chapter house of [Santa Maria Novella](/Content/Churches/Basilica-Santa-Maria-Novella.html), the room known since the sixteenth century as the Cappellone degli Spagnoli or Spanish Chapel. They are among the most reproduced and most discussed paintings of the fourteenth century, and among the most ambitious programmes of images produced in Europe after the Black Death.
 
-For almost three centuries the painter of these frescoes had no name. Giorgio Vasari, in the *Lives* of 1550 and 1568, gave the chapter house to the Sienese Simone Martini, whom he called Simone Memmi, with Lippo Memmi and Taddeo Gaddi. The attribution was impossible, since Simone died in 1344, more than twenty years before the frescoes were begun, but it held until the nineteenth century.
+For almost three centuries the painter of these frescoes had no name. Giorgio Vasari, in the *Lives* of 1550 and 1568, gave the chapter house to the Sienese [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html), whom he called Simone Memmi, with [Lippo Memmi](/Content/Artists/XIV-c/Lippo-Memmi.html) and Taddeo Gaddi. The attribution was impossible, since Simone died in 1344, more than twenty years before the frescoes were begun, but it held until the nineteenth century.
 
 The recovery began in Pisa. In 1846 the archivist [Francesco Bonaini](/scholars.html#bonaini-francesco) published a payment of 3 October 1377 to a "maestro Andrea di Firenze" for the painting of the story of Saint Ranieri in the Camposanto. [Crowe](/scholars.html#crowe-joseph-archer) and [Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista), in the 1860s, recognised the same hand in the Florentine chapter house and gave it to this Andrea da Firenze.
 
@@ -143,7 +143,7 @@ The painter's name must be distinguished from several homonyms. He is not Andrea
 
 What can be known of him rests on two kinds of evidence. The documents give a career: a guild enrolment, a residence, a contract, offices, a payment and a will. The works give a style: the documented frescoes in Florence and Pisa, and a group of panels attributed to him on the basis of that style, several of them disputed.
 
-His art belongs to the generation after the Black Death of 1348, the generation of Orcagna and his brothers, and it shares their preference for ordered, hieratic, richly ornamented images over the spatial naturalism of Giotto. Within that generation he was the painter of the most complete programme of Dominican teaching, and one of the most inventive narrators of crowds.
+His art belongs to the generation after the Black Death of 1348, the generation of Orcagna and his brothers, and it shares their preference for ordered, hieratic, richly ornamented images over the spatial naturalism of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Within that generation he was the painter of the most complete programme of Dominican teaching, and one of the most inventive narrators of crowds.
 
 His surviving work comprises the frescoes of the chapter house, the stories of Saint Ranieri at Pisa and a group of panels given to him on grounds of style. Works attributed to him in the past and now given to others, such as the triptych of Ajaccio and the Resurrection of Ognissanti, show how porous the borders of his catalogue remain.
 
@@ -169,7 +169,7 @@ The documents thus outline the career of a respected master, enrolled in his gui
 
 The plague of 1348 struck Florence with great force. Boccaccio, in the *Decameron*, spoke of more than a hundred thousand dead, and the chronicler [Matteo Villani](/scholars.html#villani-matteo) estimated that three in five of the inhabitants died. The figures are exaggerated, but the loss was immense, and it was followed by further epidemics, famines and political crises.
 
-[Millard Meiss](/scholars.html#meiss-millard), in his book of 1951 on painting in Florence and Siena after the Black Death, argued that this catastrophe changed the character of Tuscan painting. In place of the naturalism, the spatial coherence and the human warmth of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) and his followers, the painters of the 1350s and 1360s preferred frontal, hieratic and abstract images, insisting on the authority of the Church and on penitence.
+[Millard Meiss](/scholars.html#meiss-millard), in his book of 1951 on painting in Florence and Siena after the Black Death, argued that this catastrophe changed the character of Tuscan painting. In place of the naturalism, the spatial coherence and the human warmth of Giotto and his followers, the painters of the 1350s and 1360s preferred frontal, hieratic and abstract images, insisting on the authority of the Church and on penitence.
 
 The painter who most fully embodied this change, for Meiss, was [Andrea di Cione, called Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html), with his brothers Nardo and Jacopo. Their altarpieces, with gold grounds, ranks of rigid saints and a majestic Christ in glory, set the style of Florentine painting in the third quarter of the century.
 
@@ -177,7 +177,7 @@ Later scholars have qualified the thesis. Some of the changes it describes began
 
 Andrea di Bonaiuto belongs nevertheless to this generation. His earliest attributed panels show close contact with the workshop of the Cione, and it has been suggested that he trained with Nardo. His figures share the Orcagnesque taste for clear contours, flat colour and rich ornament.
 
-Two further currents enter his style. The first is Sienese: the slender female types, the sinuous line and the love of crowded, animated narrative recall [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) and his circle, probably at second hand. The second is the art of Maso di Banco, the most monumental of Giotto's followers, whose simplification of volume into broad, continuous planes modern criticism has recognised in Andrea's surfaces.
+Two further currents enter his style. The first is Sienese: the slender female types, the sinuous line and the love of crowded, animated narrative recall Simone Martini and his circle, probably at second hand. The second is the art of Maso di Banco, the most monumental of Giotto's followers, whose simplification of volume into broad, continuous planes modern criticism has recognised in Andrea's surfaces.
 
 The Dominicans were the most important patrons of this art. The Order of Preachers, devoted to the defence of orthodoxy, to preaching and to theological learning, had in Santa Maria Novella its great Florentine house, and its friars, Jacopo Passavanti above all, preached penitence to a city shaken by the plague.
 
@@ -209,7 +209,7 @@ His figures have little weight. They are drawn with dry, firm contours, set in a
 
 This taste for the particular, for the exotic detail and the caricatured face, links him with the Cione and the other painters of Orcagna's circle, and also with Giovanni da Milano, who was active in Florence in exactly these years. The Sienese strain in his female types and in his narrative manner helps to explain why later critics took the frescoes for Sienese work.
 
-The chapter house could not be painted by one man in two years. At least two assistants of Orcagnesque formation have been distinguished. One, close to the painter of the Pentecost in the Accademia and perhaps the young Spinello Aretino, is recognised in the Navicella and in parts of the Pentecost of the vault; another, close to Jacopo di Cione, appears in the stories of Saint Peter Martyr.
+The chapter house could not be painted by one man in two years. At least two assistants of Orcagnesque formation have been distinguished. One, close to the painter of the Pentecost in the Accademia and perhaps the young [Spinello Aretino](/Content/Artists/XIV-c/Spinello-Aretino.html), is recognised in the Navicella and in parts of the Pentecost of the vault; another, close to Jacopo di Cione, appears in the stories of Saint Peter Martyr.
 
 These identifications rest on style, and they vary from scholar to scholar, but the presence of a workshop is certain. The unity of the room, painted in a single campaign to a single design, shows that the master directed his assistants closely.
 
@@ -223,7 +223,7 @@ Andrea's reputation has changed with the recovery of his name. Once dismissed as
 
 No aspect of the Spanish Chapel has produced more persistent error than the belief that its frescoes contain portraits of famous people. The error begins with Vasari, who named in the Way of Salvation the poet Petrarch, "portrayed from life", and his beloved Laura, a seated woman dressed in green with a small flame at her breast, as well as a "Knight of Rhodes" standing near the emperor.
 
-Later writers enlarged Vasari's list into a gallery of Florentine celebrities: Cimabue, Giotto, Arnolfo di Cambio, Dante, Boccaccio, Guido Cavalcanti. The list, still found in guidebooks, has no warrant in the evidence of the fourteenth century. The identifications of Petrarch and Laura rest on Vasari alone, who did not know who had painted the wall.
+Later writers enlarged Vasari's list into a gallery of Florentine celebrities: [Cimabue](/Content/Artists/XIII-c/Cimabue.html), Giotto, [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), Dante, Boccaccio, Guido Cavalcanti. The list, still found in guidebooks, has no warrant in the evidence of the fourteenth century. The identifications of Petrarch and Laura rest on Vasari alone, who did not know who had painted the wall.
 
 [Paul F. Watson](/scholars.html#watson-paul-f), in a study of 1980 published in *Memorie Domenicane*, argued that the wall is not a group portrait but an allegory: its seated figures are types representing the estates of a rightly ordered Christendom, not disguised likenesses of poets and their friends. His conclusion is now generally accepted.
 
@@ -543,7 +543,7 @@ The cell of the vault above, the Ascension, answers the wall: the apostles sent 
 
 The scene shows the crowd of the faithful at the tomb of Saint Peter Martyr in Sant'Eustorgio in Milan, seeking healing. The tomb fills the upper part of the field: a great raised sarcophagus of white marble, its front divided into octagonal compartments, each containing a seated winged figure with an attribute, painted in grey to imitate sculpture.
 
-The winged figures are Virtues, like those of the real tomb of Peter Martyr carved by Giovanni di Balduccio and finished in 1339. Andrea may have known the tomb or its description, and his painted sarcophagus recalls its structure, with its frieze of figures and its high base.
+The winged figures are Virtues, like those of the real tomb of Peter Martyr carved by [Giovanni di Balduccio](/Content/Artists/XIV-c/Giovanni-di-Balduccio.html) and finished in 1339. Andrea may have known the tomb or its description, and his painted sarcophagus recalls its structure, with its frieze of figures and its high base.
 
 Beneath the tomb the crowd presses upwards. At the centre a young man in a yellow tunic, lifted on the shoulders of a man in pink, stretches both arms to touch the sarcophagus: physical contact with the tomb was the channel of the martyr's power. Around him pilgrims with long staffs, a hooded friar, men with joined hands and a mother holding up her child turn their faces upward.
 

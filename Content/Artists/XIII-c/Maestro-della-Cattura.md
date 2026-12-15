@@ -151,7 +151,7 @@ The programme of the nave was planned as a whole. The upper registers show the O
 
 [Jacopo Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html) began the work with his Roman workshop. He painted the Creation of the world on the right wall and a vault with figures in roundels. His workshop painted the first scenes of the Old Testament and the first scenes of the New Testament, in the bay next to the transept. Torriti then left for Rome, where Nicholas IV employed him at the Lateran and at Santa Maria Maggiore. Delpriori suggests that he left before finishing the scenes he had planned.
 
-The painters who followed Torriti continued his programme. On the right wall, the Expulsion from Paradise followed the stories of Adam and Eve. On the left wall, the Nativity and the Arrest of Christ followed the first New Testament scenes. Below the Expulsion, Giotto, or the painter known as the Isaac Master, painted the two stories of Isaac. The Maestro della Cattura worked at this moment of change, between Torriti and Giotto.
+The painters who followed Torriti continued his programme. On the right wall, the Expulsion from Paradise followed the stories of Adam and Eve. On the left wall, the Nativity and the Arrest of Christ followed the first New Testament scenes. Below the Expulsion, Giotto, or the painter known as the [Isaac Master](/Content/Artists/XIII-c/Maestro-delle-Storie-di-Isacco.html), painted the two stories of Isaac. The Maestro della Cattura worked at this moment of change, between Torriti and Giotto.
 
 ## The Arrest of Christ
 

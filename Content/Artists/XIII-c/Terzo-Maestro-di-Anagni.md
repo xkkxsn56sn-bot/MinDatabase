@@ -121,7 +121,7 @@ In 1902 [Pietro Toesca](/scholars.html#toesca-pietro) proposed to identify him w
 
 His art is distinguished by the energy of its figures, which turn, bend and gesture with a freedom unusual in Roman painting of his time. His colours are bright and clear, and his faces are modelled with rapid strokes of light that give them a strong and lively expression.
 
-For these reasons he has often been described as a forerunner of Pietro Cavallini, the great Roman painter of the end of the century. The comparison should not be pressed too far, yet it shows how highly scholars have valued the paintings of this nameless artist.
+For these reasons he has often been described as a forerunner of [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html), the great Roman painter of the end of the century. The comparison should not be pressed too far, yet it shows how highly scholars have valued the paintings of this nameless artist.
 
 ## The Name and the Problem
 

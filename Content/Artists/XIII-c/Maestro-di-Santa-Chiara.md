@@ -217,7 +217,7 @@ The order of the scenes points to the height at which the panel was displayed. T
 
 ## The Name and the Corpus
 
-The name of the master has a curious history. [Heinrich Thode](/scholars.html#thode-heinrich) first used the name Maestro di Santa Chiara in 1904, for a painter of Giotto's circle who worked in the same church in the fourteenth century. That painter is now called the Maestro Espressionista di Santa Chiara. In 1907 Aubert gave the name to the earlier painter of the cross, the Maestà and the dossal. He noted that Thode had used it for a later artist.
+The name of the master has a curious history. [Heinrich Thode](/scholars.html#thode-heinrich) first used the name Maestro di Santa Chiara in 1904, for a painter of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)'s circle who worked in the same church in the fourteenth century. That painter is now called the Maestro Espressionista di Santa Chiara. In 1907 Aubert gave the name to the earlier painter of the cross, the Maestà and the dossal. He noted that Thode had used it for a later artist.
 
 Aubert's grouping was not accepted by everyone. [Adolfo Venturi](/scholars.html#venturi-adolfo), Sinibaldi and Brunetti, [Roberto Longhi](/scholars.html#longhi-roberto) and Pietro Scarpellini doubted the unity of the three panels. [Raimond van Marle](/scholars.html#van-marle-raimond), [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn), Ferdinando Bologna and [Miklós Boskovits](/scholars.html#boskovits-miklos) defended it. Irene Hueck found the coarse, robust figures of the Maestà hard to reconcile with the dossal, unless they belong to different phases of one career. Zappasodi, by contrast, speaks of the undeniable stylistic coherence of the group and of a single hand.
 

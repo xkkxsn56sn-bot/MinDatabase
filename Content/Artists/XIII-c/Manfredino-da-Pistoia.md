@@ -101,7 +101,7 @@ scholars:
 
 Manfredino d'Alberto, called *Manfredino da Pistoia*, is one of those late thirteenth-century painters whose historical weight is out of all proportion to the number of objects that can be securely connected with his name. Two detached fresco fragments in the Museo di Sant'Agostino in Genoa, a handful of archival notices spread across Pistoia and Genoa, and a signature that was read more fully in the middle of the nineteenth century than it can be read today: this is the irreducible core upon which more than a century of scholarship has built a personality, a career, a catalogue and, at times, a legend. Around that core has grown a ring of attributions of very different solidity, ranging from apse paintings in Pistoia to a panel in a parish church outside Florence. Since the restoration campaigns of the first decade of the present century it has also come to include a substantial Carmelite cycle in Genoa which, if it is indeed his, would considerably enlarge his monumental work.
 
-The interest of the figure lies precisely in that position between two cities and two artistic systems. Pistoia in the 1270s and 1280s was a Tuscan commune in which the presence of Coppo di Marcovaldo and his son Salerno had planted, a generation earlier, a vigorous Florentine idiom, and where the new language of Cimabue was rapidly absorbed. Genoa, by contrast, was a maritime power whose figurative culture had been shaped by long contact with Byzantium and the Latin East. As the reference literature on Genoese painting has emphasised, painting of a fully Tuscan and specifically Cimabuesque kind appears there only with Manfredino's arrival. To study him is therefore to study one of the earliest documented moments in which the reforming painting of central Italy, the painting of Assisi and of Cimabue, was transplanted to the Tyrrhenian coast.
+The interest of the figure lies precisely in that position between two cities and two artistic systems. Pistoia in the 1270s and 1280s was a Tuscan commune in which the presence of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) and his son Salerno had planted, a generation earlier, a vigorous Florentine idiom, and where the new language of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) was rapidly absorbed. Genoa, by contrast, was a maritime power whose figurative culture had been shaped by long contact with Byzantium and the Latin East. As the reference literature on Genoese painting has emphasised, painting of a fully Tuscan and specifically Cimabuesque kind appears there only with Manfredino's arrival. To study him is therefore to study one of the earliest documented moments in which the reforming painting of central Italy, the painting of Assisi and of Cimabue, was transplanted to the Tyrrhenian coast.
 
 What can be known about him depends on distinguishing at every stage between documentary fact, inscription, consensus attribution, contested attribution and hypothesis. Three scholars mark the decisive turns in the literature:
 
@@ -159,7 +159,7 @@ Three arguments favour the retention of the documentary date:
 - **The nature of the opposing case.** The case for the 1280s is entirely stylistic, and it depends in turn on a relative chronology of other works, none of which is itself documented.
 - **The 1293 document.** Its long-term apprenticeship contract fits a recent settlement in the city much better than a return after a long interval.
 
-The stylistic case is not negligible. If the Mosciano Madonna is by Manfredino and reflects knowledge of Duccio's Rucellai Madonna of 1285, a painter capable of that refinement might be expected to show it in a work of 1292. Yet the argument presupposes a linear development in which every later work must be more "advanced" than every earlier one. The variety of functions, techniques and patrons in late thirteenth-century painting does not justify that assumption, and the poor condition of the Fassolo fragments weakens it further.
+The stylistic case is not negligible. If the Mosciano Madonna is by Manfredino and reflects knowledge of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html)'s Rucellai Madonna of 1285, a painter capable of that refinement might be expected to show it in a work of 1292. Yet the argument presupposes a linear development in which every later work must be more "advanced" than every earlier one. The variety of functions, techniques and patrons in late thirteenth-century painting does not justify that assumption, and the poor condition of the Fassolo fragments weakens it further.
 
 The evidence may be summarised as follows: the frescoes are dated May 1292 by their inscription as recorded in 1875; that reading cannot now be checked on the original; and a minority of scholars prefers, on stylistic grounds, a date in the 1280s.
 
@@ -171,7 +171,7 @@ The most widely accepted is the apse painting in the Benedictine<a href="/endnot
 
 The attribution itself has a complex history:
 
-- A scholar writing in 1971 proposed Vigoroso da Siena as the author.
+- A scholar writing in 1971 proposed [Vigoroso da Siena](/Content/Artists/XIII-c/Vigoroso-da-Siena.html) as the author.
 - The same name had been advanced earlier, in unpublished university lectures, by a leading mid-century connoisseur. Significantly, he also recognised that this apse and the Mosciano Madonna were by the same hand.
 - The attribution to Manfredino became established through Donati's 1972 reconstruction. As the *Dizionario Biografico* notes, it has been repeated since "with some caution", and the *Enciclopedia dell'Arte Medievale* treats Manfredino as the "probable" author.
 
@@ -197,7 +197,7 @@ Two surviving panels are attributed to Manfredino, and a third, now lost, is rep
 
 - It was published in 1916.
 - In the 1920s and 1930s it was discussed as the work of an artist at the meeting point of Florentine and Duccesque characteristics.
-- It was restored in 1935 for the 1937 Giotto exhibition.
+- It was restored in 1935 for the 1937 [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) exhibition.
 - In 1954 it was associated with Vigoroso da Siena.
 - In 1972 Donati attributed it to Manfredino's late phase, with the concurring opinion of another leading specialist of Cimabue.
 

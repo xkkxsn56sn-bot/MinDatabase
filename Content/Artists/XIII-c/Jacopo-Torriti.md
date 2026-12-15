@@ -116,7 +116,7 @@ His other works are attributed by comparison with the two mosaics. The most impo
 
 Torriti worked for the most powerful patrons of his time: Nicholas IV, the first Franciscan pope, and Cardinal Giacomo Colonna<a href="/endnotes.html#fn-giacomo-colonna" class="footnote"><sup>2</sup></a>. His mosaics stand in two of the four papal basilicas of the city.
 
-His art joins the memory of Early Christian Rome to Byzantine models and to the new painting of his own decades. The scrolls, the gold and the solemn figures recall the fifth-century mosaics, while the faces and the movement show the influence of Cimabue and of the sculpture of Arnolfo di Cambio.
+His art joins the memory of Early Christian Rome to Byzantine models and to the new painting of his own decades. The scrolls, the gold and the solemn figures recall the fifth-century mosaics, while the faces and the movement show the influence of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and of the sculpture of [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html).
 
 The Lateran mosaic was taken down and remounted in the nineteenth century. Santa Maria Maggiore therefore offers the best view of his art.
 
@@ -128,7 +128,7 @@ The painter signs as IACOBUS TORRITI or, in abbreviated form, IACOB TORRITI. *To
 
 No document names his father or his city. The signatures call him only *pictor*, painter.
 
-Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>3</sup></a> did not know him as a separate person. In the life of Andrea Tafi he wrote of a friar Jacopo of the Franciscan order who worked on the mosaics of the Florence Baptistery, and he credited this friar with the mosaics of Santa Maria Maggiore as well.
+Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>3</sup></a> did not know him as a separate person. In the life of [Andrea Tafi](/Content/Artists/XIII-c/Andrea-Tafi.html) he wrote of a friar Jacopo of the Franciscan order who worked on the mosaics of the Florence Baptistery, and he credited this friar with the mosaics of Santa Maria Maggiore as well.
 
 The friar of the Baptistery left an inscription dated 1225. He belongs to an earlier generation, and no scholar now identifies him with the painter of the Roman apses.
 
@@ -168,9 +168,9 @@ The great acanthus scrolls of his apses imitate late antique models. Similar scr
 
 From Byzantine art he took the types of his faces, the long folds of his draperies and the gold ground. These forms had long been part of the Roman tradition of painting and mosaic.
 
-His figures also show contact with [Cimabue](/Content/Artists/XIII-c/Cimabue.html). The Florentine painter is documented in Rome in 1272 and later worked at Assisi, where Torriti's frescoes are close to his manner.
+His figures also show contact with Cimabue. The Florentine painter is documented in Rome in 1272 and later worked at Assisi, where Torriti's frescoes are close to his manner.
 
-The sculpture of [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), active in Rome from the 1280s, brought Gothic forms into the city. The slender proportions and the calm gestures of Torriti's late figures are close to it.
+The sculpture of Arnolfo di Cambio, active in Rome from the 1280s, brought Gothic forms into the city. The slender proportions and the calm gestures of Torriti's late figures are close to it.
 
 In the same years [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html) made the mosaics of Santa Maria in Trastevere and the frescoes of Santa Cecilia. Torriti and Cavallini drew on the same Roman sources, but Cavallini gave his figures greater solidity and depth.
 

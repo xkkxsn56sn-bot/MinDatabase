@@ -115,7 +115,7 @@ Several of these Madonnas had first been grouped by [Richard Offner](/scholars.h
 
 No "Maestro di Montefioralle" appears in the literature. The Montefioralle Madonna is discussed under the Maestro di Bagnano and under Meliore, never under a name of its own, and it is described in the catalogue together with the Madonna of Bagnano.
 
-The signed dossal fixes Meliore's place in time. Painted in 1271, it belongs to the years of Coppo's late works and of the first activity of Cimabue, a generation before Giotto, who was born in the later 1260s. Among the anonymous Florentine masters, the Maestro della Croce 434 belongs to an older generation, the Maestro della Maddalena to Meliore's own.
+The signed dossal fixes Meliore's place in time. Painted in 1271, it belongs to the years of [Coppo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html)'s late works and of the first activity of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), a generation before [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), who was born in the later 1260s. Among the anonymous Florentine masters, the [Maestro della Croce 434](/Content/Artists/XIII-c/Maestro-della-Croce-434.html) belongs to an older generation, the [Maestro della Maddalena](/Content/Artists/XIII-c/Maestro-della-Maddalena.html) to Meliore's own.
 
 The account that follows treats the documents and the signed dossal, the works around it, the question of the Maestro di Bagnano, the mosaics of the Baptistery and the place of Meliore in Florentine painting. The catalogue examines the dossal of 1271 in detail, the dossal of Panzano and its four scenes, the Madonnas of Bagnano, Montefioralle and Tavarnelle, and works for comparison.
 
@@ -135,7 +135,7 @@ Between the arches, roundels with seraphim in green wreaths fill the spandrels. 
 
 Its first destination is unknown. The panel is recorded in the Florentine galleries in 1790 and 1792, in the church of San Pancrazio at Vigheffio near Parma between 1792 and 1840, and in the Galleria Nazionale of Parma from its purchase in 1840 until 1928, when it was exchanged to the Florentine galleries. After two decades in the Galleria dell'Accademia it has been in the Uffizi since 1948.
 
-The dossal was shown at the Mostra giottesca of 1937 and restored in 1935, 1993 and 2014. Its frame is original. It is the fixed point of every reconstruction of Florentine painting between the Maestro del Bigallo and Cimabue, because it is one of the very few works of those decades that carries both a name and a year.
+The dossal was shown at the Mostra giottesca of 1937 and restored in 1935, 1993 and 2014. Its frame is original. It is the fixed point of every reconstruction of Florentine painting between the [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html) and Cimabue, because it is one of the very few works of those decades that carries both a name and a year.
 
 ## The Works around the Dossal
 
@@ -199,7 +199,7 @@ His art is an art of line. Faces are drawn with a few constant contours, draperi
 
 The narrative scenes of the Panzano dossal show another side of his work. Buildings, rocks and figures are compressed into small fields, and the stories are told with clarity: the angel freeing Peter while the guards sleep, Peter crucified head down between the bystanders and the holy women, Ananias restoring Paul's sight, Paul beheaded outside the city.
 
-The dossal form itself connects him to the Florentine practice of his time. Rectangular dossals with saints under arcades, or with a central figure and narrative scenes, stood on many altars before the large Madonnas of Cimabue and Duccio changed the scale of the altar image. The 1271 dossal is among the finest that survive.
+The dossal form itself connects him to the Florentine practice of his time. Rectangular dossals with saints under arcades, or with a central figure and narrative scenes, stood on many altars before the large Madonnas of Cimabue and [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) changed the scale of the altar image. The 1271 dossal is among the finest that survive.
 
 His patrons were mostly the parish churches of the contado: Panzano, Radda, Montefioralle, Bagnano. The Madonnas they commissioned were the principal images of their altars and were kept and venerated for centuries, which explains both their survival and the repainting and reframing that some have undergone.
 

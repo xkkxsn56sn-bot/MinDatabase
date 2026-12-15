@@ -184,7 +184,7 @@ The technical study carried out during the restoration, discussed by Ciro Castel
 
 The cross of Sarzana marks the beginning of the history of the painted cross in Italy as a dated sequence. Its type, with the living Christ, the mourners and the scenes of the Passion on a broad panel, was developed in Lucca, Pisa and Florence through the twelfth century, until the Pisan and Umbrian painters of the thirteenth century turned to the dead Christ and the image of suffering.
 
-Its inscription is also one of the earliest signatures of a painter in Italy, contemporary with the signatures of the sculptors Wiligelmo and Nicholaus in the Po valley. Like them, Guglielmo placed his name on his work in verse, and claimed for himself both the painting and the poem.
+Its inscription is also one of the earliest signatures of a painter in Italy, contemporary with the signatures of the sculptors [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) and [Nicholaus](/Content/Artists/XII-c/Nicholaus.html) in the Po valley. Like them, Guglielmo placed his name on his work in verse, and claimed for himself both the painting and the poem.
 
 The date of 1138 has made the cross a fixed point for the dating of other works. Crosses and panels that resemble it are placed before or after it according to their degree of development, and the chronology of twelfth-century Tuscan painting depends in large part on this single inscription.
 

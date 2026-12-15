@@ -109,7 +109,7 @@ No document records his name, his family or his workshop. His activity is known 
 
 The national catalogue gives his activity as 1225–1265. The works themselves are dated by scholars between about 1215–1220, for the earliest Madonna, and about 1245, for the cross in Chicago. These dates rest on style and are not fixed by documents.
 
-He is one of the first Florentine painters whose works can be grouped around a single hand. The repetition of the same scheme in his crosses suggests an organised workshop, producing images for the churches and confraternities of the city before the generation of Coppo di Marcovaldo and Cimabue.
+He is one of the first Florentine painters whose works can be grouped around a single hand. The repetition of the same scheme in his crosses suggests an organised workshop, producing images for the churches and confraternities of the city before the generation of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) and [Cimabue](/Content/Artists/XIII-c/Cimabue.html).
 
 The painter has no documented connection with the Compagnia del Bigallo, a confraternity founded in the 1240s; his name comes from the crucifix now in the Museo del Bigallo. Nothing is known of his family or his workshop, and no archbishop of Florence can have been among his patrons, since Florence became an archbishopric only in 1419.
 
@@ -145,7 +145,7 @@ At the ends of the arms, two angels stand in rectangular terminals. Beside the b
 
 The scheme derives from the painted crosses of Lucca, above all those of Berlinghiero, which the Florentine painter knew. But the Lucchese crosses fill the side panels with scenes of the Passion; the Maestro del Bigallo replaces them with the two large mourners, giving the cross a simpler, more monumental structure.
 
-In the crosses of the Bigallo and Rome, Christ is alive, with open eyes and an upright body: the type of the *Christus triumphans*, the living Christ who triumphs over death. In the Chicago cross Christ is dead, with closed eyes and bowed head: the *Christus patiens*, which was spreading in central Italy from the work of Giunta Pisano.
+In the crosses of the Bigallo and Rome, Christ is alive, with open eyes and an upright body: the type of the *Christus triumphans*, the living Christ who triumphs over death. In the Chicago cross Christ is dead, with closed eyes and bowed head: the *Christus patiens*, which was spreading in central Italy from the work of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html).
 
 The change of type in Chicago is one of the reasons for placing that cross last in the sequence. The Art Institute dates it about 1240, between 1235 and 1245, and describes it as the painter's latest known work.
 
@@ -495,7 +495,7 @@ The throne is the most elaborate of the group. Its cushions, its jewelled seat a
 
 Its history is recorded in the catalogue of Christie's, where it was sold in London on 8 December 2005 with the same dimensions, 119.5 by 61 centimetres. It had belonged to the Florentine dealer Stefano Bardini, then to Charles Fairfax Murray; it passed through Joseph Duveen in New York about 1920 to the collector Carl W. Hamilton, and in 1945 to George R. Hann of Pittsburgh.
 
-After the sale of the Hann collection at Christie's in New York in 1980 it was with Harari & Johns in London in 1989. Sirén published it in 1922 as the work of Barone Berlinghieri; Offner related it to the Bigallo crucifix. It is now in the Uffizi, and it is the subject of Tartuferi's monograph of 2007, *Il Maestro del Bigallo e la pittura della prima metà del Duecento agli Uffizi*. It is sometimes called the "Madonna Bardini", after its first known owner.
+After the sale of the Hann collection at Christie's in New York in 1980 it was with Harari & Johns in London in 1989. Sirén published it in 1922 as the work of [Barone Berlinghieri](/Content/Artists/XIII-c/Barone-Berlinghieri.html); Offner related it to the Bigallo crucifix. It is now in the Uffizi, and it is the subject of Tartuferi's monograph of 2007, *Il Maestro del Bigallo e la pittura della prima metà del Duecento agli Uffizi*. It is sometimes called the "Madonna Bardini", after its first known owner.
 
 ### The Madonnas of the Acton Collection and of La Quiete
 

@@ -111,7 +111,7 @@ scholars:
 
 The Maestro del Dossale di Yale is an anonymous Florentine painter of the 1260s. His conventional name comes from a dossal in the Yale University Art Gallery in New Haven: a horizontal altarpiece with the Virgin nursing the Child, Saints Leonard and Peter, and six scenes from the life of Saint Peter. Nothing is known of him beyond the few works grouped around this panel.
 
-The name is recent. It was given by [Pia Palladino](/scholars.html#palladino-pia) in the catalogue of the Italian paintings of the Yale University Art Gallery, where the dossal is attributed to the "Master of the Yale Dossal", a painter of the circle of Meliore. Until then the dossal had been counted for almost a century among the early works of the [Maestro della Maddalena](/Content/Artists/XIII-c/Maestro-della-Maddalena.html).
+The name is recent. It was given by [Pia Palladino](/scholars.html#palladino-pia) in the catalogue of the Italian paintings of the Yale University Art Gallery, where the dossal is attributed to the "Master of the Yale Dossal", a painter of the circle of [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html). Until then the dossal had been counted for almost a century among the early works of the [Maestro della Maddalena](/Content/Artists/XIII-c/Maestro-della-Maddalena.html).
 
 The Metropolitan Museum of Art and the Harvard Art Museums still catalogue their related panels under the name of the Magdalen Master. The two names describe the same works in different ways: one as the beginning of a long career, the other as the work of a separate painter who shared the models of the Maddalena workshop but not its hand.
 
@@ -153,7 +153,7 @@ Garrison reduced the master's activity to about 1265–1290 and dated the Yale d
 
 Other scholars, following [Luisa Marcucci](/scholars.html#marcucci-luisa), used the name of the Magdalen Master as a convenient label for a common style shared by a group of painters working together. Charles Seymour and Gloria Kury Keach spoke of a *compagnia* active between about 1250 and 1290, and they distinguished the Yale works from others under the master's name.
 
-The decisive change came with [Gaudenz Freuler](/scholars.html#freuler-gaudenz) in 1991 and [Daniela Parenti](/scholars.html#parenti-daniela) in 1992 and 2004. Both turned attention to [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html), the Florentine painter who signed and dated a dossal in 1271, and dated the Yale dossal and the Metropolitan triptych about 1270, on the basis of their affinities with that work.
+The decisive change came with [Gaudenz Freuler](/scholars.html#freuler-gaudenz) in 1991 and [Daniela Parenti](/scholars.html#parenti-daniela) in 1992 and 2004. Both turned attention to Meliore, the Florentine painter who signed and dated a dossal in 1271, and dated the Yale dossal and the Metropolitan triptych about 1270, on the basis of their affinities with that work.
 
 Palladino went further. She observed that the resemblance between the Yale works and the works around the Accademia Magdalen is superficial, limited to shared compositions and to a conservative, artisanal quality common to Florentine painting of the 1260s and 1270s. The closest reference point, in her view, is Meliore: the composition of his Panzano dossal, the types of his dossal of 1271 and the mosaics of the Florentine Baptistery given to him or his circle.
 
@@ -183,7 +183,7 @@ The painter was thus a borrower of rare forms. He took the nursing Virgin from R
 
 The Yale dossal and the small Yale triptych were bought in Florence by the American collector James Jackson Jarves, who owned them by 1859 and published them in his catalogue of 1860. Jarves's collection of early Italian paintings was bought by Yale in 1871, and the two panels have been in New Haven ever since.
 
-The early American writers judged them severely. Russell Sturgis, in 1868, called the triptych "a bad imitation of the Byzantine manner"; [Osvald Sirén](/scholars.html#siren-osvald), in his catalogue of 1916, called it "a rather poor specimen" by a painter of "very limited technical ability". Sirén grouped the dossal with the Accademia Magdalen as works of a follower of Margaritone d'Arezzo.
+The early American writers judged them severely. Russell Sturgis, in 1868, called the triptych "a bad imitation of the Byzantine manner"; [Osvald Sirén](/scholars.html#siren-osvald), in his catalogue of 1916, called it "a rather poor specimen" by a painter of "very limited technical ability". Sirén grouped the dossal with the Accademia Magdalen as works of a follower of [Margaritone d'Arezzo](/Content/Artists/XIII-c/Margarito.html).
 
 [Raimond van Marle](/scholars.html#van-marle-raimond) published both works in his survey of the Italian schools in 1923. Offner, in 1927, established their Florentine context, gave the dossal to the Magdalen Master, and called the triptych "a unique example in such a small scale of a well-preserved Florentine house-tabernacle of this period".
 
@@ -191,7 +191,7 @@ The early American writers judged them severely. Russell Sturgis, in 1868, calle
 
 Coor-Achenbach's article of 1947 and Garrison's *Italian Romanesque Panel Painting* of 1949 fixed the image of the master for several decades. Seymour's catalogue of 1970 and Keach's study of 1972 dated the dossal about 1270 and proposed the idea of a *compagnia*. Keach also first identified the Roman sources of the Petrine cycle.
 
-Tartuferi, in 1986 and 1990, treated the Magdalen Master as a single personality and kept the Yale works in his first phase; he compared the small triptych with the Maestro di Santa Maria Primerana. Boskovits questioned that comparison. Cannon, in 1980 and 2013, called the triptych "Tuscan (perhaps Pisan)" and studied its Dominican and Franciscan saints.
+Tartuferi, in 1986 and 1990, treated the Magdalen Master as a single personality and kept the Yale works in his first phase; he compared the small triptych with the [Maestro di Santa Maria Primerana](/Content/Artists/XIII-c/Maestro-di-Santa-Maria-Primerana.html). Boskovits questioned that comparison. Cannon, in 1980 and 2013, called the triptych "Tuscan (perhaps Pisan)" and studied its Dominican and Franciscan saints.
 
 Freuler and Parenti turned the discussion towards Meliore. [Luciano Bellosi](/scholars.html#bellosi-luciano), in his *Cimabue* of 1998, accepted Seymour's suggestion that the dossal was painted for San Leonardo in Arcetri. Palladino's catalogue entries, which separate the group from the Magdalen Master and give it its present name, are the most recent and most complete study.
 
@@ -332,7 +332,7 @@ The latest restoration took place in 1998. The original parts that survive, the 
 
 The head of Saint Michael is, in Palladino's words, "virtually interchangeable" with that of the seraph in the Stigmatization of Saint Francis on the Lia wing. The bearded faces of Dominic and Peter Martyr resemble the Lia Saint Francis, and the standing Virgin of the Crucifixion repeats almost exactly the Virgins of the New York and La Spezia Crucifixions. The haloes carry the same punched patterns.
 
-The central Virgin is the main difference. She is more elongated and more Byzantine than the round, compact Virgins of the dossal and of the Metropolitan and Harvard panels, and she holds the bare-legged Child, an allusion to the Crucifixion. The type became popular in Siena after Coppo's Madonna del Bordone of 1261, and it appears in the dossal of Guido da Siena of 1270, which gives a reference for the date.
+The central Virgin is the main difference. She is more elongated and more Byzantine than the round, compact Virgins of the dossal and of the Metropolitan and Harvard panels, and she holds the bare-legged Child, an allusion to the Crucifixion. The type became popular in Siena after Coppo's Madonna del Bordone of 1261, and it appears in the dossal of [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) of 1270, which gives a reference for the date.
 
 [Kurt Weitzmann](/scholars.html#weitzmann-kurt) observed that the triptych was not a native Italian form, since Italian worshippers were not used to travelling with their sacred images, and he compared the Yale triptych with a triptych in the monastery of Saint Catherine on Mount Sinai, attributed to a French painter of the Crusader period. Its structure, with an arched central field and mourning angels in the spandrels, is the same.
 
@@ -607,7 +607,7 @@ The comparison with the Metropolitan triptych suggests how the complete Harvard�
 
 ### Meliore, the Dossal of Panzano: History
 
-The dossal in the pieve of San Leolino at Panzano in Chianti, attributed to [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html), is the closest model for the Yale dossal. It shows the Virgin and Child enthroned between Saints Peter and Paul, with four scenes from their lives in the corners. It is included here as a comparison, as Offner first proposed.
+The dossal in the pieve of San Leolino at Panzano in Chianti, attributed to Meliore, is the closest model for the Yale dossal. It shows the Virgin and Child enthroned between Saints Peter and Paul, with four scenes from their lives in the corners. It is included here as a comparison, as Offner first proposed.
 
 The national catalogue gives its size as 93.5 by 153 centimetres; Palladino gives 95.3 by 154.9 centimetres and a date of about 1265–1270. Its format is therefore very close to that of the Yale dossal, 106 by 160 centimetres overall, and its structure is the same: a central enthroned Virgin, two standing saints and narrative scenes.
 
@@ -625,7 +625,7 @@ The difference shows that the Yale painter, while borrowing the structure of his
 
 The two dossals also differ in the central image. At Panzano the Virgin holds the Child on her knee in a traditional pose; at Yale she nurses him. The Yale painter replaced the conventional image of his model with the rare Roman type of the nursing Virgin.
 
-Both dossals come from churches of the Florentine territory: the Panzano panel from Radda in Chianti, the Yale panel perhaps from Arcetri. They show the role of the dossal as the altarpiece of the parish churches of the contado in the 1260s, before the large Madonnas of Cimabue and Duccio replaced it in the city.
+Both dossals come from churches of the Florentine territory: the Panzano panel from Radda in Chianti, the Yale panel perhaps from Arcetri. They show the role of the dossal as the altarpiece of the parish churches of the contado in the 1260s, before the large Madonnas of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) replaced it in the city.
 
 The two works look different today partly because of their restorations. The Panzano dossal has a dark, uniform ground; the Yale panel shows its losses toned to a neutral colour, according to the methods of modern conservation.
 

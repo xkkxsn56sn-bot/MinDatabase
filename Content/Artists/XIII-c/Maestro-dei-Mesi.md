@@ -109,7 +109,7 @@ The portal for which he worked, called the Porta dei Pellegrini or Porta dei Mes
 
 On the strength of these slabs, scholars have given him the lunette with the Dream and the Adoration of the Magi over the portal of San Mercuriale in Forlì. They have also connected him with sculptures in Venice, where he probably moved around 1230.
 
-His art grew out of the tradition of Benedetto Antelami, whose Months in the Baptistery of Parma were his principal model. Yet his figures are freer, more solid and more closely observed, and they reveal a familiarity with the new Gothic sculpture of northern France.
+His art grew out of the tradition of [Benedetto Antelami](/Content/Artists/XII-c/Benedetto-Antelami.html), whose Months in the Baptistery of Parma were his principal model. Yet his figures are freer, more solid and more closely observed, and they reveal a familiarity with the new Gothic sculpture of northern France.
 
 What strikes every visitor to the museum is the way he treats the work of ordinary people. A cooper preparing his barrel, a vintner cutting grapes and a peasant pulling up turnips are carved almost in the round, with an attention to tools, clothes and plants that has few parallels in Italian sculpture of his time.
 
@@ -125,7 +125,7 @@ The name *Maestro dei Mesi* is a modern convention, created by art historians wh
 
 No inscription, signature or document connects any surviving work with him. His personality has been reconstructed by comparing the Ferrara slabs with other sculptures in which the same hand or the same way of thinking seems to appear.
 
-In the late nineteenth century the Porta dei Mesi was still believed to be a work of Nicholaus, the master who signed the main portal of the cathedral in 1135. Only in 1904 did [Adolfo Venturi](/scholars.html#venturi-adolfo) separate the Months from Nicholaus and link them with the circle of [Benedetto Antelami](/Content/Artists/XII-c/Benedetto-Antelami.html).
+In the late nineteenth century the Porta dei Mesi was still believed to be a work of [Nicholaus](/Content/Artists/XII-c/Nicholaus.html), the master who signed the main portal of the cathedral in 1135. Only in 1904 did [Adolfo Venturi](/scholars.html#venturi-adolfo) separate the Months from Nicholaus and link them with the circle of Benedetto Antelami.
 
 Venturi thought that the sculptor might have been a Veronese assistant of Antelami who had worked on the frieze of animals of the Parma Baptistery. The idea of a Veronese origin was suggested in part by the red marble from the hills north of Verona in which the Months are carved.
 
@@ -139,7 +139,7 @@ What is certain is the quality of the Ferrara cycle and its place in the history
 
 ## The Porta dei Mesi
 
-Ferrara Cathedral, dedicated to Saint George, was begun in 1135 and decorated by the sculptor [Nicholaus](/Content/Artists/XII-c/Nicholaus.html), who signed its main portal. On the south flank, facing the market square, a second portal opened toward the road that led pilgrims south to Rome.
+Ferrara Cathedral, dedicated to Saint George, was begun in 1135 and decorated by the sculptor Nicholaus, who signed its main portal. On the south flank, facing the market square, a second portal opened toward the road that led pilgrims south to Rome.
 
 This portal was called the [Porta dei Pellegrini](/Content/Churches/Porta-dei-Pellegrini.html), the Pilgrims' Door, because travellers bound for Rome passed through it. It later took the name of Porta dei Mesi, the Door of the Months, from the sculptures that decorated its vault.
 
@@ -243,7 +243,7 @@ In Venice, the Months on the arches of the central portal of San Marco were carv
 
 The diffusion of these motifs shows how quickly a successful model could travel among the workshops of northern Italy. It also shows the importance of the Ferrara portal in its own time.
 
-The Master stands at a turning point between Romanesque and Gothic sculpture in Italy. His work prepared the way for the generation of Nicola Pisano.
+The Master stands at a turning point between Romanesque and Gothic sculpture in Italy. His work prepared the way for the generation of [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html).
 
 ## Critical Fortune
 

@@ -90,7 +90,7 @@ scholars:
 
 *Marino* is known from a single word. On the blade of the sword that Saint Paul holds in the great panel from the abbey of San Paolo di Valdiponte, now in the Galleria Nazionale dell'Umbria in Perugia, brush-painted capitals read MARINUS P, completed in the national catalogue as *Marinus p(inxit)*, "Marino painted [this]". Others have read the final letter as the initial of Perugia, "Marino of Perugia".
 
-The signature came to light only in 1921, during a restoration of the panel. Before then the painting had been given to Sienese masters, to Guido da Siena and to Meo da Siena, and later to an unnamed Umbrian painter influenced by Rimini, Siena or Florence. The discovery gave the work an author, but an author with only a first name.
+The signature came to light only in 1921, during a restoration of the panel. Before then the painting had been given to Sienese masters, to [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) and to [Meo da Siena](/Content/Artists/XIV-c/Meo-da-Siena.html), and later to an unnamed Umbrian painter influenced by Rimini, Siena or Florence. The discovery gave the work an author, but an author with only a first name.
 
 The documents of Perugia offer a candidate. A painter called Marino d'Elemosina is recorded in the city in 1309 and 1310, and in 1310 he was paid for restoring paintings in the Palazzo dei Priori, the seat of the commune. The Galleria Nazionale catalogues the panel under his name, with the dates "documented in Perugia from 1309 to 1310".
 
@@ -132,7 +132,7 @@ Sienese painters also settled in the city. Meo da Siena took Perugian citizenshi
 
 The national catalogue nevertheless describes the Valdiponte panel as marked by a strong expressive quality, rooted in the Giottesque tradition of Assisi. The large faces of the angels, the heavy features of Saint Paul and the direct gaze of the Virgin belong less to Siena than to the painters who had worked on the walls of the Franciscan basilica.
 
-Perugian manuscript illumination was the third current. Caleca records that the anonymous Primo maestro dei corali di San Lorenzo, the illuminator of choir books for the cathedral, has at times been confused with "Marino da P.", and that this illuminator, a follower of the so-called Primo miniatore perugino, absorbed after 1317 the innovations of Giotto, Pietro Lorenzetti and Simone Martini.
+Perugian manuscript illumination was the third current. Caleca records that the anonymous Primo maestro dei corali di San Lorenzo, the illuminator of choir books for the cathedral, has at times been confused with "Marino da P.", and that this illuminator, a follower of the so-called Primo miniatore perugino, absorbed after 1317 the innovations of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) and [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html).
 
 Marino's panel shares with this illumination its taste for precious surfaces. The national catalogue records gold laid over red bole on the ground and the haloes, mordant gilding on the garments, and, in the Virgin's mantle, a green lake glazed over silver leaf, which gave the dark cloth a cool, metallic sheen beneath its gold striations.
 

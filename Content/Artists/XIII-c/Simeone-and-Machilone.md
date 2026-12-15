@@ -123,7 +123,7 @@ Two facts are often confused. The Antwerp dossal carries no date: only a fragmen
 
 It also named only four scholars and referred to most of the literature anonymously, as "the 1929 study" or "a 1962 article". The present entry names the authors and links them to the list of scholars of the site, following the bibliography of the *Dizionario Biografico*.
 
-The account that follows examines the four inscriptions, the city and the diocese in which the two painters worked, their sources between Alberto Sozio and Giunta Pisano, the works attributed to them and to their following, and the modern recovery of their names. The catalogue then presents the works one by one, with photographs where free images exist and in words where they do not.
+The account that follows examines the four inscriptions, the city and the diocese in which the two painters worked, their sources between [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html) and [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html), the works attributed to them and to their following, and the modern recovery of their names. The catalogue then presents the works one by one, with photographs where free images exist and in words where they do not.
 
 Three further works complete the picture: the Vatican processional cross, the Maestà of Otricoli and the triptych of Rinaldo di Ranuccio in Pittsburgh, which belong to the circle of the two painters or to their following.
 
@@ -165,7 +165,7 @@ The two Spoletans were among the leading painters of Umbria in the central decad
 
 ## Between Alberto Sozio and Giunta Pisano
 
-The starting point of their style is the local tradition. Spoleto possessed, in the generation before them, a painter of distinction, [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html), whose signed cross of 1187 hangs in the cathedral. Scholarship has located their formation in this tradition and described their art as a deeply felt Byzantinism of Spoletan derivation, with features of late Comnenian type.
+The starting point of their style is the local tradition. Spoleto possessed, in the generation before them, a painter of distinction, Alberto Sozio, whose signed cross of 1187 hangs in the cathedral. Scholarship has located their formation in this tradition and described their art as a deeply felt Byzantinism of Spoletan derivation, with features of late Comnenian type.
 
 The Spoletan inheritance is visible in their faces and figures: the long oval faces, the large dark eyes, the long straight noses, the small closed mouths; the angular drapery; the pale thrones with striated backrests; the mourners in three-quarter view at the ends of the cross. These features connect their work with the Spoleto school rather than with the Byzantinism of Tuscany.
 
@@ -193,7 +193,7 @@ A processional cross in the Pinacoteca Vaticana, inv. MV.40005, is catalogued by
 
 The Maestà of Otricoli, in the church of Santa Maria Assunta, was studied by Ranucci in 1996 in an article on the influence of Spoleto in southern Umbria. Its throne with a pale striated backrest connects it with the Spoletan corpus; the movement of the Child, who turns to look up at his mother, has been related to Coppo di Marcovaldo, and a date after 1261 is likely.
 
-The *Dizionario Biografico* records the painters related to the two Spoletans. [Ada Labriola](/scholars.html#labriola-ada) (1987) connected with them [Rinaldo di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), the Spoleto painter of the next generation, and Margarito and Ristoro d'Arezzo, whose signed dossal is at Santa Maria delle Vertighe near Monte San Savino. [Miklós Boskovits](/scholars.html#boskovits-miklos) (1973) related them to the Maestro di San Francesco.
+The *Dizionario Biografico* records the painters related to the two Spoletans. [Ada Labriola](/scholars.html#labriola-ada) (1987) connected with them [Rinaldo di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), the Spoleto painter of the next generation, and Margarito and [Ristoro d'Arezzo](/Content/Artists/XIII-c/Restoro-di-Arezzo.html), whose signed dossal is at Santa Maria delle Vertighe near Monte San Savino. [Miklós Boskovits](/scholars.html#boskovits-miklos) (1973) related them to the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html).
 
 [Serena Romano](/scholars.html#romano-serena) (1982) connected them with the author of two scenes in the Lower Church of San Francesco at Assisi, the Renunciation of Worldly Goods and the Dream of Innocent III. Ranucci (2004) related them to an anonymous Roman master whose panel is in the Museo Civico of Viterbo. The network extends from the Marches to Rome and from Arezzo to the Abruzzo.
 

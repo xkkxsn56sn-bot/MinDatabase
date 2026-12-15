@@ -191,7 +191,7 @@ Yet the figure of Christ is different from Giunta's. His legs are bent at the kn
 
 Lazarev also stressed the crossed feet. He called them a «purely Gothic» detail. He found Ranieri's art more full of pathos and more restless than that of his father. The strongly asymmetrical outline of the body expresses a growing emotion. For him the cross marked the next stage after Ugolino.
 
-Ascani sees in the cross a reflection of Cimabue. Cimabue worked for Pisan churches in the last decades of the century. Ascani adds that Ranieri interpreted Cimabue with a more realistic and popular sense, as did the whole family workshop. Caleca found in the cross Giuntesque schemes renewed by refinements of drawing in the taste of Cimabue. He saw in its modelling the influence of the early Giotto.
+Ascani sees in the cross a reflection of Cimabue. Cimabue worked for Pisan churches in the last decades of the century. Ascani adds that Ranieri interpreted Cimabue with a more realistic and popular sense, as did the whole family workshop. Caleca found in the cross Giuntesque schemes renewed by refinements of drawing in the taste of Cimabue. He saw in its modelling the influence of the early [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html).
 
 The state of the cross limits these judgements. Sandberg Vavalà noted that the lines of the drawing are lost. She could not judge Ranieri as a colourist. Lazarev stressed that the damage makes any comparison difficult. Only the lower part of the body allows a close reading of the painter's style.
 
@@ -203,7 +203,7 @@ The Master of San Martino is one of the most admired Pisan painters of the thirt
 
 [Richard Offner](/scholars.html#offner-richard) was the first to give these panels to Ranieri. He did so only orally, in his teaching. [Edward Garrison](/scholars.html#garrison-edward) published the idea in 1949. He gave Ranieri the cross, the two panels and a head of the Virgin on the art market. He dated the panels 1285–1290 and about 1290.
 
-[Luciano Cuppini](/scholars.html#cuppini-luciano) took up the idea in 1952, in an article titled «Ranieri di Ugolino». He added a heavily repainted Madonna in San Biagio in Cisanello, near Pisa. He placed the start of the painter's career in the circle of Coppo di Marcovaldo. [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) followed him with doubts. Eugenio Battisti is reported to have accepted it in 1963.
+[Luciano Cuppini](/scholars.html#cuppini-luciano) took up the idea in 1952, in an article titled «Ranieri di Ugolino». He added a heavily repainted Madonna in San Biagio in Cisanello, near Pisa. He placed the start of the painter's career in the circle of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html). [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) followed him with doubts. Eugenio Battisti is reported to have accepted it in 1963.
 
 Lazarev rejected it in 1955. He found the attributions to Ranieri «so little solid», because the cross was so damaged. He called Cuppini's use of repainted works «particularly absurd». For him the passionate Christ of Ranieri did not resemble the calm Madonnas of the Master of San Martino. He saw the master as a separate personality, with no link to the Tedice family.
 

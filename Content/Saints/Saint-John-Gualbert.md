@@ -229,13 +229,13 @@ In modern times his cult took an unexpected direction. Because Vallombrosa lies 
 
 ## The Image of the Saint
 
-Images of John Gualbert are almost all Florentine or Tuscan. [George Kaftal](/scholars.html#kaftal-george) gathered them in his *Iconography of the Saints in Tuscan Painting* (1952). Many were made for Vallombrosan houses or for Florentine families who supported them. Among the earliest is a panel by Bernardo Daddi of about 1334. Their number grew in the late fourteenth century.
+Images of John Gualbert are almost all Florentine or Tuscan. [George Kaftal](/scholars.html#kaftal-george) gathered them in his *Iconography of the Saints in Tuscan Painting* (1952). Many were made for Vallombrosan houses or for Florentine families who supported them. Among the earliest is a panel by [Bernardo Daddi](/Content/Artists/XIV-c/Bernardo-Daddi.html) of about 1334. Their number grew in the late fourteenth century.
 
 The saint is shown as a monk with a tonsure, often with a short beard. He wears the habit of his order, painted grey, brown or black. He holds a book, a staff or a cross with the crucified Christ. The cross recalls both the crucifix of San Miniato and the cross carried through the fire at Settimo. The colour of the habit varies from one painter to another.
 
 The favourite narrative scene is the pardon of the enemy, often joined with the crucifix that bows. It appears in Giovanni del Biondo's panel, in the Yale panel, in a fresco at Santa Trinita and in an initial of an antiphonary. The trial by fire, the vow of the young John, the monks of Vallombrosa and his death are also painted. Cycles of his life were painted in Vallombrosan monasteries, such as San Salvi. The miracles of the Lives were painted more rarely.
 
-[Bernardo Daddi](/Content/Artists/XIV-c/Bernardo-Daddi.html), [Giovanni del Biondo](/painters.html#giovanni-del-biondo) and Agnolo Gaddi are among the Florentine painters of the fourteenth century who painted him. In the fifteenth century he was painted by [Bicci di Lorenzo](/painters.html#bicci-di-lorenzo) and by his son [Neri di Bicci](/painters.html#neri-di-bicci), who worked for San Pancrazio and Santa Trinita. Neri di Bicci considered his great fresco of 1455 the most important work of his career. These painters gave the saint a stable image that later artists followed. The old founder with a beard and a dark habit became the usual type.
+Bernardo Daddi, [Giovanni del Biondo](/painters.html#giovanni-del-biondo) and Agnolo Gaddi are among the Florentine painters of the fourteenth century who painted him. In the fifteenth century he was painted by [Bicci di Lorenzo](/painters.html#bicci-di-lorenzo) and by his son [Neri di Bicci](/painters.html#neri-di-bicci), who worked for San Pancrazio and Santa Trinita. Neri di Bicci considered his great fresco of 1455 the most important work of his career. These painters gave the saint a stable image that later artists followed. The old founder with a beard and a dark habit became the usual type.
 
 Around 1500 the image of the saint gained new importance. Marco Villoresi has studied how the cult was renewed in texts and works of art in the time of Biagio Milanesi, abbot of Vallombrosa until 1513. Paintings, sculptures, goldsmiths' work and printed Lives belonged to the same effort to make John central again in Florentine faith and culture. Perugino and Andrea del Sarto painted altarpieces for Vallombrosa in these years. Several of these works are now in Florentine museums.
 
@@ -398,7 +398,7 @@ The grey habit is the main sign of John's identity here. Andrea of Strumi tells 
 
 The choice of saints suggests the devotion of the person who commissioned the panel. John the Baptist was the patron of Florence. John Gualbert was a Florentine saint and the founder of a local order. Francis and Nicholas may have been the patrons of the owner or of his family. The panel joins civic, monastic and personal devotion.
 
-Bernardo Daddi was one of the leading painters of Florence in the decades after Giotto. He ran a large workshop that produced many small devotional panels. His figures are calm and gentle, with soft faces and clear colours. The Virgin of this panel shows the grace typical of his style. The saints are smaller and simpler, as secondary figures.
+Bernardo Daddi was one of the leading painters of Florence in the decades after [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). He ran a large workshop that produced many small devotional panels. His figures are calm and gentle, with soft faces and clear colours. The Virgin of this panel shows the grace typical of his style. The saints are smaller and simpler, as secondary figures.
 
 The panel has suffered over time. A fine network of cracks covers the gold and the paint. Some areas of the throne and the robes are worn. The gold of the halos and the ground remains bright. The photograph shows the panel in the museum, against a blue wall.
 
@@ -423,7 +423,7 @@ The lower left scene shows the trial by fire at Settimo. A monk walks through a 
 
 The two scenes on the right show the life of the monks. Above, monks sit at a long table, with one figure standing. Below, John lies on his deathbed, surrounded by monks who mourn him. The scenes follow the course of his life: conversion, struggle, community and death. Each is set in a simple box-like room or landscape.
 
-Giovanni del Biondo was one of the most productive Florentine painters of the second half of the fourteenth century. He worked in the tradition of Orcagna and his brothers. His figures are firm, with clear outlines and strong colours. His narrative scenes are simple but readable. The triptych shows his skill in combining a devotional image with a story.
+Giovanni del Biondo was one of the most productive Florentine painters of the second half of the fourteenth century. He worked in the tradition of [Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html) and his brothers. His figures are firm, with clear outlines and strong colours. His narrative scenes are simple but readable. The triptych shows his skill in combining a devotional image with a story.
 
 The work marks a step in the image of the saint. Daddi's panel had shown John as a standing figure beside other saints. Giovanni del Biondo gives him his own altarpiece, with his own stories. The scenes chosen became the standard ones for later painters. The panel was made for a Vallombrosan setting, where the stories of the founder had meaning for the community.
 
@@ -467,7 +467,7 @@ The gable above the two saints holds a roundel with an angel. Pinnacles and smal
 
 The polyptych has four saints in its side panels. George and John Gualbert stand at the left, Lawrence and Francis at the right. Francis is the titular saint of the church, which belonged to the Franciscans. The presence of John Gualbert suggests a link with the Vallombrosans or with a patron devoted to him. Separate panels show the Virgin with Saint Thomas and the two saints of the right side.
 
-Niccolò di Pietro Gerini was a Florentine painter active in the last decades of the fourteenth century and the first years of the fifteenth. He often worked with other painters and produced many altarpieces. His figures are solid and dignified, with broad drapery. The two saints of this panel show his clear, monumental style. The work is said to be close in date to Spinello Aretino's frescoes in the same chapel.
+Niccolò di Pietro Gerini was a Florentine painter active in the last decades of the fourteenth century and the first years of the fifteenth. He often worked with other painters and produced many altarpieces. His figures are solid and dignified, with broad drapery. The two saints of this panel show his clear, monumental style. The work is said to be close in date to [Spinello Aretino](/Content/Artists/XIV-c/Spinello-Aretino.html)'s frescoes in the same chapel.
 
 The staff in John's hand is one of his usual attributes. It may be read as the staff of an abbot or of a traveller. In other images he holds a cross with the crucified Christ. Here the book and the staff mark him as a founder and a teacher of monks. His brown habit differs from the grey of Daddi's panel.
 

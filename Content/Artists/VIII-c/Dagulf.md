@@ -141,7 +141,7 @@ The two forms of the name are close, but they are not identical. A *scriniarius*
 
 *The* king's poem is the only source for the purpose of the book. It presents the psalter as a personal gift from Charles to Hadrian I, pope from 772 to 795. Dümmler noted that the two men were bound by friendship. The poem asks the pope to remember the king in his prayers when he holds the book. A small psalter written entirely in gold was a suitable gift for such a request.
 
-The date of the gift is known only within limits. Hadrian died on 25 December 795, and the dedication must be earlier. Hermann and Unterkircher gave 783 as the earliest date. Unterkircher took this limit from the Bremen tradition that linked the book with Queen Hildegard, who died in 783, and from the date of the Godescalc Evangelistary. The catalogue of the Vienna library gives 782–795.
+The date of the gift is known only within limits. Hadrian died on 25 December 795, and the dedication must be earlier. Hermann and Unterkircher gave 783 as the earliest date. Unterkircher took this limit from the Bremen tradition that linked the book with Queen [Hildegard](/Content/Artists/XII-c/Hildegard-von-Bingen.html), who died in 783, and from the date of the Godescalc Evangelistary. The catalogue of the Vienna library gives 782–795.
 
 Other scholars have narrowed the range. [Elias Avery Lowe](/scholars.html#lowe-elias-avery), in the tenth volume of *Codices Latini Antiquiores* (1963), wrote only «before 795». The conservators of the Vienna library proposed in 2023 that the book was made probably between 794 and 795. Their article of 2024 in the journal *Restaurator* dates it to 793–795. The sources consulted for this page do not say who first proposed the later date.
 

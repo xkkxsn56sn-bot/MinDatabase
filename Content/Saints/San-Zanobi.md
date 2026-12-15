@@ -127,7 +127,7 @@ The legend is not history. His birth in 337 into the Girolami family, his baptis
 
 It named Saint Antoninus as the author of the earliest coherent account of his life, placed the translation of his relics in 429–430 and the miracle of the elm in 417, and misdescribed Botticelli's panels. Its section on scholarship attributed to several art historians contributions on Zenobius that cannot be traced.
 
-The account that follows separates the historical bishop from the legend, then treats the relics and the miracle of the elm, the cult in Florence, the image of the saint and Botticelli's panels. The catalogue examines the dossal of the Maestro del Bigallo, Botticelli's panels, the images of the cathedral and Palazzo Vecchio, and the column of Piazza San Giovanni.
+The account that follows separates the historical bishop from the legend, then treats the relics and the miracle of the elm, the cult in Florence, the image of the saint and Botticelli's panels. The catalogue examines the dossal of the [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html), Botticelli's panels, the images of the cathedral and Palazzo Vecchio, and the column of Piazza San Giovanni.
 
 All the works are illustrated by photographs published on Wikimedia Commons or by the Metropolitan Museum of Art under free licences. Two of Botticelli's panels, in the National Gallery and in Dresden, are described in words only.
 
@@ -189,7 +189,7 @@ The many losses suffered by the places of his cult are recorded by Ciandella: th
 
 The image of Zenobius was fixed early. He is shown as an old bishop with a grey or white beard, wearing the mitre and holding the crosier, often enthroned. The two deacons, Eugenius and Crescentius, stand or kneel beside him.
 
-The earliest surviving image of this type is the dossal of the [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html), painted about 1230–1250 and now in the Museo dell'Opera del Duomo. The bishop sits enthroned at the centre between the two deacons, with four scenes of his miracles at the sides.
+The earliest surviving image of this type is the dossal of the Maestro del Bigallo, painted about 1230–1250 and now in the Museo dell'Opera del Duomo. The bishop sits enthroned at the centre between the two deacons, with four scenes of his miracles at the sides.
 
 The scheme of the bishop enthroned between his deacons was repeated for two and a half centuries. Giovanni del Biondo, about 1380, painted it for a pillar of the cathedral, adding the Virtues; Domenico Ghirlandaio, in the 1480s, set it within a Renaissance arch in Palazzo Vecchio.
 

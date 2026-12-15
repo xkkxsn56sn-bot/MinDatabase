@@ -248,7 +248,7 @@ A fresco in Santa Croce may also belong to these years. The Velluti chapel, at t
 
 The latest fixed point is a fresco recently discovered in Santa Maria Novella, behind the fourth altar of the left aisle. It shows Saint Thomas Aquinas enthroned, with a halo, inspired by Saint Dominic. [Gaia Ravalli](/scholars.html#ravalli-gaia) published it and attributed it to the Master. Thomas was canonised in 1323. A haloed image on this scale must date from about that year.
 
-Other works complete the picture. The Master painted frescoes for the Dominicans of Santa Maria Novella and probably for the guild of the Arte della Lana. He illuminated choir books. In his last years he painted the Madonna and two saints of the Museo Horne, the name-piece of the so-called Master of the Horne Triptych. Boskovits and Chiodo consider that painter to be the Master of Saint Cecilia in his late phase.
+Other works complete the picture. The Master painted frescoes for the Dominicans of Santa Maria Novella and probably for the guild of the Arte della Lana. He illuminated choir books. In his last years he painted the Madonna and two saints of the Museo Horne, the name-piece of the so-called [Master of the Horne Triptych](/Content/Artists/XIV-c/MaestroHorne.html). Boskovits and Chiodo consider that painter to be the Master of Saint Cecilia in his late phase.
 
 <figure>
   <img src="/Images/MaestroHorne/maestrohorne-10.jpg" data-zoom-src="/Images/MaestroHorne/maestrohorne-10-zoom.jpg" alt="Three gabled panels in plain gilded frames: at the centre the Virgin in a dark green-blue mantle holds the Christ Child, who lies across her arms in a pale robe and reaches up to her veil; on the left a female saint in a red mantle holds a book; on the right a female saint in a patterned red mantle holds a green palm.">
@@ -281,7 +281,7 @@ The sources before Vasari are brief. The Libro di Antonio Billi and the Codice M
 
 Vasari's first edition of 1550 gave Gaddo only Florentine works. In the second edition of 1568 he wrote a longer and more celebratory life. Gaddo became a pupil and companion of [Andrea Tafi](/Content/Artists/XIII-c/Andrea-Tafi.html) and of Cimabue. He worked as a mosaicist in Florence, Rome, Arezzo and Pisa. Labriola notes that his career now followed the main stages of Cimabue's.
 
-Most of these works have been taken from him. The mosaics on the façade of Santa Maria Maggiore in Rome are by [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html). Bellosi gave the mosaic of the Assumption in Pisa Cathedral to a mosaicist working under Simone Martini. The panel in the Minerbetti chapel in Santa Maria Novella is by [Pacino di Bonaguida](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html). Vasari's Gaddo is, in large part, a literary creation.
+Most of these works have been taken from him. The mosaics on the façade of Santa Maria Maggiore in Rome are by [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html). Bellosi gave the mosaic of the Assumption in Pisa Cathedral to a mosaicist working under [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html). The panel in the Minerbetti chapel in Santa Maria Novella is by [Pacino di Bonaguida](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html). Vasari's Gaddo is, in large part, a literary creation.
 
 ## VII · Gaddo the Mosaicist and the Cimabuesque Gaddo
 

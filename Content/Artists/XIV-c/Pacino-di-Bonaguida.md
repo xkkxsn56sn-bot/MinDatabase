@@ -117,7 +117,7 @@ He worked on panels of every size, from altarpieces to small portable tabernacle
 
 Only one of his works is signed: a polyptych with the Crucifixion and four saints, painted for the church of San Fiorenzo and now in the Galleria dell'Accademia in Florence. The rest of his large corpus rests on stylistic comparison with it.
 
-[Richard Offner](/scholars.html#offner-richard) placed him at the head of what he called the «tendenza miniaturistica». The term describes painters who preferred many small scenes, clear colour and close narration to the monumental figures of Giotto.
+[Richard Offner](/scholars.html#offner-richard) placed him at the head of what he called the «tendenza miniaturistica». The term describes painters who preferred many small scenes, clear colour and close narration to the monumental figures of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html).
 
 Pacino knew Giotto's art and borrowed from it. He used it in a smaller register, suited to private devotion and to the page.
 
@@ -147,7 +147,7 @@ The career that results is long and stable, without recorded disputes or journey
 
 ## Training and Formation
 
-Pacino was formed in Florence at the end of the thirteenth century. The city was then the centre of the new painting of Cimabue and the young Giotto.
+Pacino was formed in Florence at the end of the thirteenth century. The city was then the centre of the new painting of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and the young Giotto.
 
 The painter closest to his early works is the [Master of Saint Cecilia](/Content/Artists/XIII-c/Maestro-di-Santa-Cecilia.html). [Miklós Boskovits](/scholars.html#boskovits-miklos) argued for this link and proposed identifying the Master with [Gaddo Gaddi](/Content/Artists/XIII-c/Gaddo-Gaddi.html).
 
@@ -155,7 +155,7 @@ From that circle Pacino took a clear arrangement of figures, a moderate scale an
 
 His figures are broad and gentle rather than heavy. Their draperies fall in long, shallow folds, and their faces are calm.
 
-[Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)'s art reached him above all through its arrangement of figures in a shallow space. Pacino used it to organise narrative scenes, without Giotto's weight and drama.
+Giotto's art reached him above all through its arrangement of figures in a shallow space. Pacino used it to organise narrative scenes, without Giotto's weight and drama.
 
 The older Byzantine tradition remained present in his gold grounds, his frontal Madonnas and his patterned fabrics. He combined it with the newer Florentine forms.
 

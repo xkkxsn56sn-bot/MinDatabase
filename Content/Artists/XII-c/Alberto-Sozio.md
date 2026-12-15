@@ -168,7 +168,7 @@ The Walters Art Museum in Baltimore keeps a fragment of a painted cross with the
 
 The fragment comes from the left side of a large painted cross, from the area just below the arm, which the painter coloured blue; a strip of that blue survives at the top. The Virgin stands, touching her cheek in sorrow, and points to the right towards the figure of Christ, now lost. An inscription at her feet identifies her as Saint Mary.
 
-The fragment came from the collection of Don Marcello Massarenti in Rome, where its catalogues of 1881 and 1897 attributed it to Margaritone d'Arezzo; Henry Walters bought it with the Massarenti collection in 1902, and it passed to the museum by his bequest in 1931. It is one of the earliest Italian paintings in America.
+The fragment came from the collection of Don Marcello Massarenti in Rome, where its catalogues of 1881 and 1897 attributed it to [Margaritone d'Arezzo](/Content/Artists/XIII-c/Margarito.html); Henry Walters bought it with the Massarenti collection in 1902, and it passed to the museum by his bequest in 1931. It is one of the earliest Italian paintings in America.
 
 The Pinacoteca di Brera in Milan keeps the head of the Virgin from a Maestà, attributed to Alberto and catalogued as tempera on panel, 32.5 by 35.5 centimetres, inv. 7412. It entered the museum by donation. The fragment is round, cut from a larger panel around the halo, and shows the crowned head of the Virgin, frontal, with large eyes, set with three empty settings that once held stones or glass.
 
@@ -184,7 +184,7 @@ A painted cross in the Jacorossi collection, much damaged and eaten by worms, is
 
 The catalogue of Alberto is small, and it has been built by successive scholars. [Antonio Muñoz](/scholars.html#munoz-antonio) wrote the entry *Albertus Sotii* in the Thieme-Becker lexicon in 1907; [Raimond van Marle](/scholars.html#van-marle-raimond) (1921, 1923) and [Pietro Toesca](/scholars.html#toesca-pietro) (1927) discussed the cross in their surveys; Sandberg-Vavalà gave it a central place in her study of the Italian painted cross (1929) and devoted an article to "Alberto Sotio and his group" in 1939.
 
-In 1940 [George Martin Richter](/scholars.html#richter-george-martin) discussed Alberto together with Petrus pictor in the same journal of the Walters Art Gallery. Garrison included the cross and the related works in his illustrated index of Italian Romanesque panel painting (1949) and wrote in the same year on the Spoleto painters Simeone and Machilone, the next generation of the local school.
+In 1940 [George Martin Richter](/scholars.html#richter-george-martin) discussed Alberto together with Petrus pictor in the same journal of the Walters Art Gallery. Garrison included the cross and the related works in his illustrated index of Italian Romanesque panel painting (1949) and wrote in the same year on the Spoleto painters [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), the next generation of the local school.
 
 The fresco of the martyrdom of Saints John and Paul is the most secure attribution after the cross, accepted almost unanimously. The Walters Virgin, painted in the same technique and with the same types, is also generally accepted. The Brera head is given to him by its museum.
 
@@ -214,7 +214,7 @@ The technique of painting on parchment laid on panel connects Alberto with the a
 
 The comparison with Tuscan crosses of the same period shows Alberto's difference. The cross of Spoleto has no narrative scenes beside the body; the mourners stand there instead, as in Roman and Umbrian crosses. Its Christ is harder and more graphic than the Christ of the [Maestro della Croce 432](/Content/Artists/XII-c/Maestro-della-Croce-432.html) in Florence, though their large rounded forms are related, and scholars who place the Florentine cross in central Italy have cited the Spoleto cross in support.
 
-Alberto's style shaped painting in Spoleto for a generation. The workshop crosses, the frescoes of his followers in Santi Giovanni e Paolo and the work of the later Spoleto painters [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html) carry his forms into the thirteenth century.
+Alberto's style shaped painting in Spoleto for a generation. The workshop crosses, the frescoes of his followers in Santi Giovanni e Paolo and the work of the later Spoleto painters Simeone and Machilone carry his forms into the thirteenth century.
 
 ## Significance
 

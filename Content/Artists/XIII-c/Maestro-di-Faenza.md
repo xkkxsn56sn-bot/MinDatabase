@@ -184,7 +184,7 @@ The narrative illustrates the climax of the apocryphal story: Saint John the Eva
 
 Behind Christ are two additional figures not mentioned in the apocryphal text: critics interpret them as saints welcoming John into Paradise, or as characters belonging to some now-unknown medieval variant of the Acts of John.
 
-The Master of Faenza worked at a crucial moment for central-northern Italian painting, straddling the Byzantine-influenced tradition and the first openings toward naturalism that would characterize Giotto’s fourteenth century. His training is invariably placed in the Emilia-Romagna region, with close ties to contemporary Bolognese miniature painting, then among the most advanced in Europe.
+The Master of Faenza worked at a crucial moment for central-northern Italian painting, straddling the Byzantine-influenced tradition and the first openings toward naturalism that would characterize [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)’s fourteenth century. His training is invariably placed in the Emilia-Romagna region, with close ties to contemporary Bolognese miniature painting, then among the most advanced in Europe.
 
 The style of the Faenza panel, however, appears more mature than that of the Bolognese panels attributed to the anonymous master, and this led [Giovanni Valagussa](/scholars.html#valagussa-giovanni-francesco-maria) (2002) to date it to the years around 1280, a phase in which the artist had already assimilated the teachings of Giunta Pisano.
 

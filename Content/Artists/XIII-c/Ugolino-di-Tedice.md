@@ -113,7 +113,7 @@ The cross came to the Hermitage in 1926 from the collection of the Counts Stroga
 
 The last letter of the name, Lasareff noted, is almost illegible, because there was too little space left on the cartellino, and the I has disappeared with the loss of the paint down to the ground. He suggested that the signature continued on the lost base of the cross, and proposed to restore it as *Ugolinus quondam Tedici me pinxit*, "Ugolino, son of the late Tedice, painted me".
 
-The restoration is a hypothesis, but it follows the formula of Pisan signatures of the period. The cross of Enrico di Tedice in San Martino was signed *Enricus quondam Tedici me pinxit*, and the cross of Ranieri di Ugolino in the Museo Nazionale di San Matteo carries the words *Rainerius quondam Ugolini Pisanus me pinxit*.
+The restoration is a hypothesis, but it follows the formula of Pisan signatures of the period. The cross of [Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html) in San Martino was signed *Enricus quondam Tedici me pinxit*, and the cross of [Ranieri di Ugolino](/Content/Artists/XIII-c/Ranieri-di-Ugolino.html) in the Museo Nazionale di San Matteo carries the words *Rainerius quondam Ugolini Pisanus me pinxit*.
 
 Before the publication of the Hermitage cross, the name of Ugolino had been attached to a series of works in Pisa on the basis of the documents alone. Lasareff, following [Pietro Toesca](/scholars.html#toesca-pietro) and [Roberto Longhi](/scholars.html#longhi-roberto), argued that only the signed cross could form the basis of any reconstruction of the painter's work.
 
@@ -121,7 +121,7 @@ The cross is small, about 90 centimetres high. Lasareff gave its dimensions as 0
 
 After its arrival at the Hermitage the cross was restored. The repainting was removed, the losses were left visible according to the practice of Soviet restoration, and the cross was shown in its damaged but authentic state, with most of its original silver ground and the gold of the halo lost.
 
-The cross, the documents and the signatures of his brother and son form the evidence for Ugolino. They show a member of a family of painters active in Pisa for at least two generations, working in the manner of Giunta Pisano in the third quarter of the thirteenth century; Caterina Bay and Pierluigi Nieri, in 2025, date the cross even earlier, to about 1250–1260.
+The cross, the documents and the signatures of his brother and son form the evidence for Ugolino. They show a member of a family of painters active in Pisa for at least two generations, working in the manner of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) in the third quarter of the thirteenth century; Caterina Bay and Pierluigi Nieri, in 2025, date the cross even earlier, to about 1250–1260.
 
 ## The Tedice Family
 
@@ -153,7 +153,7 @@ The colouring is unusual. The cross on which Christ hangs is dark green, almost 
 
 The Hermitage's own description emphasises the same qualities: the inaccurate proportions of the tortured body, the suffering face, the wound from which blood flows in narrow trickles, and the combination of black, olive green and red tones that gives the work its tense, tragic mood.
 
-Lasareff dated the cross between 1260 and 1265, before the documents of the 1270s; Bay and Nieri place it around 1250–1260. He placed it alongside the cross of Rainaldo di Ranuccio, dated 1265, in the Pinacoteca of Bologna, and before the cross of the Master of Saint Francis dated 1272 in Perugia. The museum dates it to about 1270.
+Lasareff dated the cross between 1260 and 1265, before the documents of the 1270s; Bay and Nieri place it around 1250–1260. He placed it alongside the cross of [Rainaldo di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), dated 1265, in the Pinacoteca of Bologna, and before the cross of the [Master of Saint Francis](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html) dated 1272 in Perugia. The museum dates it to about 1270.
 
 Lasareff also concluded that Ugolino did not come from the workshop of his brother Enrico. Enrico's cross in San Martino belongs to another current, more popular and freer, with roots in the art of the Christian East; the only point of contact between the two brothers' crosses is the identical stepped ornament of the borders.
 
@@ -173,7 +173,7 @@ These works are usually considered Bolognese, painted in the circle of Giunta be
 
 The proposal has not been generally adopted, but it shows the place Lasareff gave to Ugolino: not a provincial follower but a master whose workshop could have formed other painters. It also underlines how much the reconstruction of the painter depends on a single small work.
 
-Later attributions have taken another direction. The most important is the proposal of [Luciano Bellosi](/scholars.html#bellosi-luciano) to identify Ugolino with the anonymous Maestro di San Martino, the author of the great Madonna from San Martino in the Museo Nazionale di San Matteo.
+Later attributions have taken another direction. The most important is the proposal of [Luciano Bellosi](/scholars.html#bellosi-luciano) to identify Ugolino with the anonymous [Maestro di San Martino](/Content/Artists/XIII-c/Maestro-di-San-Martino.html), the author of the great Madonna from San Martino in the Museo Nazionale di San Matteo.
 
 The attributions illustrate the problem of the Pisan Duecento. A handful of names survives in signatures and documents, and a much larger number of paintings survives without names; the temptation to join the two has produced, in Lasareff's words, an "irresponsible game of attribution", from which the signed cross is the only secure escape.
 
@@ -189,7 +189,7 @@ Bellosi later proposed the identification with Ugolino himself. His argument res
 
 The hypothesis is attractive. It would give a name to one of the finest Pisan painters of the century and a body of work to a painter known from a single small cross. It would also link the Maestro di San Martino to a documented family, through his brother Enrico and his son Ranieri.
 
-It also raises difficulties. The identification is bound up with the date of the San Martino panel. Bellosi, giving it to Ugolino, dated it as early as the 1260s and saw it as a model for Cimabue's great Maestà from San Francesco in Pisa, now in the Louvre; those who give it to Ranieri, among them [Andrea De Marchi](/scholars.html#de-marchi-andrea) and the corpus edited after [Miklós Boskovits](/scholars.html#boskovits-miklos) in 2021, date it to the 1280s, as a reflection of Cimabue.
+It also raises difficulties. The identification is bound up with the date of the San Martino panel. Bellosi, giving it to Ugolino, dated it as early as the 1260s and saw it as a model for [Cimabue](/Content/Artists/XIII-c/Cimabue.html)'s great Maestà from San Francesco in Pisa, now in the Louvre; those who give it to Ranieri, among them [Andrea De Marchi](/scholars.html#de-marchi-andrea) and the corpus edited after [Miklós Boskovits](/scholars.html#boskovits-miklos) in 2021, date it to the 1280s, as a reflection of Cimabue.
 
 Caterina Bay and Pierluigi Nieri, who studied the panel during its restorations of 2015 and 2024, found Bellosi's comparisons close, and noted that the pendants on the sleeve of the Virgin's mantle on the Hermitage cross recur in the Madonna of San Biagio in Cisanello and in the Saint Anne. They nevertheless judged the question open: the panel might be one of Ugolino's last works, a collaboration with his son, or a work of Ranieri still close to his father, and they dated it about 1275–1285, after Cimabue's Maestà. The identification therefore remains a proposal, not an established fact.
 
@@ -272,7 +272,7 @@ Below, on the dark strip of the cartellino, the white letters VGOL·NVS can be r
 
 The Maestro di San Martino takes his name from the Madonna and Child enthroned with stories of Joachim and Anna that comes from the church of San Martino in Pisa and is now in the Museo Nazionale di San Matteo. Roberto Longhi, in 1948, reconstructed the painter's work around this panel and placed him among the greatest masters of the Duecento.
 
-Longhi also suggested that the Maestro di San Martino might be the same painter as the Third Master of Anagni, whom he considered one of the greatest painters of the first half of the century. The suggestion has not found general acceptance.
+Longhi also suggested that the Maestro di San Martino might be the same painter as the [Third Master of Anagni](/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html), whom he considered one of the greatest painters of the first half of the century. The suggestion has not found general acceptance.
 
 The group usually assigned to the master includes, besides the Madonna, the panel of Saint Anne with the infant Virgin and two angels, and two small panels of the Virgin and Child and of Christ blessing, all in the Museo Nazionale di San Matteo.
 
@@ -521,7 +521,7 @@ The signature, on the suppedaneum below the feet of Christ, is now largely oblit
 
 The cross comes from the hospital of Santa Chiara in Pisa, where it hung on the entrance wall of the men's infirmary. In 1894 it was deposited, in poor condition, in the city's new museum. It was restored in 1986–1987 by F. Crisanti.
 
-Ranieri is documented from 1286 to 1309. Lasareff dated the cross to about 1280–1285, the national catalogue to the 1290s, and Bay and Nieri to the end of the century, noting that it presupposes knowledge of Cimabue and perhaps of Giotto. It was once attributed to Giunta Pisano, by Bellini Pietri in 1906.
+Ranieri is documented from 1286 to 1309. Lasareff dated the cross to about 1280–1285, the national catalogue to the 1290s, and Bay and Nieri to the end of the century, noting that it presupposes knowledge of Cimabue and perhaps of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). It was once attributed to Giunta Pisano, by Bellini Pietri in 1906.
 
 Lasareff saw in it the direct artistic inheritance of Ugolino, but a later and more anxious phase: the legs of Christ crossed and fixed with a single nail, a Gothic detail, and an asymmetrical silhouette with a heightened emotional tension.
 

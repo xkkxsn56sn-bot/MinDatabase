@@ -1124,7 +1124,7 @@ This vault is probably the vault of the bay in front of the central apse. Its pa
 
 Saint Gaudenzio was bishop of Brescia after Filastrio. Like him, he was venerated as a saint. Saint Apollonio was also an early bishop of the city. The Archangel Michael was the guardian of churches and of the souls of the dead. Together they formed a celestial guard around the tomb of Filastrio.
 
-Panazza dated these paintings around 1343. He saw in them the influence of the painters of Rimini. Rimini painters were active in northern Italy in the first half of the fourteenth century. Their style was soft and close to Giotto. If Panazza is right, the vault was painted in the time of Bishop Lambertini.
+Panazza dated these paintings around 1343. He saw in them the influence of the painters of Rimini. Rimini painters were active in northern Italy in the first half of the fourteenth century. Their style was soft and close to [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). If Panazza is right, the vault was painted in the time of Bishop Lambertini.
 
 Other descriptions date the vault with the apse, to the eleventh or twelfth century. The difference is great. Only a technical and stylistic study can settle the question. The study announced by Fabio Scirea may provide new evidence. Until then both dates remain open.
 

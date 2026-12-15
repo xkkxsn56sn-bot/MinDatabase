@@ -114,7 +114,7 @@ Santa Maria Maggiore stands beside the cathedral in the upper city of Bergamo. I
 
 That decoration was not a single programme. It consisted of many separate fresco panels, painted at different dates by different hands and paid for, in large part, by lay donors, who often appear in the paintings. The walls of the transepts and the apses were covered with images of saints, votive panels and narrative scenes, side by side.
 
-Several painters have been distinguished among them. In a south-western apsidiole an inscription gives the date 1336 to a Madonna enthroned with saints, the name-giving work of the *Maestro del 1336*. In the same apse, a later group of paintings of about 1360 is given to the *Maestro dell'Adorazione dei Magi*; other panels have been linked to Pacino da Nova.
+Several painters have been distinguished among them. In a south-western apsidiole an inscription gives the date 1336 to a Madonna enthroned with saints, the name-giving work of the *Maestro del 1336*. In the same apse, a later group of paintings of about 1360 is given to the *Maestro dell'Adorazione dei Magi*; other panels have been linked to [Pacino](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html) da Nova.
 
 The Tree of Life is the largest of these panels and the most complex. It occupies the end wall of the right transept, in a position visible from the crossing. Its subject, a Franciscan meditation, set it apart from the votive images around it: it was not a single devotional figure but a book to be read on the wall.
 
@@ -134,7 +134,7 @@ The text is built on the number twelve. Its twelve fruits are grouped in three s
 
 The structure lent itself to images. A painter could set the crucified Christ on the trunk, give each fruit a branch, and give each verse a roundel. The verses could be written on scrolls along the branches, so that the image could be read as a text and the text recalled through the image.
 
-The best-known early image of this kind is the panel by [Pacino di Bonaguida](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html) in the Galleria dell'Accademia at Florence, painted about 1305–1310. It has twelve branches and forty-eight roundels with narrative scenes, a vision of Paradise at the top and scenes from Genesis at the foot. Its scheme is close to that of the Bergamo fresco.
+The best-known early image of this kind is the panel by Pacino di Bonaguida in the Galleria dell'Accademia at Florence, painted about 1305–1310. It has twelve branches and forty-eight roundels with narrative scenes, a vision of Paradise at the top and scenes from Genesis at the foot. Its scheme is close to that of the Bergamo fresco.
 
 A different solution was chosen by Taddeo Gaddi in the refectory of Santa Croce at Florence. His Tree of Life fills its roundels with prophets holding scrolls rather than with narrative scenes, and places Bonaventure at the foot of the cross with Franciscan saints and the mourners. The Last Supper below and four scenes at the sides complete the wall.
 
@@ -190,7 +190,7 @@ Despite its condition, the fresco remains legible as a whole. It is one of the m
 
 ## Style and the Question of the Corpus
 
-Stella Matalon described the painter's art as marked by an emphatic, pathetic accent and a nervously Gothic drawing. The regional catalogue speaks of a refined painter of Lombard and Emilian culture. Both descriptions place him in the painting of the Po valley rather than in the direct succession of Giotto.
+Stella Matalon described the painter's art as marked by an emphatic, pathetic accent and a nervously Gothic drawing. The regional catalogue speaks of a refined painter of Lombard and Emilian culture. Both descriptions place him in the painting of the Po valley rather than in the direct succession of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html).
 
 The fresco works on two scales. The saints in the lower field are large, standing figures, drawn with long folds and simple contours, their faces raised towards the tree. The roundels above are small narrative scenes, crowded with figures and furnished with architecture, chairs, vessels and fabrics.
 

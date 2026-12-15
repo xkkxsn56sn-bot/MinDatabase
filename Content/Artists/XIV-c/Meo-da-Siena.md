@@ -149,11 +149,11 @@ The surname «Guarnieri», given to him in some modern summaries, has no source 
 
 ## Father and Death: Two Hypotheses
 
-Since the eighteenth century Meo's father has been identified with the Guido da Siena who signed the Maestà in San Domenico in Siena with the date 1221. In the nineteenth century the identification was declared certain by a scholar who noticed the problem of the date, but resolved it by merging the San Domenico painter with Guido di Graziano, documented in Siena in the late thirteenth century.
+Since the eighteenth century Meo's father has been identified with the [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) who signed the Maestà in San Domenico in Siena with the date 1221. In the nineteenth century the identification was declared certain by a scholar who noticed the problem of the date, but resolved it by merging the San Domenico painter with [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html), documented in Siena in the late thirteenth century.
 
 Specialists rejected the identification in the early twentieth century, and no document has revived it. The *Dizionario Biografico* concludes that the identity of the father «remains an open problem».
 
-Several Sienese painters named Guido were active around 1300, and their careers are difficult to separate. The corpus once grouped under Guido da Siena has itself been divided among [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html), [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html), [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html) and [Rinaldo da Siena](/Content/Artists/XIII-c/Rinaldo-da-Siena.html), and the San Domenico panel is now dated on style to the late 1270s or early 1280s.
+Several Sienese painters named Guido were active around 1300, and their careers are difficult to separate. The corpus once grouped under Guido da Siena has itself been divided among Guido da Siena, Guido di Graziano, [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html) and [Rinaldo da Siena](/Content/Artists/XIII-c/Rinaldo-da-Siena.html), and the San Domenico panel is now dated on style to the late 1270s or early 1280s.
 
 What the document allows is limited: Meo was the son of a Sienese painter named Guido who was dead by January 1319. Whether this Guido was one of the known painters or another of the same name cannot be decided.
 
@@ -171,7 +171,7 @@ No document places Meo in the workshop of [Duccio](/Content/Artists/XIII-c/Ducci
 
 From the surveys of [Crowe](/scholars.html#crowe-joseph-archer) and [Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) onward, Meo has been regarded without dissent as a painter formed on Duccio's art. Later critics have added links with Segna di Bonaventura, [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) and [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html).
 
-Scarpellini called him «another Sienese of the second rank, coming from the world of Duccio», and stressed his knowledge of Assisi: the early Giotto and then Pietro Lorenzetti's work in the Lower Church.
+Scarpellini called him «another Sienese of the second rank, coming from the world of Duccio», and stressed his knowledge of Assisi: the early [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) and then Pietro Lorenzetti's work in the Lower Church.
 
 The Galleria Nazionale dell'Umbria now presents him not as the simple «divulgator in Umbria of the art of the great Duccio» of the older literature, but as a painter combining Duccesque, Giottesque and Lorenzettian elements, with a marked chiaroscuro and a monumentality that he passed on to Umbrian painting.
 

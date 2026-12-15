@@ -114,7 +114,7 @@ The account that follows sets out what is known of his origins, his works at Pia
 
 ## Origins and the Wiligelmo Question
 
-Nothing documents where Nicholaus came from. He is conventionally placed in the so-called Emilian school, which descends from the workshop of Wiligelmo at Modena, but no source says where he was trained.
+Nothing documents where Nicholaus came from. He is conventionally placed in the so-called Emilian school, which descends from the workshop of [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) at Modena, but no source says where he was trained.
 
 The idea that he was a pupil of Wiligelmo has a curious origin. On the façade of San Zeno, beside reliefs signed by Nicholaus, other reliefs are signed by a sculptor named Guglielmo. Part of twentieth-century criticism, with [Adolfo Venturi](/scholars.html#venturi-adolfo), took this Guglielmo for Wiligelmo of Modena, and read the collaboration at Verona as the relation of master and pupil. The Dizionario Biografico degli Italiani calls this a misunderstanding. Wiligelmo's work at Modena is tied to the foundation of 1099; the Guglielmo of San Zeno signs reliefs of about 1138 that depend on Nicholaus, and belongs to his circle.
 
@@ -180,9 +180,9 @@ His programmes join sacred themes to images of his own time: Saint George as a c
 
 ## Legacy and Historiography
 
-The Enciclopedia dell'Arte Medievale credits the workshop of Nicholaus with the formation of the so-called school of Piacenza, active at Sant'Antonino in Piacenza, Lodi, Cadeo, Carpi and Castell'Arquato, with influence along the Adriatic and as far as Saxony. The porch-portal with jamb figures and a historiated lunette became a standard solution in northern Italy, and led to the art of Benedetto Antelami.
+The Enciclopedia dell'Arte Medievale credits the workshop of Nicholaus with the formation of the so-called school of Piacenza, active at Sant'Antonino in Piacenza, Lodi, Cadeo, Carpi and Castell'Arquato, with influence along the Adriatic and as far as Saxony. The porch-portal with jamb figures and a historiated lunette became a standard solution in northern Italy, and led to the art of [Benedetto Antelami](/Content/Artists/XII-c/Benedetto-Antelami.html).
 
-His critical fortune passed through three phases: antiquarian legend, which made him a native of Ficarolo or of Zara and confused him with Nicola Pisano; philological reconstruction, with [Arthur Kingsley Porter](/scholars.html#porter-arthur-kingsley), the studies of 1928 and 1930 and Pietro Toesca; and, after an eclipse in the middle of the century, the contextual and political readings of Christine Verzár, whose monograph appeared in 1968, and of Arturo Carlo Quintavalle, whose *Da Wiligelmo a Nicolò* appeared in 1964. The seminar held at Ferrara in 1981, published in 1985 as *Nicholaus e l'arte del suo tempo* under the editorship of [Angiola Maria Romanini](/scholars.html#romanini-angiola-maria), remains the fundamental collective work.
+His critical fortune passed through three phases: antiquarian legend, which made him a native of Ficarolo or of Zara and confused him with [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html); philological reconstruction, with [Arthur Kingsley Porter](/scholars.html#porter-arthur-kingsley), the studies of 1928 and 1930 and Pietro Toesca; and, after an eclipse in the middle of the century, the contextual and political readings of Christine Verzár, whose monograph appeared in 1968, and of Arturo Carlo Quintavalle, whose *Da Wiligelmo a Nicolò* appeared in 1964. The seminar held at Ferrara in 1981, published in 1985 as *Nicholaus e l'arte del suo tempo* under the editorship of [Angiola Maria Romanini](/scholars.html#romanini-angiola-maria), remains the fundamental collective work.
 
 ## Catalogue Entry
 
