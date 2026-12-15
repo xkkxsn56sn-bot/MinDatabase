@@ -19,7 +19,7 @@ meta:
       - label: "Payment"
         value: "Five soldi, July–December 1258, recorded on fol. 3v of the Biccherna register"
       - label: "Family"
-        value: "Massarello di Giglio, painter documented 1291–1339, perhaps his son (Carli 1951)"
+        value: "Massarello di Giglio, painter documented 1291–1340, perhaps his son (Carli 1951)"
 
   - title: "IDENTITY AND LIMITS"
     list:
@@ -38,8 +38,8 @@ meta:
         value: "Gilio paints the cover of the Biccherna register for the last six months of the podestà's term"
       - label: "1261"
         value: "Last mention; death"
-      - label: "1291–1339"
-        value: "Massarello di Giglio, perhaps his son, documented as a painter in Siena from 1291 to 1339"
+      - label: "1291–1340"
+        value: "Massarello di Giglio, perhaps his son, documented as a painter in Siena from 1291 to 1340"
 
   - title: "KEY WORKS"
     list:
@@ -97,7 +97,7 @@ Five soldi was a modest sum. The cover was a small panel, 35 × 24 cm, with one 
 
 The documents call Gilio a painter. The payment of 1258 speaks of minia made in the book, a word the published sources do not explain, and no illuminated manuscript has been connected with him. The only work that survives is a painting on wood.
 
-A painter named Massarello di Giglio is documented in Siena from 1291 until his death in 1339, and in 1305 he painted a crucifix for the chapel of the Nove in the Palazzo Pubblico. The name means Massarello, son of Giglio, and Carli suggested in 1951 that he was perhaps Gilio's son. If so, the family worked for the offices of the Commune over two generations.
+A painter named Massarello di Giglio is documented in Siena from 1291 until his death. The documents published by Scipione Borghesi and Luciano Banchi in 1898 record a payment of 6 April 1306 for a painted cross for the altar of the Nove in the Palazzo Pubblico, a work Carli dated to 1305, and his burial on 2 February 1339 in the Sienese calendar, that is 1340. The name means Massarello, son of Giglio, and a marriage contract of 1303 calls him "Massarello quondam Gilii", son of the late Gilio. Carli suggested in 1951 that this Gilio was the painter of the cover. If so, the family worked for the offices of the Commune over two generations.
 
 Gilio died in 1261. He did not live to see the generation of Guido da Siena, Dietisalvi di Speme and Duccio, who would make Sienese painting famous, but his cover stands at the beginning of the long tradition of painted tablets that accompanied Sienese civic life for four centuries.
 
@@ -207,7 +207,7 @@ Yet the structure is the same: inscription on the left, figure on the right, bar
 
 Between Gilio and Guido stood other painters of the early covers. Dietisalvi di Speme, documented from 1259, painted several of them in the 1260s and 1270s, and the cover of 1264 with the camarlengo Ildebrandino Pagliaresi is among the works given to him.
 
-Gilio's own family may have continued the work. Massarello di Giglio, perhaps his son, is documented from 1291, painted a crucifix for the Palazzo Pubblico in 1305, and died in 1339. The craft of the covers may thus have been in part a family trade, passed from father to son within the circle of painters who worked for the Commune.
+Gilio's own family may have continued the work. Massarello di Giglio, perhaps his son, is documented from 1291, painted a cross for the Palazzo Pubblico in 1306, and died in 1340. The craft of the covers may thus have been in part a family trade, passed from father to son within the circle of painters who worked for the Commune.
 
 Seen in this sequence, Gilio's panel is a beginning. It is plainer than what followed, with less space and less narrative, but it already contains the elements that the Sienese painters of the next generations would develop.
 
@@ -269,6 +269,6 @@ The honest portrait of Gilio di Pietro is therefore a short one: a painter of Si
 
 **Proposed attribution:** The group of the Master of Saints Cosmas and Damian (Madonnas in Pisa, Santi Cosma e Damiano and Museo Nazionale di San Matteo; Siena, San Niccolò al Carmine, Madonna dei Mantellini; Palermo, Galleria Regionale della Sicilia; Cambridge, Massachusetts, Fogg Art Museum): Bellosi 1998; rejected by Tomei 2002; not adopted by Burresi and Caleca 2005.
 
-**Family:** Massarello di Giglio, painter, documented 1291–1339, perhaps his son (Carli 1951).
+**Family:** Massarello di Giglio, painter, documented 1291–1340, perhaps his son (Carli 1951).
 
-**Bibliography:** A. Lisini, *Le tavolette dipinte di Biccherna e di Gabella del R. Archivio di Stato in Siena*, 1901; W. Heywood, *A Pictorial Chronicle of Siena*, 1902; E. B. Garrison, *Italian Romanesque Panel Painting*, 1949; E. Carli, *Les tablettes peintes de la «Biccherna» et de la «Gabella» de l'ancienne République de Sienne*, 1951; E. Carli, *Pittura medievale pisana*, 1958; U. Morandi, *Le Biccherne senesi*, 1964; L. Marques, *La peinture du Duecento en Italie centrale*, 1987; L. Bellosi, *Cimabue*, 1998; A. Tomei (ed.), *Le Biccherne di Siena. Arte e finanza all'alba dell'economia moderna*, 2002; M. Burresi and A. Caleca (eds.), *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, 2005; Archivio di Stato di Siena, *Tavole di Biccherna*, online catalogue.
+**Bibliography:** S. Borghesi and L. Banchi, *Nuovi documenti per la storia dell'arte senese*, 1898; A. Lisini, *Le tavolette dipinte di Biccherna e di Gabella del R. Archivio di Stato in Siena*, 1901; W. Heywood, *A Pictorial Chronicle of Siena*, 1902; E. B. Garrison, *Italian Romanesque Panel Painting*, 1949; E. Carli, *Les tablettes peintes de la «Biccherna» et de la «Gabella» de l'ancienne République de Sienne*, 1951; E. Carli, *Pittura medievale pisana*, 1958; U. Morandi, *Le Biccherne senesi*, 1964; L. Marques, *La peinture du Duecento en Italie centrale*, 1987; L. Bellosi, *Cimabue*, 1998; A. Tomei (ed.), *Le Biccherne di Siena. Arte e finanza all'alba dell'economia moderna*, 2002; M. Burresi and A. Caleca (eds.), *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, 2005; Archivio di Stato di Siena, *Tavole di Biccherna*, online catalogue.
