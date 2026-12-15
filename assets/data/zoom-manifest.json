@@ -11028,13 +11028,6 @@
       "sha256": "36f0c41f33be7898db9c5ad57e6ad376e7a4b2186ed9a6595a051496b2fb34f2"
     },
     {
-      "path": "Images/Marino-di-Elemosina/marino-di-elemosina-01-zoom.jpg",
-      "width": 1871,
-      "height": 2576,
-      "bytes": 769199,
-      "sha256": "d84a3f760c43998395fa364cde171e29e098b9c3d1374b05b0a9f4a37e020583"
-    },
-    {
       "path": "Images/Marino-di-Elemosina/marino-di-elemosina-03-zoom.jpg",
       "width": 1570,
       "height": 620,
@@ -11047,6 +11040,13 @@
       "height": 2412,
       "bytes": 605914,
       "sha256": "9084421595fec1f94265b449450c999edcef52a5e73492f451140d7ccb2c90a6"
+    },
+    {
+      "path": "Images/Marino-di-Elemosina/marino-di-elemosina-07-zoom.jpg",
+      "width": 1871,
+      "height": 2576,
+      "bytes": 769199,
+      "sha256": "d84a3f760c43998395fa364cde171e29e098b9c3d1374b05b0a9f4a37e020583"
     },
     {
       "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-10-zoom.jpg",

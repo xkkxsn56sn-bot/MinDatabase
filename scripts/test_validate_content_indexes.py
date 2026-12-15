@@ -686,8 +686,8 @@ nodl_srcs = {gbi.IMG_SRC_RE.search(m.group(2)).group(1)
              if gbi.NO_DOWNLOAD_ATTR_RE.search(m.group(1)) and gbi.IMG_SRC_RE.search(m.group(2))}
 check("n. galleria: nessuna figura data-no-download nell'indice del repository",
       nodl_srcs and not (indexed & nodl_srcs), sorted(indexed & nodl_srcs)[:5])
-check("n. galleria: rainaldetto-15 e -16 fuori dall'indice",
-      not any(s.endswith(("/rainaldetto-15.jpg", "/rainaldetto-16.jpg")) for s in indexed))
+check("n. galleria: rainaldetto-17 e -16 fuori dall'indice",
+      not any(s.endswith(("/rainaldetto-17.jpg", "/rainaldetto-16.jpg")) for s in indexed))
 an = defaultdict(list)
 v.check_gallery_index(an)
 check("n. galleria: indice del repository pulito",
