@@ -11952,6 +11952,20 @@
       "sha256": "e913f546f5a71f7b759a6eac782edfc0ba4ed24ddb97a84d11c6b97695b0c4a0"
     },
     {
+      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-20-zoom.jpg",
+      "width": 1190,
+      "height": 3000,
+      "bytes": 1326177,
+      "sha256": "3fb0a4b3a27642e0726f0b957ce09ea68a3413476e86f7ad99a5db3a0a2d1ba1"
+    },
+    {
+      "path": "Images/Niccolo-di-Buonaccorso/niccolo-di-buonaccorso-21-zoom.jpg",
+      "width": 2438,
+      "height": 3000,
+      "bytes": 1878943,
+      "sha256": "01138ca041be6ea6c65eb40ba5e7f2ffdc0c8f0e2373650317ce8507ac33c7e7"
+    },
+    {
       "path": "Images/Nicholaus/nicholaus-07-zoom.jpg",
       "width": 2576,
       "height": 1697,
