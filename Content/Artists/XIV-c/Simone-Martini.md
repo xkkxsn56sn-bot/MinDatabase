@@ -1789,7 +1789,7 @@ The Orvieto Madonna with the Blessing Christ is an important witness to the prod
 
 ### Saint Catherine of Alexandria (Ottawa, National Gallery of Canada)
 
-<p>Image: <a href="https://artsandculture.google.com/asset/saint-catherine-of-alexandria-simone-martini/jQH-KhTbLlqKkA"><em>Saint Catherine of Alexandria</em>, National Gallery of Canada, Ottawa (Google Arts &amp; Culture)</a></p>
+The work is not reproduced here; no free reproduction is available.
 
 This half-length Saint Catherine of Alexandria, purchased by the National Gallery of Canada in 1956, is one of the few works by Simone Martini in a North American public collection outside Boston and Washington. The panel, painted in egg tempera with gold leaf and mordant gilding on wood, was originally a lateral compartment of a polyptych: its pointed trefoil arch, its gabled moulding and its proportions correspond closely to the side panels of the altarpieces that Simone and his workshop produced for Orvieto in the early 1320s.
 
@@ -2558,7 +2558,10 @@ The image takes up a motif that Simone had treated with greater narrative richne
 
 ### Madonna and Child from Santa Maria Maddalena (Castiglione d'Orcia, Sala d'Arte San Giovanni)
 
-<p>Image: <a href="https://artsandculture.google.com/asset/madonna-with-chid/5AGQDuwsroge-w"><em>Madonna and Child</em>, Fondazione Musei Senesi, Sala d'Arte San Giovanni, Castiglione d'Orcia (Google Arts &amp; Culture)</a></p>
+<figure>
+  <img src="/Images/Simone-Martini/simone-martini-92.jpg" alt="Round-arched panel painting on a worn gold ground with reddish bole showing through, the Virgin in half length turned slightly to the left, her head inclined towards the Child and her eyes looking outwards with a melancholy expression. She wears a white veil under a very dark mantle with gold borders, with a small gold star on her right shoulder, over a red dress with a gold-embroidered neckline. The Child, in a red tunic and with bare legs, sits on her left arm and looks up at her face, grasping the edge of her white veil with his right hand and holding a small dark bird in his left. The Virgin's long right hand rests against the Child's tunic; faint punched haloes surround both heads">
+  <figcaption>Simone Martini, <em>Madonna and Child</em>, 1320s. Panel, 80.5 × 61 cm. Castiglione d'Orcia, Sala d'Arte San Giovanni; from the church of Santa Maria Maddalena, Castiglione d'Orcia. Image: <a href="https://commons.wikimedia.org/wiki/File:Simone_Martini_-_Madonna_and_Child_(from_Castiglione_d%27Orcia)_-_WGA21419.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
 This Madonna and Child comes from the church of Santa Maria Maddalena, a thirteenth-century building at the gates of Castiglione d'Orcia, in the Val d'Orcia south of Siena. For some time it was kept in the Museo Civico e Diocesano of Montalcino, and it is now displayed in the Sala d'Arte San Giovanni at Castiglione d'Orcia, a small museum housed in the former oratory of San Giovanni Battista, together with works painted for Castiglione and Rocca d'Orcia by Vecchietta and Giovanni di Paolo. The panel belongs to the diocese of Siena, Colle di Val d'Elsa and Montalcino.
 
@@ -2578,7 +2581,10 @@ If the connection with the Washington apostles is accepted, the Castiglione Mado
 
 ### The Redeemer Conferring a Blessing (Vatican City, Pinacoteca Vaticana)
 
-<p>Image: <a href="https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/la-pinacoteca/sala-ii---secolo-xiii-xv/simone-martini--il-redentore-benedicente.html"><em>The Redeemer Conferring a Blessing</em>, Pinacoteca Vaticana, Musei Vaticani</a></p>
+<figure>
+  <img src="/Images/Simone-Martini/simone-martini-93.jpg" data-zoom-src="/Images/Simone-Martini/simone-martini-93-zoom.jpg" alt="Small gold-ground panel, photographed against a grey wall, set in a plain modern wooden mount that completes its gabled top. Christ is shown frontally in half length, with long reddish-brown hair parted in the centre and a short beard, looking straight at the viewer; his halo is only faintly incised in the gold. He wears a blue tunic with a gold-embroidered collar and cuff and a red mantle with gold borders falling over his left shoulder. His right hand is raised before his breast in blessing, and his left hand rests on a closed book at the lower edge of the panel">
+  <figcaption>Simone Martini, <em>The Redeemer Conferring a Blessing</em>, c. 1315–1320. Vatican City, Pinacoteca Vaticana, Room II. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simone_martini,_redentore_benedicente,_1318-20_ca._(pinacoteca_vaticana).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 This small gabled panel in Room II of the <a href="https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/la-pinacoteca/sala-ii---secolo-xiii-xv/simone-martini--il-redentore-benedicente.html">Pinacoteca Vaticana</a> shows Christ in half length, blessing. Its shape and size suggest that it was originally the upper section of a lost polyptych, set above the central panel of the Virgin and Child, as in the polyptychs of Pisa and Orvieto, where the Blessing Christ crowns the composition. The museum dates it to about 1315–1320, on the basis of its stylistic affinity with the Maestà in the Palazzo Pubblico of Siena.
 
