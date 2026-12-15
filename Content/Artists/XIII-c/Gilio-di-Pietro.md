@@ -17,7 +17,7 @@ meta:
       - label: "Only certain work"
         value: "Cover of the Biccherna register for July–December 1258, Siena, Archivio di Stato, Tavolette di Biccherna, no. 1"
       - label: "Payment"
-        value: "Five soldi, recorded in Biccherna register 28, fol. 3v"
+        value: "Five soldi, July–December 1258, recorded on fol. 3v of the Biccherna register"
       - label: "Family"
         value: "Massarello di Giglio, painter documented 1291–1339, perhaps his son (Carli 1951)"
 
@@ -25,7 +25,7 @@ meta:
     list:
       - "Known from a handful of payments in the Sienese communal accounts and from one surviving painting"
       - "No document records his birth, his training or the place he came from"
-      - "No document calls him an illuminator; the cover of 1258 is a painting on wood"
+      - "The documents call him a painter (pictor); the payment of 1258 is for minia made in the book of the camarlengo, and the only surviving work is a painting on wood"
       - "The identification with the Master of Saints Cosmas and Damian, proposed by Luciano Bellosi in 1998, is a hypothesis, rejected by Alessandro Tomei in 2002"
 
   - title: "CHRONOLOGY"
@@ -48,7 +48,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "The works of the Master of Saints Cosmas and Damian (Madonnas in Pisa, Siena, Palermo and Cambridge, Massachusetts): attributed to Gilio by Bellosi (1998); rejected by Tomei (2002); not adopted by Burresi and Caleca (2005)"
-      - "The lost cover of 1257: paid to a painter named Bartolomeo, not to Gilio"
+      - "The lost cover of 1257: given to a painter named Bartolomeo, not to Gilio; the guide of the Archivio di Stato of 1911 gave the surviving cover of 1258 to Bartolomeo"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -89,13 +89,13 @@ scholars:
 
 Almost everything known about him comes from the account books of the Biccherna, the financial office of the Commune. These registers record payments, not biographies. They name the painter, the work and the sum, and say nothing of his birth, his family, his training or the place he came from.
 
-The one payment that can be tied to a surviving work was made in the second half of 1258. The Biccherna paid Gilio five soldi for painting the cover of its register for that semester. The entry is in Biccherna register 28, on folio 3v, and has been published by the historians of the Sienese archives since the late nineteenth century.
+The one payment that can be tied to a surviving work was made in the second half of 1258. The Biccherna paid "Gilio pictori" five soldi "pro miniis que fecit in libro Camerarii et dictorum trium", for the minia he made in the book of the camarlengo and of the three officials. William Heywood, who published the entry in 1902, took it as the payment for the painted cover, and it is usually connected with the surviving panel. The entry is on folio 3v of the Biccherna register for that semester.
 
 The cover survives. It is the first object in the collection of painted Biccherna tablets kept in the Archivio di Stato di Siena, and the oldest of the whole series. It is also the only work that can be given to Gilio on documentary grounds.
 
 Five soldi was a modest sum. The cover was a small panel, 35 × 24 cm, with one figure and an inscription, painted to protect and identify an account book. The payment does not measure the painter's standing; it measures the size of the task, and shows that the Commune treated the cover as an ordinary expense of its office.
 
-The documents do not call Gilio an illuminator, and no illuminated manuscript has been connected with him. He is called a painter, and the only work that survives is a painting on wood.
+The documents call Gilio a painter. The payment of 1258 speaks of minia made in the book, a word the published sources do not explain, and no illuminated manuscript has been connected with him. The only work that survives is a painting on wood.
 
 A painter named Massarello di Giglio is documented in Siena from 1291 until his death in 1339, and in 1305 he painted a crucifix for the chapel of the Nove in the Palazzo Pubblico. The name means Massarello, son of Giglio, and Carli suggested in 1951 that he was perhaps Gilio's son. If so, the family worked for the offices of the Commune over two generations.
 
@@ -107,7 +107,7 @@ The Biccherna was the main financial office of the Commune of Siena. Its name is
 
 At the end of each semester the accounts were written up in a register. From 1257 the camarlengo had a painter decorate the wooden board that protected the register. The cover carried the name of the podestà and the semester, and soon also the portrait of the camarlengo and the coats of arms of the officials.
 
-The first painted cover was commissioned in 1257 from a painter named Bartolomeo. It is lost, as are the covers of the next two semesters. Gilio's cover of the second half of 1258 is therefore the oldest to survive, not the first to be made.
+According to the modern literature, the first painted cover was commissioned in 1257 from a painter named Bartolomeo. It is lost, as are the covers of the next two semesters. Gilio's cover of the second half of 1258 is therefore the oldest to survive, not the first to be made. The guide to the Archivio di Stato of 1911 still gave the cover of 1258 itself to "Bartolomeo, pittore".
 
 The camarlengo who began the practice was don Ugo, a Cistercian monk of the abbey of San Galgano. He held the office from January 1257 to December 1259, and again from June 1260 to about 1262. The commissions of the first painted covers fall within his years, and he is shown on Gilio's panel.
 
@@ -263,7 +263,7 @@ The honest portrait of Gilio di Pietro is therefore a short one: a painter of Si
 
 **Dates:** Documented in Siena from 1249 to 1261; died 1261.
 
-**Documents:** Payments in the accounts of the Biccherna; for the cover of July–December 1258, five soldi, Biccherna register 28, fol. 3v.
+**Documents:** Payment in the accounts of the Biccherna, July–December 1258: five soldi "pro miniis que fecit in libro Camerarii" (Heywood 1902, p. 23 n. 5), on fol. 3v of the register; connected with the surviving cover.
 
 **Certain work:** Cover of the Biccherna register with the camarlengo don Ugo of San Galgano, July–December 1258, tempera on panel, 35 × 24 cm. Siena, Archivio di Stato, Tavolette di Biccherna, no. 1.
 
@@ -271,4 +271,4 @@ The honest portrait of Gilio di Pietro is therefore a short one: a painter of Si
 
 **Family:** Massarello di Giglio, painter, documented 1291–1339, perhaps his son (Carli 1951).
 
-**Bibliography:** A. Lisini, *Le tavolette dipinte di Biccherna e di Gabella del R. Archivio di Stato in Siena*, 1901; E. B. Garrison, *Italian Romanesque Panel Painting*, 1949; E. Carli, *Les tablettes peintes de la «Biccherna» et de la «Gabella» de l'ancienne République de Sienne*, 1951; E. Carli, *Pittura medievale pisana*, 1958; U. Morandi, *Le Biccherne senesi*, 1964; L. Marques, *La peinture du Duecento en Italie centrale*, 1987; L. Bellosi, *Cimabue*, 1998; A. Tomei (ed.), *Le Biccherne di Siena. Arte e finanza all'alba dell'economia moderna*, 2002; M. Burresi and A. Caleca (eds.), *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, 2005; Archivio di Stato di Siena, *Tavole di Biccherna*, online catalogue.
+**Bibliography:** A. Lisini, *Le tavolette dipinte di Biccherna e di Gabella del R. Archivio di Stato in Siena*, 1901; W. Heywood, *A Pictorial Chronicle of Siena*, 1902; E. B. Garrison, *Italian Romanesque Panel Painting*, 1949; E. Carli, *Les tablettes peintes de la «Biccherna» et de la «Gabella» de l'ancienne République de Sienne*, 1951; E. Carli, *Pittura medievale pisana*, 1958; U. Morandi, *Le Biccherne senesi*, 1964; L. Marques, *La peinture du Duecento en Italie centrale*, 1987; L. Bellosi, *Cimabue*, 1998; A. Tomei (ed.), *Le Biccherne di Siena. Arte e finanza all'alba dell'economia moderna*, 2002; M. Burresi and A. Caleca (eds.), *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, 2005; Archivio di Stato di Siena, *Tavole di Biccherna*, online catalogue.
