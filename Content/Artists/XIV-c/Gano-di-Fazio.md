@@ -141,7 +141,10 @@ In English: "The venerable father, lord Thomas, by the grace of God bishop of Pi
 
 ### The Foundation Tablet of Tommaso d’Andrea’s Oratory at Casole d’Elsa
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Gano-di-Fazio/gano-di-fazio-10.jpg" alt="Rectangular marble slab, wider than it is high, carved with five lines of Gothic capitals that open with a small cross; the fifth, shorter line gives the date. In the two lower corners, pointed shields each carry a five-petalled rosette between three roundels, two above and one below.">
+  <figcaption>Foundation tablet of the oratory of the Virgin and Saint Thomas the Apostle at Casole d’Elsa, commissioned by Tommaso d’Andrea, bishop of Pistoia, marble, 1296. London, Victoria and Albert Museum, 5802-1859. Image: © Victoria and Albert Museum, London.</figcaption>
+</figure>
 
 The carver wrote the text in the heavily abbreviated style usual in epigraphy of the period. Superscript strokes and contractions turn venerabilis into VENER, gratia into GRA, Pistoriensis into PIST, episcopus into EPS, gloriose into GLOSE, beati into BTI and apostoli into APLI. The script is Gothic majuscule, freely mixing capital and uncial forms. The M is rounded and uncial in type, the E is closed, and the H in THOMAS and HOREM takes a lowercase-style form with a looped bowl. The letters are broad, swelling and generously spaced, and the line breaks fall mid-word without hesitation: ORA/TORIUM, GLOSE/VIRGINIS.
 
