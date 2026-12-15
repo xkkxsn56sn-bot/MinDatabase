@@ -6065,6 +6065,83 @@
       "sha256": "31347e02f9dd1f21e067360f5d296340ad7d4f22e43d760de6304a99c6f8aae9"
     },
     {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-01-zoom.jpg",
+      "width": 2346,
+      "height": 2596,
+      "bytes": 1553195,
+      "sha256": "8a1d1bf8c5b38f3b43e12e2e6460ff1c3798db766a63eacefb7d61c4fe8c7009"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-03-zoom.jpg",
+      "width": 3000,
+      "height": 2319,
+      "bytes": 1266349,
+      "sha256": "a89abf066ffc1eb1c72660be148bf1a5657dd69eed0d20686247df81d8e4e176"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-04-zoom.jpg",
+      "width": 2988,
+      "height": 2056,
+      "bytes": 1532506,
+      "sha256": "8dbfc748a288ac6450aeaadbfee0f64eb1330a8b76a716bfc005bc3d971b51da"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-05-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1377638,
+      "sha256": "9fa8b1e701aee1a78dc50e444d737077fb3b4ce031d9984d1755485e2a836533"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-06-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1477622,
+      "sha256": "9c04fd87f485ff10d342af188ace27381b1e4cb496f9f47cb906782b797863a5"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-07-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 984391,
+      "sha256": "1df076c7e43f1bb548e719116357ce325531ce61bf41585e803b900dc04ccf66"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-08-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 1330304,
+      "sha256": "e36509f4b6a3599fe7bf9766af25a0c7662ca3d8a571a1da8c2725cd379f3ecb"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-09-zoom.jpg",
+      "width": 2410,
+      "height": 1404,
+      "bytes": 557984,
+      "sha256": "1c8dab02f2c7b3819fa04b6f73fb1b79fb19804f8a3d01fb6d92bb4d140d6dc4"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-10-zoom.jpg",
+      "width": 1851,
+      "height": 3000,
+      "bytes": 951176,
+      "sha256": "2f620a5176ce2daf9beb9e4a115d6c49ada73e653aacec9a36b49ad0e331f30b"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-11-zoom.jpg",
+      "width": 3000,
+      "height": 941,
+      "bytes": 566596,
+      "sha256": "ed9150469bad9298ac38dc8123f1b266716326c9a4bd0b1799f6cc35044e243c"
+    },
+    {
+      "path": "Images/Giroldo-da-Como/giroldo-da-como-12-zoom.jpg",
+      "width": 2923,
+      "height": 3000,
+      "bytes": 1051812,
+      "sha256": "51418357df272dc44f8a3a84f2d4b8cd8a016c41945d53d228bb0832fe69abbb"
+    },
+    {
       "path": "Images/Gislebertus/gislebertus-04-zoom.jpg",
       "width": 2431,
       "height": 2519,
