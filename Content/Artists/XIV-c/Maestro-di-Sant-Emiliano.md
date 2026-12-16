@@ -187,7 +187,10 @@ The early Fabriano literature called the Sant'Agostino chapels "Riminese". The l
 
 ## The Maestà of Sant'Emiliano: A Nursing Madonna at the Origins of the Fabriano School
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-di-Sant-Emiliano/maestro-di-sant-emiliano-09.jpg" alt="Large, almost square detached fresco. The Virgin, seated on a marble throne beneath a foreshortened canopy, nurses the Christ Child on her lap, while two angels behind her hold up a green and gold patterned cloth; painted balconies with inlaid parapets recede on either side. At the left stands a figure in a red-brown robe whose face is almost entirely lost; at the right a young female saint in a pale gown and a mitred bishop with a crozier. A frieze of interlaced ribbons runs along the top and an inlaid border along the bottom; patches of neutral fill mark the losses.">
+  <figcaption>Madonna and Child with Saints Lucy, Catherine of Alexandria and Emilian, second decade of the fourteenth century. Fresco transferred to a stretcher. From the former abbey of Sant'Emiliano in Congiuntoli. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 The fresco that gave the Maestro di Sant'Emiliano his conventional name is a monumental, almost perfectly square field of painting, conceived to stand behind the high altar of a Benedictine abbey church in the Apennines between Umbria and the Marche. Its near-square format — 349 by 346 centimetres — is itself eloquent: this is not a fragment of a narrative cycle but a self-contained devotional image on the scale of an architectural bay, a painted altarpiece avant la lettre. Since its detachment in 1907 it has anchored the Trecento rooms of the Pinacoteca Civica "Bruno Molajoli".
 

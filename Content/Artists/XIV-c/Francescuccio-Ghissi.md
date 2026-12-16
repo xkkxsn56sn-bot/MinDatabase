@@ -261,7 +261,10 @@ The attribution to Francescuccio Ghissi (documented in Fabriano, 1345–1374) pl
 
 ### Madonna and Child between a Saint Bishop and Saints John the Evangelist, John the Baptist and Venantius; in the cusps: Christ adored by two angels between Saint Catherine of Alexandria and Saint Anthony the Abbot
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Francescuccio-Ghissi/francescuccio-ghissi-22.jpg" alt="Polyptych of five gold-ground compartments under steep gabled cusps, on a plain base. At the centre the Virgin, half-length, in a dark mantle patterned in gold over a red dress, holds the Christ Child in pink; to the left a mitred bishop blessing, with a crozier, and the young Saint John the Evangelist holding a dark blue book; to the right Saint John the Baptist pointing, with a scroll, and a youthful saint in red with a tall staff. In the gables, small half-length figures and two adoring angels; the central gable and much of the gold are worn or lost.">
+  <figcaption>Francescuccio di Cecco, polyptych: Madonna and Child between a bishop saint and Saints John the Evangelist, John the Baptist and Venantius; in the cusps, Christ adored by two angels between Saint Catherine of Alexandria and Saint Anthony Abbot, c. 1370. Tempera on cusped panel. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 Follower of Allegretto Nuzi (Francescuccio Ghissi?), c. 1375–1399, tempera on panel, 122 × 173 cm, Pinacoteca civica Bruno Molajoli, Fabriano.
 

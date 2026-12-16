@@ -154,7 +154,10 @@ The condition of the group has not, to my knowledge, been the subject of a publi
 
 ### The Uncrowned King: the Eldest Magus of the Fabriano Adoration
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-11.jpg" alt="Fourteenth-century painted wooden statue of an old bearded king kneeling on one knee and bending forward, bare-headed and without a crown, his arms crossed on his breast, one hand laid flat and the other closed; he wears an orange-red robe sown with small gold sprays, with dark purple sleeves and gold borders at the neck and cuffs. Maestro dei Magi di Fabriano, Pinacoteca Civica Bruno Molajoli, Fabriano.">
+  <figcaption>King Melchior, from a group of the Adoration of the Magi, third quarter of the fourteenth century. Polychrome sculpture. From the former church of Santa Maria della Misericordia, Fabriano. Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 *Kneeling Magus*, third quarter of the fourteenth century, carved and painted wood (poplar), 101.4 cm, Fabriano, Pinacoteca Civica Bruno Molajoli; from the former church of Santa Maria della Misericordia, Fabriano.
 
@@ -168,7 +171,10 @@ Nothing certain is known of how the group was displayed in the fourteenth centur
 
 ### The King and the Star: Balthazar of the Fabriano Adoration
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-12.jpg" alt="Fourteenth-century life-size painted wooden statue of a crowned, bearded king standing, his left hand raised to his breast with the fingers pointing upwards and his right hand holding a small covered gift vessel at the waist; a red mantle sown with gold sprays is drawn across his body in long diagonal folds over a dark blue-black tunic patterned with gold leaves. Maestro dei Magi di Fabriano, Pinacoteca Civica Bruno Molajoli, Fabriano.">
+  <figcaption>King Balthazar, from a group of the Adoration of the Magi, third quarter of the fourteenth century. Polychrome sculpture. From the former church of Santa Maria della Misericordia, Fabriano. Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 *Standing Magus (Balthazar)*, third quarter of the fourteenth century, carved and painted wood (poplar), 173.2 cm, Fabriano, Pinacoteca Civica Bruno Molajoli; from the former church of Santa Maria della Misericordia, Fabriano.
 
@@ -182,7 +188,10 @@ Standing at 173.2 centimetres, the king met the medieval beholder eye to eye. Th
 
 ### The Gift Still in Hand: the Young King of the Fabriano Adoration
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-13.jpg" alt="Fourteenth-century life-size painted wooden statue of a young, beardless crowned king standing frontally and holding a tall covered gift vessel before him in both hands; he wears a red robe patterned with gold rosettes, belted at the waist and set with jewelled clasps at the breast, under a mantle with a pale gold lining. Maestro dei Magi di Fabriano, Pinacoteca Civica Bruno Molajoli, Fabriano.">
+  <figcaption>King Caspar, from a group of the Adoration of the Magi, third quarter of the fourteenth century. Polychrome sculpture. From the former church of Santa Maria della Misericordia, Fabriano. Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 *Standing Magus (the Young King)*, third quarter of the fourteenth century, carved and painted wood (poplar), 175.9 cm, Fabriano, Pinacoteca Civica Bruno Molajoli; from the former church of Santa Maria della Misericordia, Fabriano.
 
@@ -196,7 +205,10 @@ Restored to the company of St Joseph and his two fellow kings in the museum, the
 
 ### St Joseph from the Misericordia Adoration
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-14.jpg" alt="Fourteenth-century painted wooden statue of Saint Joseph seated on a rocky base, his bearded head resting on his right hand in a pose of thought and his left hand lying open on his knee; he wears a red mantle with gold borders over a blue-grey tunic. Maestro dei Magi di Fabriano and workshop, Pinacoteca Civica Bruno Molajoli, Fabriano.">
+  <figcaption>Saint Joseph, from a group of the Adoration of the Magi, third quarter of the fourteenth century. Polychrome sculpture. From the former church of Santa Maria della Misericordia, Fabriano. Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 Maestro dei Magi di Fabriano and workshop, *St Joseph*, third quarter of the fourteenth century, carved and painted wood (poplar), 103 cm, Fabriano, Pinacoteca Civica Bruno Molajoli; from the former church of Santa Maria della Misericordia, Fabriano.
 
@@ -222,7 +234,10 @@ The Florentine Madonna has had an unusually public modern history. It was exhibi
 
 ### The Gift Received: the Carifac Madonna of the Maestro dei Magi di Fabriano
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-15.jpg" alt="Fourteenth-century painted wooden statue of the Virgin seated frontally on a low bench, smiling faintly, in a greyish-green mantle drawn over her head and a red dress; the Christ Child, in a long white robe with one bare leg free, sits on her left knee and grasps a covered gift vessel in both hands, while she supports it from below with her right hand. Maestro dei Magi di Fabriano, Pinacoteca Civica Bruno Molajoli, Fabriano.">
+  <figcaption>Madonna and Child. Painted wooden statue. Fondazione Carifac. Photo: Riccardo Garzarelli. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 *Carifac Madonna*, third quarter of the fourteenth century, carved and painted wood (poplar), 133 × 67 × 55 cm, Fabriano, Pinacoteca Civica Bruno Molajoli; acquired in 2023 by the Fondazione Carifac from Callisto Fine Arts, London.
 

@@ -180,7 +180,10 @@ A last element of the oratory's decoration must be kept firmly outside the maste
 
 ### The Serene Patiens: The Becchetti Crucifix in the Pinacoteca of Fabriano
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-07.jpg" alt="Painted wooden figure of Christ crucified, without its cross, against a dark background: the arms stretched out and slightly raised, the head bowed towards the right shoulder, the ribs sharply marked, a wound in the right side with long streams of blood, a pale loincloth with gold borders reaching above the knees, and the feet crossed and pierced by a single nail.">
+  <figcaption>Christ Crucified, late fourteenth century. Painted wooden statue. From the convent of Sant'Agostino, Fabriano (Oratory of the Beati Becchetti). Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 Of the six figures that survive from the Oratory of the Holy Sepulchre at Sant'Agostino, the Christ Crucified is the largest and the most commanding, and it was the pivot of the whole devotional theatre: this is the image that stood on the "Monte Calvario", the first of the oratory's altars, raised on its flight of twelve steps above the surrounding stations. Carved in the second half of the fourteenth century and standing 210.2 centimetres high, the figure has lost the cross to which it was originally fixed, and it is precisely this loss that gives the figure, as the museum now shows it, its strange, arresting quality. Deprived of its support, the body seems suspended in mid-air, arms flung diagonally upward, so that the modern viewer confronts not a crucifix but the crucified body itself, isolated as a piece of sculpture in a way its maker never intended.
 
@@ -198,7 +201,10 @@ Within the master's small secure corpus this Crucifix is the anchor: the work fr
 
 ### A Corpse for Pilgrims: The Dead Christ of Fabriano's Holy Sepulchre
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-08.jpg" alt="Recumbent painted wooden figure of the dead Christ, seen in profile lying on his back, his bearded head at the right slightly raised, his arms folded over his body and a cloth wrapped round his hips and thighs; the paint is worn away over most of the surface, leaving bare brown wood with traces of colour and gilding.">
+  <figcaption>The Dead Christ, late fourteenth century. Painted wooden statue. From the convent of Sant'Agostino, Fabriano (Oratory of the Beati Becchetti). Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 If the Crucifix crowned the oratory's ascent, the Dead Christ was its destination. This recumbent figure, 188 centimetres long and carved in the second half of the fourteenth century, lay in the small chapel flanking the "Monte Calvario" that reproduced the Holy Sepulchre itself — the chamber that gave the whole building its dedication and its purpose. Pietro Becchetti had knelt at the tomb in Jerusalem; on his return, this statue was to allow his fellow townsmen to do the same. Of the six surviving figures it is therefore the one most literally bound to the pilgrimage that generated the ensemble, and the one whose function was least that of an image and most that of a body: a corpse to be approached, mourned, and kept vigil over in a chamber built to the measure of the original.
 
@@ -216,7 +222,10 @@ Within the oratory's programme the Dead Christ formed a deliberate pair with the
 
 ### Broken Lines: The Pietà of the Oratorio dei Beati Becchetti and the Question of the North
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-09.jpg" alt="Painted wooden Pietà on a veined marble base: the Virgin, seated in a near-black mantle drawn over her head, holds the dead Christ across her lap; his body lies stiff and almost straight, with a long pale cloth over his thighs, while his head falls back over her knee at the left and one arm hangs down. Blood marks the wound in his side.">
+  <figcaption>Pietà, late fourteenth century. Painted wooden statue. From the convent of Sant'Agostino, Fabriano (Oratory of the Beati Becchetti). Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 Among the six figures recovered from the Oratory of the Holy Sepulchre, the Pietà occupies a place apart. It stood on the lowest of the oratory's altars, that of the Madonna del Pianto, at the foot of the ascent that culminated in the "Monte Calvario" — the station of tears, where the devotee paused before the Virgin's grief prior to climbing toward the Cross. And it is the work around which the critical fortune of the anonymous master has crystallised: it was of this group, with its drapery of "broken lines", that the foundational scholarship first spoke of a "matrice nordica", a northern matrix betraying the maker's formation. The group, now fully restored on its veined marble base, allows that judgement to be tested against the object itself, and the object largely sustains it.
 
@@ -230,7 +239,10 @@ At 131.8 centimetres the group is under life size, scaled to intimacy rather tha
 
 ### Grief Contained: The St John of the Oratorio dei Beati Becchetti
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-10.jpg" alt="Painted wooden statue of Saint John the Evangelist standing on an octagonal base, his beardless face lifted and his eyes raised, his hands pressed together at his breast; he wears a green mantle with gold borders over a brown tunic with a gilded collar.">
+  <figcaption>Saint John the Evangelist, late fourteenth century. Painted wooden statue. From the convent of Sant'Agostino, Fabriano (Oratory of the Beati Becchetti). Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 Of the six figures from the Oratory of the Holy Sepulchre, the St John the Evangelist had the most exposed and most demanding station: he stood on the "Monte Calvario" itself, at the foot of the Crucifix, the sole carved witness beneath the dying Christ at the summit of the twelve steps. The arrangement was a Calvary reduced to its essentials — and an unusual one, for the Grieving Virgin, John's canonical counterpart under the Cross, was set apart on the second altar, the "Valle di Giosafat", so that the young apostle mourned alone. Whatever dictated that separation, its effect was to make this figure carry, by himself, the entire human response to the Crucifixion at the oratory's climactic station. The descriptive literature has always recognised as much, singling out the St John as the counterweight to the Crucifix's calm: where the Christ is a *patiens* of extraordinary serenity, the John is the ensemble's declared figure of "intensità patetica".
 
@@ -244,7 +256,10 @@ Read against its European kin, the figure takes its place in the long tradition 
 
 ### Empty Hands: The Mater Dolorosa of Fabriano's Holy Sepulchre
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-11.jpg" alt="Painted wooden statue of the Virgin of Sorrows standing on an octagonal base, wrapped in a near-black mantle drawn over her head; white veil bands fall beside her face, and her pale hands hang open at her sides. The dress beneath falls in close parallel pleats.">
+  <figcaption>The Virgin of Sorrows, late fourteenth century. Painted wooden statue. From the convent of Sant'Agostino, Fabriano (Oratory of the Beati Becchetti). Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 The Grieving Virgin occupied the strangest station in the Oratory of the Holy Sepulchre. She did not stand where every Calvary convention would place her, opposite St John at the foot of the Cross; she stood alone on the second altar, the one the sources call the "Valle di Giosafat", which commemorated the Virgin's meeting with her son on the road to Calvary. The separation was deliberate and, once recognised, illuminating. Detached from the Crucifixion group, the figure ceased to be a member of a narrative tableau and became a station in her own right — a solitary image of the mother's grief encountered by the devotee in mid-circuit, between the tears of the Pietà below and the consummation of the Calvary above. The oratory, which reproduced a pilgrim's topography rather than a Passion narrative, could afford this liberty: the Virgin here is less a participant in an event than a place, the *mater dolorosa* as a destination on the road to Jerusalem's holy sites, standing in the valley that bore her own tomb.
 
@@ -258,7 +273,10 @@ Set against her companions, the Grieving Virgin defines one pole of the workshop
 
 ### The Second Tomb: The Dead Virgin of Fabriano's Holy Sepulchre
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-12.jpg" alt="Recumbent painted wooden figure of the dead Virgin, seen in profile lying on her back, her head at the left covered by a veil and one hand laid on her breast; her long robe is carved in close parallel pleats that break over her feet at the right. The paint is much worn, with dark patches and bare wood.">
+  <figcaption>The Dead Virgin, late fourteenth century. Painted wooden statue. From the convent of Sant'Agostino, Fabriano (Oratory of the Beati Becchetti). Background darkened for this page. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 With the Dead Virgin the oratory's programme reached its most audacious invention. The figure, 187 centimetres long — almost exactly the length of the Dead Christ, a correspondence that can hardly be accidental — lay in the second of the small chapels flanking the "Monte Calvario", the one that reproduced the Tomb of the Virgin in the Valley of Jehoshaphat. Nothing obliged the Becchetti to include it. A Calvary with a Sepulchre would have satisfied every devotional convention of the age; the addition of Mary's tomb, with a full-length recumbent effigy of the dead Virgin inside it, is explicable only by the logic of the pilgrimage itself. Pietro Becchetti had visited not one holy tomb but two, for the church of the Virgin's sepulchre at the foot of the Mount of Olives was a fixed station of the Jerusalem circuit; and his oratory reproduced what he had walked, not what iconographic habit prescribed. The result is one of the rarities of Italian Trecento sculpture: a monumental carved Dormition effigy, isolated from the apostolic assembly that frames the Virgin's death in painting, presented simply as a body in a tomb — the *Koimesis* stripped to its funerary core. Any future census of the subject in fourteenth-century Italian wood sculpture will have to begin, or very nearly begin, with this object.
 

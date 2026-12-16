@@ -1774,7 +1774,10 @@ The condition of the fresco is precarious. The dark ground, probably originally 
 
 ### The Virgin Interceding with Christ Enthroned
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Allegretto-Nuzi/allegretto-nuzi-51.jpg" alt="Damaged detached fresco in a dark frame. At the upper right Christ sits enthroned, bearded and haloed, in a pale green tunic with a small gold plaque on the breast and a rose-red mantle over his knees, raising his right hand towards the Virgin. At the left the haloed Virgin, in a dark green mantle edged with gold, looks up at him with her hands joined before her breast. Large areas of the surface are lost and filled with plain plaster.">
+  <figcaption>The Virgin Interceding with Christ Enthroned, c. 1360–1370. Detached fresco. From the church of San Giovanni del Cantone, Fabriano (demolished). Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 The Virgin Interceding with Christ Enthroned, 1360-70, detached fresco transferred to canvas, 144 × 84 cm, Fabriano, Pinacoteca Civica "Bruno Molajoli". It comes from the church of San Giovanni del Cantone in Fabriano, demolished in 1903.
 
@@ -1819,7 +1822,10 @@ The condition of the panel requires a careful reading. The museum's phrase "prof
 
 ### Head of the Christ Child (fragment of a Saint Christopher?)
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Allegretto-Nuzi/allegretto-nuzi-52.jpg" alt="Fragment of a detached fresco in a dark frame: the round face of the Christ Child, turned slightly to the left, with large dark eyes and pink cheeks, emerges from a pale, worn surface; to the left, faint traces of his raised arms and hands and of red pigment, and below, the ghost of his garment.">
+  <figcaption>The Christ Child, c. 1360. Fresco transferred to a stretcher. From the vaulted passage (voltone) of the Palazzo del Podestà, Fabriano. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 Head of the Christ Child (fragment of a Saint Christopher?), c. 1360, detached fresco mounted on a support, 52.7 × 29.4 cm, Fabriano, Pinacoteca Civica "Bruno Molajoli", from the great vaulted passageway (voltone) of the Palazzo del Podestà in Fabriano.
 
@@ -1841,7 +1847,10 @@ Despite its modest size and fragmentary state, the head of the Christ Child is a
 
 ### Four Roundels with King David, a Prophet and Two Apostles
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Allegretto-Nuzi/allegretto-nuzi-53.jpg" alt="Four fresco roundels reassembled in a square frame, each with a haloed half-length figure in a pale ring on a black ground: at the upper left a crowned king holding a sceptre and a book; at the upper right an old prophet in profile, with a long white beard and a pointed cap, raising his hand beside an inscribed scroll; at the lower left a bearded saint in an orange mantle, the lower left of the roundel lost; at the lower right a bearded saint raising two fingers in speech.">
+  <figcaption>Four Figures in Roundels: David, a Prophet and Two Apostles, c. 1360–1370. Fresco transferred to canvas. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 Four Roundels with King David, a Prophet and Two Apostles, 1360–70, four detached fresco fragments transferred to a support and reassembled in a single frame, 34 x 34 cm (each), Fabriano, Pinacoteca Civica "Bruno Molajoli", from the church of San Giovanni del Cantone in Fabriano, demolished in 1903.
 
@@ -1863,7 +1872,10 @@ Together with the Virgin interceding with Christ enthroned, the four roundels of
 
 ### The Mystic Marriage of Saint Catherine of Alexandria, with a Female Saint Presenting a Kneeling Donor
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Allegretto-Nuzi/allegretto-nuzi-54.jpg" alt="Detached fresco shown in a round-headed niche. The Virgin stands at the centre in a blue mantle sown with gold stars over a red dress, holding the Christ Child, who turns to a saint at the left in a pale blue patterned gown; at the right a female saint in a golden gown raises her hand. Two angels hover above against a dark red cloth. The lower part of the painting, where a kneeling donor was shown, is worn to an ochre ground.">
+  <figcaption>The Mystic Marriage of Saint Catherine of Alexandria and a Female Saint Presenting a Kneeling Donor; in the right reveal, Saint Lucy, c. 1360–1370. Fresco transferred to a stretcher. From a street shrine in Via San Filippo, Fabriano. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
 
 The Mystic Marriage of Saint Catherine of Alexandria, with a Female Saint Presenting a Kneeling Donor, 1360-70, detached fresco mounted on a support, 216.4 × 150.2 cm, Fabriano, Pinacoteca Civica "Bruno Molajoli", from a street shrine (edicola) in Via San Filippo, Fabriano, detached in 1971.
 
