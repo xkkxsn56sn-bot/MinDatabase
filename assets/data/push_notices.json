@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-14T16:34:19+00:00",
+  "updated_at": "2026-12-16T13:12:44+00:00",
   "notices": [
+    {
+      "title": "The Tavolette di Biccherna of Siena in the Duecento and Trecento",
+      "section": "Papers",
+      "path": "Content/Papers/The-Tavolette-di-Biccherna-of-Siena.md",
+      "page_url": "/Content/Papers/The-Tavolette-di-Biccherna-of-Siena.html",
+      "change_type": "created",
+      "pushed_at": "2026-12-16T14:12:03+01:00"
+    },
     {
       "title": "Agnolo di Ventura",
       "section": "Artists",
@@ -16,24 +24,16 @@
       "page_url": "/Content/Churches/Duomo-Vecchio-Brescia.html",
       "change_type": "created",
       "pushed_at": "2026-12-06T13:31:24+01:00"
-    },
-    {
-      "title": "Master of the Loeser Madonna",
-      "section": "Artists",
-      "path": "Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.md",
-      "page_url": "/Content/Artists/XIV-c/Maestro-della-Madonna-Loeser.html",
-      "change_type": "created",
-      "pushed_at": "2026-12-05T13:38:13+01:00"
     }
   ],
   "latest_push": [
     {
-      "title": "Agnolo di Ventura",
-      "section": "Artists",
-      "path": "Content/Artists/XIV-c/Agnolo-di-Ventura.md",
-      "page_url": "/Content/Artists/XIV-c/Agnolo-di-Ventura.html",
+      "title": "The Tavolette di Biccherna of Siena in the Duecento and Trecento",
+      "section": "Papers",
+      "path": "Content/Papers/The-Tavolette-di-Biccherna-of-Siena.md",
+      "page_url": "/Content/Papers/The-Tavolette-di-Biccherna-of-Siena.html",
       "change_type": "created",
-      "pushed_at": "2026-12-14T17:34:19+01:00"
+      "pushed_at": "2026-12-16T14:12:03+01:00"
     }
   ]
 }
