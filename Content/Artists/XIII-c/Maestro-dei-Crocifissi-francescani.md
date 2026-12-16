@@ -231,7 +231,10 @@ The *Mourning Saint John* presents the beloved disciple in a complementary postu
 
 ### Christus patiens, 1270-75
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-08.jpg" alt="A painted cross on a black background. Christ hangs dead with his arms outstretched along the crossbar, his haloed head fallen on his right shoulder and his body curving to the left, in a dark gold-edged loincloth; his legs cross above the ankles and each foot is nailed separately. Behind his body the panel is filled with a lattice of blue and gold lozenges. In the terminals, the mourning Virgin in a dark mantle at the left and Saint John in violet at the right, both on gold. At the top, an inscription in gold letters on a red ground; at the foot of the cross, a small kneeling figure of Saint Francis.">
+  <figcaption>Christus patiens, c. 1270–1275. Tempera, gold and silver leaf on canvas laid on panel, 198 × 157 cm. Faenza, Pinacoteca Comunale. Background darkened for this page. Image: Faenza, Pinacoteca Comunale, reproduced with permission, with thanks to the Comune di Faenza, Pinacoteca Comunale, for the concession.</figcaption>
+</figure>
 
 The large painted crucifix preserved in the Pinacoteca Comunale di Faenza, transferred there in 1878 as a deposit from the Ospedale Civile and, according to the Pinacoteca, coming from the Compagnia della Santa Croce attached to the church of San Francesco in Faenza, represents one of the most technically sophisticated and visually sumptuous works in the Master's attributed corpus, datable to approximately 1270–1275. 
 

@@ -450,9 +450,10 @@ The panels that follow are unsigned. Each rests on style, and each is weighed ag
 
 ### Madonna of Humility, Faenza
 
-The work is not reproduced here; no free reproduction is available.
-
-Catarino di Marco (attr.) or a follower, Madonna of Humility, 1370–80, tempera on panel, 85 × 67 cm, Faenza, Pinacoteca Comunale, inv. 102.
+<figure data-no-download>
+  <img src="/Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-12.jpg" alt="A panel with a bright red ground cut at the top into broad lobes, the areas above them dark and worn. The Virgin, shown to below the knee, in a blue mantle with an ochre lining over a red dress with a gold cuff, a dark veil edged with small pearls and a white cloth at her throat, bends her head to the left. The Child, wrapped below the waist in an orange cloth, lies across her right arm and twists round to look up at her, one hand raised towards her breast, where the paint is lost. Fine gold rays spread out across the red behind the haloes; one bare foot appears at the lower right, beyond the Virgin's left hand.">
+  <figcaption>Catarino di Marco (attr.) or a follower, Madonna of Humility, 1370–80. Tempera on panel, 85 × 67 cm. Faenza, Pinacoteca Comunale, inv. 102. Image: Faenza, Pinacoteca Comunale, reproduced with permission, with thanks to the Comune di Faenza, Pinacoteca Comunale, for the concession.</figcaption>
+</figure>
 
 The panel carries no signature, and its place in Catarino's catalogue depends on style alone. The museum's record sets out the history. When it was first published in 1964 it was read as a Romagnol work. Flores d'Arcais attributed it to Catarino in 1965. From 1982 later criticism raised doubts, and the museum now allows that it may be by a follower imitating him. It dates the picture to between 1370 and 1380.
 
@@ -460,7 +461,7 @@ The ground is a bright red, which is unusual beside the gold of the signed works
 
 The Virgin is shown to below the knee, turned slightly to the left. She wears a blue mantle over a red dress with a gold border at the neck and a patterned gold cuff. A white cloth covers her throat, and a dark veil edged with a line of small pearls frames her forehead. The mantle is plain blue, without any gold pattern. Its ochre lining is turned out on the left side and occupies much of the lower left of the picture.
 
-The Child lies across her right arm with his back to the viewer and twists his head round to look up at her. He raises one hand towards her breast, and the gesture shows that he was nursing. The breast itself is lost, and a neutral fill now covers the place. Below the waist he is wrapped in an orange cloth with a yellow lining and a white band. His bare feet cross at the lower right, where the Virgin's left hand rests on the cloth.
+The Child lies across her right arm with his back to the viewer and twists his head round to look up at her. He raises one hand towards her breast, and the gesture shows that he was nursing. The breast itself is lost, and a neutral fill now covers the place. Below the waist he is wrapped in an orange cloth with a yellow lining and a white band. One bare foot shows at the lower right, beside the Virgin's left hand, which rests on the cloth.
 
 The Virgin's head is bent well to the left, with a long nose, a small mouth and large eyes that look out past the Child. The modelling is smooth and pale, with a little pink in the cheeks. The type is close to the Virgin of the signed panel at Worcester, where the head is inclined in the same way and the Child lies on the same side. That resemblance supports the attribution.
 
