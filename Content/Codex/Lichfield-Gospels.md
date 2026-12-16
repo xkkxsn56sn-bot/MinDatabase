@@ -265,9 +265,9 @@ The page is dark and mottled, its surface stained by damp and darkened by long e
 
 In the upper half of the page, small roundels with spiral and cross patterns are scattered across the surface. They are the surviving terminals and ornaments of the great initial, whose body has faded.
 
-At the left, the tall shaft of the initial is still visible as an outline drawn in greenish lines. It rose along the side of the page, like the shafts of the openings of Mark and Luke.
+At the left, beside the display capitals, a tall narrow panel is still visible as an outline drawn in greenish lines.
 
-In the lower half of the page, three rows of display capitals continue the text. The letters are set in framed bands, as on p. 5, and traces of red and brown remain in their strokes.
+In the lower half of the page, three rows of display capitals continue the text. The letters are set in framed bands, as on p. 5, and traces of red and brown remain in their strokes. Below the third row, red lines mark the lower edge of the text panel.
 
 The arrangement follows the pattern of the other openings of the book: a large initial at the left and at the top, and the following words in bands of capitals that fill the rest of the page.
 
@@ -287,7 +287,7 @@ The same arrangement appears in the Lindisfarne Gospels and, on the largest scal
 
 The page was photographed in the campaigns of 1912, 1929 and 1962, and again in 2010. The successive photographs record the condition of its pigments over the twentieth century.
 
-The page does not carry any of the marginal entries that fill the margins of pp. 1, 141 and 218. Its margins have been trimmed in the successive rebindings.
+Apart from a line of later writing at its foot, the page does not carry the marginal entries that fill the margins of pp. 1, 141 and 218. Its margins have been trimmed in the successive rebindings.
 
 The photograph reproduced here is a colour image of the whole page, published on Wikimedia Commons.
 
@@ -300,13 +300,15 @@ The photograph reproduced here is a colour image of the whole page, published on
 
 The page is dominated by the monogram of Christ. The X rises from the lower left corner to the top of the page; its left stroke is a long, tapering band that curves at its lower end, and its right stroke is shorter and turns back upon itself. The P and the I stand beside it, linked to the X.
 
-The strokes of the letters are filled with dense ornament: trumpet spirals, peltas and fine interlace, drawn in black on a yellow ground. At the top of the page the X ends in a cluster of spiral terminals.
+The strokes of the letters are filled with dense ornament: trumpet spirals, peltas and fine interlace, drawn in black on a yellow ground, with touches of pale blue. At the top of the page the X ends in a cluster of spiral terminals.
 
 Small animal heads appear among the terminals. At the top right, where the P meets the frame, a bird's head with a round eye looks into the page, a motif shared with the Lindisfarne Gospels.
 
 Below the monogram, the text continues in display capitals set in three framed bands. The letters are tall and angular, drawn in black, and in the second band they are filled with pale blue. The bands are outlined in red and close at the right in a vertical border.
 
 The vertical border at the right is decorated with interlace in pale blue on the vellum ground. It ties the text panel to the monogram and closes the composition on the side of the fore-edge.
+
+Below the third band, a strip of interlace runs along the foot of the text panel. Under it, at the foot of the page, is a line of later writing.
 
 The vellum has darkened unevenly, and the colours have lost much of their surface. Patches of loss are visible in the yellow of the letters and in the frame. The violet and red of the frame have faded to brownish tones.
 
@@ -330,9 +332,9 @@ The page is not reproduced here; it can be seen in the digital edition at the Un
 
 ### The End of Matthew
 
-The page is framed by a band of black and red interlace, like the framed pages of the genealogy. The frame encloses the whole written area, and all the entries, original and added, stand within it.
+The page is framed by a band of black interlace between red lines, like the framed pages of the genealogy. The frame encloses the Gospel text and the longest of the added entries; a few short entries stand outside it.
 
-The text of the Gospel occupies the middle of the page, in nine lines of large, rounded Insular majuscule: «…docete omnes gentes baptizantes eos in nomine Patris et Filii et Spiritus Sancti…». It ends with the words «usque ad consummationem saeculi» and «Finit», followed by a flourish.
+The text of the Gospel occupies the middle of the page, in eight lines of large, rounded Insular majuscule: «…docete omnes gentes baptizantes eos in nomine Patris et Filii et Spiritus Sancti…». It ends with the words «usque ad consummationem saeculi» and «Finit», written twice and followed by small dots.
 
 The script of these closing lines is larger than that of the normal text pages. The scribe enlarged the last words of the Gospel, as he enlarged the first words of each Gospel, to mark the end of the book of Matthew.
 
@@ -354,7 +356,7 @@ The entry continues over four lines: Gelhi gave a horse for the book and offered
 
 The fifth line begins «Surexit tutbulc filius liuit». The memorandum, in Latin and Old Welsh, records the settlement of the dispute over the land of Tir Telih, and runs to the last line above the Gospel text.
 
-The two entries are written in a small Insular minuscule, compressed into the space between the frame and the text. The scribes used every line available, and the last line of the memorandum touches the first line of the Gospel.
+The two entries are written in a small Insular minuscule, compressed into the space between the frame and the text. The scribes used every line available, and the last line of the memorandum lies just above the first line of the Gospel.
 
 Above the frame are shorter entries, introduced by crosses. They belong to the same practice of recording names in the margins of the book.
 
@@ -381,11 +383,11 @@ The photograph reproduced here shows the whole page.
 
 The evangelist stands in the centre of the page, frontal and symmetrical. He has a round halo, short hair cut straight across the forehead and a small beard. His eyes are large and wide open, and he looks straight out of the page.
 
-He holds a closed book against his chest with both hands. The book is the Gospel he has written, and the gesture presents it to the reader on the page before the text begins.
+He holds a closed book against his chest. The book is the Gospel he has written, and the gesture presents it to the reader on the page before the text begins.
 
-The mantle is drawn as a series of curved bands in pink, red and dark red, folding over one another from the shoulders to the feet. The folds do not describe a body beneath them; they form an ornamental pattern of overlapping curves, ending in a spiral at the level of the knee.
+The mantle is drawn as a series of curved bands in pink, red and dark red, folding over one another from the shoulders to the feet. The folds do not describe a body beneath them; they form an ornamental pattern of overlapping curves, ending in a spiral at the level of the knee. Below the mantle, a long garment patterned with small chevrons falls to the hem.
 
-Above the evangelist flies the lion, his symbol. It is red, with long wings, a mane drawn in streaming bands and clawed feet, and it carries a book. The lion fills the whole width of the frame above the halo.
+Above the evangelist flies the lion, his symbol. It is red, with long wings, a mane drawn in streaming bands and clawed feet, and it carries a book. The lion stretches across most of the width of the frame above the halo.
 
 On each side of the figure stands a structure of pink bands. The bands rise vertically, curve into arches and semicircles, and end above in round animal heads seen from above, which hold the lines in their jaws. At the bottom they end in feet.
 
@@ -430,15 +432,15 @@ The page is not reproduced here; it can be seen in the digital edition at the Un
 
 The initial occupies the left third of the page. It is built of vertical shafts, filled with panels of interlace and animal ornament, and linked by a diagonal stroke that forms the N of *INI*.
 
-At the top and at the bottom the shafts end in clusters of spiral terminals, drawn in black and yellow. At mid-height the diagonal ends in a large rounded terminal filled with spirals, from which the text panel begins.
+At the top and at the bottom the shafts end in clusters of spiral terminals, drawn in black and yellow. At mid-height the second shaft ends in a large rounded terminal filled with spirals, from which the text panel begins.
 
 The panels of the shafts are filled with different patterns: interlace, step patterns and small animals with interlaced limbs. The variety of the fillings recalls the panels of the cross-carpet page.
 
 To the right, the text is set in four rows of display capitals inside a frame of fine interlace. In the first row the letters are tall and filled with dark red; in the following rows they are angular, drawn in black on bands of red and violet.
 
-The letters diminish from row to row, and the last row is the most compact. The text continues on the following page in the normal script.
+The four rows are of about the same height. In the first the letters are narrow and closely set; in the others they are broader. The text continues on the following page in the normal script.
 
-The frame of the text panel is a narrow band of interlace in red and yellow. At its corners and at the junction with the initial, small animal heads and knots mark the turns.
+The frame of the text panel is a narrow band of black interlace between red lines. At the top, where it meets the initial, an animal head marks the turn.
 
 A bird or beast, drawn in fine lines, rises within the upper part of the initial, beside the first shaft. Its body is interlaced with the ornament around it.
 
@@ -520,11 +522,13 @@ In the upper left compartment is the man, symbol of Matthew. He stands frontally
 
 In the upper right compartment is the lion of Mark, standing upright on its hind legs, winged, its body covered with small circles. Its head is raised and turned to the side.
 
-In the lower left compartment is the calf of Luke, leaping, with wings, a body covered with small circles and a horned head turned to face the viewer. Its legs stretch out behind it as if in motion.
+In the lower left compartment is the calf of Luke, leaping, with wings, a body covered with small circles and a horned head in profile. One foreleg is raised, and the hind legs stretch out below.
 
-In the lower right compartment is the eagle of John, seen frontally with spread wings, its body dotted and its head turned in profile. Its talons grip the lower edge of the compartment.
+In the lower right compartment is the eagle of John, seen frontally with spread wings, its body dotted and its head turned in profile. Its talons are curled at the foot of the figure, well above the lower edge of the compartment.
 
 The figures are drawn in brown outline on the bare vellum, with dots and circles marking feathers and hair. Apart from the red of the man's garment, the colour is given by the cross and the frame.
+
+The number 219 is written in the upper right corner, and a line of later writing runs along the top margin.
 
 The frame is a band of fine interlace between red lines, like the frame of the Luke portrait on the facing page. The two pages were designed as a pair.
 
@@ -556,7 +560,7 @@ The animals are arranged in pairs and in mirrored groups across the axes of the 
 
 The interlace is drawn in cream and pink on a dark ground, with red in the bodies of some animals. Each creature can be followed from head to tail through the knots, although the eye is led first to the larger pattern of the cross.
 
-Outside the frame, small ornaments project into the margins: stepped pieces at the four corners, two interlace knots above and two below, and on the right side two knots and a lozenge filled with interlace. They give the page the outline of a carpet with tassels.
+Outside the frame, small ornaments project into the margins: stepped pieces at the four corners, two interlace knots above and two below, and on each side two knots and a lozenge filled with interlace, fainter on the left, near the gutter. They give the page the outline of a carpet with tassels.
 
 The colours are dominated by dark violet and reddish tones, with cream and pink for the animals and red for the frames. The palette is the one that distinguishes the decoration of the Lichfield Gospels from that of the other great Insular books.
 
@@ -578,9 +582,9 @@ The page is not reproduced here; it can be seen in the digital edition at the Un
 
 ### The Opening of Luke
 
-The initial Q occupies the upper left of the page. Its bowl is a rectangular panel, framed in black and yellow, filled with four roundels of spiral ornament arranged around a central knot.
+The initial Q occupies the upper left of the page. Its bowl is a rectangular panel, framed in black and yellow, filled with six roundels of spiral ornament in two columns.
 
-Narrow panels of interlace and step patterns frame the bowl on its sides. At the outer corners, small knots and a cluster of terminals project into the margin.
+Narrow panels of interlace frame the bowl on all four sides, with small square panels at the corners. At the outer corners, small knots and a cluster of terminals project into the margin.
 
 The tail of the Q descends from the bowl as a band that turns diagonally and then runs down the side of the text. It ends at the bottom in a large terminal filled with spiral ornament.
 
@@ -588,7 +592,7 @@ The text is set in four rows of display capitals to the right of the initial. Th
 
 Around the text runs a border of small interlaced animals, in red and yellow on the vellum ground. At the junctions with the rows of text, animal heads with open jaws mark the divisions.
 
-The letters of the first row are the tallest; those of the following rows diminish, as in the openings of Matthew and Mark. The text then continues in the normal script on the following page.
+The four rows of letters are of about the same height, as in the opening of Mark. The text then continues in the normal script on the following page.
 
 The colours of the page are well preserved: the reds and violets of the letters, the yellow and black of the initial and the red of the border.
 
