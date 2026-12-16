@@ -157,6 +157,10 @@ html[data-theme] body {
     gap: 1.5rem;
   }
 
+  body.papers-entry-page .entry__grid {
+    grid-template-columns: 1fr;
+  }
+
   /* Sections (TOC) appears first on mobile */
   .entry__toc-sidebar {
     order: 1;
@@ -501,6 +505,13 @@ html[data-theme="dark"] .entry__content blockquote {
 }
 
 .entry__content figure.figure--right.figure--clear-right {
+  clear: right;
+}
+
+/* Pages whose right-hand figures all carry figure--clear-right keep each
+   heading below the figure column: no figure beside a heading or its rule. */
+.entry__content figure.figure--clear-right ~ h2,
+.entry__content figure.figure--clear-right ~ h3 {
   clear: right;
 }
 
