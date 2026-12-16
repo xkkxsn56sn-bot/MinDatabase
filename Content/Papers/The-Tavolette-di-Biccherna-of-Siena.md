@@ -295,7 +295,21 @@ The catalogue lists the covers of the Biccherna and the Gabella dated between 12
 
 The cover belongs to the Biccherna register of July to December 1258. The guide of 1911 names the camarlingo as frate Ugo, a Cistercian monk of the abbey of San Galgano. Lisini records that Ugo held the office for six semesters in a row, from January 1257 to December 1259. Giuseppe Catturi (2013) records that in 1257 the General Council decided to give the office to a religious, and counts Ugo, in 1258, among the monks of San Galgano who held it. According to Catturi, the camarlingo and the four Provveditori served for six months, from 1 January or from 1 July. No Provveditore or scribe is named on the panel.
 
-The inscription is painted in white capitals on red, in the upper left field. It reads: "LIBER CAMERARII T(EM)P(O)RE D(OMI)NI BONIFATII D(OMI)NI CASTELLANI D(E) BONONIA SEN(ARUM) POT(ESTATIS) IN ULTIMIS SEX MENSIBUS SUI REGIMINIS". Translation: the book of the camarlingo in the time of messer Bonifacio di messer Castellano of Bologna, podestà of Siena, in the last six months of his term. Neither the name of the camarlingo nor the year appears in it. The open book held by the monk carries a short text, only partly legible in the photograph. As transcribed by Lisini in 1901, it reads "I.A.D.MCCLVIII MESE IVLII". Translation: in the year of the Lord 1258, in the month of July.
+The inscription is painted in white capitals on red, in the upper left field. It reads:
+
+> "LIBER CAMERARII T(EM)P(O)RE D(OMI)NI BONIFATII D(OMI)NI CASTELLANI D(E) BONONIA SEN(ARUM) POT(ESTATIS) IN ULTIMIS SEX MENSIBUS SUI REGIMINIS".
+{: .quote-latin}
+
+> The book of the camarlingo in the time of messer Bonifacio di messer Castellano of Bologna, podestà of Siena, in the last six months of his term.
+{: .quote-translation}
+
+Neither the name of the camarlingo nor the year appears in it. The open book held by the monk carries a short text, only partly legible in the photograph. As transcribed by Lisini in 1901, it reads:
+
+> "I.A.D.MCCLVIII MESE IVLII".
+{: .quote-latin}
+
+> In the year of the Lord 1258, in the month of July.
+{: .quote-translation}
 
 The scene is discussed in the section "From Archival Mark to Painted Image". A monk in a white hooded habit sits in profile on a red chair and holds an open book towards a red lectern. He is set against a black ground inside a red frame. Only the upper half of the board is painted; the lower half is bare wood. Two pale leather straps fixed with nails cross the board.
 
@@ -314,7 +328,15 @@ The Enciclopedia dell'Arte Medievale gives the panel as number 1 of the Archivio
 
 The cover shows the arms of the four Provveditori in office. In 1911 the Archivio di Stato exhibited a facsimile of it. Lisini names the camarlingo as Cristofano di Bernardino Mancini, who is not named in the inscription. Lisini records the panel as no. 1 of the Ramboux collection, where it bore the wrong date 1053, and did not know its owner.
 
-Lisini knew the panel only from the facsimile kept in the Archivio di Stato. As transcribed by Lisini in 1901, the inscription reads: "Hic est liber dominorum Bartalomei Orlandi Istielli iudicis, domini Ghinibaldi Ildibrandini Salvani, Bartalomei Bencivenni Mancini, domini Nichole Roczi quatuor Provisorum Comunis Senarum, tempore domini Inghirami de Gorzano Dei et Regia gratia Senarum Potestatis, in primis sex mensibus sui regiminis". Translation: this is the book of the lords Bartolomeo di Orlando Istielli, judge, messer Ghinibaldo di Ildebrandino Salvani, Bartolomeo di Bencivenni Mancini and messer Nichola Roczi, the four Provveditori of the commune of Siena, in the time of messer Inghiramo de Gorzano, by the grace of God and of the king podestà of Siena, in the first six months of his term. According to Lisini, the name of each Provveditore is written around his shield.
+Lisini knew the panel only from the facsimile kept in the Archivio di Stato. As transcribed by Lisini in 1901, the inscription reads:
+
+> "Hic est liber dominorum Bartalomei Orlandi Istielli iudicis, domini Ghinibaldi Ildibrandini Salvani, Bartalomei Bencivenni Mancini, domini Nichole Roczi quatuor Provisorum Comunis Senarum, tempore domini Inghirami de Gorzano Dei et Regia gratia Senarum Potestatis, in primis sex mensibus sui regiminis".
+{: .quote-latin}
+
+> This is the book of the lords Bartolomeo di Orlando Istielli, judge, messer Ghinibaldo di Ildebrandino Salvani, Bartolomeo di Bencivenni Mancini and messer Nichola Roczi, the four Provveditori of the commune of Siena, in the time of messer Inghiramo de Gorzano, by the grace of God and of the king podestà of Siena, in the first six months of his term.
+{: .quote-translation}
+
+According to Lisini, the name of each Provveditore is written around his shield.
 
 Lisini identifies the arms as those of Bartolomeo Istielli, Ghinibaldo Salvani, Niccolò Ragnoni and Bartolomeo Mancini.
 
@@ -322,7 +344,15 @@ Lisini identifies the arms as those of Bartolomeo Istielli, Ghinibaldo Salvani, 
 
 The cover belongs to the Biccherna register of July to December 1264. The guide of 1911 names the camarlingo as Ildebrandino Pagliaresi, and Catturi gives the same name. Neither source describes him as a monk. Catturi notes that judges, notaries and nobles also held the office. The inscription names the podestà as Ugolino de Sexu.
 
-The inscription is painted in black on white, in the upper left field, and its first letters are lost. It reads, with uncertain letters in square brackets: "[…]BER ILD[I]B(R)A(N)DINI PALIA[RE]SIS CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)RE D(OMI)NI UGOLINI DE SEXU DEI REGIA GR(ATI)A SEN(ARUM) POT(ESTA)TIS ULTIMIS SEX M(EN)SIBUS SUI REGIMINI IN ANNO D(OMI)NI MCCLXIIII". Translation: the book of Ildebrandino Pagliaresi, camarlingo of the commune of Siena, in the time of messer Ugolino de Sexu, by the royal grace of God podestà of Siena, in the last six months of his term, in the year of the Lord 1264. The word "IN" before "ULTIMIS" is not written.
+The inscription is painted in black on white, in the upper left field, and its first letters are lost. It reads, with uncertain letters in square brackets:
+
+> “[…]BER ILD[I]B(R)A(N)DINI PALIA[RE]SIS CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)RE D(OMI)NI UGOLINI DE SEXU DEI REGIA GR(ATI)A SEN(ARUM) POT(ESTA)TIS ULTIMIS SEX M(EN)SIBUS SUI REGIMINI IN ANNO D(OMI)NI MCCLXIIII".
+{: .quote-latin}
+
+> The book of Ildebrandino Pagliaresi, camarlingo of the commune of Siena, in the time of messer Ugolino de Sexu, by the royal grace of God podestà of Siena, in the last six months of his term, in the year of the Lord 1264.
+{: .quote-translation}
+
+The word "IN" before "ULTIMIS" is not written.
 
 The scene is discussed in the section "The Duecento Covers". A man in a black cap and a dark green cloak with a white fur collar stands in an arched niche under a red gable. He holds a small roll of paper in one hand and rests the other on an open book. On the red counter in front of him lie a heap of coins and a tied money bag. The lower half of the board is bare wood, crossed by a pale leather strap.
 
@@ -336,7 +366,33 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Cat
 
 The cover belongs to the register of the four Provveditori for the second half of 1267. Catturi explains that the Provveditori kept a register of their own, with their family arms on the cover, until the two registers were merged at the beginning of the fourteenth century. The inscription names the four as messer Orlando Bonsignori, Ugo di messer Ild[…], the judge […] di messer Arigheri Andei(?) and Ranieri Pagliaresi. Lisini reads the judge's name as messer Aringhieri Amidei. It dates them by a messer Paganello, captain of Siena. No camarlingo is named in the inscription. Lisini names the camarlingo as Pierozzo di messer Niccola, and the captain as Paganello da Colle, who also held the office of podestà.
 
-The inscription is painted in black on white across the top of the panel. It reads, with gaps and uncertain letters marked: "LIBER D(OMI)NI ORLANDI BO(N)SIGNORI, UGONIS D(OMI)NI ILD[…], […] D(OMI)NI ARIGHERI ANDEI(?) IUDIC(IS) ET RANERII PALIAR(ESI), QUATUOR P(RO)VISOR(UM) CO(MMUN)IS SEN(ARUM) I(N) ULTIMIS SEX ME(N)SIB(US) TE(M)PORE D(OMI)NI PAGANELLI [ID] CAPIT(ANEI) SEN(ARUM)". Translation: the book of messer Orlando Bonsignori, Ugo di messer Ild[…], […] di messer Arigheri Andei(?), judge, and Ranieri Pagliaresi, the four Provveditori of the commune of Siena, in the last six months, in the time of messer Paganello […], captain of Siena. As transcribed by Lisini in 1901, the upper inscription reads: "Liber domini Orlandi Bonsignori, Ugonis domini Ildibrandini, domini Aringherii Amidei iudicis et Ranerii Palliaresis quattuor provisorum Comunis Senensis in ultimis sex mensibus, tempore domini Paganelli de (Colle?) Capitanei Senarum". Translation: the book of messer Orlando Bonsignori, Ugo di messer Ildebrandino, messer Aringhieri Amidei, judge, and Ranieri Pagliaresi, the four Provveditori of the commune of Siena, in the last six months, in the time of messer Paganello de (Colle?), captain of Siena. Lisini reads the third name as "domini Aringherii Amidei", where this page reads "[…] D(OMI)NI ARIGHERI ANDEI(?)". He marks the name after "Paganelli" as uncertain, where this page reads "[ID]". A green band below repeats the names in small white letters, now partly lost: "[…] ORLAND[…] UGO D(OMI)NI ILDONI(?) […] D(OMI)NI ARIGHERII RANERII". Translation: […] Orlando, Ugo di messer Ild[…], […] di messer Arigherio, Ranieri. The year does not appear; the date is given by the guide of 1911 and by the Enciclopedia dell'Arte Medievale.
+The inscription is painted in black on white across the top of the panel. It reads, with gaps and uncertain letters marked:
+
+> "LIBER D(OMI)NI ORLANDI BO(N)SIGNORI, UGONIS D(OMI)NI ILD[…], […] D(OMI)NI ARIGHERI ANDEI(?) IUDIC(IS) ET RANERII PALIAR(ESI), QUATUOR P(RO)VISOR(UM) CO(MMUN)IS SEN(ARUM) I(N) ULTIMIS SEX ME(N)SIB(US) TE(M)PORE D(OMI)NI PAGANELLI [ID] CAPIT(ANEI) SEN(ARUM)".
+{: .quote-latin}
+
+> The book of messer Orlando Bonsignori, Ugo di messer Ild[…], […] di messer Arigheri Andei(?), judge, and Ranieri Pagliaresi, the four Provveditori of the commune of Siena, in the last six months, in the time of messer Paganello […], captain of Siena.
+{: .quote-translation}
+
+As transcribed by Lisini in 1901, the upper inscription reads:
+
+> "Liber domini Orlandi Bonsignori, Ugonis domini Ildibrandini, domini Aringherii Amidei iudicis et Ranerii Palliaresis quattuor provisorum Comunis Senensis in ultimis sex mensibus, tempore domini Paganelli de (Colle?) Capitanei Senarum".
+{: .quote-latin}
+
+> The book of messer Orlando Bonsignori, Ugo di messer Ildebrandino, messer Aringhieri Amidei, judge, and Ranieri Pagliaresi, the four Provveditori of the commune of Siena, in the last six months, in the time of messer Paganello de (Colle?), captain of Siena.
+{: .quote-translation}
+
+Lisini reads the third name as "domini Aringherii Amidei", where this page reads "[…] D(OMI)NI ARIGHERI ANDEI(?)". He marks the name after "Paganelli" as uncertain, where this page reads "[ID]".
+
+A green band below repeats the names in small white letters, now partly lost:
+
+> “[…] ORLAND[…] UGO D(OMI)NI ILDONI(?) […] D(OMI)NI ARIGHERII RANERII".
+{: .quote-latin}
+
+> […] Orlando, Ugo di messer Ild[…], […] di messer Arigherio, Ranieri.
+{: .quote-translation}
+
+The year does not appear; the date is given by the guide of 1911 and by the Enciclopedia dell'Arte Medievale.
 
 The cover is discussed in the section "The Duecento Covers". The inscription, in black capitals on white, fills the top of the board, above four shields on a black ground. Painted words under the shields read "SIGNORI", "AMI" and "DE PALIA". The lower half of the board is bare wood, crossed by a leather strap fixed with nails.
 
@@ -350,7 +406,13 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 
 The cover belongs to the Biccherna register of January to June 1270. The guide of 1911 dates it from January 1269 in the Sienese style, that is, 1270 in the modern style. The camarlingo was Ranieri Pagliaresi, named both in the inscription and in the guide. The inscription dates the semester by count Guido Novello, podestà and captain general of Siena, in the first six months of his term.
 
-The inscription is painted in brown capitals on white. It reads: "[LIBER] RAN(ERII) PAGL(IA)RESI CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)R(E) D(OMI)NI COMITIS GUIDONIS NOVELLI POT(ESTATIS) ET CAPIT(ANEI) G(E)N(ER)ALIS CIVITATIS SEN(ARUM) IN PRIMIS SEX M(EN)SIB(US) SUI REGIMINIS ANNO D(OMI)NI MILL(ESIM)O CCLXVIIII". Translation: the book of Ranieri Pagliaresi, camarlingo of the commune of Siena, in the time of count Guido Novello, podestà and captain general of the city of Siena, in the first six months of his term, in the year of the Lord 1269 [1270].
+The inscription is painted in brown capitals on white. It reads:
+
+> "[LIBER] RAN(ERII) PAGL(IA)RESI CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)R(E) D(OMI)NI COMITIS GUIDONIS NOVELLI POT(ESTATIS) ET CAPIT(ANEI) G(E)N(ER)ALIS CIVITATIS SEN(ARUM) IN PRIMIS SEX M(EN)SIB(US) SUI REGIMINIS ANNO D(OMI)NI MILL(ESIM)O CCLXVIIII".
+{: .quote-latin}
+
+> The book of Ranieri Pagliaresi, camarlingo of the commune of Siena, in the time of count Guido Novello, podestà and captain general of the city of Siena, in the first six months of his term, in the year of the Lord 1269 [1270].
+{: .quote-translation}
 
 The scene is discussed in the section "The Duecento Covers". A man in a black cap, a white tunic and a black cloak leans over a yellow counter. He spreads coins with one hand and holds a long white object in the other. He stands under a red arch with a striped inner arch, beneath a small pointed canopy. The lower half of the board is bare wood, crossed by a leather strap.
 
@@ -369,7 +431,15 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 
 The cover belongs to the register of the four Provveditori for January to June 1273. The guide of 1911 dates it from January 1272 in the Sienese style. The inscription names the four as messer Enrico [Bamucci], messer Tommaso the judge, messer Gualtieri di messer Rinaldino and Soccio Legacci. Lisini reads the first name as "Henrigi Ranuccii". It dates them by messer Taddeo, count of Montefeltro and Urbino, podestà of Siena, in the first six months of his term. No camarlingo is named in the inscription. Lisini names the camarlingo as messer Enea di Rinaldo Piccolomini.
 
-The inscription is painted in black on white across the top of the panel. It reads, with uncertain letters in square brackets: "L(IBER) D(OMI)NI HERIGI [BAMUCCII], D(OMI)NI TOMASII IUDICIS, D(OMI)NI GUALTERII D(OMI)NI RENALDINI ET SOCCII LEGACCII, QUATTUOR PROVISORU(M) CO(MMUN)IS SEN(ARUM) T(EM)P(O)RE D(OMI)NI TADDEI COMITIS MO(N)TIS FENETRI ET URBINI POT(ES)TATIS SEN(ARUM) IN PRIMIS SEX MESIB(US) SUI REGIMINIS". Translation: the book of messer Enrico [Bamucci], messer Tommaso the judge, messer Gualtieri di messer Rinaldino and Soccio Legacci, the four Provveditori of the commune of Siena, in the time of messer Taddeo, count of Montefeltro and Urbino, podestà of Siena, in the first six months of his term. Lisini reads the first name as "Henrigi Ranuccii" and the count's title as "Montisferetri", where this page reads "HERIGI [BAMUCCII]" and "MO(N)TIS FENETRI". The year does not appear in it.
+The inscription is painted in black on white across the top of the panel. It reads, with uncertain letters in square brackets:
+
+> "L(IBER) D(OMI)NI HERIGI [BAMUCCII], D(OMI)NI TOMASII IUDICIS, D(OMI)NI GUALTERII D(OMI)NI RENALDINI ET SOCCII LEGACCII, QUATTUOR PROVISORU(M) CO(MMUN)IS SEN(ARUM) T(EM)P(O)RE D(OMI)NI TADDEI COMITIS MO(N)TIS FENETRI ET URBINI POT(ES)TATIS SEN(ARUM) IN PRIMIS SEX MESIB(US) SUI REGIMINIS".
+{: .quote-latin}
+
+> The book of messer Enrico [Bamucci], messer Tommaso the judge, messer Gualtieri di messer Rinaldino and Soccio Legacci, the four Provveditori of the commune of Siena, in the time of messer Taddeo, count of Montefeltro and Urbino, podestà of Siena, in the first six months of his term.
+{: .quote-translation}
+
+Lisini reads the first name as "Henrigi Ranuccii" and the count's title as "Montisferetri", where this page reads "HERIGI [BAMUCCII]" and "MO(N)TIS FENETRI". The year does not appear in it.
 
 The cover is discussed in the section "Heraldry and Portraiture". The upper half holds the inscription and, below it, four shields on a dark red ground. The lower half shows an office scene: a seated man in red points across a green table at which two men in black write and read, while a guard with a spear and shield stands behind him and a man in a short tunic waits on the right. A leather strap fixed with nails separates the two halves. Lisini thought the lower scene, with the podestà condemning a criminal, largely repainted, if not wholly modern.
 
@@ -388,7 +458,15 @@ The title of the published photograph describes the office scene in the lower ha
 
 The cover belongs to the Biccherna register of January to June 1276. The guide of 1911 dates it from January 1275 in the Sienese style and names the camarlingo as frate Bartolomeo, monk of San Galgano. Catturi also counts don Bartolomeo, in 1276, among the monks of San Galgano who held the office. The inscription does not name the camarlingo; it dates the register by messer Iacopino de Rodilia, in the first six months of his second term. Lisini explains the words "secunda vice": Iacopino de Rodilia had been podestà for the first time in 1273.
 
-The inscription reads: "LIBER CAMERARII CO(MMUN)IS SEN(ARUM) T(EM)P(O)R(E) D(OMI)NI IACOPINI DE RODILLIA IN PRIMIS SEX ME(N)SIBUS SECU(N)DA VICE SUI REGIMINIS". Translation: the book of the camarlingo of the commune of Siena in the time of messer Iacopino de Rodilia, in the first six months of his term, for the second time. Neither the office of Iacopino nor the year appears in it.
+The inscription reads:
+
+> "LIBER CAMERARII CO(MMUN)IS SEN(ARUM) T(EM)P(O)R(E) D(OMI)NI IACOPINI DE RODILLIA IN PRIMIS SEX ME(N)SIBUS SECU(N)DA VICE SUI REGIMINIS".
+{: .quote-latin}
+
+> The book of the camarlingo of the commune of Siena in the time of messer Iacopino de Rodilia, in the first six months of his term, for the second time.
+{: .quote-translation}
+
+Neither the office of Iacopino nor the year appears in it.
 
 A monk in a pale hooded habit leans out of a dark arched niche over a long brown counter. With one hand he spreads small heaps of coins; in the other he holds a small dark object. The niche is framed by red piers and decorated with a white scroll pattern. The lower half of the board is bare wood.
 
@@ -407,7 +485,28 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 
 The cover belongs to the Biccherna register of July to December 1278. The inscription names the camarlingo don Bartolomeo Alessi, monk of San Galgano. It dates the register by messer Matteo de Madiis of Brescia, podestà of Siena, in the last six months of his term. Catturi counts monks of San Galgano among the religious who held the office from 1257.
 
-The inscription is painted in black on white, in the upper left field. It reads: "LIB(ER) D(OMI)NI BARTHALOMEI DE ALEXIS MONACI S(AN)C(T)I GALGANI CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)R(E) D(OMI)NI MATHI DE MADIIS DE BREXIA DEI ET REGIA GR(ATI)A POT(ESTATIS) SEN(ARUM) I(N) ULTIMIS SEX ME(N)SIB(US) SUI REGIMINIS". Translation: the book of don Bartolomeo Alessi, monk of San Galgano, camarlingo of the commune of Siena, in the time of messer Matteo de Madiis of Brescia, by the grace of God and of the king podestà of Siena, in the last six months of his term. Below the painted field a later hand has written in ink "[…] D(OMINI) CCLXXVIII", and below that, in Arabic numerals, "1278". Translation: [in the year] of the Lord [1]278; 1278. A third, fainter line in ink cannot be read in the photograph.
+The inscription is painted in black on white, in the upper left field. It reads:
+
+> "LIB(ER) D(OMI)NI BARTHALOMEI DE ALEXIS MONACI S(AN)C(T)I GALGANI CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)R(E) D(OMI)NI MATHI DE MADIIS DE BREXIA DEI ET REGIA GR(ATI)A POT(ESTATIS) SEN(ARUM) I(N) ULTIMIS SEX ME(N)SIB(US) SUI REGIMINIS".
+{: .quote-latin}
+
+> The book of don Bartolomeo Alessi, monk of San Galgano, camarlingo of the commune of Siena, in the time of messer Matteo de Madiis of Brescia, by the grace of God and of the king podestà of Siena, in the last six months of his term.
+{: .quote-translation}
+
+Below the painted field a later hand has written in ink:
+
+> “[…] D(OMINI) CCLXXVIII".
+{: .quote-latin}
+
+And below that, in Arabic numerals:
+
+> "1278".
+{: .quote-latin}
+
+> [in the year] of the Lord [1]278; 1278.
+{: .quote-translation}
+
+A third, fainter line in ink cannot be read in the photograph.
 
 The scene is discussed in the section "Duccio's Generation and the Covers Abroad". A monk in a pale hooded habit stands in a dark arched niche and leans over a long dark red counter. He lays out small heaps of coins beside a little open book. The inscription fills the field to the left of the niche. The lower half of the board is bare wood.
 
@@ -421,7 +520,15 @@ The museum record gives the support as poplar and the size as 36.5 × 22.5 centi
 
 The cover belongs to the Biccherna register of January to June 1280. The guide of 1911 dates it from January 1279 in the Sienese style. The inscription names the camarlingo as don Guido, monk of San Galgano, and Catturi counts him among the monks of that abbey who held the office. It dates the register by messer Alberico di Simone Piccioli of Bologna, podestà of Siena, in the first six months of his term.
 
-The inscription is painted in black on white, in the upper left field. It reads: "HIC EST LIBER RELIGIOSI VIRI DOMPNI GUIDONIS MONACHI S(AN)C(T)I GALGANI CAMERARII CO(MMUN)IS SEN(ARUM) I(N) PRIMIS SEX MENSIBUS REGIMINIS VIRI NOBILIS D(OMI)NI ALBER(I)CI SIMONIS PICCIOLI DE BONONIA DEI GR(ATI)A SEN(ARUM) POTESTATIS". Translation: this is the book of the religious man don Guido, monk of San Galgano, camarlingo of the commune of Siena, in the first six months of the term of the noble man messer Alberico di Simone Piccioli of Bologna, by the grace of God podestà of Siena. Later notes in a cursive hand on the lower half read "Rinaldo pittore" twice, once followed by a date ending in CCLXXVIII, and two further dates, "CCLXXVIII" and "[M]CCLXXX". Translation: Rinaldo, painter, […]278; Rinaldo, painter; [1]278; [1]280.
+The inscription is painted in black on white, in the upper left field. It reads:
+
+> "HIC EST LIBER RELIGIOSI VIRI DOMPNI GUIDONIS MONACHI S(AN)C(T)I GALGANI CAMERARII CO(MMUN)IS SEN(ARUM) I(N) PRIMIS SEX MENSIBUS REGIMINIS VIRI NOBILIS D(OMI)NI ALBER(I)CI SIMONIS PICCIOLI DE BONONIA DEI GR(ATI)A SEN(ARUM) POTESTATIS".
+{: .quote-latin}
+
+> This is the book of the religious man don Guido, monk of San Galgano, camarlingo of the commune of Siena, in the first six months of the term of the noble man messer Alberico di Simone Piccioli of Bologna, by the grace of God podestà of Siena.
+{: .quote-translation}
+
+Later notes in a cursive hand on the lower half read "Rinaldo pittore" twice, once followed by a date ending in CCLXXVIII, and two further dates, "CCLXXVIII" and "[M]CCLXXX". Translation: Rinaldo, painter, […]278; Rinaldo, painter; [1]278; [1]280.
 
 The scene is discussed in the section "The Duecento Covers". A monk in a white hooded habit leans out of a dark arched niche over a dark brown counter scattered with coins. He stretches one hand towards the coins and holds a long pale bag in the other. The inscription fills the upper left field, inside a red frame. The lower half of the board is unpainted and covered with scratches.
 
@@ -440,13 +547,29 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 
 The camarlingo is don Griffolo, monk of the Vallombrosan abbey of San Michele in San Donato in Siena; the guide of 1911 and Lisini call him Griffolino. In 1911 the Archivio di Stato owned a photograph of it. Lisini prints the payment to Dietisalvi, and notes that the Ramboux catalogue had attributed the panel to Duccio. Lisini records the panel as no. 7 of the Ramboux collection, then in the Esterházy museum at Budapest.
 
-Lisini knew the panel from a photograph in the Archivio di Stato. As transcribed by Lisini in 1901, the inscription reads: "Liber doni Grhiffollino (sic) Nazi Abbate Sancti Donati, Camerarii Comunis senensis in ultimis sex mensibus regiminis domini Guidonis Salvatici Dei gratia in Tuscia comitis palatini". Translation: the book of don Griffolino Nazi, abbot of San Donato, camarlingo of the commune of Siena, in the last six months of the term of messer Guido Salvatico, by the grace of God count palatine in Tuscany.
+Lisini knew the panel from a photograph in the Archivio di Stato. As transcribed by Lisini in 1901, the inscription reads:
+
+> "Liber doni Grhiffollino (sic) Nazi Abbate Sancti Donati, Camerarii Comunis senensis in ultimis sex mensibus regiminis domini Guidonis Salvatici Dei gratia in Tuscia comitis palatini".
+{: .quote-latin}
+
+> The book of don Griffolino Nazi, abbot of San Donato, camarlingo of the commune of Siena, in the last six months of the term of messer Guido Salvatico, by the grace of God count palatine in Tuscany.
+{: .quote-translation}
 
 **11. Gabella, January–June 1291.** Massaruccio (guide of 1911). Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 8.
 
 The cover belongs to the register of the Gabella for January to June 1291. The guide of 1911 dates it from January 1290 in the Sienese style, and the inscription gives the year as MCCLXXXX. The inscription names the lords of the Gabella as don Archolano Isc[…]ti, Neri di Iacomo Baldinotti and Meo di don Orlando Malavolti. Lisini gives the first name in full as Archolano Scotti. It dates them by don Pino di Vernaccia, podestà of Siena, in the first six months of his term. No camarlingo is named in the inscription. Lisini names the camarlingo of the Gabella as frate Benvenuto of the Umiliati.
 
-The inscription reads: "LIBRO DE SIGNORI DELA CHABELLA DE L'ENTRATE E DE L'ESCITE, CIOÈ DI DONO ARCHOLANO ISC[…]TI E DI NERI DI IACHOMO BALDINOTI E DI MEO DI DONO ORLANDO MALAVOLTI, NE PRIMI SEI MESI NE REGIMENTO DI DONO PINO DI VERNACCIA PODESTÀ DI SIENA, ANNI MCCLXXXX". The letters missing from the name of Archolano stood at the right end of the first line, which is lost at the edge of the panel. As transcribed by Lisini in 1901, the full name is "Archolano Scotti". Translation: the book of the lords of the Gabella, of the income and expenditure, that is of don Archolano Isc[…]ti, Neri di Iacomo Baldinotti and Meo di don Orlando Malavolti, in the first six months of the term of don Pino di Vernaccia, podestà of Siena, in the year 1290 [1291]. Catturi dates the first inscription written entirely in the vernacular to 1291.
+The inscription reads:
+
+> "LIBRO DE SIGNORI DELA CHABELLA DE L'ENTRATE E DE L'ESCITE, CIOÈ DI DONO ARCHOLANO ISC[…]TI E DI NERI DI IACHOMO BALDINOTI E DI MEO DI DONO ORLANDO MALAVOLTI, NE PRIMI SEI MESI NE REGIMENTO DI DONO PINO DI VERNACCIA PODESTÀ DI SIENA, ANNI MCCLXXXX".
+{: .quote-latin}
+
+> The book of the lords of the Gabella, of the income and expenditure, that is of don Archolano Isc[…]ti, Neri di Iacomo Baldinotti and Meo di don Orlando Malavolti, in the first six months of the term of don Pino di Vernaccia, podestà of Siena, in the year 1290 [1291].
+{: .quote-translation}
+
+Catturi dates the first inscription written entirely in the vernacular to 1291.
+
+The letters missing from the name of Archolano stood at the right end of the first line, which is lost at the edge of the panel. As transcribed by Lisini in 1901, the full name is "Archolano Scotti".
 
 Three shields stand in pointed arches on a red band at the top right of the board. The spandrels between them are dark blue with white foliage. The inscription, in black capitals on white, is below them. The left third and the lower half of the board are bare wood, pierced by nail holes.
 
@@ -465,7 +588,13 @@ Catturi calls it the earliest surviving cover painted for the Gabella. The guide
 
 Four coats of arms stand above a Latin inscription naming Duccio Sacchetti and his three colleagues as Provveditori in the first six months of the term of the podestà Bernardino da Cunio. The museum record names Duccio di Buoninsegna; the Enciclopedia dell'Arte Medievale speaks only of his workshop, and with caution. The work is not reproduced here; no free reproduction is available. Lisini records the panel as no. 2 of the Ramboux collection, then in Berlin, and notes that it was published in the Bullettino senese di storia patria in 1895 under the date 1316.
 
-The museum record transcribes the inscription as "LIBER DUCCII SACCHETTI ET SOCII RICHI, CORSINI BANDINI, MINI CONPANGNI, QUATUOR PROSISORUM COMUNIS SENARUM IN PRIMIS SEX MENSIBUS REGIMINIS CONTIS BERNARDINI DE CHONIO, POTESTATIS COMUNIS SENARUM". Translation: the book of Duccio Sacchetti and of Socio(?) Richi, Corsino Bandini and Mino Compagni, the four Provveditori of the commune of Siena, in the first six months of the term of count Bernardino da Cunio, podestà of the commune of Siena.
+The museum record transcribes the inscription as:
+
+> "LIBER DUCCII SACCHETTI ET SOCII RICHI, CORSINI BANDINI, MINI CONPANGNI, QUATUOR PROSISORUM COMUNIS SENARUM IN PRIMIS SEX MENSIBUS REGIMINIS CONTIS BERNARDINI DE CHONIO, POTESTATIS COMUNIS SENARUM".
+{: .quote-latin}
+
+> The book of Duccio Sacchetti and of Socio(?) Richi, Corsino Bandini and Mino Compagni, the four Provveditori of the commune of Siena, in the first six months of the term of count Bernardino da Cunio, podestà of the commune of Siena.
+{: .quote-translation}
 
 Lisini identifies the arms as those of the Sacchetti, Ricchi, Accorsetti and Agazzari.
 
@@ -478,13 +607,25 @@ Lisini identifies the arms as those of the Sacchetti, Ricchi, Accorsetti and Aga
 
 The camarlingo is Fra' Tomasino of the Umiliati. In 1911 the Archivio di Stato owned a photograph of it. Lisini names the four Provveditori as Ghino di Martinuccio, Teri di Ranieri del Priore, Ciano di Enrico and Rinaldo di Tuccio, who died in office and was replaced by his brother Naddino. Lisini records the panel as no. 8 of the Ramboux collection and did not know its owner.
 
-Lisini printed the inscription from a copy sent to the Archivio di Stato with a photograph of the panel; he corrected it in part and warned that he could not vouch for it. As transcribed by Lisini in 1901, it reads: "Liber fratris Thomagini de Ordine fratrum Humiliatorum camerarii Comunis senensis, in ultimis sex mensibus regiminis domini Ranaldi de Montoro civis Narniensis potestatis Comunis Senarum, in anno Millesimo cclxxxxvj". Translation: the book of frate Tommasino of the order of the Umiliati friars, camarlingo of the commune of Siena, in the last six months of the term of messer Rinaldo da Montoro, citizen of Narni, podestà of the commune of Siena, in the year 1296.
+Lisini printed the inscription from a copy sent to the Archivio di Stato with a photograph of the panel; he corrected it in part and warned that he could not vouch for it. As transcribed by Lisini in 1901, it reads:
+
+> "Liber fratris Thomagini de Ordine fratrum Humiliatorum camerarii Comunis senensis, in ultimis sex mensibus regiminis domini Ranaldi de Montoro civis Narniensis potestatis Comunis Senarum, in anno Millesimo cclxxxxvj".
+{: .quote-latin}
+
+> The book of frate Tommasino of the order of the Umiliati friars, camarlingo of the commune of Siena, in the last six months of the term of messer Rinaldo da Montoro, citizen of Narni, podestà of the commune of Siena, in the year 1296.
+{: .quote-translation}
 
 **14. Biccherna, July–December 1304.** Anonymous Sienese painter. Tempera on poplar, 36 × 22.8 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, [K 4817 b](https://smb.museum-digital.de/object/229683).
 
 Four coats of arms stand above an inscription in the vernacular naming the four Provveditori, Duccio Sacchetti, Niccolò Spinelli, Iacomo Tomagi and Tavena Cristofani, and the podestà Manente da Ieci. The work is not reproduced here; no free reproduction is available. Lisini records the panel as no. 9 of the Ramboux collection, then in Berlin.
 
-The museum record transcribes the inscription as "LIBER DI DUCCIO SACHETI, NICHOLÒ SPINELLI, IACOMO TOMAGI, TAVENA CRISTOFANI, QUATRO PROVIDITORI DEL COMUNE DI SIENA PER LI SEC[ON]DI .VI. MESI, CIOÈ DA KALENDE LUGLO ANNI MILLE TRECENTO QUATRO INFINO KALENDE GENNAIO ANNI DICTI E A LA SIGNORIA DI MISSERE MANENTE DA IECI PODESTÀ DI SIENA". Translation: the book of Duccio Sacchetti, Niccolò Spinelli, Iacomo Tomagi and Tavena Cristofani, the four Provveditori of the commune of Siena for the second six months, that is from the first of July in the year one thousand three hundred and four to the first of January of the said year [1 January 1305], under the lordship of messer Manente da Ieci, podestà of Siena.
+The museum record transcribes the inscription as:
+
+> "LIBER DI DUCCIO SACHETI, NICHOLÒ SPINELLI, IACOMO TOMAGI, TAVENA CRISTOFANI, QUATRO PROVIDITORI DEL COMUNE DI SIENA PER LI SEC[ON]DI .VI. MESI, CIOÈ DA KALENDE LUGLO ANNI MILLE TRECENTO QUATRO INFINO KALENDE GENNAIO ANNI DICTI E A LA SIGNORIA DI MISSERE MANENTE DA IECI PODESTÀ DI SIENA".
+{: .quote-latin}
+
+> The book of Duccio Sacchetti, Niccolò Spinelli, Iacomo Tomagi and Tavena Cristofani, the four Provveditori of the commune of Siena for the second six months, that is from the first of July in the year one thousand three hundred and four to the first of January of the said year [1 January 1305], under the lordship of messer Manente da Ieci, podestà of Siena.
+{: .quote-translation}
 
 Lisini identifies the arms as those of the Sacchetti, Tommasi, Spinelli (with a query) and Tolomei.
 
@@ -492,7 +633,18 @@ Lisini identifies the arms as those of the Sacchetti, Tommasi, Spinelli (with a 
 
 The cover belongs to the register of the Gabella for January to June 1307. The inscription runs from the kalends of January 1306 to the kalends of July 1307, in the Sienese style; the guide of 1911 gives the same dates. It names the lords of the Gabella as Stricca di Rinaldo Malescotti of Città, Tura di Ceri Montanini of San Martino and Neri di messer Salimbene of Camollia. The camarlingo is named in the lower half as frate Macino of the Umiliati. The guide of 1911 calls him frate Masino, and Catturi lists a don Magino of the Umiliati in 1307.
 
-The upper inscription reads: "SIGNORI DE LA GABELLA DA KAL(ENDE) GENAIO ANNI CCC SEI INFINO A KAL(ENDE) LULLIO ANNI CCC SETTE: ISTRICHA RENALDI MALISCHOTTI DI CITTÀ, TURA DI CERI MONTANINI DI SANTO MARTINO, NERI DI MISERE SALINBENE DI CHAMOLLIA". The lower inscription reads: "CHAMARLENCHO DEL DETTO TENPO FRATE MACINO DELI UMILIATI". Translation: lords of the Gabella from the first of January [1]306 [1307] to the first of July [1]307: Stricca di Rinaldo Malescotti of Città, Tura di Ceri Montanini of San Martino, Neri di messer Salimbene of Camollia. Camarlingo at the said time, frate Macino of the Umiliati.
+The upper inscription reads:
+
+> "SIGNORI DE LA GABELLA DA KAL(ENDE) GENAIO ANNI CCC SEI INFINO A KAL(ENDE) LULLIO ANNI CCC SETTE: ISTRICHA RENALDI MALISCHOTTI DI CITTÀ, TURA DI CERI MONTANINI DI SANTO MARTINO, NERI DI MISERE SALINBENE DI CHAMOLLIA".
+{: .quote-latin}
+
+The lower inscription reads:
+
+> "CHAMARLENCHO DEL DETTO TENPO FRATE MACINO DELI UMILIATI".
+{: .quote-latin}
+
+> Lords of the Gabella from the first of January [1]306 [1307] to the first of July [1]307: Stricca di Rinaldo Malescotti of Città, Tura di Ceri Montanini of San Martino, Neri di messer Salimbene of Camollia. Camarlingo at the said time, frate Macino of the Umiliati.
+{: .quote-translation}
 
 A man in a white habit and hood sits behind a dark table in front of a high dark seat. He moves coins across the table with one hand and holds a white money bag in the other. A green strip forms the floor. Three shields and red leaves fill a band along the top of the board.
 
@@ -511,7 +663,15 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 
 The cover belongs to the Biccherna register of July to December 1314. The camarlingo was frate Iacomo of the Umiliati, named in the inscription, in the guide of 1911 and by Catturi. The inscription names the four Provveditori as Mino di messer Meo of Città, Ceccho di Cione of San Martino, Mignanello of San Martino and Iacomo Arrigi of Camollia. Lisini reads the fourth name as Ciano Arrigi. It states that they served for six months, from the kalends of July 1314 to the kalends of January.
 
-The inscription reads: "LIBBRO DI FRATE IACOMO DELI UMILIATI CAMARLINGO E DI MINO DI MISS(ER)E MEO DI CITTÀ, CECCHO DI CIONE DI SAMARTINO E DI MIGNANELLO DI S(AN)C(T)O MARTINO E DI IACOMO ARRIGI DI CHAMOLLIA, QUATRO P(R)OVEDITORI DEL COMU(N)E DI SIE(N)A P(ER) SEI MESI, I QUALI COMI(N)CIARO I(N) K(ALENDE) LUGLIO MCCCXIIII, FINIRO I(N) K(ALENDE) GENAIO ANI DETTI". Translation: the book of frate Iacomo of the Umiliati, camarlingo, and of Mino di messer Meo of Città, Ceccho di Cione of San Martino, Mignanello of San Martino and Iacomo Arrigi of Camollia, the four Provveditori of the commune of Siena for six months, who began on the first of July 1314 and ended on the first of January of the said year [1 January 1315]. Lisini reads the fourth Provveditore as "Ciano Arrigi", where this page reads "IACOMO ARRIGI".
+The inscription reads:
+
+> "LIBBRO DI FRATE IACOMO DELI UMILIATI CAMARLINGO E DI MINO DI MISS(ER)E MEO DI CITTÀ, CECCHO DI CIONE DI SAMARTINO E DI MIGNANELLO DI S(AN)C(T)O MARTINO E DI IACOMO ARRIGI DI CHAMOLLIA, QUATRO P(R)OVEDITORI DEL COMU(N)E DI SIE(N)A P(ER) SEI MESI, I QUALI COMI(N)CIARO I(N) K(ALENDE) LUGLIO MCCCXIIII, FINIRO I(N) K(ALENDE) GENAIO ANI DETTI".
+{: .quote-latin}
+
+> The book of frate Iacomo of the Umiliati, camarlingo, and of Mino di messer Meo of Città, Ceccho di Cione of San Martino, Mignanello of San Martino and Iacomo Arrigi of Camollia, the four Provveditori of the commune of Siena for six months, who began on the first of July 1314 and ended on the first of January of the said year [1 January 1315].
+{: .quote-translation}
+
+Lisini reads the fourth Provveditore as "Ciano Arrigi", where this page reads "IACOMO ARRIGI".
 
 A tonsured man in a white habit sits behind a brown counter in the upper left field and reaches towards dark marks that may be coins. A small shield hangs beside him. Four shields in two rows fill the upper right field. A leather strap with a metal buckle crosses the middle of the board, above the inscription.
 
@@ -530,7 +690,15 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Cat
 
 The cover belongs to the Biccherna register of January to June 1320. The inscription runs from the kalends of January 1319 to the kalends of July 1320, in the Sienese style, as does the guide of 1911. It names the camarlingo don Stefano, monk of San Galgano, and four colleagues: Moreuccio di Tuccio, Leoncino de' Maconi, Gualtieri di messer Renaldo and Cione di messer Mino Rosso. Lisini reads the name of the first colleague as Andreucio di Tucio. The podestà was count Ugo da Battifolle. Catturi counts don Stefano, in 1320, among the monks of San Galgano who held the office.
 
-The inscription reads: "LIBRO DI DONO ISTEFANO MONACO DI SANTO GALGANO, MOREUCCIO DI TUCCIO, LEONCINO DE' MACONI, GUALTIERI DI MISSERE RENALDO, CIONE DI MISSERE MINO ROSSO, CAMARLENGO E QUATTRO DEL COMUNE DI SIENA DA KALENDE GIENAIO ANNI MCCCXVIIII INFINO A KALENDE LUGLIO ANNI MCCCXX. PODESTÀ CONTE UGHO DA BATTIFOLLE". Translation: the book of don Stefano, monk of San Galgano, Moreuccio di Tuccio, Leoncino de' Maconi, Gualtieri di messer Renaldo and Cione di messer Mino Rosso, camarlingo and Four of the commune of Siena, from the first of January 1319 [1320] to the first of July 1320. Podestà, count Ugo da Battifolle. Lisini reads the second name as "Andreucio di Tucio", where this page reads "MOREUCCIO DI TUCCIO".
+The inscription reads:
+
+> "LIBRO DI DONO ISTEFANO MONACO DI SANTO GALGANO, MOREUCCIO DI TUCCIO, LEONCINO DE' MACONI, GUALTIERI DI MISSERE RENALDO, CIONE DI MISSERE MINO ROSSO, CAMARLENGO E QUATTRO DEL COMUNE DI SIENA DA KALENDE GIENAIO ANNI MCCCXVIIII INFINO A KALENDE LUGLIO ANNI MCCCXX. PODESTÀ CONTE UGHO DA BATTIFOLLE".
+{: .quote-latin}
+
+> The book of don Stefano, monk of San Galgano, Moreuccio di Tuccio, Leoncino de' Maconi, Gualtieri di messer Renaldo and Cione di messer Mino Rosso, camarlingo and Four of the commune of Siena, from the first of January 1319 [1320] to the first of July 1320. Podestà, count Ugo da Battifolle.
+{: .quote-translation}
+
+Lisini reads the second name as "Andreucio di Tucio", where this page reads "MOREUCCIO DI TUCCIO".
 
 The scene is discussed in the section "The Trecento Transformation". On the left a monk in white kneels with joined hands. A haloed young man in a purple tunic stands between two trees and lays his hand on the hilt of a sword set upright in a mound of rock. A white horse stands behind him. A small shield hangs between the trees, and four larger shields fill the right half on a dark ground.
 
@@ -544,7 +712,13 @@ The guide of 1911 lists the panel and reproduces it in a photograph by Alinari. 
 
 The cover belongs to the Biccherna register of January to June 1321. The inscription runs from the kalends of January 1320 to the kalends of July 1321, in the Sienese style. It names the camarlingo don Ranieri of the order of San Galgano and the Four of the Biccherna: Micholino Beni of Città, Duccio di C[…]ri of San Martino, Meio Birinchieri di Biagio and Pietro Buonfigliuoli of Camollia. The podestà was Guido, marquis of Monte Santa Maria.
 
-The inscription reads, with a gap: "LIBRO D'ENTRATE D'USCITA DI DO(N) RANIERI DE L'ORDINE SANTO GHALGIANO CHAMARLINGO DI BICHERNA, DI MICHOLINO BENI DI CITTÀ, DUCCIO DI C[…]RI DI SAMARTINO, E DI MEIO BIRINCHIERI DI BIAGIO, DI PIETRO BUONFIGLIUOLI DI CHAMOLLIA, QUATRO DE LA BICHERNA P(ER) LO CHOMUNO A LA SIGNORIA GUIDO MARCHESE DA MONTE SANTE MARIE PODESTÀ, P(ER) LI DETTI SEI MESI INTRO IN KALENDE GIENAIO MCCCXX E FINI IN KALENDE LUGLIO MCCCXXI". Translation: the book of income and expenditure of don Ranieri of the order of San Galgano, camarlingo of the Biccherna, and of Micholino Beni of Città, Duccio di C[…]ri of San Martino, Meio Birinchieri di Biagio and Pietro Buonfigliuoli of Camollia, the Four of the Biccherna for the commune, under the lordship of Guido, marquis of Monte Santa Maria, podestà, for the said six months, which began on the first of January 1320 [1321] and ended on the first of July 1321.
+The inscription reads, with a gap:
+
+> "LIBRO D'ENTRATE D'USCITA DI DO(N) RANIERI DE L'ORDINE SANTO GHALGIANO CHAMARLINGO DI BICHERNA, DI MICHOLINO BENI DI CITTÀ, DUCCIO DI C[…]RI DI SAMARTINO, E DI MEIO BIRINCHIERI DI BIAGIO, DI PIETRO BUONFIGLIUOLI DI CHAMOLLIA, QUATRO DE LA BICHERNA P(ER) LO CHOMUNO A LA SIGNORIA GUIDO MARCHESE DA MONTE SANTE MARIE PODESTÀ, P(ER) LI DETTI SEI MESI INTRO IN KALENDE GIENAIO MCCCXX E FINI IN KALENDE LUGLIO MCCCXXI".
+{: .quote-latin}
+
+> The book of income and expenditure of don Ranieri of the order of San Galgano, camarlingo of the Biccherna, and of Micholino Beni of Città, Duccio di C[…]ri of San Martino, Meio Birinchieri di Biagio and Pietro Buonfigliuoli of Camollia, the Four of the Biccherna for the commune, under the lordship of Guido, marquis of Monte Santa Maria, podestà, for the said six months, which began on the first of January 1320 [1321] and ended on the first of July 1321.
+{: .quote-translation}
 
 A monk in a white hood stands behind a counter in the upper left field and holds a white money bag over it. A small shield hangs beside his head. Four shields in two rows fill the upper right field on a dark green ground. A red leather strap fixed with nails separates the painted field from the inscription.
 
@@ -563,7 +737,17 @@ The panel does not appear in the guide of 1911. The bibliography of the Archivio
 
 The cover belongs to the Biccherna register of July to December 1324. The inscription names the camarlingo as frate Grigoro of the Umiliati; the guide of 1911 calls him don Gregorio, monk of the Umiliati. It names the four Provveditori as Nicholino Belci, Andrea di messer Ialamone, Franciescho di messer Soco and Placido Ughi. A Placito Ughi appears again among the Provveditori on the cover of 1340. The last words name the lordship of messer Blenado di messer Galigano […]cimi da Starolo. Lisini names the podestà as Rinaldo de' Cimi da Staffolo.
 
-The inscription reads: "LIBRO DI FRATE GRIGORO DELI UMILIATI, DI NICHOLINO BELCI DI —, ANDRIA DI MIS(SER) IALAMONE DI —, FRANCIESCHO DI MIS(SER) SOCO DI —, PLACIDO UGHI, QUATRO P(RO)VEDITORI DEL COMUNO DI SIENA DA KALENDE LUGLIO ANI MCCCXXIIII INFINO A KALENDE GIENAIO ANI DETTI, A LA SIGNORIA DI MIS(SER) BLENADO DI MIS(SER) GALIGANO […]CIMI DA STAROLO". Each dash stands for an empty space filled with a wavy stroke, where the name of the district was never written. Translation: the book of frate Grigoro of the Umiliati, of Nicholino Belci of […], Andrea di messer Ialamone of […], Francesco di messer Soco of […] and Placido Ughi, the four Provveditori of the commune of Siena, from the first of July 1324 to the first of January of the said year [1 January 1325], under the lordship of messer Blenado di messer Galigano […]cimi da Starolo. Lisini reads "Beizi (sic)" for "BELCI". He gives the podestà as "missere Rlenaldo (sic) di missere Baligano de' Cimi da Stafolo", where this page reads "MIS(SER) BLENADO DI MIS(SER) GALIGANO […]CIMI DA STAROLO".
+The inscription reads:
+
+> "LIBRO DI FRATE GRIGORO DELI UMILIATI, DI NICHOLINO BELCI DI —, ANDRIA DI MIS(SER) IALAMONE DI —, FRANCIESCHO DI MIS(SER) SOCO DI —, PLACIDO UGHI, QUATRO P(RO)VEDITORI DEL COMUNO DI SIENA DA KALENDE LUGLIO ANI MCCCXXIIII INFINO A KALENDE GIENAIO ANI DETTI, A LA SIGNORIA DI MIS(SER) BLENADO DI MIS(SER) GALIGANO […]CIMI DA STAROLO".
+{: .quote-latin}
+
+Each dash stands for an empty space filled with a wavy stroke, where the name of the district was never written.
+
+> The book of frate Grigoro of the Umiliati, of Nicholino Belci of […], Andrea di messer Ialamone of […], Francesco di messer Soco of […] and Placido Ughi, the four Provveditori of the commune of Siena, from the first of July 1324 to the first of January of the said year [1 January 1325], under the lordship of messer Blenado di messer Galigano […]cimi da Starolo.
+{: .quote-translation}
+
+Lisini reads "Beizi (sic)" for "BELCI". He gives the podestà as "missere Rlenaldo (sic) di missere Baligano de' Cimi da Stafolo", where this page reads "MIS(SER) BLENADO DI MIS(SER) GALIGANO […]CIMI DA STAROLO".
 
 A man in a white habit with a dark hood stands at a wooden desk in the upper left field. He cuts or writes on a sheet with one hand, beside a white money bag and a few coins. A small shield hangs beside him, and four shields in two rows fill the upper right field. A worn leather strap crosses the board above the inscription.
 
@@ -582,7 +766,13 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 
 The cover belongs to the Biccherna register of July to December 1329. The inscription names the camarlingo don Niccolò, monk of San Galgano, and four lords: Naddo di messer Stricca, Acolino di Gaddo Malavolti, Ceco di Curado Piccolomini and Turino Ghelli. The guide of 1911 gives the camarlingo as don Niccolò, monk of San Galgano.
 
-The inscription reads: "QUESTO È LIBRO DE L'ENTRATE DE LA BICCHERNA DEL COMUNO DI SIENA AL TEMPO DI DONO NICOLAO MONACO DI SANGALIGANO CAMARLENGO, DI NADDO DI MISSERE STRICCHA, ACOLINO DI GADDO MALAVOLTI, CECO DI CURADO PICOLIUOMINI E DI TURINO GHELLI, SIGNORI QUATRO DA CALENDE LUGLIO A CALENDE GENAIO ANNO DETTO. A(NNO) D(OMINI) MCCCXXVIIII". Translation: this is the book of the income of the Biccherna of the commune of Siena in the time of don Niccolò, monk of San Galgano, camarlingo, and of Naddo di messer Stricca, Acolino di Gaddo Malavolti, Ceco di Curado Piccolomini and Turino Ghelli, the Four lords, from the first of July to the first of January of the said year [1 January 1330]. In the year of the Lord 1329.
+The inscription reads:
+
+> "QUESTO È LIBRO DE L'ENTRATE DE LA BICCHERNA DEL COMUNO DI SIENA AL TEMPO DI DONO NICOLAO MONACO DI SANGALIGANO CAMARLENGO, DI NADDO DI MISSERE STRICCHA, ACOLINO DI GADDO MALAVOLTI, CECO DI CURADO PICOLIUOMINI E DI TURINO GHELLI, SIGNORI QUATRO DA CALENDE LUGLIO A CALENDE GENAIO ANNO DETTO. A(NNO) D(OMINI) MCCCXXVIIII".
+{: .quote-latin}
+
+> This is the book of the income of the Biccherna of the commune of Siena in the time of don Niccolò, monk of San Galgano, camarlingo, and of Naddo di messer Stricca, Acolino di Gaddo Malavolti, Ceco di Curado Piccolomini and Turino Ghelli, the Four lords, from the first of July to the first of January of the said year [1 January 1330]. In the year of the Lord 1329.
+{: .quote-translation}
 
 The scene is discussed in the section "Duccio's Generation and the Covers Abroad". A monk in a white habit stands behind a counter in the upper left field and lays coins on it. Four shields in two rows fill the upper right field. A red leather strap fixed with nails crosses the board above the inscription.
 
@@ -596,7 +786,13 @@ The museum record gives the support as poplar and the size as 38.4 × 24.8 centi
 
 The cover belongs to the register of the Gabella for July to December 1334. The inscription names the camarlingo and executors of the Gabella as don Giglio of San Galgano, Biagio Chiavelli, Ceccho di ser Bindo and Bindoccio di Latino. The Enciclopedia dell'Arte Medievale also names the camarlingo as don Giglio.
 
-The inscription reads: "KAMARLENGHO E ASEGUITORI DE LA GENERALE KABELLA DEL COMUNE DI SIENA DA KALENDE LUGLIO MCCCXXXIIII INFINO A KALENDE GIENNAIO ANNO DETTO: DONO GIGLIO DI SANTO GALGANO, BIAGIO CHIAVELLI, CECCHO DI SERE BINDO, BINDOCCIO DI LATINO". Translation: camarlingo and executors of the general Gabella of the commune of Siena from the first of July 1334 to the first of January of the said year [1 January 1335]: don Giglio of San Galgano, Biagio Chiavelli, Ceccho di ser Bindo, Bindoccio di Latino.
+The inscription reads:
+
+> "KAMARLENGHO E ASEGUITORI DE LA GENERALE KABELLA DEL COMUNE DI SIENA DA KALENDE LUGLIO MCCCXXXIIII INFINO A KALENDE GIENNAIO ANNO DETTO: DONO GIGLIO DI SANTO GALGANO, BIAGIO CHIAVELLI, CECCHO DI SERE BINDO, BINDOCCIO DI LATINO".
+{: .quote-latin}
+
+> Camarlingo and executors of the general Gabella of the commune of Siena from the first of July 1334 to the first of January of the said year [1 January 1335]: don Giglio of San Galgano, Biagio Chiavelli, Ceccho di ser Bindo, Bindoccio di Latino.
+{: .quote-translation}
 
 The scene is discussed in the section "The Trecento Transformation". The Virgin, in a dark blue mantle, lies on a red cloth in the centre. Above her the Child lies in a woven manger, with the ox and the ass. Joseph sits in the foreground with his hand to his face, and two angels with lily staffs stand above at the sides. On the right a figure in white kneels with raised hands; on the left a small figure in dark clothes holds up a tablet.
 
@@ -610,7 +806,13 @@ The guide of 1911 records the panel as still joined to its register. The Enciclo
 
 The cover belongs to the Biccherna register of January to June 1340. The inscription runs from the kalends of January 1339 to the kalends of July 1340, in the Sienese style. It names the camarlingo don Matteo, monk of San Galgano, and the four Provveditori: Guiduccio Ruffaldi, Mochata di Memmo di Viva, Franciescho di Cinughi and Placito Ughi. Their scribe was Bencivenni Gucci.
 
-The inscription reads: "QUESTO È IL LIVRO DE L'ENTRATA E DE L'ESCITA DE LA BICHERNA DEL COMUNE DI SIENA DA KAL(ENDE) GIENNAIO MCCCXXXVIIII A KAL(ENDE) LUGLIO MCCCXL: DO(N) MATTEO MONACO DI S(AN)C(T)O GALGANO, GUIDUCCIO RUFFALDI, MOCHATA DI MEMMO DI VIVA, FRANCIESCHO DI CINUGHI, PLACITO UGHI, KAMARLENGHO E QUATRO PROVEDITORI DE LA BICHERNA EL DETTO TENPO; BENCIVENNI GHUCCI LORO SCHRITORE". Translation: this is the book of the income and expenditure of the Biccherna of the commune of Siena from the first of January 1339 [1340] to the first of July 1340: don Matteo, monk of San Galgano, Guiduccio Ruffaldi, Mochata di Memmo di Viva, Francesco di Cinughi, Placito Ughi, camarlingo and four Provveditori of the Biccherna at the said time; Bencivenni Gucci, their scribe.
+The inscription reads:
+
+> "QUESTO È IL LIVRO DE L'ENTRATA E DE L'ESCITA DE LA BICHERNA DEL COMUNE DI SIENA DA KAL(ENDE) GIENNAIO MCCCXXXVIIII A KAL(ENDE) LUGLIO MCCCXL: DO(N) MATTEO MONACO DI S(AN)C(T)O GALGANO, GUIDUCCIO RUFFALDI, MOCHATA DI MEMMO DI VIVA, FRANCIESCHO DI CINUGHI, PLACITO UGHI, KAMARLENGHO E QUATRO PROVEDITORI DE LA BICHERNA EL DETTO TENPO; BENCIVENNI GHUCCI LORO SCHRITORE".
+{: .quote-latin}
+
+> This is the book of the income and expenditure of the Biccherna of the commune of Siena from the first of January 1339 [1340] to the first of July 1340: don Matteo, monk of San Galgano, Guiduccio Ruffaldi, Mochata di Memmo di Viva, Francesco di Cinughi, Placito Ughi, camarlingo and four Provveditori of the Biccherna at the said time; Bencivenni Gucci, their scribe.
+{: .quote-translation}
 
 A monk in a white habit stands behind a counter in a panelled room. A man in a long pale robe with a blue hood stands before him, and coins pass between their hands. Four shields in two rows fill the upper right field on a dark ground. A white band with dark foliage and nail heads crosses the board above the inscription.
 
@@ -629,7 +831,15 @@ The panel does not appear in the guide of 1911. Lisini knew the panel only throu
 
 The cover belongs to the Biccherna register of July to December 1343. The inscription names the camarlingo don Simone di ser Vanni, monk of San Galgano, and four colleagues: Nicolò di messer Ceretano de' Ceretani, Minuccio di messer Bino Achengi, Andrea Francesscho Picoluomini and Notto di messer Bretacone Salimbeni. Their scribe was Ambrogio Casini. Catturi names the camarlingo as don Simone, monk of San Galgano, shown with the accountant and the notary.
 
-The inscription reads: "LIBRO DE L'ENTRATE E DE LE ESCITE DE LA BICHERNA DEL COMUNE DI SIENA DA CALENDE LUGLIO DI(?) CALENDE GIENAIO ANNI MCCCXLIII: DON SIMONE DI S(ER) VANNI MONACHO DI SANGALGANO, NICOLÒ DI MES(SER) CERETANO DE' CERETANI, MINUCCIO DI MES(SER) BINO ACHENGI, ANDREA FRANCESSCHO PICOLUOMINI, NOTTO DI MES(SER) BRETACONE SALIBENI, CAMARLENGHI E QUATTRO A LO DETTO TENPO; AMBRUOGIO CASINI SCRITORE LORO". Translation: the book of the income and expenditure of the Biccherna of the commune of Siena from the first of July to the first of January, in the year 1343 [1 January 1344]: don Simone di ser Vanni, monk of San Galgano, Nicolò di messer Ceretano de' Ceretani, Minuccio di messer Bino Achengi, Andrea Francesco Piccolomini, Notto di messer Bretacone Salimbeni, camarlinghi and Four at the said time; Ambrogio Casini, their scribe. A brass plaque at the foot of the frame reads "Book Cover, Unknown Sienese Painter, Italian, middle of the XIV century, Rogers Fund 1910, 10.203.3".
+The inscription reads:
+
+> "LIBRO DE L'ENTRATE E DE LE ESCITE DE LA BICHERNA DEL COMUNE DI SIENA DA CALENDE LUGLIO DI(?) CALENDE GIENAIO ANNI MCCCXLIII: DON SIMONE DI S(ER) VANNI MONACHO DI SANGALGANO, NICOLÒ DI MES(SER) CERETANO DE' CERETANI, MINUCCIO DI MES(SER) BINO ACHENGI, ANDREA FRANCESSCHO PICOLUOMINI, NOTTO DI MES(SER) BRETACONE SALIBENI, CAMARLENGHI E QUATTRO A LO DETTO TENPO; AMBRUOGIO CASINI SCRITORE LORO".
+{: .quote-latin}
+
+> The book of the income and expenditure of the Biccherna of the commune of Siena from the first of July to the first of January, in the year 1343 [1 January 1344]: don Simone di ser Vanni, monk of San Galgano, Nicolò di messer Ceretano de' Ceretani, Minuccio di messer Bino Achengi, Andrea Francesco Piccolomini, Notto di messer Bretacone Salimbeni, camarlinghi and Four at the said time; Ambrogio Casini, their scribe.
+{: .quote-translation}
+
+A brass plaque at the foot of the frame reads "Book Cover, Unknown Sienese Painter, Italian, middle of the XIV century, Rogers Fund 1910, 10.203.3".
 
 The scene is discussed in the section "The Later Fourteenth Century". On the left a monk in white counts coins out of a cloth bag on a yellow counter. In the centre a man in red with a red hat writes in a register. On the right a third man reads a red book. Four shields stand in a band at the top, and a red leather strap crosses the board above the inscription.
 
@@ -648,7 +858,17 @@ The museum gives the support as wood and the technique as tempera, with a size o
 
 The cover belongs to the register of the Gabella for July to December 1344. The inscription names the camarlingo don Francesco Minucci, monk of San Galgano, and the lords and executors of the Gabella: Bindo Petrucci, Giovanni di Meio Bal[…]otti and Mino d'Andre[uccio]. Lisini reads the last two names as Giovanni di Meio Baldinotti and Mino d'Andreoco.
 
-The letters "C S C V" stand on the gold ground beside the head of the enthroned figure. Lisini suggests that they may stand for "Civitas Senarum, Civitas Virginis", the city of Siena, the city of the Virgin. The inscription below reads: "LIB(R)O DELL'ENTRATA E DELL'ESCITA DELA GENERALE CABELLA DEL COMUNE DI SIENA DA CHALE(N)DE LUGLIO I(N)FINO A KALE(N)DE GENNAIO ANNI MCCCXLIIII ANNO DETTO, AL TENPO DI DO(N) FRANCESCHO MINUCCI MONACO DI SANGALGANO CHAMARLENGO E BINDO PETRUCCI, GIOVANNI DI MEIO BAL[…]OTTI, MINO D'ANDRE[UCCI]O, SIGNIORI [E] SEGUITORI DELLA DETTA CABELLA DEL DETTO TENPO". A reflection on the glass hides some letters in the photograph. As transcribed by Lisini in 1901, the names partly hidden read "Giovanni di Meio Baldinotti, Mino d'Andreoco". Translation: the book of the income and expenditure of the general Gabella of the commune of Siena from the first of July to the first of January, in the year 1344, the said year [1 January 1345], in the time of don Francesco Minucci, monk of San Galgano, camarlingo, and of Bindo Petrucci, Giovanni di Meio Bal[…]otti and Mino d'Andre[uccio], lords and executors of the said Gabella at the said time.
+The letters "C S C V" stand on the gold ground beside the head of the enthroned figure. Lisini suggests that they may stand for "Civitas Senarum, Civitas Virginis", the city of Siena, the city of the Virgin.
+
+The inscription below reads:
+
+> "LIB(R)O DELL'ENTRATA E DELL'ESCITA DELA GENERALE CABELLA DEL COMUNE DI SIENA DA CHALE(N)DE LUGLIO I(N)FINO A KALE(N)DE GENNAIO ANNI MCCCXLIIII ANNO DETTO, AL TENPO DI DO(N) FRANCESCHO MINUCCI MONACO DI SANGALGANO CHAMARLENGO E BINDO PETRUCCI, GIOVANNI DI MEIO BAL[…]OTTI, MINO D'ANDRE[UCCI]O, SIGNIORI [E] SEGUITORI DELLA DETTA CABELLA DEL DETTO TENPO".
+{: .quote-latin}
+
+A reflection on the glass hides some letters in the photograph. As transcribed by Lisini in 1901, the names partly hidden read "Giovanni di Meio Baldinotti, Mino d'Andreoco".
+
+> The book of the income and expenditure of the general Gabella of the commune of Siena from the first of July to the first of January, in the year 1344, the said year [1 January 1345], in the time of don Francesco Minucci, monk of San Galgano, camarlingo, and of Bindo Petrucci, Giovanni di Meio Bal[…]otti and Mino d'Andre[uccio], lords and executors of the said Gabella at the said time.
+{: .quote-translation}
 
 The scene is discussed in the section "Ambrogio Lorenzetti and the Good Government of the Gabella, 1344". A crowned old man with a white beard sits on a throne draped in red, on a gold ground. He wears a white and black robe, holds a sceptre and rests a round gold shield with a seated figure on his knee. At his feet a she-wolf suckles two children. A dark leather strap fixed with nails crosses the board below the scene. Lisini read the figure as Good Government, and saw in it almost a copy of the main figure of Ambrogio Lorenzetti's fresco in the Sala della Pace.
 
@@ -662,7 +882,17 @@ The guide of 1911 records the panel as still joined to its register. Catturi rep
 
 The cover belongs to the Biccherna register of January to June 1353. The inscription runs from the kalends of January 1352 to the kalends of July 1353, in the Sienese style, and the guide of 1911 gives the same dates. It lists five names, Petro Mini, Ambruogio di Lenco Venture, Biringhieri di Gualtieri de' Piccolomini, Choro di Lando Radioni and Buonaventura di messer Manfredi, followed by the words "camarlingo and Four of the Biccherna". Lisini reads the first and fourth names as Petro Dini and Ghoro di Lando Ranioni. It does not say which of the five was the camarlingo. The guide of 1911 does not name him. Lisini identifies the camarlingo as Petro Dini de' Gherardini.
 
-The inscription reads: "LIBRO DE L'ENTRATA E DE L'ESCITA DE LA BICCHERNA DEL CHOMUNE DI SIENA DA KAL(ENDE) GIENNAIO MCCCLII A KAL(ENDE) LUGLIO MCCCLIII: PETRO MINI, AMBRUOGIO DI LENCO VENTURE, BIRINGHIERI DI GUALTIERI DE' PICHOGLIUOMINI, CHORO DI LANDO RADIONI, BUONAVENTURA DI MISS(ER)E MANFREDI, KAMARLENGHO E QUATRO DI BICHERNA EL DECTO TENPO. MATTEO DI ME[…]". The text breaks off at the end of the last line, at the lower edge of the panel. Translation: the book of the income and expenditure of the Biccherna of the commune of Siena from the first of January 1352 [1353] to the first of July 1353: Petro Mini, Ambrogio di Lenco Venture, Biringhieri di Gualtieri de' Piccolomini, Choro di Lando Radioni and Buonaventura di messer Manfredi, camarlingo and Four of the Biccherna at the said time. Matteo di Me[…]. The role of Matteo, named last, is lost with the end of the text. Lisini reads the first and fourth names as "Petro Dini" and "Ghoro di Lando Ranioni", where this page reads "PETRO MINI" and "CHORO DI LANDO RADIONI". His text also breaks off at "Matteo di Me".
+The inscription reads:
+
+> "LIBRO DE L'ENTRATA E DE L'ESCITA DE LA BICCHERNA DEL CHOMUNE DI SIENA DA KAL(ENDE) GIENNAIO MCCCLII A KAL(ENDE) LUGLIO MCCCLIII: PETRO MINI, AMBRUOGIO DI LENCO VENTURE, BIRINGHIERI DI GUALTIERI DE' PICHOGLIUOMINI, CHORO DI LANDO RADIONI, BUONAVENTURA DI MISS(ER)E MANFREDI, KAMARLENGHO E QUATRO DI BICHERNA EL DECTO TENPO. MATTEO DI ME[…]".
+{: .quote-latin}
+
+The text breaks off at the end of the last line, at the lower edge of the panel.
+
+> The book of the income and expenditure of the Biccherna of the commune of Siena from the first of January 1352 [1353] to the first of July 1353: Petro Mini, Ambrogio di Lenco Venture, Biringhieri di Gualtieri de' Piccolomini, Choro di Lando Radioni and Buonaventura di messer Manfredi, camarlingo and Four of the Biccherna at the said time. Matteo di Me[…].
+{: .quote-translation}
+
+The role of Matteo, named last, is lost with the end of the text. Lisini reads the first and fourth names as "Petro Dini" and "Ghoro di Lando Ranioni", where this page reads "PETRO MINI" and "CHORO DI LANDO RADIONI". His text also breaks off at "Matteo di Me".
 
 Two men sit behind a white counter in a bare room. The man on the left wears a red hood and points to the counter; the man on the right wears a red cap and a blue robe. Papers with seals, an inkpot, a sheet and two heaps of coins lie on the counter. Four shields hang in pointed arches on a gold band at the top, and a dark strap crosses the board above the inscription.
 
@@ -681,7 +911,17 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 
 The cover belongs to the register of the Gabella for January to June 1357. The inscription runs from the kalends of January 1356 to the kalends of July 1357, in the Sienese style, and the guide of 1911 gives the same dates. It names the camarlingo Giovanni di Pietro Mignanelli and the lords and executors of the Gabella, among them Lorenzo di Mino Ucheti, Cimpoletto di messer Vanni Ugurgieri and messer Giovanni di Neri d'Euforgia(?) de' Salimbeni. Lisini reads the last two names as Cianpoleto and Giovanni di Neri del Forgia. The name of the scribe at the end is only partly legible. Lisini reads it as Fredi di Pone di Chiati.
 
-The inscription reads, with uncertain letters marked: "QUESTO È LIBRO DE L'ENTRATA E DE L'ESCITA DELLA GIENERALE CHABELLA DEL COMUNO DI SIENA AL TENPO DE' SAVI HUOMINI GIOVANNI DI PIETRO MIGNANELLI CAMARLENGO E DI LORENGO DI MINO UCHETI E DI VENTURA DI MOREA E CIMPOLETTO DI MISERE VANNI UGURGIERI E DI MISERE GIOVANNI DI NERI D'EUFORGIA(?) DE' SALINBENI, SINGNORI ASECUITORI DELA DETTA CABELA, INCOMINCIANDO IN CALENDE GENAIO ANNO MCCCLVI, FINENDO IN CALENDE LUGLIO ANNO MCCCLVII. ISCRITTO P(ER) […] […] ISCRITTORE […]". The last line is cut by the lower edge of the painted field, and only the word "ISCRITTORE" can be read in it. As transcribed by Lisini in 1901, the end of the text reads "iscrito per Fredi di Pone di Chiati iscritore d'esa cabela del deto tenpo". Translation: this is the book of the income and expenditure of the general Gabella of the commune of Siena in the time of the wise men Giovanni di Pietro Mignanelli, camarlingo, and of Lorenzo di Mino Ucheti, Ventura di Morea, Cimpoletto di messer Vanni Ugurgieri and messer Giovanni di Neri d'Euforgia(?) de' Salimbeni, lords and executors of the said Gabella, beginning on the first of January 1356 [1357] and ending on the first of July 1357. Written by […]; […] scribe […]. Translation of the end, in Lisini's reading: written by Fredi di Pone di Chiati, scribe of the said Gabella at the said time. Lisini reads three names differently: "Ventura d'Andrea" for "VENTURA DI MOREA", "Cianpoleto" for "CIMPOLETTO" and "Giovanni di Neri del Forgia" for "GIOVANNI DI NERI D'EUFORGIA(?)".
+The inscription reads, with uncertain letters marked:
+
+> "QUESTO È LIBRO DE L'ENTRATA E DE L'ESCITA DELLA GIENERALE CHABELLA DEL COMUNO DI SIENA AL TENPO DE' SAVI HUOMINI GIOVANNI DI PIETRO MIGNANELLI CAMARLENGO E DI LORENGO DI MINO UCHETI E DI VENTURA DI MOREA E CIMPOLETTO DI MISERE VANNI UGURGIERI E DI MISERE GIOVANNI DI NERI D'EUFORGIA(?) DE' SALINBENI, SINGNORI ASECUITORI DELA DETTA CABELA, INCOMINCIANDO IN CALENDE GENAIO ANNO MCCCLVI, FINENDO IN CALENDE LUGLIO ANNO MCCCLVII. ISCRITTO P(ER) […] […] ISCRITTORE […]".
+{: .quote-latin}
+
+The last line is cut by the lower edge of the painted field, and only the word "ISCRITTORE" can be read in it. As transcribed by Lisini in 1901, the end of the text reads "iscrito per Fredi di Pone di Chiati iscritore d'esa cabela del deto tenpo".
+
+> This is the book of the income and expenditure of the general Gabella of the commune of Siena in the time of the wise men Giovanni di Pietro Mignanelli, camarlingo, and of Lorenzo di Mino Ucheti, Ventura di Morea, Cimpoletto di messer Vanni Ugurgieri and messer Giovanni di Neri d'Euforgia(?) de' Salimbeni, lords and executors of the said Gabella, beginning on the first of January 1356 [1357] and ending on the first of July 1357. Written by […]; […] scribe […].
+{: .quote-translation}
+
+Translation of the end, in Lisini's reading: written by Fredi di Pone di Chiati, scribe of the said Gabella at the said time. Lisini reads three names differently: "Ventura d'Andrea" for "VENTURA DI MOREA", "Cianpoleto" for "CIMPOLETTO" and "Giovanni di Neri del Forgia" for "GIOVANNI DI NERI D'EUFORGIA(?)".
 
 The scene is discussed in the section "Luca di Tommè and the Sacred Subjects of the Mid-Trecento". Under a vaulted arcade a high priest in a mitre stands behind an altar. The Virgin, in a blue mantle, and a haloed old man in green hold the Child out to him over the altar. Haloed figures and women stand at both sides. A dark strap marked with a cross separates the scene from the shields and the inscription.
 
@@ -695,7 +935,25 @@ The guide of 1911 records the panel as still joined to its register. Lisini also
 
 The available photograph is too small to read the whole inscription. Its legible words include "[…] DI GENAIO MILLE TRECENT[…]" and "[…] A CHALENDE LUGLIO MCCCLXIIII", which would place the register in the first half of 1364. The museum dates the panel to about 1364. Lisini's transcription confirms the semester of January to June 1364.
 
-The inscription reads, with gaps and uncertain letters marked: "[QU]ESTO [È LI]BRO DE L'ENTRATE ET DE L'ESCITE DE LA GENERAL[E] […] DEL CO(MU)NE DI SIENA AL TENPO DE' SAVI E DISCRETI HU[OMINI] […]O DI MA[…]OVA[…]O E DI SER PETRO LENCI E DI […]ISEGNA DI MISS(ER) SATORO(?) DE BANDIGLI(?) E DI MA[…]CE[…]CHO E DI […]NAIA(?) DI GNUCCIO, CHAMARLENGHO E […]ICCHERNA DA P(RI)MO DI GENAIO MILLE TRECENT[…] A CHALENDE LUGLIO MCCCLXIIII. BART[…] […] LORO SCRITTORE". The left end of every line is lost where the paint has flaked, and the photograph available is only 594 pixels wide. Translation: this is the book of the income and expenditure of the general […] of the commune of Siena in the time of the wise and discreet men […]o di Ma[…], […], ser Petro Lenci, […]isegna di messer Satoro(?) de Bandigli(?), Ma[…]ce[…]cho and […] di Gnuccio, camarlingo and […] of the Biccherna, from the first of January one thousand three hundred […] [1364] to the first of July 1364. Bart[…], their scribe. Lisini records the panel under January 1363 [1364]. As transcribed by Lisini in 1901, the full text reads: "Questo è libro de l'entrata et de l'escita de la generale Bicherna del Chomuno di Siena al tenpo de' savi e discreti uomini Ghino di Marchovaldo e di ser Petro Lenzi e di messer Buoninsegna di messer Sandro de' Bandinegli e di Marcho di Ceccho e di Manaia di Ghuccio Chamarlengho de' quattro di Biccherna a dì primo di giennaio Milletrecento lxiij infino a chalende luglio Mccclxiiij. Bartalomeo di Sozzo Bartalomei loro scrittore". Translation: this is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise and discreet men Ghino di Marcovaldo, ser Petro Lenzi, messer Buoninsegna di messer Sandro de' Bandinelli, Marco di Ceccho and Manaia di Guccio, camarlingo of the Four of the Biccherna, from the first day of January 1363 [1364] to the first of July 1364. Bartolomeo di Sozzo Bartolomei, their scribe. Where this page reads "SATORO(?) DE BANDIGLI(?)" and "[…]NAIA(?) DI GNUCCIO", Lisini reads "Sandro de' Bandinegli" and "Manaia di Ghuccio".
+The inscription reads, with gaps and uncertain letters marked:
+
+> "[QU]ESTO [È LI]BRO DE L'ENTRATE ET DE L'ESCITE DE LA GENERAL[E] […] DEL CO(MU)NE DI SIENA AL TENPO DE' SAVI E DISCRETI HU[OMINI] […]O DI MA[…]OVA[…]O E DI SER PETRO LENCI E DI […]ISEGNA DI MISS(ER) SATORO(?) DE BANDIGLI(?) E DI MA[…]CE[…]CHO E DI […]NAIA(?) DI GNUCCIO, CHAMARLENGHO E […]ICCHERNA DA P(RI)MO DI GENAIO MILLE TRECENT[…] A CHALENDE LUGLIO MCCCLXIIII. BART[…] […] LORO SCRITTORE".
+{: .quote-latin}
+
+The left end of every line is lost where the paint has flaked, and the photograph available is only 594 pixels wide.
+
+> This is the book of the income and expenditure of the general […] of the commune of Siena in the time of the wise and discreet men […]o di Ma[…], […], ser Petro Lenci, […]isegna di messer Satoro(?) de Bandigli(?), Ma[…]ce[…]cho and […] di Gnuccio, camarlingo and […] of the Biccherna, from the first of January one thousand three hundred […] [1364] to the first of July 1364. Bart[…], their scribe.
+{: .quote-translation}
+
+Lisini records the panel under January 1363 [1364]. As transcribed by Lisini in 1901, the full text reads:
+
+> "Questo è libro de l'entrata et de l'escita de la generale Bicherna del Chomuno di Siena al tenpo de' savi e discreti uomini Ghino di Marchovaldo e di ser Petro Lenzi e di messer Buoninsegna di messer Sandro de' Bandinegli e di Marcho di Ceccho e di Manaia di Ghuccio Chamarlengho de' quattro di Biccherna a dì primo di giennaio Milletrecento lxiij infino a chalende luglio Mccclxiiij. Bartalomeo di Sozzo Bartalomei loro scrittore".
+{: .quote-latin}
+
+> This is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise and discreet men Ghino di Marcovaldo, ser Petro Lenzi, messer Buoninsegna di messer Sandro de' Bandinelli, Marco di Ceccho and Manaia di Guccio, camarlingo of the Four of the Biccherna, from the first day of January 1363 [1364] to the first of July 1364. Bartolomeo di Sozzo Bartolomei, their scribe.
+{: .quote-translation}
+
+Where this page reads "SATORO(?) DE BANDIGLI(?)" and "[…]NAIA(?) DI GNUCCIO", Lisini reads "Sandro de' Bandinegli" and "Manaia di Ghuccio".
 
 The scene is discussed in the section "The Later Fourteenth Century". A young man in a red robe with a white collar sits enthroned on a gold ground, holding a staff and a dark round object. Men kneel before him with gifts, among them a model of a walled town and a lamb. Trumpeters with banners lean in from the upper corners, and armed men with a sword stand on the right. A red cloth with a pattern of arches covers the platform below. Lisini describes the scene as the allegorical figure of the government of the republic, to whom many figures offer tribute.
 
@@ -714,7 +972,17 @@ The museum gives the size as 44.5 × 33 centimetres. It traces the panel from th
 
 The Trinity appears between four saints. The inscription names the camarlingo frate Domenico di Lelo of the Umiliati and the four Provveditori. In 1911 the Archivio di Stato owned a photograph of it. Lisini records the panel as no. 22 of the Ramboux collection, then in Berlin, and notes that it was in the office of the Biccherna in 1724, in the inventory of Galgano Bichi.
 
-The museum record transcribes the inscription as "QUESTO È LIBRO DE L'ENTRATA E DE L'ESCITA DI FRATE DOMENICHO DI LELO DE' FRQATI UMIGLIATI E DI MINO DI NADO MARISCHOTI E DI GIOVANI D'ANDREA BATACE CHOIAIO E DI CIECHO DI BARTOLOMEIO DI MISSERE VANNI UGHURUGIERI E DI BARTOLOCCIO DINI LANAIUOLO, CHAMARLENGHO E SIGNIORI PROVEDITORI DE LA BICHERNA DEL CHOMUNE DI SIENA DA CHALENDE LUGLIO ANNI MCCCLXVII. A CHALENDE GIENAIO ANNO DETT[O]. A LORO TENPO NICCHOLO DI GIORTTO DI MISSERE, NICCOL DE' RAGNIONI ISCHRITTORE DELLA BICHERNA". The spelling "FRQATI", for friars, is probably a typing error in the record. Translation: this is the book of the income and expenditure of frate Domenico di Lelo of the Umiliati friars, and of Mino di Nado Marescotti, Giovanni d'Andrea Batace, currier, Ciecho di Bartolomeo di messer Vanni Ugurgieri and Bartoloccio Dini, wool manufacturer, camarlingo and lords Provveditori of the Biccherna of the commune of Siena, from the first of July 1367 to the first of January of the said year [1 January 1368]. In their time Niccolò di Giortto di messer Niccol[ò] de' Ragnioni was scribe of the Biccherna. Lisini reads "frati" and "Giotto" where the record has "FRQATI" and "GIORTTO".
+The museum record transcribes the inscription as:
+
+> "QUESTO È LIBRO DE L'ENTRATA E DE L'ESCITA DI FRATE DOMENICHO DI LELO DE' FRQATI UMIGLIATI E DI MINO DI NADO MARISCHOTI E DI GIOVANI D'ANDREA BATACE CHOIAIO E DI CIECHO DI BARTOLOMEIO DI MISSERE VANNI UGHURUGIERI E DI BARTOLOCCIO DINI LANAIUOLO, CHAMARLENGHO E SIGNIORI PROVEDITORI DE LA BICHERNA DEL CHOMUNE DI SIENA DA CHALENDE LUGLIO ANNI MCCCLXVII. A CHALENDE GIENAIO ANNO DETT[O]. A LORO TENPO NICCHOLO DI GIORTTO DI MISSERE, NICCOL DE' RAGNIONI ISCHRITTORE DELLA BICHERNA".
+{: .quote-latin}
+
+The spelling "FRQATI", for friars, is probably a typing error in the record.
+
+> This is the book of the income and expenditure of frate Domenico di Lelo of the Umiliati friars, and of Mino di Nado Marescotti, Giovanni d'Andrea Batace, currier, Ciecho di Bartolomeo di messer Vanni Ugurgieri and Bartoloccio Dini, wool manufacturer, camarlingo and lords Provveditori of the Biccherna of the commune of Siena, from the first of July 1367 to the first of January of the said year [1 January 1368]. In their time Niccolò di Giortto di messer Niccol[ò] de' Ragnioni was scribe of the Biccherna.
+{: .quote-translation}
+
+Lisini reads "frati" and "Giotto" where the record has "FRQATI" and "GIORTTO".
 
 Lisini identifies the five shields as the arms of the Marescotti, Batazzi, Ugurgieri, Dini and Ragnoni.
 
@@ -722,7 +990,26 @@ Lisini identifies the five shields as the arms of the Marescotti, Batazzi, Ugurg
 
 The cover belongs to the Biccherna register of January to June 1385. The guide of 1911 dates it from January 1384 in the Sienese style. The names of the officials cannot be read in the photograph. Lisini, following an older list, names the camarlingo as Ambrogio d'Andrea, goldsmith.
 
-The inscription is dark and largely illegible in the photograph, even with the contrast raised. Only a few words can be made out: "[…] BICCHERNA […] CHOMUNE D[I] […]" in the upper lines and "[…]A CHALENDE LUGLIO MILLE TR[…]" in the lower lines. Translation: […] Biccherna […] commune of […]; […] the first of July, one thousand thr[ee hundred] […]. As transcribed by Lisini in 1901, the inscription reads: "Questo è libro de l'entrata e dell'uscita della generale Biccherna del chomune di Siena da calendi gennaio Mille trecento ottanta e quattro a calendi luglio Mille trecento ottanta e cinchue". Translation: this is the book of the income and expenditure of the general Biccherna of the commune of Siena from the first of January 1384 [1385] to the first of July 1385.
+The inscription is dark and largely illegible in the photograph, even with the contrast raised. Only a few words can be made out. In the upper lines:
+
+> “[…] BICCHERNA […] CHOMUNE D[I] […]".
+{: .quote-latin}
+
+And in the lower lines:
+
+> “[…]A CHALENDE LUGLIO MILLE TR[…]".
+{: .quote-latin}
+
+> […] Biccherna […] commune of […]; […] the first of July, one thousand thr[ee hundred] […].
+{: .quote-translation}
+
+As transcribed by Lisini in 1901, the inscription reads:
+
+> "Questo è libro de l'entrata e dell'uscita della generale Biccherna del chomune di Siena da calendi gennaio Mille trecento ottanta e quattro a calendi luglio Mille trecento ottanta e cinchue".
+{: .quote-latin}
+
+> This is the book of the income and expenditure of the general Biccherna of the commune of Siena from the first of January 1384 [1385] to the first of July 1385.
+{: .quote-translation}
 
 The scene is discussed in the section "The Later Fourteenth Century". An old bearded man in a white robe and black mantle sits enthroned on a gold ground, holding a staff and a small round object. Five men in coloured robes stand on each side, and a cord passes through their hands to him. Hands holding trumpets with small banners reach in from the upper corners. Lisini read the scene as Good Government holding the citizens together with a cord, and thought it might refer to the new government of the Priori of 24 March 1385.
 
@@ -736,7 +1023,15 @@ The guide of 1911 describes the subject as Good Government holding the citizens 
 
 The cover belongs to the Biccherna register of July to December 1388. The inscription states that the semester began on 1 July 1388 and ended on 31 December 1388. It names the camarlingo Mariano di Franciescho Sportone(?), followed by Bindo Tucci, Filippo di messer Nicholò Schotti, Bartalomeio di Lodovicho Piccolomini, Chaterino d'Andreia and Pedro Bandini. Lisini reads the camarlingo's surname as Spontone. Their scribe was Pietro di ser Arrighuolo.
 
-The inscription reads, with uncertain letters marked: "QUESTO È LIBRO DELL'ENTRATE E DELL'ESCITA DELLA GIENERALE BICHERNA DEL CHOMUNO DI SIENA AL TENPO DE' SAVI HUOMINI MARIANO DI FRANCIESCHO SPORTONE(?) CHAMARLENGHO, BINDO TUCCI, FILIPPO DI MISSERE NICCHOLÒ SCHOTTI, BARTALOMEIO DI LODOVICHO PICHOLUOMINI, CHATERINO D'ANDREIA, PEDRO BANDINI, CHAMARLENGHO E QUATTRO DELLA DETTA BICCHERNA, CHOMINCIATO ADÌ PRIMO DI LUGLIO ANNO MCCCLXXXVIII E FINITI ADÌ XXXI DI DICIEMBRE MCCCLXXXVIII; PIETRO DI SER ARRIGHOLO LORO SCRITTORE". Lisini reads the camarlingo's surname as "Spontone", where this page reads "SPORTONE(?)". Translation: this is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men Mariano di Francesco Sportone(?), camarlingo, Bindo Tucci, Filippo di messer Niccolò Scotti, Bartolomeo di Lodovico Piccolomini, Caterino d'Andrea and Pedro Bandini, camarlingo and Four of the said Biccherna, begun on the first day of July 1388 and ended on the thirty-first day of December 1388; Pietro di ser Arrigolo, their scribe.
+The inscription reads, with uncertain letters marked:
+
+> "QUESTO È LIBRO DELL'ENTRATE E DELL'ESCITA DELLA GIENERALE BICHERNA DEL CHOMUNO DI SIENA AL TENPO DE' SAVI HUOMINI MARIANO DI FRANCIESCHO SPORTONE(?) CHAMARLENGHO, BINDO TUCCI, FILIPPO DI MISSERE NICCHOLÒ SCHOTTI, BARTALOMEIO DI LODOVICHO PICHOLUOMINI, CHATERINO D'ANDREIA, PEDRO BANDINI, CHAMARLENGHO E QUATTRO DELLA DETTA BICCHERNA, CHOMINCIATO ADÌ PRIMO DI LUGLIO ANNO MCCCLXXXVIII E FINITI ADÌ XXXI DI DICIEMBRE MCCCLXXXVIII; PIETRO DI SER ARRIGHOLO LORO SCRITTORE".
+{: .quote-latin}
+
+Lisini reads the camarlingo's surname as "Spontone", where this page reads "SPORTONE(?)".
+
+> This is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men Mariano di Francesco Sportone(?), camarlingo, Bindo Tucci, Filippo di messer Niccolò Scotti, Bartolomeo di Lodovico Piccolomini, Caterino d'Andrea and Pedro Bandini, camarlingo and Four of the said Biccherna, begun on the first day of July 1388 and ended on the thirty-first day of December 1388; Pietro di ser Arrigolo, their scribe.
+{: .quote-translation}
 
 Two men sit at a long counter in an office. The man on the left, in pink, pours coins from a bag; the man on the right, in red with a fur lining, counts coins. Inkwells and papers lie on the counter, and a strongbox stands at the right. A band of seven shields runs below the scene, above the inscription.
 
@@ -755,7 +1050,13 @@ The guide of 1911 lists the panel and describes the camarlingo and the scribe co
 
 The camarlingo and the scribe appear in their office. Lisini names the camarlingo as Domenico di Antonio Rossi and the scribe as Bartolomeo Sermini. Lisini records the panel as no. 24 of the Ramboux collection, did not know its owner, and notes that it was in the office of the Biccherna in 1724, in the inventory of Galgano Bichi.
 
-Lisini notes that the inscription was already hard to read in the early eighteenth century, and gives the text it perhaps contained. As transcribed by Lisini in 1901, it reads: "Questa è l'entrata e l'uscita de la generale Bicherna del comuno di Siena al tenpo de' savi huomini Mariano di Francesco Spontoni, Giovani di Cianpolo Ceretani, Agnolo di Gano, Andrea di Giorgio di Ser Andrea, Domenicho d'Antonio de' Rossi chamarlengho e quatro proveditori, Bartolomeo di Giovani Ser Mini loro scriptore, Ser Pietro di Domenicho Nini notaio, da kalende luglio M. ccc lxxx viiij a kalende di genaio ano deto". Translation: this is the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men Mariano di Francesco Spontoni, Giovanni di Ciampolo Cerretani, Agnolo di Gano, Andrea di Giorgio di ser Andrea and Domenico d'Antonio de' Rossi, camarlingo and four Provveditori; Bartolomeo di Giovanni Sermini, their scribe; ser Pietro di Domenico Nini, notary; from the first of July 1389 to the first of January of the said year [1 January 1390].
+Lisini notes that the inscription was already hard to read in the early eighteenth century, and gives the text it perhaps contained. As transcribed by Lisini in 1901, it reads:
+
+> "Questa è l'entrata e l'uscita de la generale Bicherna del comuno di Siena al tenpo de' savi huomini Mariano di Francesco Spontoni, Giovani di Cianpolo Ceretani, Agnolo di Gano, Andrea di Giorgio di Ser Andrea, Domenicho d'Antonio de' Rossi chamarlengho e quatro proveditori, Bartolomeo di Giovani Ser Mini loro scriptore, Ser Pietro di Domenicho Nini notaio, da kalende luglio M. ccc lxxx viiij a kalende di genaio ano deto".
+{: .quote-latin}
+
+> This is the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men Mariano di Francesco Spontoni, Giovanni di Ciampolo Cerretani, Agnolo di Gano, Andrea di Giorgio di ser Andrea and Domenico d'Antonio de' Rossi, camarlingo and four Provveditori; Bartolomeo di Giovanni Sermini, their scribe; ser Pietro di Domenico Nini, notary; from the first of July 1389 to the first of January of the said year [1 January 1390].
+{: .quote-translation}
 
 Lisini identifies the seven shields as the arms of the Cerretani, Bencivenni, Serandrei, Spontoni, Rossi, Griffoli and Sermini.
 
@@ -763,7 +1064,17 @@ Lisini identifies the seven shields as the arms of the Cerretani, Bencivenni, Se
 
 The cover belongs to the Biccherna register of January to June 1393. The guide of 1911 dates it from January 1392 in the Sienese style. The inscription names the camarlingo messer Tomaso di messer Bartolomeo de la Ghacaia. It also names Nanni di Petro Giovannini, Nanni di Ranuccio Saracini, Gu[…] di Biagio Piccolomini, Andreia di Sano chiavaio and Bartalo Ciotti lanaiuolo. Lisini gives the third name as Guido di Biagio. The end of the text, with the dates, is lost.
 
-The inscription reads, with gaps and uncertain letters marked: "QUESTO È IL LIBRO DE L'ENTRATA E DE L'ESCITA DE LA GENERALE BICHERNA DEL CHOMUNO DI SIENA AL TENPO DE' SAVI HUOMINI MISERE TOMASO DI M(ISSER) B[AR]TALOMEIO DE LA GHACAIA CHAMARLENGHO, NANNI DI PETRO GIOVANNINI E DI NANNI DI RANUCCIO SARACINI, GU[…] DI BIAGIO PICHOGLIUOMINI, ANDREIA DI SANO CHIAVAIO E BARTALO CIOTTI LANAIUOLO, CHAMARLENGHO E QUATRO DI BICHERNA DA CHA[…]NDE GE[…]AIO […] A CHALENDE […] LUG[…] […]". The paint of the last lines is lost, and only scattered letters survive. Translation: this is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men messer Tomaso di messer Bartolomeo de la Ghacaia, camarlingo, Nanni di Petro Giovannini, Nanni di Ranuccio Saracini, Gu[…] di Biagio Piccolomini, Andrea di Sano, locksmith, and Bartalo Ciotti, wool manufacturer, camarlingo and Four of the Biccherna from the first of January […] to the first of July […]. As transcribed by Lisini in 1901, the lost name and date read "Guido di Biagio Pichogliuomini" and "da chalende genaio 1392 a chalende luglio"; his text, too, breaks off after "luglio". Translation: Guido di Biagio Piccolomini; from the first of January 1392 [1393] to the first of July.
+The inscription reads, with gaps and uncertain letters marked:
+
+> "QUESTO È IL LIBRO DE L'ENTRATA E DE L'ESCITA DE LA GENERALE BICHERNA DEL CHOMUNO DI SIENA AL TENPO DE' SAVI HUOMINI MISERE TOMASO DI M(ISSER) B[AR]TALOMEIO DE LA GHACAIA CHAMARLENGHO, NANNI DI PETRO GIOVANNINI E DI NANNI DI RANUCCIO SARACINI, GU[…] DI BIAGIO PICHOGLIUOMINI, ANDREIA DI SANO CHIAVAIO E BARTALO CIOTTI LANAIUOLO, CHAMARLENGHO E QUATRO DI BICHERNA DA CHA[…]NDE GE[…]AIO […] A CHALENDE […] LUG[…] […]".
+{: .quote-latin}
+
+The paint of the last lines is lost, and only scattered letters survive.
+
+> This is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men messer Tomaso di messer Bartolomeo de la Ghacaia, camarlingo, Nanni di Petro Giovannini, Nanni di Ranuccio Saracini, Gu[…] di Biagio Piccolomini, Andrea di Sano, locksmith, and Bartalo Ciotti, wool manufacturer, camarlingo and Four of the Biccherna from the first of January […] to the first of July […].
+{: .quote-translation}
+
+As transcribed by Lisini in 1901, the lost name and date read "Guido di Biagio Pichogliuomini" and "da chalende genaio 1392 a chalende luglio"; his text, too, breaks off after "luglio". Translation: Guido di Biagio Piccolomini; from the first of January 1392 [1393] to the first of July.
 
 Two men in red sit at a long panelled counter in a red room. The man on the left lets coins fall from a dark bag; the man on the right counts coins. Inkwells and papers lie on the counter, and a cabinet and a pillar stand at the right. The lower right part of the inscription field is lost and filled with a plain red-brown surface.
 
@@ -782,7 +1093,15 @@ The guide of 1911 lists the panel and describes the camarlingo and the scribe of
 
 The cover belongs to the Biccherna register of January to June 1394. The guide of 1911 dates it from January 1393 in the Sienese style. The inscription names the camarlingo Petro d'Agnolo Benassai. It also names Taddeo di messer Chino Forteguerra, Mino di Giovanni Sermini, Montuccio di Nicholò Buonsignori and others, whose names are partly lost. Lisini reads "Chontocio" for Montuccio, and completes the lost names as Iacomo di Franceschino de' Tondi and Giovanni Francieschi. A scribe whose name is only partly legible is named at the end. The scribe, named in full by Lisini, was Iacomo d'Ambrogio Brizzi.
 
-The inscription reads, with gaps and uncertain letters marked: "QUESO È LIRO DELL'ENTRATA E DELL'ESCITA DELLA GIENERALE BICCHERNA DEL CHOMUNE DI SIENA AL TENPO DE' SAVI HUOMINI PETRO D'AGNOLO BENASSAI CHAMARLENGHO, TADEO DI MISSERE CHINO FORTEGHUERRA, MINO DI GIOVANNI SERMINI, MONTUCCIO DI NICHOLÒ BUONSIGNIORI, IACHOMO DI FRANCESCHINO DETTO NDI(?) E GIOVANNI FRA[…]GHI MERCHATANTE, CHAMARLENGHO E QUATTRO DI BICHERNA P(ER) SEI MESI CHOMINCIATI IN CHALENDE GIENAIO MCCCLXXX[X]III […] IN CHALENDE LUGLIO MCCCLXXXXIIII. IACHOMO D'AMBRUOGIO(?) PRI[…] LANAIUOLO SCRI[…]". Translation: this is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men Petro d'Agnolo Benassai, camarlingo, Taddeo di messer Chino Forteguerra, Mino di Giovanni Sermini, Montuccio di Nicolò Buonsignori, Iacomo di Franceschino, called Ndi(?), and Giovanni Fra[…]ghi, merchant, camarlingo and Four of the Biccherna for six months, begun on the first of January 1393 [1394] […] on the first of July 1394. Iacomo d'Ambrogio(?) Pri[…], wool manufacturer, scribe. As transcribed by Lisini in 1901, the gaps read "Giovanni Francieschi", "finit" before "en chalende luglio", and "Iacomo d'Anbruogio Brici lanaiolo scri[tore]". Translation: Giovanni Francieschi; ended on the first of July; Iacomo d'Ambrogio Brici, wool manufacturer, scribe. Lisini also reads "Chontocio" for "MONTUCCIO" and "Franceschino de' Tondi" for "FRANCESCHINO DETTO NDI(?)".
+The inscription reads, with gaps and uncertain letters marked:
+
+> "QUESO È LIRO DELL'ENTRATA E DELL'ESCITA DELLA GIENERALE BICCHERNA DEL CHOMUNE DI SIENA AL TENPO DE' SAVI HUOMINI PETRO D'AGNOLO BENASSAI CHAMARLENGHO, TADEO DI MISSERE CHINO FORTEGHUERRA, MINO DI GIOVANNI SERMINI, MONTUCCIO DI NICHOLÒ BUONSIGNIORI, IACHOMO DI FRANCESCHINO DETTO NDI(?) E GIOVANNI FRA[…]GHI MERCHATANTE, CHAMARLENGHO E QUATTRO DI BICHERNA P(ER) SEI MESI CHOMINCIATI IN CHALENDE GIENAIO MCCCLXXX[X]III […] IN CHALENDE LUGLIO MCCCLXXXXIIII. IACHOMO D'AMBRUOGIO(?) PRI[…] LANAIUOLO SCRI[…]".
+{: .quote-latin}
+
+> This is the book of the income and expenditure of the general Biccherna of the commune of Siena in the time of the wise men Petro d'Agnolo Benassai, camarlingo, Taddeo di messer Chino Forteguerra, Mino di Giovanni Sermini, Montuccio di Nicolò Buonsignori, Iacomo di Franceschino, called Ndi(?), and Giovanni Fra[…]ghi, merchant, camarlingo and Four of the Biccherna for six months, begun on the first of January 1393 [1394] […] on the first of July 1394. Iacomo d'Ambrogio(?) Pri[…], wool manufacturer, scribe.
+{: .quote-translation}
+
+As transcribed by Lisini in 1901, the gaps read "Giovanni Francieschi", "finit" before "en chalende luglio", and "Iacomo d'Anbruogio Brici lanaiolo scri[tore]". Translation: Giovanni Francieschi; ended on the first of July; Iacomo d'Ambrogio Brici, wool manufacturer, scribe. Lisini also reads "Chontocio" for "MONTUCCIO" and "Franceschino de' Tondi" for "FRANCESCHINO DETTO NDI(?)".
 
 Two men sit at a counter in an office with open strongboxes on both sides and a barred window on the right. The man on the left, in a black hood, writes in a book; the man on the right, in an olive robe, points to an open register. Scissors, a knife and a money bag lie on the counter. A band of seven shields runs below the scene, and a single shield stands at the lower right corner of the inscription.
 
