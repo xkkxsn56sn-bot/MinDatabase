@@ -294,6 +294,7 @@ For a readership devoted to Italian painting of the Duecento and Trecento the si
 The catalogue lists the covers of the Biccherna and the Gabella dated between 1258 and 1400 whose date and present location are confirmed by the inscription, by the guide published by the Archivio di Stato in 1911 or by the holding museum. The entries are numbered in chronological order; the numbers of the Archivio di Stato appear in the line of data. Painters and attributions are given as the cited sources give them. For each reproduced cover, six paragraphs give in turn the office and semester, the inscription, the painted scene, the coats of arms, the painter and the history of the panel. None of these covers was shown at the exhibition of early Sienese art held in Siena in 1904, whose catalogue lists only photographs of three later Biccherna covers. Transcriptions follow Lisini (1901) where he is named; the others are read from the photographs reproduced here, and doubtful letters are marked with brackets.
 
 **1. Biccherna, July–December 1258.** Gilio di Pietro. Tempera on panel, 35 × 24 cm. Siena, Archivio di Stato, Museo delle Biccherne, no. 1.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of July to December 1258. The guide of 1911 names the camarlingo as frate Ugo, a Cistercian monk of the abbey of San Galgano. Lisini records that Ugo held the office for six semesters in a row, from January 1257 to December 1259. Giuseppe Catturi (2013) records that in 1257 the General Council decided to give the office to a religious, and counts Ugo, in 1258, among the monks of San Galgano who held it. According to Catturi, the camarlingo and the four Provveditori served for six months, from 1 January or from 1 July. No Provveditore or scribe is named on the panel.
 
@@ -321,12 +322,13 @@ The guide of 1911 names the painter as Bartolomeo. The Enciclopedia dell'Arte Me
 
 The Enciclopedia dell'Arte Medievale gives the panel as number 1 of the Archivio di Stato and calls it the first survivor of the series. The guide of 1911 lists it first among the painted covers of the Biccherna and the Gabella. Catturi reproduces it in his study of the covers as instruments of accounting. Lisini records that the panel came to the Archivio di Stato from the Pinacoteca provinciale of Siena.
 
+**2. Biccherna, January–June 1263.** Anonymous Sienese painter. Tempera on poplar, 36 × 23.5 cm. Budapest, Museum of Fine Arts, [inv. 1](https://www.mfab.hu/artworks/8796/).
+{: .catalogue-entry}
+
 <figure class="figure--right figure--right-400 figure--clear-right">
   <img src="/Images/Biccherna/biccherna-29.jpg" alt="Black-and-white photographic plate of a painted book cover: a Latin inscription above four coats of arms, with a name written below each shield" loading="lazy" decoding="async" />
   <figcaption>Anonymous Sienese painter, Biccherna cover for January–June 1263, with the arms of the four Provveditori, tempera on poplar, 36 × 23.5 cm. Budapest, Museum of Fine Arts, inv. 1. Reproduced from Lisini's plate of 1901, which shows the facsimile kept in the Archivio di Stato, not the original. Image: <a href="https://doi.org/10.11588/diglit.71511">Lisini 1901, pl. II</a>, Universitätsbibliothek Heidelberg, public domain.</figcaption>
 </figure>
-
-**2. Biccherna, January–June 1263.** Anonymous Sienese painter. Tempera on poplar, 36 × 23.5 cm. Budapest, Museum of Fine Arts, [inv. 1](https://www.mfab.hu/artworks/8796/).
 
 The cover shows the arms of the four Provveditori in office. In 1911 the Archivio di Stato exhibited a facsimile of it. Lisini names the camarlingo as Cristofano di Bernardino Mancini, who is not named in the inscription. Lisini records the panel as no. 1 of the Ramboux collection, where it bore the wrong date 1053, and did not know its owner.
 
@@ -343,6 +345,7 @@ According to Lisini, the name of each Provveditore is written around his shield.
 Lisini identifies the arms as those of Bartolomeo Istielli, Ghinibaldo Salvani, Niccolò Ragnoni and Bartolomeo Mancini.
 
 **3. Biccherna, July–December 1264.** Dietisalvi di Speme. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 2.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of July to December 1264. The guide of 1911 names the camarlingo as Ildebrandino Pagliaresi, and Catturi gives the same name. Neither source describes him as a monk. Catturi notes that judges, notaries and nobles also held the office. The inscription names the podestà as Ugolino de Sexu.
 
@@ -365,6 +368,7 @@ The guide of 1911 gives the painter as unknown. The Enciclopedia dell'Arte Medie
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Catturi reproduces it among his examples of the camarlingo seated at his table. Lisini records that the panel came to the Archivio di Stato from the Pinacoteca provinciale of Siena.
 
 **4. Biccherna, July–December 1267.** Dietisalvi di Speme. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 3.
+{: .catalogue-entry}
 
 The cover belongs to the register of the four Provveditori for the second half of 1267. Catturi explains that the Provveditori kept a register of their own, with their family arms on the cover, until the two registers were merged at the beginning of the fourteenth century. The inscription names the four as messer Orlando Bonsignori, Ugo di messer Ild[…], the judge […] di messer Arigheri Andei(?) and Ranieri Pagliaresi. Lisini reads the judge's name as messer Aringhieri Amidei. It dates them by a messer Paganello, captain of Siena. No camarlingo is named in the inscription. Lisini names the camarlingo as Pierozzo di messer Niccola, and the captain as Paganello da Colle, who also held the office of podestà.
 
@@ -405,6 +409,12 @@ The guide of 1911 gives the painter as unknown. The Enciclopedia dell'Arte Medie
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lisini records it as a gift of the Chigi family, counts Benedetti.
 
 **5. Biccherna, January–June 1270.** Dietisalvi di Speme. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 4.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-15.jpg" data-zoom-src="/Images/Biccherna/biccherna-15-zoom.jpg" alt="Painted book cover with a Latin inscription and a man in a white cap writing at a counter beneath a small red canopy; the lower half bare wood" loading="lazy" decoding="async" />
+  <figcaption>Dietisalvi di Speme, Biccherna cover for January–June 1270, with the camarlingo Ranieri Pagliaresi, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 4. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_04,_dietisalvi_di_speme,_ranieri_pagliaresi_camarlingo,_gen-giu_1270,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of January to June 1270. The guide of 1911 dates it from January 1269 in the Sienese style, that is, 1270 in the modern style. The camarlingo was Ranieri Pagliaresi, named both in the inscription and in the guide. The inscription dates the semester by count Guido Novello, podestà and captain general of Siena, in the first six months of his term.
 
@@ -424,12 +434,13 @@ The guide of 1911 names the painter as Dietisalvi. The Enciclopedia dell'Arte Me
 
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lisini records that the panel came to the Archivio di Stato from the Pinacoteca provinciale of Siena.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-15.jpg" data-zoom-src="/Images/Biccherna/biccherna-15-zoom.jpg" alt="Painted book cover with a Latin inscription and a man in a white cap writing at a counter beneath a small red canopy; the lower half bare wood" loading="lazy" decoding="async" />
-  <figcaption>Dietisalvi di Speme, Biccherna cover for January–June 1270, with the camarlingo Ranieri Pagliaresi, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 4. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_04,_dietisalvi_di_speme,_ranieri_pagliaresi_camarlingo,_gen-giu_1270,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **6. Biccherna, January–June 1273.** Anonymous Sienese painter; Dietisalvi di Speme in the guide of 1911. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 5.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-16.jpg" data-zoom-src="/Images/Biccherna/biccherna-16-zoom.jpg" alt="Painted book cover with a Latin inscription and four coats of arms above, and below an office scene with a seated official, a scribe at a table, a soldier and a standing man" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for January–June 1273, with the arms of the four Provveditori; the scene below is a later addition, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 5. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_05,_pittore_senese,_stemma_dei_quattro_provveditori_e_scena_di_genere_aggiunta_nel_xviii_sec.,_gen-giu_1273.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the register of the four Provveditori for January to June 1273. The guide of 1911 dates it from January 1272 in the Sienese style. The inscription names the four as messer Enrico [Bamucci], messer Tommaso the judge, messer Gualtieri di messer Rinaldino and Soccio Legacci. Lisini reads the first name as "Henrigi Ranuccii". It dates them by messer Taddeo, count of Montefeltro and Urbino, podestà of Siena, in the first six months of his term. No camarlingo is named in the inscription. Lisini names the camarlingo as messer Enea di Rinaldo Piccolomini.
 
@@ -451,12 +462,13 @@ The guide of 1911 names the painter as Dietisalvi. The Enciclopedia dell'Arte Me
 
 The title of the published photograph describes the office scene in the lower half as a genre scene added in the eighteenth century. The guide of 1911 lists the panel with the arms of the four Provveditori and does not mention the scene. Lisini records it as his own gift to the Archivio di Stato.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-16.jpg" data-zoom-src="/Images/Biccherna/biccherna-16-zoom.jpg" alt="Painted book cover with a Latin inscription and four coats of arms above, and below an office scene with a seated official, a scribe at a table, a soldier and a standing man" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for January–June 1273, with the arms of the four Provveditori; the scene below is a later addition, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 5. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_05,_pittore_senese,_stemma_dei_quattro_provveditori_e_scena_di_genere_aggiunta_nel_xviii_sec.,_gen-giu_1273.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **7. Biccherna, January–June 1276.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 6.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-17.jpg" data-zoom-src="/Images/Biccherna/biccherna-17-zoom.jpg" alt="Painted book cover with a Latin inscription and a monk in a white habit spreading coins on a long counter; the lower half bare wood" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for January–June 1276, with the camarlingo don Bartolomeo, monk of San Galgano, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 6. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_06,_guido_da_siena,_don_bartolomeo_monaco_di_san_galgano_camarlingo,_gen-giu_1276,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of January to June 1276. The guide of 1911 dates it from January 1275 in the Sienese style and names the camarlingo as frate Bartolomeo, monk of San Galgano. Catturi also counts don Bartolomeo, in 1276, among the monks of San Galgano who held the office. The inscription does not name the camarlingo; it dates the register by messer Iacopino de Rodilia, in the first six months of his second term. Lisini explains the words "secunda vice": Iacopino de Rodilia had been podestà for the first time in 1273.
 
@@ -478,12 +490,8 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lisini records that the panel came to the Archivio di Stato from the Pinacoteca provinciale of Siena.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-17.jpg" data-zoom-src="/Images/Biccherna/biccherna-17-zoom.jpg" alt="Painted book cover with a Latin inscription and a monk in a white habit spreading coins on a long counter; the lower half bare wood" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for January–June 1276, with the camarlingo don Bartolomeo, monk of San Galgano, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 6. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_06,_guido_da_siena,_don_bartolomeo_monaco_di_san_galgano_camarlingo,_gen-giu_1276,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **8. Biccherna, July–December 1278.** Rinaldo. Tempera on poplar, 36.5 × 22.5 cm. Berlin, Staatliche Museen, M.580.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of July to December 1278. The inscription names the camarlingo don Bartolomeo Alessi, monk of San Galgano. It dates the register by messer Matteo de Madiis of Brescia, podestà of Siena, in the last six months of his term. Catturi counts monks of San Galgano among the religious who held the office from 1257.
 
@@ -519,6 +527,7 @@ The Enciclopedia dell'Arte Medievale refers a payment of the second half of 1278
 The museum record gives the support as poplar and the size as 36.5 × 22.5 centimetres. It places the panel in the Gemäldegalerie, whereas the Enciclopedia dell'Arte Medievale places it in the Kunstgewerbemuseum. Articles on this cover were published by Swarzenski in 1932 and by Giusti in 1974. Lisini knew the panel only from the catalogue of the Ramboux collection, no. 5, and could not say which semester it belonged to, because the camarlingo Bartolomeo Alessi held office for a whole year.
 
 **9. Biccherna, January–June 1280.** Guido di Graziano. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of January to June 1280. The guide of 1911 dates it from January 1279 in the Sienese style. The inscription names the camarlingo as don Guido, monk of San Galgano, and Catturi counts him among the monks of that abbey who held the office. It dates the register by messer Alberico di Simone Piccioli of Bologna, podestà of Siena, in the first six months of his term.
 
@@ -540,12 +549,13 @@ The guide of 1911 names the painter only as Guido. The Enciclopedia dell'Arte Me
 
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lisini records that the panel passed from the Ramboux collection, no. 6, to Giancarlo Rossi in Rome, and that the State bought it in April 1891 at the auction held at the Villa del Salviatino, near Florence.
 
+**10. Biccherna, July–December 1282.** Dietisalvi di Speme. Tempera on panel, 35.5 × 23.5 cm. Budapest, Museum of Fine Arts, [inv. 2](https://www.mfab.hu/artworks/9712/).
+{: .catalogue-entry}
+
 <figure class="figure--right figure--right-400 figure--clear-right">
   <img src="/Images/Biccherna/biccherna-30.jpg" alt="Black-and-white photographic plate of a painted book cover: a monk at a counter under an arch, beside a Latin inscription" loading="lazy" decoding="async" />
   <figcaption>Dietisalvi di Speme, Biccherna cover for July–December 1282, with the camarlingo don Griffolo, tempera on panel, 35.5 × 23.5 cm. Budapest, Museum of Fine Arts, inv. 2. Reproduced from the plate published by Lisini in 1901. Image: <a href="https://doi.org/10.11588/diglit.71511">Lisini 1901, pl. IX</a>, Universitätsbibliothek Heidelberg, public domain.</figcaption>
 </figure>
-
-**10. Biccherna, July–December 1282.** Dietisalvi di Speme. Tempera on panel, 35.5 × 23.5 cm. Budapest, Museum of Fine Arts, [inv. 2](https://www.mfab.hu/artworks/9712/).
 
 The camarlingo is don Griffolo, monk of the Vallombrosan abbey of San Michele in San Donato in Siena; the guide of 1911 and Lisini call him Griffolino. In 1911 the Archivio di Stato owned a photograph of it. Lisini prints the payment to Dietisalvi, and notes that the Ramboux catalogue had attributed the panel to Duccio. Lisini records the panel as no. 7 of the Ramboux collection, then in the Esterházy museum at Budapest.
 
@@ -558,6 +568,12 @@ Lisini knew the panel from a photograph in the Archivio di Stato. As transcribed
 {: .quote-translation}
 
 **11. Gabella, January–June 1291.** Massaruccio (guide of 1911). Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 8.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-18.jpg" data-zoom-src="/Images/Biccherna/biccherna-18-zoom.jpg" alt="Painted book cover with three coats of arms on a red ground above a block of inscription, the rest of the board bare dark wood" loading="lazy" decoding="async" />
+  <figcaption>Massaruccio, Gabella cover for January–June 1291, with the arms of the three executors, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 8. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gabella_08,_massaruccio_o_masserello_di_gilio,_stemmi_dei_tre_esecutori_della_gabella,_gen-giu_1291.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the register of the Gabella for January to June 1291. The guide of 1911 dates it from January 1290 in the Sienese style, and the inscription gives the year as MCCLXXXX. The inscription names the lords of the Gabella as don Archolano Isc[…]ti, Neri di Iacomo Baldinotti and Meo di don Orlando Malavolti. Lisini gives the first name in full as Archolano Scotti. It dates them by don Pino di Vernaccia, podestà of Siena, in the first six months of his term. No camarlingo is named in the inscription. Lisini names the camarlingo of the Gabella as frate Benvenuto of the Umiliati.
 
@@ -581,12 +597,8 @@ The guide of 1911 names the painter as Massaruccio. The title of the published p
 
 Catturi calls it the earliest surviving cover painted for the Gabella. The guide of 1911 lists it among the covers of the Archivio di Stato.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-18.jpg" data-zoom-src="/Images/Biccherna/biccherna-18-zoom.jpg" alt="Painted book cover with three coats of arms on a red ground above a block of inscription, the rest of the board bare dark wood" loading="lazy" decoding="async" />
-  <figcaption>Massaruccio, Gabella cover for January–June 1291, with the arms of the three executors, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 8. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gabella_08,_massaruccio_o_masserello_di_gilio,_stemmi_dei_tre_esecutori_della_gabella,_gen-giu_1291.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **12. Biccherna, January–June 1294.** Attributed to the workshop of Duccio. Tempera on poplar, 36 × 22.8 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, [K 4817 a](https://smb.museum-digital.de/object/232325).
+{: .catalogue-entry}
 
 Four coats of arms stand above a Latin inscription naming Duccio Sacchetti and his three colleagues as Provveditori in the first six months of the term of the podestà Bernardino da Cunio. The museum record names Duccio di Buoninsegna; the Enciclopedia dell'Arte Medievale speaks only of his workshop, and with caution. The work is not reproduced here; no free reproduction is available. Lisini records the panel as no. 2 of the Ramboux collection, then in Berlin, and notes that it was published in the Bullettino senese di storia patria in 1895 under the date 1316.
 
@@ -600,12 +612,13 @@ The museum record transcribes the inscription as:
 
 Lisini identifies the arms as those of the Sacchetti, Ricchi, Accorsetti and Agazzari.
 
+**13. Biccherna, July–December 1296.** Anonymous Sienese painter. Tempera on poplar, 35.5 × 23 cm. Budapest, Museum of Fine Arts, inv. 3.
+{: .catalogue-entry}
+
 <figure class="figure--right figure--right-400 figure--clear-right">
   <img src="/Images/Biccherna/biccherna-31.jpg" alt="Black-and-white photographic plate of a painted book cover: a man in a white habit at a desk under an arcade, above a Latin inscription and a shield" loading="lazy" decoding="async" />
   <figcaption>Anonymous Sienese painter, Biccherna cover for July–December 1296, with the camarlingo Fra' Tomasino of the Umiliati, tempera on poplar, 35.5 × 23 cm. Budapest, Museum of Fine Arts, inv. 3. Reproduced from the plate published by Lisini in 1901. The lettering appears to have been redrawn on the plate. Image: <a href="https://doi.org/10.11588/diglit.71511">Lisini 1901, pl. XI</a>, Universitätsbibliothek Heidelberg, public domain.</figcaption>
 </figure>
-
-**13. Biccherna, July–December 1296.** Anonymous Sienese painter. Tempera on poplar, 35.5 × 23 cm. Budapest, Museum of Fine Arts, inv. 3.
 
 The camarlingo is Fra' Tomasino of the Umiliati. In 1911 the Archivio di Stato owned a photograph of it. Lisini names the four Provveditori as Ghino di Martinuccio, Teri di Ranieri del Priore, Ciano di Enrico and Rinaldo di Tuccio, who died in office and was replaced by his brother Naddino. Lisini records the panel as no. 8 of the Ramboux collection and did not know its owner.
 
@@ -618,6 +631,7 @@ Lisini printed the inscription from a copy sent to the Archivio di Stato with a 
 {: .quote-translation}
 
 **14. Biccherna, July–December 1304.** Anonymous Sienese painter. Tempera on poplar, 36 × 22.8 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, [K 4817 b](https://smb.museum-digital.de/object/229683).
+{: .catalogue-entry}
 
 Four coats of arms stand above an inscription in the vernacular naming the four Provveditori, Duccio Sacchetti, Niccolò Spinelli, Iacomo Tomagi and Tavena Cristofani, and the podestà Manente da Ieci. The work is not reproduced here; no free reproduction is available. Lisini records the panel as no. 9 of the Ramboux collection, then in Berlin.
 
@@ -632,6 +646,12 @@ The museum record transcribes the inscription as:
 Lisini identifies the arms as those of the Sacchetti, Tommasi, Spinelli (with a query) and Tolomei.
 
 **15. Gabella, January–June 1307.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 9.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-19.jpg" data-zoom-src="/Images/Biccherna/biccherna-19-zoom.jpg" alt="Painted book cover with three blank shields and red foliage above a long inscription, and below a man in a white habit and hood counting coins at a dark table" loading="lazy" decoding="async" />
+  <figcaption>Gabella cover for January–June 1307, with the camarlingo frate Macino of the Umiliati, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 9. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gabella_09,_guido_cinatti_(attr.),_don_magino,_monaco_degli_umiliati,_camarlingo,_gen-giu_1307,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the register of the Gabella for January to June 1307. The inscription runs from the kalends of January 1306 to the kalends of July 1307, in the Sienese style; the guide of 1911 gives the same dates. It names the lords of the Gabella as Stricca di Rinaldo Malescotti of Città, Tura di Ceri Montanini of San Martino and Neri di messer Salimbene of Camollia. The camarlingo is named in the lower half as frate Macino of the Umiliati. The guide of 1911 calls him frate Masino, and Catturi lists a don Magino of the Umiliati in 1307.
 
@@ -656,12 +676,13 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lisini records that it came to the Archivio di Stato with the codices of the Biccherna when the archive was founded.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-19.jpg" data-zoom-src="/Images/Biccherna/biccherna-19-zoom.jpg" alt="Painted book cover with three blank shields and red foliage above a long inscription, and below a man in a white habit and hood counting coins at a dark table" loading="lazy" decoding="async" />
-  <figcaption>Gabella cover for January–June 1307, with the camarlingo frate Macino of the Umiliati, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 9. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gabella_09,_guido_cinatti_(attr.),_don_magino,_monaco_degli_umiliati,_camarlingo,_gen-giu_1307,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **16. Biccherna, July–December 1314.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 10.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-20.jpg" data-zoom-src="/Images/Biccherna/biccherna-20-zoom.jpg" alt="Painted book cover with a man in a white habit at a counter and three coats of arms in the upper part, above a large inscription in Gothic capitals" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for July–December 1314, with the camarlingo frate Iacomo of the Umiliati, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 10. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_10,_pittore_senese,_don_jacomo,_monaco_degli_umiliati,_camarlingo,_lug-dic_1314.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of July to December 1314. The camarlingo was frate Iacomo of the Umiliati, named in the inscription, in the guide of 1911 and by Catturi. The inscription names the four Provveditori as Mino di messer Meo of Città, Ceccho di Cione of San Martino, Mignanello of San Martino and Iacomo Arrigi of Camollia. Lisini reads the fourth name as Ciano Arrigi. It states that they served for six months, from the kalends of July 1314 to the kalends of January.
 
@@ -683,12 +704,8 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Catturi reproduces it in his study. Lisini records that the panel passed from the Ramboux collection, no. 11, to Giancarlo Rossi in Rome, and that the State bought it in April 1891 at the auction held at the Villa del Salviatino, near Florence.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-20.jpg" data-zoom-src="/Images/Biccherna/biccherna-20-zoom.jpg" alt="Painted book cover with a man in a white habit at a counter and three coats of arms in the upper part, above a large inscription in Gothic capitals" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for July–December 1314, with the camarlingo frate Iacomo of the Umiliati, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 10. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_10,_pittore_senese,_don_jacomo,_monaco_degli_umiliati,_camarlingo,_lug-dic_1314.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **17. Biccherna, January–June 1320.** Guido Cinatti (guide of 1911). Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 11.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of January to June 1320. The inscription runs from the kalends of January 1319 to the kalends of July 1320, in the Sienese style, as does the guide of 1911. It names the camarlingo don Stefano, monk of San Galgano, and four colleagues: Moreuccio di Tuccio, Leoncino de' Maconi, Gualtieri di messer Renaldo and Cione di messer Mino Rosso. Lisini reads the name of the first colleague as Andreucio di Tucio. The podestà was count Ugo da Battifolle. Catturi counts don Stefano, in 1320, among the monks of San Galgano who held the office.
 
@@ -711,6 +728,12 @@ The guide of 1911 names the painter as Guido Cinatti, both in its list and in th
 The guide of 1911 lists the panel and reproduces it in a photograph by Alinari. The Enciclopedia dell'Arte Medievale notes that with this cover the camarlingo was shown for the first time kneeling before a saint rather than at his desk.
 
 **18. Biccherna, January–June 1321.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 12.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-21.jpg" data-zoom-src="/Images/Biccherna/biccherna-21-zoom.jpg" alt="Painted book cover with a monk in white at a counter with a money bag and coins, beside coats of arms, above a long inscription on a white ground" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for January–June 1321, with the camarlingo don Ranieri, monk of San Galgano, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 12. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_12,_guido_cinatti,_don_ranieri,_monaco_di_san_galgano,_camarlingo,_gen-giu_1321.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of January to June 1321. The inscription runs from the kalends of January 1320 to the kalends of July 1321, in the Sienese style. It names the camarlingo don Ranieri of the order of San Galgano and the Four of the Biccherna: Micholino Beni of Città, Duccio di C[…]ri of San Martino, Meio Birinchieri di Biagio and Pietro Buonfigliuoli of Camollia. The podestà was Guido, marquis of Monte Santa Maria.
 
@@ -730,12 +753,13 @@ The title of the published photograph attributes the panel to Guido Cinatti. No 
 
 The panel does not appear in the guide of 1911. The bibliography of the Archivio di Stato lists an article by Tiberini (2021) on a podestà of Siena in 1321 and 1331, between heraldry and Biccherne.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-21.jpg" data-zoom-src="/Images/Biccherna/biccherna-21-zoom.jpg" alt="Painted book cover with a monk in white at a counter with a money bag and coins, beside coats of arms, above a long inscription on a white ground" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for January–June 1321, with the camarlingo don Ranieri, monk of San Galgano, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 12. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_12,_guido_cinatti,_don_ranieri,_monaco_di_san_galgano,_camarlingo,_gen-giu_1321.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **19. Biccherna, July–December 1324.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 13.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-22.jpg" data-zoom-src="/Images/Biccherna/biccherna-22-zoom.jpg" alt="Painted book cover with a man in a white habit counting coins at a desk beside coats of arms, above a long inscription" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for July–December 1324, with the camarlingo frate Gregorio of the Umiliati, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 13. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_13,_guido_cinatti,_don_gregorio,_monaco_degli_umiliati,_camarlingo,_lug-dic_1324.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of July to December 1324. The inscription names the camarlingo as frate Grigoro of the Umiliati; the guide of 1911 calls him don Gregorio, monk of the Umiliati. It names the four Provveditori as Nicholino Belci, Andrea di messer Ialamone, Franciescho di messer Soco and Placido Ughi. A Placito Ughi appears again among the Provveditori on the cover of 1340. The last words name the lordship of messer Blenado di messer Galigano […]cimi da Starolo. Lisini names the podestà as Rinaldo de' Cimi da Staffolo.
 
@@ -759,12 +783,8 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lisini records that count Niccolò Piccolomini gave it to the Archivio di Stato as early as 1867.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-22.jpg" data-zoom-src="/Images/Biccherna/biccherna-22-zoom.jpg" alt="Painted book cover with a man in a white habit counting coins at a desk beside coats of arms, above a long inscription" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for July–December 1324, with the camarlingo frate Gregorio of the Umiliati, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 13. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_13,_guido_cinatti,_don_gregorio,_monaco_degli_umiliati,_camarlingo,_lug-dic_1324.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **20. Biccherna, July–December 1329.** Anonymous Sienese painter. Tempera on poplar, 38.4 × 24.8 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, K 9222.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of July to December 1329. The inscription names the camarlingo don Niccolò, monk of San Galgano, and four lords: Naddo di messer Stricca, Acolino di Gaddo Malavolti, Ceco di Curado Piccolomini and Turino Ghelli. The guide of 1911 gives the camarlingo as don Niccolò, monk of San Galgano.
 
@@ -785,6 +805,7 @@ Neither the museum record nor the guide of 1911 names a painter.
 The museum record gives the support as poplar and the size as 38.4 × 24.8 centimetres, in the Kunstgewerbemuseum, inventory K 9222. In 1911 the Archivio di Stato owned only a photograph of the panel. Lisini records the panel as no. 13 of the Ramboux collection, then in Berlin.
 
 **21. Gabella, July–December 1334.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 14.
+{: .catalogue-entry}
 
 The cover belongs to the register of the Gabella for July to December 1334. The inscription names the camarlingo and executors of the Gabella as don Giglio of San Galgano, Biagio Chiavelli, Ceccho di ser Bindo and Bindoccio di Latino. The Enciclopedia dell'Arte Medievale also names the camarlingo as don Giglio.
 
@@ -805,6 +826,12 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 The guide of 1911 records the panel as still joined to its register. The Enciclopedia dell'Arte Medievale states that with this cover the covers of the Biccherna and the Gabella settled into the two-zone composition kept for most of the fifteenth century. Lisini also records the cover as joined to its codex, with which it came to the Archivio di Stato.
 
 **22. Biccherna, January–June 1340.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 15.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-23.jpg" data-zoom-src="/Images/Biccherna/biccherna-23-zoom.jpg" alt="Painted book cover with a monk in white at a counter and a standing man in a short tunic before him, beside coats of arms, above a long inscription" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for January–June 1340, with the camarlingo don Matteo, monk of San Galgano, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_15,_ambito_di_a._lorenzetti,_don_matteo_camarlingo_e_un_contribuente,_gen-giu_1340,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of January to June 1340. The inscription runs from the kalends of January 1339 to the kalends of July 1340, in the Sienese style. It names the camarlingo don Matteo, monk of San Galgano, and the four Provveditori: Guiduccio Ruffaldi, Mochata di Memmo di Viva, Franciescho di Cinughi and Placito Ughi. Their scribe was Bencivenni Gucci.
 
@@ -824,12 +851,13 @@ The title of the published photograph places the panel in the circle of Ambrogio
 
 The panel does not appear in the guide of 1911. Lisini knew the panel only through Galgano Bichi, who saw it in June 1724 in the house of Giovan Battista di Carlo Cinughi.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-23.jpg" data-zoom-src="/Images/Biccherna/biccherna-23-zoom.jpg" alt="Painted book cover with a monk in white at a counter and a standing man in a short tunic before him, beside coats of arms, above a long inscription" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for January–June 1340, with the camarlingo don Matteo, monk of San Galgano, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_15,_ambito_di_a._lorenzetti,_don_matteo_camarlingo_e_un_contribuente,_gen-giu_1340,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **23. Biccherna, July–December 1343.** Anonymous Sienese painter. Tempera on wood, 41 × 24.8 cm. New York, Metropolitan Museum of Art, 10.203.3, Rogers Fund, 1910.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-24.jpg" data-zoom-src="/Images/Biccherna/biccherna-24-zoom.jpg" alt="Painted book cover with four blank shields above an office scene, a monk in white counting coins, a man in red writing and a man reading a red book, above a long inscription in Gothic capitals" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for July–December 1343, tempera on wood, 41 × 24.8 cm. New York, Metropolitan Museum of Art, 10.203.3, Rogers Fund, 1910. Image: <a href="https://www.metmuseum.org/art/collection/search/436757">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of July to December 1343. The inscription names the camarlingo don Simone di ser Vanni, monk of San Galgano, and four colleagues: Nicolò di messer Ceretano de' Ceretani, Minuccio di messer Bino Achengi, Andrea Francesscho Picoluomini and Notto di messer Bretacone Salimbeni. Their scribe was Ambrogio Casini. Catturi names the camarlingo as don Simone, monk of San Galgano, shown with the accountant and the notary.
 
@@ -851,12 +879,8 @@ The museum plaque gives an unknown Sienese painter of the middle of the fourteen
 
 The museum gives the support as wood and the technique as tempera, with a size of 41 × 24.8 centimetres. It acquired the panel through the Rogers Fund in 1910 and publishes it as a public-domain image. Catturi reproduces it in his study. The panel does not appear in Lisini.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-24.jpg" data-zoom-src="/Images/Biccherna/biccherna-24-zoom.jpg" alt="Painted book cover with four blank shields above an office scene, a monk in white counting coins, a man in red writing and a man reading a red book, above a long inscription in Gothic capitals" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for July–December 1343, tempera on wood, 41 × 24.8 cm. New York, Metropolitan Museum of Art, 10.203.3, Rogers Fund, 1910. Image: <a href="https://www.metmuseum.org/art/collection/search/436757">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
-</figure>
-
 **24. Gabella, July–December 1344.** Attributed to Ambrogio Lorenzetti. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 16.
+{: .catalogue-entry}
 
 The cover belongs to the register of the Gabella for July to December 1344. The inscription names the camarlingo don Francesco Minucci, monk of San Galgano, and the lords and executors of the Gabella: Bindo Petrucci, Giovanni di Meio Bal[…]otti and Mino d'Andre[uccio]. Lisini reads the last two names as Giovanni di Meio Baldinotti and Mino d'Andreoco.
 
@@ -881,6 +905,12 @@ The guide of 1911 names the painter as Ambrogio Lorenzetti. The Enciclopedia del
 The guide of 1911 records the panel as still joined to its register. Catturi reproduces it as the Gabella's image of the Good Government of Siena. Lisini also records the cover as joined to its codex, with which it came to the Archivio di Stato.
 
 **25. Biccherna, January–June 1353.** Attributed to [Bartolomeo Bulgarini](/Content/Artists/XIV-c/Bartolomeo-Bulgarini.html). Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 17.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-25.jpg" data-zoom-src="/Images/Biccherna/biccherna-25-zoom.jpg" alt="Painted book cover with two men in red at a counter with coins and papers, above a band of arms and a long inscription" loading="lazy" decoding="async" />
+  <figcaption>Attributed to Bartolomeo Bulgarini, Biccherna cover for January–June 1353, with the camarlingo and the scribe, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 17. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_17,_bartolomeo_bulgarini_(attr.),_il_camarlingo_e_lo_scrittore_nel_loro_ufficio,_gen-giu_1353,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of January to June 1353. The inscription runs from the kalends of January 1352 to the kalends of July 1353, in the Sienese style, and the guide of 1911 gives the same dates. It lists five names, Petro Mini, Ambruogio di Lenco Venture, Biringhieri di Gualtieri de' Piccolomini, Choro di Lando Radioni and Buonaventura di messer Manfredi, followed by the words "camarlingo and Four of the Biccherna". Lisini reads the first and fourth names as Petro Dini and Ghoro di Lando Ranioni. It does not say which of the five was the camarlingo. The guide of 1911 does not name him. Lisini identifies the camarlingo as Petro Dini de' Gherardini.
 
@@ -904,12 +934,8 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lisini records it among the panels given to the Archivio di Stato by count Niccolò Piccolomini.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-25.jpg" data-zoom-src="/Images/Biccherna/biccherna-25-zoom.jpg" alt="Painted book cover with two men in red at a counter with coins and papers, above a band of arms and a long inscription" loading="lazy" decoding="async" />
-  <figcaption>Attributed to Bartolomeo Bulgarini, Biccherna cover for January–June 1353, with the camarlingo and the scribe, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 17. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_17,_bartolomeo_bulgarini_(attr.),_il_camarlingo_e_lo_scrittore_nel_loro_ufficio,_gen-giu_1353,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **26. Gabella, January–June 1357.** Luca di Tommè. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, Gabella no. 18.
+{: .catalogue-entry}
 
 The cover belongs to the register of the Gabella for January to June 1357. The inscription runs from the kalends of January 1356 to the kalends of July 1357, in the Sienese style, and the guide of 1911 gives the same dates. It names the camarlingo Giovanni di Pietro Mignanelli and the lords and executors of the Gabella, among them Lorenzo di Mino Ucheti, Cimpoletto di messer Vanni Ugurgieri and messer Giovanni di Neri d'Euforgia(?) de' Salimbeni. Lisini reads the last two names as Cianpoleto and Giovanni di Neri del Forgia. The name of the scribe at the end is only partly legible. Lisini reads it as Fredi di Pone di Chiati.
 
@@ -934,6 +960,7 @@ The guide of 1911 gives the painter as the school of Lorenzetti. The Enciclopedi
 The guide of 1911 records the panel as still joined to its register. Lisini also records the cover as joined to its codex, with which it came to the Archivio di Stato.
 
 **27. Biccherna, about 1364.** Attributed to Lippo Vanni. Tempera on panel, 44.5 × 33 cm. Boston, Museum of Fine Arts, 50.5.
+{: .catalogue-entry}
 
 The available photograph is too small to read the whole inscription. Its legible words include "[…] DI GENAIO MILLE TRECENT[…]" and "[…] A CHALENDE LUGLIO MCCCLXIIII", which would place the register in the first half of 1364. The museum dates the panel to about 1364. Lisini's transcription confirms the semester of January to June 1364.
 
@@ -965,12 +992,13 @@ The museum attributes the panel to Lippo Vanni. The sources consulted present th
 
 The museum gives the size as 44.5 × 33 centimetres. It traces the panel from the commune to the collection of Johann Anton Ramboux, which published it in 1862, and records its sale to the museum in 1950. An article by Swarzenski on the cover appeared in the museum's Bulletin in 1950. Lisini notes that the panel was in the office of the Biccherna in 1724, in the inventory of Galgano Bichi.
 
+**28. Biccherna, July–December 1367.** [Niccolò di Buonaccorso](/Content/Artists/XIV-c/Niccolò-di-Buonaccorso.html). Tempera on poplar, 42.3 × 30.6 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, [K 9223](https://smb.museum-digital.de/object/229681).
+{: .catalogue-entry}
+
 <figure class="figure--right figure--right-400 figure--clear-right">
   <img src="/Images/Biccherna/biccherna-32.jpg" alt="Black-and-white photographic plate of a painted book cover: the Trinity between four saints, above five coats of arms and a long inscription" loading="lazy" decoding="async" />
   <figcaption>Niccolò di Buonaccorso, Biccherna cover for July–December 1367, with the Trinity and four saints, tempera on poplar, 42.3 × 30.6 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, K 9223. Reproduced from the plate published by Lisini in 1901. Image: <a href="https://doi.org/10.11588/diglit.71511">Lisini 1901, pl. XXI</a>, Universitätsbibliothek Heidelberg, public domain.</figcaption>
 </figure>
-
-**28. Biccherna, July–December 1367.** [Niccolò di Buonaccorso](/Content/Artists/XIV-c/Niccolò-di-Buonaccorso.html). Tempera on poplar, 42.3 × 30.6 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, [K 9223](https://smb.museum-digital.de/object/229681).
 
 The Trinity appears between four saints. The inscription names the camarlingo frate Domenico di Lelo of the Umiliati and the four Provveditori. In 1911 the Archivio di Stato owned a photograph of it. Lisini records the panel as no. 22 of the Ramboux collection, then in Berlin, and notes that it was in the office of the Biccherna in 1724, in the inventory of Galgano Bichi.
 
@@ -989,6 +1017,7 @@ Lisini reads "frati" and "Giotto" where the record has "FRQATI" and "GIORTTO".
 Lisini identifies the five shields as the arms of the Marescotti, Batazzi, Ugurgieri, Dini and Ragnoni.
 
 **29. Biccherna, January–June 1385.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 19.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of January to June 1385. The guide of 1911 dates it from January 1384 in the Sienese style. The names of the officials cannot be read in the photograph. Lisini, following an older list, names the camarlingo as Ambrogio d'Andrea, goldsmith.
 
@@ -1022,6 +1051,7 @@ The guide of 1911 gives the painter as the school of Lorenzetti. The title of th
 The guide of 1911 describes the subject as Good Government holding the citizens together. The title of the published photograph calls it the Allegory of the Government of the Ten. Lisini records it among the panels given to the Archivio di Stato by count Niccolò Piccolomini.
 
 **30. Biccherna, July–December 1388.** Attributed to Paolo di Giovanni Fei. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 20.
+{: .catalogue-entry}
 
 The cover belongs to the Biccherna register of July to December 1388. The inscription states that the semester began on 1 July 1388 and ended on 31 December 1388. It names the camarlingo Mariano di Franciescho Sportone(?), followed by Bindo Tucci, Filippo di messer Nicholò Schotti, Bartalomeio di Lodovicho Piccolomini, Chaterino d'Andreia and Pedro Bandini. Lisini reads the camarlingo's surname as Spontone. Their scribe was Pietro di ser Arrighuolo.
 
@@ -1043,12 +1073,13 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel and describes the camarlingo and the scribe counting money. Lisini records that count Niccolò Piccolomini gave it to the Archivio di Stato, and that it came from the Palazzo Piccolomini in Pienza.
 
+**31. Biccherna, July–December 1389.** Guido di Domenico di Tantuccio. Tempera on poplar, 45.6 × 33.3 cm. Budapest, Museum of Fine Arts, inv. 4.
+{: .catalogue-entry}
+
 <figure class="figure--right figure--right-400 figure--clear-right">
   <img src="/Images/Biccherna/biccherna-33.jpg" alt="Black-and-white photographic plate of a painted book cover: two men at a counter in an office, above a row of seven coats of arms and a long inscription" loading="lazy" decoding="async" />
   <figcaption>Guido di Domenico di Tantuccio, Biccherna cover for July–December 1389, with the camarlingo and the scribe in their office, tempera on poplar, 45.6 × 33.3 cm. Budapest, Museum of Fine Arts, inv. 4. Reproduced from the plate published by Lisini in 1901. The lettering appears to have been redrawn on the plate. Image: <a href="https://doi.org/10.11588/diglit.71511">Lisini 1901, pl. XXIV</a>, Universitätsbibliothek Heidelberg, public domain.</figcaption>
 </figure>
-
-**31. Biccherna, July–December 1389.** Guido di Domenico di Tantuccio. Tempera on poplar, 45.6 × 33.3 cm. Budapest, Museum of Fine Arts, inv. 4.
 
 The camarlingo and the scribe appear in their office. Lisini names the camarlingo as Domenico di Antonio Rossi and the scribe as Bartolomeo Sermini. Lisini records the panel as no. 24 of the Ramboux collection, did not know its owner, and notes that it was in the office of the Biccherna in 1724, in the inventory of Galgano Bichi.
 
@@ -1063,6 +1094,12 @@ Lisini notes that the inscription was already hard to read in the early eighteen
 Lisini identifies the seven shields as the arms of the Cerretani, Bencivenni, Serandrei, Spontoni, Rossi, Griffoli and Sermini.
 
 **32. Biccherna, January–June 1393.** Anonymous Sienese painter. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 21.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-26.jpg" data-zoom-src="/Images/Biccherna/biccherna-26-zoom.jpg" alt="Painted book cover with two men in red at a long counter in an office interior, beneath a row of coats of arms, above a long inscription" loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for January–June 1393, with the camarlingo and the scribe, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 21. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_21,_taddeo_di_bartolo_(attr.),_il_camarlingo_e_lo_scrittore_nel_loro_ufficio,_gen-giu_1393,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of January to June 1393. The guide of 1911 dates it from January 1392 in the Sienese style. The inscription names the camarlingo messer Tomaso di messer Bartolomeo de la Ghacaia. It also names Nanni di Petro Giovannini, Nanni di Ranuccio Saracini, Gu[…] di Biagio Piccolomini, Andreia di Sano chiavaio and Bartalo Ciotti lanaiuolo. Lisini gives the third name as Guido di Biagio. The end of the text, with the dates, is lost.
 
@@ -1086,12 +1123,13 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel and describes the camarlingo and the scribe of the commune. Lisini records it among the panels given to the Archivio di Stato by count Niccolò Piccolomini.
 
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-26.jpg" data-zoom-src="/Images/Biccherna/biccherna-26-zoom.jpg" alt="Painted book cover with two men in red at a long counter in an office interior, beneath a row of coats of arms, above a long inscription" loading="lazy" decoding="async" />
-  <figcaption>Biccherna cover for January–June 1393, with the camarlingo and the scribe, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 21. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_21,_taddeo_di_bartolo_(attr.),_il_camarlingo_e_lo_scrittore_nel_loro_ufficio,_gen-giu_1393,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 **33. Biccherna, January–June 1394.** Attributed to Paolo di Giovanni Fei. Tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 22.
+{: .catalogue-entry}
+
+<figure class="figure--right figure--right-400 figure--clear-right">
+  <img src="/Images/Biccherna/biccherna-27.jpg" data-zoom-src="/Images/Biccherna/biccherna-27-zoom.jpg" alt="Painted book cover with two men at a table with an open book in an office interior, above a band of arms and a long inscription" loading="lazy" decoding="async" />
+  <figcaption>Attributed to Paolo di Giovanni Fei, Biccherna cover for January–June 1394, with the camarlingo and the scribe, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 22. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_22,_paolo_di_giovanni_fei_(attr.),_il_camarlingo_e_lo_scrittore_nel_loro_ufficio,_gen-giu_1394,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The cover belongs to the Biccherna register of January to June 1394. The guide of 1911 dates it from January 1393 in the Sienese style. The inscription names the camarlingo Petro d'Agnolo Benassai. It also names Taddeo di messer Chino Forteguerra, Mino di Giovanni Sermini, Montuccio di Nicholò Buonsignori and others, whose names are partly lost. Lisini reads "Chontocio" for Montuccio, and completes the lost names as Iacomo di Franceschino de' Tondi and Giovanni Francieschi. A scribe whose name is only partly legible is named at the end. The scribe, named in full by Lisini, was Iacomo d'Ambrogio Brizzi.
 
@@ -1112,11 +1150,6 @@ The seven shields are worn and their charges cannot be read in the photograph. T
 The guide of 1911 gives the painter as unknown. The title of the published photograph attributes the panel to Paolo di Giovanni Fei. Lisini also gives the painter as unknown.
 
 The guide of 1911 lists the panel and describes the camarlingo and the scribe of the commune. Lisini records the panel as no. 25 of the Ramboux collection, and states that the Comune di Siena bought it in 1876 from the painter Murray.
-
-<figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-27.jpg" data-zoom-src="/Images/Biccherna/biccherna-27-zoom.jpg" alt="Painted book cover with two men at a table with an open book in an office interior, above a band of arms and a long inscription" loading="lazy" decoding="async" />
-  <figcaption>Attributed to Paolo di Giovanni Fei, Biccherna cover for January–June 1394, with the camarlingo and the scribe, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 22. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_22,_paolo_di_giovanni_fei_(attr.),_il_camarlingo_e_lo_scrittore_nel_loro_ufficio,_gen-giu_1394,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
 
 Other covers of the period are recorded in older lists or in private collections, but their date or present location could not be confirmed from the sources cited here, and they are not included.
 

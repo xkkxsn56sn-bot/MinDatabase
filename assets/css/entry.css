@@ -515,6 +515,12 @@ html[data-theme="dark"] .entry__content blockquote {
   clear: right;
 }
 
+/* Catalogue entries (kramdown {: .catalogue-entry} on the bold heading line):
+   each entry starts below the figure of the entry before it. */
+.entry__content .catalogue-entry {
+  clear: right;
+}
+
 .entry__content figure.figure--right.figure--right-400 {
   width: fit-content;
   max-width: min(400px, 100%);
