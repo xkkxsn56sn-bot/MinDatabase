@@ -2033,6 +2033,174 @@
       "sha256": "d8951e17d91929304ac62ac5381d2a0568e42b6b5c5ced7dbd177cb3160db640"
     },
     {
+      "path": "Images/Biccherna/biccherna-01-zoom.jpg",
+      "width": 1884,
+      "height": 2848,
+      "bytes": 1066277,
+      "sha256": "0ba617e0846ac493c5c65809622e38adce03b876561b8fc89d96966686fd157b"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-02-zoom.jpg",
+      "width": 1776,
+      "height": 2592,
+      "bytes": 1198981,
+      "sha256": "f6284e4991cb5968d5a3bca56f2169ae976e96b2103278c25798e0909cf0d86b"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-03-zoom.jpg",
+      "width": 1620,
+      "height": 2592,
+      "bytes": 1127070,
+      "sha256": "84051e05ea721baa326508d1596ffcb2fc54c3e385d3be5ee45a936721eb0efb"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-04-zoom.jpg",
+      "width": 1816,
+      "height": 2704,
+      "bytes": 1417256,
+      "sha256": "fe277cda453b011b72c5425e01057fd3951774f013f76a51d37f6d00e2d894c0"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-05-zoom.jpg",
+      "width": 1500,
+      "height": 2366,
+      "bytes": 928748,
+      "sha256": "8cd0b76037eea78d5cc51a343adb302cf0f0d2f85fb8c3ae3aecc8d8edefac5b"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-07-zoom.jpg",
+      "width": 1852,
+      "height": 2816,
+      "bytes": 1548003,
+      "sha256": "23f495f68647b2da113bfbe760258bbc2c3d2779d0611411f2ce2fe4cc04c3d6"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-08-zoom.jpg",
+      "width": 1788,
+      "height": 2748,
+      "bytes": 1244060,
+      "sha256": "a0f900b188512c2e5ce7c08b156680ca0816b4c94a226a51afac2b778ff9f41d"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-09-zoom.jpg",
+      "width": 1684,
+      "height": 2700,
+      "bytes": 1158265,
+      "sha256": "03cf25c953edb4d6515aa10760420f14fe48d9129ceadeaef4654e2b0b0c887d"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-10-zoom.jpg",
+      "width": 1872,
+      "height": 2704,
+      "bytes": 1453091,
+      "sha256": "c2f945b439cf28f437a16c665e1007d885518586e4b80a7545eb2eae28ae7b3e"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-12-zoom.jpg",
+      "width": 1960,
+      "height": 2756,
+      "bytes": 1788168,
+      "sha256": "54b9d4799ebc69781e84d10ce6f396a5f71e7582d4aeee11b71da7be06d6d238"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-13-zoom.jpg",
+      "width": 1772,
+      "height": 2392,
+      "bytes": 845613,
+      "sha256": "bf390dd93e38e4f3700575465beaf60b0145183a16715a572732e45415ba45e9"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-15-zoom.jpg",
+      "width": 1848,
+      "height": 2580,
+      "bytes": 1253670,
+      "sha256": "eb7d3df71cb04db0d42eb6576779eb4ac3e008de80ac7c837b40596e597b4f83"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-16-zoom.jpg",
+      "width": 1804,
+      "height": 2672,
+      "bytes": 1294743,
+      "sha256": "454695f0fd647a16e4139832051d5ed1e65b5f87d75a9cced4ccef30dacfc89f"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-17-zoom.jpg",
+      "width": 1780,
+      "height": 2612,
+      "bytes": 1326378,
+      "sha256": "82883088edf2a0448d146f8aaa1f7166b7b133427a959b801cc8c66f95d8fe4f"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-18-zoom.jpg",
+      "width": 1876,
+      "height": 2548,
+      "bytes": 685137,
+      "sha256": "86f334c09516fb95d47cd989bc64da92aa3d013398e68d1af5fd60c2a24f858e"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-19-zoom.jpg",
+      "width": 1824,
+      "height": 2696,
+      "bytes": 1298454,
+      "sha256": "ea3df44d57e8f6219598e37cdc2e309bdaf44398e3bcd18ce6d256ea2bab6cb6"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-20-zoom.jpg",
+      "width": 1808,
+      "height": 2300,
+      "bytes": 902613,
+      "sha256": "3458834145ddaa3d7302ffc0877f604848f357690fadabc77b43acfe4e3d952d"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-21-zoom.jpg",
+      "width": 1908,
+      "height": 2984,
+      "bytes": 1686844,
+      "sha256": "6fec74acb50bbdbd74015af047bb41ef3c5813223e145c0ff28f8cf07bb76c1c"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-22-zoom.jpg",
+      "width": 1976,
+      "height": 2876,
+      "bytes": 1503101,
+      "sha256": "4201a34bf768e5e97d97fe4d81400ef2d7e0239a452df73fdb7521d4233ded88"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-23-zoom.jpg",
+      "width": 1852,
+      "height": 3000,
+      "bytes": 1703991,
+      "sha256": "42fabe77a0b42229b65e440d86b8f2d37638b70b7841c71bb6331ca9251f5e17"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-24-zoom.jpg",
+      "width": 1920,
+      "height": 3000,
+      "bytes": 2249924,
+      "sha256": "4396e2853e0255f9869b69c27985b10d5cc9fb376ab242800827501d46fa2046"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-25-zoom.jpg",
+      "width": 1808,
+      "height": 2980,
+      "bytes": 1269939,
+      "sha256": "8021b2e22cd07766cf0b0368821a9c3b311503213b64e4d1c19019ba85158647"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-26-zoom.jpg",
+      "width": 2052,
+      "height": 2760,
+      "bytes": 1729610,
+      "sha256": "a45b265ca0435df47e5b8253711f5c13c81aca6ec7f5ab7a659f48401a964cba"
+    },
+    {
+      "path": "Images/Biccherna/biccherna-27-zoom.jpg",
+      "width": 1912,
+      "height": 2548,
+      "bytes": 1212516,
+      "sha256": "dae19f87155520e7763c6f9475668a37c4315101b6e1e197599d3e104576ecec"
+    },
+    {
       "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-07-zoom.jpg",
       "width": 2000,
       "height": 3000,
