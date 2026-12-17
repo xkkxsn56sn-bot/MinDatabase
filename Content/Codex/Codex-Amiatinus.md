@@ -100,7 +100,7 @@ meta:
       - "Shown at the British Library in 2018–2019, described as its first return in over 1,300 years"
 
 scholars:
-  - title: "Alidori Monti, Laura"
+  - title: "Alidori Battaglia, Laura"
     url: "/scholars.html#alidori-monti-laura"
   - title: "Bandini, Angelo Maria"
     url: "/scholars.html#bandini-angelo-maria"
