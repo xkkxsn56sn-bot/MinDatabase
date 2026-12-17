@@ -773,7 +773,7 @@ The photograph was taken by Combusken in the Pinacoteca. The grey wall around th
   <figcaption>Pietro Lorenzetti and assistants, The Way to Calvary, detached fresco from Santa Margherita, Cortona. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti_e_collaboratori,_andata_al_calvario,_1340-50_ca.,_da_s._margherita_a_cortona_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This fresco fragment* comes from the church of Santa Margherita at Cortona. It is now in the Museo Diocesano, together with a head of a hermit saint from the same church. The church was dedicated to Margaret of Cortona, who died in 1297. The DBI notes that Bishop Guido Tarlati worked hard for its foundation in 1320. Vasari wrote that Ambrogio Lorenzetti worked there in 1335.
+*This fresco fragment* comes from the church of Santa Margherita at Cortona. It is now in the Museo Diocesano, together with a head of a hermit saint from the same church. The church was dedicated to <a href="/Content/Saints/Margherita-of-Cortona.html">Margaret of Cortona</a>, who died in 1297. The DBI notes that Bishop Guido Tarlati worked hard for its foundation in 1320. Vasari wrote that Ambrogio Lorenzetti worked there in 1335.
 
 Christ carries the cross on his shoulder on the left. He turns his face towards the viewer. Soldiers in yellow, red and white push him forward. One soldier on the right leads him with a rope. The upper part of the scene is lost.
 

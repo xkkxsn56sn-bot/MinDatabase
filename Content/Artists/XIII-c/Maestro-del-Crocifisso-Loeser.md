@@ -378,7 +378,7 @@ The detail has been cropped from the open access image of the National Gallery o
   <figcaption>Master of the Loeser Crucifix (?), Blessed Margherita of Cortona with Scenes from Her Life, c. 1297–1300. Tempera and gold on panel, 197.5 × 131 cm. Cortona, Museo Diocesano, on deposit from the monastery of Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* panel shows Margherita of Cortona, who died on 22 February 1297. She stands in the centre, with scenes of her life on either side. Below her, her body lies on a bier. The panel measures about 197.5 by 131 centimetres. It is now in the Museo Diocesano of Cortona, on deposit from the monastery of Santa Chiara.
+*This* panel shows <a href="/Content/Saints/Margherita-of-Cortona.html">Margherita of Cortona</a>, who died on 22 February 1297. She stands in the centre, with scenes of her life on either side. Below her, her body lies on a bier. The panel measures about 197.5 by 131 centimetres. It is now in the Museo Diocesano of Cortona, on deposit from the monastery of Santa Chiara.
 
 Margherita had come to Cortona as a young woman, after the death of her lover. She lived there as a penitent under the guidance of the Franciscan friars. She joined the Order of Penitence, later the Franciscan Third Order. The people of Cortona venerated her as a saint from the time of her death. She was canonised only in 1728.
 
