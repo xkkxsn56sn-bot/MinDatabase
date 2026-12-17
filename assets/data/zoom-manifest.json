@@ -10300,6 +10300,55 @@
       "sha256": "99449bad4408963f33598e3666383df74045470ad22ee686a62174b1b7e22d8e"
     },
     {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-09-zoom.jpg",
+      "width": 3000,
+      "height": 1634,
+      "bytes": 1082350,
+      "sha256": "4fd5e3db227ad00a3eb6def262f907e3e184a75193f2bc5b225729d71a8688a9"
+    },
+    {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-10-zoom.jpg",
+      "width": 2552,
+      "height": 3000,
+      "bytes": 1532746,
+      "sha256": "2988307c193cc800895dab7ea43b588a7da3e791902acc2a81eed804608201db"
+    },
+    {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-11-zoom.jpg",
+      "width": 2474,
+      "height": 3000,
+      "bytes": 1686188,
+      "sha256": "0cf6326106209399ed12c3c4b8dc81406efd3a39be1473a9f7e882d12824a520"
+    },
+    {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-12-zoom.jpg",
+      "width": 1750,
+      "height": 3000,
+      "bytes": 1125248,
+      "sha256": "1aae70184b2eaa4444187794c5c9d4c07c66c07cb172880d2718c15590498542"
+    },
+    {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-13-zoom.jpg",
+      "width": 1591,
+      "height": 3000,
+      "bytes": 1164946,
+      "sha256": "e69ed68efee0f3b900514c20b3ad59ee3433491ff618a196eb28373980c6e114"
+    },
+    {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-14-zoom.jpg",
+      "width": 3000,
+      "height": 2322,
+      "bytes": 1846614,
+      "sha256": "0a360d2196812ac48c78bbd1e459f937c3d4c88e19f31e4ed362b2a42e033942"
+    },
+    {
+      "path": "Images/Maestro-della-Maddalena/maestro-della-maddalena-15-zoom.jpg",
+      "width": 2890,
+      "height": 3000,
+      "bytes": 2088438,
+      "sha256": "c60db81ff29ee81d451465cb4e7c417bc3e5f06f26d7cff23986d3560166af4d"
+    },
+    {
       "path": "Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-02-zoom.jpg",
       "width": 1218,
       "height": 1959,

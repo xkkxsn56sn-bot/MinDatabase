@@ -37,6 +37,8 @@ meta:
         value: "Discovery and transfer of the relics of Mary Magdalen at Saint-Maximin in Provence; the event seems evoked in the last scene of the Accademia panel"
       - label: "c. 1280–1285"
         value: "Penitent Magdalen with eight scenes from her life, Galleria dell'Accademia, Florence"
+      - label: "c. 1290–95"
+        value: "Saints John the Evangelist and James with scenes from the life of John, from San Michele a San Salvi, Florence; date as given on Wikimedia Commons"
       - label: "1922"
         value: "Osvald Sirén reconstructs the corpus of the master"
       - label: "1930"
@@ -54,6 +56,7 @@ meta:
       - "Madonna and Child Enthroned with Saints Peter and Paul (triptych), New York, Metropolitan Museum of Art, inv. 41.100.8"
       - "Madonna and Child (fragment with the head of the Virgin), New York, Metropolitan Museum of Art, inv. 64.189.1"
       - "Virgin and Child Enthroned between Saints Leonard and Peter with six scenes from the life of Saint Peter, New Haven, Yale University Art Gallery"
+      - "Saints John the Evangelist and James with scenes from the life of John, from San Michele a San Salvi, Florence"
       - "Enthroned Madonna with Child and Angels, Poppi, Abbazia di San Fedele; Last Supper (fragment), Avignon, Musée du Petit Palais"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
@@ -422,6 +425,49 @@ The panel, life-sized in its central figure, as the Mondi Medievali description 
 The Virgin's face, as described by the Mondi Medievali source, already carries the shadow of foreknowledge: her expression, though formally composed within the Maestro's characteristic physiognomic formula, conveys a quality of preemptive grief that transforms the image from a simple celebration of the Incarnation into a meditation on the sacrificial destiny of the Child she holds, a theological deepening consistent with the Maestro's mature manner. Two flanking angels, reduced in scale relative to the central figures in the Byzantine manner that reserves monumental size for sacred hierarchy, extend their arms forward in a presentation gesture, directing the worshipper's attention toward the Madonna and Child as the focal point of devotional address and implicitly mediating between the earthly viewer and the divine presences they attend.
 
 The panel was originally situated in the right transept of the church, where it remained until the second half of the twentieth century, flanked by two sixteenth-century canvases, a juxtaposition that encapsulates, in physical form, the historical depth of the Abbazia's decorative programme. The Mondi Medievali commentary notes that the work's attribution to the Maestro della Maddalena is supported by its stylistic affinity with the broader corpus, the characteristic drapery treatment, the distinctive physiognomic formula of the Madonna's face, and the compositional organisation of the throne, and confirms the workshop's contribution to the artistic culture of the Florentine hinterland beyond the city walls.
+
+### Saints John the Evangelist and James with Scenes from the Life of John
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-09.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-09-zoom.jpg" alt="Two panels: Saint John the Evangelist with two scenes from his life, and Saint James with three standing saints and a scene from the life of John">
+  <figcaption>Saints John the Evangelist and James with Scenes from the Life of John, c. 1290-95, from San Michele a San Salvi, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+These two panels show Saint John the Evangelist and Saint James, each standing beside small scenes. They come from the church of San Michele a San Salvi in Florence. On Wikimedia Commons they are given to the Maestro della Maddalena and dated about 1290–95. The photographs on Wikimedia Commons were taken in the Galleria dell'Accademia in Florence in December 2023.
+
+Beside Saint John are two scenes from his life. Above, Christ entrusts Mary to John. Below, John raises two men who had been poisoned.
+
+Beside Saint James stand three saints: James the Less, Margaret of Antioch and Mary Magdalene. Below them is the failed martyrdom of John in a cauldron. The name of Saint James is painted in red letters beside his head: IACHOPUS.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-10.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-10-zoom.jpg" alt="Christ entrusting the Virgin Mary to Saint John, who kneels before them">
+  <figcaption>Christ Entrusting Mary to John, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._02_maria_affidata_a_giovanni_da_ges%C3%B9.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-11.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-11-zoom.jpg" alt="Saint John raising two poisoned men">
+  <figcaption>Saint John Raising Two Poisoned Men, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._03_resuscita_due_uomini_avvelenati.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-12.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-12-zoom.jpg" alt="Saint John the Evangelist, standing, with one hand raised">
+  <figcaption>Saint John the Evangelist, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-13.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-13-zoom.jpg" alt="Saint James, standing, holding a red book, with the inscription IACHOPUS beside his head">
+  <figcaption>Saint James, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-14.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-14-zoom.jpg" alt="Saints James the Less, Margaret of Antioch and Mary Magdalene, standing side by side">
+  <figcaption>Saints James the Less, Margaret of Antioch and Mary Magdalene, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._06_ss._giacomo_minore,_margherita_antiochia_e_m._maddalena.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-15.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-15-zoom.jpg" alt="Saint John in a cauldron over a fire, unharmed, with an angel behind him and two men tending the fire">
+  <figcaption>The Failed Martyrdom of Saint John in the Cauldron, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._07_fallito_martirio_nel_calderone.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 ### Last Supper (fragment)
 
