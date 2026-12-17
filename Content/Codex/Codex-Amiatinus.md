@@ -142,7 +142,7 @@ scholars:
     url: "/scholars.html#marsden-richard"
   - title: "Meyvaert, Paul"
     url: "/scholars.html#meyvaert-paul"
-  - title: "Minello, Rosanna"
+  - title: "Miriello, Rosanna"
     url: "/scholars.html#minello-rosanna"
   - title: "Nees, Lawrence"
     url: "/scholars.html#nees-lawrence"
@@ -582,7 +582,7 @@ How it reached Monte Amiata is unknown. Both Langres and San Salvatore lay on or
 
 The abbey of San Salvatore was suppressed in the reforms of Grand Duke Peter Leopold of Tuscany, and the manuscript passed to the Biblioteca Medicea Laurenziana in Florence. The date is given variously in the literature as 1782, 1785, and 1786; the World Digital Library catalogue specifies 1782, explicitly in connection with Peter Leopold's suppression of the religious orders, while other specialist sources give the later years. The discrepancy is minor but should be reported as a range rather than resolved arbitrarily. At Florence, Bandini catalogued the codex and noticed the erasures whose significance would not be understood for another century.
 
-In the modern era the manuscript has been made progressively more accessible. A complete facsimile on CD-ROM appeared as *La Bibbia Amiatina: Riproduzione integrale su CD-ROM del manoscritto Firenze, Biblioteca Medicea Laurenziana, Amiatino 1*, edited by [Luigi G. G. Ricci](/scholars.html#ricci-luigi), [Lucia Castaldi](/scholars.html#castaldi-lucia), and [Rosanna Minello](/scholars.html#minello-rosanna) (Florence, 2000). A printed facsimile followed from La Meta Editore in 2003. The Laurenziana's own digital repository provides reproductions, and the catalogue description in [Alidori](/scholars.html#alidori-monti-laura) and others, *Bibbie miniate della Biblioteca Medicea Laurenziana di Firenze* (2003), remains a standard point of reference.
+In the modern era the manuscript has been made progressively more accessible. A complete facsimile on CD-ROM appeared as *La Bibbia Amiatina: Riproduzione integrale su CD-ROM del manoscritto Firenze, Biblioteca Medicea Laurenziana, Amiatino 1*, edited by [Luigi G. G. Ricci](/scholars.html#ricci-luigi), [Lucia Castaldi](/scholars.html#castaldi-lucia), and [Rosanna Miriello](/scholars.html#minello-rosanna) (Florence, 2000). A printed facsimile followed from La Meta Editore in 2003. The Laurenziana's own digital repository provides reproductions, and the catalogue description in [Alidori](/scholars.html#alidori-monti-laura) and others, *Bibbie miniate della Biblioteca Medicea Laurenziana di Firenze* (2003), remains a standard point of reference.
 
 In the autumn of 2018 the Codex Amiatinus returned to England. It was lent by the Laurenziana to the British Library for the exhibition *Anglo-Saxon Kingdoms: Art, Word, War*, which ran from 19 October 2018 to 19 February 2019. The British Library described the loan as the manuscript's first return in over 1,300 years; press coverage, following the *Guardian*, gave the interval more precisely as 1,302 years. It was displayed alongside the St Cuthbert Gospel, itself a Wearmouth-Jarrow product and the earliest intact European book, together with the Lindisfarne Gospels, the Book of Durrow, the Echternach Gospels, and the Durham Cassiodorus, and near surviving leaves of one of its own sister pandects. The juxtaposition made visible, in a single room, the two visual cultures of Northumbrian Christianity and the material fact of Ceolfrith's threefold commission.
 
