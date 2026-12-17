@@ -600,7 +600,12 @@ Catturi calls it the earliest surviving cover painted for the Gabella. The guide
 **12. Biccherna, January–June 1294.** Attributed to the workshop of Duccio. Tempera on poplar, 36 × 22.8 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, [K 4817 a](https://smb.museum-digital.de/object/232325).
 {: .catalogue-entry}
 
-Four coats of arms stand above a Latin inscription naming Duccio Sacchetti and his three colleagues as Provveditori in the first six months of the term of the podestà Bernardino da Cunio. The museum record names Duccio di Buoninsegna; the Enciclopedia dell'Arte Medievale speaks only of his workshop, and with caution. The work is not reproduced here; no free reproduction is available. Lisini records the panel as no. 2 of the Ramboux collection, then in Berlin, and notes that it was published in the Bullettino senese di storia patria in 1895 under the date 1316.
+<figure class="figure--right figure--right-400 figure--clear-right" data-no-download>
+  <img src="/Images/Biccherna/biccherna-34.jpg" alt="A wooden panel, taller than wide, with a metal hanging loop at the top. Four coats of arms stand in a row on a red ground: black with a pale gold band; dark blue with a gold chevron between three gold rosettes; gold with a dark blue jar; red with a white cross. Below them, a white band with five lines of black Gothic letters beginning &quot;LIBER DUCCII SACCHETTI&quot;. The lower half of the panel is bare, worn wood with small holes." loading="lazy" decoding="async" />
+  <figcaption>Biccherna cover for January–June 1294, tempera on poplar, 36 × 22.8 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, K 4817 a. Image: Staatliche Museen zu Berlin, Kunstgewerbemuseum. Photo: Saturia Linke, reproduced with permission.</figcaption>
+</figure>
+
+Four coats of arms stand above a Latin inscription naming Duccio Sacchetti and his three colleagues as Provveditori in the first six months of the term of the podestà Bernardino da Cunio. Only the upper half of the panel is painted; the lower half is bare wood, with small holes. The museum record names Duccio di Buoninsegna; the Enciclopedia dell'Arte Medievale speaks only of his workshop, and with caution. Lisini records the panel as no. 2 of the Ramboux collection, then in Berlin, and notes that it was published in the Bullettino senese di storia patria in 1895 under the date 1316.
 
 The museum record transcribes the inscription as:
 
@@ -609,6 +614,8 @@ The museum record transcribes the inscription as:
 
 > The book of Duccio Sacchetti and of Socio(?) Richi, Corsino Bandini and Mino Compagni, the four Provveditori of the commune of Siena, in the first six months of the term of count Bernardino da Cunio, podestà of the commune of Siena.
 {: .quote-translation}
+
+On the panel the word given by the museum as PROSISORUM is written in abbreviated form as P(RO)UISOR(UM), that is, provisorum.
 
 Lisini identifies the arms as those of the Sacchetti, Ricchi, Accorsetti and Agazzari.
 
