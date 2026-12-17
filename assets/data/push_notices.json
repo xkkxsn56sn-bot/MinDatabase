@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-16T13:12:44+00:00",
+  "updated_at": "2026-12-17T14:57:40+00:00",
   "notices": [
+    {
+      "title": "M\u00e1el \u00cdsu mac Brat\u00e1in U\u00ed Echach",
+      "section": "Artists",
+      "path": "Content/Artists/XII-c/Mael-Isu-mac-Bratain-Ui-Echach.md",
+      "page_url": "/Content/Artists/XII-c/Mael-Isu-mac-Bratain-Ui-Echach.html",
+      "change_type": "created",
+      "pushed_at": "2026-12-17T15:56:57+01:00"
+    },
     {
       "title": "The Tavolette di Biccherna of Siena in the Duecento and Trecento",
       "section": "Papers",
@@ -16,24 +24,16 @@
       "page_url": "/Content/Artists/XIV-c/Agnolo-di-Ventura.html",
       "change_type": "created",
       "pushed_at": "2026-12-14T17:34:19+01:00"
-    },
-    {
-      "title": "Old Cathedral of Brescia (Duomo Vecchio)",
-      "section": "Churches",
-      "path": "Content/Churches/Duomo-Vecchio-Brescia.md",
-      "page_url": "/Content/Churches/Duomo-Vecchio-Brescia.html",
-      "change_type": "created",
-      "pushed_at": "2026-12-06T13:31:24+01:00"
     }
   ],
   "latest_push": [
     {
-      "title": "The Tavolette di Biccherna of Siena in the Duecento and Trecento",
-      "section": "Papers",
-      "path": "Content/Papers/The-Tavolette-di-Biccherna-of-Siena.md",
-      "page_url": "/Content/Papers/The-Tavolette-di-Biccherna-of-Siena.html",
+      "title": "M\u00e1el \u00cdsu mac Brat\u00e1in U\u00ed Echach",
+      "section": "Artists",
+      "path": "Content/Artists/XII-c/Mael-Isu-mac-Bratain-Ui-Echach.md",
+      "page_url": "/Content/Artists/XII-c/Mael-Isu-mac-Bratain-Ui-Echach.html",
       "change_type": "created",
-      "pushed_at": "2026-12-16T14:12:03+01:00"
+      "pushed_at": "2026-12-17T15:56:57+01:00"
     }
   ]
 }
