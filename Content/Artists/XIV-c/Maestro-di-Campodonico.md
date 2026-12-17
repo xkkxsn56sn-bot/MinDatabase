@@ -137,7 +137,7 @@ Together they are the core of the master's catalogue. The Crucifixion is his onl
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-11.jpg" alt="Detached fresco with a round-headed top, framed by a painted border of red marbling with lozenge inlays. Against a dark blue sky Christ hangs on the cross, with small angels around it; above, on a band of white clouds, a large circular glory with a worn figure between two groups of haloed figures. Below, at the left, the fainting Virgin supported by the holy women; at the foot of the cross the kneeling Magdalene; at the right Saint John in pink and the haloed Longinus with his lance beside two onlookers. Neutral fills interrupt the lower corners, and an inscription band runs along the bottom.">
-  <figcaption>Crucifixion, 1345. Fresco transferred to a stretcher. From the abbey of San Biagio in Caprile, Campodonico. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+  <figcaption>Crucifixion, 1345. Fresco transferred to a stretcher. From the abbey of San Biagio in Caprile, Campodonico (Fabriano). Urbino, Galleria Nazionale delle Marche, on deposit at the Pinacoteca Civica "Bruno Molajoli", Fabriano. Photo: Claudio Ciabochi, reproduced with permission.</figcaption>
 </figure>
 
 *Crucifixion*, 1345, detached fresco, 450 × 398 cm, from the abbey of San Biagio in Caprile, Fabriano, Pinacoteca Civica "Bruno Molajoli".
@@ -184,7 +184,7 @@ The second group from San Biagio is a niche, also on deposit in Fabriano. The IC
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-12.jpg" alt="A detached painted niche with a round head, mounted on a dark plinth. In the lunette, the kneeling archangel Gabriel in a pink robe at the left and the Virgin Annunciate in white within a slender pavilion at the right, on either side of a blank white panel where a window once opened; the intrados of the arch carries red and green lozenges with quatrefoils. Below, the lower register is largely lost to neutral fill, with fragments of a Flagellation at the centre; the narrow side walls show further painted figures.">
-  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico (Fabriano). Urbino, Galleria Nazionale delle Marche, on deposit at the Pinacoteca Civica "Bruno Molajoli", Fabriano. Photo: Claudio Ciabochi, reproduced with permission.</figcaption>
 </figure>
 
 The niche is a complete painted space. The museum has kept its three-dimensional form, mounting it on a dark plinth so that the visitor stands in front of it as the monks once did. It is 339 cm high, 249 cm wide and 61 cm deep, and it has a round head. Every surface is painted: the back wall, the curved intrados of the arch, and the side walls. This is rare for a detached fresco. The group of paintings stays a single architectural object and does not break into separate images, so the relations the painter set up between the walls can still be read.
@@ -207,7 +207,7 @@ The niche is also a document of the programme that surrounded the 1345 Crucifixi
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-15.jpg" alt="Detail of a detached fresco niche: in a tall field of the lunette, the archangel Gabriel kneels in profile facing right, in a rose-red robe with a turquoise sash and hems, his pink wings raised behind him and his right hand lifted in speech; above him, a triangular spandrel with a large leafy ornament on ochre, and at the upper left a quatrefoil of the arch with a half-length saint.">
-  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico. Detail. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico (Fabriano). Urbino, Galleria Nazionale delle Marche, on deposit at the Pinacoteca Civica "Bruno Molajoli", Fabriano. Detail. Photo: Claudio Ciabochi, reproduced with permission.</figcaption>
 </figure>
 
 *The Archangel Gabriel*, detail of the Annunciation in the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
@@ -232,7 +232,7 @@ The figure belongs to the Giottesque tradition of solid, weighty angels, as seen
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-16.jpg" alt="Detail of a detached fresco niche: the Virgin Annunciate kneels in profile facing left inside a slender white pavilion with a flat roof, her arms crossed on her breast and her head bowed; she wears red sleeves and a pale white and grey mantle that spreads over a polygonal platform. Behind her, a doorway with an orange-red door; around the pavilion, a dark blue-grey background and an ochre floor.">
-  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico. Detail. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico (Fabriano). Urbino, Galleria Nazionale delle Marche, on deposit at the Pinacoteca Civica "Bruno Molajoli", Fabriano. Detail. Photo: Claudio Ciabochi, reproduced with permission.</figcaption>
 </figure>
 
 *The Virgin Annunciate*, detail of the Annunciation in the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
@@ -257,7 +257,7 @@ The panel is well preserved, with only small losses and some thinning in the man
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-17.jpg" alt="Detail of the intrados of a detached fresco niche, photographed at an angle: within a quatrefoil on a dark ground, a half-length haloed saint with a high bald forehead and a dark beard, turned to the left, in a salmon-red mantle over a green tunic, holding up a small white object.">
-  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico. Detail. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+  <figcaption>Annunciation, Flagellation, Madonna enthroned in the intrados of the arch, Saints Blaise, Paul, Peter and Benedict, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico (Fabriano). Urbino, Galleria Nazionale delle Marche, on deposit at the Pinacoteca Civica "Bruno Molajoli", Fabriano. Detail. Photo: Claudio Ciabochi, reproduced with permission.</figcaption>
 </figure>
 
 *Saint Paul*, quatrefoil from the intrados of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
@@ -282,7 +282,7 @@ In the programme, Paul faces Peter across the arch. Together the two founders of
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-13.jpg" alt="Detail of a detached fresco: a frontal bishop saint with a long white beard and wide-open eyes, in a tall white mitre with embroidered bands and a red cope, before a gold halo on a dark blue ground, beneath a frieze of white circles on red. The lower half of the panel is lost to a neutral fill, with a small island of paint showing a thin vertical staff.">
-  <figcaption>Saint Blaise, detail of the niche with the Annunciation, Flagellation, Madonna enthroned and saints, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+  <figcaption>Saint Blaise, detail of the niche with the Annunciation, Flagellation, Madonna enthroned and saints, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico (Fabriano). Urbino, Galleria Nazionale delle Marche, on deposit at the Pinacoteca Civica "Bruno Molajoli", Fabriano. Photo: Claudio Ciabochi, reproduced with permission.</figcaption>
 </figure>
 
 *Saint Blaise*, side wall of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".
@@ -307,7 +307,7 @@ In the programme, Blaise is the abbey's patron and its name-saint. His place on 
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Campodonico/maestro-di-campodonico-14.jpg" alt="Detail of a detached fresco: a gaunt monk saint in a grey hooded habit, turned three-quarters to the left with a stern sidelong gaze, holding a short ochre rod in his raised right hand, against a grey-blue ground within a green border, beneath a frieze of red scrolls on ochre. The lower half is heavily flaked and partly filled with neutral plaster.">
-  <figcaption>Saint Benedict, detail of the niche with the Annunciation, Flagellation, Madonna enthroned and saints, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+  <figcaption>Saint Benedict, detail of the niche with the Annunciation, Flagellation, Madonna enthroned and saints, mid-fourteenth century (1345). Detached fresco. From the abbey of San Biagio in Caprile, Campodonico (Fabriano). Urbino, Galleria Nazionale delle Marche, on deposit at the Pinacoteca Civica "Bruno Molajoli", Fabriano. Photo: Claudio Ciabochi, reproduced with permission.</figcaption>
 </figure>
 
 *Saint Benedict*, side wall of the San Biagio niche, 1345, detached fresco, Fabriano, Pinacoteca Civica "Bruno Molajoli".

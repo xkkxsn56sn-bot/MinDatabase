@@ -404,7 +404,7 @@ Three contemporaries or near-contemporaries define the Maestro di Sant'Emiliano'
 
 The first is the Maestro dell'Incoronazione di Urbino, his rival claimant to the Sant'Agostino chapels. Both painters are described in the literature as Riminese in formation. Both were active in the Marche. And the Zeri archive gives the Urbino master a Fabriano presence, through the Barberini *Birth of Saint John the Baptist* from Santa Lucia, that makes his involvement at Sant'Agostino historically plausible. The difference between them, as the literature frames it, lies in the Fabriano master's more synthetic, geometrising manner against the Urbino master's openness to Umbrian and Sienese influence. Whether that difference can be seen reliably in the damaged chapels is the crux of the attribution debate.
 
-The second is the Maestro di Campodonico, the most powerful painter of the Fabriano Trecento. He takes his name from the Crucifixion in the Benedictine abbey of San Biagio in Caprile at Campodonico. Its inscription,
+The second is the Maestro di Campodonico, the most powerful painter of the Fabriano Trecento. He takes his name from the Crucifixion painted for the Benedictine abbey of San Biagio in Caprile at Campodonico. Its inscription,
 
 > HOC OP. FACT. FUIT TEMPORE D. P. AB. ANNO D. MCCCXLV,
 
