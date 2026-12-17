@@ -7941,6 +7941,83 @@
       "sha256": "fb34f84e56c0750800d375c46ae80203d646fbedb1286b11d99a7265351c000f"
     },
     {
+      "path": "Images/Mael-Isu/mael-isu-01-zoom.jpg",
+      "width": 1816,
+      "height": 3000,
+      "bytes": 813370,
+      "sha256": "de231e6a7d9bc0fb68384b9b4ecc13b592161eedcda3fc3f66ee060cb66f2389"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-02-zoom.jpg",
+      "width": 1224,
+      "height": 3000,
+      "bytes": 612526,
+      "sha256": "d26e0bb0fdd702045b9c04089ea8cb139fb16a03e3698ee9349c634f6b15cf5e"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-03-zoom.jpg",
+      "width": 1235,
+      "height": 3000,
+      "bytes": 547685,
+      "sha256": "961fc3aee07ba9d41bcf5dd49561adcbbab4eb0614a5e36e696c108a7c46bb7d"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-04-zoom.jpg",
+      "width": 1836,
+      "height": 3000,
+      "bytes": 744222,
+      "sha256": "fba824c3ed36fc0da470d53da5da451a1974d0dba244e54e50427a528456b7e4"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-05-zoom.jpg",
+      "width": 1179,
+      "height": 3000,
+      "bytes": 481948,
+      "sha256": "2ab6e970391cd874ab9dc8e28fe5294df71df4a8f033fda4c1ffe11314b187b2"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-06-zoom.jpg",
+      "width": 3000,
+      "height": 1981,
+      "bytes": 1160926,
+      "sha256": "609d188656067354edc2dd3425478f02badcec0160d1ac7122d42db035940dca"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-07-zoom.jpg",
+      "width": 1304,
+      "height": 3000,
+      "bytes": 1003306,
+      "sha256": "970ca3dd538d604c7cfdcc47d8047fe61469576509da31a4677578a0bf222b00"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-08-zoom.jpg",
+      "width": 1831,
+      "height": 3000,
+      "bytes": 796513,
+      "sha256": "452bea72d017660468440ef6b313761bee0b77d08e52e4f97862b4be6bbebf4e"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-09-zoom.jpg",
+      "width": 1250,
+      "height": 3000,
+      "bytes": 802640,
+      "sha256": "8fd38d83bf0a23889a222a4e6a43d3271e55d3c1736109d285670e4d212f460e"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-10-zoom.jpg",
+      "width": 1252,
+      "height": 3000,
+      "bytes": 868278,
+      "sha256": "aff05fce6feb9198756ca61e4a2c0576e4af1c786da618460423627a49c1dcaa"
+    },
+    {
+      "path": "Images/Mael-Isu/mael-isu-11-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1272913,
+      "sha256": "36eab629e61b5919d37b1661b44b5191531c3f784f8a9a3ec87d90e41aaa6805"
+    },
+    {
       "path": "Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-03-zoom.jpg",
       "width": 2576,
       "height": 1717,
