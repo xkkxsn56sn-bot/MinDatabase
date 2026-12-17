@@ -500,15 +500,42 @@ def fetch(path):
         return e.code, b""
     except Exception as e:
         return str(e), b""
+# Dal 16 dic 2026 Cloudflare inserisce subito dopo <body> un link nascosto,
+# diverso a ogni richiesta: <a href=".../cdn-cgi/content?id=..." ...
+# style="display: none !important; ..."></a>. Solo nelle pagine .html si toglie
+# quel solo elemento (dopo <body>, href con /cdn-cgi/ o la homepage, stile con
+# display: none); nient'altro viene normalizzato.
+CF_BODY = re.compile(rb"<body\b[^>]*>")
+CF_LINK = re.compile(rb"(\s*)(<a\b([^>]*)>[^<]*</a>)")
+CF_HOME = {site.encode(), site.encode() + b"/", b"/"}
+def strip_cf_link(raw):
+    b = CF_BODY.search(raw)
+    a = CF_LINK.match(raw, b.end()) if b else None
+    if not a:
+        return raw
+    attrs = a.group(3)
+    href = re.search(rb'\shref="([^"]*)"', attrs)
+    style = re.search(rb'\sstyle="([^"]*)"', attrs)
+    if not (href and style and re.search(rb"display:\s*none", style.group(1))):
+        return raw
+    if b"/cdn-cgi/" not in href.group(1) and href.group(1) not in CF_HOME:
+        return raw
+    return raw[:a.start(2)] + raw[a.end(2):]
 home, _ = fetch("")
 print(f"homepage {site}/ -> {home}")
 pending = list(outs)
 results = {}
+cf_only = set()
 for attempt in range(6 if not dry else 1):
     still = []
     for o in pending:
         st, body = fetch(o)
-        same = st == 200 and hashlib.sha256(body).digest() == hashlib.sha256((root / o).read_bytes()).digest()
+        local = hashlib.sha256((root / o).read_bytes()).digest()
+        same = st == 200 and hashlib.sha256(body).digest() == local
+        if st == 200 and not same and o.endswith(".html"):
+            same = hashlib.sha256(strip_cf_link(body)).digest() == local
+            if same:
+                cf_only.add(o)
         results[o] = (st, same)
         if not same:
             still.append(o)
@@ -520,6 +547,9 @@ same = [o for o, (st, s) in results.items() if s]
 diff = [o for o, (st, s) in results.items() if not s]
 for o in diff:
     print(f"  diverso: /{o} (HTTP {results[o][0]})")
+if cf_only:
+    n = len(cf_only)
+    print(f"  {n} {'pagina identica' if n == 1 else 'pagine identiche'} dopo aver tolto il link nascosto di Cloudflare")
 print(f"RESULT {home} {len(same)} {len(results)}")
 PY
 vrc=$?
