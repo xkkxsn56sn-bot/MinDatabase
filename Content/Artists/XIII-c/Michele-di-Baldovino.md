@@ -106,7 +106,7 @@ In the early 1990s [Antonino Caleca](/scholars.html#caleca-antonino) and [Mariag
 
 The museum is more cautious. It reads only «[GH]AEL q(uondam) / …VINI / [pinx]IT», catalogues the cross as the work of an unknown Pisan painter, and notes that the signature is illegible, the artist's first name being perhaps Michael. The name Michele di Baldovino is thus a hypothesis, not a reading of the whole text.
 
-[Magdi A.M. Nassar](/scholars.html#nassar-magdi-a-m) has weighed the two halves of the reading separately. The first name seems to him reasonably secure, because the H rules out names such as Rafael. The father's name is another matter: the letters VINI could belong to Biduino, Ansuino or another name as easily as to Baldovino.
+[Magdi Nassar](/scholars.html#nassar-magdi-a-m) has weighed the two halves of the reading separately. The first name seems to him reasonably secure, because the H rules out names such as Rafael. The father's name is another matter: the letters VINI could belong to Biduino, Ansuino or another name as easily as to Baldovino.
 
 The surviving letters still tell something certain. The painter signed in the first person, with a formula that named his father and declared that he had made the work. A Pisan painter of the early thirteenth century thus claimed authorship of a large cross in the same way as the most famous masters of his city.
 
@@ -114,7 +114,7 @@ The evidence falls into two parts: the Cleveland cross, the only work on which t
 
 ## The Cross for Saint Bona
 
-The cross was first studied by [James H. Stubblebine](/scholars.html#stubblebine-james-h), in an article published in *Apollo* in 1987 with the title "A crucifix for Santa Bona". Stubblebine identified the figures on the terminals of the arms and recognised among them the Pisan saint Bona.
+The cross was first studied by [James Stubblebine](/scholars.html#stubblebine-james-h), in an article published in *Apollo* in 1987 with the title "A crucifix for Santa Bona". Stubblebine identified the figures on the terminals of the arms and recognised among them the Pisan saint Bona.
 
 On the left terminal stand the Virgin and Saint John the Evangelist, the usual mourners of the Crucifixion. On the right terminal stand Saint James the Great and a woman in a dark habit, whom Stubblebine identified as Bona of Pisa. The pairing of James and Bona is the key to the cross's origin.
 
@@ -150,7 +150,7 @@ The cross thus shows a Pisan painter of the first half of the century working wi
 
 ## The Catalogue of Burresi and Caleca
 
-In the catalogue of the exhibition *Cimabue a Pisa*, held in Pisa in 2005, Burresi and Caleca gave the name Michele di Baldovino a body of work. They saw a strong resemblance between the Cleveland cross and the works given by [Edward B. Garrison](/scholars.html#garrison-edward) to the [Maestro della Croce di Castelfiorentino](/Content/Artists/XIII-c/Maestro-della-Croce-di-Castelfiorentino.html), and proposed that the two painters were one.
+In the catalogue of the exhibition *Cimabue a Pisa*, held in Pisa in 2005, Burresi and Caleca gave the name Michele di Baldovino a body of work. They saw a strong resemblance between the Cleveland cross and the works given by [Edward Garrison](/scholars.html#garrison-edward) to the [Maestro della Croce di Castelfiorentino](/Content/Artists/XIII-c/Maestro-della-Croce-di-Castelfiorentino.html), and proposed that the two painters were one.
 
 Garrison had grouped under that conventional name a cross from Castelfiorentino, now in the Museo Diocesano of Volterra, and a cross from the Opera del Duomo of Pisa, now in the Museo Nazionale di San Matteo. Later study added the cross of Sant'Andrea in Chinseca and the two hagiographic dossals of Saint Veranus and Saint Nicholas.
 

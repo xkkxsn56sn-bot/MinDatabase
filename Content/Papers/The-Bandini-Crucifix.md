@@ -133,7 +133,7 @@ The entry rests on a small number of sources: Procacci's article of 1953 with Ti
 
 Angelo Maria Bandini (1726–1803) was a librarian and scholar, head of the Biblioteca Laurenziana in Florence and a canon of San Lorenzo. He collected antiquities, Della Robbia terracottas and, unusually for his time, the gold-ground paintings of the thirteenth and fourteenth centuries that later collectors would call the "primitives".
 
-Bandini was born in Florence on 25 September 1726. Orphaned in infancy, he was raised by his uncle, the lawyer Giuseppe Bandini, and schooled by the Jesuits. In 1747 he went to Vienna as secretary to the bishop of Volterra, and in those years published his *Specimen litteraturae Florentinae*.
+Bandini was born in Florence on 25 September 1726. He was schooled by the Jesuits. In 1747 he went to Vienna as secretary to the bishop of Volterra, and in those years published his *Specimen litteraturae Florentinae*.
 
 He then took holy orders and settled in Rome, where he worked in the Vatican Library and in the libraries of Cardinals Passionei and Corsini, and published a study of the obelisk of Augustus. Back in Florence, he became librarian of the Biblioteca Marucelliana.
 

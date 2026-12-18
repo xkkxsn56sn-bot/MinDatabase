@@ -39,7 +39,7 @@ meta:
       - label: "Early dating"
         value: "Antonio Muñoz placed the diptych at the end of the thirteenth century in 1906; the attribution to Cimabue (Venturi, 1905) and to Duccio's circle (Richter) belongs to the same moment"
       - label: "Modern history"
-        value: "1904-05 Grottaferrata; 1906 Venturi catalogue of the Galleria Sterbini; 1949 Garrison; 1987 Frinta; 1992 Zeri and Campagna Cicala; 2005-06 Corrie; 2017 Bacci; 2018 restoration and Restituzioni"
+        value: "1905 Grottaferrata; 1906 Venturi catalogue of the Galleria Sterbini; 1949 Garrison; 1987 Frinta; 1992 Zeri and Campagna Cicala; 2005-06 Corrie; 2017 Bacci; 2018 restoration and Restituzioni"
 
   - title: "KEY WORKS"
     list:
@@ -77,7 +77,7 @@ meta:
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Shown at Grottaferrata in 1904-05 as an exemplary synthesis of Italian and Byzantine painting"
+      - "Shown at Grottaferrata in 1905 as an exemplary synthesis of Italian and Byzantine painting"
       - "Attributed in turn to Cimabue, to the circle of Duccio, to Tuscany, to Rome and to a Sienese school, before Garrison's Adriatic group C of 1949 and Lazarev's Byzantine-Venetian reading of 1951"
       - "Given a catalogue in the later twentieth century: Frinta (1987), Zeri and Campagna Cicala (1992), Corrie (2005-06), reduced by Bacci in 2017"
       - "Read by Bacci as an intentional 'visual hybridity' and not as indecision"
@@ -207,7 +207,7 @@ The diptych's earlier history is unknown. At the end of the nineteenth century i
 
 The collection passed in part, by inheritance, to the Lupi family, and the diptych was then bought by the banker Giovanni Armenise, who gave it to the Italian State in 1940. The restoration catalogue speaks of a donation and the museum's online entry of a bequest, and the published sources do not settle the legal form of the transfer.
 
-The work's exhibition history is brief but significant. It was shown at the *Esposizione di arte italo-bizantina* at the abbey of San Nilo in Grottaferrata in 1904–1905, at the exhibition *Cipro e l'Italia al tempo di Bisanzio* at Palazzo Venezia in 2009, and at *Restituzioni 2018* at Venaria Reale.
+The work's exhibition history is brief but significant. It was shown at the *Esposizione di arte italo-bizantina* at the abbey of San Nilo in Grottaferrata in 1905, at the exhibition *Cipro e l'Italia al tempo di Bisanzio* at Palazzo Venezia in 2009, and at *Restituzioni 2018* at Venaria Reale.
 
 ## Reconstruction of the Corpus
 
@@ -362,7 +362,7 @@ The right wing completes the programme of the triptych and confirms its distinct
 
 The work is not reproduced here; no free reproduction is available.
 
-This small panel belongs to the collection of Frederick Mason Perkins, the American-born connoisseur who lived in Assisi, and is now in the Museo del Tesoro della Basilica di San Francesco, where the Fondazione Zeri locates it together with the Perkins collection. The Fondazione Zeri photo archive files the panel under the Master of the Sterbini Diptych and dates it to 1330–1340, citing Zeri's catalogue of the Perkins collection of 1988 (p. 82, no. 27). The Palazzo Venezia entry lists it among the works of the master, but the restricted reconstruction of the corpus reported in the 2018 restoration catalogue, that of Bacci in 2017, does not retain it, so the attribution remains a matter of debate.
+This small panel belongs to the collection of Frederick Mason Perkins, the American connoisseur who lived in Assisi, and is now in the Museo del Tesoro della Basilica di San Francesco, where the Fondazione Zeri locates it together with the Perkins collection. The Fondazione Zeri photo archive files the panel under the Master of the Sterbini Diptych and dates it to 1330–1340, citing Zeri's catalogue of the Perkins collection of 1988 (p. 82, no. 27). The Palazzo Venezia entry lists it among the works of the master, but the restricted reconstruction of the corpus reported in the 2018 restoration catalogue, that of Bacci in 2017, does not retain it, so the attribution remains a matter of debate.
 
 The composition follows the established type of the half-length Virgin holding the Child on her arm. It derives from the Byzantine Hodegetria and is inflected by the tenderness of the Eleousa. The Virgin occupies almost the whole picture field within a raised integral frame. She is turned slightly to the left, and her head inclines towards the Child, whom she holds on her left arm. Faint traces of red lettering in the upper corners of the gold ground appear to belong to the Greek monograms of the Mother of God, a feature consistent with the epigraphic practice of the other works in the group.
 

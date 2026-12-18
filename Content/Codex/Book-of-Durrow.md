@@ -50,7 +50,7 @@ meta:
       - label: "1954"
         value: "Rebound by Roger Powell"
       - label: "1960"
-        value: "Facsimile, with commentary edited by A. A. Luce"
+        value: "Facsimile, with prolegomena by A. A. Luce and others"
 
   - title: "KEY WORKS"
     list:
@@ -125,7 +125,7 @@ Nothing in the book says where or when it was made. The colophon that names a sc
 
 This entry follows the decorated pages in the order in which they now stand, Gospel by Gospel, after an account of the book's making, its text and its script. It then turns to the sources of the ornament, the question of date and origin, the colophon, and the long life of the book as a relic before it reached Trinity College in the later seventeenth century.
 
-The account rests above all on four works: the facsimile of 1960, with a commentary edited by [A. A. Luce](/scholars.html#luce-arthur-aston); [Roger Powell](/scholars.html#powell-roger)'s report on the rebinding of 1954; [J. J. G. Alexander](/scholars.html#alexander-jonathan-james-graham)'s catalogue of Insular manuscripts (1978); and [Bernard Meehan](/scholars.html#meehan-bernard)'s monograph of 1996. The images are those of Trinity College's Digital Collections, published under an open licence.
+The account rests above all on four works: the facsimile of 1960, with prolegomena by [A. A. Luce](/scholars.html#luce-arthur-aston) and others; [Roger Powell](/scholars.html#powell-roger)'s report on the rebinding of 1954; [J. J. G. Alexander](/scholars.html#alexander-jonathan-james-graham)'s catalogue of Insular manuscripts (1978); and [Bernard Meehan](/scholars.html#meehan-bernard)'s monograph of 1996. The images are those of Trinity College's Digital Collections, published under an open licence.
 
 ## Durrow and the Columban Familia
 
@@ -463,7 +463,7 @@ Henry Jones, bishop of Meath from 1661 to 1682 and vice-chancellor of Trinity Co
 
 From the nineteenth century the book was celebrated as a monument of Irish Christian art, and for much of the twentieth century its study was shaped by the question of national origin. Masai's *Essai* of 1947 argued for Northumbria; [Françoise Henry](/scholars.html#henry-francoise), in her studies of Irish art, and Nordenfalk defended an Irish or Columban origin. The term "Insular", rather than "Irish" or "Hiberno-Saxon", came into use partly to leave that question open.
 
-The facsimile of 1960, published by Urs Graf with a commentary edited by A. A. Luce and contributions by G. O. Simms, P. Meyer and L. Bieler, made the whole book available in colour for the first time, and proposed a reconstruction of its original order on the basis of Powell's findings.
+The facsimile of 1960, published by Urs Graf with prolegomena by A. A. Luce, G. O. Simms, P. Meyer and L. Bieler, made the whole book available in colour for the first time, and proposed a reconstruction of its original order on the basis of Powell's findings.
 
 [George Henderson](/scholars.html#henderson-george-david-smith)'s *From Durrow to Kells: The Insular Gospel-Books, 650–800* (1987) changed the register of the discussion. Instead of treating the great Gospel books as stages on a single road from simple to elaborate ornament, it read each of them as a distinct project, answering to the text it transmits: why a carpet page precedes one opening and not another, why the symbols follow one order rather than another, why an initial grows or shrinks. Werner's work on the programme of fols 1v and 2r belongs to the same turn toward meaning.
 
@@ -473,7 +473,7 @@ Bernard Meehan's monograph of 1996, written from Trinity College, brought togeth
 
 The book has never been edited as a text in its own right; its readings are cited in the critical editions of the Vulgate Gospels. It is described by Lowe in *Codices Latini Antiquiores* (CLA II, no. 273) and by Alexander in *Insular Manuscripts, 6th to the 9th Century* (1978, no. 6, p. 30).
 
-The facsimile, *Evangeliorum quattuor Codex Durmachensis* (Olten and Lausanne: Urs Graf, 1960), reproduces the whole manuscript, with a volume of commentary edited by A. A. Luce.
+The facsimile, *Evangeliorum quattuor Codex Durmachensis* (Olten: Urs Graf, 1960), reproduces the whole manuscript, with a volume of prolegomena.
 
 The whole manuscript is available in Trinity College's Digital Collections in high-resolution colour photographs, published under a Creative Commons Attribution licence. Many of the images are also on Wikimedia Commons, from which the illustrations of this entry are taken.
 

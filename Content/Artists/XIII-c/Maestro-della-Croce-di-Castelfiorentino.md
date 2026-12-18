@@ -13,7 +13,7 @@ meta:
       - label: "Name-piece"
         value: "Painted cross, called the Crocifisso delle Monache, from the monastery of Santa Maria della Marca at Castelfiorentino - Volterra, Museo Diocesano di Arte Sacra (church of Sant'Agostino)"
       - label: "Name given by"
-        value: "Edward B. Garrison, who described him as a Giuntesque master active in the Pisan area between about 1250 and 1270"
+        value: "Edward Garrison, who described him as a Giuntesque master active in the Pisan area between about 1250 and 1270"
       - label: "Activity"
         value: "Second half of the thirteenth century; dates proposed range from the 1260s to the last years of the century"
       - label: "Region"
@@ -110,7 +110,7 @@ The Maestro della Croce di Castelfiorentino is an anonymous painter of the secon
 
 The cross is recorded as coming from the monastery of Santa Maria della Marca, outside Castelfiorentino. It reached Volterra much reduced. The side panels of the shaft, which carried the mourning figures, and the cimasa at the top have been cut away, so that what survives is the body of Christ on a narrow cross. It was restored in 1930 and again in 1963.
 
-The name was given by [Edward B. Garrison](/scholars.html#garrison-edward), in his index of Italian Romanesque panel painting. Garrison described the painter as a Giuntesque master, strongly influenced by the contemporary "impressionism" of the master of the Castellare crucifix, and placed his activity in the Pisan area between about 1250 and 1270.
+The name was given by [Edward Garrison](/scholars.html#garrison-edward), in his index of Italian Romanesque panel painting. Garrison described the painter as a Giuntesque master, strongly influenced by the contemporary "impressionism" of the master of the Castellare crucifix, and placed his activity in the Pisan area between about 1250 and 1270.
 
 Garrison gave him two crosses: the Castelfiorentino cross and a cross that came from the Opera del Duomo of Pisa and is now in the Museo Nazionale di San Matteo. He also recognised the hand of a follower in a Virgin nursing the Child from San Martino in Pisa. This small group is still the core of the master's catalogue.
 
@@ -120,13 +120,13 @@ The name is itself a kind of map. It ties the painter to Castelfiorentino and to
 
 Garrison's group was enlarged later. The two hagiographic dossals of Saint Veranus, now in Brera, and of Saint Nicholas, now at Peccioli, were added to it, together with a cross from the Pisan church of Sant'Andrea in Chinseca. With them the master became a painter of narrative as well as of crosses.
 
-The most recent study, by [Magdi A.M. Nassar](/scholars.html#nassar-magdi-a-m), published in the *Rassegna Volterrana* in 2019, accepts this enlarged group and places the painter in a workshop active in Volterra. Nassar's argument draws both on the geography of the works and on a comparison with the coins of the Volterran mint.
+The most recent study, by [Magdi Nassar](/scholars.html#nassar-magdi-a-m), published in the *Rassegna Volterrana* in 2019, accepts this enlarged group and places the painter in a workshop active in Volterra. Nassar's argument draws both on the geography of the works and on a comparison with the coins of the Volterran mint.
 
 ## Michele di Baldovino and the Cross of Santa Bona
 
 In 1987 a monumental cross in the Pisan manner was shown for the first time at the Metropolitan Museum of Art in New York. It passed through a private collection and the Metropolitan Museum before reaching the Cleveland Museum of Art.
 
-[James H. Stubblebine](/scholars.html#stubblebine-james-h) studied the cross in an article in *Apollo* in 1987. He recognised Saint Bona of Pisa in the figure on the right terminal, and on that basis connected the cross with the church of San Martino in Pisa, where the cult of the saint was centred.
+[James Stubblebine](/scholars.html#stubblebine-james-h) studied the cross in an article in *Apollo* in 1987. He recognised Saint Bona of Pisa in the figure on the right terminal, and on that basis connected the cross with the church of San Martino in Pisa, where the cult of the saint was centred.
 
 Restoration had brought to light fragments of an inscription on the suppedaneum. In the early 1990s [Antonino Caleca](/scholars.html#caleca-antonino) and [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) read the letters «HAEL Q[...] // [...]VINI[...]IT» as «micHAEL Quondam baldoVINI me pinxIT», "Michael, son of the late Baldovino, painted me". The painter of the Cleveland cross thus acquired a name.
 

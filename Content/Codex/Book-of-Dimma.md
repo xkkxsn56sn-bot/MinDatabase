@@ -241,7 +241,7 @@ An Old Irish quatrain stands at the end of the book. In it the scribe asks for a
 
 The name Dimma appears in all four subscriptions. It is these notes that gave the book its name and its reputation as the miraculous book of Crónán.
 
-In 1926 [R. I. Best](/scholars.html#best-richard-irvine) published the subscriptions in *Hermathena* 44, «On the Subscriptiones in the "Book of Dimma"». He showed that the name Dimma had been written over erasures, in place of the names of the original scribes.
+In 1926 [R. I. Best](/scholars.html#best-richard-irvine) published the subscriptions in *Hermathena* 20, no. 44, «On the Subscriptiones in the "Book of Dimma"». He showed that the name Dimma had been written over erasures, in place of the names of the original scribes.
 
 Best dated the substituting hand to the late tenth or early eleventh century. The Luke subscription kept the name of Dianchride, for whom the book had been written.
 
@@ -435,7 +435,7 @@ What happened at the dissolution of the monasteries in the sixteenth century is 
 
 It reappears in north Tipperary at the end of the eighteenth century. It belonged to William Meagher, a Roman Catholic priest of Roscrea, and passed by descent to the Rev. Philip Meagher, parish priest of Nenagh.
 
-It was lent to Dr Thomas Harrison of Nenagh, who sold it without permission to [Henry Monck Mason](/scholars.html#monck-mason-henry), librarian of the King's Inns in Dublin, before 1816.
+Dr Thomas Harrison of Nenagh sold it to [Henry Monck Mason](/scholars.html#monck-mason-henry), librarian of the King's Inns in Dublin, before 1816.
 
 Monck Mason showed it to the Society of Antiquaries of London and to the Royal Irish Academy, where it was presented on 24 May 1819 with his paper on «a rich and ancient Box, containing a Latin copy of the Gospels».
 
@@ -727,4 +727,4 @@ The landscape is the setting of the legend, not of the history of the book.
 
 **Binding:** Roger Powell, 1957; John Gillis, 2016.
 
-**Bibliography:** J. Colgan, *Acta Sanctorum Hiberniae*, Louvain, 1645; W. Betham, *Irish Antiquarian Researches*, Dublin, 1826; F. E. Warren, *The Liturgy and Ritual of the Celtic Church*, Oxford, 1881; W. Stokes and J. Strachan, *Thesaurus Palaeohibernicus*, II, Cambridge, 1903, p. 257; R. I. Best, «On the Subscriptiones in the "Book of Dimma"», *Hermathena* 44, 1926; E. A. Lowe, *Codices Latini Antiquiores*, II, Oxford, 1935; P. McGurk, «The Irish Pocket Gospel Book», *Sacris Erudiri* 8, 1956, pp. 249–270; J. J. G. Alexander, *Insular Manuscripts, 6th to the 9th Century*, London, 1978; R. Ó Floinn, «The Shrine of the Book of Dimma», *Éile* 1, 1983, pp. 25–39; G. Henderson, *From Durrow to Kells*, London, 1987; J. Gillis and B. Meehan, «Examining the Book of Dimma, the Scribe Dianchride and the Gospel of John», and S. Bioletti and A. Smith, «Shining a Light on the Pigments of Early Irish Manuscripts», in R. Moss, F. O'Mahony and J. Maxwell (eds), *An Insular Odyssey: Manuscript Culture in Early Christian Ireland and Beyond*, Dublin, 2017; E. Jackson, *To Hold Infinity in the Palm of Your Hand: The Insular Pocket Gospel Books Re-evaluated*, PhD thesis, University of York, 2017; B. Jaski, «Dianchride and the Book of Dimma», *Peritia* 32, 2021.
+**Bibliography:** J. Colgan, *Acta Sanctorum Hiberniae*, Louvain, 1645; W. Betham, *Irish Antiquarian Researches*, Dublin, 1826; F. E. Warren, *The Liturgy and Ritual of the Celtic Church*, Oxford, 1881; W. Stokes and J. Strachan, *Thesaurus Palaeohibernicus*, II, Cambridge, 1903, p. 257; R. I. Best, «On the Subscriptiones in the "Book of Dimma"», *Hermathena* 20, no. 44, 1926; E. A. Lowe, *Codices Latini Antiquiores*, II, Oxford, 1935; P. McGurk, «The Irish Pocket Gospel Book», *Sacris Erudiri* 8, 1956, pp. 249–270; J. J. G. Alexander, *Insular Manuscripts, 6th to the 9th Century*, London, 1978; R. Ó Floinn, «The Shrine of the Book of Dimma», *Éile* 1, 1983, pp. 25–39; G. Henderson, *From Durrow to Kells*, London, 1987; J. Gillis and B. Meehan, «Examining the Book of Dimma, the Scribe Dianchride and the Gospel of John», and S. Bioletti and A. Smith, «Shining a Light on the Pigments of Early Irish Manuscripts», in R. Moss, F. O'Mahony and J. Maxwell (eds), *An Insular Odyssey: Manuscript Culture in Early Christian Ireland and Beyond*, Dublin, 2017; E. Jackson, *To Hold Infinity in the Palm of Your Hand: The Insular Pocket Gospel Books Re-evaluated*, PhD thesis, University of York, 2017; B. Jaski, «Dianchride and the Book of Dimma», *Peritia* 32, 2021.
