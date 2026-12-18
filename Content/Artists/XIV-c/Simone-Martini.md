@@ -81,7 +81,7 @@ meta:
       - "Orsini polyptych: c. 1340–1342 for Cardinal Napoleone Orsini (accepted by Martindale), shortly after 1333 (1997), or 1326–1327 for Matteo Orsini (1991); the Antwerp museum gives 1320–1330"
       - "San Casciano crucifix as the lost crucifix of the chapel of the Nine (1321): disputed"
       - "Annunciation diptych, Washington and Saint Petersburg: often regarded as largely a workshop production, with Donato Martini and Matteo Giovannetti proposed"
-      - "Stained glass of the Chapel of Saint Martin: cartoons given to Simone by many, to a Giottesque master by a minority"
+      - "Stained glass of the Chapel of Saint Martin: cartoons given to Simone by many, to the Maestro di Figline by a minority (Marchini 1969; Bellosi 1974; Boskovits 1984; De Marchi 2010)"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -706,7 +706,7 @@ The chapel's relationship with the Angevin house extends beyond the patron. In t
 
 The frescoes have suffered from damp, abrasion and the loss of applied metal leaf, and several have significant losses of paint. Successive restorations have consolidated them, and the earthquake of 1997, which caused grave damage elsewhere in the basilica, led to further campaigns of conservation. The present state of the scenes must be taken into account in any judgement of colour and finish, particularly in the scenes where the original metal leaf has oxidised or fallen away.
 
-The decoration of the chapel was completed by stained-glass windows, which also represent saints and episodes connected with Saint Martin. Their design is often attributed to Simone himself, who would have provided the cartoons, while the execution is thought to be the work of a local craftsman, Maestro Giovanni di Bonino of Assisi. If the attribution is correct, the windows show that Simone conceived the chapel as a unified ensemble, in which painted walls, coloured glass and gilded surfaces combined to create a single luminous space.
+The decoration of the chapel was completed by stained-glass windows, which also represent saints and episodes connected with Saint Martin. Their design is often attributed to Simone himself, who would have provided the cartoons, while the execution has been given to a local glazier, sometimes identified with Giovanni di Bonino of Assisi, whose activity at Assisi is known only from nineteenth-century reports of lost documents (DBI). If the attribution is correct, the windows show that Simone conceived the chapel as a unified ensemble, in which painted walls, coloured glass and gilded surfaces combined to create a single luminous space.
 
 The chapel is a key work for the history of Trecento painting. It shows a Sienese painter assimilating the spatial discoveries of Giotto without abandoning the linear elegance and the decorative richness of his own tradition, and it introduces into monumental painting a courtly and secular world of ceremony and fashion that would become one of the main currents of Gothic art in Europe. With the Maestà and the Saint Louis, it defines the achievement of Simone's first maturity.
 

@@ -10650,6 +10650,111 @@
       "sha256": "5cf822b65ff31f50b415327c3c11c0c46fa447741808cece625f40ba6a2af3fa"
     },
     {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-04-zoom.jpg",
+      "width": 3000,
+      "height": 2015,
+      "bytes": 1765664,
+      "sha256": "6dbdcfd2a04ba08ff08d5d8a5e6214b31abb589a7e24c51925e73cd67d7bef1f"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-06-zoom.jpg",
+      "width": 1335,
+      "height": 3000,
+      "bytes": 1257562,
+      "sha256": "bfaac35b4225ce0658b8b461570865191abcc24cace32a807e7464ef03ff9544"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-07-zoom.jpg",
+      "width": 1228,
+      "height": 3000,
+      "bytes": 1116192,
+      "sha256": "047ea661fa4b228de1561a7689cab1542eebc7c576ce722d3e56e832fe987c43"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-08-zoom.jpg",
+      "width": 2400,
+      "height": 1907,
+      "bytes": 1444022,
+      "sha256": "1e413c09e07231eca5c47e33fe0097f3ef8ed4e2aec97d8d95d0cae62396d3d7"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-09-zoom.jpg",
+      "width": 1984,
+      "height": 1797,
+      "bytes": 643182,
+      "sha256": "eb375457c4c2db2c627ec70f6f49fcd4e94f9b3143f533c88573586b0ca3d653"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-10-zoom.jpg",
+      "width": 2026,
+      "height": 1971,
+      "bytes": 699003,
+      "sha256": "e064b57bf3a55d97aab5bff7df37da7e91bd8fc76e142d82f3c5d0767e447cfd"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-12-zoom.jpg",
+      "width": 2112,
+      "height": 2776,
+      "bytes": 1492965,
+      "sha256": "594a37b75a54b0cf4e8fc488bc4d103771b27ef763ed574d65f6df9e5b464e94"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-13-zoom.jpg",
+      "width": 1811,
+      "height": 3000,
+      "bytes": 1649467,
+      "sha256": "7fe973239b713d3433f41ab737f96809ec37f093cc6be392086e59ea7e2fdb08"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-14-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1625615,
+      "sha256": "41647f85c52f96db8249bce0cff380031dcfe389a926e8e094719ce94f477639"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-17-zoom.jpg",
+      "width": 3000,
+      "height": 1186,
+      "bytes": 678020,
+      "sha256": "5f0197cc409540d627445fb48852a111199b4749dc312f6c0981de0d6f9324be"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-18-zoom.jpg",
+      "width": 1784,
+      "height": 3000,
+      "bytes": 2136252,
+      "sha256": "2f5d2f207b9c1ba6d527c422486c803df0848cdb9aff448a4bf2370647aad9d3"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-19-zoom.jpg",
+      "width": 3000,
+      "height": 2280,
+      "bytes": 1558098,
+      "sha256": "06424e0f1ef8bb52aa548059191e3cfc2c6b00effd95ef210862f0c11bf22fd3"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-20-zoom.jpg",
+      "width": 1951,
+      "height": 3000,
+      "bytes": 1155328,
+      "sha256": "5cf095345c8bcaafe69f37b2b4dbc7d7173d83de779596ab9ea18febd5db1f7a"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-21-zoom.jpg",
+      "width": 2544,
+      "height": 3000,
+      "bytes": 1445483,
+      "sha256": "738d29b11fa243011ee25b3f03f981249023999feec64fca5b0dab864a794c66"
+    },
+    {
+      "path": "Images/Maestro-di-Figline/maestro-di-figline-22-zoom.jpg",
+      "width": 2544,
+      "height": 3000,
+      "bytes": 1503504,
+      "sha256": "c741b908f86ee64090e60be331696df20053de203cd996e2739dd4676d0ed62a"
+    },
+    {
       "path": "Images/Maestro-di-Fossa/maestro-di-fossa-08-zoom.jpg",
       "width": 1035,
       "height": 3000,
