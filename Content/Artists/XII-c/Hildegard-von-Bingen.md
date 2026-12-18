@@ -326,7 +326,10 @@ The history of the manuscript reflects that of the convents. It remained at the 
 
 ### Liber Divinorum Operum, Vision 1: Divine Love and the Author Portrait (Lucca, Biblioteca Statale, Ms. 1942, fol. 1v)
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-19.jpg" alt="Full-page miniature in a tall gold field framed by a blue foliate border. A frontal winged figure with a red face, in a red robe streaked with gold and a jewelled central band, holds a small grey haloed lamb against its breast; a long white band falls diagonally across the robe. Above its head, ringed in gold, rises the head of a grey-haired, bearded man. Two pairs of brown, blue and white wings sweep upwards and fall to the knees; the upper wings end in an eagle's head at the left and a red human face at the right. The figure's feet rest on a dark, scaly creature lying on its side, around which a dark serpent is coiled. In a smaller panel attached below at the right, under a red roof, a tonsured monk writes at a desk at the left; beyond a slender column a seated nun holds dark tablets while a red stream descends onto her head from the frame above, and a second nun stands behind her.">
+  <figcaption>Rhenish illuminator, <em>Divine Love and the Author Portrait</em>, <em>Liber Divinorum Operum</em>, vision 1, fol. 1v, c. 1210–1230. Tempera and gold on parchment. Lucca, Biblioteca Statale, Ms. 1942. Image: Biblioteca Statale di Lucca, Ms. 1942, c. 1v, via <a href="https://www.internetculturale.it/">www.internetculturale.it</a>.</figcaption>
+</figure>
 
 The Lucca *Liber Divinorum Operum* opens with the most solemn of its ten miniatures, the vision in which Hildegard sees a figure of wondrous beauty in the midst of the southern air, whom the voice of the vision identifies as Divine Love, *Caritas*. The page is organised in two parts of unequal size: above, the theophany itself, on a burnished gold ground; below, a smaller panel that shows how the vision was received and written down.
 
@@ -344,7 +347,10 @@ The style is that of the whole Lucca cycle: forms that are more supple and model
 
 ### Liber Divinorum Operum, Vision 2: The Cosmic Wheel and the Universal Man (Lucca, Biblioteca Statale, Ms. 1942, fol. 9r)
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-20.jpg" alt="Full-page miniature on a gold ground in a pink foliate border. A figure with a red face, surmounted by the head of a grey-haired, bearded man that rises above the frame, embraces a great wheel with its arms; only its head, arms and bare feet are visible. The wheel has an outer ring of red flames, a thin black and red twisted band, a broad blue band with wavy white lines and a white field. At the centre a naked man stands with arms outstretched in front of a dark brown disc, reaching the edge of the white field with head, hands and feet. Fine gold lines cross the wheel and run to the man's body; small dark blue cloud shapes float at the edge of the white field, and animal heads are set around the rings. At the lower left, in an arched niche with a crenellated top, a nun seated at a desk looks up, one hand on an open book.">
+  <figcaption>Rhenish illuminator, <em>The Cosmic Wheel and the Universal Man</em>, <em>Liber Divinorum Operum</em>, vision 2, fol. 9r, c. 1210–1230. Tempera and gold on parchment. Lucca, Biblioteca Statale, Ms. 1942. Image: Biblioteca Statale di Lucca, Ms. 1942, c. 9r, via <a href="https://www.internetculturale.it/">www.internetculturale.it</a>.</figcaption>
+</figure>
 
 The second vision of the *Liber Divinorum Operum* is the most celebrated image associated with Hildegard, and its miniature in the Lucca manuscript has become an emblem of medieval thought on the relationship between humanity and the cosmos. Painted some forty to fifty years after Hildegard's death, probably in a Rhenish scriptorium, it is the only surviving illustration of this vision and one of ten full-page miniatures that make the Lucca codex the sole illuminated witness of the work.
 
