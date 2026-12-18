@@ -8914,6 +8914,97 @@
       "sha256": "d88d7444d0581f4d6cb49d5860f0cc01eee0facdd590fdbe8b42e3f399e09fc1"
     },
     {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-01-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 986467,
+      "sha256": "62bb332c229c2c40a04bbe3d57884827c9fa00e065e9bb87c57e873424e84a83"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-02-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 895475,
+      "sha256": "b92fb2ac44e8a08ca9e751f477717cf48cc41d2dade6f7fd45d2e29e9df4705b"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-03-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 1486800,
+      "sha256": "94c382eea722dca4a7059c6164f376f9575005c45127cd8304b5195d3f24847c"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-04-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 936337,
+      "sha256": "a092d585c252eaa78829f74aff38d8bd778d86b36ed43ac01b9ee4fd25b6ac8b"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-05-zoom.jpg",
+      "width": 2496,
+      "height": 1755,
+      "bytes": 389190,
+      "sha256": "3fb0c465020069a9c278a1d80555b9020ddd36847c89dd8aac12d4f10a466e63"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-08-zoom.jpg",
+      "width": 2206,
+      "height": 3000,
+      "bytes": 1238950,
+      "sha256": "90d5b242b427a15d0826caebdf54345ccf7bb047a80cb65e479080342a95e979"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-09-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1828758,
+      "sha256": "ae4b96731f078afe137d08acb44b3144846d027d91e8740a775dea4adb936ebb"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-10-zoom.jpg",
+      "width": 1745,
+      "height": 2285,
+      "bytes": 809624,
+      "sha256": "5ed2d03dca3ca857563a58c1e770083479100d804a4dded891a2082735ed3093"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-11-zoom.jpg",
+      "width": 2117,
+      "height": 3000,
+      "bytes": 995022,
+      "sha256": "c456563ca896f22876c007ea735ffcfbbcfd8db50a7b8476826a59c1180db2d4"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-12-zoom.jpg",
+      "width": 1831,
+      "height": 2665,
+      "bytes": 1207699,
+      "sha256": "a87cae5d715eb81e69700d81a879d06a3c78d5d2f6cb23abd42d60e40444df23"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-13-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1508132,
+      "sha256": "93286dd93a71a333fe3986e67a0f0ddb8a5d0f50de8b5b0e0e03d38ee68f8c69"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-17-zoom.jpg",
+      "width": 1548,
+      "height": 2256,
+      "bytes": 749923,
+      "sha256": "609a87bb1fbcb828f732e992e24e64f2a0c16ebe76ade9f3e83734890e0a12bf"
+    },
+    {
+      "path": "Images/Maestro-Espressionista-di-Santa-Chiara/maestro-espressionista-di-santa-chiara-18-zoom.jpg",
+      "width": 2219,
+      "height": 3000,
+      "bytes": 493211,
+      "sha256": "736ad666d60a9e11073cadf1ab60f306b4daa03c7936ce6d47bb7744689786d1"
+    },
+    {
       "path": "Images/Maestro-Galliano/maestro-galliano-03-zoom.jpg",
       "width": 1999,
       "height": 3000,
