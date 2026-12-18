@@ -15942,13 +15942,6 @@
       "sha256": "30684573fe3e8659fb476b2a83026a0169728ef0db3dda82c11fb0093f08c789"
     },
     {
-      "path": "Images/Segna-di-Bonaventura/segna-di-bonaventura-05-zoom.jpg",
-      "width": 1448,
-      "height": 1791,
-      "bytes": 190959,
-      "sha256": "47316c2eb38c3b2299be121dea97d362374d4e3962927377d26b7d7f24c26975"
-    },
-    {
       "path": "Images/Segna-di-Bonaventura/segna-di-bonaventura-06-zoom.jpg",
       "width": 1824,
       "height": 2708,
@@ -16136,6 +16129,13 @@
       "height": 2264,
       "bytes": 782913,
       "sha256": "111244336865928767e2cc60e723b5e9a78ef5e85b365b17ea9c2dc595b364b3"
+    },
+    {
+      "path": "Images/Segna-di-Bonaventura/segna-di-bonaventura-39-zoom.jpg",
+      "width": 1448,
+      "height": 1791,
+      "bytes": 189700,
+      "sha256": "9988ae247752a93431527c09a3fd1f04d5dd6c5c4da47262e592f92ad2bbcc60"
     },
     {
       "path": "Images/Simeone-e-Machilone/simeone-e-machilone-10-zoom.jpg",
