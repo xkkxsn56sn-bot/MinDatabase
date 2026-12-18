@@ -168,7 +168,10 @@ The date of death of the Maestro di Faenza is unknown, and no source records the
 
 ### Crucifixion and Ascension of St. John the Evangelist
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-08.jpg" alt="A small panel divided into two scenes by a red band, with dark bands down both sides. Above, on a gold ground, Christ hangs dead on a dark cross, blood running from his hands and feet, in front of a low wall carved with foliage; at the top, fragments of two figures are cut off by the edge of the panel, and a red building rises at the left. On the left the fainting Virgin is held up by two haloed women; on the right Saint John, his hand to his cheek, and Saint Peter in pink holding the keys. Below, under an arcade of three arches with a tower at the right, three men watch from the left. In the centre a winged angel in red holds up a kneeling, haloed young man in a dark robe, who stretches out his arms towards a bearded, haloed figure in brown; this figure stands on a red block with a sloping white top at the right and takes him by the wrist, followed by two haloed young men. Two haloed heads appear above a pale cloth or cloud in the central arch.">
+  <figcaption>Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Faenza, Pinacoteca Comunale. Image: Faenza, Pinacoteca Comunale, reproduced with permission, with thanks to the Comune di Faenza, Pinacoteca Comunale, for the concession.</figcaption>
+</figure>
 
 The composition is arranged across two overlapping registers separated by a red frame that appears to be supported by small, foreshortened corbels, creating an effect of depth that was unusual for the time.
 
@@ -176,11 +179,11 @@ The scene of the Crucifixion occupies the upper register of the panel. At the ce
 On either side of the cross are the Three Marys and Saint John the Evangelist, canonical figures in medieval Crucifixion scenes. The entirely unusual presence of Saint Peter—who plays no narrative role in this Gospel episode—is generally interpreted by critics as an explicit reference to the panel’s patron, who thus intended to include his patron saint in the sacred image.
 
 Noteworthy is the spatial effect created by the figures in this upper register: their figures step on the red frame that divides the two levels of the panel, suggesting a hint of depth and spatial realism that is quite early in the context of late 13th-century Italian painting.
-At the upper edges of the scene, mourning angels are visible, though unfortunately partially mutilated since the panel was cut by several centimeters at the top and bottom margins at an unknown date.
+At the upper edges of the scene, the remains of two angels are visible, mutilated since the panel was cut by several centimeters at the top and bottom margins at an unknown date.
 
 The lower register depicts the Ascension of Saint John the Evangelist, an episode drawn from the Acta Ioannis, a Gnostic apocryphal text already in circulation in the 2nd century AD. The scene had long been misidentified by critics as a Descent into Limbo, and only a careful analysis of the iconography allowed for the correct interpretation: the saint is recognizable because he is wearing the same clothes he wears in the Crucifixion above.
 
-The narrative illustrates the climax of the apocryphal story: Saint John the Evangelist, an elderly man, has been lowered by men into a pit that he himself had asked to be dug. Now, standing in the tomb, he raises his arms to the sky in prayer, invoking Christ to welcome him into Paradise. The response is immediate and miraculous: John ascends to heaven with his body still intact, to the amazement of the two men who had carried out the excavation and who watch him in astonishment from the edge of the pit. Above, Christ appears in a mandorla or in heavenly glory, with a gesture of welcome.
+The narrative illustrates the climax of the apocryphal story: Saint John the Evangelist has been lowered by men into a pit that he himself had asked to be dug, and he prays to Christ to welcome him into Paradise. In the story the response is immediate and miraculous: John ascends to heaven with his body still intact. In the panel John, young and beardless as in the Crucifixion above, kneels, held up from behind by an angel, and stretches out his arms to a bearded, haloed figure at the right, presumably Christ, who takes him by the wrist. Three men watch from the left, and in the central arch two haloed figures appear in the clouds.
 
 Behind Christ are two additional figures not mentioned in the apocryphal text: critics interpret them as saints welcoming John into Paradise, or as characters belonging to some now-unknown medieval variant of the Acts of John.
 
