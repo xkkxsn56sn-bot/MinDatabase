@@ -88,14 +88,14 @@ meta:
       - "Related pages on the site: Hildegard von Bingen and the Scivias of Hildegard of Bingen"
 
 scholars:
+  - title: "Calderoni Masetti, Anna Rosa"
+    url: "/scholars.html#masetti-anna-rosa-calderoni"
   - title: "Caviness, Madeline H."
     url: "/scholars.html#caviness-madeline-h"
   - title: "Derolez, Albert"
     url: "/scholars.html#derolez-albert"
   - title: "Dronke, Peter"
     url: "/scholars.html#dronke-peter"
-  - title: "Masetti, Anna Rosa Calderoni"
-    url: "/scholars.html#masetti-anna-rosa-calderoni"
 ---
 
 ## Introduction: A Book That Became an Image of Hildegard

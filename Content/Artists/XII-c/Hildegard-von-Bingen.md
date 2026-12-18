@@ -87,10 +87,10 @@ meta:
 scholars:
   - title: "Bussagli, Marco"
     url: "/scholars.html#bussagli-marco"
+  - title: "Calderoni Masetti, Anna Rosa"
+    url: "/scholars.html#masetti-anna-rosa-calderoni"
   - title: "Caviness, Madeline H."
     url: "/scholars.html#caviness-madeline-h"
-  - title: "Masetti, Anna Rosa Calderoni"
-    url: "/scholars.html#masetti-anna-rosa-calderoni"
 ---
 
 *Hildegard von Bingen* was born in 1098, probably at Bermersheim vor der Höhe near Alzey in Rheinhessen, and died on 17 September 1179 in the convent she had founded on the Rupertsberg, opposite Bingen at the confluence of the Nahe and the Rhine. She is remembered above all as a visionary theologian, a composer and a writer on medicine and the natural world, but she also stands at the origin of two of the most original image cycles of twelfth-century Europe: the thirty-five miniatures of the Rupertsberg *Scivias* and the ten full-page visions of the *Liber Divinorum Operum* preserved at Lucca. Neither cycle was painted by her own hand in any demonstrable sense, and the second was executed some forty years after her death, yet both translate into pictures a body of visions that she described, interpreted and, in all likelihood, had a decisive voice in shaping. Her last months were overshadowed by an interdict imposed on her community by the cathedral chapter of Mainz in 1178, after she had allowed an excommunicated nobleman to be buried in the convent cemetery; the ban was lifted only in March 1179, a few months before her death.

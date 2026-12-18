@@ -78,6 +78,8 @@ meta:
 scholars:
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
+  - title: "Calderoni Masetti, Anna Rosa"
+    url: "/scholars.html#masetti-anna-rosa-calderoni"
   - title: "Caleca, Antonino"
     url: "/scholars.html#caleca-antonino"
   - title: "Ciatti, Marco"
@@ -86,8 +88,6 @@ scholars:
     url: "/scholars.html#donati-piero"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
-  - title: "Masetti, Anna Rosa Calderoni"
-    url: "/scholars.html#masetti-anna-rosa-calderoni"
 ---
 
 ## A Painter Known from One Inscription

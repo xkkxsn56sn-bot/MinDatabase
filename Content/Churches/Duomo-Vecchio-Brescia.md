@@ -104,7 +104,7 @@ meta:
 scholars:
   - title: "Baroni, Costantino Nicola"
     url: "/scholars.html#baroni-costantino-nicola"
-  - title: "Masetti, Anna Rosa Calderoni"
+  - title: "Calderoni Masetti, Anna Rosa"
     url: "/scholars.html#masetti-anna-rosa-calderoni"
   - title: "Meyer, Alfred Gotthold"
     url: "/scholars.html#meyer-alfred-gotthold"
