@@ -11770,6 +11770,153 @@
       "sha256": "d84a3f760c43998395fa364cde171e29e098b9c3d1374b05b0a9f4a37e020583"
     },
     {
+      "path": "Images/Maso-di-Banco/maso-di-banco-01-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 993529,
+      "sha256": "13252e9911d5976dcd6fee8998842ea6469cd0fddc18282a409409ee024f121a"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-02-zoom.jpg",
+      "width": 3000,
+      "height": 1009,
+      "bytes": 824943,
+      "sha256": "02e2b9af9713c3c7ce5bac8a80bf50429a41a6383875ea5004b373b0ffd05e1a"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-03-zoom.jpg",
+      "width": 2240,
+      "height": 2369,
+      "bytes": 1113150,
+      "sha256": "af3fe0353f02255f5757e6fc1027b564c8afd63a7852b9ec86ba14bcaebc6c39"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-04-zoom.jpg",
+      "width": 3000,
+      "height": 1072,
+      "bytes": 833562,
+      "sha256": "7d19b9511b00f5be833adfc36b26f3a5fc55718b5f188180b90a20747235275e"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-05-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1286883,
+      "sha256": "0f06989d3ceba4cb1c42e393d55549c9ded34912a72bafb90a67488bf7f5a27b"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-06-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1555660,
+      "sha256": "3d936b262c1570656768d768916fa46c016895b846d33d16ac6d7e5b2b761730"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-07-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1518403,
+      "sha256": "bdb7ec9821dd909745740ccfeeb189019d29187ad077dbccebf2abcf4ef765cf"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-08-zoom.jpg",
+      "width": 924,
+      "height": 2983,
+      "bytes": 738513,
+      "sha256": "0e0a7f3baaad56f2187995f167d62de77c87c0c9f49f891bb7d780ed93aa1a16"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-09-zoom.jpg",
+      "width": 3000,
+      "height": 1200,
+      "bytes": 827974,
+      "sha256": "bc467a90a2f6b407efe1f74aa44b6abdb7bf7b5d3199c2b0befccd91ddabb5ff"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-10-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1584811,
+      "sha256": "68742bf15bc355fba31bc61e96165998b77321d29f2ef6e51447f156b01e58ae"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-11-zoom.jpg",
+      "width": 1766,
+      "height": 3000,
+      "bytes": 1223896,
+      "sha256": "60cae7189eaae510c99ad978879fe074347888dd28a8383dce84bca0fb1f2049"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-13-zoom.jpg",
+      "width": 1322,
+      "height": 3000,
+      "bytes": 886205,
+      "sha256": "b964ca68b7135a1d65c8df9cc4ede0500ca30cd5566cf7544fa101268ab2e66b"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-15-zoom.jpg",
+      "width": 2660,
+      "height": 2277,
+      "bytes": 1692628,
+      "sha256": "e3d63c07071e57f5ef8b30e02859728d4db97e7339a5be2ec5dc3f3be8b6d60a"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-17-zoom.jpg",
+      "width": 2022,
+      "height": 2964,
+      "bytes": 1144195,
+      "sha256": "28eadc7e696bd454e5434e9702001aca3b2b567a09531fdae1620b0560a1fa76"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-18-zoom.jpg",
+      "width": 3000,
+      "height": 2072,
+      "bytes": 1413235,
+      "sha256": "85f9d158780d169c88b476f828ab0fb7ff4dd0376dc186a7ab9a660bbf2cbb2c"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-19-zoom.jpg",
+      "width": 2133,
+      "height": 3000,
+      "bytes": 1549849,
+      "sha256": "13ed109b2afcc2672ca5bdcc883c61df09cd39d12ca3d881408320deed987c67"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-22-zoom.jpg",
+      "width": 1851,
+      "height": 2000,
+      "bytes": 1084435,
+      "sha256": "afb8f92e9138094dcbd5caa3e898d14695bd18e77f7b6cadeec52999044ee3f1"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-23-zoom.jpg",
+      "width": 1328,
+      "height": 2553,
+      "bytes": 1156052,
+      "sha256": "450bb283b8ff5d2f4b79aae300206b833c018ac6e579cd1223cc6548577e053c"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-24-zoom.jpg",
+      "width": 2019,
+      "height": 3000,
+      "bytes": 1144249,
+      "sha256": "ba7655e1bcffc90c1d4811410232206d30b595af591298d1f0dece2738734c63"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-25-zoom.jpg",
+      "width": 1688,
+      "height": 3000,
+      "bytes": 1039444,
+      "sha256": "74995dff85d4bf380ce74cabe9e8cdb5bee6289d942bf4d94841a51714e8a765"
+    },
+    {
+      "path": "Images/Maso-di-Banco/maso-di-banco-26-zoom.jpg",
+      "width": 1346,
+      "height": 3000,
+      "bytes": 1127358,
+      "sha256": "35c1d16e1c3bda5628904668a6ef3715142e6cb26c24438ffcdabe91027e37f5"
+    },
+    {
       "path": "Images/Master-of-Saint-Cecilia-and-Gaddo-Gaddi/master-of-saint-cecilia-and-gaddo-gaddi-10-zoom.jpg",
       "width": 3000,
       "height": 1572,

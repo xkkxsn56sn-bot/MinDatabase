@@ -214,7 +214,7 @@ The altarpiece marks a turning point in Pietro's style. Punched decoration repla
 
 The side panels show the same change. The saints stand at full length under steep pointed arches, on floors that measure the space. The earlier dynamism of the Arezzo saints gives way to calm, solid figures. Maginnis saw here Pietro's wish to affirm the mass and volume of each figure. He called the change between 1320 and 1329 the most dramatic of Pietro's career.
 
-The sources of this change are not clear. Some scholars have compared the Madonna with the sculpture of [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html), who was a friend of Pietro. [Roberto Longhi](/scholars.html#longhi-roberto) pointed to Giotto's Bardi Chapel in Florence and the early work of Maso di Banco. The DBI also notes a renewed closeness to Ambrogio. In any case, the Carmelite altarpiece announces the spatial concerns of Pietro's late works.
+The sources of this change are not clear. Some scholars have compared the Madonna with the sculpture of [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html), who was a friend of Pietro. [Roberto Longhi](/scholars.html#longhi-roberto) pointed to Giotto's Bardi Chapel in Florence and the early work of [Maso di Banco](/Content/Artists/XIV-c/Maso-di-Banco.html). The DBI also notes a renewed closeness to Ambrogio. In any case, the Carmelite altarpiece announces the spatial concerns of Pietro's late works.
 
 ## Siena in the 1330s
 

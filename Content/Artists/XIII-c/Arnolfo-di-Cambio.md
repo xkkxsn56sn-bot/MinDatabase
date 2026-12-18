@@ -1014,7 +1014,7 @@ The church is a vast hall with a nave and two aisles. Octagonal piers carry poin
 
 The plan has the form of a T, with a long nave and a wide transept. Along the east wall of the transept open many chapels. The central chapel holds the high altar. Its tall windows contain stained glass. The chapels were decorated by Giotto and his followers.
 
-The walls of Santa Croce are broad and plain. They offered large surfaces for painting. The Bardi and Peruzzi chapels contain frescoes by Giotto. Other chapels were painted by Taddeo Gaddi, Maso di Banco and Agnolo Gaddi. The church became one of the great centres of Florentine painting.
+The walls of Santa Croce are broad and plain. They offered large surfaces for painting. The Bardi and Peruzzi chapels contain frescoes by Giotto. Other chapels were painted by Taddeo Gaddi, [Maso di Banco](/Content/Artists/XIV-c/Maso-di-Banco.html) and Agnolo Gaddi. The church became one of the great centres of Florentine painting.
 
 Romanini noted the affinity of the windows and other details with Arnolfo's works. Some scholars have doubted the attribution. The debate concerns both the design and its execution. Santa Croce remains, with the cathedral, the main monument of Arnolfo's architecture in Florence. Its spacious nave expresses the ideals of the Franciscan order.
 

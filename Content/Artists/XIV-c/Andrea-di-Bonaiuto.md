@@ -177,7 +177,7 @@ Later scholars have qualified the thesis. Some of the changes it describes began
 
 Andrea di Bonaiuto belongs nevertheless to this generation. His earliest attributed panels show close contact with the workshop of the Cione, and it has been suggested that he trained with Nardo. His figures share the Orcagnesque taste for clear contours, flat colour and rich ornament.
 
-Two further currents enter his style. The first is Sienese: the slender female types, the sinuous line and the love of crowded, animated narrative recall Simone Martini and his circle, probably at second hand. The second is the art of Maso di Banco, the most monumental of Giotto's followers, whose simplification of volume into broad, continuous planes modern criticism has recognised in Andrea's surfaces.
+Two further currents enter his style. The first is Sienese: the slender female types, the sinuous line and the love of crowded, animated narrative recall Simone Martini and his circle, probably at second hand. The second is the art of [Maso di Banco](/Content/Artists/XIV-c/Maso-di-Banco.html), the most monumental of Giotto's followers, whose simplification of volume into broad, continuous planes modern criticism has recognised in Andrea's surfaces.
 
 The Dominicans were the most important patrons of this art. The Order of Preachers, devoted to the defence of orthodoxy, to preaching and to theological learning, had in Santa Maria Novella its great Florentine house, and its friars, Jacopo Passavanti<a href="/endnotes.html#fn-jacopo-passavanti" class="footnote"><sup>6</sup></a> above all, preached penitence to a city shaken by the plague.
 
