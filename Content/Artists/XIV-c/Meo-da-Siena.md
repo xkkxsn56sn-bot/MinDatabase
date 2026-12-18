@@ -169,7 +169,7 @@ The dates often given for his activity, 1310 to 1333, combine different kinds of
 
 No document places Meo in the workshop of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html). The statement that he was Duccio's pupil is an inference from style.
 
-From the surveys of [Crowe](/scholars.html#crowe-joseph-archer) and [Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) onward, Meo has been regarded without dissent as a painter formed on Duccio's art. Later critics have added links with Segna di Bonaventura, [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) and [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html).
+From the surveys of [Crowe](/scholars.html#crowe-joseph-archer) and [Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) onward, Meo has been regarded without dissent as a painter formed on Duccio's art. Later critics have added links with [Segna di Bonaventura](/Content/Artists/XIV-c/Segna-di-Bonaventura.html), [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) and [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html).
 
 Scarpellini called him «another Sienese of the second rank, coming from the world of Duccio», and stressed his knowledge of Assisi: the early [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) and then Pietro Lorenzetti's work in the Lower Church.
 
