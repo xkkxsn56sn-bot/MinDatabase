@@ -329,7 +329,7 @@ Mulling contains evangelist portraits, a drawing of concentric circles on its la
 
 The Cadmug Gospels at Fulda represent the small end of the group. Preserved among the relics of Saint Boniface and written by a scribe named Cadmug, they have been called Boniface's «pocket copy» of the Gospels since [W. M. Lindsay](/scholars.html#lindsay-wallace-martin)'s description of 1910.
 
-The Book of Armagh, Trinity College Dublin MS 52, is a complete New Testament with the documents on Patrick. Its scribe Ferdomnach finished Matthew on 21 September 807, under the abbot Torbach, and the book provides a fixed point for Irish minuscule of the period.
+The Book of Armagh, Trinity College Dublin MS 52, is a complete New Testament with the documents on [Patrick](/Content/Saints/Saint-Patrick.html). Its scribe Ferdomnach finished Matthew on 21 September 807, under the abbot Torbach, and the book provides a fixed point for Irish minuscule of the period.
 
 The eagle among the four evangelist symbols on fol. 32v of the Book of Armagh has often been compared with the eagle of Dimma. The two belong to the same tradition of drawing, and the comparison supports a date for Dimma late in the eighth century.
 

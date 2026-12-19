@@ -231,7 +231,7 @@ The second group stands on fol. 94v, above the circular device. It is written in
 
 It refers to a sequence of pieces by their opening words: the Magnificat and the Benedictus; *Uidens autem Iesus turbas ascendit in montem*, the opening of the Sermon on the Mount; the couplet *Patricius episcopus orat pro nobis omnibus / ut deleantur protinus peccata quae commisimus*; and the Creed, followed on Lawlor's reading by the Lord's Prayer.
 
-The couplet belongs to the hymn of Secundinus in honour of Saint Patrick, also found in the Antiphonary of Bangor and the Irish Book of Hymns. The sequence of Creed and Lord's Prayer recurs in Dimma, in the Antiphonary of Bangor and in the Book of Hymns.
+The couplet belongs to the hymn of Secundinus in honour of [Saint Patrick](/Content/Saints/Saint-Patrick.html), also found in the Antiphonary of Bangor and the Irish Book of Hymns. The sequence of Creed and Lord's Prayer recurs in Dimma, in the Antiphonary of Bangor and in the Book of Hymns.
 
 The office was probably recited at night and in the morning. The medieval story attached to the hymn of Secundinus associates it with protection.
 

@@ -135,7 +135,7 @@ scholars:
 
 ## Introduction
 
-The *Book of Armagh*, Dublin, Trinity College Library, MS 52, is a small manuscript written at Armagh in the first decade of the ninth century. It contains three works of different kinds: a dossier of texts on St Patrick, the complete New Testament and the writings of Sulpicius Severus<a href="/endnotes.html#fn-sulpicius-severus" class="footnote"><sup>1</sup></a> on St Martin of Tours.
+The *Book of Armagh*, Dublin, Trinity College Library, MS 52, is a small manuscript written at Armagh in the first decade of the ninth century. It contains three works of different kinds: a dossier of texts on [St Patrick](/Content/Saints/Saint-Patrick.html), the complete New Testament and the writings of Sulpicius Severus<a href="/endnotes.html#fn-sulpicius-severus" class="footnote"><sup>1</sup></a> on St Martin of Tours.
 
 It is the only early Irish manuscript that records who wrote it, for whom and when. The scribe Ferdomnach noted that he finished the Gospel of Matthew on the feast of the evangelist, at the dictation of Torbach, heir of Patrick. Torbach was abbot of Armagh for about a year and died on 16 July 808; the date is therefore 21 September 807.
 

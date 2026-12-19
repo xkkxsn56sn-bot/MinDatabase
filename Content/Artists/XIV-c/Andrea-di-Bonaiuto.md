@@ -441,7 +441,7 @@ The church behind the pope and emperor has often been described as a record of t
 
 The wall has also been the main source of the myth of portraits in the chapter house: the Petrarch and Laura of Vasari, the Garter knight or Knight of Rhodes, the three Polo. These identifications are discussed above; the figures are, in the great majority, types of the estates of Christendom.
 
-[Joseph Polzer](/scholars.html#polzer-joseph), in 1995, read the wall in the light of the penitential writing of Passavanti and of an image of the Purgatory of Saint Patrick at Todi, stressing its penitential character: the way to Paradise passes through confession, and the friar who hears the penitent at the centre of the wall is its turning point.
+[Joseph Polzer](/scholars.html#polzer-joseph), in 1995, read the wall in the light of the penitential writing of Passavanti and of an image of the Purgatory of [Saint Patrick](/Content/Saints/Saint-Patrick.html) at Todi, stressing its penitential character: the way to Paradise passes through confession, and the friar who hears the penitent at the centre of the wall is its turning point.
 
 ### The Way of Salvation
 
