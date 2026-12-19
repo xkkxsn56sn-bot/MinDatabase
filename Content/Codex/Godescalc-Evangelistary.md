@@ -1990,7 +1990,7 @@ The idea of a Carolingian renaissance has a long history. Scholars have used it 
 
 The Godescalc Evangelistary is often cited as its first monument. Its date, its patrons and its programme make it a symbol of the movement.
 
-The book revives the purple codex of late antiquity. It writes the Gospel in gold, as in the books of emperors.
+The book revives the [purple codex of late antiquity](/Content/Codex/Codex-Petropolitanus-Purpureus.html). It writes the Gospel in gold, as in the books of emperors.
 
 It also revives the classical figure. Its painters attempted to give bodies weight and space.
 
