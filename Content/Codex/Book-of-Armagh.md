@@ -111,8 +111,12 @@ scholars:
     url: "/scholars.html#best-richard-irvine"
   - title: "Bieler, Ludwig"
     url: "/scholars.html#bieler-ludwig"
+  - title: "Binchy, Daniel Anthony"
+    url: "/scholars.html#binchy-daniel"
   - title: "Bury, John Bagnell"
     url: "/scholars.html#bury-john-bagnell"
+  - title: "Graves, Charles"
+    url: "/scholars.html#graves-charles"
   - title: "Gwynn, John"
     url: "/scholars.html#gwynn-john"
   - title: "Lawlor, Hugh Jackson"
@@ -139,7 +143,7 @@ The *Book of Armagh*, Dublin, Trinity College Library, MS 52, is a small manuscr
 
 It is the only early Irish manuscript that records who wrote it, for whom and when. The scribe Ferdomnach noted that he finished the Gospel of Matthew on the feast of the evangelist, at the dictation of Torbach, heir of Patrick. Torbach was abbot of Armagh for about a year and died on 16 July 808; the date is therefore 21 September 807.
 
-The notes were later erased. They were read again in 1846 by Charles Graves, and the date he established became the first fixed point in the history of Irish script. Undated Irish books are still measured against the hand of the Book of Armagh.
+The notes were later erased. They were read again in 1846 by [Charles Graves](/scholars.html#graves-charles), and the date he established became the first fixed point in the history of Irish script. Undated Irish books are still measured against the hand of the Book of Armagh.
 
 The dossier on Patrick contains the oldest texts on the saint after his own writings: the Life by Muirchú, the memoir of Tírechán, the *Liber Angeli* and the *Confessio*. Most of what is known of the early cult of Patrick depends on this part of the book.
 
@@ -209,7 +213,7 @@ The book binds this case to the New Testament and to the Life of Martin, the mod
 
 The Patrician section ends with Patrick's *Confessio*. With his letter to the soldiers of Coroticus, it is the only writing that survives from a fifth-century inhabitant of Ireland, and the Book of Armagh is its earliest witness.
 
-The Armagh text is shortened. Large passages are missing, and the letter to Coroticus is omitted. D. A. Binchy set out the omissions in *Studia Hibernica* in 1962.
+The Armagh text is shortened. Large passages are missing, and the letter to Coroticus is omitted. [Daniel Anthony Binchy](/scholars.html#binchy-daniel) set out the omissions in *Studia Hibernica* in 1962.
 
 The missing passages are mostly those in which Patrick defends himself, speaks of his lack of learning or alludes to opposition within the church. The Patrick who remains is more confident and less troubled than the author of the full text.
 
