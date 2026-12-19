@@ -175,7 +175,7 @@ Roman also is the cycle of Saint Peter. Keach first observed that the inclusion 
 
 The small triptych of Yale looks to Byzantium. [Kurt Weitzmann](/scholars.html#weitzmann-kurt) compared its structure with a triptych in the monastery of Saint Catherine on Mount Sinai, attributed to a French painter of the Crusader period, with a recessed, arched central field and mourning angels in the spandrels, visible when the wings are closed. The crosses on red grounds painted on the outside of the Yale wings are also common on Sinai icons.
 
-These models arrived in Florence through many channels. The mendicant orders, with their houses in Rome and their missions in the East, are the most likely: [Joanna Cannon](/scholars.html#cannon-joanna) and Palladino stress the role of the Dominicans and Franciscans as intermediaries between Italy and Byzantium. Saints Dominic, Francis and Peter Martyr appear in the small Yale triptych.
+These models arrived in Florence through many channels. The mendicant orders, with their houses in Rome and their missions in the East, are the most likely: [Joanna Cannon](/scholars.html#cannon-joanna) and Palladino stress the role of the Dominicans and Franciscans as intermediaries between Italy and Byzantium. Saints Dominic, Francis and [Peter Martyr](/Content/Saints/Saint-Peter-of-Verona.html) appear in the small Yale triptych.
 
 The painter was thus a borrower of rare forms. He took the nursing Virgin from Rome, the Petrine cycle from the old basilica of Saint Peter, and the structure of the triptych from the icons of the Crusader East, and he translated them into the plain, emphatic manner of Meliore's circle. The result is a group of works without parallel in Tuscany.
 

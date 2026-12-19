@@ -197,7 +197,7 @@ The programme has long been credited to fra Jacopo Passavanti, the Dominican pre
 
 It is therefore possible that Passavanti sketched a plan before his death, which other friars developed; but the finished programme cannot be his alone. Romano has warned against reading the whole cycle as an illustration of the *Specchio*. The frescoes combine several Dominican concerns: the glory of the Order and its saints, the defence of the faith and the sacrament, and the daily function of the chapter house as a place of correction and penance.
 
-The programme is clear in its architecture. Each wall is answered by the cell of the vault above it. Above the Passion wall, on the north, is the Resurrection; above the stories of Saint Peter Martyr, on the entrance wall, the Ascension; above the Way of Salvation, on the east wall, the Navicella; above the Triumph of Saint Thomas Aquinas, on the west wall, the Pentecost.
+The programme is clear in its architecture. Each wall is answered by the cell of the vault above it. Above the Passion wall, on the north, is the Resurrection; above the stories of [Saint Peter Martyr](/Content/Saints/Saint-Peter-of-Verona.html), on the entrance wall, the Ascension; above the Way of Salvation, on the east wall, the Navicella; above the Triumph of Saint Thomas Aquinas, on the west wall, the Pentecost.
 
 The density and precision of this argument presuppose a learned Dominican author, working with the painter. Andrea's achievement was one of translation and staging: he turned a complex theological argument into images that could be read by the friars who met beneath them every day, and that still hold the attention of visitors six centuries later.
 
