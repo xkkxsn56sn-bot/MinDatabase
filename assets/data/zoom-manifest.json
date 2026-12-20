@@ -4546,6 +4546,405 @@
       "sha256": "a3fca4f90aa695d4e05379ab307ba825f051dceefe66881324b3c365375208dd"
     },
     {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-08-zoom.jpg",
+      "width": 1983,
+      "height": 3000,
+      "bytes": 2516105,
+      "sha256": "5189d30934f95876f3d63df109b519a4f8f9e1d346eb6f61fe849701614a34b4"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-09-zoom.jpg",
+      "width": 1880,
+      "height": 2692,
+      "bytes": 964970,
+      "sha256": "49a65972b3cf41e676349725967ae12d51e5c3d83fcf2e11e54cae800ac392b8"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-11-zoom.jpg",
+      "width": 2199,
+      "height": 3000,
+      "bytes": 1427623,
+      "sha256": "923c89422ab01b53307cf2c79298ae2d238fdb8c05871fd5a1971d71f61869af"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-12-zoom.jpg",
+      "width": 1486,
+      "height": 2632,
+      "bytes": 954091,
+      "sha256": "f60fffd2038afef57d976dd1628807ceb3f0e648927ed146279cb9bbd410d924"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-13-zoom.jpg",
+      "width": 1992,
+      "height": 2508,
+      "bytes": 971785,
+      "sha256": "1d812c10f323f38952de43f16c409f138e094160f87fc95a130069c3b1abd021"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-14-zoom.jpg",
+      "width": 2284,
+      "height": 3000,
+      "bytes": 2126902,
+      "sha256": "ae9a1fb8cf06d81e3bf77b921bb83a545ae1321e2f672fa98ddef438119402e1"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-15-zoom.jpg",
+      "width": 1946,
+      "height": 3000,
+      "bytes": 1200382,
+      "sha256": "003fdbe4bd1a9f682ab32939e808797d48c164b656d97edeb8f0bd6c4be82eb8"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-16-zoom.jpg",
+      "width": 2024,
+      "height": 1616,
+      "bytes": 377595,
+      "sha256": "c4aa58522ebeba2f798d1e9b7523cc14ad7ee821c9588868d6d3743075eeab8b"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-18-zoom.jpg",
+      "width": 2000,
+      "height": 1467,
+      "bytes": 1106754,
+      "sha256": "8ce2ab0d4a750691e7bd480018938e97c697eb34dae14819e4b1ad308b2d05ee"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-20-zoom.jpg",
+      "width": 2048,
+      "height": 1227,
+      "bytes": 436912,
+      "sha256": "121a743fc10d36e2a4bfdc060de49c32bc330cc540332ef9d08b24bb611540c3"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-21-zoom.jpg",
+      "width": 2048,
+      "height": 1221,
+      "bytes": 384178,
+      "sha256": "4ea14d8c54ee8f63a7c35f1581471bd2805d3627f0841b921aa0af7a23d55d8f"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-22-zoom.jpg",
+      "width": 2024,
+      "height": 1560,
+      "bytes": 474199,
+      "sha256": "1aebeed9d3b6370a74eaaecbf7facb0840e769fedb53608d88aa5d9c5f5c9068"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-23-zoom.jpg",
+      "width": 2024,
+      "height": 1556,
+      "bytes": 484721,
+      "sha256": "8029fe7a14d7c76b7c576b6a58cf1e3356fed97a04e7cad169c84340888ded88"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-24-zoom.jpg",
+      "width": 2024,
+      "height": 1555,
+      "bytes": 470637,
+      "sha256": "2e70d4ec5be0540320c681edcc67d82ad1d442e407857711fcf1946cdffe0aef"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-25-zoom.jpg",
+      "width": 2024,
+      "height": 1778,
+      "bytes": 531127,
+      "sha256": "856bada25aae54590a244c8bfc8002b7407d58081c70170f2aa162b43cb2f210"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-26-zoom.jpg",
+      "width": 2024,
+      "height": 2236,
+      "bytes": 700215,
+      "sha256": "78738862ebeed9d3c716a67e0fe94e20e8caf89fd3aa609c8f42303bbb700416"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-27-zoom.jpg",
+      "width": 2024,
+      "height": 1535,
+      "bytes": 563059,
+      "sha256": "4d2180f040ecdbf2d3b182604b01068711f00adf190a7faf8412005f36e97155"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-28-zoom.jpg",
+      "width": 3000,
+      "height": 2906,
+      "bytes": 2850084,
+      "sha256": "258644a38af1e3a33f9346cc2b1ae42bf71fd222abd604dafad5a91ac48a5ba5"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-29-zoom.jpg",
+      "width": 3000,
+      "height": 1675,
+      "bytes": 2279833,
+      "sha256": "b766b2f67bb5a323f8779b7c42ab3c917469fc243ae74ebff153a2a5fbad7ba5"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-30-zoom.jpg",
+      "width": 2024,
+      "height": 1976,
+      "bytes": 718273,
+      "sha256": "d8a1c9f59858b3b413b85a71a655326f5e5bda2d2f5c3233181eee605ae60742"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-31-zoom.jpg",
+      "width": 2024,
+      "height": 1992,
+      "bytes": 690763,
+      "sha256": "6860e8697aa79bb36dfcca1d88c4ecfdf39c664de78d908c77914f3ecf84a9db"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-32-zoom.jpg",
+      "width": 2024,
+      "height": 1976,
+      "bytes": 683277,
+      "sha256": "e4e011fafe919cad7ce61620e3709dd0d59a9b8bdb6714ded387bffc397c7823"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-33-zoom.jpg",
+      "width": 2024,
+      "height": 1954,
+      "bytes": 693627,
+      "sha256": "66efe215579666aa500961001cf4e55ecf8b676dbb8c1d559ec0bd4ccadac803"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-34-zoom.jpg",
+      "width": 2024,
+      "height": 1950,
+      "bytes": 635477,
+      "sha256": "895ce719920ce07424d39ed299d9cb0c857c25e0e3bd8f028254a255486125d5"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-35-zoom.jpg",
+      "width": 776,
+      "height": 2126,
+      "bytes": 244365,
+      "sha256": "177635b6b318cbc2ea47d653bdce00251497d5b15dd987c31dc57665cf2e779b"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-36-zoom.jpg",
+      "width": 776,
+      "height": 2130,
+      "bytes": 254771,
+      "sha256": "730cd9b52212d1e44c561c62fd38aa17c04040288d652b002177c4d2d2e1af0c"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-37-zoom.jpg",
+      "width": 776,
+      "height": 2129,
+      "bytes": 253273,
+      "sha256": "497f91715b33448e4eb9ac24e57ac4e12a6a06e4fe715f467dfccae901448403"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-38-zoom.jpg",
+      "width": 776,
+      "height": 2130,
+      "bytes": 259660,
+      "sha256": "f84d2ad7544a1d2fac0f3d7990f84cd24634eb7fd020ff59b693faf89b8fc08a"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-39-zoom.jpg",
+      "width": 2024,
+      "height": 1932,
+      "bytes": 653012,
+      "sha256": "ff860e2f495f4f06e9a1df951d8f4bc321c98f0a6cc11a72c08762918c42eaaa"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-40-zoom.jpg",
+      "width": 3000,
+      "height": 2820,
+      "bytes": 2360881,
+      "sha256": "26e448b4f6f99bc279f8a7f2c3854911f5f3328bfb768860a7632dd936154cea"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-41-zoom.jpg",
+      "width": 3000,
+      "height": 2814,
+      "bytes": 2957003,
+      "sha256": "a3bfb80c7d449771b0506123eaddd17ee5c883a367a9ee4e12978b3917d1b05e"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-43-zoom.jpg",
+      "width": 3000,
+      "height": 2851,
+      "bytes": 1603671,
+      "sha256": "e8a6ce5dc0b6a8ed12746c3fcbfb45c807cec40aed5d2f5f83f56a4d5f25471b"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-44-zoom.jpg",
+      "width": 3000,
+      "height": 2884,
+      "bytes": 1456281,
+      "sha256": "c13c05e21545aa8e1eb547b35e7f3fe56d86846600bb097216d8a9329c373fe2"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-45-zoom.jpg",
+      "width": 3000,
+      "height": 2876,
+      "bytes": 3027473,
+      "sha256": "24fc77a4d39cbd927a5cb366eeaed311917145766b351439cf688b90862f11cf"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-46-zoom.jpg",
+      "width": 2718,
+      "height": 2568,
+      "bytes": 3273543,
+      "sha256": "eff4cd7537b0e06f2d8d67cbb821abfe23b79d3478757bd700d331c19b9c5e7a"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-48-zoom.jpg",
+      "width": 1256,
+      "height": 2369,
+      "bytes": 487163,
+      "sha256": "143a5d519a27ac05ea1374b1cb39277a45f04847dd1d11ef3a78af8a02d64814"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-49-zoom.jpg",
+      "width": 1256,
+      "height": 2376,
+      "bytes": 427879,
+      "sha256": "614100256f774bf167561a74f8ceb5c1089867803f578cb9ae221f9f606d66ee"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-50-zoom.jpg",
+      "width": 2024,
+      "height": 2663,
+      "bytes": 795985,
+      "sha256": "e1a0151afaaca8b0dac3cef90bf57586fa2186010e42c746d7c960a21ad4c993"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-51-zoom.jpg",
+      "width": 1576,
+      "height": 2899,
+      "bytes": 636249,
+      "sha256": "92850a6bc09c5e5c30af6880cc10810ec73bc8271dff20c26cc4585e6a785c91"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-52-zoom.jpg",
+      "width": 1576,
+      "height": 2919,
+      "bytes": 654463,
+      "sha256": "865364653dc6d5306324107a159f6626e8fc20b11d5f5d0026d11721d2e27854"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-53-zoom.jpg",
+      "width": 1576,
+      "height": 2722,
+      "bytes": 618657,
+      "sha256": "89994f9b7244c59242a55f9fd72e807d661f9d98edfcc2ee517fa47e655e0cc6"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-54-zoom.jpg",
+      "width": 1576,
+      "height": 2758,
+      "bytes": 586692,
+      "sha256": "a8848ac7e5cbd69003bd35d0f042b55aa7fa94975eba2b49e3b8f819673f6a97"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-55-zoom.jpg",
+      "width": 1576,
+      "height": 2959,
+      "bytes": 681898,
+      "sha256": "ecddbf3b45d06be645a515dbba2baddfef38297e0968859f05beeaa4b23cd382"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-56-zoom.jpg",
+      "width": 1576,
+      "height": 2951,
+      "bytes": 672670,
+      "sha256": "ae5f8b43818db990f2551162ee3b7915f49c5d06dd4e6f8df0f0410c6bdd04fe"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-57-zoom.jpg",
+      "width": 2024,
+      "height": 2683,
+      "bytes": 914071,
+      "sha256": "57c2847934e622b3560a6624674bd143eefa12292e06bd7fb0b1468a67b42981"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-58-zoom.jpg",
+      "width": 1256,
+      "height": 2382,
+      "bytes": 511631,
+      "sha256": "ef458bb5482d3ec1dc3414851b1c845b22929c2dd89804221672286c9442b08e"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-59-zoom.jpg",
+      "width": 1256,
+      "height": 2407,
+      "bytes": 497294,
+      "sha256": "54fbbfd1e75d0ed776fcfa42f64689f90972524a71f29b9c77599c27bebab1e2"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-60-zoom.jpg",
+      "width": 1576,
+      "height": 2807,
+      "bytes": 636775,
+      "sha256": "53fea066552fd63ae06cf21fa49cfb15248795047ec3bc916c9b6cf844d511da"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-61-zoom.jpg",
+      "width": 1601,
+      "height": 1200,
+      "bytes": 639912,
+      "sha256": "12bce5d1dec4f454391f01a78cf8cc244cb6f7a4bd67a86e0490abf76dc30af2"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-62-zoom.jpg",
+      "width": 2024,
+      "height": 2246,
+      "bytes": 658978,
+      "sha256": "3a89a19a400d528095aef3d3f4b198ff8b39050ddf0bb97ab1ad13cfc2898d67"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-63-zoom.jpg",
+      "width": 2024,
+      "height": 1547,
+      "bytes": 526918,
+      "sha256": "89a724614ddee42ddd3912cb16138dbe6e84df9b50d5fbb96f68625f38c4bad9"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-64-zoom.jpg",
+      "width": 2024,
+      "height": 1569,
+      "bytes": 506356,
+      "sha256": "e2e755b33620380b6f14a635f4147e195fb172eba12f5e1d93345165e7e38dfb"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-65-zoom.jpg",
+      "width": 2024,
+      "height": 1559,
+      "bytes": 512753,
+      "sha256": "7d003a0023206ff147669d1274b73e873c793aa2af69da426e0fcc6cdb0eba69"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-66-zoom.jpg",
+      "width": 2024,
+      "height": 1796,
+      "bytes": 580478,
+      "sha256": "ea49b74c53e62c006b81bfdba1f26c04945f86ed5d705c60acbcb3b8b7a67a3b"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-68-zoom.jpg",
+      "width": 2154,
+      "height": 3000,
+      "bytes": 1060900,
+      "sha256": "854acb982a3ce31f1c3726cffb576209dfbc2986b7b7ca89e621332b0e89bdec"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-75-zoom.jpg",
+      "width": 1826,
+      "height": 3000,
+      "bytes": 1034596,
+      "sha256": "06182c058e3158403189ebf27d3114a746809c67f7876d72771d48cc35750236"
+    },
+    {
+      "path": "Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-76-zoom.jpg",
+      "width": 1656,
+      "height": 2390,
+      "bytes": 969796,
+      "sha256": "16c7c04390dcc732f115fe4a5f13530462cc38ebec87479c48ef78daac8515a3"
+    },
+    {
       "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-01-zoom.jpg",
       "width": 1956,
       "height": 2140,

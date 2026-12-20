@@ -72,6 +72,11 @@ meta:
       - "Circular window of the apse of Siena Cathedral, 1287–1288, attributed, Siena, Museo dell'Opera del Duomo"
       - "Madonna of Crevole, Siena, Museo dell'Opera del Duomo"
       - "Madonna of the Franciscans, Siena, Pinacoteca Nazionale"
+      - "Maestà, Bern, Kunstmuseum"
+      - "Virgin and Child formerly in the Stoclet collection, New York, The Metropolitan Museum of Art"
+      - "Madonna of Perugia, Perugia, Galleria Nazionale dell'Umbria"
+      - "Triptych with the Virgin and Child, Saint Dominic and Saint Aurea, London, National Gallery (NG566)"
+      - "Triptych with the Crucifixion, Boston, Museum of Fine Arts"
       - "Polyptych no. 28, Siena, Pinacoteca Nazionale, usually identified with the polyptych dated 1310 seen by Fabio Chigi"
       - "Polyptych no. 47, from the church of the Spedale di Santa Maria della Scala, Siena, Pinacoteca Nazionale"
 
@@ -240,15 +245,80 @@ Bellosi points out one new feature. The throne of Christ and the Virgin in the C
 
 The Madonna of Crevole, in the Museo dell'Opera del Duomo, and the small Madonna of the Franciscans, in the Pinacoteca Nazionale of Siena, belong close in time to the Rucellai Madonna. Even scholars who did not accept the Rucellai Madonna as Duccio's considered these two panels early masterpieces by him. Only Stubblebine (1979) doubted the Madonna of Crevole and gave it to a "Crevole Master". Bologna places it, together with the Madonna of Castelfiorentino, just before the Rucellai Madonna.
 
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-08.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-08-zoom.jpg" alt="Half-length Virgin in a dark mantle holding the Child, who reaches up to her veil, against a gold ground with two small angels in the upper corners.">
+  <figcaption>Virgin and Child with two angels (known as the Madonna of Crevole), tempera and gold on panel, 89 × 60 cm, Museo dell'Opera del Duomo, Siena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_%E2%80%94_Crevole_Madonna.jpg">Gleb Simonov</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-09.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-09-zoom.jpg" alt="Small panel: the Virgin enthroned against a patterned cloth of honour held by angels, with three small Franciscan friars kneeling at her feet.">
+  <figcaption>Madonna of the Franciscans, tempera and gold on panel, 23.5 × 16 cm, Pinacoteca Nazionale, Siena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_buoninsegna,_madonna_dei_francescani_02.JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-10.jpg" alt="Arched panel: half-length Virgin in a dark mantle holding the Child, who reaches up to her face, on a gold ground.">
+  <figcaption>Virgin and Child (known as the Madonna of Castelfiorentino), placed by Bologna just before the Rucellai Madonna, tempera on panel, 68 × 47 cm, Museo di Santa Verdiana, Castelfiorentino. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Madonna_and_Child_-_WGA06708.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-76.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-76-zoom.jpg" alt="Arched panel: half-length Virgin in a dark mantle holding the Child, who reaches up to her face, on a gold ground.">
+  <figcaption>Virgin and Child (known as the Madonna of Castelfiorentino), placed by Bologna just before the Rucellai Madonna, tempera on panel, 68 × 47 cm, Museo di Santa Verdiana, Castelfiorentino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_madonna_di_castelfiorentino,_1285_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
 Bellosi gives other works to the young Duccio when he was still close to Cimabue. One is the Crucifix formerly in the Orsini castle at Bracciano, in the Odescalchi collection; Bologna (1983) sees it as a work of collaboration between Cimabue and Duccio. Another is the Madonna in the museum of sacred art of the Val d'Arbia at Buonconvento, badly damaged but in Bellosi's view certainly an early work of Duccio. The large Madonna of the Gualino collection in the Galleria Sabauda at Turin is closer to Cimabue, and therefore earlier. Its attribution is still debated. Some recent studies give it back to Cimabue, while Bartalini (2024) keeps it as an early work of Duccio.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-11.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-11-zoom.jpg" alt="Damaged arched panel: half-length Virgin in a dark mantle holding the blessing Child, with losses in the paint and gold.">
+  <figcaption>Virgin and Child, tempera on panel, Museo d'arte sacra della Val d'Arbia, Buonconvento (from the pieve of Santi Pietro e Paolo). Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_buoninsegna,_madonna_col_bambino,_dalla_pieve_di_buonconvento_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-12.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-12-zoom.jpg" alt="Tall panel: the Virgin seated frontally on a throne with a red cushion, holding the Child on her knee, with two small angels above.">
+  <figcaption>Virgin and Child (known as the Gualino Madonna), attribution debated between Duccio and Cimabue, tempera and gold on panel, 157 × 86 cm, Galleria Sabauda, Turin. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madone_Gualino.jpg">Ismoon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 The small Maestà in the Kunstmuseum at Bern was first given to Duccio by <a href="/scholars.html#toesca-pietro">Pietro Toesca</a> in 1930. Its attribution has since been both rejected and confirmed. Bellosi places it at the time of the window, because its marble throne is identical to those of the glass. Bologna, following <a href="/scholars.html#conti-alessandro">Alessandro Conti</a> (1980) and Previtali (1984), dates it later than the Madonna of the Franciscans and calls it Giottesque.
 
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-13.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-13-zoom.jpg" alt="Small panel: the Virgin and Child on a marble throne under a red cloth, with angels and standing saints on either side.">
+  <figcaption>Maestà, tempera and gold on panel, 31.5 × 22.5 cm, Kunstmuseum, Bern. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio,_piccola_maest%C3%A0,_1290-95_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
 The small half-length Madonna formerly in the Stoclet collection in Brussels stands behind a marble parapet carried on small corbels. These corbels quote the painted framework of the stories of Saint Francis at Assisi. Here the painter introduces a novelty: a white veil replaces the red maphorion of Byzantine tradition under the Virgin's mantle. Duccio used the veil again up to the Maestà and beyond, and it became a constant motif of Sienese painting of the Trecento. The larger Madonna in the Galleria Nazionale dell'Umbria at Perugia comes from the convent of San Domenico in that city. Bellosi thinks it was probably the centre of a dossal and dates it close to the Stoclet Madonna.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-14.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-14-zoom.jpg" alt="Small panel in its original frame: half-length Virgin in a dark green mantle over a white veil holding the Child, behind a painted parapet.">
+  <figcaption>Virgin and Child (formerly in the Stoclet collection, Brussels), tempera and gold on panel, 27.9 × 21 cm with the frame, The Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/438754">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-15.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-15-zoom.jpg" alt="Arched panel: half-length Virgin in a dark mantle holding the Child, with small angels in the gold ground above.">
+  <figcaption>Virgin and Child with six angels, tempera and gold on panel, 97 × 63 cm, Galleria Nazionale dell'Umbria, Perugia (from San Domenico). Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_buoninsegna,_madonna_dei_domenicani,_1304-10_ca.,_da_s._domenico_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 Scholars do not agree on the chronology, and sometimes on the attribution, of several small works. They include the tabernacle in the National Gallery, London, with Saint Dominic and Saint Aurea, or perhaps Saint Agnes as Brandi thought; the triptych in the Museum of Fine Arts, Boston, with the Crucifixion between Saint Nicholas and Saint Gregory; and the triptych at Hampton Court in the Royal Collection. Stubblebine gave the Hampton Court triptych to the painter of the Bern Maestà, as a member of Duccio's circle. Its autograph status has often been doubted, but it was reaffirmed by Shearman (1983), and Bologna gives it to Duccio at an early stage, well before the Maestà. Bellosi also gives the Boston triptych to Duccio himself. The London and Boston triptychs were connected with the Dominican cardinal Niccolò da Prato by <a href="/scholars.html#schmidt-victor-michael">Victor Schmidt</a> (1996), and Bartalini, following Schmidt, places them before the Maestà.
 
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-16.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-16-zoom.jpg" alt="Small gabled triptych: the half-length Virgin and Child in the centre with prophets in the gable, Saint Dominic on the left wing and a female saint on the right.">
+  <figcaption>The Virgin and Child with Saint Dominic and Saint Aurea, and Patriarchs and Prophets (triptych), egg tempera on wood, 61.4 × 39.3 cm, National Gallery, London (NG566). Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_004.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-17.jpg" alt="Small gabled triptych: the Crucifixion in the centre with the blessing Christ and angels above, a bishop saint on each wing.">
+  <figcaption>The Crucifixion, the Redeemer with angels, Saint Nicholas and Saint Gregory (triptych), tempera and gold on panel, 61 × 78.8 cm, Museum of Fine Arts, Boston. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_003.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-18.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-18-zoom.jpg" alt="Small triptych: the Crucifixion with the Virgin and Saint John in the centre, and small scenes and saints on the two wings.">
+  <figcaption>Triptych with the Crucifixion and other scenes, tempera and gold on panel, Royal Collection, Hampton Court. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_(active_1278_-_before_1319)_-_Triptych,_Crucifixion_and_other_Scenes_-_RCIN_400095_-_Royal_Collection.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
 The dossal no. 28 in the Pinacoteca Nazionale of Siena has five compartments, with the Virgin and Child between Saints Augustine, Paul, Peter and Dominic, and five gables above. It is usually identified with the polyptych that Fabio Chigi saw in 1625 in the abbey of San Donato in Siena, with Duccio's signature and the date 1310. Bartalini (2003, 2024) instead connects it with the high altar of San Domenico in Camporegio and dates it about 1305.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-19.jpg" alt="Polyptych of five arched compartments: the half-length Virgin and Child in the centre between four half-length saints, with five gables above.">
+  <figcaption>Virgin and Child with Saints Augustine, Paul, Peter and Dominic (polyptych no. 28), tempera and gold on panel, Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_and_Ugolino.The-Madonna-and-Child-with-Saints_%E2%84%9628_Siena,_Pinacoteca..jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
 ## The Maestà of Siena Cathedral
 
@@ -287,6 +357,284 @@ On the back the reading began again from the predella, where stories of the publ
 
 Bellosi points to views of real places in these scenes: the walled towns in the Entry into Jerusalem and in the Road to Emmaus, and the typically Sienese street of the Healing of the Blind Man in London. Bologna sees in these views an anticipation of the town views of [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) and [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html).
 
+#### Front: the main panel
+
+Above the saints, the front of the main panel has a row of half-length apostles under small arches.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-20.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-20-zoom.jpg" alt="Two half-length bearded apostles under small arches, each holding a book, against a gold ground.">
+  <figcaption>Saint James the Less and Saint Bartholomew, apostles, front of the main panel of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_051.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-21.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-21-zoom.jpg" alt="Two half-length apostles under small arches, a young beardless one and a bearded one in a dark mantle.">
+  <figcaption>Saint Philip and Saint James the Greater, apostles, front of the main panel of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_052.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+#### Front: the crowning
+
+The six surviving panels of the front crowning tell the last days of the Virgin, following the *Legenda aurea*.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-22.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-22-zoom.jpg" alt="An angel kneels before the Virgin, seated in a room, and offers her a palm branch.">
+  <figcaption>The announcement of her death to the Virgin, front crowning of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_048.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-23.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-23-zoom.jpg" alt="Saint John bows before the Virgin at the door of her house, while apostles gather on the left.">
+  <figcaption>The Virgin takes leave of Saint John, front crowning of the Maestà, 1308–1311, tempera and gold on panel, 41.5 × 54 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_047.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-24.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-24-zoom.jpg" alt="The Virgin sits on a bed in a room, surrounded by the apostles, who come to greet her.">
+  <figcaption>The Virgin takes leave of the apostles, front crowning of the Maestà, 1308–1311, tempera and gold on panel, 41.5 × 54 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_043.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-25.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-25-zoom.jpg" alt="The Virgin lies dead on a bier surrounded by apostles and angels; Christ in the centre holds her soul as a small child.">
+  <figcaption>The death of the Virgin, front crowning of the Maestà, 1308–1311, tempera and gold on panel, 40 × 45.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_046.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-26.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-26-zoom.jpg" alt="Gabled panel: the apostles carry the Virgin's bier through a street, with a domed building and city walls behind.">
+  <figcaption>The funeral of the Virgin, front crowning of the Maestà, 1308–1311, tempera and gold on panel, 58 × 52.5 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_044.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-27.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-27-zoom.jpg" alt="The apostles lower the Virgin's body into a stone tomb in a rocky landscape.">
+  <figcaption>The burial of the Virgin, front crowning of the Maestà, 1308–1311, tempera and gold on panel, 41 × 54.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_045.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+#### Front: the predella
+
+The front predella held seven stories of the Infancy of Christ, alternating with prophets. Two of the stories are now in London and Washington.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-28.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-28-zoom.jpg" alt="The angel Gabriel greets the Virgin, who stands at the door of her house holding a book, under a loggia.">
+  <figcaption>The Annunciation, front predella of the Maestà, 1308–1311, tempera and gold on panel, 44.5 × 45.8 cm, National Gallery, London (NG1139). Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_068.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-29.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-29-zoom.jpg" alt="The Virgin lies in a cave under a wooden shed with the Child in the manger, between two standing prophets holding scrolls.">
+  <figcaption>The Nativity, between the prophets Isaiah and Ezekiel, front predella of the Maestà, 1308–1311, tempera and gold on panel, 48 × 86.8 cm with the original frame, National Gallery of Art, Washington. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna,_The_Nativity_with_the_Prophets_Isaiah_and_Ezekiel,_1308-1311,_NGA_10.jpg">National Gallery of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-30.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-30-zoom.jpg" alt="The three kings, one kneeling, offer gifts to the Child on the Virgin's lap, with their horses and grooms behind.">
+  <figcaption>The Adoration of the Magi, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 43.5 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_055.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-31.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-31-zoom.jpg" alt="The Virgin hands the Child to the old Simeon over an altar under a vaulted canopy, with Joseph and Anna beside them.">
+  <figcaption>The Presentation in the Temple, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 43 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_061.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-32.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-32-zoom.jpg" alt="Herod orders the killing from a loggia while soldiers kill children and mothers mourn in the foreground.">
+  <figcaption>The Massacre of the Innocents, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 43.5 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_056.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-33.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-33-zoom.jpg" alt="The Virgin holding the Child rides a donkey led by Joseph through a rocky landscape with trees.">
+  <figcaption>The Flight into Egypt, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 44 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_060.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-34.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-34-zoom.jpg" alt="The young Christ sits among the doctors in an arcaded hall, while the Virgin and Joseph arrive on the left.">
+  <figcaption>Christ among the doctors, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 43 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_059.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-35.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-35-zoom.jpg" alt="Narrow panel: a standing prophet in a red mantle holding an inscribed scroll.">
+  <figcaption>The prophet Hosea, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 16 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_063.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-36.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-36-zoom.jpg" alt="Narrow panel: a standing bearded prophet in a red mantle holding an inscribed scroll.">
+  <figcaption>The prophet Jeremiah, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 16 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_064.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-37.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-37-zoom.jpg" alt="Narrow panel: a standing bald prophet in a grey mantle holding an inscribed scroll.">
+  <figcaption>The prophet Malachi, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 16 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_066.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-38.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-38-zoom.jpg" alt="Narrow panel: a standing bearded figure in a red mantle holding an inscribed scroll.">
+  <figcaption>King Solomon, front predella of the Maestà, 1308–1311, tempera and gold on panel, 42.5 × 16 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_067.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+#### Back: the predella
+
+Eight scenes of the public life of Christ survive from the back predella. Six of them are now in London, Washington, New York, Madrid and Fort Worth.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-39.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-39-zoom.jpg" alt="Christ and the black winged devil stand on the roof of a tall marble temple building.">
+  <figcaption>The temptation of Christ on the pinnacle of the Temple, back predella of the Maestà, 1308–1311, tempera and gold on panel, 43 × 45.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_042.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-40.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-40-zoom.jpg" alt="Christ on a mountain top turns away the black winged devil, who points to small walled cities below; two angels stand on the right.">
+  <figcaption>The temptation of Christ on the mountain, back predella of the Maestà, 1308–1311, tempera and gold on panel, 43.2 × 46 cm, The Frick Collection, New York. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_-_The_Temptation_on_the_Mount.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-41.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-41-zoom.jpg" alt="Christ on the shore calls Peter and Andrew, who sit in a boat drawing a net, against a gold sky.">
+  <figcaption>The calling of the apostles Peter and Andrew, back predella of the Maestà, 1308–1311, tempera and gold on panel, 42.7 × 45.5 cm (painted surface), National Gallery of Art, Washington. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna,_The_Calling_of_the_Apostles_Peter_and_Andrew,_1308-1311,_NGA_282.jpg">National Gallery of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-42.jpg" alt="Guests sit at a long table under a loggia while servants pour water into large jars in the foreground.">
+  <figcaption>The wedding at Cana, back predella of the Maestà, 1308–1311, tempera and gold on panel, 43.5 × 46.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_038.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-43.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-43-zoom.jpg" alt="Christ sits by a well and speaks to a woman with a jar on her head, beside the gate of a walled town; apostles come out of the gate.">
+  <figcaption>Christ and the Samaritan woman, back predella of the Maestà, 1308–1311, tempera and gold on panel, 43.5 × 46 cm, Museo Nacional Thyssen-Bornemisza, Madrid. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_boninsegna,_cristo_e_la_samaritana_al_pozzo,_dalla_maes%C3%A0_del_duomo_di_siena,_1310-11,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-44.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-44-zoom.jpg" alt="In a street of pale houses Christ touches the eyes of a blind man; on the right the same man throws away his stick.">
+  <figcaption>The healing of the man born blind, back predella of the Maestà, 1308–1311, tempera and gold on panel, 45.1 × 46.7 cm, National Gallery, London (NG1140). Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_buoninsegna,_ges%C3%B9_apre_gli_occhi_dell%27uomo_cieco,_1311.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-45.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-45-zoom.jpg" alt="Christ stands on a mountain between Moses and Elijah, while Peter, James and John fall to the ground below.">
+  <figcaption>The Transfiguration, back predella of the Maestà, 1308–1311, tempera and gold on panel, 48.5 × 51.4 cm, National Gallery, London (NG1330). Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_039.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-46.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-46-zoom.jpg" alt="Christ raises Lazarus, who stands wrapped in white in a tomb cut in the rock, before a crowd; a woman kneels at Christ's feet.">
+  <figcaption>The raising of Lazarus, back predella of the Maestà, 1308–1311, tempera and gold on panel, 43.5 × 46.4 cm, Kimbell Art Museum, Fort Worth. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Die_Auferweckung_des_Lazerus.jpeg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+#### Back: the Passion
+
+The main field of the back held twenty-six stories of the Passion in two registers. Many panels carry two scenes, one above the other.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-47.jpg" alt="Tall panel: Christ on a donkey rides towards a city gate, where a crowd waits with palm branches; children climb the trees.">
+  <figcaption>The entry into Jerusalem, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 100 × 57 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Entry_into_Jerusalem_-_WGA06783.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-48.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-48-zoom.jpg" alt="Two scenes on one panel: above, Christ washes the feet of the apostles; below, Christ and the apostles at a long table.">
+  <figcaption>The washing of the feet and the Last Supper, back, main field of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_029.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-49.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-49-zoom.jpg" alt="Two scenes on one panel: above, Judas receives money from the priests; below, Christ speaks to the seated apostles.">
+  <figcaption>Christ takes leave of the apostles and the pact of Judas, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 99.5 × 53.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_034.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-50.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-50-zoom.jpg" alt="Two scenes on one panel: above, Judas kisses Christ among soldiers and Peter cuts off an ear; below, Christ prays in the garden while the apostles sleep.">
+  <figcaption>The agony in the garden and the betrayal of Christ, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 99.5 × 76 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_032.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-51.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-51-zoom.jpg" alt="Tall panel: above, Christ is brought before the high priest Annas; below, Peter sits by a fire in the courtyard and denies him.">
+  <figcaption>Christ before Annas and the first denial of Peter, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 99 × 53.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_026.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-52.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-52-zoom.jpg" alt="Two scenes on one panel: Christ before the high priest Caiaphas, who tears his robe, and Christ blindfolded and struck.">
+  <figcaption>Christ before Caiaphas and Christ mocked, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 98.5 × 53.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_035.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-53.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-53-zoom.jpg" alt="Two scenes on one panel: Christ before Pilate, accused by a crowd of Pharisees, and Pilate questioning Christ.">
+  <figcaption>Christ accused by the Pharisees and Pilate's first interrogation of Christ, back, main field of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_024.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-54.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-54-zoom.jpg" alt="Two scenes on one panel: Christ in a white robe before the enthroned Herod, and Christ led back to Pilate.">
+  <figcaption>Christ before Herod and Christ before Pilate again, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 100 × 57 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_027.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-55.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-55-zoom.jpg" alt="Two scenes on one panel: Christ bound to a column and scourged, and Christ crowned with thorns and mocked by soldiers.">
+  <figcaption>The flagellation and the crowning with thorns, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 100 × 53.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_030.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-56.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-56-zoom.jpg" alt="Two scenes on one panel: below, Pilate washes his hands before the crowd; above, Christ carries the cross out of the city, followed by the Virgin.">
+  <figcaption>Pilate washes his hands and the way to Calvary, back, main field of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_023.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-57.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-57-zoom.jpg" alt="Christ on the cross between the two thieves, with angels in the gold sky, the fainting Virgin on the left and soldiers on the right.">
+  <figcaption>The Crucifixion, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 100 × 76 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_021.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-58.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-58-zoom.jpg" alt="Two scenes on one panel: below, Christ is taken down from the cross; above, his body is laid in a stone tomb.">
+  <figcaption>The deposition and the entombment, back, main field of the Maestà, 1308–1311, tempera and gold on panel, 101 × 53.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_031.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-59.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-59-zoom.jpg" alt="Two scenes on one panel: above, an angel seated on the empty tomb speaks to the three women; below, Christ breaks open the gates of Limbo.">
+  <figcaption>The three Marys at the tomb and the descent into Limbo, back, main field of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_028.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-60.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-60-zoom.jpg" alt="Two scenes on one panel: above, Christ meets two disciples by a city gate; below, Christ appears to Mary Magdalen in a garden.">
+  <figcaption>Noli me tangere and the road to Emmaus, back, main field of the Maestà, 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_025.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+#### Back: the crowning
+
+The six panels of the back crowning show Christ after the Resurrection.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-61.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-61-zoom.jpg" alt="Christ stands before a closed door between two groups of apostles.">
+  <figcaption>Christ appears to the apostles behind closed doors, back crowning of the Maestà, 1308–1311, tempera and gold on panel, 39.5 × 51.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_013.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-62.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-62-zoom.jpg" alt="Gabled panel: Thomas touches the wound in Christ's side before a closed door, between two groups of apostles.">
+  <figcaption>Doubting Thomas, back crowning of the Maestà, 1308–1311, tempera and gold on panel, 55.5 × 50.5 cm, Museo dell'Opera del Duomo, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_014.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-63.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-63-zoom.jpg" alt="Christ stands on the shore while the apostles in a boat draw a net full of fish.">
+  <figcaption>Christ appears on the lake of Tiberias, back crowning of the Maestà, 1308–1311, tempera and gold on panel, 36.5 × 47.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_015.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-64.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-64-zoom.jpg" alt="Christ stands on the left before the eleven apostles in a rocky landscape.">
+  <figcaption>Christ appears on the mountain in Galilee, back crowning of the Maestà, 1308–1311, tempera and gold on panel, 36.5 × 47.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_016.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-65.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-65-zoom.jpg" alt="Christ stands at the end of a table at which the apostles sit, under a loggia.">
+  <figcaption>Christ appears to the apostles at table, back crowning of the Maestà, 1308–1311, tempera and gold on panel, 39.5 × 51.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_017.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-66.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-66-zoom.jpg" alt="The Virgin sits among the apostles in a room as rays of the Holy Spirit descend on them.">
+  <figcaption>Pentecost, back crowning of the Maestà, 1308–1311, tempera and gold on panel, 37.5 × 42.5 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_018.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+#### Pinnacle angels and proposed fragments
+
+Some of the angels from the pinnacles of the Maestà are now in other collections. A fragment in Budapest has been proposed as part of the front crowning.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-67.jpg" alt="Half-length angel in a red mantle over a blue robe, holding a thin staff, on a gold ground.">
+  <figcaption>Angel, from a pinnacle of the Maestà, 1308–1311, tempera and gold on panel, Philadelphia Museum of Art, John G. Johnson Collection. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Workshop_of_Duccio_-_Archangel,_By_1311.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-68.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-68-zoom.jpg" alt="Gabled panel on a base: a half-length angel in a red mantle over a blue robe, against a gold ground.">
+  <figcaption>Angel, from a pinnacle of the Maestà, 1308–1311, tempera and gold on panel, Huis Bergh, 's-Heerenberg (van Heek collection). Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Paneelschildering_%22Engel%22_tempera_op_hout_door_Duccio_di_Buoninsegna,_circa_1308-1311,_Siena_-_0010_-_Huis_Bergh.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-69.jpg" alt="Half-length angel in a pink and green mantle holding a thin staff, under a rounded top, against a gold ground.">
+  <figcaption>Angel, from a pinnacle of the Maestà, 1308–1311, tempera and gold on panel, 22.5 × 21.6 cm with the frame, Mount Holyoke College Art Museum, South Hadley. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_Di_Buoninsegna_-_Maesta_backside_Angel.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
 ### Chronology of the parts and the workshop
 
 Conti (1980) observed that the painting carried to the cathedral in 1311 was probably only the main panel. The predella, with its more advanced treatment of space, would have been painted in the following years. Bologna finds it hard to believe that the panel was taken back to the workshop after it had been placed on the altar. He suggests instead that the stories of the Passion may have been painted before the front.
@@ -306,6 +654,11 @@ Besides the main faces and most of the stories, which are in Siena, eight panels
 After the Maestà it is hard to identify works that are surely by Duccio. The best candidate, according to Bologna, is the Maestà of the cathedral of Massa Marittima, also painted on both faces and now fragmentary. It must date after 8 January 1316. Bellosi links it with a document of 1316 in which the Nine of Massa decided to provide the cathedral with a panel. Arcangeli (1970) claimed it for Duccio himself. Stubblebine instead saw in the stories on the back the types of the young Ambrogio Lorenzetti.
 
 <figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-75.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-75-zoom.jpg" alt="The fragmentary back of a large panel in two parts: above, the Crucifixion between smaller scenes; below, a row of scenes of the Passion with buildings, framed by gilt strips.">
+  <figcaption>Stories of the Passion, the back of the Maestà of Massa Marittima, after January 1316, tempera and gold on panel, Cattedrale di San Cerbone, Massa Marittima. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_buoninsegna_e_bottega,_storie_della_passione_di_ges%C3%B9,_dal_retro_della_maest%C3%A0_di_massa_marittima,_1316_ca._(massa_marittima,_duomo)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
   <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-06.jpg" alt="Polyptych with the enthroned Virgin and Child between four standing saints, a row of half-length prophets above, and gables with angels and the blessing Christ.">
   <figcaption>Madonna and Child with Saints (polyptych no. 47), tempera and gold on panel, 128 × 234 cm, from the church of the Spedale di Santa Maria della Scala; Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_The-Madonna-and-Child-with-Saints-138.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
@@ -315,6 +668,16 @@ The polyptych no. 47 in the Pinacoteca Nazionale of Siena comes from the church 
 The small panel with the Virgin enthroned and four angels, bought by the National Gallery, London, in 1968, has been compared with Duccio's early Madonnas of small format. Bellosi sets it apart from them for the same breadth that marks polyptych no. 47.
 
 Other attributions are disputed. A fragmentary fresco was found in 1979–1980 under the *Guidoriccio* of Simone Martini in the Palazzo Pubblico of Siena. Its subject was identified by <a href="/scholars.html#max-seidel">Max Seidel</a> (1982) as the capture of the castle of Giuncarico in the Maremma, and Bellosi (1982) attributed it to Duccio. Bologna does not find this attribution convincing, nor the attribution to Duccio of the Crucifixion formerly in the collection of the Earl of Crawford.
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-72.jpg" alt="Fragmentary fresco: a walled castle with towers on a hill, with figures standing before it on the left.">
+  <figcaption>The submission of the castle of Giuncarico (subject identified by Max Seidel), fresco, fragmentary, attributed to Duccio by Bellosi, Sala del Mappamondo, Palazzo Pubblico, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Unknown_painter_-_Castle_on_a_Hill_-_WGA23892.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-73.jpg" alt="Panel: Christ on the cross between the two thieves, with angels, the fainting Virgin on the left and a crowd of soldiers on the right.">
+  <figcaption>The Crucifixion (formerly in the collection of the Earl of Crawford), attributed to the Master of Città di Castello and to Duccio, tempera and gold on panel, 60 × 38 cm, Manchester Art Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_Crucifixion_-_WGA06721.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
 ## Followers and critical fortune
 
