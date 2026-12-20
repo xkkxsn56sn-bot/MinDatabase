@@ -9796,6 +9796,104 @@
       "sha256": "817064ccb28342d5d5dc245aba5169258c7747dd31a9bd769eaab73d6319147c"
     },
     {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-01-zoom.jpg",
+      "width": 2816,
+      "height": 2112,
+      "bytes": 1249908,
+      "sha256": "03edcea60fb241c5824dc4e079c9daddd9b7c17119b488c2e78f1f6679d3d9eb"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-02-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1055710,
+      "sha256": "e4c385809fe7c65080503ebf1b785c067bc908b6dd37963fe865835abb54767f"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-03-zoom.jpg",
+      "width": 1822,
+      "height": 3000,
+      "bytes": 1527331,
+      "sha256": "7abdad5cce0a988b71e7e73249707719c4ddb5fbef21c8944647d5db9dc66a79"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-04-zoom.jpg",
+      "width": 2162,
+      "height": 3000,
+      "bytes": 1810233,
+      "sha256": "2744136641fb0c029bb8ee95af3738464687e05132424db00b1c9f21b313b2ea"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-05-zoom.jpg",
+      "width": 3000,
+      "height": 2854,
+      "bytes": 2120760,
+      "sha256": "4837206a29e91f54e24cd04ac60e0e8bd281ead98a5e1f9122da14d25fd76ef4"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-06-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 1647361,
+      "sha256": "ea70f0ae80b2278c66931170b0f70870e9d0d5cdb364df09cc3f6665e8df7fa1"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-07-zoom.jpg",
+      "width": 1717,
+      "height": 3000,
+      "bytes": 999007,
+      "sha256": "43863eed1076eaba685b03c8aa21411f3171c566dba78840548b0d5cdc6892b2"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-08-zoom.jpg",
+      "width": 2042,
+      "height": 3000,
+      "bytes": 1233920,
+      "sha256": "13b25dffe1cbdd8ea202f6f64cbdcd903a05a89a66a210f5fda695c7e794a607"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-09-zoom.jpg",
+      "width": 2147,
+      "height": 3000,
+      "bytes": 1537795,
+      "sha256": "67351b3560be8930bed6dede648f48fe09db16eb83bf6437d55dcc8cbcf97e14"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-10-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1341036,
+      "sha256": "54ab8c86cde31ce36ea32330c3394157723c8b943f8b1f5d8d75975f8379e240"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-11-zoom.jpg",
+      "width": 1920,
+      "height": 1280,
+      "bytes": 510194,
+      "sha256": "1d404272947538cb09f90fc39894f8bf9b23c688871627e2bd0929e8bcc9e705"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-12-zoom.jpg",
+      "width": 3000,
+      "height": 1259,
+      "bytes": 695535,
+      "sha256": "b48aab8f3a14dcda9e12b282ecd38a1404c8f49ffbbe0ca86f1ff11dfc1b96b3"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-13-zoom.jpg",
+      "width": 1672,
+      "height": 2327,
+      "bytes": 1007419,
+      "sha256": "bae7d79d495318d30e033a3de6e7f5fd98430338ea3a8e86d27411831aa1997b"
+    },
+    {
+      "path": "Images/Maestro-del-Crocifisso-di-Camaiore/maestro-del-crocifisso-di-camaiore-14-zoom.jpg",
+      "width": 2560,
+      "height": 1920,
+      "bytes": 1054951,
+      "sha256": "d130c515aab79dda172251b240d06c2de8a9464b7cb09b3b5867c6a57ebda41d"
+    },
+    {
       "path": "Images/Maestro-del-Dittico-Sterbini/maestro-del-dittico-sterbini-03-zoom.jpg",
       "width": 1990,
       "height": 1047,
