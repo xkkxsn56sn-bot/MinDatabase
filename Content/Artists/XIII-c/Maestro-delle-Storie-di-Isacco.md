@@ -126,7 +126,7 @@ The name of the master was fixed in English by [Frank Jewett Mather](/scholars.h
 
 The scenes have suffered over the centuries. The first of them, Isaac Blessing Jacob, has lost a large area of paint in the centre. The second, Isaac and Esau, is better preserved, although the figure of Jacob at the right is almost lost. The neighbouring vault of the Doctors of the Church, which shows the influence of the master, was badly damaged in the earthquake of September 1997. The frescoes of Isaac remained on the wall.
 
-The essays that follow describe the work in the nave, the two scenes and the long debate on their author. They then consider the relation of the master with Rome, and the paintings that followed his two scenes in the basilica. The catalogue presents the two frescoes and their details, the bay in which they stand, the vault of the Doctors and some later scenes of the nave. It closes with works of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), [Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html) and Cavallini and with the first scenes of the life of Saint Francis. These works show the setting in which the master worked.
+The sections that follow describe the work in the nave, the two scenes and the long debate on their author. They then consider the relation of the master with Rome, and the paintings that followed his two scenes in the basilica. The catalogue presents the two frescoes and their details, the bay in which they stand, the vault of the Doctors and some later scenes of the nave. It closes with works of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), [Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html) and Cavallini and with the first scenes of the life of Saint Francis. These works show the setting in which the master worked.
 
 ## The Nave of the Upper Church
 
@@ -254,7 +254,7 @@ The dish is shallow and held against the chest. Jacob's mantle is pale yellow, w
 
 The detail shows how the master painted with light. The light falls from the right, leaving the left side of the face and the mantle in shadow. The passages between light and shade are soft. The painter does not draw outlines around the forms. Volume comes from the colour itself.
 
-On Wikimedia Commons this photograph is attributed to Giotto and described as part of the cycle of Saint Francis. Its subject has been identified by comparison with the whole scene and with Thode's description. The attribution to Giotto reflects one side of the debate on the master. This page uses the conventional name. The photograph itself is a faithful reproduction in the public domain.
+The photograph is a faithful reproduction in the public domain.
 
 The figure of Jacob shows the qualities that Thode admired in 1885. He spoke of a young artist influenced by the works of antiquity. The calm face and the heavy mantle recall ancient statues. Mather, in 1923, thought the art too mature for a young artist. Both judgements start from the same impression of strength.
 
@@ -281,7 +281,7 @@ The colours are strong: the red of the curtains, the blue-green of the blanket, 
 
 This scene was painted in giornate, as was the first. Each area of plaster was laid in the morning and painted while still wet. The joins between giornate can be traced by restorers and allow the order of work to be followed. Tomei notes that this method appears here for the first time at Assisi. Earlier painters in the nave had worked in broader bands, called pontate.
 
-The photograph comes from The Yorck Project and shows the scene without its border. It is attributed on Commons to Giotto. Some losses appear at the top, in grey patches. The zoom shows the faces of Isaac, Esau and Rebecca and the texture of the cloth. The fresco is better preserved than Isaac Blessing Jacob.
+The photograph comes from The Yorck Project and shows the scene without its border. Some losses appear at the top, in grey patches. The zoom shows the faces of Isaac, Esau and Rebecca and the texture of the cloth. The fresco is better preserved than Isaac Blessing Jacob.
 
 ### Isaac, Esau and Rebecca
 
@@ -373,7 +373,7 @@ The ribs and arches are covered with rich ornament. Bands of small medallions ru
 
 On 26 September 1997 an earthquake struck Assisi and parts of the vault fell. The web with Saint Jerome collapsed into the nave. Its fragments were later collected and recomposed. This photograph, from The Yorck Project, shows the vault before the earthquake. It records a state that no longer exists.
 
-On Commons the photograph is attributed to Giotto. It shows the whole vault from below in high resolution. The zoom allows each Doctor and his scribe to be seen. The colours are warm and well preserved. A comparison with the photograph of the vault today, two entries below, shows the damage of 1997.
+The photograph shows the whole vault from below in high resolution. The zoom allows each Doctor and his scribe to be seen. The colours are warm and well preserved. A comparison with the photograph of the vault today, two entries below, shows the damage of 1997.
 
 ### Saint Jerome, from the Vault of the Doctors
 
@@ -382,7 +382,7 @@ On Commons the photograph is attributed to Giotto. It shows the whole vault from
   <figcaption>Saint Jerome with a scribe, from the vault of the Doctors of the Church, before 1997, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_Of_The_Isaac_Stories_-_The_Doctors_of_the_Church_(detail_of_St_Jerome)_-_WGA14567.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This web of the vault* shows Saint Jerome, as the inscription S. IERONIMUS DOCTOR states. It is the web that collapsed in the earthquake of 1997. The photograph shows it as it was before the collapse. It is one of the few good records of this part of the vault. On Commons it is attributed to the Master of the Isaac Stories.
+*This web of the vault* shows Saint Jerome, as the inscription S. IERONIMUS DOCTOR states. It is the web that collapsed in the earthquake of 1997. The photograph shows it as it was before the collapse. It is one of the few good records of this part of the vault.
 
 Jerome sits at the left on a tall chair, under a canopy. He is an old man with a white beard, in a white robe and a red mantle. He reads a book placed on a desk. The desk stands on twisted columns, with shelves and a small cupboard above. The architecture rises in steps around him.
 
@@ -440,7 +440,7 @@ The Lamentation of Assisi invites comparison with the Lamentation that Giotto pa
 
 The condition of the fresco is poor. Large areas of paint are worn, and stains cover parts of the surface. The colours have faded. Even so, the faces of the Virgin and of Saint John keep their expression. The group remains legible.
 
-On Commons the photograph is listed as formerly attributed to Giotto. Its description calls it a Descent from the Cross, but its category and its subject identify it as a Lamentation. The attribution follows the changing opinions of scholars. This page presents it as a work connected with the master. The question of its author remains open.
+This page presents it as a work connected with the master. The question of its author remains open.
 
 The photograph comes from the Web Gallery of Art. Its size does not allow a zoom. It shows only part of the scene, the central group. The rest of the fresco is more damaged. The detail gives the best idea of the painting that survives.
 
@@ -557,7 +557,7 @@ Boskovits noted that the earliest scenes of the cycle are close to the Isaac sce
 
 Tomei argued that if Giotto painted the life of Saint Francis, he could not have painted the Isaac scenes. In his view the cycle shows a different mind, less rigorous in its construction of space. Belting and Romanini held similar views. Their arguments rest on comparisons such as this one. The visitor can make the comparison in the same church.
 
-The photograph comes from The Yorck Project and is attributed on Commons to Giotto. The zoom shows the faces, the temple and the towers in detail. A rectangular loss appears in the sky at the top. The colours are well preserved. The image shows the scene with part of its painted frame.
+The photograph comes from The Yorck Project. The zoom shows the faces, the temple and the towers in detail. A rectangular loss appears in the sky at the top. The colours are well preserved. The image shows the scene with part of its painted frame.
 
 ### Saint Francis Gives his Mantle to a Poor Man
 
@@ -580,4 +580,4 @@ The figures are modelled with soft light. Their clothes fall in broad folds. The
 
 The scene shows how the lesson of the Isaac master spread through the basilica. Whether by the same painter or by a follower, it builds on his space and his figures. The cycle of Saint Francis became the most famous part of the decoration. Its debt to the Isaac scenes is one of the central questions of the history of Italian painting. The comparison closes this catalogue.
 
-The photograph comes from The Yorck Project and is attributed on Commons to Giotto. The zoom shows the faces, the horse and the landscape in detail. The colours are slightly faded but legible. Small losses appear in the sky. The image shows the whole scene with part of its painted frame.
+The photograph comes from The Yorck Project. The zoom shows the faces, the horse and the landscape in detail. The colours are slightly faded but legible. Small losses appear in the sky. The image shows the whole scene with part of its painted frame.

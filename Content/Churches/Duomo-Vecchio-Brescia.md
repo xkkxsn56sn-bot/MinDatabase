@@ -1578,11 +1578,11 @@ This detail is one of the most moving images of the tomb. It shows the human sid
 
 *This* detail shows a figure in prayer. It holds one open hand before its chest and raises its face upwards. Its robe has a band of small drilled holes at the neck and down the front. Beside it is a large head with an open mouth. Above are other heads.
 
-The figure is described on Wikimedia Commons as part of the Peace. Its raised face and lifted hand express devotion. Its robe has a border. Its head may be tonsured or covered by a cap. It looks towards something above it.
+The raised face and lifted hand express devotion. Its robe has a border. Its head may be tonsured or covered by a cap. It looks towards something above it.
 
 The large head beside it is difficult to read. Its mouth is open. It may belong to another figure of the crowd. It may also be the head of an animal. The relationship between the two figures is not clear.
 
-The Evangelists at the corners of the bier have human bodies and the heads of their symbols. Their heads are turned upwards. Archetti and Stroppa have seen in this posture a sign that the tomb was seen from above. A figure with a raised face could therefore belong to this group. Its place on the tomb needs to be checked on site.
+The Evangelists at the corners of the bier have human bodies and the heads of their symbols. Their heads are turned upwards. Archetti and Stroppa have seen in this posture a sign that the tomb was seen from above. A figure with a raised face could therefore belong to this group.
 
 The details of the robe are carved with care. Fine incised lines cover the chest. The hand is well shaped. The face is calm and attentive. The sculptor has given the figure dignity.
 

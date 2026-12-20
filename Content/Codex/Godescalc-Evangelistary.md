@@ -3098,7 +3098,7 @@ The open book in Luke's hands should show the beginning of his Gospel, «Quoniam
 
 At the top left the reversed letters of John's name show through from the back of the leaf. They read «AHOI», a mirror image of «IOHA» on folio 2v.
 
-The image used here was published on Wikimedia Commons from the library's digitized copy. The name of the file gives the folio as 1r by mistake; its description gives 2r.
+The image used here was published on Wikimedia Commons from the library's digitized copy.
 
 ### The Evangelist Luke
 
@@ -3135,7 +3135,7 @@ John's dress differs from that of the other three. He wears a blue tunic with st
 
 The open book should show the beginning of his Gospel. Crivello noted that the scribe repeated «et Verbum» by mistake in the words «In principio erat Verbum et Verbum erat apud Deum».
 
-The image comes from the digitized copy on Gallica. Free reproductions of this page of sufficient quality were not found on Wikimedia Commons.
+The image comes from the digitized copy on Gallica.
 
 ### The Evangelist John
 
@@ -3320,7 +3320,7 @@ The scribe names himself in the last line of the second block. He calls himself 
 
 The Bibliothèque nationale de France counts the poem among the earliest examples of Caroline minuscule at Charlemagne's court. Beatrice Kitzinger discussed it again in 2025.
 
-The name of the file on Wikimedia Commons gives the shelfmark as «nal 1206» by mistake. The detail shows only the opening lines.
+The detail shows only the opening lines.
 
 ### The Dedicatory Poem
 

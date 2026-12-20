@@ -336,7 +336,7 @@ On the morning of 5 August, in the heat of the Roman summer, snow covered part o
 
 The register tells the story in four scenes, two on each side of the round window. From left to right they show the Virgin appearing to Liberius, the Virgin appearing to John, John reporting his dream to the pope, and the miracle of the snow with the tracing of the plan. Inscriptions along the lower border explain each scene.
 
-The register is unsigned. It is generally regarded as the work of Rusuti's followers, carried out on his designs a little after the upper register; the photographs on Wikimedia Commons are labelled "Filippo Rusuti or collaborators (attributed)". Vasari's attribution to Gaddo Gaddi is no longer accepted.
+The register is unsigned. It is generally regarded as the work of Rusuti's followers, carried out on his designs a little after the upper register. Vasari's attribution to Gaddo Gaddi is no longer accepted.
 
 The red shields with the white column of the Colonna in the borders identify the patrons. The scenes give a prominent place to the patrician John, the lay founder of the basilica, perhaps as a model for the lay patrons of the Colonna family who were renewing it.
 

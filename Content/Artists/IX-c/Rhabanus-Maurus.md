@@ -977,7 +977,7 @@ The miniature illustrates the chapter on workshops, *De officinis*. The text exp
 
 The text does not mention a smith. The painter added him to show what a workshop is. He chose the most familiar of all crafts. The sound of the hammer on the anvil could be heard in every village. The image makes the abstract word concrete.
 
-The two marble cutters belong to the *ergastulum*. The text says that convicts were made to cut marble there. Orofino notes that the painter did not show them in chains. The photograph shows only the smith. The marble cutters appear in another photograph on Commons.
+The two marble cutters belong to the *ergastulum*. The text says that convicts were made to cut marble there. Orofino notes that the painter did not show them in chains. The photograph shows only the smith.
 
 Orofino observes a small detail. The smith's left hand is coloured red. This may indicate a glove, to protect the hand from the hot metal. Another chapter, not illustrated, describes the anvil, the hammer and the tongs. The painter seems to have known how a smith worked.
 

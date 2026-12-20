@@ -325,7 +325,7 @@ Each holds a rolled object and a thin rod. The Angels, closest to men in the hie
 
 The drapery is drawn with strong red lines and white highlights, which break the surfaces into angular planes. This graphic treatment of the folds, typical of Tuscan painting of the mid-thirteenth century, is especially visible in the mantles of these figures.
 
-The title of the photograph on Wikimedia Commons attributes the hierarchies to «Andrea Tafi e Apollonio» and dates them «dal 1225», following Vasari and the inscription of the scarsella. Modern scholarship has given the register to Tuscan painters of about 1240–1260.
+Modern scholarship has given the register to Tuscan painters of about 1240–1260.
 
 The two angels, mirror images of each other, show the method of the workshop: a single cartoon, reversed, served for both figures, and the mosaicists varied only details of colour and gesture.
 
@@ -460,7 +460,7 @@ The sixth and lowest register of the dome is dedicated to the stories of John th
 
 The Opera di Santa Maria del Fiore dates the register to about 1280–1305 and attributes it to Tuscan masters. The first scenes have been connected with cartoons by the Magdalen Master and by Cimabue; Pietro Toesca attributed one scene to Cimabue himself.
 
-The panel reproduced here, the second of the series, shows the birth and naming of John. The title of the photograph on Wikimedia Commons attributes it to Cimabue, following this tradition.
+The panel reproduced here, the second of the series, shows the birth and naming of John.
 
 Vasari described this register as the life of Saint John the Baptist, «cominciando dall'apparizione dell'Angelo a Zaccaria Sacerdote, infino alla decollazione, e sepoltura». He gave it, with the other narrative registers, to the masters who followed Andrea Tafi, chiefly Gaddo Gaddi.
 

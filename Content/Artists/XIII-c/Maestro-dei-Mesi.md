@@ -304,7 +304,7 @@ The slab shows how the Master could join learning and observation in a single im
 
 ### February: Pruning: History
 
-The second slab shows a young man standing beside a tree, holding a large curved knife and resting a cut branch against his shoulder. Its history after the demolition of the portal is not recorded in detail, but it is now one of the best preserved of the cycle. On Wikimedia Commons it is described as the winter kitchen of January and the pruning of February, because the background shows a cauldron over a fire and sausages hanging from a rod. The museum identifies it as February, the month of pruning, and Ute Dercks has explained why this reading is correct. The large, slightly curved knife is the tool used for pruning trees and vines in the calendars of Parma, Cremona and Arezzo.
+The second slab shows a young man standing beside a tree, holding a large curved knife and resting a cut branch against his shoulder. Its history after the demolition of the portal is not recorded in detail, but it is now one of the best preserved of the cycle. The museum identifies it as February, the month of pruning, and Ute Dercks has explained why this reading is correct. The large, slightly curved knife is the tool used for pruning trees and vines in the calendars of Parma, Cremona and Arezzo.
 
 Some scholars had interpreted the figure as a butcher, linking it with the slaughter of pigs that often appears in December. Dercks pointed out that pigs were always killed with a smaller, straight knife, as the examples in Arezzo, Verona and Venice show. The branch that the young man rests against his shoulder also has the same structure as the tree beside him, which confirms that he has just cut it. The sausages and the cauldron, on the other hand, recall the feast that followed the slaughter of pigs in winter. The slab thus combines the work of February with the comforts of the winter season.
 
@@ -415,7 +415,7 @@ The horseman is a remarkable example of free-standing sculpture in thirteenth-ce
 
 ### Gemini: The Twin Climbing the Pear Tree: History
 
-Two slabs of the cycle show young men gathering fruit, and the museum identifies them as the Gemini, the twins of the zodiac. In this slab a boy climbs a tree heavy with fruit, while a large crayfish or crab appears in the lower left corner. The crab is the sign of Cancer, which follows Gemini in the zodiac, so the slab seems to mark the passage from one sign to the next, in late June. On Wikimedia Commons the slab is described as a twin gathering fruit with Cancer, for the month of June. A recent exhibition catalogue speaks of the pear tree of the Gemini, a detail that shows the Master's care in distinguishing different kinds of trees.
+Two slabs of the cycle show young men gathering fruit, and the museum identifies them as the Gemini, the twins of the zodiac. In this slab a boy climbs a tree heavy with fruit, while a large crayfish or crab appears in the lower left corner. The crab is the sign of Cancer, which follows Gemini in the zodiac, so the slab seems to mark the passage from one sign to the next, in late June. A recent exhibition catalogue speaks of the pear tree of the Gemini, a detail that shows the Master's care in distinguishing different kinds of trees.
 
 The zodiacal slabs differ in form from the labours of the months. Their back plates are thinner and their frames are set at right angles, which suggests that they occupied a different place in the portal. Ute Dercks has noted that these slabs often have symbolic, mythological or Christian meanings that go beyond the agricultural calendar. The Gemini as fruit-pickers, however, also refer to the work of the season. In June the first fruits ripen on the trees, and boys climb to gather them.
 
@@ -452,7 +452,7 @@ The slab combines a scene of daily life with the image of a sign of the zodiac i
 
 ### Gemini: The Twin Picking Cherries: History
 
-The second slab with the Gemini shows a young man gathering fruit, but it is much more damaged than the first. The head and the upper part of the body are lost, and only the torso, the arms and the legs survive. On Wikimedia Commons it is described as a twin gathering cherries, for the month of May. The museum identifies it as the twin collecting cherries, one of the two slabs representing the sign of Gemini. The two slabs together would have shown the twins of the zodiac as two young fruit-pickers.
+The second slab with the Gemini shows a young man gathering fruit, but it is much more damaged than the first. The head and the upper part of the body are lost, and only the torso, the arms and the legs survive. The museum identifies it as the twin collecting cherries, one of the two slabs representing the sign of Gemini. The two slabs together would have shown the twins of the zodiac as two young fruit-pickers.
 
 The cherries ripen in Italy in May and June, at the time of the sign of Gemini. The choice of this fruit is thus appropriate for the season. The Master represented the twins not as a mythological pair but as boys engaged in a familiar summer task. This transformation of a zodiac sign into a scene of daily life is typical of his approach. It brings the heavens down to the level of the orchards around Ferrara.
 
@@ -637,7 +637,7 @@ The slab is one of the most expressive of the cycle, despite its poor condition,
 
 ### Sagittarius: History
 
-The slab of Sagittarius shows an archer drawing a large bow, but only the lower part of the figure and the bow survive. Sagittarius, the archer of the zodiac, governs the period from late November to late December. On Wikimedia Commons the slab is described as Sagittarius for November and December, while the museum identifies it simply as the Archer. It belongs to the group of zodiacal slabs, which differ in form from the labours of the months. Ute Dercks listed it among the slabs with thinner back plates and frames set at right angles.
+The slab of Sagittarius shows an archer drawing a large bow, but only the lower part of the figure and the bow survive. Sagittarius, the archer of the zodiac, governs the period from late November to late December. The museum identifies it as the Archer. It belongs to the group of zodiacal slabs, which differ in form from the labours of the months. Ute Dercks listed it among the slabs with thinner back plates and frames set at right angles.
 
 In ancient and medieval art, Sagittarius was usually represented as a centaur, half man and half horse, drawing a bow. The Ferrara slab is too fragmentary to show whether the archer was a centaur or a man. What survives is the drawn bow, the arm and the hands of the archer, and the lower part of his body. The bow is large and curved, and its string is pulled back. The figure seems to aim upward, toward the sky.
 
@@ -674,7 +674,7 @@ The slab is a precious fragment of the zodiacal series of the portal, which form
 
 ### Capricorn: History
 
-The slab of Capricorn shows a goat suckling a small child who kneels beneath it, under the branches of a rose bush. On Wikimedia Commons it is described as Capricorn suckling a boy, for December and January, while the museum calls it the child suckled by a goat. Capricorn, the goat of the zodiac, governs the period from late December to late January. Ute Dercks has interpreted the scene as Amalthea, the goat who nursed the infant Jupiter in Greek mythology. The Master thus gave the zodiac sign a mythological meaning, drawn from ancient sources.
+The slab of Capricorn shows a goat suckling a small child who kneels beneath it, under the branches of a rose bush. The museum calls it the child suckled by a goat. Capricorn, the goat of the zodiac, governs the period from late December to late January. Ute Dercks has interpreted the scene as Amalthea, the goat who nursed the infant Jupiter in Greek mythology. The Master thus gave the zodiac sign a mythological meaning, drawn from ancient sources.
 
 According to the myth, the infant Jupiter was hidden on the island of Crete to protect him from his father Saturn, who devoured his children. There he was nursed by the goat Amalthea, whose horn became the horn of plenty. After her death, Jupiter placed her among the stars as the constellation of Capricorn. The story was known in the Middle Ages through Latin authors such as Ovid and Hyginus. The Ferrara slab is one of the rare medieval images of this myth.
 
@@ -719,7 +719,7 @@ The plant is carved with remarkable care and elegance. Its stem rises straight f
 
 Viscione has pointed out that the Master, unlike Antelami in Parma, consistently distinguished the species of trees and plants in his cycle. The fig of August, the pear of the Gemini, the rose of Capricorn and this lily each have their own recognisable form. This attention to botanical detail is one of the most original features of the Master's art. It reflects a new curiosity about the natural world that was spreading in Italian culture in the early thirteenth century. The Lily is perhaps the purest expression of this curiosity.
 
-The date given to this slab on Wikimedia Commons, 1220–1240, is slightly wider than that of the other slabs. The difference reflects the uncertainty about the chronology of the zodiacal series. Some scholars have thought that these slabs might have been made a little later than the labours of the months. Others consider them part of the same campaign, carved by the Master and his workshop together. The style of the Lily, with its precise and elegant forms, fits well with the rest of the cycle.
+The chronology of the zodiacal series is uncertain. Some scholars have thought that these slabs might have been made a little later than the labours of the months. Others consider them part of the same campaign, carved by the Master and his workshop together. The style of the Lily, with its precise and elegant forms, fits well with the rest of the cycle.
 
 The slab is in good condition, though its surface is worn and stained in places. The upper part of the cornice is rough, and some leaves are chipped at their tips. The marble shows the pale, slightly pink tone of the Verona stone. Traces of colour may once have made the flowers white against a darker background. Even without its paint, the Lily remains one of the most beautiful images of the cycle.
 

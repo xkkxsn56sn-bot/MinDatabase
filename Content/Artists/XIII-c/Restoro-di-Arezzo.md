@@ -115,7 +115,7 @@ A third reason is more uncertain. A dossal in the sanctuary of Santa Maria delle
 
 The name of the author has two forms. The oldest manuscript, in the Biblioteca Riccardiana in Florence, calls him «restoro dareçco», the Aretine form. The Florentine copies call him Ristoro. The Dizionario Biografico, the Dictionary of Scientific Biography and most older works in English use Ristoro. The scholars who followed Morino use Restoro, and this page does the same.
 
-The essay first discusses what Restoro says about himself and what has been attributed to him. It then describes the book, its language and manuscripts, its editions and the history of its study. The last two sections deal with the chapter on the ancient vases and with the passages on drawing and painting. The catalogue presents the first page of the Riccardiano manuscript, the Vertighe dossal, the Aretine pottery that Restoro described and the bells that may bear his name.
+The entry first discusses what Restoro says about himself and what has been attributed to him. It then describes the book, its language and manuscripts, its editions and the history of its study. The last two sections deal with the chapter on the ancient vases and with the passages on drawing and painting. The catalogue presents the first page of the Riccardiano manuscript, the Vertighe dossal, the Aretine pottery that Restoro described and the bells that may bear his name.
 
 ## What Restoro Says About Himself
 

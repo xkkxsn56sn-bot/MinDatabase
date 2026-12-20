@@ -66,7 +66,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "Dossal: Meliore di Jacopo (Richter, Offner, D'Ancona, Garrison, Ragghianti) or an anonymous painter close to him (Sandberg-Vavalà, Sinibaldi and Brunetti, Longhi, Marcucci, Fremantle)"
-      - "Dossal: provenance from Radda in Chianti (national catalogue) or from San Pietro in Pesa - the catalogue record is followed here"
+      - "Dossal: provenance from Radda in Chianti (national catalogue)"
       - "Mariotto's triptych: given to Giotto or Taddeo Gaddi in 1888, when its date was read as 1321 - rejected; Mariotto di Nardo since Berenson, 1932"
       - "Tabernacles: Andrea della Robbia (Carocci, 1889) - rejected; Giovanni della Robbia or his workshop (Cruttwell, Marquand)"
       - "Baptism in the baptistery chapel: Raffaellino del Garbo, probable; its present surface is largely nineteenth-century repainting"
@@ -244,7 +244,7 @@ Its presence in the pieve, with the large slab and the small interlace fragment,
 
 The dossal is a rectangular panel painted in tempera, 93.5 centimetres high and 153 wide. It shows the Virgin and Child enthroned between Saints Peter and Paul, with two scenes of the life of each apostle in the corners.
 
-According to the national catalogue, it came from Radda in Chianti and left its original location around 1913, when it was restored by the painter Parrini. The file name of a photograph on Wikimedia Commons gives San Pietro in Pesa as its provenance; the catalogue record is followed here.
+According to the national catalogue, it came from Radda in Chianti and left its original location around 1913, when it was restored by the painter Parrini.
 
 Early writers mentioned it only in general terms: Carocci in 1888, Toesca and Offner in 1927, Offner dating it around 1260. In 1930 George Martin Richter compared it with the dossal signed by [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) and dated 1271, now in the Uffizi, and proposed a Lucchese training and a date around 1250–1255.
 

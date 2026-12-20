@@ -625,9 +625,9 @@ According to the Dizionario Biografico, the south portal of Piacenza belongs to 
   <figcaption>Nicholaus and workshop, a capital of the south portal of Piacenza Cathedral with two clothed figures moving away in shame, identified as Adam and Eve, c. 1122–1130. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_(Piacenza),_portale_destro,_due_personaggi_vestiti_si_allontanano_con_espressioni_colpevoli_(Adamo_ed_Eva%3F)_02.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-A capital of the south portal of Piacenza shows two figures in short garments, a youth and a bearded man, walking away with anxious faces, each raising a hand to the side of his head. The title of the photograph on Wikimedia Commons identifies them as Adam and Eve, clothed after the Fall, moving away with guilty expressions.
+A capital of the south portal of Piacenza shows two figures in short garments, a youth and a bearded man, walking away with anxious faces, each raising a hand to the side of his head.
 
-The identification follows the gestures: the hand raised to the head is a sign of shame or grief, and the clothed figures recall the Adam and Eve of the Labour after the Expulsion. If the reading is correct, the capital continues the theme of the Fall seen on the reliefs of Nicholaus at San Zeno.
+The gestures suggest Adam and Eve: the hand raised to the head is a sign of shame or grief, and the clothed figures recall the Adam and Eve of the Labour after the Expulsion. If the reading is correct, the capital continues the theme of the Fall seen on the reliefs of Nicholaus at San Zeno.
 
 The two figures stand on a common base and fill the two faces of the capital, divided by its corner. Their bodies are short and solid, their heads large, their eyes deeply drilled, their garments carved with fine parallel folds.
 

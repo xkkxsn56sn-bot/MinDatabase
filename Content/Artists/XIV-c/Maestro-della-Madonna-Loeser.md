@@ -265,7 +265,7 @@ The image comes from the Metropolitan Museum's open-access collection. It shows 
 
 *This young saint* belongs to the collection of Frederick Mason Perkins, now kept in the Museo del Tesoro of the basilica of San Francesco at Assisi. Before Perkins, it belonged to the Grassi collection in Florence. It is one of the side panels of the Loeser polyptych. Federico Zeri published it in his catalogue of the Perkins collection in 1988. Maginnis listed it as a Saint Margaret, with a question mark.
 
-The identity of the saint is uncertain. Most authors call her Saint Margaret. A note on a photograph in the Zeri archive calls her Saint Dorothy. The file of the image on Wikimedia Commons names her Saint Cecilia. She carries no dragon, the usual sign of Saint Margaret.
+The identity of the saint is uncertain. Most authors call her Saint Margaret. A note on a photograph in the Zeri archive calls her Saint Dorothy. She carries no dragon, the usual sign of Saint Margaret.
 
 The saint is shown at half length under a round arch. She wears a wreath of flowers in her long fair hair. Her face is oval, with a straight nose and small mouth. She holds a slender black cross in her left hand. Her right hand rests on her breast.
 
@@ -401,7 +401,7 @@ The image comes from the Walters Art Museum. The grey background has been darken
   <figcaption>Workshop of the Master of the Loeser Madonna (Maginnis), Madonna and Child Enthroned with Saints Agnes and Catherine and Angels, tempera and gold on panel. Milan, Museo Poldi Pezzoli, inv. 1575. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino_tra_le_ss._agnese_e_caterina_d%27alessandria,_1342_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* in the Museo Poldi Pezzoli at Milan was one of the first works in DeWald's group of the Dijon Master. The museum and Zeri give it to Pietro Lorenzetti, and Volpe catalogued it under Pietro in 1989. Maginnis called it a work of the master's workshop. It shares its central design with the Dijon triptych. The title of the photograph on Wikimedia Commons dates it about 1342.
+*This small panel* in the Museo Poldi Pezzoli at Milan was one of the first works in DeWald's group of the Dijon Master. The museum and Zeri give it to Pietro Lorenzetti, and Volpe catalogued it under Pietro in 1989. Maginnis called it a work of the master's workshop. It shares its central design with the Dijon triptych.
 
 The panel has a tall pointed gable with a crocketed frame. In the gable a small half-length Christ blesses. Below, the Virgin sits enthroned with the Child on her lap. She wears a dark blue mantle, and the Child a red robe. Behind her rises a crowd of angels.
 
@@ -461,7 +461,7 @@ Maginnis offered two explanations. The fresco may be a design by Pietro left to 
 
 The fresco is badly damaged. The lower part is lost, and the surface is worn. The fragment has an irregular outline and is mounted on a grey support. The colours of the Virgin's mantle and the Baptist's cloak remain. The faces are still legible.
 
-The photograph was taken by Sailko. The Commons title dates the fresco about 1325 and gives it to Pietro. This date is earlier than any proposed by Maginnis for the master. The page records it without choosing between them. The zoom shows the faces and the kneeling knight.
+The photograph was taken by Sailko. The zoom shows the faces and the kneeling knight.
 
 ### Madonna and Child Enthroned with Saints and Angels (Berlin)
 

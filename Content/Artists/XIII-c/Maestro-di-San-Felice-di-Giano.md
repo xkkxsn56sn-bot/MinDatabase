@@ -148,7 +148,7 @@ A small group of other works has been given to the same hand. It includes a pane
 
 The master belongs to a line of painters active in and around Spoleto in the thirteenth century. Before him came [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html), who signed a cross in 1187, and [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), who signed a cross in 1257 or 1258. Beside or after him worked [Rainaldetto di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), who signed a cross in 1265. Delpriori sees a direct line from Alberto to Rainaldetto, passing through Simeone and Machilone and the Master of San Felice. The *Enciclopedia dell'Arte Medievale* groups the dossal of Giano with that of Manciano among the Spoletine dossals of the second half of the century.
 
-This page sets out what is known of the master and his works. It replaces an older text that contained many statements not supported by the sources. The catalogue shows the dossal of Giano as a whole and in detail, the painted cross of the Stella and the abbey of Giano. It ends with four painted crosses by other Spoletine and Umbrian masters, for comparison. No free photograph of the panel of Manciano is available, so it is described in the text only.
+This page sets out what is known of the master and his works. The catalogue shows the dossal of Giano as a whole and in detail, the painted cross of the Stella and the abbey of Giano. It ends with four painted crosses by other Spoletine and Umbrian masters, for comparison. No free photograph of the panel of Manciano is available, so it is described in the text only.
 
 ## The Name and the False Signature
 
@@ -156,7 +156,7 @@ For a long time the dossal of Giano had no author's name. [Edward B. Garrison](/
 
 Earlier writers had tried to give the painter a name. On the blades of the swords of Saint Paul and of the executioner of Saint Felix, some scholars read the name of a «Maestro Paescus». The record of the national catalogue says that this reading has been abandoned. Dark traces of writing can still be seen on the swords, but they cannot be read in the photographs. The Fondazione Zeri still records the name «Pescius (?)» as a possible author of the dossal.
 
-This old reading explains a confusion that still circulates. A file on Wikimedia Commons and a record on Wikidata give the dossal to «Pescius» and date it to the 1290s. The file is also printed in reverse, so that the inscriptions read from right to left. It was used for the earlier illustration on this page. The new photographs in the catalogue below show the dossal the right way round.
+This old reading explains a confusion that still circulates. Popular online records still give the dossal to «Pescius» and date it to the 1290s. One widely circulated photograph is also printed in reverse, so that the inscriptions read from right to left. The new photographs in the catalogue below show the dossal the right way round.
 
 The present name, Maestro di San Felice di Giano, appears in the attributions of Filippo Todini in 1989. The Fondazione Zeri and the national catalogue cite Todini for the dossal, the panel of Manciano and the cross of the Stella. In 1994 [Giordana Benazzi](/scholars.html#benazzi-giordana) wrote a catalogue entry for the dossal under this name. Who first coined the name is not clear. The question can only be settled by Todini's volumes and by the earlier catalogue of [Francesco Santi](/scholars.html#santi-francesco) of 1969.
 
@@ -454,7 +454,7 @@ The photograph shows the lower right part of the panel. The light is even, and t
 
 The saint is an old man with grey hair and a grey beard. His face is calm, with closed or lowered eyes. He kneels on one knee, with his body bent forward. His red cloak spreads around him on the ground. Under it a dark robe is visible.
 
-The sword cuts into the top of the saint's head rather than his neck. The title of the photograph on Wikimedia Commons describes the scene as a scalping. The national catalogue simply calls it the beheading. The image may follow an unrecorded detail of the legend. The red drops of blood are painted with care.
+The sword cuts into the top of the saint's head rather than his neck. The national catalogue calls it the beheading. The image may follow an unrecorded detail of the legend. The red drops of blood are painted with care.
 
 The executioner is mostly lost, except for his hand and part of his legs. His grey hose and pointed shoes appear at the left. The figure must once have stood over the saint. Its loss weakens the violence of the scene. The saint now seems to kneel alone before a sword.
 
@@ -579,7 +579,7 @@ The comparison with the cross of the Stella shows both continuity and change. Bo
 
 The two painters were also active as painters of dossals. Garrison gave them a dossal in Antwerp, with the Virgin and stories in compartments. Delpriori names this dossal as a typical Spoletine example, together with the dossals of the Master of San Felice. The type with a central figure and side scenes was characteristic of Spoleto. The Master of San Felice followed and enriched it.
 
-The photograph shows the whole cross hanging against a grey wall. The wires that hold it are visible. The light is even. The zoom shows the face and body of Christ. The title of the file on Wikimedia Commons includes the word Spoleto to recall the origin of the painters.
+The photograph shows the whole cross hanging against a grey wall. The wires that hold it are visible. The light is even. The zoom shows the face and body of Christ.
 
 ### Comparison: Rainaldetto di Ranuccio, Cross of 1265
 

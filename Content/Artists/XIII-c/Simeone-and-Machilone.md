@@ -291,7 +291,7 @@ The donor kneels at the left, turned towards the right, towards the foot of the 
 
 Beneath her a pale plaque carries four lines of writing, ruled with thin red lines. The first two lines are in red letters, the last two in black Gothic letters. The first gives the signature, *SYMEON ET MACHILO[N]*; the second, damaged, completes it, apparently with the verb and the words *hoc opus*, "this work".
 
-The third line reads *ANNO D(OMI)NI M CC L V*, and the fourth begins with *II*, completing the date as 1257, and continues *D(OMI)NA MARIA FECIT FIE(RI)*, "the lady Maria had it made". The reading 1258, found in some writers and in the title of the photograph on Wikimedia Commons, would require a further stroke that is not visible.
+The third line reads *ANNO D(OMI)NI M CC L V*, and the fourth begins with *II*, completing the date as 1257, and continues *D(OMI)NA MARIA FECIT FIE(RI)*, "the lady Maria had it made". The reading 1258, found in some writers, would require a further stroke that is not visible.
 
 The title *domina* indicates a woman of some standing, but nothing more is known of her. Whether she commissioned the cross for her private devotion, for a chapel, or as a gift to a church cannot be established from the inscription.
 

@@ -532,7 +532,7 @@ The photograph shows a guardian of the lost portal at very close range, so that 
 
 ### Eve Spinning: History
 
-The relief of Eve spinning with her children Cain and Abel is the only surviving piece of the Old Testament scenes that decorated the architrave and jambs of the Porta dei Pellegrini. The ICCD catalogue identifies it as a fragment of the portal, and the museum attributes it to Nicholaus. Wikimedia Commons describes it as a work of the workshop of Nicholaus, dated about 1100–1150. It is now kept in the Museo della Cattedrale of Ferrara. It shows the sculptural language of the first portal, a century before the Months.
+The relief of Eve spinning with her children Cain and Abel is the only surviving piece of the Old Testament scenes that decorated the architrave and jambs of the Porta dei Pellegrini. The ICCD catalogue identifies it as a fragment of the portal, and the museum attributes it to Nicholaus. It is now kept in the Museo della Cattedrale of Ferrara. It shows the sculptural language of the first portal, a century before the Months.
 
 The subject comes from the story of Genesis, after the expulsion from the Garden of Eden. God condemned Adam to work the land with the sweat of his brow, and Eve to bear children in pain. In medieval art, Adam was often shown digging and Eve spinning, as images of the labour that followed the Fall. Eve spinning while nursing her children joined the two aspects of her punishment, work and motherhood. The image was common in the Romanesque sculpture of northern Italy.
 
@@ -569,7 +569,7 @@ The relief shows the art of Nicholaus's workshop at its best, combining solid fo
 
 ### The Telamon: History
 
-The telamon is a figure that carries a weight on its head or shoulders, like a human column. In medieval portals, telamons often supported the corners of porches, the bases of columns or the ends of architraves. The museum's account of the portal lists a fragmentary telamon among the surviving pieces of Nicholaus. Wikimedia Commons describes it as a work of the workshop of Nicholaus, dated about 1100–1150. It is now kept in the Museo della Cattedrale of Ferrara.
+The telamon is a figure that carries a weight on its head or shoulders, like a human column. In medieval portals, telamons often supported the corners of porches, the bases of columns or the ends of architraves. The museum's account of the portal lists a fragmentary telamon among the surviving pieces of Nicholaus. It is now kept in the Museo della Cattedrale of Ferrara.
 
 The motif of the telamon came from ancient architecture, where male figures called atlantes supported entablatures. Romanesque sculptors revived it in many forms, often giving the figures expressions of strain and suffering. Wiligelmo carved telamons on the façade of Modena Cathedral, and Nicholaus used them on his portals. They could symbolise the burden of sin or the weight of the world. They also gave life and movement to the architecture.
 

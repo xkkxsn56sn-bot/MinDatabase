@@ -299,7 +299,7 @@ At the top centre, small letters are written in mirror image. They read «Im SAC
 
 ### The Sieve and the Clothing of Benedict
 
-The lunette on the east wall of the north bay, beside the signed Virgin, shows the first events of Benedict's life. Hermanin described it in detail in 1904, and no free image of it is available for this page.
+The lunette on the east wall of the north bay, beside the signed Virgin, shows the first events of Benedict's life. Hermanin described it in detail in 1904.
 
 The story comes from the first chapter of the second book of Gregory's *Dialogues*. As a youth, Benedict left Rome and withdrew to Affile with his nurse, who loved him tenderly.
 
@@ -321,7 +321,7 @@ An *Ecce Homo* was painted as an ex-voto in the centre of the lower part of the 
 
 ### The Funeral of Benedict
 
-Below the lunette with the sieve and the clothing, Conxolus painted the funeral of Benedict. No free image of the scene is available for this page.
+Below the lunette with the sieve and the clothing, Conxolus painted the funeral of Benedict.
 
 The body of the saint lies on a bed, dressed in his monastic cowl. Monks in liturgical vestments stand at the head of the bed.
 
@@ -376,11 +376,11 @@ The lake is a pale, irregular shape in the lower centre. Several fish swim in it
 
 Above the scene a strip of another fresco is visible, with painted architecture. Below it runs a broad dado decorated with interlaced ornament. The dado shows large lozenges and circles in grey on a dark red ground. Small trefoils fill the circles. This ornament belongs to the decorative system of the lower church.
 
-The figures are simple and clearly drawn. Their gestures tell the story without words. The colours are soft, with grey, brown, beige and green. The scene shows Conxolus's gift for direct narration. It is the best-preserved image of the cycle available for this page.
+The figures are simple and clearly drawn. Their gestures tell the story without words. The colours are soft, with grey, brown, beige and green. The scene shows Conxolus's gift for direct narration.
 
 ### Maurus Saves Placidus
 
-The rescue of Placidus fills the large lunette of the third bay. No free image of the fresco is available for this page.
+The rescue of Placidus fills the large lunette of the third bay.
 
 The story comes from the seventh chapter of the second book of the *Dialogues*. One day the boy Placidus went to draw water from the lake and fell in while lowering his pitcher.
 
@@ -441,7 +441,7 @@ The figures are tall and calm, with simple gestures. The faces are round, with s
 
 Above the two frescoes of the poisoned bread, Conxolus painted two roundels. One contains Saint Benedict, the other his sister Saint Scholastica. Hermanin described them in 1904 and gave them to Conxolus. Van Marle also mentioned them among the works of the painter. The photograph reproduced here shows a roundel with Benedict.
 
-The photograph was taken on 17 August 2002 by Gerd A. T. Müller. Its original description gave the roundel a date of about 550, later corrected to the thirteenth century. The description does not record the exact place of the roundel within the sanctuary. Its identification with the roundel above the frescoes of the poisoned bread is therefore probable but not certain. The lettering and the frame agree with the other paintings of the lower church.
+The photograph was taken on 17 August 2002 by Gerd A. T. Müller. The identification of the roundel with the one above the frescoes of the poisoned bread is probable but not certain. The lettering and the frame agree with the other paintings of the lower church.
 
 The roundel is a standard form of medieval wall decoration. It isolates a saint as a devotional image within a larger cycle. At Subiaco it gives the founder and his sister a permanent place on the walls. The narrative scenes below show Benedict in action. The roundel shows him as the father of the community.
 
@@ -484,7 +484,7 @@ Hermanin described a fresco of this story near the corridor that leads from the 
 
 Ramboux's drawing, catalogued by the Städel as coming from the lower church, records a closely related composition. It shows Romanus with the basket and the bell, the devils, and Benedict kneeling in his cave. A choir of angels fills the upper part of the sheet. The lower part shows further figures, among them a boy with a halo beside a seated monk. These may belong to other episodes of Benedict's early life.
 
-Some elements of the drawing do not match Hermanin's description exactly. The priest with the bag and the jug is not clearly visible. The lower part includes water, steps and small buildings. The drawing may therefore combine several scenes or record a wider wall. Its relation to the fresco in the corridor needs checking on site.
+Some elements of the drawing do not match Hermanin's description exactly. The priest with the bag and the jug is not clearly visible. The lower part includes water, steps and small buildings. The drawing may therefore combine several scenes or record a wider wall.
 
 Hermanin considered the scene of Romanus one of the most poetic passages of the legend. He praised the graceful details with which Conxolus told it. It completes the story of Benedict's youth begun beside the signed Virgin. Its place in or near the Holy Cave makes it the heart of the cycle for the pilgrim. The visitor saw the story of the hermit in the very place where it happened.
 
@@ -519,7 +519,7 @@ In the second scene, Benedict had founded twelve monasteries around Subiaco. Thr
 
 Ramboux copied the two scenes on one sheet, together with their original inscriptions. Above the first he wrote «De merula signo crucis fugata», «Of the blackbird put to flight by the sign of the cross». Beside the saint he wrote «S. Benedict.». Below the second he wrote «DE AQUA IN MONTE EX PETRA PRODUCTA», «Of the water brought forth from the rock on the mountain». The inscriptions summarise the episodes in the manner of chapter headings.
 
-The Städel catalogues the sheet as coming from the lower church of the Sacro Speco. Fabio Mari places the scene of the blackbird on the outer wall above the present entrance to the Holy Cave. Below it kneels a small donor with a cap and a green dress. Hermanin noted that in this scene even the devil had lost his terror, and seemed to be playing with the young hermit. The scene of the water from the rock is not described in either account, and its place in the sanctuary remains to be checked.
+The Städel catalogues the sheet as coming from the lower church of the Sacro Speco. Fabio Mari places the scene of the blackbird on the outer wall above the present entrance to the Holy Cave. Below it kneels a small donor with a cap and a green dress. Hermanin noted that in this scene even the devil had lost his terror, and seemed to be playing with the young hermit. The scene of the water from the rock is not described in either account.
 
 The style of the drawing differs slightly from the other copies of Ramboux. The figures are fuller, and the drapery falls in deeper folds. This may reflect a different hand within the workshop, or simply Ramboux's own manner on this sheet. The scene of the blackbird belongs to the first part of the campaign, which carries Conxolus's own signature. The attribution of the water from the rock is less certain.
 
@@ -550,7 +550,7 @@ The two figures are drawn with fuller forms than in the other copies. Their drap
 
 ### Saint Chelidonia and the Corridor
 
-The corridor that leads from the lower church to the chapel of Saint Gregory also carries paintings of Conxolus's campaign. No free image of them is available for this page.
+The corridor that leads from the lower church to the chapel of Saint Gregory also carries paintings of Conxolus's campaign.
 
 In the first part of the corridor Hermanin saw figures of Saints Catherine, Victoria, Apollonia and Anatolia, with several angels. He attributed them to Conxolus, although they had been heavily repainted.
 
@@ -582,7 +582,7 @@ The painting is therefore not an original work of Conxolus. It shows the earlier
 
 The image also explains why the monks kept it. It recorded the papal protection that founded the prosperity of the sanctuary. Placed at the entrance of the lower church, it greeted every pilgrim. The monks renewed it rather than replacing it. Its survival shows the weight of the privilege in the memory of the community.
 
-The photograph reproduced here was published in a modern book on Innocent III. It shows the whole composition, with the lunette, the text and the side figures. Its colours are strong and slightly altered by printing. The details of the text are nevertheless legible. It is the best available image of the painting as a whole.
+The photograph reproduced here was published in a modern book on Innocent III. It shows the whole composition, with the lunette, the text and the side figures. Its colours are strong and slightly altered by printing. The details of the text are nevertheless legible.
 
 ### Innocent III and the Privilege of 1203
 
@@ -693,7 +693,7 @@ The drawing is useful as a record of the sanctuary before later restorations. It
 
 Rørbye was one of many northern artists drawn to Subiaco in the nineteenth century. The landscape and the monasteries attracted painters from Germany, Denmark and France. Their drawings and paintings spread the image of the sanctuary in Europe. Ramboux's copies of Conxolus's frescoes belong to the same movement. Both record the Sacro Speco with an artist's eye.
 
-The exact part of the sanctuary shown in the drawing remains to be checked on site. The museum's description speaks of the crypt church. The stair and the painted vaults suggest the lower levels near the Holy Cave. The drawing is included here as a view of the setting of Conxolus's work. It is not a record of a specific fresco.
+The exact part of the sanctuary shown in the drawing is uncertain. The museum's description speaks of the crypt church. The stair and the painted vaults suggest the lower levels near the Holy Cave. The drawing is included here as a view of the setting of Conxolus's work. It is not a record of a specific fresco.
 
 ### The Interior of the Sacro Speco by Martinus Rørbye
 
@@ -722,13 +722,13 @@ The signature and date are written at the lower right. The drawing combines prec
 
 The Sacro Speco was built against the cliff and around the cave of Saint Benedict. In several rooms the natural rock forms part of the walls. This photograph shows an altar set before a wall of bare rock. Cosmatesque inlay decorates the altar and the floor. A bronze cross hangs from the vault above.
 
-The photograph was taken by Vinicio62 in 2026. Its description does not name the room. Its general arrangement suggests the lower levels of the sanctuary, close to the Holy Cave. The precise identification needs to be checked on site. The image is included here to show the character of the setting.
+The photograph was taken by Vinicio62 in 2026. Its general arrangement suggests the lower levels of the sanctuary, close to the Holy Cave. The image is included here to show the character of the setting.
 
 The meeting of architecture and rock was central to the meaning of the Sacro Speco. The cave was the place where Benedict lived as a hermit. Fabio Mari has stressed that the sanctuary kept its link with the caves even after the building works of the thirteenth century. The cave became the visual and spiritual centre of the site. The paintings of Conxolus repeat this idea on the walls.
 
 The Cosmatesque work of the altar and floor belongs to the Roman decorative tradition. The same tradition shaped the cloister of Santa Scolastica, signed by Magister Iacobus in the time of Innocent III. Coloured marble discs and bands form geometric patterns. Twisted columns with inlay frame the altar space. Such work gave the sanctuary a Roman splendour.
 
-On the right wall, frescoes and an inscribed plaque are visible. Painted saints flank the plaque, and above it a scene with buildings fills an arch. These paintings show how the walls around the altar were decorated. Their date and authorship are not identified here. They show the density of painted decoration in the sanctuary.
+On the right wall, frescoes and an inscribed plaque are visible. Painted saints flank the plaque, and above it a scene with buildings fills an arch. These paintings show how the walls around the altar were decorated. They show the density of painted decoration in the sanctuary.
 
 The photograph gives a sense of the light and space of the Sacro Speco. Lamps hang from the vault and burn at the sides of the altar. The rough rock contrasts with the polished marble. The image helps the viewer understand the setting of Conxolus's paintings. It is not a record of a specific work by him.
 

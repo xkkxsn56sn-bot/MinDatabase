@@ -133,7 +133,7 @@ Dalarun later explained that his question was only a joke, and he was surprised 
 
 The Book spread slowly and almost secretly in the first two centuries after her death. In the fifteenth century the reformed Franciscans of the Observance took Angela as one of their heroines. Printed editions in Latin, Spanish and Italian followed in the sixteenth century, and translations into all the main languages of Europe in the seventeenth. In 1985 the Franciscans Ludger Thier and Abele Calufetti published the first critical edition of the Latin text. Pope Francis<a href="/endnotes.html#fn-francis-pope" class="footnote"><sup>1</sup></a> enrolled her among the saints on 9 October 2013, by an equipollent canonization that confirmed a long-standing cult.
 
-The essays that follow trace her life as the Book and the documents allow it to be known. They then describe the formation of the text, its steps, its oldest manuscript and its readers. A last essay follows her tomb and her cult at Foligno from the fourteenth century to the canonization of 2013. The catalogue gathers the places of her life and a small group of images connected with her. There is no surviving portrait of Angela from the Middle Ages, and most images of her are late.
+The sections that follow trace her life as the Book and the documents allow it to be known. They then describe the formation of the text, its steps, its oldest manuscript and its readers. A last section follows her tomb and her cult at Foligno from the fourteenth century to the canonization of 2013. The catalogue gathers the places of her life and a small group of images connected with her. There is no surviving portrait of Angela from the Middle Ages, and most images of her are late.
 
 ## Conversion
 

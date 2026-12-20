@@ -703,7 +703,7 @@ The photograph was taken in 2025. It is one of a series of photographs of the ca
 
 *This* capital shows a man ringing bells. He stands in the centre and holds a bar across his shoulders. Six bells hang from the bar, three on each side. Two seated men strike the bells or reach towards them. The scene is full of movement.
 
-The subject has been interpreted as a representation of music. On Wikimedia Commons the capital is described simply as music. A French photographic record identifies it as the fourth tone of music. The tones were the modes of medieval plainchant. The best-known series of the tones of music is on the capitals of the choir of Cluny.
+The subject has been interpreted as a representation of music. A French photographic record identifies it as the fourth tone of music. The tones were the modes of medieval plainchant. The best-known series of the tones of music is on the capitals of the choir of Cluny.
 
 The man in the centre wears a long robe. His legs are crossed, as if he were moving or dancing. His head turns to one side. The bar across his shoulders is held by both arms. A single bell hangs below his robe.
 
@@ -728,7 +728,7 @@ The photograph was taken in 2025. It is one of a series of photographs of the ca
 
 The body of the saint lies diagonally across the capital. It is nude, and the eyes are closed. Grivot and Zarnecki noted that Gislebertus often showed the dead with closed eyes. They cited this capital as an example. The same convention appears in the scenes of the death of Cain and the stoning of Saint Stephen.
 
-Two large birds stand over the body. Their wings spread and meet above it, as if to shelter it. Their legs are scaly and their claws grip the ground. Wikimedia Commons describes them as angels, but a French photographic record calls them eagles. Their feathers and legs show that they are birds.
+Two large birds stand over the body. Their wings spread and meet above it, as if to shelter it. Their legs are scaly and their claws grip the ground. A French photographic record calls them eagles. Their feathers and legs show that they are birds.
 
 Between the wings rises a stylised plant with a fruit. It occupies the centre of the upper part of the capital. Large acanthus leaves fill the lower part. They form a bed for the body of the saint. The plants frame the scene and give it a decorative unity.
 
@@ -759,7 +759,7 @@ The flames are carved as long tongues rising towards the arch. They surround the
 
 The capital is seen here from below and at an angle. The light is weak, and the colours are grey and pink. The relief is nevertheless clear. The angel and the three heads stand out against the background. The photograph gives an idea of the capital as seen from the floor of the nave.
 
-The photographer did not identify the subject. It was identified by comparison with another photograph on Wikimedia Commons. That photograph belongs to a category devoted to the fiery furnace at Autun. The scene corresponds to the description of Grivot and Zarnecki. Its identification is therefore very probable.
+The photographer did not identify the subject. The scene corresponds to the description of Grivot and Zarnecki. Its identification is therefore very probable.
 
 The photograph was taken in 2011. It is a high-resolution image, which allows the details to be studied in the zoom. The stone shows signs of age and wear. The flames and the wings are well preserved. The capital is one of a pair of subjects from the Book of Daniel in the nave.
 
@@ -918,7 +918,7 @@ The spire of Saint-Lazare dominates the upper town. It was built in the fifteent
 
 The view shows the town before the great changes of the eighteenth and nineteenth centuries. The cathedral of Saint-Nazaire still stood beside Saint-Lazare at this date. It was abandoned and finally demolished in the eighteenth century. The print shows the walls of the town around the upper and lower towns. The print records a town that was still medieval in its form.
 
-Another view of Autun, painted in 1591, is in the Musée Rolin. It shows the town besieged by the marshal d'Aumont during the wars of religion. Grivot and Zarnecki reproduced it as the first plate of their book. Its image on Wikimedia Commons is too small to be shown here. The present print gives a comparable view of the town at the same period.
+Another view of Autun, painted in 1591, is in the Musée Rolin. It shows the town besieged by the marshal d'Aumont during the wars of religion. Grivot and Zarnecki reproduced it as the first plate of their book. The present print gives a comparable view of the town at the same period.
 
 The river in the foreground is probably the Arroux. Bridges and roads lead from it towards the town. Several churches and towers can be seen within the walls. The spire of Saint-Lazare is the highest of them. The print shows the importance of the cathedral in the skyline of Autun.
 

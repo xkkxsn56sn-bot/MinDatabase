@@ -66,7 +66,7 @@ meta:
       - "Altar frontal of Carpiano: Bonino according to the Enciclopedia dell'Arte Medievale; a Campionese sculptor of 1396 according to Venturi"
       - "Tomb of Regina della Scala and other works in the Castello Sforzesco: his circle or workshop"
       - "Tomb of Saint Augustine in Pavia, tomb of Azzone Visconti, tomb of Lanfranco Settala, tomb of Giovanni della Scala: nineteenth-century attributions, now abandoned"
-      - "Statues in Pavia, Turin and Berlin and the effigy of Alda d'Este in Mantua: recent proposals by Laura Cavazzini, not examined in detail in this entry"
+      - "Statues in Pavia, Turin and Berlin and the effigy of Alda d'Este in Mantua: recent proposals by Laura Cavazzini"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -180,7 +180,7 @@ Other works in Cremona have been attributed to Bonino. Toesca gave him a relief 
 
 The sarcophagus of Protaso Caimi is dated about 1355 by Pistilli. The front is divided into three panels. In the centre the Virgin and Child bless the kneeling knight, who is presented by Saint John the Evangelist and Saint Peter. On the left stand Saints Paul, James and Peter Martyr, and on the right Saints Margaret, George and Mary Magdalene. According to a description of 1784 the tomb once had gilding and four statues, now lost.
 
-The attribution of the Caimi sarcophagus is not certain. Pistilli gave it to Bonino as an early work, and the Dizionario Biografico accepted it in the group of his works. The national catalogue gives it to his workshop, or to a Lombard workshop. The title of the photographs on Wikimedia Commons speaks of a Campionese master. The tomb stood originally in the chapel of Saint Ambrose, which belonged to the Caimi family from 1401.
+The attribution of the Caimi sarcophagus is not certain. Pistilli gave it to Bonino as an early work, and the Dizionario Biografico accepted it in the group of his works. The national catalogue gives it to his workshop, or to a Lombard workshop. The tomb stood originally in the chapel of Saint Ambrose, which belonged to the Caimi family from 1401.
 
 Stefano Visconti, the father of Bernabò and Galeazzo II, died on 4 July 1327. His wife Valentina Doria died in 1359. Meyer argued that the tomb could not have been made before her death, because she appears beside her husband on the sarcophagus. Most later writers agree on a date shortly after 1359. Pistilli dates it about 1359.
 
@@ -398,9 +398,9 @@ The panels are almost square and framed by deep mouldings. Each holds a group of
 
 The national catalogue describes the subjects in this way. It identifies the saints from their attributes. Saint Paul holds a sword, Saint James a pilgrim's staff and Saint Peter Martyr a palm. Saint Margaret has a dragon, Saint George is in armour and the Magdalene holds a jar of ointment. The details are shown in the next entries.
 
-The date of the sarcophagus is not documented. Pistilli dated it about 1355. The photograph on Wikimedia Commons is titled with a date of about 1360. Both dates place it among the early works of Bonino or his circle. It is close in time to the tomb of Stefano Visconti in the same church.
+The date of the sarcophagus is not documented. Pistilli dated it about 1355. This date places it among the early works of Bonino or his circle. It is close in time to the tomb of Stefano Visconti in the same church.
 
-The attribution is uncertain. Pistilli gave the sarcophagus to Bonino as a youthful work. The Dizionario Biografico accepted it among his works. The national catalogue gives it to the workshop of Bonino, and records another opinion that gives it to a Lombard workshop. The title of the photographs on Wikimedia Commons calls the sculptor a Campionese master.
+The attribution is uncertain. Pistilli gave the sarcophagus to Bonino as a youthful work. The Dizionario Biografico accepted it among his works. The national catalogue gives it to the workshop of Bonino, and records another opinion that gives it to a Lombard workshop.
 
 The tomb was once richer. Giuseppe Allegranza described it in 1784 with gilding and four statues. The statues represented Saints Ambrose, Francis, Protasius and Gervasius. They are lost. The gilding has also disappeared.
 
@@ -450,7 +450,7 @@ The scene follows a common pattern of fourteenth-century tombs. The dead man kne
 
 The figures are larger than those of the side panels. They fill the panel to the top. The heads of the saints are long, with waving hair and beards. The armour of the knight is carved with care. The rings of the mail are shown by small marks.
 
-The relief is the most important part of the sarcophagus. It shows the dead man, his patrons and the Virgin to whom he prayed. Pistilli saw in it the hand of the young Bonino. The national catalogue gives it to his workshop. The question cannot be decided from the photograph alone.
+The relief is the most important part of the sarcophagus. It shows the dead man, his patrons and the Virgin to whom he prayed. Pistilli saw in it the hand of the young Bonino. The national catalogue gives it to his workshop.
 
 The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY licence. It shows the panel straight on and in even light. The surface is in good condition. Small losses are visible on the edges of the frame. The image allows the details of the armour and the faces to be studied.
 
@@ -492,7 +492,7 @@ The inscription transcribed by Antonio Vairani names the four cardinal virtues. 
 
 The central scene is crowded. A seated figure in the centre seems to be the Virgin with the Child. Figures kneel and stand on both sides. A figure with a mitre and a crozier, probably a bishop, stands on the left. The details are hard to read at the size of the photograph.
 
-Below the front runs a band of lettering with the epitaph of Folchino. The signature is on the lower frame, under the central coat of arms. In the full-resolution photograph it ends «-piliono me fe[cit]»: the place name has one L and no G, and it does not end in «-none». The letters before «-piliono» are too small to read with certainty. Vairani and Merzario transcribed the name as «Campinone». The difference must be checked on the stone.
+Below the front runs a band of lettering with the epitaph of Folchino. The signature is on the lower frame, under the central coat of arms. In the full-resolution photograph it ends «-piliono me fe[cit]»: the place name has one L and no G, and it does not end in «-none». The letters before «-piliono» are too small to read with certainty. Vairani and Merzario transcribed the name as «Campinone».
 
 Below the band are three panels with coats of arms. The arms show a pattern of small triangles. They are probably the arms of the Schizzi family. Between them the brackets end in carved heads. Foliage fills the spaces around the shields.
 
@@ -517,7 +517,7 @@ Above the sarcophagus are later additions. Two lions, which once carried columns
 
 The authorship of the tomb is disputed. Mongeri gave the architecture to Giovanni di Balduccio. Meyer gave the sarcophagus to Bonino and compared the architecture with the tomb of Cansignorio. Pistilli thought that Bonino carved only the sarcophagus. The national catalogue gives the tomb to the workshop of Bonino.
 
-The title of this photograph on Wikimedia Commons names Giovanni di Balduccio and then Bonino da Campione. This reflects the old view that two sculptors worked on the tomb. Balduccio was active in Sant'Eustorgio in the 1330s. If he began the tomb, Bonino would have completed it after 1359. Meyer rejected this view for the sarcophagus.
+According to an old view, two sculptors worked on the tomb. Balduccio was active in Sant'Eustorgio in the 1330s. If he began the tomb, Bonino would have completed it after 1359. Meyer rejected this view for the sarcophagus.
 
 The national catalogue suggests that Bernabò chose Bonino for his father's tomb. This is a hypothesis. It would explain why the favourite sculptor of Bernabò worked here. The tomb would then be one of the first works of Bonino for the Visconti. A few years later he made the equestrian statue of Bernabò.
 
@@ -835,7 +835,7 @@ Meyer described this painted decoration in 1893. He wrote that the shafts were s
 
 The decoration is drawn freely. The stems bend and cross. The lilies open in several directions. The leaves are long and narrow. The drawing gives the column the look of a rich fabric.
 
-The lily appears in the arms and emblems of many princes. On this monument it may be linked with the gilded fleurs-de-lis that crown the sarcophagus. The painted decoration has received less attention than the sculpture. It deserves closer study.
+The lily appears in the arms and emblems of many princes. On this monument it may be linked with the gilded fleurs-de-lis that crown the sarcophagus. The painted decoration has received less attention than the sculpture.
 
 The museum catalogue records that the colour of the monument is mostly preserved only as faint traces. The decoration of the columns is an exception. It is still clearly visible. It shows that the whole monument was once painted. The marble was not meant to be seen bare.
 
@@ -1046,7 +1046,7 @@ The statue of Cansignorio can be compared with that of Bernabò in Milan. Meyer 
 
 The face of the rider is visible under the open helmet. Meyer wrote that the open visor and the plain cap made a poor end to the monument. In the tomb of Mastino II, he noted, the sculptor had used a general, heraldic type of rider. Here Bonino chose a portrait. The face is small and hard to see from the ground.
 
-The Comune di Verona states that the equestrian statues of Cangrande I and of Mastino II on their tombs are copies, and that the originals are in the Museo di Castelvecchio. Its page on the Arche Scaligere gives no such note for the statue of Cansignorio, and the sculpture pages of Castelvecchio do not list it. This suggests that the statue still on the tomb is the original. The photograph shows the statue as it stands today. Its surface is clean and pale.
+The Comune di Verona states that the equestrian statues of Cangrande I and of Mastino II on their tombs are copies, and that the originals are in the Museo di Castelvecchio. Its page on the Arche Scaligere gives no such note for the statue of Cansignorio. This suggests that the statue still on the tomb is the original. The photograph shows the statue as it stands today. Its surface is clean and pale.
 
 The statue was once painted and gilded, like the rest of the tomb. The recent restoration found colour on other parts of the tomb. The armour of the warrior saints had gold on the borders. The rider may have had similar decoration. No trace of it is visible in the photograph.
 
@@ -1059,7 +1059,7 @@ The photograph was taken by Dimitris Kamaras and published on Wikimedia Commons 
   <figcaption>Workshop of Bonino da Campione, Crest of the della Scala family, from the tomb of Cansignorio della Scala, c. 1375. Marble. Verona, Museo degli Affreschi G.B. Cavalcaselle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bottega_di_bonino_da_campione,_cimiero_dei_della_scala,_dalla_tomba_di_cansignorio,_1375_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* marble fragment comes from the tomb of Cansignorio della Scala. It is a crest, the ornament that knights wore on top of their helmets. The title of the photograph on Wikimedia Commons gives it to the workshop of Bonino and dates it about 1375. The Wikimedia Commons description of the photograph places it in the Museo degli Affreschi G.B. Cavalcaselle in Verona, the museum at the tomb of Juliet. The web pages of the museum do not list the piece, and no inventory number was found.
+*This* marble fragment comes from the tomb of Cansignorio della Scala. It is a crest, the ornament that knights wore on top of their helmets. The title of the photograph on Wikimedia Commons gives it to the workshop of Bonino and dates it about 1375. The Wikimedia Commons description of the photograph places it in the Museo degli Affreschi G.B. Cavalcaselle in Verona, the museum at the tomb of Juliet.
 
 The crest shows the head of an animal with an open mouth. The della Scala used a dog as their emblem. Several members of the family had names with the word «cane», dog, such as Cangrande and Cansignorio. The animal of the crest is probably a dog. The head is damaged and its features are worn.
 
@@ -1211,7 +1211,7 @@ Their date is uncertain. The title of the museum's photograph gives about 1357. 
 
 The original setting of the statues is unknown. They may have come from a tomb. Many Lombard tombs of the period included figures of Virtues. They stood at the corners of sarcophagi or in niches. The Virtues of the tomb of Cansignorio stand in niches.
 
-The photograph was taken by the National Gallery of Art and released into the public domain under a CC0 dedication. It shows the statue against a neutral grey background. The light is soft and even. The surface of the marble appears smooth and warm. The photograph of Prudence was not found on Wikimedia Commons.
+The photograph was taken by the National Gallery of Art and released into the public domain under a CC0 dedication. It shows the statue against a neutral grey background. The light is soft and even. The surface of the marble appears smooth and warm.
 
 ### Crucifixion, San Nazaro
 
@@ -1243,11 +1243,11 @@ The photograph was taken by Giovanni Dall'Orto in 2008 and published on Wikimedi
   <figcaption>Bonino da Campione (attributed), Madonna Litta, c. 1370–1375. Marble, inv. 2001. Milan, Castello Sforzesco, Museo d'Arte Antica, on deposit from the Ospedale Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_campione,_madonna_col_bambino,_1360_ca.,_da_osp._maggiore.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* standing statue of the Virgin and Child came from the Ospedale Maggiore of Milan. The title of the photograph on Wikimedia Commons gives it to Bonino and dates it about 1360. It is the statue known as the Madonna Litta, inventory number 2001. This statue belonged to the Ospedale Maggiore from 1914. It has been in the Castello Sforzesco since 2004, on temporary deposit from the hospital.
+*This* standing statue of the Virgin and Child came from the Ospedale Maggiore of Milan. It is the statue known as the Madonna Litta, inventory number 2001. This statue belonged to the Ospedale Maggiore from 1914. It has been in the Castello Sforzesco since 2004, on temporary deposit from the hospital.
 
 The Madonna Litta comes from the church of Santa Maria delle Selve at Vedano al Lambro, north of Milan. It is documented there from 1568. The regional catalogue gives its height as 79.5 centimetres. The statue is narrow, only 22.5 centimetres wide. Carlo Travi dated it between 1370 and 1375 in 2012.
 
-The identification of the photograph rests on the record of the Castello Sforzesco in the regional catalogue. The record describes a standing Virgin on a moulded base, holding the Child in the act of writing in a book, as in the photograph. The Wikimedia Commons categories place the photograph in Room 5 of the Museo d'Arte Antica. The Ospedale Maggiore owned another standing Madonna, about 62 centimetres high and dated about 1350. It was once attributed to Bonino and is now given to his circle.
+The record of the Castello Sforzesco in the regional catalogue describes a standing Virgin on a moulded base, holding the Child in the act of writing in a book, as in the photograph. The Ospedale Maggiore owned another standing Madonna, about 62 centimetres high and dated about 1350. It was once attributed to Bonino and is now given to his circle.
 
 The Virgin stands upright and wears a crown. She holds the Child on her left arm. With her right hand she offers him a small object. She smiles and looks at him. The Child, dressed in a tunic, turns towards her.
 
@@ -1433,7 +1433,7 @@ The first woman holds a sword point down. The sword is an attribute of Justice. 
 
 The four cardinal Virtues are Justice, Prudence, Fortitude and Temperance. They often appear on tombs of the period. The sarcophagus of Folchino degli Schizzi in Cremona also named them in its inscription. The present relief continues this tradition.
 
-Lines of Gothic lettering run along the top and bottom of the frame. They probably give the name of the dead man and perhaps the names of the Virtues. The letters are partly worn. They were not transcribed for this entry. The zoom view allows them to be read in part.
+Lines of Gothic lettering run along the top and bottom of the frame. They probably give the name of the dead man and perhaps the names of the Virtues. The letters are partly worn. The zoom view allows them to be read in part.
 
 Faint coats of arms appear on the ground between the figures. They are carved in shallow relief. They probably belong to the family of the dead man. They fill the spaces between the figures. Their details are hard to read.
 

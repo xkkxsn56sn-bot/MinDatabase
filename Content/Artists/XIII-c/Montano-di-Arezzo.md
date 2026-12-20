@@ -546,7 +546,7 @@ The photograph shows the fresco straight on. The loss at the bottom centre inter
 
 *A Wall in San Domenico at Arezzo* shows fresco fragments of several dates. San Domenico is the church of the Dominican friars of Arezzo. Its walls were painted by many hands in the fourteenth century. Most of the paintings are fragmentary. They form a patchwork of separate images.
 
-At the upper left a friar in a dark habit preaches. The Commons title identifies the scene as a sermon of the Blessed Ambrose Sansedoni. Ambrose was a Dominican preacher of Siena, who died in 1287. He stands in a small pulpit beside a building with a red roof. Below are traces of a row of arches with figures.
+At the upper left a friar in a dark habit preaches. The friar is the Blessed Ambrose Sansedoni, a Dominican preacher of Siena, who died in 1287. He stands in a small pulpit beside a building with a red roof. Below are traces of a row of arches with figures.
 
 Leone de Castris proposed two fragments in this church as early works of Montano. One shows saints under small arches. The other is the Sermon of the Blessed Ambrose Sansedoni. He suggested that they record the painter's activity before Naples. Bianco reports the proposal, which speaks of Montano's «prehistory», but does not accept it.
 
@@ -554,7 +554,7 @@ Bianco describes the Sermon briefly. It has painted brackets that pretend to bel
 
 The listeners still have archaic faces. Yet their bodies are solid and full. Bianco also mentions Saints Peter and Paul before the columns of a painted loggia. They give a sense of space. The fragments show a painter who knew the new art of Assisi.
 
-The attribution is hard to test. The fragments are small and damaged. The Commons file calls them works of the Tuscan school of the fourteenth century. Only the Sermon can be clearly seen in this photograph. The row of arches below it may belong to the second fragment, but this is not certain.
+The attribution is hard to test. The fragments are small and damaged. Only the Sermon can be clearly seen in this photograph. The row of arches below it may belong to the second fragment, but this is not certain.
 
 The church also holds Cimabue's early Crucifix. A painter trained in Arezzo would have known it well. Pellini sees Montano's knowledge of Cimabue as a result of his origins. The fragments of San Domenico would place the young painter in the same church. This is attractive, but Bianco finds the fragments hard to fit into any reconstruction of his career.
 

@@ -421,7 +421,7 @@ The Child stands on his mother's knee, wrapped in a pink cloth, rests one foot o
 
 The composition follows Duccio closely. The type of the Virgin, the turned head and the Child reaching towards her derive from the Madonnas of his workshop, and the angels holding the cloth recall those of the *Maestà*. The panel was bought as a work by Duccio and long exhibited under his name.
 
-The infrared examination that led to its reattribution is discussed in the essay. Its conclusion rests on the comparison between this underdrawing and that of the *Betrayal of Christ* from Santa Croce, catalogued above, and it makes the panel the earliest work now given to Ugolino.
+The infrared examination that led to its reattribution is discussed earlier in this entry. Its conclusion rests on the comparison between this underdrawing and that of the *Betrayal of Christ* from Santa Croce, catalogued above, and it makes the panel the earliest work now given to Ugolino.
 
 The marble throne, with its carved rosettes and inlaid step, is painted with particular care. Its precise, small-scale ornament, picked out in gold, is matched by the embroidery of the cloth of honour and the gold borders of the mantles, which together make the panel a precious object.
 
@@ -1114,7 +1114,7 @@ The sword and the keys were made with thin metal foil applied to the surface, to
 
 The pinnacles form a second triad: Christ blessing at the centre, the deacon Saint Stephen, the first martyr, at the left, with a wound on his head, and Saint Andrew, Peter's brother, at the right. The arrangement mirrors the main tier, with the first martyr above Paul and Peter's brother above Peter.
 
-The Virgin holds the Child on her left arm. He wears a red cloth and pulls her veil towards him with both hands, the gesture of the Tadini Madonna, which hangs opposite this triptych in the same room and shares its design. The comparison between the two Madonnas, built on closely similar cartoons, is discussed in the essay.
+The Virgin holds the Child on her left arm. He wears a red cloth and pulls her veil towards him with both hands, the gesture of the Tadini Madonna, which hangs opposite this triptych in the same room and shares its design. The comparison between the two Madonnas, built on closely similar cartoons, is discussed earlier in this entry.
 
 The Uffizi attributes the triptych to Ugolino with the probable collaboration of a younger painter, Bartolomeo Bulgarini, to whom are ascribed the scowling expressions of the figures and their more marked emotional charge. Paul's knitted brows and sideways glance, and Peter's hard, staring face, are far from the gentle types of the early Madonnas, and they explain why the panel has been placed at the far end of Ugolino's development or associated with a second hand.
 
@@ -1139,7 +1139,7 @@ The Child sits on her knee in a green tunic, wrapped in an orange-red mantle, an
 
 At the lower right a small donor in a brown habit kneels on the red marble floor with joined hands. The scale of the figure, a fraction of the Virgin's height, marks the distance between the devotee and the queen of heaven, while his presence turns the panel into a votive image.
 
-The date is discussed in the essay. The connection with the decoration of the church in the mid-1330s, alongside Giovanni di Balduccio's pulpit and the crucifix by Simone Martini and his workshop, would make the panel one of Ugolino's last works.
+The date is discussed earlier in this entry. The connection with the decoration of the church in the mid-1330s, alongside Giovanni di Balduccio's pulpit and the crucifix by Simone Martini and his workshop, would make the panel one of Ugolino's last works.
 
 The panel is set apart from Ugolino's polyptychs by its full-length enthroned Virgin, its gabled shape and its single donor, closer to the tradition of the large Marian panels of Duccio's circle than to the half-length Madonnas of his altarpieces.
 

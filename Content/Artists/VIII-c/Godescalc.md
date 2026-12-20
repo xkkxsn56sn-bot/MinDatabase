@@ -221,7 +221,7 @@ The poem stands after the calendar and the table of the dates of Easter. It is t
 
 The script of the poem has drawn the attention of scholars. Bernhard Bischoff studied the books written at Charlemagne's court and their scripts. Beatrice Kitzinger has recently written on the colophon and on Godescalc's material craft. The contrast between the formal uncial of the Gospels and the new minuscule of the poem is clear on the page. It shows two kinds of writing for two kinds of text.
 
-The photograph is a detail from the digitized manuscript of the Bibliothèque nationale de France. The name of the file on Wikimedia Commons gives the shelfmark as «nal 1206» by mistake. The purple is deep and even, and the gold is bright. The detail shows only the first lines of the poem. The full pages are available in the library's digital collection.
+The photograph is a detail from the digitized manuscript of the Bibliothèque nationale de France. The purple is deep and even, and the gold is bright. The detail shows only the first lines of the poem. The full pages are available in the library's digital collection.
 
 ### Christ in Majesty
 
@@ -267,7 +267,7 @@ The portraits follow late antique models. The Evangelist seated and writing was 
 
 The page is framed by a border with leaves and coloured panels. The ground behind Luke is pale blue below and dark blue above. Plants grow at the right of the lectern. The bench stands on a red base decorated with white scrolls. Every part of the page is painted with care.
 
-The photograph comes from the digitized manuscript of the Bibliothèque nationale de France. The name of the file on Wikimedia Commons gives the folio as 1r by mistake, while the description gives 2r. The colours are clear, and the gold is bright. A small red library stamp is visible at the bottom. The zoom shows the face of Luke and the writing in his book.
+The photograph comes from the digitized manuscript of the Bibliothèque nationale de France. The colours are clear, and the gold is bright. A small red library stamp is visible at the bottom. The zoom shows the face of Luke and the writing in his book.
 
 ### The Fountain of Life and the Vigil of Christmas
 

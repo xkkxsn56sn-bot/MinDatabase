@@ -143,7 +143,7 @@ No document names the painter. The panels were joined under one hand by the Norw
 
 The date of the panels is also discussed. A painted inscription on the cross names the abbess Benedetta, who died in 1260, as its patron. For many scholars the cross was therefore painted before 1260. More recent studies, especially those of [Andrea De Marchi](/scholars.html#de-marchi-andrea) and [Emanuele Zappasodi](/scholars.html#zappasodi-emanuele), date all three panels to the early 1280s. The inscriptions themselves have been repainted, and their value is uncertain.
 
-This page presents the master's works and the questions they raise. The essays describe the church, the cross, the dossal, the Maestà and the debate on the name, the corpus and the date. The catalogue presents the dossal and its details, the cross, the Maestà and the setting of the church. It also includes works attributed to the master elsewhere and the crosses with which his art can be compared.
+This page presents the master's works and the questions they raise. The sections describe the church, the cross, the dossal, the Maestà and the debate on the name, the corpus and the date. The catalogue presents the dossal and its details, the cross, the Maestà and the setting of the church. It also includes works attributed to the master elsewhere and the crosses with which his art can be compared.
 
 ## The Basilica of Santa Chiara
 
@@ -450,7 +450,7 @@ Gualdo Tadino lies north of Assisi, on the old road through the Apennines. Its c
 
 The photograph was taken in the museum by Sailko. The cross hangs under a wooden ceiling, which can be seen at the top. The zoom shows the face of Christ and the figures. The colours are well preserved. Some losses can be seen on the surface.
 
-The caption on Wikimedia Commons gives the cross to a Master of the Crucifix of Gualdo Tadino and dates it between 1250 and 1300. This reflects Garrison's view. This page includes it because of Todini's attribution. The reader can compare it with the cross of Santa Chiara in the previous entries. The attribution is presented as uncertain.
+This page includes it because of Todini's attribution. The reader can compare it with the cross of Santa Chiara in the previous entries. The attribution is presented as uncertain.
 
 ### Saint Francis at the Foot of the Gualdo Cross
 

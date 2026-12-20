@@ -392,7 +392,7 @@ The first recorded location of the panel is the house of the Franciscan tertiari
 
 The attribution has varied widely. The panel has been called Tuscan, Cortonese, Aretine, Umbrian and Sienese. Luciano Bellosi first related it to the Forteguerra Crucifixion of Viterbo and later gave it to the late Guido di Graziano. Boskovits gave it in 2021, with a question mark, to a Sienese painter. Giulia Spina proposed in 2025 the Master of the Loeser Crucifix, also with a question mark.
 
-The photograph shows the whole panel in the museum. The names of the files on Wikimedia Commons give it to an Aretine or Sienese school and date it 1298–1299, following Anna Maria Maetzke. The following entries show the central figure and six of the scenes. Their identifications follow the readings of Cannon and Spina, which differ in some cases. Where they differ, both are given.
+The photograph shows the whole panel in the museum. The following entries show the central figure and six of the scenes. Their identifications follow the readings of Cannon and Spina, which differ in some cases. Where they differ, both are given.
 
 ### Blessed Margherita: the Central Figure
 
@@ -499,7 +499,7 @@ Cannon read the man in scarlet as the devil's page, described in Margherita's Li
 
 Spina read the scene differently. For her, the devil in disguise offers Margherita delicious food. In the next scene, in her reading, Margherita rejects the man in red, behind whom stand two figures with goat's hooves. Both scholars agree that the scene shows a temptation. They differ in the object offered.
 
-The file of this detail on Wikimedia Commons calls the scene Margherita mediating for peace. This title does not agree with the readings of Cannon and Spina. Titles on Wikimedia Commons are given by the photographer. The figures of this scene, however, correspond to the descriptions of the devil in her Life. The title of the file should therefore not be followed.
+The figures of this scene correspond to the descriptions of the devil in her Life.
 
 Margherita wears the white veil and dark mantle of the Third Order. She holds a knotted cord over her fingers. Cannon noted that the same cord appears in the next scene. Prayer is her defence against temptation. The cord reminded viewers of their own prayers.
 
@@ -530,7 +530,7 @@ The throne is shown as an empty seat with a dark ground. Two small red winged fi
 
 The figure of Margherita is much damaged. Her halo can still be seen, but her body has lost most of its paint. The white cell around her is cracked and worn. The figures of Christ and the woman are better preserved. The gold background has lost its surface in many places.
 
-The scene is at the lower right of the panel. Its frame is red and gold on three sides, with the plain edge of the panel below. The detail was photographed separately. The file on Wikimedia Commons calls it the vision of the throne in paradise. This title agrees with the readings of Cannon and Spina.
+The scene is at the lower right of the panel. Its frame is red and gold on three sides, with the plain edge of the panel below. The detail was photographed separately.
 
 ### Blessed Margherita: Margherita on Her Bier
 
@@ -637,7 +637,7 @@ Christ hangs with his head on his shoulder and his body curved. The body is gree
 
 The panel behind the body is decorated with a pattern of lozenges. In the Cortona cross, Cavigli found silver under coloured lacquers in the lozenges of the tabelloni. The Loeser cross, by contrast, has a pattern of roundels. The Paterno cross also has a dark field behind the body. Both are decorative fields behind the body of Christ.
 
-The attribution of the cross is uncertain. Wikimedia Commons and the page on [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html) on this site give it to Dietisalvi. That page considers it a late work that shows the influence of Cimabue. Boskovits listed it among the Sienese crosses of the period. The attribution is indicated here with a question mark.
+The attribution of the cross is uncertain. The page on [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html) on this site gives it to Dietisalvi. That page considers it a late work that shows the influence of Cimabue. Boskovits listed it among the Sienese crosses of the period. The attribution is indicated here with a question mark.
 
 Boskovits noted that the Master's crosses are close to this cross and to the cross of San Gimignano. He found the link in the softer painting, closer to Duccio than to Cimabue. Garrison also cited the crosses of San Gimignano, Volterra and Grosseto. These crosses show the Sienese tradition in which the Master may have trained. They are, however, by different painters.
 

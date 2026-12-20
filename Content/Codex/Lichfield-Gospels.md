@@ -79,7 +79,7 @@ meta:
       - "Northumbria or a Lindisfarne-trained artist: the traditional explanation of the ornament"
       - "Ireland or Iona: proposed for the script and the Irish elements of the text"
       - "Wales: proposed from the Welsh marginalia, which show ownership in Wales rather than production there"
-      - "Attribution of the carpet page to Eadfrith of Lindisfarne: without support in the literature consulted"
+      - "Attribution of the carpet page to Eadfrith of Lindisfarne: without support in the literature"
 
   - title: "STYLE AND FORMATION"
     list:

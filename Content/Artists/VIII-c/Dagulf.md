@@ -104,7 +104,7 @@ The psalter is one of the first books of the court school of Charlemagne. Its ma
 
 The date of the book depends on its dedication. Pope Hadrian I died on 25 December 795, so the poems were written before that day. The catalogues of [Hermann Julius Hermann](/scholars.html#hermann-hermann-julius) (1923) and [Franz Unterkircher](/scholars.html#unterkircher-franz) (1969) date the psalter between 783 and 795. A study of its materials published in 2024 by the conservators of the Vienna library dates it to 793–795. It is uncertain whether the book ever reached Rome.
 
-The essay first reads the two poems of the psalter and the other sources about Dagulf. It then discusses the gift to Hadrian, the contents of the book, its script and its ornament. Separate sections deal with the ivory covers, with Dagulf's place in the court school and with the history of the manuscript. The catalogue then describes seven pages of the psalter and the two ivory plaques. The pages are reproduced from the digital copy of the Österreichische Nationalbibliothek.
+The entry first reads the two poems of the psalter and the other sources about Dagulf. It then discusses the gift to Hadrian, the contents of the book, its script and its ornament. Separate sections deal with the ivory covers, with Dagulf's place in the court school and with the history of the manuscript. The catalogue then describes seven pages of the psalter and the two ivory plaques. The pages are reproduced from the digital copy of the Österreichische Nationalbibliothek.
 
 ## The Poems on Folios 4r and 4v
 

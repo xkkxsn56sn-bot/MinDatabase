@@ -172,7 +172,7 @@ The fragment came from the collection of Don Marcello Massarenti in Rome, where 
 
 The Pinacoteca di Brera in Milan keeps the head of the Virgin from a Maestà, attributed to Alberto and catalogued as tempera on panel, 32.5 by 35.5 centimetres, inv. 7412. It entered the museum by donation. The fragment is round, cut from a larger panel around the halo, and shows the crowned head of the Virgin, frontal, with large eyes, set with three empty settings that once held stones or glass.
 
-The Brera fragment is not discussed in the article of Cochetti Pratesi. According to the description of its photograph on Wikimedia Commons, it comes from the collection of Lamberto Vitali, which agrees with the donation recorded by the museum. The fragment shows the late phase of the Spoleto style, and the attribution is the museum's.
+The Brera fragment is not discussed in the article of Cochetti Pratesi. The fragment shows the late phase of the Spoleto style, and the attribution is the museum's.
 
 Two crosses are connected with Alberto's circle rather than with his own hand. The cross of the Victoria and Albert Museum in London, painted in tempera on canvas laid on panel and measuring 219.5 by 170 centimetres, is catalogued by the museum as circle of Alberto Sotio. It shows Christ with the Virgin and Saint John, a bust of Christ between two angels in the cimasa, and on the terminals the Harrowing of Hell, the Holy Women at the tomb and the Denial of Peter.
 
@@ -416,7 +416,7 @@ The halo is marked by a ring of small white dots and by a band of fine ornament 
 
 The crowned Virgin, the *Maria Regina*, was a type of Roman origin, used in the twelfth century in Rome and in central Italy. The Brera head belongs to this tradition, and it connects Alberto's work with the Roman sources identified by Cochetti Pratesi.
 
-The museum records that the fragment entered by donation, and the Commons description names the collection of Lamberto Vitali.
+The museum records that the fragment entered by donation.
 
 The fragment shows a different side of the painter from the cross and the Walters Virgin: the solemn, frontal icon rather than the mourning figure. Its large eyes, long nose and small mouth are those of his types, rendered with the hieratic frontality of the Maestà.
 

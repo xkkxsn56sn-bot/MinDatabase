@@ -595,7 +595,7 @@ Two door panels, painted white with dark lines, lie crossed diagonally, forming 
 
 On the doors lies a lock, painted in blue with white highlights: a box with a keyhole and a long bolt with two hooked pins. The lock and its bolts, broken from the doors, are the "bars" of the Psalm, and their precise drawing shows the painter's attention to the objects of the narrative, as in the lantern of the Arrest and the pincers of the Deposition.
 
-Beneath the doors the ground is dark brown, and red and black flames rise from it in curling tongues. The flames are the fires of Hell, and among them, according to the description of the file on Wikimedia Commons, lies the crushed figure of the devil, now much darkened and hard to distinguish from the flames.
+Beneath the doors the ground is dark brown, and red and black flames rise from it in curling tongues. The flames are the fires of Hell, and among them lies what appears to be the crushed figure of the devil, now much darkened and hard to distinguish from the flames.
 
 The feet of Christ stand on the doors, bare, in sandals whose thongs are drawn in fine dark lines. Above them falls the hem of his gold robe, drawn in red and blue lines that render the folds. The robe is painted in gold over the gold ground, so that it seems to be made of light; only the lines distinguish it from the background.
 

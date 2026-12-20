@@ -25,9 +25,9 @@ meta:
       - "The Illustratore and the Master of 1346, once absorbed into his name, are distinct older masters"
       - "Jacopo di Paolo was his nephew, not his son, brother-in-law or designated successor"
       - "No kinship with Simone dei Crocifissi is documented; their ties are notarial acts of trust (guarantor in 1367, witness in 1399)"
-      - "No self-portrait has been identified or proposed in the literature consulted"
+      - "No self-portrait has been identified or proposed"
       - "No document records an appointment as official illuminator of the commune"
-      - "No Visconti commission, no Milan Cathedral commission and no Ambrosiana Lancelot are documented or attributed in the literature consulted"
+      - "No Visconti commission, no Milan Cathedral commission and no Ambrosiana Lancelot are documented or attributed"
       - "The date 1351 of the Modena antiphonary lat. 1008 does not belong to his section"
 
   - title: "CHRONOLOGY"
@@ -119,7 +119,7 @@ scholars:
 
 ## A Name on the Page
 
-Most medieval illuminators have reached us as conventional names: the "Master of 1328", the "Master of 1346", the "Illustratore", the "Master of the Brussels Initials". Against that background, the Bolognese miniaturist *Nicolò di Giacomo di Nascimbene* stands out with unusual sharpness. We know his father's name, his parish, his wife and children, his debts and deposits, the castles he commanded and the rural districts he governed for the commune. Above all, we have his name written inside his own miniatures, often several times in a single book. Beside the Bolognese painters of the Trecento, [Vitale da Bologna](/Content/Artists/XIV-c/Vitale-da-Bologna.html), [Dalmasio degli Scannabecchi](/Content/Artists/XIV-c/Dalmasio-degli-Scannabecchi.html), [Simone dei Crocifissi](/Content/Artists/XIV-c/Simone-dei-Crocifissi.html) and [Lippo di Dalmasio](/Content/Artists/XIV-c/Lippo-di-Dalmasio-degli-Scannabecchi.html), Nicolò is the necessary counterpart in book painting. He shared the panel and fresco painters' world through kinship, friendship and civic office, and he translated much of their visual language into the pages of law books, choir books, guild registers and classical texts.
+Most medieval illuminators are known only by conventional names: the "Master of 1328", the "Master of 1346", the "Illustratore", the "Master of the Brussels Initials". Against that background, the Bolognese miniaturist *Nicolò di Giacomo di Nascimbene* stands out with unusual sharpness. His father's name, his parish, his wife and children, his debts and deposits, the castles he commanded and the rural districts he governed for the commune are all known. Above all, his name is written inside his own miniatures, often several times in a single book. Beside the Bolognese painters of the Trecento, [Vitale da Bologna](/Content/Artists/XIV-c/Vitale-da-Bologna.html), [Dalmasio degli Scannabecchi](/Content/Artists/XIV-c/Dalmasio-degli-Scannabecchi.html), [Simone dei Crocifissi](/Content/Artists/XIV-c/Simone-dei-Crocifissi.html) and [Lippo di Dalmasio](/Content/Artists/XIV-c/Lippo-di-Dalmasio-degli-Scannabecchi.html), Nicolò is the necessary counterpart in book painting. He shared the panel and fresco painters' world through kinship, friendship and civic office, and he translated much of their visual language into the pages of law books, choir books, guild registers and classical texts.
 
 He was also enormously productive, and his fame has worked against him. Early in the twentieth century it could be claimed, with pardonable exaggeration, that "non v'è quasi biblioteca d'Europa, la quale non possieda qualche codice miniato da lui" ("there is hardly a library in Europe that does not own some manuscript illuminated by him"). For decades this meant that works by older and better masters were absorbed into his name, and the modern catalogue has been built as much by subtraction as by addition. The sheer number of dismembered choir books, cuttings scattered across American and European collections, and workshop products of uneven quality makes him a figure whose oeuvre, as the author of his entry in the *Dizionario Biografico degli Italiani* has observed, can only be fully mastered in a monographic study that does not yet exist.
 
@@ -149,7 +149,7 @@ The son Andrea is a minor puzzle. He appears in 1394, when Nicolò took over an 
 
 The most important family fact for art history is the link to the painter Jacopo di Paolo. Two donations registered on 31 December 1378 to the same young woman, Andreuccia, one made by Nicolò and one by Jacopo, clarify the relationship. The text of Nicolò's donation explains that Andreuccia's mother, Jacopa, "fuit filia quondam Pauli fratris ipsius Nicolai et est ipsius Nicolai neptis" ("was the daughter of the late Paolo, brother of the said Nicolò, and is the said Nicolò's niece"). Paolo was therefore Nicolò's brother and Jacopo di Paolo's father. Nicolò was Jacopo's paternal uncle, and the painter Jacopo di Nascimbene was Jacopo di Paolo's grandfather. This is documented fact. Statements in older literature or online that Jacopo di Paolo was Nicolò's son, his brother-in-law or his formally designated successor have no documentary basis. The relationship continued into the next generation: in 1401 and 1402 Nicolò stood in for Jacopo's son Battista ("Batiste Jacobi pictoris") as castellan and as vicar.
 
-Nicolò's will was drawn up on 1 December 1398 by the notary Melchiorre di ser Damiano di Pace. It is lost, and we know it only through the act of 31 May 1404 naming his heirs. That act gives the terminus ante quem for his death. The terminus post quem is his election in 1402 as vicar of Monteveglio, which the *Dizionario Biografico* associates also with Nonantola. The death date frequently given as "1403" is a convention, not a document. Among the executors of his will was Bernardo di Pietro da Moglio, an intimate of the Florentine chancellor Coluccio Salutati<a href="/endnotes.html#fn-coluccio-salutati" class="footnote"><sup>8</sup></a>. The detail, recently highlighted, places Nicolò at the edge of early humanist networks.
+Nicolò's will was drawn up on 1 December 1398 by the notary Melchiorre di ser Damiano di Pace. It is lost and is known only through the act of 31 May 1404 naming his heirs. That act gives the terminus ante quem for his death. The terminus post quem is his election in 1402 as vicar of Monteveglio, which the *Dizionario Biografico* associates also with Nonantola. The death date frequently given as "1403" is a convention, not a document. Among the executors of his will was Bernardo di Pietro da Moglio, an intimate of the Florentine chancellor Coluccio Salutati<a href="/endnotes.html#fn-coluccio-salutati" class="footnote"><sup>8</sup></a>. The detail, recently highlighted, places Nicolò at the edge of early humanist networks.
 
 ## Civic Office and Economic Standing
 
@@ -289,7 +289,7 @@ The errors that circulate about Nicolò show patterns that recur in the receptio
 
 The first pattern is attraction. A named artist absorbs anonymous work. This happened with the Illustratore and the Master of 1346, both once "Nicolò", and it still happens with workshop products, cuttings and late Bolognese books on the market. Calling the Illustratore "Pseudo-Niccolò" was itself an acknowledgement of the problem, and the modern names keep the personalities apart.
 
-The second pattern is the conflation of dates and objects — the Modena "1351", the Trivulziana "1353", the "Gratian" of the signed *Novella*, the Kremsmünster colophon — and it reaches the shelfmarks too: "Ambrosiana R 42 inf." for B 42 inf., "Kremsmünster Clm 4" for Schatzkasten 4, "Monaco, Stadtbibliothek" for the Bayerische Staatsbibliothek. The British Library Lucan is Add. 11990, not "Add. 1190". The published references to the 1346 drapers' matricola differ between cod. min. 12 and cod. min. 13 of the Archivio di Stato, and to the goldsmiths' statutes between cod. min. 23 and another number. Neither has been verified against the archive's inventory.
+The second pattern is the conflation of dates and objects — the Modena "1351", the Trivulziana "1353", the "Gratian" of the signed *Novella*, the Kremsmünster colophon — and it reaches the shelfmarks too: "Ambrosiana R 42 inf." for B 42 inf., "Kremsmünster Clm 4" for Schatzkasten 4, "Monaco, Stadtbibliothek" for the Bayerische Staatsbibliothek. The British Library Lucan is Add. 11990, not "Add. 1190". The published references to the 1346 drapers' matricola differ between cod. min. 12 and cod. min. 13 of the Archivio di Stato, and to the goldsmiths' statutes between cod. min. 23 and another number.
 
 The third pattern is the inflation of status, from the "official illuminator of the city" and the unqualified wealth to the self-portraits, the Milan Cathedral commission and the Ambrosiana *Lancelot*. A database statement that Nicolò was a "student of Jacopo della Quercia", a sculptor born decades later, is an obvious aggregator error and illustrates how such data multiply.
 
@@ -325,7 +325,7 @@ Seen from the other end of the career, the Apuleius acquires a second significan
 
 The manuscript is an attribution of the critical literature, accepted as a working hypothesis for the artist's beginnings, not a documented work, and it cannot serve as evidence for Nicolò's style, which rests on the signed works. Its function is the opposite: it is where the signed works allow a beginning to be recognised, retrospectively and tentatively.
 
-The manuscript is fully digitised on DigiVatLib. The identification of the illuminated folios, their distribution between hands and the dating within the bracket 1346–1350 depend on the specialist literature; the digitisation allows each claim to be checked page by page.
+The manuscript is fully digitised on DigiVatLib. The identification of the illuminated folios, their distribution between hands and the dating within the bracket 1346–1350 depend on the specialist literature.
 
 ### The Hymnal of the Nuns of Sant'Agnese (Ross. 279–280)
 
@@ -393,7 +393,7 @@ Reading such a volume demands the distinction drawn throughout the literature: b
 
 The economic frame is the *pecia* system. A text copied from approved exemplars arrived at the illuminator's bench with its spaces reserved; the decoration was the one element of the book not standardised by the university. Volumes like this one are therefore the best evidence for the workshop's ordinary pricing, pacing and division of labour — questions that the celebrated signed books, by their very exceptionality, cannot answer.
 
-The volume is among the broadly accepted attributions of the 1350s, although it has not received the direct study given to the famous volumes. No signature is reported for it in the literature consulted, and no date; its bracket derives from stylistic association with the signed *Novella* group.
+The volume is among the broadly accepted attributions of the 1350s, although it has not received the direct study given to the famous volumes. No signature or date is reported for it in the literature; its bracket derives from stylistic association with the signed *Novella* group.
 
 Its presence in the Vatican's Latin fondo beside Vat. lat. 2534 and the other law books is itself a trace of the historic migration of Bolognese legal manuscripts toward Rome, where the papal library absorbed, over the centuries, a substantial share of the *studium*'s production.
 
@@ -469,7 +469,7 @@ A copy of this scale must also be read with the workshop question in view. In th
 
 Politically, a Bartolo of 1378 is a document of continuity. Whatever regime held Bologna — legates, signori or the restored popolo — the law school and its book trade endured, and Nicolò served them across every change. His clientele of jurists, begun with Giovanni d'Andrea's *Novella* in 1353, reaches here its other pole: the canonist of the 1350s and the civilian of the 1370s, the two faces of the Bolognese *studium*.
 
-The volume is dated, and its attribution is uncontested in the literature consulted. It is also, for the modern reader, one of the most approachable of the legal books: allegory travels better than gloss, and the Vices and Virtues speak where the *lectura* itself demands a Latinist and a lawyer.
+The volume is dated, and its attribution is uncontested in the literature. It is also, for the modern reader, one of the most approachable of the legal books: allegory travels better than gloss, and the Vices and Virtues speak where the *lectura* itself demands a Latinist and a lawyer.
 
 ### The *Quaestiones* of Ugolino da Orvieto (Vat. lat. 1094)
 
@@ -497,7 +497,7 @@ The text is a monument of the new culture. Petrarch left the *De viris* — his 
 
 The attribution is not without context. Nicolò's Paduan connections are real — the graduals of the Santo, the Decretals of the Capitolare, the Seneca for Zabarella — and a *De viris illustribus* in the Escorial (d III 9), dated 1391–94, is attributed to him in the literature. The workshop, moreover, touched Salutati's circle through a documented person: Bernardo di Pietro da Moglio, the chancellor's intimate, was among the executors of Nicolò's will. The threads exist; whether they pass through this manuscript is the question.
 
-Against the attribution stands the verdict of the most recent study, and a general caution: a famous name attracts anonymous work, and the pull is strongest where the book is itself illustrious. The Ottobonian Petrarch, with its Salutati provenance, is exactly the kind of object that attribution inflates. Until the dispute is resolved, the caption formula must carry both positions.
+Against the attribution stands the verdict of the most recent study, and a general caution: a famous name attracts anonymous work, and the pull is strongest where the book is itself illustrious. The Ottobonian Petrarch, with its Salutati provenance, is exactly the kind of object that attribution inflates.
 
 The stylistic test is the one that applies to all the classical books: Nicolò's manner did not change register for humanist texts, and his Romans are Bolognese. Jacopo di Paolo's grisaille Petrarch in Darmstadt shows what a deliberately all'antica solution looked like in the same family; whoever painted the Ottobonian volume must be judged against that spectrum, on the digitised folios, not on the glamour of the provenance.
 
@@ -735,7 +735,7 @@ Those streams carry the leaf's one legendary allusion: at Paul's beheading, the 
 
 Around the act presses the escort, and here the old master is at his most contemporary: the soldiers wear the armour of his own decade — pale steel bascinets with mail aventails, a green brigandine studded with rivets, plate on the pointing arm. As in the Washington wedding or the Bolognini chapel a generation later, sacred history is dressed from the streets and armouries of the present; the effect is not anachronism but immediacy, Rome's soldiers become the men-at-arms of a Lombard company.
 
-The chant behind the N is most plausibly *Nunc scio vere* — "Now I know truly that the Lord has sent his angel" (Acts 12:11) — the Introit of Saints Peter and Paul on 29 June, the only great N among the apostles' masses. Paired with the *Scio cui credidi* of the S leaf for the Commemoration of Paul on the following day, the two initials would sit a page apart in the gradual's sanctoral, a liturgical diptych of the apostle's end. Neither identification has been verified against the Getty record.
+The chant behind the N is most plausibly *Nunc scio vere* — "Now I know truly that the Lord has sent his angel" (Acts 12:11) — the Introit of Saints Peter and Paul on 29 June, the only great N among the apostles' masses. Paired with the *Scio cui credidi* of the S leaf for the Commemoration of Paul on the following day, the two initials would sit a page apart in the gradual's sanctoral, a liturgical diptych of the apostle's end.
 
 The pencil foliation "94" at the upper right, read with the "91" of the Magdalene leaf, the "92" of the Metropolitan's Stephen, the "98" of the Trinity and the "100" of the Apostles, preserves the skeleton of the dismembered volume's sequence — numbers pencilled, presumably, when the leaves were cut and sold in the nineteenth century. The sequence deserves study: whoever reconstructs the gradual's original order will lean on these small numbers, and they may yet refine the identification of more than one feast.
 
@@ -843,7 +843,7 @@ The literature, following the Getty, associates this leaf with a set of choir bo
 
 Among the works that the *Dizionario Biografico* places in the years 1355–60 stands a manuscript unlike anything else in his catalogue: a volume of the *Dialogues* of Augustine, now in Geneva as Comites Latentes 20. Beside the law books, the choir books, the statutes and the classics, it is the one patristic, devotional book of the early maturity — evidence that the young workshop's clientele already reached beyond the *studium* and the choir into the private reading of theology.
 
-The Comites Latentes — "hidden companions", a deliberately discreet Latin name — are a private collection of manuscripts on deposit at the Bibliothèque de Genève, catalogued and consultable there but not owned by the library. Only a part of the collection has been digitised on e-codices, and this manuscript is not among the volumes online; its description rests on the published notices and the critical literature rather than on direct examination of the folios.
+The Comites Latentes — "hidden companions", a deliberately discreet Latin name — are a private collection of manuscripts on deposit at the Bibliothèque de Genève, catalogued and consultable there but not owned by the library. Only a part of the collection has been digitised on e-codices, and this manuscript is not among the volumes online.
 
 The title itself carries a problem worth stating. Augustine wrote no work called simply *Dialogues*: the label, common in medieval inventories, could cover the genuine early dialogues of Cassiciacum, the *Soliloquia*, or the pseudo-Augustinian devotional dialogues that circulated under his name throughout the later Middle Ages. The art-historical literature transmits the attribution of the illumination to Nicolò, not the identity of the text.
 
@@ -884,13 +884,11 @@ Its provenance makes it the best witness to the export trade of the *studium*. T
 
 Gratian's *Decretum* — the *Concordia discordantium canonum*, compiled at Bologna around the middle of the twelfth century — was the foundation of the canon-law curriculum, and it was read in three great blocks: the Distinctiones of the first part, the hypothetical Causae of the second, with the long treatise De penitentia embedded in Causa 33, and the De consecratione of the third. Every copy sold at Bologna therefore offered its illuminator the same thresholds, and a buyer leafing to any of them expected a picture.
 
-The readings of the three signed openings are taken from the ThULB's [complete digitisation](https://nbn-resolving.org/urn:nbn:de:urmel-c7357c1b-e4f0-4028-ab0d-5b01f569a56d0), through which every claim about the book can be checked folio by folio.
+The three signed openings can be seen in the ThULB's [complete digitisation](https://nbn-resolving.org/urn:nbn:de:urmel-c7357c1b-e4f0-4028-ab0d-5b01f569a56d0).
 
 ### The Thrice-Signed Decretum of Jena (Ms. El. f. 51c)
 
 The three signed pages are not reproduced here, because the Thüringer Universitäts- und Landesbibliothek Jena publishes its digitisation for non-commercial use only. They can be seen in the library's digital edition.
-
-Seen in the digitisation, the Jena book bears out every particular of the catalogue's report: the three signatures stand exactly where the literature places them, and they can now be read letter by letter, with their small variations of spelling and abbreviation.
 
 The placement of the three names is the book's own architecture. The Decretum falls into three great structural blocks, and Nicolò signed at the door of each: on fol. 2r, under the opening frontispiece of Pars I, "NICOLAUS DE BONONIA F(ECIT)" on the pale band of the platform; on fol. 101r, at the opening of Pars II and its Causae, the same formula split into two segments along the base of the judicial bench, "NICOLAV(S) DE … BONONIA F(ECIT)"; and on fol. 271r, at the treatise De penitentia, the contracted "NICOLAU(S) F(ECIT)", small on the bare ground at the centre of the scene. A buyer leafing to any of the book's three beginnings met the maker's name — the signature as structural rubric, repeated where the eye was guaranteed to go.
 
@@ -914,7 +912,7 @@ The pictorial programme is organised around two poles. At the opening of the Tem
 
 That invention replaces the expected image altogether. This missal has no Canon Crucifixion: fol. 171v carries no picture, and the Canon opens on fol. 172r with a *Te igitur* whose historiated initial holds the enthroned Father receiving the sacrifice. Where the Morgan ordinal answers the Canon with the crucified Son on gold brocade, the d'Estaing missal answers it with the whole economy of salvation told in pictures and petitions — a considered theological programme, surely negotiated with the patron, and without parallel among the master's surviving works.
 
-Nicolò signed the book twice, in the mid-career formula of the Morgan years. On the Advent page the name runs along the lower frame beside the shield — "[Nicolau(s)] de Bononia f(ecit)" — and on fol. 170v it is painted as a masonry inscription on the pier of a miracle compartment, three lines on the stone beside the paralytic of Capernaum lowered through the roof: "Nicolau(s) / de Bononia / f(ecit)". Both were read directly on the digitisation; with Jena's three signatures and the single names of the Vatican, Morgan, Los Angeles and Cleveland leaves, they complete the series of his recorded signatures.
+Nicolò signed the book twice, in the mid-career formula of the Morgan years. On the Advent page the name runs along the lower frame beside the shield — "[Nicolau(s)] de Bononia f(ecit)" — and on fol. 170v it is painted as a masonry inscription on the pier of a miracle compartment, three lines on the stone beside the paralytic of Capernaum lowered through the roof: "Nicolau(s) / de Bononia / f(ecit)". With Jena's three signatures and the single names of the Vatican, Morgan, Los Angeles and Cleveland leaves, they complete the series of his recorded signatures.
 
 The book's later life wrote a second history over the first. Owned by Jean, Duke of Berry, before 1402, given to his Sainte-Chapelle at Bourges, reclaimed in 1412 and passed to the Celestines of Marcoussis, the missal served the French liturgy for generations, and around 1480–1520 a whole campaign of French initials and pasted sheets was added at the great feasts. From Marcoussis the book reached the Mannheim library and, with it, Munich. Few manuscripts anywhere carry two liturgical worlds so legibly on the same leaves, and the two layers are distinct.
 

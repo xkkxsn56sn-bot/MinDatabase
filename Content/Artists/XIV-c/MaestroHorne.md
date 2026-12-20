@@ -452,7 +452,7 @@ The two saints face in different directions. The friar looks straight out, while
 
 The friar's lilies and black habit identify him, for Chiodo, as Nicholas of Tolentino. The deacon holds the palm of martyrdom, as Stephen and Lawrence both do. Chiodo notes that these two deacons are usually shown together. One of them is therefore missing, together with Saint Augustine. The polyptych would have honoured the Augustinian order and its newest saint.
 
-Wikimedia Commons files the photographs under the school of Giotto, about 1310. That label reflects the Pisa exhibition. It should be corrected in the light of Offner, Boskovits and Chiodo. The panels belong to the late group of the Master of Saint Cecilia. Their date, for Chiodo, falls before 1325.
+The panels belong to the late group of the Master of Saint Cecilia. Their date, for Chiodo, falls before 1325.
 
 The panels show the late style of the group in a taller format. The figures are slender and fill the narrow fields. Their faces are broad, with heavy-lidded eyes and firm mouths. Their hands are drawn with care, holding their attributes. The draperies are dark and simple, with few folds.
 

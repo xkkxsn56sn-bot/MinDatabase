@@ -119,7 +119,7 @@ The dates proposed are also wide apart. Weigelt placed the painter in the first 
 
 The panel is also an object with a history. Remains of hinges on its frame show that it once had two wings, now lost, according to the national catalogue. Later it was set into a sixteenth-century tabernacle. It came to the Accademia di Belle Arti of Perugia with the suppressions of 1810, and it was restored in 1993. In recent years it has travelled to Saint Petersburg and to Venice.
 
-The essay first follows the literature from the early twentieth century to the national catalogue. Two sections describe the panel and its type, the Child playing with his mother. Two more consider the other works given to the master and his place among the painters of Perugia. The last two discuss the comparison with Naples and the date. The catalogue presents the panel and its details, the works given to the master, the comparisons proposed by the critics and the Galleria Nazionale.
+The entry first follows the literature from the early twentieth century to the national catalogue. Two sections describe the panel and its type, the Child playing with his mother. Two more consider the other works given to the master and his place among the painters of Perugia. The last two discuss the comparison with Naples and the date. The catalogue presents the panel and its details, the works given to the master, the comparisons proposed by the critics and the Galleria Nazionale.
 
 ## From Duccio's School to an Umbrian Master
 
@@ -199,7 +199,7 @@ The Maestro della Madonna di Perugia has been linked to each of them. Perkins th
 
 The link with Naples was proposed by Boskovits in 1973. According to the national catalogue, he saw relations with the art of Naples and in particular with the Maestro delle Tempere Francescane. That painter, named after a series of Franciscan stories painted in tempera, worked in Angevin Naples. The *Enciclopedia dell'Arte Medievale* records the proposal to identify him with Pietro Orimina, paid in 1328 for frescoes in Castel Nuovo. The national catalogue, which reports this comparison, dates the panel about 1330–1340.
 
-The dates proposed for the panel follow these readings. Weigelt placed the master in the first decade of the century and Lazarev in its first quarter. The Fondazione Zeri gives the first half of the century. The national catalogue dates the panel about 1330–1340, while heading its entry with a painter active in the second half of the century. A date of 1320–1330 found in some captions comes from the title of a photograph on Wikimedia Commons.
+The dates proposed for the panel follow these readings. Weigelt placed the master in the first decade of the century and Lazarev in its first quarter. The Fondazione Zeri gives the first half of the century. The national catalogue dates the panel about 1330–1340, while heading its entry with a painter active in the second half of the century.
 
 The recent exhibitions have made the panel better known. It was shown at the State Hermitage Museum in Saint Petersburg from May to August 2021. In 2024 it was shown in *The Golden Way* at the Ca' d'Oro in Venice, paired with a work by the twentieth-century artist Carol Rama, until the end of June. The exhibition then moved to the Galleria Nazionale in Perugia. Earlier still, the panel had been lent to an exhibition in Rome in 1937.
 
@@ -218,7 +218,7 @@ Several questions remain open. The original setting of the panel, the form of th
 
 The Virgin fills the panel at half length. She inclines her head towards the Child, who lies back in her arms and reaches up to her chin. Her mantle, drawn over her head, is a deep ochre streaked with gold. The Child wears a bright red tunic with gold bands. Two roundels with letters stand in the upper corners of the gold ground.
 
-The national catalogue dates the panel about 1330–1340. Weigelt placed its painter in the first decade of the fourteenth century, and Lazarev in its first quarter. Van Marle gave it to the early fourteenth century. The heading of the national catalogue speaks of a painter active in the second half of the century. The title of the photograph on Wikimedia Commons gives 1320–1330.
+The national catalogue dates the panel about 1330–1340. Weigelt placed its painter in the first decade of the fourteenth century, and Lazarev in its first quarter. Van Marle gave it to the early fourteenth century. The heading of the national catalogue speaks of a painter active in the second half of the century.
 
 The panel came to the Accademia di Belle Arti of Perugia with the suppressions of 1810. Its earlier home is unknown. It was later listed in the Pinacoteca of Perugia, in 1878 and in the inventory of 1918. Vavasour-Elder saw it in the room of the fourteenth-century painters, as number 6. The national catalogue records it in a display case in room 7.
 

@@ -372,7 +372,7 @@ The statues are tall and slender, with long faces and soft, flowing drapery. The
 
 The tabernacle has a flat roof that projects over the statues. It rests on two grey columns with leafy capitals and on brackets carved in stone. Below the statues runs a base of pink and white marble. Above the roof rises the pyramid of the spire, not visible in this photograph. The architecture is simple, so that the statues dominate.
 
-The photograph was taken from the square, at a steep angle from below. The light is even, and the white marble stands out against the dark interior. The zoom shows the faces of the three figures and the head held by Saint Grata. The title of the file on Wikimedia Commons gives the statues to Andreolo de' Bianchi. The caption here reports both attributions.
+The photograph was taken from the square, at a steep angle from below. The light is even, and the white marble stands out against the dark interior. The zoom shows the faces of the three figures and the head held by Saint Grata. The caption here reports both attributions.
 
 ### The South Porch of Santa Maria Maggiore
 
@@ -481,7 +481,7 @@ Above the base runs a gallery of slender columns. The columns are of white marbl
 
 At the corners of the gallery stand statues of female figures in niches. They are the eight Virtues: Faith, Hope, Charity, the four cardinal Virtues and Patience. Under each Virtue a small relief shows the opposite Vice. Two of these statues are visible in this photograph. One of them is shown more closely in the next figure.
 
-Above the gallery runs a carved cornice. On the roof stand statues at the corners, and an angel on a globe crowns the lantern. These figures follow the drawing of 1676, which showed statues on the cornice and an angel on the lantern. The Wikimedia Commons files by Fabrizio Garrisi describe the statues on the roof as modern. The roof itself was remade in the nineteenth century.
+Above the gallery runs a carved cornice. On the roof stand statues at the corners, and an angel on a globe crowns the lantern. These figures follow the drawing of 1676, which showed statues on the cornice and an angel on the lantern. The roof itself was remade in the nineteenth century.
 
 The baptistery stands behind an ornate iron fence. Tall trees rise behind it. A statue stands on a pillar of the fence at the right. The fence follows the octagonal plan of the building at a short distance. The baptistery is visible from the square through the fence.
 
@@ -496,7 +496,7 @@ The photograph was taken from the square, at an angle. The light is bright and t
   <figcaption>Giovanni di Ugo da Campione, A Virtue, baptistery of Bergamo, about 1340, red Verona marble. Bergamo, Piazza Duomo. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_Campione,_Statua_di_Virt%C3%B9_,_1340_circa_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A Virtue of the baptistery* stands in a niche at one corner of the octagon. The Wikimedia Commons file gives it to Giovanni da Campione and dates it about 1340. It does not say which Virtue it represents. The records of the region list the eight Virtues of the baptistery without naming them corner by corner. The identity of this figure is therefore uncertain.
+*A Virtue of the baptistery* stands in a niche at one corner of the octagon. The records of the region list the eight Virtues of the baptistery without naming them corner by corner. The identity of this figure is therefore uncertain.
 
 The statue is carved in pink marble, in a narrow niche. The records of the region say that the Virtues are made of red Verona marble. The figure is tall and slender, with a long robe that falls straight to the feet. Its folds are few and shallow. The figure seems almost a column among the columns of the gallery.
 
@@ -550,7 +550,7 @@ The face of Cangrande is famous for its broad smile. The mouth is open, and the 
 
 The horse is covered to its hooves by a long cloth. The cloth falls in large, stiff folds, carved with a light pattern. The horse's head is also covered and crowned by a crest. It turns sharply to the left, as if the horse were about to move. A chain hangs from the reins.
 
-The Wikimedia Commons file gives the statue to the Master of the Tomb of Mastino II and dates it about 1340. The *Enciclopedia dell'Arte Medievale* dates it about 1330. The armed rider was a new image in Italian sculpture. It celebrated the lord as a warrior. In Bergamo Giovanni applied this image to the soldier saint who protected the city.
+The *Enciclopedia dell'Arte Medievale* dates the statue about 1330. The armed rider was a new image in Italian sculpture. It celebrated the lord as a warrior. In Bergamo Giovanni applied this image to the soldier saint who protected the city.
 
 The comparison shows both closeness and difference. Both statues show a rider in armour on a horse seen from the front or side. Both stand high above the viewer, in a protected setting. The Cangrande, however, is full of movement and character. The encyclopaedia describes Giovanni's Saint Alexander as very rigid in comparison.
 

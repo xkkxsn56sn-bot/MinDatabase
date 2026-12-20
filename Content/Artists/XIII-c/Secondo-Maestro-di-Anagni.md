@@ -449,7 +449,7 @@ The wings are long and narrow and are painted with dark feathers on a lighter gr
 
 The faces of the angels are too small in the photograph for a close study of their features. For this reason the attribution cannot be tested from this image alone. The ornament of the bands is different from the yellow stems and lilies of vaults XII and III. This may be one reason why scholars have disagreed about the hand. The question remains open.
 
-The photograph was taken from below and shows the whole vault. Its resolution is modest, so there is no zoom. A thin dark line crosses the right side of the image; it is probably a wire in front of the vault. The colours are cool, with white, blue and dark brown. It is the best photograph of this vault found on Wikimedia Commons.
+The photograph was taken from below and shows the whole vault. Its resolution is modest, so there is no zoom. A thin dark line crosses the right side of the image; it is probably a wire in front of the vault. The colours are cool, with white, blue and dark brown.
 
 The vault stands near the secondary entrance of the crypt, beside vault VII. Smith gave both vaults to the Ornate Master. Vault VII, with four prophets around the Lamb of God, has no free photograph at present. Zeri also gives vault VII to the Second Master. Vault VIII thus stands at the border between the works of the First and Second Masters.
 

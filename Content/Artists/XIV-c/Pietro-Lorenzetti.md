@@ -417,7 +417,7 @@ Several details link the panel with Monticchiello. The angels' robes and Christ'
 
 Other details point forward to Arezzo. The border at the lower edge of the Virgin's mantle reappears on the Arezzo Madonna. The ermine lining makes its first, tentative appearance. The haloes are more elaborate than at Monticchiello. A motif of the background border recurs in the haloes of Saints Donatus and Matthew at Arezzo.
 
-Maginnis placed the panel just before the Arezzo polyptych. The DBI agrees and speaks of a close chronological and stylistic contiguity. The Wikimedia Commons title dates it more widely, between 1320 and 1330. Vasari mentions "some works" by Pietro at Cortona. This panel is the most important of them.
+Maginnis placed the panel just before the Arezzo polyptych. The DBI agrees and speaks of a close chronological and stylistic contiguity. Vasari mentions "some works" by Pietro at Cortona. This panel is the most important of them.
 
 The photograph was taken by Sailko in the museum. It shows the panel without a frame, with its upper corners cut. The colours are fresh after restoration. The zoom shows the faces, the ermine and the inscription. The gold ground is well preserved.
 
@@ -779,7 +779,7 @@ Christ carries the cross on his shoulder on the left. He turns his face towards 
 
 The attribution of the fragments has been discussed. Luciano Bellosi, Miklós Boskovits, [Joanna Cannon](/scholars.html#cannon-joanna) and André Vauchez gave them to Pietro. [Alessio Monciatti](/scholars.html#monciatti-alessio) did not accept the attribution. The DBI suspects the participation of assistants because of awkward passages. It considers the conception of high quality and worthy of Pietro.
 
-The date is also uncertain. The DBI places the frescoes close to the Arezzo polyptych. Cortona was then part of the diocese of Arezzo, and Tarlati was its bishop. The title of the photograph on Wikimedia Commons dates them instead to 1340–1350. The site follows the DBI.
+The date is also uncertain. The DBI places the frescoes close to the Arezzo polyptych. Cortona was then part of the diocese of Arezzo, and Tarlati was its bishop.
 
 The scene is full of movement. The soldiers crowd round Christ and press him on. The diagonal of the cross dominates the composition. Christ's calm face contrasts with the violence around him. The figures are large and fill the fragment.
 
