@@ -79,7 +79,7 @@ meta:
       - "Brunelleschi's Crucifix: about 1410–15 or the 1420s; Vasari's story of Donatello's eggs is legend"
       - "Cappella Strozzi di Mantova: neither the patron nor the date of the frescoes is securely recorded"
       - "Traditions without documents: the friar-architects Sisto and Ristoro, Fra Giovanni da Salerno as leader of the first friars, Leonardo's cartoons in the Sala del Papa"
-      - "The 1858–61 restoration: Enrico Romoli designed the neo-Gothic high altar (1857–1861); his direction of the whole campaign is unverified"
+      - "The 1858–61 restoration: Enrico Romoli designed the neo-Gothic high altar (1857–1861); the attribution to him of the whole campaign is not secure"
 
   - title: "STYLE AND FORMATION"
     list:

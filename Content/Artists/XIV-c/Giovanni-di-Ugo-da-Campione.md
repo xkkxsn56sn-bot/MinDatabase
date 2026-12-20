@@ -184,7 +184,7 @@ Bellano lies on the eastern shore of the Lake of Como, at the mouth of the river
 
 The document of 18 July 1348 records the final payment for the work. It was made to three masters: Giovanni, son of the late master Ugo of Campione, Antonio, son of Giacomo, from Pellio in the Val d'Intelvi, and Comolo, son of Goffredo, from Osteno. All three are called «magistri de muro et lignamine». They had worked under an agreement made a year earlier. The text was published in the nineteenth century and later printed by Giuseppe Merzario.
 
-Tradition links the rebuilding with Archbishop Giovanni Visconti<a href="/endnotes.html#fn-giovanni-visconti" class="footnote"><sup>2</sup></a> of Milan. A panel on the façade bears the Visconti arms and the letters J O. Other writers think the parish or the commune paid for the work. The documents consulted for this page do not settle the question. They name the masters, not the patron.
+Tradition links the rebuilding with Archbishop Giovanni Visconti<a href="/endnotes.html#fn-giovanni-visconti" class="footnote"><sup>2</sup></a> of Milan. A panel on the façade bears the Visconti arms and the letters J O. Other writers think the parish or the commune paid for the work. The documents do not settle the question. They name the masters, not the patron.
 
 The extent of Giovanni's work is debated. [Angiola Maria Romanini](/scholars.html#romanini-angiola-maria), in 1964, saw him as the main figure of the rebuilding and found analogies with his works in Bergamo. Oleg Zastrow, in 1993, limited the fourteenth-century work to the first four bays of the south aisle, the south-west corner and the façade. He excluded Giovanni from the façade. Rossana Bossaglia, in 1992, gave him the portal.
 
@@ -462,7 +462,7 @@ At the far left and far right stand two small figures. The left one is set in a 
 
 Above the figures hangs a curtain, gathered in loops. It frames the scene like the canopy of a bed. Such curtains were common in Gothic reliefs and paintings of births. They suggest an interior without showing its walls. The relief is shallow, and the figures are crowded together.
 
-The records of the region describe the lunette as workshop work of careless execution. The faces are simple and the folds summary. The figures nevertheless tell the story clearly. On the dark lintel below, the date 1367 is carved in Gothic capitals. It is the only one of his dates legible in the free photographs consulted for this page.
+The records of the region describe the lunette as workshop work of careless execution. The faces are simple and the folds summary. The figures nevertheless tell the story clearly. On the dark lintel below, the date 1367 is carved in Gothic capitals.
 
 The photograph was taken from the front, close to the lunette. The light is soft, and the grey stone of the frame contrasts with the white marble. The zoom allows the date on the lintel and some letters along the arch to be read. The mouldings of the door frame the relief above and at the sides. The upper part of the door is cut off.
 
@@ -496,7 +496,7 @@ The photograph was taken from the square, at an angle. The light is bright and t
   <figcaption>Giovanni di Ugo da Campione, A Virtue, baptistery of Bergamo, about 1340, red Verona marble. Bergamo, Piazza Duomo. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_Campione,_Statua_di_Virt%C3%B9_,_1340_circa_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A Virtue of the baptistery* stands in a niche at one corner of the octagon. The Wikimedia Commons file gives it to Giovanni da Campione and dates it about 1340. It does not say which Virtue it represents. The records of the region list the eight Virtues of the baptistery without naming them corner by corner. The identity of this figure is therefore left open here.
+*A Virtue of the baptistery* stands in a niche at one corner of the octagon. The Wikimedia Commons file gives it to Giovanni da Campione and dates it about 1340. It does not say which Virtue it represents. The records of the region list the eight Virtues of the baptistery without naming them corner by corner. The identity of this figure is therefore uncertain.
 
 The statue is carved in pink marble, in a narrow niche. The records of the region say that the Virtues are made of red Verona marble. The figure is tall and slender, with a long robe that falls straight to the feet. Its folds are few and shallow. The figure seems almost a column among the columns of the gallery.
 

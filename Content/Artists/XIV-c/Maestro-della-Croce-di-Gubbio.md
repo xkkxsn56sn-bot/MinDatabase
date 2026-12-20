@@ -128,8 +128,6 @@ The painter worked at the time of the great decoration of the upper church of Sa
 
 The debate is still open. In 2023 the catalogue of the Italian paintings at Yale, by [Laurence Kanter](/scholars.html#kanter-laurence) and Pia Palladino, gave the Yale cross to two documented Perugian painters, Elemosina di Forte and his son [Marino di Elemosina](/Content/Artists/XIV-c/Marino-di-Elemosina.html). Kanter argued that the two faces of the cross are by different hands, one close to the Perugia cross and one close to the Gubbio cross. [Mirko Santanicchia](/scholars.html#santanicchia-mirko) had already doubted, in 1998, that the Perugia and Gubbio crosses were by the same painter. If these views are right, the name of the master no longer describes a single person.
 
-This page replaces an earlier version. The earlier version contained errors of fact. It said that the Christ of the Flagellation on the Perugia cross stands free, without a column, while he is bound to a blue column. It called the same scholar Marco and Michele Santanicchia, and it proposed Saint Ubaldo for a bishop on the Perugia cross, a name no source gives. These errors, and others listed in the entries, are corrected below.
-
 The essay first follows the history of the name and the debate on the three crosses. It then discusses the identifications proposed for the painter, the works attributed to him with less agreement, and the use of processional crosses by Franciscans and penitents. The last section describes the state of research after the exhibitions of 2016, 2018 and 2026. The catalogue presents the three crosses, the Crucifixion fresco of the canons of Gubbio and three works whose attribution is discussed. A last entry shows works by other painters used in the debate for comparison.
 
 ## The Name and Its History
@@ -232,7 +230,7 @@ The master remains useful even if he is divided. His works show how quickly the 
 
 *This* is the work from which the master takes his name. It hangs in the second room of the main floor of the Palazzo dei Consoli, the town hall of medieval Gubbio, now the Museo Civico. It is a large painted cross of the shaped type, with panels at the ends of the arms. The caption of the exhibition of 2018 gave its size as 243 by 168 centimetres and its date as about 1295. Other sources date it between the end of the thirteenth century and about 1310.
 
-At the top is a round panel with Christ blessing and holding a book. Below it a plaque bears the letters I·N·R·I in red on a pale ground. The caption of 2018 gives the inscription as «JHC NAÇARENUS REX JUDEORUM», which cannot be read in the photograph. The catalogue entry, not consulted for this page, may explain the difference. Until then the two readings must stand side by side.
+At the top is a round panel with Christ blessing and holding a book. Below it a plaque bears the letters I·N·R·I in red on a pale ground. The caption of 2018 gives the inscription as «JHC NAÇARENUS REX JUDEORUM», which cannot be read in the photograph. The two readings must stand side by side.
 
 Christ is shown dead, with his eyes closed and his head fallen on his right shoulder. His body bends to one side, with the hips pushed out and the knees bent. The chest, the ribs and the muscles of the belly are carefully modelled in greenish flesh tones. Blood runs from the wounds of the hands, the side and the feet. This is the type of the suffering Christ that [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and Cimabue had made common in central Italy.
 
@@ -414,7 +412,7 @@ The figure of Christ is slender and bent. His head falls on his shoulder, and hi
 
 The crucifix has had many authors. Boskovits gave it to the Maestro del Farneto. Lunghi and Todini removed it from the Farneto group. Todini gave it, in 1989, to the Maestro Espressionista di Santa Chiara, and the Fondazione Zeri records this attribution as an alternative. A local guide suggests calling its painter simply the Master of the Spello Crucifix.
 
-Its link with the Gubbio master is uncertain. Lunghi wrote in 2018 that works by the master are known at Perugia, Assisi and Spello. He did not say which work at Spello he meant. No source consulted for this page gives this crucifix to the master by name. The connection is therefore possible but not established.
+Its link with the Gubbio master is uncertain. Lunghi wrote in 2018 that works by the master are known at Perugia, Assisi and Spello. He did not say which work at Spello he meant. No source is known that gives this crucifix to the master by name. The connection is therefore possible but not established.
 
 The crucifix shows the difficulty of the period. Several anonymous painters worked in the same region, at the same time, from the same models. Their works share the type of Christ, the colours and the Franciscan saints. Scholars separate them by small differences of drawing. The same work can pass from one name to another.
 

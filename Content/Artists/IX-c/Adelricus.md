@@ -107,7 +107,7 @@ The place where the manuscript was made is disputed. Older scholars placed it at
 
 The painter is called simply Adelricus here, as in the English sources, because the name of Corvey would take sides in the debate on the origin of the manuscript.
 
-The essay first discusses the inscription, the share of Adelricus and the debate on the origin of the manuscript. It then describes the lost model, the cycle of pictures and the later history of the book. The catalogue presents the pages attributed to Adelricus and, for comparison, the pictures of the Phormio by the other painters. Free images of the cabinet of masks with the name of Adelricus do not exist, so that page is described in words only. The last entries show later copies of the portrait and the abbey of Corvey.
+The entry first discusses the inscription, the share of Adelricus and the debate on the origin of the manuscript. It then describes the lost model, the cycle of pictures and the later history of the book. The catalogue presents the pages attributed to Adelricus and, for comparison, the pictures of the Phormio by the other painters. Free images of the cabinet of masks with the name of Adelricus do not exist, so that page is described in words only. The last entries show later copies of the portrait and the abbey of Corvey.
 
 ## The Name in the Manuscript
 
@@ -191,7 +191,7 @@ In 1797 the manuscript was taken to Paris, with many other treasures of the Vati
 
 The pictures were published in the nineteenth and twentieth centuries. In 1894 Morris Hicky Morgan published a translation of the Phormio with photographs of all its pictures. In 1929 Günther Jachmann published a facsimile of the whole manuscript. In 1930 and 1931 Jones and Morey published their study of all the illustrated Terences. The manuscript is now available in colour on the website of the Vatican Library.
 
-The images of the Vatican Library are protected by copyright. The colour images used on this page come from scans of the catalogue of the Paderborn exhibition of 1999 (799, Kunst und Kultur der Karolingerzeit), published on Wikimedia Commons as faithful reproductions in the public domain. The pictures of the Phormio come from the book of Morgan. No free image of fol. 3r was found. This is why the page with the name of Adelricus is described without an image.
+The images of the Vatican Library are protected by copyright. The colour images used on this page come from scans of the catalogue of the Paderborn exhibition of 1999 (799, Kunst und Kultur der Karolingerzeit), published on Wikimedia Commons as faithful reproductions in the public domain. The pictures of the Phormio come from the book of Morgan. No free image of fol. 3r is available. This is why the page with the name of Adelricus is described without an image.
 
 ## Modern Research
 
@@ -228,11 +228,11 @@ The two actors stand on either side. They wear dark masks with large mouths and 
 
 The composition goes back to the lost model of late antiquity. Similar portraits appear in other illustrated Terences, such as the Oxford manuscript shown later in this catalogue. In each the poet's portrait is held up by masked actors. The theatre itself presents its author. The image is a title page in pictures.
 
-The image is reproduced from Wikimedia Commons, where it is published as a faithful reproduction of a work in the public domain. It comes from a scan of the catalogue of the Paderborn exhibition of 1999. The colours have a yellow cast. The stamp of the Vatican Library is visible below the pedestal. The image replaces the earlier figure of this page, which came from the Vatican Library and was not free.
+The image is reproduced from Wikimedia Commons, where it is published as a faithful reproduction of a work in the public domain. It comes from a scan of the catalogue of the Paderborn exhibition of 1999. The colours have a yellow cast. The stamp of the Vatican Library is visible below the pedestal.
 
 ### The cabinet of masks of the Andria, with the name of Adelricus (fol. 3r)
 
-*Fol.* 3r of the Vatican Terence shows the cabinet of masks of the Andria, the first play. It is the page on which Adelricus wrote his name. No free image of this page was found for this entry. The images of the Vatican Library are protected by copyright and cannot be reproduced here. The page is therefore described in words.
+*Fol.* 3r of the Vatican Terence shows the cabinet of masks of the Andria, the first play. It is the page on which Adelricus wrote his name. The images of the Vatican Library are protected by copyright and cannot be reproduced here. The page is therefore described in words.
 
 The page shows an architectural frame, like a small temple front or aedicula. Inside it the masks of the characters of the Andria are set out on shelves. The masks are shown from the front, with large eye holes and open mouths. They represent the types of the comic stage: old men, young men, slaves and women. The masks are arranged in rows, one beside the other.
 
@@ -242,7 +242,7 @@ Speciale attributes the whole page to Adelricus. She gives him both the painting
 
 The cabinet of masks is a feature of the illustrated Terences. Five such cabinets survive in the Vatican Terence, one for each play except the Eunuchus. The cabinet of the Phormio, by another painter, is shown later in this catalogue. The cabinet of the Andria in the Oxford manuscript is also shown. Together they give an idea of the lost page.
 
-The page can be seen on the website of the Vatican Library, in the digital copy of Vat. lat. 3868. The copy is free to view but not to reproduce. A future version of this entry could include an image if permission is obtained. The facsimile of Jachmann of 1929 reproduces the page, and the plates of Jones and Morey of 1931 probably do so too.
+The page can be seen on the website of the Vatican Library, in the digital copy of Vat. lat. 3868. The copy is free to view but not to reproduce. The facsimile of Jachmann of 1929 reproduces the page, and the plates of Jones and Morey of 1931 probably do so too.
 
 ### Andria, act I, scene 1 (fols. 4v–5r)
 
@@ -265,7 +265,7 @@ The colours are soft: brown, blue and pale tones on the bare parchment. The figu
 
 This opening comes from a scan of the catalogue of the Paderborn exhibition of 1999. The colours have a yellow cast and the picture is small within the page. The zoom view allows the figures and the notes to be studied.
 
-The image is reproduced from Wikimedia Commons as a faithful reproduction of a work in the public domain. It shows both pages of the opening. The gutter of the book is visible in the centre. The edges of the pages are uneven. The image is the only free colour reproduction of a scene by Adelricus found for this entry.
+The image is reproduced from Wikimedia Commons as a faithful reproduction of a work in the public domain. It shows both pages of the opening. The gutter of the book is visible in the centre. The edges of the pages are uneven.
 
 ### Cabinet of masks of the Phormio
 
@@ -274,7 +274,7 @@ The image is reproduced from Wikimedia Commons as a faithful reproduction of a w
   <figcaption>Painter of the Vatican Terence, Cabinet of masks of the Phormio, c. 820–830. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3868. Photograph published in Morris Hicky Morgan, Phormio (Boston 1894), plate I. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* picture shows the cabinet of masks that introduces the Phormio, the last play of the manuscript. It is the only cabinet of the Vatican Terence of which a free image was found. It was painted by one of the two painters who completed the cycle after Adelricus. It is shown here in a photograph published in 1894. It gives an idea of the lost page with the name of Adelricus.
+*This* picture shows the cabinet of masks that introduces the Phormio, the last play of the manuscript. It was painted by one of the two painters who completed the cycle after Adelricus. It is shown here in a photograph published in 1894. It gives an idea of the lost page with the name of Adelricus.
 
 The cabinet is an architectural frame. Two columns support an arched pediment, decorated with a shell pattern. A vase stands at each end of the pediment. Inside, three shelves hold the masks. A sword lies below the lowest shelf.
 
@@ -426,7 +426,7 @@ The picture is by one of the painters who completed the cycle. The figures are d
 
 The scene is short in the play. Its picture is simple. Two figures are enough to show the dialogue. The painter did not add any setting. The figures carry the whole meaning.
 
-The photograph was published by Morgan in 1894, plate XI. The image comes from the scan of Morgan's book by the Internet Archive, published on Flickr and Wikimedia Commons without known copyright restrictions. The identification of the scene was checked against the page of the book. The photograph is clear. The picture is shown at the size of the plate.
+The photograph was published by Morgan in 1894, plate XI. The image comes from the scan of Morgan's book by the Internet Archive, published on Flickr and Wikimedia Commons without known copyright restrictions. The photograph is clear. The picture is shown at the size of the plate.
 
 ### Phormio, act III, scene 2: Phaedria, Antipho, the slave dealer Dorio and Geta
 
@@ -512,7 +512,7 @@ The running slave was a stock figure of Roman comedy. He rushed on stage with ne
 
 In the play Antipho is angry and afraid. Geta explains that the plan is only a trick to get money for Phaedria. He promises that Phormio will find a way out. Antipho is not convinced. The picture shows the two characters at the start of their argument.
 
-The identification of this picture with act IV, scene 4 was checked against the page of Morgan's book. The two figures appear in several scenes of the play. Only the position of the picture in the text identifies the scene. Morgan gave the line before which each picture stands. This information is preserved in the captions of his plates.
+The two figures appear in several scenes of the play. Only the position of the picture in the text identifies the scene. Morgan gave the line before which each picture stands. This information is preserved in the captions of his plates.
 
 The drawing is lively and confident. The folds of Geta's mantle are drawn with quick lines. The face of Antipho is calm. The masks are drawn in the same manner as in the other scenes. The ground is shown by two light patches.
 
@@ -562,7 +562,7 @@ The scene prepares the end of the play. Phormio will reveal the secret of Chreme
 
 The two doorways frame the scene. They are tall and simple, drawn with straight lines. Similar doorways appear in the scene of Sophrona and in the first scene of the Andria. They are the only element of architecture in the scenes. They give the picture a stage-like setting.
 
-The line number of this picture could not be read on the cropped plate. The scene is identified from the names and from the order of the plates in Morgan's book. A few letters are written below the figures. They may be later notes. Their text is not legible in the photograph.
+The line number of this picture is not legible on the cropped plate. The scene is identified from the names and from the order of the plates in Morgan's book. A few letters are written below the figures. They may be later notes. Their text is not legible in the photograph.
 
 The photograph was published by Morgan in 1894, plate XXI. The image comes from the scan of Morgan's book by the Internet Archive, published on Flickr and Wikimedia Commons without known copyright restrictions. The picture is by one of the painters who completed the cycle after Adelricus. The photograph is clear. The picture is shown at the size of the plate.
 
@@ -619,7 +619,7 @@ The image comes from Digital Bodleian and was published on Wikimedia Commons as 
   <figcaption>Cabinet of masks of the Andria, twelfth century. Pen drawing on parchment. Oxford, Bodleian Library, MS Auct. F. 2. 13, fol. 3r. Image: <a href="https://commons.wikimedia.org/wiki/File:Bodleian_Libraries,_Comedies_of_Terence_3r.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* page of the Oxford Terence shows the cabinet of masks of the Andria. It corresponds to fol. 3r of the Vatican Terence, the page on which Adelricus wrote his name. No free image of the Vatican page was found for this entry. The Oxford page is shown here instead. It gives an idea of the composition of the lost image.
+*This* page of the Oxford Terence shows the cabinet of masks of the Andria. It corresponds to fol. 3r of the Vatican Terence, the page on which Adelricus wrote his name. The Vatican page cannot be reproduced here. The Oxford page is shown here instead. It gives an idea of the composition of the lost image.
 
 The cabinet is a temple-like frame. A pediment crowns it, with small towers and buildings on top. Inside, three shelves hold the masks. Each shelf holds four masks. A single mask hangs below the lowest shelf.
 

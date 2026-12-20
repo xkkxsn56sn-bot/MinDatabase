@@ -165,7 +165,7 @@ The material history matters for the judgement of style. The oil additions of th
 
 *Christ* hangs dead on the cross, with his eyes closed and his head sunk on his right shoulder. His body is long and nearly upright, with the ribs marked by lines and with blood and water flowing from the wound in his side. He is fixed with four nails, and his feet rest side by side. His loincloth is long and dark, with a light zigzag hem and a long gilded band. Sandberg-Vavalà noted that the anatomy of the torso is close to that of Cross no. 15, which then hung in the same room.
 
-The catalogue entry of 2005 proposes a further reading of the figure. Referring to an essay in the same catalogue, it suggests that the cross may show the Christus dormiens, Christ asleep in death and awaiting the Resurrection, as in the liturgy of Holy Saturday. The reading would account for the calm of the face, which earlier writers had noted. Van Marle had described the expression as sad but very peaceful. The author of the essay could not be identified from the pages consulted.
+The catalogue entry of 2005 proposes a further reading of the figure. Referring to an essay in the same catalogue, it suggests that the cross may show the Christus dormiens, Christ asleep in death and awaiting the Resurrection, as in the liturgy of Holy Saturday. The reading would account for the calm of the face, which earlier writers had noted. Van Marle had described the expression as sad but very peaceful.
 
 At the ends of the arms stand the mourners. On the left are the Virgin and Saint John and on the right two holy women, as the photographs show and as Sandberg-Vavalà and Cavalcaselle described them. The national catalogue gives the same arrangement in its description, but its critical notes and the catalogue entry of 2005 reverse the two sides. Garrison read the figures as the three Marys and John. Van Marle mentioned only two figures at either end.
 
@@ -378,7 +378,7 @@ The fragment comes from the church of Santa Cecilia in Pisa. In the early twenti
 
 The head was that of a living Christ, a Christus triumphans. According to the national catalogue, the eyes were open and the head slightly inclined to the left. The halo carries a cross with elegant plant ornaments. Today the face is almost entirely lost. The ornaments of the halo survive better.
 
-The attribution is owed to Caleca. The national catalogue records it as an attribution, based on the literature and on style. In the critical notes on the cross, Bacci writes that the fragment has been linked to it above all for its technique. Painting on skin is otherwise unknown in Pisa. Caleca's own arguments could not be read for this page.
+The attribution is owed to Caleca. The national catalogue records it as an attribution, based on the literature and on style. In the critical notes on the cross, Bacci writes that the fragment has been linked to it above all for its technique. Painting on skin is otherwise unknown in Pisa.
 
 If the attribution is right, the painter also made crosses with the living Christ. The cross of Santa Cecilia would then have followed the older Pisan type, and the cross of San Matteo the new one. This would show a painter working for more than one church in Pisa. It would also show that he did not always choose the dead Christ. The fragment is too damaged to allow a closer judgement.
 

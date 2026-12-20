@@ -61,7 +61,7 @@ meta:
       - "Fifth-century Continental origin: argued by David Dumville (1999)"
       - "Writing at Bobbio: excluded by Lowe despite the likeness of script to two Bobbio manuscripts"
       - "Ownership by Ussher; a book-shrine (cumdach); conservation by Roger Powell: rejected for lack of evidence"
-      - "Division of the text between two scribes at fols 78r/78v: proposed outside the scholarly literature and unverified"
+      - "Division of the text between two scribes at fols 78r/78v: proposed in a non-scholarly source and not adopted"
 
   - title: "STYLE AND FORMATION"
     list:

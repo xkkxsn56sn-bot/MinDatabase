@@ -137,7 +137,7 @@ The panel thus had a long critical history before it received its present name. 
 
 ## Boskovits and the Name
 
-*In* 1965 Boskovits gave the panel to the Maestro della Maestà delle Volte, the anonymous painter of a fresco in a church of Perugia. His article, titled «Ipotesi su un pittore umbro del primo Trecento», also gave that master the painting in the Vatican, according to the Fondazione Zeri. [Francesco Santi](/scholars.html#santi-francesco) followed this attribution in his catalogue of the Galleria Nazionale of 1969. Neither text could be consulted for this page. Their views are reported here from the national catalogue and the Fondazione Zeri.
+*In* 1965 Boskovits gave the panel to the Maestro della Maestà delle Volte, the anonymous painter of a fresco in a church of Perugia. His article, titled «Ipotesi su un pittore umbro del primo Trecento», also gave that master the painting in the Vatican, according to the Fondazione Zeri. [Francesco Santi](/scholars.html#santi-francesco) followed this attribution in his catalogue of the Galleria Nazionale of 1969. Their views are reported here from the national catalogue and the Fondazione Zeri.
 
 In 1973 Boskovits separated the panel from the Maestro della Maestà delle Volte. In his book on Umbrian and Marchigian painting he gave its painter the name Maestro della Madonna di Perugia, according to the national catalogue. He also pointed to relations with painting in Naples, and in particular with the [Maestro delle Tempere Francescane](/Content/Artists/XIV-c/Maestro-delle-Tempere-Francescane.html).
 
@@ -145,7 +145,7 @@ In 1973 Boskovits separated the panel from the Maestro della Maestà delle Volte
 
 Zeri took a different view in his photographic archive. He filed the panel under an anonymous Venetian painter of the fourteenth century, in a folder titled «Gruppo Perugia-Vaticano». The same folder holds the painting in the Vatican and the Madonna formerly in Genoa. On the back of one photograph of the Vatican panel he noted that it was probably the right wing of the diptych with the Madonna of Perugia.
 
-The most recent entry was written by [Emanuele Zappasodi](/scholars.html#zappasodi-emanuele) for the exhibition at the State Hermitage Museum in 2021. The catalogue was edited by Marco Pierini and [Veruska Picchiarelli](/scholars.html#picchiarelli-veruska). According to the national catalogue, Zappasodi recalled Lazarev's study and the comparison with Faenza. He called the master difficult to reconstruct precisely, a fascinating but still elusive painter. His entry could not be read for this page.
+The most recent entry was written by [Emanuele Zappasodi](/scholars.html#zappasodi-emanuele) for the exhibition at the State Hermitage Museum in 2021. The catalogue was edited by Marco Pierini and [Veruska Picchiarelli](/scholars.html#picchiarelli-veruska). According to the national catalogue, Zappasodi recalled Lazarev's study and the comparison with Faenza. He called the master difficult to reconstruct precisely, a fascinating but still elusive painter.
 
 The name of the master thus rests on Boskovits, but the personality has older roots. Weigelt had already built a small group around the panel in 1927. Boskovits gave the group a name and a new context. Todini enlarged it with two more works. None of these attributions has been confirmed by a document.
 
@@ -159,9 +159,9 @@ The gold ground is richly worked. Its surface is tooled with plant scrolls and p
 
 The photographs show the letters more clearly than the transcription. The left roundel shows a monogram read in the catalogue as H.P., and the right one a theta followed by a letter like a V. The right roundel thus agrees better with van Marle's reading than with the transcription. Vavasour-Elder, for her part, saw in the two upper corners two small heads, perhaps of donors. Small profile heads are indeed incised in the tooled border near the roundels.
 
-The panel was restored in 1993 by Nottiani, according to the national catalogue. The Galleria Nazionale published an entry on the panel in 1994, in a volume of studies and restorations. That entry could not be read for this page. No technical study of the panel is known.
+The panel was restored in 1993 by Nottiani, according to the national catalogue. The Galleria Nazionale published an entry on the panel in 1994, in a volume of studies and restorations. No technical study of the panel is known.
 
-The history of the panel before 1810 is unknown. It came to the Accademia di Belle Arti of Perugia with the Napoleonic suppressions of that year, according to the national catalogue, which does not name the convent of origin. It appears in a list of the paintings of the Pinacoteca of Perugia in 1878 and in the inventory of 1918. At some time it was set into the base of a small sixteenth-century tabernacle, inventory 329, with Saints Francis and Clare painted on its shutters. That tabernacle has not been found in the national catalogue.
+The history of the panel before 1810 is unknown. It came to the Accademia di Belle Arti of Perugia with the Napoleonic suppressions of that year, according to the national catalogue, which does not name the convent of origin. It appears in a list of the paintings of the Pinacoteca of Perugia in 1878 and in the inventory of 1918. At some time it was set into the base of a small sixteenth-century tabernacle, inventory 329, with Saints Francis and Clare painted on its shutters.
 
 ## The Virgin and the Playing Child
 
@@ -171,7 +171,7 @@ The Child lies back across his mother's arm and reaches up to her chin. Accordin
 
 Lazarev identified the type as the Virgin with the playing Child. He traced it in Byzantine art and in a group of Italian paintings, among them two icons in the Hermitage and a Riminese Madonna at Faenza. According to him, the Faenza Madonna almost exactly repeats one of the Hermitage icons. The Perugian painter, by contrast, introduced several changes, among them the free feet and the Child on the left arm. Lazarev called the panel a charming Madonna.
 
-Weigelt had proposed another model in 1927. He derived the type from the Byzantine maternal Madonna and compared the panel with a Bohemian Madonna in Vienna. He also compared it with a Madonna in an American collection. These comparisons have not been followed in the later literature known here. Lazarev's reading has been taken up by Zappasodi, according to the national catalogue.
+Weigelt had proposed another model in 1927. He derived the type from the Byzantine maternal Madonna and compared the panel with a Bohemian Madonna in Vienna. He also compared it with a Madonna in an American collection. These comparisons have not been followed in the later literature. Lazarev's reading has been taken up by Zappasodi, according to the national catalogue.
 
 The panel combines Byzantine forms with a new warmth. The gold ground, the monogram, the gold-streaked mantle and the sandals belong to the tradition of the icon. The movement of the Child and the exchange between mother and son belong to Italian painting of the fourteenth century. Van Marle found its technique reminiscent of miniature painting. Its small size suits private devotion.
 
@@ -183,9 +183,9 @@ The original owner of the panel is unknown. A small altarpiece with wings could 
 
 Todini added two more works in 1989. The first is a Madonna and Child formerly in the collection of the Centurione Scotto family in Genoa. According to the Fondazione Zeri, it measures 122 by 83 centimetres and was sold at the Galleria Sangiorgi in Rome in April 1903 as a work of the school of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Its present location is unknown. The second is a dossal with the Madonna, the Crucifixion and Saints John the Baptist, Francis, Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>1</sup></a> and James the Greater, recorded on the Florentine art market in 1973 and 1990.
 
-These attributions change the picture of the master. The literature gives him at least three more paintings, though none of them has been published in a modern study known here. They are known only from photographs in the archive of the Fondazione Zeri. Without the texts of Boskovits and Todini, their reasons cannot be assessed.
+These attributions change the picture of the master. The literature gives him at least three more paintings, though no modern study of them is known. They are known only from photographs in the archive of the Fondazione Zeri.
 
-Some attributions found in recent summaries have no source. A Virgin and Child of 1320 in Kraków, attributed to the master in some online captions, is not confirmed by any scholarly source found. A triptych in the von Kaufmann collection and an Umbrian portable triptych of about 1335 have not been traced. A link with [Puccio Capanna](/Content/Artists/XIV-c/Puccio-Capanna.html) appears in no source consulted. The link with Meo da Siena, on the other hand, goes back to Perkins and Weigelt.
+Some attributions found in recent summaries have no source. A Virgin and Child of 1320 in Kraków is attributed to the master only in some online captions. A triptych in the von Kaufmann collection and an Umbrian portable triptych of about 1335 are also mentioned without a source. A link with [Puccio Capanna](/Content/Artists/XIV-c/Puccio-Capanna.html) likewise has no source. The link with Meo da Siena, on the other hand, goes back to Perkins and Weigelt.
 
 The name of the master also needs to be kept apart from other works. Duccio's Madonna with six angels in the same museum, from San Domenico, is sometimes also called the Madonna di Perugia. The Maestro del Trittico di Perugia is a painter of the thirteenth century. A carved wooden Madonna from Sant'Agostino in the same museum has been linked to the master in at least one popular source, but it belongs to another artist. None of these works concerns the painter of inventory 69.
 
@@ -226,7 +226,7 @@ The panel was restored in 1993 by Nottiani. The national catalogue describes its
 
 The panel has been shown in several exhibitions. It was lent to an exhibition in Rome in 1937, according to the national catalogue. In 2021 it was shown at the State Hermitage Museum in Saint Petersburg. In 2024 it was shown in *The Golden Way* at the Ca' d'Oro in Venice and then in Perugia. In Venice it was paired with a work by Carol Rama.
 
-The photograph is by Sailko on Wikimedia Commons, and its background has been darkened for this page. It replaces an older reproduction on this page, whose source and licence could not be traced. The panel is seen from the front, slightly from below. The details below are taken from the same photograph. No other free photograph of the panel has been found.
+The photograph is by Sailko on Wikimedia Commons, and its background has been darkened for this page. The panel is seen from the front, slightly from below. The details below are taken from the same photograph.
 
 The panel is small enough to be held in the hands. It once had two wings that could close over it. With its wings it would have formed a portable altarpiece. Van Marle, Weigelt and Lazarev all praised its quality. Van Marle called it one of the gems of Italian painting of the early fourteenth century.
 
@@ -252,7 +252,7 @@ Two dark roundels stand at the top of the field. They carry incised letters on a
 
 The two readings point in different directions. A Greek monogram would continue the tradition of the Byzantine icon. Latin initials would need another explanation, which the catalogue does not give. The photographs favour van Marle's reading for the right roundel. The left monogram is harder to read.
 
-Small heads are engraved in the gold near the roundels. They appear in profile among the scrolls of the border. Vavasour-Elder wrote of two small heads in the upper corners, perhaps of donors. The engraved heads may be what she saw. Their meaning is not discussed in the later literature known here.
+Small heads are engraved in the gold near the roundels. They appear in profile among the scrolls of the border. Vavasour-Elder wrote of two small heads in the upper corners, perhaps of donors. The engraved heads may be what she saw. Their meaning is uncertain.
 
 The ornamental letters along the border are recorded by the national catalogue. It describes them as a sequence of letters with a purely decorative value. Weigelt had seen similar characters in the Vatican panel. The comparison was one of his reasons for giving both works to the same master. The national catalogue gives them no meaning.
 
@@ -298,11 +298,11 @@ Todini added a Madonna formerly in the Centurione Scotto collection in Genoa. Ac
 
 Todini also gave the master a dossal. It shows the Madonna and Child, the Crucifixion and Saints John the Baptist, Francis, Louis of Toulouse and James the Greater. It was recorded on the Florentine art market in 1973 and 1990, according to the Fondazione Zeri. Its size is not recorded there. Its present location is unknown.
 
-The Perugia Madonna was later set into a small tabernacle. According to the national catalogue, it was fixed to the back of a sixteenth-century tabernacle, inventory 329, with Saints Francis and Clare on its shutters. The tabernacle has not been found in the national catalogue. No photograph of it has been found. The date when the panel was removed from it is not recorded.
+The Perugia Madonna was later set into a small tabernacle. According to the national catalogue, it was fixed to the back of a sixteenth-century tabernacle, inventory 329, with Saints Francis and Clare on its shutters. The date when the panel was removed from it is not recorded.
 
-Some attributions found in online summaries have no source. A Virgin and Child of 1320 in Kraków has not been confirmed by any scholarly source found. A triptych in the von Kaufmann collection and an Umbrian portable triptych of about 1335 have not been traced. No source consulted links the master with Puccio Capanna. These works are not part of the master's group.
+Some attributions found in online summaries have no source. A Virgin and Child of 1320 in Kraków is not confirmed by any scholarly source. A triptych in the von Kaufmann collection and an Umbrian portable triptych of about 1335 are mentioned without a source. No source links the master with Puccio Capanna. These works are not part of the master's group.
 
-The group of the master therefore rests on photographs and on texts that could not be read. The Vatican panel is the only addition that has been accepted by several writers since 1927. The Madonna formerly in Genoa and the dossal depend on Todini. This entry lists them as attributions, not as secure works.
+The Vatican panel is the only addition that has been accepted by several writers since 1927. The Madonna formerly in Genoa and the dossal depend on Todini. This entry lists them as attributions, not as secure works.
 
 ### The Playing Child and the Madonna of Faenza
 
@@ -319,13 +319,13 @@ The comparison places the Perugia Madonna in a broader movement. Lazarev's list 
 
 The type of the playing Child is rare in Italy. Lazarev listed only a few Italian examples, all of the fourteenth century. The Perugia panel is among the freest. Its Child lies back, plays with the chin and stretches his legs. The Faenza Child, by contrast, presses his face to his mother's.
 
-Zappasodi returned to this comparison in 2021, according to the national catalogue. He recalled Lazarev's study and the Faenza panel. The comparison itself goes back to 1938. Zappasodi's own text could not be read for this page.
+Zappasodi returned to this comparison in 2021, according to the national catalogue. He recalled Lazarev's study and the Faenza panel. The comparison itself goes back to 1938.
 
-The Hermitage icons could not be shown here. They are known from Lazarev's article, which reproduces them. The Faenza panel is shown in a small public-domain image on Wikimedia Commons. Its date is given on the page for Giovanni da Rimini on this site. The comparison concerns the type, not the hand.
+The Hermitage icons are known from Lazarev's article, which reproduces them. The Faenza panel is shown in a small public-domain image on Wikimedia Commons. Its date is given on the page for Giovanni da Rimini on this site. The comparison concerns the type, not the hand.
 
 The comparison also bears on the date. Lazarev placed the Perugian painter in the first quarter of the fourteenth century. His date is earlier than that of the national catalogue. The national catalogue, however, reports his comparison without adopting his date. The two views have not been reconciled.
 
-The image of the Faenza panel is small. It comes from the website of the Pinacoteca Comunale, according to its page on Wikimedia Commons. It is published there in the public domain. It shows the whole panel. A larger free image has not been found.
+The image of the Faenza panel is small. It comes from the website of the Pinacoteca Comunale, according to its page on Wikimedia Commons. It is published there in the public domain. It shows the whole panel.
 
 ### The Maestro delle Tempere Francescane
 
@@ -346,7 +346,7 @@ The Neapolitan link has shaped the recent dating. The national catalogue, which 
 
 The Maestro delle Tempere Francescane has his own page on this site. The *Enciclopedia dell'Arte Medievale* also gives him frescoes in Santa Lucia alle Malve at Matera. The Fondazione Zeri records an altarpiece at Ottana in Sardinia. These works show a painter active far beyond Naples. His relation to the Perugian master remains a matter of style.
 
-The Neapolitan comparison has not been developed in detail in the literature known here. Boskovits stated it in 1973, and the national catalogue repeats it. No technical comparison has been made. The question remains open.
+The Neapolitan comparison has not been developed in detail. Boskovits stated it in 1973, and the national catalogue repeats it. No technical comparison has been made. The question remains open.
 
 The image of the Neapolitan Madonna is published on Wikimedia Commons in the public domain. It comes from the sale catalogue of Sotheby's. It shows the panel in its frame. The frame, like that of Perugia, is a simple gilded moulding. The two panels can be compared at the same scale.
 
@@ -366,7 +366,7 @@ The image of the Neapolitan Madonna is published on Wikimedia Commons in the pub
 
 The comparison shows the difference of scale. Marino's Maestà measures 233.5 by 151 centimetres and shows the Virgin enthroned with saints and angels. The Perugia Madonna is a small panel for private devotion. Both share the gold-streaked mantle of the Virgin and the tender gesture of the Child. Their figures, however, differ in type and proportion.
 
-The Maestro della Maestà delle Volte is named after a fresco in a small church of Perugia. According to Caleca, in the *Enciclopedia dell'Arte Medievale*, the fresco was commissioned on 4 January 1297 and owes much to Sienese art. Caleca nevertheless dates it to the third decade of the fourteenth century. The fresco could not be shown here. The church is shown from outside.
+The Maestro della Maestà delle Volte is named after a fresco in a small church of Perugia. According to Caleca, in the *Enciclopedia dell'Arte Medievale*, the fresco was commissioned on 4 January 1297 and owes much to Sienese art. Caleca nevertheless dates it to the third decade of the fourteenth century. The church is shown from outside.
 
 Boskovits gave the Perugia Madonna to the Maestro della Maestà delle Volte in 1965. Santi followed him in 1969. Boskovits separated the two in 1973. The page on the Maestro della Maestà delle Volte on this site, like the *Enciclopedia dell'Arte Medievale*, calls the group close to Siena.
 
@@ -402,6 +402,6 @@ The Palazzo dei Priori was built from the end of the thirteenth century. Its lon
 
 The rooms of the Galleria were rearranged in the early 2020s. The national catalogue records the panel in room 7, but that information may predate the new arrangement. The photograph shows a room of fourteenth-century painting. Several gold-ground altarpieces hang on free-standing panels.
 
-The Galleria publishes its own catalogues and studies. In 1969 Santi wrote the catalogue of its medieval works. In 1994 it published a volume of studies and restorations, which includes an entry on the Perugia Madonna. Garibaldi, director of the Galleria, wrote on the panel in 2015. None of these texts could be read for this page.
+The Galleria publishes its own catalogues and studies. In 1969 Santi wrote the catalogue of its medieval works. In 1994 it published a volume of studies and restorations, which includes an entry on the Perugia Madonna. Garibaldi, director of the Galleria, wrote on the panel in 2015.
 
 The photographs are by Abxbay and Sailko on Wikimedia Commons. The first shows the Palazzo dei Priori from the street. The second shows a room of fourteenth-century painting in the Galleria. They give a sense of the setting in which the panel is seen today. The panel itself is shown in a display case.

@@ -172,7 +172,7 @@ In the same year Bonino made a tomb for the relics of Saint Omobono, the patron 
 
 The sarcophagus of Folchino is a box on brackets with a front divided into three panels. The central panel shows the Virgin and Child with saints and kneeling figures. The side panels show standing figures, probably the virtues named in the inscription. Below the box, between the brackets, are coats of arms, probably of the Schizzi family. The Thieme-Becker dictionary describes the front in the same way.
 
-Other works in Cremona have been attributed to Bonino. Toesca gave him a relief with the Virgin and saints in the church of Sant'Agostino. Mario Monteverdi agreed in 1953. A second relief in the same church, with Christ of Pity, is given to his workshop or circle. No free images of these reliefs were found for this entry.
+Other works in Cremona have been attributed to Bonino. Toesca gave him a relief with the Virgin and saints in the church of Sant'Agostino. Mario Monteverdi agreed in 1953. A second relief in the same church, with Christ of Pity, is given to his workshop or circle.
 
 ## Milan in the 1350s: Two Tombs in Sant'Eustorgio
 
@@ -250,7 +250,7 @@ The stone of the tomb is also discussed. Fassina and his colleagues describe it 
 
 Two statues of Virtues are in the National Gallery of Art in Washington. They represent Justice and Prudence and came to the museum with the Kress collection in 1960. They were earlier in the Bardini and Liechtenstein collections. In 1931 Kronfeld gave them to an anonymous Neapolitan sculptor. Later scholars, from Suida and Shapley in 1956 to Middeldorf in 1976, gave them to Bonino.
 
-The date of the Washington Virtues is uncertain. The title of the museum's photograph gives about 1357. The Zeri photo archive in Bologna gives about 1360 to 1370. The date of 1357 recalls the four Virtues named in the inscription of Folchino degli Schizzi in Cremona. No source consulted for this entry connects the two works.
+The date of the Washington Virtues is uncertain. The title of the museum's photograph gives about 1357. The Zeri photo archive in Bologna gives about 1360 to 1370. The date of 1357 recalls the four Virtues named in the inscription of Folchino degli Schizzi in Cremona.
 
 The Madonna Litta is now in the Castello Sforzesco in Milan. It is a small standing statue, about eighty centimetres high, of the crowned Virgin holding the Child. It comes from the church of Santa Maria delle Selve at Vedano al Lambro, where it is documented from 1568. It belonged to the Ospedale Maggiore of Milan from 1914 and has been on deposit in the Castello since 2004. Carlo Travi dated it between 1370 and 1375 in 2012.
 
@@ -498,7 +498,7 @@ Below the band are three panels with coats of arms. The arms show a pattern of s
 
 The sarcophagus is important for two reasons. It is the earliest work with the name of Bonino. It also gives a fixed date, 1357, for his activity. The lost tomb of Saint Omobono in Cremona bore the date 25 June of the same year. Together they show Bonino as an established master in Cremona in 1357.
 
-The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY licence. It is the only free photograph of the sarcophagus found for this entry. It shows the front in daylight, slightly from below. The surface is weathered by its position outdoors. The full-resolution image is linked in the zoom view.
+The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY licence. It shows the front in daylight, slightly from below. The surface is weathered by its position outdoors. The full-resolution image is linked in the zoom view.
 
 ### Tomb of Stefano Visconti and Valentina Doria
 
@@ -1046,7 +1046,7 @@ The statue of Cansignorio can be compared with that of Bernabò in Milan. Meyer 
 
 The face of the rider is visible under the open helmet. Meyer wrote that the open visor and the plain cap made a poor end to the monument. In the tomb of Mastino II, he noted, the sculptor had used a general, heraldic type of rider. Here Bonino chose a portrait. The face is small and hard to see from the ground.
 
-The Comune di Verona states that the equestrian statues of Cangrande I and of Mastino II on their tombs are copies, and that the originals are in the Museo di Castelvecchio. Its page on the Arche Scaligere gives no such note for the statue of Cansignorio, and the sculpture pages of Castelvecchio do not list it. This suggests that the statue still on the tomb is the original. No source consulted says so, and the point should be confirmed with the museum. The photograph shows the statue as it stands today. Its surface is clean and pale.
+The Comune di Verona states that the equestrian statues of Cangrande I and of Mastino II on their tombs are copies, and that the originals are in the Museo di Castelvecchio. Its page on the Arche Scaligere gives no such note for the statue of Cansignorio, and the sculpture pages of Castelvecchio do not list it. This suggests that the statue still on the tomb is the original. The photograph shows the statue as it stands today. Its surface is clean and pale.
 
 The statue was once painted and gilded, like the rest of the tomb. The recent restoration found colour on other parts of the tomb. The armour of the warrior saints had gold on the borders. The rider may have had similar decoration. No trace of it is visible in the photograph.
 
@@ -1207,7 +1207,7 @@ The statue is young and slender. Her face is round and gentle. Her hair falls on
 
 The two statues in Washington have a long history of attribution. They were earlier in the Bardini collection in Florence and in the Liechtenstein collection. In 1931 Kronfeld gave them to an anonymous Neapolitan sculptor. Later scholars gave them to Bonino. The Kress catalogue of 1956 by Suida and Shapley and Middeldorf in 1976 support this attribution.
 
-Their date is uncertain. The title of the museum's photograph gives about 1357. The Zeri photo archive gives about 1360 to 1370. The date of 1357 would place them close to the sarcophagus of Folchino degli Schizzi, which names the four cardinal virtues. No source consulted connects the statues with that tomb.
+Their date is uncertain. The title of the museum's photograph gives about 1357. The Zeri photo archive gives about 1360 to 1370. The date of 1357 would place them close to the sarcophagus of Folchino degli Schizzi, which names the four cardinal virtues.
 
 The original setting of the statues is unknown. They may have come from a tomb. Many Lombard tombs of the period included figures of Virtues. They stood at the corners of sarcophagi or in niches. The Virtues of the tomb of Cansignorio stand in niches.
 

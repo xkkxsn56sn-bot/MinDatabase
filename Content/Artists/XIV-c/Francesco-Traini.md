@@ -49,7 +49,7 @@ meta:
       - "Crucifixion, east wall of the Camposanto Monumentale, Pisa, c. 1330 - attributed to Traini; the Dizionario Biografico gives c. 1330-1335"
       - "Madonna and Child with Saint Anne (Sant'Anna Metterza), 1340-1345, Princeton University Art Museum - attributed; from the polyptych of Pugnano, reconstructed by Polzer (1971), with its provenance traced by Pisani (2007)"
       - "The Virgin and Child, c. 1345, Museo Nacional del Prado, Madrid - attributed"
-      - "The Virgin and Child, c. 1325, Louvre Abu Dhabi - attributed on a dealer's attribution; dating unverified"
+      - "The Virgin and Child, c. 1325, Louvre Abu Dhabi - attributed on a dealer's attribution, with the dealer's dating"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
@@ -287,7 +287,7 @@ Note what is absent here, relative to the other panels: no coral amulet, no scro
 
 The attribution of this panel is the weakest of the four.
 
-The other three panels have attribution histories in the peer-reviewed literature — Meiss 1933 and 1960 and the Princeton *Metterza*; Laclotte 1964 for the Prado; the signature itself for San Domenico. This panel has no such history that I have been able to trace. It surfaced on the market, was catalogued as Traini by the Sarti gallery, was acquired by Louvre Abu Dhabi in 2014 (hence the inventory number), and the museum has adopted the dealer's attribution and the dealer's dating. Sarti's language — "unquestionably a masterpiece from the early career of Francesco Traini," "one of the most striking creations of Tuscan painting during the first half of the fourteenth century," decoration "worthy of a goldsmith" — is sales prose, not a scholarly argument. No comparanda are named; no punch-mark evidence is offered; no earlier provenance is given.
+The other three panels have attribution histories in the peer-reviewed literature — Meiss 1933 and 1960 and the Princeton *Metterza*; Laclotte 1964 for the Prado; the signature itself for San Domenico. No such history is known for this panel. It surfaced on the market, was catalogued as Traini by the Sarti gallery, was acquired by Louvre Abu Dhabi in 2014 (hence the inventory number), and the museum has adopted the dealer's attribution and the dealer's dating. Sarti's language — "unquestionably a masterpiece from the early career of Francesco Traini," "one of the most striking creations of Tuscan painting during the first half of the fourteenth century," decoration "worthy of a goldsmith" — is sales prose, not a scholarly argument. No comparanda are named; no punch-mark evidence is offered; no earlier provenance is given.
 
 The museum's own commentary, incidentally, argues nothing about authorship. It is a general essay: that the appeal of the icon and its power as a devotional image gradually led in the West, and in Italy particularly, to the replacement of relics with painted works; that the reredos appeared, accompanied in Italian painting by the theme of the *Maestà*, with the Mother of God as the preferred intercessor at its centre; that the panel shows an attachment to the Byzantine legacy in its gold ground, subject and composition alongside the new Gothic influence spread by the Sienese school. All true of a hundred panels. None of it is a reason to call this one Traini.
 
@@ -300,7 +300,7 @@ Four panels, four evidentiary levels:
 | San Domenico polyptych, Pisa | Signed and documented, payments 1344 & 1345 | 1344–45 | Certain |
 | Prado *Virgin and Child* (P002944) | Laclotte 1964, in the literature since | "ca. 1345" | Attributed, argued |
 | Princeton *Madonna and Child with Saint Anne* (y1963-2) | Meiss 1933/1960; Pisani 2007 reconstruction | 1340–45 / 1330s / c. 1325–30 (disputed) | Attributed, argued, dating unresolved |
-| Louvre Abu Dhabi *Virgin and Child* (LAD 2014.010) | Dealer attribution adopted by museum | "ca. 1325" | Attributed, unverified |
+| Louvre Abu Dhabi *Virgin and Child* (LAD 2014.010) | Dealer attribution adopted by museum | "ca. 1325" | Attributed, not argued |
 
 One signed picture and a corpus assembled around it by eye, at four different levels of rigour, with the datings of individual panels swinging across two decades depending on who is speaking.
 

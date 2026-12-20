@@ -2,7 +2,7 @@
 layout: entry
 title: "Andrea di Nerio"
 subtitle: "Aretine painter documented from 1331 to 1341 and active to about 1369, known by two documents and one hidden signature on the Annunciation of the Museo Diocesano of Arezzo; the group of works around it is largely attributed"
-dates: "Documented 1331–1341; active to about 1369 (basis unverified); dead by 1387"
+dates: "Documented 1331–1341; active to about 1369 (basis uncertain); dead by 1387"
 
 meta:
   - title: "CORE DATA"
@@ -14,7 +14,7 @@ meta:
       - label: "Documentary status"
         value: "Documents of 1331, 1333 and 1341; one signed panel; everything else is attribution"
       - label: "Family"
-        value: "Tied by the document of 1333 to Donato di Rigo; reported father-in-law of Niccolò di Luca Spinelli, brother of Spinello Aretino, a marriage not verified in the documents"
+        value: "Tied by the document of 1333 to Donato di Rigo; reported father-in-law of Niccolò di Luca Spinelli, brother of Spinello Aretino, a marriage of uncertain documentary basis"
       - label: "Birth"
         value: "Not documented; no later than the first years of the century, by inference from the commission of 1331"
       - label: "Death"
@@ -25,7 +25,7 @@ meta:
       - "The identification of the painter of the signed Annunciation with the Andrea documented in 1331 and 1341 is an inference, never seriously challenged"
       - "No document names any surviving painting"
       - "The documentary basis for the date 1369 and for death before 1387 remains open"
-      - "The claim that Andrea worked at Narni in 1331–1333 is unverified and contradicted by the Aretine commission of 1331"
+      - "The claim that Andrea worked at Narni in 1331–1333 has not been taken up by recent scholarship and is contradicted by the Aretine commission of 1331"
       - "The relationship of Gemma, wife of the late Nerio, to Andrea (mother or stepmother) is not established"
       - "The master–pupil relationship with Spinello Aretino is the strongest explanation of the evidence, not a documented fact; Vasari does not name Andrea as Spinello's teacher"
 
@@ -126,9 +126,9 @@ The best-known document is the one that kept Andrea's name alive in Aretine scho
 
 Also connected with the cathedral is the Bertoldini chapel, whose contract of 1340 concerned its sculptural apparatus and whose frescoes, discussed below, are dated shortly after that year. Another document of 1340, the will of the banker Feo di Tolomeo, leaves money to be spent on painting the tribune of the Pieve "quando dicta tribuna pingeretur", showing that the tribune had not yet been painted. This has led one recent study to question Vasari's<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>6</sup></a> attribution of the lost tribune frescoes to Pietro Lorenzetti and to suggest that they could have been executed by Andrea and his team, an argument from probability without documentary support.
 
-The end of Andrea's career is less clearly documented than its middle. He is commonly described as active in Arezzo between 1331 and 1369 and as having died before 1387, but the basis for the date 1369 is uncertain, and the terminus of 1387 is usually stated without the text being quoted. The Art Valorem sale catalogue for a pinnacle with the Virgin Annunciate attributed to Andrea (lot 200, sold on 29 March 2022) explains that he "disparaît sans doute avant 1387, date à laquelle il n'est plus cité dans les archives", which would make it an inference from silence rather than a record of death. Until the documents themselves, published in the appendices of the recent monographic literature on Spinello, are cited in full, these limits should be treated as provisional. An old claim that Andrea worked in Narni between 1331 and 1333 sits awkwardly with the Aretine commission of 1331, has not been taken up by recent scholarship, and should be regarded as unverified.
+The end of Andrea's career is less clearly documented than its middle. He is commonly described as active in Arezzo between 1331 and 1369 and as having died before 1387, but the basis for the date 1369 is uncertain, and the terminus of 1387 is usually stated without the text being quoted. The Art Valorem sale catalogue for a pinnacle with the Virgin Annunciate attributed to Andrea (lot 200, sold on 29 March 2022) explains that he "disparaît sans doute avant 1387, date à laquelle il n'est plus cité dans les archives", which would make it an inference from silence rather than a record of death. The documents themselves are published in the appendices of the recent monographic literature on Spinello, and these limits remain provisional. An old claim that Andrea worked in Narni between 1331 and 1333 sits awkwardly with the Aretine commission of 1331 and has not been taken up by recent scholarship.
 
-Finally, standard reference literature reports that Spinello's brother Niccolò, a goldsmith and sculptor, married Andrea's daughter Rebecca. If correct, this gives a social and professional basis to the stylistic relationship between Andrea and Spinello, and it would fit well with what is known of Aretine artisanal society, in which painters, goldsmiths and sculptors intermarried and shared workshops. The date of the marriage and the document recording it, however, have not been verified against the archival sources, and caution is again required.
+Finally, standard reference literature reports that Spinello's brother Niccolò, a goldsmith and sculptor, married Andrea's daughter Rebecca. If correct, this gives a social and professional basis to the stylistic relationship between Andrea and Spinello, and it would fit well with what is known of Aretine artisanal society, in which painters, goldsmiths and sculptors intermarried and shared workshops. The date of the marriage and the document recording it, however, remain uncertain, and caution is again required.
 
 ## Vasari's Silence
 

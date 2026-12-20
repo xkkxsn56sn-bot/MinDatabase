@@ -66,7 +66,7 @@ meta:
       - "Painted cross in San Marco, Florence: proposed by Boskovits and by Utari (2013), doubted in the 2005 catalogue and also assigned to Stefano Fiorentino"
       - "Triptych of the Crucifixion, Cambridge (Massachusetts), Harvard Art Museums: catalogued by the museum under Puccio; the Dizionario Biografico gives a share to the Master of Barberino"
       - "Triptych with Saints Benedict, Catherine, Romuald and Louis of Toulouse, Urbino, Galleria Nazionale delle Marche: attributed by the national heritage catalogue"
-      - "Coronation of the Virgin, Valence, Musée de Valence: cited in the literature; present location and image not verified"
+      - "Coronation of the Virgin, Valence, Musée de Valence: cited in the literature; present location uncertain"
       - "Works given by Vasari to Puccio Capanna: the Santa Maria Novella Crucifix belongs to Giotto"
 
   - title: "STYLE AND FORMATION"

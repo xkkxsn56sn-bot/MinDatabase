@@ -69,7 +69,7 @@ meta:
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Man of Sorrows, Pisa, Palazzo dell'Opera della Primaziale: attributed, possibly by a Pisan workshop; not verified against the museum catalogue"
+      - "Man of Sorrows, Pisa, Palazzo dell'Opera della Primaziale: attributed, possibly by a Pisan workshop"
       - "Charity in the Museo Bardini: original destination debated; it cannot belong to the Baptistery group, whose own Charity survives"
       - "Hope, Faith and the Theological Virtues: the names rest on the museum and on tradition, not on surviving attributes"
       - "Reconstructions of the Henry VII tomb and of the d'Orso tomb: none has won general assent"
@@ -122,7 +122,7 @@ His career unfolded across several of the most important artistic environments o
 
 The funerary monument became his most consequential field of invention. A tomb had to accommodate demands that were related but not identical. It preserved the memory of an individual, marked the location of mortal remains, supported prayers for the deceased, and communicated claims about office, family, virtue, and salvation. Tino organized these demands through architecture and sculpture. The recumbent or seated effigy, the narrative relief, the supporting figure, the opened curtain, and the heavenly intercessor became parts of a coordinated argument about death.
 
-An assessment of his work must also acknowledge how much has changed since its creation. Several major monuments were dismantled, relocated, reduced, or reconstructed. Detached fragments now stand in museums, where their formal qualities are readily appreciated but their original relationships are more difficult to recover. The surviving sculpture therefore offers both substantial evidence and unavoidable uncertainty. This essay treats the works themselves, the published documentary record, institutional object records, and a small number of scholarly studies as its foundation. Its central argument is that Tino’s importance emerges most clearly when sculptural form, devotional purpose, and the public construction of memory are considered together.
+An assessment of his work must also acknowledge how much has changed since its creation. Several major monuments were dismantled, relocated, reduced, or reconstructed. Detached fragments now stand in museums, where their formal qualities are readily appreciated but their original relationships are more difficult to recover. The surviving sculpture therefore offers both substantial evidence and unavoidable uncertainty. The central argument of this entry is that Tino’s importance emerges most clearly when sculptural form, devotional purpose, and the public construction of memory are considered together.
 
 ## Artistic Identity and the Conditions of a Mobile Career
 
@@ -315,7 +315,7 @@ The Child is livelier. He sits upright on his mother’s left arm, with a round 
 
 The relief belongs to the same moment as the Petroni tomb in Siena and the della Torre tomb in Florence, all made within a few years of 1315–1320. It shows the qualities of that phase: broad masses, a smooth, slightly softened surface, and figures whose volume seems to press against the frame. The circular field concentrates these qualities. The bodies fill the recess almost to its edge, so that the relief reads from a distance as a single compact form and up close as a tender exchange between mother and child.
 
-The later history of the slab is that of many dispersed fragments of Italian Gothic sculpture. It was in the Niccolini collection in Florence, passed through the Florentine dealer Alessandro Contini Bonacossi, and was bought by Samuel H. Kress in 1936. In 1939 it went to the National Gallery of Art in Washington. Deaccessioned in 1957, it was given to the North Carolina Museum of Art in 1961. Its journey from a saint’s tomb in a Tuscan cathedral to an American museum reflects the dispersal of Tino’s monuments described throughout this essay.
+The later history of the slab is that of many dispersed fragments of Italian Gothic sculpture. It was in the Niccolini collection in Florence, passed through the Florentine dealer Alessandro Contini Bonacossi, and was bought by Samuel H. Kress in 1936. In 1939 it went to the National Gallery of Art in Washington. Deaccessioned in 1957, it was given to the North Carolina Museum of Art in 1961. Its journey from a saint’s tomb in a Tuscan cathedral to an American museum reflects the dispersal of Tino’s monuments described throughout this entry.
 
 ### The Lucca Madonna: A Standing Virgin and Child in the Museo Nazionale di Villa Guinigi
 

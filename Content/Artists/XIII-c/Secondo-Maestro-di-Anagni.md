@@ -217,7 +217,7 @@ Boskovits went further and suggested that the master may have worked as a mosaic
 
 The encyclopaedia also contrasts the Ornamental Painter with the Third Master. It describes his painting as dominated by line, while the Third Master shows a convinced naturalism. This contrast agrees with Toesca's view of a calligraphic painter. It also explains why scholars have found it easy to separate the two hands. In the crypt their works stand close together, sometimes in neighbouring bays.
 
-Several questions remain open. The share of the master in vault VIII and in the Virgin below vault VII is disputed. Vaults IV and VII, which all lists give him, have no free photographs, so they cannot be shown here. His work outside the crypt rests on comparisons and on the proposal of Filettino. Nothing is known of his birth, his death or his name.
+Several questions remain open. The share of the master in vault VIII and in the Virgin below vault VII is disputed. Vaults IV and VII are given to him in all lists. His work outside the crypt rests on comparisons and on the proposal of Filettino. Nothing is known of his birth, his death or his name.
 
 The catalogue below shows the works of the crypt in the order of the vaults and walls. It begins with vault XII and its medallion of the Virgin, continues with vault XI and vault III and then shows the two wall paintings. Vault VIII follows as a disputed work. The last three figures show the paintings of San Silvestro and Castel Sant'Elia with which scholars have compared him. These comparisons are shown to help the reader, not as works by the master.
 

@@ -160,7 +160,7 @@ The tricks are told at length in Vasari's Life of Buffalmacco. Andrea, an early 
 
 The story belongs to the comic literature of Florence. Buffalmacco was already a character of Boccaccio's<a href="/endnotes.html#fn-giovanni-boccaccio" class="footnote"><sup>8</sup></a> *Decameron* and of Franco Sacchetti's<a href="/endnotes.html#fn-sacchetti-franco" class="footnote"><sup>9</sup></a> novellas, and the link between him and Tafi rests only on Vasari. The Buffalmacco documented as a painter, active in the first half of the fourteenth century, could hardly have been the apprentice of a master who died in 1294 at eighty-one.
 
-The second pupil is Antonio d'Andrea Tafi, «discepolo, e forse figliuolo» of Andrea, a reasonable painter of whom Vasari could find no work; he was only mentioned, Vasari says, in the old book of the company of the men of design, the Florentine painters' confraternity of Saint Luke. The year 1348, sometimes given for this entry, does not appear in Vasari's text.
+The second pupil is Antonio d'Andrea Tafi, «discepolo, e forse figliuolo» of Andrea, a reasonable painter of whom Vasari could find no work; he was only mentioned, Vasari says, in the old book of the company of the men of design, the Florentine painters' confraternity of Saint Luke. The year 1348, sometimes given for this mention, does not appear in Vasari's text.
 
 The forms of the name vary in the sources. Vasari writes Tafi; the *Libro di Antonio Billi*, an anonymous list of Florentine artists of the early sixteenth century, gives Tassi. Filippo Baldinucci, in his *Notizie de' professori del disegno* (1681), took up Vasari's account. The form Andrea di Ricco, used in some modern reference works, has no known documentary source.
 

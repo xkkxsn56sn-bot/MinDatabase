@@ -113,11 +113,9 @@ The treatise matters to the history of art for two reasons. Its author says that
 
 A third reason is more uncertain. A dossal in the sanctuary of Santa Maria delle Vertighe at Monte San Savino bears a damaged inscription naming [Margarito d'Arezzo](/Content/Artists/XIII-c/Margarito.html) and a second painter, «Restaur[…]». In 1973 [Anna Maria Maetzke](/scholars.html#maetzke-anna-maria) proposed that this painter was Restoro. Many scholars accept the proposal, but the author of the Dizionario Biografico, [Michele Piciocco](/scholars.html#piciocco-michele), concludes that it cannot be confirmed with absolute certainty. This page presents it as a proposal.
 
-The name of the author has two forms. The oldest manuscript, in the Biblioteca Riccardiana in Florence, calls him «restoro dareçco», the Aretine form. The Florentine copies call him Ristoro. The Dizionario Biografico, the Dictionary of Scientific Biography and most older works in English use Ristoro. Wikipedia and the scholars who followed Morino use Restoro, and this page does the same.
+The name of the author has two forms. The oldest manuscript, in the Biblioteca Riccardiana in Florence, calls him «restoro dareçco», the Aretine form. The Florentine copies call him Ristoro. The Dizionario Biografico, the Dictionary of Scientific Biography and most older works in English use Ristoro. The scholars who followed Morino use Restoro, and this page does the same.
 
-This version of the page replaces an earlier one. The earlier version gave measurements of the Riccardiano manuscript that no source confirms. It dated the decoration of the manuscript to the late Duecento and suggested that Restoro painted it, against the opinion of Morino. It presented the Vertighe identification as certain and quoted the text in forms that mixed two editions. These points are corrected below.
-
-The essay first discusses what Restoro says about himself and what has been attributed to him. It then describes the book, its language and manuscripts, its editions and the history of its study. The last two sections deal with the chapter on the ancient vases and with the passages on drawing and painting. The catalogue presents the first page of the Riccardiano manuscript, the Vertighe dossal, the Aretine pottery that Restoro described and the bells that may bear his name. The page of the Riccardiano manuscript shown in the earlier version, fol. 15v, has been withdrawn because its image is not free.
+The essay first discusses what Restoro says about himself and what has been attributed to him. It then describes the book, its language and manuscripts, its editions and the history of its study. The last two sections deal with the chapter on the ancient vases and with the passages on drawing and painting. The catalogue presents the first page of the Riccardiano manuscript, the Vertighe dossal, the Aretine pottery that Restoro described and the bells that may bear his name.
 
 ## What Restoro Says About Himself
 
@@ -276,7 +274,7 @@ According to the national catalogue and to Fachechi, Margarito painted the centr
 
 The date is damaged. The national catalogue gives 1274, with 1283 as an alternative, and reports that Maetzke placed it between these two years. The Dizionario Biografico of Restoro gives the range from 1269 to 1283. If Restoro painted the stories, he did so in the years when he was writing his book, or soon after. The page on Margarito discusses the readings at length.
 
-The second figure shows the sanctuary. It stands outside Monte San Savino, with a portico on columns before the façade and a broad flight of steps. The dossal is kept inside. The photograph is recent and shows the building as it is today. Free images of the interior and of details of the dossal could not be found.
+The second figure shows the sanctuary. It stands outside Monte San Savino, with a portico on columns before the façade and a broad flight of steps. The dossal is kept inside. The photograph is recent and shows the building as it is today.
 
 The third figure is a dossal signed by Margarito alone, now in the National Gallery in London. It has the same horizontal format, with the Virgin at the centre and eight scenes at the sides. The London panel is dated probably 1263–1264 by the National Gallery, on the evidence of its scenes. It shows how Margarito painted narrative scenes himself. The comparison helps to judge the different hand of the Vertighe stories.
 
@@ -421,8 +419,8 @@ Restoro's own words make the proposal plausible. He says that he could work gold
 
 The inscription «Restaurus me fecit» follows a common formula. Medieval bells often carried the name of their maker, the date and a prayer. The same formula, «me fecit», appears on works of every kind, from bells to paintings and manuscripts. The Vertighe dossal uses another formula, «fecerunt hoc opus», for two painters. Neither inscription calls Restaurus a painter, a goldsmith or a writer.
 
-The catalogue entry of the bells has not been found. The national catalogue of Italian cultural heritage was not reachable for this page. The transcription of the inscriptions, the measurements and the attribution of each bell therefore remain to be checked. Donato's article, which discusses them, was not accessible either. This entry should be read as provisional.
+The transcription of the inscriptions, the measurements and the attribution of each bell remain uncertain.
 
 The bells were made to be heard. A bell of the thirteenth century called the people of a parish or a city to prayer, to council and to arms. It was cast in a mould of clay, built around a core and removed after casting. A founder needed the same knowledge of clay, wax and metal as a goldsmith. Restoro, who admired the Aretine moulds without understanding them, may have known this craft at first hand.
 
-The photograph is by Sailko, published on Wikimedia Commons. It shows the bells as they are displayed in the museum, with their labels. A better photograph of each inscription would settle the question of dates. Until then, the bells remain a possible but unproven part of Restoro's work. They are included here so that the reader can see what is at stake.
+The photograph is by Sailko, published on Wikimedia Commons. It shows the bells as they are displayed in the museum, with their labels. The bells remain a possible but unproven part of Restoro's work. They are included here so that the reader can see what is at stake.

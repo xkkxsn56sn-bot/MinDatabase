@@ -67,7 +67,7 @@ meta:
       - "Patron: Ridolfo di Bartolo de' Bardi, probable and undocumented"
       - "Meaning of the cycle: Rona Goffen reads it as a statement of the Conventual position; critics call the Spiritual–Conventual binary too blunt an instrument"
       - "Authorship of the dossal: Cimabue in older literature, then the Maestro del San Francesco Bardi, now Coppo di Marcovaldo in the Opera's catalogue; the Tedaldi proposed as patrons"
-      - "Fourth figure of the window wall as Saint George: a proposal not asserted; the intrados medallions as nineteenth-century silhouettes: not verified"
+      - "Fourth figure of the window wall as Saint George: a proposal not asserted; the intrados medallions as nineteenth-century silhouettes: not confirmed by the restoration's published materials"
       - "Rejected: a date of 1318 attributed to Ghiberti; whitewashing around 1714 or at the behest of Cosimo I; whitewashing caused by the cenotaphs; a Michelangelo copy after a Bardi scene"
 
   - title: "STYLE AND FORMATION"

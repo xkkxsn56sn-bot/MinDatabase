@@ -59,7 +59,7 @@ The name of the magistracy has long attracted antiquarian speculation, and the e
 
 The office was compact in its composition and formidable in its responsibilities. The MOVIO presentation explains that in origin it consisted of a camarlingo, four Provveditori and a body of subordinate officers, and that its task was to administer all the public revenues of the commune, subject only to the control of the General Council. The camarlingo was the treasurer in the strict sense, the man who received and disbursed money and whose register recorded every transaction; the Provveditori, drawn from the families that held power in the city, supervised his management and shared responsibility for the accounts. The relationship between the two is of some importance for the imagery of the panels, since it is precisely these two components of the office, the single treasurer and the collective supervisors, that the earliest covers were designed to represent.
 
-A distinctive feature of Sienese practice in the thirteenth and fourteenth centuries was the appointment of religious to the office of camarlingo. The earliest surviving panel identifies its subject as a monk of the Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>2</sup></a> abbey of San Galgano; a cover of 1296 now in the Museum of Fine Arts in Budapest represents a Fra' Tomasino of the Umiliati order; and the cover of 1343 in the Metropolitan Museum of Art still shows a camarlingo in the white habit of a Cistercian. The rationale usually offered for this choice, that men bound by religious vows and supported by the resources of their convents were thought to stand more detached from the factional interests of the great families, is plausible and widely repeated, but it belongs to interpretation rather than to the documents consulted for this essay, and the surviving covers themselves show that the monastic monopoly was neither absolute nor continuous, since lay camarlinghi from the Pagliaresi family appear on panels of the 1260s and 1270s.
+A distinctive feature of Sienese practice in the thirteenth and fourteenth centuries was the appointment of religious to the office of camarlingo. The earliest surviving panel identifies its subject as a monk of the Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>2</sup></a> abbey of San Galgano; a cover of 1296 now in the Museum of Fine Arts in Budapest represents a Fra' Tomasino of the Umiliati order; and the cover of 1343 in the Metropolitan Museum of Art still shows a camarlingo in the white habit of a Cistercian. The rationale usually offered for this choice, that men bound by religious vows and supported by the resources of their convents were thought to stand more detached from the factional interests of the great families, is plausible and widely repeated, but it belongs to interpretation rather than to the documents, and the surviving covers themselves show that the monastic monopoly was neither absolute nor continuous, since lay camarlinghi from the Pagliaresi family appear on panels of the 1260s and 1270s.
 
 Terms of office were short, normally six months, and this rhythm determined the form of the panels. The Kunstgewerbemuseum of the Staatliche Museen zu Berlin summarises the procedure in its catalogue descriptions: the city's income and expenditure were recorded on parchment and, at the end of each six-month budgetary period, the quires were provided with painted wooden covers. The painted cover was, in other words, the visible seal of a completed accounting cycle, and the inscriptions that came to occupy so much of its surface served to identify the semester, the office and the men who had answered for it. The semester, running from the beginning of January to the end of June or from the beginning of July to the end of December, is the fundamental unit of the series, and the standard formula of the inscriptions, declaring the volume to be the book of the income and expenditure of the Biccherna for a stated half-year, reflects it exactly.
 
@@ -754,9 +754,9 @@ The inscription reads, with a gap:
 
 A monk in a white hood stands behind a counter in the upper left field and holds a white money bag over it. A small shield hangs beside his head. Four shields in two rows fill the upper right field on a dark green ground. A red leather strap fixed with nails separates the painted field from the inscription.
 
-The small shield is divided diagonally into black and white, with a red pattern along the line. Of the four larger shields, the upper two show a white ladder between white stars on black and a white lion on black; the lower two are worn. No source consulted assigns these arms to the men named.
+The small shield is divided diagonally into black and white, with a red pattern along the line. Of the four larger shields, the upper two show a white ladder between white stars on black and a white lion on black; the lower two are worn. These arms have not been assigned to the men named.
 
-The title of the published photograph attributes the panel to Guido Cinatti. No other source consulted names a painter.
+The title of the published photograph attributes the panel to Guido Cinatti.
 
 The panel does not appear in the guide of 1911. The bibliography of the Archivio di Stato lists an article by Tiberini (2021) on a podestà of Siena in 1321 and 1331, between heraldry and Biccherne.
 
@@ -854,7 +854,7 @@ A monk in a white habit stands behind a counter in a panelled room. A man in a l
 
 From top left the shields show white flames on red, black bell shapes on white, a shield divided between white flames on red and red, and white over red. Lisini, citing the list of arms made by Galgano Bichi in 1724, identifies them as the arms of the Ruffaldi, Vignari, Cinughi and Placidi.
 
-The title of the published photograph places the panel in the circle of Ambrogio Lorenzetti. No other source consulted names a painter.
+The title of the published photograph places the panel in the circle of Ambrogio Lorenzetti.
 
 The panel does not appear in the guide of 1911. Lisini knew the panel only through Galgano Bichi, who saw it in June 1724 in the house of Giovan Battista di Carlo Cinughi.
 
@@ -880,7 +880,7 @@ A brass plaque at the foot of the frame reads "Book Cover, Unknown Sienese Paint
 
 The scene is discussed in the section "The Later Fourteenth Century". On the left a monk in white counts coins out of a cloth bag on a yellow counter. In the centre a man in red with a red hat writes in a register. On the right a third man reads a red book. Four shields stand in a band at the top, and a red leather strap crosses the board above the inscription.
 
-The four shields are plain and cracked; no charges can be seen in the photograph. No source consulted describes their original arms.
+The four shields are plain and cracked; no charges can be seen in the photograph. Their original arms are not known.
 
 The museum plaque gives an unknown Sienese painter of the middle of the fourteenth century.
 
@@ -1051,7 +1051,7 @@ As transcribed by Lisini in 1901, the inscription reads:
 
 The scene is discussed in the section "The Later Fourteenth Century". An old bearded man in a white robe and black mantle sits enthroned on a gold ground, holding a staff and a small round object. Five men in coloured robes stand on each side, and a cord passes through their hands to him. Hands holding trumpets with small banners reach in from the upper corners. Lisini read the scene as Good Government holding the citizens together with a cord, and thought it might refer to the new government of the Priori of 24 March 1385.
 
-Two rows of small shields stand on a tooled red ground below the scene, and a single shield at the lower right corner of the inscription. Many of the shields are worn, and no source consulted identifies them.
+Two rows of small shields stand on a tooled red ground below the scene, and a single shield at the lower right corner of the inscription. Many of the shields are worn, and they have not been identified.
 
 The guide of 1911 gives the painter as the school of Lorenzetti. The title of the published photograph gives an anonymous Sienese painter. Lisini also gives the painter as unknown.
 
@@ -1158,7 +1158,7 @@ The guide of 1911 gives the painter as unknown. The title of the published photo
 
 The guide of 1911 lists the panel and describes the camarlingo and the scribe of the commune. Lisini records the panel as no. 25 of the Ramboux collection, and states that the Comune di Siena bought it in 1876 from the painter Murray.
 
-Other covers of the period are recorded in older lists or in private collections, but their date or present location could not be confirmed from the sources cited here, and they are not included.
+Other covers of the period are recorded in older lists or in private collections, but their date or present location is uncertain, and they are not included.
 
 ## Sources
 

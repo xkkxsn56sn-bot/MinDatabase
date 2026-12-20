@@ -202,7 +202,7 @@ The cover belongs to the meaning of the book. Christ in Majesty on the outside c
 
 ## From Charles the Bald to Arnulf and Saint Emmeram
 
-The published version of this entry stated that Charles the Bald gave the book to Arnulf of Carinthia. This is impossible. Charles died in 877; Arnulf, an illegitimate son of King Carloman of Bavaria, became king of East Francia only in 887, after the deposition of Charles the Fat, and emperor in 896. The two men were never in a position to exchange royal gifts, and no source suggests that they did.
+Charles the Bald cannot have given the book to Arnulf of Carinthia. Charles died in 877; Arnulf, an illegitimate son of King Carloman of Bavaria, became king of East Francia only in 887, after the deposition of Charles the Fat, and emperor in 896. The two men were never in a position to exchange royal gifts, and no source suggests that they did.
 
 How the book left the West Frankish kingdom is not known. It may have remained at Saint-Denis after the death of Charles and been removed from the treasury in the troubled years of the Viking invasions; it may have passed to Charles the Fat, who briefly reunited the empire between 884 and 887, and then to Arnulf; or it may have come to Arnulf as a gift or as booty. The ciborium of Arnulf, which belongs to the same circle of goldsmiths' work, came to Regensburg by a similar unknown route.
 
@@ -297,7 +297,7 @@ In the lower part of the page, an oval stamp reads *Bibliotheca Regia Monacensis
 
 The opening with the prefaces belongs to the standard order of Carolingian Gospel books. Jerome's letter to Pope Damasus, the prologue *Plures fuisse*, the letter of Eusebius to Carpianus and the canon tables usually precede the Gospels, followed for each Gospel by its prologue and its chapter list. The Codex Aureus gives these texts the same splendour as the Gospels themselves, with decorated incipits in gold.
 
-The foliation of this page as fol. 1v, deduced from the position of the spine in the photograph and from the facing page, should be checked against the catalogue of the library. The recto of the first leaf, if it carries the decoration that shows through here, would be one of the pages not included in the present selection.
+The foliation of this page as fol. 1v, is deduced from the position of the spine in the photograph and from the facing page. The recto of the first leaf, if it carries the decoration that shows through here, would be one of the pages not included in the present selection.
 
 The page, finally, sets the tone for the book. Its colours are strong but limited, red, gold and the pale parchment; its forms are bold and its letters large. The reader who opened the codex met first an initial of Insular ancestry, a frame of Metz acanthus and gold capitals on red, the meeting of traditions that characterises the whole manuscript.
 

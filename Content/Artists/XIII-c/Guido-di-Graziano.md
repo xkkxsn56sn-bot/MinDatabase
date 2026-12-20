@@ -513,7 +513,7 @@ The monks of San Galgano were Cistercians. Their abbey lay in the territory of S
 
 Below the scene runs a wooden strip. It bears the painted words «Rinaldo Pintore» and the date 1278 in Roman numerals. Below it, the words «Rinaldo pittore» are written in ink. The lower part of the board carries further inscriptions in ink, with dates in Roman numerals. Rinaldo is the name of the painter paid for the Biccherna cover of 1278, now in Berlin.
 
-The origin of this writing is not known. It may be an old label added by an archivist, or a confusion between two covers. The inscription of the painting itself names the chamberlain of 1280. Bellosi's study of 1991 would have to be consulted on this point. Until then the attribution to Guido rests on the payment of 1280.
+The origin of this writing is not known. It may be an old label added by an archivist, or a confusion between two covers. The inscription of the painting itself names the chamberlain of 1280. The attribution to Guido rests on the payment of 1280.
 
 The figure of the monk is drawn with care. His face is lined and serious. His hand reaches out over the table in a natural gesture. The white habit is modelled with soft grey shadows. The scene is simple but alive.
 

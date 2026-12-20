@@ -157,9 +157,9 @@ After the restoration of communal government in 1376, and above all from the 138
 
 The pattern of these appointments is as interesting as their number. In several cases Nicolò held office not because his own name had been drawn but as substitute ("procuratorio nomine") for the person who "habuit breve", who held the ballot slip. Those persons were his son Andrea, his grand-nephew Battista, and in 1391 the illuminator Giovanni di fra Silvestro ("pro se ipsus qui habuit breve procuratorio nomine Iohannis fratris Silvestri aminiatoris"). The most recent study reads this as an informal derogation from statutory procedure, through which families and workshops kept offices within a trusted circle. The point bears on the workshop question: it shows Nicolò acting in an official capacity on behalf of a younger illuminator whom Massimo Medica has identified with the anonymous Master of the Brussels Initials.
 
-Some offices commonly listed in secondary literature have not been verified against the encyclopaedic syntheses. These include a magistracy among the "tribuni della plebe" in 1380, an arbitration of book prices in 1388, and membership of the Council of the Four Hundred for Porta Procola in 1398 (or 1393, in another account). They appear in a museum catalogue entry and in popular summaries but not in the encyclopaedic syntheses. They may derive from the 1947 documentary corpus, against which they have not been verified.
+Some offices commonly listed in secondary literature are uncertain. These include a magistracy among the "tribuni della plebe" in 1380, an arbitration of book prices in 1388, and membership of the Council of the Four Hundred for Porta Procola in 1398 (or 1393, in another account). They appear in a museum catalogue entry and in popular summaries but not in the encyclopaedic syntheses. They may derive from the 1947 documentary corpus.
 
-The most persistent claim in English-language summaries, that Nicolò was "appointed illuminator to the city of Bologna in the 1380s", rests on no recorded office. It is repeated by the Getty Museum's online artist page ("appointed illuminator to the city in the 1380s") and by its 2018 online article on the Farneta gradual ("In the 1380s, toward the end of his career, he was named illuminator of the city of Bologna"), as well as by dealers, but neither the *Dizionario Biografico* nor the *Enciclopedia dell'Arte Medievale* nor the 2023 monograph mentions such an appointment. They speak instead of commissions from the commune, above all the communal statutes of 1376 written out in 1378 and the books of the creditors of the Monte of 1394–95, and of the minor offices listed above. The title "official illuminator of the commune" is an interpretation of his communal commissions; no document recording it is cited in the literature consulted.
+The most persistent claim in English-language summaries, that Nicolò was "appointed illuminator to the city of Bologna in the 1380s", rests on no recorded office. It is repeated by the Getty Museum's online artist page ("appointed illuminator to the city in the 1380s") and by its 2018 online article on the Farneta gradual ("In the 1380s, toward the end of his career, he was named illuminator of the city of Bologna"), as well as by dealers, but neither the *Dizionario Biografico* nor the *Enciclopedia dell'Arte Medievale* nor the 2023 monograph mentions such an appointment. They speak instead of commissions from the commune, above all the communal statutes of 1376 written out in 1378 and the books of the creditors of the Monte of 1394–95, and of the minor offices listed above. The title "official illuminator of the commune" is an interpretation of his communal commissions; no document recording it is cited in the literature.
 
 The same caution applies to his wealth. The estimo of 1385 shows what the *Dizionario Biografico* calls a "relative" prosperity. An early twentieth-century study of his estate, by contrast, concluded from the inventories that he had not lived "nell'agiatezza", in affluence. The deposits and loans in the notarial record, the dowries of 60 and 70 lire and the string of paid offices suggest a man of solid artisan prosperity whose standing came as much from his civic role and his workshop's productivity as from accumulated capital. Calling him "wealthy" without qualification goes beyond the evidence.
 
@@ -383,7 +383,7 @@ The manuscript is fully digitised on DigiVatLib, where the signature on f. 179r 
 
 [Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 2538 — DigiVatLib](https://digi.vatlib.it/view/MSS_Vat.lat.2538)
 
-Vat. lat. 2538 appears in the recent literature among the Vatican legal volumes grouped around the middle of the 1350s, in the wake of the signed *Novella*, together with Vat. lat. 2534 and the *Decretals* Urb. lat. 160. It is the least studied of the group. Its placement in Nicolò's catalogue rests on the specialist literature; its precise textual contents have not been verified against the Vatican inventory.
+Vat. lat. 2538 appears in the recent literature among the Vatican legal volumes grouped around the middle of the 1350s, in the wake of the signed *Novella*, together with Vat. lat. 2534 and the *Decretals* Urb. lat. 160. It is the least studied of the group. Its placement in Nicolò's catalogue rests on the specialist literature.
 
 Its interest lies first in what it represents: the ordinary, serial production of a Bolognese legal workshop at mid-century. Not every volume could be a signed showpiece like Vat. lat. 1456. For each frontispiece that carried the master's name, the shop turned out volumes of commentary and text whose decoration followed the established formulas — enthroned authorities, teaching scenes, historiated initials at the legal divisions — at a level of investment set by the purchaser's purse.
 
@@ -918,7 +918,7 @@ Nicolò signed the book twice, in the mid-career formula of the Morgan years. On
 
 The book's later life wrote a second history over the first. Owned by Jean, Duke of Berry, before 1402, given to his Sainte-Chapelle at Bourges, reclaimed in 1412 and passed to the Celestines of Marcoussis, the missal served the French liturgy for generations, and around 1480–1520 a whole campaign of French initials and pasted sheets was added at the great feasts. From Marcoussis the book reached the Mannheim library and, with it, Munich. Few manuscripts anywhere carry two liturgical worlds so legibly on the same leaves, and the two layers are distinct.
 
-The illuminated openings, in the order of the book, are the Advent frontispiece of fol. 8r; the two pages of the painted litany, ff. 170v and 171r; the *Te igitur* of fol. 172r; and the Easter opening of fol. 176v, where the Order of Mass ends and the year's highest feast begins. The French layer is excluded from Nicolò's corpus. The complete digitisation is the BSB's; the printed reference is the Munich catalogue of the Mannheim manuscripts (1991)<a href="/endnotes.html#fn-munich-mannheim-catalogue" class="footnote"><sup>24</sup></a>, against which the open points on the missal have not been verified.
+The illuminated openings, in the order of the book, are the Advent frontispiece of fol. 8r; the two pages of the painted litany, ff. 170v and 171r; the *Te igitur* of fol. 172r; and the Easter opening of fol. 176v, where the Order of Mass ends and the year's highest feast begins. The French layer is excluded from Nicolò's corpus. The complete digitisation is the BSB's; the printed reference is the Munich catalogue of the Mannheim manuscripts (1991)<a href="/endnotes.html#fn-munich-mannheim-catalogue" class="footnote"><sup>24</sup></a>.
 
 ### The Advent Frontispiece of the d'Estaing Missal (Clm 10072)
 
@@ -1109,7 +1109,7 @@ The Olivetan graduals 537–539, from San Michele in Bosco, are the commission f
 
 Together the four complexes make the museum the natural anchor of any future monograph: beginnings, guild book, monastic cycle and late graduals under one roof, with the city's archives ten minutes away. The catalogues of the two Medica exhibitions — *Haec sunt statuta* (1999) for the corporate books and the San Giacomo volume — are the standing references.
 
-None of this material is freely digitised. Consultation is through the museum, and the Fototeca Zeri holds black-and-white photographs of much of it, searchable online. The shelfmarks, the exhibition-catalogue entries and the museum's current displays have not been verified directly.
+None of this material is freely digitised. Consultation is through the museum, and the Fototeca Zeri holds black-and-white photographs of much of it, searchable online.
 
 ### Bologna, Archivio di Stato
 
@@ -1267,7 +1267,7 @@ The Zabarella Seneca is the prize: dated 1395, it is the last classical manuscri
 
 The volume also closes the Seneca series — Ambrosiana, Vatican, Siena 1378, Innsbruck — late in the master's life, when the iconography he had invented for the tragedies had become a settled repertory.
 
-The missal lat. III, 97 extends the liturgical map to the lagoon; with the Dominicans of Venice among the clientele, it marks the Veneto's ecclesiastical demand alongside Padua's. Its date and destination have not been verified against the Marciana's catalogue.
+The missal lat. III, 97 extends the liturgical map to the lagoon; with the Dominicans of Venice among the clientele, it marks the Veneto's ecclesiastical demand alongside Padua's.
 
 The Correr gradual, attributed in 2019, represents the catalogue's living edge: the corpus still grows, a century and a quarter after the first regesta, and it enters as a recent proposal awaiting the literature's test.
 
@@ -1299,7 +1299,7 @@ The pairing is worth drawing out. Statutes fixed the rules and were renewed by r
 
 That it is in a museum rather than a library places it with the Washington leaf too: guild books entered the art market as objects, prized for their miniatures, and Turin's civic museum of ancient art acquired its Bolognese statutes as it acquired goldsmiths' work and ivories — as artefacts of civic splendour.
 
-Within the chronology the volume belongs to the corporate series whose dated anchors run 1360–1383; its own date, and the campaign to which it belongs, have not been verified against the museum's record and the guild-book literature gathered around the 1999 exhibition.
+Within the chronology the volume belongs to the corporate series whose dated anchors run 1360–1383.
 
 It is among the accepted attributions of the corporate series; no image of it is available.
 

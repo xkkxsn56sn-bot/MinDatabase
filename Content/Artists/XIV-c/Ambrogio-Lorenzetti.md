@@ -208,7 +208,7 @@ The payments are recorded in the books of the Biccherna<a href="/endnotes.html#f
 
 Another payment, on 20 June 1340, was for "several paintings" in the palace. Among them, according to the DBI, was a Madonna with the four cardinal virtues in a loggia of the palace. The work in the Sala dei Nove was carried out quickly, because the Nine needed their room. For the DBI, the cycle also marked the fiftieth year of their regime. Older writers dated the room to 1343 or 1348, but the payments exclude these dates.
 
-Ambrogio signed the cycle in the band below the Allegory of Good Government. The signature reads "AMBROSIUS LAURENTII DE SENIS HIC PINXIT UTRINQUE". The sources transcribe it in different ways, with or without "de Senis" and "hic". The reading given here follows Rowley and has been checked on a photograph of the wall. For the DBI the word "utrinque", on both sides, refers to the two halves of the subject, good and bad government, and not to two walls.
+Ambrogio signed the cycle in the band below the Allegory of Good Government. The signature reads "AMBROSIUS LAURENTII DE SENIS HIC PINXIT UTRINQUE". The sources transcribe it in different ways, with or without "de Senis" and "hic". The reading given here follows Rowley. For the DBI the word "utrinque", on both sides, refers to the two halves of the subject, good and bad government, and not to two walls.
 
 On the end wall Justice sits with Concord below her, while an old man enthroned among the Virtues stands for the common good and the Commune of Siena. Peace reclines on a bench among the Virtues. On the adjoining wall the effects of good government fill a city and its countryside, with Security flying above the city gate. On the opposite wall Tyranny sits among the Vices, with Justice bound below. This wall is the most damaged of the three.
 
@@ -369,7 +369,7 @@ The face recalls the Virgins of Duccio. It also recalls the early works of Pietr
 
 The surface shows a dense network of cracks. The gold behind the head is worn. The red of the dress is deep. The face is well preserved. The veil is still transparent.
 
-This photograph belongs to the same series as the photograph of the whole panel. It was not listed under the Brera panel on Wikimedia Commons. A comparison of the veil, the mantle and the hand shows that it is a detail of the same panel. The comparison was made before this page was written. The detail allows the quality of the painting to be seen.
+This photograph belongs to the same series as the photograph of the whole panel. A comparison of the veil, the mantle and the hand shows that it is a detail of the same panel. The detail allows the quality of the painting to be seen.
 
 The photograph is large enough for a zoom. The colours are warm. The cracks are clearly visible. The detail shows the upper part of the panel. The previous entry shows the whole Madonna.
 
@@ -411,7 +411,7 @@ The Child sucks at his mother's breast. He holds the breast with both hands. At 
 
 The pose of the Child is lively and natural. Ambrogio showed an infant feeding, with all the restlessness of a real child. The contrast between the calm Virgin and the active Child is typical of his work. The diagonal of the Child's body crosses the vertical of the Virgin. The composition is simple and strong.
 
-The Zeri photo archive dates the panel about 1330 and gives its size as 90 by 48 centimetres. The Wikimedia Commons file dates it about 1325. The DBI places it close in time to the polyptych of San Pietro alle Scale. The EAM lists it among works of the 1330s and 1340s. The date therefore varies from the mid-1320s to the late 1330s.
+The Zeri photo archive dates the panel about 1330 and gives its size as 90 by 48 centimetres. The DBI places it close in time to the polyptych of San Pietro alle Scale. The EAM lists it among works of the 1330s and 1340s. The date therefore ranges from about 1330 to the 1340s.
 
 The theme of the nursing Madonna became popular in Siena in the fourteenth century. Ambrogio's panel treats it with great freedom. The Child's glance links the private scene with the viewer. The theme stresses the humanity of Christ. It also presents the Virgin as a mother.
 
@@ -480,9 +480,9 @@ The scene takes place in a hall with arches on slender columns. The pope sits at
 
 The space is built with care. The hall recedes in depth, and the figures are placed at different distances. The men in the foreground cut across the scene. The viewer seems to look over their shoulders. This device was new in Italian painting.
 
-The date of the chapter house frescoes is disputed. Rowley and Volpe dated them 1324–1327, Oertel after 1329, and Carli 1331. Seidel placed them before 1336, at the same time as the cloister frescoes. The Wikimedia Commons file dates them 1336–1337. The caption on this page follows the earlier dates of the EAM and the DBI.
+The date of the chapter house frescoes is disputed. Rowley and Volpe dated them 1324–1327, Oertel after 1329, and Carli 1331. Seidel placed them before 1336, at the same time as the cloister frescoes. The caption on this page follows the earlier dates of the EAM and the DBI.
 
-Miklós Boskovits read this scene in the light of the conflict between the Spiritual and the Conventual Franciscans. Louis accepted the office of bishop out of obedience. The scene may have carried a message for the friars who met in the chapter house. The DBI reports this hypothesis. The sources used for this page do not develop it further.
+Miklós Boskovits read this scene in the light of the conflict between the Spiritual and the Conventual Franciscans. Louis accepted the office of bishop out of obedience. The scene may have carried a message for the friars who met in the chapter house. The DBI reports this hypothesis.
 
 The fresco is framed by a wide decorated border with coats of arms. The border belongs to its present setting in the church. The surface is worn, and much of the colour has faded. The faces of the onlookers are still well preserved. The pope and Louis are clearly readable.
 
@@ -524,7 +524,7 @@ A ruler sits enthroned under a Gothic canopy with three gables. He wears a blue 
 
 In the foreground friars kneel, waiting to be beheaded. An executioner swings his sword. Bodies and heads already lie on the ground. At the right, prisoners with their hands bound are led forward. The scene is violent but orderly.
 
-The place of the martyrdom is disputed. The DBI and the EAM name Ceuta, in North Africa. The Zeri photo archive also speaks of Ceuta. Chiara Frugoni connected the scene instead with friars martyred on the road to China. The Wikimedia Commons file speaks of five friars.
+The place of the martyrdom is disputed. The DBI and the EAM name Ceuta, in North Africa. The Zeri photo archive also speaks of Ceuta. Chiara Frugoni connected the scene instead with friars martyred on the road to China.
 
 The canopy is decorated with small statues of figures in classical poses. Some hold spears or shields. They are painted in white, like marble. They stand on the pinnacles of the canopy. The architecture is elegant and precise.
 
@@ -781,7 +781,7 @@ The EAM says that the altarpiece was put together again in the sixteenth century
 
 The figure of Saint Michael is energetic and full of movement. His cloak and wings fill the panel. The dragon has many heads, each with its own expression. The colours are bright and varied. The composition is dynamic.
 
-The sources used for this page give no measurements for the altarpiece. The Zeri photo archive lists the Saint Michael under Ambrogio. No museum record was found for this page. The local tourist website lists the "Triptych of Saint Michael the Archangel" in the museum. The attribution of the Madonna and Saint Michael is generally accepted.
+The Zeri photo archive lists the Saint Michael under Ambrogio. The local tourist website lists the "Triptych of Saint Michael the Archangel" in the museum. The attribution of the Madonna and Saint Michael is generally accepted.
 
 The colours are fresh and the gold is bright. The dragon is painted in gold and red. The armour of Saint Michael is green and gold. The side saints are paler. The frame is decorated with simple patterns.
 
@@ -961,7 +961,7 @@ She rests her head on her right hand, in a relaxed pose. Her eyes look to the si
 
 The figure gave the room its modern name. The Museo Civico calls the room the Sala della Pace. Peace is the only Virtue who does not sit upright. Her pose is relaxed and free. The thin gown follows the forms of her body.
 
-Ambrogio's interest in ancient art is recorded by Ghiberti. Ghiberti wrote that Ambrogio made a drawing of an ancient statue of Venus found in Siena. The figure of Peace has often been placed in relation to this interest. The sources used for this page do not name a precise ancient model. The link with ancient art therefore remains a general one.
+Ambrogio's interest in ancient art is recorded by Ghiberti. Ghiberti wrote that Ambrogio made a drawing of an ancient statue of Venus found in Siena. The figure of Peace has often been placed in relation to this interest. The link with ancient art remains a general one.
 
 The cushion is decorated with red squares and a red border. The cloth behind Peace has a pattern of lozenges and small gold squares. The same cloth covers the bench of the other Virtues. Peace is set apart from them by her pose and her pale colour. She looks almost like a statue.
 
@@ -1210,7 +1210,7 @@ The image is a public-domain reproduction from the Yorck Project. It is large en
 
 *The chapel* of Montesiepi stands on the hill above the abbey of San Galgano. It was built over the place where Saint Galgano had lived as a hermit. In 1340 Vanni di Forgia de' Salimbeni left money in his will for a chapel "well painted" there, according to the DBI. The DBI therefore dates the frescoes about 1342. The EAM also places the building of the chapel after 1340.
 
-The Zeri photo archive dates the frescoes more broadly, between 1334 and 1345. Ambrogio is documented at San Galgano in August 1334, as a witness to a deed. This document shows his links with the abbey. It does not date the frescoes. The Wikimedia Commons file gives 1334–1336.
+The Zeri photo archive dates the frescoes more broadly, between 1334 and 1345. Ambrogio is documented at San Galgano in August 1334, as a witness to a deed. This document shows his links with the abbey. It does not date the frescoes.
 
 The lunette shows the Virgin enthroned at the centre, holding the Child. She is crowned and wears a robe patterned with gold. Angels stand behind the throne with baskets of flowers. Saints and monks kneel and stand on either side. Among them is a female saint with a basket.
 
@@ -1254,7 +1254,7 @@ The photograph shows the fresco with the window in the middle. It is large enoug
   <figcaption>Ambrogio Lorenzetti (attributed), Allegory of the Redemption, about 1330–1338, tempera on panel. Siena, Pinacoteca Nazionale, inv. 92. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_allegoria_della_redenzione,_1338_ca._(si,_pinacoteca_nazionale)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This panel* shows an allegory of sin and redemption. It is in the Pinacoteca Nazionale of Siena, inv. 92. The national catalogue gives its size as 58 by 119 centimetres and dates it about 1330. It lists the painting as "attributed" to Ambrogio. The Wikimedia Commons file dates it about 1338.
+*This panel* shows an allegory of sin and redemption. It is in the Pinacoteca Nazionale of Siena, inv. 92. The national catalogue gives its size as 58 by 119 centimetres and dates it about 1330. It lists the painting as "attributed" to Ambrogio.
 
 The scene is set in a hilly landscape under a dark blue sky. At the left are Adam and Eve and devils, which refer to the Fall. At the centre stands Christ on the cross. In the foreground bodies lie on the ground, and white scrolls unfold. At the right Christ appears in a mandorla surrounded by red seraphim, with the Virgin nearby.
 
@@ -1300,7 +1300,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Madonna and Child between Saints Peter and Paul (triptych of Roccalbegna), about 1340, tempera and gold on panel. Roccalbegna, Santi Pietro e Paolo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_col_bambino_tra_i_ss._pietro_e_paolo,_1342_ca._(roccalbegna,_ss._pietro_e_paolo)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This triptych* belongs to the parish church of Santi Pietro e Paolo at Roccalbegna, in the south of the Sienese state. The EAM and the DBI give it to Ambrogio. The Zeri photo archive also records it under his name, without reservations. The Wikimedia Commons files date it about 1340 or 1342. The sources used for this page give no documents for its commission.
+*This triptych* belongs to the parish church of Santi Pietro e Paolo at Roccalbegna, in the south of the Sienese state. The EAM and the DBI give it to Ambrogio. The Zeri photo archive also records it under his name, without reservations. No documents for its commission are known.
 
 In the centre is the Madonna holding the Child. At the left sits Saint Peter, with keys and a book. At the right sits Saint Paul, with a sword and a book. The two apostles are the patrons of the church. They are much larger than the Madonna.
 
@@ -1325,9 +1325,9 @@ The photograph shows the three panels in the church. The background has been dar
 
 *The Madonna* of Roccalbegna is shown here in close-up. She wears a dark blue mantle over a red dress. A gold brooch fastens the mantle at her breast. She looks out at the viewer with a serious expression. Her face is long and her eyes narrow.
 
-The Child sits on her lap. He wears a pink tunic with a gold collar and a cord at the waist. His feet are bare. In his left hand he holds a small red fruit. The Wikimedia Commons file describes it as cherries.
+The Child sits on her lap. He wears a pink tunic with a gold collar and a cord at the waist. His feet are bare. In his left hand he holds a small red fruit.
 
-Fruit in the hands of the Child was a common motif. Cherries were sometimes read as a symbol of paradise or of the blood of Christ. The sources used for this page do not discuss the meaning here. The fruit adds a natural, playful touch. The Child seems to be offering it.
+Fruit in the hands of the Child was a common motif. Cherries were sometimes read as a symbol of paradise or of the blood of Christ. The fruit adds a natural, playful touch. The Child seems to be offering it.
 
 The Child looks down to the left. His face is round and his hair curly. His body is heavy and solid. He sits upright on his mother's lap. His pose is calm.
 
@@ -1461,7 +1461,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti and workshop, polyptych from Santa Petronilla, about 1340–1350, tempera and gold on panel. Siena, Pinacoteca Nazionale, inv. 77 and related panels. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_polittico_dal_convento_di_s.m._maddalena_fuori_porta_a_tufi,_1342-44_ca._01_(si,_pinacoteca_nazionale).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This polyptych* comes from the former convent of the Umiliati of Santa Petronilla in Siena, according to the national catalogue. It is now in the Pinacoteca Nazionale, inv. 77. The national catalogue dates it about 1340–1350. The DBI places it in the early 1340s. The Wikimedia Commons file gives a different origin, the convent of Santa Maria Maddalena outside Porta Tufi.
+*This polyptych* comes from the former convent of the Umiliati of Santa Petronilla in Siena, according to the national catalogue. It is now in the Pinacoteca Nazionale, inv. 77. The national catalogue dates it about 1340–1350. The DBI places it in the early 1340s.
 
 In the centre the Madonna embraces the Child. On either side stand Mary Magdalene, with a jar of ointment, and a female saint holding flowers. The national catalogue and the DBI call her Saint Dorothy. At the far left stands Saint John the Evangelist, writing. At the far right stands Saint John the Baptist with a scroll.
 

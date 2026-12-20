@@ -60,7 +60,7 @@ meta:
     list:
       - "The title of capomaestro: given by the older literature and by the 1974 biography, denied by recent archival research"
       - "Sculptures of the upper façade: Carli suggested in 1946 that some exterior statues might be his; the Enciclopedia dell'Arte Medievale associates the apostles and saints now in the Museo dell'Opera with his name only as a possibility"
-      - "Three marble statuettes at Massa Marittima: assigned to him by the museum; the attribution is tentative and its origin has not been traced"
+      - "Three marble statuettes at Massa Marittima: assigned to him by the museum; the attribution is tentative and its origin is not known"
       - "The tomb of Gregory X in Arezzo Cathedral: attributed to Gano di Fazio or his workshop, with a proposed intervention of Camaino"
       - "The Fonte Nuova: local tradition names Camaino and Sozzo Rustichini as designers; the documents do not distribute responsibility"
 
@@ -158,7 +158,7 @@ The first six lines form three Leonine hexameters, each rhyming its middle with 
 
 > Mille ducentenos annos novies tibi denos / octo dedi, Christe, cum ceptus fons fuit iste, / Augusti mense, sub milite Corrigiense.
 
-In English: "A thousand and two hundred years, nine times ten and eight, I have given to you, O Christ, when this fountain was begun, in the month of August, under the knight of Correggio." The year is given as an arithmetical periphrasis: one thousand, two hundred, nine tens and eight make 1298. The distributive numerals *ducentenos* and *denos* are chosen to fit the metre. The text dates the beginning of the works, not their completion. *Miles* was the usual title of the foreign knight who held the office of podestà, so the "knight of Correggio" is most probably the podestà of Siena in that year. This identification has not been established against the lists of Sienese podestà, and the name is left open here.
+In English: "A thousand and two hundred years, nine times ten and eight, I have given to you, O Christ, when this fountain was begun, in the month of August, under the knight of Correggio." The year is given as an arithmetical periphrasis: one thousand, two hundred, nine tens and eight make 1298. The distributive numerals *ducentenos* and *denos* are chosen to fit the metre. The text dates the beginning of the works, not their completion. *Miles* was the usual title of the foreign knight who held the office of podestà, so the "knight of Correggio" is most probably the podestà of Siena in that year.
 
 The dating agrees closely with the documents examined above. Bargagli Petrucci calls the inscription the "last and most solemn confirmation" that building began in the same month as the commission's verdict of 10 August, and the first payment for the masonry followed on 31 December. The inscription thus records the moment when Camaino's earliest documented commission turned into building work.
 
