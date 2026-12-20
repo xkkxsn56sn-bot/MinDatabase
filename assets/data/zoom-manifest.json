@@ -15088,6 +15088,90 @@
       "sha256": "13a395db0c126bf828083330ab577b7e73fda5c62c998f3cd0ac07ba505d8688"
     },
     {
+      "path": "Images/Roger-di-Helm/roger-di-helm-11-zoom.jpg",
+      "width": 2010,
+      "height": 1188,
+      "bytes": 766149,
+      "sha256": "7cfb4230671d9f2236248f90f961f76722e26d159626de991932c3da9a9d3ed4"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-12-zoom.jpg",
+      "width": 1236,
+      "height": 2001,
+      "bytes": 850702,
+      "sha256": "ecf4ea78029cdca610256160c7cf575e9796954d63ecac7c3f21496f35f39091"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-13-zoom.jpg",
+      "width": 2412,
+      "height": 944,
+      "bytes": 804140,
+      "sha256": "ae42f18fd6f5db177aa0ba553a7cae413a2389b5537842783aeaba70a02ca43a"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-14-zoom.jpg",
+      "width": 1959,
+      "height": 1482,
+      "bytes": 989128,
+      "sha256": "fba9c8cc841c4daeebe57643b8f1f18521e92961d13a92a2859cb4e7e2d6613b"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-16-zoom.jpg",
+      "width": 1234,
+      "height": 2016,
+      "bytes": 941182,
+      "sha256": "19c38b4acefe3a7b49b410c5cb6fa4873ea08b6d9c7587d5ebbb798bda76a37a"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-18-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1542972,
+      "sha256": "e770af8de1b6a2b0c0c553f550474c7d5f52753b30fe3de4f8937a8bceaad1ad"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-22-zoom.jpg",
+      "width": 1948,
+      "height": 1240,
+      "bytes": 827329,
+      "sha256": "0bf1949be551ba42b5e4df94c2de70a549844965d5d00256f0905d967c29f30e"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-26-zoom.jpg",
+      "width": 1974,
+      "height": 1204,
+      "bytes": 950601,
+      "sha256": "360471cc16e7d76a886002de55b12bac3f1084604fc2f36cdf859b6b42c5e9b6"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-27-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 908653,
+      "sha256": "fc13c764e69abbc35a3684f02b8fbff26683fdf733d2885861fb9317b2818372"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-28-zoom.jpg",
+      "width": 2032,
+      "height": 2692,
+      "bytes": 670569,
+      "sha256": "c53d8c61101ad0f5bdaf47cdd113356d04d4911faf03290e3b18b7cd8e706e69"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-30-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1906577,
+      "sha256": "b9895ef568d50c10453901fb8302e3eae376633b382ac4895af5db60c94f5a5a"
+    },
+    {
+      "path": "Images/Roger-di-Helm/roger-di-helm-34-zoom.jpg",
+      "width": 3000,
+      "height": 2402,
+      "bytes": 926408,
+      "sha256": "91153906763babe7a63b499e1de42eb313dd4b809f3eb09a2b8835027b0e3252"
+    },
+    {
       "path": "Images/Saint-Ambrose/saint-ambrose-02-zoom.jpg",
       "width": 1599,
       "height": 2576,
