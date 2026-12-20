@@ -1,278 +1,433 @@
 ---
 layout: entry
 title: "Duccio di Buoninsegna"
-subtitle: "Founder of the Sienese school and supreme master of Italo-Byzantine panel painting"
-dates: "c. 1255-1260 - c. 1318-1319"
+subtitle: "Sienese painter, documented from 1278, author of the Rucellai Madonna for Santa Maria Novella in Florence (1285) and of the Maestà for the high altar of Siena Cathedral (1308–1311)"
+dates: "c. 1255 – 1318"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Duccio di Buoninsegna; the patronymic names his father, Buoninsegna"
-      - label: "Primary role"
-        value: "Panel painter; the circular stained glass window of the apse of Siena Cathedral is attributed to his design"
-      - label: "Primary centre"
-        value: "Siena, with a documented stay in Florence around 1285"
+        value: "Duccio di Buoninsegna (or Boninsegna); the patronymic names his father, Buoninsegna"
+      - label: "Activity"
+        value: "Panel painter; designer of the circular window of the apse of Siena Cathedral, according to an attribution of 1946"
+      - label: "Place"
+        value: "Siena; in Florence on 15 April 1285"
       - label: "Media"
         value: "Tempera and gold on panel; design for stained glass (attributed)"
-      - label: "Workshop"
-        value: "In the Stalloreggi district of Siena, near the cathedral, where he owned a house"
+      - label: "House and workshop"
+        value: "A house in the contrada of Camporegio in 1294; later a house and workshop near the Porta Stalloreggi, in the parish of San Quirico"
+      - label: "Documented works"
+        value: "The Rucellai Madonna (1285) and the Maestà of Siena Cathedral (1308–1311)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "No record gives his father's profession or social standing"
-      - "His training is undocumented and his master is unknown"
-      - "First documented in 1278; later records show fines, debts and failure to meet military service"
-      - "He married and had several children; his wife's name and the number of children are uncertain"
-      - "No record of death or burial, no tomb and no will are known"
-      - "His own works are hard to separate from workshop products and later imitations"
+      - "His birth is not documented; about 1255 is inferred from the first payment, of 1278"
+      - "The documents say nothing about his training"
+      - "Fined many times between 1280 and 1310; wounded in a fight in 1279 and condemned for an armed attack in 1305; in debt in 1302 and in 1313"
+      - "Married to Taviana, who survived him; seven children"
+      - "Died in 1318; in 1319 his children renounced the inheritance"
+      - "Only two documented works survive; the rest of the catalogue rests on attribution"
+      - "The 'Duccius pictor' recorded at Pisa in 1302 was very probably another painter; the identification with the 'Duch de Siene' recorded in Paris in 1296 and 1297 is disputed"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 1255-1260"
-        value: "Born in Siena"
-      - label: "1278"
-        value: "Paid for painting twelve chests or coffers for the Biccherna office of the Sienese commune"
-      - label: "c. 1285"
-        value: "Rucellai Madonna for the Compagnia dei Laudesi of Santa Maria Novella, Florence"
-      - label: "c. 1287-1288"
-        value: "Circular stained glass window for the apse of Siena Cathedral, attributed to his design, in hand"
-      - label: "1308"
-        value: "The Maestà commissioned for the high altar of Siena Cathedral"
-      - label: "June 1311"
-        value: "The Maestà carried in procession from his workshop to the cathedral"
-      - label: "1318 or 1319"
-        value: "Death in Siena; the last documents date from 1318"
-      - label: "1506"
-        value: "The Maestà removed from the high altar; later dismantled and its panels dispersed"
+      - label: "c. 1255"
+        value: "Probable date of birth"
+      - label: "November 1278"
+        value: "Paid for painting twelve chests for the documents of the commune of Siena"
+      - label: "July–August 1279"
+        value: "Paid for painting the covers of the books of the Camerlengo and of the Four"
+      - label: "15 April 1285"
+        value: "Commission of the Rucellai Madonna from the Compagnia dei Laudesi of Santa Maria Novella, Florence"
+      - label: "1287–1288"
+        value: "Work on the circular window of the apse of Siena Cathedral, attributed to him"
+      - label: "July 1295"
+        value: "Member, with Giovanni Pisano, of the commission on the site of the Fonte d'Ovile"
+      - label: "December 1302"
+        value: "Paid for a lost Maestà for the chapel of the Nine in the Palazzo Pubblico"
+      - label: "25 September 1305"
+        value: "Condemned with four others for an armed attack on Vanni di Tura"
+      - label: "9 October 1308"
+        value: "Agreement with the Opera of Siena Cathedral on the Maestà"
+      - label: "9 June 1311"
+        value: "The Maestà carried in procession to the cathedral"
+      - label: "1318"
+        value: "Death"
+      - label: "3 August 1319"
+        value: "His seven children renounce the inheritance"
+      - label: "16 October 1319"
+        value: "The General Council of Siena ratifies the renunciation"
+      - label: "1505"
+        value: "The Maestà moved from the high altar"
+      - label: "1 August 1771"
+        value: "The Maestà sawn apart into its two faces"
       - label: "1889"
-        value: "Discovery of the payment records that establish his authorship of the Rucellai Madonna"
+        value: "Wickhoff connects the document of 1285, published by Fineschi in 1790, with the Rucellai Madonna"
 
   - title: "KEY WORKS"
     list:
-      - "Maestà, 1308-1311, tempera and gold on panel, central panel 214 × 435 cm, Siena, Museo dell'Opera del Duomo; predella and back panels dispersed among museums in London, New York, Washington and elsewhere"
-      - "Virgin and Child enthroned, surrounded by angels (Rucellai Madonna), c. 1285, tempera and gold on panel, 450 × 290 cm, Florence, Galleria degli Uffizi"
-      - "Circular stained glass window for the apse of Siena Cathedral, attributed to Duccio, in hand in 1287-1288, about 6 metres in diameter. Siena, Museo dell'Opera del Duomo (a copy now fills the apse)"
-      - "Madonna and Child with Saints, polyptych, ca. 1305–1318, tempera and gold on panel, 128 × 234 cm, Siena, Pinacoteca Nazionale"
+      - "Rucellai Madonna, commissioned on 15 April 1285, tempera and gold on panel, 450 × 290 cm, Florence, Galleria degli Uffizi"
+      - "Maestà, 1308–1311, tempera and gold on panel, painted on both faces, 370 × 450 cm, Siena, Museo dell'Opera del Duomo; eight panels and four pinnacle angels are in other collections"
+      - "Circular window of the apse of Siena Cathedral, 1287–1288, attributed, Siena, Museo dell'Opera del Duomo"
+      - "Madonna of Crevole, Siena, Museo dell'Opera del Duomo"
+      - "Madonna of the Franciscans, Siena, Pinacoteca Nazionale"
+      - "Polyptych no. 28, Siena, Pinacoteca Nazionale, usually identified with the polyptych dated 1310 seen by Fabio Chigi"
+      - "Polyptych no. 47, from the church of the Spedale di Santa Maria della Scala, Siena, Pinacoteca Nazionale"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Rucellai Madonna: long attributed to Cimabue on the basis of Vasari; documents found in 1889 established Duccio's authorship"
-      - "His master: Guido da Siena or unidentified Byzantine masters have been proposed; the chronological relationship between Guido and Duccio is contested"
-      - "Works for San Domenico in Siena: possible, but secure attributions remain contested"
-      - "Segna di Bonaventura: Duccio's nephew or cousin, according to some interpretations of the documents"
-      - "Simone Martini: direct workshop training, observation or independent development; the relationship remains debated"
+      - "Rucellai Madonna: given to Cimabue by Vasari; connected with Duccio's contract by Wickhoff (1889); given to a 'Master of the Rucellai Madonna' by Suida (1905) and Cecchi (1928)"
+      - "Circular window of the apse: Duccio according to Carli (1946); Cimabue according to White (1966, 1979)"
+      - "Work at Assisi beside Cimabue: proposed by Longhi (1948), Volpe and Bologna; rejected by Belting, White, Stubblebine and Bellosi"
+      - "Madonna of Crevole: given to a 'Crevole Master' by Stubblebine alone"
+      - "Hampton Court triptych: autograph according to Shearman (1983) and Bologna; given by Stubblebine to the painter of the Bern Maestà"
+      - "Maestà of Massa Marittima: Duccio according to Arcangeli (1970); the back close to the young Ambrogio Lorenzetti according to Stubblebine"
+      - "Fresco with the submission of Giuncarico in the Palazzo Pubblico: Duccio according to Bellosi (1982); not convincing according to Bologna"
+      - "The Maestà divided among named collaborators by Stubblebine (1973, 1979); rejected by Bellosi"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Trained, without documents, in Sienese workshops close to Byzantine practice"
-      - "Byzantine proportions and frontal poses joined to Gothic grace: the S-curve, delicate hands, flowing drapery"
-      - "Colour modulated through translucent glazes; gold tooled, punched and applied as highlights on drapery"
-      - "Line as a primary expressive tool; precise underdrawing revealed by infrared reflectography"
-      - "Narrative scenes read in sequence, with figures interacting through gesture and glance"
-      - "Selective borrowing from French Gothic luxury objects and from Florentine painters such as Coppo di Marcovaldo"
+      - "Formation: the local tradition of Guido da Siena (Belting) or the circle of Cimabue (Longhi, Volpe, Bologna)"
+      - "The direct model of the Rucellai Madonna is Cimabue's Madonna now in the Louvre"
+      - "A Gothic component, traced by Bellosi to works in Italy, above all those of the Master Oltremontano at Assisi"
+      - "Architectural thrones from the window of 1287–1288; views of towns and streets in the predella and on the back of the Maestà"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The Opera del Duomo of Siena: the Maestà and the apse window"
-      - "The Maestà contract required his personal execution; payments totalled 3,000 gold florins"
+      - "The commune of Siena: chests and book covers (1278–1295), the Maestà for the chapel of the Nine (1302)"
       - "The Compagnia dei Laudesi of Santa Maria Novella, Florence: the Rucellai Madonna"
-      - "The Sienese commune: the Biccherna coffers and other municipal decorative work"
-      - "Religious orders and confraternities in Siena: smaller devotional panels"
+      - "The Opera of Siena Cathedral: the Maestà, and the window of the apse if it is his"
+      - "The church of the Spedale di Santa Maria della Scala, Siena: polyptych no. 47"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The installation of the Maestà in 1311 was celebrated as a civic as well as a religious event"
-      - "Followers include Ugolino di Nerio and Segna di Bonaventura; a 'Duccio manner' dominated Sienese panel painting in the first half of the fourteenth century"
-      - "Simone Martini built on his example"
-      - "Vasari recognised him as a founder of the Sienese school but implicitly devalued his Byzantine-inflected style"
-      - "Twentieth-century scholarship and technical study have raised his reputation and refined his attributions"
+      - "The Maestà carried to the cathedral in a civic procession on 9 June 1311"
+      - "Ghiberti described the Maestà and called Duccio 'nobilissimo pittore'"
+      - "Vasari gave the Rucellai Madonna to Cimabue and could not find the Maestà"
+      - "Followers: his nephew Segna di Bonaventura, Ugolino di Nerio, the Master of Città di Castello; traces in Simone Martini and in the Lorenzetti brothers"
 
 scholars:
+  - title: "Bacci, Peleo"
+    url: "/scholars.html#bacci-peleo"
+  - title: "Bartalini, Roberto"
+    url: "/scholars.html#bartalini-roberto"
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
+  - title: "Belting, Hans"
+    url: "/scholars.html#belting-hans"
+  - title: "Bologna, Ferdinando"
+    url: "/scholars.html#bologna-ferdinando"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
   - title: "Brandi, Cesare"
     url: "/scholars.html#brandi-cesare"
   - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
-  - title: "De Marchi, Andrea"
-    url: "/scholars.html#de-marchi-andrea"
+  - title: "Castelnuovo, Enrico"
+    url: "/scholars.html#castelnuovo-enrico"
+  - title: "Chelazzi Dini, Giulietta"
+    url: "/scholars.html#chelazzi-dini-giulietta"
+  - title: "Conti, Alessandro"
+    url: "/scholars.html#conti-alessandro"
+  - title: "Lisini, Alessandro"
+    url: "/scholars.html#lisini-alessandro"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
-  - title: "Meiss, Millard"
-    url: "/scholars.html#meiss-millard"
-  - title: "Offner, Richard"
-    url: "/scholars.html#offner-richard"
+  - title: "Milanesi, Gaetano"
+    url: "/scholars.html#milanesi-gaetano"
+  - title: "Pope-Hennessy, John"
+    url: "/scholars.html#pope-hennessy-john"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
+  - title: "Schmidt, Victor Michael"
+    url: "/scholars.html#schmidt-victor-michael"
+  - title: "Seidel, Max"
+    url: "/scholars.html#max-seidel"
+  - title: "Stubblebine, James H."
+    url: "/scholars.html#stubblebine-james-h"
+  - title: "Suida, Wilhelm"
+    url: "/scholars.html#suida-wilhelm"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
+  - title: "Volpe, Carlo"
+    url: "/scholars.html#volpe-carlo"
+  - title: "Weigelt, Curt H."
+    url: "/scholars.html#weigelt-curt"
 ---
 
-## Early Life and Family
+## Introduction
 
-*Duccio di Buoninsegna* was born in Siena around 1255-1260, emerging from the artisan class of the Tuscan republic that would become synonymous with the distinctive elegance and chromatic sophistication of Sienese painting. The patronymic "di Buoninsegna" identifies his father as Buoninsegna, though no records survive documenting this parent's profession or social standing, leaving Duccio's familial background in the obscurity typical of thirteenth-century artisan families.
+Duccio di Buoninsegna was a painter of Siena. He is documented from 1278, and his activity in Tuscany can be followed until 1311. His birth is not recorded. He is already called a painter in the first document, of 1278, so he was probably at least twenty years old at that time. For this reason scholars place his birth around 1255, and not later than 1260.
 
-The absence of the aristocratic "di" or "del" prefixes associated with noble lineages indicates that the Buoninsegna family belonged to the productive classes—craftsmen, merchants, or minor professionals—who formed the economic backbone of the Sienese commune. Early documents placing Duccio in Siena throughout his career suggest that his family maintained established urban residence rather than recent immigration from the contado, positioning them within the complex network of guild associations, parish affiliations, and neighborhood loyalties that structured medieval urban life. The city of Siena during Duccio's youth, having recently achieved its greatest political and military triumph with the 1260 Battle of Montaperti<a href="/endnotes.html#fn-montaperti" class="footnote"><sup>1</sup></a> against Florence, was experiencing cultural flowering that would establish it as a major center of Italian art, creating an environment wherein a talented young painter could aspire to professional success and social recognition.
+For a painter of his time Duccio is well documented. The archival research of the last century and a half, from <a href="/scholars.html#milanesi-gaetano">Gaetano Milanesi</a> in 1854 to <a href="/scholars.html#lisini-alessandro">Alessandro Lisini</a> in 1898, Davidsohn in 1900, <a href="/scholars.html#bacci-peleo">Peleo Bacci</a> in 1932, <a href="/scholars.html#brandi-cesare">Cesare Brandi</a> in 1951, and White and <a href="/scholars.html#stubblebine-james-h">James Stubblebine</a> in 1979, allows a fairly precise biography. Stubblebine published fifty documents.
 
-Duccio's artistic training, though entirely undocumented, must have occurred within the established Sienese workshop traditions that maintained close connections to Byzantine artistic practices while gradually incorporating Gothic influences from transalpine sources. The identity of his master remains unknown, with various scholars proposing different candidates including *[Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html)*, the shadowy figure associated with several thirteenth-century Sienese panels, or unidentified Byzantine masters who may have worked in Siena during the mid-thirteenth century.
+Only two documented works survive. The first is the large panel commissioned in 1285 for [Santa Maria Novella](/Content/Churches/Basilica-Santa-Maria-Novella.html) in Florence, the Rucellai Madonna, now in the Uffizi. The second is the Maestà painted on both faces for the high altar of Siena Cathedral, signed and documented between 1308 and 1311, now in the Museo dell'Opera del Duomo. More than twenty years separate the two works, and they differ greatly. The development between them has been hard to reconstruct, and the rest of Duccio's catalogue rests on attribution.
 
-The profound understanding of Byzantine compositional principles, iconographic conventions, and technical procedures evident throughout Duccio's career indicates immersion in this tradition from his earliest training, whether through direct instruction from Greek painters or through intensive study of Byzantine icons and manuscripts circulating in Siena. The city's position along trade routes connecting Italy with the Eastern Mediterranean facilitated the importation of Byzantine artworks that served as models for local painters, while Siena's diplomatic and commercial relationships with Constantinople and other Byzantine centers created opportunities for direct contact with Greek artistic traditions. The workshop environment wherein Duccio acquired his craft would have emphasized meticulous technical training in panel preparation, the grinding and application of expensive pigments, the complex procedures of gold leaf application and tooling, and the carefully systematized approaches to figure drawing and drapery rendering that characterized Byzantine practice.
+## The documents
 
-The first documentary reference to Duccio appears in 1278, when he is recorded as receiving payment for painting twelve chests or coffers for the Sienese commune's Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>2</sup></a> office, establishing that by his early twenties he had achieved sufficient professional recognition to secure civic commissions. This early document, prosaic in its reference to decorative rather than devotional work, nevertheless confirms Duccio's integration into the professional networks that connected artisan workshops with institutional patrons. The subsequent documentary trail, though fragmentary, reveals a career characterized by both extraordinary artistic achievement and persistent financial difficulties, with multiple records documenting fines for various civic infractions, debts to creditors, and failure to meet military service obligations. These financial troubles, contrasting with the prestigious commissions Duccio commanded, suggest either improvident personal habits, the economic pressures facing even successful artists in an era of irregular payment schedules and expensive materials, or perhaps political difficulties resulting from factional alignments in Siena's turbulent civic life.
+The first record of Duccio as a painter dates from November 1278. The commune of Siena paid him forty soldi for painting twelve chests that held its documents. In July and August 1279 he received ten soldi for painting the covers of the books of the Camerlengo and of the Four. In the same year a maker of large wooden shields, Tura di Ughetto, was fined four hundred lire for wounding "Duccium pittorem". The document was published by <a href="/scholars.html#bartalini-roberto">Roberto Bartalini</a> in 2024. Duccio was still in Siena in March and April 1280, when he was fined the considerable sum of one hundred lire<a href="/endnotes.html#fn-lira-senese" class="footnote"><sup>1</sup></a>. After that the documents are silent about him for five years. A "Guccio Boninsegna" fined ten soldi in January 1285, for being found by the watch of the podestà after the third bell, may have been Duccio himself.
 
-Family circumstances emerge obliquely through scattered documentary references, indicating that Duccio married and fathered multiple children, though his wife's name and the exact number of offspring remain uncertain. References to "Duccio's sons" in various documents suggest at least two male children, while other evidence points to daughters as well, indicating a household of substantial size requiring ongoing economic support. Whether any of Duccio's children followed him into the painting profession cannot be determined from surviving records, though the absence of any documented "Duccio dynasty" comparable to the Memmi or Berlinghieri families suggests that his workshop remained a personal rather than dynastic enterprise. The economic burden of maintaining a large family may partially explain the financial difficulties that punctuate the documentary record, with Duccio required to balance the slow payment schedules of major ecclesiastical commissions against the immediate needs of dependent household members. Property records indicate that Duccio owned a house in Siena's Stalloreggi district near the cathedral, positioning him within the urban fabric close to his most important patron while suggesting sufficient prosperity to maintain real estate despite periodic financial pressures.
+On 15 April 1285 "Duccius quondam Boninsegne pictor de Senis" was in Florence. There he accepted the commission of the Compagnia dei Laudesi<a href="/endnotes.html#fn-compagnia-dei-laudesi" class="footnote"><sup>2</sup></a> of Santa Maria Novella for a large panel in honour of the Virgin. Scholars identify this panel with the Rucellai Madonna. By 8 October of the same year he was back in Siena, where the commune paid him eight soldi for decorating the cover of another book of the Camerlengo and of the Four.
 
-## Patrons and Commissions
+Further payments for the covers of the commune's books follow in January 1286, August 1291, January 1292, March 1294 and October 1295, according to <a href="/scholars.html#bologna-ferdinando">Ferdinando Bologna</a>. The art historian <a href="/scholars.html#bellosi-luciano">Luciano Bellosi</a> gives the years 1279, 1285, 1291, 1292, 1294 and 1295 for these painted wooden covers (on the genre, see [The Tavolette di Biccherna of Siena](/Content/Papers/The-Tavolette-di-Biccherna-of-Siena.html)). In 1292 Duccio joined the Council of the Bell for the terzo of Camollia. On 9 November 1294 he owned a house in the contrada of Camporegio.
 
-The cathedral chapter of Siena, the *Opera del Duomo*, provided Duccio with his most significant and prestigious patronage relationship, commissioning works that would establish his historical reputation and transform Sienese painting. The great Maestà altarpiece, commissioned in 1308 for the cathedral's high altar and completed in 1311, represents the culmination of Duccio's career and one of the most ambitious artistic undertakings of the early fourteenth century. This extraordinary commission, documented through surviving contracts that specify dimensions, subject matter, and payment schedules, required Duccio to create a double-sided altarpiece of unprecedented scale and complexity—the front depicting the Madonna enthroned in majesty surrounded by saints and angels, the back presenting an extensive narrative cycle depicting scenes from Christ's Passion.
+In July 1295 he was appointed to a commission of six men. Its task was to decide where to build the new fountain, the Fonte Nuova or Fonte d'Ovile. The first member of the commission was [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html), who had just returned from Pisa.
 
-The cathedral chapter's decision to entrust this supreme commission to Duccio, rather than seeking a Florentine master like [Cimabue](/Content/Artists/XIII-c/Cimabue.html) or [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) whose innovations were transforming Tuscan painting, affirmed Siena's cultural independence and its confidence in local artistic traditions. The contract stipulated that Duccio personally execute the work, prohibiting the kind of extensive workshop assistance common in large commissions, demonstrating the patrons' specific desire for his individual hand rather than generic workshop production. The payment structure, involving substantial advances followed by completion payment totaling 3,000 gold florins<a href="/endnotes.html#fn-gold-florin" class="footnote"><sup>3</sup></a>, an enormous sum reflecting both the work's scale and Duccio's elevated status, provided economic security during the altarpiece's three-year execution period.
+The fines continue throughout the documents. Bellosi lists fines in 1280, 1285, 1289, 1294, 1295, 1299, 1302, 1309 and 1310. Some were for failing in civic duties. In Bellosi's view they look more like penalties that he paid so as not to give up his profitable work as a painter.
 
-The celebration surrounding the Maestà's installation in June 1311, documented in contemporary chronicles describing a processional movement of the altarpiece from Duccio's workshop to the cathedral accompanied by clergy, civic officials, and rejoicing crowds, testifies to the work's perceived importance as a civic as well as religious monument. This public triumph, rare in medieval artistic production, positioned Duccio as a figure of civic pride whose achievements brought glory to the Sienese republic.
+From December 1295 to April 1302 the Sienese documents are silent again. On 7 April 1302 Duccio is recorded in Siena once more, and he never left the city again. In April and May of that year he was called on to pay debts. In December 1302 the commune paid him forty-eight lire for "una tavola o vero Maestà" with a predella, painted for the altar of the chapel of the Nine in the Palazzo Pubblico. This painting is lost. In August 1304 he owned land and a vineyard in the contrada of Castagneto, on the Tressa. On 25 September 1305 Duccio, Mino di Martino and the brothers Vitale, Nello and Bruno di Ugolino were each fined six hundred lire for an armed attack with knives on a certain Vanni di Tura, who was wounded. Bartalini compares these episodes with the life of the poet Cecco Angiolieri, who was also fined many times and whose children also refused his inheritance.
 
-The Maestà's subsequent history, remaining on the cathedral's high altar until 1506 when it was moved to accommodate changing liturgical practices and later dismantled with panels dispersed to various museums, ensures its enduring accessibility to scholarship while tragically destroying the original unified composition. The Opera del Duomo's continuing patronage extended to other commissions, including the great circular stained glass window for the cathedral's apse, with the Burial, Assumption and Coronation of the Virgin between the four Evangelists and four saints. The documents show that work on it was in hand in 1287-1288 but do not name its designer; the attribution to Duccio was proposed by <a href="/scholars.html#carli-enzo">Enzo Carli</a> in 1946.
+On 9 October 1308 a detailed document shows him at work on the most important commission of his life, the Maestà for the high altar of Siena Cathedral. On 20 December 1308 the Opera of the cathedral lent him forty florins<a href="/endnotes.html#fn-gold-florin" class="footnote"><sup>3</sup></a>, to be repaid by 1 January. The loan was made by the operaio himself, ser Iacopo de' Mariscotti, who had signed the agreement of October. In June 1311 the Maestà was carried to the cathedral.
 
-The *Compagnia dei Laudesi*<a href="/endnotes.html#fn-compagnia-dei-laudesi" class="footnote"><sup>4</sup></a>, the lay confraternity associated with the Dominican church of Santa Maria Novella in Florence, provided Duccio with his most significant Florentine commission—the great Rucellai Madonna, executed around 1285. This work, though long attributed to Cimabue before its commissioning contract of 1285 was connected with the panel in 1889 and accepted in the early twentieth century, represents a crucial moment in the cross-pollination between Florentine and Sienese artistic traditions.
+By then Duccio had a house and workshop near the Porta Stalloreggi, in the parish of San Quirico. He was fined one hundred lire in 1309 and twenty-four lire in 1310. In June 1313 he took on debts. On 16 September 1315, for once, he was a creditor of the Gabella, for eighteen soldi and four denari.
 
-The commission brought Duccio to Florence at a formative moment in his career, exposing him to Florentine workshop practices, to Cimabue's innovations in monumental panel painting, and to the competitive artistic environment that characterized Florence in the 1280s. The Laudesi's choice of a Sienese painter for a major Florentine commission suggests either dissatisfaction with available local talent or recognition that Duccio possessed distinctive qualities unavailable among Florentine masters. The altarpiece's subsequent installation in the prominent chapel of the Laudesi confraternity within Santa Maria Novella ensured high visibility, making it a subject of observation and emulation by Florentine painters who absorbed aspects of Duccio's lyrical linearity and chromatic sophistication while maintaining distinct Florentine characteristics. The work's monumental scale, comparable to Cimabue's contemporary Maestà panels, and its technical brilliance established Duccio's reputation beyond Siena and demonstrated that provincial Sienese traditions could compete with metropolitan Florentine achievements.
+Duccio died in 1318. In a document of that year about the house at the Porta Stalloreggi, his wife Taviana is called "uxor olim Duccij pictoris", the widow of Duccio the painter. His seven children then renounced the inheritance. The deed of renunciation was drawn up by the notary ser Raniero di Bernardo on 3 August 1319. On 16 October 1319 the General Council of the commune ratified it, and on the same day the children paid twenty soldi to the treasury for the renunciation.
 
-Additional Sienese ecclesiastical patrons included various religious orders and confraternities commissioning portable altarpieces, devotional panels, and processional standards. The church of San Domenico in Siena, the principal Dominican establishment in the city, may have commissioned works from Duccio, though secure attributions remain contested. The Franciscan presence in Siena similarly created demand for panel paintings and crucifixes meeting mendicant devotional emphases. These smaller-scale commissions, often involving Madonna and Child compositions or saints' panels intended for domestic devotion or confraternity chapels, provided steady income supplementing major commissions while allowing Duccio to develop the smaller-scale compositions and intimate devotional imagery that characterized much of his production. The proliferation of works attributed to Duccio or his workshop, scattered across European and American museums, testifies to substantial production meeting diverse patronage needs, though the challenges of distinguishing autograph works from workshop productions and later imitations complicate assessment of the full scope of his activity.
+## Family
 
-Civic patronage beyond the cathedral commission appears in scattered documents, including the 1278 reference to painted coffers for the Biccherna office and other records indicating Duccio's involvement in various municipal decorative programs. The Sienese commune's extensive use of art for political messaging, civic identity formation, and the glorification of republican virtues created demand for painters capable of executing both prestigious altarpieces and utilitarian decorative work. Duccio's apparent willingness to accept such varied commissions, from supreme religious art to practical decorative jobs, reflects the economic realities facing even celebrated masters in an era when artistic prestige did not guarantee financial security. The civic commissions positioned Duccio within the broader social and political networks structuring Sienese life, creating relationships with communal officials and wealthy citizens that might generate additional patronage while also exposing him to the factional conflicts and civic obligations that occasionally manifested in the fines and penalties documented in fiscal records.
+Duccio's father, Buoninsegna, was the son of another Buoninsegna. A document of 31 January 1229 calls this elder Buoninsegna "Lucensis", a word that may name his father or may mean that he came from Lucca. Duccio's father seems to have died between January and April 1285.
 
-## Artistic Innovations
+Duccio had a sister, Betta, who was still alive in 1318–1319. He also had a brother, Buonaventura. Buonaventura was the father of the painter [Segna di Bonaventura](/Content/Artists/XIV-c/Segna-di-Bonaventura.html), so Segna was Duccio's nephew as well as one of his best-known followers. Segna in turn was the father of the painters Francesco and Niccolò di Segna.
 
-Duccio's fundamental achievement lay in perfecting a distinctively Sienese synthesis of Byzantine tradition with Gothic elegance, creating a style characterized by lyrical linearity, chromatic sophistication, and emotional refinement that would define Sienese painting for generations. His figures, while maintaining Byzantine elongated proportions and frontal orientation appropriate to devotional imagery, were inflected with Gothic grace—the gentle S-curve of standing figures, the delicate articulation of hands and facial features, the flowing linearity of drapery folds that followed body contours while creating decorative patterns of extraordinary beauty.
+Duccio married Taviana, who survived him. They had seven children: Ambrogio, Andrea, Galgano, Tommè, Giorgio, Margherita and Francesco. All seven were alive when he died.
 
-This synthesis transcended mere eclecticism to create an integrated stylistic language wherein Byzantine spiritual authority and Gothic courtly refinement reinforced each other. The result was imagery that satisfied traditional devotional expectations while appealing to increasingly sophisticated aesthetic sensibilities shaped by exposure to French Gothic manuscripts, ivory carvings, and luxury objects circulating through commercial and diplomatic networks. Duccio's figures possessed a refinement and elegance that distinguished them from the more robust, sculpturally conceived figures of contemporary Florentine masters like Giotto, establishing the aesthetic polarity between Florentine and Sienese traditions that would persist throughout the fourteenth century.
+## The Paris question
 
-The chromatic innovations that distinguish Duccio's work transformed Sienese painting's relationship to color, establishing standards of chromatic sophistication that influenced subsequent generations. His palette, while employing the traditional expensive pigments—ultramarine blue from lapis lazuli, vermillion red, gold leaf—deployed them with unprecedented subtlety and complexity. The technique of modulating primary colors through careful application of translucent glazes created chromatic richness and depth unavailable through opaque application alone.
+The documents are silent about Duccio from December 1295 to April 1302. For this reason Stubblebine (1979) and Deuchler (1984) proposed to identify him with a "Duch de Siene", also called "Duche le lombart", who appears in the Paris tax rolls of 1296 and 1297. This man lived in the rue aux Prêcheurs, in the parish of Saint-Eustache. Painters did live in that quarter of Paris at the time. Deuchler adopted the idea with conviction, and it would explain the Gothic element in Duccio's art.
 
-The soft transitions between tones, the subtle variations in hue across single colored surfaces, and the calculated color harmonies relating different elements within compositions demonstrated color functioning as a primary expressive and organizational tool rather than merely providing local identification of objects. The extensive use of gold, not simply as background signifying transcendent realm but tooled into elaborate decorative patterns, punched into radiating haloes, and applied to create highlights on drapery, created works of extraordinary visual splendor that satisfied patrons' desires for manifest luxury while serving devotional functions. This chromatic sophistication, combined with meticulous craftsmanship in gold application and surface preparation, established technical standards that subsequent Sienese painters would emulate and develop.
+Other scholars have given good reasons for doubt, among them <a href="/scholars.html#previtali-giovanni">Giovanni Previtali</a> (1984) and <a href="/scholars.html#castelnuovo-enrico">Enrico Castelnuovo</a> (1983). Bologna notes that in 1336 another Sienese painter of the same name was working at Avignon, and he asks whether this was the man recorded in Paris forty years earlier. Bellosi calls the Paris documents "much contested". He thinks they probably refer to a namesake, and observes that a stay in 1296–1297 could not in any case explain a change in Duccio's art that began more than ten years earlier.
 
-Duccio's approach to narrative painting, most fully realized in the Maestà's predella and back panels depicting Christ's Passion, revolutionized the possibilities for visual storytelling within the constraints of altarpiece format. The sequential narrative panels, arranged to be read in careful order, presented the Passion story with unprecedented psychological subtlety and attention to human interaction. Rather than depicting single iconic moments frozen in hieratic arrangements, Duccio showed narrative unfolding through time, with characters interacting through gesture and glance, crowds responding with varied emotions, and spatial settings suggesting the physical environments wherein biblical events occurred.
+A "Duccius pictor" is also recorded at Pisa in May 1302, among the many men who completed the mosaic of the Maestà in the apse of the cathedral. The document gives no place of origin. Lisini (1898) and Brandi (1951) already judged that this painter can hardly be Duccio.
 
-The Entry into Jerusalem, the Last Supper, the Betrayal, the Crucifixion, and the Resurrection appear not as timeless theological symbols but as witnessed events involving recognizable human psychology and social dynamics. This narrative approach, while maintaining doctrinal orthodoxy and devotional decorum, created imagery inviting viewers' emotional engagement and imaginative participation in sacred history. The influence of this narrative innovation extended beyond Siena to shape Italian painting's approach to religious storytelling, establishing models that artists throughout the fourteenth century would study and develop.
+## Formation: Guido da Siena or Cimabue?
 
-The refinement of linear draftsmanship that characterizes Duccio's work represented crucial innovation in the technical procedures of panel painting. His underdrawings, partially revealed through technical investigation employing infrared reflectography and X-radiography, show extraordinarily precise and confident line work establishing compositions with minimal revision. This draftsmanship served multiple functions: defining figure contours with elegant flowing lines that themselves possessed aesthetic beauty, establishing complex drapery patterns that would guide subsequent paint application, and creating architectural frameworks situating figures within spatial settings. The visible outlines in finished works, rather than being entirely covered by opaque paint layers, often remained partially visible, contributing to the linear quality that distinguishes Sienese from Florentine painting. This emphasis on line as a primary expressive tool, creating rhythmic patterns across compositions and defining forms through contour rather than through volumetric modeling, established aesthetic principles that would characterize Sienese tradition and influence the development of International Gothic style in the late fourteenth century.
+The documents say nothing about Duccio's training, and the question remains open. One group of scholars, above all <a href="/scholars.html#belting-hans">Hans Belting</a> (1982), links it to the local tradition of Byzantine character, shaped by [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) and his circle.
 
-The integration of architectural and landscape elements within narrative compositions, while less revolutionary than contemporary Florentine spatial innovations, demonstrated Duccio's sophisticated understanding of how environmental setting contributes to narrative legibility and emotional effect. The Maestà predella panels show buildings rendered in oblique projection suggesting spatial recession, interiors with visible architectural details providing context for human action, and landscape elements—hills, trees, architectural complexes—establishing location and creating compositional frameworks. While Duccio never achieved the systematic perspectival consistency that Giotto would develop, his empirical approaches to spatial representation created convincing settings wherein narratives unfolded. The careful attention to architectural detail, including recognizable building types drawn from contemporary Italian urban architecture, grounded biblical narratives in familiar visual vocabularies that aided viewers' imaginative engagement. This approach to environmental representation, balancing decorative stylization with observational accuracy, influenced subsequent Sienese painting's characteristic treatment of landscape and architecture as integral narrative elements rather than mere backdrop.
+Another group, led by <a href="/scholars.html#longhi-roberto">Roberto Longhi</a> (1948 and 1951) and followed by <a href="/scholars.html#volpe-carlo">Carlo Volpe</a> (1954) and by Bologna (from 1960 onwards), makes Duccio a pupil and even a collaborator of [Cimabue](/Content/Artists/XIII-c/Cimabue.html). Their starting point is the fact that the Rucellai Madonna could pass as a work of Cimabue for five centuries. Longhi called Duccio "not only a pupil, but almost a creature of Cimabue". These scholars place the young Duccio among the painters of Cimabue's frescoes in the upper church of San Francesco at Assisi. Longhi saw his hand in an angel in a window of the transept and in the Crucifixion and the Expulsion from Paradise in the nave. Duccio's dependence on the Cimabue of Assisi had already been argued by <a href="/scholars.html#carli-enzo">Enzo Carli</a> (1946).
 
-## Artistic Influences
+The thesis of a training with Cimabue and of work at Assisi has been firmly rejected by Belting (1977), by White and Stubblebine (1979) and by Bellosi (1985). Bellosi nevertheless stresses the close bond between the young Duccio and Cimabue. He accepts two proposals of the Longhi school: Volpe's attribution of the Crucifix of Bracciano and Bologna's attribution of the Madonna of Buonconvento. He also places this bond within a wider Cimabuesque culture in Siena, which began with the late works of Guido da Siena and included [Rinaldo da Siena](/Content/Artists/XIII-c/Rinaldo-da-Siena.html), [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html) and [Vigoroso da Siena](/Content/Artists/XIII-c/Vigoroso-da-Siena.html).
 
-The Byzantine artistic tradition provided the foundational vocabulary of Duccio's visual language, supplying iconographic conventions, compositional formulas, and technical procedures that he would transform into distinctively Sienese expressions. The *maniera greca*, as Byzantine-influenced Italian painting was termed, dominated Sienese artistic practice throughout the thirteenth century, with local painters maintaining closer connections to Byzantine precedents than their Florentine contemporaries. Duccio's formation within this tradition instilled profound understanding of Byzantine principles—the hierarchical organization of sacred figures, the symbolic deployment of gold backgrounds signifying transcendent realm, the elongated proportions and frontal orientation of devotional figures, the systematized approaches to facial features and drapery rendering.
+The origin of the Gothic element in Duccio's art is also debated. Bellosi traces it to Gothic works that could be seen in Italy, such as the polylobed panels of the Crucifix of the cappella della Pura in Santa Maria Novella, and above all the frescoes of the Master Oltremontano, a painter probably of English origin, in the upper walls of the right transept at Assisi. Bologna accepts these sources. He also recalls his own view (1982) that a first impulse may have come from the Swabian current that reached Siena from the time of Frederick II.
 
-However, Duccio's relationship to Byzantine tradition transcended imitation to become creative transformation, as he inflected inherited conventions with Gothic grace, chromatic sophistication, and psychological subtlety that produced works feeling simultaneously traditional and innovative. The continuing prestige of Byzantine art in early fourteenth-century Italy, particularly in Siena where political and commercial connections to the East remained strong, meant that Duccio's sophisticated synthesis of Byzantine and Gothic elements satisfied conservative expectations while introducing aesthetic refinements that appealed to increasingly cultivated patronage.
-
-*Guido da Siena*, the enigmatic master associated with several mid-thirteenth-century Sienese panels, may have influenced Duccio's formation either as direct teacher or as the source of workshop traditions Duccio inherited through intermediaries. The stylistic connections between works attributed to Guido and Duccio's early productions—particularly in approach to the Madonna and Child theme and in treatment of drapery patterns—suggest continuities of workshop practice, though the chronological relationship between the two masters remains contested among scholars. Whether Duccio trained in a workshop maintaining Guido's traditions or developed his style through independent study of earlier Sienese painting, the existence of established local precedents provided foundations upon which he built his distinctive achievements. This local Sienese tradition, characterized by particular approaches to color, line, and decorative elaboration, differentiated Sienese painting from contemporary Florentine developments and established the aesthetic principles that Duccio would perfect and transmit to subsequent generations.
-
-The influence of *French Gothic art*, transmitted through illuminated manuscripts, ivory carvings, metalwork, and other luxury objects circulating through trade and diplomatic networks, shaped Duccio's synthesis of Byzantine tradition with Gothic elegance. The distinctive qualities of Gothic art—the elongated figure proportions with characteristic S-curve poses, the refined facial features and delicate gestures, the flowing linear drapery patterns, the interest in decorative elaboration and surface richness—found selective incorporation in Duccio's work.
-
-The exposure to French artistic products may have occurred through multiple channels: Sienese banking families maintaining operations in France, ecclesiastical connections bringing French manuscripts and luxury objects to Italian religious houses, or diplomatic exchanges between Siena and French royal or papal courts. The selective adoption of Gothic characteristics while maintaining fundamental Byzantine compositional principles demonstrates Duccio's sophisticated approach to influence, incorporating innovations serving his aesthetic purposes while rejecting elements incompatible with Italian devotional conventions. This Gothic influence would become increasingly prominent in Sienese painting after Duccio, particularly in the work of [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html), but Duccio established the fundamental synthesis that made later developments possible.
-
-*[Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html)* and other Florentine painters working in Siena provided models of how Byzantine tradition could be inflected with emerging naturalistic tendencies and emotional intensity. Coppo's Madonna del Bordone, painted in Siena in 1261, the year after the Battle of Montaperti, demonstrated powerful chiaroscuro modeling and emotional expressiveness that influenced Sienese painters including possibly the young Duccio.
-
-The exposure to Florentine innovations, whether through works like the Madonna del Bordone remaining in Siena or through Duccio's own presence in Florence during the Rucellai Madonna commission, created opportunities for cross-regional artistic exchange. However, Duccio's response to Florentine precedents involved selective adaptation rather than wholesale adoption, as he maintained distinctively Sienese characteristics—the primacy of line over mass, the emphasis on decorative richness and chromatic sophistication, the preference for elegant refinement over dramatic power—that distinguished his work from Florentine contemporaries like Cimabue and Giotto. This capacity to absorb useful innovations while maintaining stylistic identity characterized Duccio's sophisticated approach to artistic influence and established Siena's distinctive aesthetic path.
-
-## Travels and Career
-
-Duccio's documented presence in Florence around 1285 to execute the Rucellai Madonna commission represents his most significant professional journey beyond Siena and provided crucial exposure to Florentine artistic developments. The travel to Florence, approximately 70 kilometers from Siena across the Chianti hills, would have required several days' journey with the necessary equipment, assistants, and materials for executing a major altarpiece. The decision to accept a Florentine commission demonstrates Duccio's professional ambition and willingness to compete in the broader Tuscan artistic marketplace rather than limiting his practice to Siena. Florence in the 1280s, experiencing rapid economic growth and ambitious building programs including the ongoing construction of the new cathedral (Santa Maria del Fiore) and major mendicant churches, represented an extraordinarily competitive artistic environment wherein multiple masters of exceptional ability competed for prestigious commissions. Duccio's ability to secure the Rucellai Madonna commission from the Compagnia dei Laudesi demonstrates that his reputation had spread beyond Siena and that Florentine patrons recognized distinctive qualities in his work unavailable from local masters.
-
-The Florentine sojourn provided opportunities for observing Cimabue's recent works, including his great Maestà for Santa Trinita and possibly early work in the Florentine baptistery or other civic projects. The stylistic dialogue between Duccio's Rucellai Madonna and Cimabue's approximately contemporary Madonna panels suggests mutual observation and perhaps competitive emulation, with both masters working within Byzantine compositional traditions while introducing distinctive innovations. Whether Duccio and Cimabue met personally, engaged in workshop visits, or simply studied each other's completed works cannot be determined from surviving evidence, though the proximity of their Florentine activities creates possibilities for direct interaction. The exposure to Florentine painting's emerging emphasis on volumetric modeling and spatial experimentation, visible in works by Cimabue and the young Giotto, may have catalyzed some of Duccio's own spatial interests evident in later works like the Maestà predella panels, though he never adopted the systematic perspectival approaches that would characterize Florentine developments.
-
-Beyond the documented Florentine journey, Duccio's career appears primarily Sienese, with his workshop established in the Stalloreggi district near the cathedral and his major commissions coming from local ecclesiastical and civic patrons. The decision to maintain a Siena-based practice, rather than seeking opportunities in more cosmopolitan centers like Florence, Rome, or the papal court, reflected both the vitality of Sienese patronage and perhaps Duccio's integration into local social and professional networks that provided continuing commissions. Siena in the late thirteenth and early fourteenth centuries, though smaller than Florence and lacking comparable international banking operations, maintained sufficient wealth and civic ambition to support sophisticated artistic production. The cathedral building program, the expansion of civic palaces, the construction and decoration of numerous churches and confraternity chapels created ongoing demand for painting services that successful masters like Duccio could monopolize. The absence of documented travel beyond the Florentine commission suggests either that Duccio's Sienese patronage network satisfied his economic needs or that local civic obligations, family responsibilities, or personal preferences kept him rooted in his native city despite opportunities that might have existed elsewhere.
-
-The organization of Duccio's workshop, though incompletely documented, appears to have involved multiple assistants whose participation in major commissions helped meet production demands while training the next generation of Sienese painters. The scale of undertakings like the Maestà, involving hundreds of individual narrative panels and figures, required assistance in preparatory work, gold application, background preparation, and possibly execution of secondary figures under Duccio's supervision. The 1308 contract for the Maestà, specifying that Duccio personally execute the work, should be understood as requiring his direct involvement and artistic control rather than literally prohibiting all assistant participation in a multi-year project of such scale. The question of which assistants worked in Duccio's shop and which later became independent masters remains largely speculative, though stylistic analysis of works by [Ugolino di Nerio](/Content/Artists/XIV-c/Ugolino-di-Nerio.html), [Segna di Bonaventura](/Content/Artists/XIV-c/Segna-di-Bonaventura.html), and other early fourteenth-century Sienese painters suggests they absorbed Duccio's principles either through direct workshop training or through intensive study of his works. This workshop structure, combining master's artistic authority with assistant labor, characterized medieval artistic production and enabled the execution of ambitious projects while transmitting technical knowledge and aesthetic principles across generations.
-
-## Death and Legacy
-
-Duccio's death, occurring in Siena in 1318 or 1319, concluded a career spanning approximately four decades and establishing the foundations of Sienese painting for subsequent centuries. The final documentary references, from 1318, indicate continuing professional activity and ongoing financial entanglements, suggesting death occurred while Duccio remained engaged with workshop production and civic life. The circumstances of death and burial remain undocumented, with no tomb identified or commemorative inscriptions preserved that might provide contemporary assessments of his achievement. This biographical lacuna, typical for fourteenth-century artists, contrasts with the enduring fame of his works, particularly the great Maestà whose installation seven years earlier had occasioned public celebration. The absence of detailed death records or testamentary documents complicates understanding of how his workshop assets and professional legacy were distributed, though the emergence of numerous painters working in styles derivative from Duccio suggests that workshop traditions and possibly pattern books or drawings were preserved and transmitted to subsequent practitioners.
-
-The immediate impact of Duccio's death on Sienese painting manifested in the proliferation of followers and imitators who perpetuated his stylistic principles while gradually introducing modifications reflecting changing aesthetic preferences. *Ugolino di Nerio*, whose documented career extends from the early fourteenth century through the 1320s and 1330s, represents the most accomplished of Duccio's immediate followers, maintaining the master's chromatic sophistication and compositional principles while introducing subtle variations in figure types and decorative elaboration. *Segna di Bonaventura*, Duccio's nephew or cousin according to some interpretations of documentary evidence, perpetuated family workshop traditions and created works closely adhering to Ducciesque principles. The *Duccio school* or *Duccio manner* dominated Sienese panel painting throughout the first half of the fourteenth century, with numerous painters producing Madonnas, crucifixes, and altarpieces that replicated or varied Duccio's compositions and stylistic characteristics. This prolonged influence, extending decades beyond his death, testifies to the perceived authority and aesthetic success of his artistic solutions and to Siena's conservative cultural tendencies that valued continuity with established traditions.
-
-The transformation of Duccio's influence through the work of Simone Martini, Siena's other great fourteenth-century master, demonstrates how Ducciesque foundations supported progressive developments rather than stifling innovation. Simone, born around 1284 and thus active as Duccio reached career maturity, absorbed fundamental principles from the older master while introducing Gothic refinements, increased spatial sophistication, and courtly elegance. The relationship between Duccio and Simone—whether involving direct workshop training, collegial observation, or independent parallel development—remains debated, though stylistic connections suggest meaningful engagement with Ducciesque precedents. Simone's capacity to build upon Duccio's achievements while creating distinctive innovations established the pattern whereby strong local traditions facilitated rather than inhibited creative development, as subsequent generations found in established masters' works both inspiration and challenge requiring surpassing. The marriage alliance connecting Simone to the Memmi family through his wife Giovanna, daughter of [Memmo di Filippuccio](/Content/Artists/XIV-c/Memmo-di-Filippuccio.html), created professional networks linking major Sienese artistic families and ensuring continued dominance of painting production by interconnected workshop dynasties.
-
-The dispersal of the great Maestà, dismantled in the sixteenth century with panels sold or donated to various institutions, paradoxically ensured Duccio's continued visibility while destroying the work's original unified conception. The central panel depicting the Madonna enthroned, now in Siena's Museo dell'Opera del Duomo, and the numerous predella and back panel narratives scattered across museums in London, New York, Washington, and elsewhere, allow detailed study of Duccio's technique and narrative sophistication while preventing apprehension of the altarpiece's original overwhelming scale and theological complexity. Modern museum installations, typically presenting individual panels as autonomous artworks rather than reconstructing original relationships, reflect contemporary aesthetic preferences for isolated contemplation but sacrifice understanding of how the Maestà functioned as integrated devotional and theological program. Scholarly efforts to reconstruct the original configuration through photographic documentation and hypothetical diagrams provide conceptual understanding while the physical dispersal remains irreversible, exemplifying broader tensions between preserving historical context and enabling modern accessibility in museum culture.
-
-The historiographical assessment of Duccio's achievement has evolved substantially across centuries, reflecting changing criteria for evaluating artistic quality and shifting understanding of the relationship between Byzantine tradition and Renaissance innovation. Vasari's<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>5</sup></a> sixteenth-century account, while recognizing Duccio's importance as a founder of the Sienese school, positioned him within a narrative of gradual progress toward Renaissance naturalism that implicitly devalued his Byzantine-inflected style as representing incomplete movement away from medieval conventions. This Renaissance and post-Renaissance perspective, privileging volumetric naturalism and systematic perspectival space, found Duccio's linear elegance and decorative sophistication less revolutionary than Giotto's spatial and sculptural achievements, relegating Sienese tradition to secondary status in art historical narratives dominated by Florentine developments. Modern twentieth-century scholarship, informed by revised appreciation for medieval art's aesthetic and theological sophistication and by recognition that Renaissance naturalism represented one possible artistic direction rather than inevitable progress, has substantially elevated Duccio's reputation and recognized his achievement on its own terms rather than as imperfect anticipation of Renaissance ideals.
-
-The technical investigations employing scientific analysis, infrared reflectography revealing underdrawings, X-radiography exposing compositional changes and structural details, and pigment analysis identifying materials and techniques, have enriched understanding of Duccio's working methods and established more secure attributions by distinguishing his hand from workshop assistants and later imitators. These studies confirm extraordinary technical sophistication underlying works whose surface beauty might suggest purely decorative concerns, revealing complex preparatory procedures, sophisticated color mixing and layering strategies, and meticulous craftsmanship that required years of training to master. The examination of panel construction, including wood selection, join patterns, and structural supports, provides evidence about workshop organization and the practical logistics of creating large-scale altarpieces requiring collaboration among specialized craftsmen. This scientific approach, complementing traditional connoisseurial analysis based on visual comparison and stylistic assessment, creates more comprehensive understanding of Duccio's achievement and establishes him definitively as one of the supreme masters of early Italian painting whose technical brilliance matched his aesthetic refinement.
-
-## Major Works and Masterpieces
-
-### Maestà (central panel)
+## The Rucellai Madonna
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-07.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-07-zoom.jpg" alt="Maestà (central panel)">
-  <figcaption>Maestà (central panel), 1308-11, tempera and gold on panel, 214 x 435 cm, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_054.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04-zoom.jpg" alt="Large gabled panel: the Virgin in a dark blue mantle on a wooden throne set at an angle, holding the Child, with three pairs of kneeling angels on either side and small roundels with half-length figures along the frame.">
+  <figcaption>Virgin and Child enthroned, surrounded by angels (known as the Rucellai Madonna), c. 1285, tempera and gold on panel, 450 × 290 cm, Galleria degli Uffizi, Florence. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_-_Rucellai_Madonna.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-### Maestà (Virtual reconstruction of the front section)
+On 15 April 1285 the Compagnia dei Laudesi of Santa Maria Novella commissioned Duccio to paint a large panel in honour of the Virgin. All scholars identify it with the Rucellai Madonna, now in the Uffizi. The panel measures 450 × 290 cm. According to Bellosi it is the largest thirteenth-century panel painting that survives. The roundels on the frame contain half-length figures of prophets and saints. One of them is the Dominican Peter Martyr, founder of the Compagnia dei Laudesi, and this detail supports the identification of the panel with the one named in the document.
+
+The direct model among Cimabue's works is his Madonna in the Louvre, which came from the church of San Francesco at Pisa. The restoration of 1989 recovered the dense folds of the Virgin's blue mantle, very close to those of the Paris panel. As in Cimabue, the Virgin sits on a wooden throne placed at an angle, and the frame with roundels also follows the Louvre panel. The angels, however, do not stand around the throne: they kneel in pairs at its sides, on three levels. The gold thread that runs along the edge of the Virgin's mantle is a Gothic motif, and so are the small, very elongated pointed openings in the carving of the throne.
+
+For centuries the panel was given to Cimabue. Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>4</sup></a> took over an older opinion and even considered it Cimabue's masterpiece. As a result the publication of the document of 1285 by Fineschi in 1790 passed unnoticed. Milanesi knew the document too, but only in 1889 did Wickhoff connect it with the panel. Even after that, many scholars found it hard to give the Rucellai Madonna to Duccio. An anonymous "Master of the Rucellai Madonna" was created by <a href="/scholars.html#suida-wilhelm">Wilhelm Suida</a> (1905) and Cecchi (1928). The monographs by Stubblebine and White (both 1979) and by Deuchler (1984) do not doubt the attribution.
+
+## The stained glass window
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02-zoom.jpg" alt="Maestà (Ricostruzione virtuale della parte anteriore)">
-  <figcaption>Maestà (Virtual reconstruction of the front section), 1308-11, tempera and gold on panel, 370 x 450 cm. Image: <a href="https://commons.wikimedia.org/wiki/File:Maest_0_duccio_1308-11_siena_duomo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05-zoom.jpg" alt="Circular stained glass window in nine panels: the burial, Assumption and Coronation of the Virgin in the centre, four standing saints at the sides and the four Evangelists in the corners.">
+  <figcaption>Stained Glass Window, attributed to Duccio, 1287–1288, stained glass, Museo dell'Opera del Duomo, Siena (a copy now fills the apse). Photo: <a href="https://commons.wikimedia.org/wiki/File:Original_rose_window_of_the_Duomo_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016_(2).jpg">José Luiz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-### Maestà (Virtual reconstruction of the back section)
+The large circular window of the apse of Siena Cathedral shows three scenes of the Virgin. From the bottom they are her Burial, her Assumption and her Coronation. Around them are the four Evangelists and Saints Bartholomew, Ansanus, Crescentius and Savinus. The documents do not name the designer, but they show that work on the window was in hand in 1287–1288. Bologna dates it about 1288.
+
+Carli attributed the window to Duccio in 1946. Bellosi finds the attribution hard to dispute, because of the close affinities with the Rucellai Madonna and the Madonna of Crevole, although it has been disputed. The memory of Cimabue is still so strong that White (1966 and 1979) gave the window to Cimabue himself. Bologna also rejects the old link with the name of Iacopo di Castello, which appears only in 1369.
+
+Bellosi points out one new feature. The throne of Christ and the Virgin in the Coronation and the thrones of the Evangelists are no longer the wooden seats of Byzantine tradition that Duccio had taken from Cimabue. They are architectural thrones of marble, of the kind introduced by [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Since no works by Giotto from these years survive, Bellosi sees in the thrones of the window the first sign of the young Florentine painter's new ideas.
+
+## Works before the Maestà
+
+The Madonna of Crevole, in the Museo dell'Opera del Duomo, and the small Madonna of the Franciscans, in the Pinacoteca Nazionale of Siena, belong close in time to the Rucellai Madonna. Even scholars who did not accept the Rucellai Madonna as Duccio's considered these two panels early masterpieces by him. Only Stubblebine (1979) doubted the Madonna of Crevole and gave it to a "Crevole Master". Bologna places it, together with the Madonna of Castelfiorentino, just before the Rucellai Madonna.
+
+Bellosi gives other works to the young Duccio when he was still close to Cimabue. One is the Crucifix formerly in the Orsini castle at Bracciano, in the Odescalchi collection; Bologna (1983) sees it as a work of collaboration between Cimabue and Duccio. Another is the Madonna in the museum of sacred art of the Val d'Arbia at Buonconvento, badly damaged but in Bellosi's view certainly an early work of Duccio. The large Madonna of the Gualino collection in the Galleria Sabauda at Turin is closer to Cimabue, and therefore earlier. Its attribution is still debated. Some recent studies give it back to Cimabue, while Bartalini (2024) keeps it as an early work of Duccio.
+
+The small Maestà in the Kunstmuseum at Bern was first given to Duccio by <a href="/scholars.html#toesca-pietro">Pietro Toesca</a> in 1930. Its attribution has since been both rejected and confirmed. Bellosi places it at the time of the window, because its marble throne is identical to those of the glass. Bologna, following <a href="/scholars.html#conti-alessandro">Alessandro Conti</a> (1980) and Previtali (1984), dates it later than the Madonna of the Franciscans and calls it Giottesque.
+
+The small half-length Madonna formerly in the Stoclet collection in Brussels stands behind a marble parapet carried on small corbels. These corbels quote the painted framework of the stories of Saint Francis at Assisi. Here the painter introduces a novelty: a white veil replaces the red maphorion of Byzantine tradition under the Virgin's mantle. Duccio used the veil again up to the Maestà and beyond, and it became a constant motif of Sienese painting of the Trecento. The larger Madonna in the Galleria Nazionale dell'Umbria at Perugia comes from the convent of San Domenico in that city. Bellosi thinks it was probably the centre of a dossal and dates it close to the Stoclet Madonna.
+
+Scholars do not agree on the chronology, and sometimes on the attribution, of several small works. They include the tabernacle in the National Gallery, London, with Saint Dominic and Saint Aurea, or perhaps Saint Agnes as Brandi thought; the triptych in the Museum of Fine Arts, Boston, with the Crucifixion between Saint Nicholas and Saint Gregory; and the triptych at Hampton Court in the Royal Collection. Stubblebine gave the Hampton Court triptych to the painter of the Bern Maestà, as a member of Duccio's circle. Its autograph status has often been doubted, but it was reaffirmed by Shearman (1983), and Bologna gives it to Duccio at an early stage, well before the Maestà. Bellosi also gives the Boston triptych to Duccio himself. The London and Boston triptychs were connected with the Dominican cardinal Niccolò da Prato by <a href="/scholars.html#schmidt-victor-michael">Victor Schmidt</a> (1996), and Bartalini, following Schmidt, places them before the Maestà.
+
+The dossal no. 28 in the Pinacoteca Nazionale of Siena has five compartments, with the Virgin and Child between Saints Augustine, Paul, Peter and Dominic, and five gables above. It is usually identified with the polyptych that Fabio Chigi saw in 1625 in the abbey of San Donato in Siena, with Duccio's signature and the date 1310. Bartalini (2003, 2024) instead connects it with the high altar of San Domenico in Camporegio and dates it about 1305.
+
+## The Maestà of Siena Cathedral
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-03.jpg" alt="Maestà (Ricostruzione virtuale della parte posteriore)">
-  <figcaption>Maestà (Virtual reconstruction of the back section), 1308-11, tempera and gold on panel, 370 x 450 cm. Image: <a href="https://commons.wikimedia.org/wiki/File:Maest_001_duccio_siena_duomo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-07.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-07-zoom.jpg" alt="The Virgin in a dark blue mantle enthroned with the Child, among rows of angels and saints, with four kneeling saints in front and half-length apostles in small arches above.">
+  <figcaption>Maestà (central panel), 1308–1311, tempera and gold on panel, Museo dell'Opera del Duomo, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_054.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The monumental double-sided altarpiece commissioned for Siena cathedral's high altar represents Duccio's supreme achievement and one of the most ambitious artistic undertakings of the medieval period. The front face, depicting the Madonna and Child enthroned in majesty surrounded by saints and angels, measures approximately 214 × 435 cm for the central panel alone, with additional predella panels and pinnacles bringing the total original height to nearly 5 meters.
+### The documents and the procession
 
-The Virgin, seated on an elaborate Gothic throne rendered with architectural detail suggesting actual constructed furniture, holds the Christ Child who turns toward her in a gesture of tender intimacy while maintaining hieratic authority appropriate to his divine nature. The surrounding saints, arranged in careful hierarchical order with apostles nearest the throne and local Sienese saints including patron saints Ansanus, Savinus, Crescentius, and Victor in prominent positions, create a heavenly court testifying to Siena's special relationship with the Virgin, the city's patron. The angels flanking the throne, rendered with varied facial expressions and individualized features despite conforming to bilateral symmetry, suggest psychological presence and create the impression of a living celestial assembly rather than abstract theological diagram.
+The oldest surviving document on the Maestà is dated 9 October 1308. Bellosi describes it as a "carta di pacti", an agreement between the painter and the operaio of the cathedral, ser Iacopo. The operaio granted the painter a salary, and the painter undertook to paint the panel as well as he could and knew how. Duccio also promised not to accept any other work, and to paint the panel "suis manibus", with his own hands.
 
-The technical execution demonstrates Duccio's supreme mastery of panel painting and his sophisticated understanding of how large-scale works must balance overall compositional legibility with rewards for close inspection. The gold background, extensively tooled with punched patterns creating radiating haloes and decorative borders, catches and reflects light differently depending on viewing angle, creating shimmering effects that suggest immaterial transcendent realm.
+This document was long read as the contract of commission, and so the work was thought to have begun in 1308. Instead, <a href="/scholars.html#pope-hennessy-john">John Pope-Hennessy</a> (1980, 1983) proposed that the painting had begun earlier. In his view three years would have required more help from assistants than the work shows. Bologna agrees that the document does not make a commission but takes it as already made, and specifies its terms. He adds, however, that the later documents of 1309–1310 do not suggest that the work was much further advanced in 1308 than had always been thought. In 1310, or perhaps in 1308–1309, the price of each of the stories on the back was still being agreed.
 
-The Virgin's ultramarine blue mantle, painted using expensive lapis lazuli pigment that contemporary documents specify was provided by the cathedral patrons, achieves chromatic intensity and depth through careful layering of translucent glazes over opaque base layers. The elaborate throne architecture, rendered with attention to Gothic decorative vocabulary including pointed arches, crockets, finials, and tracery patterns, demonstrates Duccio's familiarity with contemporary architectural forms and his capacity to translate three-dimensional structures into painted representation. The predella panels beneath the main composition, depicting scenes from Christ's infancy and the Virgin's final days on earth, extend the theological program while demonstrating Duccio's narrative sophistication in small-scale format.
+On 9 June 1311 the Maestà was carried from the painter's workshop to the cathedral. An anonymous Sienese chronicle describes the procession. The bells rang, and the bishop, a large company of priests and friars, the Nine, all the officials of the commune and the people took part. Bellosi reads the event as a sign of the civic value of the painting rather than of a general enthusiasm for art.
 
-The back panels, originally visible only to clergy serving at the altar and depicting an extensive Passion cycle in twenty-six narrative scenes, represent Duccio's most revolutionary contribution to narrative painting and demonstrate possibilities for sequential storytelling within altarpiece format. The scenes, arranged to be read from left to right and top to bottom, present the Passion story from the Entry into Jerusalem through the post-Resurrection appearances with unprecedented psychological subtlety and attention to human interaction.
+The chronicler Agnolo di Tura del Grasso wrote that the Maestà cost more than three thousand gold florins. Cecilia Jannella considers this figure certainly exaggerated.
 
-The Entry into Jerusalem shows crowds greeting Christ with varied gestures and expressions, children climbing trees for better views, architectural settings suggesting actual urban spaces—creating vivid recreation of witnessed events rather than iconic theological statement. The Last Supper depicts the disciples arranged around a table with Christ instituting the Eucharist, their faces showing the beginning recognition of approaching betrayal, while Judas's position and gesture subtly differentiate him from the faithful apostles. The Betrayal shows Judas's kiss occurring amid crowd of soldiers and disciples, with Peter cutting off the high priest's servant's ear and Christ simultaneously healing the wound—multiple temporally distinct moments compressed into unified composition that nevertheless maintains narrative clarity.
+Duccio signed the Maestà on the step of the throne: "Mater sancta Dei / sis causa Senis requiei / sis Ducio vita / te quia pinxit ita" ("Holy Mother of God, be the cause of peace for Siena, be life to Duccio, because he painted you thus").
 
-The Crucifixion, the central and largest back panel, presents the culminating Passion event with dramatic power tempered by decorative elegance characteristic of Duccio's aesthetic. Christ on the cross, rendered with the curved body of the Christus patiens iconography pioneered earlier by [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) but inflected with Duccio's characteristic refinement, dominates the composition while crowds of mourners, soldiers, and witnesses fill the surrounding space.
-
-The Virgin Mary, collapsing in grief and supported by holy women, and Saint John the Evangelist, gesturing toward the dying Christ, anchor the composition's left side while soldiers casting lots for Christ's garments and the converted centurion recognizing Christ's divinity occupy the right. The spatial depth suggested through overlapping figures and the carefully rendered city of Jerusalem visible beyond the cross demonstrates Duccio's capacity for spatial representation while maintaining the flat gold background's theological significance. The emotional range expressed through varied facial expressions and gestures—grief, confusion, hostility, recognition—creates psychologically rich narrative inviting viewers' empathetic engagement with the Passion's human dimensions.
-
-The subsequent dismantling of the Maestà, beginning in the sixteenth century and continuing through the nineteenth century, scattered the predella and back panels across international museums, with the National Gallery London, the Frick Collection and Metropolitan Museum of Art in New York, the National Gallery of Art in Washington, and other institutions holding individual scenes. This dispersal, while allowing widespread access to Duccio's narrative brilliance, prevents apprehension of the original work's overwhelming scale and complex theological program wherein individual narrative panels functioned as components of comprehensive salvation history. Modern scholarly reconstructions, combining photographic documentation with careful analysis of panel dimensions, wood grain patterns, and narrative sequence, allow conceptual understanding of original configuration while the physical reunification remains impossible given current ownership distribution across multiple institutions.
-
-### Virgin and Child enthroned, surrounded by angels (the Rucellai Madonna)
+### The composition
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-04-zoom.jpg" alt="Madonna Rucellai">
-  <figcaption>Virgin and Child enthroned, surrounded by angels (known as the Rucellai Madonna), c. 1285, tempera and gold on panel, 450 x 290 cm, Galleria degli Uffizi, Florence. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_-_Rucellai_Madonna.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-02-zoom.jpg" alt="Digital reconstruction of the front of the Maestà: the enthroned Virgin among angels and saints, with the predella below and the crowning panels above.">
+  <figcaption>Maestà (Virtual reconstruction of the front section), 1308–1311, tempera and gold on panel, 370 × 450 cm. Image: <a href="https://commons.wikimedia.org/wiki/File:Maest_0_duccio_1308-11_siena_duomo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The monumental panel commissioned by the Compagnia dei Laudesi for the Dominican church of Santa Maria Novella represents Duccio's most significant Florentine work and demonstrates his capacity to compete with Florentine masters on their home territory. The composition, measuring approximately 450 × 290 cm, depicts the Virgin and Child enthroned and surrounded by six angels in an arrangement closely paralleling contemporary Florentine Maestà compositions by Cimabue while introducing distinctively Sienese characteristics. The Virgin, seated on an elaborate throne rendered with architectural detail, holds the Christ Child who turns toward her in an intimate gesture while maintaining the frontal orientation appropriate to devotional imagery. The surrounding angels, kneeling in adoration with varied gestures and individualized facial features, create a celestial court emphasizing the Virgin's queenly status and divine motherhood.
-
-The technical execution reveals Duccio's supreme craftsmanship and his sophisticated chromatic sense, with the Virgin's ultramarine blue mantle achieving extraordinary intensity through careful layering of expensive lapis lazuli pigment. The gold background, extensively tooled with punched patterns creating decorative borders and radiating haloes, demonstrates the importance of surface richness and material luxury in devotional panel painting. The delicate modeling of facial features, particularly the Virgin's refined physiognomy with its elongated proportions and subtle volumetric suggestion, exemplifies Duccio's synthesis of Byzantine conventions with emerging naturalistic tendencies. The drapery treatment, combining flowing linear rhythms with attention to how cloth falls and drapes around bodies, creates decorative patterns that please the eye while suggesting underlying corporeal forms. The angels' rainbow-hued robes—rose, green, violet, ochre—demonstrate Duccio's interest in chromatic variety and harmonious color relationships that distinguish his work from more austere contemporary Florentine practice.
-
-The work's attribution history illuminates broader issues of artistic identity and the construction of canonical narratives in art history. The panel's long attribution to Cimabue, based on Vasari's sixteenth-century account and perpetuated through subsequent centuries, reflected assumptions that major Florentine commissions would necessarily be executed by Florentine masters and perhaps also implicit devaluation of Sienese artistic capabilities. The recognition in 1889 that the commissioning contract of 1285, published as early as 1790, referred to this panel revolutionized understanding and required reassessment of relationships between Florentine and Sienese painting traditions. The recognition that a Sienese painter could successfully compete for a major Florentine commission and create a work initially mistaken for a Florentine master's production demonstrated the sophistication of cross-regional artistic exchange and the arbitrary nature of strict regional school distinctions. The Rucellai Madonna's stylistic characteristics—the linear grace, the chromatic sophistication, the refined facial features—now appear clearly Sienese in retrospect, yet the work's capacity to function successfully within Florentine aesthetic contexts demonstrates that regional styles, while distinctive, remained sufficiently flexible to accommodate varied patronage expectations and competitive pressures.
-
-### Stained Glass Window
+The Maestà measures 370 cm in height and 450 cm in width, and it is painted on both faces. On the front the Virgin and Child sit enthroned among twenty angels and ten saints. Four of the saints, the patrons of the city, kneel in the foreground. Above them, in a separate row, are half-length figures of the apostles. Higher still, in the crowning, were at least six stories of the Virgin after the death of Christ, following the account of the *Legenda aurea*. Six of these panels survive, all in Siena, but most have been cut down and altered in shape. The front predella held seven stories of the Infancy of Christ, alternating with prophets.
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05.jpg" data-zoom-src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-05-zoom.jpg" alt="Stained Glass Window">
-  <figcaption>Stained Glass Window, attributed to Duccio, 1287-88, stained glass, about 6 m in diameter, Museo dell'Opera del Duomo, Siena (a copy now fills the apse). Photo: <a href="https://commons.wikimedia.org/wiki/File:Original_rose_window_of_the_Duomo_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016_(2).jpg">José Luiz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-03.jpg" alt="Digital reconstruction of the back of the Maestà: a grid of small narrative scenes of the Passion in two registers, with further scenes in the predella and the crowning.">
+  <figcaption>Maestà (Virtual reconstruction of the back section), 1308–1311, tempera and gold on panel, 370 × 450 cm. Image: <a href="https://commons.wikimedia.org/wiki/File:Maest_001_duccio_siena_duomo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The great circular window made for the cathedral's apse is attributed to Duccio. The documents show that work on it was in hand in 1287-1288 but do not name its designer. The attribution was proposed by Carli in 1946. According to the Treccani *Enciclopedia dell'Arte Medievale*, it is hard to dispute, given the close affinities with the Rucellai Madonna and the Crevole Madonna, although it has been disputed; White (1979) even gave the window to Cimabue. The window, about 6 meters in diameter, shows three scenes of the Virgin in its central vertical band: from the bottom, her Burial, her Assumption and her Coronation. The four Evangelists sit at their desks in the corner fields, and Saints Bartholomew, Ansanus, Crescentius and Savinus stand in the side fields. Ornamental borders fill the rest of the circular format. If the design is Duccio's, it required translation of his characteristic figure style and chromatic sophistication into the distinct medium of colored glass, where light transmission rather than surface reflection creates visual effects and where the lead caming dividing individual glass pieces imposes structural constraints on design possibilities. In that case the collaboration between the designer providing the cartoon (full-scale preparatory drawing) and specialized glaziers executing the actual glass cutting, leading, and installation exemplifies the division of labor common in medieval artistic production, with different crafts contributing specialized expertise to collaborative projects.
+On the back the reading began again from the predella, where stories of the public life of Christ continued the Infancy. Only eight scenes of the public life survive. Above them the main field held twenty-six stories of the Passion, in two registers. The lower register is read first and then the upper one, and within each register the scenes run from left to right and from bottom to top, with some exceptions. The narrative draws on the four Gospels and, for the Descent into Limbo, on the apocryphal Gospel of Nicodemus. The back crowning held six stories of Christ after the Resurrection. In all, the Maestà had about fifty narrative scenes besides the main image.
 
-Made for the circular opening of the apse (the *occhio*) and visible throughout the cathedral's interior, the window was a focus of devotional attention and a demonstration of the Opera del Duomo's willingness to invest in artistic excellence across multiple media. The colored glass, with its jewellike intensity when illuminated by sunlight streaming through from behind, created chromatic effects impossible in panel painting or fresco, producing a glowing, immaterial vision appropriate to representing the Virgin and celestial court. The integration of the window with the cathedral's overall decorative program, coordinating with the sculptural elements of the façade and the painted altarpieces within, demonstrates the Opera del Duomo's comprehensive approach to creating unified artistic environments wherein different media reinforced common theological and aesthetic messages. The original is no longer in the apse. It has been moved to the Museo dell'Opera del Duomo, where it stands at the end of the gallery of the sculptures from the façade, and according to the Opera della Metropolitana a copy has replaced it in the apse. Its survival preserves the design in a medium where few medieval examples survive in good condition.
+Bellosi points to views of real places in these scenes: the walled towns in the Entry into Jerusalem and in the Road to Emmaus, and the typically Sienese street of the Healing of the Blind Man in London. Bologna sees in these views an anticipation of the town views of [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) and [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html).
 
-### Madonna and Child with Saints
+### Chronology of the parts and the workshop
+
+Conti (1980) observed that the painting carried to the cathedral in 1311 was probably only the main panel. The predella, with its more advanced treatment of space, would have been painted in the following years. Bologna finds it hard to believe that the panel was taken back to the workshop after it had been placed on the altar. He suggests instead that the stories of the Passion may have been painted before the front.
+
+The clause "suis manibus" has sometimes been read as a promise that Duccio would paint everything himself. Bellosi rejects this reading: the work of assistants is clear in the whole. Stubblebine (1973, 1979) tried to identify these assistants by name. He kept for Duccio only the main panel and the stories of the Infancy, and he gave the apostles to [Ugolino di Nerio](/Content/Artists/XIV-c/Ugolino-di-Nerio.html), the public life to [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html), the death of the Virgin to Segna di Bonaventura, and the stories of Christ to Ambrogio Lorenzetti. He divided the Passion among Ambrogio, Segna, Simone Martini and two anonymous masters. Bellosi does not accept this division, because the master's control is evident throughout. Bologna notes that even the scholars most inclined to such divisions have always recognised the unity of style of the Maestà.
+
+### Later history
+
+The first change came in 1375–1376, when a canopy of iron and wood with carved and painted figures, called the *cappello*, was added. In 1505 the Maestà was moved from the high altar to a place beside the altar of San Sebastiano, today the altar of the Crucifix. It stayed there until 1771. Vasari nevertheless did not find it: he wrote that he had tried to learn where the panel was, but had never been able to find it.
+
+On 1 August 1771 the Maestà was sawn through its thickness to separate the two faces. The predella and the crownings were removed, and the original carpentry was destroyed. Some panels left Siena in the moves that followed. Since 1878 the Maestà has been in the Museo dell'Opera del Duomo. The Istituto Centrale per il Restauro restored it between 1953 and 1958. Serious problems remain, above all on the front, where the faces of the Virgin and the Child are reduced to the preparatory layer.
+
+Besides the main faces and most of the stories, which are in Siena, eight panels have been identified in other collections. Three are in the National Gallery, London, two in the National Gallery of Art, Washington, one in the Thyssen-Bornemisza collection, one in the Kimbell Art Museum, Fort Worth, and one in the Frick Collection, New York. Four angels from the pinnacles also belong to the Maestà: in the Johnson Collection, Philadelphia; in the van Heek collection at 's-Heerenberg; at Mount Holyoke College, South Hadley; and formerly in the Stoclet collection, Brussels. A proposal of <a href="/scholars.html#boskovits-miklos">Miklós Boskovits</a> (1982) adds a small panel in Budapest to the stories of the public life. Conti (1980) proposed that a fragment with the crowned Virgin, also in Budapest, came from the crowning of the front. The reconstruction of the whole has occupied many scholars, from <a href="/scholars.html#weigelt-curt">Curt Weigelt</a> (1909) onwards.
+
+## Late works and the workshop
+
+After the Maestà it is hard to identify works that are surely by Duccio. The best candidate, according to Bologna, is the Maestà of the cathedral of Massa Marittima, also painted on both faces and now fragmentary. It must date after 8 January 1316. Bellosi links it with a document of 1316 in which the Nine of Massa decided to provide the cathedral with a panel. Arcangeli (1970) claimed it for Duccio himself. Stubblebine instead saw in the stories on the back the types of the young Ambrogio Lorenzetti.
 
 <figure>
-  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-06.jpg" alt="Madonna and Child with Saints">
-  <figcaption>Madonna and Child with Saints, 1300s, tempera and gold on panel, 128 x 234 cm, Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_The-Madonna-and-Child-with-Saints-138.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Duccio-di-Buoninsegna/duccio-di-buoninsegna-06.jpg" alt="Polyptych with the enthroned Virgin and Child between four standing saints, a row of half-length prophets above, and gables with angels and the blessing Christ.">
+  <figcaption>Madonna and Child with Saints (polyptych no. 47), tempera and gold on panel, 128 × 234 cm, from the church of the Spedale di Santa Maria della Scala; Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Duccio_The-Madonna-and-Child-with-Saints-138.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-It is a polyptych with five main panels, featuring the Madonna enthroned at the center, holding the blessing Child, surrounded by saints such as Agnes, John the Evangelist, John the Baptist, and Mary Magdalene; above them are patriarchs, prophets, and angels, culminating with Christ at the top. The structure reflects the typical Sienese style of the time, with overlapping panels creating a hierarchical and devotional effect, emphasizing the centrality of the Virgin. The gold of the background, stamped and engraved, lends a sacred and luminous aura, while the vivid colors—ultramarine blue for the Madonna’s mantle, intense reds—enhance the Byzantine solemnity fused with Gothic elegance.
+The polyptych no. 47 in the Pinacoteca Nazionale of Siena comes from the church of the Spedale di Santa Maria della Scala. Its structure is already of Trecento type. Above the Virgin and the four saints, Agnes, John the Evangelist, John the Baptist and Mary Magdalene, are ten patriarchs and prophets. The crowning has four gables with angels and a central one with the blessing Christ. In Bellosi's view the larger scale of the figures develops the central group of the Maestà. The poor condition of the main figures, whose faces are reduced to the greenish preparatory layer, has not helped the reputation of the work. The prophets above are better preserved.
 
-The Madonna, seated regally on a Gothic throne with mullioned windows, symbolizes divine Majesty, a recurring theme in Duccio’s work that evolves from the Italo-Byzantine tradition toward a greater humanistic tenderness; the Child wears the red-and-gold drapery typical of his divine nature, foreshadowing the Passion. The saints on either side, arranged symmetrically, serve as intercessors, embodying ideals of purity (Agnes), prophecy (John the Baptist), and redemption (Mary Magdalene), in a visual dialogue that invites the faithful to contemplation. This work, painted between ca. 1305–1318, reflects the Sienese context following the Maestà del Duomo (1311), showing Duccio’s evolution toward softer folds and flesh tones modeled with subtle chiaroscuro.
+The small panel with the Virgin enthroned and four angels, bought by the National Gallery, London, in 1968, has been compared with Duccio's early Madonnas of small format. Bellosi sets it apart from them for the same breadth that marks polyptych no. 47.
 
-Duccio uses lean tempera on prepared wood, with compass-drawn gold for halos and backgrounds, a technique derived from miniature painting and Byzantine art but innovated by influences from Cimabue and French Gothic art. The garments display fluid, decorative folds, no longer rigid as in Eastern models, with transparencies in the veil and delicate shadows suggesting bodily volume, foreshadowing Giotto’s naturalism. The hierarchical scale—larger figures at the center—and minute details, such as the mullioned windows of the throne, create illusory depth without Renaissance perspective, maintaining a mystical aura ideal for devotion.
+Other attributions are disputed. A fragmentary fresco was found in 1979–1980 under the *Guidoriccio* of Simone Martini in the Palazzo Pubblico of Siena. Its subject was identified by <a href="/scholars.html#max-seidel">Max Seidel</a> (1982) as the capture of the castle of Giuncarico in the Maremma, and Bellosi (1982) attributed it to Duccio. Bologna does not find this attribution convincing, nor the attribution to Duccio of the Crucifixion formerly in the collection of the Earl of Crawford.
 
-Probably created for a Franciscan or Sienese convent altar, the work bears witness to the zenith of the Sienese school, where Duccio blends Gothic spirituality and Byzantine rigor, distinguishing himself from Giotto through his linear and chromatic grace. Within the context of 14th-century Italian art, it represents the transition from medieval solemnity to a more intimate emotionality.
+## Followers and critical fortune
+
+Bellosi calls Duccio the founder of the Sienese school. A Madonna in the Pinacoteca Nazionale of Siena, given to Simone Martini by <a href="/scholars.html#chelazzi-dini-giulietta">Giulietta Chelazzi Dini</a> (1983–1984), suggests that Simone began close to Duccio. The Lorenzetti brothers, especially Pietro, also kept traces of an education with him. His direct followers include Ugolino di Nerio, who placed works even in Florence, and Segna di Bonaventura, his nephew. Bellosi also names the Goodhart Master and the Master of Città di Castello. The masterpiece of the latter, the Crucifixion formerly in the Crawford collection in Scotland, has been attributed to Duccio himself. In these same years old images such as the Madonna del Bordone of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) began to be brought up to date in this manner.
+
+Lorenzo Ghiberti<a href="/endnotes.html#fn-lorenzo-ghiberti" class="footnote"><sup>5</sup></a> knew Duccio's work at first hand. In his *Commentarii* he described the "tavola maggiore" of Siena Cathedral precisely. He wrote that Duccio "tenne la maniera greca", that he kept the Greek manner, and called him "nobilissimo pittore".
+
+Vasari gave the Rucellai Madonna to Cimabue.
+
+## Sources
+
+**Early sources**
+
+Ghiberti, Lorenzo, *I commentari*, ed. Julius von Schlosser, Berlin, 1912.
+
+Chigi, Fabio, list of the paintings, sculptures and buildings of Siena, 1625–1626, ed. Peleo Bacci, "L'elenco delle pitture, sculture e architetture di Siena compilato nel 1625-1626 da mons. Fabio Chigi poi Alessandro VII secondo il ms. Chigiano I.I,11", *Bullettino senese di storia patria*, new series, 10, 1939, pp. 197–213, 297–337.
+
+Anonymous Sienese chronicle, in Milanesi 1854, p. 169; see also *Cronache senesi*, ed. Alessandro Lisini and F. Jacometti, *Rerum Italicarum Scriptores*, 2nd series, XV, 6, 1939.
+
+Fineschi, Vincenzio, *Memorie istoriche che possano servire alle vite degli uomini del convento di Santa Maria Novella*, Florence, 1790, pp. XLI–XLII, 98, 118.
+
+Vasari, Giorgio, *Le vite de' più eccellenti pittori, scultori ed architettori* (1568), ed. Gaetano Milanesi, I, Florence, 1878, p. 655.
+
+**Modern studies**
+
+Arcangeli, Francesco, "La 'Maestà' di Duccio a Massa Marittima", *Paragone*, 21, 1970, no. 249, pp. 4–14.
+
+Bacci, Peleo, "Commentarii dell'arte senese. III. Notizia su Duccio, i figli, il nipote e i bisnipoti, pittori", *Bullettino senese di storia patria*, new series, 3, 1932, pp. 233–248.
+
+Bagnoli, Alessandro, Bartalini, Roberto, Bellosi, Luciano, and Laclotte, Michel (eds), *Duccio. Siena fra tradizione bizantina e mondo gotico*, Cinisello Balsamo, Silvana, 2003 (documents ed. Michele Pellegrini, pp. 573–583).
+
+Bartalini, Roberto, "Duccio: due frustoli documentari inediti (con una nota sulla cosiddetta 'Madonna' Gualino)", *Prospettiva*, 193, 2024, pp. 48–51.
+
+Bellosi, Luciano, "'Castrum pingatur in palatio'. Duccio e Simone Martini pittori di castelli senesi 'a l'esemplo come erano'", *Prospettiva*, 28, 1982, pp. 41–64.
+
+Bellosi, Luciano, *La pecora di Giotto*, Turin, 1985.
+
+Bellosi, Luciano, "Duccio di Buoninsegna", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1994.
+
+Belting, Hans, *Die Oberkirche von S. Francesco in Assisi. Ihre Dekoration als Aufgabe und die Genese einer neuen Wandmalerei*, Berlin, 1977.
+
+Belting, Hans, "The 'Byzantine' Madonnas: New Facts about their Italian Origin and Some Observations on Duccio", *Studies in the History of Art*, 12, 1982, pp. 7–22.
+
+Bologna, Ferdinando, "Ciò che resta di un capolavoro giovanile di Duccio. Nuovi studi sulla formazione del maestro", *Paragone*, 11, 1960, no. 125, pp. 3–31.
+
+Bologna, Ferdinando, *La pittura italiana delle origini*, Rome and Dresden, 1962.
+
+Bologna, Ferdinando, "The Crowning Disc of a Duecento 'Crucifixion' and Other Points Relevant to Duccio's Relationship to Cimabue", *The Burlington Magazine*, 125, 1983, pp. 330–340.
+
+Bologna, Ferdinando, "Duccio di Buoninsegna", in *Dizionario Biografico degli Italiani*, 41, Rome, Istituto della Enciclopedia Italiana, 1992, pp. 742–749.
+
+Boskovits, Miklós, review of Stubblebine and White, *The Art Bulletin*, 64, 1982, pp. 496–502.
+
+Brandi, Cesare, *Duccio*, Florence, 1951.
+
+Brandi, Cesare, *Il restauro della "Maestà" di Duccio*, Rome, 1959.
+
+Carli, Enzo, *Vetrata duccesca*, Florence, 1946.
+
+Castelnuovo, Enrico, "Arte delle città, arte delle corti tra XII e XIV secolo", in *Storia dell'arte italiana*, II, 1, Turin, Einaudi, 1983, pp. 218 ff.
+
+Cecchi, Emilio, *Trecentisti senesi*, Rome, 1928.
+
+Chelazzi Dini, Giulietta, "Un capolavoro giovanile di Simone Martini", *Prospettiva*, 33–36, 1983–1984, pp. 29–32.
+
+Conti, Alessandro, review of White 1979, *Prospettiva*, 23, 1980, pp. 98–101.
+
+Davidsohn, Robert, "Duccio di Buoninsegna von Siena", *Repertorium für Kunstwissenschaft*, 23, 1900, pp. 313–314.
+
+Deuchler, F., *Duccio*, Milan, 1984.
+
+Jannella, Cecilia, *Duccio di Buoninsegna*, Antella (Florence), Scala, and New York, Riverside, 1991 (English translation by Laura Molinaro Bailache).
+
+Lisini, Alessandro, "Notizie di Duccio pittore e della sua celebre ancona", *Bullettino senese di storia patria*, 5, 1898, pp. 20–51.
+
+Longhi, Roberto, "Giudizio sul Duecento", *Proporzioni*, 2, 1948, pp. 5–54.
+
+Longhi, Roberto, "Prima Cimabue, poi Duccio", *Paragone*, 2, 1951, no. 23, pp. 8–13.
+
+Milanesi, Gaetano, *Documenti per la storia dell'arte senese*, I, Siena, 1854.
+
+Pope-Hennessy, John, "A Misfit Master", *The New York Review of Books*, 27, 1980, no. 18, pp. 45–47.
+
+Pope-Hennessy, John, "Some Italian Primitives", *Apollo*, 118, 1983, pp. 10–13.
+
+Previtali, Giovanni, review of Deuchler 1984, *Prospettiva*, 37, 1984, pp. 72–76.
+
+Ragionieri, Giovanna, *Duccio*, Florence, 1989.
+
+Schmidt, Victor M., "Il trittico di Duccio alla National Gallery di Londra: la datazione, l'iconografia e il committente", *Prospettiva*, 81, 1996, pp. 19–30.
+
+Seidel, Max, "'Castrum pingatur in palatio'. I. Ricerche storiche e iconografiche sui castelli dipinti nel Palazzo Pubblico di Siena", *Prospettiva*, 28, 1982, pp. 17–41.
+
+Shearman, J., *The Early Italian Pictures in the Collection of Her Majesty the Queen*, Cambridge, 1983.
+
+Stubblebine, James H., "Duccio's Maestà of 1302 for the Chapel of the Nove", *The Art Quarterly*, 35, 1972, pp. 239–268.
+
+Stubblebine, James H., "Duccio and his Collaborators on the Cathedral Maestà", *The Art Bulletin*, 55, 1973, pp. 185–204.
+
+Stubblebine, James H., *Duccio di Buoninsegna and his School*, 2 vols, Princeton, 1979.
+
+Suida, Wilhelm, "Einige florentinische Maler aus der Zeit des Übergangs vom Duecento ins Trecento. I. Die Rucellai Madonna", *Jahrbuch der Königlich Preussischen Kunstsammlungen*, 26, 1905, pp. 28–39.
+
+Toesca, Pietro, "Trecentisti toscani nel Museo di Berna", *L'Arte*, 33, 1930, pp. 5–15.
+
+Volpe, Carlo, "Preistoria di Duccio", *Paragone*, 5, 1954, no. 49, pp. 4–22.
+
+Weigelt, Curt H., "Contributo alla ricostruzione della Maestà di Duccio di Buoninsegna che si trova nel Museo della Metropolitana di Siena", *Bullettino senese di storia patria*, 16, 1909, pp. 191–214.
+
+Weigelt, Curt H., "Duccio di Buoninsegna", in Thieme–Becker, *Künstlerlexikon*, X, Leipzig, 1914, pp. 25–29.
+
+White, John, *Art and Architecture in Italy: 1250 to 1400*, Harmondsworth, 1966.
+
+White, John, *Duccio: Tuscan Art and Medieval Workshop*, London, 1979.
+
+Wickhoff, Franz, "Über die Zeit des Guido von Siena", *Mitteilungen des Instituts für österreichische Geschichtsforschung*, 10, 1889, pp. 244–286.
