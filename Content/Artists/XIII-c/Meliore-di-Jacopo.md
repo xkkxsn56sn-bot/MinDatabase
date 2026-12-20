@@ -185,7 +185,7 @@ The Christ of the Judgment is more often associated with Coppo, whose style it r
 
 The mosaics were commissioned by the Arte di Calimala<a href="/endnotes.html#fn-calimala" class="footnote"><sup>1</sup></a>, the guild of cloth merchants that administered the Baptistery. A share in that enterprise would place Meliore among the leading masters of the city, beside Coppo and later Cimabue. On the evidence available it remains a hypothesis.
 
-The comparison with Coppo also runs through the panels. Coppo di Marcovaldo, who also fought at Montaperti and was captured by the Sienese, signed the Madonna del Bordone for the Servites<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>2</sup></a> of Siena in 1261. The two painters were contemporaries, citizens of the same city and soldiers in the same army, and the literature has long set their works side by side.
+The comparison with Coppo also runs through the panels. Coppo di Marcovaldo, who was also listed among the Florentines who fought at Montaperti, signed the Madonna del Bordone for the Servites<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>2</sup></a> of Siena in 1261. The two painters were contemporaries, citizens of the same city and soldiers in the same army, and the literature has long set their works side by side.
 
 Nothing comparable to Coppo's Sienese career is documented for Meliore. No source places him in Siena after Montaperti, and no surviving work is known as the joint work of the two painters.
 
