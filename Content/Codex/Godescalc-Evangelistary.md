@@ -222,7 +222,7 @@ Later sources recalled this Pippin as a warrior. Mütherich noted that some fift
 
 ## The Anointing of Two Kings
 
-On Easter Sunday, the day after the baptism, the pope anointed two of the king's sons as kings. Pippin became king of Italy, and his elder brother Louis king of Aquitaine.
+On Easter Sunday, the day after the baptism, the pope anointed two of the king's sons as kings. Pippin became king of Italy, and his younger brother Louis king of Aquitaine.
 
 The Frankish royal annals record the double anointing. They say that the two sons of the king were anointed as kings by Pope Hadrian.
 

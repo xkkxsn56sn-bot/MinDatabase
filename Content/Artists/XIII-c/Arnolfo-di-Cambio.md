@@ -205,7 +205,7 @@ Its fragments, in the Galleria Nazionale dell'Umbria, show thirsty figures drink
 
 After 1282 he made the monument of Cardinal Guillaume de Braye<a href="/endnotes.html#fn-cardinal-de-braye" class="footnote"><sup>3</sup></a> at Orvieto. Its inscription ends «Hoc opus fecit Arnolfus».
 
-The de Braye monument fixed a new form of wall tomb. Deacons draw back curtains to show the dead man, and above him the Virgin receives him.
+The de Braye monument fixed a new form of wall tomb. Acolytes draw back curtains to show the dead man, and above him the Virgin receives him.
 
 These works joined the Roman tradition of mosaic and inlay with Gothic forms. They made Arnolfo the most sought-after sculptor of the curia.
 
@@ -451,22 +451,22 @@ The fragment is small but powerful. Its pose is bold and its body full of life. 
 
 ### The de Braye Monument: History
 
-Guillaume de Braye was a French cardinal, created by Pope Urban IV<a href="/endnotes.html#fn-urban-iv" class="footnote"><sup>8</sup></a>. He was cardinal priest of San Marco in Rome. He died at Orvieto in 1282, while the papal court resided there. His monument was placed in the Dominican church of San Domenico. Its inscription gives the date of his death and ends with the words «Hoc opus fecit Arnolfus».
+Guillaume de Braye was a French cardinal, created by Pope Urban IV<a href="/endnotes.html#fn-urban-iv" class="footnote"><sup>8</sup></a>. He was cardinal priest of San Marco in Rome. He died in 1282. His monument was placed in the Dominican church of San Domenico at Orvieto. Its inscription gives the date of his death and ends with the words «Hoc opus fecit Arnolfus».
 
 The monument has been dismantled and rebuilt more than once. Its parts were rearranged in 1680, when the church was altered. In 1934 most of the church was demolished, except the transept. The monument was then reassembled, with some parts missing or misplaced. Romanini proposed a reconstruction of its original form.
 
-The monument rises in several levels. At the bottom stands a base with inlaid panels. Above it, the dead cardinal lies on a bier, while two deacons draw back the curtains. Above him, in a niche, the Virgin sits enthroned with the Child. At her sides stand two saints, one of whom presents the kneeling cardinal to her.
+The monument rises in several levels. At the bottom stands a base with inlaid panels. Above it, the dead cardinal lies on a bier, while two acolytes draw back the curtains. Above him, in a niche, the Virgin sits enthroned with the Child. At her sides stand two saints, one of whom presents the kneeling cardinal to her.
 
-The structure expresses the passage from death to salvation. The cardinal lies on earth, revealed to the living by the deacons. Above, he kneels before the Virgin, received by her. The saints act as his intercessors. The monument shows both his funeral and his hope of heaven.
+The structure expresses the passage from death to salvation. The cardinal lies on earth, revealed to the living by the acolytes. Above, he kneels before the Virgin, received by her. The saints act as his intercessors. The monument shows both his funeral and his hope of heaven.
 
 The de Braye monument became a model for Italian wall tombs. The motif of attendants drawing curtains recurs in later tombs. Tino di Camaino and other sculptors adopted it in Siena, Florence and Naples. The combination of effigy, curtains and Virgin became standard. Arnolfo's invention shaped funerary art for a century.
 
-Some scholars have identified the Virgin of the monument as a reworked ancient Roman statue. If so, Arnolfo adapted a classical figure to a Christian subject. Her high headdress, earrings and necklace with a crescent pendant recall Roman female portraits. The other figures, including the deacons and the cardinal, are carved by him and his workshop. Romanini thought that a second master carved the group of the kneeling cardinal with his patron saint.
+Some scholars have identified the Virgin of the monument as a reworked ancient Roman statue. If so, Arnolfo adapted a classical figure to a Christian subject. Her high headdress, earrings and necklace with a crescent pendant recall Roman female portraits. The other figures, including the acolytes and the cardinal, are carved by him and his workshop. Romanini thought that a second master carved the group of the kneeling cardinal with his patron saint.
 
 ### The de Braye Monument
 
 <figure>
-  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-14.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-14-zoom.jpg" alt="A tall marble wall tomb under a pointed gable. At the bottom, a base with inlaid panels between two twisted columns. Above, a row of small arches with mosaic, then the bier with an effigy and two deacons holding curtains. Higher up, an inscription panel, a niche with the Virgin and Child enthroned under a mosaic arch, and two standing saints at the sides.">
+  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-14.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-14-zoom.jpg" alt="A tall marble wall tomb under a pointed gable. At the bottom, a base with inlaid panels between two twisted columns. Above, a row of small arches with mosaic, then the bier with an effigy and two acolytes holding curtains. Higher up, an inscription panel, a niche with the Virgin and Child enthroned under a mosaic arch, and two standing saints at the sides.">
   <figcaption>Arnolfo di Cambio, monument of Cardinal Guillaume de Braye, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio,_monumento_al_cardinal_De_Braye,_1285,_Orvieto.jpg">Andreas Manessinger</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -476,7 +476,7 @@ At the bottom lies a broad base. Its front is divided into panels of inlaid marb
 
 Above the base runs a row of small arches on colonnettes. The spaces between them are filled with mosaic and coats of arms. This arcade forms the front of the sarcophagus. Its rhythm is regular and light. It recalls the arcades of Roman Cosmatesque work.
 
-Over the arcade lies the bier with the effigy of the cardinal. A sloping roof with ornament covers it like a canopy. At each end a deacon stands and holds back a curtain. The cardinal lies between them, with his head to the left. The scene is seen as through an opened tent.
+Over the arcade lies the bier with the effigy of the cardinal. A sloping roof with ornament covers it like a canopy. At each end an acolyte stands and holds back a curtain. The cardinal lies between them, with his head to the left. The scene is seen as through an opened tent.
 
 Above the bier rises the upper part of the monument. A panel with a long inscription stands in the centre. Above it, in a niche, the Virgin sits enthroned with the Child. The niche is framed by twisted colonnettes and a mosaic arch. A small pointed gable crowns it.
 
@@ -486,34 +486,34 @@ The whole monument is framed by a pointed arch and a gable painted on the wall. 
 
 The monument joins architecture, sculpture and colour in one design. Its levels lead the eye from the earthly bier to the heavenly throne. The white figures stand out against the coloured inlay. The structure is clear, orderly and rich. It is the masterpiece of Arnolfo's early maturity.
 
-### The Effigy and the Deacons: History
+### The Effigy and the Acolytes: History
 
-The central scene of the de Braye monument shows the dead cardinal on his bier. Two young deacons, one at each end, draw back the curtains of the funeral chamber. The motif shows the body to the living, as during the exposition before burial. It also recalls the curtains of a bed or of a canopy of honour. Arnolfo turned a moment of the rite into a permanent image.
+The central scene of the de Braye monument shows the dead cardinal on his bier. Two young acolytes, one at each end, draw back the curtains of the funeral chamber. The motif shows the body to the living, as during the exposition before burial. It also recalls the curtains of a bed or of a canopy of honour. Arnolfo turned a moment of the rite into a permanent image.
 
 The cardinal wears his liturgical vestments and a mitre. His head rests on a cushion, his hands are crossed on his body. His face is thin and marked by age, with sunken cheeks. The figure is close to the deceased as he was seen at his funeral. Some writers have suggested a death mask, but no source proves it.
 
-The deacons are young, with short curly hair and long tunics. They bend forward slightly as they hold the curtains. Their gestures are calm and practical, without display of grief. They seem to perform a duty rather than to mourn. Romanini compared their drapery with the corner statues of the San Paolo ciborium.
+The acolytes are young, with short curly hair and long tunics. They bend forward slightly as they hold the curtains. Their gestures are calm and practical, without display of grief. They seem to perform a duty rather than to mourn. Romanini compared their drapery with the corner statues of the San Paolo ciborium.
 
 Behind the effigy, the back wall of the chamber is covered with mosaic. Gold stars and geometric patterns glitter on a dark ground. The chamber thus becomes a precious space, like a reliquary. Above it, a sloping roof with carved ornament closes the scene. The whole recalls a small house or tent for the dead.
 
 The motif of the curtain-drawing attendants had a long future. Tino di Camaino and many later sculptors repeated it in their tombs. In Florence, Siena and Naples it became a standard part of the wall tomb. The idea combined theatre and liturgy in a new way. It is one of Arnolfo's most influential inventions.
 
-The figures were carved separately and set in place. Their present arrangement comes from the reconstruction of 1934. Some parts were lost or moved during the alterations of the church. Fragments of the monument are kept in the Museo dell'Opera del Duomo of Orvieto. The scene of the effigy and the deacons is nevertheless well preserved.
+The figures were carved separately and set in place. Their present arrangement comes from the reconstruction of 1934. Some parts were lost or moved during the alterations of the church. Fragments of the monument are kept in the Museo dell'Opera del Duomo of Orvieto. The scene of the effigy and the acolytes is nevertheless well preserved.
 
-### The Effigy and the Deacons
+### The Effigy and the Acolytes
 
 <figure>
-  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15-zoom.jpg" alt="Detail of a marble tomb. At the left, a young deacon with curly hair stands and holds back a fringed curtain. Beside him lies the effigy of a cardinal wearing a mitre, his head on a dark cushion, his hands crossed on his chest. Behind the effigy, the back wall is inlaid with gold mosaic in a star pattern. A carved sloping roof closes the scene above.">
-  <figcaption>Arnolfo di Cambio, effigy of Cardinal Guillaume de Braye with a deacon drawing the curtain, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_15_catafalco_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15-zoom.jpg" alt="Detail of a marble tomb. At the left, a young acolyte with curly hair stands and holds back a fringed curtain. Beside him lies the effigy of a cardinal wearing a mitre, his head on a dark cushion, his hands crossed on his chest. Behind the effigy, the back wall is inlaid with gold mosaic in a star pattern. A carved sloping roof closes the scene above.">
+  <figcaption>Arnolfo di Cambio, effigy of Cardinal Guillaume de Braye with an acolyte drawing the curtain, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_15_catafalco_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the left part of the funeral chamber, seen slightly from the left. The light is soft and warm. The marble is white and smooth. The mosaic behind glitters with gold. The upper edge of the image cuts the roof of the chamber.
 
-At the left stands a young deacon. He wears a long tunic with a narrow collar. His hair is short and curly, framing a round face. He bends his head and looks toward the dead cardinal. His expression is calm and attentive.
+At the left stands a young acolyte. He wears a long tunic with a narrow collar. His hair is short and curly, framing a round face. He bends his head and looks toward the dead cardinal. His expression is calm and attentive.
 
-With both hands the deacon holds a curtain and draws it back. The curtain falls in long, heavy folds from a rod above. Its lower edge ends in a fringe. The cloth is carved thin and supple. It almost covers the deacon's body.
+With both hands the acolyte holds a curtain and draws it back. The curtain falls in long, heavy folds from a rod above. Its lower edge ends in a fringe. The cloth is carved thin and supple. It almost covers the acolyte's body.
 
-Beside the deacon lies the effigy of the cardinal. His head, at the left, rests on a dark cushion. He wears a low mitre, decorated with a band. His face is thin, with closed eyes and a pointed nose. His expression is peaceful.
+Beside the acolyte lies the effigy of the cardinal. His head, at the left, rests on a dark cushion. He wears a low mitre, decorated with a band. His face is thin, with closed eyes and a pointed nose. His expression is peaceful.
 
 The cardinal's hands are crossed on his chest. One hand wears a glove, with a ring on the finger. His vestments fall in long, shallow folds over his body. A cloth covers the bier beneath him. Its folds hang over the front edge.
 
@@ -521,7 +521,7 @@ Behind the effigy, the back wall is covered with mosaic. It forms a pattern of s
 
 Above the chamber runs a projecting roof. Its slope is carved with fine ornament. Its edge is a moulding with small leaves. Below the bier runs another moulding with dentils. The chamber is enclosed like a precious box.
 
-The image shows Arnolfo's art of contrast. The white figures stand out against the gold mosaic. The calm effigy is set against the active gesture of the deacon. The soft curtain contrasts with the hard architecture. The scene is clear, solemn and close to life.
+The image shows Arnolfo's art of contrast. The white figures stand out against the gold mosaic. The calm effigy is set against the active gesture of the acolyte. The soft curtain contrasts with the hard architecture. The scene is clear, solemn and close to life.
 
 ### The Virgin and Child: History
 
@@ -564,7 +564,7 @@ The image joins ancient sculpture and medieval colour. The calm, massive Virgin 
 
 The inscription of the de Braye monument is set in a panel above the effigy. It is written in Gothic capitals, carved and filled with dark paste. Its verses commend the cardinal to Christ and to Saint Mark, the titular saint of his church. They name him as Guillaume de Braye, «Marci titulo decoratus». The text ends with the date of his death and the name of the sculptor.
 
-The date is given in a learned riddle. «Bis sex centenus binus bisque vicenus annus erat Christi quando mors affuit isti»: twice six hundred, two, and twice twenty. The sum gives the year 1282. The next line, «Obiit tercio kalendas Maii», gives the day, 29 April. The cardinal died at Orvieto, where the papal court then resided.
+The date is given in a learned riddle. «Bis sex centenus binus bisque vicenus annus erat Christi quando mors affuit isti»: twice six hundred, two, and twice twenty. The sum gives the year 1282. The next line, «Obiit tercio kalendas Maii», gives the day, 29 April.
 
 The last line reads «Hoc opus fecit Arnolfus», «Arnolfo made this work». It is the first surviving signature of Arnolfo. Romanini called it the first true artistic document of his career. The formula is short and direct. The monument must have been made soon after the cardinal's death.
 

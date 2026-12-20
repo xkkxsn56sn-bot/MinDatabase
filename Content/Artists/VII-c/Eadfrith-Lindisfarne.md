@@ -162,7 +162,7 @@ Not all scholars have accepted the colophon at face value. Lawrence Nees, in a c
 
 Æthelwald, named as the binder, had been prior and then abbot of Melrose before he succeeded Eadfrith as bishop of Lindisfarne in 721; he held the see until about 740. Symeon of Durham records that a stone cross made at his command was carried by the community with the body of Cuthbert. In the colophon he appears not as a scribe but as the man who completed the book after Eadfrith, giving it the binding without which it could not be used.
 
-The metalwork cover made by Billfrith is lost. It may have been removed or melted down during the Viking period or at the dissolution of Durham Priory, when the precious covers of many medieval books were stripped. Its appearance can be imagined from the few surviving early medieval treasure bindings, decorated with gold, gems and filigree, which turned the Gospel book into a precious object displayed on the altar and carried in procession.
+The metalwork cover made by Billfrith is lost. Symeon of Durham still describes its gold and gems when he tells how the book was recovered from the sea during the wanderings of the community in the late ninth century. Its appearance can be imagined from the few surviving early medieval treasure bindings, decorated with gold, gems and filigree, which turned the Gospel book into a precious object displayed on the altar and carried in procession.
 
 ## The Lindisfarne Gospels
 

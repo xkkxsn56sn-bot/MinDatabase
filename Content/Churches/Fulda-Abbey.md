@@ -180,7 +180,7 @@ The Baroque altar is not a medieval work, but it is the present form of the olde
   <figcaption>Codex Ragyndrudis, fols. 38v–39r, with the end of the letter of Agnellus and the beginning of a treatise attributed to Faustus, c. 700. Ink and colours on parchment. Fulda, Hochschul- und Landesbibliothek, Codex Bonifatianus 2. Image: <a href="https://commons.wikimedia.org/wiki/File:Fulda,_Ms_100_Bonifatianus_II_fol_38v-39r_Ragyndrudis_Codex_excerpt.jpg">Hochschul- und Landesbibliothek Fulda</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Codex Ragyndrudis is a small collection of theological treatises, many of them directed against the Arian heresy, written around 700 in a Merovingian script and named after a woman, Ragyndrudis, who commissioned it according to an inscription. It is one of the three books traditionally associated with Boniface and preserved at Fulda since the eighth century, together with the Codex Fuldensis and the Cadmug Gospels.
+The Codex Ragyndrudis is a small collection of theological treatises, many of them directed against the Arian heresy, written around 700 in a Merovingian script and named after a woman, Ragyndrudis, who commissioned it according to an inscription. It is one of the three books traditionally associated with Boniface and probably preserved at Fulda since the eighth century, together with the Codex Fuldensis and the Cadmug Gospels.
 
 The pages reproduced here show the transition between two texts: on the left the end of a letter attributed to Agnellus, on the right the red titles *Explicit epistula Agnelli* and *Incipit libellum Fausti confessoris*, followed by a large initial formed of fish and a cross, coloured in orange, yellow and brown. The script is irregular and full of abbreviations; the decoration, with its zoomorphic initials and simple ornaments, is typical of Merovingian book production in Gaul.
 
@@ -188,7 +188,7 @@ What has made the codex famous, however, is its damage. Deep cuts run into the p
 
 The tradition cannot be proved, and other explanations have been proposed, among them deliberate damage or a later use of the book in a binding. What is certain is that the codex was already in Fulda in the early Middle Ages and that it was venerated as a relic of the martyr; its preservation, despite the damage, is due to that veneration.
 
-Together with the Codex Fuldensis and the Cadmug Gospels, the Ragyndrudis codex documents the books that came to Fulda with Boniface and his companions: Italian, Frankish and Irish manuscripts brought by a missionary for whom the possession and use of books was part of the work of conversion.
+Together with the Codex Fuldensis and the Cadmug Gospels, the Ragyndrudis codex documents the books that probably came to Fulda with Boniface and his companions: Italian, Frankish and Irish manuscripts brought by a missionary for whom the possession and use of books was part of the work of conversion.
 
 ### St Michael's Church: the Crypt
 

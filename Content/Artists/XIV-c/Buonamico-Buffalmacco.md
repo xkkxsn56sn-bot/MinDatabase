@@ -41,7 +41,7 @@ meta:
       - label: "Aretine reference"
         value: "20 January 1341: the chapel of the bishopric of Arezzo is held up as the standard for new work"
       - label: "Literary and critical fortune"
-        value: "Boccaccio c. 1350; Sacchetti in the last decades of the fourteenth century; Ghiberti c. 1452-1455; Vasari 1550 and 1568; Bellosi 1974; Bartalini 2016"
+        value: "Boccaccio c. 1350; Sacchetti in the last decades of the fourteenth century; Ghiberti 1447-1455; Vasari 1550 and 1568; Bellosi 1974; Bartalini 2016"
 
   - title: "KEY WORKS"
     list:
@@ -134,7 +134,7 @@ The third notice comes from Arezzo. A document of 20 January 1341, published by 
 
 These three documents — the guild matriculation of 1320, the Pisan notice of 1336, the Aretine reference of 1341 — are the bedrock. But it is essential to state plainly what they do and do not establish. They establish that Buonamico di Martino was a real, Florentine, professionally active painter who worked in Florence, Pisa, and Arezzo in the first four decades of the fourteenth century. They do *not* mention the Camposanto frescoes, or indeed any surviving work. Everything beyond the bare fact of his existence and his geography — every attribution — belongs to the second, interpretive register and rests ultimately on connoisseurship, not on archival proof.
 
-To these documents may be added the testimony of the fifteenth-century sculptor and writer Lorenzo Ghiberti<a href="/endnotes.html#fn-lorenzo-ghiberti" class="footnote"><sup>5</sup></a>, whose *Commentarii* (composed around 1452–1455) constitute the earliest and most valuable of the near-primary sources on Buonamico's art, since Ghiberti stood far closer to the painter in time than Vasari and wrote without the freight of comic anecdote. Ghiberti's judgement is unequivocally admiring: Buonamico was an excellent master, who spent little labour on his works, painted with a fresh touch, and surpassed the other painters when he set his mind to it. He records that Buonamico painted in the convent of the nuns "di Faenza," which he praised as entirely and admirably decorated by the master's own hand; that he did "moltissimi lavorii" at Pisa, and specifically
+To these documents may be added the testimony of the fifteenth-century sculptor and writer Lorenzo Ghiberti<a href="/endnotes.html#fn-lorenzo-ghiberti" class="footnote"><sup>5</sup></a>, whose *Commentarii* (drafted between 1447 and 1455, according to Eliana Carrara) constitute the earliest and most valuable of the near-primary sources on Buonamico's art, since Ghiberti stood far closer to the painter in time than Vasari and wrote without the freight of comic anecdote. Ghiberti's judgement is unequivocally admiring: Buonamico was an excellent master, who spent little labour on his works, painted with a fresh touch, and surpassed the other painters when he set his mind to it. He records that Buonamico painted in the convent of the nuns "di Faenza," which he praised as entirely and admirably decorated by the master's own hand; that he did "moltissimi lavorii" at Pisa, and specifically
 
 > dipinse in Campo Santo a Pisa moltissime istorie;
 

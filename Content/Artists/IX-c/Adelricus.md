@@ -147,7 +147,7 @@ A second view placed the manuscript at Corbie itself. According to Speciale and 
 
 A third view placed the manuscript in Lotharingia, in the north-east of the Frankish realm. Bischoff proposed this region in 1981. Wilhelm Koehler and [Florentine Mütherich](/scholars.html#mutherich-florentine) published the manuscript in their volume on the court school of Lothar and the manuscripts of Lotharingia in 1971. Muir and Turner write that it was probably made around 820 to 830 in the region of Lorraine, for a wealthy patron connected with the court of Louis the Pious. The glosses and corrections of the tenth and twelfth centuries point to the same region.
 
-A fourth view places the manuscript at the court of Louis the Pious at Aachen. Mütherich proposed it in 1990. Wright adopted it in 2006, with the date of about 825. The Vatican Library follows Wright. In this view the manuscript belonged to the revival of ancient learning at the Carolingian court.
+A fourth view places the manuscript at the court of Louis the Pious at Aachen. Mütherich proposed it in 1990. Wright adopted it in 2006, with the date of about 825. The online catalogue of the Vatican Library dates the manuscript only to the early ninth century and names no place. In this view the manuscript belonged to the revival of ancient learning at the Carolingian court.
 
 The four views rest on different arguments: the lists of monks, the script, the glosses and the style of the pictures. None of them is supported by a document about the making of the book. The name of Adelricus does not help, since it cannot be connected with certainty to any place. The question remains open. The catalogue of this page avoids any place name in its captions for this reason.
 
@@ -654,7 +654,7 @@ Corvey became one of the most important abbeys of the Frankish realm. Its librar
 
 The photograph shows the westwork from the outside. The stone is pale in the sunlight. The towers rise against a blue sky. Trees and a lawn stand in the foreground. No people are visible.
 
-The page on Corvey in the endnotes of this site gives more information on the abbey. An earlier version of that note used the form Korwey. This form does not appear in the scholarly sources. The usual forms are Corvey and, in German, Korvei or Corvey. The site now uses Corvey.
+The page on Corvey in the endnotes of this site gives more information on the abbey. The usual forms of the name are Corvey and, in German, Korvei.
 
 The photograph was taken by Helmlechner and published on Wikimedia Commons under a CC0 dedication. It is very large. The zoom view shows the details of the masonry. The image is reproduced without changes. It is placed here as a document of the abbey to which the manuscript was once attributed.
 
