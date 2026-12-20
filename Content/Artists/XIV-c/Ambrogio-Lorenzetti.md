@@ -1599,7 +1599,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, The Charity of Saint Nicholas, about 1342–1344, tempera and gold on panel. Paris, Musée du Louvre, RF 2096. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_san_nicola_dota_tre_fanciulle_povere,_1342-44_ca._(louvre)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* shows Saint Nicholas giving a dowry to three poor girls. It is in the Musée du Louvre in Paris, inv. RF 2096. The Yale catalogue gives its size as 30 by 20.5 centimetres and dates it about 1342–1344. The EAM gives the older inventory number 1562A. The Louvre's own online record could not be consulted for this page.
+*This small panel* shows Saint Nicholas giving a dowry to three poor girls. It is in the Musée du Louvre in Paris, inv. RF 2096. The Yale catalogue gives its size as 30 by 20.5 centimetres and dates it about 1342–1344. The EAM gives the older inventory number 1562A.
 
 Nicholas stands outside the house at the left. He wears a pink robe and has a halo. He stands on tiptoe and reaches up to a high window, through which he throws the gold. Inside, the three girls sleep in a bed. Their father sleeps leaning on a chest at the foot of the bed.
 

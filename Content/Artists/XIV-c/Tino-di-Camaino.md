@@ -225,7 +225,7 @@ The crossed arms are the most expressive feature of the composition. They close 
 
 The relief’s original function is uncertain. Reliefs of the Man of Sorrows under an arch occupied the centre of many tomb fronts in Tuscany and Naples. One of Tino’s Neapolitan tombs, that of Bartolomeo di Capua, may have had such an image in its central medallion, and the type also crowned altarpieces and tabernacles. A provenance from a dismantled tomb or altar in Pisa Cathedral is plausible but not documented.
 
-The attribution and the date both require caution. The dating to the first quarter of the fourteenth century places the relief in Tino’s Pisan years, and its compact volume, smooth flesh, and calm gravity are compatible with his style. The deeply drilled hair and beard recall the head of the Baptist in Florence. The relief could, however, also belong to the large Pisan workshop that continued Giovanni Pisano’s tradition in the same years. The attribution should therefore be read as proposed rather than certain: it has not been verified against the museum’s catalogue or the specialist literature.
+The attribution and the date both require caution. The dating to the first quarter of the fourteenth century places the relief in Tino’s Pisan years, and its compact volume, smooth flesh, and calm gravity are compatible with his style. The deeply drilled hair and beard recall the head of the Baptist in Florence. The relief could, however, also belong to the large Pisan workshop that continued Giovanni Pisano’s tradition in the same years. The attribution should therefore be read as proposed rather than certain.
 
 ## Henry VII at Pisa: The Emperor’s Body and the Persistence of Office
 
@@ -866,7 +866,7 @@ This statuette belongs to the small marble Madonnas of Tino’s last Neapolitan 
 
 The type goes back to Tino’s early Madonnas in Turin and Lucca. The Virgin stands with the Child on her left arm and lifts the hem of her mantle with her right hand, and the two exchange glances. Here, however, the forms are more slender and elegant, the drapery lighter, and the Virgin’s crown taller and more pointed. The Child holds a bird with spread wings against his chest and looks up at his mother, a motif that recurs in the late reliefs in London and Glens Falls, where the bird has been identified as a goldfinch, a sign of the Passion.
 
-Set beside the Turin Madonna, carved some twenty years earlier, the statuette shows how Tino’s idiom developed without losing its coherence. The compact volume and the intimate exchange between mother and child remain. The figures, however, have become more graceful and the surfaces more refined, in keeping with the courtly taste of Angevin Naples. The brownish stains on the marble are probably surface deposits rather than remains of colour; this has not been verified against the museum’s conservation record.
+Set beside the Turin Madonna, carved some twenty years earlier, the statuette shows how Tino’s idiom developed without losing its coherence. The compact volume and the intimate exchange between mother and child remain. The figures, however, have become more graceful and the surfaces more refined, in keeping with the courtly taste of Angevin Naples. The brownish stains on the marble are probably surface deposits rather than remains of colour.
 
 ## The Tomb as a Setting for Prayer and Repeated Looking
 

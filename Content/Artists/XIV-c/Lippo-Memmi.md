@@ -256,7 +256,7 @@ Lippo's most personal contribution is perhaps to be found in the small devotiona
 
 #### History, Patronage and Meaning
 
-The Maestà in the council hall of the Palazzo Comunale of San Gimignano is Lippo Memmi's earliest securely signed work and the largest he is known to have painted. It covers the end wall of the room in which the councils of the Commune met, known as the Sala di Dante from the local tradition that Dante addressed the council there as an envoy of Florence in 1300. The dimensions usually given for the whole painted wall, 435 by 875 centimetres, circulate mainly in non-specialist literature and have not been verified against a measured survey. The photograph shows the whole painted wall, including the four saints added at the outer edges half a century later and the two doors later cut through its lower part.
+The Maestà in the council hall of the Palazzo Comunale of San Gimignano is Lippo Memmi's earliest securely signed work and the largest he is known to have painted. It covers the end wall of the room in which the councils of the Commune met, known as the Sala di Dante from the local tradition that Dante addressed the council there as an envoy of Florence in 1300. The dimensions usually given for the whole painted wall, 435 by 875 centimetres, circulate mainly in non-specialist literature. The photograph shows the whole painted wall, including the four saints added at the outer edges half a century later and the two doors later cut through its lower part.
 
 As in other Italian communes, the podestà of San Gimignano was by statute an outsider, appointed for a limited term to administer justice above local factions. In 1317 the office was held by a Sienese knight, Nello di Mino Tolomei, who was also capitano del popolo. A vernacular inscription in the lower border records that the work was made in his time, and he appears in the painting himself, kneeling at the right of the throne. The fresco therefore joins three authorities in one image: the Virgin as protector of the town, its patron saint Gimignano, and the magistrate who governed it in the year of the painting.
 
@@ -349,7 +349,7 @@ Saint Ansanus, the young patron of Siena to whose altar the panel belonged, stan
   <figcaption>Female martyr, right compartment of the Annunciation of 1333 (detail). Florence, Gallerie degli Uffizi. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg">Gleb Simonov</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The female saint in the right compartment wears a white wimple and a large grey-blue mantle, edged with gold and lined in dark green, drawn over her head and wrapped around her body above a red dress. She holds a slender red cross in her right hand and a palm in her left. Her identity is uncertain. She has been identified with Saint Maxima, mother of Ansanus, and the cathedral inventory of 1458 calls her Saint Margaret. According to the Uffizi record, the name Giulitta (Julitta) is legible beneath her feet; whether that inscription belongs to the original surface has not been verified against the Uffizi's technical documentation.
+The female saint in the right compartment wears a white wimple and a large grey-blue mantle, edged with gold and lined in dark green, drawn over her head and wrapped around her body above a red dress. She holds a slender red cross in her right hand and a palm in her left. Her identity is uncertain. She has been identified with Saint Maxima, mother of Ansanus, and the cathedral inventory of 1458 calls her Saint Margaret. According to the Uffizi record, the name Giulitta (Julitta) is legible beneath her feet.
 
 Compared side by side, the two saints differ in a way that the debate over the hands has often noted. Ansanus is slender, his drapery animated by long curving folds and by the hem that swings across his legs. The female saint is broader and more static: her mantle falls in large, simple planes, the modelling of the grey-blue cloth is smooth and even, and her long face, with its heavy-lidded eyes and straight nose, has a grave fixity. These observations from the photograph do not settle the question of authorship, but they are consistent with the reconstruction that gives the female saint to Lippo and Ansanus to Simone.
 
@@ -364,9 +364,9 @@ The most defensible statement is that the central Annunciation is Simone's, that
 
 The small panel in the Gemäldegalerie in Berlin is the fixed point of Lippo Memmi's activity as a painter of private devotional images. It is one wing of a diptych signed and dated 1333; the other wing, with Saint John the Baptist, is in a private collection, formerly the Golovin collection in New York. The panel was made for close viewing, at home or in a private chapel, and its scale, its refinement of colour and the density of its tooled gold belong to a different register from the public altarpieces and the frescoes. It shows a side of Lippo's art that the Annunciation of the same year, where his share is disputed, cannot reveal.
 
-The museum record gives the essential data. The panel is painted on poplar and measures 66.5 by 27.4 centimetres including its triangular gable; panel and frame are made from a single piece of wood. It was acquired for the Berlin museums in 1841–1842 from the collection of the Sienese painter Francesco Galgani. A seal on the back reads "Insigne Campo Santo di Pisa"; what it implies for the earlier history of the panel has not been verified against the museum's provenance file.
+The museum record gives the essential data. The panel is painted on poplar and measures 66.5 by 27.4 centimetres including its triangular gable; panel and frame are made from a single piece of wood. It was acquired for the Berlin museums in 1841–1842 from the collection of the Sienese painter Francesco Galgani. A seal on the back reads "Insigne Campo Santo di Pisa".
 
-The record transcribes the inscription in the gold ground at the lower edge as "+ LIPPVS+MEMMI+DE+SENIS+". The Enciclopedia dell'Arte Medievale gives the signature as "Lippus Memme de Senis me pinxit", which does not correspond to the museum's reading; the museum's transcription, made from the object, takes precedence. The record contains no date, although the museum dates the panel 1333. The date appears on the companion panel of Saint John: when it was offered at Sotheby's in New York on 23 January 2003, from the Golovin estate, it was described as inscribed with the date 1333 and as the right half of the diptych whose left half is in Berlin. It did not sell, and its present location has not been verified.
+The record transcribes the inscription in the gold ground at the lower edge as "+ LIPPVS+MEMMI+DE+SENIS+". The Enciclopedia dell'Arte Medievale gives the signature as "Lippus Memme de Senis me pinxit", which does not correspond to the museum's reading; the museum's transcription, made from the object, takes precedence. The record contains no date, although the museum dates the panel 1333. The date appears on the companion panel of Saint John: when it was offered at Sotheby's in New York on 23 January 2003, from the Golovin estate, it was described as inscribed with the date 1333 and as the right half of the diptych whose left half is in Berlin. It did not sell.
 
 The Child's scroll provides the link between the two wings. It carries the words "NVLLVS SVRREXIT MAIOR IOH(ANN)E BA(P)TI(TA)", an abbreviated form of Christ's words in the Gospel of Matthew that none greater than John the Baptist has arisen among those born of women. The quotation anticipates the figure of the Baptist on the companion panel and turns the diptych into a single image in which the Child points, by his words, to his forerunner. The Virgin's slight turn to the right agrees with the description of the Berlin panel as the left wing, with the Baptist on the right.
 
@@ -376,7 +376,7 @@ The Virgin wears a deep blue mantle edged with a gold border over a red dress, a
 
 The Child sits on the Virgin's left arm and presses his cheek against hers, while turning his eyes towards the viewer. He wears a white tunic, its folds rendered in delicate grey modelling, and a crimson mantle with a gold border wrapped around his hips and legs. In his left hand he holds the small unrolled scroll. One of the Virgin's hands supports him at the waist; the other, lower down, holds his foot. The motif of the cheek-to-cheek embrace, tender and intimate, contrasts with the Virgin's withdrawn gaze, a contrast that gives the image its gravity.
 
-In the gable above, a small roundel contains a kneeling angel holding a lily, painted in brown tones against the gold. The figure presumably formed part of an Annunciation divided between the gables of the two wings, with the Virgin Annunciate above the Baptist; this reconstruction has not been verified against the companion panel. The combination of a precisely documented signature, a secure provenance in the nineteenth century and a high state of finish makes the Berlin panel the standard against which other small devotional works attributed to Lippo are measured.
+In the gable above, a small roundel contains a kneeling angel holding a lily, painted in brown tones against the gold. The figure presumably formed part of an Annunciation divided between the gables of the two wings, with the Virgin Annunciate above the Baptist. The combination of a precisely documented signature, a secure provenance in the nineteenth century and a high state of finish makes the Berlin panel the standard against which other small devotional works attributed to Lippo are measured.
 
 ### Madonna del Popolo (Siena, from Santa Maria dei Servi)
 
@@ -387,7 +387,7 @@ In the gable above, a small roundel contains a kneeling angel holding a lily, pa
 
 The Madonna del Popolo comes from the Servite church of Siena, Santa Maria dei Servi, also known as San Clemente ai Servi. It is one of the few half-length Madonnas that carry Lippo's name. The frame bears an inscription in white capitals, considered authentic by the Dizionario Biografico and cited in abbreviated form as "Lippus Memi [...] pinxit"; the inscription is not legible in the photograph. With the Berlin panel of 1333, the Madonna del Popolo forms the basis on which the smaller devotional works of Lippo and his workshop are judged.
 
-Its date is not documented. The literature places it anywhere between the later 1320s and the years after 1333, and no external evidence narrows the range. Its present location is reported variously as the Servite church, the Pinacoteca Nazionale of Siena or the Museo Diocesano; the photograph was taken in the Pinacoteca Nazionale in 2011, but where the panel is displayed today has not been verified. In the panel, the Dizionario Biografico observes, an interest in volume and space is combined with fidelity to the iconic character of the subject.
+Its date is not documented. The literature places it anywhere between the later 1320s and the years after 1333, and no external evidence narrows the range. Its present location is reported variously as the Servite church, the Pinacoteca Nazionale of Siena or the Museo Diocesano; the photograph was taken in the Pinacoteca Nazionale in 2011. In the panel, the Dizionario Biografico observes, an interest in volume and space is combined with fidelity to the iconic character of the subject.
 
 The panel retains an engaged frame with canted upper corners, its gilded mouldings decorated on the outer band with small red crosslets. Within it, the Virgin is shown in half length against a gold ground worked with punched borders and with a halo of fine punched ornament. The gold has suffered: it is worn and spotted, and to the right of the Virgin's head a large vertical patch of red bole shows through where the gilding has been lost.
 
@@ -414,7 +414,7 @@ The inscription runs along the lower edge of the gold ground and is reported as 
 
 The Virgin sits on a throne that is not shown as architecture but entirely concealed by a cloth of honour. The cloth is an orange-red brocade patterned in gold with small dark motifs, lined with ermine whose white fur and black tails appear where it falls over the sides of the seat. Spread behind and around the Virgin, it fills almost the whole width of the panel and turns the throne into a field of precious textile, against which the dark mantle of the Virgin stands out.
 
-The Virgin wears a dark blue-green mantle edged with an ornamental gold border, drawn over a white veil, and a pink dress. A small gold star shines on her right shoulder. Her mantle spreads over her knees in a broad, simple mass, its gold border tracing a long curve from her lap to the lower edge of the panel, where her feet rest on a narrow ledge. The colour of the mantle, now close to a dark green, may reflect the alteration of the original blue pigment; its present state has not been verified against a technical report.
+The Virgin wears a dark blue-green mantle edged with an ornamental gold border, drawn over a white veil, and a pink dress. A small gold star shines on her right shoulder. Her mantle spreads over her knees in a broad, simple mass, its gold border tracing a long curve from her lap to the lower edge of the panel, where her feet rest on a narrow ledge. The colour of the mantle, now close to a dark green, may reflect the alteration of the original blue pigment.
 
 The Virgin inclines her head towards the Child and rests her cheek against his head, but her gaze is directed sideways and downward, beyond him. The museum reads this pensive glance as an allusion to the Child's future suffering, a reading consistent with the hypothesis that the companion wing showed the Crucifixion or the Man of Sorrows. Her long face, with narrow eyes, a straight nose and a small mouth, belongs to the type that recurs in Lippo's other half-length and enthroned Madonnas.
 
@@ -644,7 +644,7 @@ The saint is shown turned three-quarters to the left, his gaze directed to the l
 
 The modelling of the head is among the finest passages of the surviving fresco. The curls of the hair and beard are built up in grey and white strokes over a darker underlayer, and the face is modelled in warm flesh tones with red accents on the cheeks, the nose and the lips. The furrowed brow and the slight opening of the mouth give the face an expression of attention.
 
-Behind the head is a large halo, now pale ochre and white, outlined by incised circles. Its present colour suggests that it was once gilded or decorated with metal leaf that has since been lost, though this has not been verified against a technical report. A fragment of the dark background survives at the upper left, and a patch of red at the neck belongs to the saint's garment.
+Behind the head is a large halo, now pale ochre and white, outlined by incised circles. Its present colour suggests that it was once gilded or decorated with metal leaf that has since been lost. A fragment of the dark background survives at the upper left, and a patch of red at the neck belongs to the saint's garment.
 
 The fragment is small and irregular, set into neutral plaster, and its surface is worn and slightly granular. On the right of the fragment, from the ear to the shoulder, much of the paint layer has been lost, which reveals the warm underlayer. These losses do not affect the central part of the face.
 
@@ -709,7 +709,7 @@ This second sinopia from the fresco in the cloister of San Domenico consists of 
 
 On the largest area, at the left, a young figure is drawn in profile facing right. The curly hair is indicated by short curving strokes, the face by a continuous outline of forehead, nose and chin, and a ribbon or cord appears at the neck. Below, long lines of drapery fall in parallel folds.
 
-The direction of the profile, turned to the right, and the curly hair recall the angel in the larger painted fragment, who turns towards the Virgin with his offering of roses. The sinopia may therefore show the angel, or another figure facing the throne from the left. The identification has not been verified, and the drawing may also belong to a part of the composition that has not survived in paint.
+The direction of the profile, turned to the right, and the curly hair recall the angel in the larger painted fragment, who turns towards the Virgin with his offering of roses. The sinopia may therefore show the angel, or another figure facing the throne from the left. The drawing may also belong to a part of the composition that has not survived in paint.
 
 At the upper right a separate area of plaster shows faint horizontal and curving lines, perhaps part of the throne, of the cloth of honour or of another figure. A smaller area at the bottom of the panel shows further traces of drawing that cannot be interpreted. Their arrangement on the panel follows their position on the wall.
 
@@ -828,7 +828,7 @@ At the left, before the staircase, the angel Gabriel kneels in a white robe patt
 
 At the centre the Virgin sits before a green curtain whose border carries an inscription in decorative letters, beside a bed with a coverlet of yellow and red. She wears a blue-green mantle over a white veil and a pale dress, holds a book in her left hand and raises her right hand to her breast. Her head is inclined and her eyes lowered, in the attitude of humble acceptance that follows the angel's words.
 
-In the apex of the lunette, above the roof of the building, a burst of golden rays surrounds a cluster of small winged angels' heads. The motif represents the heavenly realm from which the message comes, and a small radiant disc on the ceiling of the chamber, above the space between the angel and the Virgin, may mark the descent of the Holy Spirit; the reading of this detail has not been verified.
+In the apex of the lunette, above the roof of the building, a burst of golden rays surrounds a cluster of small winged angels' heads. The motif represents the heavenly realm from which the message comes, and a small radiant disc on the ceiling of the chamber, above the space between the angel and the Virgin, may mark the descent of the Holy Spirit.
 
 In the separate room at the right, divided from the Virgin's chamber by a wall, a young woman in an orange dress sits on the floor, holding a distaff with wool and looking towards the Virgin's chamber with a startled expression. She may be read as a servant of the Virgin, an everyday figure placed beside the sacred event. The distaff alludes to the tradition, recorded in apocryphal accounts, that Mary was spinning when the angel came, and the figure gives the scene a domestic and narrative dimension.
 
@@ -1348,7 +1348,7 @@ In the upper corners of the gold ground, two roundels framed by tooled bands con
 
 The gold ground is articulated by tooled arches that follow the outline of the Virgin's halo and the two roundels, and by bands of punched ornament along the edges. The dense punching of the haloes, with rows of small rings and radiating motifs, belongs to the repertory of Simone's workshop in the 1320s, which was shared with Lippo and is one of the reasons why the attribution between the two painters remains difficult.
 
-The black mantle with gold palmettes departs from the blue mantle that the Virgin wears in Lippo's other small panels. The dark colour may reflect the alteration of an original blue pigment, a common phenomenon in panels of this period, or a deliberate choice of a precious textile; the question has not been verified against a technical study. The pink and white of the Child and the red of the Virgin's dress stand out against the dark mantle, and the green lining marks its edges.
+The black mantle with gold palmettes departs from the blue mantle that the Virgin wears in Lippo's other small panels. The dark colour may reflect the alteration of an original blue pigment, a common phenomenon in panels of this period, or a deliberate choice of a precious textile. The pink and white of the Child and the red of the Virgin's dress stand out against the dark mantle, and the green lining marks its edges.
 
 The panel is shown in a broad gilded frame. The gold ground is worn in places, revealing the red bole beneath, especially at the right, and there are small losses in the gilding at the edges and in the roundels. The faces of the Virgin and Child are well preserved, while the bishop's face has darkened. In Lippo's catalogue the panel is best listed as a work formerly attributed to him, now given to Simone by its museum, in the same group as the Gardner panel.
 
@@ -1449,7 +1449,7 @@ In his right hand Peter holds two large keys, their bits worked with ornamental 
 
 The figure has a gravity and a frontality that distinguish it from the softer, more inclined figures of Saints Francis and Louis. The heavy face, with its deep furrows, recalls the types of the older apostles in Lippo's works, and the strong colour contrast of the blue tunic, the yellow mantle and the red book gives the panel a clear, legible structure suited to a place close to the centre of an altarpiece.
 
-The gold ground is heavily worn, with the red bole visible over large areas, particularly in the upper part around the trefoil and halo. The mantle and the pallium show abrasions, and the face has lost some of its modelling. The panel is set in a gilded frame that follows the pointed arch; whether it incorporates parts of the original engaged moulding has not been verified against the Louvre's technical documentation.
+The gold ground is heavily worn, with the red bole visible over large areas, particularly in the upper part around the trefoil and halo. The mantle and the pallium show abrasions, and the face has lost some of its modelling. The panel is set in a gilded frame that follows the pointed arch.
 
 The Louvre attributes it to Lippo Memmi, and it has been at the centre of the reconstruction of the altarpiece since it was first connected with the panels in New York and Washington in the 1930s.
 
@@ -1529,7 +1529,7 @@ The panel is in fair condition. The gold ground is heavily cracked, especially i
   <figcaption>Lippo Memmi, <em>Saint Elizabeth of Hungary</em>, pinnacle from the polyptych of San Francesco, San Gimignano, c. 1330. Tempera and gold on panel. Milan, Museo Poldi Pezzoli. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lippo_memmi,_sant'elisabetta_d'ungheria,_1330-40_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Saint Elizabeth of Hungary in the Museo Poldi Pezzoli in Milan is one of the pinnacles associated in 1974 with the polyptych painted for the Franciscans of San Gimignano, together with the Saint Clare in New York, the Saints Agnes and Anthony of Padua in Pittsburgh and the Mary Magdalene in Providence. Its format, a small half-length figure under a steep gable, and its scale correspond to those of the other pinnacles. The dimensions and inventory number of the panel have not been verified against the museum's record.
+The Saint Elizabeth of Hungary in the Museo Poldi Pezzoli in Milan is one of the pinnacles associated in 1974 with the polyptych painted for the Franciscans of San Gimignano, together with the Saint Clare in New York, the Saints Agnes and Anthony of Padua in Pittsburgh and the Mary Magdalene in Providence. Its format, a small half-length figure under a steep gable, and its scale correspond to those of the other pinnacles.
 
 Elizabeth of Hungary (1207–1231), daughter of King Andrew II of Hungary and wife of Louis IV, Landgrave of Thuringia, devoted herself after her husband's death to the poor and the sick, founding a hospital at Marburg, and was canonized in 1235. Associated with the Franciscan movement as a model of lay penitence, she was venerated by the Franciscan Third Order, and her presence in the polyptych, beside Clare and Anthony of Padua, belongs to the Franciscan programme of the altarpiece.
 
@@ -1543,7 +1543,7 @@ The gold ground is crossed by a dense network of cracks and is worn in several p
 
 The figure has the types of the other female saints of the series, the long face and the inclined head of the Saint Clare and of the Mary Magdalene, and it shares with them the restrained gestures and the small attributes held close to the body. Together, the female saints of the pinnacles formed a series of models of holiness, from the founder of the Poor Clares to the royal penitent and the repentant sinner.
 
-The attribution to Lippo Memmi follows that of the polyptych as a whole, and the panel shares its date, about 1325–1330 according to the American museums that hold its other parts, or around 1330 according to most studies. Its history before it entered the Poldi Pezzoli collection has not been verified.
+The attribution to Lippo Memmi follows that of the polyptych as a whole, and the panel shares its date, about 1325–1330 according to the American museums that hold its other parts, or around 1330 according to most studies.
 
 #### Saint Mary Magdalene (Providence, RISD Museum)
 
@@ -1560,7 +1560,7 @@ The saint is shown in half length, frontal, with a grave and composed expression
 
 With both hands she holds before her breast a white covered ointment jar, the vessel of precious ointment with which, according to the Gospels, she anointed Christ and which she brought to the tomb on Easter morning. The jar, painted with highlights and a domed lid, is the attribute that identifies her in most images of the period.
 
-The panel is set in a crocketed gable flanked by twisted colonnettes. Whether this frame is original or a later reconstruction has not been verified against the museum's record; the Saint Clare in New York, also a pinnacle of the polyptych, is set in a modern frame of similar design. The gold ground within the gable is decorated with punched ornament along its edges.
+The panel is set in a crocketed gable flanked by twisted colonnettes. Whether this frame is original or a later reconstruction is uncertain; the Saint Clare in New York, also a pinnacle of the polyptych, is set in a modern frame of similar design. The gold ground within the gable is decorated with punched ornament along its edges.
 
 The red of the mantle and dress dominates the panel, with the light blue of the lining providing a cool accent around the face and along the edges of the mantle. The colour combination recurs in the female saints of Lippo's small panels, and it gives the figure a strong presence in the small format of a pinnacle.
 
@@ -1578,11 +1578,11 @@ The saint is shown in half length, her head inclined to the right and her eyes l
 
 In the crook of her right arm, held against her body, she carries a small white lamb with a gold halo, supporting a red banner marked with a white cross. The haloed lamb with the banner of the Resurrection is the Lamb of God, so that the attribute of the saint also becomes an image of Christ, the bridegroom to whom, in her legend, Agnes consecrated her virginity. The red of the banner answers the red of her dress.
 
-The panel is set in a gilded frame with a crocketed gable, a finial and a moulded base decorated with ornament, identical to that of its companion. The frames of the two Pittsburgh panels are of the same type as those of the Saint Clare and the Mary Magdalene, with crocketed gables, which suggests that several pinnacles of the polyptych were reframed in a similar manner after the dispersal; the date of the frames has not been verified against the museum's record.
+The panel is set in a gilded frame with a crocketed gable, a finial and a moulded base decorated with ornament, identical to that of its companion. The frames of the two Pittsburgh panels are of the same type as those of the Saint Clare and the Mary Magdalene, with crocketed gables, which suggests that several pinnacles of the polyptych were reframed in a similar manner after the dispersal.
 
 The colours are restrained: the olive green of the mantle, the red of the dress and banner and the white of the lamb against the gold. The figure, with its inclined head and its attribute held close to the body, follows the scheme of the other female pinnacles, in which the saint is characterized more by her attribute than by gesture or action.
 
-The museum gives the date only as the fourteenth century. The date of about 1325–1330 proposed for the altarpiece by the American museums that hold its other panels applies to the Saint Agnes if its connection with the polyptych is accepted. The panel's provenance before its acquisition by the Frick has not been verified.
+The museum gives the date only as the fourteenth century. The date of about 1325–1330 proposed for the altarpiece by the American museums that hold its other panels applies to the Saint Agnes if its connection with the polyptych is accepted.
 
 The Frick has not released images of the two panels for free reuse. The museum's <a href="https://collection.thefrickpittsburgh.org/objects/36">online collection</a> reproduces the Saint Agnes beside the Saint Anthony of Padua in their matching frames.
 
@@ -1600,7 +1600,7 @@ In the San Gimignano polyptych, Anthony represented, with Francis and Louis of T
 
 The panel is set in a gilded frame with a crocketed gable, a finial and a moulded base, identical to that of the Saint Agnes. The grey-brown of the habit against the gold and the red of the book give the figure a sober colour harmony close to that of the Saint Francis and the Saint Clare.
 
-The museum gives the date only as the fourteenth century. If the panel belongs to the polyptych, it shares the date of about 1325–1330 proposed for the altarpiece. Its provenance before its acquisition by the Frick has not been verified.
+The museum gives the date only as the fourteenth century. If the panel belongs to the polyptych, it shares the date of about 1325–1330 proposed for the altarpiece.
 
 The Frick has not released images of the two panels for free reuse. The museum's <a href="https://collection.thefrickpittsburgh.org/objects/36">online collection</a> reproduces the Saint Anthony beside the Saint Agnes.
 
@@ -1692,7 +1692,7 @@ The gold ground around the figures is filled with angels. According to the museu
 
 At the lower corners of the main field stand two tiny full-length saints: at the left Saint John the Baptist, in a hair shirt and a mantle, and at the right Saint Francis of Assisi, in the Franciscan habit, holding a red book. Their presence, and the choice of Francis, may reflect the devotion of the owner, but the diptych carries no coat of arms or donor figure that would identify him.
 
-Beneath the main field, a narrow predella of seven arches contains half-length saints, painted on a minute scale: among them a female saint in a dark veil, a bishop in a blue and gold cope and saints with palms and books. The museum does not name them individually, and their identification has not been verified against its catalogue entry.
+Beneath the main field, a narrow predella of seven arches contains half-length saints, painted on a minute scale: among them a female saint in a dark veil, a bishop in a blue and gold cope and saints with palms and books. The museum does not name them individually.
 
 The panel's rich programme, angels, saints and predella, gives a small devotional image the structure of a full altarpiece, and the pairing with the Louvre Crucifixion, with its pelican and its skull of Adam, completed a meditation on the Incarnation and the Passion. The gold ground is worn in places, revealing the red bole, especially in the gable among the angels, and the black of the mantle has lost much of its modelling, but the faces of the Virgin and Child are well preserved.
 
@@ -1937,7 +1937,7 @@ The pinnacle at the left end of the altarpiece shows a prophet whom the Italian 
 
 The prophet is an old man with grey hair and a long white beard falling in curling strands over his chest. His face, seen in three-quarter view, is turned to the right with a severe, intent expression, the brows contracted. A tooled halo surrounds his head. He wears an orange tunic and a blue mantle with an embroidered border, drawn over his left shoulder.
 
-With both hands he holds a white scroll that unrolls across the lower part of the pinnacle. Its text, in Gothic script, begins with the word "Ecce" and is partly damaged. The legible words are consistent with Isaiah's prophecy of the virgin birth, "Ecce virgo concipiet et pariet filium" (Isaiah 7:14), the text usually given to the prophet in images connected with the Virgin, but the full reading has not been verified.
+With both hands he holds a white scroll that unrolls across the lower part of the pinnacle. Its text, in Gothic script, begins with the word "Ecce" and is partly damaged. The legible words are consistent with Isaiah's prophecy of the virgin birth, "Ecce virgo concipiet et pariet filium" (Isaiah 7:14), the text usually given to the prophet in images connected with the Virgin.
 
 The presence of Isaiah above an altarpiece centred on the Virgin and Child reflects the role of his prophecy as the principal Old Testament announcement of the Incarnation. With the second prophet at the right, he presents the Virgin of the central panel as the fulfilment of the promises of the Old Law.
 

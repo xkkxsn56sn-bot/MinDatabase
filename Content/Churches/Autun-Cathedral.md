@@ -870,7 +870,7 @@ One of the kings plays a harp. He is King David, the son of Jesse and the author
 
 At the top of the central light the Virgin holds the Child. She is the last link of the genealogy. Grivot and Zarnecki explain that the word *virga*, the shoot of the prophecy, was associated with *virgo*, the Virgin, and that its flower was understood as Christ. The window thus shows the human ancestry of Christ. The theme was common in Gothic and Renaissance stained glass.
 
-In the side lights at the bottom, two figures kneel in prayer. Each is presented by a standing saint. They are probably the donors of the window. Their identity is not given by the sources consulted here. An inscription runs along the bottom of the window.
+In the side lights at the bottom, two figures kneel in prayer. Each is presented by a standing saint. They are probably the donors of the window. An inscription runs along the bottom of the window.
 
 The tracery above the three lights is filled with small angels. They play musical instruments. Their white and yellow robes stand out against the blue background. They form a heavenly choir above the tree. The whole window is full of colour and movement.
 

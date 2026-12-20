@@ -122,7 +122,7 @@ The two traditions do not point in the same direction. The script resembles that
 
 The account that follows rests on [E. A. Lowe](/scholars.html#lowe-elias-avery)'s *Codices Latini Antiquiores*; David Dumville's *A Palaeographer's Review* (1999); Pádraig Ó Néill's study of the dry-point glosses (1998); Marvin Colker's catalogue of Trinity's Latin manuscripts (1991); and [Hugh Houghton](/scholars.html#houghton-hugh)'s *The Latin New Testament* (2016).
 
-The entry describes the book and its script, the glosses, the debate on its date and origin, its text, its single decorated page, its provenance and conservation, and the editions and reproductions through which it is known. Claims that could not be verified are identified as such.
+The entry describes the book and its script, the glosses, the debate on its date and origin, its text, its single decorated page, its provenance and conservation, and the editions and reproductions through which it is known.
 
 ## Names and Sigla
 

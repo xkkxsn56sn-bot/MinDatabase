@@ -198,7 +198,7 @@ The covers of the Biccherna registers are an exception. From the middle of the t
 
 The cover of 1280 follows this type. It shows Don Guido, a monk of San Galgano, who served as chamberlain in the first six months of that year. Monks of San Galgano often held this office. Their order was trusted with the money of the commune. The *Enciclopedia dell'Arte Medievale* relates the payment of 1280 to this cover.
 
-The cover raises a problem. Below the painted scene, a wooden strip bears the words «Rinaldo Pintore» and the date 1278. Below it, a later hand wrote «Rinaldo pittore» in ink. Rinaldo was the painter paid for the Biccherna cover of the second half of 1278, now in Berlin. The writing on the Siena cover has not been explained in the sources consulted for this page.
+The cover raises a problem. Below the painted scene, a wooden strip bears the words «Rinaldo Pintore» and the date 1278. Below it, a later hand wrote «Rinaldo pittore» in ink. Rinaldo was the painter paid for the Biccherna cover of the second half of 1278, now in Berlin. The origin of this writing is not known.
 
 Guido also worked in books. The documents speak of painting the books of the chamberlain, which probably means their covers. Bellosi attributed to him the illustrations of a Treatise on the Creation of the World in the Biblioteca Comunale degli Intronati of Siena (H.VI.31). The treatise tells the story of the first chapters of Genesis. Sixteen framed pictures illustrate it, from the first day of creation to the labour of Adam and Eve.
 
@@ -394,7 +394,7 @@ The saint stands full length at the centre. He wears the grey-brown habit of his
 
 The panel has a pointed gable. Small angels fill the space above the saint. The central field is framed by a pointed arch on slender columns. Gilded mouldings divide the panel into a central field and two side columns. The structure recalls the forms of Gothic architecture.
 
-Four small scenes stand on each side, one above the other. At the left, from the top, are the sermon to the birds, the dream of Pope Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>5</sup></a>, the crucifix of San Damiano and Francis renouncing his father's goods. At the right, from the top, are Francis appearing in a chariot of fire, the stigmata, the crib at Greccio and the death of the saint. The Fondazione Zeri lists these eight subjects. The order in which they were meant to be read is not stated in the sources consulted.
+Four small scenes stand on each side, one above the other. At the left, from the top, are the sermon to the birds, the dream of Pope Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>5</sup></a>, the crucifix of San Damiano and Francis renouncing his father's goods. At the right, from the top, are Francis appearing in a chariot of fire, the stigmata, the crib at Greccio and the death of the saint. The Fondazione Zeri lists these eight subjects. The order in which they were meant to be read is not known.
 
 Panels of this type were made for Saint Francis from the 1230s onwards. The first known example, by [Bonaventura Berlinghieri](/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html), is dated 1235 and stands in Pescia. They showed the saint as a model of holiness and told his life in small scenes. They served the cult of the new saint in the churches of his order. The panel from Colle di Val d'Elsa belongs to a late phase of this tradition.
 
@@ -469,7 +469,7 @@ At the top, the date 1540 and other letters are written on the gold. They were a
 
 The gold is worn in the lower part of the scene. The figures are partly rubbed. The red of the bishop's mantle remains strong. The blue of the father's tunic is clear. The faces are small and worn.
 
-The scene stands at the bottom of the left column. If the column was read from the bottom upwards, it would open the story of the saint's life. In that case the sequence would continue with San Damiano, Innocent III and the sermon to the birds. The sources consulted do not settle the order of reading. The arrangement of the right column ends with the death of the saint at the bottom.
+The scene stands at the bottom of the left column. If the column was read from the bottom upwards, it would open the story of the saint's life. In that case the sequence would continue with San Damiano, Innocent III and the sermon to the birds. The order of reading is not settled. The arrangement of the right column ends with the death of the saint at the bottom.
 
 The photograph shows the scene with part of the frame. A strip of the central panel shows at the right. The light is even. The zoom shows the bishop and Francis in detail. The later date is clearly visible.
 
@@ -513,7 +513,7 @@ The monks of San Galgano were Cistercians. Their abbey lay in the territory of S
 
 Below the scene runs a wooden strip. It bears the painted words «Rinaldo Pintore» and the date 1278 in Roman numerals. Below it, the words «Rinaldo pittore» are written in ink. The lower part of the board carries further inscriptions in ink, with dates in Roman numerals. Rinaldo is the name of the painter paid for the Biccherna cover of 1278, now in Berlin.
 
-This writing has not been explained in the sources consulted for this page. It may be an old label added by an archivist, or a confusion between two covers. The inscription of the painting itself names the chamberlain of 1280. Bellosi's study of 1991 would have to be consulted on this point. Until then the attribution to Guido rests on the payment of 1280.
+The origin of this writing is not known. It may be an old label added by an archivist, or a confusion between two covers. The inscription of the painting itself names the chamberlain of 1280. Bellosi's study of 1991 would have to be consulted on this point. Until then the attribution to Guido rests on the payment of 1280.
 
 The figure of the monk is drawn with care. His face is lined and serious. His hand reaches out over the table in a natural gesture. The white habit is modelled with soft grey shadows. The scene is simple but alive.
 

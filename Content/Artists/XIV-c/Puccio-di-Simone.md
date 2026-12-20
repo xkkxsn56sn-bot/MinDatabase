@@ -473,7 +473,7 @@ He wears a blue tunic with borders embroidered in gold at the neck and sleeves, 
 
 In his right hand James holds the pilgrim's staff, from which hangs a black pouch marked with a white scallop shell, the badge of the pilgrims who travelled to his shrine at Santiago de Compostela. The staff and the shell identify him as the patron of pilgrims, the role in which he was most widely venerated in the fourteenth century.
 
-In his left hand he holds an unrolled scroll inscribed in Gothic capitals. Words such as "patr[em]" and "potent[em]" can be read, which suggest a passage from the Apostles' Creed, whose articles medieval tradition distributed among the twelve apostles; the full text is partly hidden by the saint's hand and has not been verified. The scroll gives the figure the role of a witness to the faith, beside his identity as a pilgrim saint.
+In his left hand he holds an unrolled scroll inscribed in Gothic capitals. Words such as "patr[em]" and "potent[em]" can be read, which suggest a passage from the Apostles' Creed, whose articles medieval tradition distributed among the twelve apostles; the full text is partly hidden by the saint's hand. The scroll gives the figure the role of a witness to the faith, beside his identity as a pilgrim saint.
 
 The figure, tall and calm, with a broad face, soft modelling and an attentive expression, corresponds to Puccio's style at the end of the 1340s, in the years of his close association with Bernardo Daddi and before his journey to the Marche. The Saint James in the signed polyptych in the Accademia in Florence, with a pink mantle over a blue tunic, offers a close comparison for the type and the colouring.
 

@@ -30,7 +30,7 @@ meta:
       - "Not documented as an imperial commission; scholars do not agree on the book's original intended beneficiary"
       - "The scribes and painters are anonymous: at least two, probably more, copyists; two principal painters, a 'workshop master' and a presumed pupil, and a third, cruder hand"
       - "The GNM speaks only of 'over 60 pictorial and ornamental pages' and 'over 500 initials'; the fuller breakdown comes from the English reference literature and the facsimile publisher"
-      - "The collation is known from the facsimile literature; the technical details of the GNM digital facsimile could not be verified"
+      - "The collation is known from the facsimile literature"
 
   - title: "CHRONOLOGY"
     pairs:

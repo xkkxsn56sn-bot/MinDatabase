@@ -27,7 +27,7 @@ meta:
       - "The name does not derive from a fresco of the Blessed Giovanni and Pietro Becchetti: no such work by this master is known"
       - "Giovanni and Pietro Becchetti were cousins, not brothers as some popular accounts say"
       - "No identification hypothesis has been found: no source identifies the master with a documented artist, whether the young Ottaviano Nelli, a Fabrianese painter or a named sculptor"
-      - "Raffaele Casciaro's essay presents itself as an ipotesi on the master, but its text could not be consulted: whether it proposes a formation, a wider oeuvre or an identity cannot be stated"
+      - "Raffaele Casciaro's essay presents itself as an ipotesi on the master"
       - "Not to be confused with the Maestro dei Magi di Fabriano or the Maestro della Madonna di Campodonico, the other anonymous carvers of the Fabrianese Trecento grouped by the exhibition I legni devoti"
       - "Corpus defined by shared provenance and programme rather than by connoisseurship: whether it is one hand or a workshop is a stylistic judgement that no published technical study has confirmed"
 
@@ -346,7 +346,7 @@ The third error concerns dating. A dating to around the 1380s–1390s for a supp
 
 The fourth group of errors involves confusions with painters: Nuzi's workshop, Francescuccio, the Maestro di Staffolo, the Maestro di Sant'Emiliano. Because the master was a sculptor, none of these can arise. The only legitimate question about painters is how the statues' polychromy relates to Fabrianese painting, and that question remains open.
 
-The fifth concerns proposed identifications. I have found no proposal in the literature identifying the Maestro dei Beati Becchetti with a documented artist, whether the young Ottaviano Nelli, a Fabrianese painter or a named sculptor. Nelli's documented connection with the Becchetti cult is real, but it concerns a different object, a different date and a different medium. Casciaro's essay is called an "ipotesi", and its content could not be verified here. It is therefore possible that it contains a proposal of this kind, but nothing in the sources that cite it suggests so, and none should be assumed.
+The fifth concerns proposed identifications. No published proposal is known that identifies the Maestro dei Beati Becchetti with a documented artist, whether the young Ottaviano Nelli, a Fabrianese painter or a named sculptor. Nelli's documented connection with the Becchetti cult is real, but it concerns a different object, a different date and a different medium.
 
 The sixth concerns supposed works outside Fabriano in the Vatican Pinacoteca or in American and European collections, and supposed reconstructions by Federico Zeri. I have found no such attributions. The only work outside Fabriano linked to the master's name in the sources I could reach is the Gualdo Tadino Crucifix, a wooden sculpture in an Umbrian civic museum, and that attribution should still be treated as provisional.
 

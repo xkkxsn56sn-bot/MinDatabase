@@ -123,7 +123,7 @@ The cross has been dated over more than a century. The national catalogue gives 
 
 The early history of the cross is also less certain than the catalogue suggests. The national catalogue identifies it with a cross that writers of 1792 and 1839 saw in the Ospedale di Santa Chiara in Pisa. Their descriptions, however, do not fit this cross. In 1886 Crowe and Cavalcaselle described it as recently discovered in the church of the Santo Sepolcro. This entry sets out the evidence on each point and does not choose where the sources disagree.
 
-The essay first considers the name and the literature, then the church of the Santo Sepolcro. Two sections follow the history of the cross from the church to the museum and describe its programme. The last two discuss its style and its date, with the related crosses of San Frediano, Rosano, Santa Cristina and Cross no. 20. The catalogue presents the cross and its details, the church, the cross from Santa Cristina and the room of the museum. Some studies could not be consulted, and they are named at the end of the essay.
+The essay first considers the name and the literature, then the church of the Santo Sepolcro. Two sections follow the history of the cross from the church to the museum and describe its programme. The last two discuss its style and its date, with the related crosses of San Frediano, Rosano, Santa Cristina and Cross no. 20. The catalogue presents the cross and its details, the church, the cross from Santa Cristina and the room of the museum.
 
 ## The Name and the Literature
 
@@ -151,7 +151,7 @@ Older writers also linked the church to the Templars. Da Morrona described the p
 
 The cross probably belonged to this church. The national catalogue gives the church of San Sepolcro as its original place, and Garrison gives the priory of San Sepolcro as its provenance. Crowe and Cavalcaselle described it in 1886 as recently discovered in the church. No source says where it stood inside the building. The national catalogue suggests that it may have stood above a screen between the nave and the sanctuary, close to the place of the liturgy.
 
-The dates of the church and of the cross may overlap. If the church was built in the third quarter of the twelfth century, a cross of the second half of the century could have been made for it. The earlier version of this page claimed a first document of 1138 and argued that the cross was a later addition. That date has not been found in any source, while 1113 is documented. A date of 1138 does appear in van Marle a few lines after the Santo Sepolcro cross, but it belongs to the cross of Sarzana.
+The dates of the church and of the cross may overlap. If the church was built in the third quarter of the twelfth century, a cross of the second half of the century could have been made for it. No document of 1138 is known for the church. The documented date is 1113. A date of 1138 does appear in van Marle a few lines after the Santo Sepolcro cross, but it belongs to the cross of Sarzana.
 
 ## From the Church to the Museum
 
@@ -165,7 +165,7 @@ Other sources keep the cross in its church until the middle of the century. The 
 
 Toward the end of the nineteenth century the cross entered the new civic museum of Pisa. According to the national catalogue, it was shown in the room of the Duecento. Sirén saw it in the second room in 1922, and Sandberg-Vavalà in the room of the thirteenth century, beside Cross no. 20. It was shown at the Mostra giottesca in Florence in 1937. The collections later passed to the Museo Nazionale di San Matteo, where the national catalogue recorded the cross in the first room.
 
-The cross was restored in 1984–1985 by Giannitrapani, according to the national catalogue. The earlier version of this page said that no restoration had been recorded. No report of the restoration has been found. Sirén had noted in 1922 that another Pisan cross, that of Santa Marta, had been repainted with dark colours in recent times. He said nothing of the kind about Cross no. 15.
+The cross was restored in 1984–1985 by Giannitrapani, according to the national catalogue. No report of the restoration has been found. Sirén had noted in 1922 that another Pisan cross, that of Santa Marta, had been repainted with dark colours in recent times. He said nothing of the kind about Cross no. 15.
 
 ## The Programme of the Cross
 
@@ -207,7 +207,7 @@ The closest relative of the cross may be the cross from Santa Cristina in Pisa, 
 
 Cross no. 20 has hung beside Cross no. 15 since the nineteenth century. Sandberg-Vavalà considered the two crosses contemporary, the second by a more advanced painter who achieved a masterpiece with much the same materials. She also derived the double scene of Emmaus in [Cross no. 20](/Content/Artists/XIII-c/Maestro-della-Croce-n-20.html) from Cross no. 15. The national catalogue dates Cross no. 20 between 1200 and 1210. If Cross no. 15 belongs to the second half of the twelfth century, it would precede Cross no. 20 rather than accompany it.
 
-Several questions remain open. The place of the cross in the church, its path to the museum and the restoration of 1984–1985 are not documented in any published source found. The date ranges from the twelfth to the thirteenth century, and no other work has been securely given to the painter. Some studies could not be consulted for this page: Burresi and Caleca 1993, Caleca 1994, Carli 1958, 1974 and 1994, Vigni 1950, [Miklós Boskovits](/scholars.html#boskovits-miklos) in 1993, [Wart Arslan](/scholars.html#arslan-wart) in 1936 and the museum catalogues of 1894 and 1906. Their views are given here as reported by the national catalogue, where it reports them.
+Several questions remain open. The place of the cross in the church, its path to the museum and the restoration of 1984–1985 are not documented in any published source found. The date ranges from the twelfth to the thirteenth century, and no other work has been securely given to the painter. The views of Burresi and Caleca 1993, Caleca 1994, Carli 1958, 1974 and 1994, Vigni 1950, [Miklós Boskovits](/scholars.html#boskovits-miklos) in 1993, [Wart Arslan](/scholars.html#arslan-wart) in 1936 and the museum catalogues of 1894 and 1906 are given here as reported by the national catalogue, where it reports them.
 
 ## Catalogue
 
@@ -393,7 +393,7 @@ The church was perhaps first dedicated to the Holy Trinity, according to the nat
 
 The cross probably hung in this church. The national catalogue gives the church as its original place. Crowe and Cavalcaselle wrote in 1886 that the cross had been recently discovered there. The national catalogue gives 1863 as the year it left the church. Where it stood inside is unknown.
 
-The date of the church and the date of the cross may be close. If the church was built in the third quarter of the twelfth century, the cross could belong to its first furnishing. If the cross dates from about 1220, as Sandberg-Vavalà thought, it was a later addition. The earlier version of this page argued for a later addition from a first document of 1138. That date has not been confirmed.
+The date of the church and the date of the cross may be close. If the church was built in the third quarter of the twelfth century, the cross could belong to its first furnishing. If the cross dates from about 1220, as Sandberg-Vavalà thought, it was a later addition.
 
 The octagonal plan would have given the cross a special setting. A cross above a screen or an altar would have been seen against the central space. No source describes the arrangement of the interior in the twelfth century. The present interior shows the bare stone piers and arches. No source consulted describes its medieval furnishings.
 

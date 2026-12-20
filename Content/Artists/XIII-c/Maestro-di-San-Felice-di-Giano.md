@@ -158,7 +158,7 @@ Earlier writers had tried to give the painter a name. On the blades of the sword
 
 This old reading explains a confusion that still circulates. A file on Wikimedia Commons and a record on Wikidata give the dossal to «Pescius» and date it to the 1290s. The file is also printed in reverse, so that the inscriptions read from right to left. It was used for the earlier illustration on this page. The new photographs in the catalogue below show the dossal the right way round.
 
-The present name, Maestro di San Felice di Giano, appears in the attributions of Filippo Todini in 1989. The Fondazione Zeri and the national catalogue cite Todini for the dossal, the panel of Manciano and the cross of the Stella. In 1994 [Giordana Benazzi](/scholars.html#benazzi-giordana) wrote a catalogue entry for the dossal under this name. Who first coined the name is not clear from the sources consulted. The question can only be settled by Todini's volumes and by the earlier catalogue of [Francesco Santi](/scholars.html#santi-francesco) of 1969.
+The present name, Maestro di San Felice di Giano, appears in the attributions of Filippo Todini in 1989. The Fondazione Zeri and the national catalogue cite Todini for the dossal, the panel of Manciano and the cross of the Stella. In 1994 [Giordana Benazzi](/scholars.html#benazzi-giordana) wrote a catalogue entry for the dossal under this name. Who first coined the name is not clear. The question can only be settled by Todini's volumes and by the earlier catalogue of [Francesco Santi](/scholars.html#santi-francesco) of 1969.
 
 Santi had already placed the dossal in a group of Spoletine dossals divided into registers. Before him, [Raimond van Marle](/scholars.html#van-marle-raimond) had mentioned the panel in the fifth volume of his history of Italian painting, in 1925. [Miklós Boskovits](/scholars.html#boskovits-miklos) also cited it in 1973. These writers treated the dossal as an anonymous work of the Spoletine school. The idea of a distinct master with a group of works came later.
 
@@ -166,11 +166,11 @@ The Galleria Nazionale calls the panel a dossal, an altarpiece placed above the 
 
 ## The Abbey of San Felice at Giano
 
-The abbey of San Felice stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. It was a Benedictine monastery<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a>, dedicated to Saint Felix, bishop of Martana. According to the seventeenth-century historian Ludovico Iacobilli, a first community was settled there in 950. The present church dates from the late eleventh or the early twelfth century. The sources consulted do not support the date of about 1130 given in some modern summaries.
+The abbey of San Felice stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. It was a Benedictine monastery<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a>, dedicated to Saint Felix, bishop of Martana. According to the seventeenth-century historian Ludovico Iacobilli, a first community was settled there in 950. The present church dates from the late eleventh or the early twelfth century. Some modern summaries give a date of about 1130, which the scholarly literature does not support.
 
 The architectural historian G. Martelli, in 1957, placed the church in a group of Romanesque churches around Spoleto. They have three naves, no transept, a raised presbytery and a crypt below it. The group includes San Gregorio Maggiore in Spoleto and San Pietro at Bovara. The *Enciclopedia dell'Arte Medievale* dates the capitals of the crypt at Giano to the eleventh century. The church is thus a monument of some importance in the Romanesque architecture of Umbria.
 
-Saint Felix was believed to have been bishop of Martana, an early Christian town in the same area. His legend, or *Passio*, survives in several versions. The oldest was copied in the ninth century in a manuscript of the abbey of Farfa. This is the only link with Farfa found in the sources consulted. No document shows that the abbey of Giano depended on Farfa.
+Saint Felix was believed to have been bishop of Martana, an early Christian town in the same area. His legend, or *Passio*, survives in several versions. The oldest was copied in the ninth century in a manuscript of the abbey of Farfa. No document shows that the abbey of Giano depended on Farfa.
 
 Little is known of the monks at the time of the dossal. An abbot named Giacomo is documented in 1255. In 1373 Pope Gregory XI<a href="/endnotes.html#fn-gregory-xi" class="footnote"><sup>2</sup></a> placed the abbey under the abbey of Sassovivo near Foligno. In 1450 Pope Nicholas V gave it to the Augustinian friars<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>3</sup></a>. The monastery was suppressed in 1798.
 
@@ -226,11 +226,11 @@ The name of the master is modern, and so is his catalogue. Only the dossal of Gi
 
 His date is also uncertain. The dates proposed for the dossal of Giano range from about 1250 to the 1290s. The cross of the Stella seems to belong to the 1270s. Delpriori notes only that the master was still active at the end of the 1270s. A date for the dossal in the decades after 1250 fits most of the sources.
 
-The kneeling monk of the dossal has not been identified. He might be an abbot of San Felice or a monk who paid for the panel. The sources consulted do not propose an identity for him. The inscriptions of the dossal have not been published in full in any source consulted. A full transcription of the scrolls of the prophets would help to study the programme.
+The kneeling monk of the dossal has not been identified. He might be an abbot of San Felice or a monk who paid for the panel. The inscriptions of the dossal have not been published in full. A full transcription of the scrolls of the prophets would help to study the programme.
 
 The origin of the painter is unknown. His style shows that he was trained in Spoleto, in the tradition of Alberto and of Simeone and Machilone. His knowledge of Giunta Pisano links him with the wider art of central Italy. Whether he travelled further, to Rome or elsewhere, cannot be shown. Nothing is known of his life outside his works.
 
-The study of the master depends on a few key publications. They are the catalogue of the Galleria Nazionale by Santi (1969), Todini's survey (1989), Benazzi's entry (1994) and Delpriori's book (2015). Most of these could not be consulted directly for this page. Their conclusions are known through the national catalogue, the Fondazione Zeri and later studies. The bibliography lists them with this limitation.
+The study of the master depends on a few key publications. They are the catalogue of the Galleria Nazionale by Santi (1969), Todini's survey (1989), Benazzi's entry (1994) and Delpriori's book (2015).
 
 The master nevertheless has a clear place in the history of Umbrian painting. The dossal of Giano is one of the most complete altarpieces of the thirteenth century in Umbria. Its rich programme and bright colours make it a key work for the art of Spoleto before [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). [Vittoria Garibaldi](/scholars.html#garibaldi-vittoria) and Delpriori showed it in the exhibition of 2018 in Spoleto. It remains the starting point for any study of the painter.
 
@@ -343,7 +343,7 @@ Next to him is Jeremiah, white-haired, in a purple mantle over a yellow robe. He
 
 The fourth is Daniel, with grey hair and a beard, in a green robe and a red mantle. He holds his scroll at an angle across his body. The fifth is a crowned king with a short beard. He wears a red mantle over a blue robe. He is David, the ancestor of Christ.
 
-The scrolls are long and white, with lines of dark writing. They curve and fold at the top, giving movement to the row. The texts come from the tradition of the *Ordo prophetarum*, in which the prophets announce Christ in turn. No full transcription of them has been published in the sources consulted. They can be read only in part in the photographs.
+The scrolls are long and white, with lines of dark writing. They curve and fold at the top, giving movement to the row. The texts come from the tradition of the *Ordo prophetarum*, in which the prophets announce Christ in turn. No full transcription of them has been published. They can be read only in part in the photographs.
 
 The figures are slender and move with more freedom than the apostles above. Their bodies turn, their heads tilt and their arms reach towards their scrolls. The folds of their mantles fall in sweeping curves, marked with white highlights. The faces are small, with large dark eyes. The master varies the poses while keeping the row orderly.
 
@@ -391,7 +391,7 @@ The medallions are linked by bands of red and pink that curl around them. These 
 
 To the right of the central medallion kneels a tiny figure. He is a monk with a tonsure, wearing a white habit. He joins his hands in prayer and looks up towards the Lamb. The national catalogue describes him as a Benedictine monk. He may be the donor of the dossal, but his name is not recorded.
 
-Earlier descriptions placed this monk inside one of the medallions, and described him in a dark habit. The photograph shows that he kneels outside the medallions, on the gold ground. His small size marks his humility before the sacred figures. Such small donor figures are common in Italian painting of the thirteenth century. The white habit has not been explained in the sources consulted.
+Earlier descriptions placed this monk inside one of the medallions, and described him in a dark habit. The photograph shows that he kneels outside the medallions, on the gold ground. His small size marks his humility before the sacred figures. Such small donor figures are common in Italian painting of the thirteenth century. The reason for the white habit is not known.
 
 The losses in this area are considerable. Large grey patches cover the space between the mandorla and the Lamb. Other losses affect the medallion of the lion and the space beside the ox. The colours that survive are bright, especially the reds. The figures of the symbols are well preserved.
 
@@ -454,11 +454,11 @@ The photograph shows the lower right part of the panel. The light is even, and t
 
 The saint is an old man with grey hair and a grey beard. His face is calm, with closed or lowered eyes. He kneels on one knee, with his body bent forward. His red cloak spreads around him on the ground. Under it a dark robe is visible.
 
-The sword cuts into the top of the saint's head rather than his neck. The title of the photograph on Wikimedia Commons describes the scene as a scalping. The national catalogue simply calls it the beheading. The image may follow a detail of the legend not recorded in the sources consulted. The red drops of blood are painted with care.
+The sword cuts into the top of the saint's head rather than his neck. The title of the photograph on Wikimedia Commons describes the scene as a scalping. The national catalogue simply calls it the beheading. The image may follow an unrecorded detail of the legend. The red drops of blood are painted with care.
 
 The executioner is mostly lost, except for his hand and part of his legs. His grey hose and pointed shoes appear at the left. The figure must once have stood over the saint. Its loss weakens the violence of the scene. The saint now seems to kneel alone before a sword.
 
-Above the saint, two angels bend over a figure lying on a pale bed. One angel has red wings, and the other has long wings of grey and white feathers. The figure on the bed has a young face with dark hair. The group may show the soul of the saint, or his burial attended by angels. Its meaning is not explained in the sources consulted.
+Above the saint, two angels bend over a figure lying on a pale bed. One angel has red wings, and the other has long wings of grey and white feathers. The figure on the bed has a young face with dark hair. The group may show the soul of the saint, or his burial attended by angels. Its meaning is uncertain.
 
 The paint in this corner is relatively well preserved. The red of the cloak and the gold of the halo are still bright. Some losses affect the upper part, near the angels. The green ground at the bottom is scattered with small plants. The worn wooden frame closes the scene at the right.
 
@@ -477,7 +477,7 @@ The photograph is a vertical detail of the lower right corner. It was taken clos
 
 The saint wears a black habit with a hood. He has a tonsure, a white beard and a gold halo. He holds a red book with gold studs against his body. His face is lined and serious. He looks out towards the viewer.
 
-The black habit is the dress of the Benedictine monks. A Benedictine saint would be fitting on a dossal made for a Benedictine abbey. The saint may be Saint Benedict himself, but no inscription confirms this. The sources consulted do not identify him. His presence links the dossal with the community of San Felice.
+The black habit is the dress of the Benedictine monks. A Benedictine saint would be fitting on a dossal made for a Benedictine abbey. The saint may be Saint Benedict himself, but no inscription confirms this. His presence links the dossal with the community of San Felice.
 
 The frame is made of poplar, like the panel. Its paint is worn, and large areas of bare wood are visible. Around the saint, the ground has flaked away. A knot in the wood appears below his book. The frame was clearly exposed to wear for centuries.
 

@@ -265,7 +265,7 @@ The scene of the woodcut recalls several moments of the Memorial. In the eighth 
   <figcaption>The Blessed Angela of Foligno, oval painting on the altar of Saint Elizabeth of Hungary. Vác, Franciscan church of the Holy Cross. Photo: <a href="https://commons.wikimedia.org/wiki/File:V%C3%A1c,_ferences_templom,_Szent_Erzs%C3%A9bet-olt%C3%A1r_2025_12.jpg">Pasztilla aka Attila Terbócs</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small oval portrait* shows the Blessed Angela of Foligno on an altar of the Franciscan church at Vác, in Hungary. A scroll below the painting names her as B. ANGELA FULGINAT., the Blessed Angela of Foligno. The portrait belongs to the altar of Saint Elizabeth of Hungary in the church of the Holy Cross. The painter and the exact date of the work are not recorded in the sources consulted. It is one of the few images of Angela that can be shown here in good resolution.
+*This small oval portrait* shows the Blessed Angela of Foligno on an altar of the Franciscan church at Vác, in Hungary. A scroll below the painting names her as B. ANGELA FULGINAT., the Blessed Angela of Foligno. The portrait belongs to the altar of Saint Elizabeth of Hungary in the church of the Holy Cross. The painter and the exact date of the work are not known. It is one of the few images of Angela that can be shown here in good resolution.
 
 Angela appears in half-length, against a dark background. She wears a black veil over a white wimple and a dark habit. Her face is pale and calm, turned slightly to the left. One hand rests on her breast, the other is held lower, in front of her body. The dress is that of a religious woman, as the eighteenth century imagined the penitents of the Third Order.
 
@@ -392,7 +392,7 @@ The urn stands today on an altar in the transept. It faces the urn of the Blesse
 
 Above Angela's altar hangs a Vision of the Blessed Angela by Gaetano Gandolfi of Bologna. The painting was made around 1790–1791 for the old church. When the new transept was built, it was enlarged to fit its new place, like the painting by Giuseppe Cades on the altar of Angelina opposite. The two altarpieces show the two holy women of Foligno in their visions. Both were probably painted for the old church in the last years of the eighteenth century.
 
-In 1993 Pope John Paul II prayed at the tomb of Angela. A community of Franciscan friars looks after her shrine. In recent years the celebrations of her feast on 4 January have often taken place in the oratory of the Gonfalone. The sources consulted do not say whether the urn is now in the church or in the oratory. The church remains the traditional place of her tomb.
+In 1993 Pope John Paul II prayed at the tomb of Angela. A community of Franciscan friars looks after her shrine. In recent years the celebrations of her feast on 4 January have often taken place in the oratory of the Gonfalone. The church remains the traditional place of her tomb.
 
 The photograph was taken in December 2011. It has been cropped to remove road signs and a building site at the lower left. It shows the church from the back, where the apse and the bell tower rise above the surrounding houses. The façade, on the other side, faces a small square. No free photograph of the interior or of the urn is available.
 

@@ -26,7 +26,7 @@ meta:
       - "Known only through works attributed to him on grounds of style; there is no document for any part of the decoration of the nave"
       - "The two Stories of Isaac are the only works that all scholars give to the same hand"
       - "The name «The Isaac Master» appears in Frank Jewett Mather's history of Italian painting of 1923 and in the title of his book of 1932"
-      - "Whether he is the young Giotto is the central question; the sources consulted show no consensus"
+      - "Whether he is the young Giotto is the central question; scholars show no consensus"
       - "The wider group of frescoes attributed to him, or to his circle, varies from one scholar to another"
 
   - title: "CHRONOLOGY"
@@ -182,7 +182,7 @@ Romanini's thesis was followed by Alessandro Tomei in the *Enciclopedia dell'Art
 
 [Serena Romano](/scholars.html#romano-serena) returned to the question in her book *La O di Giotto* of 2008. In the account of Paola Vitolo's review, she presents the master as the young Giotto. She traces the novelties of the scenes to ancient Roman painting: the box-like room, the foreshortened balustrade of Isaac's bed and the free movement of the figures. Romano calls the balustrade the first trompe-l'œil of medieval art, and compares it with the frescoes of the Palatine in Rome. For her the use of giornate was the revival of an ancient practice.
 
-The debate has not been closed. Boskovits wrote that, whatever their views, all scholars would accept Meiss's conclusion on the importance of the master. The two scenes are the work of a painter of exceptional quality, who brought new ideas of style and of technique to Assisi. Whether he was Giotto, a Roman painter or a sculptor who painted, the sources consulted do not decide. This page uses the conventional name and presents the different views.
+The debate has not been closed. Boskovits wrote that, whatever their views, all scholars would accept Meiss's conclusion on the importance of the master. The two scenes are the work of a painter of exceptional quality, who brought new ideas of style and of technique to Assisi. Whether he was Giotto, a Roman painter or a sculptor who painted remains undecided. This page uses the conventional name and presents the different views.
 
 ## Rome and Assisi
 
@@ -461,7 +461,7 @@ Boskovits saw signs of a first training with Cimabue in the master of Isaac. The
 
 Cimabue's figures move in a space without clear limits. The crowds press around the cross in a mass. The angels fill the air. In the Isaac scenes, by contrast, the figures stand in a room with walls and a floor. The space is calm and ordered.
 
-The tradition says that Giotto was the pupil of Cimabue. If the master of Isaac was Giotto, he would have known these frescoes well. Serena Romano thought that some of the assistants of the cycle of Saint Francis were inherited from Cimabue. The sources consulted do not document any work of the master in the transept. They only show that the transept was painted before the Isaac scenes.
+The tradition says that Giotto was the pupil of Cimabue. If the master of Isaac was Giotto, he would have known these frescoes well. Serena Romano thought that some of the assistants of the cycle of Saint Francis were inherited from Cimabue. No work of the master in the transept is documented; it is only known that the transept was painted before the Isaac scenes.
 
 Until the nineteenth century, the Isaac scenes were often attributed to Cimabue and his workshop. Tomei notes this old opinion. It shows that the two works were seen as part of the same decoration. Only the critics of the nineteenth century saw the difference. The Crucifixion helps us to see it too.
 

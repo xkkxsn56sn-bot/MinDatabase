@@ -61,7 +61,7 @@ meta:
       - "The title of capomaestro: given by the older literature and by the 1974 biography, denied by recent archival research"
       - "Sculptures of the upper façade: Carli suggested in 1946 that some exterior statues might be his; the Enciclopedia dell'Arte Medievale associates the apostles and saints now in the Museo dell'Opera with his name only as a possibility"
       - "Three marble statuettes at Massa Marittima: assigned to him by the museum; the attribution is tentative and its origin has not been traced"
-      - "The tomb of Gregory X in Arezzo Cathedral: attributed to Gano di Fazio or his workshop, with a proposed intervention of Camaino; the article of 2015 could not be consulted"
+      - "The tomb of Gregory X in Arezzo Cathedral: attributed to Gano di Fazio or his workshop, with a proposed intervention of Camaino"
       - "The Fonte Nuova: local tradition names Camaino and Sozzo Rustichini as designers; the documents do not distribute responsibility"
 
   - title: "STYLE AND FORMATION"

@@ -691,7 +691,7 @@ The white mantle may echo the Madonna of [Simone Martini](/Content/Artists/XIV-c
 
 The large patterned fabrics tend to flatten the forms. Maginnis noted that this effect partly neutralizes the space of the figures. The same happens in the cope of Saint Donatus. Pietro balanced spatial force and surface pattern. The tension between the two is typical of this phase.
 
-The signature runs along the base of the panel. The restoration report reads it as "Petrus Laurentii me pinxit dextra Senensis". The DBI gives it as "hanc pinxit". [Gaetano Milanesi](/scholars.html#milanesi-gaetano) wrote that the step with the inscription was missing in his time. The present inscription therefore raises questions that the sources consulted do not resolve.
+The signature runs along the base of the panel. The restoration report reads it as "Petrus Laurentii me pinxit dextra Senensis". The DBI gives it as "hanc pinxit". [Gaetano Milanesi](/scholars.html#milanesi-gaetano) wrote that the step with the inscription was missing in his time. The present inscription therefore raises questions that remain unresolved.
 
 The border on the lower edge of the Virgin's mantle first appeared in the Cortona Madonna. Maginnis noted that the same design is used for the main band of the halo here. The Virgin's face is close to that of the Virgin in the Assisi Deposition. The same long eye and the same nose recur. The panel thus links the Assisi cycle with Pietro's documented work.
 

@@ -417,7 +417,7 @@ Clare was the first woman to follow Francis. She founded the order of the Poor C
 
 The figures are tall and simple. Their draperies fall in long, straight folds. Their faces are drawn with a few firm lines. The niches give them a sculptural presence. They look like statues set in the wall.
 
-The photograph caption calls the figures "school of Giotto". Wikimedia gives them to Giotto. Reference works report the attribution of Saint Clare to the Maestro della Cattura, with Saint Benedict on the same arch. The attribution rests on the type of the faces and the treatment of the drapery. It is not discussed in the sources consulted here.
+The photograph caption calls the figures "school of Giotto". Wikimedia gives them to Giotto. Reference works report the attribution of Saint Clare to the Maestro della Cattura, with Saint Benedict on the same arch. The attribution rests on the type of the faces and the treatment of the drapery.
 
 The entrance arch belongs to the last phase of the decoration of the nave. It was painted with the vault of the Doctors and the counterfaçade. If the attribution is right, the Maestro della Cattura worked here beside Giotto's team. This agrees with Gregori's view of a long activity at Assisi. It would make him one of the painters who saw the whole nave completed.
 
@@ -459,7 +459,7 @@ The angel shown here has reddish hair bound by a blue band. His eyes are large, 
 
 The angel is shown here because some scholars see the Maestro della Cattura's first work among the angels of the left transept. Reference works say that he began as an assistant of Cimabue, painting an angel there. Bellosi saw his hand "here and there in the presbytery". Delpriori accepts that he may have started as an assistant in Cimabue's campaign. No single angel can be assigned to him with certainty.
 
-This angel is not attributed to the Maestro della Cattura in the sources consulted. It is shown as an example of the angels among which his early work has been sought. Its broad face and large eyes may be compared with the angels of the Nativity. The comparison shows a shared vocabulary. It does not prove a shared hand.
+This angel is not attributed to the Maestro della Cattura. It is shown as an example of the angels among which his early work has been sought. Its broad face and large eyes may be compared with the angels of the Nativity. The comparison shows a shared vocabulary. It does not prove a shared hand.
 
 Cimabue's frescoes in the transept and apse have darkened badly. The white lead in his colours has turned black, so that many figures appear as negatives. The angel shown here is better preserved, with its colours largely intact. Its face is clear, and its features are firmly drawn. It gives an idea of the original effect of the workshop's figures.
 

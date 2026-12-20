@@ -105,7 +105,7 @@ The paintings cover the walls with a cycle of the life of Christ, a Last Judgeme
 
 Scholars still disagree about their date. Some place them around 1220–1240, others at the very end of the century, between 1295 and 1309.
 
-This scheda describes the hall, its rediscovery and the debate on its date. It then follows the walls scene by scene, before turning to the style of the workshop and the function of the room.
+This entry describes the hall, its rediscovery and the debate on its date. It then follows the walls scene by scene, before turning to the style of the workshop and the function of the room.
 
 The images show a cycle that is damaged and faded, but still legible. Its bright colours, its inscriptions and its strange animals give an idea of how the hall once looked.
 
@@ -135,7 +135,7 @@ In 1989 Boskovits and, in the same year, Polo d'Ambrosio and Tagliabue proposed 
 
 In 2004 Fabio Scirea published the results of his thesis on the hall, and in 2006 he summarized them in a collective volume edited by Paolo Piva. He argued that the decoration was carried out in a single campaign by one workshop led by two painters. He then listed seven details that point to the end of the thirteenth century. They include the surcoats of the soldiers, the sword in the mouth of Christ the Judge, the cope of the bishop and the lettering of the inscriptions. He read the bishop's title as DNS IOHES EPS PERGAMEN, and concluded that the patron was Giovanni da Scanzo.
 
-Imke Wartenberg, in a later study of the hall as a court of justice, took the opposite view. She noted that the bishop's title had been read as GUIS or as IOHES, and that the cycle seemed to show several hands and perhaps several phases. In her opinion it would be strange for a hall built at the beginning of the century to be painted almost a hundred years later. She therefore considered a date in the early thirteenth century the most probable. The question remains open, and this scheda presents both positions.
+Imke Wartenberg, in a later study of the hall as a court of justice, took the opposite view. She noted that the bishop's title had been read as GUIS or as IOHES, and that the cycle seemed to show several hands and perhaps several phases. In her opinion it would be strange for a hall built at the beginning of the century to be painted almost a hundred years later. She therefore considered a date in the early thirteenth century the most probable. The question remains open.
 
 ## The programme
 

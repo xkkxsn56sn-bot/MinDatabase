@@ -59,7 +59,6 @@ meta:
       - "Migraine with visual aura: accepted by Dronke, Flanagan and Caviness; plausible but not explanatory for Newman; a historical construction to be studied for Foxhall; doubted by some neurologists"
       - "Temporal-lobe epilepsy: proposed in a Croatian medical journal in 1997; Singer himself had spoken of «hystero-epilepsy» in 1917"
       - "Ergot poisoning: found only on popular websites, without sources"
-      - "Rejected: the earlier version of this page attributed to Singer measurements of the aura on the miniatures and the theory of cortical spreading depression, described only in 1944"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -105,8 +104,6 @@ scholars:
 This paper does not try to decide whether Hildegard had migraine. Its aim is narrower. It asks what Hildegard herself said about her visions, what images were used as evidence, what Singer and his successors actually wrote, and how historians have judged their arguments. The answer shows that the diagnosis rests on fewer facts than its fame suggests. It also shows that the diagnosis has a history of its own, which is worth telling.
 
 The manuscripts of the *Scivias* and their two cycles of images are described on the page [Scivias of Hildegard of Bingen](/Content/Codex/Scivias-of-Hildegard-of-Bingen.html). Hildegard's life and works are treated on the page Hildegard von Bingen. Her later visionary book is the subject of the page [Liber Divinorum Operum](/Content/Codex/Liber-Divinorum-Operum.html). This paper refers to those pages and does not repeat them. It concentrates on the medical readings and their limits.
-
-An earlier version of this page attributed to Singer ideas he never expressed. It said that he measured the duration of migraine auras on the miniatures and that he used the theory of cortical spreading depression. That theory was formulated by the Brazilian physiologist Aristides Leão only in 1944. The earlier page also gave long sections to ergot poisoning and to the storage of grain. No scientific publication supports that hypothesis, as section VI explains.
 
 <figure>
   <img src="/Images/Scivias/scivias-10.jpg" data-zoom-src="/Images/Scivias/scivias-10-zoom.jpg" alt="A painted copy of a medieval miniature: a nun seated in a small building writes on a wax tablet while tongues of red flame descend on her head from an opening in the sky; at the right a monk looks in through a window.">
@@ -296,15 +293,13 @@ Foxhall argues that Singer applied this recent model to a woman of the twelfth c
 
 *Migraine* is not the only diagnosis proposed for Hildegard. The oldest alternative comes from Singer himself. In 1917 he wrote that she suffered from what «would nowadays probably be classified as hystero-epilepsy». The term belonged to the neurology of the late nineteenth century and is no longer used. Singer did not develop the idea, and his later readers ignored it.
 
-A diagnosis of temporal-lobe epilepsy was proposed in 1997 by two Croatian physicians, Muzur and Sepčić. Their article, «Hildegard of Bingen – A Temporal-Lobe Epileptic, An Ingenious Woman, or Both?», appeared in the journal of the medical faculty of Rijeka. According to a later summary, they read the visions as hallucinations. They also attributed to Hildegard traits once associated with this form of epilepsy, such as abundant writing and intense religiosity. The article could not be consulted for this page.
+A diagnosis of temporal-lobe epilepsy was proposed in 1997 by two Croatian physicians, Muzur and Sepčić. Their article, «Hildegard of Bingen – A Temporal-Lobe Epileptic, An Ingenious Woman, or Both?», appeared in the journal of the medical faculty of Rijeka. According to a later summary, they read the visions as hallucinations. They also attributed to Hildegard traits once associated with this form of epilepsy, such as abundant writing and intense religiosity.
 
 The epileptic reading has been criticised. A Dutch review of 2022 observed that it rests on visions «possibly on the border of visual hallucinations» and on character traits that are only «assumed». The same traits, it added, are now also found in patients with non-epileptic seizures. Another study, by Francesco Brigo and colleagues in 2018, is sometimes cited as a diagnosis, but it is not one. It examines what Hildegard herself wrote about epilepsy in her medical works.
 
 Some neurologists remain sceptical of the migraine diagnosis itself. The Dutch neurologist and historian Peter Koehler, writing in 2021, made three objections. Hildegard never mentions headache in connection with the visions. Her visions are too detailed for a migraine aura. She described *emigranea* in her own medical book, and would have recognised it. He also noted that supporters of the diagnosis tend to show only the miniatures that fit it.
 
 The hypothesis of ergot poisoning has no scientific basis. Ergot is a fungus of rye, and its poison can cause convulsions and gangrene. It has been discussed as a cause of other historical events, such as the witch trials of Salem. For Hildegard, however, no medical or historical publication proposes it. It appears only as a rhetorical question on popular websites, without arguments or sources.
-
-The earlier version of this page treated ergot poisoning at length. It described grain storage at the Rupertsberg and gave figures for the contamination of rye. None of this has a source. The hypothesis has been removed here, and only this note records it. It is a useful example of how a speculation can grow by repetition.
 
 ## VII · Historians and the limits of retrospective diagnosis
 

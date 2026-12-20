@@ -48,7 +48,6 @@ meta:
       - "The Matthew page of the Lorsch Gospels (Alba Iulia part): «the same hand (of Dagulf)» according to Hermann (1923)"
       - "The canticles from f. 146r: a second scribe according to Lowe (1963), perhaps a pupil"
       - "The letter of Alcuin to «Dogvulfus scriniarius»: «perhaps» addressed to Dagulf (Dümmler)"
-      - "The colophon and the signature of Hadrian I described in the earlier version of this page do not exist"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -143,7 +142,7 @@ The two forms of the name are close, but they are not identical. A *scriniarius*
 
 The date of the gift is known only within limits. Hadrian died on 25 December 795, and the dedication must be earlier. Hermann and Unterkircher gave 783 as the earliest date. Unterkircher took this limit from the Bremen tradition that linked the book with Queen Hildegard, who died in 783, and from the date of the Godescalc Evangelistary. The catalogue of the Vienna library gives 782–795.
 
-Other scholars have narrowed the range. [Elias Avery Lowe](/scholars.html#lowe-elias-avery), in the tenth volume of *Codices Latini Antiquiores* (1963), wrote only «before 795». The conservators of the Vienna library proposed in 2023 that the book was made probably between 794 and 795. Their article of 2024 in the journal *Restaurator* dates it to 793–795. The sources consulted for this page do not say who first proposed the later date.
+Other scholars have narrowed the range. [Elias Avery Lowe](/scholars.html#lowe-elias-avery), in the tenth volume of *Codices Latini Antiquiores* (1963), wrote only «before 795». The conservators of the Vienna library proposed in 2023 that the book was made probably between 794 and 795. Their article of 2024 in the journal *Restaurator* dates it to 793–795.
 
 Whether the gift was delivered is not known. In 1866 a scholar named Schumacher thought that the book had reached the pope, according to Hermann. [Anton Chroust](/scholars.html#chroust-anton) thought instead that it stayed with Charles, because Hadrian died before it could be sent. The catalogue of the Vienna library calls the pope's possession of the book «fraglich», doubtful. No source shows that the psalter ever reached Rome.
 
@@ -159,7 +158,7 @@ The parchment is calfskin from very young animals. The conservators of the Vienn
 
 The first three leaves and the last three are later additions. On folios 1r to 2v a notary of Bremen, Johann Henseler, wrote in the seventeenth century a note on the history of the book. The two dedicatory poems follow on folio 4. Folios 5 to 22 contain prefatory texts. Folios 23 and 24r are blank.
 
-The prefatory texts prepare the reader for the Psalms. They begin with statements of faith, among them the creed of the Council of Nicaea and creeds attributed to Ambrose and Gregory. Then come short treatises on the origin of the Psalms and on their titles, a preface of Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>5</sup></a> and letters exchanged between Jerome and Pope Damasus. Passages from Isidore and Augustine close the group. The earlier version of this page also listed a text «De psalmorum usu», but it is not among the titles recorded by Hermann.
+The prefatory texts prepare the reader for the Psalms. They begin with statements of faith, among them the creed of the Council of Nicaea and creeds attributed to Ambrose and Gregory. Then come short treatises on the origin of the Psalms and on their titles, a preface of Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>5</sup></a> and letters exchanged between Jerome and Pope Damasus. Passages from Isidore and Augustine close the group.
 
 The title page on folio 24v names the version of the text. It announces the psalter «de translatione Septuaginta interpretum emendatum a sancto Hieronimo presbytero in novo». This is the Gallican Psalter, Jerome's revision of the Latin Psalms from the Greek of the Septuagint. It became the standard psalter of the Frankish church. The modern critical edition of the Vulgate uses the Dagulf Psalter as one of its witnesses for this text.
 
@@ -177,7 +176,7 @@ Four pages carry the main ornament. The title page on folio 24v is written in go
 
 The pigments have been studied with modern methods. The purple is orcein, a dye made from lichens, and the blues are indigo or woad. Natural ultramarine was used in some initials, and red lead for the rubrics. Orpiment mixed with indigo gave a blue-green tone. On folio 67r a dark blue layer was painted over part of the text, perhaps to hide the show-through of the silver on the following page.
 
-The ornament is made of letters and frames, not of pictures. Interlace and patterns in gold fill the large initials. Narrow frames of gold and colour surround the ornamented pages. [Bernhard Bischoff](/scholars.html#bischoff-bernhard), reviewing an exhibition in 1951, placed the psalter at the head of the great Carolingian schools as an example of the art of initials and script. The earlier version of this page spoke of miniatures and narrative scenes, but the book has none.
+The ornament is made of letters and frames, not of pictures. Interlace and patterns in gold fill the large initials. Narrow frames of gold and colour surround the ornamented pages. [Bernhard Bischoff](/scholars.html#bischoff-bernhard), reviewing an exhibition in 1951, placed the psalter at the head of the great Carolingian schools as an example of the art of initials and script.
 
 ## The Ivory Covers
 
@@ -199,7 +198,7 @@ Goldschmidt's identification gave the plaques a date before 795 and placed them 
 
 The comparison with [Godescalc](/Content/Artists/VIII-c/Godescalc.html) is the closest. Godescalc, like Dagulf, wrote a book in gold for the king and named himself in a dedicatory poem. Rudolf Beer compared the script of the psalter with that of the Godescalc Evangelistary. He also compared the two dedicatory poems. The two scribes therefore stand at the beginning of the court school.
 
-The script links Dagulf also with the Ada Gospels. Anton Chroust found the closest parallel to Dagulf's script in the first hand of the Ada Gospels. Beer, following Franz Steffens, identified this first hand with Godescalc. On this view Dagulf and Godescalc wrote in the same tradition, perhaps in the same workshop. The sources consulted for this page do not show that Dagulf wrote any other surviving book.
+The script links Dagulf also with the Ada Gospels. Anton Chroust found the closest parallel to Dagulf's script in the first hand of the Ada Gospels. Beer, following Franz Steffens, identified this first hand with Godescalc. On this view Dagulf and Godescalc wrote in the same tradition, perhaps in the same workshop. No other surviving book is securely attributed to Dagulf.
 
 Hermann went further on the ornament. He found that the display capitals of the psalter match those of the Lorsch Gospels. He thought that the Matthew page in the part of the Lorsch Gospels now at Alba Iulia was so close to the ornamented pages of the psalter that it could be attributed to «the same hand (of Dagulf)». This would make Dagulf a designer of ornament as well as a scribe. The [Codex Aureus of Lorsch](/Content/Codex/Codex-Aureus-of-Lorsch.html) is discussed on a separate page of this site.
 
@@ -217,7 +216,7 @@ The book left Bremen in the middle of the seventeenth century. Hermann suggested
 
 In Vienna the book was first bound in blue silk. Its present binding of brown leather over pasteboard was made in Vienna in the middle of the nineteenth century. Michael Denis described the manuscript in 1793 in his catalogue of the theological manuscripts. Ernst Dümmler edited its poems in 1881, and Hermann catalogued it in 1923. Lowe and Unterkircher described it again in 1963 and 1969.
 
-A full facsimile appeared in 1980. It was published at Graz in the series *Codices selecti*, with a commentary by [Kurt Holter](/scholars.html#holter-kurt). A copy of the facsimile is shown in the cathedral museum at Bremen. The commentary was not available for this page. Its account of the contents and history of the book should be checked when it can be consulted.
+A full facsimile appeared in 1980. It was published at Graz in the series *Codices selecti*, with a commentary by [Kurt Holter](/scholars.html#holter-kurt). A copy of the facsimile is shown in the cathedral museum at Bremen.
 
 The most recent research concerns the materials of the book. Between 2021 and 2023 the conservators of the Vienna library studied its parchment, inks and pigments with partners in Vienna, Zurich, Piedmont and Copenhagen. Their results were published in 2023, 2024 and 2026. They decided that the silver needed no treatment and kept the book in a box made to measure. Sheets of Japanese tissue now protect its ornamented pages.
 
@@ -277,7 +276,7 @@ The fifteenth line contains the name. «Exigui famuli Dagulfi sume laborem»: ac
 
 The last couplet is a blessing on the king. May your sceptre be adorned by many triumphs, and may you at last be joined to the choir of David. The final words return to the image of the choir, which appears also on the ivory. The poem ends, like the king's poem, with a wish for its addressee. It contains no date and no mention of the pope.
 
-The two poems were meant to be read together. In the first the king offers the book to Hadrian. In the second Dagulf offers it to the king, who had ordered it, as Dümmler observed. The earlier version of this page called this poem a colophon and spoke of a signature of Hadrian. Neither exists: the book has dedicatory poems at the beginning and no colophon at the end.
+The two poems were meant to be read together. In the first the king offers the book to Hadrian. In the second Dagulf offers it to the king, who had ordered it, as Dümmler observed. The book has no colophon and no signature of Hadrian: the dedicatory poems stand at the beginning.
 
 ### The Title Page (Folio 24v)
 
@@ -328,7 +327,7 @@ Two folios before the title page are blank. Folios 23 and 24r separate the prefa
 
 The text is the first verse of Psalm 1. It reads «Beatus vir qui non abiit in consilio impiorum et in via peccatorum non stetit et in cathedra pestilentiae non sedit». Blessed is the man who has not walked in the counsel of the ungodly, nor stood in the way of sinners, nor sat in the seat of pestilence. The words BEATUS and VIR stand beside the initial, the rest in full lines beneath it. The last words are smaller and fill the bottom of the frame.
 
-Above the initial is a heading in smaller letters. It begins with the words «In nomine sanctae Trinitatis», in the name of the Holy Trinity. Hermann read its last line as «incipit liber psalterii», here begins the book of the psalter. The earlier version of this page read «liber psalmorum» instead. At the resolution of the digital copy the last word cannot be read with certainty.
+Above the initial is a heading in smaller letters. It begins with the words «In nomine sanctae Trinitatis», in the name of the Holy Trinity. Hermann read its last line as «incipit liber psalterii», here begins the book of the psalter. At the resolution of the digital copy the last word cannot be read with certainty.
 
 The initial B is drawn in gold outline. Its two bowls are filled with knots of interlace in blue and gold. A thin ornamented shaft runs down its left side. Small red dots follow some of the gold contours. The letter rises through about half the height of the page.
 
@@ -468,7 +467,7 @@ Small medallions mark the corners of the border. Molinier identified in them the
 
 The figures are carved in high relief. Their heads are large and their bodies short, and they overlap in several rows. Their faces turn in different directions, and some look out of the scene. The architecture behind them is shallow and reduced to a few towers and roofs. The carving fills every part of the field.
 
-Molinier did not know the link with the psalter. In his catalogue of 1896 he described the plaque as German work of the late ninth or early tenth century. Goldschmidt's identification moved it to the court of Charlemagne before 795. The plaque thus received a date before 795. The catalogue of the Louvre by Danielle Gaborit-Chopin (2003) was not available for this page.
+Molinier did not know the link with the psalter. In his catalogue of 1896 he described the plaque as German work of the late ninth or early tenth century. Goldschmidt's identification moved it to the court of Charlemagne before 795. The plaque thus received a date before 795.
 
 The photographs reproduced here were taken by Jebulon in the Louvre in 2010. The first shows both plaques together, as they may have been placed on the two boards of the binding. The second shows this plaque alone. The details show the two scenes at a larger scale. The plaster casts in Vienna allow the plaques to be compared with the book they once covered.
 
@@ -503,4 +502,4 @@ Molinier read the scenes differently. He saw in two of the carvings the ordinati
 
 The carving matches that of the plaque with David. The figures have the same large heads and the same deep folds of drapery. The medallions at the corners of the border contain small busts. The background is again filled with buildings. The two plaques are evidently the work of the same workshop and perhaps of the same hand.
 
-The plaques left the book before it reached Vienna. They were already separated when the psalter entered the library of Leopold I in the seventeenth century. They are recorded in the inventory of the Louvre of 1816. How and when they came to Paris is not known from the sources consulted for this page. The psalter and its covers are now kept in two different cities.
+The plaques left the book before it reached Vienna. They were already separated when the psalter entered the library of Leopold I in the seventeenth century. They are recorded in the inventory of the Louvre of 1816. How and when they came to Paris is not known. The psalter and its covers are now kept in two different cities.

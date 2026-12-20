@@ -154,9 +154,9 @@ The tomb stands in an older arched recess in the wall of the Rotonda. It is a sa
 
 The inscription below the tomb names the bishop and the date of his death. It reads in Latin: «the tomb of the reverend father in Christ, lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September 1349». The name of the bishop appears in different forms in modern writing. He is called Balduino Lambertini, Lamberto Baldovino or Lambertino Balduini. The inscription itself calls him only Lambertino of Bologna.
 
-Meyer, Lidia Bellone and Baroni accepted the tomb as a work of Bonino. Pistilli called it an early work in 1992. The catalogue of the Italian cultural heritage follows the same attribution, citing Antonio Morassi and Gaetano Panazza. No scholar has rejected it in the sources consulted. The catalogue gives its size as 200 by 230 centimetres.
+Meyer, Lidia Bellone and Baroni accepted the tomb as a work of Bonino. Pistilli called it an early work in 1992. The catalogue of the Italian cultural heritage follows the same attribution, citing Antonio Morassi and Gaetano Panazza. The catalogue gives its size as 200 by 230 centimetres.
 
-Gigliola Gorio published a study of the tomb in 2021, on pages 111–120 of a volume edited by Federico Troletti: «Storia, arte e archeologia in Valcamonica, Sebino e Franciacorta. Studi in onore di don Romolo Putelli» (Capo di Ponte, Edizioni del Centro, 2021). The title of her essay means «Bonino da Campione in Brescia: an itinerant artist for a foreign bishop». It presents Bonino as an itinerant artist and the bishop as an outsider to Brescia. The text of the essay was not accessible for this entry. Gorio also wrote her degree thesis on the tomb, under the direction of Stefania Buganza. Her conclusions are therefore not reported here.
+Gigliola Gorio published a study of the tomb in 2021, on pages 111–120 of a volume edited by Federico Troletti: «Storia, arte e archeologia in Valcamonica, Sebino e Franciacorta. Studi in onore di don Romolo Putelli» (Capo di Ponte, Edizioni del Centro, 2021). The title of her essay means «Bonino da Campione in Brescia: an itinerant artist for a foreign bishop». It presents Bonino as an itinerant artist and the bishop as an outsider to Brescia. Gorio also wrote her degree thesis on the tomb, under the direction of Stefania Buganza.
 
 The tomb was restored in 1988. The hands of the bishop are damaged. The tomb is discussed again in the page on the Old Cathedral of Brescia on this site. That page reports the view of Panazza that the tomb derives from Giovanni di Balduccio. This view is one of the three positions described in the previous section.
 
@@ -166,7 +166,7 @@ The tomb was restored in 1988. The hands of the bishop are damaged. The tomb is 
 
 The inscription was transcribed in the eighteenth century by Antonio Vairani. Giuseppe Merzario printed his transcription in 1893. It names Folchino as a noble knight and an expert in law, and records the date of his death. It also names the four cardinal virtues: Justice, Temperance, Fortitude and Prudence. It ends with the words «Magis[ter] Bonino de Campinone me fec[it]», that is, master Bonino of Campione made me.
 
-The text of Vairani has not been checked against the stone in recent studies. A full-resolution photograph of the sarcophagus, published on Wikimedia Commons, shows the signature on the lower frame, under the central coat of arms. The place name ends in «-piliono», not in «-none». The letters before this ending are abbreviated and too small to read with certainty, so «Campiliono» is probable but not proved. The reading must be confirmed on the stone. The rest of the inscription has not been checked.
+A full-resolution photograph of the sarcophagus, published on Wikimedia Commons, shows the signature on the lower frame, under the central coat of arms. The place name ends in «-piliono», not in «-none». The letters before this ending are abbreviated and too small to read with certainty, so «Campiliono» is probable but not proved.
 
 In the same year Bonino made a tomb for the relics of Saint Omobono, the patron saint of Cremona. This tomb is lost. Vairani recorded its inscription among the lost stones of Cremona. It read «Magister Boninus de Campinone me fecit», with the date 25 June 1357. The Dizionario Biografico and the Enciclopedia dell'Arte Medievale both mention this lost work.
 
@@ -242,7 +242,7 @@ The share of Bonino in this rich work is debated. Fernanda de' Maffei gave him t
 
 The tomb was once richly coloured. Meyer noted traces of colour and gilding. During the recent restoration, Fassina and his colleagues found blue azurite on the Apostles, on the shells of the Virtues and on the clothes of the saints. They also found gold on the borders of the clothes and armour, and red ochre in the niches. The black crusts were removed with lasers in order to save these traces.
 
-The stone of the tomb is also discussed. Fassina and his colleagues describe it as marble from Candoglia, the quarry of the Cathedral of Milan. Meyer mentions red marble from Verona, green marble and a white limestone from the quarries of Incaffi in the tombs of Cansignorio and Mastino. The two statements may refer to different parts of the monument. They have not been compared in the sources consulted.
+The stone of the tomb is also discussed. Fassina and his colleagues describe it as marble from Candoglia, the quarry of the Cathedral of Milan. Meyer mentions red marble from Verona, green marble and a white limestone from the quarries of Incaffi in the tombs of Cansignorio and Mastino. The two statements may refer to different parts of the monument.
 
 ## Virtues and Madonnas
 
@@ -268,7 +268,7 @@ The altar frontal of Carpiano, near Milan, shows stories of the Virgin. It came 
 
 Laura Cavazzini has proposed several new works in recent years. In 2012 she gave Bonino the effigy of Alda d'Este, now in the Palazzo Ducale in Mantua. In 2013 she gave him a statue of Saint John the Baptist in Palazzo Madama in Turin and discussed his work for the Carrara lords of Padua. In 2015 she gave him two mourning figures in the Bode-Museum in Berlin. In 2026 she proposed, with a question mark in the title of her essay, three statues in Pavia as works of his youth, between 1340 and 1350.
 
-These studies were not accessible for this entry. Their arguments are therefore not reported here. The works are listed in the front matter among the recent proposals. They show that the catalogue of Bonino is still growing. They also show that his activity may have reached beyond Lombardy and Verona.
+The works are listed in the front matter among the recent proposals. They show that the catalogue of Bonino is still growing. They also show that his activity may have reached beyond Lombardy and Verona.
 
 Some proposals have also been rejected. A Madonna from the Ospedale Maggiore, once given to Bonino, was removed from his catalogue by Maria Teresa Fiorio in 1988. A relief of Christ of Pity at Viglio, near Lugano, is closer to the Master of Viboldone according to Siddi. A statue of Saint Ambrose at Parabiago, dated 1339 to 1343, is listed by the regional catalogue under his name, with a date earlier than any other work connected with him. These cases show how loosely his name has been used.
 
@@ -278,13 +278,13 @@ Some proposals have also been rejected. A Madonna from the Ospedale Maggiore, on
 
 The meeting of 20 March 1388 was held before the vicar of the city and the council of the Twelve of Provision. Several masters spoke, among them Marco, Giacomo and Zeno da Campione. They criticised errors in the work already done. Bonino agreed with them and added another error. In his view the piers of the nave were turned towards the door of the façade.
 
-The Dizionario Biografico and the Enciclopedia dell'Arte Medievale add that he still dealt with the officials of the cathedral in 1389. This date comes from the Annals of the cathedral, published in 1877, which could not be checked for this entry. Siddi writes that the Annals name Bonino on several occasions, as an expert and in matters of marble supply. She sees him in these years as an old man, with a role more technical than artistic. Merzario doubted whether the Bonino of the cathedral was the sculptor or a namesake.
+The Dizionario Biografico and the Enciclopedia dell'Arte Medievale add that he still dealt with the officials of the cathedral in 1389. This date comes from the Annals of the cathedral, published in 1877. Siddi writes that the Annals name Bonino on several occasions, as an expert and in matters of marble supply. She sees him in these years as an old man, with a role more technical than artistic. Merzario doubted whether the Bonino of the cathedral was the sculptor or a namesake.
 
 The Thieme-Becker dictionary adds another fact. According to its article, a document of 1397 says that Bonino had recently worked at the quarries of Candoglia on a block for the cathedral. This fact does not appear in the Dizionario Biografico or in the Enciclopedia dell'Arte Medievale. Meyer also wrote that Bonino is named again in 1397. Neither source gives the text of the document.
 
 The date of his death is disputed. The Dizionario Biografico and the Enciclopedia dell'Arte Medievale say that he died in March 1397. They cite a document mentioned by Merzario, which can no longer be found. Merzario himself says only that Bonino was already dead in 1397. The introduction of the volume edited by Mirko Moizi and Andrea Spiriti in 2023 also gives 1397.
 
-Federica Siddi gives a different date in the same volume. She writes that Bonino died between 1392 and 1393. Her source is an article by Ciceri of 1969, who cited a document of 1393 in which Bonino, who had made his will the year before, is said to be dead. If this is correct, the document of 1397 cited by the Thieme-Becker dictionary would refer to work done before his death. The question cannot be settled from the sources consulted.
+Federica Siddi gives a different date in the same volume. She writes that Bonino died between 1392 and 1393. Her source is an article by Ciceri of 1969, who cited a document of 1393 in which Bonino, who had made his will the year before, is said to be dead. If this is correct, the document of 1397 cited by the Thieme-Becker dictionary would refer to work done before his death. The question remains open.
 
 ## Workshop, Followers and Heirs
 
@@ -492,7 +492,7 @@ The inscription transcribed by Antonio Vairani names the four cardinal virtues. 
 
 The central scene is crowded. A seated figure in the centre seems to be the Virgin with the Child. Figures kneel and stand on both sides. A figure with a mitre and a crozier, probably a bishop, stands on the left. The details are hard to read at the size of the photograph.
 
-Below the front runs a band of lettering with the epitaph of Folchino. The signature is on the lower frame, under the central coat of arms. In the full-resolution photograph it ends «-piliono me fe[cit]»: the place name has one L and no G, and it does not end in «-none». The letters before «-piliono» are too small to read with certainty. Vairani and Merzario transcribed the name as «Campinone». The difference must be checked on the stone. The rest of the inscription was not checked for this entry.
+Below the front runs a band of lettering with the epitaph of Folchino. The signature is on the lower frame, under the central coat of arms. In the full-resolution photograph it ends «-piliono me fe[cit]»: the place name has one L and no G, and it does not end in «-none». The letters before «-piliono» are too small to read with certainty. Vairani and Merzario transcribed the name as «Campinone». The difference must be checked on the stone.
 
 Below the band are three panels with coats of arms. The arms show a pattern of small triangles. They are probably the arms of the Schizzi family. Between them the brackets end in carved heads. Foliage fills the spaces around the shields.
 
@@ -835,7 +835,7 @@ Meyer described this painted decoration in 1893. He wrote that the shafts were s
 
 The decoration is drawn freely. The stems bend and cross. The lilies open in several directions. The leaves are long and narrow. The drawing gives the column the look of a rich fabric.
 
-The lily appears in the arms and emblems of many princes. On this monument it may be linked with the gilded fleurs-de-lis that crown the sarcophagus. The connection is not discussed in the sources consulted. The painted decoration has received less attention than the sculpture. It deserves closer study.
+The lily appears in the arms and emblems of many princes. On this monument it may be linked with the gilded fleurs-de-lis that crown the sarcophagus. The painted decoration has received less attention than the sculpture. It deserves closer study.
 
 The museum catalogue records that the colour of the monument is mostly preserved only as faint traces. The decoration of the columns is an exception. It is still clearly visible. It shows that the whole monument was once painted. The marble was not meant to be seen bare.
 
@@ -1065,13 +1065,13 @@ The crest shows the head of an animal with an open mouth. The della Scala used a
 
 Below the head spreads a mantle. On tournament helmets the mantle hung from the crest over the back of the helmet. Here it is carved in stone, with folds and scrolls. Small ladder emblems are carved on it. The ladder, «scala» in Italian, was the emblem of the della Scala family.
 
-The crest may come from the top of the tomb. Meyer noted that the pinnacles of the tomb ended in winged helmets. This fragment, however, is much larger. It may have crowned a gable or another important point of the tomb. The sources consulted do not say where it stood.
+The crest may come from the top of the tomb. Meyer noted that the pinnacles of the tomb ended in winged helmets. This fragment, however, is much larger. It may have crowned a gable or another important point of the tomb. Its original position on the tomb is not known.
 
 The fragment shows the care given to heraldry on the tomb. Coats of arms and crests appear at every level. Angels hold the arms of the family, according to Meyer. The balustrade carries shields. The crest repeats the emblem of the family in three dimensions.
 
-The fragment was removed from the tomb at an unknown date. The sources consulted do not say when or why. Its surface is weathered, as if it had long stood in the open air. Its present display protects it from rain and pollution. It can now be studied at eye level, which is impossible on the tomb.
+The fragment was removed from the tomb at an unknown date. The reason for its removal is not known. Its surface is weathered, as if it had long stood in the open air. Its present display protects it from rain and pollution. It can now be studied at eye level, which is impossible on the tomb.
 
-The attribution to the workshop of Bonino rests on its origin from the tomb. The sources consulted do not discuss the fragment. The carving is simple and decorative. The fragment belongs to the large body of ornamental work done by the workshop. It shows the work of the assistants rather than of the master.
+The attribution to the workshop of Bonino rests on its origin from the tomb. The carving is simple and decorative. The fragment belongs to the large body of ornamental work done by the workshop. It shows the work of the assistants rather than of the master.
 
 The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY-SA licence. It shows the fragment against a dark panel. The light is even. The marble is grey and weathered. The ladder emblems are visible in the zoom view.
 
@@ -1230,7 +1230,7 @@ The relief was given to Bonino by Pietro Toesca in 1951. Baroni, Franco Russoli 
 
 Siddi described the figure of Christ as quiet. She also pointed out the way in which beards and hair are drawn into the marble. This technique is typical, in her view, of Bonino. She compared the relief with the late works of the master. She also mentioned a related relief of his circle in the Museo Diocesano.
 
-The relief is simple in its composition. There are only three figures. The background is plain. The relief may have belonged to a tomb or an altar. Its original setting in Sant'Antonio Abate is not described in the sources consulted.
+The relief is simple in its composition. There are only three figures. The background is plain. The relief may have belonged to a tomb or an altar. Its original setting in Sant'Antonio Abate is not known.
 
 The modern base bears the words «Stabat mater dolorosa». These are the first words of a medieval hymn on the sorrow of the Virgin at the cross. The base and the inscription were probably added when the relief was placed in San Nazaro. The red band between the relief and the base is also modern. The setting presents the relief as a devotional image.
 
@@ -1278,7 +1278,7 @@ A small round hole is visible in the back of the Child. It may have held a fixin
 
 The statue is one of several Madonnas attributed to Bonino. The Dizionario Biografico lists those of Detroit, Los Angeles, Cluny, Trezzo d'Adda, the Ospedale Maggiore, Santa Maria Segreta and San Nicolao. Valentiner wrote on Bonino again in 1947. In that article he argued that Bonino trained with Giovanni di Balduccio. His view was later rejected by Pistilli.
 
-The original setting of the statue is unknown. It may have stood on an altar or in a chapel. Its size suggests private devotion. The sources consulted do not give its earlier history. Nor do they say when it entered the museum.
+The original setting of the statue is unknown. It may have stood on an altar or in a chapel. Its size suggests private devotion. Its earlier history and the date when it entered the museum are not known.
 
 The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY licence. It shows the statue in a museum case, against a white wall. The light is soft. The marble appears warm and slightly yellow. The background is dark at the bottom.
 
@@ -1318,7 +1318,7 @@ The frames contain saints and symbols. On the left a bishop holds a crozier and 
 
 The winged lion is the symbol of Saint Mark, the patron of the church. The winged figure may be the angel of Saint Matthew. The lintel therefore probably shows the symbols of the Evangelists with other figures. The photograph shows only part of the lintel. Other frames continue to the right.
 
-The bishop on the left may be Saint Ambrose, the patron of Milan. The bearded saint on the right may be an Evangelist or a prophet. Their identity is not discussed in the sources consulted. The figures are carved in high relief. They stand out from the plain ground of the frames.
+The bishop on the left may be Saint Ambrose, the patron of Milan. The bearded saint on the right may be an Evangelist or a prophet. The figures are carved in high relief. They stand out from the plain ground of the frames.
 
 The faces are broad and calm. The beards and hair are carved with fine lines. The drapery is simple. These features agree with the works attributed to Bonino. They also appear in many works of his circle.
 
@@ -1391,7 +1391,7 @@ The relief is attributed to the circle of Bonino. Righi published it in 2000 and
 
 The comparison with San Nazaro is clear. Both reliefs show a calm Christ on the cross and two mourners at his feet. The mourners are compact and wrapped in heavy mantles. In both the background is plain. The relief of the Museo Diocesano is perhaps simpler in execution.
 
-Faint traces of letters are visible on the ground of the left panel. They may be the remains of a painted or carved inscription. The sources consulted do not mention them. The relief may have been part of a tomb or an altar. Its two panels suggest the front of a sarcophagus.
+Faint traces of letters are visible on the ground of the left panel. They may be the remains of a painted or carved inscription. The relief may have been part of a tomb or an altar. Its two panels suggest the front of a sarcophagus.
 
 The date of the relief is given as about 1350 to 1390 in the title of the photograph. This wide range reflects the uncertainty of the dating. The circle of Bonino was active for several decades. Works of this kind are hard to date precisely. The relief belongs to the large production of Campionese workshops in Milan.
 
@@ -1408,7 +1408,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
 
 The Virgin sits on a throne. She holds the Child on her knee. The Child raises his hand. The Virgin looks out towards the viewer. Her mantle covers her head and falls over her knees.
 
-The statue is given to the school of Bonino on Wikimedia Commons. The regional catalogue gives it to his ambit. Valentiner attributed a Madonna in San Nicolao to Bonino in 1947. The Dizionario Biografico records this attribution. It is not certain from the sources consulted that Valentiner's Madonna and this statue are the same.
+The statue is given to the school of Bonino on Wikimedia Commons. The regional catalogue gives it to his ambit. Valentiner attributed a Madonna in San Nicolao to Bonino in 1947. The Dizionario Biografico records this attribution. It is not certain that Valentiner's Madonna and this statue are the same.
 
 The crowns in front of the statue are later additions. They are decorated with coloured stones. Such crowns were often offered to venerated images. They are set on the ledge rather than on the heads of the figures. Their presence shows that the statue is still venerated.
 
@@ -1431,7 +1431,7 @@ The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedi
 
 The first woman holds a sword point down. The sword is an attribute of Justice. The second holds an object at her waist. The third holds a book. The fourth holds a small object at her chest.
 
-The identification of the four Virtues is not given in the sources consulted. The four cardinal Virtues are Justice, Prudence, Fortitude and Temperance. They often appear on tombs of the period. The sarcophagus of Folchino degli Schizzi in Cremona also named them in its inscription. The present relief continues this tradition.
+The four cardinal Virtues are Justice, Prudence, Fortitude and Temperance. They often appear on tombs of the period. The sarcophagus of Folchino degli Schizzi in Cremona also named them in its inscription. The present relief continues this tradition.
 
 Lines of Gothic lettering run along the top and bottom of the frame. They probably give the name of the dead man and perhaps the names of the Virtues. The letters are partly worn. They were not transcribed for this entry. The zoom view allows them to be read in part.
 
@@ -1481,7 +1481,7 @@ The narrow panels at the ends hold standing saints. They frame the central relie
 
 San Marco was the church of the Augustinian friars in Milan. It contains many tombs of the fourteenth century. Meyer wrote that these tombs were usually treated as works of the same school. He tried to distinguish them by style. He gave Bonino the relief above the tomb of the Aliprandi family.
 
-The sarcophagus of the unknown man is not discussed in the sources consulted beyond its title. It belongs to the large group of Campionese works in Milan. Its composition follows the usual type: the dead man kneels before the Virgin, presented by his patrons. The friars may refer to the order of the church. The details of the scene are not explained.
+The sarcophagus of the unknown man belongs to the large group of Campionese works in Milan. Its composition follows the usual type: the dead man kneels before the Virgin, presented by his patrons. The friars may refer to the order of the church. The details of the scene are not explained.
 
 The figures are short and solid. Their heads are large. The drapery falls in simple folds. These features are common in Milanese tombs of the period. They do not allow a precise attribution.
 

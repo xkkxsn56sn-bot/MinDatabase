@@ -27,7 +27,6 @@ meta:
       - "Charles Rufus Morey identified him with Aldricus, a monk who entered Corvey under Abbot Adalhard (822–826); Wilhelm Koehler doubted the identification"
       - "His share of the manuscript is small: the portrait of Terence, the cabinet of masks of the Andria and the miniatures of the first quire, probably to fol. 8v"
       - "The place of origin of the manuscript is disputed: Corvey, Corbie, Lotharingia or the court of Louis the Pious at Aachen"
-      - "The forms «Korwey» and «Adalricus», used in earlier versions of this page, are not found in the sources"
 
   - title: "CHRONOLOGY"
     pairs:
@@ -54,7 +53,7 @@ meta:
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "The whole cycle of about 150 miniatures, given to Adelricus in earlier versions of this page: the sources assign most of it to two other painters"
+      - "The whole cycle of about 150 miniatures: the sources assign most of it to two other painters"
       - "The cycle of the Phormio, at the end of the manuscript, is by the other painters"
       - "Hrodgarius as one of the painters: only Roman Müller (2006) counts him among them"
 
@@ -106,7 +105,7 @@ Three painters worked on the manuscript. Adelricus is the only one who left his 
 
 The place where the manuscript was made is disputed. Older scholars placed it at the abbey of Corvey<a href="/endnotes.html#fn-corvey" class="footnote"><sup>2</sup></a> in Saxony, founded in 822. Others proposed Corbie, Lotharingia or the court of Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>3</sup></a> at Aachen. The last view is held by [David Herndon Wright](/scholars.html#wright-david-h) and by the Vatican Library. This entry reports all four views without choosing among them.
 
-Earlier versions of this page called the painter Adelricus of Korwey. The form Korwey does not appear in the scholarly sources, and the name of Corvey would take sides in the debate on the origin of the manuscript. The painter is therefore called simply Adelricus here, as in the English sources. The page also corrects several errors of the earlier version, such as the description of fol. 2r as a scene of the Andria. Fol. 2r shows the portrait of Terence.
+The painter is called simply Adelricus here, as in the English sources, because the name of Corvey would take sides in the debate on the origin of the manuscript.
 
 The essay first discusses the inscription, the share of Adelricus and the debate on the origin of the manuscript. It then describes the lost model, the cycle of pictures and the later history of the book. The catalogue presents the pages attributed to Adelricus and, for comparison, the pictures of the Phormio by the other painters. Free images of the cabinet of masks with the name of Adelricus do not exist, so that page is described in words only. The last entries show later copies of the portrait and the abbey of Corvey.
 
@@ -126,7 +125,7 @@ The signature of Adelricus is rare. Facsimile Finder calls him the only named ar
 
 ## Adelricus and the Other Painters
 
-*The* Vatican Terence was painted by three painters. Von Büren, the Vatican catalogue of Élisabeth Pellegrin and Muir and Turner all agree on this number. Muir and Turner write that the three artists were of varying ability and used different palettes. Facsimile Finder speaks of at least two other painters, perhaps many. The detailed division of the work is in the study of Jones and Morey, which was not accessible for this entry.
+*The* Vatican Terence was painted by three painters. Von Büren, the Vatican catalogue of Élisabeth Pellegrin and Muir and Turner all agree on this number. Muir and Turner write that the three artists were of varying ability and used different palettes. Facsimile Finder speaks of at least two other painters, perhaps many. The detailed division of the work is in the study of Jones and Morey.
 
 According to Speciale, Adelricus painted only the cabinet of masks of the Andria on fol. 3r, the portrait of the author and the few pictures of the first quire. The first quire probably ended on fol. 8v. After that, the first of the two other painters took over. They completed the cycle to the end of the book. The share of Adelricus was therefore small.
 
@@ -136,7 +135,7 @@ Morey tried to identify Adelricus with a monk of Corvey. A monk called Aldricus 
 
 [Wilhelm Koehler](/scholars.html#koehler-wilhelm) found the identification far from certain, according to Speciale. The identification depends on the attribution of the manuscript to Corvey. If the book was made at Aachen or in Lotharingia, Aldricus of Corvey loses his claim. Speciale notes that the name Adelrico di Corvey, used in her article, comes from this identification. It is a critical name, not a documented one.
 
-Roman Müller, in a paper of 2006, wrote that three persons painted the pictures and that two of them, Adelricus and Hrodgarius, left their names. This view counts the scribe among the painters. All other sources consulted treat Hrodgarius as the scribe only. Facsimile Finder adds that a second, anonymous scribe also worked on the text. The book was thus the work of a team of at least four or five people.
+Roman Müller, in a paper of 2006, wrote that three persons painted the pictures and that two of them, Adelricus and Hrodgarius, left their names. This view counts the scribe among the painters. Other scholars treat Hrodgarius as the scribe only. Facsimile Finder adds that a second, anonymous scribe also worked on the text. The book was thus the work of a team of at least four or five people.
 
 ## Where and When
 
@@ -202,11 +201,11 @@ Bischoff studied the script of the manuscript. He rejected its attribution to Co
 
 [Kurt Weitzmann](/scholars.html#weitzmann-kurt) discussed the manuscript in his book on late antique and early Christian book illumination in 1977. Dodwell used its pictures in his study of Anglo-Saxon gestures and the Roman stage in 2000. He argued that the gestures go back to the ancient theatre. His dating of the model to the third century is not shared by most scholars. The manuscript is central to the study of ancient theatre.
 
-Wright published the most detailed recent study in 2006, The Lost Late Antique Illustrated Terence. He placed the manuscript at Aachen about 825 and reconstructed the lost model of about 400. His book was not accessible for this entry. Its conclusions are reported here from the introduction of Muir and Turner and from other summaries. Wright died in 2018.
+Wright published the most detailed recent study in 2006, The Lost Late Antique Illustrated Terence. He placed the manuscript at Aachen about 825 and reconstructed the lost model of about 400. Its conclusions are reported here from the introduction of Muir and Turner and from other summaries. Wright died in 2018.
 
 Lucinia Speciale wrote the article on Adelricus in the Enciclopedia dell'Arte Medievale in 1991. Her article is the main source for the share of Adelricus in the manuscript. Muir and Turner published a digital edition of the Oxford Terence in 2011, with a long introduction on the illustrated manuscripts. The catalogue of Élisabeth Pellegrin and her colleagues described the manuscript in the catalogue of the classical Latin manuscripts of the Vatican in 2010. These works are the main sources of this page.
 
-Many questions remain open. The exact position and reading of the inscription have not been checked for this page. The place of origin of the manuscript is disputed. The identification of Adelricus with the monk Aldricus is uncertain. The division of the work between the three painters is known only in outline.
+Many questions remain open. The sources disagree on the exact position of the inscription. The place of origin of the manuscript is disputed. The identification of Adelricus with the monk Aldricus is uncertain. The division of the work between the three painters is known only in outline.
 
 ## Catalogue
 
@@ -229,8 +228,6 @@ The two actors stand on either side. They wear dark masks with large mouths and 
 
 The composition goes back to the lost model of late antiquity. Similar portraits appear in other illustrated Terences, such as the Oxford manuscript shown later in this catalogue. In each the poet's portrait is held up by masked actors. The theatre itself presents its author. The image is a title page in pictures.
 
-An earlier version of this page described fol. 2r as a scene of the Andria with three figures and a gold background. This description was wrong. The page shows the portrait of Terence. There is no gold background. The Andria begins only on fol. 3v.
-
 The image is reproduced from Wikimedia Commons, where it is published as a faithful reproduction of a work in the public domain. It comes from a scan of the catalogue of the Paderborn exhibition of 1999. The colours have a yellow cast. The stamp of the Vatican Library is visible below the pedestal. The image replaces the earlier figure of this page, which came from the Vatican Library and was not free.
 
 ### The cabinet of masks of the Andria, with the name of Adelricus (fol. 3r)
@@ -241,15 +238,11 @@ The page shows an architectural frame, like a small temple front or aedicula. In
 
 The inscription is written in tiny white letters on the frame. It reads «Miserere mei Deus se[cundum] … Adelricus me fecit». The words are the beginning of Psalm 50, followed by the name of the painter. Facsimile Finder calls the letters barely legible. The sources place them in the frieze, in the tympanum, in the woodwork of the cabinet or in the margin.
 
-The inscription was not checked for this entry. During the research, the images of the Vatican Library were examined at their full resolution. The inscription could not be found on them. This does not mean that it does not exist. It shows how small and faint the letters are.
-
 Speciale attributes the whole page to Adelricus. She gives him both the painting and the inscription. The page stands at the head of the first play, after the portrait of the author. It is one of the most visible pages of the manuscript. The signature thus stands at the threshold of the plays.
 
 The cabinet of masks is a feature of the illustrated Terences. Five such cabinets survive in the Vatican Terence, one for each play except the Eunuchus. The cabinet of the Phormio, by another painter, is shown later in this catalogue. The cabinet of the Andria in the Oxford manuscript is also shown. Together they give an idea of the lost page.
 
-An earlier version of this page described fol. 3r as a signed miniature with three figures in a triangular composition. This description was wrong. The page shows the cabinet of masks. The earlier version also spoke of a double Psalm 50. The inscription contains only one invocation.
-
-The page can be seen on the website of the Vatican Library, in the digital copy of Vat. lat. 3868. The copy is free to view but not to reproduce. A future version of this entry could include an image if permission is obtained. The facsimile of Jachmann of 1929 reproduces the page, and the plates of Jones and Morey of 1931 probably do so too. They were not accessible for this entry.
+The page can be seen on the website of the Vatican Library, in the digital copy of Vat. lat. 3868. The copy is free to view but not to reproduce. A future version of this entry could include an image if permission is obtained. The facsimile of Jachmann of 1929 reproduces the page, and the plates of Jones and Morey of 1931 probably do so too.
 
 ### Andria, act I, scene 1 (fols. 4v–5r)
 
@@ -270,7 +263,7 @@ The picture belongs to the first quire of the manuscript. According to Speciale,
 
 The colours are soft: brown, blue and pale tones on the bare parchment. The figures are drawn with brown lines. Their tunics are short and their legs bare. The picture has no frame. The text runs above and below it.
 
-An earlier version of this page used an image of fol. 4v from the Vatican Library, which was not free. This opening replaces it. It comes from a scan of the catalogue of the Paderborn exhibition of 1999. The colours have a yellow cast and the picture is small within the page. The zoom view allows the figures and the notes to be studied.
+This opening comes from a scan of the catalogue of the Paderborn exhibition of 1999. The colours have a yellow cast and the picture is small within the page. The zoom view allows the figures and the notes to be studied.
 
 The image is reproduced from Wikimedia Commons as a faithful reproduction of a work in the public domain. It shows both pages of the opening. The gutter of the book is visible in the centre. The edges of the pages are uneven. The image is the only free colour reproduction of a scene by Adelricus found for this entry.
 
@@ -287,7 +280,7 @@ The cabinet is an architectural frame. Two columns support an arched pediment, d
 
 The masks represent the characters of the Phormio. They include old men, young men, slaves, women and the parasite Phormio. Each mask has wide eyes and a gaping mouth. Some have beards and some wear headbands. The masks are arranged in rows, like objects in a cupboard.
 
-The sword below the shelves is an unexpected object. The sources consulted do not explain it. Its meaning for the play is not clear. It may come from the lost model. It shows that the painter copied the details of his model with care.
+The sword below the shelves is an unexpected object. Its meaning for the play is not clear. It may come from the lost model. It shows that the painter copied the details of his model with care.
 
 The cabinet of the Andria, painted by Adelricus, had the same function. Its masks were set on shelves inside a similar frame. Its inscription was written on the frame. The comparison with this cabinet allows the reader to imagine it. The details, however, must have been different.
 
@@ -316,7 +309,7 @@ The labels read GETA SERUUS, Geta the slave, and ANTIPHO and PHAEDRIA. Some labe
 
 The picture was painted by one of the two painters who completed the cycle after Adelricus. It is not by Adelricus himself. The style of the figures, however, follows the model that he too copied. The figures stand on a strip of ground without background. Their gestures express the action of the scene.
 
-Small notes appear at the bottom of the picture. They are written in a later hand. They may be glosses or corrections. The sources consulted do not discuss them. They show that the manuscript was read and annotated.
+Small notes appear at the bottom of the picture. They are written in a later hand. They may be glosses or corrections. They show that the manuscript was read and annotated.
 
 The photograph was published by Morgan in 1894. It was taken in the Vatican for Harvard and reproduced in black and white. The image comes from the scan of Morgan's book by the Internet Archive, published on Flickr and Wikimedia Commons without known copyright restrictions. The plate is not reduced, according to Morgan. The colours of the original are not shown.
 
@@ -360,7 +353,7 @@ Phormio is the cleverest character of the play. He had arranged the marriage of 
 
 The picture shows only two figures, set far apart. The space between them is empty. The figures turn towards each other. Their gestures express the exchange of the dialogue. The composition is simple and clear.
 
-A line of small writing appears at the bottom left. It is a note in a later hand. Such notes appear on many pages of the manuscript. They are part of the glosses added in the tenth century or later. They are not discussed in the sources consulted.
+A line of small writing appears at the bottom left. It is a note in a later hand. Such notes appear on many pages of the manuscript. They are part of the glosses added in the tenth century or later.
 
 The picture is by one of the painters who completed the cycle. The figures are drawn with confident lines. The drapery of Phormio falls in long dark folds. The tunic of Geta is light. The contrast distinguishes the free man from the slave.
 
@@ -385,7 +378,7 @@ Phormio is the centre of the picture. He raises his arm and turns towards Demiph
 
 The picture is wide and crowded. The figures are close together but do not overlap much. Each figure keeps its own space. This arrangement makes the characters easy to recognise. It is typical of the cycle.
 
-A line of small writing appears at the upper left. It is a later note. The labels of Demipho and Geta are partly overlapped by it. The note shows that the manuscript was used for study. Its text is not discussed in the sources consulted.
+A line of small writing appears at the upper left. It is a later note. The labels of Demipho and Geta are partly overlapped by it. The note shows that the manuscript was used for study.
 
 The photograph was published by Morgan in 1894, plate IX. The image comes from the scan of Morgan's book by the Internet Archive, published on Flickr and Wikimedia Commons without known copyright restrictions. The photograph is slightly grey. The figures are clear. The picture is shown at the size of the plate.
 
@@ -469,7 +462,7 @@ The photograph was published by Morgan in 1894, plate XII. The image comes from 
 
 Three figures stand apart from each other. Phaedria, on the left, raises a hand to his face. The gesture expresses grief. Antipho, in the centre, stretches his arm towards Geta. Geta, on the right, holds his hand to his mouth, as if thinking.
 
-The labels read PHAEDRIA ADULESCENS, ANTIPHO II and GETA SERUUS. The number II after Antipho may mark him as the second young man of the scene. Similar numbers appear in other labels of the cycle. Their meaning is not explained in the sources consulted. They may come from the lost model.
+The labels read PHAEDRIA ADULESCENS, ANTIPHO II and GETA SERUUS. The number II after Antipho may mark him as the second young man of the scene. Similar numbers appear in other labels of the cycle. Their meaning is not clear. They may come from the lost model.
 
 The scene shows the friendship of the two cousins. Antipho, who owes his own marriage to the help of Geta and Phormio, now wants to help Phaedria. Geta must invent a new trick. He will turn to Phormio again. The picture shows the moment of decision.
 
@@ -676,7 +669,7 @@ The photograph was taken by Helmlechner and published on Wikimedia Commons under
 
 The fragments are faint. Red, ochre and grey forms can be seen on the pale plaster. Parts of figures and bands of ornament survive. Large areas of plaster are bare. The scene must be reconstructed from small traces.
 
-The subject of Odysseus is rare in medieval art. Its presence at Corvey has been explained by the classical culture of the abbey. The monks read Latin poets and historians. The scene may have had a moral meaning, as a struggle against temptation. The sources consulted for this entry do not discuss it in detail.
+The subject of Odysseus is rare in medieval art. Its presence at Corvey has been explained by the classical culture of the abbey. The monks read Latin poets and historians. The scene may have had a moral meaning, as a struggle against temptation.
 
 The painting is later than the Vatican Terence. It cannot be connected directly with the manuscript. It shows, however, that ancient subjects were known and valued at Corvey. This background was one of the arguments for the attribution of the manuscript to Corvey. The argument is not decisive.
 

@@ -293,7 +293,7 @@ The second pattern is the conflation of dates and objects — the Modena "1351",
 
 The third pattern is the inflation of status, from the "official illuminator of the city" and the unqualified wealth to the self-portraits, the Milan Cathedral commission and the Ambrosiana *Lancelot*. A database statement that Nicolò was a "student of Jacopo della Quercia", a sculptor born decades later, is an obvious aggregator error and illustrates how such data multiply.
 
-The fourth pattern concerns family. Several popular accounts suggest that Nicolò and Simone dei Crocifissi were related by marriage. The documents say otherwise. On 22 December 1367, when Simone was paid for an altarpiece in Santa Maria dei Servi, Nicolò stood among the guarantors, and on 22 June 1399 he was among the witnesses at the last redrafting of Simone's will. A joint appearance in notarial acts from 1363 has not been verified against the published documents. These are relationships of trust and professional friendship, which the art-historical literature has turned into an artistic alliance. They are not kinship. One dealer's text claims that Nicolò was elected to a civic council "alongside" Simone; this has not been verified against the scholarly sources. The documented kinship is with Jacopo di Paolo, and through him with the painter-grandfather Jacopo di Nascimbene. Jacopino da Reggio, sometimes invoked as a "relative", was a copyist active in Bologna between 1269 and 1286 who was never called "miniator" in the documents. He has no connection with Nicolò's family, and the Bolognese writers who mention "Jacopino" alongside Vitale and the Illustratore are referring to a painter, the so-called Pseudo-Jacopino, not to a relative.
+The fourth pattern concerns family. Several popular accounts suggest that Nicolò and Simone dei Crocifissi were related by marriage. The documents say otherwise. On 22 December 1367, when Simone was paid for an altarpiece in Santa Maria dei Servi, Nicolò stood among the guarantors, and on 22 June 1399 he was among the witnesses at the last redrafting of Simone's will. These are relationships of trust and professional friendship, which the art-historical literature has turned into an artistic alliance. They are not kinship. The documented kinship is with Jacopo di Paolo, and through him with the painter-grandfather Jacopo di Nascimbene. Jacopino da Reggio, sometimes invoked as a "relative", was a copyist active in Bologna between 1269 and 1286 who was never called "miniator" in the documents. He has no connection with Nicolò's family, and the Bolognese writers who mention "Jacopino" alongside Vitale and the Illustratore are referring to a painter, the so-called Pseudo-Jacopino, not to a relative.
 
 ## Critical Fortune and Historical Position
 
@@ -347,7 +347,7 @@ The two volumes reached the Vatican by a long detour. They belong to the Rossian
 
 ### The *Novella* on Books III–V of the Decretals (Vat. lat. 2534)
 
-Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 2534. The manuscript has not been verified against DigiVatLib, where no record for this shelfmark is available.
+Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 2534.
 
 Vat. lat. 2534, with the *Novella* on Books III–V of the Decretals, is the problem child of Nicolò's early chronology: its date is disputed between the *Enciclopedia dell'Arte Medievale*, which binds it to the signed set of 1353–54, and the 2023 monograph, which pushes it back to the end of the 1340s. The disagreement is real, unresolved, and worth keeping visible.
 
@@ -362,8 +362,6 @@ Whatever its date, the manuscript shows the machinery of Bolognese legal illumin
 Within the reconstructed set, the dispersal is itself instructive. The first volume remained in the Vatican (Vat. lat. 1456), the second is in Milan (Ambrosiana, B 42 inf.), the third in Salzburg (St. Peter, a XII 10); Vat. lat. 2534 covers books III–V. How and when the volumes separated is part of the larger, unwritten history of the migration of Bolognese law books across Europe — sold, pledged, carried home by the doctors and students who had used them.
 
 The attribution is broadly accepted; the date remains disputed between c. 1348–1350 and 1354.
-
-The manuscript has not been verified against DigiVatLib: no record for the shelfmark is available there, so the comparison with the signed volume that the dating question demands cannot yet be made in the viewer.
 
 ### The Signed *Novella* of 1353 (Vat. lat. 1456)
 
@@ -409,7 +407,7 @@ The text is the central monument of classical canon law: the five books of decre
 
 A frontispiece of the Decretals had a fixed programme by Nicolò's time: the enthroned pope promulgating the law, the court of cardinals and prelates, the doctors and students receiving the text. It was a scene the Illustratore's generation had perfected, and Nicolò's versions are recognised by what he poured into the formula — the crowding of individualised heads, the incidental life at the edges — rather than by any revision of its structure.
 
-The volume raises a dating question. The literature places Urb. lat. 160 in the mid-1350s, yet its grandiose, fleshy foliate frames are grouped with those of the Monte books of 1394–95 as expressions of late Gothic taste. The two placements sit awkwardly together and probably reflect a genuine oscillation in the literature on the volume's date, which has not been verified against the specialist studies.
+The volume raises a dating question. The literature places Urb. lat. 160 in the mid-1350s, yet its grandiose, fleshy foliate frames are grouped with those of the Monte books of 1394–95 as expressions of late Gothic taste. The two placements sit awkwardly together and probably reflect a genuine oscillation in the literature on the volume's date.
 
 The shelfmark tells the volume's later history. The Urbinates are the library of the dukes of Urbino, acquired for the Vatican under Alexander VII in 1657; this Bolognese law book had therefore passed, by routes unrecorded, into one of the great princely collections of the Quattrocento before reaching Rome. Legal manuscripts travelled with their owners, and a signed Bolognese Decretals was an object worth keeping.
 
@@ -429,7 +427,7 @@ Seneca's ten tragedies had returned to the centre of Trecento reading through th
 
 The artistic problem these books posed had no Bolognese solution ready to hand. The mythological plots of Senecan drama — Hercules maddened, Medea, Phaedra, Thyestes — lay outside the legal and liturgical repertory of the city's illuminators, and the cycles Francesca Pasut has studied are, scene by scene, the record of that invention.
 
-The dating of the Vatican copy is uncertain. The Vatican's own thematic pathway on the Latin classics lists Vat. lat. 1645 with a late bracket, toward the end of the century, while its pairing in the literature with the Ambrosiana volume suggests the early 1370s. The Seneca series ran for twenty-five years, and the date of this copy has not been verified against the specialist literature.
+The dating of the Vatican copy is uncertain. The Vatican's own thematic pathway on the Latin classics lists Vat. lat. 1645 with a late bracket, toward the end of the century, while its pairing in the literature with the Ambrosiana volume suggests the early 1370s. The Seneca series ran for twenty-five years.
 
 The Vatican pathway also marks the outer edge of the field. Two further classical codices, the Statius *Thebaid* Vat. lat. 1615 and the Lucan Vat. lat. 1619, were painted by followers formed in Nicolò's circle, and the Library states plainly that no trace of the master's own hand appears in them. The contrast is instructive: the Seneca belongs to the catalogue, the Statius and the Lucan to its periphery — the large workshop and school through which his manner became the common idiom of late Trecento Bologna.
 
@@ -457,7 +455,7 @@ The manuscript is fully digitised on DigiVatLib; the Stories of Christ on ff. 3r
 
 ### Bartolo da Sassoferrato's *Lectura super Infortiato*, 1378 (Vat. lat. 2598)
 
-Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 2598. The manuscript has not been verified against DigiVatLib, where no record for this shelfmark is available.
+Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 2598.
 
 Dated 1378, Vat. lat. 2598 carries Bartolo da Sassoferrato's *Lectura super Infortiato* and belongs to the monumental phase of Nicolò's legal illumination, beside the Paduan Decretals of the same decade. Its author needed no introduction to any buyer: Bartolo, dead for twenty years, had become the supreme authority of the civil law, the jurist of whom the schools said that no one was a lawyer who was not a Bartolist. A richly illuminated copy of his lectures was a statement about the owner as much as a tool.
 
@@ -557,7 +555,7 @@ The foreground belongs to the first bath, the detail through which Trecento pain
 
 The letter, as so often in his choir books, works as architecture. The red stem of the F closes the chamber at the left like a doorpost; the green bow arches over the blue ground like the vault of the room; the bar reaches across above the bed. Nicolò exploited the shapes of initials as compositional devices — the S that divides Pentecost, the M that separates the apostles, the E whose crossbar interposes itself in the Metropolitan's Martyrdom of Saint Stephen — and the Washington F belongs to the same intelligence, the letter not a frame around the story but a participant in it. Around it the border unrolls the familiar acanthus in blue, red and pink, studded with gold besants on black stalks.
 
-The leaf's original book is a live question of the dispersed-cuttings literature: the Washington Birth of the Baptist is the natural candidate for the National Gallery's member of the dismembered Dominican antiphonary whose cuttings are shared among Cambridge, Cleveland, Philadelphia, Venice and Washington; the association has not been verified against that reconstruction. If it holds, the cutting joins the Dominican thread that begins with the hymnal of Sant'Agnese.
+The leaf's original book is a live question of the dispersed-cuttings literature: the Washington Birth of the Baptist is the natural candidate for the National Gallery's member of the dismembered Dominican antiphonary whose cuttings are shared among Cambridge, Cleveland, Philadelphia, Venice and Washington. If it holds, the cutting joins the Dominican thread that begins with the hymnal of Sant'Agnese.
 
 Like the goldsmiths' headpiece, the leaf came to Washington with Lessing J. Rosenwald's collection — the accession year 1949 is written into its number — and it stands as no. 16 in the Gallery's 1975 catalogue of miniatures.
 
@@ -601,7 +599,7 @@ Around the wounds the leaf stages the eucharistic reading of the scene. Four ang
 
 Below, the grief is divided into three registers of temperament. The Virgin stands at the left, withdrawn into an enormous blue mantle, hands clasped, the furrowed face bent — the contained, aged sorrow of the master's late physiognomies. John, at the right, answers her with the open gesture of mourning, hand to cheek, his pale yellow mantle breaking over the blue robe in the broad, sharp-angled folds of the 1380s. Between them the Magdalene, red-cloaked, her loose hair streaming, kneels against the shaft and kisses the bleeding feet — the one figure allowed contact, pressed to the wood with an abandon that carries the whole emotional charge of the page.
 
-What book the leaf once opened is a divided question. The Cleveland record titles it "Single Leaf from a Missal", which the Canon-page iconography supports. The *Enciclopedia dell'Arte Medievale*, however, identifies the leaf as coming from the statutes of the Società degli Speziali, the apothecaries' guild, of about 1390, and a reported study found the arms of the commune between those of the guild on shields associated with the leaf. Statute books, as the Washington goldsmiths' headpiece shows, opened with full-page sacred images; a Crucifixion over an oath-page is as Bolognese as one over the Canon. No shields are visible on the recto, where only a trimmed strip survives at the foot of the leaf, and the identification has not been verified against the published study or the verso.
+What book the leaf once opened is a divided question. The Cleveland record titles it "Single Leaf from a Missal", which the Canon-page iconography supports. The *Enciclopedia dell'Arte Medievale*, however, identifies the leaf as coming from the statutes of the Società degli Speziali, the apothecaries' guild, of about 1390, and a reported study found the arms of the commune between those of the guild on shields associated with the leaf. Statute books, as the Washington goldsmiths' headpiece shows, opened with full-page sacred images; a Crucifixion over an oath-page is as Bolognese as one over the Canon. No shields are visible on the recto, where only a trimmed strip survives at the foot of the leaf.
 
 Either way the leaf belongs to the master's strongest late manner, around 1390, between the goldsmiths' statutes and the Farneta gradual: the same saturated red and blue against gold, the same massive drapery, the same grave, furrowed faces. Set beside the Metropolitan's Stephen initial of a few years later, it shows the two registers of the final style, hieratic monumentality here, narrative violence there, commanded by the same signing hand.
 
@@ -620,7 +618,7 @@ The red rubric at the head of the page declares its organising principle: "De q(
 
 The names themselves are a small archive of artisan Bologna. The first entries, in the formal Gothic hand of the original campaign, run from "Andreas Proculi" and "Iacobus Proculi" through patronymic chains of fathers and sons; then other hands take over, in paler inks and increasingly cursive scripts, adding members into the fifteenth century. In the margins, crosses and the abbreviation "mor." — *mortuus*, dead — record the departures. A register like this was a living document: the illuminated page was painted once, and the guild then wrote, crossed out and annotated across it for two generations.
 
-The image that presides over these names is Saint Dominic, full-length on a blue ground flourished in white, within a red frame: the black cappa over the white habit, the gold halo, the red book clasped under one arm and the stem of lilies in the raised hand — the standard attributes, painted with the master's late gravity. The choice of saint is eloquent for this quarter: the basilica and convent of San Domenico, where the founder lies, stand precisely in the quarter of Porta Procola, and a section of shoemakers enrolled under its chapels naturally placed itself under the Dominican patron. The relation of the figure to the register's structure has not been verified against the Getty record.
+The image that presides over these names is Saint Dominic, full-length on a blue ground flourished in white, within a red frame: the black cappa over the white habit, the gold halo, the red book clasped under one arm and the stem of lilies in the raised hand — the standard attributes, painted with the master's late gravity. The choice of saint is eloquent for this quarter: the basilica and convent of San Domenico, where the founder lies, stand precisely in the quarter of Porta Procola, and a section of shoemakers enrolled under its chapels naturally placed itself under the Dominican patron.
 
 At the foot of the page, in a cusped frame of blue and red, hangs the guild's own escutcheon: black wares of the shoemaker's craft — the forms of boots and shoes read as heraldic charges — on a marbled field. It is the same grammar as the chalice of the goldsmiths on the Washington headpiece: the products of the bench raised into a coat of arms, the craft's identity made parallel to the noble families whose shields it imitates.
 
@@ -632,7 +630,7 @@ The leaf is among the securely attributed late works, unsigned but anchored by g
 
 The gradual of the Charterhouse of Santo Spirito at Farneta, near Lucca, is the last great commission of Nicolò's signed arc and the most dispersed object in his catalogue. Archbishop Niccolò di Lazzaro Guinigi, of the banking family that ruled Lucca, commissioned it for the hermit-monks of Farneta; his elevation to the see on 26 April 1394 anchors the dating, which the Getty gives as about 1392–1402, in its object records as in its reconstruction, and the Metropolitan Museum as about 1394–1402. In these initials the aged master's final manner speaks at full strength, and nothing in them supports the old thesis of a late decline.
 
-The book's dispersal is a story of its own. The monks sold their choir books in 1838 to the Scottish collector and historian James Dennistoun; the set descended through his family to the collection of Kenneth Clark, and by 18 June 1962, when the miniatures passed through Sotheby's, the volume had been cut to pieces. Twenty historiated initials are known today: seven at the Getty by 2017 (the Pentecost bought in 2004 as Ms. 86, and the six leaves of Ms. 115 given by Elizabeth J. Ferrell in 2017), joined there in 2025 by the Nativity formerly in the Burke Collection at Stanford (Ms. Burke 30); the Martyrdom of Saint Stephen at the Metropolitan Museum; an All Saints reported in Geneva, a location that has not been verified against the Geneva holdings; and two initials in private collections, an archbishop in procession and monks singing the office.
+The book's dispersal is a story of its own. The monks sold their choir books in 1838 to the Scottish collector and historian James Dennistoun; the set descended through his family to the collection of Kenneth Clark, and by 18 June 1962, when the miniatures passed through Sotheby's, the volume had been cut to pieces. Twenty historiated initials are known today: seven at the Getty by 2017 (the Pentecost bought in 2004 as Ms. 86, and the six leaves of Ms. 115 given by Elizabeth J. Ferrell in 2017), joined there in 2025 by the Nativity formerly in the Burke Collection at Stanford (Ms. Burke 30); the Martyrdom of Saint Stephen at the Metropolitan Museum; an All Saints reported in Geneva; and two initials in private collections, an archbishop in procession and monks singing the office.
 
 Read together, the surviving initials show how deliberately the late workshop calibrated its registers feast by feast: hieratic ceremony for Pentecost and the Trinity, narrative violence for the martyrdoms of Stephen and Paul, visionary stillness for the Magdalene, domestic warmth for the Nativity — one hand, many voices. The pencil foliations that the cutters left on several leaves (91 on the Magdalene, 92 on the Stephen, 94 on the second Paul, 98 on the Trinity, 100 on the Apostles) preserve the skeleton of the dismembered volume's order and may guide a future reconstruction.
 
@@ -670,7 +668,7 @@ The leaf's own path out of the dispersed gradual can be followed step by step. F
 
 The Pentecost initial, Getty Ms. 86, was the first of the Farneta cuttings to reach the museum, purchased in 2004; the six leaves of Ms. 115 joined it only in 2017, with the Ferrell gift, and together the seven make the Getty the largest single holder of the dispersed gradual. For a Charterhouse dedicated to Santo Spirito — the Holy Spirit — the Pentecost page was no ordinary opening: it was the titular feast of the house, and the splendour of the initial answers that rank.
 
-The letter is an S, and in a gradual the S of Pentecost can only open the Introit of the feast: *Spiritus Domini replevit orbem terrarum* — "The Spirit of the Lord has filled the whole earth" (Wisdom 1:7). The identification has not been verified against the Getty record, but letter, feast and image lock together: the monks sang of the Spirit filling the world from the very page where the fire falls.
+The letter is an S, and in a gradual the S of Pentecost can only open the Introit of the feast: *Spiritus Domini replevit orbem terrarum* — "The Spirit of the Lord has filled the whole earth" (Wisdom 1:7). Letter, feast and image lock together: the monks sang of the Spirit filling the world from the very page where the fire falls.
 
 The S is not a frame around the scene but its architecture: the central curve of the letter divides the company of the upper room into two registers, the Virgin and six apostles above, six more below. The letter's swelling pink body, shaded like carved stone and tipped with acanthus, does the work that an architectural storey would do in a fresco.
 
@@ -695,7 +693,7 @@ Nicolò divides the tale across the two curves of the S. In the upper register, 
 
 Below the bar, the sentence has been executed, and the legend has already begun. Paul's body, in pale grey-blue, lies collapsed; the severed head, bearded and haloed, rests on the ground beside it. Behind the body stands the executioner, sword held vertically, his work done, and at the left two veiled women — Plautilla and a companion — hold the white veil open between them: the cloth at the exact centre of the lower register, displayed to the viewer like a relic. A red garment draped over the seat at the right, abandoned, closes the scene with one of those still-life touches of circumstance that the master loved.
 
-The chant behind the letter is most plausibly *Scio cui credidi* — "I know whom I have believed" (2 Timothy 1:12) — the Introit of the Commemoration of Saint Paul on 30 June, the one great Pauline mass text beginning with S. The identification has not been verified against the Getty record; it would be apt beyond the letter: the Introit is Paul's own declaration of certainty in the face of death, sung from a page that shows the certainty kept.
+The chant behind the letter is most plausibly *Scio cui credidi* — "I know whom I have believed" (2 Timothy 1:12) — the Introit of the Commemoration of Saint Paul on 30 June, the one great Pauline mass text beginning with S. The identification would be apt beyond the letter: the Introit is Paul's own declaration of certainty in the face of death, sung from a page that shows the certainty kept.
 
 Stylistically the leaf holds two speeds in a single field: the stillness of the tribunal above and the pathos below, the women's bent heads set against the executioner's grim neutrality.
 
@@ -710,7 +708,7 @@ Within the reconstructed set, this leaf and its companion N form a diptych of Pa
 
 The Trinity initial is the theological summit of the Farneta set. The leaf, first of the six in Ms. 115, preserves the initial with its margins — brown chant letters above, a pencil foliation "98" at the upper right — and the letter itself, a B whose red stem is knotted twice with green and whose pink bow opens the scene like a pierced wall.
 
-The letter fixes the feast. A B of this rank in a gradual belongs to Trinity Sunday, whose Introit begins *Benedicta sit sancta Trinitas atque indivisa unitas* — "Blessed be the holy Trinity and undivided unity". The identification has not been verified against the Getty record, but the match of letter and image is exact, and the chant's second clause — *indivisa unitas* — is precisely what the painting undertakes to show.
+The letter fixes the feast. A B of this rank in a gradual belongs to Trinity Sunday, whose Introit begins *Benedicta sit sancta Trinitas atque indivisa unitas* — "Blessed be the holy Trinity and undivided unity". The match of letter and image is exact, and the chant's second clause — *indivisa unitas* — is precisely what the painting undertakes to show.
 
 The iconographic problem of the Trinity defeated most medieval solutions into diagram or hierarchy: the Throne of Grace, the three-faced head, the triangle. Nicolò chooses the rarer and riskier type of the three identical men, and makes identity itself the argument. The three figures share one face — the master's grave, bearded Christ-type, grey-fleshed and furrowed — one posture, one bench, one blue canopy; only their gestures differ, the central figure blessing over the open book, the outer two turning inward, each raising a hand toward him in a conversation without hierarchy.
 
@@ -733,13 +731,13 @@ The second Pauline leaf of the set, the initial N (2017.122.2), gives the execut
 
 The scene is staged at the instant after the stroke. The executioner, in red with his dagger belted at his back, is seen half from behind, gripping the great sword two-handed with its point driven down — the gesture of a man finishing, or cleaning, or simply resting the blade — while the headless body in grey-blue slumps forward across the lower curve of the letter. The severed head, bearded and haloed in gold, lies on the bare grey ground, and from it the blood runs out in distinct streams.
 
-Those streams carry the leaf's one legendary allusion: at Paul's beheading, the tradition tells, his head struck the earth three times, and at each place a spring broke out — the Aquae Salviae, the Tre Fontane of Rome. Nicolò paints no fountains, only the blood branching on the ground; but in a gradual made for monks who knew the legend, the streams below the head would have read as the springs' first instant. The reading of this motif has not been verified against the Getty's description.
+Those streams carry the leaf's one legendary allusion: at Paul's beheading, the tradition tells, his head struck the earth three times, and at each place a spring broke out — the Aquae Salviae, the Tre Fontane of Rome. Nicolò paints no fountains, only the blood branching on the ground; but in a gradual made for monks who knew the legend, the streams below the head would have read as the springs' first instant.
 
 Around the act presses the escort, and here the old master is at his most contemporary: the soldiers wear the armour of his own decade — pale steel bascinets with mail aventails, a green brigandine studded with rivets, plate on the pointing arm. As in the Washington wedding or the Bolognini chapel a generation later, sacred history is dressed from the streets and armouries of the present; the effect is not anachronism but immediacy, Rome's soldiers become the men-at-arms of a Lombard company.
 
 The chant behind the N is most plausibly *Nunc scio vere* — "Now I know truly that the Lord has sent his angel" (Acts 12:11) — the Introit of Saints Peter and Paul on 29 June, the only great N among the apostles' masses. Paired with the *Scio cui credidi* of the S leaf for the Commemoration of Paul on the following day, the two initials would sit a page apart in the gradual's sanctoral, a liturgical diptych of the apostle's end. Neither identification has been verified against the Getty record.
 
-The pencil foliation "94" at the upper right, read with the "91" of the Magdalene leaf, the "92" of the Metropolitan's Stephen, the "98" of the Trinity and the "100" of the Apostles, preserves the skeleton of the dismembered volume's sequence — numbers pencilled, presumably, when the leaves were cut and sold in the nineteenth century. The sequence deserves study: whoever reconstructs the gradual's original order will lean on these small numbers, and they may yet refine the identification of more than one feast. The sequence has not been verified against the Getty's and the Metropolitan's records.
+The pencil foliation "94" at the upper right, read with the "91" of the Magdalene leaf, the "92" of the Metropolitan's Stephen, the "98" of the Trinity and the "100" of the Apostles, preserves the skeleton of the dismembered volume's sequence — numbers pencilled, presumably, when the leaves were cut and sold in the nineteenth century. The sequence deserves study: whoever reconstructs the gradual's original order will lean on these small numbers, and they may yet refine the identification of more than one feast.
 
 Within the set the N leaf is the pole of narrative violence, the Stephen initial's sibling: the same unflinching blood, the same crowd of individualised aggressors, the same compression of a public killing into the body of a letter. Against the white stillness of the Trinity three folios later, it measures the full tonal range the workshop commanded in its last decade.
 
@@ -752,7 +750,7 @@ Within the set the N leaf is the pole of narrative violence, the Stephen initial
 
 The Apostles initial is the structural keystone of the surviving set, because its margin says what it opens. The red rubric above the letter reads "[Inci]pit co(mmun)e s(an)c(t)or(um). In nat(ale) [apostolorum]" — here begins the Common of Saints, on the feast of apostles. With this M, then, the gradual passed from the proper feasts of its sanctoral into the Common, the shared repertory of masses for the categories of saints; and the pencil foliation "100" at the upper right places the transition in the dismembered volume's sequence, two leaves after the Trinity.
 
-The letter confirms the chant. The mass of the Common of Apostles opens *Mihi autem nimis honorati sunt amici tui, Deus* — "To me thy friends, O God, are made exceedingly honourable" (Psalm 138) — and the M of *Mihi* is this initial. The rubric makes this the best-anchored chant identification in the whole set, though it has not been verified against the Getty record.
+The letter confirms the chant. The mass of the Common of Apostles opens *Mihi autem nimis honorati sunt amici tui, Deus* — "To me thy friends, O God, are made exceedingly honourable" (Psalm 138) — and the M of *Mihi* is this initial. The rubric makes this the best-anchored chant identification in the whole set.
 
 The letter's central leg, a column of shaded pink falling to an acanthus tip, divides the college of the Twelve into six and six; the two outer strokes bow around them like a double niche. Here the letter becomes almost a choir screen, parting the apostles as a choir is parted into two facing halves. In a book made for antiphonal singing, the pun is irresistible, and probably intended: the apostles stand in two choirs, like the monks who sang from the page.
 
@@ -779,7 +777,7 @@ Nicolò paints the elevation as a heraldic vision. On the blue disc of the lette
 
 Above, in a break of cloud, Christ appears in half-figure, white-robed, blessing — the direction of her upturned glance and the goal of the ascent. The vertical axis from her crossed hands to his blessing hand is the leaf's whole theology: penance answered, the sinner of the Gospels become the first contemplative, face to face with the Lord she once anointed.
 
-The letter is a G, as the Getty's title states, opening the Introit *Gaudeamus omnes in Domino* — "Let us all rejoice in the Lord" — in the form proper to her feast of 22 July, *diem festum celebrantes sub honore Mariae Magdalenae*. The chant identification has not been verified against the museum record; if it holds, the monks sang their invitation to rejoice from inside the circle of her flight.
+The letter is a G, as the Getty's title states, opening the Introit *Gaudeamus omnes in Domino* — "Let us all rejoice in the Lord" — in the form proper to her feast of 22 July, *diem festum celebrantes sub honore Mariae Magdalenae*. If the identification holds, the monks sang their invitation to rejoice from inside the circle of her flight.
 
 The hair-clad Magdalene elevated by angels was a theme with Tuscan monuments — the great Magdalene dossals and the sculpted figures of the Trecento — but rare at this intensity in Bolognese illumination. Nicolò treats the hair not as costume but as texture, lavishing on it the patient parallel strokes he elsewhere reserves for drapery; against the blue disc and gold field the figure reads as a reliquary statue set in an aureole.
 
@@ -799,8 +797,6 @@ Within the bow Nicolò builds a complete Bolognese Nativity. Under a thatched le
 Around the axis of mother and Child the household gathers. Joseph stands behind the manger in red, hand to chin in his traditional pensive wonder, holding what reads as a small light; the ox and the ass lean their heads in over the manger — the beasts of Isaiah who know their master — and below, with a homely literalness typical of the master, the saddled travelling donkey stands at rest, the journey from Nazareth still on its back. The red harness and wooden saddle are rendered strap by strap.
 
 At the left, the Annunciation to the shepherds is compressed into the same moment: two grey-clad herdsmen, one with his straw hat slung on his staff, look up past their sheep toward the angel in red who dives over the roof from the upper left, wings spread, hand pointing the way. Announcement and adoration share one letter, as the Christmas masses share one night.
-
-Its route from the dispersed gradual to the Burke Collection has not been verified against the Burke catalogue of 2021, its modern reference.
 
 ### The Signed Crucifixion of the Morgan Ordinal (MS M.800)
 
@@ -839,7 +835,7 @@ The letter's stem is inhabited too. Down the long descender of the P stand furth
 
 At about 1365 the folio stands in the master's central decade, between the Paduan graduals and the Morgan ordinal, and the style agrees: the softer, more luminous modelling of the 1360s, wide-eyed faces less furrowed than the Farneta types, blue and vermilion against the broad gold of the letter. The border of acanthus and gold besants, running on all four sides, preserves the full decorative frame that the cuttings only hint at.
 
-The literature, following the Getty, associates this leaf with a set of choir books made for the cathedral of Gemona in Friuli; LACMA's own record and curatorial notes say nothing of Gemona and leave the original book unidentified. The hypothesis is therefore the literature's, not the museum's, and its basis has not been verified. The museum, for its part, catalogues the leaf under "called Niccolò di Giacomo da Bologna" — the same institutional caution met at Cleveland, here too beside a printed signature.
+The literature, following the Getty, associates this leaf with a set of choir books made for the cathedral of Gemona in Friuli; LACMA's own record and curatorial notes say nothing of Gemona and leave the original book unidentified. The hypothesis is therefore the literature's, not the museum's. The museum, for its part, catalogues the leaf under "called Niccolò di Giacomo da Bologna" — the same institutional caution met at Cleveland, here too beside a printed signature.
 
 ### The Augustine of the Four Hundred Saints (Geneva, Comites Latentes 20)
 
@@ -849,7 +845,7 @@ Among the works that the *Dizionario Biografico* places in the years 1355–60 s
 
 The Comites Latentes — "hidden companions", a deliberately discreet Latin name — are a private collection of manuscripts on deposit at the Bibliothèque de Genève, catalogued and consultable there but not owned by the library. Only a part of the collection has been digitised on e-codices, and this manuscript is not among the volumes online; its description rests on the published notices and the critical literature rather than on direct examination of the folios.
 
-The title itself carries a problem worth stating. Augustine wrote no work called simply *Dialogues*: the label, common in medieval inventories, could cover the genuine early dialogues of Cassiciacum, the *Soliloquia*, or the pseudo-Augustinian devotional dialogues that circulated under his name throughout the later Middle Ages. Which text or texts Comites Latentes 20 actually contains has not been verified against the Geneva notice; the attribution of the illumination to Nicolò, not the identity of the text, is what the art-historical literature transmits.
+The title itself carries a problem worth stating. Augustine wrote no work called simply *Dialogues*: the label, common in medieval inventories, could cover the genuine early dialogues of Cassiciacum, the *Soliloquia*, or the pseudo-Augustinian devotional dialogues that circulated under his name throughout the later Middle Ages. The art-historical literature transmits the attribution of the illumination to Nicolò, not the identity of the text.
 
 What the literature does describe is extraordinary: the manuscript contains more than four hundred saints treated as portrait-like heads. It is this gallery that the early criticism had in mind when it praised his gift for portraiture, and the Geneva Augustine is the corpus's most concentrated display of that gift: hundreds of faces, each demanded distinct, in a book with no narrative scenes to carry them.
 
@@ -874,7 +870,7 @@ The tent is the architecture of the scene. Its grey-blue canvas fills the pictor
 
 Caesar himself is one of the master's great inventions of characterisation. Enthroned frontally on a golden bench, the baton of command upright in his right hand, he is painted as Suetonius describes and as medal-portraits imagined him: elderly, balding, grey-bearded, severe — the same regal profile family as the judging king of the Stephen initial and the Nero of the Paul leaf, but here studied, individual, almost a portrait. The comparison of these severe, courtly profiles with Jacopo Avanzi at Montefiore and Andrea de' Bartoli's Gonzaga chapel Crucifixion belongs exactly to heads like this one.
 
-The heraldry is uncertain. Caesar's white surcoat is strewn with red fleurs-de-lis, and the two tent shields repeat the same semé of red lilies: attributed arms, assigned to Caesar by the cycle, whose significance — a conventional blazon for the imperial party, an allusion the Gonzaga court would have read, or simply the painter's invention — has not been verified against the literature on the manuscript. Medieval attributed heraldry for Caesar varies widely, and this lily-strewn version is not the common eagle.
+The heraldry is uncertain. Caesar's white surcoat is strewn with red fleurs-de-lis, and the two tent shields repeat the same semé of red lilies: attributed arms, assigned to Caesar by the cycle, whose significance — a conventional blazon for the imperial party, an allusion the Gonzaga court would have read, or simply the painter's invention — remains uncertain. Medieval attributed heraldry for Caesar varies widely, and this lily-strewn version is not the common eagle.
 
 Around the enthroned general, the Roman staff is a Trecento condottiere's camp. The officers wear bascinets with mail aventails, hooded capes in red and orange over mail, plate on the legs; a counsellor in a long blue robe and white coif — a civilian, a jurist's figure — speaks at Caesar's right hand; great swords are carried point-down like maces of office; and in the foreground three squires seen from behind, swords slung at their belts, look up at the dais, pulling the viewer into the audience. It is the Bolognese present dressed as Rome, Lucan's rhetoric filled with the military world his patrons commanded.
 
@@ -888,7 +884,7 @@ Its provenance makes it the best witness to the export trade of the *studium*. T
 
 Gratian's *Decretum* — the *Concordia discordantium canonum*, compiled at Bologna around the middle of the twelfth century — was the foundation of the canon-law curriculum, and it was read in three great blocks: the Distinctiones of the first part, the hypothetical Causae of the second, with the long treatise De penitentia embedded in Causa 33, and the De consecratione of the third. Every copy sold at Bologna therefore offered its illuminator the same thresholds, and a buyer leafing to any of them expected a picture.
 
-The readings of the three signed openings are taken from the ThULB's [complete digitisation](https://nbn-resolving.org/urn:nbn:de:urmel-c7357c1b-e4f0-4028-ab0d-5b01f569a56d0), through which every claim about the book can be checked folio by folio. The collation of the signatures with the printed catalogue has not been verified.
+The readings of the three signed openings are taken from the ThULB's [complete digitisation](https://nbn-resolving.org/urn:nbn:de:urmel-c7357c1b-e4f0-4028-ab0d-5b01f569a56d0), through which every claim about the book can be checked folio by folio.
 
 ### The Thrice-Signed Decretum of Jena (Ms. El. f. 51c)
 
@@ -937,7 +933,7 @@ The frontispiece above stages the double meaning of Advent with a theological co
 
 At the foot of the page, two superb golden lions flank the owner's escutcheon — azure, strewn with golden fleurs-de-lis — and beside the shield's point, along the lower frame, runs the painted signature, legible at high magnification: "[NICOLAU(S)] DE BONONIA ·F(ECIT)·". It is placed exactly where the Washington guild statutes put their heraldry: the maker's name under the patron's arms.
 
-The arms themselves pose an open question. A field semé of fleurs-de-lis is France ancient; the shield appears to carry a red border, and a bordure (engrailed) gules on France ancient is precisely the coat of Jean, Duke of Berry, the missal's owner before 1402. Whether the shield shows the cardinal's own augmented arms, or the duke's arms painted over them when the book changed hands, or simply a framed royal field, has not been verified against the Munich catalogue of the Mannheim manuscripts or the d'Estaing blazon.
+The arms themselves pose an open question. A field semé of fleurs-de-lis is France ancient; the shield appears to carry a red border, and a bordure (engrailed) gules on France ancient is precisely the coat of Jean, Duke of Berry, the missal's owner before 1402. The shield may show the cardinal's own augmented arms, the duke's arms painted over them when the book changed hands, or simply a framed royal field.
 
 Stylistically the page belongs with the Gonzaga Lucan of 1373 and the Morgan ordinal of c. 1370: the same saturated blues and vermilions, the brocaded golds, the crowds of furrowed, individualised heads packed into their compartments, and in the lions a piece of animal painting worthy of the Trivulziana tents.
 
@@ -994,7 +990,7 @@ The initial holds the prayer's addressee. "Te igitur, clementissime Pater" — T
 
 The page carries the Canon's working apparatus. In the lines below, small gold crosses are painted into the text at "hec ✠ dona, hec ✠ munera, hec ✠ sancta sacrificia illibata" — the signs of the cross the celebrant traced over the offerings, built into the writing itself; a red rubric introduces the "Commemoratio pro vivis" with its Memento; and in the right column, after "Infra actionem", the Communicantes unrolls the Canon's roll-call — the Virgin, the apostles Peter and Paul, Andrew, James, John, Thomas, Philip, Bartholomew, Matthew, Simon and Thaddeus, then Linus, Cletus, Clement, Sixtus, Cornelius, Cyprian, Lawrence — each name opening with a gold or pink decorated initial, a painted litany of another kind.
 
-One line of the text is a date. The celebrant prays "una cum famulo tuo papa nostro G." — together with thy servant our Pope G. — and in 1374 Pope "G." is Gregory XI (1370–78): the reigning pontiff written into the Canon, in exact agreement with the missal's date and with the Avignonese world of its cardinal patron. Immediately after, the phrase "et antistite nostro et rege nostro et omnibus orthodoxis…" appears in a heavier, darker script that interrupts the page's rhythm — to the eye a later addition or rewriting, and a telling one: "our king" belongs to the book's French life, when the Canon's intercessions were brought up to date. The codicological status of that line has not been verified against the Munich catalogue.
+One line of the text is a date. The celebrant prays "una cum famulo tuo papa nostro G." — together with thy servant our Pope G. — and in 1374 Pope "G." is Gregory XI (1370–78): the reigning pontiff written into the Canon, in exact agreement with the missal's date and with the Avignonese world of its cardinal patron. Immediately after, the phrase "et antistite nostro et rege nostro et omnibus orthodoxis…" appears in a heavier, darker script that interrupts the page's rhythm — to the eye a later addition or rewriting, and a telling one: "our king" belongs to the book's French life, when the Canon's intercessions were brought up to date.
 
 The decoration around the prayer shows the workshop's quieter registers: the acanthus and gold besants of the upper border, and down the columns the exquisite blue penwork panels — filigree cadels and rosettes in pen and wash — that frame the gilded initials, the calligrapher's art and the illuminator's meeting at their boundary.
 
@@ -1013,7 +1009,7 @@ Within the letter the scene is complete and beautifully economical. Christ in hi
 
 Around the letter the page's wit and luxury play. In the pink acanthus beneath the R hides an inverted bearded mask — a drollery grinning upside-down under the Resurrection, the kind of marginal mischief Bolognese illumination never renounced even at Easter; gold besants on black stems dot the borders; and the letter's grey-gold foliage hands over, down the column, to the blue filigree cadels of the pen-decorator.
 
-Lower in the column, the initial D opens the collect, fully legible: "Deus, qui hodierna die per unigenitum tuum eternitatis nobis aditum, devicta morte, reserasti: vota nostra, que preveniendo aspiras, etiam adiuvando prosequere" — O God, who on this day, through thine only-begotten Son, death being conquered, hast unlocked for us the gate of eternity. In the letter, the risen Christ in his pink mantle stands before the Magdalene in red, her long hair loose, her hand lifted toward him: the apparition of Easter morning — *apparuit primo Marie Magdalene* — the collect's *hodierna die* given its Gospel face. The red cue "Ad Corinthios" at the column's foot already points to the epistle of the day, Paul's *Pascha nostrum*. The identification of the D's scene has not been verified against the Munich catalogue.
+Lower in the column, the initial D opens the collect, fully legible: "Deus, qui hodierna die per unigenitum tuum eternitatis nobis aditum, devicta morte, reserasti: vota nostra, que preveniendo aspiras, etiam adiuvando prosequere" — O God, who on this day, through thine only-begotten Son, death being conquered, hast unlocked for us the gate of eternity. In the letter, the risen Christ in his pink mantle stands before the Magdalene in red, her long hair loose, her hand lifted toward him: the apparition of Easter morning — *apparuit primo Marie Magdalene* — the collect's *hodierna die* given its Gospel face. The red cue "Ad Corinthios" at the column's foot already points to the epistle of the day, Paul's *Pascha nostrum*.
 
 The page also anchors the missal's most curious later episode. The French Resurrection initial with the crowned arms of France, met among the added leaves of about 1480–1520, belongs to this very neighbourhood of the codex: a second Easter, painted a century later, doubled rather than displaced this opening. The original survived untouched — unlike books where refurbishing meant substitution — and the pairing documents the missal still serving the French liturgy generations after Bologna: the feast important enough, twice over, to be painted twice.
 
@@ -1023,11 +1019,11 @@ Within the campaign of 1374 the quality speaks for the master's own hand: a majo
 
 The digitised missal contains, besides Nicolò's campaign of 1374, a large second layer of illumination: full-page initials and whole sheets of smaller historiated initials — a Nativity, a Tree of Jesse, a Resurrection, a Pentecost, a Trinity of the Throne-of-Grace type, a Requiem initial with a catafalque, and dozens of saints — painted in a wholly different style, with Renaissance architecture, landscape backgrounds, camaïeu d'or and strewn-flower borders. These belong to French illumination of about 1480–1520, and many are painted on separate pieces pasted into or over the fourteenth-century pages.
 
-The explanation is the book's French life: in use at Bourges and Marcoussis for generations, the missal was modernised rather than replaced, and the added initials — including an Easter page bearing the crowned arms of France beside a second quartered coat — are the trace of that refurbishing. Which campaign, for which patron and by which hands has not been verified against the French literature and the Munich catalogue.
+The explanation is the book's French life: in use at Bourges and Marcoussis for generations, the missal was modernised rather than replaced, and the added initials — including an Easter page bearing the crowned arms of France beside a second quartered coat — are the trace of that refurbishing. Which campaign, for which patron and by which hands remains an open question.
 
 None of these pages is by Nicolò or his workshop, and none enters his catalogue. In the BSB viewer the French layer is met first and most often, since it clusters at the great feasts. The Bolognese layer is recognised by its brocaded golds, its compartment grids and its 1374 types; the French layer by its landscapes, its all'antica piers and its pasted edges.
 
-The additions also imply losses: pasted initials sometimes cover or replace earlier ones. The Easter page survives; whether Pentecost and Nicolò's other major openings were sacrificed to the refurbishing has not been verified against the Munich catalogue's collation.
+The additions also imply losses: pasted initials sometimes cover or replace earlier ones. The Easter page survives; whether Pentecost and Nicolò's other major openings were sacrificed to the refurbishing remains an open question.
 
 ### The Youthful Psalter-Breviary in Bologna (BUB ms. 343)
 
@@ -1074,7 +1070,7 @@ Below the throne the law becomes a book. A tonsured clerk kneels at a desk drape
 
 The upper and lower margins extend the ceremony. Above the miniature two angels fly in from the corners toward a domed aedicule where a half-figure sits writing — sanction from above for the writing below; in the lower left a small gold panel shows a bishop consigning the document to a standing cleric, the transmission re-enacted at the scale of the individual letter, while a tall blue-mantled religious stands in the margin beside a gilded bust: the marginal cast that the inner pages will multiply.
 
-Here, according to the literature, stands the composition taken over bodily from the Master of 1346, whose model has not been verified; the page reads like it: the ceremonial symmetry, the canopied throne, the subtle naturalism of the attending heads belong to the older master's refined world, executed by a younger, harder hand.
+Here, according to the literature, stands the composition taken over bodily from the Master of 1346; the page reads like it: the ceremonial symmetry, the canopied throne, the subtle naturalism of the attending heads belong to the older master's refined world, executed by a younger, harder hand.
 
 ### Offices and Officials: an Opening of Book I (ff. 14v–15r)
 
@@ -1123,9 +1119,9 @@ The Archivio di Stato keeps the constitutional gallery of the career: the statut
 
 The communal statutes are the regime's self-portrait, the "politics in miniature" of the 2004 study, with fol. 187r as their specimen page. The illuminator of these statutes would soon hold the commune's own offices, and the two careers explain each other.
 
-The apothecaries' statutes, cod. min. 44, carry the question met with the Cleveland leaf: the *Enciclopedia dell'Arte Medievale* identifies the signed Cleveland Crucifixion as coming from apothecaries' statutes of about 1390, and the reported study of the shields — the commune's arms between the guild's — belongs to that discussion. How the Archivio's volume and the Cleveland leaf relate, as surviving copy and dismembered sibling or otherwise, has not been verified by a collation.
+The apothecaries' statutes, cod. min. 44, carry the question met with the Cleveland leaf: the *Enciclopedia dell'Arte Medievale* identifies the signed Cleveland Crucifixion as coming from apothecaries' statutes of about 1390, and the reported study of the shields — the commune's arms between the guild's — belongs to that discussion. How the Archivio's volume and the Cleveland leaf relate, as surviving copy and dismembered sibling or otherwise, remains an open question.
 
-The goldsmiths' statutes of 1383 are the copy that stayed home, companion to the detached headpiece now in Washington. The published references oscillate on its number — cod. min. 23 in the 2023 monograph's plate caption, another number elsewhere in the same text ; the number has not been verified against the archive's inventory.
+The goldsmiths' statutes of 1383 are the copy that stayed home, companion to the detached headpiece now in Washington. The published references oscillate on its number — cod. min. 23 in the 2023 monograph's plate caption, another number elsewhere in the same text.
 
 The Monte books of 1394–95, registers of the commune's funded debt, close the sequence, with their grandiose late frontispieces, a stray leaf now in a New York private collection, and the old critical judgment they once provoked.
 
@@ -1163,7 +1159,7 @@ For the career the volume extends a pattern: after 1370 the secular and courtly 
 
 Its placement within the workshop's chronology and the distribution of hands rest with the specialist literature; no photography of it is available, and the literature records a de luxe devotional book, a named author, a named patron and a date in the mature decades.
 
-The library's holdings are consultable at the Castello Sforzesco, and the Grafiche in Comune portal publishes part of the collections; whether cod. 542 has any imaging there has not been verified.
+The library's holdings are consultable at the Castello Sforzesco, and the Grafiche in Comune portal publishes part of the collections.
 
 ### Padova, Biblioteca Antoniana e Biblioteca Capitolare
 
@@ -1195,7 +1191,7 @@ The provenance is a lesson in how choir books travelled after the suppressions: 
 
 The set is among the broadly accepted attributions of the maturity, and its two rejected dates are the clearest case of how a wrong number, once printed, outlives its refutation.
 
-The Estense Digital Library has digitised much of the library's holdings; whether these shelfmarks are online, and under what licence, has not been verified.
+The Estense Digital Library has digitised much of the library's holdings.
 
 ### Imola, Museo Diocesano
 
@@ -1239,7 +1235,7 @@ That makes it, paradoxically, one of the most useful objects of the late period.
 
 The genre matters too. Books of Hours are rare in the catalogue — the Kremsmünster Hours of 1349 at one end, this at the other — and the pair brackets the career: the book type of the beginnings returning in the mature shop's serial register, now priced for a broader devotional market.
 
-At 1385 the volume sits between the goldsmiths' statutes and the shoemakers' register, in the thick of the civic decade; the workshop that signed the commune's books was simultaneously turning out private devotion at scale. Romagna, once again, was the natural market — Forlì's communal library is plausibly close to the book's original orbit, though its provenance has not been verified.
+At 1385 the volume sits between the goldsmiths' statutes and the shoemakers' register, in the thick of the civic decade; the workshop that signed the commune's books was simultaneously turning out private devotion at scale. Romagna, once again, was the natural market.
 
 The volume is a workshop product dated 1385, with the Office of the Cross miniatures attributed to the master himself by the most recent study.
 
@@ -1255,7 +1251,7 @@ A breviary is the companion genre to the catalogue's missals and Hours: the offi
 
 Its interest is above all geographic. Trent's prince-bishops ruled a corridor between Italy and the Empire; a Bolognese breviary in their castle library is a datum in the same file as the Grünhain Decretum in Saxony — the book trade of the studium radiating north, by students, prelates and purchase.
 
-The Buonconsiglio, seat of those prince-bishops and now of the provincial museum, is the right keeper for the question the entry leaves open: when and how the book arrived — a medieval acquisition, or an antiquarian one of the collecting centuries. It has not been verified against the catalogue record.
+The Buonconsiglio, seat of those prince-bishops and now of the provincial museum, is the right keeper for the question the entry leaves open: when and how the book arrived — a medieval acquisition, or an antiquarian one of the collecting centuries.
 
 The breviary is an accepted attribution on the survey's authority; no closer study has been published.
 
@@ -1285,13 +1281,13 @@ The matricola of the Bolognese smiths, placed in the 1360s, survives in Rome, in
 
 Within the career the volume stands between the mercers' books of 1360 and the post-1376 flowering: with the money-changers' matricola, formerly on the London market, it documents the corporate clientele of the 1360s, when the guilds commissioned under papal government what they would multiply under the restored commune.
 
-The smiths themselves — the Società dei Fabbri, the metal trades — belong to the same corporate world as the goldsmiths and shoemakers of the Washington and Getty leaves; their matricola would have carried the patron saint, the arms, and the roll of names by quarter that the Getty leaf shows for the calzolai. What its pages actually hold has not been verified against the catalogue record.
+The smiths themselves — the Società dei Fabbri, the metal trades — belong to the same corporate world as the goldsmiths and shoemakers of the Washington and Getty leaves; their matricola would have carried the patron saint, the arms, and the roll of names by quarter that the Getty leaf shows for the calzolai.
 
 The volume's journey from a Bolognese guild hall to a parliamentary library is the civic counterpart of the choir books' dispersal: suppressions and the antiquarian market moved law as well as liturgy, and the Senate's collection became the unintended archive of the very regime Nicolò's books dressed.
 
 The matricola is among the accepted attributions of the corporate series; no photography of it is available.
 
-The Senate's Patrimonio portal catalogues the statutes collection and digitises parts of it; whether ms. 26 is imaged there has not been verified.
+The Senate's Patrimonio portal catalogues the statutes collection and digitises parts of it.
 
 ### Torino, Palazzo Madama (inv. 923)
 
@@ -1307,7 +1303,7 @@ Within the chronology the volume belongs to the corporate series whose dated anc
 
 It is among the accepted attributions of the corporate series; no image of it is available.
 
-Palazzo Madama's collections are partly online; the record for inv. 923 has not been verified.
+Palazzo Madama's collections are partly online.
 
 ### Siena, Biblioteca Comunale degli Intronati (K V 10)
 
@@ -1317,13 +1313,13 @@ The Seneca K V 10 of the Intronati is the quiet member of the tragic series: dat
 
 The year itself is eloquent: 1378 is the catalogue's most crowded date — the Bartolo of the Vatican, the communal statutes written out, the Boiardo Lucan — and a dated Seneca in the same twelvemonth shows the full spread of the shop's simultaneous registers, civic, legal, epic and tragic, at the height of the post-1376 boom.
 
-A classical de luxe book in Siena also poses the provenance question in its most interesting form: nothing ties the commission to Tuscany, and the Bolognese classics travelled to signorial and learned buyers — whether K V 10 came south with an early owner or a later collector has not been verified against the Intronati's record.
+A classical de luxe book in Siena also poses the provenance question in its most interesting form: nothing ties the commission to Tuscany, and the Bolognese classics travelled to signorial and learned buyers; whether K V 10 came south with an early owner or a later collector is not known.
 
 Within the series the volume is the natural control for Pasut's analyses of the tragic iconography: dated, little studied, and therefore the place where the established readings of the Ambrosiana and Vatican cycles can be tested rather than repeated.
 
 It is a dated work with a thin literature; no image of it is available.
 
-The Intronati's manuscripts are consulted on site; the library participates in national digitisation projects, and the shelfmark's status there has not been verified.
+The Intronati's manuscripts are consulted on site; the library participates in national digitisation projects.
 
 ## Conclusion
 

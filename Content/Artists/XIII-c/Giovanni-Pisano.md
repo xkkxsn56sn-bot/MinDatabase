@@ -139,7 +139,7 @@ In Siena he led the works of the cathedral and created its façade, with life-si
 
 Much of his work survives only in pieces. The Pisa pulpit was taken apart after a fire and rebuilt in 1926, the tomb he made in Genoa was dismantled, and many fragments are now in museums far from their original setting.
 
-This scheda follows the documents of his life and the history of his reputation. It then describes his works in the order of his career, from the years in his father's workshop to the late statues for Pisa, Padua, Prato and Genoa.
+This entry follows the documents of his life and the history of his reputation. It then describes his works in the order of his career, from the years in his father's workshop to the late statues for Pisa, Padua, Prato and Genoa.
 
 The images show the range of his art: narrative reliefs crowded with figures, monumental statues meant to be seen from below, intimate Madonnas and small crucifixes in wood and ivory.
 
@@ -181,7 +181,7 @@ On 25 October 1595 a great fire damaged Pisa Cathedral. The pulpit, which stood 
 
 The modern study of Giovanni began in the late nineteenth and early twentieth centuries, when German and Italian scholars started to separate his works from those of his father and his followers. In the second half of the twentieth century the documents of Siena and Pisa were studied in detail. [Max Seidel](/scholars.html#max-seidel) published studies on the fragment of the Siena pulpit in Berlin and on the crucifix of Massa Marittima. [Antje Middeldorf Kosegarten](/scholars.html#middeldorf-kosegarten-antje) studied the Sienese sculptors and argued that the façade of Siena reflects Giovanni's original plan. [Enzo Carli](/scholars.html#carli-enzo) wrote on the Siena pulpit and on the part of the young Giovanni in it.
 
-[John Pope-Hennessy](/scholars.html#pope-hennessy-john) discussed him at length in *Italian Gothic Sculpture*, first published in 1955. In 2001 Anita Fiderer Moskowitz published *Italian Gothic Sculpture c. 1250–c. 1400*, which treats Giovanni's works in their architectural and liturgical setting. In the same year [Valerio Ascani](/scholars.html#ascani-valerio) wrote the entry on Giovanni in the *Dizionario Biografico degli Italiani*. These two texts are the main sources of this scheda. They agree on the outline of the career but differ on some dates and attributions.
+[John Pope-Hennessy](/scholars.html#pope-hennessy-john) discussed him at length in *Italian Gothic Sculpture*, first published in 1955. In 2001 Anita Fiderer Moskowitz published *Italian Gothic Sculpture c. 1250–c. 1400*, which treats Giovanni's works in their architectural and liturgical setting. In the same year [Valerio Ascani](/scholars.html#ascani-valerio) wrote the entry on Giovanni in the *Dizionario Biografico degli Italiani*. These two texts are the main sources of this entry. They agree on the outline of the career but differ on some dates and attributions.
 
 The fortune of the scattered fragments has been shaped by museums. The Metropolitan Museum in New York acquired an eagle lectern from Pistoia and two pilasters from the Pisa pulpit in the early twentieth century. The Victoria and Albert Museum bought a bust of the prophet Haggai from the Siena façade, and in 2023 the Musée de Cluny in Paris acquired an ivory Christ. Each acquisition brought new studies and new debates. Today Giovanni is regarded as the greatest Italian sculptor of the Gothic age.
 

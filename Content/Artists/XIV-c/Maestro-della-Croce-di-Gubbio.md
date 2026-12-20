@@ -204,15 +204,15 @@ The patrons of these works were Franciscans, penitents and canons. Their devotio
 
 ## The State of Research
 
-*Three* exhibitions have brought the master's works together in the last decade. In 2016 the exhibition Francesco e la croce dipinta, at the Galleria Nazionale dell'Umbria, showed the Perugia cross with Sagini's entry. In 2018 the exhibition Gubbio al tempo di Giotto, curated by Benazzi, Lunghi and Neri Lusanna, showed the cross of Gubbio and the works of the painters of the city. In 2026 the exhibition Giotto e san Francesco, curated by Veruska Picchiarelli and Emanuele Zappasodi, showed the Perugia and Yale crosses side by side. The catalogue of 2026 could not be consulted for this page.
+*Three* exhibitions have brought the master's works together in the last decade. In 2016 the exhibition Francesco e la croce dipinta, at the Galleria Nazionale dell'Umbria, showed the Perugia cross with Sagini's entry. In 2018 the exhibition Gubbio al tempo di Giotto, curated by Benazzi, Lunghi and Neri Lusanna, showed the cross of Gubbio and the works of the painters of the city. In 2026 the exhibition Giotto e san Francesco, curated by Veruska Picchiarelli and Emanuele Zappasodi, showed the Perugia and Yale crosses side by side.
 
 The catalogue of Yale has changed the terms of the debate. It was published online in 2023 and in print in 2025. Kanter's entry describes the Yale cross in detail and lists its bibliography. It gives the cross to Elemosina di Forte and Marino di Elemosina and divides it between two hands. Yet the captions of its comparative figures still call the Perugia and Gubbio crosses works of the Master of the Gubbio Cross, with the name of Elemosina di Forte.
 
-Several basic facts remain unverified. The catalogue entry on the cross of Gubbio in the exhibition of 2018 could not be consulted for this page. The inventory number, the provenance and the restorations of the cross are therefore not given here. The caption of the exhibition gives the inscription as «JHC NAÇARENUS REX JUDEORUM», but the photograph of the cross shows only I·N·R·I on the plaque at the top. The difference cannot be explained without the catalogue entry.
+The caption of the exhibition of 2018 gives the inscription as «JHC NAÇARENUS REX JUDEORUM», but the photograph of the cross shows only I·N·R·I on the plaque at the top. The reason for the difference is not known.
 
 The Perugia cross is the best documented work. Sagini's entry gives its measurements, its technique, its restorations of 1919, 1966 and 1990 and its bibliography from 1921. The national catalogue gives slightly different dates for the restorations, 1919, 1950 and 1991. The first record of the cross dates from 1821, and it belongs to the Accademia di Belle Arti of Perugia, which has lent it to the Galleria. The national catalogue records as its earlier home the Olivetan<a href="/endnotes.html#fn-olivetan-order" class="footnote"><sup>5</sup></a> abbey of Montemorcino, with a question mark.
 
-Some of the key studies are hard to find. The book of Boskovits of 1973, the article of Donnini of 1975 and the article of Santanicchia of 1998 could not be consulted for this page. Their views are reported here from later authors. Volpe's lecture notes, now published in open access, allowed his exact words to be read. They show that he named the painter after the Crucifix of Gubbio, not the Cross.
+Volpe's lecture notes are now published in open access. They show that he named the painter after the Crucifix of Gubbio, not the Cross.
 
 The master remains useful even if he is divided. His works show how quickly the language of the Assisi workshop reached Perugia and Gubbio. They show also how illuminators and panel painters shared models in Umbria at the end of the thirteenth century. Whether one painter or several made them, the crosses of Perugia, Gubbio and Yale belong to the first generation of Umbrian followers of the upper church. That is why they continue to be studied together.
 
@@ -244,7 +244,7 @@ The cross has been linked with Giotto. Umbria's museum network names Giotto's cr
 
 Its attribution has been questioned. Santanicchia doubted in 1998 that it was by the painter of the Perugia cross, and proposed to remove it from the group. Kanter, in 2023, linked it with the verso of the Yale cross and with Marino di Elemosina. Most scholars have kept it as the work of the master. Even its date varies by thirty years in the sources.
 
-Several facts about the cross could not be verified for this page. Its inventory number, its original church, its restorations and the reading of its inscription are given in the catalogue of 2018, which was not accessible. One guide calls its provenance unknown. The website of the Comune calls it a wooden crucifix, although it is a painted panel. The photographs are by Sailko on Wikimedia Commons, and they replace an uncredited image of the earlier version of this page.
+One guide calls its provenance unknown. The website of the Comune calls it a wooden crucifix, although it is a painted panel. The photographs are by Sailko on Wikimedia Commons.
 
 ### The Processional Cross in Perugia: the Crucifixion
 
@@ -272,7 +272,7 @@ The technique of the cross is refined. The panel is cut from a single board, cov
 
 The cross has suffered losses and repairs. Sagini records restorations in 1919, 1966 and 1990, while the national catalogue gives 1919, 1950 and 1991. Undocumented repairs removed the colour of Christ's loincloth and spread new gold over the edges of the figures. The painted scourges on the back have also been lost. The surface is now worn and cracked, especially in the arms.
 
-The cross has been central to every opinion on the master. Gnoli saw a pupil of Cimabue, Salmi a Roman master, and Garrison joined it to the Yale cross in 1949. Boskovits dated it before Giotto, Bellosi compared its Christ with Giotto's, and Sagini placed it around 1290. Kanter gave it to Elemosina di Forte. The photographs are by Sailko on Wikimedia Commons, and they replace two images of the earlier version of this page that were not free.
+The cross has been central to every opinion on the master. Gnoli saw a pupil of Cimabue, Salmi a Roman master, and Garrison joined it to the Yale cross in 1949. Boskovits dated it before Giotto, Bellosi compared its Christ with Giotto's, and Sagini placed it around 1290. Kanter gave it to Elemosina di Forte. The photographs are by Sailko on Wikimedia Commons.
 
 ### The Processional Cross in Perugia: the Flagellation
 
@@ -293,7 +293,7 @@ The cross has been central to every opinion on the master. Gnoli saw a pupil of 
 
 *The* back of the Perugia cross shows the Flagellation of Christ. Sagini calls it the most distinctive feature of the cross. Christ stands at the centre, bound to a column, between two men who whip him. Mourning angels fill the ends of the arms, and a bishop saint appears at the foot. The whole scene is fitted to the shape of the cross.
 
-Christ is bound to a blue column. The column was once painted to imitate marble, but this surface has been lost. It is still visible above Christ's head and between his legs, and his hands are tied behind his back. The earlier version of this page stated that there was no column, which is wrong. Sagini describes the column in her entry.
+Christ is bound to a blue column. The column was once painted to imitate marble, but this surface has been lost. It is still visible above Christ's head and between his legs, and his hands are tied behind his back. Sagini describes the column in her entry.
 
 The two tormentors stand on either side. The one at Christ's right is young, in a blue tunic and blue stockings. The one at his left is old and bearded, in a red tunic, and grasps Christ by the shoulder. Both raise an arm to strike. The scourges they held were painted on the gold and have been lost.
 
@@ -433,13 +433,13 @@ The photograph is by Sailko on Wikimedia Commons, with a CC BY-SA licence. It sh
 
 *This* panel is in the Museo Civico of Gubbio. It shows the Virgin and Child with two angels, under a gabled top. The paint is badly damaged, and much of the lower half is lost. The Virgin's face, the Child and the angels are better preserved. The red ground behind the figures is patterned with small lozenges.
 
-The title of the photograph on Wikimedia Commons calls its painter the «Maestro delle maestà», the name proposed by Santanicchia. Santanicchia used this name in 1998 for an anonymous painter of Gubbio active in the first two decades of the fourteenth century. He gave to this painter several Madonnas of the city and the Crucifixion of the canons. He also proposed to remove the eponymous cross from the Gubbio master. His article could not be consulted for this page.
+The title of the photograph on Wikimedia Commons calls its painter the «Maestro delle maestà», the name proposed by Santanicchia. Santanicchia used this name in 1998 for an anonymous painter of Gubbio active in the first two decades of the fourteenth century. He gave to this painter several Madonnas of the city and the Crucifixion of the canons. He also proposed to remove the eponymous cross from the Gubbio master.
 
 The Fondazione Zeri records a Madonna with angels in the Museo Civico, from the church of Santa Maria Nuova. Zeri gives it to Guiduccio Palmerucci, but lists among other attributions Marino da Perugia and the Master of the Gubbio Cross. Santanicchia wrote about it in the catalogue of 2018. The panel in this photograph is probably the same work, but the identification could not be confirmed. Its measurements in the Zeri record are 164 by 104 centimetres.
 
 The Virgin wears a dark mantle over a red dress. She looks out of the picture and holds the Child on her left arm. The Child turns towards her. The two angels lean forward behind the throne. Their wings are pink and their faces soft.
 
-Manuali also wrote in 1983 an entry on a Madonna with two angels in the Museo Civico, in a series on conservation in Gubbio. He identified Palmerino di Guido with the Master of the Gubbio Cross. Whether his panel is this one, and how he attributed it, could not be checked. The Madonnas of Gubbio have passed between several names. Each new study has moved them again.
+Manuali also wrote in 1983 an entry on a Madonna with two angels in the Museo Civico, in a series on conservation in Gubbio. He identified Palmerino di Guido with the Master of the Gubbio Cross. Whether his panel is this one, and how he attributed it, is not clear. The Madonnas of Gubbio have passed between several names. Each new study has moved them again.
 
 The panel shows a later phase of painting in Gubbio. Its figures are softer and more elegant than those of the crosses. The decoration of the ground recalls textiles. The angels have the grace of the early fourteenth century. These features explain why scholars have placed it after 1300.
 

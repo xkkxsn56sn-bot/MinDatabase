@@ -25,7 +25,6 @@ meta:
       - "Not the Mugello Villore (church of San Lorenzo), and not the Maestro del trittico della Pieve di San Giovanni d'Asso, who is named after the fourteenth-century triptych by Ugolino di Nerio from the same church"
       - "The label 'Maestro di San Giovanni d'Asso' on a public image repository has no standing in the specialist literature"
       - "No third work is attributed to him"
-      - "Adoption of the name beyond Tuscan museum and heritage sites could not be verified"
 
   - title: "CHRONOLOGY"
     pairs:

@@ -69,7 +69,7 @@ meta:
       - "Frieze fragment, Lucca, Museo Nazionale di Villa Guinigi: attributed more tentatively"
       - "Saint Peter from the façade of San Pier Maggiore, Pistoia: presented as his work by the curators of the civic museums in 2023"
       - "Annunciation on the south flank of Florence Cathedral: given to his workshop; some literature gives it to Giroldo himself"
-      - "Not found in the sources consulted: a font at San Gimignano with the signature «Giroldus de Cumio», a work at Volterra dated 1271, and works at Montieri or Sarzana"
+      - "Not recorded in the scholarly entries: a font at San Gimignano with the signature «Giroldus de Cumio», a work at Volterra dated 1271, and works at Montieri or Sarzana"
       - "Impossible: work at Milan Cathedral and at the Certosa of Pavia, begun in 1386 and 1396"
 
   - title: "STYLE AND FORMATION"

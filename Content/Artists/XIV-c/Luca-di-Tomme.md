@@ -160,7 +160,7 @@ Around fifty paintings are now attributed to him. Most of them are parts of alta
 
 For a long time scholars saw him only as a modest follower of greater masters. The discovery of his signature on a polyptych of 1362, painted with Niccolò di Ser Sozzo, began a slow revaluation.
 
-This scheda follows the documents of his life and the history of his attribution. It then describes his signed works and the main paintings attributed to him, before turning to his style, his patrons and his fortune.
+This entry follows the documents of his life and the history of his attribution. It then describes his signed works and the main paintings attributed to him, before turning to his style, his patrons and his fortune.
 
 The images show the variety of his production: great polyptychs, small narrative scenes, devotional panels and a painting on linen. Together they show a painter who worked for churches, guilds and the commune of Siena for more than thirty years.
 
@@ -1130,6 +1130,6 @@ For much of the twentieth century Luca was judged a minor painter, a follower of
 
 Luca's art also shows the limits of general theories. Meiss saw in his severity a sign of the religious crisis that followed the plague. Zeri saw it as the legacy of the San Gimignano frescoes. More recent scholars have stressed the demands of patrons, the organization of workshops and the variety of the market. Each of these explanations captures part of the truth.
 
-The works illustrated in this scheda show the range of Luca's production. They include great polyptychs and small predella scenes, devotional panels and a painting on linen, a painted cross and a cover for civic accounts. They show a painter who could tell a story with lively detail and create a solemn image of the Virgin and Child. They also show the care with which he used costly materials and the personal methods he developed. Together they give a picture of a painter more varied and more inventive than his old reputation allowed.
+The works illustrated in this entry show the range of Luca's production. They include great polyptychs and small predella scenes, devotional panels and a painting on linen, a painted cross and a cover for civic accounts. They show a painter who could tell a story with lively detail and create a solemn image of the Virgin and Child. They also show the care with which he used costly materials and the personal methods he developed. Together they give a picture of a painter more varied and more inventive than his old reputation allowed.
 
 Many questions remain open. The division of hands in the polyptych of 1362, the date of the Vallombrosan altarpiece and the attribution of the Magdalen series are still debated. The altarpiece of the chapel of Saint Paul has not been identified, and the years from 1375 to 1388 are almost blank in the documents. New technical studies, new documents and new reconstructions may change our picture again. For now, Luca di Tommè stands as one of the most representative painters of Siena after the Black Death.

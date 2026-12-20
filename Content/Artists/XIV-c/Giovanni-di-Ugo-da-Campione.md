@@ -24,7 +24,7 @@ meta:
       - "Known from four inscriptions, the Bellano contract of 1348 and the account books of the Misericordia Maggiore of Bergamo (1361–1367)"
       - "The Dizionario Biografico states that his dates of birth and death are not known; dates such as about 1320 and about 1375 have no documentary basis"
       - "His father Ugo is known only from his son's inscriptions; the Bellano document of 1348 already calls him «quondam», deceased"
-      - "His son Nicolino worked with him in 1362–1364; other sons are not documented in the sources consulted"
+      - "His son Nicolino worked with him in 1362–1364; other sons are not known from documents"
       - "The Enciclopedia dell'Arte Medievale makes Matteo da Campione his son, but the biography of Matteo in the Dizionario Biografico does not"
       - "Recent studies see him mainly as designer and supervisor, with the statue of Saint Alexander as one of the few works entirely by his hand"
 
@@ -158,7 +158,7 @@ A document of Bellano shows that Ugo had died by 1348. The contract of 18 July 1
 
 The documents of Bellano describe Giovanni as a «magister de muro et lignamine». The phrase means a master of walls and of timber, a builder rather than only a carver of statues. The Campionesi worked in this way. They built churches, made portals and carved figures, often in family groups. Giovanni's career shows all these activities.
 
-Giovanni had a son named Nicolino, who worked with him. The account books of the Misericordia record payments to Nicolino from April to June 1362 and again in February 1363. In October 1364 Nicolino was paid for a journey «pro designando ostium ecclesiae», to design a door of the church. This note is the basis for linking father and son with the small north door of the choir. Other sons sometimes named in the literature are not documented in the sources consulted for this page.
+Giovanni had a son named Nicolino, who worked with him. The account books of the Misericordia record payments to Nicolino from April to June 1362 and again in February 1363. In October 1364 Nicolino was paid for a journey «pro designando ostium ecclesiae», to design a door of the church. This note is the basis for linking father and son with the small north door of the choir. Other sons sometimes named in the literature are not known from documents.
 
 The account books show how Giovanni was paid. From 1361 to 1363 he received a weekly salary, usually of two lire and eighteen soldi. He was present almost every week, with short breaks in 1361. The last payment of this series is dated 11 March 1363. The books do not say what he was working on, and scholars have proposed both the south porch and the floor of the church.
 
@@ -232,7 +232,7 @@ Giovanni's name entered modern scholarship through [Alfred Gotthold Meyer](/scho
 
 Other works once given to Giovanni have also been set aside. They include a Madonna formerly in the Trivulzio collection and an altar at Carpiano. Recent studies see him above all as a designer and supervisor. They give him with certainty only the statue of Saint Alexander and a few other figures, and the rest to his workshop. Recanati called his work an interesting chapter of the transition to late Gothic.
 
-The fullest modern account is the biography by [Cristina Ranucci](/scholars.html#ranucci-cristina) in the *Dizionario Biografico degli Italiani* (2001). The studies by Baroni (1944), Toesca (1951), Bossaglia (1992), Recanati (1998) and Saverio Lomartire (2009) are the main secondary sources. Many of them could not be consulted for this page and are cited through the *Dizionario* and the records of the Lombardy region. The catalogue below shows the north porch, the south porch, the small north door, the baptistery, three works of comparison and the church of Bellano. Captions and descriptions follow the sources listed in the bibliography.
+The fullest modern account is the biography by [Cristina Ranucci](/scholars.html#ranucci-cristina) in the *Dizionario Biografico degli Italiani* (2001). The studies by Baroni (1944), Toesca (1951), Bossaglia (1992), Recanati (1998) and Saverio Lomartire (2009) are the main secondary sources. Many of them are cited through the *Dizionario* and the records of the Lombardy region. The catalogue below shows the north porch, the south porch, the small north door, the baptistery, three works of comparison and the church of Bellano. Captions and descriptions follow the sources listed in the bibliography.
 
 ## Catalogue
 
@@ -295,7 +295,7 @@ The photograph shows the members of the jamb side by side. At the left is a plai
 
 The carved bands are divided into small panels. Each panel holds a standing figure under a little arch or a bunch of foliage. The figures are only a few centimetres high. They stand one above another along the whole height of the jamb. The effect is that of a column of tiny statues.
 
-The records of the region list the subjects of these panels. They include shepherds, hunters, soldiers, monks and animals. There are also small heads of a pope, a cardinal, a bishop and noblemen. Some scholars have read these figures as a programme of moral or religious meaning. The sources consulted here simply record them as images of the world of men.
+The records of the region list the subjects of these panels. They include shepherds, hunters, soldiers, monks and animals. There are also small heads of a pope, a cardinal, a bishop and noblemen. Some scholars have read these figures as a programme of moral or religious meaning. They can also be read simply as images of the world of men.
 
 The colonnettes are carved with great care. The white ones twist like ropes, with deep grooves between the strands. The red one is cut in a closer spiral and looks like a twisted cord. The alternation of white and red continues the colour scheme of the porch. It also gives the doorway a sense of movement.
 
@@ -316,7 +316,7 @@ The photograph was taken from below, close to the jamb, so that the members lean
 
 The outer band is carved in red Verona marble. It shows a long procession of animals and hunters. Dogs chase deer, boars and other beasts, and men with weapons join the hunt. The figures run around the curve of the arch from one side to the other. The records of the region describe them simply as hunting scenes.
 
-The same hunt appears on the porch of Verona Cathedral. The records of the region point out this identity, which shows how closely Giovanni followed his Veronese model. Hunting scenes were common on Romanesque portals. They could be read as images of the struggle between good and evil, or simply as scenes of life. The sources consulted here do not give a single meaning for them.
+The same hunt appears on the porch of Verona Cathedral. The records of the region point out this identity, which shows how closely Giovanni followed his Veronese model. Hunting scenes were common on Romanesque portals. They could be read as images of the struggle between good and evil, or simply as scenes of life.
 
 The inner band is cut from white marble from Musso. Its lower edge is shaped into a row of pointed trefoil cusps. Between the cusps the stone is pierced with small openings. The result is a light, lace-like border, typical of Gothic decoration. It contrasts with the solid, Romanesque frieze of the hunt.
 
@@ -429,7 +429,7 @@ The photograph was taken from the side, at the level of the square. The light is
 
 *The small north door of the choir* is the last work linked with Giovanni. It opens in the north wall of Santa Maria Maggiore, near the choir. In October 1364 his son Nicolino was paid for a journey to design a door of the church. Giovanni himself was paid for this work from June 1366 to October 1367. The date 1367 is carved on the lintel, below the lunette.
 
-The door is built of grey sandstone, not marble. Only the statues and the lunette are carved in marble. This choice of material sets it apart from the porches. Sandstone is softer than marble and easier to carve in fine detail. The sources consulted here do not explain the choice.
+The door is built of grey sandstone, not marble. Only the statues and the lunette are carved in marble. This choice of material sets it apart from the porches. Sandstone is softer than marble and easier to carve in fine detail. The reason for the choice is not known.
 
 The doorway has a pointed arch. Its frame steps back in several orders, carved with rows of rosettes, dentils and mouldings. The jambs are decorated in the same way down to the step. In the centre a wooden door of later date fills the opening. Above it, the lunette holds a small marble relief.
 
@@ -529,7 +529,7 @@ Above the niche is a rectangular marble relief with many small figures. It is on
 
 The *Dizionario Biografico* describes the reliefs as stories of the childhood and the Passion of Christ. The records of the region describe one of them in detail. It shows the kiss of Judas, the condemnation, the flagellation and Peter cutting off the ear of Malchus, in one register. It measures 98 by 69 cm. The records consider the reliefs the work of several hands, in part of the master.
 
-The font in the centre has eight faces, carved with arches and leaves. It stands on a column with a leafy capital and an octagonal base. A white cloth covers the altar behind it. The font belongs to the present arrangement of the room. Its relation to the font of 1340 is not described in the sources consulted here.
+The font in the centre has eight faces, carved with arches and leaves. It stands on a column with a leafy capital and an octagonal base. A white cloth covers the altar behind it. The font belongs to the present arrangement of the room. Its relation to the font of 1340 is not known.
 
 The walls of the room are striped with bands of orange and grey marble. The floor is laid in a pattern of white and orange squares. These materials probably belong to the reconstruction. They imitate the colour scheme of the Campionesi. The effect is warm and rich.
 
@@ -575,7 +575,7 @@ On the top of the shrine stands a Gothic tabernacle. It has three pointed arches
 
 The comparison with Bergamo is instructive. The Virtues of the shrine and those of the baptistery of Bergamo were made at almost the same time, around 1339–1340. Those of Milan are graceful and full of movement. Those of Bergamo are simpler and more archaic. Baroni nevertheless found in Giovanni's sculpture a Tuscan current that came from Giovanni di Balduccio.
 
-The tabernacle at the top of the shrine also invites comparison. It holds the Virgin and Child between two saints, like the tabernacle of the north porch in Bergamo. The idea of a small open shrine with three statues was common in Lombard sculpture of the fourteenth century. It may have reached the Campionesi through this work. The sources consulted here do not prove a direct link.
+The tabernacle at the top of the shrine also invites comparison. It holds the Virgin and Child between two saints, like the tabernacle of the north porch in Bergamo. The idea of a small open shrine with three statues was common in Lombard sculpture of the fourteenth century. It may have reached the Campionesi through this work. A direct link is not proven.
 
 The shrine stands in the Portinari Chapel, built in the fifteenth century behind the choir of Sant'Eustorgio. The chapel is decorated with frescoes and crowned by a dome. The shrine is older than the chapel and was not made for it. A rope barrier protects it from visitors. The black and white floor recalls the chequered floors of the Bergamo porches.
 

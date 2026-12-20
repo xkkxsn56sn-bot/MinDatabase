@@ -143,7 +143,7 @@ No document names the painter. The panels were joined under one hand by the Norw
 
 The date of the panels is also discussed. A painted inscription on the cross names the abbess Benedetta, who died in 1260, as its patron. For many scholars the cross was therefore painted before 1260. More recent studies, especially those of [Andrea De Marchi](/scholars.html#de-marchi-andrea) and [Emanuele Zappasodi](/scholars.html#zappasodi-emanuele), date all three panels to the early 1280s. The inscriptions themselves have been repainted, and their value is uncertain.
 
-This page presents the master's works and the questions they raise. The essays describe the church, the cross, the dossal, the Maestà and the debate on the name, the corpus and the date. The catalogue presents the dossal and its details, the cross, the Maestà and the setting of the church. It also includes works attributed to the master elsewhere and the crosses with which his art can be compared. The essays follow the sources consulted and note where they disagree.
+This page presents the master's works and the questions they raise. The essays describe the church, the cross, the dossal, the Maestà and the debate on the name, the corpus and the date. The catalogue presents the dossal and its details, the cross, the Maestà and the setting of the church. It also includes works attributed to the master elsewhere and the crosses with which his art can be compared.
 
 ## The Basilica of Santa Chiara
 
@@ -151,7 +151,7 @@ Saint Clare died at San Damiano on 11 August 1253. She was the first woman to fo
 
 An agreement for the exchange of San Giorgio was reached on 20 April 1257. Works on the new church were already under way that year. A bull of Alexander IV of 10 May 1259 confirmed the arrangement. The *Enciclopedia dell'Arte Medievale* describes the church as a papal foundation. Its design followed the upper church of San Francesco, with a single nave, a transept and a polygonal apse.
 
-In October 1260 the body of Clare was carried from San Damiano to the new church. The sources consulted give either 2 or 3 October for the translation. The nuns followed her and settled in the convent beside the church. They brought with them the painted cross of San Damiano, which according to tradition had spoken to Francis. The cross is still kept in the church.
+In October 1260 the body of Clare was carried from San Damiano to the new church. The sources give either 2 or 3 October for the translation. The nuns followed her and settled in the convent beside the church. They brought with them the painted cross of San Damiano, which according to tradition had spoken to Francis. The cross is still kept in the church.
 
 The abbess Benedetta led the community during these years. She had entered San Damiano in 1214, in the time of Clare, and had later led a community in Siena. She played a leading part in the building of the new church. She died in 1260, a few months before or after the translation, depending on the sources. Her name appears on the master's cross.
 
@@ -241,7 +241,7 @@ This reading also changes the meaning of the inscription. If *me fecit fieri* re
 
 Frugoni's doubts about the inscriptions point in the same direction. If the inscription of the cross was written in the seventeenth century or later, it cannot prove a date before 1260. The inscription of the dossal is better supported, since its wording fits the year, the indiction and the pope. Yet it too is known only through repainted copies. The dates of the master must therefore be given with caution.
 
-The two chronologies give two different pictures of the master. In the first he is a painter of the 1250s who lived long enough to paint the dossal in 1283. In the second he is a painter of the early 1280s, close to Cimabue's generation, who worked for the nuns of Santa Chiara and for the cathedral of San Rufino. The second picture fits the fresco fragments in San Rufino, dated about 1280. The question remains open in the sources consulted.
+The two chronologies give two different pictures of the master. In the first he is a painter of the 1250s who lived long enough to paint the dossal in 1283. In the second he is a painter of the early 1280s, close to Cimabue's generation, who worked for the nuns of Santa Chiara and for the cathedral of San Rufino. The second picture fits the fresco fragments in San Rufino, dated about 1280. The question remains open.
 
 ## Catalogue
 
@@ -266,7 +266,7 @@ The panel was heavily repainted in the seventeenth century. A restoration of 192
 
 In 2024 the dossal was lent to the exhibition on the Maestro di San Francesco at the Galleria Nazionale dell'Umbria in Perugia. The exhibition placed it beside works by the painter whom Garrison had seen as its model. The photograph was taken there, against the blue wall of the exhibition. It shows the panel frontally and in good light. It has been cropped to remove the exhibition label.
 
-The dossal normally stands in one arm of the transept of Santa Chiara. The sources consulted do not agree on whether it is the left or the right arm. Zappasodi places it on the end wall of the left transept, facing the Maestà. The Fondazione Zeri and the *Enciclopedia dell'Arte Medievale* give the opposite arrangement. The zoom shows the details of the face and of the scenes.
+The dossal normally stands in one arm of the transept of Santa Chiara. The sources do not agree on whether it is the left or the right arm. Zappasodi places it on the end wall of the left transept, facing the Maestà. The Fondazione Zeri and the *Enciclopedia dell'Arte Medievale* give the opposite arrangement. The zoom shows the details of the face and of the scenes.
 
 ### The Upper Part of the Dossal
 
