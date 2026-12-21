@@ -5106,6 +5106,83 @@
       "sha256": "b524d718194967504d247d0d55dfa7c6ecd0044144a19b4ff80f063166f5cf06"
     },
     {
+      "path": "Images/Damascena/damascena-08-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1787654,
+      "sha256": "6fa65fb1df7b05db6f1602ea42398392bac3deeb6527fe4f6174cc0a228bc4b2"
+    },
+    {
+      "path": "Images/Damascena/damascena-09-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 756598,
+      "sha256": "9cd1eade446e5d71de7a7ce65b12055d9ce6bc4c1ada63e89f7f3d9c4d18a16e"
+    },
+    {
+      "path": "Images/Damascena/damascena-10-zoom.jpg",
+      "width": 1903,
+      "height": 2843,
+      "bytes": 1902421,
+      "sha256": "45e7e140b3f434068ea9f6b02f287be259a6d5b433add8f35d62de7f35c5193d"
+    },
+    {
+      "path": "Images/Damascena/damascena-11-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1089303,
+      "sha256": "d6521b9dd34c6c2adb62bbc8728e79630b50b9469a704de2425e4d41e14ab466"
+    },
+    {
+      "path": "Images/Damascena/damascena-12-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1087084,
+      "sha256": "c79c9e030d47dc81c4a8e728b88fc157f37f18fd01ba144b5b8bd398d8d39813"
+    },
+    {
+      "path": "Images/Damascena/damascena-13-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1792280,
+      "sha256": "0885e916cef49c19e9d01ba17cc76479f1087f4aabb939bf38f333c9ad7e4c1a"
+    },
+    {
+      "path": "Images/Damascena/damascena-14-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1875627,
+      "sha256": "134e8db384c01dc047a8936295e6ea2e43bbd5ec6d83fb9b98c7c8788ecc2141"
+    },
+    {
+      "path": "Images/Damascena/damascena-15-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1743006,
+      "sha256": "a0c0addd5939d0311d9732dd16f70e7879cf002053105061c53feee49a5e383c"
+    },
+    {
+      "path": "Images/Damascena/damascena-16-zoom.jpg",
+      "width": 2086,
+      "height": 3000,
+      "bytes": 2506806,
+      "sha256": "92edda19de534c95ba2a2545f7df5bd299068d694d418e9261d31cc8baabe476"
+    },
+    {
+      "path": "Images/Damascena/damascena-17-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2290480,
+      "sha256": "5a08f282ca48c29c49e1ea04bc27d756d7418a81567b3dd04811959f4d585ef5"
+    },
+    {
+      "path": "Images/Damascena/damascena-18-zoom.jpg",
+      "width": 1811,
+      "height": 3000,
+      "bytes": 2578757,
+      "sha256": "51fe094ffb209384b9e68a0307330f0a9927340399a7e119296c1ece635501ef"
+    },
+    {
       "path": "Images/Deodato-Orlandi/deodato-orlandi-01-zoom.jpg",
       "width": 2096,
       "height": 3000,

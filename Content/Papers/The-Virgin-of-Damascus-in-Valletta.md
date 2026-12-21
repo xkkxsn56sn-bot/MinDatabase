@@ -1,215 +1,482 @@
 ---
 layout: papers-entry
 title: "The Virgin of Damascus in Valletta"
-subtitle: "A twelfth-century Byzantine Eleousa between Rhodes and Malta"
+subtitle: "A Byzantine icon of the Virgin and Child, from Rhodes to Birgu and Valletta"
+dates: "Early twelfth century, on stylistic grounds (Buhagiar)"
 century: "XII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Work"
-        value: "Icon of the Virgin and Child of the Eleousa type, known in Italian as the Vergine di Damasco or Damascena, in Greek as the Panagia Damaskini and in Maltese as id-Damaxxena"
-      - label: "Technique"
-        value: "Egg tempera on a gold ground; the paint layer transferred to a new panel support in Rome, 1963–1966, now a composite support of aluminium slabs and reinforced foam"
-      - label: "Dimensions"
-        value: "147.5 by 102.5 cm according to the parish and the Archdiocese of Malta; 147.5 by 102 cm according to Cutajar; 147.05 by 102.05 cm according to Buhagiar"
+        value: "Icon of the Virgin and Child, called the Virgin of Damascus or Damascena"
       - label: "Date"
-        value: "Twelfth century, on stylistic grounds alone; the early twelfth century according to Cutajar and Buhagiar"
+        value: "Early twelfth century, on stylistic grounds (Buhagiar); eleventh or twelfth century (Archdiocese of Malta, 2018)"
+      - label: "School"
+        value: "School of Constantinople (Buhagiar)"
+      - label: "Dimensions"
+        value: "147.05 by 102.05 cm (Buhagiar); 147.5 by 102.5 cm (Archdiocese of Malta, 2018)"
+      - label: "Painting and support"
+        value: "Painting on a gold ground, transferred from its original wooden support; mounted in Rome in 1963–1966 on a composite panel of aluminium slabs with reinforced foam (Buhagiar) or on a cadorite panel (Maurice Cordina, cited in the endnotes of Lupo's chapter in Full of Grace); given a new support of Aerolam in 2019–2022 (the same endnotes)"
       - label: "Location"
-        value: "Church of Our Lady of Damascus, Archbishop Street, Valletta, titular image of the Greek Catholic parish of the Maltese Islands"
+        value: "Church of Our Lady of Damascus, Archbishop Street, Valletta, Greek Catholic parish; in a carved oak niche behind acrylic glass since 2022 (Archdiocese of Malta)"
       - label: "Provenance"
-        value: "Rhodes, where the Calamia family held it in hereditary patronage; brought to Malta with the Hospitallers in 1530; in Birgu until it was moved to Valletta between 1587 and 1614"
+        value: "Rhodes, in the patronage of the Calamia family from at least the second half of the fifteenth century; brought to Malta in 1530; in the church of S. Maria Damascena, Birgu; first recorded in Valletta in May 1614 (Buhagiar)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "The oldest panel painting venerated in Malta, of exceptional size for a Byzantine Virgin and Child"
-      - "No source earlier than the seventeenth century connects the icon with Damascus; the origin of the name remains unknown"
-      - "The earliest documentary witness is the inquiry held in Birgu in 1558–1559"
-      - "The date of the transfer to Valletta lies between 1587, the traditional date, and 1614, its first secure documentary mention there"
-      - "Date and place of production rest on stylistic comparison with the Virgin of Vladimir alone"
-      - "Losses all round the edges, heaviest at the bottom; the two small figures in the upper corners largely lost, and their identification disputed"
-      - "Removed from its church before the bombing of 24 March 1942, which destroyed the building"
+      - "The early history of the icon is unknown; the first document on it is the evidence given before a commission in Birgu in 1558–1559 (Buhagiar)"
+      - "Date and school rest on stylistic grounds and on the comparison with the Virgin of Vladimir (Buhagiar)"
+      - "The legend of a miraculous voyage from Damascus to Rhodes is first told in the seventeenth century; the purchase in Damascus in 1475 is called a fabrication by Buhagiar"
+      - "The date of the transfer from Birgu to Valletta is not documented; the icon is first recorded in Valletta in May 1614"
+      - "Two angels in the upper corners were largely lost when the decayed panel was cropped (Buhagiar)"
+      - "Radiocarbon measurements made in 2023 are cited as an unpublished report; their results are not given in the sources used here"
+
+  - title: "CHRONOLOGY"
+    pairs:
+      - label: "1306–1309"
+        value: "Conquest of Rhodes by the Hospitallers; probably their first contact with the icon (Buhagiar)"
+      - label: "Before 1480"
+        value: "The icon and the Eleimonitria venerated together in a church outside the walls of Rhodes, near the Post of England"
+      - label: "After 1480"
+        value: "A church for the Virgin of Damascus built inside the walls, near the Post of Spain"
+      - label: "1522"
+        value: "Siege of Rhodes; the two icons taken to Saint Demetrius, then aboard the carrack Sant'Anna"
+      - label: "1530"
+        value: "Arrival in Malta; the icon placed in the church of Saint Catherine, Birgu, renamed S. Maria Damascena"
+      - label: "7 June 1555"
+        value: "Leonitius Fondomali ordained lector in Malta by the Metropolitan of Agrigento"
+      - label: "2 December 1558"
+        value: "Joanne Calamia heard first by the commission of the Conventual Chaplains (sittings until May 1559)"
+      - label: "1565"
+        value: "Grand Master Jean Parisot de la Valette offers his sword and hat after the Great Siege"
+      - label: "February 1575"
+        value: "Visitation of Pietro Dusina; memorandum Haereses Graecorum Melitae"
+      - label: "1584"
+        value: "Bequests of Catherina Calamia; the icon still in Birgu"
+      - label: "14 April 1600"
+        value: "Deed handing the Birgu church to two monks of Mount Sinai, subject to papal approval"
+      - label: "15 May 1614"
+        value: "First record of the icon in the Valletta church of S. Maria Eleimonitria"
+      - label: "1637"
+        value: "Visitation of Bishop Giovanni Balaguer y Camarasa"
+      - label: "19 July 1674"
+        value: "Commission to Gioacchino Loretta for works in the church"
+      - label: "Late seventeenth or early eighteenth century"
+        value: "Silver riza (Buhagiar)"
+      - label: "1931"
+        value: "Examination by Vincenzo Bonello; new wooden panel as a temporary support"
+      - label: "1932"
+        value: "Two gold crowns designed by Bonello"
+      - label: "17 December 1941"
+        value: "The icon taken to the shelter of the Royal Library of Malta"
+      - label: "24 March 1942"
+        value: "The church destroyed by bombing"
+      - label: "15 March 1951"
+        value: "The bronze panels of the new door delivered to the rebuilt church"
+      - label: "1963–1966"
+        value: "Restoration at the Istituto Centrale del Restauro, Rome"
+      - label: "13 May 1968"
+        value: "Note of David Talbot Rice on the icon"
+      - label: "2011"
+        value: "Conservation of the bronze door completed by Heritage ResCo"
+      - label: "2018"
+        value: "Restoration announced; consultation of the Opificio delle Pietre Dure"
+      - label: "30 June 2022"
+        value: "The restored icon inaugurated"
+      - label: "2026"
+        value: "Publication of Full of Grace, edited by Papàs Martin Zammit"
+
+  - title: "KEY WORKS"
+    list:
+      - "The Virgin of Damascus, early twelfth century, Valletta, church of Our Lady of Damascus"
+      - "The silver riza, late seventeenth or early eighteenth century, now in the chaplaincy (no free image)"
+      - "Two gold crowns designed by Vincenzo Bonello, 1932 (no free image)"
+      - "The Eleimonitria, second icon of the Calamia family, broken in 1942 and restored (no free image)"
+      - "The Virgin of Philermos, compared in Buhagiar's study (no free image)"
+      - "The Virgin of Vladimir, Moscow, State Tretyakov Gallery, compared by Buhagiar"
+      - "The former Greek church of S. Maria Damascena, Birgu, rebuilt in the eighteenth century as an oratory of Saint Joseph"
+      - "Sword and hat of Grand Master Jean Parisot de la Valette in the aedicule of Grand Master Rohan, Birgu"
+      - "The church of Our Lady of Damascus, Valletta, rebuilt after 1942 to designs by Orazio Diacono"
+      - "The bronze door of the church, 1951, after the doors of Monreale Cathedral"
+      - "Bonanno Pisano, bronze door of the main portal of Monreale Cathedral, in place by 1186"
+      - "Barisano da Trani, bronze door of the side portal of Monreale Cathedral, about 1190"
+
+  - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
+    list:
+      - "Attribution to Saint Luke: argued by Pirri (1641), Gumppenberg (1657) and Ciantar (1780), as reported by Buhagiar"
+      - "Acquisition by the Hospitallers in Damascus in 1475: in the catalogue of the 1970 exhibition; called a fabrication by Buhagiar"
+      - "Date of the transfer to Valletta: in Birgu in 1584 and, according to Buhagiar, probably still in 1600; first recorded in Valletta in May 1614"
+      - "The figures in the upper corners: angels for Buhagiar; the archangels Michael and Gabriel for Borgia (1999)"
+      - "Earlier or later than the Virgin of Vladimir: Talbot Rice (1968) suggested that it could be the earlier work"
+      - "The Roman support of 1963–1966: aluminium slabs with reinforced foam (Buhagiar) or a cadorite panel (Cordina, in the endnotes of Lupo's chapter)"
+
+  - title: "STYLE AND FORMATION"
+    list:
+      - "School of Constantinople, early twelfth century (Buhagiar)"
+      - "Embrace of Mother and Child; rich robe of the Child with gold striations against the plain maphorion of the Virgin"
+      - "A sure, calligraphic line on a plain gold ground"
+      - "Close affinity with the Virgin of Vladimir, a smaller icon of the same school (Buhagiar)"
+
+  - title: "PATRONAGE AND SETTING"
+    list:
+      - "The Calamia family, holders of the jus patronatus in Rhodes: papàs Dichio, papàs Nicola, his widow and their son Joanne"
+      - "The Rhodiot Greek community of Birgu and Valletta, Uniate and Orthodox"
+      - "The Hospitallers, who venerated the icon without jurisdiction over it (Buhagiar)"
+      - "Bishops Domenico Cubelles, Tommaso Gargallo, Giovanni Balaguer y Camarasa and Labini"
+      - "Andrea di Rodi and the knight Filippo Foster, patrons of the works of 1674"
+      - "Papàs George Schirò and the architect Orazio Diacono, rebuilders of the church after 1942"
+
+  - title: "RECEPTION AND LEGACY"
+    list:
+      - "A cult shared by Orthodox Greeks, Uniate Greeks and Roman Catholics (Buhagiar)"
+      - "Votive offering of Grand Master Jean Parisot de la Valette after the Great Siege of 1565"
+      - "Restorations of 1931, 1963–1966 and 2018–2022"
+      - "Full of Grace (2026), a book of studies on the icon edited by Papàs Martin Zammit"
+
+scholars:
+  - title: "Bellucci, Roberto"
+    url: "/scholars.html#bellucci-roberto"
+  - title: "Brandi, Cesare"
+    url: "/scholars.html#brandi-cesare"
+  - title: "Ciatti, Marco"
+    url: "/scholars.html#ciatti-marco"
+  - title: "Frosinini, Cecilia"
+    url: "/scholars.html#frosinini-cecilia"
+  - title: "Luttrell, Anthony"
+    url: "/scholars.html#luttrell-anthony"
 ---
 
-## I · Introduction: An Icon Between Two Churches
+## Introduction
 
-The icon known in Italian as the *Vergine di Damasco, detta Damascena*, in Greek as the *Panagia Damaskini*, and in Maltese simply as *id-Damaxxena*, is at once the oldest panel painting venerated in Malta and one of the least studied Byzantine icons of its size and quality anywhere in the Mediterranean. It hangs today in the small neo-Byzantine church of Our Lady of Damascus in Archbishop Street, Valletta, facing the lateral entrance of the Palace of the Grand Masters, where it is the titular image of the Greek Catholic parish of the Maltese Islands. Its fame rests on a double inheritance. It is a Byzantine image of the Mother of God of considerable artistic distinction, a work which the Edinburgh Byzantinist David Talbot Rice, who examined it in 1968, called "a thing of great beauty and historical importance in addition to being an expression of faith." It is also a relic of displacement, an object that travelled with the Greek refugees of Rhodes who followed the Knights Hospitaller into exile after the Ottoman conquest of 1522, and which became in Malta the focus of a devotion shared by Greeks of the Byzantine rite, Latin Hospitallers and the Maltese.
+The Virgin of Damascus, called in Italian the Damascena, is an icon of the Virgin and Child. It is venerated in the Greek Catholic church of Our Lady of Damascus in Archbishop Street, Valletta. [Cecilia Frosinini](/scholars.html#frosinini-cecilia) calls it a very important medieval work ("un'importantissima opera medievale").
+
+Mario Buhagiar attributes the icon on stylistic grounds to the early twelfth century and to the School of Constantinople. He gives its present measurements as 147.05 by 102.05 cm. In his words, they make it "one of the largest and finest surviving" works of that school. In 2018 the Archdiocese of Malta gave the measurements as 147.5 by 102.5 cm and dated the icon to the eleventh or twelfth century.
+
+The icon came to Malta from Rhodes with the Hospitallers in 1530 (Buhagiar). It stood first in Birgu, the harbour town where the Order made its first base, and later in Valletta. This page follows three studies. Buhagiar wrote on the shared veneration of the icon by Greeks and Latins. Frosinini wrote on the restoration of 2018–2022, in *Full of Grace. The Icon of Our Lady of Damascus in Rhodes and in Malta* (2026). James Licari and Robert Cassar wrote on the bronze door of the church (2014). The other chapters of *Full of Grace* were not read. Their endnotes, printed together at the end of the book, are cited where they add facts.
 
 <figure>
   <img src="/Images/Damascena/damascena-01.jpg" data-zoom-src="/Images/Damascena/damascena-01-zoom.jpg" alt="The icon of the Virgin and Child in its carved oak niche, in a side space of the church of Our Lady of Damascus in Valletta" loading="lazy" decoding="async" />
-  <figcaption>The Virgin of Damascus (Damascena), twelfth century, egg tempera on a gold ground, in its carved oak niche in the church of Our Lady of Damascus, Valletta. Photo: <a href="https://commons.wikimedia.org/wiki/File:Griechisch-Katholische_Kirche_Valletta_1.jpg">Edelmauswaldgeist</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Virgin of Damascus (Damascena), early twelfth century, in its carved oak niche. Valletta, church of Our Lady of Damascus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Griechisch-Katholische_Kirche_Valletta_1.jpg">Edelmauswaldgeist</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This essay proceeds thematically, beginning with the question of origins and the legend that explains the icon's name, moving through the documented Rhodian period and the years of wandering between 1523 and 1530, its successive homes in Birgu and Valletta, the catastrophe of the Second World War, the painting itself in its iconography, technique and style, the restoration campaigns, and finally its cult and historiography. Three modern scholars are named because their contributions are indispensable: the Maltese art historian Mario Buhagiar, whose study of the icon's shared veneration is the most thorough documentary treatment; Dominic Cutajar, former curator of the National Museum of Fine Arts in Valletta, whose articles of 1978 and 1979 offered the first stylistic analysis after the Roman restoration; and David Talbot Rice, whose 1968 opinion shaped all later dating. Other studies, including the publication of the sixteenth-century depositions by a Greek historian in the journal *Dodone* in 1988 (cited for the Rhodian churches at pp. 199–200), an article by a Greek Byzantinist on the Virgin Damaskini in a Rhodian restoration volume of 2007 (pp. 433–444), and the 2021 Brill monograph *Staging Holiness: The Case of Hospitaller Rhodes (ca. 1309–1522)*, volume 3 of the series Mediterranean Art Histories, are referred to by title rather than by author's name. Where the sources disagree, the disagreement is stated rather than smoothed away.
+## The legend and the name
 
-## II · The Question of Origins: Legend, Name and the Problem of Damascus
+The early history of the icon is unknown. The first document on it is the sworn evidence given before a commission in Malta in 1558 (Buhagiar). Its fame as a miracle-working image produced a legend of miraculous origin.
 
-The name announces an origin in Damascus, and the parish tradition holds that "the more ancient icon was originally venerated in Damascus (Syria), whence it took its name" and that "it was said to have reached Rhodes under miraculous circumstances in 1475." The parish website offers a simpler explanation: the icon "became known as Our Lady of Damascus because some of the knights when they first saw it, claimed to have seen it previously in Damascus." Both explanations belong to a literary tradition that cannot be traced earlier than the seventeenth century, and the historian must begin by separating that tradition from the documentary record.
+Guillaume Gumppenberg, a Jesuit writer on images of the Virgin, attributed the icon to Saint Luke in his *Atlante mariano* (1657). Buhagiar cites the Italian translation, edited and enlarged by Agostino Zanella (Verona, 1847). Rocco Pirri, abbot of Sant'Elia at Noto, had argued for the same attribution in his *Notitiae siciliensium ecclesiarum* (Palermo, 1641). Count Giovanni Antonio Ciantar was of the same opinion in *Malta Illustrata* (1780). He tells how, after the Muslim reconquest of Syria at the time of the Third Crusade, the image left Damascus for Rhodes without human help, guided over the sea by a heavenly light (Buhagiar).
 
-The earliest known written narrative of the icon's miraculous origin appears in the *Atlas Marianus* of the Bavarian Jesuit Wilhelm Gumppenberg, a compendium of miracle-working images of the Virgin collected through correspondents of the Society of Jesus. Buhagiar cites its first edition of 1657, while Cutajar quotes the enlarged Latin edition of 1672. Gumppenberg acknowledged as his informant the rector of the Jesuit college in Valletta. In Cutajar's translation, some attributed the image to Saint Luke and called it Damascene because it had been venerated in that city until Damascus "was covered with Christian blood due to the brutality of the Saracens"; left without devotees, the image departed "without any pack-horse, without any attendant, but by herself with a lighted lamp," crossing the sea in a single night, followed by a ship that chased its splendour into the harbour of Rhodes. Found on the shore with its lamp still burning, it was carried by the Knights of Jerusalem to their conventual church of Saint John, but it transferred itself without human agency to another church called the Eleimonitria, from which no one dared to move it.
+A second story says that the Hospitallers acquired the icon in Damascus in 1475. It appears in the catalogue of the Council of Europe exhibition held in Valletta in 1970. Buhagiar calls it "less fantastic, but still a fabrication". A note to another chapter of *Full of Grace* reports that Chetta Schirò wrote in 1930 that the icon arrived miraculously in Rhodes in 1475. The sources used here do not explain the name.
 
-The Sicilian church historian Rocco Pirri, in his *Notitiae siciliensium ecclesiarum* of 1641, had already argued for a Lucan attribution, as Buhagiar notes, and in 1780 the Maltese antiquary Count Giovanni Antonio Ciantar, in *Malta Illustrata*, his expanded edition of Gian Francesco Abela's description of Malta, elaborated the story. In Ciantar's version, as translated by Cutajar, the image left Damascus "preceded by a lighted lamp held in the air by an invisible hand," was recognised by the Knights "as the same one venerated in Damascus," and left their church for the Eleimonitria, "from which no one dared move it elsewhere until in 1480 a finer church was erected in the same place." Buhagiar's reading of Ciantar places the miraculous departure after the Muslim reconquest of Syria following the failure of the Third Crusade, an indication of how freely the legend could be attached to different moments of crusading history.
+## Rhodes and the Calamia family
 
-The date 1475, so often repeated, has an especially fragile pedigree. Cutajar showed that Gumppenberg's Latin text gives no year, merely the phrase *annus abiit*, and that 1475 was introduced into the reprinted text by the Greek-rite parish priest who in 1930 published a volume of *Memorie* on the Greek churches of Malta. The same year appeared on a now-lost eighteenth-century painting in the Valletta church depicting the icon crossing the sea; its Greek and Latin inscriptions read, in Cutajar's translation, "The sacred image of the Holy Virgin on leaving Damascus, (moving) above the waves, preceded by a light, vainly followed by a vessel. Landed in Rhodes in the year 1475. Restored in 1760." It was the work of Don Luigi Buhagiar (1696–1769), a priest and minor painter who also retouched the icons themselves and who should not be confused with the modern art historian of the same surname; the painting perished in the bombing of 1942. Buhagiar dismisses as "less fantastic, but still a fabrication" the variant story that the Hospitallers acquired the icon in Damascus in 1475, a version that entered the catalogue of the Council of Europe exhibition held in Malta in 1970.
+In Rhodes the icon was closely tied to another miracle-working icon, the Eleimonitria. Until the Ottoman siege of 1480 the two icons were venerated together in a church outside the city walls, near the Post of England. A separate church for the Virgin of Damascus was later built inside the walls, near the Post of Spain. A deposition calls it "nostra Donna de Damaschinj, sita dentro la cita di Rhodj et appresso la posta de Spagna". Buhagiar adds that this was probably the Post of Castille. He suggests that the icon reached Rhodes after the Eleimonitria and stayed in its church until a growing cult called for a shrine of its own. In the siege of 1522 the two icons were taken to the church of Saint Demetrius, where they stayed until the city fell (Buhagiar).
 
-The legend belongs to a familiar Mediterranean genre of icons that arrive by sea, refuse a first home and choose another, and the twentieth-century rectors of the church themselves compared it with the stories of the Madonna of Montenero near Livorno and the Madonna of Good Counsel at Genazzano. Its interest for the historian lies in what it may preserve of social memory. Cutajar read the icon's abandonment of the Knights' church for the Greek Eleimonitria as a folk memory of a contest over custody between the Latin Hospitallers and their Greek subjects, in which "the Orthodox faithful got back their hallowed icon." He also argued, from the one-night duration of the voyage, that a real point of departure should be sought nearer Rhodes, possibly in coastal Anatolia or mainland Greece, and proposed that the luminous icon might originally have been an image fixed to the mast of a refugee ship, a practice for which Byzantine precedent exists in the chronicle of Theophanes. Cutajar presented these as hypotheses; they cannot be verified.
+From at least the second half of the fifteenth century the two icons and their churches were in the care of the Calamia family. The family claimed a hereditary right of patronage (*jus patronatus*) over them, with the privilege of choosing a Greek priest, a papàs, to serve them. The first known holder was papàs Dichio. His son papàs Nicola followed him. On Nicola's death his widow, as universal heir, chose two priests for the churches: papàs Saranto, known as Sanna, and papàs de Carpato, known as Cazuri. She gave the custody of the icons to her son Joanne, who brought them to Malta (Buhagiar).
 
-A more learned explanation of the name was advanced in 2007 by a Greek Byzantinist in an article titled, in translation, "The Virgin Damaskini: A Byzantine icon in the Knights' town of Rhodes," published in a volume marking fifteen years of restoration works in the medieval town of Rhodes. As reported in the 2021 Brill monograph, this study proposed a connection of the icon with a Latin chapel in Damascus and with the Hospitallers. The monograph's author is sceptical, observing that such a connection "inevitably comes into conflict with Calamias' claim of *jus patronatus* and raises the question of why the work would then pass on to the Greeks and not stay in the Order's hands." A third suggestion, circulated in Greek popular writing, derives the epithet from a painter named Damaskinos; it has no documentary support. The honest conclusion is that the origin of the name remains unknown. What can be said is that no source earlier than the seventeenth century connects the icon physically with Damascus, and that the sixteenth-century witnesses who knew it in Rhodes, as Cutajar emphasised, say nothing whatever about a miraculous arrival.
+Buhagiar thinks that the Hospitallers first met the icon after their conquest of Rhodes in 1306–1309. When it reached Malta it was, in his words, "a Greek cult image over which the Hospitallers had no jurisdiction". After the conquest the Greeks of Rhodes had become Uniates by law, bound to recognise the Pope. In fact many of them kept their loyalty to the Patriarchate of Constantinople. Buhagiar draws here on a talk by [Anthony Luttrell](/scholars.html#luttrell-anthony) on shared worship at Filérimos, given at the Warburg Institute in 2015 and then unpublished.
 
-## III · The Rhodian Period: Patronage, Churches and Sieges
+## The inquiry of 1558–1559
 
-The documented history of the icon begins not in Rhodes but in Malta, with a fact-finding commission convened in Birgu in 1558–1559 to examine the claim of Joanne (Giovanni) Calamia, a Rhodian Greek, to hereditary rights over the Damascene icon and a second icon, the Eleimonitria. Buhagiar identifies the convening body as the Chapter of the Conventual Chaplains of the Hospitaller Order, the *Veneranda Assemblea dei Cappellani Conventuali*, sitting between December 1558 and May 1559; the documents, found in the archives of the Cathedral of Mdina, were published by a Greek historian in the journal *Dodone* in 1988 and again in a 1989 volume on the Order's early legacy in Malta. The modern accounts differ on the witnesses: Cutajar counts twenty, fourteen men, some over eighty, four women and the two chaplains of the Birgu churches, while Buhagiar describes Joanne Calamia and seventeen witnesses, Greek and Latin Rhodiots, a Cypriot and four women.
+Most of what is known of the icon in Rhodes comes from sworn evidence given in Birgu between December 1558 and May 1559. The commission was convened by the Chapter of the Conventual Chaplains of the Hospitaller Order, the *Veneranda Assemblea dei Cappellani Conventuali*. It examined the history of the icons and the rights over them. Joanne Calamia and seventeen witnesses gave evidence. They included Greek and Latin Rhodiots, a Cypriot and four women (Buhagiar).
 
-Joanne Calamia was heard first, on 2 December 1558. In the passage quoted by Buhagiar, he testified that "his ancestors and, in particular his late father, maintained and possessed in jus patronatus two churches that had been entrusted to their care in conformity with the practice of the Greek church," one called Our Lady of Damascus and the other Our Lady of Eleimonitria, and that after his father's death his mother, "in her faculty as lady mistress of the jus patronatus, entrusted the two churches to his care in the unhappy city of Rhodes where they were located." The first known holder of the patronage was a priest, papàs Dichio, succeeded by his son papàs Nicola, whom the parish account describes as Vicar General of the Metropolitan diocese of Rhodes. Cutajar records that Nicola's wife Giovanna had brought the two churches as her dowry; Buhagiar adds that after Nicola's death she, as universal heir, appointed two priests to minister in the churches but entrusted custody of the icons to her son Joanne. The Calamia thus appear as a dynasty of married Greek clergy exercising a hereditary patronage typical of Byzantine practice, a right which, Calamia stressed, the Greek church could reclaim at its pleasure.
+Joanne Calamia was heard first, on 2 December 1558. He stated that his ancestors, and in particular his late father, had held two churches in *jus patronatus* "in conformity with the practice of the Greek church". One was called Our Lady of Damascus and the other Our Lady of Eleimonitria. After his father's death his mother entrusted them to him. When Rhodes fell to the Ottomans in 1522, his mother, on the advice of the Hospitallers, gave the icons to his cousin, the barber surgeon Joannettino Camus. Camus took them aboard the *grossa nave*, the great carrack *Sant'Anna* that brought the Hospitallers to Malta (Buhagiar). Buhagiar reads this testimony as proof that the icon belonged to the Greeks of Rhodes.
 
-The depositions also locate the churches in the topography of Hospitaller Rhodes, though modern readings diverge in detail. According to Cutajar, the witnesses agreed that the Eleimonitria was venerated in a church outside the bastions, while the church of the Damascene Madonna was erected in 1480 inside the walls. Buhagiar reads the evidence as showing that until the Ottoman siege of 1480 the two icons were venerated together outside the walls near the Post of England, and that an independent church for the Virgin of Damascus was later built inside the walls; he quotes the archival phrase "nostra Donna de Damaschinj, sita dentro la cita di Rhodj et appresso la posta de Spagna." The 2021 monograph places the first church "on the south side of the *borgo*, in the Aragonese sector, and the second one just outside the walls, near the English sector." Buhagiar proposes that the Damascene icon may have reached Rhodes after the Eleimonitria and been housed in its church until a growing cult justified a separate shrine; Cutajar links the intramural church to the security needs created by the siege of 1480. The explanations are not mutually exclusive.
+Buhagiar cites the record as ACM, AVACCAR, and states that it was found by Azzopardi and transcribed by Tsirpanlis. It is published in *The Sovereign Military Order of St John of Jerusalem of Rhodes and of Malta. The Order's Early Legacy in Malta* (Malta, 1989), pp. 109–110. The endnotes of Mifsud Montanaro's chapter in *Full of Grace* cite a study by Tsirpanlis of 1991 (vol. 21, pp. 43–88) and the series *Autentiche di Reliquie* of the AVA archive (ff. 2r–22r).
 
-During the Ottoman siege of 1522 the icons were moved for safety. Cutajar reports that the Eleimonitria was first brought into the Damascene church, and that when a breach was made in the nearby Post of Spain both were withdrawn to another church, which the parish account and Buhagiar identify as Saint Demetrius within the walls. After the capitulation, according to Calamia's testimony as summarised by Buhagiar, his mother, on the advice of the Hospitallers, entrusted the icons to his cousin, the barber-surgeon Joannettino Camus, who carried them aboard the *grossa nave*, the Order's great carrack *Sant'Anna*. Cutajar adds that they were wrapped in a sort of blanket (*carpeta*) and that during the wanderings one icon was moved to another vessel, which may explain why the two were assigned to different churches in Malta.
+## Birgu: the church of S. Maria Damascena
 
-The juridical status of the icon in Rhodes distinguishes the Damascena sharply from the most famous Rhodian icon, the Virgin of Philermos. The Philermos icon was appropriated by the Hospitallers after their conquest of Rhodes in the early fourteenth century and became the palladium of the Order. The Damascena, by contrast, was in Buhagiar's phrase "a Greek cult image over which the Hospitallers had no jurisdiction." The Order's relationship with it was one of devotion and, at times, contested custody, not ownership, a distinction that would shape its fate in Malta and ultimately its survival.
+About five hundred Rhodiots came to Malta with the Hospitallers in 1530 (Stanley Fiorini, cited by Buhagiar). They settled in Birgu and received three churches. Buhagiar suggests that the three churches may reflect different loyalties within the community, Uniate and Orthodox. The Virgin of Damascus was placed in the church of Saint Catherine, in the cemetery of San Lorenzo a Mare, which the Hospitallers chose as their conventual church. The fame of the icon turned the small church into a centre of cult under a new name, S. Maria Damascena (Buhagiar).
 
-## IV · Seven Years of Wandering, 1523–1530
+The Orthodox Rhodiots were placed under the Greek Metropolitan of Agrigento, a suffragan of the Archbishop of Ochrid. In the 1550s the Byzantine church of Agrigento came to depend more on the monastery of Mount Sinai (Buhagiar, after Vittorio Peri and Fiorini). On 7 June 1555 Leonitius Fondomali, of a rich Rhodiot family, was ordained lector in Malta by Pamphnutius, Melkite Metropolitan of Agrigento, apparently on instructions from Sinai. In July 1566 Paisios, Archbishop of Ochrid, included Malta when he moved the Orthodox province of South Italy and Sicily under Timotheus, metropolitan of Korçë (Buhagiar, after Fiorini).
 
-The Knights, accompanied by several thousand Rhodian Greeks, sailed from Rhodes on 1 January 1523 according to the account of the church's later rectors. The parish account gives the number of Greeks who left as about four thousand, of whom some five hundred settled in Malta in 1530. The seven years that followed were, as the President of Malta remarked at the inauguration of the icon's restoration in 2022, the worst period of the Order's history, when the homeless convent moved between Crete, Sicily, the Papal States and the Riviera while negotiating a new seat.
+In February 1575 the Apostolic Delegate Pietro Dusina visited the church. By then the old church of Saint Catherine had become an annex of a larger Greek church. Dusina recorded it as *Sancta Maria Damaschini, seu Sanctae Catherinae*. His report contains, in Buhagiar's words, "the first known descriptive account" of the icon. It describes an image of the Virgin with the Child in her arms, greatly venerated. The icon stood in the sanctuary, the bema, which women and other lay people could not enter. It was displayed on the altar, above a tabernacle of plain wood. Dusina called it *imago nigri coloris*, an image of dark colour. Buhagiar suggests that the phrase may point to its age, to darkened varnish or to a poor state of preservation. The report does not mention a riza, and Buhagiar doubts that the icon had one at that time.
 
-The icon's itinerary in these years is reported differently, and no source is earlier than the twentieth century. The parish account names Candia, Messina, Civitavecchia, Rome and Viterbo; a summary of a later rector's book lists Candia, Messina, Baia, Civitavecchia, Viterbo, Villefranche and Nice; Cutajar, writing of the Eleimonitria, names Crete, Messina, Marseilles and Viterbo. These are plausible reconstructions from the Order's known movements rather than records of the icon itself. The Knights landed in Malta in October 1530; a later rector gives 26 October 1530. The parish account also records that by a brief of Pope Clement VII dated 1 October 1530 the Greeks who came with the Order were exempted from the jurisdiction of the local bishop and placed under that of the Grand Prior.
+Dusina also sent a memorandum, *Haereses Graecorum Melitae*, to Cardinal Giulio Antonio Santoro, President of the Congregation of the Greeks within the Holy Office. He reported that the Greek priests of S. Maria Damascena held the Pope to be head of the Western Church only. They did not accept the Latin teaching on the procession of the Holy Spirit, rejected Purgatory and did not follow Latin practice in confession. The parish priest obtained the holy oils from an Orthodox prelate, not from the Bishop of Malta. The oils had not been changed for ten or twenty years. Dusina ordered a larger painted tabernacle and a gilt silver pyx. The church served thirty-four families, against twenty-one at Saint Nicholas and nineteen at Saint George (Buhagiar, after Fiorini).
 
-It is sometimes asserted that the icon's arrival is recorded in the official history of the Order by Giacomo Bosio, the *Istoria della Sacra Religione et Illustrissima Militia di San Giovanni Gierosolimitano*. Bosio certainly recounts the legends of the Philermos icon, on which the Order of Malta's own historical notes rely, but no passage in Bosio concerning the Damascena is known, and none of the specialist studies cites one. The earliest documentary witness to the icon in Malta remains the 1558–1559 inquiry.
+Bishop Domenico Cubelles (1540–1572) had blessed the church and endowed it. The parish priest of Birgu, Antonio Vassallo, claimed jurisdiction over it because it stood in the close of San Lorenzo. He charged papàs Joannes Jasorinus a ground rent of 32 tarì, but did not object to the Orthodox liturgy. A second altar outside the sanctuary, dedicated to the Visitation, had no income. Mass was said there now and then at the cost of a devotee, Julianus Burló. The priests kept no registers of baptisms, marriages and deaths (Buhagiar). Buhagiar finds no record of any punishment of the church by the diocese or the Order.
 
-## V · Birgu: The Church of Santa Maria Damascena
-
-On arrival, the Greek community was accommodated in the harbour town of Birgu, the Order's first Maltese seat, and assigned three small churches. The parish account identifies them as Saint Catherine, in the churchyard of Saint Lawrence, renamed Our Lady of Damascus because of the icon's presence; Saint Agatha, renamed Saint Anthony, which housed the Eleimonitria; and Saint Nicholas, renamed Saint George. Cutajar describes Saint Anthony as enjoying "a particular status as the parish-church pro tempore of the Knights of St John" and records the 1558–1559 dispute between Calamia and fra Guglielmo Ferrer, its curate, over custody of the two icons. The Brill monograph summarises the depositions to the effect that "by order of the Master L'Isle Adam at Birgu, Malta, the *Damaskini* was given to a Greek Rhodian priest and was put in a church that eventually passed to the Greeks and bore the icon's name."
-
-The most vivid picture of the Birgu church comes from the apostolic visitation of Monsignor Pietro Dusina in February 1575, which Buhagiar analyses in detail. By then the cemetery church of Saint Catherine had become an annex of a larger Greek church, recorded as *Sancta Maria Damaschini, seu Sanctae Catherinae*. Dusina's report contains what Buhagiar calls "the first known descriptive account of the Virgin of Damascus," an image of the Virgin "with the Child in her arms," greatly venerated and displayed in the sanctuary, to which women and other lay persons were not admitted, on the altar above a tabernacle of plain unadorned wood. Most suggestively, Dusina described it as *imago nigri coloris*, an image of dark colour. Buhagiar suggests this may refer to its antiquity or simply to darkened varnishes and a precarious state of preservation, and he notes that the report does not mention a riza, so that it is doubtful the icon had one at that date.
-
-The visitation also illuminates the confessional complexity of the community. In a memorandum titled *Haereses Graecorum Melitae*, addressed to the cardinal presiding over the Roman Congregation of the Greeks, Dusina complained that the priests of Santa Maria Damascena regarded the Pope as head of the Western Church only, rejected the *Filioque*, Purgatory and Latin confessional practice, and obtained their holy oils from an Orthodox prelate; the oils he inspected had not been changed for ten or twenty years. Buhagiar connects this with evidence that the Rhodiot Orthodox colony was placed under the Greek Metropolitan of Agrigento and that links with Mount Sinai were active in the 1550s. The church served thirty-four families, against twenty-one at Saint Nicholas and nineteen at Saint George. A notarial deed of 14 April 1600, drawn up in the bishop's palace, shows the aged papàs Manoli Metaxi attempting to transfer the church's administration to two Basilian monks of Mount Sinai, conditional on papal approval that was evidently not forthcoming. Buhagiar argues that the shared veneration of the icon was one of the factors that allowed this Orthodox enclave to survive without recorded sanctions.
-
-The most celebrated episode of the Birgu period is the votive offering of Grand Master Jean Parisot de la Valette after the Great Siege of 1565. According to the parish account, when the Ottoman army withdrew on 7 September 1565, the Grand Master, followed by the knights and a crowd of Maltese, gave thanks before the icon and left his cap and sword on the altar steps; Grand Master Emmanuel de Rohan commemorated the event with a marble plaque when the chapel was restored in 1779. Buhagiar treats the offering as "the most eloquent testimony of the miracle-working repute of the icon," noting that it is formally recorded in Bishop Labini's visitation of 1781 and that the hat and sword are preserved in an aedicule built by Rohan. Later embellishments, such as the Rhodiots singing the Akathist at the moment of the offering, appear only in twentieth-century parish writing. These relics remained in Birgu, where Santa Maria Damascena continued as a Greek parish; the parish account states that the Birgu Greek parish ceased in 1832, and the building later became part of the oratory of the Confraternity of Saint Joseph, now a parish museum.
+Remains of mouldings found during restoration work in the late 1980s give an idea of the Greek church. They belong to a type that Hugh Braun named in 1944. Buhagiar concludes that the church was built in a native Maltese idiom, unlike the late Gothic of the early Hospitaller buildings. The Greek church was rebuilt in the eighteenth century as the oratory of a Confraternity of Saint Joseph. It is now a parish museum (Buhagiar).
 
 <figure class="figure--right figure--right-400">
   <img src="/Images/Damascena/damascena-02.jpg" data-zoom-src="/Images/Damascena/damascena-02-zoom.jpg" alt="Baroque limestone façade of the church of Our Lady of Damascus in Birgu, with a bell-cote, a round window and a pedimented doorway" loading="lazy" decoding="async" />
-  <figcaption>The church of Our Lady of Damascus (Tal-Griegi), Birgu, now part of the oratory of the Confraternity of Saint Joseph. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_ta%27_Damasku_(Tal-Griegi).jpg">NickGeorge1993</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The former Greek church of S. Maria Damascena (Tal-Griegi), Birgu, rebuilt in the eighteenth century as the oratory of a Confraternity of Saint Joseph. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_ta%27_Damasku_(Tal-Griegi).jpg">NickGeorge1993</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Birgu church received a replacement icon after the original was moved, and this image has recently acquired its own interest. In June 2025 Heritage Malta announced that its Diagnostic Science Laboratories had shown that this icon, long known as the "Damaxxena" and believed to date from 1587, was far older. It measures 101.8 by 70.9 cm; its canvas was identified as linen and its panel as cedar, suggesting an eastern Mediterranean origin; and radiocarbon dating placed both in the thirteenth to fifteenth centuries. In agreement with the Archbishop of Malta and the Greek Catholic papàs, it was retitled *Sidtna Marija tat-Tgħanniqa Ħelwa*, "Our Lady of the Sweet Hug," and Heritage Malta suggested that it might itself have been among the treasures brought by the Order in 1530.
+<figure>
+  <img src="/Images/Damascena/damascena-15.jpg" data-zoom-src="/Images/Damascena/damascena-15-zoom.jpg" alt="A small square in Birgu with the Baroque stone façade of the oratory at the end, a pedimented doorway above a flight of steps, a bell-cote and an oval window, between houses with balconies" loading="lazy" decoding="async" />
+  <figcaption>The oratory of Saint Joseph, Birgu, on the site of the church of S. Maria Damascena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Front_facade_of_the_Oratory_of_St._Joseph,_Birgu.jpg">Marika Caruana</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The church lived on benefices founded by Maltese and Rhodiot families and on income from property. A deed of 14 April 1600 lists a house in Valletta, a grain store on the Birgu marina, an unbuilt plot with a cistern and a third of a shop (Buhagiar). Its greatest asset, Buhagiar writes, was the fame of the icon. The clearest sign of that fame was the votive offering of Grand Master Jean Parisot de la Valette. He gave his sword and hat in thanks for the victory of the Hospitallers in the Great Siege of 1565. The offering is recorded in the visitation of Bishop Labini in 1781. The sword and hat are kept in an aedicule built by Grand Master Rohan (Buhagiar, after Zammit-Gabarretta).
+
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-13.jpg" data-zoom-src="/Images/Damascena/damascena-13-zoom.jpg" alt="A carved stone aedicule with scrolls and a broken pediment, framing a glazed case with a sword laid across a dark hat; below it a marble plaque with an inscription, between framed icons on the wall" loading="lazy" decoding="async" />
+  <figcaption>Sword and hat of Grand Master Jean Parisot de la Valette in the aedicule built by Grand Master Rohan. Birgu, chapel of Our Lady of Damascus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battle_sword_and_hat_of_Grandmaster_de_Valette.jpg">Marika Caruana</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The chapel of Our Lady of Damascus in Birgu has today an icon of the Virgin and Child on its altar, between two carved angels. The sources used for this page do not discuss this icon.
+
+<figure>
+  <img src="/Images/Damascena/damascena-14.jpg" data-zoom-src="/Images/Damascena/damascena-14-zoom.jpg" alt="Interior of a small vaulted chapel lit in warm light: a marble altar with a carved altarpiece holding an icon of the Virgin and Child between two angels, icons and labels on the side walls, and on the left a stone aedicule with a sword and hat" loading="lazy" decoding="async" />
+  <figcaption>Interior of the chapel of Our Lady of Damascus, Birgu, with the icon on the altar and, on the left, the aedicule with the sword and hat of La Valette. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chapel_of_Our_Lady_of_Damascus_-_interior.jpg">Marika Caruana</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 <figure class="figure--right figure--right-400">
   <img src="/Images/Damascena/damascena-03.jpg" data-zoom-src="/Images/Damascena/damascena-03-zoom.jpg" alt="An icon of the Virgin and Child in a Baroque stone altarpiece flanked by two carved angels, in the chapel of Our Lady of Damascus in Birgu" loading="lazy" decoding="async" />
-  <figcaption>The icon now titled <em>Sidtna Marija tat-Tgħanniqa Ħelwa</em>, formerly known as the Damaxxena, thirteenth to fifteenth century, chapel of Our Lady of Damascus, Birgu. Photo: <a href="https://commons.wikimedia.org/wiki/File:Byzantine_icon_of_Our_Lady_of_Damascus.jpg">Marika Caruana</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Icon of the Virgin and Child on the altar of the chapel of Our Lady of Damascus, Birgu. Photo: <a href="https://commons.wikimedia.org/wiki/File:Byzantine_icon_of_Our_Lady_of_Damascus.jpg">Marika Caruana</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-## VI · The Transfer to Valletta and the Calamia Church
+## Birgu, Mount Sinai and Valletta
 
-After the Great Siege the Order built a new capital on the Sciberras peninsula, and the Greek community obtained sites there. The Rhodiot priest Simato Metaxi and his brother acquired a plot in 1569 on which they built a parish centre for the Uniate Rhodiots, later dedicated to Saint Nicholas of Myra. Separately, Joanne Calamia undertook to build a church for his family's icons. Cutajar states that construction began in 1576 and was finished four years later, and that the church was formally recognised as the Rhodiots' parish by Bishop Tommaso Gargallo in 1587; the parish account adds that Grand Master Pietro del Monte donated the site and that Calamia died before completion, his executors finishing the church in 1580. The Eleimonitria was moved there in 1580, and a bequest of 1584 by Catherina Calamia, a Franciscan tertiary, refers to the new church as Santa Maria Eleimonitria, showing that it initially bore the name of the second icon.
+In 1584 Catherina Calamia, a lay sister of the Third Order of the Franciscan Observants in Valletta, made two bequests. One went to the Orthodox church of Saint Catherine of Mount Sinai. The other went to the Uniate church of S. Maria Eleimonitria in Valletta. Her probable relative Joanne Calamia had founded that church as a shrine for the Eleimonitria icon. The Virgin of Damascus stayed in Birgu (Buhagiar, after Fiorini).
 
-The date at which the Damascena itself crossed the Grand Harbour is the most important unresolved problem in its later history. The parish tradition holds that the icon "remained there till 1587 when it was solemnly transported, in the most sumptuous galley of the Order, across the Grand Harbor to the new city of Valletta," and Cutajar adds that the Council of the Order insisted that the Knights accompany the transfer; its fourth centenary was celebrated in 1987. Buhagiar read the notarial evidence differently. The 1600 agreement with the Sinai monks concerns the Birgu church and its furnishings, and although the icon is not mentioned, Buhagiar saw "no reason to doubt that it was included in the deal." More decisively, he states that "the Virgin of Damascus is first recorded in the Valletta church of S. Maria Eleimonitria in May 1614," citing a notarial act of 15 May 1614, and that a few years later the Greek parish priest established himself in Calamia's church, which by then "was known to all as S. Maria Damascena." On present evidence the prudent formulation is that the icon was transferred to Valletta between 1587, the traditional date, and 1614, its first secure documentary mention there.
+The Greeks also had a church in Valletta for the Uniate community. On 7 September 1569 papàs Simato Metaxi and his brother Angelinus, also a priest, had bought a plot of 425 square canes there to build a parish centre. It was later dedicated to Saint Nicholas of Myra and was distinct from the church of Joanne Calamia (Buhagiar).
 
-Once in Valletta, the Damascena eclipsed the Eleimonitria. Buhagiar describes a "cultic magnetism" second only to that of the Virgin of Philermos, documented in Bishop Balaguer's visitation of 1637. The parish account records that in 1639 the parish priest conceded the church's use to the Sodality of the Holy Souls, which restructured it, and that Grand Master Nicolas Cotoner wished for a larger church to house the icon. Buhagiar draws attention to a notarial act of 19 July 1674 in which Gioacchino Loretta (c. 1637–1712), an assistant in Mattia Preti's workshop, received a commission valued at 130 scudi for unspecified works in the church, and he suggests, conjecturally, that these may have included restoring and overpainting the icon.
+In 1600 two Basilian monks of Mount Sinai, Nicodemus Disccopoulos and Mercurios Choreftis, came to Malta to collect alms. By then papàs Manoli Metaxi, son of Simato, served both S. Maria Damascena and the Valletta church of S. Maria Eleimonitria. He was old. With the apparent consent of Bishop Tommaso Gargallo (1578–1614) he agreed with the monks that they would take over the administration of the Birgu church. The deed was drawn up by the notary Andrea Albano, in the presence of the bishop in his palace, on 14 April 1600. Metaxi kept the income for life and was to pay the monks 10 scudi a year. The monks undertook to found a Greek monastery (*conventum sive grangiam*) subject to Mount Sinai. The deed does not mention the icon. Buhagiar sees "no reason to doubt that it was included in the deal".
 
-It was in the seventeenth or early eighteenth century that the icon received the silver riza that would hide it for some three centuries. Buhagiar describes it as an essentially Maltese work of good quality, of chased and repoussé silver set with semi-precious stones, covering the icon except for openings for the faces of the Virgin and Child; its repoussé maphorion was reworked in inferior quality in the early nineteenth century, a date given as 1821 by the parish's 1932 coronation memorial. The riza has since been removed to the chaplaincy. Beneath it, early twentieth-century photographs show, in Buhagiar's words, "an image transformed to Western seventeenth century holy picture Madonna and Child typology." Luigi Buhagiar, who heavily retouched the Eleimonitria, recorded on his lost painting that the Damascena too was "reparata anno MDCCLX," repaired in 1760, as Cutajar noted. Cutajar showed from the Eleimonitria that such overpainters spared the faces visible through the riza while freely repainting the hidden garments.
+Gargallo added a clause that made the agreement void without the approval of the Holy See. The approval evidently did not come. The Birgu church remained a parish for the few Rhodiots left there and administered the sacraments until at least 1758 (Porsella-Flores, cited by Buhagiar). A deed of 1628 names Soror Claritia Brunet, a tertiary of the Order of Saint Basil (Buhagiar, after Fiorini).
 
-## VII · Coronation, War and Reconstruction
+The Virgin of Damascus is first recorded in the Valletta church of S. Maria Eleimonitria in May 1614, in a notarial act of 15 May 1614 noted by Fiorini (Buhagiar). The date of the transfer from Birgu is not recorded. In Valletta the icon soon eclipsed the Eleimonitria. Buhagiar writes that its cult was "second only to the Virgin of Filéremos". The pastoral visitation of Bishop Giovanni Balaguer y Camarasa in 1637 records how widely it was venerated. A few years later the parish priest of the Greek community left Saint Nicholas. He settled in the church of Joanne Calamia, which by then "was known to all as S. Maria Damascena" (Buhagiar, after Chetta Schirò 1930).
 
-On 25 October 1931, the fifteenth centenary of the Council of Ephesus and the fourth centenary of the icon's arrival in Malta, the icon was solemnly crowned by the Chapter of Saint Peter's in the Vatican; a later rector's chronology places the ceremony at Floriana. Buhagiar records that two gold crowns set with precious stones, designed by Vincenzo Bonello, curator of fine arts at the Valletta Museum, were added in 1932, a discrepancy with the coronation date that the sources do not explain.
+## The riza, the overpainting and the crowns
 
-Bonello also examined the icon in 1931 and found it so unstable, decayed and worm-eaten that he advised its transfer to a canvas support. Buhagiar reports that Bonello, assisted by his restorer brother Carmelo, completed the intervention within six months at his own expense, but that the restoration report could not be traced; as a temporary measure the icon was reinforced with a new wooden panel. The parish account dates this "urgent restoration" by the Bonello brothers to 1930. Whether a full transfer to canvas was executed at this stage is unclear, and it should be distinguished from the transfer of the paint layer carried out in Rome three decades later.
+The icon was covered with a silver riza of chased and repoussé work, set with semi-precious stones. It left only the faces of the Virgin and Child visible. Buhagiar calls it "an essentially Maltese late seventeenth or early eighteenth century work of good quality". The repoussé maphorion, the mantle of the Virgin, was reworked in inferior quality in the early nineteenth century. Chetta Schirò (1932) gives the date 1821 without naming his source. The riza has been removed to the chaplaincy (Buhagiar). Cassar's chapter on the riza in *Full of Grace* was not read.
 
-When Malta entered the Second World War the icon was removed from its church, though the sources differ. Cutajar, writing from memory in 1978, states that it was removed in 1940 and stored with the Salesian Brothers in Gżira. Buhagiar, relying on a 1988 letter from the wartime rector, reports that it was taken on 17 December 1941 to the shelter of the Royal Library of Malta and subsequently to that of the De La Salle Brothers at Stella Maris College in Gżira, and that it suffered from humidity and poor storage in rock-cut shelters. The later account, based on the priest directly responsible, is the more authoritative. The removal saved the icon. On 24 March 1942 a bomb destroyed the church; the parish account records that some thirty icons and other liturgical objects were lost, and the Eleimonitria, left in the church, was shattered into fragments that were collected in a cardboard box.
+Under the riza the icon had been heavily overpainted. Photographs of the early twentieth century, taken when the riza was removed, show "an image transformed to Western seventeenth century holy picture Madonna and Child typology" (Buhagiar). He suggests that the overpainting may date from after the rebuilding of the church paid for by Grand Master Nicola Cotoner (1663–1680), after Porsella-Flores (1987).
 
-The church was rebuilt in a neo-Byzantine style to designs by the Maltese architect Orazio Diacono and consecrated on 15 August 1951 by Bishop George Kalavassy, Apostolic Exarch for the Greek Catholics of Greece, with a new iconostasis and icons by the Russian émigré painter Grigorij Maltzev. Cutajar recalled the "majestic and colourful ceremonies" with which the icon, still clad in its riza with only the faces exposed, was reinstalled above the main altar. In this setting its physical fragility, concealed by the riza and a blackened surface, became a matter of urgency.
+On 19 July 1674 Gioacchino Loretta (about 1637–1712), a workshop assistant of Mattia Preti, received a commission for unspecified works in the church. The works were valued at 130 scudi and recorded by the notary Giovanni Callus. They were ordered by Andrea di Rodi, son of Giorgio, the late procurator of the altar of the Virgin of Damascus. The donor was the knight Don Filippo Foster of the Langue of Aragon. Buhagiar suggests that the works may have included restoring and overpainting the icon.
+
+Vincenzo Bonello, Curator of Fine Arts at the Valletta Museum, examined the icon in 1931. He found it so unstable, decayed and worm-eaten that he advised its transfer to a canvas support. He offered to pay for the work and, with his brother Carmelo, a restorer, completed an intervention within six months. As a temporary measure, until a decision on the transfer, the icon was reinforced with a new wooden panel. Chetta Schirò (1932) publishes a photograph of its back. Buhagiar could not trace the restoration report.
+
+The endnotes of Lupo's chapter in *Full of Grace* cite a report by Bonello. It was printed by Chetta Schirò (1932, pp. 50–55) and is reprinted in *Full of Grace*, pp. 35–37. They quote Bonello in translation: "The path was traced, but time was pressing". The image had to be returned to worship for its coronation.
+
+Two gold crowns set with precious stones, designed by Bonello, were added in 1932. They were made by the jeweller Francis Meli of Valletta, the engraver Carmelo Pace Féraud and the goldsmiths Emidio Schembri and Giuseppe Ciantar (Chetta Schirò 1932, cited by Buhagiar). The work is not reproduced here; no free reproduction is available.
+
+## War and the rebuilt church
+
+During the Second World War the icon was damaged by humidity and poor storage in rock-cut shelters in Valletta and Gżira. The removal saved it when the church was destroyed by bombing on 24 March 1942 (Buhagiar). On 17 December 1941 it was taken to the shelter of the Royal Library of Malta. The Librarian, Sir Hannibal Scicluna, had put the shelter at the disposal of the rector, papàs George Schirò. The icon was later moved to the shelter of the De La Salle Brothers at Stella Maris College, Gżira. Schirò gave these facts in a letter of 5 March 1988, written from Piana degli Albanesi in Sicily. He also kept a detailed journal of the destruction of the church and its rebuilding (Buhagiar).
+
+The church was rebuilt after the war under the direction of papàs Schirò. The architect Orazio (Razju) Diacono designed the new church, and all its decorative details, including the door, were made under his guidance (Licari and Cassar, after information from Giovanni Bonello). By the end of 1950 the rebuilding was in its final stages. In an entry of his diary for 18 October 1950, Schirò notes that a firm in Catania had agreed to make the glass windows (Licari and Cassar).
 
 <figure class="figure--right figure--right-400">
   <img src="/Images/Damascena/damascena-04.jpg" data-zoom-src="/Images/Damascena/damascena-04-zoom.jpg" alt="The arcaded portico of the neo-Byzantine church of Our Lady of Damascus in Valletta, with an image of the Virgin in the lunette above the relief-decorated doors" loading="lazy" decoding="async" />
-  <figcaption>The portico of the church of Our Lady of Damascus, Archbishop Street, Valletta, rebuilt to designs by Orazio Diacono and consecrated in 1951. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_of_Damascus.jpg">Kavallier09</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The portico of the church of Our Lady of Damascus, Archbishop Street, Valletta, rebuilt to designs by Orazio Diacono. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_of_Damascus.jpg">Kavallier09</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-## VIII · The Painting: Type, Composition and Iconography
-
-The icon is a single large panel, now on a modern support, painted in egg tempera on a gold ground. Its dimensions are given as 147.5 by 102.5 cm by the parish and the Archdiocese of Malta, as 147.5 by 102 cm by Cutajar, and as 147.05 by 102.05 cm by Buhagiar, probably a typographical variant. These are exceptional dimensions for a Byzantine Virgin and Child, and Buhagiar regarded them as making it "one of the largest and finest surviving from the School of Constantinople." The edges have suffered: after the Roman restoration Cutajar observed losses "especially all round the edges, due to the rotting of the old panel," the heaviest at the bottom, with the apex of the Virgin's head missing.
-
-The iconographic type is the Eleousa, the "Merciful" or "Tender" Virgin, in which the Child presses his cheek against his mother's, an embrace the parish describes as "the very close and tender union of the Theotokos and her Divine Infant." The Virgin is shown half-length, holding the Child on her left arm. In Cutajar's description, the Child's left arm encircles Mary's neck over her hood, "then his hand falls limp in a gesture of supreme elegance"; his legs are bare from the knees down, lending the composition "a designated note of informality." The Virgin's right arm reveals a sapphire-blue sleeve against her brown, gold-fringed garment, while the Child's robe is bound by a bright red sash. Three stars appear on the Virgin's maphorion, at forehead and shoulders, which the parish interprets as signs of her virginity before, during and after the birth of Christ. Buhagiar notes "the visually titillating contrast achieved between the rich robe of the Child with its gold fold striations and the more sombre, unbroken surface of the Virgin's maphorion."
-
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Damascena/damascena-05.jpg" alt="The Virgin holding the Child on her left arm, his cheek against hers, on a gold ground with losses along the edges and small figures in the upper corners" loading="lazy" decoding="async" />
-  <figcaption>The Virgin of Damascus (Damascena), twelfth century, egg tempera on a gold ground, church of Our Lady of Damascus, Valletta; detail of the photograph in the introduction. Photo: <a href="https://commons.wikimedia.org/wiki/File:Griechisch-Katholische_Kirche_Valletta_1.jpg">Edelmauswaldgeist</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+<figure>
+  <img src="/Images/Damascena/damascena-11.jpg" data-zoom-src="/Images/Damascena/damascena-11-zoom.jpg" alt="Cream stone façade with a low triangular pediment above a portico of three round arches on columns, with a railing in front and a mosaic of the Virgin in the lunette over the central door" loading="lazy" decoding="async" />
+  <figcaption>The façade of the church of Our Lady of Damascus, Valletta. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_of_Damascus_(97941).jpg">Kavallier09</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The most unusual feature is the presence of two small full-length figures in the upper corners, largely lost through the cropping of the deteriorated edges, whose identification is disputed. Cutajar identified them as "the protagonists of the Annunciation," and singled out "the delicate touch of red on their tiny slippers" as "a veritable stroke of genius," red footwear being a Comnenian imperial privilege. Buhagiar describes them as "two full-length angels" whose "rarefied elegance" spoke "the language of a courtly sophistication," and records that a later rector identified them as the archangels Michael and Gabriel. The question cannot be settled from published photographs; the conservators' accounts published in 2026, not examined here, may bear on it. Either reading places the icon within a sophisticated programme: angels in the upper corners are a familiar framing device, while an Annunciation pair would link the image of tender intimacy explicitly to the Incarnation.
-
-The Virgin's expression has attracted the most sensitive commentary. The parish text describes eyes "very large and with a fixed expression" that "seem to gaze beyond and into the eyes of the person praying," and a "composed immobility of the whole body" against which the dynamism of the gaze stands out. Cutajar found the crucial difference from the Virgin of Vladimir in the Mother's eyes: where the Vladimir Virgin wears "an expression of indefinable sadness," the Damascene Madonna expresses "a more human sentiment – a brooding kind of sorrowing, tinged with a note of real human fear for her Child's future." Buhagiar speaks of a "synthesis of tenderness and divinity" and of "the calligraphic brilliance of the deceptively simple sureness of line that gives a lyrical sinuosity to the lop-sided pyramidal mass of the composition posed against a plain refulgent gold background." These descriptions converge on a monumental image of austere linear refinement in which emotion is conveyed through gaze and gesture rather than movement.
-
-## IX · Date and Style: The Comnenian Attribution and Its Limits
-
-The dating rests almost entirely on stylistic comparison with the Virgin of Vladimir in the Tretyakov Gallery, the celebrated Constantinopolitan Eleousa generally dated to the early twelfth century. The parish presents the icon as illustrating "the gradual tendency of Byzantine art at the time of the Comnenes, in which the personal, intimate relationship between Mother and Child is emphasized." Cutajar, noting that "experts now agree in assigning a date of around 1125" to the Vladimir icon, concluded that the Damascene Madonna "can be assigned an analogous date, thus making it the earliest panel-painting in Malta," and considered both icons "refined exemplars of an aulic art such as was practiced only in the imperial ateliers of Constantinople." Buhagiar likewise attributes it stylistically "to the early twelfth century" and to "the School of Constantinople," linking its emotional poignancy to the artistic renaissance under the Comnenian dynasty (1081–1185).
-
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Damascena/damascena-06.jpg" data-zoom-src="/Images/Damascena/damascena-06-zoom.jpg" alt="The Virgin of Vladimir, an icon of the Virgin pressing her cheek against that of the Child held on her right arm, with a damaged gold ground" loading="lazy" decoding="async" />
-  <figcaption>The Virgin of Vladimir, early twelfth century, tempera on panel, Moscow, State Tretyakov Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
-The most authoritative external opinion is that of David Talbot Rice. According to a manuscript note in a letter of 13 May 1968 to the rector, preserved in the church archive and cited by Buhagiar, Talbot Rice suggested that the Damascena could be earlier than the Virgin of Vladimir and thought it artistically more accomplished; the parish summarises him as "inclined to believe that it is even older than the Virgin of Vladimir, i.e. earlier than the 12th century." This was a private opinion in correspondence, not a published argument, and it has not been tested by technical analysis.
-
-The published dates therefore cluster in the late eleventh and twelfth centuries. The Archdiocese of Malta in 2018 dated the icon to "the 11th/12th century"; the parish's 2020 caption reads "Byzantine. Early XIIth century"; a 2024 popular article proposed "c. 1150" without a source; and the 2021 Brill monograph captions it cautiously as "12th century (?)." No scholarly attribution consulted dates the Damascena to the thirteenth or fourteenth century; such dates have been proposed for the Eleimonitria and now apply to the Birgu replacement icon, and the three are often confused in popular literature.
-
-Several caveats qualify the Comnenian attribution. The Vladimir icon has itself been much repainted, so that only its faces are original twelfth-century work, and even its dimensions are cited inconsistently: the parish gives 78.1 by 54.6 cm, Buhagiar 104 by 69 cm. Cutajar himself listed four significant differences between the two icons, including the corner figures, the side on which the Child is held (the Vladimir Child on the right arm, the Damascene on the left), the position of the Child's arm and the drapery of his legs, and concluded that they are "intelligent re-workings of the same theme." None of the attributions rests on published technical analysis; the radiocarbon and pigment studies that transformed understanding of the Birgu icon have not, to my knowledge, been published for the Valletta panel. Finally, twelfth-century Rhodes was a Byzantine island with its own painters, and the Brill monograph discusses evidence for local icon production. The attribution to Constantinople is a judgement of quality rather than a documented fact, and an origin in a provincial or island workshop of high accomplishment cannot be excluded. The safest formulation is that the icon is a twelfth-century Byzantine Eleousa of exceptional size and metropolitan quality whose place of production remains undetermined.
-
-## X · The Restoration at the Istituto Centrale del Restauro, 1963–1966
-
-By the late 1950s the icon's condition was critical. Cutajar recorded that "the original supporting wooden panel had become friable, tending to fragment," and that because of the blackened paint and the riza "few at the time were aware of its key artistic value." Through the rector's efforts the Istituto Centrale del Restauro in Rome agreed to undertake the conservation, with the Italian government meeting the cost; the work was carried out between 1963 and 1966.
-
-The accounts agree on the main lines but differ on personnel. Cutajar associates the work with the direction of the Institute's celebrated founding director, whereas Buhagiar, drawing on a 2016 University of Malta thesis and on information from the Maltese trainee who took part, names the Institute's leadership of the 1960s; since the founding director had left office by the early 1960s, Buhagiar's version is chronologically the more plausible. The technical content is clearer. Buhagiar describes "a delicate state of the art operation involving the removal of about six to eight layers of overpaint, past varnishes and dirt, which gave to the icon a good approximation of its original pictorial qualities." Cutajar emphasises that "above all, the intervention involved the transfer of the original image – the entire paint-layer – to a new panel-support," which he called "an infinitely delicate and time-consuming operation." Buhagiar specifies that retouching was executed in the Institute's hatched *tratteggio* technique with watercolour and varnish colours, and that the painting received a composite support of aluminium slabs with reinforced foam to allow movement over time.
-
-The results were revelatory. Cutajar, who saw the icon on its return, wrote that "it became evident that the Damascene Madonna was a rare work of art, another treasure of the old Byzantine tradition of icon-painting." It was remounted above the altar without the riza, which had "for centuries so well hidden its superb qualities." The recovery of the original surface made possible Talbot Rice's assessment of 1968 and Cutajar's articles of 1978, and allowed the icon a prominent place in the Thirteenth Council of Europe Exhibition, *The Order of St John in Malta*, held in Valletta from 2 April to 1 July 1970. The cropping of the corner figures and the losses at the bottom and at the Virgin's head result from the panel's decay, recognised and stabilised in Rome rather than caused there.
-
-## XI · The Restoration of 2019–2022
-
-In June 2018 the Greek Catholic parish, through the Archdiocese of Malta, announced that "it has been judged necessary to take appropriate preventive conservation measures to inhibit further deterioration," with a methodology that would "address the aesthetic alterations present, while preserving the original paint and guilding," and "re-integration techniques applied to the losses present" to re-establish "visual unity of the work of art." The work was entrusted to the team of the Maltese firm Atelier del Restauro, led, according to the Archdiocese of Malta's announcement of 20 June 2018, by Dott.sa Maria Grazia Zenzani and Valentina Lupo, and was expected to take nine months, with a first public presentation on 22 June 2018 in the church of Saint Nicholas in Valletta.
-
-The work in fact took, in the Archdiocese of Malta's words, "about three years to conclude," a photographer's account dating it between 2019 and 2021. The restored icon was inaugurated on 30 June 2022 in the presence of President George Vella, Archbishop Charles Jude Scicluna and Minister Owen Bonnici, according to the Archdiocese of Malta, with part sponsorship from APS Bank, in a programme directed by the parish priest Papàs Martin Zammit that included a historical talk by Mons. George Mifsud. The Archdiocese described the project as "a very delicate task, given the icon is around one thousand years old and needed a lot of consolidation." The icon is now housed in a carved oak niche behind acrylic glass and is monitored for humidity. The conservators' findings were first presented orally at the inauguration in what the Archdiocese described as "a presentation about the conservation and restoration of the icon by Dr Maria Grazia Zenzani of the Atelier del Restauro," and the conservators' own accounts of the work appeared in 2026 in *Full of Grace: The Icon of Our Lady of Damascus in Rhodes and in Malta*, compiled by Papàs Martin Zammit. An essay from the Opificio delle Pietre Dure in the same volume records that the Atelier del Restauro sought the advice of the Opificio delle Pietre Dure in Florence in 2018, that the advice continued remotely for a year during the Covid-19 pandemic, and that the extensive losses, above all in the background, were integrated so that the intervention remains recognisable, without the use of gold leaf. Popular accounts have since claimed that the restoration revealed inscriptions and symbols emphasising the Virgin's virginity and royal status, without describing what was found, and such claims should not be accepted until documentation is published. The campaign appears to have been primarily conservative, consolidating a fragile paint layer on the Roman support, reintegrating losses for legibility, and creating controlled display conditions for an object long exposed to candle smoke, humidity and war.
-
-## XII · The Eleimonitria and the Philermos: Three Rhodian Icons Compared
-
-The Eleimonitria shared the Damascena's ownership by the Calamia family, its Rhodian churches, its journey and its Valletta home, but not its fame. It is of the Hodegetria type, as Cutajar established when he examined the fragments in 1978, with the Child seated on the Virgin's left arm holding a scroll; it was painted in tempera on gesso-lined canvas glued to a panel and now measures about 100 by 70 cm. Reassembled from its fragments at the National Museum of Fine Arts from 1978, it was freed from hard eighteenth-century overpaint from 1988 by a Maltese restorer trained at the Istituto Centrale del Restauro, working with a scalpel, as Cutajar recorded, in daily stretches of no more than thirty minutes; about half the original image survives. Cutajar dated it to the late twelfth century; the parish captions it "early XIVth century." He argued that the two icons had different constituencies, the Damascena bound to the Knights, who had tried to appropriate it in Rhodes and honoured it after 1565, whereas "the original Greek community had expressed a deeper attachment to the Eleimonitria." This is an interpretation, but it fits the depositions, which show that the Eleimonitria had its own Rhodian church before the Damascena's cult developed.
-
-The Virgin of Philermos represents the opposite pole. It was the Order's palladium, venerated in the conventual church at Birgu and then in Saint John's in Valletta. When Napoleon expelled the Order in 1798, Grand Master Ferdinand von Hompesch took it to Trieste, whence it passed to Tsar Paul I; after the Revolution it travelled through Denmark and Belgrade, vanished during the Second World War, and resurfaced in Montenegro, where it is displayed in the National Museum at Cetinje. Buhagiar notes that it represents only the head of the Virgin, measures 44 by 36 cm without its riza, and is probably a fragment of a larger painting. Cutajar observed that "fortunately, in spite of its intimate ties with the Knights of St John, the Damascene icon was spared the peregrinations" of the Philermos. The reason lies in the juridical distinction established in 1558–1559: the Philermos belonged to the Order and left with it, while the Damascena belonged to a Greek family and parish and remained with its community. The Brill monograph observes that the Damaskini and Eleimonitria, "although kept in the town, were never mentioned by the pilgrims" who described the sacred sites of Rhodes, a silence that confirms their status as images of the local Greek community.
-
-## XIII · Cult, Liturgy and Shared Devotion
-
-The cult of the Damascena has been, from its earliest documentation, a shared one. Buhagiar's study is devoted to "the phenomenon of its miracle-working fame which was shared in common by Orthodox and Uniate Greeks and Roman Catholics." In Rhodes the icon belonged to Greek clergy whose formal union with Rome under Hospitaller rule coexisted with persistent loyalty to Constantinople; in Birgu its church was at once an Orthodox enclave under post-Tridentine suspicion and a shrine honoured by the Grand Master; in Valletta, Bishop Balaguer's visitation of 1637 documented "the universality of its appeal." The parish emphasises that under the Order's rule in Rhodes "Latin Archbishop and Greek Metropolitan functioned peacefully side by side," and presents the icon as a symbol of communion.
-
-The modern cult continues this ecumenical character. The parish follows the Byzantine rite under the Archdiocese of Malta, and the icon is venerated by Greek Catholics, Latin Catholics and Orthodox visitors. A summary of a later rector's book lists several modern milestones, which should be regarded as parish-sourced: inclusion in a Maltese stamp series commemorating the Great Siege in September 1962; a Christmas stamp of the Sovereign Military Order of Malta on 4 December 1972; the dedication in 1980, under the Melkite Patriarch Maximos V, of a church in the Damascus area with a copy of the icon painted by a Carmelite nun of Latakia; the fourth centenary of the translation in 1987; and a medal commissioned in 1989 by Grand Master Fra' Andrew Bertie inscribed "Ave Virgo Damascena Omnes Christi Fideles Aduna." A Greek article instead dates a Maltese stamp to 1965, a discrepancy not resolved here.
+The rebuilt church has an iconostasis with painted icons. The sources used for this page do not name its painter or give its date.
 
 <figure>
   <img src="/Images/Damascena/damascena-07.jpg" data-zoom-src="/Images/Damascena/damascena-07-zoom.jpg" alt="The white neo-Byzantine iconostasis of the church of Our Lady of Damascus in Valletta, with painted icons between arches and gilded royal doors" loading="lazy" decoding="async" />
   <figcaption>The iconostasis of the church of Our Lady of Damascus, Valletta. Photo: <a href="https://commons.wikimedia.org/wiki/File:Melita_Catolica_(2).jpg">Cruz.croce</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The most public modern moment came during Pope Francis's<a href="/endnotes.html#fn-francis-pope" class="footnote"><sup>1</sup></a> journey to Malta in April 2022, when Maltese state television reported that the icon, "known as Ta' Damaxxena," would be placed beside the altar at the papal Mass, recalling de la Valette's offering; a Greek report states that the Pope venerated it. The liturgical calendar is less well documented. The Valletta church was consecrated on the feast of the Dormition, 15 August 1951, and the coronation was tied to the anniversary of Ephesus; a website associated with the Order of Malta gives a feast day of 24 January.
+<figure>
+  <img src="/Images/Damascena/damascena-12.jpg" data-zoom-src="/Images/Damascena/damascena-12-zoom.jpg" alt="Frontal view of the iconostasis under a chandelier: tall painted icons of saints between arches on a cream screen, with gilded royal doors in the centre and a lectern in front" loading="lazy" decoding="async" />
+  <figcaption>The iconostasis of the church of Our Lady of Damascus, Valletta, seen from the nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Griechisch-Katholische_Kirche_Valletta_4.jpg">Edelmauswaldgeist</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-## XIV · Historiography and Debates
+## The bronze door and its Monreale models
 
-The historiography falls into three phases. The first, from the seventeenth to the early twentieth century, is devotional and legendary: Gumppenberg, Pirri and Ciantar established the narrative of the Lucan image that crossed the sea from Damascus, and the parish's 1930 *Memorie* and 1932 coronation memorial preserved invaluable information about lost paintings, the riza and the icon's condition while adding the unsupported date of 1475. The second phase, from the 1960s to the 1980s, was shaped by the Roman restoration and the discovery of the 1558–1559 depositions. The recovered painting made art-historical judgement possible, and Talbot Rice's 1968 opinion and Cutajar's articles in the *Times of Malta* in 1978 and 1979 established the Comnenian attribution, while Cutajar set the legend against the documents and showed that the witnesses of 1558 knew nothing of a miraculous arrival. The third phase, since the 1990s, has placed the icon in broader contexts: *Our Lady of Damascus: The Story of an Icon* (Malta, 1999), a parish history by a rector of the church, which at p. 22 identifies the corner figures as Michael and Gabriel; studies by a Maltese historian of the Rhodiot community of Birgu and of the Greek Orthodox Church in Malta after 1530, cited in the references of Buhagiar's study as "Greek Orthodox Community", on which Buhagiar built his study of shared veneration, the first to question the 1587 transfer date; the 2007 Greek article and the 2021 Brill monograph, which situated the icon within the sacred topography of Hospitaller Rhodes; and the Heritage Malta analysis of the Birgu icon, which shows what scientific dating can contribute.
+The church has a door of bronze panels on an iron frame, under the portico in Archbishop Street. Each of its two wings has fourteen panels. Twenty-four panels show scenes and figures from the Bible, from Adam and Eve in the Garden of Eden to Christ in Glory. The four panels at the base show two lions and two griffins, guardians of the entrance. On Easter Sunday the rite begins under the portico. The papàs strikes the door three times with his staff cross. When it opens, the congregation enters singing in Greek that Christ is risen (Licari and Cassar).
 
-Three debates remain open: the origin of the name and the icon's history before Rhodes; the date of the transfer to Valletta, where tradition says 1587 and the earliest secure document says 1614; and the date and place of production, which rest on stylistic comparison alone. Each would benefit from close study of the conservators' accounts published in 2026, scientific analysis of the Valletta panel's original materials, and a systematic search of the Maltese notarial archives between 1587 and 1614.
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-08.jpg" data-zoom-src="/Images/Damascena/damascena-08-zoom.jpg" alt="A dark green bronze door of two wings set in a stone doorway, divided into square relief panels in seven rows of four" loading="lazy" decoding="async" />
+  <figcaption>The bronze door of the church of Our Lady of Damascus, Valletta, 1951. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_of_Damascus_(92576).jpg">Kavallier09</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-## XV · Conclusion
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-09.jpg" data-zoom-src="/Images/Damascena/damascena-09-zoom.jpg" alt="The same bronze door seen almost frontally in daylight, with its square relief panels framed by wide decorated bands and rosettes at the corners" loading="lazy" decoding="async" />
+  <figcaption>The bronze door of the church of Our Lady of Damascus, Valletta, 1951. Photo: <a href="https://commons.wikimedia.org/wiki/File:Entrance_door_of_Church_of_Our_Lady_of_Damascus,_Valletta,_June_2018.jpg">No Swan So Fine</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Madonna Damascena is an object whose meaning has been constituted as much by its journeys as by its making. It is at once a work of art and a document, and the preceding sections have tried to do justice to both without allowing either to absorb the other. As a painting it belongs to the history of Byzantine art in its most refined phase; as an object it belongs to the history of the Rhodian diaspora, of the Hospitaller Mediterranean and of a small Greek community that kept its identity in Malta for more than four centuries. Its present appearance, its reputation and even its survival are the result of what happened to it after it left the painter's hands.
+Licari and Cassar describe the door as heavily influenced by the main portal of Monreale Cathedral in Sicily. Its scenes are copied almost exactly from twenty-eight of the forty-six panels of that door, but set in square rather than rectangular fields. The main door of Monreale was in place by 1186. It is the work of the Pisan founder and sculptor Bonanno Pisano, whom they call "Bonanus Pisano". In its shape the Valletta door is closer to the smaller side door of Monreale, made about 1190 by Barisano da Trani. Both doors have wide framing bands with scrolls of vine leaves and rosettes at the corners. The scenes of Barisano's door, however, are different in content and style. Barisano also cast the main door of the cathedral of Trani, about 1185, and a door for Ravello (Licari and Cassar).
 
-As a painting, it is a monumental Byzantine Eleousa of exceptional size, almost a metre and a half high, of a refinement that justifies Buhagiar's lament that its "relative obscurity to art history in general, and Byzantine scholarship in particular, is unfortunate and calls for a meritorious redress." Its tender embrace, the limp elegance of the Child's hand, the austere linear sureness of the composition against its gold ground and the enigmatic figures in the upper corners, whether angels or the protagonists of the Annunciation, place it among the significant monuments of Comnenian painting. The commentators who have looked at it most closely, from Cutajar to Buhagiar, have converged on the same quality of restrained emotion, and for Cutajar the Virgin's sorrow seems tinged with a human fear for her Child.
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-10.jpg" data-zoom-src="/Images/Damascena/damascena-10-zoom.jpg" alt="Bronze relief of the Nativity: the Virgin lying on a mattress, the Child in the manger with the ox and ass, angels and shepherds above, and the washing of the Child below, between bands of scrolls" loading="lazy" decoding="async" />
+  <figcaption>The Nativity, panel of the bronze door of the church of Our Lady of Damascus, Valletta, 1951. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nativity_Greek_Church_Valletta.jpg">Sandro Rossi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Its date and place of production, however, remain a matter of judgement rather than of proof. The early twelfth-century date rests on stylistic comparison with the Virgin of Vladimir alone, no technical analysis of the Valletta panel has been published, and a workshop of high accomplishment outside Constantinople, perhaps in Byzantine Rhodes itself, cannot be excluded.
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-16.jpg" data-zoom-src="/Images/Damascena/damascena-16-zoom.jpg" alt="A tall pointed doorway with carved and inlaid marble bands framing a green bronze door of two wings, divided into many small relief panels" loading="lazy" decoding="async" />
+  <figcaption>Bonanno Pisano, bronze door of the main portal, by 1186. Monreale Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:1186_wurden_die_Bronzet%C3%BCren_des_Westportals_von_Bonannus_von_Pisa_fertiggestellt._01.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The legend of its miraculous flight from Damascus is best understood not as a record of origin but as an expression of what its devotees found in it: an image that chose its own home, refused appropriation and accompanied its people into exile. No source earlier than the seventeenth century connects the icon with Damascus, the date 1475 entered the literature through a lost painting and a reprint of 1930, and the Rhodiots who testified in 1558 and 1559 said nothing of any miraculous arrival. The origin of the name remains unknown. What the legend preserves, if Cutajar was right, is a memory of contested custody between Latins and Greeks, transformed into the story of an image that decided for itself where it would be venerated.
+<figure>
+  <img src="/Images/Damascena/damascena-17.jpg" data-zoom-src="/Images/Damascena/damascena-17-zoom.jpg" alt="Bronze relief of the kiss of Judas, a crowd of soldiers with spears and lanterns round Christ under the inscription IUDA TRADIT XPO, framed by rosettes and a band of scrolls" loading="lazy" decoding="async" />
+  <figcaption>Bonanno Pisano, the kiss of Judas, panel of the bronze door of the main portal, by 1186. Monreale Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:1186_wurden_die_Bronzet%C3%BCren_des_Westportals_von_Bonannus_von_Pisa_fertiggestellt._14.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The documentary record tells a more prosaic but no less moving story of custody, negotiation and care. The icon was a family possession held in hereditary patronage by married Greek clergy, carried aboard the Order's great carrack in 1522, defended before a commission of the Order in 1558 and assigned, at the end of that dispute, to the Greek community rather than to the Knights. This juridical fact governed its whole later history. Unlike the Virgin of Philermos, which left Malta with the Order in 1798, the Damascena stayed with its community. The Hospitallers venerated it, honoured it and at moments contested it, but they never owned it, and that is why it is still in Valletta.
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-18.jpg" data-zoom-src="/Images/Damascena/damascena-18-zoom.jpg" alt="A rectangular dark bronze door of two wings, with small relief panels framed by bands, set in a marble doorway with a band of inlaid geometric ornament" loading="lazy" decoding="async" />
+  <figcaption>Barisano da Trani, bronze door of the side portal, about 1190. Monreale Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Die_Kathedrale_zeigt_in_besonders_eindrucksvoller_Weise_den_normannisch-arabisch-byzantinischen_Baustil%22_07.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Its cult was shared from the beginning, and the sharing protected it. In Birgu its church was suspected of Orthodoxy yet honoured by the Grand Masters, and La Valette's offering of his hat and sword after the Great Siege made the icon part of the memory of Malta's deliverance. In Valletta it rapidly eclipsed the Eleimonitria with which it shared a church and attracted a devotion second only to that of the Philermos. The modern cult has kept this character, and in April 2022 the icon was to be placed beside the altar at the papal Mass. Few cult images in the Mediterranean have held together so many communities for so long.
+The door was the second metal church door in Malta, after the door of the parish church of Naxxar. Little is known of its making. The diary of papàs Schirò shows that by February 1951 the agreements with an artist named Anastasi had been concluded. Licari and Cassar suggest Victor Anastasi, an architectural designer and a friend of Diacono, acting for an unknown Sicilian founder. On 8 February 1951 the Archbishop of Malta authorised a payment of £580 to Anastasi, which brought the cost of the door to £2,000. On 15 March 1951 the twenty-eight panels and their frames reached the church. Who mounted the door is unknown (Licari and Cassar).
 
-The Baroque centuries gave it a new home and a new appearance. Once it had crossed the Grand Harbour, between 1587 and 1614, it was enclosed in a silver riza and repeatedly overpainted, perhaps in the circle of Mattia Preti, and repaired again in 1760, until it resembled a Western holy picture of the seventeenth century. The overpainters' habit of sparing the faces visible through the riza explains why the countenance of the Virgin survived the centuries better than her drapery, and why the restorers of the 1960s found so much to remove from the body of the image.
+The panels were cast in sand or in open moulds, not by the lost-wax method: their backs are flat and thick. Heritage ResCo conserved the door, with Ingrid Ross, James Licari and Frank Chetcuti. The work ended in 2011. It restored the order of the panels, which had been moved at some earlier time (Licari and Cassar).
 
-That the icon is visible today is owed to a succession of interventions: by a Maltese curator in 1931, who found the panel decayed and worm-eaten and reinforced it at his own expense; by the wartime rector who had it taken to the shelters before the bombing of 24 March 1942, which destroyed the church and shattered the Eleimonitria into fragments; by the Roman restorers who freed it from centuries of overpaint; and by the conservators who consolidated it between 2019 and 2022. The fate of the Eleimonitria, of which about half the original image survives after decades of patient reassembly and cleaning, shows how narrow the margin was. Much of this history has depended on chance, and on the willingness of particular people to take responsibility for a fragile object at the right moment.
+## The painting
 
-The two restoration campaigns have shaped what can be known as much as what can be seen. The Roman campaign of 1963–1966 made art-historical judgement possible for the first time; the campaign of 2019–2022, set out by its conservators in a volume of 2026, consolidated what survives and left the losses recognisable as losses.
+Buhagiar calls the icon a work of significant artistic merit. Its obscurity in Byzantine studies, he writes, "calls for a meritorious redress". He notes the strength of the Child's embrace and the placing of the hands. He also notes the contrast between the rich robe of the Child, with its gold striations, and the plain, sombre surface of the Virgin's maphorion. Above all he praises the "calligraphic brilliance" of the line. It gives "a lyrical sinuosity" to the composition, a lop-sided pyramid set against a plain gold ground. Buhagiar links the "synthesis of tenderness and divinity" of the icon to the patronage of the imperial dynasty that ruled from 1081 to 1185.
 
-The origin of the name, the date of the transfer to Valletta and the date and place of production cannot be settled by repeating the received dates, but only by new evidence, not least the scientific methods that have recently revealed the antiquity of the Birgu substitute. Until then the Damascena remains what it has been for four and a half centuries in Malta: an image whose meaning cannot be separated from the people who carried it, hid it, overpainted it, crowned it and finally cleaned it, and whose history is best told by saying clearly where the evidence ends.
+Two full-length angels stood in the upper corners. They were largely lost when the decayed panel was cropped. Buhagiar finds that what survives "speaks the language of a courtly sophistication". Vito Borgia identified them as the archangels Michael and Gabriel (Borgia 1999, p. 22, cited by Buhagiar). A note to the tribute to Borgia in *Full of Grace* adds, after the same page, that few icons share this feature, among them the Virgin of Tolga.
+
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-05.jpg" alt="The Virgin holding the Child on her left arm, his cheek against hers, on a gold ground with losses along the edges and small figures in the upper corners" loading="lazy" decoding="async" />
+  <figcaption>The Virgin of Damascus (Damascena), early twelfth century. Valletta, church of Our Lady of Damascus. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Griechisch-Katholische_Kirche_Valletta_1.jpg">Edelmauswaldgeist</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Buhagiar compares the icon with the Virgin of Vladimir in the Tretyakov Gallery in Moscow. The Vladimir icon comes from the same school of Constantinople but is smaller, 104 by 69 cm. David Talbot Rice examined the Virgin of Damascus in 1968. In a manuscript note in a letter of 13 May 1968 to papàs Vito Borgia, rector of the church, he suggested that it could be the earlier work. He also thought it artistically more accomplished (Buhagiar). The endnotes of Aloisio's chapter in *Full of Grace* place the letter in the archives of the Greek Catholic parish.
+
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Damascena/damascena-06.jpg" data-zoom-src="/Images/Damascena/damascena-06-zoom.jpg" alt="The Virgin of Vladimir, an icon of the Virgin pressing her cheek against that of the Child held on her right arm, with a damaged gold ground" loading="lazy" decoding="async" />
+  <figcaption>The Virgin of Vladimir. Moscow, State Tretyakov Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+## The restoration in Rome, 1963–1966
+
+A new diagnostic study and restoration took place at the Istituto Centrale del Restauro in Rome in 1963–1966. Buhagiar names as directors Pasquale Rotondi (1909–1991) and Raimondo Boenni (1925–2003), assisted by the Maltese trainee Maurice Cordina. He draws on a thesis of 2016 by Pace on the diary of papàs Schirò and on information from Cordina. About six to eight layers of overpaint, old varnish and dirt were removed. The icon regained, in Buhagiar's words, "a good approximation of its original pictorial qualities". Retouching was done in hatching, with watercolour and varnish colours. The painting received a support of composite panels of aluminium slabs with reinforced foam, to allow movement over time. Apart from a few areas of paint loss across the top and the cropping caused by the decay of the panel, Buhagiar found the painting in a fair state of preservation.
+
+Cordina gave a fuller account to Lupo and Maria Grazia Zenzani on 26 August 2019. The Maltese state had sent him to Rome for a few months to follow practical courses at the Istituto. There he saw the Damascena in the laboratories and was invited to help. He recalled that the painting was attached to a cadorite panel, then an experimental support. The Damascena was among the very first transferred paintings, with their wooden support lost, to be mounted on such a panel (endnotes of Lupo's chapter in *Full of Grace*).
+
+## The restoration of 2018–2022
+
+On 20 June 2018 the Archdiocese of Malta announced the restoration. It was to be led by Maria Grazia Zenzani and Valentina Lupo and was expected to take nine months. The project was presented on 22 June 2018 in the church of Saint Nicholas in Merchants Street, Valletta. Frosinini names the team of the Atelier del Restauro at that time as Valentina Lupo, Maria Grazia Zenzani and Simon Dimech.
+
+In 2018 the Atelier asked the Opificio delle Pietre Dure in Florence for advice. The consultation was wanted by [Marco Ciatti](/scholars.html#ciatti-marco), then superintendent of the Opificio. It was carried out by Chiara Rossi, then technical director of the department for the restoration of movable paintings, and Andrea Santacesaria, conservator of wooden supports. The Opificio first checked the stability of the work. In the past it had been heavily altered by invasive operations: its support had been replaced, and a new base had proved unsuitable over time (Frosinini). The endnotes of Lupo's chapter name Frosinini as director of the conservation department of the Opificio.
+
+Then came the restrictions of the Covid-19 pandemic. For a year the study went on in web meetings with [Roberto Bellucci](/scholars.html#bellucci-roberto), Francesca Bettini and Irma Passeri. They were chosen for their experience in the restoration of medieval painting and in complex choices of retouching. The consultation therefore remained, in Frosinini's word, "virtual".
+
+Frosinini discusses how to fill large losses in an image that was expected to return to worship. Drawing on [Cesare Brandi](/scholars.html#brandi-cesare), Baldini and Ciatti, she writes that Italian practice requires a legitimate reconstruction and a recognisable intervention, harmless and reversible. The largest loss in the Damascena was the background. The restorers chose to keep their work recognisable and not to compete with an original largely lost. For this reason they did not use the same material as the original, gold leaf (Frosinini).
+
+The endnotes of Lupo's chapter add technical details. A sample scraped from the surface was analysed by FT-IR spectroscopy. It showed an acrylic material, not Paraloid. Radiocarbon measurements were made by INFN-CHNet at the LABEC laboratory in Florence and given in an unpublished report of 2023; the notes do not state the results. One treatment with a gel was carried out in small sections, with the painting face down. The notes name Aerolam, an aluminium honeycomb panel faced with fibreglass and epoxy resin, used as a stable support, and Araldite 106. The final dimensions were kept the same as after the previous intervention, so that the icon would fit a niche of the same size. Retouching used Maimeri "Restauro" varnish colours and Winsor & Newton tempera. The notes also name natural mica coated with metallic oxides.
+
+The restored icon was inaugurated on 30 June 2022, in the presence of President George Vella and Archbishop Charles Jude Scicluna. The Archdiocese wrote that the work "took about three years to conclude" and was carried out by the firm Atelier del Restauro (Malta), with part sponsorship from APS Bank. The icon now stands in a carved oak niche, behind acrylic glass, and is monitored for humidity (Archdiocese of Malta). Formosa's chapter in *Full of Grace*, on the support, the display and the monitoring, was not read.
+
+## The Eleimonitria and the Philermos
+
+The Eleimonitria shared the history of the Virgin of Damascus. Both icons were in the patronage of the Calamia family. They were venerated together in Rhodes until 1480, left the city together in 1522 and were claimed together in 1558. In Valletta the Eleimonitria had its own church, founded by Joanne Calamia, where the Virgin of Damascus later joined it (Buhagiar).
+
+The endnotes of Cassar's chapter in *Full of Grace* add two facts. The Eleimonitria also had a silver riza, whose whereabouts are unknown; it may have been lost on 24 March 1942. Papàs George Schirò collected the fragments of the icon a few days after the bombing. They were restored in the laboratory of the Museum of Fine Arts in Valletta between the 1980s and the 1990s (after Calleja 2007).
+
+Buhagiar calls the Virgin of Philermos the Virgin of Filérimos or Filéremos. He cites Luttrell's study of shared worship at Filérimos between 1309 and 1420 as an example of images venerated by both Latins and Greeks in Rhodes. The Virgin of Damascus, he writes, was perhaps another. In Valletta its cult was second only to that of the Philermos icon (Buhagiar). The work is not reproduced here; no free reproduction is available.
+
+## A shared veneration
+
+The main theme of Buhagiar's study is a cult shared by Orthodox Greeks, Uniate Greeks and Roman Catholics. He thinks that many of the five hundred Rhodiots who came to Malta in 1530 were Orthodox at heart. Yet the icon was venerated by the whole Greek community and by Latins, Hospitallers and Maltese. La Valette's offering of 1565 is the clearest example (Buhagiar).
+
+Dusina's complaints of 1575 did not lead to any recorded sanctions against the Orthodox of Birgu. Buhagiar suggests that the shared veneration of the icon "could have been the most important saving grace of the church". After Fiorini, he describes the Rhodiots as a "tightly-knit community". They were respected as civil servants, doctors, notaries, merchants, tailors, goldsmiths and silversmiths. For the Hospitallers, tolerance of the Orthodox may have been a matter of good government. Buhagiar leaves open how the bishops reconciled it with the Holy Office. He calls for research in the archives of the Church and of the Inquisition.
+
+## Conclusion
+
+The Virgin of Damascus is a large icon of the early twelfth century, attributed by Buhagiar to the School of Constantinople. Its early history is unknown. From at least the second half of the fifteenth century it belonged, through the Calamia family, to the Greeks of Rhodes, and the Hospitallers had no jurisdiction over it. The family brought it to Birgu in 1530, and by 1614 it was in Valletta. There its cult was second only to that of the Philermos icon.
+
+The icon survived through a series of interventions. It was covered with a riza and overpainted, reinforced by Bonello in 1931, saved from the bombing of 1942, and cleaned in Rome in 1963–1966. In 2018–2022 it was restored again, with the advice of the Opificio delle Pietre Dure. The radiocarbon measurements of 2023 and the unread chapters of *Full of Grace* may add to what is known of its materials and date.
+
+## Sources
+
+**Documents**
+
+ACM, AVACCAR: depositions before the Veneranda Assemblea dei Cappellani Conventuali, Birgu, December 1558 to May 1559, ff. 4rv, 6rv, 12–13r, 17v–18v (cited by Buhagiar).
+
+Ordination of Leonitius Fondomali, 7 June 1555 (cited by Buhagiar, after Fiorini 2014).
+
+Valletta, Notarial Archives (NAV), Notary Palicido Abela, R4/2, f. 140, 7 September 1569 (cited by Buhagiar, after Fiorini 2014).
+
+Archivio Segreto Vaticano, Congregazione Vescovi e Regolari, Malta, Visita Apostolica no. 51, Mgr Petrus Dusina, 1575, ff. 126v–131, edited by Aquilina and Fiorini 2001 (cited by Buhagiar).
+
+Pietro Dusina, *Haereses Graecorum Melitae*, 1575, BNN, ms. Branc. I B 6, ff. 210–211v, published by Peri and by Fiorini 2014 (cited by Buhagiar).
+
+NAV, Notary Francesco Imbroll, R316/3, 27 August 1584, ff. 835–842 (cited by Buhagiar, after Fiorini 2014).
+
+NAV, Notary Andrea Albano, R12/14 (II), ff. 384–389, 14 April 1600 (cited by Buhagiar, after Fiorini 2014).
+
+NAV, Notary GianDomenico Pace, R387/1, 15 May 1614, ff. 315–316 (cited by Buhagiar, after Fiorini 2014).
+
+NAV, Notary Pietro Vella, R476/10, 19 May 1628, ff. 312 ff. (cited by Buhagiar).
+
+Floriana, Archiepiscopal Archive (AAF), Visitatio Balaguer 1635–1637B, f. 276v (cited by Buhagiar).
+
+NAV, Notary Giovanni Callus, 19 July 1674 (cited by Buhagiar).
+
+AAF, Visitatio Labini 1781, ff. 371rv (cited by Buhagiar).
+
+Report of Vincenzo Bonello on the icon, printed in Chetta Schirò 1932, pp. 50–55, and in *Full of Grace*, pp. 35–37 (cited in the endnotes of Lupo's chapter in *Full of Grace*).
+
+Diary of papàs George Schirò (private collection), entries of 18 October 1950, 8 February 1951 and 15 March 1951 (cited by Licari and Cassar); also cited as *Diario Pastorale* in the endnotes of Aloisio's chapter in *Full of Grace*.
+
+Archive of the Greek Catholic parish (GCCH): manuscript note by David Talbot Rice in a letter of 13 May 1968 to papàs Vito Borgia (cited by Buhagiar and in the endnotes of Aloisio's chapter in *Full of Grace*).
+
+Letter of papàs George Schirò, Piana degli Albanesi, 5 March 1988 (cited by Buhagiar).
+
+INFN-CHNet Firenze (LABEC), *14C measurements "Damascena"*, ref. TTA_21Fi_037, unpublished report, Istituto Nazionale di Fisica Nucleare, Florence, 2023 (cited in the endnotes of Lupo's chapter in *Full of Grace*).
+
+**Early sources**
+
+Pirri, Rocco, *Notitiae siciliensium ecclesiarum*, Palermo, 1641; Italian translation as *Sicilia Sacra*, Palermo, 1733 (cited by Buhagiar).
+
+Gumppenberg, Guillaume, *Atlante mariano ossia origine delle imagini miracolose della B.V. Maria venerate in tutte le parti del mondo* (1657), translated, edited and enlarged by Agostino Zanella, Verona, Di Giorgio, 1847 (cited by Buhagiar).
+
+Ciantar, Giovanni Antonio, *Malta Illustrata ovvero Descrizione di Malta*, vol. II, Malta, 1780, pp. 200–201 (cited by Buhagiar).
+
+Agius, 1928, pp. 16–17 (cited in the endnotes of Cassar's chapter in *Full of Grace*).
+
+Chetta Schirò, F., *Memorie su le chiese e il Rito Greco in Malta*, Malta, 1930 (cited by Buhagiar and in the endnotes of chapters of *Full of Grace*).
+
+Chetta Schirò, F., *Solenne incoronazione della Santissima Vergine Damascena*, Malta, 1932 (cited by Buhagiar and in the endnotes of Lupo's chapter in *Full of Grace*).
+
+**Modern studies**
+
+Buhagiar, Mario, "The Virgin of Damascus in the Greek Catholic Church, Valletta, Malta. The Shared Veneration of a Miracle-Working Icon", 12 pp., 71 notes (place of publication not stated in the copy used).
+
+Frosinini, Cecilia, "Il restauro e la difficoltà del comporre materialità e immaterialità dell'opera d'arte", in Papàs Martin Zammit (ed.), *Full of Grace. The Icon of Our Lady of Damascus in Rhodes and in Malta*, Malta, Kite Group, 2026, pp. 81–96.
+
+Zammit, Papàs Martin (ed.), *Full of Grace. The Icon of Our Lady of Damascus in Rhodes and in Malta*, Malta, Kite Group, 2026. Only Frosinini's chapter and the endnotes of the chapters by Mifsud Montanaro, Lupo, Cassar and Aloisio and of the tribute to Borgia were read.
+
+Licari, James, and Cassar, Robert, "Conservation and Restoration. The Bronze and Iron Door at Our Lady of Damascus Church in Valletta", *Treasures of Malta* 61, Christmas 2014, pp. 21–28.
+
+Aquilina, G., and Fiorini, S. (eds.), *Documentary Sources of Maltese History. Part IV: Documents at the Vatican, No. I*, Malta University Press, 2001 (cited by Buhagiar).
+
+Azzopardi, A. (ed.), *The Sovereign Military Order of St John of Jerusalem of Rhodes and of Malta. The Order's Early Legacy in Malta*, Malta, Said, 1989, pp. 109–110 (cited by Buhagiar).
+
+Baldini, U., *Teoria del restauro e unità di metodologia*, Florence, 1978 (cited by Frosinini).
+
+Borgia, V., *Our Lady of Damascus: The Story of an Icon*, Malta, Pubblikazzjoni Indipendenza, 1999 (cited by Buhagiar and in the endnotes of chapters of *Full of Grace*).
+
+Brandi, C., *Teoria del restauro*, 1963 (cited by Frosinini).
+
+Braun, Hugh, *An Introduction to Maltese Architecture*, Malta, Progress Press, 1944 (cited by Buhagiar).
+
+Calleja, 2007, pp. 148–151 (cited in the endnotes of Cassar's chapter in *Full of Grace*).
+
+Fiorini, S., "The Rhodiot Community of Birgu, a Maltese City 1530–1550", in V. Mallia-Milanes (ed.), *Library of Mediterranean History*, vol. 1, Malta, 1994, pp. 183–240 (cited by Buhagiar).
+
+Fiorini, S., "The Greek Orthodox Church in Malta after 1530", in A. Azzopardi (ed.), *Scientia et Religio. Studies in Memory of Fr. George Aquilina OFM (1939–2012)*, Malta, Wignacourt Museum Publication, 2014 (cited by Buhagiar).
+
+Luttrell, A. T., "Shared Worship at Filérimos on Rhodes 1309–1420", talk at the Warburg Institute, London, July 2015 (cited by Buhagiar).
+
+Pace, N., *The Greek Catholic Church of Our Lady of Damascus. Its destruction and reconstruction – The Diary of Papàs George Schiró*, B.A. Hons thesis, University of Malta, 2016 (cited by Buhagiar).
+
+Peri, V., "Chiesa Latina e Chiesa greca nell'Italia posttridentina (1564–1596)", in *La Chiesa Greca in Italia dall'VIII al XVI secolo*, Padua, 1973, vol. 1, pp. 271–469; *Chiesa Romana e 'Rito' Greco. G.A. Santoro e la Congregazione dei Greci (1566–1596)*, Brescia, 1975; "I metropoliti orientali di Agrigento", in *Bisanzio e l'Italia*, Milan, 1982, pp. 274–321 (cited by Buhagiar).
+
+Porsella-Flores, J. F., "L'icona di Nostra Signora di Damasco e la chiesa parrocchiale di rito greco-cattolico a Valletta", *Il Delfino* XVII, no. 92, 1987 (cited by Buhagiar).
+
+Porsella-Flores, G., *Knejjes li ma Ghadhom Jidhru Gewwa l-Birgu*, revised by J. F. Porsella-Flores, Malta, Veritas Press, 2002 (cited by Buhagiar).
+
+*Thirteenth Council of Europe Exhibition: The Order of St John in Malta*, Valletta, 1970, p. 262 (cited by Buhagiar).
+
+Tsirpanlis, 1991, vol. 21, pp. 43–88 (cited in the endnotes of Mifsud Montanaro's chapter in *Full of Grace*).
+
+Zammit-Gabarretta, A., *The Church of the Inquisitors and the Grand Masters*, Malta, 1974, p. 68 (cited by Buhagiar).
+
+**Other sources**
+
+Archdiocese of Malta, ["Restoration of the venerable icon of Our Lady of Damascus"](https://church.mt/restoration-of-the-venerable-icon-of-our-lady-of-damascus/), 20 June 2018, and ["Miraculous icon of Our Lady of Damascus restored"](https://church.mt/miraculous-icon-of-our-lady-of-damascus-restored/), 30 June 2022, both consulted on 21 December 2026.
+
+Paradoxplace, web page on bronze doors, consulted on 29 June 2011 (cited by Licari and Cassar for the doors of Monreale, Trani and Ravello).
