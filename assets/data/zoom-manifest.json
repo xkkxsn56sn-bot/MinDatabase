@@ -3363,6 +3363,209 @@
       "sha256": "483743a48d040bd1bcab57b55ae3eee74c4a0602a643b8bce85285d9926876d6"
     },
     {
+      "path": "Images/Cavallini/cavallini-11-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1961818,
+      "sha256": "179d22467e68521263b3ddac23eee1049e975a482a1679ea6ed1513417ad3a1c"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-12-zoom.jpg",
+      "width": 3000,
+      "height": 2260,
+      "bytes": 2043889,
+      "sha256": "2a2dc1b878c013406cb035a13e3dbddb2aa3b5652a2be5a6f975dd82ae7fdc8d"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-13-zoom.jpg",
+      "width": 2394,
+      "height": 2430,
+      "bytes": 1899277,
+      "sha256": "d31b73b165ef14224213215b579773d46cf43f73d4f5b2db55522f35625ced86"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-14-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2514177,
+      "sha256": "0fd5842bdc3f5bd64d6a6a75061d4298334926396680ea5a701da1420692afa2"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-15-zoom.jpg",
+      "width": 3000,
+      "height": 1933,
+      "bytes": 2453749,
+      "sha256": "6b9d1b879fc9bf8ffe85b17b35210983844176861c16e00bbc0a027212de60ce"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-16-zoom.jpg",
+      "width": 2411,
+      "height": 2380,
+      "bytes": 1766516,
+      "sha256": "e55d55577bad76eea88f7e0cd123cab854ab0cd67083fb65d4d99acf6e9aa9f3"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-17-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1508713,
+      "sha256": "3653af43bd67018a6776c877377777ddbf753d431a8c99829793c259a890f20b"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-18-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1786409,
+      "sha256": "af0f2118db048df07f4acd6d6d146810aba0fc72c2ff6aa106456dee17d17268"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-19-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1513627,
+      "sha256": "c6583e1a3fbe684941e3c59cbda965ae9147f25017f284893156ce3534750354"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-20-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1409534,
+      "sha256": "d443b54c321f83657be8036cecd4e53a35d2ee678deb19724b17876412b0b30f"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-21-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1442236,
+      "sha256": "96cef1c088822c04fe6517a811d45bd46f073068c492c9aa352728aa7feab7bf"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-22-zoom.jpg",
+      "width": 3000,
+      "height": 1924,
+      "bytes": 1175049,
+      "sha256": "bff82883da19a10c46ab4483cb091009612c3f54f419c97a98aa72dabec25f33"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-23-zoom.jpg",
+      "width": 2182,
+      "height": 1668,
+      "bytes": 1030189,
+      "sha256": "b626f07173f9a35052e2b036c934e328012c0d8eb90545726bff47cf2eda78ad"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-24-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1457606,
+      "sha256": "dfe982797e7dadfb0cf95107c322b527419436f86f661849def1a0af0cd1b5f0"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-25-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1353422,
+      "sha256": "9f97583ecdb6eea694f5a2c687313f1d139c2b3e434a0dc48ce73121a4cc029a"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-26-zoom.jpg",
+      "width": 3000,
+      "height": 2514,
+      "bytes": 1587939,
+      "sha256": "8cd1c4668145b8cce283a2caf8cd3a3f683f5b3f6e8da19757d1afa0982d2c59"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-27-zoom.jpg",
+      "width": 1562,
+      "height": 3000,
+      "bytes": 1248642,
+      "sha256": "af9005422d27f0b16f0c259c0b3ead56e9dcc8e41a3cc2d5a6f9e7143ada9e6a"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-29-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1211050,
+      "sha256": "9229c0a3352f5ea1399be9c352f50b97427b834a7376581c70a7b2adfa1cc498"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-30-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1280119,
+      "sha256": "101811efa85d2e0c8b22ca4077fea6341393aede4831d30880357f39aa7e073e"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-31-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1290656,
+      "sha256": "7c8ac6a192bd05359d52d27c22dce1ac524671a8fdf75f04587ad6f4b38ebd78"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-32-zoom.jpg",
+      "width": 2697,
+      "height": 2595,
+      "bytes": 1726270,
+      "sha256": "f2342460c7ce048f1ec59a397fe5f6d073b01d3cceb3cebd0dbfef1c052e31d5"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-33-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 757297,
+      "sha256": "af3c121d6457d8fe24bcf2da67f0900b0978bbe9a4dc7e5bac480b2f5ee71480"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-38-zoom.jpg",
+      "width": 2520,
+      "height": 2304,
+      "bytes": 1436125,
+      "sha256": "3ff6a8784682cb5942416b6f451a0642d9b54b90d82be92c282a4471324be718"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-39-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1148051,
+      "sha256": "78008f9c16870edd83e150b0e76029b71d82cbf8ef7a6cffa54945146220a0f6"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-40-zoom.jpg",
+      "width": 2992,
+      "height": 2000,
+      "bytes": 1101259,
+      "sha256": "054ba230e545dfc6a9cfa81637bc6809e2fc5942c38b889aabd7b768a9c57863"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-41-zoom.jpg",
+      "width": 2992,
+      "height": 2000,
+      "bytes": 1471949,
+      "sha256": "72a512c39d1cb09832a1dd5f20190295eff1dffc20cbbc0dd10e6044f57aa997"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-42-zoom.jpg",
+      "width": 2992,
+      "height": 2000,
+      "bytes": 1248625,
+      "sha256": "ea1724d0fbc7952200900180e586323ac635ef2f8beef0c8642373cdc9011ac3"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-43-zoom.jpg",
+      "width": 2992,
+      "height": 2000,
+      "bytes": 1222806,
+      "sha256": "da18e4a0752a0aee25c8298e637ccbe82501ae999ad7ed77ad24aec0f4d9cf51"
+    },
+    {
+      "path": "Images/Cavallini/cavallini-44-zoom.jpg",
+      "width": 2000,
+      "height": 2992,
+      "bytes": 1239520,
+      "sha256": "f65e23a509f0208d3fe9264c4c5f067d926dfe4fd2d4d3db1dbb2d77a8b89a47"
+    },
+    {
       "path": "Images/Chiesa-Castelseprio/chiesa-castelseprio-01-zoom.jpg",
       "width": 2576,
       "height": 1835,
