@@ -5701,6 +5701,97 @@
       "sha256": "b24188cdccdfd4b8bc7d0d491743e67f67adc714d86f23f72d7d6f89ece307eb"
     },
     {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-11-zoom.jpg",
+      "width": 2700,
+      "height": 2400,
+      "bytes": 1268728,
+      "sha256": "be077a13849c26e6d0359aec279b05685f0773e7759f107e71b28cb14b8edab8"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-12-zoom.jpg",
+      "width": 2124,
+      "height": 3000,
+      "bytes": 1594823,
+      "sha256": "b744ea43c65175a195891c67ffcd3b2b19f57d69d683e9727ea5ba96f02eb58b"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-13-zoom.jpg",
+      "width": 1532,
+      "height": 3000,
+      "bytes": 1279923,
+      "sha256": "7ec0de3f14f086f222efbad543c0969e4512ab471f5043f980d7a0952c124f0b"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-14-zoom.jpg",
+      "width": 1186,
+      "height": 3000,
+      "bytes": 940715,
+      "sha256": "80c9413efe6c6040ddacd48b3dc3b1b8824718fad014680a6037cc3d655d5047"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-15-zoom.jpg",
+      "width": 3000,
+      "height": 2138,
+      "bytes": 1317584,
+      "sha256": "d5382b80816b6eb9aebb7b9248d64d97e223ae0a088904acebabd073720d38ab"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-16-zoom.jpg",
+      "width": 1859,
+      "height": 3000,
+      "bytes": 1550465,
+      "sha256": "298ff94b3c673c2d36043965871e9daa587b1ebe64d797676dea85d703bdcf6e"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-17-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1947873,
+      "sha256": "ad527d10ca594734fd8837d403b1a0a71b848b7ab26883ac3df1a80ca5946dcd"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-18-zoom.jpg",
+      "width": 1811,
+      "height": 3000,
+      "bytes": 1594825,
+      "sha256": "52d40966309e4ab3facb67f2ad16c997d86f1b6dc763336a8e146186011dcc67"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-19-zoom.jpg",
+      "width": 3000,
+      "height": 2238,
+      "bytes": 1840411,
+      "sha256": "190a8e0ae0d49c82501702e8a0357f0f6adb56977c6a20dc8600d114d76ab91e"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-20-zoom.jpg",
+      "width": 2612,
+      "height": 3000,
+      "bytes": 1649425,
+      "sha256": "c6797ab59937b923fd2697d3d80556807d6f7a25d01e67c3f6c690b85f6d2e9f"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-21-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1322685,
+      "sha256": "4405d05c64865a7eb86f7b740d871a2f4bc1344fce82982eb59309b1044f47ab"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-22-zoom.jpg",
+      "width": 2894,
+      "height": 3000,
+      "bytes": 3746847,
+      "sha256": "2902b7706ab052cf719a96c780d2216b0049b42ea4397aa4c4b4a8541c2ed4f7"
+    },
+    {
+      "path": "Images/Enrico-di-Tedice/enrico-di-tedice-23-zoom.jpg",
+      "width": 2875,
+      "height": 3000,
+      "bytes": 2893437,
+      "sha256": "4ec1361c91da0a780c6a6e75cbe5e840d3dbb78c4263bc250afe79742b069d5b"
+    },
+    {
       "path": "Images/Filippo-Rusuti/filippo-rusuti-01-zoom.jpg",
       "width": 2576,
       "height": 1999,
