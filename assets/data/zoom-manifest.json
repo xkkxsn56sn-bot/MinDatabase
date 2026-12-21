@@ -1788,6 +1788,216 @@
       "sha256": "659f4ad51020699e109da0256c122dc199c45c11cc1c1d5d3fa37a688cddc5b0"
     },
     {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-11-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2314360,
+      "sha256": "81a79127e91208d585e39f3ec6ddb7a111678bde5008768d000c297ec39fadfa"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-12-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1664083,
+      "sha256": "809a8754e2e121e1f7ae558f03211cb054da3279b94c77e0e8d8229a18d48015"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-13-zoom.jpg",
+      "width": 906,
+      "height": 2430,
+      "bytes": 438908,
+      "sha256": "4f641e9ed9b138450d9e5ceb3ec3a22319c7eb013ec53da1edaa8606bebe1765"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-14-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1379475,
+      "sha256": "f1f64943d416c8eeb3a176d6f28bc80acf806f833c54c3cdb20ff31a74bdffe6"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-15-zoom.jpg",
+      "width": 1826,
+      "height": 3000,
+      "bytes": 1217694,
+      "sha256": "e50bf07f67cf80dde83adf7e480953070827d97d1381ee8b4b2d9deaa963477d"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-16-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1342892,
+      "sha256": "4e91fd2a4fee26be1f6844849e0d3c6517fa06124367a75b0d9518966aa2306a"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-17-zoom.jpg",
+      "width": 3000,
+      "height": 1995,
+      "bytes": 1246086,
+      "sha256": "cfe361099e16cbff2040f43bfe980b431f37231b54ab3cb99b3bdfaa6ba068a9"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-18-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1158386,
+      "sha256": "95b3c343eed42ac833bc0d8b2ddbc2593aec2bcf124e6a3fa7c43ad850ce4421"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-19-zoom.jpg",
+      "width": 2053,
+      "height": 3000,
+      "bytes": 1386469,
+      "sha256": "edf36de28b97db3fb023e126a54cddf120bb325ee51741740ecb96707dc16c03"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-20-zoom.jpg",
+      "width": 3000,
+      "height": 2123,
+      "bytes": 686298,
+      "sha256": "1264c93d19216161782dd4403e6402c7d0d348b8793fa2a76ca228892f41d33d"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-21-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 937755,
+      "sha256": "61f0ee24e5e34b95fa896d47c64f9361913248cca5554cd3e37f485204089161"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-22-zoom.jpg",
+      "width": 3000,
+      "height": 1260,
+      "bytes": 912465,
+      "sha256": "483e7c44f8f1cf77fdd924a247ee9faa0eb17c3b4f704d2d245afc260bc244b9"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-23-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1346464,
+      "sha256": "d7297e55ab38bdb0699301fd93a3fea459475985ed4bbaf30874fe0a0ace9eae"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-24-zoom.jpg",
+      "width": 2628,
+      "height": 1924,
+      "bytes": 1054751,
+      "sha256": "77ab4f1292e0b99c55cc05a00e64dc2185016975203f152c332d24551b14680b"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-25-zoom.jpg",
+      "width": 2628,
+      "height": 2028,
+      "bytes": 1104154,
+      "sha256": "06127c9c2aa27488959587ec7a1a36261910ca34b52ed05c108fa95a8a89e8b4"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-26-zoom.jpg",
+      "width": 1450,
+      "height": 2742,
+      "bytes": 658504,
+      "sha256": "b0d4b93720da87df65984c79b688c516eed16a5edb8dd71f63a5c3be77040218"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-27-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1145750,
+      "sha256": "185772216f46447c5b13888ceb118fa35d9edf7081cb93feafa084d44a7b67af"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-28-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1595251,
+      "sha256": "9f51cc816ffb9a837aea1c16c6cc7e65d723dd4b94b948a6edc45cae242528bb"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-29-zoom.jpg",
+      "width": 1744,
+      "height": 3000,
+      "bytes": 1280659,
+      "sha256": "07ada6a0988347d7ef279bdcb3d456b1544b4262e4fdba59319fa4eb325f952c"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-30-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1176317,
+      "sha256": "16e3d67ccf704efe0c0214b5970c88d46913ddf95b046d350819af113d60ee2e"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-31-zoom.jpg",
+      "width": 1432,
+      "height": 2268,
+      "bytes": 730214,
+      "sha256": "a9e28dc2e2d3fbb34a457e089f64c050e5b3c75b26ef8f977c1c1dc23d84895b"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-32-zoom.jpg",
+      "width": 1319,
+      "height": 2040,
+      "bytes": 628057,
+      "sha256": "f93ddb3b2aa7a712eefdb2ced2111e5e234d93f69bec327fde950dac3018c9aa"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-33-zoom.jpg",
+      "width": 1552,
+      "height": 2412,
+      "bytes": 737511,
+      "sha256": "867a3e8a9bd715525a8d7d2164030196c5c7099d1d0c393eed68533c36a82f20"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-34-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1231354,
+      "sha256": "c069dd444d1cb43cb5b565004fa7bba9641ed0282b0916a45496aeb474a56418"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-35-zoom.jpg",
+      "width": 2034,
+      "height": 3000,
+      "bytes": 1163681,
+      "sha256": "fa857bd2f45286644ac8a77bc4b3aae1759801b5a395cb6f627277cfae35b6dd"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-36-zoom.jpg",
+      "width": 1792,
+      "height": 3000,
+      "bytes": 1167660,
+      "sha256": "d11d5ba30213008ddd093c1d5c1c93b2cb0bcb5046682f47acc2887812bf67b4"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-37-zoom.jpg",
+      "width": 1868,
+      "height": 3000,
+      "bytes": 1093161,
+      "sha256": "e1773692776fea45ffe2c2e08b22b5f83c8b7ea0149e8c3ffc67de06f6716f40"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-38-zoom.jpg",
+      "width": 3000,
+      "height": 2053,
+      "bytes": 1667981,
+      "sha256": "b8b872ef3e87460d0794aae56e006267299866b132cdb1c7954cfbe754c718f6"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-39-zoom.jpg",
+      "width": 3000,
+      "height": 1995,
+      "bytes": 1779829,
+      "sha256": "f56cdc9a88e38b22d9db27c94172170643aaf634b9b62f9998e7edec8a185508"
+    },
+    {
+      "path": "Images/Badia-a-Passignano/badia-a-passignano-40-zoom.jpg",
+      "width": 2000,
+      "height": 1551,
+      "bytes": 1295237,
+      "sha256": "9147373b11c1c93a373390625c1224bae29fbbee84802bf205d46748be5f8c44"
+    },
+    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-01-zoom.jpg",
       "width": 1720,
       "height": 2450,
