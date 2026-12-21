@@ -10153,6 +10153,97 @@
       "sha256": "3318f1e1f78cbad45958b90f99c6c11b36707ea2d7c27b86b1f9b561a592553b"
     },
     {
+      "path": "Images/Maestro-Palazze/maestro-palazze-11-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1403924,
+      "sha256": "4125ea4b5d0dc0094f87a56cc33970c943ecfe393f0b0bf11c93d9ed240c197f"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-12-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1966103,
+      "sha256": "1dd572f95f11c1b7b05c820d1d20e50c814c723e7ae4f403a13f949df40c35d8"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-13-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1178707,
+      "sha256": "d1c650929eb565b830ef2b7f922dec311a8e38f42a1bcc0ed721557ee3046049"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-14-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1324292,
+      "sha256": "df9c53990d74bf544a1a051e3d535a98a6b1977d9fa596cde5e4ff3a6fa990f0"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-15-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1608490,
+      "sha256": "03279edaae26969f917a94b00fa0e7641fe7a62f33a0d49251f7fe5a532bf434"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-16-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1945519,
+      "sha256": "f3cb815ae557af003d0a20c3603ec085153f0f38cc6fd6edde598fb8b8a15ab8"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-18-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1417639,
+      "sha256": "a35677310c1fe1446aa4d1762cb9bceedde3ff83f3ca198a007c9a969c046f96"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-19-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1229357,
+      "sha256": "12e5f649973f0de7364d151676f0e1c4ba7a66528d0a8576ac00e01e7dd3ddce"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-21-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1395855,
+      "sha256": "36d7aa73e284b32c8fbd1c8eceeac91aa7b2e0d9519083ea18787a6a29f8b345"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-22-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1347718,
+      "sha256": "d0214c3bdf953a0d33833be47d963e781dd918dc98e111954a5e1edf7e3efba8"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-23-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1294745,
+      "sha256": "d1f8c258960cd6cd3d472f0268346b45114f5aa1d3e600a07ddcd7d58e8062c2"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-24-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1280077,
+      "sha256": "1421322aae7bb0f9a6d050a850b1e8c81601e77c228add2b0cd5058f6e0ea907"
+    },
+    {
+      "path": "Images/Maestro-Palazze/maestro-palazze-25-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 2160447,
+      "sha256": "c0022b51362082a810b48fb5fb6836fc37ea5a8a2fe9de5dea9089a23bfa7a90"
+    },
+    {
       "path": "Images/Maestro-Pedret/maestro-pedret-07-zoom.jpg",
       "width": 2592,
       "height": 1319,
