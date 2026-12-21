@@ -19,6 +19,14 @@ WIDTH = {"Codex-Amiatinus": 4}
 # il controllo lo salta, finche' la scheda non decide (vedi pending-checks).
 OPEN_CONFLICTS = set()
 
+# Codici dispersi: i fogli conservati fuori dalla biblioteca principale della
+# scheda portano un prefisso di collezione davanti al foglio, perche' hanno una
+# foliazione propria (Vienna, Cod. Theol. gr. 31, ff. 25-26 non sono i ff. 25-26
+# di San Pietroburgo). Prefisso -> parola che la didascalia deve contenere.
+COLLECTIONS = {
+    "Codex-Petropolitanus-Purpureus": {"vienna": "Vienna"},
+}
+
 LABELS = ("cover-front", "cover-back", "spine", "binding", "shrine", "satchel")
 CONTEXT_RE = r"context-[a-z0-9]+(?:-[a-z0-9]+)*"
 
@@ -62,7 +70,7 @@ def locator_from_caption(caption, width):
 def name_re(basename):
     slug = re.escape(slug_of(basename))
     return re.compile(
-        rf"^{slug}-(?:(?P<loc>f\d+[rv](?:-\d+[rv])?|f-[ivxlc]+-[rv]|f\d+-\d+|p\d+)"
+        rf"^{slug}-(?:(?:(?P<coll>[a-z]+)-)?(?P<loc>f\d+[rv](?:-\d+[rv])?|f-[ivxlc]+-[rv]|f\d+-\d+|p\d+)"
         rf"(?P<suf>(?:-d\d{{2}}|-alt)*)"
         rf"|(?P<label>{'|'.join(LABELS)}|{CONTEXT_RE})|(?P<num>\d{{2}}))"
         rf"\.(?:jpe?g|png|webp|mp4)$"
@@ -78,6 +86,12 @@ def check_name(basename, folder, filename, caption):
     m = name_re(basename).match(filename)
     if not m:
         return f"'{filename}' non rispetta la forma {slug_of(basename)}-<foglio|etichetta>"
+    if m["coll"]:
+        place = COLLECTIONS.get(basename, {}).get(m["coll"])
+        if place is None:
+            return f"'{filename}': prefisso di collezione '{m['coll']}' non elencato per {basename}"
+        if place not in re.sub(r"<[^>]+>", "", caption):
+            return f"'{filename}': la didascalia non nomina {place}"
     if m["label"] and m["label"].startswith("context-"):
         return None  # immagine di un altro manoscritto: il foglio in didascalia non è di questo codice
     expected = locator_from_caption(caption, width_of(basename))
