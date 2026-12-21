@@ -1256,6 +1256,132 @@
       "sha256": "db70e3bf3c80c1d9e11efb2e589f260c133e7305189de74ef2ade619aa133c58"
     },
     {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-11-zoom.jpg",
+      "width": 3000,
+      "height": 2070,
+      "bytes": 1373061,
+      "sha256": "5cdbaead75598f78fc74b413c07a79ef9b71a73c0cf0a96f0df509d2ae18b155"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-12-zoom.jpg",
+      "width": 3000,
+      "height": 1393,
+      "bytes": 852769,
+      "sha256": "e942bf79d145a75138de4e507c7db09f3715aa19bb4c2ee296076c17a0e1d4cc"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-13-zoom.jpg",
+      "width": 3000,
+      "height": 1701,
+      "bytes": 951562,
+      "sha256": "e64353a5ec9f7ed5b24c39d09023c79fdfde3630ede6c9e57649b78368c94a9e"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-14-zoom.jpg",
+      "width": 2000,
+      "height": 2500,
+      "bytes": 1661003,
+      "sha256": "cab7bbf081c588375f5af04b71775b27a922c4eab7b768183c0a4dac0521c61b"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-15-zoom.jpg",
+      "width": 1500,
+      "height": 2500,
+      "bytes": 1014394,
+      "sha256": "27a03aa24c0f4395cc4e128afb2ce4c5093f67dcbfe4fe20f40dc53f3804db54"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-16-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1384907,
+      "sha256": "2d6c0ccd74a04a42a21b9204460a7ddd52e1cbe3adb86762b0a15e734dba8a4e"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-17-zoom.jpg",
+      "width": 3000,
+      "height": 2140,
+      "bytes": 1254182,
+      "sha256": "83e843128705d60dadafeeeac1f7490d2ab744bec19c6b8a52d1b8006495633c"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-18-zoom.jpg",
+      "width": 1600,
+      "height": 2500,
+      "bytes": 916762,
+      "sha256": "d1b8e6ef610430c258d5429d6252d53e3fcb069323a63bf87f73a615eb58031f"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-19-zoom.jpg",
+      "width": 1500,
+      "height": 2500,
+      "bytes": 715130,
+      "sha256": "af80a34581cf1c47dc40620fc1d015cc06d897990df40b915b4a7b2ca37ea65a"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-20-zoom.jpg",
+      "width": 2100,
+      "height": 3000,
+      "bytes": 1144433,
+      "sha256": "e5995c30f664d2c6bd1cf8cd2e16d14583029aead843c847e80036b3932d7592"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-21-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1133246,
+      "sha256": "34be96071cd886c80a403b13aab22547d37fdb3909746db7b57bd553c7435ca9"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-22-zoom.jpg",
+      "width": 3000,
+      "height": 2254,
+      "bytes": 1195295,
+      "sha256": "5e2e405c5fa43a8959699a175afb0e9337874cd0bdd51efdcadf4549fee83f7d"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-23-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1297965,
+      "sha256": "5e71e73eae2f312c46e1ac10a93b38dd0d0800d4cc1ecdc13f9d97116c6329aa"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-24-zoom.jpg",
+      "width": 2186,
+      "height": 2186,
+      "bytes": 1130459,
+      "sha256": "4e65771efe00fa2747f78d1d8700634c9efec39cc9fb723ab402ab12a7a02a91"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-26-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1412065,
+      "sha256": "50ad25237e6f314406dfdd42ba8b501403bfbf7bfab1a5d4e39359b6cb017649"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-27-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 2202584,
+      "sha256": "e411b18cab5aab8755ed17b0c7a1d8c9e7449db7a570f641c238ce0998471205"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-29-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1118146,
+      "sha256": "c62f8f35fec89610505a61f3d5ea03ca177cee4cc20a514b2ead729c2e62bcd1"
+    },
+    {
+      "path": "Images/Anselmo-da-Campione/anselmo-da-campione-30-zoom.jpg",
+      "width": 3000,
+      "height": 2071,
+      "bytes": 1257152,
+      "sha256": "9dca2885986bf62081cab2bf087d162d7a5d2a8659de08d5e47b4ec02fed2bee"
+    },
+    {
       "path": "Images/Anselmo/anselmo-07-zoom.jpg",
       "width": 1021,
       "height": 1611,
