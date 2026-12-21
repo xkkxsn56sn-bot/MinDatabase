@@ -4273,6 +4273,97 @@
       "sha256": "58d63ac190e20a89a6ca7881dbfe29b37b4acca854f871e56f844064a3804a21"
     },
     {
+      "path": "Images/Corso-di-Buono/corso-di-buono-11-zoom.jpg",
+      "width": 1626,
+      "height": 3000,
+      "bytes": 956140,
+      "sha256": "879cc7b8308dd1825bce3f04a5a3cdc818703c9e8e52dc29bcb1bc08f714e080"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-12-zoom.jpg",
+      "width": 3000,
+      "height": 2797,
+      "bytes": 1488644,
+      "sha256": "6d9a6d88534e6f5bd7a11737fa186b62f4be0b4fdb16a908cfd511a137453c58"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-13-zoom.jpg",
+      "width": 1759,
+      "height": 3000,
+      "bytes": 999925,
+      "sha256": "8fcdfd7102b9663d72d5897f0ce5dc156eaee2dfe150dd573e2423e52d2e337e"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-14-zoom.jpg",
+      "width": 1978,
+      "height": 3000,
+      "bytes": 1046583,
+      "sha256": "f6efa480a3b556c58a61ce37be6ae6e0decf9aac2553cfb889a25fbbb48ae864"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-15-zoom.jpg",
+      "width": 2046,
+      "height": 3000,
+      "bytes": 1149233,
+      "sha256": "71a114146a7aa356be62f0466b7f79e766a6e2e3a21ce6d7e2e3ae8e6bdc5be7"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-16-zoom.jpg",
+      "width": 2612,
+      "height": 3000,
+      "bytes": 1601281,
+      "sha256": "e1d1eb589c0578a5b5feb62cf50d1a34decdc6506cfd31923dec6c4d5390f1c0"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-17-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 961177,
+      "sha256": "4e8e509c3627f6c201d348dec7c8f5d19a399b650844bdf2f9371bbcb4386eb8"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-18-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1403186,
+      "sha256": "ff7d343abd39d4bee2baa886ed617a46befe6f8e4217a92c7a4029260d76de56"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-20-zoom.jpg",
+      "width": 2160,
+      "height": 2288,
+      "bytes": 1387636,
+      "sha256": "44d3d8f0ec7da9b4e1147f30c0aa7cab06e41c603c184c179f7ded31d6ee5169"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-21-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1159676,
+      "sha256": "505ced715e43030be9b113cd82e814fbbea6436c0d450cf58f61c4896bf03911"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-22-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 988452,
+      "sha256": "0ad5eea295ef066bfea3216818b6a8629f120d4fac8a22ee9ee035731340cccb"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-23-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1196023,
+      "sha256": "174559e39bcc67cd7da2c4eee5ed85dd2e7b6ddcfd048460b6366d89d2a82096"
+    },
+    {
+      "path": "Images/Corso-di-Buono/corso-di-buono-24-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1312056,
+      "sha256": "c5cbb9ac8c5e6cd85ba50cb113a3b5a84db7bfd76f7bf1aae634f3b0f002dbd1"
+    },
+    {
       "path": "Images/Dagulf/dagulf-13-zoom.jpg",
       "width": 1625,
       "height": 2544,

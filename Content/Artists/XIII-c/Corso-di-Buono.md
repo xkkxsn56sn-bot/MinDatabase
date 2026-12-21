@@ -1,161 +1,351 @@
 ---
 layout: entry
-title: Corso di Buono
-subtitle: Also known through documents as a Florentine painter and rector of the Painters' Guild
-dates: c. 1250/1260 – after 1295
+title: "Corso di Buono"
+subtitle: "Florentine painter, recorded as rector of the painters in 1295, who signed and dated the frescoes of the former church of San Giovanni Evangelista at Montelupo Fiorentino in 1284"
+dates: "Active c. 1270 – early fourteenth century; documented 1284–1295"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Corso di Buono, son of Buono"
-      - label: "Signed work"
-        value: "Frescoes in San Lorenzo, Montelupo Fiorentino, 1284, with his signature"
-      - label: "Office"
-        value: "Rector of the Painters' Guild in 1295, with Rossello di Lottiere"
-      - label: "Family"
-        value: "A brother, Segnorello di Buono; his wife Lore, recorded in later documents as his widow"
+        value: "Corso di Buono; the patronymic names his father, Buono"
       - label: "Activity"
-        value: "Florence and its contado"
+        value: "Painter of panels and murals in Florence and its territory"
+      - label: "Documents"
+        value: "Recorded as 'rector pictorum' in a Florentine document of 1295; according to Anna Floridia, the title also appears in an inscription in the Montelupo frescoes of 1284 and in notarial acts from 1294"
+      - label: "Signed work"
+        value: "Frescoes in the former church of San Giovanni Evangelista, now San Lorenzo, Montelupo Fiorentino, signed and dated 1284"
+      - label: "Documentary status"
+        value: "The only signed and dated work; all the others are attributions"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Born presumably around the middle of the thirteenth century, in Florence or its territory; his guild office suggests a birth no later than 1250 or 1260"
-      - "The Montelupo cycle is his only confirmed work; the other works are attributions"
-      - "No documented children; no signed works by his brother Segnorello"
-      - "Date, place and cause of death unknown; presumed shortly after 1295"
+      - "Known before the discovery of the Montelupo frescoes only from the document of 1295"
+      - "His catalogue was built by attribution from the Montelupo frescoes, mainly by Pier Paolo Donati, Miklós Boskovits, Angelo Tartuferi and Luciano Bellosi"
 
   - title: "CHRONOLOGY"
     pairs:
+      - label: "c. 1270"
+        value: "Probable beginning of his activity, according to Tartuferi; Bellosi traces a development from the early 1270s"
+      - label: "Before 1284"
+        value: "The Madonna of Remole and the painted Cross in a private collection in Turin, in Bellosi's sequence"
       - label: "1284"
-        value: "Frescoes in the Pieve of San Lorenzo, Montelupo Fiorentino"
-      - label: "1295"
-        value: "Rector of the Painters' Guild"
-      - label: "After 1295"
-        value: "Death, presumably in the last years of the thirteenth century or the first years of the fourteenth; Lore later recorded as his widow"
+        value: "Signed and dated frescoes at Montelupo Fiorentino"
+      - label: "1290–1300"
+        value: "Dating proposed by Anna Floridia for the wall paintings of Sant'Andrea a Mosciano"
+      - label: "1294–1295"
+        value: "Notarial acts from 1294 (Baldini, cited by Floridia); 'rector pictorum' in 1295"
+      - label: "Early fourteenth century"
+        value: "Possible date of the Madonna della Misericordia at Signa, according to Bellosi"
 
   - title: "KEY WORKS"
     list:
-      - "Christ Pantocrator among cherubs, Saint John the Evangelist and the Miracles of Saint John the Evangelist, with the painter's signature, 1284, fresco, San Lorenzo, Montelupo Fiorentino"
-      - "Mosaics of the Stories of Saint John the Baptist, vault of the Baptistery, Florence (attributed)"
-      - "Frescoes in the Oratory of San Jacopo at Girone (attributed)"
-      - "Frescoes in Sant'Andrea a Mosciano (attributed)"
-      - "Madonna della Misericordia (attributed)"
-      - "Madonna and Child enthroned with Saints, panel sold at Christie's"
+      - "Christ blessing between two cherubim and two stories of Saint John the Evangelist, fragmentary frescoes signed and dated 1284, Montelupo Fiorentino, former church of San Giovanni Evangelista, now San Lorenzo"
+      - "Madonna and Child enthroned with two angels and two saints, panel, Pieve di San Giovanni Battista a Remole, Pontassieve (attributed by Boskovits)"
+      - "Painted Cross with the Virgin, Saint John, two prophets and the Denial of Peter, Turin, private collection (attributed by Bellosi)"
+      - "Madonna and Child enthroned with the Annunciation, panel from San Jacopo al Girone, on deposit at Santo Stefano al Ponte, Florence (attributed by Bellosi)"
+      - "Wall paintings with prophets, among them Isaiah and perhaps King David, Sant'Andrea a Mosciano, Scandicci (attributed by Donati)"
+      - "Madonna della Misericordia, fresco, and probably the decoration of the triumphal arch, San Lorenzo, Signa (attributed by Tartuferi)"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Baptistery mosaics: Corso identified as a key hand by art historians, notably Luciano Bellosi"
-      - "Girone, Sant'Andrea a Mosciano, the Madonna della Misericordia and the Christie's panel: attributions, not documented works"
-      - "Journeys to Assisi and Rome: suggested by his style; no document places him there"
+      - "Painted Cross from San Prospero a Cambiano: given to Corso by Tartuferi on a suggestion of Boskovits; for Bellosi a late product of his immediate circle"
+      - "Small Cross in the Harvard Art Museums (Fogg Museum), Cambridge, Massachusetts: 'perhaps' Corso for Bellosi; catalogued by the museum as by an unidentified Florentine artist"
+      - "Madonna and Child with two angels, Misericordia, Lastra a Signa: Corso for Boskovits; Salerno di Coppo for Bellosi"
+      - "Madonna and Child with two angels, Worcester Art Museum: Corso for Boskovits; for Bellosi a more modest painter close to the Magdalen Master"
+      - "Mosaics of the Baptistery dome in Florence: Corso's part, and whether he worked under Cimabue or on his own, is debated (Floridia, citing Schwarz)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Cimabue the primary influence; Corso perhaps worked under or beside him, possibly at the Baptistery"
-      - "The expressive weight of Coppo di Marcovaldo"
-      - "Volume and spatial authority from Pietro Cavallini and the Roman school"
-      - "Selective borrowings from the young Duccio"
-      - "The maniera greca joined to a new emphasis on narrative and emotion"
-      - "Deep-set, almond-shaped eyes, long noses and small pursed mouths"
-      - "Figures standing on clouds beside the Virgin at Girone"
+      - "Trained in the circle of the Magdalen Master and of Meliore, according to Tartuferi"
+      - "'An intelligent parallel of Cimabue' in the works of his maturity, in Roberto Longhi's phrase quoted by Tartuferi"
+      - "For Tartuferi, Cimabue's influence was limited and did not change the narrative character of his painting"
+      - "Bellosi links the Turin Cross with the later Crosses of Cimabue and with the expressive head types of Giunta Pisano"
+      - "At Mosciano, cord lines for the axes, freehand drawing, ochre tones and azurite over a morellone base (Andrea Vigna)"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The clergy of the Pieve of San Lorenzo, Montelupo Fiorentino"
-      - "The Arte di Calimala, responsible for the Baptistery of Florence"
-      - "Probably confraternities, mendicant houses and private patrons"
-      - "The Arte dei Medici e Speziali, which eventually took in the painters"
+      - "No patron of Corso is named in the documents or in the studies used for this page"
+      - "Churches of Florence and its territory: Montelupo Fiorentino, Remole, Sant'Andrea a Mosciano, San Lorenzo at Signa and San Jacopo al Girone"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "A bridge between the generation of Coppo di Marcovaldo and the rise of Giotto"
-      - "No school of followers carried his name into the new century"
-      - "The Montelupo cycle helps to date similar anonymous frescoes"
-      - "Fragments of the Montelupo frescoes made visible again by modern restorations"
+      - "Rediscovered by Giorgio Castelfranco, who published the Montelupo frescoes in 1934–1935"
+      - "Catalogue enlarged by Donati (1972), Boskovits (1976), Tartuferi (1985 and 1990) and Bellosi (1988)"
+      - "The Mosciano fragments were restored for the twentieth edition of Restituzioni, published in Restituzioni 2025"
 
 scholars:
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
+  - title: "Conti, Alessandro"
+    url: "/scholars.html#conti-alessandro"
+  - title: "Donati, Pier Paolo"
+    url: "/scholars.html#donati-pier-paolo"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Marques, Luiz"
+    url: "/scholars.html#marques-luiz"
+  - title: "Milanesi, Gaetano"
+    url: "/scholars.html#milanesi-gaetano"
+  - title: "Offner, Richard"
+    url: "/scholars.html#offner-richard"
+  - title: "Ragghianti, Carlo Ludovico"
+    url: "/scholars.html#ragghianti-carlo-ludovico"
+  - title: "Salmi, Mario"
+    url: "/scholars.html#salmi-mario"
+  - title: "Sirén, Osvald"
+    url: "/scholars.html#siren-osvald"
+  - title: "Tartuferi, Angelo"
+    url: "/scholars.html#tartuferi-angelo"
 ---
 
-The origins of *Corso di Buono*, a pivotal figure in late thirteenth-century Florentine painting, are rooted in the artisan class that flourished alongside the economic expansion of the commune. Born presumably around the middle of the thirteenth century in Florence or its immediate territories, Corso carried a patronymic indicating his father was named Buono, a common Tuscan name of the era which may suggest a lineage of craftsmen or minor merchants. Archival traces have recently illuminated his domestic sphere, revealing the existence of a brother named *Segnorello di Buono*, a relationship that implies a stable family network typical of the *popolo* class asserting its rights in republican Florence. The most significant domestic document concerns his wife, *Lore*, who is recorded as his widow in later records, establishing both his marital status and the survival of his spouse after his death. This mention of *Lore vedova di Corso* provides a rare glimpse into the private life of a thirteenth-century artist, a category of professional often visible only through contracts and guild matriculations rather than personal relationships. The family likely resided within one of the growing *sestieri* of Florence, embedded in the neighborhood networks that defined civic identity before the full consolidation of the major guilds. His social standing was not merely that of a manual laborer but of a respected master, a status confirmed by his eventual elevation to a leadership role within the nascent artistic community of the city.
+## Introduction
 
-The professional recognition of Corso di Buono culminated in his appointment as a *Rector of the Painters' Guild* in 1295, a position of significant administrative and social weight. This role, shared with his contemporary *Rossello di Lottiere*, indicates that Corso had achieved the highest level of trust among his peers, entrusted with adjudicating disputes and overseeing the standards of the craft. Being elected Rector implies a mature age and a long-established career, supporting the hypothesis of a birth date no later than 1250 or 1260 to allow for decades of professional ascent.
+Corso di Buono was a Florentine painter of the second half of the thirteenth century. His only signed and dated work is a group of frescoes of 1284 in the former church of San Giovanni Evangelista, now San Lorenzo, at Montelupo Fiorentino. A Florentine document of 1295 calls him "rector pictorum", a rector of the painters.
 
-This guild leadership coincided with the crystallization of the Florentine artistic identity, distinguishing painters from mere decorators and aligning them with the intellectual currents of the city’s major trades. The *Arte dei Medici e Speziali*<a href="/endnotes.html#fn-guild-physicians-apothecaries" class="footnote"><sup>1</sup></a>, which eventually subsumed the painters, was a hub of political power, and Corso’s involvement suggests he was politically enfranchised and active in the commune’s governance. His tenure as Rector would have required him to balance his workshop production with civic duties, marking him as a "painter-citizen" typical of the age of Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>2</sup></a>. It is within this structured, regulated environment that his family's fortunes were secured, allowing his widow Lore to retain a recognized social position after his demise.
+All his other works are attributions. They were gathered around the Montelupo frescoes in the twentieth century. According to [Angelo Tartuferi](/scholars.html#tartuferi-angelo), Corso began to paint around 1270, close to [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) and the [Magdalen Master](/Content/Artists/XIII-c/Maestro-della-Maddalena.html). In his mature works he became, in a phrase of [Roberto Longhi](/scholars.html#longhi-roberto) quoted by Tartuferi, "un intelligente parallelo di [Cimabue](/Content/Artists/XIII-c/Cimabue.html)". [Luciano Bellosi](/scholars.html#bellosi-luciano) traced a line of development from the early 1270s to the first years of the fourteenth century. For Bellosi, Corso's works are evidence that Tuscan painting dominated by Cimabue also produced strong personalities of its own.
 
-The structure of Corso's immediate family suggests the possibility of a collaborative workshop, a standard model for artistic production in thirteenth-century Tuscany where skills were transmitted patrilineally or fraternally. While no signed works by his brother Segnorello have surfaced, the presence of a male sibling in the documentary record often points to a shared economic enterprise or business partnership. The "di Buono" clan may have operated as a collective entity, pooling resources for materials like gold leaf and lapis lazuli which required significant capital outlay.
+## Documents and inscription
 
-Such family workshops were the engines of artistic output, allowing masters like Corso to undertake labor-intensive fresco cycles in the Florentine contado while maintaining a presence in the city. The survival of his name in legal documents involving his widow and brother-in-law hints at a succession plan or inheritance issues that necessitated legal intervention, a common occurrence for successful artisan families. This legal footprint distinguishes Corso from the anonymous masses of "Maestri" and anchors him in the concrete reality of Florentine civil law. Thus, the "family" of Corso di Buono was not just a domestic unit but an economic corporation essential to his artistic output.
+Before 1934 Corso was known only from a Florentine document of 1295. It records him as "rector pictorum" (Bellosi), or "rectore pictorum" in the transcription cited by Tartuferi from [Milanesi](/scholars.html#milanesi-gaetano) (1901, no. 16, p. 13).
 
-The chronological trajectory of Corso's life is bracketed by his known activity in the 1280s and his documented status in 1295, with his death occurring sometime thereafter. The exact date of his passing remains unrecorded, but the reference to Lore as a widow suggests he died before the turn of the century or very shortly into the Trecento. His career therefore spans the critical transition period between the dominance of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) and the rise of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), a generational bridge that his family life likely reflected. The absence of documented children does not preclude their existence, as apprenticeship contracts often serve as the only record of offspring entering the trade. If Corso died without a direct artistic heir, his workshop's templates and commissions would have passed to his senior assistants or perhaps back to his brother's line. The silence of the archives regarding a "son of Corso" painter suggests that his specific artistic lineage may have ended with him, or was absorbed into larger workshops. Nevertheless, the documented existence of Lore and Segnorello ensures that Corso di Buono is perceived not as a mythical artistic force, but as a flesh-and-blood Florentine burgher.
+Anna Floridia gives further evidence. In her entry on the Mosciano frescoes she writes that the title "Rettor Pictorum" is attested by an inscription of 1284 in the frescoes of San Lorenzo at Montelupo. She adds that it appears in many notarial acts from 1294 onwards, citing Baldini (2020, p. 239). Bellosi and Tartuferi cite only the document of 1295. The two accounts are given here side by side.
 
-The ultimate dissolution of his family line is obscured by the passage of time, yet the few surviving names provide a vital human context to his surviving corpus. The widow Lore likely managed the liquidation or transfer of his professional assets, a role often thrust upon widows of master craftsmen who controlled valuable tools and drawings. Segnorello’s interaction with the family assets further illustrates the tight-knit economic bonds that sustained the artist’s career during his lifetime. In the volatile political climate of late thirteenth-century Florence, characterized by the conflict between Guelphs<a href="/endnotes.html#fn-guelphs" class="footnote"><sup>3</sup></a> and Ghibellines<a href="/endnotes.html#fn-ghibellines" class="footnote"><sup>4</sup></a>, family solidarity was a survival mechanism. Corso’s ability to secure prestigious commissions and guild office implies that his family successfully navigated these factional divides. His biography, though fragmentary, thus reflects the broader social history of the Florentine *arti*, where family honor, guild status, and artistic skill were inextricably linked. The "Buono" legacy, therefore, resides not just in the frescoes of Montelupo but in the archival fragments of a family that lived and worked at the dawn of the Renaissance.
+## The rediscovery of the painter
 
-## Patronage
+Giorgio Castelfranco found the frescoes of Montelupo and published them in the *Bollettino d'arte* of 1934–1935. Their signature and date linked the name in the document of 1295 to a group of paintings. [Mario Salmi](/scholars.html#salmi-mario) cited them in 1935 as an example of a Byzantine manner "attenuato", softened and joined to strong contrasts of light (Tartuferi).
 
-The artistic career of Corso di Buono was sustained by a diverse network of patrons ranging from rural parish authorities to the most powerful civic guilds of Florence. His most definitive commission came from the Pieve of San Lorenzo in Montelupo Fiorentino, a church located strategically in the Florentine countryside. This commission, dated 1284, indicates that Corso was favored by the secular clergy governing the *contado*, who sought to update their liturgical spaces with the modern "Greek" style popular in the city. The frescoes in San Lorenzo were not a provincial afterthought but a deliberate investment by a parish experiencing the economic reorganization of the countryside. The choice of Corso, a master capable of monumental narrative, suggests the patrons had significant resources and aimed to emulate the grandeur of urban basilicas. This project likely required the artist to relocate his workshop temporarily, highlighting the mobility inherent in the patronage system of the time. The clergy of Montelupo, by hiring a Florentine rector-to-be, demonstrated their ambition to align their local religious center with the metropolitan aesthetic standards.
+Longhi praised the painter. [Pier Paolo Donati](/scholars.html#donati-pier-paolo) gave him the wall paintings of Sant'Andrea a Mosciano in 1972. [Miklós Boskovits](/scholars.html#boskovits-miklos) added more works in his book on Cimabue and the precursors of Giotto (1976, entry 57). Tartuferi wrote an article on Corso in *Arte cristiana* in 1985. Bellosi gave him the Madonna of San Jacopo al Girone in 1985 and a painted Cross in a private collection in Turin in 1988. Tartuferi then catalogued the works in *La pittura a Firenze nel Duecento* (1990). Floridia credits him with the reconstruction of the corpus.
 
-Beyond the rural clergy, Corso di Buono is strongly linked to the prestigious patronage of the *Arte di Calimala*<a href="/endnotes.html#fn-calimala" class="footnote"><sup>5</sup></a>, the guild responsible for the maintenance and decoration of the Florence Baptistery. Art historians, notably [Luciano Bellosi](/scholars.html#bellosi-luciano), have identified Corso as a key hand in the mosaics of the Baptistery vault, specifically in the *Stories of St. John the Baptist*. This attribution places him in the service of the wealthiest and most influential corporate body in Florence, the wool merchants who funded the city’s most sacred edifice. Working for the Calimala was the apex of a Florentine artist's career, requiring not just technical skill in mosaic design but the ability to work within a grand theological program. The patrons of the Baptistery demanded a style that conveyed both imperial majesty and clear narrative legibility, a balance Corso struck in his scenes. His involvement implies he was trusted to succeed or collaborate with giants like [Cimabue](/Content/Artists/XIII-c/Cimabue.html), integrating his work into a seamless civic monument. This patronage elevated Corso from a mere painter of frescoes to a creator of the city's spiritual identity.
+Bellosi did not accept all the additions. He removed two Madonnas, at Lastra a Signa and at Worcester, and added the Girone Madonna, the Turin Cross and, with a question, a small Cross at Cambridge, Massachusetts.
 
-The religious orders, particularly the Franciscans and Augustinians<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>6</sup></a>, likely formed another crucial pillar of Corso’s professional support, given the prevalence of their commissions in this period. While specific contracts are lost, the iconography of his attributed works, such as the *Madonna and Child*, often aligns with the devotional needs of the mendicant friars who championed a more humanized Christ. The presence of his works in oratories and parish churches suggests he was a preferred artist for confraternities, lay groups dedicated to communal prayer and charity. These corporate patrons were instrumental in funding the proliferation of images in the late Duecento, requiring artists to produce works that inspired collective piety. The *Madonna della Misericordia* attributed to him reflects this confraternal patronage, as the subject explicitly depicts the Virgin sheltering a collective group of devotees. Such images were typically commissioned by *Laudesi* companies or flagellant groups, who pooled their members' dues to hire a master of Corso’s caliber. Thus, his patronage base extended deep into the lay religious fabric of Tuscan society.
+## Works
 
-Private devotion also played a role in Corso’s output, evidenced by the survival of smaller panel paintings intended for domestic altars or private chapels. The panel auctioned at Christie's, depicting the *Madonna and Child enthroned with Saints*, would have been commissioned by a wealthy individual or family for personal worship. These private patrons were often members of the mercantile class who sought to secure their salvation through the endowment of specific altarpieces. The inclusion of specific saints, such as Bartholomew, often signaled the name-saint of the donor or a patron of their specific guild or neighborhood. Dealing with private clients required Corso to be adaptable, scaling his monumental style down to the intimate dimensions of a wooden panel. These commissions provided a steady stream of income between the larger, more sporadic public projects like frescoes and mosaics. The intimacy of these works suggests a clientele that valued the "modern" emotive quality Corso brought to traditional Byzantine icons.
+The works below follow the order that Bellosi proposed in 1988: Remole, the Turin Cross, Montelupo, Girone, Mosciano and Signa. The Cambiano and Cambridge Crosses, the rejected attributions and the Baptistery mosaics come after them.
 
-The Oratory of San Jacopo at Girone represents another specific locus of patronage, indicating Corso’s activity in the smaller centers along the Arno valley. Here, the patrons were likely a local confraternity or a wealthy family with rights to the chapel, seeking to adorn it with the latest Florentine visual language. The attribution of frescoes in this location points to a consistent demand for his services in the immediate periphery of Florence, a zone where wealthy urbanites maintained villas and supported local churches. The patrons at Girone seemingly appreciated Corso’s ability to integrate complex spatial arrangements, such as figures standing on clouds, which was an innovative motif for the time. This commission reinforces the picture of an artist who was the "go-to" master for high-quality mural work within about 30 kilometres of the city. It also highlights the decentralized nature of patronage, where significant innovations could occur in minor oratories as well as great cathedrals. Ultimately, Corso’s patrons were united by a desire for the *gravitas* and narrative clarity that defined his mature style.
+### The Madonna of Remole
 
-The economic context of 1284, the year of the Montelupo frescoes, provides the final key to understanding his patronage; it was a time of post-war reconstruction following the Ghibelline defeat. The Guelph victory led to a resurgence in building and decoration, as the victorious party and its allies sought to stamp their authority on the landscape through art. Corso’s patrons were likely aligned with this Guelph resurgence, using religious art to express gratitude for peace and political stability. The specific mention of "fanciulli morti" (dead children) in his Montelupo subject matter might even reflect a patron’s specific votive request related to a family tragedy or a local miracle. This responsiveness to the specific emotional and votive needs of his clients marks the shift towards the more personalized patronage relations of the Trecento. By serving this mix of civic, ecclesiastical, and private interests, Corso di Buono navigated the complex market of a booming pre-Renaissance economy.
+The panel is in the Pieve di San Giovanni Battista at Remole, near Pontassieve. It shows the Madonna and Child enthroned with two angels and two saints, and measures 1.75 × 0.87 m (Tartuferi).
 
-## Painting Style
+[Osvald Sirén](/scholars.html#siren-osvald) published it in 1926 as a work of the Magdalen Master, on a suggestion of [Offner](/scholars.html#offner-richard). Later writers placed it close to that master. [Alessandro Conti](/scholars.html#conti-alessandro) named its author the "Maestro di Remole" in 1983. Boskovits gave it to Corso in 1976. Tartuferi accepted the attribution in 1985 and dated the panel around 1285.
 
-Corso di Buono’s artistic style represents a sophisticated synthesis of the dominant "**maniera greca**" and the emerging naturalism that would characterize the Florentine school. His visual language is grounded in the Byzantine tradition, yet he disrupts its static formulas with a newfound emphasis on narrative urgency and emotional expression. In the *Christ Pantocrator* of Montelupo, the artist adheres to the hieratic scale and frontal rigidity required by the subject, but infuses the face with a melancholic gravity that departs from standard schematization. The modeling of the flesh is achieved through dense, thread-like highlights (*chrysography* in earlier works, but here evolved into filamentous paint strokes) that follow the muscular structure of the face. This technique creates a sense of volume that begins to break away from the flat, paper-like surfaces of the mid-thirteenth century. His figures possess a corporeal weight, occupying space with a solidity that anticipates the monumentalism of Giotto. The drapery in his frescoes is not merely decorative but responds to the body underneath, falling in heavy, rhythmic folds that suggest gravity. Corso’s style is thus defined by this tension between the sacred geometry of the icon and the organic irregularity of living form.
+Bellosi had thought of Corso for the panel since some time after its exhibition at *Firenze restaura* in 1972. He agreed with Boskovits, and saw in the Madonna a Corso not yet drawn into the orbit of Cimabue. For Bellosi it was not a work of the Magdalen Master but rather a model for him. He compared its quick handling with the "abbreviatura luministica" that Castelfranco had seen at Montelupo. He made it the earliest of Corso's surviving works. Tartuferi instead placed it in a more advanced phase of the painter's career.
 
-A defining characteristic of Corso’s work is his capability as a "narratore innovato" (innovative narrator), particularly evident in the *Miracles of St. John the Evangelist* at Montelupo. Unlike the isolated, iconic scenes of earlier generations, Corso’s compositions flow with a dynamic storytelling energy that guides the viewer’s eye across the wall. In the scene of the *Resurrection of Drusiana* or the *Resurrection of the dead children*, the figures interact with dramatic gestures of surprise, grief, and supplication. He utilizes architectural backdrops not just as frames, but as stage sets that create a credible, albeit shallow, depth for the action to unfold. The spatial relationships are intuitive rather than mathematical, yet they successfully convey the crowding and movement of an urban miracle. This narrative drive connects him to the Roman school of [Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html), suggesting a shared interest in reviving the storytelling power of early Christian art. His figures turn and twist, breaking the strict frontality to engage with one another, creating a psychological web within the painting.
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-11.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-11-zoom.jpg" alt="Tall narrow panel: the Virgin in a dark green mantle sits on a red cushioned throne and holds the Child in a red tunic; two small angels lean over the throne back, and two small saints stand at the foot, John the Baptist in a hair shirt on the left and a bishop in red on the right.">
+  <figcaption>Madonna and Child enthroned with two angels and two saints, attributed to Corso di Buono, tempera on panel, 1.75 × 0.87 m. Pontassieve, Pieve di San Giovanni Battista a Remole. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_o_corso_di_buono_(attr.),_madonna_col_bambino_in_trono_tra_s._g._battista_e_un_santo_vescovo,_1275-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The chromatic palette employed by Corso di Buono is rich and somber, favoring deep ochres, terracotta reds, and mineral greens that anchor his scenes in an earthly reality. In his fresco work, he demonstrates a mastery of the *buon fresco* technique, allowing for durability and a matte finish that enhances the legibility of the narrative from a distance. The use of azurite for backgrounds, often applied *a secco* and subsequently lost, originally provided a stark, heavenly contrast to the warm tones of the figures. In his panel paintings, such as the *Madonna and Child*, his color becomes more jewel-like, utilizing the translucency of tempera to create glowing skin tones and saturated vestments. He frequently employs gold leaf not just for backgrounds but for the striations on robes, a Byzantine survival that he uses to denote divine light. However, even in his use of gold, there is a restraint and discipline that focuses attention on the plastic form of the saint or deity. The interplay of light and shadow is rendered through gradual tonal shifts rather than sharp contrasts, giving his forms a rounded, sculptural quality.
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-12.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-12-zoom.jpg" alt="Detail of the upper part: the Virgin, with a dark mantle over a red veil, holds the Child, who stretches both arms towards her; two angels in white robes look down from behind the red draped throne.">
+  <figcaption>Madonna and Child enthroned with two angels and two saints, attributed to Corso di Buono, detail of the Virgin, the Child and the angels. Pontassieve, Pieve di San Giovanni Battista a Remole. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_o_corso_di_buono_(attr.),_madonna_col_bambino_in_trono_tra_s._g._battista_e_un_santo_vescovo,_1275-1300_ca._02_angeli.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The treatment of facial types is one of the most recognizable "signatures" of Corso’s style, distinguishing him from his contemporaries like Cimabue or the [Magdalen Master](/Content/Artists/XIII-c/Maestro-della-Maddalena.html). His faces often feature deep-set, almond-shaped eyes with heavy upper lids that impart a sorrowful or meditative expression. The noses are long and aquiline, structured with strong highlighting down the ridge, while the mouths are small and tightly pursed, often set above a prominent chin. This physiognomy bears a family resemblance to the mosaics in the Florence Baptistery, reinforcing the attribution of those works to his hand. There is a distinct "furrowed" quality to the brows of his elderly male saints, conveying wisdom and the burden of prophecy. In contrast, his female figures and angels possess a smoother, more generalized beauty, though they retain the substantial neck and broad shoulders typical of his robust figure style. These facial conventions allow his characters to project emotion across the nave of a church, bridging the physical distance to the worshiper.
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-13.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-13-zoom.jpg" alt="Detail of the lower left corner: a small barefoot John the Baptist in a hair shirt holds an unrolled scroll beside the red folds of the Virgin's robe and the red footstool.">
+  <figcaption>Madonna and Child enthroned with two angels and two saints, attributed to Corso di Buono, detail of the saint on the left. Pontassieve, Pieve di San Giovanni Battista a Remole. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_o_corso_di_buono_(attr.),_madonna_col_bambino_in_trono_tra_s._g._battista_e_un_santo_vescovo,_1275-1300_ca._03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Spatial composition in Corso’s paintings reveals an ambitious attempt to organize figures in three-dimensional space, even before the codification of linear perspective. In the Oratory of Girone, the motif of figures standing on a "bit of cloud" flanking the Virgin demonstrates an interest in levitation and celestial hierarchy that requires spatial layering. He attempts to show figures overlapping one another to create depth, avoiding the "isocephaly" (heads all at one level) common in earlier medieval art. His architectural structures, though often skewed in perspective, are rendered with attention to coffered ceilings and receding side walls, inviting the viewer into the scene. The "throne" structures in his *Maestà* representations are complex wooden or marble edifices, often viewed from a slightly lowered angle to enhance the monumentality of the sitter. This concern for the "box" of space anticipates the spatial revolutions of the coming decades. He struggles constructively with the problem of placing solid bodies in a void, a struggle that gives his work a powerful, experimental energy.
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-14.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-14-zoom.jpg" alt="Detail of the lower right corner: a small tonsured bishop in a red chasuble with a white pallium holds a book and raises his right hand, beside the green and red drapery of the Virgin.">
+  <figcaption>Madonna and Child enthroned with two angels and two saints, attributed to Corso di Buono, detail of the saint on the right. Pontassieve, Pieve di San Giovanni Battista a Remole. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_o_corso_di_buono_(attr.),_madonna_col_bambino_in_trono_tra_s._g._battista_e_un_santo_vescovo,_1275-1300_ca._04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The influence of the Roman school, particularly the volumetric style of Pietro Cavallini, is a subtle but pervasive element in Corso’s stylistic DNA. This "Roman" quality manifests in the toga-like wrapping of the drapery and the noble, almost senator-like bearing of his apostles and prophets. Unlike the frantic, wind-blown lines of the purely Byzantine style, Corso’s drapery has a majestic slowness, hanging in broad loops that suggest heavy wool rather than silk. This connection suggests he valued the revival of Late Antique dignity that was emanating from Rome and Assisi. The solidity of his forms offers a counter-narrative to the Sienese elegance of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html), aligning Corso more with the "prosaic" and structural tendency of Florentine art. His art seeks to convince the viewer through mass and presence rather than through decorative linearity. This synthesis of Roman gravity and Florentine narrative makes him a crucial precursor to Giotto.
+### The painted Cross in Turin
 
-Comparison with Cimabue serves as the ultimate benchmark for defining Corso di Buono’s unique stylistic position in the late Duecento. While Cimabue achieves a transcendent elegance and a tragic emotional pitch, Corso’s style is more grounded, perhaps even more "rustic" and direct in its storytelling. Cimabue’s lines are often sharper and more metallic; Corso’s are softer, blurring the edges to enhance the sense of volume. Where Cimabue’s figures sometimes seem to float in a divine aether, Corso’s stand firmly on the ground or on their architectural platforms. Corso lacks the extreme refinement of Cimabue’s Santa Croce crucifix, but he compensates with a robust narrative clarity that serves the didactic purpose of the church. He adopts Cimabue’s innovation of emotional engagement but filters it through a sturdier, less courtly temperament. Ultimately, Corso di Buono’s style is the bridge between the sublime icon and the human drama, a necessary step in the evolution of Western painting.
-
-## Artistic Influences
-
-The towering figure of *Cimabue* stands as the primary and most inescapable influence on Corso di Buono’s artistic formation. As the dominant master of Florence during Corso’s youth and maturity, Cimabue provided the template for everything from the design of a crucifix to the layout of a fresco cycle. Corso’s adoption of the "**maniera greca**" was undoubtedly filtered through Cimabue’s modernized, emotive version of that style, which prioritized dramatic engagement over ritualistic repetition. The structural logic of Corso’s faces—the way the highlights build up the nose and forehead—is a direct borrowing from Cimabue’s workshop practices. It is highly probable that Corso worked directly under or alongside Cimabue, perhaps at the Baptistery, absorbing the master’s monumental approach to figure composition. However, Corso did not merely copy; he absorbed the *authority* of Cimabue’s figures while simplifying their linear complexity for his own narrative ends. This relationship was likely one of a senior disciple to a master, defining the horizon of Corso's artistic possibilities.
-
-Beyond Cimabue, the legacy of *Coppo di Marcovaldo* exercised a profound, foundational influence on Corso’s generation. Coppo, active earlier in the century, had introduced a rugged, expressive power to Florentine painting, often characterized by agitation and dark, moody coloring. Corso inherited this "expressionist" tendency, visible in the intense, sometimes grim visages of his saints and the dramatic contortions of his figures in miracle scenes. The influence of Coppo is what gives Corso’s work its archaic weight, preventing it from becoming too sweet or decorative. Specifically, the way Corso paints the "Christus Patiens" or the suffering figures in his narratives echoes the raw emotionalism of Coppo’s crucifixes. This influence connects Corso to the deeper, local traditions of Florence, rooting his art in the civic history of the commune before the arrival of the newer Gothic trends. It provides the "bass note" of solemnity that underlies his entire oeuvre.
-
-The *Young Duccio*, who was active in Florence and likely collaborated with Cimabue, represents a softer, lyrical influence that tempered Corso’s Florentine severity. Duccio’s early works, such as the *Rucellai Madonna*, introduced a flowing, calligraphic line and a sweeter, more humanized facial type that Corso seems to have observed and selectively integrated. While Corso never adopted the full Sienese decorative schema, traces of Duccio’s influence can be seen in the graceful gestures of his angels and the more fluid drapery of his Virgin figures. This interaction suggests a porous artistic border between Florence and Siena, where ideas traveled freely between workshops. Corso’s ability to soften the rigid Byzantine mask into a face capable of maternal tenderness likely owes a debt to the Sienese master’s innovations. This "Ducciesque" element adds a layer of refinement to Corso’s otherwise robust style, showing him to be open to the cross-currents of Tuscan art.
-
-The Roman school, epitomized by *Pietro Cavallini* and the artists working at Assisi, provided Corso with a crucial lesson in volume and spatial illusionism. The Roman artists were rediscovering the spatial qualities of Early Christian and Antique art, creating figures that looked like statues wrapped in togas rather than flat cutouts. Corso’s interest in giving his figures three-dimensional bulk and placing them in believable architectural settings strongly suggests he was looking south to these developments. This influence was likely transmitted through the great construction site of the Basilica of San Francesco in Assisi, where Roman and Tuscan masters worked side by side. The "Roman" quality in Corso’s work is what makes him seem "advanced" for the 1280s, as he participates in the recovery of plastic form that would define the Renaissance. It is this solidity that separates him from the more linear, decorative Byzantine painters of the era.
-
-Finally, the pervasive tradition of Byzantine art itself remained the grammar and vocabulary of Corso’s visual language, even as he modified its syntax. The iconographic formulas—how to depict the Pantocrator, how to arrange a Dormition or a Baptism—were inherited from centuries of Eastern tradition. Corso respected these conventions, understanding that his audience relied on them for legibility and theological correctness. His "influence" here was the entire accumulated weight of Christian visual culture, which he did not reject but sought to animate from within. The gold backgrounds, the stylized rock formations, and the symbolic hand gestures in his work are all tributes to this enduring lineage. His achievement was not to discard Byzantium, but to make it speak Italian; to take the eternal, timeless icon and force it to act out a specific, momentary drama. This tension between the static Byzantine prototype and the dynamic Italian variation is the core of his artistic identity.
-
-## Travels
-
-The geography of Corso di Buono’s career was primarily centered on Florence and its immediate *contado*, yet the necessity of his trade would have compelled him to travel within the region. The commission for San Lorenzo in Montelupo, situated about 20 kilometres west of Florence, required a significant logistical relocation for him and his assistants. Traveling to Montelupo in the 1280s involved navigating the Arno valley, a journey that placed him in contact with the smaller towns and parish networks that linked the metropolis to Pisa. This "commuter" travel was essential for fresco painters, who had to work on-site for weeks or months while the plaster was wet, unlike panel painters who could export their wares. The stay in Montelupo would have immersed him in the local culture of the Valdarno, perhaps exposing him to Pisan influences traveling up the river. These short-range travels defined the operational radius of a successful Florentine workshop.
-
-The attribution of works in the Oratory of San Jacopo at Girone further confirms Corso’s mobility within the suburban belt of Florence. Girone, located just a few miles upstream from the city, represents the local orbit of his activity, where he extended the artistic language of the city into the surrounding territory. These minor travels were crucial for disseminating the new style of the capital to the periphery, effectively "colonizing" the countryside with Florentine visual culture. It implies a career built not just on one or two great cathedral projects, but on a steady itinerary of commissions in the villas and hamlets along the river. This pattern of movement suggests a business model dependent on a network of local contacts and reliable transport. It also highlights the physical demands of the profession, requiring the artist to be a traveler on the dusty roads of Tuscany.
-
-Beyond these documented local movements, it is historically and stylistically probable that Corso traveled to Assisi, the epicenter of artistic innovation in late thirteenth-century Italy. The Basilica of San Francesco acted as a magnet for every ambitious painter in the peninsula, and the stylistic affinities between Corso’s work and the frescoes there are too strong to be purely coincidental. A journey to Assisi would have been a pilgrimage of professional development, allowing him to see firsthand the revolutionary works of the Roman masters and Cimabue’s own masterpieces. Such a trip would explain the sudden injection of volumetric confidence and spatial complexity in his later works. While no document places him there, the "Assisi connection" is a standard assumption for any Florentine painter of his rank. It would have been the equivalent of a modern artist visiting a major biennale, a necessary exposure to the avant-garde.
-
-The hypothesis of a journey to Rome is more speculative but supported by the distinct "Cavallinian" volume present in Corso’s figure style. To witness the mosaics of Santa Maria in Trastevere or the frescoes of Santa Cecilia would have provided the primary source for the "Roman" gravity that distinguishes him from the purely Byzantine tradition. Travel to Rome was common for the Jubilee year of 1300, but artists often moved between the papal court and Tuscany in the preceding decades. If Corso did travel south, he would have encountered the surviving monuments of antiquity, which may have influenced the toga-like drapery and noble profiles of his saints. This potential "Roman holiday" would place him in a cosmopolitan stream of artists who were slowly rediscovering the classical past. Even without definitive proof, the visual evidence forces us to map Rome onto his intellectual, if not physical, itinerary.
-
-## Death and Important Works
-
-Corso di Buono is presumed to have died shortly after his last documented appearance in 1295, likely in the closing years of the thirteenth century or the very dawn of the fourteenth. No specific record of his burial exists, but as a prominent citizen and guild rector, he would have been interred with due ceremony, possibly in his local parish church in Florence. His death marked the end of a specific chapter in Florentine art, one that had bridged the gap between the medieval and the proto-Renaissance. He left behind a widow, Lore, but seemingly no school of followers distinct enough to carry his specific name into the new century, as the tidal wave of Giotto’s style soon eclipsed the generation of the 1290s. The cause of his death is unknown, lost to the silence that covers the end of most medieval lives, but his disappearance from the records coincides with a period of political turbulence and transition in the city. He died as a "Man of the Duecento," his work complete before the full flowering of the Trecento.
-
-### The Miracle of Saint John the Evangelist
+The Cross is in a private collection in Turin. It was formerly at Grassina, near Florence, in the collection of Alberto Bruschi (Tartuferi). It measures 1.585 × 1.515 m. Christ hangs between the Virgin and Saint John. Two prophets stand in the terminals of the arms, the blessing Christ is in the upper panel, and the Denial of Peter is at the foot (Tartuferi).
 
 The work is not reproduced here; no free reproduction is available.
 
-The Church of San Lorenzo, also known as the Priory of San Lorenzo, is one of the oldest buildings in Montelupo Fiorentino, with construction dating back to the 13th century. Corso di Buono’s frescoes were created after the Ghibellines had been expelled from Florence in 1267, according to the Enciclopedia Dantesca, and they bear witness to the parish community’s commitment to promoting sacred art. A painter active in the province of Florence, Corso di Buono is also documented as rector of the Painters' Guild in 1295; **this cycle is his only confirmed work**, and it links him to the Cimabuean tradition, characterized by monumental figures and vivid colors on an implicit gold background.
+Bellosi published the Cross in 1988, after a complete repainting had been removed. The lower part of the upright is lost and the upper panel is cut down. The scrolls of the prophets can be read with the help of the Vulgate. The prophet on the left quotes Isaiah 53:7 and the prophet on the right Jeremiah 11:19. Bellosi noted that prophets in the terminals are rare. He found them only on a few Crosses, among them the Cross of San Prospero a Cambiano. Christ's legs are crossed, a motif that was not exceptional in the second half of the thirteenth century. Three tiny angels gather Christ's blood. In the lower panel a maid and Saint Peter warm themselves at a fire.
 
-In the quadrangular niche, the frescoes primarily depict a blessing Christ Pantocrator, surrounded by cherubs, who dominates the composition with divine authority and solemn gestures. On the sides or in adjacent scenes, the Miracles of St. John the Evangelist are depicted, among which the Miracle of St. John stands out, showing the apostle raising two children from the dead using the seamless robe of Jesus Christ. The figures are rendered with archaic linearity, stylized drapery, and an attention to volume that foreshadows Giotto’s naturalism, though still bound by Byzantine rigidity.
+Bellosi described the Cross as one of medium size, made for the altar of a small church. He compared it with the Crucifix in one of the scenes of the life of Saint Francis in the Upper Church at Assisi. The type of Christ's head recalls the three surviving Crosses of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). The light, transparent flesh and the loincloth, however, are tied to Cimabue, and to his later Cross of Santa Croce rather than to the early Cross of San Domenico at Arezzo. The Virgin covers her mouth with her hand under a narrow mantle. Bellosi saw the modelling of Saint John as the closest point to Cimabue, and the strongest link with the Madonna of Remole and the frescoes of Montelupo. He placed the Cross after the Madonna of Remole and before the frescoes of 1284.
 
-Corso di Buono adopts Cimabue’s motifs, evident in the monumentality of the figures, the expressive use of gestures, and the symmetrical composition that creates an effect of hieratic solemnity. Compared to his master, however, his works show greater adherence to local Florentine models, with earthy colors and an attention to narrative details that reflect the popular devotion of the countryside. This cycle is among the earliest signed examples of mural painting in the lower Valdarno, useful for dating other similar anonymous frescoes, such as those in S. Andrea a Mosciano attributed to the same artist.
+### The frescoes at Montelupo Fiorentino
 
-Today, only fragments of the original frescoes remain, deteriorated by time and subsequent plastering, but sufficient to reveal their importance as a testament to 13th-century Tuscany. The side chapel preserves the remains of Christ Pantocrator and parts of the miracles, visible thanks to modern restorations that have removed occlusive layers. The church, expanded in subsequent centuries with Gothic chapels and frescoes by Pietro di Chellino (1408–1419), integrates these frescoes into a layered context, making it a case study for the evolution of local sacred art.
+The frescoes are in the former church of San Giovanni Evangelista, now San Lorenzo, at Montelupo Fiorentino. They show Christ blessing between two cherubim and two stories of Saint John the Evangelist. They are fragmentary, and they are signed and dated 1284 (Tartuferi). Bellosi illustrated details of a scene that he called the Miracle of Saint John the Evangelist.
+
+The work is not reproduced here; no free reproduction is available.
+
+Castelfranco published the frescoes soon after their discovery. For [Ragghianti](/scholars.html#ragghianti-carlo-ludovico) (1955), Corso joined the style of the Magdalen Master to the drama of Cimabue. Boskovits called the frescoes the work of a prosaic but pleasing art, sensitive above all to decorative effects (Tartuferi). Tartuferi discussed their state of preservation in 1985.
+
+In 1990 Tartuferi found the debt to Cimabue very marked at Montelupo. The dramatic tension of Cimabue is only evoked, however, in a calm and spontaneous narrative. The handling is vibrant and even impressionistic.
+
+### The Madonna of San Jacopo al Girone
+
+The panel comes from San Jacopo al Girone, outside Florence. In 1990 it was on deposit at Santo Stefano al Ponte in Florence. It shows the Madonna and Child enthroned with the Annunciation, and measures 1.10 × 0.71 m. The panel was originally gabled. It has been cut down at the bottom and heavily repainted. An inscription on the back records that in 1794 it was "fatta ornare e restaurare", adorned and restored (Tartuferi).
+
+Earlier writers dated the panel to the thirteenth or the fourteenth century. [Edward B. Garrison](/scholars.html#garrison-edward) placed it around 1285–1295, and Conti dated it earlier, to 1270–1280. Bellosi gave it to Corso in 1985. In 1988 he described the repainting as almost complete. The panel keeps nevertheless a Cimabuesque solemnity and fluency, close to the Madonna of Cimabue in the Louvre. The faces, the Child's blessing hand and the Virgin's right hand keep the original paint almost intact. They read well beside the frescoes of Montelupo. For Tartuferi too the panel is very close in style to Montelupo.
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-15.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-15-zoom.jpg" alt="Gold-ground panel: the Virgin in a dark green mantle sits on a red cushioned throne with the Child on her knee; at the upper left a winged angel in red strides forward, and at the upper right a small standing Virgin in a dark mantle answers him.">
+  <figcaption>Madonna and Child enthroned with the Annunciation, attributed to Corso di Buono, tempera on panel, 1.10 × 0.71 m, from San Jacopo al Girone. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono,_madonna_col_bambino_in_trono_e_annunciazione,_1275-1300_ca._(fiesole,_s._jacopo_al_girone)_02_m.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The wall paintings of Sant'Andrea a Mosciano
+
+The church of Sant'Andrea a Mosciano, near Scandicci, stands on the hill road between the Valdarno and the Val di Pesa (Floridia). It is recorded from the eleventh century.
+
+From 1931 the architect Luigi Zumkeller directed its restoration. The work removed the decoration of the eighteenth and nineteenth centuries and uncovered wide areas of frescoed plaster on the walls of the nave. The newspaper *La Nazione* reported the find on 18–19 September 1932 and called the paintings "opera dell'epoca di Cimabue". Amedeo Benini, a painter and restorer from Scandicci, repaired the decorative parts. He seems to have added little to the figures (Floridia).
+
+The paintings formed a large scheme. Sacred figures stood in niches with small arches, columns and capitals, against a wall painted with false rustication. A frieze of foliage ran beneath the roof trusses. The great size of the figures suits their high position, and a lower register seems to have been lost. In the early 1960s, and in any case before the exhibition *Affreschi staccati* of 1966, the paintings were removed by *strappo*. They were mounted on panels of Masonite and put back in the church, but not in their original place. Six detached parts survive (Floridia). Tartuferi lists figures of prophets, a story of Saint Andrew (?) and the remains of a Christ of Pity.
+
+The two largest fragments were restored by Andrea Vigna of Habilis srl, under the direction of Anna Floridia of the Soprintendenza for Florence and Prato, for the twentieth edition of *Restituzioni*. One shows a beardless crowned figure, perhaps King David, and measures 284 × 210 cm. The other shows a bearded prophet, Isaiah, and measures 284 × 210.5 cm. Isaiah's scroll reads "[ec]ce / vir[go] conci[piet et] pa[riet filium]", from Isaiah 7:14. Both fragments now hang on the inner wall of the façade (Floridia). Floridia dates them to 1290–1300.
+
+The work is not reproduced here; no free reproduction is available.
+
+Salmi and Castelfranco wrote first about the paintings, in 1935. Castelfranco saw their Cimabuesque roots and dated them to the last decade of the thirteenth century. He noted an affinity with Corso without giving them to him. Bellosi in 1966 called them the work of a Tuscan painter of the second half of the thirteenth century (Tartuferi). Donati gave them to Corso in 1972, on the strength of their likeness to Montelupo. Boskovits (1976), Conti (1983), Tartuferi (1985) and Bellosi (1988) accepted the attribution. Tartuferi published a further fragment in 1985.
+
+Bellosi found that the Cimabuesque breath of the painter grows stronger at Mosciano. For Tartuferi there are only isolated Cimabuesque notes. Corso gave the prophets a plastic weight unusual for him, but the large architectural setting reduces its effect. Floridia supposes that Corso worked here with assistants.
+
+Vigna's report describes the technique. Cord lines fix the axes of symmetry and the division of the spaces. The rest of the composition is drawn freehand, as the irregular haloes and arches show. The painter laid the haloes in yellow ochre and the heads and hair in green earth. Deep shadows are in red ochre and half-tones in yellow ochre, highlights in white. A dense blue ground filled the niches. Only its base in morellone and small traces of azurite survive. A single join in the plaster has been found, along the arch. The new restoration found no earlier repainting of the figures.
+
+### The Madonna della Misericordia at Signa
+
+The Madonna della Misericordia is a fresco in the church of San Lorenzo at Signa. It is in fairly good condition (Tartuferi). A guide of 1974 dated it to the end of the fourteenth century. Tartuferi published it as Corso's in 1985. In 1990 he gave the comparison with Montelupo as the ground for the attribution, and saw in it Corso's share in the changing Florentine painting of the end of the century, alongside the painters often called proto-Giottesque.
+
+Bellosi accepted the attribution. He thought the fresco perhaps even later than the Cambiano Cross. It is not the earliest Florentine image of this subject. A fragmentary Misericordia from San Piero in Palco, shown at *Firenze restaura* in 1972, dresses its men in a fashion still close to the dossal of Saint Clare at Assisi of 1283 and to the scenes of Saint Francis in the Upper Church. For Bellosi that fashion is at least ten years older than the one seen at Signa. If the Signa fresco belongs to the very first years of the fourteenth century, its worn surface must be taken into account. Little more than flat layers of colour and outlines remains.
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-16.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-16-zoom.jpg" alt="Damaged fresco: a tall haloed Virgin opens her dark mantle with outstretched arms; rows of small hooded devotees shelter beneath it on the left, while the right half of the painting is largely lost to bare plaster.">
+  <figcaption>Madonna della Misericordia, attributed to Corso di Buono, fresco. Signa, San Lorenzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono,_madonna_della_misericordia,_1284-1295_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the same church Tartuferi thought it very probable that Corso also painted the decoration of the front of the triumphal arch. It consists of brightly coloured panels imitating marble and other materials. Below them on the left, beyond a frieze of foliage, are the remains of niches. They were meant for prophets or saints, much as at Mosciano. Floridia notes a similar row of small arches at Signa, and a frieze close to the band of twisting foliage at Mosciano.
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-17.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-17-zoom.jpg" alt="The upper wall of a church beneath a timber roof: a band of painted panels imitating coloured marble runs above a frieze, over a round arch with a window beyond and two grey stone altar frames at the sides.">
+  <figcaption>Painted panels imitating marble on the triumphal arch, attributed to Corso di Buono, fresco. Signa, San Lorenzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono,_specchiature_marmoree,_1284-1295_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-18.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-18-zoom.jpg" alt="Closer view of the left side of the arch wall: panels painted to imitate marble in green, red and grey, above a frieze of foliage and the remains of small painted arches, over the curve of a stone arch.">
+  <figcaption>Painted panels imitating marble on the triumphal arch, attributed to Corso di Buono, fresco, detail. Signa, San Lorenzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono,_specchiature_marmoree,_1284-1295_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The Cross from San Prospero a Cambiano
+
+The Cross comes from San Prospero at Cambiano, near Castelfiorentino. In 1990 it was on deposit at Santo Stefano al Ponte in Florence (Tartuferi). It is now shown in the Museo di Santa Verdiana at Castelfiorentino, which lists it as a work of Corso di Buono of the end of the thirteenth century (Santuario di Santa Verdiana). Christ hangs between the Virgin and Saint John, with two prophets in the terminals and the blessing Christ above. It measures 1.60 × 1.32 m (Tartuferi).
+
+Garrison classed it in 1949 as the work of a Tuscan follower of Cimabue of 1290–1300. Tartuferi brought it close to Corso in 1985, on a suggestion of Boskovits. Luiz Marques gave it in 1987 to a "Maestro dei Crocifissi di Paterno e Cambiano" and dated it around 1290 (Tartuferi). Bellosi found the proposal interesting. He thought, however, that it should be kept within the limits of a product of Corso's immediate circle, and late, because it follows a type of Cross that is by then Giottesque.
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-24.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-24-zoom.jpg" alt="Upper half of the Cross: Christ with bowed head under a raised gilded halo, his arms along the crossbar, and the Virgin and Saint John below the arms at his sides.">
+  <figcaption>Painted Cross from San Prospero a Cambiano, attributed to Corso di Buono or his circle, detail of the upper part. Castelfiorentino, Museo di Santa Verdiana. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono_(attr.),_croce,_1290-1310_ca.,_da_s._prospero_a_cambiano_07.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-20.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-20-zoom.jpg" alt="Detail of the middle of the Cross: Christ's torso and thin loincloth between the Virgin in a dark mantle and Saint John in red, who rests his cheek on his hand, on a gold ground.">
+  <figcaption>Painted Cross from San Prospero a Cambiano, attributed to Corso di Buono or his circle, detail of the Virgin and Saint John. Castelfiorentino, Museo di Santa Verdiana. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono_(attr.),_croce,_1290-1310_ca.,_da_s._prospero_a_cambiano_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-21.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-21-zoom.jpg" alt="Detail of Christ's bowed head with closed eyes under a raised gilded halo with radiating ridges, and the top of his chest, against the dark blue cross.">
+  <figcaption>Painted Cross from San Prospero a Cambiano, attributed to Corso di Buono or his circle, detail of the head of Christ. Castelfiorentino, Museo di Santa Verdiana. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono_(attr.),_croce,_1290-1310_ca.,_da_s._prospero_a_cambiano_04.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-22.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-22-zoom.jpg" alt="Detail of the Virgin standing on the left of the Cross in a red dress and a dark blue mantle, on a gold ground beside Christ's hip and loincloth.">
+  <figcaption>Painted Cross from San Prospero a Cambiano, attributed to Corso di Buono or his circle, detail of the Virgin. Castelfiorentino, Museo di Santa Verdiana. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono_(attr.),_croce,_1290-1310_ca.,_da_s._prospero_a_cambiano_05.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-23.jpg" data-zoom-src="/Images/Corso-di-Buono/corso-di-buono-23-zoom.jpg" alt="Detail of Saint John standing on the right of the Cross in a long red mantle, resting his cheek on his right hand and raising his left.">
+  <figcaption>Painted Cross from San Prospero a Cambiano, attributed to Corso di Buono or his circle, detail of Saint John. Castelfiorentino, Museo di Santa Verdiana. Photo: <a href="https://commons.wikimedia.org/wiki/File:Corso_di_buono_(attr.),_croce,_1290-1310_ca.,_da_s._prospero_a_cambiano_06.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The small Cross at Cambridge, Massachusetts
+
+The small Cross belongs to the Harvard Art Museums (Fogg Museum), inventory 1929.250. The museum catalogues it as the work of an unidentified Florentine artist of about 1290–1295, in tempera on panel, 69.5 × 35 × 2.2 cm. It came from the sale of the collection of the Vicomte Bernard d'Hendecourt at Sotheby's in London in May 1929 (Harvard Art Museums). Christ hangs between the Virgin and Saint John, with the Redeemer above and a praying woman at the foot.
+
+Garrison listed it as a Florentine work of the end of the thirteenth century. Longhi admired it as the work of a painter halfway between the Rucellai Madonna of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) and the later Cimabue. Marques proposed in 1987 that it was by the painter of the Loeser Cross, formerly in the Palazzo Vecchio in Florence (Bellosi).
+
+Bellosi saw the Cross at first hand. He found it weakened and partly falsified by an old restoration, which repainted the halo and added a coarse plant pattern to the ground. Its lustres are still fine, and the elongated body of Christ goes beyond the stage of Cimabue's Cross of Santa Croce. Christ's body is so arched that his hips take up the space meant for the Virgin. She has been moved to the other side of the panel, with Saint John, against the medieval rule that placed her at Christ's right. The two small mourners seem to whisper their words of comfort apart. For Bellosi they made one think of Corso and of the mourners of the Turin Cross. The Cross also shares the crossed legs. Bellosi gave it to Corso only "forse", perhaps.
+
+The work is not reproduced here; no free reproduction is available.
+
+### Two rejected Madonnas: Lastra a Signa and Worcester
+
+Boskovits gave two more panels to Corso in 1976, and Tartuferi kept the attribution in 1985 (Tartuferi). Bellosi could not fit them into the catalogue once the Madonna of Remole was recognised as the earliest work and the Turin Cross was placed between it and Montelupo.
+
+The first is in the church of the Misericordia at Lastra a Signa. It shows the Madonna and Child enthroned with two angels, and measures 1.00 × 0.66 m. The panel is damaged and cut down on all sides (Tartuferi). Garrison had given it to a "Lastra Master" of 1285–1295, and Marques to a "Maestro di Lastra a Signa" of 1260–1270. Bellosi was more and more convinced that it is a work of Salerno di Coppo, the son of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html). He placed it in a later and more Cimabuesque phase than the Cross of 1274 in Pistoia Cathedral.
+
+The work is not reproduced here; no free reproduction is available.
+
+The second is in the Worcester Art Museum, Massachusetts, inventory 1922.4. It was formerly in the Langton Douglas collection in London. It shows the Madonna and Child with two angels and measures 0.70 × 0.52 m (Tartuferi). Earlier writers gave it to a Florentine painter of the thirteenth century, to Guido da Siena or to the Magdalen Master. For Bellosi its quality is more modest than Corso's, and it points towards the Magdalen Master without being his. Its chiaroscuro is inert, with compact and heavy masses of shadow in the Child's drapery. Tartuferi, in his survey of 1990, cited the Worcester Madonna as a work in which the influence of the Magdalen Master on Corso's training is clear.
+
+The work is not reproduced here; no free reproduction is available.
+
+### The mosaics of the Baptistery
+
+Floridia writes that Corso worked on the mosaic decoration of the dome of the Baptistery of San Giovanni in Florence. Scholars do not agree on his role there, whether he worked under Cimabue or as a fully independent master (Schwarz 2014). Neither Bellosi nor Tartuferi gives him a particular scene. Bellosi linked the mosaic of the Annunciation to Zacharias with the painter of the Cross of San Miniato al Monte. Tartuferi quoted Ragghianti on the author of the stories in which a share by Cimabue has been supposed: a Cimabuesque master standing between the author of the Mosciano Madonna, Corso di Buono and the painter of the San Miniato Cross.
+
+## Style and technique
+
+Tartuferi sees Corso's training in the circle of the Magdalen Master, and his early work moving towards Meliore and that master. Bellosi places the Madonna of Remole in the culture of Meliore at the time of the Panzano dossal, of Salerno di Coppo and of the young Cimabue of the Arezzo Cross.
+
+In the following years Corso came close to Cimabue. Bellosi finds the Cimabuesque elements of the Turin Cross in the transparent flesh and the joining of arm and forearm, which recall the Cross of Santa Croce. The head of Christ recalls instead the Crosses of Giunta Pisano. The two mourners have some relation with Giuntesque Crosses of Emilia and Umbria. The small figures are painted quickly and informally, and Bellosi thought the painter's sympathy went above all to them.
+
+Tartuferi finds the influence of Cimabue strongest in the murals. He judges, however, that Corso felt it only to a limited degree, and that it did not change the narrative character of his painting. Floridia, following Tartuferi, notes that Corso seems to move most consistently in Cimabue's path in the large wall paintings after 1284.
+
+The restoration at Mosciano shows his fresco technique: cord lines for the main axes, freehand drawing, ochre tones over green earth, white highlights and a blue ground of azurite over morellone (Vigna).
+
+## Sources
+
+**Documents**
+
+Florence, document of 1295 naming Corso di Buono "rector pictorum": Milanesi, Gaetano, 1901, no. 16, p. 13 (cited by Tartuferi 1990, p. 103).
+
+Montelupo Fiorentino, former church of San Giovanni Evangelista (now San Lorenzo), frescoes signed and dated 1284; inscription with the title "Rettor Pictorum" (Floridia, citing Baldini 2020, p. 239).
+
+**Modern studies**
+
+Baldini, 2020, p. 239 (cited by Floridia).
+
+Bellosi, Luciano, in *Paragone*, 1966, p. 77 (cited by Tartuferi).
+
+Bellosi, Luciano, *La pecora di Giotto*, Turin, 1985.
+
+Bellosi, Luciano, "Su Corso di Buono", in Luciano Bellosi (ed.), *Umbri e toscani tra Due e Trecento*, exhibition catalogue, Turin, 1988, pp. 39–52; reprinted in Luciano Bellosi, *«I vivi parean vivi». Scritti di storia dell'arte italiana del Duecento e del Trecento*, *Prospettiva*, 121–124, January–October 2006, Centro Di, pp. 95–102.
+
+Boskovits, Miklós, *Cimabue e i precursori di Giotto*, Florence, 1976, entry 57.
+
+Castelfranco, Giorgio, "Restauri e scoperte d'affreschi. Il pittore Corso", *Bollettino d'arte*, XXVIII, 1934–1935, pp. 322–334.
+
+Conti, Alessandro, *I dintorni di Firenze*, Florence, 1983.
+
+Donati, Pier Paolo, "Il punto su Manfredino d'Alberto", *Bollettino d'arte*, 1972, pp. 147–148.
+
+*Firenze restaura*, exhibition catalogue, Florence, 1972.
+
+Floridia, Anna, and Vigna, Andrea, "13. Corso di Buono. Due frammenti murali raffiguranti Re David (?), Profeta Isaia, 1290-1300", in *Restituzioni 2025. Tesori d'arte restaurati*, pp. 152–159.
+
+Garrison, Edward B., *Italian Romanesque Panel Painting: An Illustrated Index*, Florence, 1949, nos. 188, 201, 463, 465.
+
+Longhi, Roberto, "Giudizio sul Duecento", *Proporzioni*, II, 1948, pp. 18, 44.
+
+Marques, Luiz, *La peinture du Duecento en Italie centrale*, Paris, 1987.
+
+Offner, Richard, *Italian Primitives at Yale University*, New Haven, 1927, p. 12 (cited by Bellosi and Tartuferi).
+
+Ragghianti, Carlo Ludovico, 1955, pp. 99, 127 (cited by Tartuferi).
+
+Salmi, Mario, 1935, p. 118 (cited by Floridia and Tartuferi).
+
+Schwarz, 2014 (cited by Floridia).
+
+Sirén, Osvald, 1926, p. 360 (cited by Tartuferi).
+
+Tartuferi, Angelo, "Per il pittore fiorentino Corso di Buono", *Arte cristiana*, 710, 1985, pp. 315–326.
+
+Tartuferi, Angelo, *La pittura a Firenze nel Duecento*, Florence, 1990, pp. 47–48, 103–104.
+
+**Museums and catalogue records**
+
+Harvard Art Museums, "Crucifix with the Virgin and Saint John the Evangelist, Christ the Redeemer, and a Praying Woman", 1929.250, collection online.
+
+Santuario di Santa Verdiana, Castelfiorentino, "Il Museo di Santa Verdiana", online.
