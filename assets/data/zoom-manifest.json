@@ -6478,6 +6478,83 @@
       "sha256": "a4949b8e91da602e841c55520258ff9e7dcc6463587b792f74e9be9f20d02800"
     },
     {
+      "path": "Images/Fulda-Abbey/fulda-abbey-12-zoom.jpg",
+      "width": 1970,
+      "height": 3000,
+      "bytes": 1934793,
+      "sha256": "9b634e6a37dc84a92bc9654c65b9ae44298e6075878fbdc92d32275ca0dd571e"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-14-zoom.jpg",
+      "width": 1970,
+      "height": 3000,
+      "bytes": 1283852,
+      "sha256": "847539a460d937d67a6f7e9d1d93591cf9c343a5813b357f63a35d0acdac2b28"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-15-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1736391,
+      "sha256": "7ecc487d543432d3eb5d5389f198b5c627ad81967840893a7e6679a6c91853d1"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-16-zoom.jpg",
+      "width": 3000,
+      "height": 2042,
+      "bytes": 1698175,
+      "sha256": "efa44d854f9f811fa87bcd0a8628801091afc5a116e6f6a48eb211ad556152e5"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-17-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1573093,
+      "sha256": "cee1d749afb1edc5a523587500d608120357e3414db6cd6cc507990a878b23b7"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-18-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1518595,
+      "sha256": "beaab62848a3ce8e90349ddbb0942e538841ea31d9fb4a677a28751e417a7100"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-19-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1798654,
+      "sha256": "29db9d9e4f6abba3524c99fc55a564bc3cbe9404a608efac03f3d645db50cc93"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-20-zoom.jpg",
+      "width": 2894,
+      "height": 3000,
+      "bytes": 1441124,
+      "sha256": "3d66e66e28591a103f071f53364224e5ff4b5830c46a59cdc532ba16c031d8d2"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-21-zoom.jpg",
+      "width": 2816,
+      "height": 3000,
+      "bytes": 1377181,
+      "sha256": "986e01891d963a1cb5b28c7d07252273407516e4ce5e79c80cf3ae71a0569c7b"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-22-zoom.jpg",
+      "width": 1562,
+      "height": 2450,
+      "bytes": 612034,
+      "sha256": "f98ce2ebef2d2c8921a50cb6dcc952f9c727a15cee6b5150fe9bf31f9a0223f2"
+    },
+    {
+      "path": "Images/Fulda-Abbey/fulda-abbey-23-zoom.jpg",
+      "width": 1680,
+      "height": 2236,
+      "bytes": 667310,
+      "sha256": "7bd237d3b3360a17ce8809cb85fdccb91b3d57a54305671883e6d294b35c040e"
+    },
+    {
       "path": "Images/Gano-di-Fazio/gano-di-fazio-02-zoom.jpg",
       "width": 2021,
       "height": 3000,
