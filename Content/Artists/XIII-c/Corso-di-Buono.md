@@ -266,7 +266,15 @@ Garrison listed it as a Florentine work of the end of the thirteenth century. Lo
 
 Bellosi saw the Cross at first hand. He found it weakened and partly falsified by an old restoration, which repainted the halo and added a coarse plant pattern to the ground. Its lustres are still fine, and the elongated body of Christ goes beyond the stage of Cimabue's Cross of Santa Croce. Christ's body is so arched that his hips take up the space meant for the Virgin. She has been moved to the other side of the panel, with Saint John, against the medieval rule that placed her at Christ's right. The two small mourners seem to whisper their words of comfort apart. For Bellosi they made one think of Corso and of the mourners of the Turin Cross. The Cross also shares the crossed legs. Bellosi gave it to Corso only "forse", perhaps.
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-25.jpg" alt="A small shaped painted cross: Christ crucified, his body arched to the left and his legs crossed; on the right the Virgin in a dark mantle and Saint John in red; above, the Redeemer blessing; at the lower left a small praying woman; a split in the wood runs through the right arm of the cross.">
+  <figcaption>Unidentified Artist, <em>Crucifix with the Virgin and Saint John the Evangelist, Christ the Redeemer, and a Praying Woman</em>, about 1290–1295. Tempera on panel, 69.5 x 35 x 2.2 cm. <a href="https://hvrd.art/o/231166">Harvard Art Museums</a>/Fogg Museum, Gift of Henry S. Bowers, Class of 1900, Photo © President and Fellows of Harvard College, 1929.250. Reproduced with permission.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-26.jpg" alt="Detail of Christ's head bowed to one side under a decorated red halo, with his chest and outstretched arms; a fine network of craquelure covers the paint.">
+  <figcaption>Detail. Unidentified Artist, <em>Crucifix with the Virgin and Saint John the Evangelist, Christ the Redeemer, and a Praying Woman</em>, about 1290–1295. Harvard Art Museums/Fogg Museum, Gift of Henry S. Bowers, Class of 1900, Photo © President and Fellows of Harvard College, 1929.250. Reproduced with permission.</figcaption>
+</figure>
 
 ### Two rejected Madonnas: Lastra a Signa and Worcester
 
