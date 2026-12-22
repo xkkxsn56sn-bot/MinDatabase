@@ -163,7 +163,7 @@ From the 1320s Pacino directed a workshop with many assistants, who had little s
 
 ## Panel paintings
 
-Some panels named in this section have no free reproduction. The work is not reproduced here; no free reproduction is available. This applies to the small altarpieces of the Alana Collection and of Altenburg, the Horne Madonna, the first Harvard panel, the *Crucifixion* of the Fondazione Longhi and the triptychs discussed by Offner.
+Some panels named in this section have no free reproduction. The work is not reproduced here; no free reproduction is available. This applies to the small altarpieces of the Alana Collection and of Altenburg, the Horne Madonna, the *Crucifixion* of the Fondazione Longhi and the triptychs discussed by Offner.
 
 ### The dossal in Baltimore
 
@@ -263,12 +263,17 @@ All three figures are shown to the waist under a moulded arch, against a gold gr
 
 ### Two scenes of Saint Proculus
 
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-119.jpg" alt="Small horizontal panel in a gilt frame. A haloed saint in a blue-green mantle holds out his arm towards a large deer with antlers, which leaps among pale rocks above a small fawn. Five men in red, pink and blue-green stand close together at the left. The sky is gold.">
+  <figcaption>Pacino di Bonaguida, Saint Proculus on a Journey Stops a Doe in the Wilderness, c. 1315–20, tempera on panel, 25 × 34.9 cm. Cambridge, Massachusetts, Harvard Art Museums/Fogg Museum, Bequest of Grenville L. Winthrop, 1943.110. Image: <a href="https://hvrd.art/o/230689">Harvard Art Museums</a>, photo © President and Fellows of Harvard College (<a href="https://images.harvardartmuseums.org/urn-3:HUAM:DDC253652">original image</a>).</figcaption>
+</figure>
+
 <figure>
   <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-13.jpg" data-zoom-src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-13-zoom.jpg" alt="Small horizontal panel on a gold ground. A haloed saint in a blue-green mantle points towards a kneeling young man in pink, who milks a doe into a bowl while her fawn lies beside her. Five companions stand behind the saint and another drinks from a bowl at the right.">
   <figcaption>Pacino di Bonaguida, Saint Proculus Induces the Doe to Give Milk to his Thirsty Companions, c. 1315–20, tempera on panel, 24.7 × 34.9 cm. Cambridge, Massachusetts, Harvard Art Museums/Fogg Museum, 1943.111. Image: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_Bonaguida_-_Saint_Proculus_Induces_the_Doe_to_give_Milk_to_his_Thirsty_Companions_-_1943.111_-_Fogg_Museum.jpg">Harvard Art Museums</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Harvard Art Museums own two small panels from the predella of an altarpiece painted for the church of San Procolo in Florence. The museum dates both to about 1315–20. In the first, Proculus is on a journey and stops a doe in the wilderness (1943.110, 25 × 34.9 cm). In the second, reproduced here, the saint makes the doe give milk to his thirsty companions. A young man in pink milks her, and another man already drinks at the right. [Bernard Berenson](/scholars.html#berenson-bernard) owned both panels and sold them to Grenville Lindall Winthrop in 1912. They came to Harvard with his bequest in 1943.
+The Harvard Art Museums own two small panels from the predella of an altarpiece painted for the church of San Procolo in Florence. The museum dates both to about 1315–20. In the first, Proculus is on a journey and stops a doe in the wilderness (1943.110, 25 × 34.9 cm). He holds out his arm, and the animal leaps towards him among the rocks, with a fawn below. The museum calls it a doe, although it is painted with large antlers. Five companions watch from behind. In the second, the saint makes the doe give milk to his thirsty companions. A young man in pink milks her, and another man already drinks at the right. [Bernard Berenson](/scholars.html#berenson-bernard) owned both panels and sold them to Grenville Lindall Winthrop in 1912. They came to Harvard with his bequest in 1943.
 
 ### The Madonna of San Michele a Castello
 
@@ -748,7 +753,17 @@ The Getty Museum attributes two single leaves to Pacino. The first comes from a 
 
 Other choir books are known from the literature. In San Remigio in Florence is an antiphonary that Pasut dates to the middle of the 1330s. In Pistoia the episcopal archive keeps a gradual of 1347 that was once at Capraia. Offner connected a group of cut leaves in the Museum of Fine Arts in Boston with the circle of Pacino, but saw another hand in them.
 
-Three cuttings are in London. An initial V with the Ascension belongs to the British Library (Add. MS 32058, fol. 4, 15.5 × 13.5 cm). Daniele Guernelli gave it to the mature Pacino, between the fourth and the fifth decade. He thinks that two initials in the Victoria and Albert Museum (9024A and 9024B) may come from the same book. The museum describes them as the apostles before Pentecost and the Pentecost itself.
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-120.jpg" alt="Large pink initial G on a gold ground with leaf ornament. Nine men with gold haloes stand close together inside it against a dark blue ground. Three of them join their hands at the chest. An orange leaf rises beyond the frame at the upper right.">
+  <figcaption>Attributed to Pacino di Bonaguida, initial G with the Apostles before Pentecost, cutting, early 14th century. London, Victoria and Albert Museum, 9024A. Image: © Victoria and Albert Museum, London.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-121.jpg" alt="Large pink initial S on a gold ground with leaf ornament. A close group of men with gold haloes stands inside it, and three of them join their hands. Red rays fall from a blue arc above, and small red flames burn over their heads. A long grey leaf hangs from the frame at the lower left.">
+  <figcaption>Attributed to Pacino di Bonaguida, initial S with Pentecost, cutting, early 14th century. London, Victoria and Albert Museum, 9024B. Image: © Victoria and Albert Museum, London.</figcaption>
+</figure>
+
+Three cuttings are in London. An initial V with the Ascension belongs to the British Library (Add. MS 32058, fol. 4, 15.5 × 13.5 cm). Daniele Guernelli gave it to the mature Pacino, between the fourth and the fifth decade. He thinks that two initials in the Victoria and Albert Museum (9024A and 9024B) may come from the same book. The museum describes them as the apostles before Pentecost and the Pentecost itself. In the first, the apostles stand close together under a blue arch, and three of them join their hands. In the second, a similar group stands under red rays that fall from above, and small flames burn over their heads.
 
 ### The Trivulziana Bible
 
@@ -782,7 +797,7 @@ The table follows her list. The order depends on the old folio numbers and on th
 | 11 | not preserved | Ascension | Los Angeles, J. Paul Getty Museum, Ms. 80a | Pacino |
 | 12 | LXXIII | Apparition of Michael | London, British Library, Add. MS 35254 B | Usually Pacino; separate master (Chelazzi Dini) |
 | 13 | not preserved | Baptism and martyrdom of Pancras | formerly Strasbourg, Forrer collection | Usually Pacino |
-| 14 | not preserved | Zenobius | Chicago, Art Institute, 1926.1573 | Master of the Dominican Effigies |
+| 14 | not preserved | Zenobius | Chicago, Art Institute, 1926.1573n | Master of the Dominican Effigies |
 | 15 | not preserved | Three miracles of Zenobius | formerly Rome, Salmi collection | Master of the Dominican Effigies |
 | 16 | LXXXIII | Pentecost | Los Angeles, J. Paul Getty Museum, Ms. 80 | Master of the Dominican Effigies |
 | 17 | LXXXV | Last Supper and Eucharist | Antwerp, Museum Mayer van den Bergh, 303 | Master of the Dominican Effigies |
@@ -837,6 +852,13 @@ The leaf with the Resurrection is one of two that Panayotova finds typical of th
 </figure>
 
 This leaf shows Michael and his angels in battle with the dragon. The lower border tells the story of the bull on the mountain, at which an archer shoots. Chelazzi Dini gave the leaf to the same independent master as the *Trinity* in New York.
+
+<figure>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-122.jpg" data-zoom-src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-122-zoom.jpg" alt="Tall strip of parchment with a painted border of blue, pink, orange and green leaves and gold drops. In the middle a bare-chested figure with a halo grips two stems. At the lower right a small blue initial N holds a bearded bishop in a mitre, with a crozier and a dark book.">
+  <figcaption>Master of the Dominican Effigies, initial N with Saint Zenobius and a decorated border, cutting from the Laudario of Sant'Agnese (no. 14), c. 1340, 21.3 × 9.7 cm. Chicago, Art Institute, 1926.1573n. Image: <a href="https://www.artic.edu/artworks/123556">Art Institute of Chicago</a>, public domain.</figcaption>
+</figure>
+
+The cutting with Zenobius is by the Master of the Dominican Effigies. The bishop is shown to the waist inside a small initial N, with a mitre, a crozier and a book. In the border above, a bare-chested figure with a halo grips the stems of the leaves.
 
 <figure>
   <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-71.jpg" data-zoom-src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-71-zoom.jpg" alt="Leaf with a large miniature of Pentecost under a Gothic canopy. The Virgin in blue sits among the apostles, and gold rays descend from a white dove in a starry vault. The gold words SPIRITO SANTO GLORIO run below a stave. Saints and a kneeling figure fill the medallions of the border.">
@@ -1003,6 +1025,8 @@ Thode, Heinrich, *Franz von Assisi und die Anfänge der Kunst der Renaissance in
 Venturi, Adolfo, *Storia dell'arte italiana*, V, 1907, pp. 505–506 (cited by Colalucci).
 
 **Museum and catalogue records**
+
+Art Institute of Chicago, 1926.1573n (consulted 22 December 2026).
 
 Barnes Foundation, Philadelphia, *Saint Bartholomew*, BF833 (consulted 22 December 2026).
 
