@@ -46,7 +46,7 @@ meta:
   - title: "KEY WORKS"
     list:
       - "Annunciation, detached fresco, 213.9 × 145 cm, Bryn Athyn, Glencairn Museum, inv. 08.FS.07"
-      - "Nativity, in four fragments: Saint Joseph, Worcester Art Museum, inv. 1932.1; Christ Child, Boston, Museum of Fine Arts, inv. 24.114; Shepherd, Cambridge, Massachusetts, Harvard Art Museums (Fogg), inv. 28.151; One of the Magi, Hartford, Wadsworth Atheneum Museum of Art, inv. 28.276"
+      - "Nativity, in four fragments: Saint Joseph, Worcester Art Museum, inv. 1932.1; Christ Child, Boston, Museum of Fine Arts, inv. 24.115; Shepherd, Cambridge, Massachusetts, Harvard Art Museums (Fogg), inv. 28.151; One of the Magi, Hartford, Wadsworth Atheneum Museum of Art, inv. 28.276"
       - "Last Supper and Agony in the Garden, detached fresco, 235.4 × 256.36 cm, Worcester Art Museum, inv. 1924.24"
       - "Mocking of Christ, detached fresco, 307 × 200 cm, Spoleto, Museo Nazionale del Ducato"
       - "Mourning Virgin and Longinus, from the first Crucifixion, detached fresco, 180 × 109.2 cm, Worcester Art Museum, inv. 1924.20"
@@ -209,7 +209,7 @@ The work is not reproduced here; no free reproduction is available.
 The Nativity was the most damaged scene of the cycle. Photographs taken before the strappo show that the upper part was already lost, and with it the head of the Virgin (Delpriori). On the market the scene was cut into several pieces. Fachechi stresses that the damage, not the strappo itself, led to this division. Four pieces survive:
 
 - Saint Joseph, Worcester Art Museum, inv. 1932.1, 73.5 × 54 cm;
-- the Christ Child, Boston, Museum of Fine Arts, inv. 24.114, 43.7 × 50.5 cm;
+- the Christ Child, Boston, Museum of Fine Arts, inv. 24.115, 43.7 × 50.5 cm;
 - a Shepherd, Cambridge, Massachusetts, Harvard Art Museums (Fogg Art Museum), inv. 28.151, 143.1 × 46.4 cm;
 - one of the Magi, Hartford, Connecticut, Wadsworth Atheneum Museum of Art, inv. 28.276, 47.6 × 27.4 cm.
 
@@ -252,6 +252,11 @@ The Mocking of Christ is in the Museo Nazionale del Ducato in Spoleto (307 × 20
 <figure>
   <img src="/Images/Maestro-Palazze/maestro-palazze-04.jpg" data-zoom-src="/Images/Maestro-Palazze/maestro-palazze-04-zoom.jpg" alt="Tall fragmentary fresco: Christ in a red mantle sits high on a throne on a stepped base, among damaged standing figures; on the right a man in a long green robe raises an arm; below, a painted curtain with red and white bands.">
   <figcaption>Mocking of Christ, detached fresco, 307 × 200 cm. Spoleto, Museo Nazionale del Ducato. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_Palazze._Spoleto_3.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-29.jpg" alt="Tall fragmentary fresco on a pale panel: Christ, with a cross halo and a red mantle over a green robe, sits on a high throne with a patterned cloth and a double footstool; on the left are fragments of smaller figures, on the right stands a man in a long green robe and red cloak whose face is lost, with raised arms behind him; below, a painted curtain with red, black and white bands.">
+  <figcaption>Mocking of Christ, detached fresco, 307 × 200 cm. Spoleto, Museo Nazionale del Ducato. ©MiC- MN Pg-DrMn Umbria, Rocca Albornoz, Museo nazionale del Ducato di Spoleto. Reproduced with permission.</figcaption>
 </figure>
 
 Christ wears the purple mantle that the guards have put on him in mockery. He sits high on an elaborate throne with a double base. Even seated he is taller than the five tormentors who stand around him. Two smaller figures kneel to mock him. Some of the tormentors wear the dress of men of rank: belted tunics with long rows of buttons and caps of transparent cloth tied under the chin (Fachechi).
@@ -362,7 +367,7 @@ Closer to the centre, among the risen, two larger women stand in the foreground.
 
 Van Marle saw in this fresco the first example of the Virgin of Mercy known to him. For Fachechi it is among the first examples of the subject, and the first she knows in a scene of the Second Coming. She suggests that the earthquake of 1298, or the Jubilee of 1300, may explain the choice.
 
-The work is not reproduced here; no free reproduction is available.
+The fresco at Glencairn is not reproduced here; no free reproduction is available. Its second detachment in Spoleto is shown below.
 
 ### The second detachments in Spoleto
 
@@ -371,6 +376,21 @@ When a fresco is detached by strappo, only a thin layer of the painted surface i
 <figure>
   <img src="/Images/Maestro-Palazze/maestro-palazze-18.jpg" data-zoom-src="/Images/Maestro-Palazze/maestro-palazze-18-zoom.jpg" alt="Large pale fresco panel: under an arch, a row of haloed figures behind a table drawn in faint red lines with dishes and jugs; below, a painted curtain with yellow, red and white vertical bands.">
   <figcaption>Last Supper, second detachment. Spoleto, Museo Nazionale del Ducato. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_Palazze._Spoleto_4.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-28.jpg" alt="Pale fresco on a light panel: under a dark arch, a row of haloed figures, the tallest in the centre, behind a table where dishes, jugs and knives are drawn in thin red lines; a white cloth hangs in folds below, within a border of dark lozenges and dots; at the bottom, a painted curtain with yellow, red and white vertical bands.">
+  <figcaption>Last Supper, second detachment. Spoleto, Museo Nazionale del Ducato. ©MiC- MN Pg-DrMn Umbria, Rocca Albornoz, Museo nazionale del Ducato di Spoleto. Reproduced with permission.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-26.jpg" alt="Tall, faded fresco with a broken upper left edge: Christ hangs on the cross, his body drawn in red outline, with an angel at the upper right; below, on the left, haloed women support a figure in a dark mantle; on the right stand a haloed figure in red and another with raised hands.">
+  <figcaption>Crucifixion of the upper room, second detachment. Spoleto, Museo Nazionale del Ducato. ©MiC- MN Pg-DrMn Umbria, Rocca Albornoz, Museo nazionale del Ducato di Spoleto. Reproduced with permission.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-27.jpg" alt="Nearly square, very faded fresco: at the top centre a haloed figure in a large pointed mandorla, beside rows of framed compartments; at lower left a standing woman with a rayed halo spreads a red mantle; at lower right, two arched fields with traces of colour.">
+  <figcaption>Second Coming with the Virgin of Mercy, second detachment. Spoleto, Museo Nazionale del Ducato. ©MiC- MN Pg-DrMn Umbria, Rocca Albornoz, Museo nazionale del Ducato di Spoleto. Reproduced with permission.</figcaption>
 </figure>
 
 <figure>
@@ -382,7 +402,7 @@ For Fachechi these imprints often reveal solutions that differ from the finished
 
 The decree of 1972 lists three "frammenti di sinopia": the Last Supper (3 × 2 m), a Crucifixion (1.70 × 3 m) and a Nativity with the Assumption (2.80 × 2.20 m). It also lists two fresco fragments, the Mocking of Christ (3 × 2 m) and the "Giudizio" (3 × 3 m).
 
-The Annunciation and Nativity in storage and the Second Coming and Crucifixion on display are not reproduced here; no free reproduction is available.
+The Annunciation and Nativity in storage are not reproduced here; no free reproduction is available.
 
 ### Fragments in Santi Giovanni e Paolo, Spoleto
 
