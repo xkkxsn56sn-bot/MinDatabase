@@ -1046,7 +1046,7 @@ The statue of Cansignorio can be compared with that of Bernabò in Milan. Meyer 
 
 The face of the rider is visible under the open helmet. Meyer wrote that the open visor and the plain cap made a poor end to the monument. In the tomb of Mastino II, he noted, the sculptor had used a general, heraldic type of rider. Here Bonino chose a portrait. The face is small and hard to see from the ground.
 
-The Comune di Verona states that the equestrian statues of Cangrande I and of Mastino II on their tombs are copies, and that the originals are in the Museo di Castelvecchio. Its page on the Arche Scaligere gives no such note for the statue of Cansignorio. This suggests that the statue still on the tomb is the original. The photograph shows the statue as it stands today. Its surface is clean and pale.
+The Musei Civici di Verona confirmed in 2026 that the statue on the tomb is the original. The Comune di Verona states that the equestrian statues of Cangrande I and of Mastino II on their tombs are copies, and that the originals are in the Museo di Castelvecchio. The photograph shows the statue as it stands today. Its surface is clean and pale.
 
 The statue was once painted and gilded, like the rest of the tomb. The recent restoration found colour on other parts of the tomb. The armour of the warrior saints had gold on the borders. The rider may have had similar decoration. No trace of it is visible in the photograph.
 
@@ -1055,11 +1055,13 @@ The photograph was taken by Dimitris Kamaras and published on Wikimedia Commons 
 ### Crest of the della Scala from the tomb of Cansignorio
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-33.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-33-zoom.jpg" alt="A marble fragment fixed upright against a dark panel on a pale wall. At the top is the head of an animal with an open mouth. Below it a broad mantle with small carved ladder emblems spreads out, ending in large curling scrolls at the sides and a pointed lower part.">
-  <figcaption>Workshop of Bonino da Campione, Crest of the della Scala family, from the tomb of Cansignorio della Scala, c. 1375. Marble. Verona, Museo degli Affreschi G.B. Cavalcaselle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bottega_di_bonino_da_campione,_cimiero_dei_della_scala,_dalla_tomba_di_cansignorio,_1375_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-33.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-33-zoom.jpg" alt="A carved stone crest fixed upright against a dark panel on a pale wall. At the top is the head of an animal with an open mouth. Below it a broad mantle with small carved ladder emblems spreads out, ending in large curling scrolls at the sides and a pointed lower part.">
+  <figcaption>Bonino da Campione and assistants, Crest of the della Scala family, probably from the tomb of Cansignorio della Scala, c. 1375. Soft stone, white marble and iron. Verona, Museo degli Affreschi G.B. Cavalcaselle, inv. 4954. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bottega_di_bonino_da_campione,_cimiero_dei_della_scala,_dalla_tomba_di_cansignorio,_1375_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* marble fragment comes from the tomb of Cansignorio della Scala. It is a crest, the ornament that knights wore on top of their helmets. The title of the photograph on Wikimedia Commons gives it to the workshop of Bonino and dates it about 1375. The Wikimedia Commons description of the photograph places it in the Museo degli Affreschi G.B. Cavalcaselle in Verona, the museum at the tomb of Juliet.
+*This* fragment is a crest, the ornament that knights wore on top of their helmets. It is displayed in the cloister area of the Museo degli Affreschi G.B. Cavalcaselle in Verona, the museum at the tomb of Juliet, with the inventory number 4954. The museum gives it to Bonino da Campione and assistants and dates it about 1375, on the basis of its style.
+
+The museum describes the work as a copy of a Scaliger crest, fixed with mortar to an older fragment of marble. The pins that held the wings remain. The left pin still carries a fragment of its wing.
 
 The crest shows the head of an animal with an open mouth. The della Scala used a dog as their emblem. Several members of the family had names with the word «cane», dog, such as Cangrande and Cansignorio. The animal of the crest is probably a dog. The head is damaged and its features are worn.
 
@@ -1069,11 +1071,13 @@ The crest may come from the top of the tomb. Meyer noted that the pinnacles of t
 
 The fragment shows the care given to heraldry on the tomb. Coats of arms and crests appear at every level. Angels hold the arms of the family, according to Meyer. The balustrade carries shields. The crest repeats the emblem of the family in three dimensions.
 
-The fragment was removed from the tomb at an unknown date. The reason for its removal is not known. Its surface is weathered, as if it had long stood in the open air. Its present display protects it from rain and pollution. It can now be studied at eye level, which is impossible on the tomb.
+The fragment was removed from the Arche Scaligere at an unknown date. It is also not known when it entered the civic collections. According to an older record cited by the museum, it had its place in the second courtyard of the Museo di Castelvecchio, built between 1923 and 1926. It was supported by a bracket, inv. 4953. Its surface is weathered, as if it had long stood in the open air. It can now be studied at eye level, which is impossible on the tomb.
 
-The attribution to the workshop of Bonino rests on its origin from the tomb. The carving is simple and decorative. The fragment belongs to the large body of ornamental work done by the workshop. It shows the work of the assistants rather than of the master.
+Ettore Napione has given two different opinions on the work. In the exhibition catalogue «Cangrande della Scala: la morte e il corredo di un principe nel medioevo europeo» (Venice, 2004), p. 309, he thought that the crest was already a substitute piece when it was replaced on the monument. He did not fix a precise date, but doubted that it could be earlier than the seventeenth century. In «I Longobardi. Dalla caduta dell'Impero all'alba dell'Italia» (Milan, Silvana Editoriale, 2007), p. 283, cat. 5.2, he gave it instead to Bonino and his collaborators, about 1375. He suggested that it came from the tomb of Cansignorio. The crest was also published in the catalogue of the exhibition «Dante. Gli occhi e la mente. Le arti al tempo dell'esilio», held in Ravenna in 2021.
 
-The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY-SA licence. It shows the fragment against a dark panel. The light is even. The marble is grey and weathered. The ladder emblems are visible in the zoom view.
+The museum attributes the work to Bonino and his assistants. The carving is simple and decorative.
+
+The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY-SA licence. It shows the fragment against a dark panel. The light is even. The surface is grey and weathered. The ladder emblems are visible in the zoom view.
 
 ### Tomb of Cansignorio della Scala in 1893
 
