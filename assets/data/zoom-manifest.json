@@ -13506,6 +13506,69 @@
       "sha256": "5aa38e69a15100e87b7ebfa60f7669ca83736d865cda4b12e977d9aaf0f7d746"
     },
     {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-08-zoom.jpg",
+      "width": 1842,
+      "height": 2748,
+      "bytes": 899827,
+      "sha256": "d57d4bc84429d68dd7b61d1f253b0ea18a6e7fec9fc720c5269bbbc53935c0d0"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-09-zoom.jpg",
+      "width": 2238,
+      "height": 2802,
+      "bytes": 607011,
+      "sha256": "6764124406932f5e532ed7194ee006931afa56838473372eb5a65de1640bc12f"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-10-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1580961,
+      "sha256": "259f522ae4cfe831a27df6233bdb1c09bf1220586b9c57c6f9c786cc3d09e9a0"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-11-zoom.jpg",
+      "width": 3000,
+      "height": 2022,
+      "bytes": 1814942,
+      "sha256": "56c99f813cd292d2711f23ac00f6260c399fcb60164facba01191f899aa81ad5"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-12-zoom.jpg",
+      "width": 1653,
+      "height": 3000,
+      "bytes": 1359427,
+      "sha256": "35d87de65105690422492d41eea9eedeac23c0cee6b9f9386225293a3c08ecdb"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-13-zoom.jpg",
+      "width": 3000,
+      "height": 1249,
+      "bytes": 850597,
+      "sha256": "d5824e43e2076908e7cdbbd335bc11541fc5970c01ff5edae1de076b0a741020"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-14-zoom.jpg",
+      "width": 3000,
+      "height": 2201,
+      "bytes": 996198,
+      "sha256": "0cc528b6e1eba3ad4d902a3f75a6fdf4408ca9715367454458ec5ff7f5c0d66b"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-15-zoom.jpg",
+      "width": 3000,
+      "height": 2008,
+      "bytes": 1425995,
+      "sha256": "926a99c9fcddf2a3d31029d2a344f47f339399d244a1be2de585cfce0504974c"
+    },
+    {
+      "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-16-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1655708,
+      "sha256": "d77796e2dccfc00dfe815a9a55fc1f64fb9a413f0408cd811a1a4d7c15a03f18"
+    },
+    {
       "path": "Images/Maestro-di-Vico/maestro-di-vico-10-zoom.jpg",
       "width": 1513,
       "height": 3000,
