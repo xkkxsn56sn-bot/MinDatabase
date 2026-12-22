@@ -5204,6 +5204,125 @@
       "sha256": "44d369896c75be827c74d64615dc583ebee21746c5b21674f575609e3ec614fd"
     },
     {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-05-zoom.jpg",
+      "width": 2422,
+      "height": 3000,
+      "bytes": 1127420,
+      "sha256": "3073a16f9c1333f4ebf3d1c9f325c8a6be9e435a06f949abfb2e0939507a77ed"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-06-zoom.jpg",
+      "width": 2528,
+      "height": 3000,
+      "bytes": 1394715,
+      "sha256": "f09b77f0e9d7cefc96afea6cfcd426feafb4f0536e64b960de1cdfd4a69d9f95"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-07-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1296947,
+      "sha256": "3257a50228c2dc885f2d67f2a7f3bb5689b50407b9607313710256fd2ad571c5"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-08-zoom.jpg",
+      "width": 2256,
+      "height": 1628,
+      "bytes": 838976,
+      "sha256": "dcb8156d5c42817e1a85000329943d66272628c462cf74c52a4cd780a5151c52"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-09-zoom.jpg",
+      "width": 2225,
+      "height": 3000,
+      "bytes": 1478216,
+      "sha256": "b4f5421c8fa1d54173617644b1494f4913c83596d1d87f43c0c765304a96098f"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-10-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1604419,
+      "sha256": "3bd8856ddb525ab9478086297ae380fa8ef295d825bf9a3b21a6c3c44f6ad907"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-11-zoom.jpg",
+      "width": 1488,
+      "height": 2276,
+      "bytes": 654918,
+      "sha256": "0f44c45200eb2bb00560dece13f3a3f458b9c5eca1404e112ad86e706355c739"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-12-zoom.jpg",
+      "width": 2027,
+      "height": 3000,
+      "bytes": 1346812,
+      "sha256": "1394ad722d05e59bc704d145055ae1fca865f616f747fcfa8d87af3fbb20eb90"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-13-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1956283,
+      "sha256": "890ab91e5f745ffb6100fc4d8a1c513e3e13f22b5256e012d0cea46b70cff5ed"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-14-zoom.jpg",
+      "width": 1428,
+      "height": 2940,
+      "bytes": 787037,
+      "sha256": "3fccc537de638d4dc1eb96259f090b4f99941a9fd0583d97544384c716ef8f82"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-15-zoom.jpg",
+      "width": 2476,
+      "height": 3000,
+      "bytes": 740258,
+      "sha256": "858dd289a27031c1ecfa44d9b5fb8cdd45d52eccdbc933794c95fb86f490cdf8"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-16-zoom.jpg",
+      "width": 2359,
+      "height": 3000,
+      "bytes": 1657221,
+      "sha256": "d794f1354db2ca1ad0e98257ca60495e5460e03ebf8948630bbc100c13a17f1c"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-17-zoom.jpg",
+      "width": 2400,
+      "height": 1125,
+      "bytes": 797094,
+      "sha256": "b71ad68d314e052aa1cbb7a18f4147e6333ba38311dca84103217caf1b8aa47c"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-18-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1052398,
+      "sha256": "81a6218fb989fd92e6da17335f4b9b3523356a1813533cf9ca5ea0d6331c797f"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-19-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1601016,
+      "sha256": "03b42b72756808543b0aa8957c8515e1f96c848bfb8f7d67315dd4686f8a2731"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-20-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1611568,
+      "sha256": "cc5b83f9acb01b58cb900aec2174ad54d0da8bc31d8e64ce1e9666a6d1483d3d"
+    },
+    {
+      "path": "Images/Deodato-Orlandi/deodato-orlandi-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1944853,
+      "sha256": "ef14b31d7184cd13130d51ca1f0454f7b55d03e281d2b558059b8f472214b2d4"
+    },
+    {
       "path": "Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01-zoom.jpg",
       "width": 1524,
       "height": 2165,

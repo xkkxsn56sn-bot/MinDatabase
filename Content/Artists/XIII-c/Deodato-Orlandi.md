@@ -1,294 +1,445 @@
 ---
 layout: entry
 title: Deodato Orlandi
-subtitle: Also known as Deodato di Orlando; documented as Deodato Orlandi Bentivegna
-dates: c. 1260 – before 1331
+subtitle: "Lucchese painter and shield-maker, documented from 1284 and dead by 1331, who signed and dated a painted cross in 1288, a dossal and a painted cross in 1301 and a Madonna in 1308"
+dates: "Documented from 1284; dead by 1331"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Deodato Orlandi, also known as Deodato di Orlando; documented in some sources as Deodato Orlandi Bentivegna"
-      - label: "Born"
-        value: "Lucca, around 1260; the date follows from his place in the Consiglio generale del popolo of Lucca in 1284, an assembly open to citizens aged eighteen"
-      - label: "Died"
-        value: "Before 16 October 1331, when a Lucchese document refers to him as deceased"
-      - label: "Active"
-        value: "From at least 1284 through 1315, according to documented records"
-      - label: "Media"
-        value: "Tempera on panel, fresco and mosaic"
-      - label: "Area"
-        value: "Lucca and Pisa, with a commission at San Miniato in the Valdarno"
+        value: "Deodato Orlandi, also Deodato di Orlando; the cross of 1288 calls him the son of Orlando, of Lucca"
+      - label: "Activity"
+        value: "Painter in Lucca and Pisa, with a signed cross at San Miniato; called scutarius et pictor in a document of 1315, if the Datuccio Orlandi named there is the same man"
+      - label: "First record"
+        value: "Member of the Consiglio generale of Lucca in 1284 (Garrison 1951, cited in the Dizionario Biografico degli Italiani)"
+      - label: "Birth"
+        value: "Not recorded; Garrison placed it in the 1260s, because members of the council had to be eighteen"
+      - label: "Death"
+        value: "Already dead in 1331 (Garrison 1949); a Lucchese document of 1332 still names him as a rebel and exile (Garrison 1951)"
+      - label: "Signed and dated works"
+        value: "Painted cross, 1288 (Lucca); dossal, 1301 (Pisa); painted cross, 1301 (San Miniato); Madonna with a rose, 1308 (formerly New York, Hurd collection)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "A citizen of Lucca, recorded in the Consiglio generale del popolo in 1284"
-      - "The patronymic 'di Orlando' suggests that his father was called Orlando"
-      - "'Bentivegna' is possibly a family surname or a nickname; its exact nature remains uncertain"
-      - "No records identify his mother, siblings or other family; no evidence shows whether he married or had children"
-      - "No documented connection with the Berlinghieri family; his apprenticeship has left no archival trace"
-      - "A document of 1332 mentions him as a rebel and exile; the circumstances remain obscure"
-      - "The documented works are thought to represent only a fraction of his production"
+      - "His father's name, Orlando, is given by the inscription of 1288"
+      - "A Datuccio Orlandi, scutarius et pictor, lived in the contrada of San Pietro Somaldi in Lucca in 1315 and let a house in 1327 (Trenta, quoted by Sirén); Ridolfi thought Datuccio was Deodato's son, Sirén that the two names may belong to the same man"
+      - "An old tradition makes him a pupil of Bonaventura Berlinghieri; Sirén called it not very reliable"
+      - "Only four works are signed and dated; all the others are attributions"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "After 1274"
-        value: "Fresco of the Madonna with Child, Saint Francis and a donor in the cloister of San Francesco, Lucca; it may be his earliest surviving work"
       - label: "1284"
-        value: "Takes part in the Consiglio generale del popolo of Lucca"
+        value: "Member of the Consiglio generale of Lucca"
       - label: "1288"
-        value: "Signed and dated Crucifix for the church of San Cerbone near Lucca, now in the Museo Nazionale di Villa Guinigi"
-      - label: "1300"
-        value: "Fresco cycle at San Piero a Grado near Pisa, commissioned by the Caetani family for the Jubilee year"
+        value: "Signs and dates the painted cross for San Cerbone near Lucca, now in the Museo nazionale di Villa Guinigi"
+      - label: "1299–1300"
+        value: "A painter called Datus works for the Campo Santo of Pisa; many writers identified him with Deodato (Crowe and Cavalcaselle)"
       - label: "1301"
-        value: "Signed and dated altarpiece now in the Museo Nazionale di San Matteo, Pisa; Crucifix for the Conservatorio di Santa Chiara, San Miniato"
+        value: "Signs and dates the dossal now in the Museo nazionale di San Matteo, Pisa, and the painted cross of the Conservatorio di Santa Chiara, San Miniato"
       - label: "1308"
-        value: "Madonna panel, formerly in the Hurd Collection, New York"
+        value: "Signs and dates the Madonna with a rose, formerly in the Hurd collection, New York"
       - label: "1314"
-        value: "Mosaic of the Madonna with Child and Two Angels over a lateral portal of Lucca cathedral"
-      - label: "1315"
-        value: "Latest documented record in Lucca"
-      - label: "Before 16 October 1331"
-        value: "A Lucchese document refers to him as deceased"
+        value: "Date read by Garrison under the lost mosaic of Lucca cathedral"
+      - label: "21 February 1315"
+        value: "Datuccio Orlandi, scutarius et pictor, named in a parchment of the Servite friars of Lucca (Trenta)"
+      - label: "1327"
+        value: "Datuccio Orlandi lets a house (Trenta)"
+      - label: "1331"
+        value: "Recorded as dead (Garrison 1949)"
       - label: "1332"
-        value: "A document mentions him as a rebel and exile"
-      - label: "1786"
-        value: "The cathedral mosaic is removed and replaced with a relief sculpture"
+        value: "Named in a Lucchese document as a rebel and exile (Garrison 1951)"
 
   - title: "KEY WORKS"
     list:
-      - "Madonna with Child, Saint Francis and a donor, fresco in the lunette above the tomb of Bonagiunta Tignosini, cloister of San Francesco, Lucca; datable to after 1274"
-      - "Crucifix with the Sorrowful, 1288, tempera and gold on panel, Lucca, Museo Nazionale di Villa Guinigi; signed and dated; from San Cerbone near Lucca (or perhaps from Marlia)"
-      - "Fresco cycle with portraits of popes from Saint Peter through John XVIII, stories of Saints Peter and Paul, Constantine and Sylvester, and the Celestial City, San Piero a Grado near Pisa; for the Jubilee year of 1300"
-      - "Madonna and Child with Saints Peter, Paul, James and Dominic, 1301, tempera and gold on poplar panel, 71.5 × 206 cm, Pisa, Museo Nazionale di San Matteo; signed and dated"
-      - "Crucifix with the Sorrowful, 1301, tempera and gold on poplar panel, 295 × 192 cm, San Miniato, Museo del Conservatorio di Santa Chiara; signed and dated"
-      - "Madonna and Child, tempera and gold on poplar panel, 88.2 × 41.2 cm, Paris, Louvre Museum; attributed to the first decade of the fourteenth century"
-      - "Madonna, dated 1308, formerly in the Hurd Collection, New York"
-      - "Mosaic of the Madonna with Child and Two Angels, lunette above a lateral portal of Lucca cathedral, 1314; removed in 1786 and recorded in eighteenth-century drawings"
+      - "Painted cross, signed and dated 1288, tempera on panel, 269 × 176 cm; Lucca, Museo nazionale di Villa Guinigi, inv. 146; from San Cerbone near Lucca"
+      - "Dossal with the Virgin and Child between Saints James, Dominic, Peter and Paul, signed and dated 1301, panel, 71.5 × 206 cm; Pisa, Museo nazionale di San Matteo"
+      - "Painted cross, signed and dated 1301, tempera on panel, 295 × 192 cm; San Miniato, church of the Conservatorio di Santa Chiara"
+      - "Madonna with a rose, signed and dated 1308, panel, 94 × 74 cm; formerly Rome, Paolini, and New York, Hurd collection"
+      - "Fresco of the Virgin and Child with Saint Francis and a donor, over the tomb of Bonagiunta Tignosini, Lucca, cloister of San Francesco; attributed by Sirén"
+      - "Virgin and Child enthroned with four angels, Pisa, Museo nazionale di San Matteo; attributed by Sirén"
+      - "Frescoes of the nave of San Piero a Grado, with stories of Saints Peter and Paul and portraits of popes; attributed by D'Achiardi and Longhi"
+      - "Two wings with six stories of Saint John the Baptist, Berlin, Gemäldegalerie, inv. 1041; attributed by Sirén"
+      - "Saint John the Evangelist from a lost cross, Frankfurt, Städel Museum, inv. 1887; attributed by Garrison"
+      - "Virgin and Child, half-length fragment, Lucca, Museo nazionale di Villa Guinigi; attributed by Sirén"
+      - "Virgin and Child enthroned with two angels, Paris, Louvre, RF 1945-21"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Crucifix from San Francesco in Pisa: attributed to Orlandi as an early work, if correctly assigned to his hand"
-      - "Louvre Madonna: attributed to the first decade of the fourteenth century; the date is controversial, and some sources place it around 1320 or in the third decade"
-      - "Crucifix of 1288: from San Cerbone near Lucca, or perhaps from Marlia"
-      - "Crucifix of San Miniato: the upper frieze shows God the Father blessing, or Christ the Judge in some accounts"
-      - "Altarpiece of 1301: the Dominican house that ordered it is unidentified in documents; it likely comes from the convent of San Matteo in Soarta in Pisa"
-      - "A journey to Rome: proposed by Longhi (1948) from the San Piero a Grado frescoes; no documentary evidence confirms it"
-      - "A journey to Assisi to study Cimabue's frescoes: a scholarly hypothesis, not an established fact"
+      - "Painted cross from the sacristy of San Francesco in Pisa, now in the Museo nazionale di San Matteo: proposed by Garrison (1949) as an early work; the Dizionario Biografico calls the attribution not proven"
+      - "San Piero a Grado: Sirén thought Deodato's share 'not impossible' but hard to prove on grounds of style"
+      - "The Berlin wings: Wulff (1916) gave them to an Umbrian painter of about 1280"
+      - "Virgin and Child enthroned with Saints Nicholas and John, Pisa: attributed by Sirén (1922)"
+      - "Small panel of the Virgin and Child with a bishop saint presenting a friar donor: attributed by Garrison (1951)"
+      - "Dossals at Harvard, at Yale, at Oristano and in other collections, recorded under other names in the Fondazione Zeri catalogue, with an alternative attribution to Deodato"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Presumed early training in the Lucchese tradition of Berlinghiero di Melanese and his son Bonaventura: linear elegance, hieratic compositions and Byzantine iconographic formulae"
-      - "From the mid-1280s, the influence of Cimabue: the 1288 Crucifix shows the dead Christ with a sagging body and subtle chiaroscuro, in comparison with the Crucifix of Santa Croce in Florence"
-      - "From 1301, proto-Giottesque elements: the San Miniato Crucifix shows awareness of Giotto's crucifix at Santa Maria Novella"
-      - "Affinities with Pietro Cavallini's mosaics in Santa Maria in Trastevere, suggesting possible direct knowledge of Roman monuments"
-      - "Awareness of Sienese developments in the Madonna of 1308"
-      - "A gentle, lyrical manner, with harmonious colour and a constant delight in decoration and punched gold"
-      - "At San Piero a Grado, architectural frameworks derived from Cimabue's lost frescoes at Old Saint Peter's and from the Upper Church at Assisi; shallow, additive space and variable workshop execution"
-      - "Late works, including the Madonna panels in Lucca and the Louvre, move further towards Giotto but show a certain diminution of creative energy"
+      - "Sirén: the iconography of the cross of 1288 is purely Byzantine, with feet more archaic than in Bonaventura Berlinghieri's crosses"
+      - "Dizionario Biografico: the same cross depends on Cimabue's cross of Santa Croce in Florence"
+      - "The cross of 1301 at San Miniato was set by scholars between Cimabue and Giotto's cross of Santa Maria Novella (Oertel 1937) and called proto-Giottesque (Longhi 1948)"
+      - "Sirén saw Sienese influence, and the influence of Duccio, in the later Madonnas"
+      - "Engraved figures in the gold ground of the Madonna of 1308 and of the Berlin wings; Sirén linked them to his work as a shield-maker"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Mainly ecclesiastical patrons; civic patronage appears less prominently in his documented career"
-      - "The church of San Cerbone near Lucca, a rural parish: the Crucifix of 1288"
-      - "Franciscan patronage and a lay donor of the Tignosini family: the fresco in the cloister of San Francesco, Lucca"
-      - "The Caetani family of Pope Boniface VIII: the frescoes of San Piero a Grado, where tradition held that Saint Peter had preached on landing in Italy"
-      - "Dominican patronage: the altarpiece of 1301, likely from the convent of San Matteo in Soarta in Pisa"
-      - "The Poor Clares of Santa Chiara in San Miniato: the Crucifix of 1301; no document names the patron"
-      - "The cathedral of Lucca: the portal mosaic of 1314"
-      - "A practice centred on Lucca and Pisa; no commissions are documented in Florence or Siena"
+      - "San Cerbone near Lucca: the cross of 1288, and, according to Padre Antonio da Brandeglio, an image for the nuns of San Cerbone"
+      - "The tomb of Bonagiunta Tignosini in the cloister of San Francesco, Lucca: the fresco with a kneeling donor"
+      - "Lucca cathedral: the lost mosaic of the north transept portal"
+      - "No document names the patrons of the works of 1301 and 1308"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Longhi (1948) related the San Piero a Grado frescoes to Cimabue's lost cycle in the atrium of Old Saint Peter's and proposed that Orlandi had visited Rome"
-      - "The Crucifix of 1288 provides a terminus ante quem for dating Cimabue's works"
-      - "The San Piero a Grado cycle was considered significant enough to warrant later restorations"
-      - "His reputation remained primarily regional"
-      - "No family workshop or artist descendants named Orlandi are recorded"
-      - "The Louvre Madonna entered the museum in 1945 (inv. RF 1945-21), after the Ergas collection in Florence, sales in Munich (1931) and Milan (1934), and the Goudstikker collection in Amsterdam"
+      - "Rosini placed him in the Pisan school; Michele Ridolfi rejected the idea"
+      - "Crowe and Cavalcaselle (1864) found in his work 'no traces of improvement'"
+      - "Zimmermann (1899) set him with Giunta Pisano, Guido da Siena and Margarito in the Byzantine current"
+      - "Sirén (1922) called him a skilled eclectic and a painter of transition, of more historical than artistic interest"
+      - "The ICCD record of the San Miniato cross lists studies by Sandberg-Vavalà, Oertel, Longhi, Garrison, Previtali and Carli"
+      - "Angelo Tartuferi has devoted a monograph to him"
 
 scholars:
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
+  - title: "Carli, Enzo"
+    url: "/scholars.html#carli-enzo"
+  - title: "Cavalcaselle, Giovanni Battista"
+    url: "/scholars.html#cavalcaselle-giovanni-battista"
+  - title: "Crowe, Joseph Archer"
+    url: "/scholars.html#crowe-joseph-archer"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
+  - title: "Oertel, Robert"
+    url: "/scholars.html#oertel-robert"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
+  - title: "Rosini, Giovanni"
+    url: "/scholars.html#rosini-giovanni"
+  - title: "Sandberg-Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
+  - title: "Sirén, Osvald"
+    url: "/scholars.html#siren-osvald"
+  - title: "Tartuferi, Angelo"
+    url: "/scholars.html#tartuferi-angelo"
+  - title: "Zimmermann, Max Georg"
+    url: "/scholars.html#zimmermann-max-georg"
 ---
-*Deodato Orlandi*, also known as *Deodato di Orlando* and documented in some sources as *Deodato Orlandi Bentivegna*, stands as one of the most significant transitional painters operating in Tuscany during the late thirteenth and early fourteenth centuries. Born in Lucca around 1260, this dating is established through documentary evidence placing him among the participants of the Consiglio generale del popolo of Lucca in 1284, an assembly restricted to citizens who had attained their eighteenth year. His birthplace in the city of Lucca, a thriving commercial and artistic center of medieval Tuscany, provided the foundational environment for his artistic development.
+## Introduction
 
-The approximate birth year of 1260 situates Orlandi within the generation of artists who would witness and participate in the revolutionary transformation of Italian painting from Byzantine conventions toward the naturalistic innovations of the early Trecento. This chronological positioning proves crucial for understanding his artistic trajectory, as he matured during the very decades when [Cimabue](/Content/Artists/XIII-c/Cimabue.html) was executing his monumental works and when the young [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) was beginning to reshape the visual language of Western art.
+*Deodato Orlandi* was a painter from Lucca who also worked a great deal in Pisa. He is known from a few signed and dated paintings and from a handful of documents (Dizionario Biografico degli Italiani). He signed a painted cross in 1288 as the son of Orlando, of Lucca. He signed and dated a dossal and a second painted cross in 1301, and a Madonna in 1308. Around these four works scholars have grouped panels, frescoes and a lost mosaic. Several of these attributions are discussed or doubtful.
 
-The cultural milieu of mid-thirteenth-century Lucca, with its established traditions of panel and fresco painting, offered abundant opportunities for an aspiring artist to observe and absorb the dominant stylistic currents. Orlandi's active career, spanning from at least 1284 through 1315 according to documented records, encompasses more than three decades of continuous artistic production. He died sometime before October 16, 1331, when a Lucchese document refers to him as deceased, though a subsequent 1332 document curiously mentions him as a rebel and exile, suggesting possible political complications surrounding his final years.
+Among the first to write about him were the Lucchese historians Trenta, who published the few documents then known in 1822, and Michele Ridolfi, in 1845 (Sirén, notes 38–39; Dizionario Biografico). [Osvald Sirén](/scholars.html#siren-osvald) gave him a chapter in 1922. The entry of the *Dizionario Biografico degli Italiani*, by Giovanna Damiani (1991), summarises the work of [Edward B. Garrison](/scholars.html#garrison-edward) and others. A monograph by [Angelo Tartuferi](/scholars.html#tartuferi-angelo), *Deodato Orlandi. Dalla «maniera greca» al Trecento* (2024), is devoted to the painter.
 
-## Family Background and Social Position
+## Name, documents and family
 
-The documentary evidence concerning Deodato Orlandi's family remains frustratingly sparse, a situation typical for artists of this period who were considered craftsmen rather than intellectuals worthy of biographical attention. The surname "Orlandi" or the patronymic "di Orlando" suggests his father bore the name Orlando, a common appellation in medieval Tuscany that carried no particular indication of noble status. Recent scholarship has identified him in some sources as "Deodato Orlandi Bentivegna," with "Bentivegna" possibly representing either a family surname or a nickname, though the exact nature of this designation remains uncertain.
+The inscription of the cross of 1288 gives his name and his father's. [Max Georg Zimmermann](/scholars.html#zimmermann-max-georg) transcribed it as "A.D. MCCLXXXVIII DEODATI FILIV ORLNDI DE LVCH ME PINXIT". Sirén gives it in a normalised form, "DEODATUS FILIUS ORLANDI DE LUCCA". Deodato was therefore the son of a man called Orlando, and he called himself a citizen of Lucca.
 
-The fact that Orlandi achieved citizenship status in Lucca and participated in civic governance by 1284 indicates his family possessed sufficient social standing to qualify for these privileges, suggesting they were not among the city's poorest classes. Medieval Lucca maintained strict regulations regarding citizenship and political participation, requiring not only residence but also property ownership and good social standing, thereby implying that Orlandi's family background provided adequate resources for his artistic training. No records survive identifying his mother, siblings, or other immediate family members, an absence that characterizes documentation for most artists of this era who were not born into established artistic dynasties.
+The earliest record of his life is of 1284, when he sat in the Consiglio generale of Lucca. Only citizens who had reached eighteen could be elected. Garrison therefore suggested that he was born in the 1260s (Dizionario Biografico). He is documented in Lucca again in 1315. He was already dead in 1331, but a Lucchese document of 1332 still names him as a rebel and an exile (Garrison 1949 and 1951, cited in the Dizionario Biografico). The ICCD record of the San Miniato cross gives his dates as "notizie 1284–1332 / ante 1339".
 
-Unlike the Berlinghieri family of Lucca, who established a recognized workshop tradition spanning multiple generations, Orlandi appears not to have founded a family workshop or trained identifiable descendants as artists. This absence of an artistic dynasty named Orlandi in subsequent generations suggests either that he produced no male heirs who pursued painting or that any such descendants failed to achieve recognition sufficient to survive in historical records. The 1332 reference to him as a "rebel and exile" raises intriguing questions about possible political entanglements that might have affected his family's position in Lucchese society, though the specific circumstances remain obscure. Whether this political designation reflected genuine opposition to the governing faction or merely represented posthumous administrative classification cannot be determined from surviving evidence.
+Trenta found a parchment of the Servite friars of Lucca, drawn up by the notary ser Paganello Lupardi on 21 February 1315. It names "Da Tuccius Orlandi Scutarius et pictor", of the contrada of San Pietro Somaldi. Trenta adds that Orlandi owned land at Sant'Anna and that he let a house in 1327 (Trenta, quoted in full by Sirén, note 39). The word *scutarius* means a maker of shields. Ridolfi took this Datuccio to be Deodato's son. Sirén found no reason for this and thought that the two names could belong to the same man.
 
-The social position of painters in late thirteenth-century Lucca occupied an intermediate status between manual craftsmen and respected professionals, with successful artists like Orlandi capable of achieving comfortable economic circumstances through ecclesiastical and civic commissions. Orlandi's participation in the Consiglio generale del popolo demonstrates his integration into Lucca's civic structure and suggests his family had successfully navigated the complex social hierarchies of the medieval commune. The absence of any documented connection to established artistic families such as the Berlinghieri, despite evident stylistic debts to their tradition, implies that Orlandi's entry into the artistic profession occurred through apprenticeship arrangements that have left no archival trace.
+Ridolfi also recalled that Datuccio Orlandi painted the tomb of the Moriconi in San Francesco in Lucca in 1336, "as we have from a public document". The painting showed the Virgin between Saint Francis, the two Saints John and Saint Louis. Sirén could find no trace of it (note 41).
 
-Medieval workshop practices typically involved young boys entering apprenticeships around age ten to twelve, suggesting that Orlandi would have begun his training around 1270-1272, when the workshop of the sons of [Berlinghiero di Melanese](/Content/Artists/XIII-c/Berlinghiero-di-Melanese.html), who had died before 1236, was still active in Lucca. The economic requirements for such apprenticeships, which often involved payments to the master and provision of materials, again suggest Orlandi's family possessed moderate means. No evidence survives regarding whether Orlandi himself married or produced children, though marriage was common among successful artisan-class individuals in this period.
+A tradition makes Deodato a pupil of [Bonaventura Berlinghieri](/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html). Sirén reported it but thought it "wenig sicher", not very reliable.
 
-The complete silence of documents regarding his personal life reflects the general disinterest of medieval record-keeping in such matters for individuals outside the nobility or ecclesiastical hierarchy. Had Orlandi established a significant workshop with multiple assistants and apprentices, as did more prominent masters like Giotto, one might expect some documentary traces of these professional relationships, yet such evidence remains elusive. The geographical range of his known commissions, concentrated primarily within the Lucca-Pisa axis, suggests he maintained a relatively localized practice rather than the peripatetic career that characterized some contemporary masters. This regional focus may indicate family or property ties that anchored him to the Lucchese territory throughout his working life.
+## Works
 
-## Ecclesiastical and Civic Patrons
+The works are arranged here in three groups: the four signed and dated works, the works attributed to him, and the works known only from documents. A last section lists attributions that the Fondazione Zeri catalogue records under other names.
 
-The patronage networks that sustained Deodato Orlandi's career centered primarily upon ecclesiastical institutions, with churches and religious orders commissioning the vast majority of his documented works. The earliest firmly attributed commission, the Crucifix executed in 1288 for the church of San Cerbone near Lucca, establishes his relationship with local ecclesiastical authorities who entrusted him with creating one of the most important liturgical furnishings for their sanctuary.
-
-This commission, which resulted in a signed and dated work now preserved in the Museo Nazionale di Villa Guinigi in Lucca, demonstrates that by his late twenties Orlandi had achieved sufficient reputation to secure significant religious commissions. The church of San Cerbone, though not among Lucca's most prominent religious establishments, represented a typical rural parish of the sort that constituted the backbone of ecclesiastical patronage for regional artists. Religious orders, particularly the Franciscans and Dominicans, emerged as important patrons during Orlandi's active years, as these mendicant communities were constructing and decorating churches throughout Tuscany in the late thirteenth century.
-
-The fresco depicting the Madonna with Child, Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a>, and a donor in the lunette above the tomb of Bonagiunta Tignosini<a href="/endnotes.html#fn-bonagiunta-tignosini" class="footnote"><sup>2</sup></a> in the cloister of San Francesco in Lucca, datable to after 1274, may represent Orlandi's earliest surviving work and demonstrates his connection to Franciscan patronage networks. The inclusion of a donor figure in this composition indicates the complex arrangements typical of medieval religious patronage, where individual wealthy laypersons funded specific artworks within ecclesiastical spaces. The Tignosini family, prominent in Lucchese society, exemplifies the type of elite lay patrons who mediated between artists and religious institutions, commissioning commemorative works that served both devotional and dynastic purposes.
-
-The most significant and prestigious patron identified in Orlandi's career was the powerful *Caetani family*, who commissioned the extensive fresco cycle at the church of San Piero a Grado near Pisa for the Jubilee year of 1300. The Caetani, one of medieval Italy's most influential noble families, achieved the pinnacle of ecclesiastical power when Cardinal Benedetto Caetani was elected Pope Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>3</sup></a> in 1294, and their patronage of the San Piero a Grado project reflected their wealth, prestige, and political ambitions. This commission represented an extraordinary opportunity for Orlandi, as the Jubilee year attracted pilgrims from across Christendom, and the Caetani intended the decorative program to commemorate both the apostolic origins of Christianity in Italy and their own family's devotion.
-
-The choice of Orlandi for this prestigious project, rather than more famous masters from Florence or Siena, suggests he had established a strong regional reputation and possibly possessed connections to the Caetani through ecclesiastical or civic networks in Pisa. The iconographic program, depicting portraits of popes from Saint Peter through John XVIII, stories from the lives of Saints Peter and Paul, Constantine and Sylvester, and representations of the Celestial City, required sophisticated theological knowledge and careful coordination with learned advisors from the Caetani circle.
-
-The unprecedented nature of the papal portrait gallery, extending through more than a thousand years of pontifical history, indicates the patron's desire to emphasize apostolic succession and papal authority at a moment when Boniface VIII was asserting expansive claims for papal supremacy. The substantial financial resources required for such an extensive fresco cycle, involving teams of assistants working over several years, demonstrates the Caetani's commitment to creating a monument that would enhance both divine worship and family prestige.
-
-The basilica's location near Pisa, where tradition held that Saint Peter himself had preached upon landing in Italy, gave the site particular significance for pilgrims and enhanced the value of the Caetani's patronage investment. Whether Orlandi received this commission through personal connections, competitive selection, or recommendation from ecclesiastical officials remains unknown, though the latter seems most probable given the scale and importance of the project. The successful completion of the San Piero a Grado frescoes, despite whatever limitations modern critics perceive in their execution, evidently satisfied the Caetani patrons, as the cycle remained largely intact and was considered significant enough to warrant later restorations.
-
-*Dominican patronage* appears in Orlandi's 1301 altarpiece, now in the Museo Nazionale di San Matteo in Pisa, which depicts the Madonna and Child flanked by Saints Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>4</sup></a>, James, Peter, and Paul. The prominence of Saint Dominic in this composition indicates it was commissioned by or for a Dominican institution, reflecting the order's active patronage of altarpieces during their period of institutional expansion. This work, signed and dated, represents one of Orlandi's most accomplished panel paintings and demonstrates his capacity to satisfy the aesthetic and devotional requirements of sophisticated monastic patrons.
-
-The inclusion of Saints James, Peter, and Paul alongside Dominic suggests specific devotional emphases within the commissioning community, though the precise Dominican house that ordered the work remains unidentified in surviving documents. The Dominicans, like the Franciscans, maintained extensive patronage networks throughout Tuscany and preferred artists who could combine traditional iconographic formulae with contemporary stylistic innovations, a balance Orlandi demonstrably achieved. Another significant ecclesiastical commission, the Crucifix dated 1301 for the church of the Conservatorio di Santa Chiara in San Miniato, again demonstrates his appeal to female religious communities who required devotional images appropriate for their contemplative practices.
-
-*Poor Clare communities*, following the rule established by Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>5</sup></a> of Assisi, typically commissioned painted crucifixes for their choir areas, where the nuns would meditate upon Christ's sacrifice during their liturgical observances. The choice of Orlandi for this commission indicates his reputation extended beyond Lucca and Pisa to the smaller centers of Tuscany where religious houses sought competent artists capable of producing emotionally affecting devotional images. The fact that both this Crucifix and the Pisan altarpiece date to 1301 suggests Orlandi may have maintained a workshop with assistants capable of executing multiple projects simultaneously, a common practice among successful medieval painters. Such workshop organization would have been necessary to fulfill the various commissions that sustained a professional artist's livelihood and reputation throughout the year.
-
-The cathedral of Lucca, one of Tuscany's most important ecclesiastical institutions, commissioned from Orlandi a mosaic depicting the Madonna with Child and Two Angels for the lunette above a lateral entrance portal, completed in 1314. This commission represents a significant honor, as cathedral chapters typically reserved their most visible commissions for artists of established reputation and proven reliability. The choice of mosaic technique, relatively rare in Tuscan panel and fresco tradition, indicates Orlandi's technical versatility and willingness to work in media beyond his primary specialization in tempera painting.
-
-Cathedral officials who controlled such commissions constituted a conservative patronage group, preferring artists whose work demonstrated orthodox iconography and stylistic dignity appropriate for the city's principal church. The placement of this mosaic over a public entrance ensured high visibility, making it a prestigious showcase for Orlandi's artistry and simultaneously an important statement of the cathedral's commitment to contemporary artistic developments. Unfortunately, this mosaic was removed and replaced with a relief sculpture in 1786, though eighteenth-century drawings preserve some record of its appearance and confirm the 1314 date and Orlandi's authorship. The cathedral commission demonstrates that even late in his career, Orlandi maintained his position within Lucca's ecclesiastical patronage networks and could secure major public commissions.
-
-The loss of this work deprives modern scholarship of a significant example of early fourteenth-century mosaic work in Tuscany and of evidence regarding Orlandi's mature style. Beyond these major identified commissions, numerous smaller works suggest a steady stream of patronage from parish churches, private chapels, and individual donors seeking devotional panels for domestic or ecclesiastical use. The survival rate of medieval panel paintings and frescoes remains extremely low, implying that documented works represent only a fraction of Orlandi's actual production. Civic patronage, which became increasingly important for artists in the fourteenth century, appears less prominently in Orlandi's documented career, suggesting his practice remained oriented primarily toward ecclesiastical clients rather than communal governments or secular guilds.
-
-## Painting Style and Technical Characteristics
-
-Deodato Orlandi's painting style occupies a pivotal transitional position between the Byzantine-influenced manner that dominated Tuscan painting through the mid-thirteenth century and the revolutionary naturalism inaugurated by Cimabue and Giotto. His earliest works demonstrate clear dependence upon the local Lucchese tradition established by the Berlinghieri family, characterized by linear elegance, hieratic compositions, and conventional Byzantine iconographic formulae. The attributed Crucifix from San Francesco in Pisa, if correctly assigned to Orlandi's hand, exemplifies this early manner with its stylized anatomy, patterned drapery, and frontal presentation typical of Italo-Byzantine crucifixes of the mid-thirteenth century. However, even in works showing Berlinghieri influence, Orlandi demonstrates a distinctive softness and delicacy of execution that differentiates his hand from the more austere rigidity of pure Byzantine tradition.
-
-The signed Crucifix of 1288 from San Cerbone marks a decisive stylistic shift, revealing Orlandi's assimilation of Cimabue's dramatic innovations in representing Christ's suffering humanity. This work abandons the rigid, architectonic body structure of earlier Italo-Byzantine crucifixes in favor of Cimabue's approach, showing Christ's body sagging with naturalistic weight, head falling forward in death, and anatomical forms modeled with subtle chiaroscuro. The emotional intensity of Cimabue's vision, which transformed the crucifix from an iconic representation into a vehicle for empathetic meditation on divine suffering, finds attenuated but genuine expression in Orlandi's interpretation. The terminal figures of the Virgin and Saint John in this Crucifix display the flowing draperies and expressive gestures characteristic of Cimabue's figural style, rendered by Orlandi with a gentler, more lyrical quality. The technical execution reveals Orlandi's competence in tempera technique, with careful preparation of the wooden support, precise application of gesso ground, skillful gilding of backgrounds and decorative elements, and systematic layering of pigments to achieve modeling and depth.
-
-By 1301, when Orlandi executed both the San Miniato Crucifix and the Pisan altarpiece, his style had evolved to incorporate proto-Giottesque elements, demonstrating remarkable responsiveness to the latest developments in Florentine painting. The San Miniato Crucifix shows direct awareness of Giotto's revolutionary crucifix at Santa Maria Novella in Florence, particularly in the treatment of Christ's body as a coherent three-dimensional form occupying measurable space. Orlandi's interpretation of Giottesque innovation remains characteristically moderate, adopting the general principles of greater naturalism without fully embracing Giotto's radical reduction of decorative elements or his profound psychological intensity.
-
-The Pisan altarpiece of 1301, depicting the Madonna and Child with four saints, exemplifies Orlandi's mature panel painting style with its careful attention to decorative detail, refined color harmonies, and balanced compositional arrangement. The arcade that frames the half-length figures, with its slender columns, trilobed arches and angels in the spandrels, together with the punched gold work, demonstrates Orlandi's delight in decorative embellishment, a consistent feature throughout his career. The four saints flanking the central Madonna display individualized facial features and varied poses, indicating Orlandi's effort to avoid monotonous repetition while maintaining the symmetrical balance required by altarpiece conventions. The decorative borders and halos feature intricate punched patterns in the gold ground, a technique Orlandi employed with particular finesse to create richly textured surfaces that enhanced the devotional impact of his panels.
-
-Color relationships in Orlandi's panels typically favor harmonious rather than dramatic contrasts, with carefully modulated transitions between hues creating a gentle, lyrical chromatic atmosphere. His palette, typical of late Duecento and early Trecento painting, included expensive pigments such as ultramarine blue derived from lapis lazuli, vermilion red, and verdigris green, applied according to established workshop practices. The gold backgrounds, tooled with varied decorative patterns, provide luminous surfaces that enhance the sacred character of the represented figures while demonstrating the artist's technical skill in burnishing and tooling techniques. Technical analysis of surviving panels reveals Orlandi's systematic approach to construction, with careful joining of wooden supports, application of fabric reinforcement at joins, multiple layers of gesso preparation, and methodical sequence of underdrawing, blocking in of forms, and final detail work.
-
-The frescoes at San Piero a Grado represent Orlandi's most ambitious stylistic achievement and reveal both his capabilities and limitations when working at monumental scale with extensive workshop assistance. The narrative scenes depicting stories from the lives of Saints Peter and Paul display competent compositional organization, with clearly defined spatial settings and legible arrangement of multiple figures within each episode. The architectural frameworks dividing the individual scenes, derived from Cimabue's lost frescoes in the atrium of Old Saint Peter's in Rome and from the Upper Church at Assisi, demonstrate Orlandi's understanding of how painted architecture could organize complex narrative cycles.
-
-The figure style in these frescoes shows Orlandi's characteristic soft, rounded forms and gentle expressions, lacking the dramatic power of Cimabue or Giotto but achieving a pleasant narrative clarity appropriate for didactic purposes. The extensive use of workshop assistants in executing this large-scale project results in variable quality across the cycle, with some scenes showing accomplished execution while others appear more routine. The gallery of papal portraits in the lower register demonstrates Orlandi's capacity for systematic repetition with subtle variations, creating a visually coherent procession while avoiding complete monotony. The decorative details throughout the fresco cycle, including costume ornaments, architectural embellishments, and patterned surfaces, reveal Orlandi's consistent attention to enriching his compositions with visually engaging minutiae.
-
-The spatial representation in these frescoes remains relatively shallow and additive rather than fully coherent, indicating that Orlandi had not completely absorbed Giotto's revolutionary understanding of unified pictorial space. Color distribution throughout the cycle demonstrates effective use of varied hues to differentiate figures and create visual interest, though the chromatic relationships lack the structural significance they would achieve in more advanced Giottesque painting. The overall impression created by the San Piero a Grado frescoes combines narrative accessibility with decorative richness, qualities that evidently satisfied the Caetani patrons and the basilica's liturgical requirements. Orlandi's late works, including the Madonna panels now in Lucca and the Louvre, show continued evolution toward fuller adoption of Giottesque principles, though they also reveal a certain diminution of creative energy characteristic of his final years.
-
-## Artistic Influences and Cultural Context
-
-The artistic formation of Deodato Orlandi occurred within the rich and complex cultural environment of thirteenth-century Lucca, where multiple stylistic currents converged and interacted. The dominant influence on Lucchese painting throughout the thirteenth century emanated from the workshop tradition established by *Berlinghiero di Melanese* and continued by his sons Barone, Marco, and especially [Bonaventura Berlinghieri](/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html). This local school had developed a distinctive variant of the Italo-Byzantine manner, characterized by linear refinement, elegant proportions, and a certain accessibility that differentiated Lucchese painting from the more austere Byzantine work of Venice or the more monumental style developing in Florence.
-
-Orlandi's presumed early training in this tradition provided him with solid technical foundations in panel painting, including preparation of wooden supports, application of gesso grounds, gilding techniques, and systematic tempera painting methods. The Berlinghieri approach to religious imagery, emphasizing clarity of narrative, devotional accessibility, and decorative appeal, remained influential throughout Orlandi's career even as he incorporated more modern stylistic elements. The conventional iconographic types developed by the Berlinghieri workshop for representing Christ, the Virgin, and saints provided Orlandi with a repertoire of established formulae that he could adapt and modify according to changing artistic fashions. However, unlike some conservative artists who remained imprisoned within traditional conventions, Orlandi demonstrated remarkable receptivity to stylistic innovations originating in Florence and Assisi. This openness to external influences distinguishes him from more provincial contemporaries and explains his successful navigation of the rapidly changing artistic landscape of late thirteenth and early fourteenth century Tuscany.
-
-The geographic proximity of Lucca to Pisa, Florence, and Siena facilitated artistic exchange and allowed painters working in smaller centers to observe and absorb developments from more dynamic artistic capitals. Lucca's position along major pilgrimage routes and its commercial connections throughout the Mediterranean world ensured regular contact with diverse artistic traditions and exposure to portable works from various regional schools. The presence in Pisa of major works by Cimabue, including the Madonna in Maestà for San Francesco executed around 1274, provided Orlandi with direct access to one of the most influential painters of the late Duecento.
-
-*Cimabue*'s revolutionary transformation of Byzantine conventions into a more emotionally powerful and naturalistically convincing style exercised profound influence on Orlandi's artistic development from the mid-1280s onward. The dramatic intensity of Cimabue's crucifixes, particularly the great cross at Santa Croce in Florence, offered a compelling alternative to the more restrained Italo-Byzantine tradition, and Orlandi's 1288 Crucifix demonstrates direct engagement with Cimabue's innovations.
-
-Cimabue's approach to modeling figures with subtle chiaroscuro, creating the illusion of three-dimensional form emerging from two-dimensional surface, represented a technical advancement that Orlandi adapted to his own more delicate sensibility. The expressive potential of gesture and posture, dramatically exploited by Cimabue to convey emotional states and narrative relationships, found gentler but genuine application in Orlandi's figures. The monumental fresco cycles executed by Cimabue in the transept and apse of the Upper Church at San Francesco in Assisi provided models for large-scale narrative painting that directly influenced Orlandi's approach to the San Piero a Grado commission.
-
-The architectural settings employed by Cimabue to organize narrative scenes and create spatial context appear in modified form throughout Orlandi's Pisan fresco cycle. Cimabue's palette, richer and more varied than earlier Byzantine tradition, expanded the chromatic possibilities available to painters like Orlandi who sought to modernize their manner without completely abandoning established practices. The emotional accessibility of Cimabue's religious imagery, which invited viewers into empathetic relationship with depicted sacred events, aligned with the pastoral goals of late medieval religious reformers and found ready adoption among artists serving ecclesiastical patrons. However, Orlandi consistently tempered Cimabue's dramatic intensity, preferring gentler, more lyrical interpretations appropriate to his personal temperament and perhaps to the devotional preferences of his patrons. This selective appropriation of Cimabue's innovations while maintaining certain traditional qualities characterizes Orlandi's intelligent navigation between conservation and innovation.
-
-The emergence of *Giotto* as the dominant artistic personality of early fourteenth-century Italy profoundly affected Orlandi's stylistic evolution during the first decade of the Trecento. Giotto's radical reconceptualization of pictorial space, figure construction, and narrative representation created a new paradigm that artists throughout Italy confronted and attempted to assimilate. Orlandi's 1301 Crucifix at San Miniato reveals awareness of Giotto's revolutionary crucifix at Santa Maria Novella, particularly in the treatment of Christ's body as a coherent volumetric form rather than a linear pattern. The psychological depth and human pathos that Giotto brought to religious imagery challenged traditional iconic approaches and required artists like Orlandi to reconsider the emotional content of their work.
-
-Giotto's systematic exploration of how figures occupy and move within measurable space represented a conceptual breakthrough that Orlandi could only partially comprehend and incorporate into his own more conventional spatial understanding. The simplified, monumental figure types developed by Giotto, stripped of excessive decorative detail and rendered with powerful sculptural solidity, contrasted sharply with Orlandi's continued delight in ornamental embellishment. Nevertheless, Orlandi's work from 1301 onward shows genuine effort to incorporate Giottesque principles of greater naturalism, clearer spatial definition, and more convincing figural volume.
-
-The [Arena Chapel](/Content/Churches/Cappella-degli-Scrovegni.html)<a href="/endnotes.html#fn-arena-chapel" class="footnote"><sup>6</sup></a> frescoes in Padua, executed by Giotto between 1303 and 1305, established new standards for narrative fresco cycles that would have reached Orlandi through reports from travelers and possibly through his own observation if he visited Padua. The increasing dominance of Giottesque style throughout Tuscany during the first decades of the fourteenth century created pressures for artists trained in earlier traditions to adapt or risk obsolescence. Orlandi's late works, including the Madonna panels now in Lucca and Paris, demonstrate his continued efforts to assimilate Giottesque innovations into his established manner. However, these late works also reveal the limitations of attempting to graft revolutionary innovations onto fundamentally conservative artistic foundations, resulting in somewhat awkward hybrids that lack both the decorative charm of his earlier work and the structural conviction of genuine Giottesque painting.
-
-Beyond Cimabue and Giotto, Orlandi's artistic development reflects awareness of broader currents in late Duecento and early Trecento Italian painting. The Roman school of painting, particularly the work of [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html) in Santa Maria in Trastevere and other Roman churches, appears to have influenced Orlandi's approach to certain compositions, suggesting possible direct knowledge of Roman monuments. The monumental mosaic cycles in Roman basilicas provided models for organizing extensive pictorial programs that may have informed Orlandi's conception of the San Piero a Grado frescoes.
-
-Sienese painting, which developed a distinctive style emphasizing linear refinement, rich color, and decorative elaboration, shows some affinity with Orlandi's sensibility, and his 1308 Madonna panel reveals awareness of Sienese developments. The international Gothic style that would dominate European painting later in the fourteenth century was beginning to emerge during Orlandi's final years, though his work shows little engagement with these incipient tendencies. The broader cultural context of late medieval Italy, with its complex interactions between Byzantine, Islamic, and Western European artistic traditions, created an extraordinarily fertile environment for artistic development.
-
-The revival of interest in classical antiquity, which would culminate in the full Renaissance of the fifteenth century, was beginning to manifest in subtle ways during Orlandi's lifetime, though his work shows minimal engagement with specifically classical motifs or principles. The theological and devotional currents of the period, including the enormous influence of Franciscan and Dominican spirituality, shaped the content and emotional tone of religious imagery in ways that affected all practicing artists. The increasing importance of individual patronage and the growing sophistication of lay audiences for religious art created demands for imagery that combined traditional devotional efficacy with contemporary aesthetic appeal. Orlandi's successful career, sustained over more than three decades through periods of rapid stylistic change, demonstrates his ability to satisfy these evolving expectations while maintaining recognizable artistic identity.
-
-## Travels and Geographical Range
-
-The geographical scope of Deodato Orlandi's documented activity centered primarily upon the cities of Lucca and Pisa, with these two major Tuscan urban centers providing the principal markets for his artistic services. Lucca, his birthplace and home base throughout his career, appears repeatedly in documentary records from 1284 through 1315, confirming his continuous residence or at least regular presence in the city. The 1284 document recording his participation in the Consiglio generale del popolo establishes Lucca as his civic home, where he possessed the rights and obligations of citizenship. His execution of multiple commissions for Lucchese churches and institutions, including the 1288 Crucifix for San Cerbone, the fresco in San Francesco, and the 1314 mosaic for the cathedral, demonstrates sustained engagement with local patronage networks throughout his active years.
-
-The environs of Lucca, including rural parishes such as San Cerbone located in the countryside near the city, fell within Orlandi's normal working territory and required no significant travel. Lucca's position as a prosperous commercial city with extensive artistic traditions provided sufficient patronage opportunities to sustain a competent professional painter without requiring extensive travel to seek commissions elsewhere. However, the presence of works by Orlandi in Pisa and its territory indicates regular travel between these two cities, separated by a distance of approximately twenty-five kilometers that could be covered in a day's journey. Pisa, with its magnificent cathedral complex, numerous churches, and wealthy merchant families, offered attractive commission opportunities for artists from throughout Tuscany.
-
-The execution of the San Piero a Grado frescoes, located approximately six kilometers southwest of Pisa near the coast, required Orlandi to establish a temporary workshop at or near the site during the years of the project's execution. Such extended residence away from home base was typical for fresco painters undertaking major commissions, as the technical requirements of buon fresco demanded continuous presence during the painting campaign. The 1301 altarpiece now in the Museo Nazionale di San Matteo in Pisa, regardless of its original location within the city or nearby territory, documents Orlandi's continued activity in the Pisan market at precisely the moment when he was likely completing the San Piero a Grado frescoes.
-
-The commission for the Crucifix dated 1301 at the Conservatorio di Santa Chiara in San Miniato extends Orlandi's documented geographical range into the Valdarno, the territory of the lower Arno valley between Pisa and Florence. San Miniato, located approximately forty kilometers from Lucca, represented a modest journey that would have required overnight accommodation but no extraordinary travel logistics. The Poor Clare community at San Miniato who commissioned this Crucifix may have learned of Orlandi through recommendations from ecclesiastical networks connecting female religious houses throughout Tuscany.
-
-The simultaneous dating of both the San Miniato Crucifix and the Pisan altarpiece to 1301 raises interesting questions about Orlandi's working methods and workshop organization, suggesting either remarkably efficient simultaneous production or imprecise dating conventions. The scattered locations of other works attributed to Orlandi, including panels that have migrated to various museums and private collections, provide limited evidence for his original geographical range since provenance documentation for medieval paintings often remains incomplete or uncertain.
-
-The Madonna panel dated 1308, formerly in the Hurd Collection in New York, lacks documentation of its original Italian location, preventing firm conclusions about where Orlandi executed this work or for which patron. The absence of documented commissions from Florence, Siena, or other major Tuscan artistic centers suggests Orlandi's reputation remained primarily regional rather than achieving the broader recognition that brought the most successful artists commissions from distant cities. This geographical limitation, while indicating less than supreme artistic status, was typical for competent professional painters whose careers served local and regional markets rather than commanding international attention. The concentration of Orlandi's activity within the Lucca-Pisa-Valdarno triangle reflects both the practical realities of medieval travel and communication and the sufficient density of patronage within this prosperous region to sustain a successful artistic career.
-
-The question of whether Orlandi traveled to Rome occupies significant importance in scholarly discussions of his artistic development, particularly regarding the San Piero a Grado frescoes. [Roberto Longhi](/scholars.html#longhi-roberto)'s influential 1948 analysis of the relationship between these frescoes and Cimabue's lost cycle in the atrium of Old Saint Peter's Basilica in Rome led him to propose that Orlandi must have visited Rome to study these prototypes directly. The iconographic parallels between the two cycles, including the specific selection and arrangement of narrative scenes from the lives of Saints Peter and Paul, appear too precise to result from indirect transmission through drawings or verbal descriptions.
-
-Similarly, the compositional structures and architectural frameworks employed in the San Piero a Grado frescoes closely follow Roman models in ways suggesting direct observation rather than secondhand knowledge. The fresco of the Madonna with Child, Saint Francis, and donor in the cloister of San Francesco in Lucca shows affinities with Pietro Cavallini's mosaics in Santa Maria in Trastevere in Rome, again suggesting possible direct knowledge of Roman monuments. Travel to Rome for artistic purposes was common among ambitious painters of this period, as the Eternal City offered unparalleled opportunities to study both ancient monuments and contemporary works by leading masters. The pilgrimage routes connecting Tuscany with Rome facilitated such journeys, and artists could travel in relative safety along these well-maintained and frequently traveled roads.
-
-The Jubilee year of 1300, proclaimed by Pope Boniface VIII (Benedetto Caetani), attracted pilgrims from throughout Christendom and would have provided an ideal occasion for Orlandi to visit Rome if he had not done so earlier. The Caetani family's prominence in Rome and their patronage of the San Piero a Grado project might have facilitated Orlandi's Roman visit through letters of introduction or other forms of support. However, no documentary evidence confirms such a journey, and the entire argument rests on stylistic analysis and logical inference rather than archival proof. The possibility that Orlandi obtained knowledge of Roman prototypes through intermediate sources, such as drawings circulated among artistic workshops or verbal descriptions from travelers, cannot be entirely excluded, though direct observation seems more probable.
-
-A hypothetical journey to Assisi to study Cimabue's frescoes in the Upper Church of San Francesco would have been both feasible and artistically profitable for Orlandi. Assisi, located in Umbria approximately 150 kilometers from Lucca, was readily accessible via established routes connecting Tuscany with the Adriatic regions. The pilgrimage church of San Francesco, housing the tomb of Saint Francis and decorated with frescoes by the most accomplished artists of the late thirteenth century, attracted visitors from throughout Italy and beyond. Artists seeking to study recent developments in fresco technique and narrative composition would have found Assisi an essential destination, comparable to Rome in artistic significance.
-
-The Upper Church frescoes by Cimabue in the transept and apse provided models for monumental religious painting that directly influenced the San Piero a Grado project's conception and execution. However, as with the Roman journey, no documentation confirms Orlandi's visit to Assisi, and the question remains one of scholarly hypothesis rather than established fact. The alternative possibility that Orlandi knew Florence, located only about seventy kilometers from Lucca, appears virtually certain given the proximity and the importance of Florentine artistic developments during his active years. The Crucifix by Giotto at Santa Maria Novella, which directly influenced Orlandi's 1301 San Miniato Crucifix, would have required personal observation to produce the specific formal relationships visible in Orlandi's interpretation.
-
-Florence's position as the dominant artistic center of late thirteenth and early fourteenth-century Tuscany made it an essential point of reference for any ambitious painter working in the region. The relatively short distance between Lucca and Florence enabled day trips or brief visits that would have left no documentary trace but were surely a regular feature of artistic life in this period. The absence of documented commissions from Florentine patrons, despite Orlandi's evident knowledge of Florentine artistic developments, suggests he visited as an observer rather than competing successfully for commissions in that highly competitive market. The overall pattern of Orlandi's geographical activity reveals a painter whose career remained primarily anchored in his native Lucca while extending into the nearby Pisan territory and maintaining awareness of developments in more distant but accessible artistic centers through observation visits.
-
-## Major Works and Their Detailed Analysis
-
-### Crucifix with the Sorrowful (1288)
+### The painted cross of 1288, Lucca, Museo nazionale di Villa Guinigi
 
 <figure>
-  <img src="/Images/Deodato-Orlandi/deodato-orlandi-01.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-01-zoom.jpg" alt="Crucifix with the Sorrowful">
-  <figcaption>Crucifix with the Sorrowful, 1288, tempera and gold on panel, Museo nazionale di Villa Guinigi, Lucca. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_crocifisso_dalla_cappella_della_villa_reale_a_marlia,_1288,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-01.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-01-zoom.jpg" alt="Painted cross with the dead Christ on a blue cross, his body curving to the left, the mourning Virgin and Saint John at the ends of the arms, and a half-length figure of Christ at the top.">
+  <figcaption>Deodato Orlandi, painted cross, signed and dated 1288, tempera on panel, 269 × 176 cm. Lucca, Museo nazionale di Villa Guinigi, inv. 146. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_crocifisso_dalla_cappella_della_villa_reale_a_marlia,_1288,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-At the center stands the figure of the crucified Christ, depicted lifeless with a poignant and intense expression; his body is arched in a dramatic pose that accentuates the pathos of the Passion, reflecting the influence of Cimabue. On the side panels of the horizontal arm of the cross, the sorrowful Virgin Mary on the left and Saint John the Evangelist on the right express deep sorrow, with gestures and gazes turned toward the Redeemer; in the upper frieze, God the Father reigns supreme, blessing the scene, a symbol of divine authority. This composition derives from the Lucca tradition of crosses painted on a damascened gold background, but Orlandi simplifies the scheme by eliminating complex Gospel scenes to focus on the emotional intensity of the mourners.
-
-The work is executed on a panel assembled in the shape of a cross, with a hammered gold background that creates a sacred and luminous aura, typical of 13th-century Italian medieval painting. The tempera is applied with meticulous attention to anatomical details and drapery, revealing an emerging volumetric modeling that foreshadows Gothic innovations, while the incisions in the gold simulate a richly textured damascene effect. Originally from the church of San Cerbone near Lucca (or perhaps from Marlia), it is signed and dated, making it the first chronologically certain work by Orlandi.
-
-Deodato Orlandi emerges as a Lucca painter sensitive to Central Italian trends, a bridge between the local Berlinghieri tradition and Cimabue’s naturalism, as evident in comparison with the Crucifix of Santa Croce in Florence. This Crucifix from 1288 provides a *terminus ante quem* for dating Cimabue’s works and marks the beginning of Orlandi’s mature phase, influenced by Florentine models but rooted in 13th-century Lucca culture. Its importance lies in the innovative pathos of the dead Christ (as opposed to the traditional Christus triumphans), which anticipates 14th-century trends toward a greater humanization of the sacred figure.
-
-### Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico
+The cross was painted for the church of San Cerbone, two miles outside the Porta San Pietro of Lucca. It later stood in the ducal chapel of Marlia, and then in the magazines of the palace of Parma, where [Joseph Archer Crowe](/scholars.html#crowe-joseph-archer) and [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) described it in 1864. Sirén adds that it remained in Parma until 1861. By 1899 it was in the Palazzo pubblico of Lucca (Zimmermann), and by 1922 in the Pinacoteca (Sirén). The Fondazione Zeri catalogue records it in the Museo nazionale di Villa Guinigi, with the inventory number 146 and a size of 269 × 176 cm.
 
 <figure>
-  <img src="/Images/Deodato-Orlandi/deodato-orlandi-02.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-02-zoom.jpg" alt="Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico">
-  <figcaption>Madonna col bambino tra i ss. Pietro, Paolo, Jacopo e Domenico, 1301, tempera and gold on poplar panel, 71,5 x 206 cm, Museo nazionale di San Matteo, Pisa. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_madonna_col_bambino_tra_i_ss._pietro,_paolo,_jacopo_e_domenico,_1301,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-06.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-06-zoom.jpg" alt="The foot of the painted cross: the nailed feet of Christ above a red panel with a Latin inscription in gold capitals, in a gilded frame with blue ornament.">
+  <figcaption>Deodato Orlandi, painted cross of 1288, the foot with the signature and date. Lucca, Museo nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_crocifisso_dalla_cappella_della_villa_reale_a_marlia,_1288,_07_firma_e_data.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-At the center is the Virgin, shown half-length (as the Treccani *Dizionario Biografico* also records), holding the Child on her left arm. The infant Christ, in a pale violet tunic, blesses with his right hand and turns his head to the side, while the Virgin inclines her head towards him. On either side of the Virgin are the four saints, also half-length: on the left, Saint Dominic with a branch of lilies, a symbol of his purity, and a book, and Saint James the Greater (Jacopo) with the pilgrim’s scallop shell on his shoulder and a scroll; on the right, Saint Peter with the keys and a book, and Saint Paul with the sword and a book. The ensemble reflects Dominican and Petrine iconography, with a devotional emphasis on hierarchical and patronal figures, typical of ecclesiastical commissions from Lucca.
+The inscription at the foot of the cross gives the year, the painter's name, his father's name and his city. Zimmermann noted that Crowe and Cavalcaselle had transcribed it inaccurately.
 
-The composition is symmetrical and balanced, organized in a single register: each figure stands under a trilobed arch on slender columns, and, according to the ICCD catalogue record, six angels are painted in the spandrels between the arches. Along the lower edge run the names of the saints and, under the Virgin, the inscription “AD MCCCI DEODATUS ORLANDI ME PINXIT”, as transcribed in the same record. The saints emerge from gilded backgrounds stamped with floral and geometric motifs, which amplify the luminosity and sense of celestial sacredness, while the heavy, rippled drapery creates a sculptural rhythm within the two-dimensional space.
+The cross has been heavily restored. Zimmermann called it "stark aufgefrischt", much refreshed. Sirén described the damage in detail: the figures are much retouched, the cross was repainted in a matt blue, the gilding looks modern and the frame was blackened. In his view the soft modelling of the body is largely the work of the restorer. Any account of the style of the cross must allow for these changes.
 
-Executed in tempera on wood, the work makes extensive use of gold leaf applied with bolus and burnished, which serves as a luminous background and lends an effect of liturgical preciousness. Deodato Orlandi adopts a linear and decorative style inherited from the Byzantine tradition as mediated through Lucca, with Cimabuean influences and, according to the Treccani *Dizionario Biografico*, the first proto-Giottesque echoes. The faces are oval and idealized, with large, slender eyes that express mystical introspection; the hands are elegant and slender, while details such as the gilded edges of the cloaks (hatched in liquid gold) and the inscriptions along the lower edge add a refined calligraphic virtuosity.
-
-This altarpiece, signed and dated 1301, marks a mature phase in the artist’s career, in which he balances narrative grace with solemn monumentality, making it suitable for a convent altar such as that of the Pisan Dominicans. The gilding is not merely decorative but structural, creating illusory depth through gradients of light and shadow modeled with agate on different layers of gilding.
-
-The work likely comes from the Convent of San Matteo in Soarta in Pisa.
-
-### Madonna col bambino
+Christ hangs dead, with his body curved and his head on his right shoulder. His feet are nailed one over the other. The Virgin and Saint John appear at half length at the ends of the arms. Sirén judged the iconography "rein byzantinisch", purely Byzantine, and the position of the feet a little more archaic than in Bonaventura Berlinghieri's crosses. The *Dizionario Biografico* reads the cross differently. For Damiani it depends fully on the cross of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) in Santa Croce in Florence, on which it is modelled. Tartuferi's monograph treats the cross in a chapter entitled «La svolta cimabuesca».
 
 <figure>
-  <img src="/Images/Deodato-Orlandi/deodato-orlandi-03.jpg" alt="Madonna col bambino">
-  <figcaption>Madonna col bambino, 1300s, tempera and gold on poplar panel, 88,2 x 41,2 cm, Louvre Museum, Paris. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_Louvre_1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-05.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-05-zoom.jpg" alt="The upper end of the painted cross: a bearded half-length Christ in a red tunic and blue mantle, blessing with his right hand and holding a closed book, on a gold ground, above a red panel with a Latin inscription.">
+  <figcaption>Deodato Orlandi, painted cross of 1288, the upper end with Christ blessing and the titulus. Lucca, Museo nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_crocifisso_dalla_cappella_della_villa_reale_a_marlia,_1288,_02_cristo_risorto.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The painting depicts the Madonna full-length, seated on a throne whose back is covered by a red cloth with rosettes, while holding on her lap the infant Christ, who blesses with his right hand and holds a small scroll in his left. Two angels appear behind the throne in the upper corners, against a gold ground, typical of the Italo-Gothic style, which symbolizes the celestial and divine realm, creating an aura of sacredness and familial intimacy. The Fondazione Zeri catalogue describes the work as a Madonna and Child enthroned with angels. The Virgin’s face is gentle and idealized, with a light veil under her dark mantle framing her features, while the Child appears more mature and regal, reflecting the Byzantine influence filtered through the Lucca school.
+The figure at the top has been named in several ways. Zimmermann called it God the Father, Sirén Christ as Pantokrator, and Crowe and Cavalcaselle the Saviour blessing. The Fondazione Zeri catalogue calls it Christ the Redeemer blessing. The photograph shows a bearded, half-length Christ who blesses with his right hand and holds a closed book in his left.
 
-This composition derives from the Madonna in Majesty of the Cimabuean tradition, but Orlandi introduces a more tender and decorative touch, with flowing drapery and affectionate gestures between mother and son that foreshadow Giotto’s later developments. Apart from the two angels there are no side figures in this narrow panel, suggesting it may have been part of a larger altarpiece or polyptych, perhaps as a central or side panel.
+Crowe and Cavalcaselle also reported a story from a life of Saint Cerbonius by Padre Antonio da Brandeglio, as Ridolfi gave it in 1845. According to this account, Deodato was also commissioned to paint "una imagine" for the nuns of San Cerbone. When the convent burned in 1295, the cross and a picture of the Virgin and Child among saints were saved with difficulty. Crowe and Cavalcaselle doubted the story.
 
-Egg tempera on poplar panel, embellished with beaten and stamped gold leaf, is the standard technique of Italian religious painting of the period, which allowed for luminous and precious effects suitable for the liturgy. The gilding on the edges of the throne and on the halos is engraved with floral and geometric motifs, highlighting the goldsmithing skill of Orlandi, a master from Lucca known for his exquisite decorative work. The colors are vivid—a dark mantle for the Virgin, intense reds for her dress and for the cloth of the throne—with delicate shading that lends volume without abandoning the Byzantine flatness. Deodato Orlandi was a painter from Lucca trained in the local tradition, influenced by Cimabue and the mosaics of Pietro Cavallini, as seen in his Crucifix of 1288.
-
-This work in the Louvre, attributed to the first decade of the 14th century, marks a transitional phase: it softens the tragic Cimabue-style of his earlier works (such as the Pisan altarpiece of 1301 in the Museum of San Matteo) and develops proto-Giottesque elements, with greater naturalness in gestures and facial expressions. The date is controversial—the Fondazione Zeri catalogue gives c. 1320–1330, and the Treccani *Dizionario Biografico* places it in the third decade—but it reflects Orlandi’s stylistic evolution toward a more modern, Florentine-Sienese idiom.
-
-This Madonna exemplifies the role of sacred painting as a devotional tool, inviting the faithful to contemplate the humanity of Christ through maternal tenderness, a central theme in the Franciscan and Dominican spirituality of the time. The panel entered the Louvre only in 1945 (inventory RF 1945-21); before that it was in the Ergas collection in Florence and was sold at auction in Munich in 1931 and in Milan in 1934, and then belonged to the Goudstikker collection in Amsterdam, according to the Fondazione Zeri catalogue. For scholars it represents a bridge between Byzantine rigidity and Giotto’s naturalism, with a particular focus on the ornamentation characteristic of Lucca art. Similar works, such as the Madonna from the Hurd Collection (dated 1308), confirm Orlandi’s serial production for altars and private devotees.
-
-### Crucifix with the Sorrowful (1301)
+### The dossal of 1301, Pisa, Museo nazionale di San Matteo
 
 <figure>
-  <img src="/Images/Deodato-Orlandi/deodato-orlandi-04.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-04-zoom.jpg" alt="Crucifix with the Sorrowful">
-  <figcaption>Crucifix with the Sorrowful, 1301, tempera and gold on poplar panel, 295 x 192 cm, Museo del Conservatorio di Santa Chiara, San Miniato. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_croce_dipinta,_1301,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-02.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-02-zoom.jpg" alt="Long, low gabled panel with five half-length figures under trilobed arches on a gold ground: the Virgin and Child in the centre between two saints on each side.">
+  <figcaption>Deodato Orlandi, dossal with the Virgin and Child between Saints Dominic, James, Peter and Paul, signed and dated 1301, panel, 71.5 × 206 cm. Pisa, Museo nazionale di San Matteo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_madonna_col_bambino_tra_i_ss._pietro,_paolo,_jacopo_e_domenico,_1301,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This painted, sculpted cross follows the typical style of the 13th-century Croce dolorosa, with Christ depicted as dead on the cross, his body slumped in a poignantly dramatic pose that reflects the innovative trends of late 13th-century Central Italian art, influenced by masters such as Cimabue. On either side of the horizontal beam, in the side panels, are the sorrowful Virgin Mary on the left and Saint John the Evangelist on the right, both in poses expressing suffering; in the upper frieze is God the Father giving his blessing (or, in some accounts, Christ the Judge), while decorative elements such as red and white phytomorphic arabesques on a blue background frame the central composition. The cross is adorned at the center with geometric lozenge motifs; Christ wears a relief halo and a diaphanous white loincloth, and the background is rich in gold, enhancing the devotional solemnity typical of late 13th-century Lucca production in transition toward the 14th century. This work is one of Orlandi’s reliably dated pieces, essential for determining the development of his style and for chronological comparisons with contemporary crosses, such as Giotto’s cross in Santa Maria Novella.
+The dossal shows five half-length figures under small columns and trilobed arches. The Virgin holds the Child on her left arm in the centre. Sirén gives the inscription as "A. D. MCCCI DEODATUS ORLANDI ME PINXIT". He placed Saints James and Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>1</sup></a> on one side and Saints Peter and Paul on the other. In the photograph Saint Dominic, with lilies and a book, is at the far left and Saint James next to him. Saint Peter, with the keys, and Saint Paul are on the right. The Fondazione Zeri catalogue gives the size as 71.5 × 206 cm.
 
-The brush-painted inscription in Latin, at the base of the cross below the Golgotha, reads “A. D. MCCCI DEODAT. / ORLANDI ME PINXIT” according to the ICCD catalogue record, a common practice in painted Tuscan crosses to attest to the authenticity and completion of the work. This work was likely commissioned by the nascent monastery of Santa Chiara, founded around the first half of the 13th century by the Franciscan Poor Clares in the diocese of San Miniato al Tedesco (today San Miniato in the province of Pisa), a female conventual setting linked to the Franciscan Order that fostered devotion to the suffering Christ and to the afflicted.
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-10.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-10-zoom.jpg" alt="Detail of the dossal: the Virgin in a blue mantle holding the Child in a pale violet tunic, between a dark-bearded saint and a white-bearded saint, with small angels in the spandrels and an inscription along the lower edge.">
+  <figcaption>Deodato Orlandi, dossal of 1301, the centre with the Virgin and Child and the inscription. Pisa, Museo nazionale di San Matteo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_madonna_col_bambino_tra_i_ss._pietro,_paolo,_jacopo_e_domenico,_1301,_05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Painted crosses such as this one were typically commissioned by religious communities for altars, processions, or interior devotional spaces, yet without dedicatory inscriptions or references to lay or ecclesiastical donors that would identify the specific patron. The absence of commissioning details is common in Orlandi’s Lucca works intended for smaller Tuscan churches, where collective monastic patronage prevailed over individual patronage, in line with the Franciscan spirituality of the time, which emphasized devotional anonymity.
+In 1837 Ranieri Grassi saw the dossal in the Accademia di Belle Arti of Pisa, in the "Stanza dei principianti", the room for beginners. He described it as a work in five compartments, with the Virgin, Saints Peter and Paul and Saints James and Dominic, painted in 1301 by "Diodato Orlandi". He noted that the inscription runs along the frame. Zimmermann grouped it with other paintings in the Pisan gallery and with a triptych in Santa Chiara at Assisi. In his view they shared a crude and clumsy imitation of poor Byzantine models.
 
-Scholars hypothesize a patronage originating within the monastery or from local noble nuns, given the presence of embroidered textiles created by Poor Clares from noble families of San Miniato and the Livorno bourgeoisie in the same convent, though there is no direct evidence for this specific cross. Compared to other works by Orlandi, such as the 1288 Crucifix for San Cerbone in Lucca or the one in Pisa for San Francesco, the patronage there too remains unspecified (parishes or Franciscan convents), suggesting a network of Tuscan religious patrons who appreciated his Cimabue-Giotto style. The Cultural Heritage records do not list any specific names; the diocesan archives of San Miniato and the notarial records of Lucca remain possible sources for the question.
+The *Dizionario Biografico* sees the dossal and the San Miniato cross of the same year as the moment when Deodato took up the new art of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), slowly and in simplified forms.
+
+### The painted cross of 1301, San Miniato, Conservatorio di Santa Chiara
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-04.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-04-zoom.jpg" alt="Painted cross with the dead Christ in a white loincloth on a patterned cross, the mourning Virgin and Saint John in the side panels, a roundel with Christ at the top and the rock of Golgotha at the foot.">
+  <figcaption>Deodato Orlandi, painted cross, signed and dated 1301, tempera on panel, 295 × 192 cm. San Miniato, church of the Conservatorio di Santa Chiara. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_croce_dipinta,_1301,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The ICCD catalogue record of the cross, compiled by Migliaccio in 1988, gives the main facts. The cross is painted in tempera on panel and measures 295 × 192 cm. It was restored in 1963 by Carusi for the Soprintendenza of Pisa. The record notes that it comes from the chapel of the Maddalena.
+
+The frame is decorated with red and white plant arabesques on a blue ground. The Virgin and Saint John the Evangelist mourn in the side panels. At the foot is Golgotha with a skull. Christ has a halo in relief and a white loincloth. Two inscriptions are recorded. One reads "A. D. MCCCI DEODAT. / ORLANDI ME PINXIT". The other, "EGO SUM LUX MUNDI", is written in the book held by the figure in the roundel at the top. The ICCD record identifies this figure as Christ the Judge.
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-11.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-11-zoom.jpg" alt="The upper end of the San Miniato cross: a roundel with a half-length Christ blessing and holding an open book, above a red panel with a Latin inscription in gold capitals.">
+  <figcaption>Deodato Orlandi, painted cross of 1301, the upper end with Christ in a roundel and the titulus. San Miniato, church of the Conservatorio di Santa Chiara. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_croce_dipinta,_1301,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The record also traces the scholarly history of the cross. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) published it in 1929. [Robert Oertel](/scholars.html#oertel-robert) (1937) dated it between Cimabue and Giotto's cross in Santa Maria Novella. [Roberto Longhi](/scholars.html#longhi-roberto) wrote on it in 1948, after the Giotto exhibition held in Florence in 1937, whose catalogue by Sinibaldi and Brunetti appeared in 1943. He called it proto-Giottesque. Garrison (1949) and [Giovanni Previtali](/scholars.html#previtali-giovanni) also discussed it. [Enzo Carli](/scholars.html#carli-enzo) (1974) saw it as an updating of the Lucchese tradition. For the *Dizionario Biografico* the cross shows Giotto's influence even more clearly than the dossal, though some stiffness remains.
+
+### The Madonna with a rose of 1308, formerly New York, Hurd collection
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-23.jpg" alt="Black-and-white photograph of a gabled panel with the half-length Virgin holding a rose and the Child on her left arm, who looks up at her and holds a bird; an inscription runs along the base.">
+  <figcaption>Deodato Orlandi, Madonna with a rose, signed and dated 1308, panel, 94 × 74 cm. Formerly Rome, Paolini, and New York, Hurd collection. Background darkened for this page. Image: Osvald Sirén, <em>Toskanische Maler im XIII. Jahrhundert</em>, Berlin 1922, pl. 38, public domain.</figcaption>
+</figure>
+
+In 1922 Sirén knew this panel in the hands of a Roman dealer. He read the signature as "A D MCCCVIII DEODATUS ORLANDI ME..", and thought that the rest of the inscription continued on a neighbouring panel. The Madonna was therefore the centre of an altarpiece of the same type as the Pisan dossal of 1301. The Virgin holds a rose; the Child holds a bird and looks up at her. The gold ground is engraved with stylised flowers and with half-length angels holding scrolls (Sirén).
+
+The Fondazione Zeri catalogue records the panel at 94 × 74 cm. It was sold from the Paolini collection of Rome at the American Art Association in New York on 10–11 December 1924, lot 104, and later belonged to the Hurd collection in New York. The *Dizionario Biografico* also places it in the Hurd collection and sees in it a further step towards Florentine and Sienese painting. Its present location is not recorded in these sources.
+
+### The fresco over the tomb of Bonagiunta Tignosini, Lucca, San Francesco
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-07.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-07-zoom.jpg" alt="A wall tomb in a brick cloister: a marble slab with a cross in a roundel, and above it a round-arched lunette with a faded fresco of the Virgin and Child between a saint and a kneeling figure.">
+  <figcaption>The tomb of Bonagiunta Tignosini, with the fresco attributed to Deodato Orlandi in the lunette. Lucca, San Francesco, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_francesco,_lucca,_chiostri,_tomba_di_bonagiunta_tignosini_con_affresco_di_deodato_orlandi,_1274.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the cloister of San Francesco in Lucca a fresco fills the lunette over the tomb of Bonagiunta Tignosini<a href="/endnotes.html#fn-bonagiunta-tignosini" class="footnote"><sup>2</sup></a>. The tomb itself is a stone slab set into the wall, with a Maltese cross in a roundel. The fresco shows the Virgin at half length, holding the Child out towards a kneeling donor. The donor wears a green mantle and a large beret. On the other side of the Virgin stands Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a> with a book (Sirén).
+
+The fresco was found under later whitewash about fifteen years before 1922 and first published by Lazzareschi. Lazzareschi mentioned Deodato but leaned towards one of the Berlinghieri. Sirén gave the fresco to Deodato because of its likeness to the signed dossal in Pisa.
+
+The slab bears the year 1274. This is the year of Bonagiunta's death, and therefore only a date after which the fresco was painted; the tomb may be several years later (Sirén; Dizionario Biografico). Sirén placed the fresco in Deodato's Lucchese period, which seemed to him to last until about the end of the century. The *Dizionario Biografico* compares it with the mosaic of the same subject by [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html) in Santa Maria in Trastevere in Rome. The Fondazione Zeri catalogue dates it between 1274 and 1299.
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-08.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-08-zoom.jpg" alt="Detail of the lunette: the Virgin and Child at the centre, a saint in a brown habit on the left and a kneeling donor in a green mantle on the right, under a brick arch.">
+  <figcaption>The fresco over the tomb of Bonagiunta Tignosini, detail of the lunette. Lucca, San Francesco, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_francesco,_lucca,_chiostri,_tomba_di_bonagiunta_tignosini_con_affresco_di_deodato_orlandi,_1274,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The painted cross from San Francesco in Pisa, Museo nazionale di San Matteo
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-15.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-15-zoom.jpg" alt="Painted cross against a grey wall, with Christ on the cross and small standing figures in the panels beside his body.">
+  <figcaption>Painted cross from the sacristy of San Francesco in Pisa, attributed to Deodato Orlandi by Garrison, panel, 160 × 130 cm. Pisa, Museo nazionale di San Matteo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_cristo_triumpahns_da_sacrestia_di_s._francesco_a_pisa,_1290-130_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Garrison (1949) attributed to Deodato a painted cross from the sacristy of San Francesco in Pisa, now in the Museo nazionale di San Matteo. The Fondazione Zeri catalogue gives its size as 160 × 130 cm and its date as about 1280. Besides the crucified Christ with the Virgin and Saint John, it shows the Denial of Peter and the symbols of the four evangelists.
+
+The *Dizionario Biografico* calls the attribution unproven. If it were accepted, the cross would show Deodato's early links with the Lucchese tradition of the Berlinghieri. In style it forms a link between the Berlinghieri and the cross of 1288. Damiani suggested a first stay in Pisa in the early 1280s, when Cimabue's Maestà for San Francesco, now in the Louvre, could have shown Deodato the new Florentine art.
+
+### The Virgin and Child enthroned with four angels, Pisa, Museo nazionale di San Matteo
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-12.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-12-zoom.jpg" alt="Gabled panel with the Virgin in a dark mantle seated on a tall marble throne with a pointed back, holding the Child, with small angels at the sides of the throne.">
+  <figcaption>Deodato Orlandi, Virgin and Child enthroned with four angels. Pisa, Museo nazionale di San Matteo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_madonna_in_trono_col_bambino_e_angeli,_1300-10_ca.,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Sirén described a second panel in the Pisan museum. The Virgin is seated at full length on a large marble throne of Gothic type, whose back ends in a pointed gable. Four small angels hold the back of the throne. The Child sits on her left hand and gives a solemn blessing. Sirén found here a likeness to the figures of the Berlinghieri and thought the panel relatively early, though hardly much earlier than 1300.
+
+For the *Dizionario Biografico* the panel was painted between 1288 and 1301. It marks a passage in which Cimabue's influence has weakened and the echoes of Giotto in the works of 1301 have not yet appeared.
+
+### The frescoes of San Piero a Grado
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-18.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-18-zoom.jpg" alt="The nave wall of a basilica above a row of round arches on columns, painted with a band of roundels and two registers of narrative scenes below a row of windows.">
+  <figcaption>San Piero a Grado, Pisa, the nave wall with the frescoes attributed to Deodato Orlandi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_basilica_di_San_Pietro_Apostolo_(38).jpg">Gianni Careddu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The nave of the basilica of San Piero a Grado near Pisa is painted with stories of the apostles Peter and Paul and with a long series of portraits of popes. Sirén wrote that the frescoes reproduce the lost cycle of the quadriportico, the entrance court of Old Saint Peter's in Rome. He referred to the study by Pietro D'Achiardi, presented at the international congress of historical sciences in Rome in 1903. For the *Dizionario Biografico* the stories derive from Cimabue's paintings in the quadriportico of Saint Peter's and in the apse of the Upper Church of San Francesco at Assisi. The architectural frames and the system of superimposed registers come from the same models.
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-19.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-19-zoom.jpg" alt="Three fresco scenes with Latin inscriptions below: a man crucified beside a white pyramid, soldiers beheading a man on a rocky hill, and a burial under a domed arch.">
+  <figcaption>San Piero a Grado, Pisa, nave frescoes: the Crucifixion of Saint Peter, the Beheading of Saint Paul and the burial of the apostles. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_basilica_di_San_Pietro_Apostolo_(52).jpg">Gianni Careddu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+D'Achiardi had given the frescoes to Deodato, but with only brief reasons (Sirén). Sirén thought it "not impossible" that so impersonal a painter had taken part, but found it almost impossible to prove on grounds of style. He also judged the artistic value of the frescoes very low and noted that restorations may have made them coarser.
+
+Longhi (1948) linked the frescoes to the art of Rome and Assisi and supposed that Deodato had travelled to Rome. The *Dizionario Biografico* accepts the attribution. It dates the frescoes no later than the first years of the fourteenth century and describes them as painted with much help from assistants. The Fondazione Zeri catalogue dates them about 1301–1305 and also cites Garrison (1949).
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-20.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-20-zoom.jpg" alt="Fresco scenes: a crowned man asleep on the left; in the centre a crowned ruler seated before a bishop, while attendants hold up a panel with two painted heads.">
+  <figcaption>San Piero a Grado, Pisa, nave frescoes: the dream of Constantine, and Pope Sylvester showing Constantine the images of the apostles. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_basilica_di_San_Pietro_Apostolo_(60).jpg">Gianni Careddu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-21.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-21-zoom.jpg" alt="Three half-length popes with tiaras and books, each in an arched niche, painted above the arches of the nave, with a strip of Latin inscription at the top.">
+  <figcaption>San Piero a Grado, Pisa, nave frescoes: portraits of popes. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_San_Piero_a_Grado_19.jpg">Mattis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Two wings with stories of Saint John the Baptist, Berlin, Gemäldegalerie
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-13.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-13-zoom.jpg" alt="Two narrow panels side by side, each with three scenes on a gold ground: on the left the Visitation, the birth of John and Zacharias writing; on the right the angel appearing to Zacharias in the Temple, John preaching to a crowd, and the Last Judgement.">
+  <figcaption>Deodato Orlandi, two wings of a triptych with six stories of Saint John the Baptist, c. 1300–1310, poplar panel, each 72 × 23.5 cm. Berlin, Staatliche Museen, Gemäldegalerie, inv. 1041. Image: <a href="https://commons.wikimedia.org/wiki/File:1305_Orlandi_Fl%C3%BCgel_eines_Tragaltars_mit_Szenen_aus_dem_Leben_Christi_und_Johannes_Gem%C3%A4ldegalerie_Berlin_anagoria.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+Two narrow wings in Berlin, each 72 × 23.5 cm on poplar, show six scenes. Sirén named them in order: the meeting of Mary and Elizabeth, the birth of John, Zacharias writing the name of the child, the angel's message to Zacharias in the Temple, John preaching, and the Last Judgement. In the gold ground are engraved angels and lambs. The museum records the inscriptions "NE TIMES / SACHARIAS" on the angel's scroll and "EGO / VOX / CRAMANTES" on John's.
+
+Wulff published the wings in 1916 as the work of an Umbrian painter of about 1280. Sirén gave them to Deodato, about 1300. He compared the engraved figures in the gold with those of the Madonna of 1308 and suggested that Deodato's craft as a shield-maker explained them. The Staatliche Museen now catalogue the wings under Deodato Orlandi, dated 1300/10. They were bought in 1821 with the collection of the merchant Edward Solly (SMB-digital). [Miklós Boskovits](/scholars.html#boskovits-miklos) discussed them in his catalogue of 1988 (Fondazione Zeri).
+
+### Saint John the Evangelist from a lost cross, Frankfurt, Städel Museum
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-16.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-16-zoom.jpg" alt="Panel with the half-length figure of a young beardless saint in a blue tunic and red mantle, resting his head on his hand in grief, on a gold ground.">
+  <figcaption>Deodato Orlandi, Saint John the Evangelist mourning, from a lost painted cross, panel, 54.3 × 42.4 cm. Frankfurt, Städel Museum, inv. 1887. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_giovanni_evangelista_dolente,_1300-10_ca.,_da_una_croce_sagomata,_forse_di_san_piero_a_grado,_pisa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A panel with the mourning Saint John in the Städel Museum once belonged to a painted cross that is now lost. Garrison (1949) gave it to Deodato and dated it to the second decade of the fourteenth century (Dizionario Biografico). The Fondazione Zeri catalogue records it at 54.3 × 42.4 cm and notes that an old photograph gave it to an anonymous Florentine painter of the thirteenth century.
+
+### The Virgin and Child enthroned with Saints Nicholas and John, Pisa
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-24.jpg" alt="Black-and-white photograph of a tall gabled panel with the Virgin enthroned holding the Child, angels behind the throne and two small saints standing on the arms of the throne.">
+  <figcaption>Deodato Orlandi (attributed by Sirén), Virgin and Child enthroned with two saints. Pisa, then in the Museo Civico. Background darkened for this page. Image: Osvald Sirén, <em>Toskanische Maler im XIII. Jahrhundert</em>, Berlin 1922, pl. 39, public domain.</figcaption>
+</figure>
+
+Sirén recognised Deodato's hand in a large Madonna then shown in the museum of Pisa as "Scuola Fiorentina" (room II, no. 18). The Virgin sits at full length on a marble throne with Cosmatesque arms. Two angels hold a dark red cloth behind her. Two small saints, named as Nicholas and John, stand on the arms of the throne. Sirén found in the types of the Virgin and Child the influence of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) and dated the panel not before 1310. He noted that the panel was badly worn.
+
+### The Virgin and Child, a fragment, Lucca, Museo nazionale di Villa Guinigi
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-09.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-09-zoom.jpg" alt="Fragment of a panel with the Virgin in a blue mantle and the Child in a pink tunic, who holds her thumb with one hand and a small bird with the other, in front of a red throne on a gold ground.">
+  <figcaption>Deodato Orlandi, Virgin and Child, fragment. Lucca, Museo nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_madonna_in_trono_col_bambino,_1300_ca.,_dalla_chiesa_dei_servi_a_lucca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In 1922 Sirén found in the Pinacoteca of Lucca a small, uncatalogued fragment of a Madonna, free of repainting. The Virgin is shown at half length on a red marble throne, with the Child on her left arm. The Child holds his mother's thumb with one hand and a bird with the other. Sirén called it a fully authentic and unusually attractive work. The *Dizionario Biografico* places the half-length Madonna of the Pinacoteca in Deodato's last period, presumably the third decade of the fourteenth century. The Fondazione Zeri catalogue records a fragment of a Madonna by Deodato in the Museo nazionale di Villa Guinigi and dates it about 1310–1320.
+
+### The Virgin and Child enthroned with two angels, Paris, Louvre
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-14.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-14-zoom.jpg" alt="Tall narrow panel in a gilded frame: the Virgin in a dark mantle enthroned with the Child in a grey tunic on her knee, two angels at the upper corners, on a gold ground.">
+  <figcaption>Deodato Orlandi, Virgin and Child enthroned with two angels, c. 1320–1330, panel, 88.2 × 41.2 cm. Paris, Musée du Louvre, RF 1945-21. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deodato_orlandi,_madonna_col_bambino,_fine_del_XIII_sec.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Dizionario Biografico* places the Madonna of the Louvre in Deodato's last period, with the Lucca fragment, and sees in it a weak attempt to follow Giotto. The Fondazione Zeri catalogue records it at 88.2 × 41.2 cm and dates it about 1320–1330. The catalogue lists its earlier owners as "Volterra, Firenze" and then the Ergas collection in Florence. It was offered at the Ergas sales at Helbing in Munich on 24 November 1931 (lot 107) and at the Galleria Dedalo in Milan on 20–23 March 1934 (lot 28). It then belonged to the Goudstikker collection in Amsterdam and was on the Paris art market until 1945.
+
+### The Virgin and Child with a bishop saint and a friar donor
+
+Garrison (1951) attributed to Deodato a small panel of the Virgin and Child enthroned, with a bishop saint presenting a friar donor. He dated it about 1330 (Dizionario Biografico). The Fondazione Zeri catalogue records it at 32.4 × 19.7 cm, in an unknown location. The work is not reproduced here; no free reproduction is available.
+
+### Works known only from documents and drawings
+
+**The mosaic of Lucca cathedral.** A mosaic of the Virgin and Child at half length with two angels once filled the lunette over the portal of the north transept of Lucca cathedral. It was replaced by a relief in 1786. A drawing of the mosaic in the Opera del Duomo repeats the signature and part of the date. Garrison (1951) read the date as 1314 (Dizionario Biografico). The work is not reproduced here; no free reproduction is available.
+
+**A painter called Datus at the Campo Santo of Pisa.** In 1299 and 1300 the Pisans began to commission paintings for the Campo Santo. One of the painters was a certain Datus, whom many writers identified with Deodato Orlandi (Crowe and Cavalcaselle, after Förster and Ciampi).
+
+**An image for the nuns of San Cerbone.** The story told by Padre Antonio da Brandeglio is given above, with the cross of 1288.
+
+**The Moriconi tomb in San Francesco, Lucca, 1336.** Painted by Datuccio Orlandi according to Ridolfi and now lost (see above).
+
+### Other attributions recorded in the Fondazione Zeri catalogue
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-17.jpg" data-zoom-src="/Images/Deodato-Orlandi/deodato-orlandi-17-zoom.jpg" alt="Black-and-white photograph of a low gabled dossal with the Virgin and Child at the centre under an arch and a half-length saint at each end.">
+  <figcaption>Lucchese painter of the fourteenth century, also attributed to Deodato Orlandi, dossal with the Virgin and Child between Saints Matthew and Hilarion, 90.2 × 190.5 cm. Cambridge, Massachusetts, Harvard Art Museums, 1938.129. Image: <a href="https://commons.wikimedia.org/wiki/File:Deodato_Orlandi_-_Dossal,_The_Virgin_and_Child_with_Saints_Matthew_and_Hilarion_-_1938.129_-_Harvard_Art_Museums.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The Fondazione Zeri catalogue files several works under other names but records an alternative attribution to Deodato. A dossal with the Virgin and Child between Saints Matthew and Hilarion at Harvard (1938.129) is filed as an anonymous Lucchese painter of the fourteenth century, about 1305–1315. A dossal with the Virgin and Saints Francis and Anthony of Padua, formerly in the Veder collection at Bilthoven, is given to a follower of Deodato. Two dossals, one at Yale (1871.5) and one formerly in the Fiammingo collection in Rome, are filed under the [Maestro di Varlungo](/Content/Artists/XIII-c/Maestro-di-Varlungo.html); Sirén had once given the Yale dossal to Deodato. A dossal in the bishop's palace at Oristano is filed under [Memmo di Filippuccio](/Content/Artists/XIV-c/Memmo-di-Filippuccio.html). A small panel in the Museu de Arte de São Paulo is filed as Venetian.
+
+<figure>
+  <img src="/Images/Deodato-Orlandi/deodato-orlandi-22.jpg" alt="Small round-topped panel on a gold ground: above, the Crucifixion with the Virgin, Saint John and two kneeling figures; below, the Virgin and Child enthroned under an arch; at the sides, two standing saints and the four symbols of the evangelists.">
+  <figcaption>Venetian painter of the fourteenth century (Fondazione Zeri), formerly attributed to Deodato Orlandi (Bardi 1956), the Crucifixion, the Virgin and Child enthroned, and the symbols of the evangelists with Saints Peter and Paul, panel, 45 × 37 cm. São Paulo, Museu de Arte de São Paulo. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pintor_anonimo_umbrio_-_a_crucificacao.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+A dossal formerly in the Gore and Abegg collections is filed under the Master of the Gore Dossal; Sirén had given it to Deodato in an expertise of 1927. Two further works recorded with Deodato's name are marked in the catalogue as forgeries.
+
+## Style and critical fortune
+
+Early writers disagreed about his school. [Giovanni Rosini](/scholars.html#rosini-giovanni) thought that "that Orlandi of Lucca" belonged to the Pisan school. Michele Ridolfi protested sharply in 1845 (Sirén, note 38).
+
+Crowe and Cavalcaselle saw in the cross of 1288 the decline of the Lucchese school, which "even in the person of Deodato showed no traces of improvement". Zimmermann (1899) placed him in the current of Byzantine painting, with [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html), [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) and [Margarito d'Arezzo](/Content/Artists/XIII-c/Margarito.html). In his view only the Berlinghieri stood on the other side.
+
+Sirén (1922) agreed with Cavalcaselle that the works showed no progress. He placed the fault less in Deodato's conservatism than in his lack of personal temperament. He called him "ein geschickter Eklektiker", a skilled eclectic, a well-trained painter and metal engraver but not an important artist. He saw him as a master of transition, of greater historical than artistic interest, who absorbed elements from Pisa and above all from Siena.
+
+The ICCD record of the San Miniato cross summarises the twentieth-century studies: Sandberg-Vavalà in 1929, Oertel in 1937, Longhi in 1948, Garrison in 1949, Previtali, and Carli in 1974. For the *Dizionario Biografico* Deodato's main merit was to follow, faithfully though not quickly, the changes in painting between Tuscany, Umbria and Lazio, from Byzantine forms through Cimabue to Giotto. Damiani judged his manner delicate and superficial, without expressive force but graceful. She saw a constant feature of his work in its rich and varied ornament, from the cross of 1288 onwards.
+
+## Sources
+
+**Inscriptions and documents**
+
+Lucca, Museo nazionale di Villa Guinigi, painted cross: "A.D. MCCLXXXVIII DEODATI FILIV ORLNDI DE LVCH ME PINXIT" (Zimmermann 1899, p. 180 n. 1); normalised as "A. D. MCCLXXXVIII DEODATUS FILIUS ORLANDI DE LUCCA ME PINXIT" (Sirén 1922, p. 122).
+
+Pisa, Museo nazionale di San Matteo, dossal: "A. D. MCCCI DEODATUS ORLANDI ME PINXIT" (Sirén 1922, p. 124).
+
+San Miniato, Conservatorio di Santa Chiara, painted cross: "A. D. MCCCI DEODAT. / ORLANDI ME PINXIT" and "EGO SUM LUX MUNDI" (ICCD record 0900215521).
+
+Madonna with a rose, formerly Hurd collection: "A D MCCCVIII DEODATUS ORLANDI ME.." (Sirén 1922, p. 125).
+
+Lucca, parchment of the Servite friars, drawn up by ser Paganello Lupardi, 21 February 1315, and the lease of a house in 1327: Trenta, G., *Dissertazioni sullo stato dell'architettura, pittura ed arti figurative in rilievo in Lucca ne' tempi bassi*, in *Memorie e documenti per servire all'istoria del principato lucchese*, VIII, Lucca, 1822, p. 28 n. 15 (quoted by Sirén, note 39; cited in the Dizionario Biografico).
+
+Lucca, Consiglio generale, 1284; records of 1315, 1331 and 1332; inscription of the lost cathedral mosaic: Garrison 1949 and 1951 (cited in the Dizionario Biografico).
+
+**Modern studies**
+
+Bardi, P. M., *The Arts in Brazil: A New Museum at São Paulo*, 1956, p. 165 (cited in the Fondazione Zeri catalogue).
+
+Boskovits, Miklós, 1988, pp. 29–31 (cited in the Fondazione Zeri catalogue).
+
+Carli, Enzo, 1974, p. 45 (cited in ICCD record 0900215521).
+
+Crowe, Joseph Archer, and Cavalcaselle, Giovanni Battista, *A New History of Painting in Italy*, I, London, 1864, pp. 160–162 and 391.
+
+D'Achiardi, Pietro, "Gli affreschi di S. Piero a Grado presso Pisa e quelli già esistenti nel portico della Basilica vaticana", in *Atti del Congresso internazionale di scienze storiche*, Rome, 1903, VII, pp. 193–285 (cited by Sirén and in the Dizionario Biografico).
+
+Damiani, Giovanna, "Deodato di Orlando (D. Orlandi)", in *Dizionario Biografico degli Italiani*, 39, Rome, Istituto della Enciclopedia Italiana, 1991, https://www.treccani.it/enciclopedia/deodato-di-orlando_(Dizionario-Biografico)/ (consulted 21 December 2026).
+
+Garrison, Edward B., *Italian Romanesque Panel Painting*, Florence, 1949 (cited in the Dizionario Biografico and the Fondazione Zeri catalogue).
+
+Garrison, Edward B., "Toward a New History of Early Lucchese Painting", *The Art Bulletin*, 33, 1951, pp. 18–31 (cited in the Dizionario Biografico).
+
+Grassi, Ranieri, *Descrizione storica e artistica di Pisa e de' suoi contorni*, parte artistica, sezione seconda, Pisa, 1838, p. 210.
+
+Lazzareschi, E., "Un nuovo contributo allo studio dell'iconografia francescana", *Bollettino della Regia Deputazione di storia patria per l'Umbria*, 14, 1909 (cited by Sirén and in the Dizionario Biografico).
+
+Longhi, Roberto, "Giudizio sul Duecento", *Proporzioni*, 2, 1948, pp. 26 f. (cited in ICCD record 0900215521 and the Dizionario Biografico).
+
+Oertel, Robert, "Giotto-Ausstellung in Florenz", *Zeitschrift für Kunstgeschichte*, 6, 1937, p. 227 (cited in ICCD record 0900215521).
+
+Previtali, Giovanni, *Giotto e la sua bottega*, Milan, 1974, pp. 32 f., 35 f., 44 (cited in the Dizionario Biografico; also cited in ICCD record 0900215521).
+
+Ridolfi, Michele, "Sopra i tre più antichi dipintori lucchesi", *Atti e memorie della Reale Accademia lucchese*, 13, 1845, pp. 367–382 (cited by Crowe and Cavalcaselle, Sirén and the Dizionario Biografico).
+
+Sandberg-Vavalà, Evelyn, *La croce dipinta italiana e l'iconografia della Passione*, Verona, 1929, pp. 898–899 (cited in ICCD record 0900215521).
+
+Sinibaldi, G., and Brunetti, G., *Pittura italiana del Duecento e Trecento. Catalogo della mostra giottesca di Firenze del 1937*, Florence, 1943, p. 31 (cited in ICCD record 0900215521).
+
+Sirén, Osvald, *Toskanische Maler im XIII. Jahrhundert*, Berlin, Paul Cassirer, 1922, pp. 121–132, notes 38–42 on pp. 136–137, list on p. 334, pls 34–40.
+
+Tartuferi, Angelo, *Deodato Orlandi. Dalla «maniera greca» al Trecento*, Florence, Polistampa, 2024, with an essay by Maria Teresa Filieri.
+
+Wulff, O., "Zwei Tafelbilder des Dugento im Kaiser-Friedrich-Museum", *Jahrbuch der Königlich Preussischen Kunstsammlungen*, 37, 1916, pp. 68–98 (cited by Sirén and in the Dizionario Biografico).
+
+Zimmermann, Max Georg, *Giotto und die Kunst Italiens im Mittelalter*, I, *Voraussetzung und erste Entwickelung von Giottos Kunst*, Leipzig, E. A. Seemann, 1899, pp. 180–183.
+
+**Museum and catalogue records**
+
+Fondazione Federico Zeri, Catalogo della fototeca, works recorded under Deodato Orlandi, https://catalogo.fondazionezeri.unibo.it/ (records 1594, 1596, 1599, 1602, 1604, 1607, 1610, 1615, 1616, 1617, 1669, 1670, 1679, 1698, 1701, 1705, 1709, and records 690, 695, 1156, 1807, 1851, 1876, 6980; consulted 21 December 2026).
+
+ICCD, Catalogo generale dei Beni Culturali, record 0900215521, painted cross, San Miniato, Conservatorio di Santa Chiara, compiled by Migliaccio, L., 1988.
+
+Staatliche Museen zu Berlin, SMB-digital, "Zwei Flügel eines Triptychons oder Tragaltars mit Szenen aus dem Leben Christi und Johannes", Gemäldegalerie, inv. 1041, https://id.smb.museum/object/869993 (consulted 21 December 2026).
