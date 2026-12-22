@@ -8270,11 +8270,221 @@
       "sha256": "1bec733e5900047ce5b69088e20f354348ce872d494c25c937c315b416e1eaa5"
     },
     {
+      "path": "Images/Guido-da-Siena/guido-da-siena-07-zoom.jpg",
+      "width": 1741,
+      "height": 1280,
+      "bytes": 1028022,
+      "sha256": "e5608e5b186913240f5ecea751ecda958c6c111cc2ca5d4ecf027adefcbe30e9"
+    },
+    {
       "path": "Images/Guido-da-Siena/guido-da-siena-10-zoom.jpg",
       "width": 1652,
       "height": 2316,
       "bytes": 974021,
       "sha256": "fc8eaf5317354c13196687d44cd0dc34188dc4e14fd6c25352ba66ca421b906c"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-13-zoom.jpg",
+      "width": 1580,
+      "height": 2400,
+      "bytes": 738662,
+      "sha256": "eb4aa00810b152e2ad881b0d5da55ef53b2396fb77c116e28786cc0dc5e91c5f"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-14-zoom.jpg",
+      "width": 1761,
+      "height": 3000,
+      "bytes": 1126687,
+      "sha256": "56b9ec3f192a2e0941fd001d0004fa10bb0be751626221ab14ea7a4eb245cd14"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-17-zoom.jpg",
+      "width": 3000,
+      "height": 2338,
+      "bytes": 1352533,
+      "sha256": "fb781b40da8316126b2bd5c3329199c23d91f4a9f8f78e560dae4526dce37848"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-18-zoom.jpg",
+      "width": 3000,
+      "height": 2001,
+      "bytes": 1311363,
+      "sha256": "72c148a5acea53d91e6b05683485b125edc6b948b1577d82593ae8869a8a01a1"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-19-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1197534,
+      "sha256": "f5dd9edee94bf766917ac79e9b54a8f0c6ecf7c33dbfbde30c49e2b32e97255d"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-20-zoom.jpg",
+      "width": 3000,
+      "height": 1699,
+      "bytes": 1499057,
+      "sha256": "3a6cc43a5af91cf2358b20d05d4010243cebb3e753dcaf07c052d06645b24993"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-21-zoom.jpg",
+      "width": 1068,
+      "height": 1744,
+      "bytes": 623191,
+      "sha256": "ca7d31d3975815d7dce89eef9d5be8fea0817680b281c1e29ebdedcbe99e0a0c"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-22-zoom.jpg",
+      "width": 1737,
+      "height": 2250,
+      "bytes": 1802141,
+      "sha256": "49ea81215671f53f8abdffbe885176ee51b733489c5923399efdbe41944cdf07"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-23-zoom.jpg",
+      "width": 1533,
+      "height": 2250,
+      "bytes": 1190052,
+      "sha256": "c07d27728930e2599d0cb68887f8133fe81e0283fd10cba78b6429ee4e8ac496"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-24-zoom.jpg",
+      "width": 3000,
+      "height": 2278,
+      "bytes": 2031740,
+      "sha256": "7ed42ef3422d61f25ee829dea7ed6b63a60dc42703ab3858e8b889ca1b3e7a7a"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-25-zoom.jpg",
+      "width": 1696,
+      "height": 1248,
+      "bytes": 730827,
+      "sha256": "2512b9e2e86faad85af2af254710735d13253a494bd3434090d4bc92233ff782"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-26-zoom.jpg",
+      "width": 3000,
+      "height": 2151,
+      "bytes": 2153521,
+      "sha256": "6436cfee34e56378c846c9170d71951df10b55ad9521fe4b820b539ba4b256d4"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-27-zoom.jpg",
+      "width": 1773,
+      "height": 1304,
+      "bytes": 949580,
+      "sha256": "339b57d53df8bc64212aa23dc84ae1c581cb196a1909fb56993b6f0143e62082"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-30-zoom.jpg",
+      "width": 3000,
+      "height": 2303,
+      "bytes": 2959666,
+      "sha256": "4ce01876c0f5fd15ea9e3deb66ee83c622121a9795526cd779fb409219cfb7db"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-31-zoom.jpg",
+      "width": 1998,
+      "height": 1408,
+      "bytes": 1204982,
+      "sha256": "25c34223a26f7323fe0ed33c94f59971a3fb5a185b5569cbbb5e3d2c53cfd692"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-32-zoom.jpg",
+      "width": 1889,
+      "height": 1358,
+      "bytes": 934510,
+      "sha256": "ba630de0c1017b9e99123d6f55d5c6245fd6724777e2ef5b0668cee21ac6262c"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-33-zoom.jpg",
+      "width": 1885,
+      "height": 1359,
+      "bytes": 1111257,
+      "sha256": "06017b936187114d0f94a2f5d9396ef4c8b8faa14541bbfa6d1c8d3892913f12"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-35-zoom.jpg",
+      "width": 2085,
+      "height": 1443,
+      "bytes": 833453,
+      "sha256": "84c32cd2251b23c5b1f79eec223a201c61251d4f5340162aa5d0b674082106cc"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-36-zoom.jpg",
+      "width": 1920,
+      "height": 1151,
+      "bytes": 572712,
+      "sha256": "60e6fc4b86260edcd6ed00fc52d35769eee566f4432ba917cb24ff4cad57d254"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-37-zoom.jpg",
+      "width": 1924,
+      "height": 2732,
+      "bytes": 1114703,
+      "sha256": "458960bb10b8a5ed04c6dae04dc4fcac27b683fbb7d6554b2b31933a8a4d6ff0"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-38-zoom.jpg",
+      "width": 3000,
+      "height": 1641,
+      "bytes": 977013,
+      "sha256": "920aea378b02d8edd4bd3146761172f45e084457af226d1cf51998012825e829"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-39-zoom.jpg",
+      "width": 1566,
+      "height": 2250,
+      "bytes": 868784,
+      "sha256": "97c37441d2af4b501414866208b8532781be72612bf52a60c6133c129c5bb4e7"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-40-zoom.jpg",
+      "width": 1544,
+      "height": 2504,
+      "bytes": 681680,
+      "sha256": "16ae2205b841b709b633cca894108eb0abfb73968b9bd7feecd9202162f2a0d7"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-41-zoom.jpg",
+      "width": 1512,
+      "height": 2412,
+      "bytes": 682784,
+      "sha256": "fcd6035a4a5756e1868d2e51b92ca7413f5fbd605e5f268fcbbf36aa3793314c"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-42-zoom.jpg",
+      "width": 2453,
+      "height": 3000,
+      "bytes": 2771631,
+      "sha256": "55ae724733dfda7140248b45ac87446b84e9ffe4583418948340aef4d6cbaffe"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-44-zoom.jpg",
+      "width": 1328,
+      "height": 2400,
+      "bytes": 620800,
+      "sha256": "22509c2fc1db86b570512acf5c780e5908549f667f8eaccd37b6fc0b7aa4189d"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-45-zoom.jpg",
+      "width": 1524,
+      "height": 2165,
+      "bytes": 1085182,
+      "sha256": "89c31ec55319b928e2bd50cb0798e8873fe66812f5afa8a84659c4e5aae59fae"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-46-zoom.jpg",
+      "width": 1268,
+      "height": 2212,
+      "bytes": 522045,
+      "sha256": "82af6b8821cffca3222bb40757aa5ccb5ec0d81c606bfa2f74e32a5bf50c0c48"
+    },
+    {
+      "path": "Images/Guido-da-Siena/guido-da-siena-48-zoom.jpg",
+      "width": 1780,
+      "height": 2612,
+      "bytes": 1251369,
+      "sha256": "8a2d8d74e4f98e0719e6e38605264afcfe367e686a24c206ef31eb7244a0e2f9"
     },
     {
       "path": "Images/Guido-di-Graziano/guido-di-graziano-10-zoom.jpg",
