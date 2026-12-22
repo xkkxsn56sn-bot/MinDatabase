@@ -899,6 +899,594 @@
       "sha256": "aa8b124a19ead3a2acdde367c2185b4d0dff1741a8fa16e4bd93b764b9ce44ea"
     },
     {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-03-zoom.jpg",
+      "width": 2209,
+      "height": 3000,
+      "bytes": 420290,
+      "sha256": "4840bd450130238aff2f44e04e8a164f285f2cbb1f93a1adb01c778c0dcad5ba"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-04-zoom.jpg",
+      "width": 1590,
+      "height": 3000,
+      "bytes": 990175,
+      "sha256": "1e40f55fe4c3ff729f85cef92a42822a4a86d40c1f12f758733f03d2721c3794"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-05-zoom.jpg",
+      "width": 1664,
+      "height": 1896,
+      "bytes": 605533,
+      "sha256": "c464fcdc3bd219e3e9a76f3af5c52fa5ccf2fd7768365f7207fea7596f2d78af"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-06-zoom.jpg",
+      "width": 3000,
+      "height": 1294,
+      "bytes": 952032,
+      "sha256": "c85363d235f55a6b5ae55f8af1e2dac533583cecae8dccfc7fdf2541050bdf68"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-11-zoom.jpg",
+      "width": 2110,
+      "height": 2250,
+      "bytes": 820674,
+      "sha256": "5b7fcf5a5ad880e2e8599ced35eeb905410e41629c4f812cf5d503226061f99e"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-12-zoom.jpg",
+      "width": 2200,
+      "height": 2700,
+      "bytes": 732659,
+      "sha256": "831b6390c1268a2b4623983c707ed9c4823fa20e8bdd6b656be21ef42e8dceec"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-13-zoom.jpg",
+      "width": 2090,
+      "height": 2240,
+      "bytes": 530122,
+      "sha256": "a7ddb312ac31049502877d5c0e6951105e655307be78bcc3edda28c60e5cdd25"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-14-zoom.jpg",
+      "width": 2160,
+      "height": 2280,
+      "bytes": 384697,
+      "sha256": "925221a9257a69ab8e2f6223d2cf61e07be9615bb961386017f2cdf840e27907"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-15-zoom.jpg",
+      "width": 2120,
+      "height": 2220,
+      "bytes": 375454,
+      "sha256": "9b93e41b35c247cb26d22e7e608f37e6ccd0fb8b48f43c0e0153ae6889f68d6e"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-16-zoom.jpg",
+      "width": 2120,
+      "height": 2220,
+      "bytes": 562321,
+      "sha256": "1b85d20b726f2c18297b157e6b8fde9045f666ecbcc61e61189eb5b4d874eb9c"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-17-zoom.jpg",
+      "width": 2100,
+      "height": 2240,
+      "bytes": 568843,
+      "sha256": "825a345a3ae94474304e3db292d081965c433f39a44bb59918e907d18c106f6d"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-18-zoom.jpg",
+      "width": 2100,
+      "height": 2250,
+      "bytes": 741869,
+      "sha256": "8adcff2d83bfb24148e8f4c772d2961abffba50ee3d23328d1b83ea71b547ca7"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-19-zoom.jpg",
+      "width": 1889,
+      "height": 3000,
+      "bytes": 633735,
+      "sha256": "0d8d6680b080545899b957b6537a9e35e4b2f66f73acc7b5cdaad4b9548007cc"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-20-zoom.jpg",
+      "width": 2130,
+      "height": 2300,
+      "bytes": 727650,
+      "sha256": "f59eda9053dd0a143a13f98bc95436671d922b7cd8b1461e7ff3e6e0e35d74d6"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-21-zoom.jpg",
+      "width": 2100,
+      "height": 2250,
+      "bytes": 453587,
+      "sha256": "fca03fd553fcf24425ad5d0aae53cae794422b2c26540cc074931da2e05d0414"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-22-zoom.jpg",
+      "width": 2080,
+      "height": 2240,
+      "bytes": 314620,
+      "sha256": "3694e4cf565d3752a8e56c913da27fcabbea1dfcef9d58d26032afba2778c26e"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-23-zoom.jpg",
+      "width": 2090,
+      "height": 2250,
+      "bytes": 465246,
+      "sha256": "b982554a1b585dffd7b50ddfd92756f48f5929d5a221f2ed513ae61701c2958d"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-24-zoom.jpg",
+      "width": 2137,
+      "height": 2260,
+      "bytes": 403114,
+      "sha256": "b71d5195372c82be10bc1985594c5357b43b75bf5642df96e537def8b525bba7"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-25-zoom.jpg",
+      "width": 2080,
+      "height": 2260,
+      "bytes": 440903,
+      "sha256": "641fb91b7db4f3eaba433bcf1630e5f9fb0452f3cd4cc86a02ae03ccf61f919b"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-26-zoom.jpg",
+      "width": 2020,
+      "height": 2180,
+      "bytes": 445863,
+      "sha256": "1ca93d468f169ca1e352e9000873169338a3f2d3320f4b8c59fd96c8df28c0e9"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-27-zoom.jpg",
+      "width": 2070,
+      "height": 2220,
+      "bytes": 445547,
+      "sha256": "8ce72407a176147f253d24d1c1ccf21b1fb629de1b2f3adbe143610d2c730eab"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-28-zoom.jpg",
+      "width": 1883,
+      "height": 3000,
+      "bytes": 893576,
+      "sha256": "a81479b843da99047bdad570a11ec15590f8d1ff87d167b63f2e0af632b7256d"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-29-zoom.jpg",
+      "width": 2671,
+      "height": 3000,
+      "bytes": 1155242,
+      "sha256": "fdcd48096a31cd4957ca184904fc8afdbd01846fa8c23dee3c0537035519ee60"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-30-zoom.jpg",
+      "width": 3000,
+      "height": 2253,
+      "bytes": 1365920,
+      "sha256": "f9b68c857108b6c24549693eeb0eefdd354b45ab8c1dce01e06f87d6c2fb3617"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-31-zoom.jpg",
+      "width": 2105,
+      "height": 3000,
+      "bytes": 1447493,
+      "sha256": "404876c343111c9dbd14bcfb2446d877409d1cb5a6701d58e60344d9f8ba0489"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-32-zoom.jpg",
+      "width": 1889,
+      "height": 3000,
+      "bytes": 1959587,
+      "sha256": "e3662035338575fa78824b8668da130e552ca37d6b166c10f161854ecfab83c6"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-33-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1976328,
+      "sha256": "7977248543c127f1f19df24c59a3b6a7d414c00d3b320a71a5370d5ebbf74a8f"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-34-zoom.jpg",
+      "width": 3000,
+      "height": 1687,
+      "bytes": 1366794,
+      "sha256": "2b494e7b335ab751b080c64cd526873b9111c597b7cd464fece2b8845e1cdd9a"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-35-zoom.jpg",
+      "width": 3000,
+      "height": 1816,
+      "bytes": 1362706,
+      "sha256": "fc16d1b39e996071e76a4a417548760519c4757514bf2c419e77a90f50b15a9f"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-36-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1735239,
+      "sha256": "17f4c08dede443784c02c465259083d350a4031e4e49b55c8a8ef54c53e12cc8"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-37-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1065384,
+      "sha256": "679afbdc985ca76993af77456b700069bc5db752d1e479ee38f25da2c16acbed"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-38-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 647427,
+      "sha256": "bdc2671b2aa4d251cb6e2a008408a803e53823b0f5eea7bd42a49baf53f93778"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-39-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 724053,
+      "sha256": "1d085561cfbf6ba1e9cba2487974279b62284fbbef57ba56d44d04a0f51541d2"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-40-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 841783,
+      "sha256": "4e0581a25ca2ff8c42479917c1389f0f9c9046060751b600609e8969b2e8e2f2"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-41-zoom.jpg",
+      "width": 3000,
+      "height": 2944,
+      "bytes": 2335724,
+      "sha256": "6d49beb6a38af420bf4d92c582b7ecce64252371b31e949f8c8323bb6139f58a"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-42-zoom.jpg",
+      "width": 2284,
+      "height": 2160,
+      "bytes": 1268669,
+      "sha256": "e65cd08a12a9a1bfa8cd443d15dda8e5b8e825b4cb84f1e68d5d2f9a80e4ca6f"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-43-zoom.jpg",
+      "width": 2508,
+      "height": 1844,
+      "bytes": 1519115,
+      "sha256": "7b4ea0752a674c89785202ae0ca57344fe4ef8808777cbed6724d274c53b84fd"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-44-zoom.jpg",
+      "width": 2908,
+      "height": 1788,
+      "bytes": 1416688,
+      "sha256": "6aef4f8bc5ae4aceae3fd33de178e8c3a37f287a851ef6186f57e3d3546d070b"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-45-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2000023,
+      "sha256": "57f42f873e59a034080ee63f254f1a382120d018e9c1f7cafdb1dd561eed3695"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-46-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1988138,
+      "sha256": "57b3cbc5a227c494e5112e6c49312a02e7428c7146ae411b551f239d2a20314e"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-47-zoom.jpg",
+      "width": 3000,
+      "height": 2079,
+      "bytes": 2012987,
+      "sha256": "8e782a81930203485907b7ff59ca5dc818c8f1c6e23b9569e82b841a1128619f"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-48-zoom.jpg",
+      "width": 3000,
+      "height": 2067,
+      "bytes": 1907888,
+      "sha256": "db7d8336b3909126e363a2424fa2e602ea98c546ba4f61b2cf8b6afc7b211f65"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-49-zoom.jpg",
+      "width": 3000,
+      "height": 2253,
+      "bytes": 1109958,
+      "sha256": "c5e077d9c4c41e5f5b5f49f37f35641eb2dbfe4da0154f4a99103b7667f17259"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-50-zoom.jpg",
+      "width": 2144,
+      "height": 3000,
+      "bytes": 1695778,
+      "sha256": "4cfffb4262a95f0027aa450b8626c1b00b3f185c5dfe33a479351761948bb2b6"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-51-zoom.jpg",
+      "width": 2111,
+      "height": 3000,
+      "bytes": 1600591,
+      "sha256": "207073857f9e784d12ead653da1b1169b6acd0f1385b06c6a604cf6adf51907f"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-52-zoom.jpg",
+      "width": 3000,
+      "height": 2452,
+      "bytes": 1749747,
+      "sha256": "d9cba9488b6d0e30f7b9c5b3f44cc24f03f9b6939b31e2080e1b8262ce37151a"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-53-zoom.jpg",
+      "width": 2581,
+      "height": 3000,
+      "bytes": 1897952,
+      "sha256": "46b37d0e2c646cf8f74395621bf2a45a71734d45a4a20e708c618b2c46ad6ba9"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-54-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1856618,
+      "sha256": "371e6a2a89c61359ee92a7c1542eeaedd390f12ba87acd781f0c39b6247966c0"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-55-zoom.jpg",
+      "width": 1755,
+      "height": 1316,
+      "bytes": 821124,
+      "sha256": "2aa3f30e62f8737ddbcbea82d55131804b399d45b9d2f617d81c9a32aeedc859"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-56-zoom.jpg",
+      "width": 3000,
+      "height": 2133,
+      "bytes": 1971029,
+      "sha256": "1f34f23591c1936b9737e9bf05fa71083e4a28143c8f13f98fa577563ebf9f9f"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-57-zoom.jpg",
+      "width": 1303,
+      "height": 1955,
+      "bytes": 857124,
+      "sha256": "4df18e4e3f645b149f8b04adbce6bac1aa527861d0f16967d0b0a1c2872ac49c"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-58-zoom.jpg",
+      "width": 2676,
+      "height": 2168,
+      "bytes": 1218699,
+      "sha256": "cd0eb9e8f91124d2c325db4647011013572a3b6dcd8c37e4a77bf181031b9580"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-59-zoom.jpg",
+      "width": 1938,
+      "height": 3000,
+      "bytes": 1685098,
+      "sha256": "b3d8c485335d4fdd62b0e5cb3658e663b50ed30aae108ad191e683eab0856572"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-60-zoom.jpg",
+      "width": 2576,
+      "height": 2264,
+      "bytes": 1596987,
+      "sha256": "bb861e4d05f68cec776e98b36e446158d47d9567aa65efd1797cdeafb2287cc1"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-61-zoom.jpg",
+      "width": 2608,
+      "height": 2120,
+      "bytes": 1570647,
+      "sha256": "c67cf500b423ca95c9dd8d4c403c9e4a97a61f6ae7933d28797e6ff7622096c7"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-62-zoom.jpg",
+      "width": 2048,
+      "height": 1692,
+      "bytes": 990544,
+      "sha256": "2e047a877de5cf4c1e85e18f6f1113a777647a55bd773f2d9cfe79fd6f21c491"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-63-zoom.jpg",
+      "width": 2672,
+      "height": 2188,
+      "bytes": 1567004,
+      "sha256": "6d7bea8e946ecd3bec8291e3da5b2c637c858a545a16b9e022cbc3d7bdd9d671"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-64-zoom.jpg",
+      "width": 2636,
+      "height": 2184,
+      "bytes": 1692087,
+      "sha256": "23bcbe268c6240b916c79d30fa7e45bf1992d7e89ede9e9d7e82cb70706b5664"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-65-zoom.jpg",
+      "width": 2648,
+      "height": 2040,
+      "bytes": 1582955,
+      "sha256": "fa4a83ad3dbc6cc0ef1950d31cbd65827e6f12c30f7ad4e19d32550a90ebf94f"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-66-zoom.jpg",
+      "width": 2836,
+      "height": 2136,
+      "bytes": 1396761,
+      "sha256": "4476f78e349c332deb93e5019083bb0127dd17a1732ac83f5451169ca9e4d02a"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-67-zoom.jpg",
+      "width": 2652,
+      "height": 1912,
+      "bytes": 1475482,
+      "sha256": "02780302bb6dcdb9aace6e7ae40a6167dc291e9af534e30cab46347085abd46c"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-68-zoom.jpg",
+      "width": 2460,
+      "height": 1940,
+      "bytes": 1235587,
+      "sha256": "30ee5d783c543ae630837722a261700fafa4540222c71f923259449fc6d2f322"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-69-zoom.jpg",
+      "width": 3000,
+      "height": 1855,
+      "bytes": 1601264,
+      "sha256": "76c38a49e70be78e83bfb6b8ab1bb617ff2b049989f1dbee66214f4f250af4f1"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-70-zoom.jpg",
+      "width": 2964,
+      "height": 2180,
+      "bytes": 1804946,
+      "sha256": "41000d868a8a169e7a770058b8943639a00ed33302149603542208a508dbb575"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-71-zoom.jpg",
+      "width": 3000,
+      "height": 1810,
+      "bytes": 1449166,
+      "sha256": "35e63873dc6c4d11a1c19ec51a376d7c06b6385c92417b5d0ce37b93bddc42e4"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-72-zoom.jpg",
+      "width": 2568,
+      "height": 2192,
+      "bytes": 1683692,
+      "sha256": "bfd7e7d1b146b49b89a5f833b0c18e5ed5bad27b79c4c2c37278cd5c12098246"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-73-zoom.jpg",
+      "width": 2780,
+      "height": 2004,
+      "bytes": 1550551,
+      "sha256": "41f72ab7ac1112021d4939039288cbbba9cd4b6a698f78e811f2491484c7d1c6"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-74-zoom.jpg",
+      "width": 2536,
+      "height": 1956,
+      "bytes": 1207112,
+      "sha256": "d5d6e3c6856d54b012ec6b2a7c542b74155957e80bed72b9b14a701f0f3fa12e"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-75-zoom.jpg",
+      "width": 1638,
+      "height": 2928,
+      "bytes": 1309324,
+      "sha256": "212e70098de2c5af2acc18fd2a5658766ee9962f2b3d5e9a2a08f38b80910e00"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-76-zoom.jpg",
+      "width": 3000,
+      "height": 2082,
+      "bytes": 1863408,
+      "sha256": "05494e0114cbc6a2c30d5c0d8f1334e2b60cb98b4eea515d23f66ce91c79b547"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-77-zoom.jpg",
+      "width": 3000,
+      "height": 1799,
+      "bytes": 1385842,
+      "sha256": "bf6933f9a49319b2cd9a4abb45e203ef4eb8dca6c1352abefcede0a57bbea6f3"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-78-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1391348,
+      "sha256": "7b6f6b266de91d83b8aa1cc801480682f67035c6bc4f6a72f61514e7c1c57430"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-79-zoom.jpg",
+      "width": 3000,
+      "height": 1951,
+      "bytes": 1457930,
+      "sha256": "634a959ac3a5ab6017142271dbf39bef0c975bc8720be1182cc71f273c0752b7"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-80-zoom.jpg",
+      "width": 3000,
+      "height": 1944,
+      "bytes": 1569347,
+      "sha256": "26f774e929e1b1246a19d1ae30ab27e4f96d7328da26540289c6aba40531cebb"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-81-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1674080,
+      "sha256": "ef5d0134f179bdcd8b4c5fd193cba171834cdc7977c4bac2b43f979985c5e001"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-82-zoom.jpg",
+      "width": 3000,
+      "height": 2084,
+      "bytes": 1626000,
+      "sha256": "49ec6a89bfcc7b0081842ec0eccfd2e69721c0748a804c1bed4c5145fd68b9c6"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-83-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1233375,
+      "sha256": "600819c0ac5b8782dbf2703ec8598d57af428003ae5b998e67d37d8d04c3811d"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-84-zoom.jpg",
+      "width": 3000,
+      "height": 2107,
+      "bytes": 1663824,
+      "sha256": "ffc62b0bdc22871dc270bd58c329595711ff7cc90a385fa031264d3dda7abad3"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-85-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1452856,
+      "sha256": "021ddbd1118522661acc5541a73b490656c68efa3c413f8c8a068e827a553664"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-86-zoom.jpg",
+      "width": 2147,
+      "height": 3000,
+      "bytes": 1280796,
+      "sha256": "23967ad08ca30d857e3725fbe98128ef3b34bf29c8d7c772a4b55842e2d94db4"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-87-zoom.jpg",
+      "width": 2187,
+      "height": 3000,
+      "bytes": 1740509,
+      "sha256": "50207934302817f23b22b44db66b0f16163046539df97479f200bb65919e8ee0"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-89-zoom.jpg",
+      "width": 3000,
+      "height": 1280,
+      "bytes": 964298,
+      "sha256": "23397387e5122583e4e894f594aaa1fe79640747c12ef0f089b8380fd2f07d5b"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-90-zoom.jpg",
+      "width": 3000,
+      "height": 1933,
+      "bytes": 1288588,
+      "sha256": "7865d59522d12901ab38789f22223ab4387f369bc49899fafd3bd8b465647c1d"
+    },
+    {
+      "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-91-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1396851,
+      "sha256": "0d5cb59ad8deacd0e9422cdb8236c5a0e41cad9e890a38f407ca8c4de9184006"
+    },
+    {
       "path": "Images/Andrea-di-Bonaiuto/andrea-di-bonaiuto-20-zoom.jpg",
       "width": 1159,
       "height": 3000,
