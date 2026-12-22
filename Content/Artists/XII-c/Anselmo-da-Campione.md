@@ -247,7 +247,10 @@ A graffito on the Ghirlandina carries a date read as 1167. Montorsi, in 1976, re
 
 De Francovich saw the style of the same group of Campionesi in the fragments of what may have been an ambo of the church of San Vitale near Carpineti. They are now in several places. The *Dizionario Biografico* names a capital with the Last Supper still in San Vitale, another capital in the Museo Civico of Modena and three fragments of a capital set over the door of the tower of the church of the Nativity of Mary at Pianzano, near Carpineti. Rossi adds the bishop's Curia at Reggio Emilia, Sant'Ambrogio at Villaberza and the Museo Bardini in Florence. Through these capitals Grandi defined an older Campionese sculptor, whom he called the «Master of the Judges», with whom the Modena dynasty begins.
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Anselmo-da-Campione/anselmo-da-campione-31.jpg" alt="Capital carved in pale stone: a bearded man in a turban stands behind a counter, one hand on a round lidded container, beside a raised hand holding a balance with two pans; a smaller figure looks out behind him, and three women with covered heads stand in a row at the right, each holding a box-shaped vessel over a long fall of cloth.">
+  <figcaption>Master of the Judges, <em>Capital with the Marys at the Merchants' Stall</em>, late twelfth century. Marble, 25 × 35 × 24 cm. Modena, Museo Civico, inv. SC 28 (gift of Giuseppe Campori, 1888). Image: Modena, Archivio fotografico del Museo Civico (photo Paolo Terzi), reproduced with permission.</figcaption>
+</figure>
 
 ### The column-statues of Chur Cathedral
 
