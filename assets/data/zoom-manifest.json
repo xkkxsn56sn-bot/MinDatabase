@@ -15361,13 +15361,6 @@
       "sha256": "b880c412cd48bd534f92db4056b1a603bbb2ef84dd216297096679f775745ebe"
     },
     {
-      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-04-zoom.jpg",
-      "width": 2576,
-      "height": 1932,
-      "bytes": 926833,
-      "sha256": "0a24a295838bacbce57ce008bcad557972012612f4d63e8575e54c78f53ad92e"
-    },
-    {
       "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-05-zoom.jpg",
       "width": 2576,
       "height": 1932,
@@ -15457,6 +15450,356 @@
       "height": 1717,
       "bytes": 994076,
       "sha256": "8ba4b9d03ab2a752a9f38dbe13a45a9ed3520a5a65b61def95f1befa0ba50b22"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-19-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2240525,
+      "sha256": "d56895307e764743830c3f2b0edd1b55a5d2f68350c3f9972e70274d3ac822bd"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-20-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1093431,
+      "sha256": "d52c4eafef1c047b67f9b6ffcfa8140045ebfefe5645bf7d8a3ab990298ed15d"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-21-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1114958,
+      "sha256": "bc5343360a3a28dd5b5f317ed07347827aa555e650927c2aed1cac049132f73b"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-22-zoom.jpg",
+      "width": 2070,
+      "height": 3000,
+      "bytes": 973567,
+      "sha256": "11d41837f8be2ff3af028e725e1e998a9521817496a8167982db5b1e7d7556b3"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-23-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 931185,
+      "sha256": "06a7ce17c73453bd4460b2c0e1dc4f4ad203c85f287567717b5f8ffc131366cb"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-24-zoom.jpg",
+      "width": 3000,
+      "height": 2346,
+      "bytes": 1697969,
+      "sha256": "81371cc9f28fbc9f3360735af8f081b46ce81ab2c3bef6bb966e1b302f98f0a3"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-25-zoom.jpg",
+      "width": 3000,
+      "height": 2419,
+      "bytes": 2095592,
+      "sha256": "8e0818285e77f6f6e6c69aafbba15148104f013eb3159ea072a53b0da63fb7b9"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-26-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1820348,
+      "sha256": "fe0a59578b289283a57b245f7e5aaaf8525d086607b6c8b121cea31512299aa9"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-27-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 2270891,
+      "sha256": "d7a41e7539260a685f8165017fe3957efb86b61184d98555c43b465ae138da3b"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-28-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1286719,
+      "sha256": "4f66c517c51cf9771a54ce9ae4cd679995991c7bc3a66d3544ac1143d5fb5b6b"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-29-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 3723720,
+      "sha256": "b8fb66fd2bfee23351e935b59129c3557a10e1a69e2fcf1d36fdfa37524139fb"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-30-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2022775,
+      "sha256": "a5745f0fab3654e9d6445e357f717ebfd0efdb144ad0bec4a1089073a664cc57"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-31-zoom.jpg",
+      "width": 3000,
+      "height": 2514,
+      "bytes": 1941591,
+      "sha256": "1771cfdd0368f1b75bcf72f7cbe8405dd3df10ee92880da269a957869e788a92"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-32-zoom.jpg",
+      "width": 3000,
+      "height": 2320,
+      "bytes": 2049520,
+      "sha256": "f4be9f79415c91b7f3b6f6f295d5e55fdc459b5b1cbe1ad289c4542df47d5489"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-33-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1289524,
+      "sha256": "3a5ce589d1e8cb519a57c51892869c4ef11cc29bc953f54a3c1a8fe0e674b7f5"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-34-zoom.jpg",
+      "width": 3000,
+      "height": 606,
+      "bytes": 443276,
+      "sha256": "53e0fc0aff96bdaeb9f5a4c27d5f8d75e7ecb9fd746671f85d70ffa73277072c"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-35-zoom.jpg",
+      "width": 1136,
+      "height": 2904,
+      "bytes": 461677,
+      "sha256": "5dadab998c5c358ba94afeb0d4c9e63be6736adf45c264af5ea54c4c5ede8236"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-36-zoom.jpg",
+      "width": 3000,
+      "height": 1999,
+      "bytes": 1557476,
+      "sha256": "94185b825ece3bf0edaa9d3dec6abf2dde494a6d107231e079c2ee386e751350"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-37-zoom.jpg",
+      "width": 1619,
+      "height": 3000,
+      "bytes": 1173875,
+      "sha256": "574df4de6657d5fda8cf2ba9c7aca7108881e7aba8630cfef2839d60c381a896"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-38-zoom.jpg",
+      "width": 1531,
+      "height": 2358,
+      "bytes": 635523,
+      "sha256": "5f09d45ac60c90787ac47a9dedb7c7119283f0a73b82368b2b55f598d931ada7"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-40-zoom.jpg",
+      "width": 2109,
+      "height": 3000,
+      "bytes": 1413697,
+      "sha256": "e1eb18a111b1a9e6ff48cbda82cebef1ee296f6ac9fecb1636bbd9c5407ef9ea"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-41-zoom.jpg",
+      "width": 3000,
+      "height": 1633,
+      "bytes": 961651,
+      "sha256": "39adf403a58f07bda7e48a605359ae09105f0e55ed0c719fad9e708ca527d215"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-42-zoom.jpg",
+      "width": 3000,
+      "height": 1768,
+      "bytes": 1125666,
+      "sha256": "e6a8c566b2516d62ef171db93fd6cde33592a3bba4f67b3761595237dbd58a4d"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-43-zoom.jpg",
+      "width": 3000,
+      "height": 1674,
+      "bytes": 1018257,
+      "sha256": "8d383dc76b6f8de537e1742da50e3a053f5976f59236bb6af4e1eda349628acd"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-44-zoom.jpg",
+      "width": 1800,
+      "height": 1530,
+      "bytes": 747957,
+      "sha256": "cfadcc78833cdc36661080245e93d848bc975fb2ac4b8b45eec025d267d36efd"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-45-zoom.jpg",
+      "width": 1700,
+      "height": 1530,
+      "bytes": 684673,
+      "sha256": "200d3c6bc78fa22419c3a05826b99178c08be2030457e84c035aca375a119b91"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-47-zoom.jpg",
+      "width": 1680,
+      "height": 1380,
+      "bytes": 605176,
+      "sha256": "0e71b0bab6fabdc1cfbf34bf19ea51ab037ce32dcfeda0a7393a61a33b5a53b9"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-48-zoom.jpg",
+      "width": 2200,
+      "height": 1740,
+      "bytes": 884000,
+      "sha256": "c407b27c2acf3d3b428b93e6ee2fd5fd5704a06ebdaed0440c27ac1f0b954299"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-50-zoom.jpg",
+      "width": 3000,
+      "height": 767,
+      "bytes": 439539,
+      "sha256": "220532682515d42cf234838ca4da48091479750ed57920ab5f4523bd425f8963"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-51-zoom.jpg",
+      "width": 2160,
+      "height": 1440,
+      "bytes": 700960,
+      "sha256": "042ff0a10d6acc9aa69765638a256fb64e25b1a01d83e7f65ee5d3a39215c174"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-53-zoom.jpg",
+      "width": 3000,
+      "height": 700,
+      "bytes": 561839,
+      "sha256": "530ee62cafe87ae5c2d901ffaea9e39bafbff7492e8e6ed2bb207ddf15e57c22"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-54-zoom.jpg",
+      "width": 1800,
+      "height": 1380,
+      "bytes": 527528,
+      "sha256": "fe4baa971787ee06bd933e0bd9b9dacb012cff6bf592547c85863dcd7c2a33e5"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-55-zoom.jpg",
+      "width": 2320,
+      "height": 1380,
+      "bytes": 579139,
+      "sha256": "f026b4063ecf311adfa758ecaa036bd7d27c6787dd79742587bd4f913d6fd01e"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-59-zoom.jpg",
+      "width": 2200,
+      "height": 2340,
+      "bytes": 971868,
+      "sha256": "a03b728fb178925c89093fedfbec76af85d6dd5d595686d0bae17c87dd6db32a"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-60-zoom.jpg",
+      "width": 2520,
+      "height": 867,
+      "bytes": 393612,
+      "sha256": "4f1e1ef8b29201c66e87d173b601c8449d6c0b0f6851f459ef58155af1ce631d"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-62-zoom.jpg",
+      "width": 2200,
+      "height": 1140,
+      "bytes": 472775,
+      "sha256": "f4828dd58a39febb0e4881f80e9ca36a8fac900aa3165ae05cdfeea6feab9f48"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-63-zoom.jpg",
+      "width": 2000,
+      "height": 1140,
+      "bytes": 408626,
+      "sha256": "fee71c5a8b83c1ea65af1fcddf718b00ef2e343d0aad7e39f9474085ab72cb8e"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-67-zoom.jpg",
+      "width": 1840,
+      "height": 1050,
+      "bytes": 472615,
+      "sha256": "34f6043528421163d216188b534df9016799c2f11f43f98c75f973f02f0c8cb0"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-68-zoom.jpg",
+      "width": 1920,
+      "height": 1050,
+      "bytes": 484750,
+      "sha256": "f675963232b9b8c02f84d585fc7c1a960164990f04ce51ad34022038ad7a805b"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-69-zoom.jpg",
+      "width": 3000,
+      "height": 981,
+      "bytes": 641279,
+      "sha256": "40e5ac92d2a77f56715901e9f5284be868bffa79a5ff6a27e49a8ada64f020ed"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-70-zoom.jpg",
+      "width": 3000,
+      "height": 1644,
+      "bytes": 1185310,
+      "sha256": "f83eca67986bcb3242e88f684c12f94499bed185a8adab0ea7cfac22525b5640"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-71-zoom.jpg",
+      "width": 3000,
+      "height": 1599,
+      "bytes": 1215692,
+      "sha256": "fa81fdfd8070e23e19c4b3b776089e4350960af096d3ef373fa37633ac7b58aa"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-72-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1358214,
+      "sha256": "8666aa2ebe5fe60dc340e56c0757d9aa97e4f41a9ac0bbaf3188597a676858bc"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-73-zoom.jpg",
+      "width": 1840,
+      "height": 990,
+      "bytes": 388764,
+      "sha256": "e3516e960a1cf5508efaf753ff2eb81218c79e554aa32ef50c9f7ea9cfcb8c4b"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-75-zoom.jpg",
+      "width": 1560,
+      "height": 2280,
+      "bytes": 682602,
+      "sha256": "6d778e00e1ce698780e5c0e9dd13fbd07bc35bdfb9ddd7f7d793b54274e082bc"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-79-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1417620,
+      "sha256": "554b641d465f6aa6b04ccd0f8b230ff239c17ade1e1936f082aaada75a3469c1"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-80-zoom.jpg",
+      "width": 3000,
+      "height": 1703,
+      "bytes": 1230214,
+      "sha256": "94761fab5efa1ed61028080e536198e1d11cce2956280ddfb674bf05963b10c4"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-81-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1167846,
+      "sha256": "d33846b88cb04d7c1ca5dd5d84676c27ed617be4cb989ae509098d4ca588321a"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-82-zoom.jpg",
+      "width": 3000,
+      "height": 2138,
+      "bytes": 1370156,
+      "sha256": "c882fdf9a75e31df2964757048e409184c8dcc7c675ce6b3a5323a3ba2e38b9a"
+    },
+    {
+      "path": "Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-84-zoom.jpg",
+      "width": 2930,
+      "height": 490,
+      "bytes": 385317,
+      "sha256": "4d14d9cb5a258c9ef4850c31f0bcc5f342bb48390854fcda54c37c799b599299"
     },
     {
       "path": "Images/Orcagna/orcagna-20-zoom.jpg",
