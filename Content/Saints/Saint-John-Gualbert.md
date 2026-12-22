@@ -1,8 +1,8 @@
 ---
 layout: entry
 title: "Saint John Gualbert"
-subtitle: "Florentine monk of the eleventh century, founder of Vallombrosa and leader of the monastic campaign against simony, whose pardon of an enemy and the crucifix that bowed to him became one of the favourite subjects of Florentine painting"
-dates: "Born in the last years of the tenth century; died at Passignano, 12 July 1073; canonized 1 October 1193"
+subtitle: "Monk of the eleventh century, founder of Vallombrosa, whose pardon of an enemy and the crucifix that bowed to him became a favourite subject of Florentine painting"
+dates: "Born at the end of the tenth or the beginning of the eleventh century; died at Passignano, 12 July 1073; canonised 1 October 1193"
 century: "XI"
 
 meta:
@@ -11,306 +11,779 @@ meta:
       - label: "Name"
         value: "Giovanni Gualberto; Latin Iohannes Gualberti; English John Gualbert"
       - label: "Status"
-        value: "Monk of San Miniato al Monte, founder and first abbot of Vallombrosa, reformer of monasteries in Tuscany"
+        value: "Monk of San Miniato al Monte, founder of the community of Vallombrosa; praepositus in the documents of 1043–1049, abbot in 1068"
       - label: "Father"
-        value: "Gualberto, a Florentine of military rank, with two sons, Ugo and Giovanni (Andrea of Strumi)"
-      - label: "Earliest Life"
-        value: "Andrea, abbot of San Fedele at Strumi, about 1092"
-      - label: "Later Lives"
-        value: "Atto, abbot of Vallombrosa and bishop of Pistoia, about 1130; an anonymous Life; vernacular versions from the fourteenth century"
+        value: "Gualberto, a man of military rank, with two sons, Ugo and John"
+      - label: "Oldest Life"
+        value: "Andrea, abbot of San Fedele at Strumi, about 1092; one incomplete manuscript"
+      - label: "Other Lives"
+        value: "Atto of Vallombrosa, between 1125 and 1133; an anonymous Life; the lost Life by Gregorio of Passignano"
       - label: "Place of death"
         value: "Abbey of San Michele at Passignano, 12 July 1073"
       - label: "Attributes"
-        value: "Grey or dark monastic habit; a book; a staff or a cross with the crucified Christ; the crucifix of San Miniato bowing to him"
+        value: "Grey, brown or black habit; staff with a crossbar (gruccia); cross or crucifix; book"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Known from three Lives written by his followers between about 1092 and the twelfth century, and from documents of Vallombrosa and Florence"
-      - "The year of his birth is unknown; he was born in Tuscany, not far from Florence, at the end of the tenth or the beginning of the eleventh century"
-      - "Descent from the Visdomini family is a later tradition that the Dizionario Biografico degli Italiani does not accept"
-      - "The man he pardoned had killed one of his kinsmen; the earliest Life does not say that the victim was his brother"
-      - "The Good Friday setting of the pardon is not in Andrea of Strumi's Life"
-      - "He never received holy orders, not even the lowest, and remained a monk all his life"
+      - "The year of birth is unknown; he was born near Florence"
+      - "Petroio as birthplace and the Visdomini as family appear only in late texts"
+      - "The story of the pardon and the crucifix is known from Atto; it is doubtful that Andrea told it"
+      - "The Lives speak of a murdered kinsman; the brother belongs to later versions"
+      - "The public accusation in the square of Florence has been questioned by D'Acunto"
+      - "He never received holy orders"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 1032–1046"
-        value: "Atto bishop of Florence; Giovanni denounces him and the abbot of San Miniato as simoniacs"
       - label: "27 January 1037"
-        value: "First document naming Valle Umbrosa, also called Aquabella"
+        value: "Gift of the cleric Alberto to the hermits of Vallombrosa; John is not named"
+      - label: "1038"
+        value: "Consecration of the first church by Rudolf of Paderborn"
       - label: "3 July 1039"
-        value: "Itta, abbess of Sant'Ilario, gives the land around the hermitage to the community"
-      - label: "c. 1050"
-        value: "Pope Leo IX at Passignano, according to the Lives"
-      - label: "9 July 1058"
-        value: "Consecration of the oratory of Vallombrosa by Cardinal Humbert, according to Atto"
-      - label: "1062"
-        value: "Pietro Mezzabarba bishop of Florence"
+        value: "Itta, abbess of Sant'Ilario, gives the land; John is not named"
+      - label: "27 August 1043"
+        value: "First document with John as praepositus"
+      - label: "1050"
+        value: "Leo IX at Passignano, according to the Lives"
       - label: "1065–1067"
-        value: "Armed attack on the monks of San Salvi"
-      - label: "1067"
-        value: "Roman synod; Alexander II refuses to depose Mezzabarba and to allow the trial by fire"
+        value: "Night attack on San Salvi"
+      - label: "April 1067"
+        value: "Roman synod; Alexander II refuses the trial by fire"
       - label: "13 February 1068"
-        value: "The monk Pietro walks through the fire at Settimo"
+        value: "Trial by fire at Settimo"
+      - label: "May 1068"
+        value: "First document with John as abbot"
       - label: "12 July 1073"
         value: "Death at Passignano"
-      - label: "c. 1092"
-        value: "Andrea of Strumi writes the first Life"
       - label: "1 October 1193"
-        value: "Canonization by Celestine III"
+        value: "Canonisation by Celestine III"
       - label: "10 October 1210"
-        value: "Elevation of the relics, under Innocent III"
-      - label: "1595"
-        value: "Clement VIII adds the feast to the universal calendar"
+        value: "Raising of the relics"
       - label: "1671"
         value: "The crucifix of San Miniato is moved to Santa Trinita"
       - label: "1951"
-        value: "Pius XII names him patron of the foresters of Italy"
+        value: "Patron of the foresters of Italy"
 
   - title: "KEY WORKS"
     list:
-      - "Bernardo Daddi, Madonna and Child Enthroned with Saints John Gualbert, John the Baptist, Francis and Nicholas, c. 1334 - Pasadena, Norton Simon Museum"
-      - "Giovanni del Biondo, Saint John Gualbert enthroned with four scenes of his life, c. 1370 - Florence, Santa Croce"
-      - "Florentine painter, scene of the pardon and the crucifix, c. 1390 - New Haven, Yale University Art Gallery"
-      - "Agnolo Gaddi (attributed), panels of the tabernacle of the crucifix with Saints John Gualbert and Miniato, 1394–1396 - Florence, San Miniato al Monte"
-      - "Circle of Cenni di Francesco, stories of Saint John Gualbert and Bernardo degli Uberti, c. 1390–1420 - Florence, San Salvi"
-      - "Neri di Bicci, Saint John Gualbert enthroned among Vallombrosan saints, 1455 - Florence, Santa Trinita"
+      - "Bernardo Daddi, panel with four saints, c. 1334 - Pasadena, Norton Simon Museum"
+      - "Pietro Lorenzetti, roundel from the polyptych of the Blessed Umiltà, 1340–1341 - Florence, Uffizi"
+      - "Giovanni del Biondo, John enthroned with four scenes, c. 1370 - Florence, Museo dell'Opera di Santa Croce"
+      - "Agnolo Gaddi, panels of the chapel of the Crucifix, 1394–1396 - Florence, San Miniato al Monte"
+      - "Circle of Cenni di Francesco, frescoes, 1390–1410 - Florence, San Salvi"
+      - "Bicci di Lorenzo and Bonaiuto di Giovanni, arch of the Perini chapel, 1430–1435 - Florence, Santa Trinita"
+      - "Neri di Bicci, John enthroned among Vallombrosan saints, 1455 - Florence, Santa Trinita"
+      - "Perugino, Assumption, 1500 - Florence, Galleria dell'Accademia"
+      - "Benedetto da Rovezzano, reliefs of the unfinished tomb, 1505–1513 - Florence, San Salvi"
+      - "Andrea del Sarto, altarpiece of the Celle, 1528 - Florence, Uffizi"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Membership of the Visdomini family: rejected by the Dizionario Biografico degli Italiani"
-      - "The monk Pietro as a kinsman of Giovanni: not in the sources; his descent from the Aldobrandini is an eighteenth-century claim"
-      - "Gregory VII as the pope who canonized him: unfounded"
-      - "Canonization on 24 October 1193: the Dizionario Biografico and the Encyclopedia of Monasticism give 1 October"
-      - "The Yale panel by Niccolò di Pietro Gerini, Giovanni dal Ponte or the workshop of Giovanni del Biondo: none of these attributions is accepted by the Yale catalogue"
+      - "Canonisation by Gregory VII: without basis"
+      - "Descent of Pietro Igneo from the Aldobrandini: an older tradition, taken up by Soldani in 1760, not proved"
+      - "Yale panel: attributed to Giovanni del Biondo by the museum; earlier names include Jacopo del Casentino, Giovanni dal Ponte, Agnolo Gaddi and Gerini"
+      - "New York panel: Niccolò di Pietro Gerini for the museum, Lorenzo di Niccolò for the Zeri catalogue"
+      - "Arch of the Perini chapel: Bicci di Lorenzo and Bonaiuto di Giovanni for the state catalogue, Lorenzo di Bicci for the Dizionario Biografico"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Formed as a monk at San Miniato al Monte, a Benedictine abbey of Florence"
-      - "Stayed at Camaldoli, but chose the common life under the Rule of Saint Benedict rather than the life of a hermit"
-      - "Strict observance of the Rule: a year of probation, poverty, silence, enclosure"
-      - "Lay brothers who did the outside work and lived almost like monks"
-      - "A habit of mixed wool, grey, which marked his monks"
+      - "Formed as a monk at San Miniato al Monte, under the Rule of Saint Benedict"
+      - "Stayed at Camaldoli, but chose the common life"
+      - "At Vallombrosa: a year of probation, enclosure, lay brothers, a habit of mixed wool"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Itta, abbess of Sant'Ilario, who gave the land of Vallombrosa"
-      - "The hermit Teuzone of Florence, his counsellor"
-      - "Count Guglielmo, who gave him the monastery of Settimo"
-      - "Florentine Vallombrosan houses as patrons of his image: San Salvi, Santa Trinita, San Pancrazio, San Miniato"
-      - "Florentine families of the fourteenth and fifteenth centuries, such as the Bardi di Vernio and the Compagni, in whose chapels his image was painted"
+      - "Itta, abbess of Sant'Ilario, donor of the land of Vallombrosa"
+      - "Count Guglielmo Bulgaro, donor of Settimo"
+      - "Vallombrosan houses with his image: San Salvi, Santa Trinita, San Pancrazio, San Giovanni Evangelista, Santa Verdiana, Vallombrosa"
+      - "The guild of Calimala, patron of Agnolo Gaddi's panels at San Miniato"
+      - "Biagio Milanesi, general of the order until 1513"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The Vallombrosan congregation, organized after his death by his successor Rodolfo"
-      - "The arm of the saint in a tabernacle at Vallombrosa, with enamelled plaques by Paolo Soliani (1500); a fifteenth-century reliquary bust at Passignano"
-      - "Bernardo Giambullari's Storia e miracoli di san Giovanni Gualberto, printed in Florence about 1500"
-      - "Patron of the foresters of Italy since 1951"
+      - "Italian versions of the Life from the fourteenth century"
+      - "Giambullari's poem, printed in Florence about 1500"
+      - "Feast in the universal calendar from 1595"
+      - "Reliquary bust at Passignano; arm reliquary at Vallombrosa, 1500; jaw relic in Santa Trinita, 1586"
       - "Edward Burne-Jones, The Merciful Knight, 1863"
 
 scholars:
   - title: "Berenson, Bernard"
     url: "/scholars.html#berenson-bernard"
+  - title: "Bietti, Monica"
+    url: "/scholars.html#bietti-monica"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
+  - title: "Cavalcaselle, Giovanni Battista"
+    url: "/scholars.html#cavalcaselle-giovanni-battista"
+  - title: "Cole, Bruce"
+    url: "/scholars.html#cole-bruce"
+  - title: "Crowe, Joseph Archer"
+    url: "/scholars.html#crowe-joseph-archer"
+  - title: "Frosinini, Cecilia"
+    url: "/scholars.html#frosinini-cecilia"
   - title: "Kaftal, George"
     url: "/scholars.html#kaftal-george"
+  - title: "Kanter, Laurence"
+    url: "/scholars.html#kanter-laurence"
+  - title: "Offner, Richard"
+    url: "/scholars.html#offner-richard"
+  - title: "Sirén, Osvald"
+    url: "/scholars.html#siren-osvald"
   - title: "Skaug, Erling"
     url: "/scholars.html#skaug-erling"
+  - title: "Tartuferi, Angelo"
+    url: "/scholars.html#tartuferi-angelo"
   - title: "Zeri, Federico"
     url: "/scholars.html#zeri-federico"
 ---
 
-## A Monk of Florence
+## Introduction
 
-*Saint John Gualbert*, in Italian Giovanni Gualberto, was a Florentine monk of the eleventh century. He founded the monastery of Vallombrosa in the Apennines east of Florence. From there he led a group of monasteries that fought the sale of church offices.
+Saint John Gualbert, in Italian Giovanni Gualberto, was a monk of the eleventh century from the territory of Florence. He founded the community of Vallombrosa, in the mountains east of the city. From it grew the Vallombrosan congregation<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>1</sup></a>. He and his monks fought simony, the buying and selling of church offices. He died at Passignano on 12 July 1073.
 
-He is the saint who pardoned the man who had killed one of his kinsmen. In the church of San Miniato, the crucified Christ is said to have bowed his head to him. This scene made him one of the favourite saints of Florentine painting.
+One story made him famous. He met the man who had killed one of his kinsmen and let him go. In the church of San Miniato the crucified Christ then bowed his head to him. The story shaped his image in Florentine painting for more than three centuries.
 
-The account that follows sets out what the earliest sources say about his life. It then describes his foundations, his struggle with the bishops of Florence and the growth of his cult. The catalogue presents the places of his life and his image in painting from the fourteenth century to the nineteenth.
-
-## The Sources
-
-The life of John Gualbert is known almost entirely from the writings of his own followers. The first and most important is the Life written by Andrea, abbot of San Fedele at Strumi, around 1092. Andrea probably came from Parma and had taken part in the struggle of the Milanese reformers against simony and married clergy. When that movement was defeated, he moved to Tuscany and became a monk of the Vallombrosan<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>1</sup></a> congregation. He wrote less than twenty years after John's death, and he names the monks from whom he heard many of the stories.
-
-A second Life was written about 1130 by Atto, abbot general of Vallombrosa and later bishop of Pistoia. Atto rewrote Andrea's account and added details and miracles. A third, anonymous Life survives in a manuscript of the Biblioteca Nazionale of Florence. These texts were then translated into Italian and rewritten many times. Antonella Degl'Innocenti, the author of the entry on the saint in the *Dizionario Biografico degli Italiani*, has studied the order and the models of these early Lives.
-
-The Lives are works of devotion, written to present John as a model for his monks. They tell many small miracles: fish found in streams where there were none, bread multiplied for the poor, sick men cured. Even so, they are close to the events and name many real people and places. Documents of the monasteries confirm several of their dates. The account that follows relies chiefly on Andrea's Life and on the *Dizionario Biografico*.
-
-Later tradition added details that are not in the earliest Life. It made John a member of the Visdomini, a noble family of Florence. It set the pardon of his enemy on Good Friday. It made the murdered man his only brother, called Ugo. The *Dizionario Biografico* rejects the Visdomini descent, and Andrea says nothing of Good Friday.
-
-Andrea's Life was published in a critical edition by Friedrich Baethgen in 1934, in the *Monumenta Germaniae Historica*. Atto's Life is printed in Migne's *Patrologia Latina*. An English translation of Andrea's text, edited by Francesco Salvestrini, was published by the Vallombrosan congregation. A volume edited by Degl'Innocenti and Francesco Lo Monaco in 2025 gathers new studies on the Lives and their use in Vallombrosan communities up to the sixteenth century. These editions make it possible to compare what each Life adds to the story.
-
-The Lives also shaped the images of the saint. The painters of the fourteenth and fifteenth centuries chose their scenes from them: the pardon, the crucifix, the trial by fire, the death. Vernacular versions of Atto's Life, such as the one in an Italian manuscript of about 1441 now at Yale, carried these stories to lay readers. At the end of the fifteenth century, Bernardo Giambullari turned Atto's Life into Italian verse, printed in Florence about 1500. The text was meant to be read aloud and remembered.
-
-## The Pardon and the Crucifix
-
-Andrea's Life begins in the reign of the emperor Henry II, who died in 1024. In Florence lived a man called Gualberto, of military rank. He had two sons, Ugo and Giovanni. The *Dizionario Biografico* places John's birth at the end of the tenth or the beginning of the eleventh century, in Tuscany, not far from Florence. Later sources name the castle of Petroio in the Val di Pesa as his birthplace.
-
-One day, Andrea writes, a man killed one of John's kinsmen. He then did all he could to avoid meeting John and the other relatives of his victim. But one day John, riding to Florence with his armed men, met him where the road was too narrow for either to pass the other. The murderer leapt from his horse, threw himself face down on the ground and spread his arms in the form of a cross. John, moved by mercy and by respect for the sign of the cross, told him to stand up and let him go in peace.
-
-John then went on his way and entered a church to pray. As he prayed, he saw the crucified Christ bow his head to him, as if to thank him for sparing his enemy. Andrea adds that the cross was still kept with great care in the monastery of San Miniato. The church was San Miniato al Monte, the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>2</sup></a> abbey on the hill south of Florence. In 1671 the crucifix was moved to the Vallombrosan church of Santa Trinita, in the city.
-
-The miracle decided John's life. He sent his servant ahead to the inn, turned off the road and went to the abbot of San Miniato. He told him of the pardon and the crucifix, and asked to become a monk. The abbot tested him with harsh words about the poverty of monks, as the Rule of Saint Benedict prescribes for the Benedictine monks. John answered that the glory and strength of this world pass quickly.
-
-Meanwhile John's father learned what had happened and came to the monastery in anger. He threatened to attack it if his son was not returned to him. John took a monk's habit, laid it on the altar, cut his hair before his father's eyes and put the habit on. He then went into the cloister and began to read a book. His father wept and tore his clothes, but in the end blessed him and went home.
-
-Andrea tells these events simply and quickly, in a few chapters. The pardon, the crucifix and the habit taken in front of the father became the core of the later legend. Painters often joined the pardon and the crucifix in one image. A panel at Yale, of about 1390, shows the two episodes side by side. The habit taken before the father was painted more rarely.
-
-## San Miniato and the Denunciation of Simony
-
-John lived as a monk at San Miniato until the death of the abbot who had received him. A monk named Uberto then bought the office of abbot from the bishop of Florence. Uberto appears in documents as abbot of San Miniato from 1038 to 1072. The bishop was Atto, who held the see from about 1032 to about 1046. Buying and selling church offices was called simony, after Simon Magus, who tried to buy the power of the apostles.
-
-John and a companion left the monastery in secret. They went to Teuzone, a hermit who lived in a cell within the walls of Florence and gave advice to all who came. Teuzone told them to go to the public square and shout that the bishop and the abbot were simoniacs. They did so on a day when many people were present, probably in the Mercato Vecchio. The crowd threatened to kill them, and some of John's relatives helped them escape.
-
-Teuzone then sent them to Romagna to find a monastery where they could serve God. On the way, Andrea writes, John told his companion to give their last bread to a beggar. The companion obeyed unwillingly, and the village they came to gave them only three eggs. Then shepherds who had seen the gift told the villagers, and three of them brought loaves of bread. John told his companion that God had returned what they had given.
-
-None of the monasteries they visited pleased John. He then went to Camaldoli<a href="/endnotes.html#fn-camaldolese-order" class="footnote"><sup>3</sup></a>, the hermitage founded by Romuald in the forests of the Casentino. He stayed there for many days and admired the life of the hermits. The prior wished to ordain him and to make him take his vow there. John refused, because his heart was set on the common life of monks under the Rule of Saint Benedict.
-
-Andrea says that John suffered some wrong at Camaldoli, without explaining it. Atto leaves this detail out. The prior let him go, saying, by inspiration of the Holy Spirit, that he should go and begin his own way of life. John left Camaldoli and came to a place called Vallombrosa. There two brothers already lived as hermits, each on his own, and welcomed him.
-
-The *Dizionario Biografico* sees in the refusal at Camaldoli the origin of a new kind of community. John wanted the strict poverty of the hermits, but within the shared life of a monastery. He also refused every grade of holy orders. Andrea writes that he would not even become doorkeeper, the lowest of the minor orders. He remained a monk, not a priest, all his life.
-
-## Vallombrosa
-
-The first document that names the place dates from 27 January 1037. It speaks of *Valle Umbrosa ubi et Aquabella vocatur*, the shady valley also called Aquabella. The land belonged to the convent of Sant'Ilario, whose abbess Itta sent the new community books and food. On 3 July 1039 she gave them the surrounding land and a vineyard. The document of this gift is preserved in the State Archive of Florence.
-
-The first years were hard. The monks had only a wooden oratory, and three of them often shared one loaf. Local men harassed them and tried to drive them away. Andrea tells of the first disciples: Erizzo, who stayed on the mountain for more than thirty years; Alberto, a notary, who was cellarer and cook for forty years; Rodolfo, Pietro, Lieto and Rustico. Several of them later governed the monasteries of the congregation.
-
-John organized the community according to the full Rule of Saint Benedict. Newcomers were tested at length, first by caring for the pigs and then by a year of probation, before taking their vows. The monks could not go to markets or leave the enclosure. They did not accept chapels or bring the dead for burial, which John held to be work for canons, not monks. They slept clothed and ate their bread from the bare table.
-
-When the monks obtained a flock of white and black sheep, John ordered that the wool be mixed. He feared that some would want white habits and others black, and that differences in dress would bring differences of mind. From then on, the grey habit of mixed wool marked his monks. He also received lay brothers, who did the work outside the monastery. They had no property of their own and lived almost like monks.
-
-John fell ill from his fasts and suffered all his life from fainting fits when he did not eat. The monks elected him abbot against his will, dragging him from his bed to the abbot's chair. Andrea records his protest: a pelican called a falcon remains a pelican. According to Andrea, Henry III<a href="/endnotes.html#fn-henry-iii" class="footnote"><sup>4</sup></a>, who was then in Florence, sent a bishop to consecrate the place. Atto instead attributes the consecration of the oratory to Cardinal Humbert, on 9 July 1058.
-
-From Vallombrosa, John founded or took over other houses. Andrea names San Salvi near Florence, Moscheta, Razzuolo, Passignano, Santa Reparata at Marradi in Romagna and Montescalari. Count Guglielmo gave him the monastery of Settimo, west of Florence. Some were new foundations, others old houses that their patrons asked him to reform. These monasteries formed the nucleus of the Vallombrosan congregation.
-
-## The Popes and the Bishops of Florence
-
-The reform movement of the eleventh century sought to free the Church from the sale of offices and from lay control. John and his monks took part in it with great energy. Andrea tells that Pope Leo IX<a href="/endnotes.html#fn-pope-leo-ix" class="footnote"><sup>5</sup></a> stopped at Passignano with his retinue, perhaps in 1050. John had two pike caught in a lake where no fish had ever been seen, and served them to the pope. The *Dizionario Biografico* describes the meeting as peaceful.
-
-Relations with other popes were less simple. The Lives let some tension with Stephen IX<a href="/endnotes.html#fn-pope-stephen-ix" class="footnote"><sup>6</sup></a> show through. With the archdeacon Hildebrand, the future Gregory VII<a href="/endnotes.html#fn-pope-gregory-vii" class="footnote"><sup>7</sup></a>, Andrea describes a friendship like that of two brothers. Hildebrand defended the monks at the Roman synod of 1067. The story that Gregory VII canonized John is, in the words of the *Dizionario Biografico*, wholly unfounded.
-
-In 1062 Pietro Mezzabarba<a href="/endnotes.html#fn-pietro-mezzabarba" class="footnote"><sup>8</sup></a>, called Pietro of Pavia, became bishop of Florence. John and his monks declared publicly that he had bought the office and was a heretic. The city divided: some clergy and laymen defended the bishop, others supported the monks. Duke Godfrey of Lorraine, marquis of Tuscany, backed Mezzabarba. The quarrel soon turned to violence.
-
-The bishop decided to frighten his opponents. One night his soldiers attacked the monastery of San Salvi while the monks sang the night office. They wounded the monks, overturned the altars and set fire to the buildings. John, whom they hoped to find, had left the day before. The *Dizionario Biografico* dates the attack between 1065 and 1067.
-
-Andrea writes that the attack turned many Florentines against the bishop. The next day men and women came to San Salvi with food and gathered the monks' blood as a relic. John arrived from Vallombrosa and told the wounded monks: "Now you are truly monks!" At the Roman synod of 1067 the monks offered to pass through fire to prove their charge. Pope Alexander II<a href="/endnotes.html#fn-pope-alexander-ii" class="footnote"><sup>9</sup></a> refused both to depose the bishop and to allow the trial. Most of the bishops present supported Pietro.
-
-The conflict grew worse. The archpriest and other clergy who opposed the bishop fled to the monastery of Settimo, where John received them. When Alexander II came to Florence in the summer of 1067, wood was gathered for a trial by fire, but the pope again refused. In February 1068 the city authorities banished the clergy who would not obey Mezzabarba. The clergy who remained then turned to the monks of Settimo.
-
-## The Trial by Fire
-
-Andrea's Life copies in full the letter that the clergy and people of Florence sent to Alexander II after the trial. The letter is the main source for the event. Giovanni Miccoli devoted a study to it in 1960, *Pietro Igneo. Studi sull'età gregoriana*. He held that the letter was written in sincere faith, not as the work of a cunning organizer. The *Dizionario Biografico* and Miccoli place the trial on 13 February 1068.
-
-On the Wednesday of the first week of Lent, about three thousand people walked to Settimo through the mud. The monks asked them why they had come. They answered that they wished to see the truth about Pietro of Pavia proved by fire. Two piles of wood, about ten feet long, were built side by side, with a narrow passage between them. The passage was filled with dry wood ready to burn.
-
-A monk chosen for the trial celebrated mass by order of the abbot John. At the *Agnus Dei*, four monks carrying a crucifix, holy water, candles and incense set fire to the wood. When the piles had burned down to glowing embers, the monk prayed aloud. He asked God to keep him unharmed if Pietro had bought the see of Florence. Then, carrying the cross, he walked slowly through the fire and came out unhurt.
-
-The monk was Pietro, one of John's first disciples, who had once looked after the asses and cows at Vallombrosa. From this trial he took the name Pietro Igneo<a href="/endnotes.html#fn-pietro-igneo" class="footnote"><sup>10</sup></a>, Peter of the Fire. He was later prior of Passignano and abbot of Fucecchio, documented there from 1071. He became cardinal and bishop of Albano. A history written in 1760 by the Vallombrosan Fedele Soldani made him a member of the Aldobrandini family, but the early sources do not say so.
-
-After the trial, Mezzabarba lost the see. Alexander II sent Rodolfo, bishop of Todi, to govern the diocese of Florence. The trial strengthened the authority of John and his monks throughout Tuscany. It also became one of the scenes painters chose for the saint's life. Giovanni del Biondo's panel in Santa Croce shows the monk in the fire beside John.
-
-The influence of Vallombrosa reached beyond Tuscany. Clergy from Milan, who refused the sacraments of simoniac priests, came to ask John for help. He had clergy who had taken refuge with him ordained by Bishop Rodolfo and sent them back to Milan. Andrea, himself a former Milanese reformer, tells this story as an example of John's love for good clergy. The episode shows how far the fame of Vallombrosa had spread.
-
-## Death, Canonization and Cult
-
-As his illness grew worse, John knew that his death was near. He called the superiors of his monasteries, blessed them and sent them back to their houses. Only Rustico and Lieto, the abbot of Passignano, stayed with him at Passignano. At their request he dictated a letter to all the brothers on the bond of charity. In it he entrusted the government of the community to Rodolfo after his death.
-
-Three days before his death, Andrea writes, John saw a handsome youth who came and went beside him. Lieto told him that the youth came from the mountain of the Lord and that his name was Benigno. John understood that he was an angel. As death approached, he had a profession of faith written on a small parchment and placed in his hand. He died at Passignano on 12 July 1073, in the heat of summer.
-
-John was buried in the crypt of the church of Passignano. Rodolfo, his successor, gave the congregation its lasting form. Pope Urban II<a href="/endnotes.html#fn-pope-urban-ii" class="footnote"><sup>11</sup></a> took the Vallombrosan monasteries under the protection of the Holy See in 1090. The congregation grew in Tuscany and northern Italy in the following centuries. Its head remained the abbot of Vallombrosa.
-
-Pope Celestine III<a href="/endnotes.html#fn-pope-celestine-iii" class="footnote"><sup>12</sup></a> canonized John on 1 October 1193. The elevation of his relics, ordered then, was not carried out at once. Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>13</sup></a> renewed the order in 1210, and the relics were raised on 10 October of that year. His feast was kept on 1 October in Tuscany and on 12 July in Lombardy. Clement VIII<a href="/endnotes.html#fn-clement-viii" class="footnote"><sup>14</sup></a> added it to the universal calendar in 1595.
-
-His relics were later divided. An arm of the saint is kept at Vallombrosa in a marble tabernacle shaped as a small hexagonal temple, with enamelled plaques by Paolo Soliani of 1500. A reliquary bust, made by Florentine goldsmiths in the fifteenth century, is in the sacristy of Passignano. The crucifix of San Miniato has been in Santa Trinita since 1671. Each of these places kept a part of his memory.
-
-In modern times his cult took an unexpected direction. Because Vallombrosa lies in a great forest, he became the patron of those who care for woods. Pius XII<a href="/endnotes.html#fn-pope-pius-xii" class="footnote"><sup>15</sup></a> named him patron of the foresters of Italy in 1951, and in 1957 he became patron of the foresters of São Paulo, in Brazil. The congregation he founded still lives at Vallombrosa. Its monks also returned to Passignano.
-
-## The Image of the Saint
-
-Images of John Gualbert are almost all Florentine or Tuscan. [George Kaftal](/scholars.html#kaftal-george) gathered them in his *Iconography of the Saints in Tuscan Painting* (1952). Many were made for Vallombrosan houses or for Florentine families who supported them. Among the earliest is a panel by [Bernardo Daddi](/Content/Artists/XIV-c/Bernardo-Daddi.html) of about 1334. Their number grew in the late fourteenth century.
-
-The saint is shown as a monk with a tonsure, often with a short beard. He wears the habit of his order, painted grey, brown or black. He holds a book, a staff or a cross with the crucified Christ. The cross recalls both the crucifix of San Miniato and the cross carried through the fire at Settimo. The colour of the habit varies from one painter to another.
-
-The favourite narrative scene is the pardon of the enemy, often joined with the crucifix that bows. It appears in Giovanni del Biondo's panel, in the Yale panel, in a fresco at Santa Trinita and in an initial of an antiphonary. The trial by fire, the vow of the young John, the monks of Vallombrosa and his death are also painted. Cycles of his life were painted in Vallombrosan monasteries, such as San Salvi. The miracles of the Lives were painted more rarely.
-
-Bernardo Daddi, [Giovanni del Biondo](/painters.html#giovanni-del-biondo) and Agnolo Gaddi are among the Florentine painters of the fourteenth century who painted him. In the fifteenth century he was painted by [Bicci di Lorenzo](/painters.html#bicci-di-lorenzo) and by his son [Neri di Bicci](/painters.html#neri-di-bicci), who worked for San Pancrazio and Santa Trinita. Neri di Bicci considered his great fresco of 1455 the most important work of his career. These painters gave the saint a stable image that later artists followed. The old founder with a beard and a dark habit became the usual type.
-
-Around 1500 the image of the saint gained new importance. Marco Villoresi has studied how the cult was renewed in texts and works of art in the time of Biagio Milanesi, abbot of Vallombrosa until 1513. Paintings, sculptures, goldsmiths' work and printed Lives belonged to the same effort to make John central again in Florentine faith and culture. Perugino and Andrea del Sarto painted altarpieces for Vallombrosa in these years. Several of these works are now in Florentine museums.
-
-The story of the pardon survived the end of the Middle Ages. In 1863 the English painter Edward Burne-Jones painted *The Merciful Knight*, in which the crucified Christ bends down to kiss a kneeling knight. The painting follows the old legend closely, but sets it at a wayside shrine in a wooded landscape. It shows how the eleventh-century story could still speak to a nineteenth-century painter. Its story is still the one that Andrea told around 1092.
-
-## Catalogue
-
-### The Abbey of Vallombrosa
+This page first presents the sources and what they allow us to say about his life. It then describes the works that show him, in order of date, up to about 1530, and the places connected with him. One later painting closes the list.
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-10.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-10-zoom.jpg" alt="A large monastery with pale walls and red tiled roofs, seen from above, set in a dense forest of firs and broad-leaved trees: a square tower with a pyramidal roof stands at the left, a bell tower rises at the centre, and long wings with rows of windows enclose courtyards.">
   <figcaption>The abbey of Vallombrosa seen from the Paradisino. Reggello, Vallombrosa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Via_Ghibellina,_Reggello,_Vallombrosa,_Circuito_delle_Cappelle,_Paradisino,_veduta_dell%27abbazia_dall%27alto.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The abbey of Vallombrosa* lies in a valley of the Pratomagno, in the Apennines east of Florence. The photograph shows it from above, from the hermitage called the Paradisino. The monastery is surrounded on every side by forest. Firs and other conifers rise in dark ranks on the slope behind the buildings. Lighter broad-leaved trees fill the foreground.
+## The Lives
 
-The buildings form a long, compact block with pale walls and red tiled roofs. A square tower with a pyramidal roof stands at the left end. A bell tower rises near the centre of the complex. Long wings with regular rows of windows enclose inner courtyards. Smaller buildings and terraced gardens spread up the slope behind.
+The oldest Life was written about 1092 by Andrea, a monk from Parma who became abbot of San Fedele at Strumi. It survives in one manuscript, now in the Archivio di Stato in Florence. Some of its leaves are missing. The English edition by Francesco Salvestrini fills the gaps with passages from other authors, and says so.
 
-What the photograph shows is not the monastery of John Gualbert. His first community lived in wooden huts and prayed in a simple oratory built of wood. Andrea of Strumi writes that three monks often shared one loaf of bread. Everything a monk owned and wore fitted into a single bag. The stone buildings came later and were rebuilt several times.
+This matters for the best-known story. The pardon and the crucifix are printed in that edition as the opening chapters, but it is doubtful that Andrea told them at all. Salvestrini raised the doubt in 2024. Antonella Degl'Innocenti, in the *Dizionario Biografico degli Italiani*, reports the story from the later Life by Atto. This page therefore writes "the Lives" or "Atto" for the pardon, the crucifix and the entry into the monastery.
 
-The monastery was reconstructed in the middle of the fifteenth century by the abbot Francesco Altoviti. It was enlarged again in the following centuries. In 1810 the Napoleonic suppression interrupted monastic life. In 1866 the abbey passed to the Italian state and became the seat of the national school of forestry. The monks returned after the Second World War.
+Atto was abbot of Vallombrosa and became bishop of Pistoia in 1133. He wrote his Life after 1125 and before that election. He often follows Andrea word for word, but leaves out some rules of the community and makes the saint greater. A third Life has no author's name. It survives in a manuscript of the Biblioteca Nazionale in Florence and is probably the work of a monk of Settimo. It leaves out the miracles.
 
-The first document that names the place dates from 27 January 1037. It calls it *Valle Umbrosa*, also called *Aquabella*. The land belonged to the convent of Sant'Ilario, whose abbess Itta gave it to the monks on 3 July 1039. From these first gifts the abbey grew into the head of a congregation of monasteries. The abbot of Vallombrosa governed the whole congregation.
+Gregorio, abbot of Passignano, wrote another Life for the canonisation. Only fragments remain, printed by Fedele Soldani in the eighteenth century. They seem to be the first to name Petroio as the birthplace and the Visdomini as the family. Both details are therefore late.
 
-The forest is part of the history of the place. John chose a remote valley, far from towns and markets, where the monks could live enclosed. Andrea tells of a beech near the monastery that flowered and came into leaf before all the other trees. He saw in it a sign that God approved of John's life. In modern times the forest made John the patron of foresters.
+Atto's Life was translated into Italian in the fourteenth century by Benigno Malatesta of Cesena. An Italian version is also in a manuscript of the Beinecke Library at Yale (MS 719), which the library dates "1441?". Andrea da Genova wrote a new Latin Life about 1419. Girolamo da Raggiolo collected the miracles after death in the second half of the fifteenth century and dedicated the book to Lorenzo de' Medici. About 1500 Bernardo Giambullari told the story in Italian verse.
 
-Vallombrosa keeps several relics and works of art connected with its founder. An arm of the saint is preserved in a marble tabernacle shaped as a small hexagonal temple. Its enamelled plaques were made by Paolo Soliani in 1500. In the same years Perugino painted an Assumption for the high altar, now in the Galleria dell'Accademia in Florence. Andrea del Sarto also painted for the abbey.
+## The pardon and the crucifix
 
-The Paradisino, from which the photograph was taken, is a small hermitage on a rock above the abbey. It recalls the eremitic side of John's ideal, which he had admired at Camaldoli. The view joins the two poles of his life: the solitude of the forest and the common life of the monastery. Seen from above, the monastery seems to sit in the woods like a clearing. The photograph conveys the isolation that John was seeking.
+The Lives give John's father the name Gualberto and call him a man of military rank. He had two sons, Ugo and John. The *Dizionario Biografico* places John's birth at the end of the tenth or the beginning of the eleventh century, near Florence. No source gives the year.
 
-### San Miniato al Monte
+A man had killed one of John's kinsmen and avoided the whole family. One day John met him on a road too narrow for either to turn aside. The man threw himself on the ground with his arms spread in the form of a cross. John told him to rise and go in peace. He then entered a church to pray, and saw the crucified Christ bow his head to him. The cross, the Lives add, was kept in the monastery of San Miniato.
+
+The Lives speak of a kinsman, not of a brother. The brother belongs to later versions. Giambullari still hesitates about 1500, and calls the dead man "un suo strecto parente, o vero fratello" (a close relative, or a brother). The stanzas on the pardon in his poem do not say that the meeting took place on Good Friday.
+
+John sent his servant ahead and asked the abbot of San Miniato to receive him. His father came to take him back with threats. John laid a habit on the altar, cut his own hair and put the habit on. The father wept, and in the end blessed him.
+
+## San Miniato, Camaldoli and Vallombrosa
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-11.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-11-zoom.jpg" alt="A church with a façade of white and green marble in geometric patterns, with five round arches below and a gable with a gold mosaic above; at the left a tall square stone bell tower; at the right a large stone palace with windows; dark cypresses and trees in front.">
   <figcaption>San Miniato al Monte, with the bell tower and the bishops' palace. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Miniato_al_Monte,_exterior,_Florencia,_Italia,_2019_01_cropped.jpg">Benjamín Núñez González</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*San Miniato al Monte* stands on a hill south of the Arno, above Florence. It was a Benedictine abbey when John Gualbert entered it as a young man. Here, according to Andrea of Strumi, the crucified Christ bowed his head to him. Here he took the monk's habit and lived until he left in protest against the abbot. The church is the first place of his religious life.
+San Miniato al Monte was a Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>2</sup></a> abbey. When the abbot died, the monk Uberto obtained the office from Bishop Atto of Florence, and John held that he had bought it. Uberto is documented as abbot from 1038 to 1072. The Life says that John, advised by the hermit Teuzone, accused both men in the public square. Nicolangelo D'Acunto has questioned this public scene, which the anonymous Life does not mention.
 
-The photograph shows the church from a distance, among trees. The façade is covered with white and green marble arranged in geometric patterns. Five round arches on slender columns divide the lower part. Above them, a gable holds a gold mosaic and is crowned by a small figure. At the left stands a tall square bell tower of stone.
+John then left Florence and stayed for a time at Camaldoli<a href="/endnotes.html#fn-camaldolese-order" class="footnote"><sup>3</sup></a>. The prior wished to ordain him. He refused, because he wanted the common life under the Rule of Saint Benedict. The Life says that he suffered a wrong there, without explaining it. Atto leaves the remark out.
 
-At the right rises a large stone palace with regular windows. It was built for the bishops of Florence. The palace recalls the close link between the monastery and the bishops. It was a bishop, Atto, who sold the office of abbot to Uberto. John's protest against both was the start of his reforming career.
+At Vallombrosa he found two hermits, Paolo and Guntelmo. They depended on the abbey of Settimo and its abbot Guarino. The oldest document of the place is dated 27 January 1037. In it Alberto, a cleric and former notary, makes a gift to the hermits. On 3 July 1039 Itta, abbess of Sant'Ilario, gave them the land around the oratory. Neither document names John.
 
-The marble façade belongs to the eleventh and twelfth centuries, the age of John himself and of the generation after him. Its forms, with their clear geometry, are typical of the Florentine Romanesque. The gold mosaic in the gable was added in the thirteenth century. The bell tower and the palace are later. The church that John knew was being built and decorated in his lifetime.
+The documents also show how his position changed. From 27 August 1043 to November 1049 he appears as *praepositus*, the head of a community that is not yet an abbey. He is called abbot only in May 1068. The Life tells the story differently: the monks chose him as abbot against his will. He protested that a pelican called a falcon is still a pelican.
 
-Andrea gives a lively account of John's entry into San Miniato. John told the abbot of the pardon and of the crucifix that had bowed to him. The abbot tested him with harsh words. When his father arrived and threatened the monastery, John cut his hair and put on the habit before his eyes. His father finally blessed him and went home.
+The consecration of the first church is also told in two ways. Andrea places it in the time of Henry III<a href="/endnotes.html#fn-henry-iii" class="footnote"><sup>4</sup></a>, in 1038. Itta's document names the emperor Conrad II, Henry's father. The bishop who came was Rudolf of Paderborn. Atto speaks instead of Cardinal Humbert, on 9 July 1058.
 
-The crucifix of the miracle was kept at San Miniato for centuries. Andrea writes that it was still guarded there with great care in his time. In the fifteenth century it was placed in a marble chapel in the centre of the church, shown in the next section. In 1671 it was moved to the Vallombrosan church of Santa Trinita in Florence. The chapel at San Miniato is still called the chapel of the Crucifix.
+John applied the Rule strictly. Newcomers had a year of probation. The monks did not go to markets and did not take charge of parish work. Lay brothers did the work outside the walls. John had the wool of white and black sheep mixed, so that nobody could be proud of a white or a black habit. John himself never took holy orders, not even the lowest.
 
-San Miniato was not a Vallombrosan house in John's lifetime. Its abbot, Uberto, held office from 1038 to 1072, according to the documents. John denounced him and the bishop in public and then left the city. Yet the memory of John remained attached to the church. The panels painted for the crucifix around 1395 show him beside Saint Miniato, the patron of the abbey.
+Other houses joined Vallombrosa or were founded from it. The Life names San Salvi, Moscheta, Razzuolo, Passignano, Santa Reparata at Marradi and Montescalari. Count Guglielmo Bulgaro gave John the abbey of Settimo. The land of San Salvi was given on 16 April 1048.
 
-The photograph shows the church as a landmark of Florence, seen from the city below. Its position above the city made it visible from far away. For the painters of his life, San Miniato was the setting of the crucifix scene. In the Yale panel, the miracle takes place in an arcaded church. The building itself became part of his legend.
+## The conflict with the bishop of Florence
 
-### The Chapel of the Crucifix at San Miniato
+The Life says that Pope Leo IX<a href="/endnotes.html#fn-pope-leo-ix" class="footnote"><sup>5</sup></a> stopped at Passignano, and that John had two pike caught for him in a lake without fish. Salvestrini places the visit in the summer of 1050. Degl'Innocenti writes "perhaps in 1050". Beatrice of Lorraine once tried to have John taken away by soldiers. Andrea tells this, and Atto leaves it out.
+
+Hildebrand, later Pope Gregory VII<a href="/endnotes.html#fn-pope-gregory-vii" class="footnote"><sup>6</sup></a>, was a friend of the monks. Peter Damian was not. The anonymous Life says that at the Roman synod of 1067 he called them locusts that eat the green of the Church, while Hildebrand alone defended them. In a letter to Hermann, bishop of Volterra, John explained that simony was the first and worst of heresies.
+
+Pietro Mezzabarba<a href="/endnotes.html#fn-pietro-mezzabarba" class="footnote"><sup>7</sup></a>, called Pietro of Pavia, was bishop of Florence in the 1060s. John and his monks accused him of having bought the office. Armed men attacked San Salvi by night and wounded the monks. Degl'Innocenti dates the attack between the end of 1065 and early 1066, or in 1067. The Life gives John's words to the wounded: "Now you are truly monks".
+
+At the same synod, in April 1067, the monks offered to prove their charge by fire. Pope Alexander II<a href="/endnotes.html#fn-pope-alexander-ii" class="footnote"><sup>8</sup></a> refused. Part of the Florentine clergy had taken refuge at Settimo. On 9 February 1068 the troops of Duke Godfrey drove others out of the church of San Pier Celoro.
+
+The trial took place at Settimo on 13 February 1068, a Wednesday in the first week of Lent. The clergy and people of Florence described it in a letter to the pope, which the Life copies. Two piles of wood were built, ten feet long, with a passage of one *braccio* between them. About three thousand people came. A monk named Pietro said mass, prayed aloud and walked through the fire with a cross in his hand. He came out unharmed.
+
+Pietro was called Igneo<a href="/endnotes.html#fn-pietro-igneo" class="footnote"><sup>9</sup></a>, "of the fire". He later became abbot of Fucecchio, then cardinal and bishop of Albano. An older tradition made him a member of the Aldobrandini family. Soldani took it up in 1760, and also reported that the Bollandists doubted it. It has not been proved. Mezzabarba lost his see in July 1068, and Rodolfo, bishop of Todi, governed the diocese of Florence.
+
+## Death and cult
+
+John fell ill at Passignano. The prior Rustico and Leto, abbot of Passignano, stayed with him. He dictated a letter on charity and named Rodolfo, abbot of Moscheta, as his successor. The Life tells that he saw a youth beside him who said his name was Benigno. He died on 12 July 1073 and was buried three days later. Rodolfo governed until 1076 and Rustico until 1092. In 1090 Urban II<a href="/endnotes.html#fn-pope-urban-ii" class="footnote"><sup>10</sup></a> granted the congregation a privilege that lists its houses.
+
+Celestine III<a href="/endnotes.html#fn-pope-celestine-iii" class="footnote"><sup>11</sup></a> canonised him on 1 October 1193, at the request of Gregorio, abbot of Passignano. The solemn raising of the relics took longer. It was ordered on 23 May 1194 and again on 27 March 1210, under Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>12</sup></a>. It was carried out on 10 October 1210. The story that Gregory VII canonised him has no basis.
+
+His feast was kept on 1 October in Tuscany and on 12 July in Lombardy. Clement VIII<a href="/endnotes.html#fn-clement-viii" class="footnote"><sup>13</sup></a> entered it in the universal calendar in 1595. In 1951 Pius XII<a href="/endnotes.html#fn-pope-pius-xii" class="footnote"><sup>14</sup></a> named him patron of the foresters of Italy.
+
+The relics were divided. Passignano keeps a reliquary bust, Vallombrosa a reliquary of an arm, made by Paolo Soliani in 1500. A piece of the jaw was taken to Santa Trinita in Florence in 1586.
+
+## How he is shown
+
+John is shown as a monk with a tonsure, often with a beard. In the older works the habit is grey or brown, and in later ones it is often black. He holds a book, or a cross that recalls the crucifix of San Miniato.
+
+His special sign is the staff. It ends in a short crossbar, like the letter T. Degl'Innocenti explains that this is the old form of the abbot's crozier. In Italian it is called *gruccia*, and it became the badge of the abbots of Vallombrosa. In some works after 1500 the crossbar has the shape of a lion's head.
+
+He often stands beside Saint Benedict, or beside Bernardo degli Uberti, a Vallombrosan who died in 1133. The Virgin of the Assumption, patron of the order, appears in the altarpieces of the years around 1500. The Tuscan images were collected by [George Kaftal](/scholars.html#kaftal-george) in 1952.
+
+The painters told a few episodes again and again: the pardon, the crucifix, the trial by fire and the death. Villoresi has studied the renewal of the cult under Biagio Milanesi, general of the order until 1513. Paintings, sculpture, goldsmiths' work and printed books all served it.
+
+## The works
+
+### I. Bernardo Daddi, panel with four saints
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-16.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-16-zoom.jpg" alt="A gabled gold-ground panel with a roundel at the top: the Virgin in a dark green mantle sits on a throne holding the Child; four saints stand at the sides, at the upper left a tonsured monk in a grey habit, at the lower left Saint John the Baptist in a pink mantle, at the upper right Saint Francis in a brown habit, at the lower right a bishop in a red cope.">
+  <figcaption>Bernardo Daddi, Madonna and Child enthroned with Saints John Gualbert, John the Baptist, Francis and Nicholas, c. 1334, tempera and gold on panel, painted surface 36.2 × 21.0 cm. Pasadena, Norton Simon Museum, F.1970.06.2.P. Photo: <a href="https://commons.wikimedia.org/wiki/File:%27Madonna_and_Child_Enthroned_with_Saints%27_by_Bernardo_Daddi,_Norton_Simon_Museum.JPG">Wmpearl</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+This small panel by [Bernardo Daddi](/Content/Artists/XIV-c/Bernardo-Daddi.html), of about 1334, is the oldest work on this page. John stands at the upper left of the throne, in a grey habit. The other saints are John the Baptist, Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>15</sup></a> and Nicholas. The painted surface measures 36.2 × 21.0 cm.
+
+### II. Pietro Lorenzetti, roundel from the polyptych of the Blessed Umiltà
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-31.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-31-zoom.jpg" alt="A round panel with a worn dark and white border: an old monk with a tonsure and a long grey beard, in a grey habit with a hood, seen to the waist against a gold ground; a staff rests against his shoulder; traces of letters run along the lower edge.">
+  <figcaption>Pietro Lorenzetti, Saint John Gualbert, roundel from the predella of the polyptych of the Blessed Umiltà, 1340–1341, tempera and gold on panel, diameter 18 cm. Florence, Uffizi, Inv. 1890, no. 6126. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_polittico_della_beata_umilt%C3%A0,_1335-40_ca.,_predella_07_giovanni_gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This roundel by [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) belonged to the predella of the polyptych of the [Blessed Umiltà](/Content/Saints/Saint-Humility.html). The Italian state catalogue dates it 1340–1341. The polyptych came from the convent of San Giovanni Evangelista in Florence, a house of Vallombrosan nuns, and was later at San Salvi. John is an old man with a long beard and a grey habit. A staff rests against his shoulder. The state catalogue reads the damaged inscription as "JOHANNES GUA..".
+
+### III. Giovanni del Biondo, John enthroned with four scenes
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-17.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-17-zoom.jpg" alt="A gold Gothic triptych with three pointed gables and pinnacles: in the centre a monk in a grey habit sits enthroned with a staff and a blue book; at the left, above, a crucifix leans over an altar towards a man in pink and a kneeling man in green, below, a man in white walks through a fire between a monk at a lectern and a crowd; at the right, above, monks sit at a long table with an angel at the door, below, monks surround a dead monk on a red bed; small half-length figures fill the predella.">
+  <figcaption>Giovanni del Biondo, Saint John Gualbert enthroned with four scenes of his life, c. 1370, tempera and gold on panel, 180 × 160 cm. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_del_biondo,_san_giovanni_gualberto_e_storie_della_sua_vita,_1370_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Giovanni del Biondo painted the triptych about 1370. The attribution was made by [Richard Offner](/scholars.html#offner-richard) in 1930, and scholars have followed him. According to the state catalogue it is the first work that shows John seated on a throne, and a model for later pictures of his life. He holds a staff and a blue book.
+
+At the upper left the crucifix leans towards John and the man he has pardoned, who kneels before the altar. Below, a monk walks through the fire while John stands at a lectern. At the upper right the monks sit at a long table, with an angel at the door. Below, John lies dead among the monks. The small figures of the predella include Umiltà.
+
+The triptych was made for the church of San Giovanni Evangelista. When the convent was demolished in 1529, the nuns took it to San Salvi. An inventory of 1810 still called the saint Francis. The mistake was corrected in 1864 by [Crowe](/scholars.html#crowe-joseph-archer) and [Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista). The work passed through San Marco and was in Santa Croce by 1842. The flood of 1966 damaged it, and it has since been restored.
+
+### IV. The panel at Yale
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-18.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-18-zoom.jpg" alt="A small horizontal panel in a gilt frame: at the left, a servant leads a black horse past a door; in the centre, a young man with a halo, in a red mantle and red cap, stretches his hands towards a man in blue who kneels and faces the altar; at the right, in an arcaded church, a crucifix on the wall leans forward over an altar; a sword, a shield and a helmet lie on the ground.">
+  <figcaption>Attributed to Giovanni del Biondo, Saint John Gualbert and the crucifix, c. 1390, tempera and gold on panel, 33.5 × 61.4 cm. New Haven, Yale University Art Gallery, 1871.30. Photo: <a href="https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_di_Pietro_Gerini_-_Scene_From_the_Legend_of_Saint_Giovanni_Gualberto_-_1871.30_-_Yale_University_Art_Gallery.jpg">Yale University Art Gallery</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel joins the pardon and the miracle in one picture. A servant holds the horse at the left. John, in red, stretches his hands towards the man in blue, who kneels and faces the altar. At the right a crucifix leans out over the altar. The weapons lie on the ground.
+
+The museum catalogue, written by [Laurence Kanter](/scholars.html#kanter-laurence), gives the panel as "attributed to Giovanni del Biondo", about 1390. It was probably the right end of a predella. James Jackson Jarves<a href="/endnotes.html#fn-james-jackson-jarves" class="footnote"><sup>16</sup></a>, who once owned it, called it Jacopo del Casentino. Giovanni dal Ponte was proposed by [Osvald Sirén](/scholars.html#siren-osvald). Both [Bernard Berenson](/scholars.html#berenson-bernard) and [Federico Zeri](/scholars.html#zeri-federico) thought of Agnolo Gaddi or his circle, and [Miklós Boskovits](/scholars.html#boskovits-miklos) of Niccolò di Pietro Gerini. The workshop of Giovanni del Biondo was the proposal of [Erling Skaug](/scholars.html#skaug-erling). The surface is worn and the gilding is modern.
+
+### V. The panel in New York
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-33.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-33-zoom.jpg" alt="A tall panel with a pointed arch: in a church, a man with a halo, in a pink tunic, pink cap and blue cloak, raises his hand towards a painted crucifix that leans over the altar; a man in green kneels before him with joined hands; swords and a helmet lie on the floor; at the left, an attendant in yellow with a red cap and the head of a grey horse.">
+  <figcaption>Attributed to Niccolò di Pietro Gerini, Saint John Gualbert and the crucifix, late fourteenth century, tempera and gold on panel, 146.7 × 72.4 cm. New York, The Metropolitan Museum of Art, Gwynne Andrews Fund, 58.135. Photo: <a href="https://www.metmuseum.org/art/collection/search/436456">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+The scene is the same, on a tall panel with an arched top. John wears a pink tunic and a blue cloak, and raises his left hand towards the crucifix. The other man kneels in green with joined hands. Two weapons, a shield and a helmet lie in front of them. An attendant in yellow and the head of a grey horse appear at the left.
+
+The Metropolitan Museum gives the panel as "attributed to Niccolò di Pietro Gerini", as Boskovits did in 1975. The Zeri catalogue keeps it under Lorenzo di Niccolò and dates it 1390–1410.
+
+### VI. Side panel of the triptych in Arezzo
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-19.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-19-zoom.jpg" alt="A tall gold-ground panel under a pointed gable with a roundel of an angel: at the left, Saint George in gold armour with a pink and green mantle, holding a lance and standing on a dragon; at the right, a tonsured bearded monk in a brown habit holding a red book and a staff; an inscription runs along the base.">
+  <figcaption>Niccolò di Pietro Gerini (attributed), Saints George and John Gualbert, side panel of a triptych with the Virgin giving her belt to Saint Thomas, late fourteenth century, tempera and gold on panel. Arezzo, San Francesco, on deposit from the Florentine galleries, inv. 8720. Photo: <a href="https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_di_pietro_gerini_(attr.),_madonna_della_cintola_tra_santi_02_giorgio_e_gualberto.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John stands beside Saint George on one wing of a triptych in San Francesco at Arezzo. The central panel shows the Virgin giving her belt to Saint Thomas. John has a brown habit, a red book and a staff. The Zeri catalogue gives the triptych to Niccolò di Pietro Gerini, following Boskovits, and dates it to the end of the fourteenth century. Berenson had thought of Lorenzo di Niccolò, and Offner of Gerini's school. The work belongs to the Florentine galleries (inv. 8720) and is on deposit in the church.
+
+### VII. Agnolo Gaddi, panels of the chapel of the Crucifix
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-32.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-32-zoom.jpg" alt="A tall arched altarpiece of many gold-ground panels under a coffered vault: standing saints at the lower left and right, small scenes between them, an Annunciation and a group of figures above; an altar with a cross, candles and an open book stands in front.">
+  <figcaption>Agnolo Gaddi, panels with scenes of the Passion, the Annunciation and Saints John Gualbert and Miniatus, 1394–1396, tempera and gold on panel, 342 × 234 cm. Florence, San Miniato al Monte, chapel of the Crucifix. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agnolo_gaddi_(attr.),_polittico_con_storie_della_passione,_annunciazione_e_i_ss._giovanni_gualberto_e_miniato,_1395-96_ca.,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panels stand behind the altar of the marble chapel in San Miniato. They show scenes of the Passion, the Annunciation, and two standing saints: John at the left and Miniatus at the right. The guild of Calimala<a href="/endnotes.html#fn-calimala" class="footnote"><sup>17</sup></a> paid Agnolo Gaddi for a painting for the church in 1394 and 1395. The last payment went to his brother Zanobi after his death. Sirén connected these documents with the panels in 1908.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-20.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-20-zoom.jpg" alt="A tall gold-ground panel with a pointed arch: an elderly tonsured monk in a black habit stands holding in his right hand a gilt processional cross with the crucified Christ and in his left a red book; a candle in a candlestick stands in front of the lower part; at the right, the edge of a neighbouring panel with small narrative scenes.">
+  <figcaption>Agnolo Gaddi, Saint John Gualbert, detail of the panels of the chapel of the Crucifix, 1394–1396, tempera and gold on panel. Florence, San Miniato al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agnolo_gaddi_(attr.),_polittico_con_storie_della_passione,_annunciazione_e_i_ss._giovanni_gualberto_e_miniato,_1395-96_ca.,_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Some panels have hinges and locks. On this ground [Bruce Cole](/scholars.html#cole-bruce) proposed that they formed a cupboard for the miraculous crucifix. The state catalogue thinks it more likely that they were adapted for this use later, perhaps when Michelozzo's chapel was built in 1448. The same catalogue connects with the ensemble a long panel of the Virgin with the apostles, 21.5 × 234 cm.
+
+John holds the crucifix in one hand and a red book in the other. The crucifix itself was moved to Santa Trinita in 1671.
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-12.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-12-zoom.jpg" alt="A marble chapel inside a church: a deep round arch with a coffered vault, decorated with octagons and rosettes, rests on columns with Corinthian capitals; behind it, a gold-ground altarpiece of many panels shows a black-robed monk with a cross at the left, small narrative scenes and an Annunciation above; a crucifix stands on the altar; an eagle sits on top of the arch.">
-  <figcaption>Michelozzo, chapel of the Crucifix, with the panels attributed to Agnolo Gaddi. Florence, San Miniato al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Miniato_Cappella_del_Crocefisso.jpg">Barnos</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Michelozzo, chapel of the Crucifix, 1448, with the panels by Agnolo Gaddi. Florence, San Miniato al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Miniato_Cappella_del_Crocefisso.jpg">Barnos</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The chapel of the Crucifix* stands in the nave of San Miniato al Monte, in front of the raised choir. It was built to house the crucifix that, according to the legend, bowed to John Gualbert. The structure is a marble canopy with a deep round arch. It is attributed to Michelozzo and dates from the middle of the fifteenth century. An eagle, the emblem of the Calimala guild that cared for the church, stands on top of the arch.
+### VIII. The frescoes of San Salvi
 
-The vault of the arch is coffered, with octagons and small rosettes. The coffers are in glazed terracotta, white and blue. Two columns with Corinthian capitals support the arch at the front. Behind them the chapel is closed by a gold-ground altarpiece of many panels. The contrast between the white marble and the gold of the panels is striking.
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-21.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-21-zoom.jpg" alt="A tall, narrow fresco in a painted frame: under a Gothic arch with a gable, a young man with a halo stands at the left in a short belted tunic that ends below the knee, with bare legs; a churchman in a cope with a gold border turns to him from an altar with a small triptych; the colours are faded, and a few letters of an inscription remain below.">
+  <figcaption>Circle of Cenni di Francesco, the young John Gualbert before a churchman, 1390–1410, fresco, 170 × 96 cm. Florence, San Michele a San Salvi, from the cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_22_g._gualberto_rinuncia_alla_vendetta.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The panels are attributed to Agnolo Gaddi and dated 1394–1396. The *Dizionario Biografico* describes them as the shutters of the tabernacle that held the crucifix. At the left, a tall panel shows John Gualbert in a black habit, holding a cross. Smaller panels show scenes of the Passion of Christ. At the top an Annunciation appears in the gable.
+Two groups of frescoes survive at San Salvi. The first is a fragment from the cloister, 170 × 96 cm. A youth with a halo, in a short belted tunic, stands bare-legged at the left. A churchman in a cope with a gold border turns to him from an altar with a small triptych. The state catalogue names the youth as John. A few letters remain below, "DELLA CON DEI". The words are incomplete, and their meaning is not certain. The fragment belonged to a series that once covered the cloister and perhaps showed stories of the holy fathers.
 
-The panels were made half a century before Michelozzo's chapel, for the tabernacle of the crucifix. They were later set into the marble chapel. Their subject joins the Passion of Christ and the saint who had seen the crucified Christ bow. The scenes of the Passion recall the crucifix itself. John and Miniato stand at the sides as the guardians of the relic.
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-34.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-34-zoom.jpg" alt="A chapel wall under a green painted vault with red, white and black ribs: a worn lunette above, and below it two framed scenes, both pale and incomplete; the lower wall is bare plaster.">
+  <figcaption>Chapel of John Gualbert, wall with the lunette, the miracle of the relics and the scene of glory. Circle of Cenni di Francesco, 1390–1410, fresco. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_01_vestizione_g._gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The miraculous crucifix is no longer here. It was moved in 1671 to Santa Trinita, the Vallombrosan church in the centre of Florence. A crucifix now stands on the altar in front of the panels. The chapel keeps its name and its function as a memorial of the miracle. The painted saint with his cross reminds visitors of the event.
+The second group is in the chapel of John Gualbert, once entered from the cloister. The state catalogue dates the stories 1390–1410 and gives them to the circle of Cenni di Francesco. The vaults and a Crucifixion are earlier in style. Some scenes were detached and put back in a different order during a restoration, so the sequence is altered. The frescoes were published in 1979 by [Monica Bietti](/scholars.html#bietti-monica) and Cecchi.
 
-Andrea of Strumi wrote around 1092 that the cross was kept with great care at San Miniato. Three centuries later, the monks gave it a painted tabernacle. In the fifteenth century, they gave it a marble chapel at the centre of the church. Each generation honoured the crucifix with a richer setting. The chapel shows how the legend of John grew together with the cult of the cross.
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-35.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-35-zoom.jpg" alt="A very worn fresco in a lunette with a patterned red and white border: pale outlines of monks in long habits stand in two groups, one in front of a building with a red roof, the other on a dark ground.">
+  <figcaption>Circle of Cenni di Francesco, scene with monks, 1390–1410, fresco. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_02_vestizione_g._gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The detail of the panel with John is shown in a later section of this catalogue. The photograph here shows the chapel as a whole, as it appears to a visitor. The marble frame, the gold panels and the dark figure of the saint form one image. The light falls on the vault and leaves the lower part in shadow. The chapel stands out against the green and white marble of the church.
+The lunette above the first two scenes is badly worn. Monks stand on both sides of a painted wall. The records used here do not name the subject.
 
-For the history of John's image, the chapel is one of the most important places. It is the only one where the crucifix of the legend was kept for more than six centuries. Here the story of the pardon was not only told but also displayed as a relic. Pilgrims could see the very cross that had bowed to the saint. The painted panels gave that relic a frame of images.
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-36.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-36-zoom.jpg" alt="A faded fresco in a red and yellow frame: under a long red roof, monks with tonsures advance from the right with tall candles and a processional cross; faint figures crowd together at the left; the lower part is lost.">
+  <figcaption>Circle of Cenni di Francesco, miracle of the relics, 1390–1410, fresco, 147 × 170 cm. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_03_miracolo_delle_reliquie_g._gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The scene below it at the left shows a miracle of the relics. Monks come in procession from the right with candles and a tall cross. A dense crowd fills the left side.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-23.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-23-zoom.jpg" alt="A fresco in pale green earth with yellow halos, in a frame of red and yellow bands: Christ, with long hair and a beard, sits in a pointed glory of yellow rays and holds an open book; rows of saints with halos crowd around him; the lower right part is lost.">
+  <figcaption>Circle of Cenni di Francesco, scene of glory with Christ and saints, 1390–1410, fresco, c. 94 × 170 cm. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_04_gloria_g._gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Beside it is a scene of glory. Christ sits in a pointed glory of yellow rays, with an open book. Rows of saints surround him. The state catalogue names both Christ and John as subjects, but no figure can be recognised as John in the photograph. The lower right part is lost.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-37.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-37-zoom.jpg" alt="A chapel wall under a green painted vault: a worn lunette above, and below it two framed scenes, monks around a bed at the left and a monk on a yellow throne at the right.">
+  <figcaption>Chapel of John Gualbert, wall with the deathbed and the enthroned monk. Circle of Cenni di Francesco, 1390–1410, fresco. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_17.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-38.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-38-zoom.jpg" alt="A worn fresco in a lunette: an angel with outstretched arms leans from the upper left towards a walking figure; other pale figures stand before a building with a yellow opening and on a dark red ground.">
+  <figcaption>Circle of Cenni di Francesco, scene with several figures, 1390–1410, fresco. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_18.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Another wall has the same arrangement. The lunette shows several standing figures against painted buildings. At the left an angel seems to lean down towards a man. The subject is not named in the records used here.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-22.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-22-zoom.jpg" alt="A fresco in pale green earth, in a frame of red and yellow bands: a monk with a halo sits up on his bed at the right with joined hands; monks in hoods stand behind and beside the bed; three small angels hover above in front of a building with a tiled roof; the lower left part is lost.">
+  <figcaption>Circle of Cenni di Francesco, monks around the deathbed of a saint, 1390–1410, fresco. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_19_morte_g._gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Below the lunette monks gather around a monk with a halo on his deathbed. He sits up with joined hands. Three angels hover above the roof.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-39.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-39-zoom.jpg" alt="A faded fresco in a red and yellow frame: a monk with a halo and a short beard sits facing the viewer on a yellow throne; faint smaller figures stand at the right; the lower part is lost.">
+  <figcaption>Circle of Cenni di Francesco, monk enthroned, 1390–1410, fresco. Florence, San Michele a San Salvi, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_20_g._gualberto_in_cattedra.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the next scene a monk with a halo sits on a yellow throne and faces the viewer. Smaller figures stand at the right. Other scenes in the chapel concern Bernardo degli Uberti.
+
+### IX. Francesco d'Antonio, triptych
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-42.jpg" alt="A gold-ground triptych with three pointed gables: the Virgin in dark blue sits in the centre with the Child; at the left a young deacon in red with a gridiron; at the right a monk in a dark habit with a small crucifix and one hand open on his chest.">
+  <figcaption>Francesco d'Antonio, Virgin and Child with Saints Lawrence and John Gualbert, 1415, tempera and gold on panel, central panel 103.2 × 50.2 cm. Cambridge, Fitzwilliam Museum, M.33. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Francesco_di_Antonio_di_Bartolomeo_(active_1393-1433)_-_The_Virgin_and_Child_Enthroned,_between_Saint_Lawrence_(left)_and_Saint_John_Gualbert_(right)_-_M.33_-_Fitzwilliam_Museum.jpg">Art UK</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+Francesco d'Antonio signed this triptych in 1415. The Virgin sits in the centre, with Saint Lawrence at the left and John at the right. John wears a dark habit. He holds a small crucifix and lays his other hand open on his chest. The central panel measures 103.2 × 50.2 cm.
+
+### X. The fresco of Soffena
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-75.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-75-zoom.jpg" alt="A wall under a wide arch with the fragments of a large fresco set in pale plaster; a table and wooden chairs stand in front of it.">
+  <figcaption>Bicci di Lorenzo (attributed), Saint John Gualbert with stories of his life, first half of the fifteenth century, fresco. Castelfranco di Sopra, former abbey of San Salvatore at Soffena, first arch on the left of the nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_Lorenzo,_san_giovanni_gualberto_tra_storie_della_sua_vita,_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The former abbey of San Salvatore at Soffena, near Castelfranco di Sopra, keeps the remains of a large painted altarpiece in fresco. The state catalogue attributes it to Bicci di Lorenzo and dates it to the first half of the fifteenth century. It describes the condition as bad.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-76.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-76-zoom.jpg" alt="Fragments of a large painted altarpiece in pale plaster: in the centre a gable with pinnacles, a face with a halo and, lower down, the folds of a robe; parts of small scenes at both sides, best preserved at the lower right.">
+  <figcaption>Bicci di Lorenzo (attributed), Saint John Gualbert with stories of his life, the whole fresco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_Lorenzo,_san_giovanni_gualberto_tra_storie_della_sua_vita,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-77.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-77-zoom.jpg" alt="Painted fragments: a face with a short beard and a halo under a Gothic gable; below, a wide gap, a piece of sleeve and hand, and the lower part of a reddish robe with a staff above a stepped throne with letters.">
+  <figcaption>Bicci di Lorenzo (attributed), Saint John Gualbert with stories of his life, detail of the saint. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_Lorenzo,_san_giovanni_gualberto_tra_storie_della_sua_vita,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-78.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-78-zoom.jpg" alt="Two damaged scenes, one above the other: above, a monk in dark clothes and a figure in red with a halo at a small altar; below, a crowd gathers inside a church with a vaulted apse.">
+  <figcaption>Bicci di Lorenzo (attributed), Saint John Gualbert with stories of his life, detail of the scenes at the right. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_Lorenzo,_san_giovanni_gualberto_tra_storie_della_sua_vita,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Large parts are lost. In the centre the face of the saint survives under a painted gable, with part of the staff and the lower part of his robe. The end of his name, "BERTI", can be read on the step of the throne. In a scene at the right a monk and a figure in red with a halo stand at a small altar. Below it, people gather in a church. Small patches of lost paint cover much of the surface.
+
+### XI. Bicci di Lorenzo, the ruin of Moscheta
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-24.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-24-zoom.jpg" alt="A small panel: a monk with a large gold halo, in a pale lilac habit, stands before the door of a grey building with a group of monks behind him; he leans on a staff and raises his other hand; at the right a rushing stream carries uprooted trees and a tilted building with battlements down a rocky slope.">
+  <figcaption>Bicci di Lorenzo, Saint John Gualbert and the ruin of the abbey of Moscheta, first half of the fifteenth century, tempera and gold on panel, 27.5 × 31 cm. Recorded in Milan, Bagnarelli collection, in 1963. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_lorenzo,_miracolo_di_san_giovanni_gualberto.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John stands in front of his monks and raises his hand. A river carries away trees and a building with battlements. The state catalogue explains the scene: the saint foretells the destruction of the abbey of Moscheta. In the Life he finds the houses bigger and more beautiful than he wanted, and tells the little stream beside them to act. The water swells and destroys them.
+
+The panel measures 27.5 × 31 cm. It was in the Bagnarelli collection in Milan in 1963. The Zeri catalogue gives it to Bicci di Lorenzo. The sources used here do not say which altarpiece it came from.
+
+### XII. The arch of the Perini chapel
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-25.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-25-zoom.jpg" alt="A frescoed lunette above a pointed arch: at the left, armed men with shields stand over a man lying on the ground, while another figure runs away; at the centre, a gold shield with a black diagonal band; at the right, a man in green kneels with crossed arms before a rider on a white horse, followed by a soldier with a shield; rocks and dark bushes fill the background.">
+  <figcaption>Bicci di Lorenzo and Bonaiuto di Giovanni, killing of the kinsman and pardon of the murderer, 1430–1435, fresco. Florence, Santa Trinita, entrance arch of the Perini, later Compagni, chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_compagni,_arcone.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The fresco above the entrance shows two moments. At the left armed men kill John's kinsman, who lies on the ground. At the right the murderer kneels with crossed arms before John, who sits on a white horse. The painting was found in 1890 under later whitewash.
+
+Bicci di Lorenzo and his assistant Stefano d'Antonio declared work in this chapel in the tax return of 1433. The chapel then belonged to the Perini. The Compagni became its patrons only in 1470. Archive research by [Cecilia Frosinini](/scholars.html#frosinini-cecilia) pointed to another assistant, Bonaiuto di Giovanni, and the state catalogue gives the arch to Bicci and Bonaiuto, 1430–1435. The Zeri catalogue places it in the circle of Bicci. The *Dizionario Biografico* names Lorenzo di Bicci, Bicci's father.
+
+### XIII. Fra Angelico, the Crucifixion of San Marco
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-43.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-43-zoom.jpg" alt="A kneeling monk with a tonsure and a halo, in a wide grey-brown habit, covers his face with one hand and lays the other on his chest.">
+  <figcaption>Fra Angelico, Crucifixion with saints, detail of Saint John Gualbert, fresco. Florence, San Marco, chapter house. Photo: <a href="https://commons.wikimedia.org/wiki/File:Angelico,_crocifissione_e_santi,_1441-42,_37_giovanni_gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Fra Angelico painted the great Crucifixion in the chapter house of San Marco. John is one of the saints who kneel at the foot of the crosses. He is dressed in grey-brown. He covers his face with one hand and lays the other on his chest. The *Dizionario Biografico* names him among the figures.
+
+### XIV. Neri di Bicci, John enthroned among Vallombrosan saints
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-26.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-26-zoom.jpg" alt="A large arched fresco: under a painted architecture with a starry dome, columns and a coffered arch, a bearded monk in a dark habit sits enthroned before a gold cloth, holding an open book and a staff; groups of monks in dark habits stand at both sides, with a cardinal in red and a bishop with a mitre among them; a monk kneels at the lower left; two roundels with prophets are set in the spandrels.">
+  <figcaption>Neri di Bicci, Saint John Gualbert enthroned among Vallombrosan saints, 1455, detached fresco, 485 × 454 cm. Florence, Santa Trinita, from the cloister of San Pancrazio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Neri_di_bicci,_gloria_di_san_giovanni_gualberto,_1455,_01.JPG">Sailko</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+Neri di Bicci recorded this work in his *Ricordanze*, his account book, on 1 March 1455. The price was 159 lire. Benedetto Toschi, abbot of San Pancrazio, had ordered it for the cloister of his monastery. The fresco, 485 × 454 cm, was detached and moved to Santa Trinita. Umberto Baldini directed the restoration of 1973.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-44.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-44-zoom.jpg" alt="An old monk with a white beard and a halo, in a dark habit, sits on a throne in front of a gold cloth; he holds a slender staff and an open book with writing.">
+  <figcaption>Neri di Bicci, Saint John Gualbert enthroned among Vallombrosan saints, detail of the saint. Photo: <a href="https://commons.wikimedia.org/wiki/File:Neri_di_bicci,_gloria_di_san_giovanni_gualberto,_1455,_05.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John sits under a painted vault with stars. He holds a slender staff and shows the open book.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-45.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-45-zoom.jpg" alt="A group of monks in dark habits, one leaning on a staff, and a cardinal in a red hat; in front of them a tonsured monk kneels with joined hands, his habit spread on the floor.">
+  <figcaption>Neri di Bicci, Saint John Gualbert enthroned among Vallombrosan saints, detail of the left side with Abbot Benedetto Toschi kneeling. Photo: <a href="https://commons.wikimedia.org/wiki/File:Neri_di_bicci,_gloria_di_san_giovanni_gualberto,_1455,_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-46.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-46-zoom.jpg" alt="A bishop with a mitre and a crozier and four monks in dark habits stand in a row beside a throne; the last one, bearded and barefoot, leans on a staff.">
+  <figcaption>Neri di Bicci, Saint John Gualbert enthroned among Vallombrosan saints, detail of the right side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Neri_di_bicci,_gloria_di_san_giovanni_gualberto,_1455,_06.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The state catalogue lists the saints and blessed of the order who stand around him. Among them are Bernardo degli Uberti in cardinal's red, Atto, Pietro Igneo, Rustico, Torello of Poppi, Benedetto Cerretani and Migliore. Abbot Toschi kneels at the lower left.
+
+### XV. Domenico di Michelino, altarpiece
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-47.jpg" alt="The Virgin in a red dress and dark blue cloak sits on a marble throne with the naked Child; three saints stand on each side on a gold ground; the last at the right is a bearded monk in grey with a small gold cross and a dark book; two vases of flowers stand in front.">
+  <figcaption>Domenico di Michelino, Virgin and Child with Saints Lawrence, Anthony Abbot, Julian, Lucy, Cyriacus and John Gualbert, 1458, tempera and gold on panel, 167 × 167 cm. Munich, Bayerische Staatsgemäldesammlungen, Alte Pinakothek, WAF 1086. Photo: <a href="https://commons.wikimedia.org/wiki/File:Domenico_di_Michelino_-_Thronende_Madonna_mit_Kind_und_den_hll._Laurentius,_Antonius_Abbas,_Julian,_Lucia,_Cyriacus_und_Johannes_Gualbertus_(Sacra_Conversazione)_-_WAF_1086_-_Bavarian_State_Painting_Collections.jpg">Bayerische Staatsgemäldesammlungen</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+John stands at the far right, in a grey habit, with a cross and a dark book. The other saints are Lawrence, Anthony Abbot, Julian, Lucy and Cyriacus. The Zeri catalogue dates the panel 1458 and gives its size as 167 × 167 cm. Berenson had given it to Andrea di Giusto in 1936.
+
+### XVI. Embroidered roundel from Santa Verdiana
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-48.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-48-zoom.jpg" alt="A round embroidery in silk and gold thread: Christ crowns the Virgin on a wide throne with a red patterned cloth; angels with musical instruments surround them; a woman saint with a snake stands at the left and a small monk in brown at the right; a wide gold border encloses the scene.">
+  <figcaption>Florentine workshop, after a design by Paolo Schiavo, Coronation of the Virgin with Saints Verdiana and John Gualbert, 1459, embroidery, diameter 57.8 cm. Cleveland Museum of Art, 1953.129. Photo: <a href="https://www.clevelandart.org/art/1953.129">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+This roundel in silk and gold thread shows the Coronation of the Virgin. Saint Verdiana stands at the left, with a snake beside her. John stands opposite, small and in a brown habit, behind Christ's shoulder. The other figures are angels, most of them with musical instruments. The Cleveland museum dates the work 1459. The Zeri catalogue records the cartoon as the work of Paolo Schiavo, and the provenance as the Vallombrosan nunnery of Santa Verdiana in Florence.
+
+### XVII. Alesso Baldovinetti, Trinity with Benedict and John
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-49.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-49-zoom.jpg" alt="A wide altarpiece: God the Father, in black, holds the cross with the crucified Christ, ringed by red and white angels; two bearded monks in dark habits kneel at the lower left and right; a skull lies at the foot of the cross; angels hold back a patterned curtain.">
+  <figcaption>Alesso Baldovinetti, Trinity with Saints Benedict and John Gualbert, 1470–1472, panel, 235 × 280 cm. Florence, Galleria dell'Accademia, Inv. 1890, no. 8637. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alesso_baldovinetti,_trinit%C3%A0_tra_i_ss._benedetto_e_g.gualberto,_1470,_da_s._trinita,_Fi,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Bongianni Gianfigliazzi ordered the altarpiece in 1470 for the high altar of Santa Trinita. Baldovinetti finished it in 1472 and received 89 florins. The Father holds the cross among red and white angels. Benedict kneels at the left with a bundle of rods, and John at the right with the crossbar staff. The state catalogue gives 235 × 280 cm.
+
+### XVIII. Shutter of a tabernacle in San Miniato
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-41.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-41-zoom.jpg" alt="A narrow panel with an arched top behind glass: a young monk with a tonsure and a gold halo, in a brown habit, lit by reflections on the glass, closes one hand on an object now hard to read and holds a red book in the other; the surface is worn and dark.">
+  <figcaption>Tuscan workshop, Saint John Gualbert, shutter of a tabernacle, fifteenth or sixteenth century, panel, 66 × 27 cm. Florence, San Miniato al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_dal_ponte,_sportelli_di_tabernacolo_con_s._miniato,_s._giovanni_gualberto_ed_annunciazione,_1425_ca._(fi,_s._miniato_al_monte)_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A young monk with a halo carries a red book. The panel is one of a pair of shutters, 66 × 27 cm; the other shows Saint Miniatus. The state catalogue gives them to a Tuscan workshop between the fifteenth and the sixteenth centuries. It also reports the name of Antonio di Francesco, proposed in the nineteenth century.
+
+### XIX. Two printed images
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-51.jpg" alt="A woodcut of a half-length monk with a halo and a cap, in a hooded habit, holding a crozier in one hand and pointing with the other; above him the printed words “S. Joannes gualbertus monachus”.">
+  <figcaption>Workshops of Michael Wolgemut and Wilhelm Pleydenwurff, Saint John Gualbert, from the Liber chronicarum, Nuremberg, 1493, woodcut, 78 × 53 mm. Amsterdam, Rijksmuseum, RP-P-2016-49-88-1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Heilige_Johannes_Gualbertus_S._Joannes_gualbertus_monachus_(titel_op_object)_Liber_Chronicarum_(serietitel),_RP-P-2016-49-88-1.jpg">Rijksmuseum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Liber chronicarum* of Hartmann Schedel was printed in Nuremberg in 1493. John appears on folio 190 recto as a half-length monk with a crozier. The title names him. The Rijksmuseum gives the woodcut to the workshops of Michael Wolgemut and Wilhelm Pleydenwurff, and notes that the same block was used for other figures in the book.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-52.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-52-zoom.jpg" alt="A printed title page with a woodcut in a patterned border: at the left a horse and two men with lances; in the middle a man with a halo stands behind a kneeling man with joined hands; a sword, a helmet and a cloth lie on the ground; at the right, under and beside a columned canopy with a bird on top, a crucifix leans over an altar and a monk prays on steps.">
+  <figcaption>Title page of Bernardo Giambullari's poem on John Gualbert, Florence, Bartolomeo de' Libri, c. 1500, woodcut. Florence, Biblioteca Nazionale Centrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Storia_e_miracoli_di_San_Giovanni_Gualberto_ig00303500_Scan00007.tif">Biblioteca Europea di Informazione e Cultura</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+Giambullari's poem had a picture made for the subject. The copy in Florence is undated; it was printed by Bartolomeo de' Libri about 1500. The title calls John "nostro cittadino Fiorentino", our Florentine citizen. A horse and two attendants stand at the left. John, with a halo, stands behind the man who kneels with joined hands. A sword, a helmet and a cloth lie on the ground. A canopy on columns, with a bird on top, stands beside them, and a crucifix leans over an altar at the right. A monk prays on the steps.
+
+Villoresi reports an edition of 1497 with three woodcuts designed by Bartolomeo di Giovanni. The poem was ordered by Don Bartolomeo, prior of Santa Verdiana.
+
+### XX. Perugino, the Vallombrosa altarpiece
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-53.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-53-zoom.jpg" alt="A tall altarpiece with a rounded top: God the Father in a circle above, the Virgin seated in a yellow glory among angels with musical instruments, and four saints standing in a landscape below; the frame stands on a base with two small portraits.">
+  <figcaption>Perugino, Assumption of the Virgin with four saints, 1500, panel, 415 × 246 cm. Florence, Galleria dell'Accademia, Inv. 1890, no. 8366. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugino,_pala_di_vallombrosa,_1500,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Perugino signed and dated this Assumption in 1500. It stood on the high altar of Vallombrosa and is now in the Galleria dell'Accademia in Florence. The Virgin rises in a glory of angels. Four saints stand below: Bernardo degli Uberti, John, Benedict and the archangel Michael. The panel measures 415 × 246 cm.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-54.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-54-zoom.jpg" alt="Four standing figures in a green landscape: a cardinal in red, a tonsured man in a black cope with a red border who holds a small cross and leans on a tall staff, a monk with a long beard and crossed arms, and a young archangel in blue armour.">
+  <figcaption>Perugino, Assumption of the Virgin, detail of Saints Bernardo degli Uberti, John Gualbert, Benedict and Michael. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugino,_pala_di_vallombrosa,_1500,_05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John is the second from the left. He is clean-shaven and wears a black cope with a red border over his habit. He holds a small cross, leans on a tall staff and looks up.
+
+### XXI. Leaf from an antiphonary
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-27.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-27-zoom.jpg" alt="A large parchment leaf with square notes on red staves and Latin text in Gothic letters: at the upper left, a large initial in pink, blue and green encloses a scene in front of an altar with a crucifix; a young man with a halo stands at the left, in mail under a blue tunic, with a horse behind him, and a man in red kneels before him; flowers and leaves run down the left margin.">
+  <figcaption>Umbrian painter, leaf from an antiphonary with Saint John Gualbert in an initial S, early sixteenth century, tempera, ink and gold on parchment, 71.7 × 50.6 cm. New York, The Metropolitan Museum of Art, 96.32.13. Photo: <a href="https://www.metmuseum.org/art/collection/search/469045">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+The leaf comes from an antiphonary, a book of chants for the office. The museum gives it to an Umbrian painter of the early sixteenth century. The initial S measures 20.6 × 17.7 cm.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-50.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-50-zoom.jpg" alt="A decorated initial in pink, blue and green: before an altar with a crucifix and two red lamps, a young man with a halo, in mail and a blue tunic, holds out his hands to a bearded man in red who kneels; the head of a white horse appears at the left.">
+  <figcaption>Umbrian painter, initial S with Saint John Gualbert, detail of the leaf from an antiphonary, early sixteenth century, 20.6 × 17.7 cm. New York, The Metropolitan Museum of Art, 96.32.13. Photo: <a href="https://commons.wikimedia.org/wiki/File:Manuscript_Leaf_with_Saint_John_Gualbert_in_an_Initial_S,_from_an_Antiphonary_MET_sf96-32-13d1.jpg">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John stands at the left. He wears mail under a blue tunic, and a horse looks in behind him. The man in red kneels and stretches out his hands. The crucifix stands on the altar between two lights, and its base carries the letters "YHS".
+
+### XXII. Raffaellino del Garbo, Coronation of the Virgin
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-69.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-69-zoom.jpg" alt="A tall arched altarpiece: Christ crowns the Virgin among angels in a golden light; below stand a bearded monk in a rich cope, a bishop, a monk in brown with a crucifix, and a cardinal in red.">
+  <figcaption>Raffaellino del Garbo, Coronation of the Virgin with four saints, 1504–1511, panel, 292 × 164 cm. Avignon, Musée du Petit Palais, inv. 291. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Raffaellino_del_garbo,_incoronazione_della_vergine_coi_ss._benedetto,_giovanni_gualberto,_bernardo_degli_uberti_e_salvi,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The altarpiece came from San Salvi. It was in the Louvre before it passed to the Petit Palais in Avignon (inv. 291). The Zeri catalogue dates it 1504–1511. Four saints stand below the Coronation: Benedict, a bishop, John and a cardinal.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-70.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-70-zoom.jpg" alt="A monk with a short beard and a large gold halo, in a dark brown habit, faces the viewer; he holds a wooden crucifix and rests his other hand on the head of a staff; blue sky behind him.">
+  <figcaption>Raffaellino del Garbo, Coronation of the Virgin, detail of Saint John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Raffaellino_del_garbo,_incoronazione_della_vergine_coi_ss._benedetto,_giovanni_gualberto,_bernardo_degli_uberti_e_salvi,_04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John faces the viewer in a brown habit. He holds a wooden crucifix in one hand and rests the other on the head of his staff.
+
+### XXIII. Marco Palmezzano, John before the crucifix
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-64.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-64-zoom.jpg" alt="An altarpiece in a carved gilt frame: a crucifix stands on an altar under an open arch; a young man in armour stands at the left with a kneeling man in mail beside him; a woman in yellow and pink stands at the right with a jar.">
+  <figcaption>Marco Palmezzano, Saint John Gualbert before the crucifix with Saint Mary Magdalene, early sixteenth century, panel, 190 × 148 cm. Forlì, San Mercuriale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Marco_palmezzano,_crocifisso_tra_i_ss._giovanni_gualberto_e_maddalena,_1536,_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The altarpiece is in the abbey of San Mercuriale at Forlì. John is a young man in armour at the left, standing before the crucifix. Mary Magdalene stands at the right. The Zeri catalogue dates the panel 1502, and the state catalogue about 1510.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-65.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-65-zoom.jpg" alt="A young man with long fair-brown curls and a black cap, in armour and a grey-violet cloak, looks up at the feet of the crucified Christ; he raises one hand and rests the other on the shoulder of a man in mail who kneels with joined hands.">
+  <figcaption>Marco Palmezzano, Saint John Gualbert before the crucifix, detail of the saint and the pardoned man. Photo: <a href="https://commons.wikimedia.org/wiki/File:Marco_palmezzano,_crocifisso_tra_i_ss._giovanni_gualberto_e_maddalena,_1536,_04_committente.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+He rests his hand on the shoulder of the pardoned man, who kneels in mail beside him. The state catalogue describes the group in the same way.
+
+### XXIV. Benedetto da Rovezzano, the unfinished tomb
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-55.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-55-zoom.jpg" alt="A marble relief: a monk in a wide habit, without a head, bends over a man lying in a curtained bed; a winged demon without a head flies off above; a veiled woman and a bearded man look out behind the bed; monks, several without heads, stand at both sides.">
+  <figcaption>Benedetto da Rovezzano, Saint John Gualbert frees the monk Florenzio from the devil, 1505–1513, marble, 59 × 90.5 cm. Florence, Museo del Cenacolo di Andrea del Sarto a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_elementi_del_monumento_a_giovanni_gualberto,_1505-13,_giovanni_gualberto_libera_un_monaco_dal_demonio_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Biagio Milanesi, general of the order, ordered a marble tomb for John from Benedetto da Rovezzano. Work went on from about 1505 to 1513, when disputes in the order stopped it. The marbles were left in the Palazzo del Guarlone near San Salvi, and were damaged during the siege of Florence in 1530. Many heads were broken off.
+
+Some pieces were reused in Vallombrosan churches, and others were sold in 1562 to the works office of Florence Cathedral. The survivors came together in the Bargello about 1865 and went to San Salvi about 1930. Vasari described the plan: large statues in niches, above a base with stories of the life. The reliefs come from this base.
+
+The first relief shows John freeing the monk Florenzio from the devil. He bends over the bed from the left. A winged demon flies off above him. The Virgin and an old saint, perhaps Peter, stand behind the bed. The relief measures 59 × 90.5 cm.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-56.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-56-zoom.jpg" alt="A long marble relief full of figures: a man stands among carved flames at the centre; monks and soldiers surround him; at the left, monks kneel before an altar with a crucifix under an arch; many heads are missing.">
+  <figcaption>Benedetto da Rovezzano, the trial by fire of Pietro Igneo, 1505–1513, marble. Florence, Museo del Cenacolo di Andrea del Sarto a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_elementi_del_monumento_a_giovanni_gualberto,_1505-13,_prova_del_fuoco_di_pietro_igneo_poi_benedetto_da_giovanni_gualberto_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-57.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-57-zoom.jpg" alt="Detail of a marble relief: under an arch, an altar with a crucifix and two small mourners; a monk in a wide habit bends towards kneeling monks; most of the heads are broken off.">
+  <figcaption>Benedetto da Rovezzano, the trial by fire of Pietro Igneo, detail of the blessing before the trial. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_elementi_del_monumento_a_giovanni_gualberto,_1505-13,_prova_del_fuoco_di_pietro_igneo_poi_benedetto_da_giovanni_gualberto_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The trial by fire is told in one long relief. At the left a monk receives a blessing before an altar with a crucifix. In the centre he stands in the flames, between monks and a crowd.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-58.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-58-zoom.jpg" alt="A marble relief: at the left two men climb a brick wall while another waits below; soldiers in ancient armour strike monks who stand, kneel and fall; at the right a lectern with an open book; many heads are missing.">
+  <figcaption>Benedetto da Rovezzano, the attack on the monks of San Salvi, 1505–1513, marble. Florence, Museo del Cenacolo di Andrea del Sarto a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_elementi_del_monumento_a_giovanni_gualberto,_1505-13,_assalto_ai_monaci_di_san_salvi_nel_coro_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Here soldiers climb over a wall and strike the monks in the choir of San Salvi. A lectern with an open book stands at the right.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-59.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-59-zoom.jpg" alt="A marble relief with a rounded top: a man kneels and bends towards the ground, another in a short tunic strides beside him; behind them sits a figure in rich robes, without head or hands; standing figures at both sides.">
+  <figcaption>Benedetto da Rovezzano, relief traditionally called the miraculous catch of pike, 1505–1513, marble. Florence, Museo del Cenacolo di Andrea del Sarto a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_elementi_del_monumento_a_giovanni_gualberto,_1505-13,_pesca_miracolosa_dei_lucci_davanti_a_leone_X.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A man with his sleeves rolled up bends over the ground, and another strides forward beside him. An enthroned figure without a head sits behind them. The photograph's title calls the scene the miraculous catch of pike before a pope. In the Life that pope is Leo IX.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-60.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-60-zoom.jpg" alt="A long marble relief: the saint lies on a draped bier at the centre, with a row of monks behind it and a long arcade in the background; mourners approach from both sides; a seated figure closes each end.">
+  <figcaption>Benedetto da Rovezzano, funeral of Saint John Gualbert, 1505–1513, marble. Florence, Museo del Cenacolo di Andrea del Sarto a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_elementi_del_monumento_a_giovanni_gualberto,_1505-13,_esequie_di_giovanni_gualberto_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-61.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-61-zoom.jpg" alt="A long marble relief: churchmen in mitres and monks carry a body on their shoulders; a winged boy with a candlestick or torch walks below; at the left women bend over a reclining figure, at the right men carry and support the sick.">
+  <figcaption>Benedetto da Rovezzano, translation of the body of Saint John Gualbert, 1505–1513, marble. Florence, Museo del Cenacolo di Andrea del Sarto a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_elementi_del_monumento_a_giovanni_gualberto,_1505-13,_traslazione_del_corpo_di_giovanni_gualberto_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two reliefs show the funeral and the carrying of the body. In the first the saint lies on a bier between rows of monks. In the second monks and bishops bear him on their shoulders past the sick. A winged boy with a candlestick or torch walks below the bier.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-79.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-79-zoom.jpg" alt="A pointed lunette in grey stone: a bearded saint stands in the centre with a crucifix, a book and a crossbar staff; two tonsured monks kneel at the sides with joined or crossed hands.">
+  <figcaption>Benedetto da Rovezzano, Saint John Gualbert between two monks, c. 1507, pietra serena, 143 × 203 cm. Florence, San Salvi, former monastery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_da_rovezzano,_San_Giovanni_Gualberto_tra_due_monaci_vallombrosani,_1500-10_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A lunette in grey stone over a door at San Salvi belongs to the same years. The state catalogue dates it about 1507. John stands with a crucifix, a book and a staff between two kneeling monks. They are probably Biagio Milanesi and Ilario Panichi, abbot of San Salvi.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-62.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-62-zoom.jpg" alt="A white marble tabernacle above an altar: a round-arched niche with carved pilasters holds reliquaries behind glass; below it an inscribed panel and a garland of fruit.">
+  <figcaption>Tabernacle for relics with marbles from the tomb of John Gualbert by Benedetto da Rovezzano. Florence, San Michele a San Salvi. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_salvi,_interno,_cappella_delle_reliquie_02_altare_con_tabernacolo_di_benedetto_da_rovezzano,_dal_monum._a_giovanni_gualberto,_1507-13_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Other pieces of the tomb were built into a tabernacle for relics in the same church.
+
+### XXV. Baldassarre Carrari, Coronation of the Virgin
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-71.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-71-zoom.jpg" alt="A tall arched altarpiece: Christ crowns the Virgin among small angels under a dove; below stand a monk with a long white beard, a bishop with a model of a town, a monk in black with a cross and a cardinal in red with a book.">
+  <figcaption>Baldassarre Carrari, Coronation of the Virgin with Saints Benedict, Mercurialis, John Gualbert and Bernardo degli Uberti, 1512, panel, 345 × 198 cm. Forlì, Pinacoteca Civica, inv. 43. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Baldassarre_carrari,_incoronazione_della_vergine_e_santi,_1512,_dall%27altare_maggiore_di_san_mercuriale,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Carrari signed this altarpiece in 1512 for San Mercuriale at Forlì. It is now in the Pinacoteca Civica (inv. 43) and measures 345 × 198 cm. Benedict, Mercurialis, John and Bernardo degli Uberti stand below the Coronation.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-72.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-72-zoom.jpg" alt="An old monk with a white beard and a thin gold halo, in a dark brown habit, holds a small metal crucifix in front of his chest; blue sky behind him.">
+  <figcaption>Baldassarre Carrari, Coronation of the Virgin, detail of Saint John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Baldassarre_carrari,_incoronazione_della_vergine_e_santi,_1512,_dall%27altare_maggiore_di_san_mercuriale,_05_giovanni_gualberto.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-73.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-73-zoom.jpg" alt="A hand holds the crossbar of a wooden staff, carved as a lion's head at one end and a paw at the other; dark sleeve, pale sky and a blue mountain behind.">
+  <figcaption>Baldassarre Carrari, Coronation of the Virgin, detail of the saint's staff. Photo: <a href="https://commons.wikimedia.org/wiki/File:Baldassarre_carrari,_incoronazione_della_vergine_e_santi,_1512,_dall%27altare_maggiore_di_san_mercuriale,_06_bastone_con_protomi_leonine.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John is an old man with a white beard. He holds a metal crucifix. The head of his staff is carved as a lion's head at one end and a paw at the other.
+
+### XXVI. Benedetto Buglioni, Virgin and Child with Francis and John
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-63.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-63-zoom.jpg" alt="An arched relief in glazed terracotta: the Virgin in blue sits with the Child on a stepped throne under three winged heads; a friar with a book stands at the left; at the right a tonsured monk in a dark habit holds a yellow cross and leans on a yellow staff; two green shields at the base.">
+  <figcaption>Benedetto Buglioni, Virgin and Child enthroned with Saints Francis and John Gualbert, c. 1510–1520, glazed terracotta, 174 × 96 cm. Cleveland Museum of Art, 1921.1180. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Clevelandart_1921.1180.jpg">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The relief is made of glazed terracotta. The Cleveland museum dates it about 1510–1520. Francis stands at the left. John stands at the right with a yellow cross and a yellow staff. Two coats of arms are set in the base. The relief measures 174 × 96 cm.
+
+### XXVII. Francesco Granacci, Assumption of the Virgin
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-74.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-74-zoom.jpg" alt="An altarpiece in an arched gilt frame: the Virgin with joined hands sits among flying angels; below, in a wide landscape, stand a cardinal in red, a man in grey armour with a sword, a monk in black with a cross and staff, and a young woman with a wheel.">
+  <figcaption>Francesco Granacci, Assumption of the Virgin with four saints, 1505–1520, panel, 301.5 × 217.3 cm. Florence, Galleria dell'Accademia, Inv. 1890, no. 8650. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Francesco_granacci,_assunta_e_santi,_post_1520,_da_s.giorgio_alla_costa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Granacci painted the altarpiece for San Giorgio alla Costa in Florence. The state catalogue dates it 1510–1520, the Zeri catalogue 1505–1515. Four saints stand in a landscape: Bernardo degli Uberti, George, John and Catherine.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-40.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-40-zoom.jpg" alt="Two saints in a landscape: an old monk with a white beard, in a black habit, holds a cross and a tall staff and looks down; a young woman in blue and red beside him looks up, with a broken wheel at her feet.">
+  <figcaption>Francesco Granacci, Assumption of the Virgin, detail of Saints John Gualbert and Catherine. Florence, Galleria dell'Accademia, Inv. 1890, no. 8650. Photo: <a href="https://commons.wikimedia.org/wiki/File:Francesco_granacci,_assunta_e_santi,_post_1520,_da_s.giorgio_alla_costa,_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+John bends his head over a cross and holds a tall staff. He wears a black habit.
+
+### XXVIII. Half-length figure from the convent of the Spirito Santo
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-80.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-80-zoom.jpg" alt="A half-length painting in a gilt frame: a tonsured monk with a long brown beard and a gold halo, in a brown habit with a hood, holds in his left hand a gilt processional cross with the crucified Christ and quatrefoil ends, and rests his right hand on a staff with a carved head; behind him, a landscape of green hills with a walled monastery with towers and a small chapel under a dark sky.">
+  <figcaption>Florentine painter, Saint John Gualbert, first quarter of the sixteenth century, panel, 82 × 65 cm. Florence, Gallerie fiorentine, Inv. 1890, no. 6189, from the convent of San Giorgio dello Spirito Santo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino,_s._giovanni_gualberto,_1520-30_ca.,_da_spirito_santo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel measures 82 × 65 cm and belongs to the Florentine galleries (Inv. 1890, no. 6189). The state catalogue places it in the museum of the Cenacolo di Fuligno and dates it to the first quarter of the sixteenth century. It came from the convent of San Giorgio dello Spirito Santo. The cross has the symbols of the four evangelists at its ends. The staff has a lion's head. The state catalogue recognises Vallombrosa in the landscape.
+
+### XXIX. Andrea del Sarto, the altarpiece of the Celle
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-68.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-68-zoom.jpg" alt="Two tall panels with pairs of standing saints hang on a white wall, with a small panel of two child angels between them and four small scenes below.">
+  <figcaption>Andrea del Sarto, altarpiece of the Celle at Vallombrosa, 1528, as displayed in Florence. Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_del_sarto,_pala_di_vallombrosa,_1528,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Andrea del Sarto dated this altarpiece 1528. It was made for the hermitage of the Celle at Vallombrosa. The four saints are Michael and John on one panel, John the Baptist and Bernardo degli Uberti on the other.
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-66.jpg" alt="A young archangel in armour with an orange cloak, a sword and a pair of scales; behind him a bearded monk in a brown habit leans with both hands on a staff and holds a small wooden cross.">
+  <figcaption>Andrea del Sarto, Saints Michael and John Gualbert, 1528, panel, 184 × 86 cm. Florence, Uffizi, Inv. 1890, no. 8395. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_del_Sarto_-_San_Michele_arcangelo_e_San_Giovanni_Gualberto,_00099778.jpg">Gallerie degli Uffizi</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+John stands behind Michael in a brown habit. He leans with both hands on his staff and holds a small cross. Each panel measures 184 × 86 cm (Inv. 1890, no. 8395).
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-67.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-67-zoom.jpg" alt="A small wide painting: a young monk in white stands in flames in the middle; at the left a bearded monk in brown raises his hand, with other monks behind him; at the right two men in coloured robes look on.">
+  <figcaption>Andrea del Sarto and workshop, the trial by fire, 1528, panel. Florence, Uffizi, Inv. 1890, no. 8396. Photo: <a href="https://commons.wikimedia.org/wiki/File:Andrea_del_Sarto,_San_Giovanni_Gualberto_e_l%27ordalia_del_suo_seguace_Pietro,_1528_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The trial by fire belongs to the predella (Inv. 1890, no. 8396). The state catalogue gives it to the workshop. The monk stands in the flames in white. John watches from the left with raised hand, and two men look on at the right.
+
+### XXX. Bust in San Salvi
+
+<figure>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-81.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-81-zoom.jpg" alt="A painted bust of an old bald monk with a long white beard, in a dark grey habit with a hood and many vertical folds, with a thin metal halo behind his head; it stands on a grey pedestal with a gilt Latin inscription.">
+  <figcaption>Saint John Gualbert, painted bust. Florence, San Michele a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_salvi,_interno,_busto_di_san_giovanni_gualberto,_xviii_secolo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This painted bust shows an old man with a long beard. The habit is dark grey. The Latin inscription on the base names the saint. No source used here gives its author or date.
+
+## Works without a free image
+
+The works in this section are not reproduced here; no free reproduction is available.
+
+The crucifix of San Miniato is in Santa Trinita in Florence, where it was moved in 1671. The Lives connect it with the miracle.
+
+Taddeo Gaddi painted John among holy bishops on a vault of the crypt of San Miniato, 1338–1342. The figure is damaged.
+
+Pietro Nelli is the painter proposed by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) in 2009 for a detached roundel from the first cloister of Santa Croce, 1370–1390. It is 122 cm across.
+
+The Master of the San Niccolò Altar is the name that Offner gave to the painter of a panel in San Miniato, 220 × 89 cm. John stands above four small scenes: a donor, the killing, the prayer before the crucifix and the taking of the habit. The state catalogue dates it 1380–1399 and notes the arms of the Carducci; the Zeri catalogue dates it 1351–1360.
+
+Verona, Museo Canonicale, keeps fragments of a fresco cycle of his life, from the cloister of the Santissima Trinità, 1370–1399.
+
+The reliquary bust of Passignano contains the skull. The base has fourteenth-century enamels with scenes of the life. The bust itself is of the fifteenth century.
+
+The Pinacoteca Vaticana owns panels with the pardon, by a Florentine painter of the fifteenth century.
+
+Lorenzo Monaco and his workshop painted John with Saint Agatha on a wing of the triptych in the Museo Civico of Prato, 1410–1415.
+
+Filippo Lippi, or his helper Fra Diamante, painted John in the choir of the cathedral of Prato, 1452–1465.
+
+Zanobi Strozzi painted a Glory of John about 1457, now in the Fondazione Cini in Venice.
+
+Benvenuto di Giovanni painted the pardon and the crucifix on a small panel, 33.7 × 19.7 cm, about 1476–1478. It is in the North Carolina Museum of Art in Raleigh (GL.60.17.31).
+
+Bartolomeo di Giovanni painted the trial by fire on a predella panel of about 1487, recorded in the Saibene collection in Milan.
+
+Nicola di Maestro Antonio of Ancona painted John on a panel in the Galleria Nazionale delle Marche in Urbino.
+
+The Maestro di Marradi painted John with two angels for the abbey of Santa Reparata at Marradi, 145 × 136 cm.
+
+Vallombrosa keeps the arm reliquary by Paolo Soliani, of 1500, with enamels of the life. It also has an altarpiece by Bastiano Mainardi, John enthroned with four saints by Raffaellino del Garbo, of 1508, and a glazed terracotta of about 1520 with the Virgin, John and Umiltà.
+
+## The places
+
+### Vallombrosa
+
+The abbey stands in the forest of the Pratomagno, in the municipality of Reggello. The buildings seen today are later than John's time. His monks first had a wooden oratory. The view from the Paradisino is at the beginning of this page.
+
+### San Miniato al Monte
+
+San Miniato was a Benedictine abbey, not a house of the Vallombrosan congregation. John took the habit there and left it in protest. The panels of Agnolo Gaddi, the chapel of the Crucifix and the frescoed vault of the crypt recall him in the church.
 
 ### San Salvi
 
@@ -319,409 +792,85 @@ For the history of John's image, the chapel is one of the most important places.
   <figcaption>San Michele a San Salvi, exterior with the bell tower. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_salvi,_ext._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*San Salvi* is a former Vallombrosan monastery just outside the old walls of Florence, to the east. Andrea of Strumi names it as the first of the houses that John built after Vallombrosa. He calls it "the famous monastery of San Salvi". It was the Vallombrosan house closest to the city. For this reason it stood at the centre of the conflict with the bishop of Florence.
+San Salvi was one of the first houses of the congregation. The frescoes, the marbles of the tomb and the lunette described above are kept there.
 
-The photograph shows the church of San Michele a San Salvi from the street. The building is of rough stone, with a plain gabled wall and two tall round-headed windows. A square bell tower rises behind it. Its upper stage has arched openings for the bells and a round window. The walls show the brown and grey stone of the Florentine countryside.
-
-In the years 1065–1067, men sent by the bishop Pietro Mezzabarba attacked San Salvi at night. They entered the church while the monks were singing the night office. They wounded several monks with their swords, overturned the altars and set fire to the buildings. The abbot Domenico, an old man, was stripped of his clothes. John, whom they had hoped to find, had left the day before.
-
-Andrea describes the attack in vivid detail. One monk was struck on the forehead so hard that the blade entered his skull. Another had his face cut so that his nose and upper lip hung down. The monks did not resist and went on singing the penitential psalms. The next day the people of Florence came to bring them food and to collect their blood as a relic.
-
-John hurried from Vallombrosa to San Salvi when he heard the news. He told the wounded monks: "Now you are truly monks!" He regretted only that he had not been there to share their martyrdom. Andrea writes that the attack turned many Florentines against the bishop. It was one of the events that led to the trial by fire at Settimo.
-
-San Salvi remained an important Vallombrosan house for centuries. A cycle of frescoes with the stories of John Gualbert and of Bernardo degli Uberti decorates a room beside the cloister. Bernardo, a Vallombrosan monk, became abbot of Vallombrosa and bishop of Parma in the twelfth century. Three scenes connected with this decoration are shown later in this catalogue. The church also has a chapel of Saint John Gualbert with fifteenth-century frescoes.
-
-The refectory of San Salvi holds Andrea del Sarto's *Last Supper*, painted in the early sixteenth century. It is now a museum. A painted bust of the saint, of the eighteenth century, stands in the church and is shown at the end of this catalogue. These works show how long the memory of John was kept alive here. San Salvi was both a place of his life and a place of his cult.
-
-The building seen in the photograph has been altered many times since the eleventh century. Nothing visible in it can be dated with certainty to John's lifetime. But its site is the same as that of the monastery he built. The simple stone walls and the bell tower give an idea of a Tuscan monastic church. The place keeps the memory of the night of the attack.
-
-### The Badia a Passignano
+### Passignano
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-14.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-14-zoom.jpg" alt="A rolling Tuscan landscape of vineyards and woods under a pale sky: on a low hill in the middle distance, a group of stone buildings with towers and battlements rises among tall dark cypresses; hills with villages fade into the distance.">
   <figcaption>The Badia a Passignano seen from the road to Greve. Tavarnelle Val di Pesa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tavarnelle_in_val_di_pesa,_abbazia_da_passignano_vista_dalla_strada_di_greve_a_nord,_07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Badia a Passignano* stands in the hills of the Chianti, south of Florence. It was an old monastery when John Gualbert took it under his government. Andrea of Strumi lists it among the houses that patrons begged him to reform. It became one of the most important Vallombrosan abbeys. John died there on 12 July 1073.
-
-The photograph shows the abbey from the road to Greve, to the north. In the middle distance, a group of stone buildings rises on a low hill. Towers and battlements give the complex the look of a castle. Tall, dark cypresses surround the buildings. Vineyards and woods cover the slopes around it.
-
-The landscape is typical of the Chianti, with its alternation of vineyards, olive groves and woods. Far away, villages crown the hills under a pale sky. The abbey seems isolated, as monasteries often were, but it lay close to roads and farms. Andrea mentions a lake near the monastery, where John's lay brothers caught two pike for Pope Leo IX. The landscape has changed, but the setting remains rural.
-
-Passignano appears often in Andrea's Life. It was here that Pope Leo IX stopped with his retinue, perhaps in 1050. Lieto, one of John's first disciples, became its abbot. Pietro, the monk of the trial by fire, was its prior before he became abbot of Fucecchio. Rodolfo, John's successor, was also abbot here.
-
-John spent his last days at Passignano. He called the superiors of his monasteries to his bedside, blessed them and sent them home. Only Rustico and Lieto stayed with him. He dictated his letter on the bond of charity and named Rodolfo as his successor. Three days before his death he saw the angel whom Lieto called Benigno.
-
-He was buried in the crypt of the church. His tomb soon became a place of pilgrimage. Andrea writes that a lamp burned before the tomb for many years, and that he often saw it fall to the ground without breaking. A reliquary bust, made by Florentine goldsmiths in the fifteenth century, is kept in the sacristy. In 1580 a chapel in his honour was decorated with a marble statue of the dead saint by Giovanni Battista Caccini.
-
-The castle-like appearance of the abbey is the result of later building. The towers and battlements seen in the photograph were remodelled in later centuries. The church of San Michele, inside the complex, was rebuilt in later centuries. Its refectory holds a fresco of the Last Supper by Domenico Ghirlandaio. The monks of Vallombrosa still live at Passignano today.
-
-Passignano, more than Vallombrosa, was the place of John's death and burial. For this reason it was one of the main centres of his cult. Pilgrims came to his tomb, and the monks kept the memory of his last days. The photograph shows the abbey as a traveller sees it on arrival. It stands among cypresses like a fortress of prayer.
-
-### The Tomb Slab at Passignano
+John died in the abbey of San Michele and was buried there. The history of the house, the tomb and the later chapel are described on the page of the [Badia a Passignano](/Content/Churches/Badia-a-Passignano.html).
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-15.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-15-zoom.jpg" alt="A tall rectangular slab of grey stone fixed upright to a wall with metal clamps; its surface is worn and pitted, and an incised cross with flared arms is carved in its middle; at the right edge, a fragment of painted wall is visible.">
-  <figcaption>Tomb slab of Saint John Gualbert. Tavarnelle Val di Pesa, Badia a Passignano, church of San Michele, chapel of Saint John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_abbaziale_di_s._michele_a_passignano,_int.,_cappella_di_s.g._gualberto,_lastro_tombale_di_s.g._gualberto.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Stone slab with a cross, traditionally the tomb slab of John Gualbert. Badia a Passignano, church of San Michele. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_abbaziale_di_s._michele_a_passignano,_int.,_cappella_di_s.g._gualberto,_lastro_tombale_di_s.g._gualberto.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The tomb slab of Saint John Gualbert* is kept in the chapel of the saint in the church of San Michele at Passignano. It is a tall rectangle of grey stone, now fixed upright to the wall. Four metal clamps hold it at the corners. Its surface is worn, pitted and stained. In its centre a simple cross is carved.
-
-The cross has short arms that widen at the ends. A small round boss marks the point where the arms meet. A faint line runs down the slab from the top, continuing the vertical arm. There is no inscription, no figure and no ornament beyond the cross. The slab is as plain as the life of the monk it covered.
-
-John was buried in the crypt of the church after his death on 12 July 1073. The *Dizionario Biografico* records the burial there. The slab is presented in the church as the stone that closed his grave. Its plain form suits a monk's tomb of the eleventh century. No source quoted here gives a precise date for the stone.
-
-The tomb became a place of miracles soon after his death. Andrea of Strumi writes that he often saw the lamp before the tomb fall to the ground and remain intact. Other miracles were reported by the monks and the pilgrims. These stories helped to build the cult that led to his canonization in 1193. The relics were raised from the tomb in 1210.
-
-After the elevation, the body no longer lay under this stone. The relics were placed in more visible places and later divided among Vallombrosan houses. The slab remained as a memorial of the first grave. It was kept and finally set up in the chapel dedicated to the saint. Its survival shows the respect of the monks for every object connected with him.
-
-The chapel of the saint at Passignano was decorated in the late sixteenth century. A marble statue of John lying in death, by Giovanni Battista Caccini, dates from 1580. Paintings of his life cover the walls of the left transept. The slab is set against this later, richer decoration. The contrast between the plain stone and the marble effigy is striking.
-
-The cross on the slab is the only sign of faith on the stone. It recalls the cross that is the constant theme of John's life. He spared his enemy because the man spread his arms in the form of a cross. The crucifix of San Miniato bowed to him. His monk carried a cross through the fire at Settimo.
-
-The slab is one of the few surviving objects that can be linked to John's own time. Most images of him were made centuries after his death. This stone, by contrast, is said to have closed his first grave. Its simplicity brings the visitor close to the eleventh century. It is the plainest and perhaps the most moving object in this catalogue.
-
-### Bernardo Daddi, Madonna and Child with Saints
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-16.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-16-zoom.jpg" alt="A gabled gold-ground panel with a roundel at the top: the Virgin in a dark green mantle sits on a throne holding the Child; four saints stand at the sides, at the upper left a tonsured monk in a grey habit, at the lower left Saint John the Baptist in a pink mantle, at the upper right Saint Francis in a brown habit, at the lower right a bishop in a red cope.">
-  <figcaption>Bernardo Daddi, Madonna and Child Enthroned with Saints John Gualbert, John the Baptist, Francis and Nicholas, c. 1334, tempera and gold on panel. Pasadena, Norton Simon Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:%27Madonna_and_Child_Enthroned_with_Saints%27_by_Bernardo_Daddi,_Norton_Simon_Museum.JPG">Wmpearl</a>, public domain, via Wikimedia Commons.</figcaption>
-</figure>
-
-*Bernardo Daddi's Madonna and Child Enthroned with Saints* is one of the earliest surviving images of John Gualbert. The Norton Simon Museum in Pasadena dates it about 1334. It names the four saints as John Gualbert, John the Baptist, Francis and Nicholas. The panel is small and gabled, perhaps made for private devotion. A roundel at the top of the frame once held a small image.
-
-The Virgin sits at the centre on a throne with a tall back. She wears a dark green mantle over a pink dress and holds the Child on her knee. The Child, dressed in red, turns towards her and touches her. Behind the throne, a canopy with a red and gold border rises into the gable. The gold ground fills the rest of the panel.
-
-The four saints stand at the sides of the throne, two on each side. At the upper left is a tonsured monk in a grey habit, with a short beard. This is John Gualbert, in the grey habit of mixed wool of his order. At the upper right stands Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>16</sup></a>, in the brown habit of the Franciscans. Below them are John the Baptist, in a pink mantle, and Nicholas, a bishop in a red cope.
-
-The grey habit is the main sign of John's identity here. Andrea of Strumi tells how John ordered the white and black wool of his sheep to be mixed. The resulting grey cloth became the mark of his monks. Daddi paints this grey clearly, in contrast to the brown of Saint Francis. The two founders of religious orders stand on the same level, facing each other.
-
-The choice of saints suggests the devotion of the person who commissioned the panel. John the Baptist was the patron of Florence. John Gualbert was a Florentine saint and the founder of a local order. Francis and Nicholas may have been the patrons of the owner or of his family. The panel joins civic, monastic and personal devotion.
-
-Bernardo Daddi was one of the leading painters of Florence in the decades after [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). He ran a large workshop that produced many small devotional panels. His figures are calm and gentle, with soft faces and clear colours. The Virgin of this panel shows the grace typical of his style. The saints are smaller and simpler, as secondary figures.
-
-The panel has suffered over time. A fine network of cracks covers the gold and the paint. Some areas of the throne and the robes are worn. The gold of the halos and the ground remains bright. The photograph shows the panel in the museum, against a blue wall.
-
-For the history of John's image, the panel is an important early witness. It shows him already in the 1330s as a standing saint beside Francis and the Baptist. His attributes are still few: the habit, the tonsure and the beard. Later painters added the cross, the staff and the book. Daddi's panel shows the saint before the narrative scenes became common.
-
-### Giovanni del Biondo, Saint John Gualbert and Four Scenes of His Life
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-17.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-17-zoom.jpg" alt="A gold Gothic triptych with three pointed gables and pinnacles: in the centre a monk in a grey habit sits enthroned holding a blue book; at the left, two scenes, above a man kneeling before an altar with a crucifix while others watch, below a monk walking through a fire before a crowd; at the right, above monks at a long table, below a monk lying on a bed surrounded by monks; Christ blessing in the central gable; a predella with small saints below.">
-  <figcaption>Giovanni del Biondo, Saint John Gualbert enthroned with four scenes of his life, c. 1370, tempera and gold on panel. Florence, Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_del_biondo,_san_giovanni_gualberto_e_storie_della_sua_vita,_1370_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*Giovanni del Biondo's triptych of Saint John Gualbert* is the most complete image of the saint in fourteenth-century painting. It shows him enthroned at the centre, with four scenes of his life at the sides. The Yale catalogue records that it came from the church of San Giovanni Evangelista outside the Porta Faenza in Florence. It was later placed in the Bardi di Vernio chapel in Santa Croce. It is dated about 1370.
-
-The frame is a rich Gothic structure of gold, with three pointed gables, crockets and pinnacles. Twisted columns separate the central panel from the side panels. In the central gable, Christ blesses from a roundel. The side gables hold roundels with emblems. Below, a predella shows small half-length saints between bands of red and green ornament.
-
-John sits at the centre on a simple throne, facing the viewer. He wears a grey habit with a hood and holds a book bound in blue. His face is that of an old man, bald and calm. The figure is large and solid, filling the central field. His frontal pose gives him the dignity of a founder and a teacher.
-
-The upper left scene shows the miracle of the crucifix. A man kneels before an altar on which a crucifix stands, while other figures watch. The Yale catalogue notes that this scene, at the top left, served as a model for later painters. It joins the pardon and the crucifix, as many later images do. The architecture of a church frames the event.
-
-The lower left scene shows the trial by fire at Settimo. A monk walks through a fire between two groups of people. The flames rise around his feet, painted in red and orange. A monk stands at the left, perhaps John himself, directing the trial. The scene follows the letter of the Florentines quoted by Andrea of Strumi.
-
-The two scenes on the right show the life of the monks. Above, monks sit at a long table, with one figure standing. Below, John lies on his deathbed, surrounded by monks who mourn him. The scenes follow the course of his life: conversion, struggle, community and death. Each is set in a simple box-like room or landscape.
-
-Giovanni del Biondo was one of the most productive Florentine painters of the second half of the fourteenth century. He worked in the tradition of [Orcagna](/Content/Artists/XIV-c/Andrea-di-Cione-Orcagna.html) and his brothers. His figures are firm, with clear outlines and strong colours. His narrative scenes are simple but readable. The triptych shows his skill in combining a devotional image with a story.
-
-The work marks a step in the image of the saint. Daddi's panel had shown John as a standing figure beside other saints. Giovanni del Biondo gives him his own altarpiece, with his own stories. The scenes chosen became the standard ones for later painters. The panel was made for a Vallombrosan setting, where the stories of the founder had meaning for the community.
-
-### The Pardon and the Crucifix: a Panel at Yale
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-18.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-18-zoom.jpg" alt="A small horizontal panel in a gilt frame: at the left, a servant leads a black horse past a door; in the centre, a young man with a halo, in a red mantle and red cap, holds the arms of a kneeling man in blue; at the right, in an arcaded church, a crucifix on the wall leans forward over an altar; a sword, a shield and a helmet lie on the ground.">
-  <figcaption>Florentine painter, Scene from the legend of Saint John Gualbert, c. 1390, tempera and gold on panel. New Haven, Yale University Art Gallery, 1871.30. Photo: <a href="https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_di_Pietro_Gerini_-_Scene_From_the_Legend_of_Saint_Giovanni_Gualberto_-_1871.30_-_Yale_University_Art_Gallery.jpg">Yale University Art Gallery</a>, public domain, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The Yale panel of the pardon and the crucifix* joins the two most famous episodes of John's legend. It is a small horizontal panel, now in the Yale University Art Gallery. It came from the collection of James Jackson Jarves<a href="/endnotes.html#fn-james-jackson-jarves" class="footnote"><sup>17</sup></a>, recorded in Florence by 1859. The museum's catalogue dates it about 1390. Its painter remains unknown.
-
-At the left, a servant leads John's black horse past the door of a church. In the centre, the young John stands in a red mantle and a red cap lined with ermine. He wears a dagger at his belt. A kneeling man in blue, with his arms crossed, begs his forgiveness. John takes him by the arms and raises him.
-
-At the right, the scene moves inside a church with an arcade of round arches. The enemy kneels before an altar, and his sword, shield, dagger and helmet lie on the ground. Above the altar, a crucifix hangs on the wall. The catalogue notes that the crucifix "leans noticeably" toward the two men. The painter shows the miracle of San Miniato in a simple way.
-
-The panel follows Andrea of Strumi closely. John was riding to Florence with his armed men when he met the murderer. The man threw himself to the ground with his arms spread in the form of a cross. John spared him and went into the church of San Miniato to pray. There the crucified Christ bowed his head to him.
-
-The attribution of the panel has been much discussed. Jarves gave it to Jacopo del Casentino, Sirén to Giovanni dal Ponte. [Bernard Berenson](/scholars.html#berenson-bernard) and [Federico Zeri](/scholars.html#zeri-federico) thought of Agnolo Gaddi or a follower. [Miklós Boskovits](/scholars.html#boskovits-miklos) proposed Niccolò di Pietro Gerini, and [Erling Skaug](/scholars.html#skaug-erling) the workshop of Giovanni del Biondo. The Yale catalogue accepts none of these names.
-
-The reason is the poor state of the panel. The catalogue speaks of severe abrasion and an even more severe restoration. The gilding and the punched decoration are modern. The panel has been thinned and enlarged with strips at the right and the bottom. These changes make it hard to recognize the hand of the painter.
-
-The catalogue suggests that the panel was once the right end of a long narrative predella. It may later have been cut down and reframed for use as a separate devotional image. The scene recalls the upper left scene of Giovanni del Biondo's triptych in Santa Croce. A vertical panel by Niccolò di Pietro Gerini, in the Metropolitan Museum, follows the same model. The Yale panel belongs to this Florentine tradition.
-
-Despite its damage, the panel tells the story with clarity and charm. The red figure of John stands out against the pale walls of the church. The small crucifix leaning over the altar is the key to the scene. The horse at the left reminds the viewer that John was a knight before he was a monk. The panel shows the moment when his life changed.
-
-### Saints George and John Gualbert, from a Polyptych at Arezzo
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-19.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-19-zoom.jpg" alt="A tall gold-ground panel under a pointed gable with a roundel of an angel: at the left, Saint George in gold armour with a pink and green mantle, holding a lance and standing on a dragon; at the right, a tonsured bearded monk in a brown habit holding a red book and a staff; an inscription runs along the base.">
-  <figcaption>Niccolò di Pietro Gerini (attributed), Madonna della Cintola with Saints, side panel with Saints George and John Gualbert, tempera and gold on panel. Arezzo, San Francesco, Cappella Guasconi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_di_pietro_gerini_(attr.),_madonna_della_cintola_tra_santi_02_giorgio_e_gualberto.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*Saints George and John Gualbert* stand together in the left panel of a polyptych in the church of San Francesco at Arezzo. The polyptych is on the altar of the Guasconi chapel. Its centre shows the Virgin of the Girdle, the Madonna della Cintola. She is raised by angels above her tomb and gives her girdle to Saint Thomas. The work is attributed to the Florentine painter Niccolò di Pietro Gerini, who died in 1415.
-
-Saint George stands at the left in gold armour, with a pink and green mantle over his shoulders. He holds a lance in his right hand. Under his feet lies the dragon he killed. His face is young and fair, with curly hair. His armour is decorated with an ornament of leaves.
-
-John Gualbert stands at the right, slightly behind George. He wears a brown habit with a hood. His head is tonsured, and he has a dark beard. He holds a red book in his right hand and a staff in his left. His expression is serious, and his gaze turns towards the centre of the polyptych.
-
-The gable above the two saints holds a roundel with an angel. Pinnacles and small capitals divide the panel from its neighbours. At the base, an inscription in Gothic letters runs along the frame. The ground under their feet is painted with a pattern of green tiles. The gold ground fills the background.
-
-The polyptych has four saints in its side panels. George and John Gualbert stand at the left, Lawrence and Francis at the right. Francis is the titular saint of the church, which belonged to the Franciscans. The presence of John Gualbert suggests a link with the Vallombrosans or with a patron devoted to him. Separate panels show the Virgin with Saint Thomas and the two saints of the right side.
-
-Niccolò di Pietro Gerini was a Florentine painter active in the last decades of the fourteenth century and the first years of the fifteenth. He often worked with other painters and produced many altarpieces. His figures are solid and dignified, with broad drapery. The two saints of this panel show his clear, monumental style. The work is said to be close in date to [Spinello Aretino](/Content/Artists/XIV-c/Spinello-Aretino.html)'s frescoes in the same chapel.
-
-The staff in John's hand is one of his usual attributes. It may be read as the staff of an abbot or of a traveller. In other images he holds a cross with the crucified Christ. Here the book and the staff mark him as a founder and a teacher of monks. His brown habit differs from the grey of Daddi's panel.
-
-The panel shows that John's cult had spread beyond Florence, to Arezzo. The Vallombrosans had houses in many parts of Tuscany. A Florentine painter working in Arezzo could include their founder among the saints of an altarpiece. John stands beside the knight George, as a former knight who became a monk. The pairing may not be accidental.
-
-### Agnolo Gaddi, Saint John Gualbert
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-20.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-20-zoom.jpg" alt="A tall gold-ground panel with a pointed arch: an elderly tonsured monk in a black habit stands holding in his right hand a gilt processional cross with the crucified Christ and in his left a red book; a candle in a candlestick stands in front of the lower part; at the right, the edge of a neighbouring panel with small narrative scenes.">
-  <figcaption>Agnolo Gaddi (attributed), Saint John Gualbert, from the panels of the tabernacle of the crucifix, 1394–1396, tempera and gold on panel. Florence, San Miniato al Monte, chapel of the Crucifix. Photo: <a href="https://commons.wikimedia.org/wiki/File:Agnolo_gaddi_(attr.),_polittico_con_storie_della_passione,_annunciazione_e_i_ss._giovanni_gualberto_e_miniato,_1395-96_ca.,_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
-</figure>
-
-*Agnolo Gaddi's Saint John Gualbert* is one of the tall panels that once closed the tabernacle of the crucifix at San Miniato al Monte. The *Dizionario Biografico* dates them 1394–1396 and gives them to Agnolo Gaddi. They are now part of the altarpiece in the chapel of the Crucifix, shown earlier in this catalogue. Saint Miniato, the patron of the church, stands on the other side. Between them, small panels show scenes of the Passion.
-
-John stands alone under a pointed arch, against a gold ground. He is an old man, tonsured and with a short white beard. He wears a black habit with a hood, falling in long, heavy folds. In his right hand he holds a gilt processional cross. In his left he holds a red book.
-
-The cross is the most important attribute in this image. It carries a small figure of the crucified Christ. Its ends are shaped as quatrefoils, decorated with small figures. It recalls the crucifix that bowed to John in this very church. The panel was made to stand beside that crucifix.
-
-The black habit differs from the grey habit of Daddi's panel and the brown of the Arezzo polyptych. The colour of the Vallombrosan habit varied over time and between painters. Here it gives the figure a solemn and austere presence. The red of the book is the only strong colour on the figure. It stands out against the black and the gold.
-
-The face is painted with care. The eyes are deep-set, and the mouth is firm. The skin is shaded in brown and olive tones, typical of Florentine painting of the time. The figure has the gravity of an old founder. It contrasts with the young knight of the narrative scenes.
-
-Agnolo Gaddi was the son of Taddeo Gaddi, a pupil of Giotto. He was one of the leading painters of Florence at the end of the fourteenth century. He painted the frescoes of the Legend of the True Cross in the choir of Santa Croce. His style is decorative and elegant, with rich colour. The panels of San Miniato belong to his late period.
-
-The photograph shows the panel in its present setting, with a candle in front. The altar furnishings remind the viewer that the chapel is still used for worship. At the right edge, part of a neighbouring panel with small scenes is visible. The gold of the ground has worn in places, showing the red preparation beneath. The figure itself is well preserved.
-
-The panel joins the legend of the saint and the relic of the cross in one image. A visitor to the chapel saw the painted John holding a cross, beside the real crucifix of the miracle. The image explained the relic, and the relic gave authority to the image. In this way the monks of San Miniato kept alive the memory of John. The panel is one of the most impressive images of him in Florence.
-
-### The Young John Gualbert before the Altar
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-21.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-21-zoom.jpg" alt="A tall, narrow fresco in a painted frame: under a Gothic architecture with pointed arches, a young man with a halo, in a long green robe, stands at the left facing a figure in a long robe who stands at an altar bearing a small gabled triptych; the colours are faded and the lower part is damaged; a fragmentary inscription runs along the bottom.">
-  <figcaption>Florentine painter, The young Saint John Gualbert before the altar, late fourteenth or early fifteenth century, fresco. Florence, San Michele a San Salvi, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_22_g._gualberto_rinuncia_alla_vendetta.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The young John Gualbert before the altar* is a fresco in the cloister of San Salvi. It is a tall, narrow scene framed by a painted border of red and white. The young John stands at the left, with a halo, in a long green robe. Facing him, a figure in a long robe stands at an altar. On the altar stands a small triptych with pointed gables.
-
-The scene is set under a Gothic architecture of pointed arches and pinnacles. The architecture is painted in green, pink and white, with a deep arch behind the altar. The figures stand on a strip of yellow ground. Below them, a green band and the lower frame are damaged. The colours are faded but still visible.
-
-John's green robe is that of a layman, not a monk. The scene is calm, without the drama of the pardon. The figure at the altar seems to be a religious, perhaps the abbot of San Miniato. The scene may show John asking for the monastic habit. In Andrea of Strumi's Life, he went to the abbot of San Miniato after the miracle of the crucifix.
-
-Andrea describes the moment in detail. John told the abbot of the pardon and of the crucifix that had bowed to him. The abbot tested him with harsh words about the poverty of monks. When his father came, John put the habit on the altar, cut his hair and dressed in it. The fresco may show one of these moments, before the altar of the church.
-
-The fresco differs from the cycle of stories in the room beside the cloister. That cycle is painted in green earth, almost without colour. This scene is painted in full colour, with red, yellow and green. It may belong to a different campaign of decoration. Its painter and date are not established in any published source.
-
-A fragmentary inscription in Gothic letters runs along the bottom of the frame. Only a few letters can be read. It may name a donor rather than the subject of the scene. The inscription suggests that the fresco was paid for by a family or a person devoted to the saint. Such votive images were common in the cloisters of Florentine monasteries.
-
-The style of the fresco suggests a Florentine painter of the late fourteenth or early fifteenth century. The figures are tall and slender, with long folds in their robes. The architecture is elaborate, with Gothic details. The space is shallow, as in many paintings of the period. The scene is simple and quiet.
-
-The fresco shows a less common moment of John's life: his entry into the religious life. Most images show the pardon, the crucifix or the trial by fire. Here the young layman stands humbly before the altar. The scene stresses the turning point of his conversion. It was well suited to the monks of San Salvi, who had made the same choice.
-
-### The Death of Saint John Gualbert
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-22.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-22-zoom.jpg" alt="A fresco painted almost in monochrome green earth, inside a frame of red and yellow bands with a patterned border at the left: a crowd of monks with hoods and haloed heads gathers behind a bier; at the right, a haloed monk lies with his head on a pillow; above, small angels hover in front of a building with a tiled roof; the lower part of the fresco is lost.">
-  <figcaption>Florentine painter (circle of Cenni di Francesco?), The death of Saint John Gualbert, from the stories of Saint John Gualbert and Bernardo degli Uberti, late fourteenth or early fifteenth century, fresco. Florence, San Michele a San Salvi, room beside the cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_19_morte_g._gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The death of Saint John Gualbert* belongs to a cycle of frescoes in a room beside the cloister of San Salvi. The cycle tells the stories of John Gualbert and of Bernardo degli Uberti, a later Vallombrosan saint. It is painted almost entirely in green earth, a monochrome technique. Only the frames and some details are in red and yellow. The cycle has been given to the circle of Cenni di Francesco and dated 1390–1420, but no published study confirms this.
-
-The scene shows a crowd of monks gathered around the dead saint. They wear hoods and stand close together, their faces turned towards the bier. Some have halos, which mark them as saints of the order. At the right, John lies with his head on a pillow, his halo coloured yellow. His face is calm, with closed eyes.
-
-Above the monks, small angels hover in front of a building with a tiled roof. They seem to come to receive the soul of the saint. The building may stand for the monastery of Passignano, where John died. The angels recall the youth named Benigno whom John saw three days before his death. Andrea of Strumi wrote that he was an angel from the mountain of the Lord.
-
-Andrea describes John's death with care. He died on 12 July 1073, in the heat of summer, after receiving the body and blood of Christ. He held in his hand a parchment with his profession of faith. Rustico and Lieto, the abbot of Passignano, were with him. The fresco shows a larger crowd, as painters often did for the death of a founder.
-
-The technique of green earth gives the scene a quiet, ghostly quality. The figures are drawn with dark lines and modelled with light and shade in a single colour. The effect recalls a drawing on a large scale. Green earth was often used in Florentine cloisters, where it suited the austere setting. The cycle of San Salvi is a rare example of this technique used for a whole story.
-
-The lower part of the fresco is lost. The bier and the lower bodies of the monks have disappeared, leaving bare plaster. A decorated border with stars or flowers runs along the left side. The surviving part is enough to recognize the scene. The faces of the monks are still expressive.
-
-The death of the founder was one of the standard scenes of his life. Giovanni del Biondo's triptych includes it among its four scenes. In both images, the monks gather around the dying or dead saint. The scene stresses the bond between John and his community. It was a model for the monks who saw it every day.
-
-The cycle of San Salvi is one of the few surviving cycles of John's life from the Middle Ages. It was painted in a house that he founded and that had suffered for his cause. The monks of San Salvi could see in it the history of their own community. The story of Bernardo degli Uberti continued that history into the next century. The cycle is a document of Vallombrosan memory.
-
-### The Glory of Saint John Gualbert
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-23.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-23-zoom.jpg" alt="A fresco in pale green earth with yellow halos, in a frame of red and yellow bands: a haloed monk with a beard sits enthroned at the centre in an almond-shaped glory of yellow rays, holding an open book and pointing with his right hand; around him crowd many haloed saints, men with beards at the left and above, young women with joined hands at the right; the lower right of the fresco is lost.">
-  <figcaption>Florentine painter (circle of Cenni di Francesco?), The glory of Saint John Gualbert, from the stories of Saint John Gualbert and Bernardo degli Uberti, late fourteenth or early fifteenth century, fresco. Florence, San Michele a San Salvi, room beside the cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino_della_cerchia_di_cenni_di_francesco,_storie_di_san_giovanni_gualberto_e_bernardo_degli_uberti,_1390-1420_ca.,_04_gloria_g._gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The glory of Saint John Gualbert* is one of the scenes of the cycle in the room beside the cloister of San Salvi. It shows the saint in heaven, enthroned among a crowd of saints. Like the rest of the cycle, it is painted in green earth. Only the halos and the rays of the glory are coloured yellow. The frame is made of red and yellow bands.
-
-John sits at the centre, in an almond-shaped glory of yellow rays. He is bearded and wears a monk's habit. In his left hand he holds an open book, and with his right he points downwards. A staff rests against his body. Behind his head, two large wings or rays rise into the upper part of the scene.
-
-Around him crowd many saints, each with a halo. At the left and above stand old men with beards and caps, perhaps prophets and patriarchs. One of them holds keys, perhaps Saint Peter. At the right, young women with joined hands look towards the saint. Below, young figures with curly hair crowd close to the glory.
-
-The scene shows John received among the saints of heaven. Its composition recalls images of Christ or the Virgin in glory, surrounded by the blessed. Here the founder takes the central place. The open book may contain his rule or his teaching. His gesture seems to address the viewers below.
-
-The lower right part of the fresco is lost, and bare plaster replaces it. A decorated border with small flowers runs along the right side. The figures are drawn with confident lines and modelled in green and white. Their faces are varied and expressive. The technique gives the crowd a light, airy quality.
-
-The glory of a founder was a common subject in religious houses. It reminded the monks that their founder was now in heaven and could intercede for them. Neri di Bicci's great fresco of 1455, shown later in this catalogue, develops the same idea in full colour. There John sits enthroned among the saints of his order. The fresco of San Salvi is an earlier and simpler version.
-
-The cycle places the glory among the stories of John's life. It probably came near the end of the sequence, after his death. The scene completes the story of a man who began as a knight and ended as a saint. For the monks of San Salvi, it confirmed that their way of life led to heaven. The image is both a story and a promise.
-
-The fresco is one of the best preserved scenes of the cycle. Many others are faded or fragmentary. Here the faces and the rays can still be read clearly. The yellow halos stand out against the green, giving the scene a soft light. It gives a good idea of the quality of the cycle.
-
-### Bicci di Lorenzo, a Miracle of Saint John Gualbert
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-24.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-24-zoom.jpg" alt="A small panel: at the left, a haloed monk in a pale lilac habit, holding a tall staff, stands before a small grey building with a group of monks behind him; beside him rises a tree with yellow-green foliage; at the right, a rushing stream with swirling water carries a tilted grey building with towers and windows down a rocky slope.">
-  <figcaption>Bicci di Lorenzo, A miracle of Saint John Gualbert, first half of the fifteenth century, tempera and gold on panel. Private collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_lorenzo,_miracolo_di_san_giovanni_gualberto.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*Bicci di Lorenzo's Miracle of Saint John Gualbert* is a small panel from a predella. It was shown by an antique dealer at the Florentine antiques fair in 2015. Its original altarpiece is not known with certainty. The panel shows John with his monks in a mountain landscape. At the right, a stream carries away a building.
-
-John stands at the left, with a large gold halo decorated with punched patterns. He wears a pale lilac habit and leans on a tall staff. His face is bearded and serious, turned in profile to the right. Behind him, four monks in dark habits crowd together. One joins his hands in prayer.
-
-Beside John stands a small grey building with a gabled roof. A tree with yellow and green foliage rises between him and the stream. At the right, the stream rushes down a rocky slope in swirling lines. It carries a tall grey building with towers and windows, tilted as if collapsing. The rocks and the water fill the right half of the panel.
-
-The scene matches a story told by Andrea of Strumi. On a visit to Moscheta, John found that its abbot, Rodolfo, had built houses larger and finer than he wished. "Have you built yourself palaces in this place?" he asked. He then commanded the little stream nearby to give Rodolfo and his houses their due. The stream swelled and swept the houses away, with rocks and trees.
-
-The story shows John's love of poverty in a dramatic form. He would not allow his monks to live in fine buildings. Andrea adds that John then told the frightened monks not to move their monastery. The stream, he promised, would never harm them again. Andrea writes that the promise still held in his own time.
-
-Bicci di Lorenzo was one of the most active Florentine painters of the early fifteenth century. He ran a large workshop and worked for many churches in Florence and Tuscany. His style continued the traditions of the fourteenth century, with clear colours and gold. He was the father of Neri di Bicci, who painted the saint in 1455. The panel shows his lively narrative manner.
-
-The landscape is painted with care. The rocks are shaped as stylised blocks, light on one side and dark on the other. The water is drawn as a pattern of curls. The trees are made of small, dense touches of colour. The effect is decorative rather than realistic, as in much Florentine painting of the time.
-
-The panel shows that painters looked beyond the most famous scenes of John's life. The pardon and the crucifix were the favourites, but the Lives offered many other stories. This one served the Vallombrosan ideal of poverty. It reminded abbots that they should not build palaces. The image carried a lesson for the order itself.
-
-### Neri di Bicci, the Pardon on the Arch of the Compagni Chapel
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-25.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-25-zoom.jpg" alt="A frescoed lunette above a pointed arch: at the left, armed men stand over a man lying on the ground among rocks; at the centre, a gold shield with a black diagonal band; at the right, a young man kneels before a knight on a white horse surrounded by soldiers with shields; a rocky landscape fills the background.">
-  <figcaption>Neri di Bicci, Saint John Gualbert pardons his enemy, 1455, fresco. Florence, Santa Trinita, Compagni chapel, entrance arch. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_compagni,_arcone.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The pardon of Saint John Gualbert* is painted on the wall above the entrance arch of the Compagni chapel in Santa Trinita. Santa Trinita was the main Vallombrosan church in the centre of Florence. The fresco is attributed to Neri di Bicci and dated 1455. The *Dizionario Biografico* gives it instead to Lorenzo di Bicci, his grandfather. It fills the curved field above the pointed arch.
-
-At the left, armed men stand over a man lying on the ground among the rocks. This seems to be the murder of John's kinsman, which began the story. At the right, a young man kneels before a knight on a white horse. Soldiers with shields and lances surround the knight. The kneeling man is the murderer, and the knight is John.
-
-At the centre, between the two scenes, hangs a gold shield with a black diagonal band. It is the coat of arms of the Compagni, the family that owned the chapel. Placed in the middle of the story, it links the family to the saint. Patrons often placed their arms in the chapels they paid for. Here the arms almost become part of the scene.
-
-The landscape behind the figures is rocky and bare. Grey and brown rocks rise in steps across the lunette. A few trees and bushes grow among them. The figures stand on a narrow strip of ground at the bottom. The curved shape of the field makes the composition rise towards the centre.
-
-The fresco follows Andrea of Strumi's account of the pardon. John met the murderer where the road was too narrow for either to avoid the other. The man threw himself on the ground with his arms spread in the form of a cross. John, moved by mercy, spared him. The painter shows the murderer kneeling rather than lying on the ground.
-
-Neri di Bicci was the son of Bicci di Lorenzo and the grandson of Lorenzo di Bicci. He ran one of the busiest workshops in Florence in the second half of the fifteenth century. His *Ricordanze*, a record book of his work, survives and documents many of his commissions. In 1455 he also painted the great fresco of John enthroned for San Pancrazio, shown in the next section. That fresco now stands in the same chapel.
-
-The fresco is high above the floor, and the photograph shows it from below. The light is dim, and the colours are muted. The edges of the lunette are framed by a painted border. The lower part of the arch is plain. The scene can still be read, though some details are lost in the shadow.
-
-The fresco places the pardon at the entrance to the chapel. Visitors passed beneath it as they entered. The story of mercy thus became a threshold to prayer. Santa Trinita also kept, from 1671, the crucifix of San Miniato. The church became the main centre of John's cult in Florence.
-
-### Neri di Bicci, Saint John Gualbert Enthroned among Vallombrosan Saints
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-26.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-26-zoom.jpg" alt="A large arched fresco: under a painted architecture with a starry dome, columns and a coffered arch, a bearded monk in a dark habit sits enthroned before a gold cloth, holding an open book and a staff; groups of monks in dark habits stand at both sides, with a cardinal in red and a bishop with a mitre among them; a monk kneels at the lower left; two roundels with prophets are set in the spandrels.">
-  <figcaption>Neri di Bicci, Saint John Gualbert enthroned among Vallombrosan saints, 1455, detached fresco, 485 × 454 cm. Florence, Santa Trinita, Compagni chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Neri_di_bicci,_gloria_di_san_giovanni_gualberto,_1455,_01.JPG">Sailko</a>, public domain, via Wikimedia Commons.</figcaption>
-</figure>
-
-*Neri di Bicci's Saint John Gualbert enthroned among Vallombrosan saints* is the largest image of the saint in Florence. It is a fresco of 485 by 454 centimetres, with an arched top. It was painted in 1455 for the cloister of the Vallombrosan convent of San Pancrazio. In 1973, for the ninth centenary of John's death, it was detached and moved to the Compagni chapel in Santa Trinita. It was restored in the same year.
-
-The work is documented in Neri di Bicci's own *Ricordanze*. On 1 March 1455 he recorded the commission in detail, with the fee agreed with the abbot. The abbot was Benedetto Toschi, who appears kneeling at the lower left. The national catalogue notes that Neri considered it the most important work of his career. Few paintings of the period are so well documented.
-
-John sits at the centre on a throne, in front of a gold cloth of honour. He is an old man with a white beard, in a dark habit. In his left hand he holds an open book with lines of writing. In his right he holds a tall staff. His gaze is frontal and calm, as befits a founder.
-
-Around him stand the blessed and saints of his order. The national catalogue names among them Torello of Poppi, Rustico and Andrea. They wear dark Vallombrosan habits and stand in two groups at the sides. A cardinal in red and a bishop with a mitre appear among them. They may stand for monks of the order who rose to high office, as Pietro Igneo became a cardinal.
-
-The architecture is the most ambitious part of the fresco. A coffered arch frames the scene, resting on columns. Behind the throne, a semicircular apse is covered by a dome painted as a starry sky. The national catalogue notes the debt to Brunelleschi's architecture, treated with more decoration and less depth. Two roundels in the spandrels hold figures of prophets.
-
-The fresco translates the Florentine Renaissance into a large devotional image. Its symmetry and its architecture recall the new style of Brunelleschi. Yet the gold cloth and the rows of saints recall the older tradition of altarpieces. Neri combined the two in a way that pleased his patrons. The result is grand and clear, if somewhat stiff.
-
-The work develops the idea of the glory of the founder, seen earlier at San Salvi. There John sat in heaven among the saints in a simple green fresco. Here he sits in a Renaissance church among the saints of his own order. The abbot who paid for the work kneels in front of them. The image shows the order as a family gathered around its father.
-
-The photograph shows the whole fresco in its new setting in Santa Trinita. The colours are fresh, with the dark habits, the red of the cardinal and the gold of the cloth. Some losses are visible in the lower part. The fresco now hangs in the same chapel as the scene of the pardon on the entrance arch. Together they form a small museum of the saint in Santa Trinita.
-
-### A Leaf from an Antiphonary
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-27.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-27-zoom.jpg" alt="A large parchment leaf with lines of music in square notes on red staves and Latin text in Gothic letters: at the upper left, a large decorated initial in pink, blue and green encloses a small scene of an altar with a crucifix, a young man in blue standing and a man in red kneeling; a border of flowers, leaves and small medallions runs down the left margin.">
-  <figcaption>Umbrian illuminator, Leaf from an antiphonary with Saint John Gualbert in an initial S, early sixteenth century, tempera, ink and gold on parchment, 71.7 × 50.6 cm. New York, The Metropolitan Museum of Art, 96.32.13. Photo: <a href="https://www.metmuseum.org/art/collection/search/469045">The Metropolitan Museum of Art</a>, CC0.</figcaption>
-</figure>
-
-*This leaf from an antiphonary* comes from a large choir book of the early sixteenth century. The Metropolitan Museum of Art dates it to that period and assigns it to Umbria. It measures 71.7 by 50.6 centimetres. The leaf was given to the museum by Louis L. Lorillard in 1896. Its illuminated initial shows Saint John Gualbert.
-
-An antiphonary contains the chants sung by monks or canons during the hours of the office. Its pages were large, so that several singers could read the music together. The text is written in large Gothic letters. The music is set out in square notes on red four-line staves. The words and notes belong to the chants of the office.
-
-At the upper left, a large initial is painted in pink, blue and green, with gold. Inside it, a small scene shows an altar with a crucifix. A young man in blue stands beside it. A man in red kneels before him. The scene appears to show the pardon and the crucifix, the most familiar moment of John's legend.
-
-The left margin is decorated with a border of flowers, leaves and small medallions. One medallion holds a coat of arms, perhaps that of the patron or the community. The colours of the border repeat those of the initial. The rest of the page is plain parchment. The contrast between the rich initial and the plain text is typical of choir books.
-
-The leaf shows how the cult of John reached the liturgy of the monasteries. His feast had its own chants, sung in the choir. The illuminated initial reminded the singers of the saint whose feast they celebrated. Choir books of this kind were made for Vallombrosan and other monasteries. Many were later cut up and their leaves sold separately.
-
-The leaf is later than the other medieval works in this catalogue. It belongs to the years around 1500, when the cult of John was renewed. In those years the abbots of Vallombrosa promoted new images and texts of the founder. Printed Lives, paintings and goldsmiths' work all served this revival. The leaf is a small part of that movement.
-
-The style of the initial is that of Umbrian and central Italian illumination around 1500. The figures are small and elegant, with clear outlines. The colours are bright and fresh. The border flowers are drawn with care, with small touches of gold. The work is skilful, though its painter is not named.
-
-The scene in the initial joins the two great moments of the legend in a single image. The crucifix stands on the altar, and the two men are close to it. The kneeling figure recalls the murderer who threw himself down in the form of a cross. The standing figure is John, who spared him. The image was simple enough to be read from the choir stalls.
-
-### A Florentine Painter, Saint John Gualbert
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-28.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-28-zoom.jpg" alt="A half-length painting in a gilt frame: a tonsured monk with a long brown beard and a gold halo, in a brown habit with a hood, holds in his right hand a gilt processional cross with the crucified Christ and quatrefoil ends, and rests his left hand on a staff with a carved head; behind him, a landscape of green hills with a walled monastery with towers and a small chapel under a dark sky.">
-  <figcaption>Florentine painter, Saint John Gualbert, c. 1520–1530, panel. From the church of the Spirito Santo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_fiorentino,_s._giovanni_gualberto,_1520-30_ca.,_da_spirito_santo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*This half-length Saint John Gualbert* was painted by a Florentine artist about 1520–1530. It comes from a church of the Spirito Santo. The saint is shown in front of a wide landscape. He holds a processional cross in one hand and a staff in the other. The painting is set in a plain gilt frame.
-
-John is a man of middle age, with a long brown beard and a tonsure. His face is turned slightly to the right, and his eyes look out at the viewer. A thin gold halo circles his head. He wears a brown habit with a hood, falling in heavy folds. The figure fills most of the panel.
-
-In his right hand he holds a gilt processional cross. A small figure of the crucified Christ hangs on it. The ends of the cross are shaped as quatrefoils, each with a small relief. His left hand rests on a staff with a carved head. The cross and the staff are the attributes of a founder and an abbot.
-
-Behind him spreads a landscape of green and blue hills under a dark sky. At the left stands a walled monastery with towers and a church. Below it, a small chapel with a porch stands by a path. The monastery may represent Vallombrosa or another Vallombrosan house. At the upper right, a white cloud stands out against the dark sky.
-
-The painting belongs to the High Renaissance in Florence. The figure is modelled with soft light and shade. The landscape recedes into the distance with a convincing depth. The face is individual, almost a portrait. The painter has given the eleventh-century saint the look of a man of his own time.
-
-The cross in John's hand recalls the processional cross held by Agnolo Gaddi's saint at San Miniato. The type of the attribute remained the same for more than a century. Only the style of the painting changed. The comparison shows how an image of a saint could be renewed while keeping its signs. Viewers could recognize the saint at once by his cross and his habit.
-
-The painting dates from the years of the renewed cult of John around 1500. In those decades, Vallombrosan abbeys commissioned new images of their founder. Perugino, Andrea del Sarto and Raffaellino del Garbo painted him for Vallombrosa and its houses. This panel is a modest work in the same spirit. Its painter is not named.
-
-The panel has suffered some damage. A network of cracks covers the dark sky and the habit. The paint is worn in places, especially in the lower part. The face, the cross and the landscape are well preserved. The panel hangs in a broad gilt frame.
-
-### Bust of Saint John Gualbert at San Salvi
-
-<figure>
-  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-29.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-29-zoom.jpg" alt="A painted bust of an old bald monk with a long white beard and blue eyes, in a dark grey habit with a hood and many vertical folds, with a thin metal halo behind his head; it stands on a grey pedestal with a gilt Latin inscription.">
-  <figcaption>Saint John Gualbert, eighteenth century, painted bust. Florence, San Michele a San Salvi. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_salvi,_interno,_busto_di_san_giovanni_gualberto,_xviii_secolo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*This bust of Saint John Gualbert* stands in the church of San Salvi. It dates from the eighteenth century. It shows the saint as an old monk, bald and with a long white beard. A thin metal halo is fixed behind his head. The bust stands on a grey pedestal with a Latin inscription.
-
-The inscription reads EFFIGIES S. JOAN. GUALBERTI AB. INSTITUTORIS AB. VALLIS UMBROSAE. It means "Portrait of Saint John Gualbert, abbot, founder of the abbey of Vallombrosa". The word *effigies* presents the bust as a true likeness. In fact, no portrait of John from his lifetime survives. The image follows the type of the old founder established by earlier painters.
-
-The face is painted in natural colours, with pink cheeks and blue eyes. The skin is wrinkled around the eyes and on the forehead. The beard is long and full, painted in white and grey. A few locks of hair remain at the sides of the head. The expression is gentle and serious.
-
-The habit is painted dark grey, with a hood around the neck. Many vertical folds fall over the chest. The sleeves spread out at the sides, giving the bust a broad base. The colour recalls the grey habit of mixed wool that John chose for his monks. The pedestal is painted grey, with gilt mouldings and letters.
-
-The bust belongs to a long tradition of reliquary and devotional busts of saints. At Passignano, a reliquary bust of the fifteenth century holds relics of John. This later bust at San Salvi is a devotional image, not a reliquary. It gave the monks and the faithful a lifelike image of their founder. It was meant to be seen close up, in a chapel or on an altar.
-
-San Salvi was one of the first houses founded by John. Its monks had suffered the attack ordered by the bishop Pietro Mezzabarba. The monastery kept the memory of its founder for centuries. The frescoes of his life in the room beside the cloister date from around 1400. The bust shows that the cult was still alive in the eighteenth century.
-
-The bust recalls the image of John established in the fifteenth century, as in Neri di Bicci's fresco. The old man with a white beard, a dark habit and a calm face recurs in many works. The eighteenth-century sculptor gave this image a new realism. The painted surface makes the saint seem present. The halo alone marks him as a saint.
-
-The photograph shows the bust against a pale wall, in even light. The colours are well preserved, though the pedestal shows some losses at the bottom. The gilt inscription is clearly legible. The bust is a modest work, but it shows how the image of the founder was kept alive. It is one of the latest works in this catalogue.
-
-### Edward Burne-Jones, The Merciful Knight
+## A later painting: Edward Burne-Jones
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-30.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-30-zoom.jpg" alt="A painting of a wooden wayside shrine in a wood: a carved wooden figure of the crucified Christ with a crown of thorns bends down from the cross and embraces a kneeling knight in full armour, kissing him; the knight's helmet and sword lie on the wooden floor; a horseman rides away at the right; flowers grow below the shrine.">
-  <figcaption>Edward Burne-Jones, The Merciful Knight, 1863, watercolour and bodycolour on paper, 100.3 × 69.2 cm. Birmingham Museum and Art Gallery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Merciful_Knight.jpg">Nationalmuseum, Stockholm</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Edward Burne-Jones, The Merciful Knight, 1863. Birmingham Museum and Art Gallery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Merciful_Knight.jpg">Nationalmuseum, Stockholm</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Merciful Knight* was painted by Edward Burne-Jones in 1863. It is in the Birmingham Museum and Art Gallery. The picture retells the legend of John Gualbert eight centuries after his death. A knight in armour kneels before a wooden crucifix in a wayside shrine. The figure of Christ bends down from the cross to embrace and kiss him.
+Edward Burne-Jones painted *The Merciful Knight* in 1863. The wooden Christ of a wayside shrine bends down and embraces a knight in armour. A rider goes away at the right. The picture moves the story from the church to a wood.
 
-The shrine is a simple wooden structure with a tiled roof and a raised floor. The cross stands at the left, with the carved figure of Christ wearing a crown of thorns. Christ leans forward from the cross, his arms around the knight's shoulders. Above, small carved angels stand on the beams of the shrine. Behind, a dense green wood fills the background.
+## Sources
 
-The knight kneels on the wooden floor in full plate armour. His face is young and pale, with dark hair, turned up towards Christ. His hands are joined in prayer. His helmet lies on the floor in front of him, and his sword lies across the edge of the floor. He has laid down his arms before the cross.
+**Lives and early texts**
 
-At the right, a horseman rides away into the wood on a white horse. He may be the enemy whom the knight has just spared. The painter shows the two moments of the legend: the pardon and the response of the crucifix. Below the shrine, marigolds and other flowers grow in the grass. The painting is signed and dated at the lower right.
+Andrea of Strumi, *Vita sancti Iohannis Gualberti*, c. 1092, Florence, Archivio di Stato, Corporazioni religiose soppresse, 260, 259; ed. Baethgen, *Monumenta Germaniae Historica, Scriptores*, XXX, 2, Leipzig, 1934, pp. 1080–1104 (cited by Degl'Innocenti 2001).
 
-The story follows the medieval legend, but with changes. In Andrea of Strumi's Life, John met his enemy on the road and then went into the church of San Miniato. There the crucified Christ bowed his head to him. Burne-Jones moves the scene to a wayside shrine in a wood. He turns the bow of the head into an embrace and a kiss.
+Andrea of Strumi, *The Life of Saint John Gualberto*, ed. Francesco Salvestrini, trans. Julia Hanna Weiss, with a foreword by Giuseppe Casetta; the copy read gives no publisher or year.
 
-Burne-Jones belonged to the circle of the Pre-Raphaelites, who looked to medieval and early Italian art for inspiration. He admired the painters of the fourteenth and fifteenth centuries and travelled to Italy to study them. The detailed, carefully finished surface of this picture recalls their work. The flat floor, the frame of the shrine and the green wood create a closed, dreamlike space. The armour is painted with great precision.
+Anonymous, *Vita sancti Iohannis Gualberti*, Florence, Biblioteca Nazionale Centrale, Conventi soppressi, C.4.1791; ed. Baethgen, *ibid.*, pp. 1104–1110 (cited by Degl'Innocenti 2001).
 
-The painting shows how the legend of John could be detached from its Florentine setting. Burne-Jones did not name the knight or the place. He kept only the essential story: a man who forgives and a Christ who answers. The title, *The Merciful Knight*, stresses the virtue rather than the saint. The legend became a general image of mercy.
+Atto of Vallombrosa, *Vita sancti Ioannis Gualberti*, in Migne, *Patrologia Latina*, CXLVI, cols 671–706 (cited by Degl'Innocenti 2001).
 
-The work is the latest in this catalogue, and the farthest from Florence. It shows the long life of the story told by Andrea of Strumi around 1092. From the panels of Giovanni del Biondo and the Yale painter to this Victorian painting, the pardon and the crucifix remained the heart of John's image. Each age retold the story in its own style. The essential meaning, that mercy is answered by grace, did not change.
+Giambullari, Bernardo, *Questa è la storia et miracoli di san Giovanni Gualberto*, Florence, Bartolomeo de' Libri, c. 1500; copy digitised by the Biblioteca Europea di Informazione e Cultura, ig00303500.
+
+New Haven, Yale University, Beinecke Rare Book and Manuscript Library, MS 719, Italian version of Atto's Life, fols 25r–41r; library description.
+
+Neri di Bicci, *Ricordanze*, 1 March 1455 (cited by the Catalogo generale dei beni culturali, record 13725706).
+
+Soldani, Fedele, *Breve istoria di S. Pietro Igneo Aldobrandini*, Florence, 1760.
+
+**Modern studies**
+
+Bietti, Monica, and Cecchi, in *Arte e storia*, 1979, pp. 13–14 (cited by the Catalogo generale dei beni culturali).
+
+Degl'Innocenti, Antonella, "Atto biografo di Giovanni Gualberto", in Francesco Salvestrini (ed.), *Atto abate vallombrosano e vescovo di Pistoia*, Florence, Firenze University Press, 2024, from p. 181.
+
+Degl'Innocenti, Antonella, "Giovanni Gualberto, santo", *Dizionario Biografico degli Italiani*, 56, Rome, Istituto della Enciclopedia Italiana, 2001, pp. 341–347.
+
+Degl'Innocenti, Antonella, and Lo Monaco, Francesco (eds), *Le Vite di Giovanni Gualberto*, Florence, SISMEL, 2025 (seen only in the table of contents).
+
+Kaftal, George, *Iconography of the Saints in Tuscan Painting*, Florence, 1952, cols 569–580 (cited by Degl'Innocenti 2001).
+
+Miccoli, Giovanni, *Pietro Igneo. Studi sull'età gregoriana*, Rome, 1960, pp. 39–41.
+
+Salvestrini, Francesco, chapter on Atto, in *Atto abate vallombrosano e vescovo di Pistoia*, Florence, Firenze University Press, 2024, pp. 47–76, especially p. 59, note 44.
+
+Villoresi, Marco, "San Giovanni Gualberto nel Rinascimento", *Interpres*, XXV, 2006.
+
+**Catalogues and museum records**
+
+Catalogo generale dei beni culturali, Istituto Centrale per il Catalogo e la Documentazione, records 2534314, 4935870, 5056097, 10214089, 10214288, 12332874, 12332881, 12332902, 12333015, 12333185, 13070165, 13195103, 13195109, 13725677, 13725704, 13725706, 13996023, 13996078, 13996134, 14263996, 14264006, 14264071, 14264082, 14264085, 14626513, 15165800, 15169121, 15722297, 15770812, 16246545 and 16246549.
+
+Cleveland Museum of Art, records 1921.1180 and 1953.129.
+
+Florence, Galleria dell'Accademia, page on the Trinity by Alesso Baldovinetti.
+
+Fondazione Federico Zeri, University of Bologna, catalogue of the photographic archive, entries 3242, 4065, 4239, 4258, 4459, 6371, 11861, 12333, 12576, 12630, 13302, 13883, 14650, 14841, 14890, 17219, 17377, 18258, 21504, 38513, 39183, 40124, 61219, 76582, 104640 and 108841.
+
+Kanter, Laurence, entry on 1871.30, in *Italian Paintings at the Yale University Art Gallery*, online catalogue, New Haven.
+
+New York, The Metropolitan Museum of Art, records 58.135 and 96.32.13.
+
+Pasadena, Norton Simon Museum, record F.1970.06.2.P.
+
+Raleigh, North Carolina Museum of Art, record GL.60.17.31.
+
+Rijksmuseum, Amsterdam, record RP-P-2016-49-88-1.
