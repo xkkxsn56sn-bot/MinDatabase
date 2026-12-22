@@ -7,29 +7,39 @@
 
   // Sections shown on the page, in order. A title is a string or an array of
   // strings and { em: "..." } parts (italic terms), built with the DOM. The JSON keeps one key per century
-  // (the validator and the sort script rely on it); a section may gather
-  // several keys. `aliases` are extra anchors kept for old links (#c-viii, #c-ix).
+  // (the validator and the sort script rely on it); a section gathers the
+  // centuries in `keys`, plus any artist whose optional "section" field in
+  // the JSON names its id, whatever the century. `aliases` are extra anchors
+  // kept for old links (#c-vii, #c-viii, ...).
   const SECTIONS = [
-    { id: "c-vii", title: "Insular Art", keys: ["VII Century"] },
     {
-      id: "c-viii-ix",
+      id: "insular",
+      title: "Insular Art",
+      keys: ["VII Century"],
+      aliases: ["c-vii"],
+    },
+    {
+      id: "carolingian",
       title: "Carolingian Art",
       keys: ["VIII Century", "IX Century"],
-      aliases: ["c-viii", "c-ix"],
+      aliases: ["c-viii", "c-ix", "c-viii-ix"],
     },
     {
-      id: "c-x",
+      id: "ottonian-mozarabic",
       title: "Ottonian and Mozarabic Art",
       keys: ["X Century"],
-    },
-    { id: "c-xi", title: "Early Romanesque", keys: ["XI Century"] },
-    {
-      id: "c-xii",
-      title: "Romanesque and Byzantine Art",
-      keys: ["XII Century"],
+      aliases: ["c-x"],
     },
     {
-      id: "c-xiii",
+      id: "romanesque",
+      title: "Romanesque Art",
+      keys: ["XI Century", "XII Century"],
+      aliases: ["c-xi", "c-xii"],
+    },
+    // No century of its own: filled only by the "section" field.
+    { id: "byzantine", title: "Byzantine Art", keys: [] },
+    {
+      id: "maniera-greca",
       // "maniera\u00A0greca": no line break between the two words.
       title: [
         "From the ",
@@ -37,8 +47,14 @@
         " to Gothic",
       ],
       keys: ["XIII Century"],
+      aliases: ["c-xiii"],
     },
-    { id: "c-xiv", title: "Gothic Art", keys: ["XIV Century"] },
+    {
+      id: "gothic",
+      title: "Gothic Art",
+      keys: ["XIV Century"],
+      aliases: ["c-xiv"],
+    },
   ];
 
   function centuryToId(centuryName) {
@@ -54,26 +70,44 @@
 
   function planSections(data) {
     const dataKeys = Object.keys(data);
-    const known = new Set();
+    const known = new Set(SECTIONS.flatMap((section) => section.keys));
+    const sectionIds = new Set(SECTIONS.map((section) => section.id));
+    const moved = new Map(SECTIONS.map((section) => [section.id, []]));
+    const remaining = {};
     const plan = [];
 
+    // Artists with a valid "section" go there; all the others, including
+    // those with an unknown value, stay with their century.
+    dataKeys.forEach((key) => {
+      remaining[key] = data[key].filter((artist) => {
+        if (artist.section === undefined) {
+          return true;
+        }
+        if (sectionIds.has(artist.section)) {
+          moved.get(artist.section).push(artist);
+          return false;
+        }
+        console.warn(
+          `artists-directory: unknown section "${artist.section}" for "${artist.name}"; kept with ${key}.`,
+        );
+        return true;
+      });
+    });
+
     SECTIONS.forEach((section) => {
-      const keys = section.keys.filter((key) => key in data);
-      section.keys.forEach((key) => known.add(key));
-      if (keys.length === 0) {
-        return;
+      const artists = sortArtists([
+        ...section.keys.flatMap((key) => remaining[key] || []),
+        ...moved.get(section.id),
+      ]);
+      if (artists.length > 0) {
+        plan.push({ ...section, artists });
       }
-      const artists =
-        keys.length === 1
-          ? data[keys[0]]
-          : sortArtists(keys.flatMap((key) => data[key]));
-      plan.push({ ...section, artists });
     });
 
     // A key missing from SECTIONS is still shown, titled as in the JSON,
     // in its JSON position, so a new century never disappears.
     dataKeys.forEach((key, index) => {
-      if (known.has(key)) {
+      if (known.has(key) || remaining[key].length === 0) {
         return;
       }
       console.warn(
@@ -84,7 +118,7 @@
         id: centuryToId(key),
         title: key,
         keys: [key],
-        artists: data[key],
+        artists: remaining[key],
       };
       const at = next ? plan.findIndex((s) => s.keys.includes(next)) : -1;
       if (at === -1) {

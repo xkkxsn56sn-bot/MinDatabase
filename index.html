@@ -692,6 +692,23 @@
         margin-right: 0.5rem;
       }
 
+      .card .collections a {
+        color: var(--burgundy);
+        text-decoration: underline;
+        text-decoration-color: var(--gold);
+        text-underline-offset: 3px;
+      }
+
+      .card .collections a:hover {
+        color: var(--dark-burgundy);
+        text-decoration-color: currentColor;
+      }
+
+      .card .collections a:focus-visible {
+        outline: 2px solid var(--burgundy);
+        outline-offset: 2px;
+      }
+
       .btn {
         display: inline-block;
         background: linear-gradient(
@@ -1120,16 +1137,16 @@
           <h3>Artists</h3>
           <p>
             Biographies and scholarly essays on medieval artists organized by
-            period.
+            period and tradition.
           </p>
           <ul class="collections">
-            <li>Insular Art</li>
-            <li>Carolingian Art</li>
-            <li>Ottonian and Mozarabic Art</li>
-            <li>Early Romanesque</li>
-            <li>Romanesque and Byzantine Art</li>
-            <li>From the <em>maniera&nbsp;greca</em> to Gothic</li>
-            <li>Gothic Art</li>
+            <li><a href="artists.html#insular">Insular Art</a></li>
+            <li><a href="artists.html#carolingian">Carolingian Art</a></li>
+            <li><a href="artists.html#ottonian-mozarabic">Ottonian and Mozarabic Art</a></li>
+            <li><a href="artists.html#romanesque">Romanesque Art</a></li>
+            <li><a href="artists.html#byzantine">Byzantine Art</a></li>
+            <li><a href="artists.html#maniera-greca">From the <em>maniera&nbsp;greca</em> to Gothic</a></li>
+            <li><a href="artists.html#gothic">Gothic Art</a></li>
           </ul>
           <a href="artists.html" class="btn">Browse Artists</a>
         </div>

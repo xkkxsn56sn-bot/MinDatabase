@@ -50,7 +50,8 @@
   "XI Century": [
     {
       "name": "Ieuan ap Sulien",
-      "href": "Content/Artists/XI-c/Ieuan-ap-Sulien.html"
+      "href": "Content/Artists/XI-c/Ieuan-ap-Sulien.html",
+      "section": "insular"
     },
     {
       "name": "Maestro di Pedret",
@@ -92,7 +93,8 @@
     },
     {
       "name": "Máel Ísu mac Bratáin Uí Echach",
-      "href": "Content/Artists/XII-c/Mael-Isu-mac-Bratain-Ui-Echach.html"
+      "href": "Content/Artists/XII-c/Mael-Isu-mac-Bratain-Ui-Echach.html",
+      "section": "insular"
     },
     {
       "name": "Maestro della Croce 432",
@@ -128,7 +130,8 @@
     },
     {
       "name": "Theodoros Apseudes",
-      "href": "Content/Artists/XII-c/Theodoros-Apseudes.html"
+      "href": "Content/Artists/XII-c/Theodoros-Apseudes.html",
+      "section": "byzantine"
     }
   ],
   "XIII Century": [
@@ -366,7 +369,8 @@
     },
     {
       "name": "Manuel Panselinos",
-      "href": "Content/Artists/XIII-c/Manuel-Panselinos.html"
+      "href": "Content/Artists/XIII-c/Manuel-Panselinos.html",
+      "section": "byzantine"
     },
     {
       "name": "Marco Berlinghieri",
@@ -524,7 +528,8 @@
     },
     {
       "name": "Georgios Kalliergis",
-      "href": "Content/Artists/XIV-c/Georgios-Kalliergis.html"
+      "href": "Content/Artists/XIV-c/Georgios-Kalliergis.html",
+      "section": "byzantine"
     },
     {
       "name": "Giovanni da Rimini",
