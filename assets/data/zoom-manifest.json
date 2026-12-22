@@ -6751,6 +6751,146 @@
       "sha256": "7bd237d3b3360a17ce8809cb85fdccb91b3d57a54305671883e6d294b35c040e"
     },
     {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-01-zoom.jpg",
+      "width": 3000,
+      "height": 2132,
+      "bytes": 2228796,
+      "sha256": "450f35fed3e6fcaf7e6da084137de667cc0b93feef5c51282f405c20fe9b6d61"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-02-zoom.jpg",
+      "width": 2149,
+      "height": 3000,
+      "bytes": 2289122,
+      "sha256": "8e6c17a98388932541907341a632030f8c1a4d5c019ca986a822ad81924a940e"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-03-zoom.jpg",
+      "width": 1683,
+      "height": 3000,
+      "bytes": 967666,
+      "sha256": "c82a556391c0d0086d30a0ba7c33da7c89ebe93eb22d90dacdf047596daef094"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-04-zoom.jpg",
+      "width": 3000,
+      "height": 1672,
+      "bytes": 1616680,
+      "sha256": "d608fa3bbbb73f7d6ddccb08a65202ceb96134bdca82644ba99678976f1ccdfe"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-05-zoom.jpg",
+      "width": 2808,
+      "height": 1868,
+      "bytes": 1836360,
+      "sha256": "08dd0380745bb0ceb626cd1b28737ac614d1d36a7852f7c18bc4bf8da595ef0e"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-09-zoom.jpg",
+      "width": 3000,
+      "height": 2353,
+      "bytes": 1308018,
+      "sha256": "3b077074878920e259daa1bab7899f405cb94ceb6066c5b87ec23c527c33ec2c"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-10-zoom.jpg",
+      "width": 3000,
+      "height": 2014,
+      "bytes": 1738271,
+      "sha256": "ce219ef968e9c91c6288dfa5584594b34e9625fffdfb4dac3aa707dc9ab9136e"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-11-zoom.jpg",
+      "width": 3000,
+      "height": 1928,
+      "bytes": 1359735,
+      "sha256": "9004bb95a7503f0d4dbc7191b4408eb8562dd20e5672df3316e35811b03d23e5"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-12-zoom.jpg",
+      "width": 2660,
+      "height": 1712,
+      "bytes": 1626464,
+      "sha256": "0a7fdd73086fac81279565984ddd03a30907ec937a8142827f1216f62c70bfe4"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-13-zoom.jpg",
+      "width": 2612,
+      "height": 1696,
+      "bytes": 1658956,
+      "sha256": "7529c23fabf00c8058f17bd1700c7cec49607ef4c283d5bbe7464e8d022034de"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-14-zoom.jpg",
+      "width": 2644,
+      "height": 1732,
+      "bytes": 1644923,
+      "sha256": "93888ec285ea61bd58e26d0b472eefad52d6e520c57240540576d47e770f1b97"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-15-zoom.jpg",
+      "width": 2712,
+      "height": 1752,
+      "bytes": 1685615,
+      "sha256": "fd241c88ae829427d4a0c77961d5a28134e6fcc7d6c4ba97e0e9ea05d9893989"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-16-zoom.jpg",
+      "width": 2804,
+      "height": 1752,
+      "bytes": 1508332,
+      "sha256": "7baa43ea46f76e3054dddc1efe5c1014ad01e1275f89e238c68c1065236544bb"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-17-zoom.jpg",
+      "width": 2748,
+      "height": 1812,
+      "bytes": 1793712,
+      "sha256": "2b4d16fb56ae9ed5b010c4bf97d4558ed465c71c3dd69fb4ffdd901ef74a5fd8"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-18-zoom.jpg",
+      "width": 2920,
+      "height": 1784,
+      "bytes": 1710047,
+      "sha256": "d918fb54b7693c3e7728f03882ca99467eefa61d683a46cafd0f7da7118f46c3"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-19-zoom.jpg",
+      "width": 3000,
+      "height": 1829,
+      "bytes": 1809409,
+      "sha256": "7c23aa52f6f660d11e6c6e2ea7b7fba1fe1189d48d074f61267447cb57a6123d"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-20-zoom.jpg",
+      "width": 3000,
+      "height": 1470,
+      "bytes": 1603133,
+      "sha256": "b372a0cc2a1e68d58f432dd0fc2b544d6c37196bcf52be927290afc6552ff523"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-21-zoom.jpg",
+      "width": 2512,
+      "height": 1899,
+      "bytes": 1864179,
+      "sha256": "9319691ac62a6918a7bc3741d533d9e86e4acd437d93260accafe6f67d1b2b42"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-34-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1526516,
+      "sha256": "40cac5ed7ab15300aec5baa932db620f872c95b2bbb8a28133c786d74920446e"
+    },
+    {
+      "path": "Images/Gaddo-Gaddi/gaddo-gaddi-35-zoom.jpg",
+      "width": 1870,
+      "height": 3000,
+      "bytes": 1463779,
+      "sha256": "b21b1de3fd1b331466c8e448302e8890bb8ea0bd1d623d74f0901e66e4c5a0c7"
+    },
+    {
       "path": "Images/Gano-di-Fazio/gano-di-fazio-02-zoom.jpg",
       "width": 2021,
       "height": 3000,
