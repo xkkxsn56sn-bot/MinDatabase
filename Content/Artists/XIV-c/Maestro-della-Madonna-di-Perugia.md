@@ -374,9 +374,9 @@ These comparisons place the master among the painters of Perugia. Marino, the Ma
 
 Meo da Siena is the third name in this group. Perkins and Weigelt thought the master a follower or pupil of Meo. Meo, a Sienese painter, worked in Perugia, where several of his works survive. The earliest writers, too, saw Sienese features in the panel. Meo has his own page on this site.
 
-The church of the Maestà delle Volte stands near the Piazza IV Novembre in Perugia. Its present façade is of a later period. The fresco of the Maestà is kept inside. It is the work that gives its master his name. The church is close to the Palazzo dei Priori, where the Galleria Nazionale is housed.
+The church of the Maestà delle Volte stands near the Piazza IV Novembre in Perugia. Its present façade is of a later period. The fresco of the Maestà gives its master his name. The church is close to the Palazzo dei Priori, where the Galleria Nazionale is housed.
 
-The photograph of Marino's Maestà is by Björn Goldecker and is used by permission, as on the page for Marino. The photograph of the church is by Accurimbono on Wikimedia Commons. No free photograph of the fresco has been found. The comparison with the fresco can therefore be made only in words. The page on the Maestro della Maestà delle Volte gives more details.
+The photograph of Marino's Maestà is by Björn Goldecker and is used by permission, as on the page for Marino. The photograph of the church is by Accurimbono on Wikimedia Commons. An old photograph of the fresco, by Anderson, is reproduced on the page on the Maestro della Maestà delle Volte, which gives more details.
 
 ### The Galleria Nazionale dell'Umbria
 
