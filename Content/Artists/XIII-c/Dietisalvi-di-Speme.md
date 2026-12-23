@@ -1,304 +1,646 @@
 ---
 layout: entry
 title: "Dietisalvi di Speme"
-subtitle: "Transitional Sienese painter and principal civic artist of thirteenth-century Siena"
+subtitle: "Sienese painter known from the accounts of the commune and from four painted book covers"
 dates: "Documented 1250 – 1291"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Dietisalvi di Speme; the patronymic 'di Speme' appears in the documents only once, on 18 January 1290 (1289 in Sienese usage)"
+        value: "Dietisalvi di Speme, also written Diotisalvi; the payments printed by Lisini call him 'Dietisalvi', painter"
       - label: "Activity"
-        value: "Documented in Siena from 1250 to 1291; no record of activity outside the city"
-      - label: "Role"
-        value: "Painter of panels and of civic works for the commune of Siena: Biccherna covers, a gonfalon, chests and an inscription"
-      - label: "Surviving civic works"
-        value: "Four Biccherna covers, of 1264, 1267, 1270 and 1282, in the Archivio di Stato, Siena, and the Museum of Fine Arts, Budapest"
-      - label: "Attributed panels"
-        value: "The Madonna di San Bernardino, the Madonna Galli-Dunn, the Madonna del Voto and other panels, attributed to him by Luciano Bellosi in 1991"
-      - label: "Documents"
-        value: "About fifty-six Biccherna covers recorded between 1259 and 1288; a gonfalon (1262), an inscription (1281 or 1291) and two chests (1285 and August 1291), all lost"
+        value: "Documented in Siena from 1250 (Bruschettini) to 1291 (Romagnoli, Bellosi)"
+      - label: "Documented work"
+        value: "Covers for the account books of the Biccherna, a banner, chests and gold letters for the commune"
+      - label: "Surviving documented work"
+        value: "Four book covers, of 1264, 1267, 1270 and 1282"
+      - label: "Attributed work"
+        value: "Panels and wall paintings proposed by Bellosi in 1991, each with a question mark"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "His name means 'May-God-Save-You' 'of Hope' and suggests that he was a foundling; this is a likelihood, not a documented fact"
-      - "No record survives of his date of birth, parents, siblings, wife or children; scholars generally place his birth in the early decades of the thirteenth century"
-      - "Siena appears to have been his birthplace: all documents place him in the city"
-      - "His training is undocumented and is inferred from his style"
-      - "No apprentices or assistants are documented"
-      - "Only four of about fifty-six recorded Biccherna covers survive; his gonfalon, chests and inscription are lost"
-      - "Before Luciano Bellosi's study of 1991 he was known mainly through his civic commissions"
-      - "No document mentions him after August 1291; he probably died in late 1291 or shortly thereafter"
+      - "Birth, family, training and death are unknown"
+      - "The descent from the Petroni family, given by Romagnoli, is an error for Bruschettini"
+      - "No document connects him with any surviving altarpiece or wall painting"
+      - "Palladino calls the painter of the main attributed group 'Pseudo-Dietisalvi di Speme'"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "1250"
-        value: "First mention, in a Biccherna tablet known from an eighteenth-century transcription by Giovan Girolamo Carli; the original is lost"
+        value: "Payment for work on the Camporegio gate, known from a copy of the eighteenth century"
       - label: "1259–1272"
-        value: "Employed exclusively by the Biccherna for the covers of its registers"
-      - label: "1262"
-        value: "Madonna di San Bernardino for the Confraternity of the Blessed Ever-Virgin Mary; a gonfalon for the Terzo di San Martino, now lost"
+        value: "Unbroken series of commissions for Biccherna covers"
       - label: "1264"
-        value: "Biccherna cover of the camarlingo Ildebrandino Pagliaresi"
-      - label: "circa 1267"
-        value: "Madonna del Voto (attributed) for a new altar to the Virgin in Siena Cathedral, promoted from 1262 and finally approved in 1267"
-      - label: "circa 1270"
-        value: "Outer doors of the reliquary of Beato Andrea Gallerani; the inner doors are by Guido da Siena"
-      - label: "After 1272"
-        value: "The Biccherna also employs other painters, including Duccio di Buoninsegna; Dietisalvi keeps the majority of the commissions until 1288"
-      - label: "circa 1280"
-        value: "Five Passion panels of the Dossale di Badia Ardenga"
-      - label: "1281 or 1291"
-        value: "Inscription for the Palazzo Pubblico"
-      - label: "1285"
-        value: "Living in the contrada of Sant'Egidio de' Malavolti; decoration of a chest"
-      - label: "August 1291"
-        value: "Last mention, for the decoration of chests; by 1291 he lived in the contrada of San Donato"
+        value: "Cover with the camarlingo Ildebrandino Pagliaresi"
+      - label: "1267"
+        value: "Cover with the arms of the four Provveditori; payment also for a banner of the Terzo di San Martino"
+      - label: "1270"
+        value: "Cover with the camarlingo Ranieri Pagliaresi"
+      - label: "1281 or later"
+        value: "Gold letters before the Maestà in the palace of the commune; the date is uncertain"
+      - label: "1282"
+        value: "Cover with the camarlingo don Ghiffolino; payment of 24 July"
+      - label: "1288"
+        value: "End of the series of twenty-nine recorded covers"
+      - label: "1291"
+        value: "Last tax record"
 
   - title: "KEY WORKS"
     list:
-      - "Madonna di San Bernardino, 1262, tempera and gold on panel, 142 x 100 cm. Siena, Pinacoteca Nazionale (attribution debated)"
-      - "Madonna Galli-Dunn, c. 1262, tempera and gold on panel, 120 x 70 cm. Siena, Pinacoteca Nazionale"
-      - "Madonna del Voto, 1267-68, tempera and gold on panel, 122 x 70 cm. Siena Cathedral, Cappella delle Grazie (attribution debated)"
-      - "Biccherna cover of the camarlingo Ildebrandino Pagliaresi, July-December 1264, tempera on panel, 36.4 x 24.2 cm. Siena, Archivio di Stato, inv. 2"
-      - "Biccherna cover with the heraldic devices of the four provisors, July-December 1267. Siena, Archivio di Stato, inv. 3"
-      - "Biccherna cover of the camarlingo Ranieri Pagliaresi, January-June 1270. Siena, Archivio di Stato, inv. 4"
-      - "Biccherna cover with don Griffolino, July-December 1282. Budapest, Museum of Fine Arts, inv. 2-36"
-      - "Reliquary of Beato Andrea Gallerani, outer doors, circa 1270, tempera and gold on panel, 128 x 77 cm. Siena, Pinacoteca Nazionale, inv. 5"
-      - "Five Passion panels from the Dossale di Badia Ardenga, circa 1280. Siena, Pinacoteca Nazionale; other parts of the altarpiece are in Altenburg, Utrecht, London and Princeton"
-      - "Madonna col Bambino in trono, 1270-80, tempera on panel, 198 x 122 cm. Arezzo, Museo Nazionale d'Arte Medievale e Moderna; from the church of San Francesco, Arezzo"
-      - "Crucifix, a late work. Siena, Museo delle Pie Disposizioni"
-      - "Frescoes in the crypt of Siena Cathedral, including a Kiss of Judas (attributed)"
+      - "Documented: cover of July–December 1264, 36 × 24 cm; Siena, Archivio di Stato, Museo delle Biccherne, no. 2"
+      - "Documented: cover of July–December 1267, 36 × 24 cm; Siena, Archivio di Stato, Museo delle Biccherne, no. 3"
+      - "Documented: cover of January–June 1270, 35 × 24 cm; Siena, Archivio di Stato, Museo delle Biccherne, no. 4"
+      - "Documented: cover of July–December 1282, 35.5 × 23.5 cm; Budapest, Museum of Fine Arts, inv. 2"
+      - "Attributed: Madonna of San Bernardino, 142 × 100 cm; Siena, Pinacoteca Nazionale, inv. 16"
+      - "Attributed: Galli-Dunn Madonna, 120 × 68 cm; Siena, Pinacoteca Nazionale, inv. 587"
+      - "Attributed: Madonna del Voto, 112 × 82 cm; Siena Cathedral"
+      - "Attributed: outer sides of the shutters of the Blessed Andrea Gallerani; Siena, Pinacoteca Nazionale, inv. 5"
+      - "Attributed: five panels from Badia Ardenga; Siena, Pinacoteca Nazionale, inv. 9–13"
+      - "Attributed: shutters with Saint Clare and other saints; Siena, Pinacoteca Nazionale, inv. 4"
+      - "Attributed: Madonna and Child, 198 × 122 cm; Arezzo, Museo Nazionale d'Arte Medievale e Moderna"
+      - "Attributed: painted cross; Siena, Società di Esecutori di Pie Disposizioni"
+      - "Attributed: Kiss of Judas and Last Supper, fragments of wall painting; Siena Cathedral, crypt"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Madonna di San Bernardino: long given to an anonymous Master of San Bernardino; attributed to Dietisalvi by Luciano Bellosi in 1991 and again in the catalogue of La fortuna dei primitivi (2014), but still a matter of debate"
-      - "Bellosi (1991) gave to Dietisalvi major works previously assigned to Guido da Siena; later scholarship has accepted many of these attributions; the Madonna del Voto remains far from certain according to the Enciclopedia dell'Arte Medievale"
-      - "Madonna col Bambino in trono, Arezzo: the attribution is described as well established, but some catalogues list the panel as 'attributed'"
-      - "Crypt frescoes of Siena Cathedral: his share rests on stylistic comparison with his panels"
-      - "Palazzo Pubblico inscription: dated 1281, or 1291 according to other documents"
+      - "All panels and wall paintings: proposed by Bellosi with a question mark"
+      - "Galli-Dunn Madonna, Madonna of San Bernardino and Madonna del Voto: three different painters for Palladino"
+      - "Cover of 1282: doubted by Garrison and Palladino"
+      - "Cover of 1278, Berlin: by Rinaldo, as Giusti showed in 1974"
+      - "Madonna of the Servi, Siena: given to him by Romagnoli; signed by Coppo di Marcovaldo"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Probably trained under a master working in the Italo-Byzantine manner; the training itself is undocumented"
-      - "A Byzantine basis: gold grounds, frontal figures, chrysography, elongated proportions and almond-shaped eyes"
-      - "An early debt to Coppo di Marcovaldo, especially to his Madonna del Bordone of 1261 in Santa Maria dei Servi, Siena"
-      - "A gradual move away from Coppo towards fuller bodies and more refined colour; in the Madonna del Voto, if it is his, he comes closer to the Sienese painter Gilio di Pietro"
-      - "Looser, more spontaneous brushwork than the more diligent Guido da Siena; the Biccherna covers show a growing debt to Giunta Pisano and Cimabue"
-      - "The late crucifix in the Museo delle Pie Disposizioni reflects Cimabue's Maestà"
-      - "Small angels in medallions around the Virgin's halo in the Madonna di San Bernardino, unusual in Italy and drawn from Greek models"
-      - "The 1264 Biccherna cover is placed by critics in a Romanesque current rather than the Byzantine one then dominant in Siena"
-      - "Subjects: the Hodigitria Virgin, the Maestà with angels, the camarlingo at work, Passion narratives and the charity of Beato Andrea Gallerani"
-      - "A wide practice: panels, fresco, small Biccherna covers, gonfalons, chests and inscriptions"
+      - "Bruschettini: outside the Byzantine manner then dominant in Siena, linked to an older Romanesque tradition"
+      - "Giusti and Labriola: the covers belong with Sienese book illumination"
+      - "Bellosi: rapid and fluid brushwork that connects the covers with the panels"
+      - "Maginnis and Palladino: the figures on the covers are too small and rough for a firm comparison"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The Biccherna, Siena's chief financial administration, his main patron: about fifty-six covers for its account registers between 1259 and 1288"
-      - "The Confraternity of the Blessed Ever-Virgin Mary, owner of the Madonna di San Bernardino (1262)"
-      - "Siena Cathedral: the altar to the Virgin promoted by the civic authorities after Montaperti, for which the Madonna del Voto was painted, and the crypt frescoes (attributed)"
-      - "The cult of Beato Andrea Gallerani, whose role in founding the Casa della Misericordia is disputed: the reliquary painted with Guido da Siena"
-      - "The Dossale di Badia Ardenga, made circa 1280 for Siena Cathedral and later at the abbey near Montalcino"
-      - "Civic commissions: a gonfalon for the Terzo di San Martino (1262), an inscription for the Palazzo Pubblico and two chests (1285 and 1291)"
-      - "Siena after the victory at Montaperti in 1260, which the Sienese attributed to the Virgin, followed by a surge of Marian panels"
-      - "Coppo di Marcovaldo's presence in Siena after his capture at Montaperti"
+      - "The Biccherna, the finance office of the commune of Siena, paid for the covers"
+      - "The commune also paid him for a banner, a chest for the August candle and gold letters"
+      - "The patrons of the attributed panels are unknown, except for a confraternity named on the lost inscription of the Madonna of San Bernardino"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Early scholars of Sienese painting focused on Duccio and gave earlier painters a preliminary status"
-      - "Luciano Bellosi's study 'Per un contesto cimabuesco senese' (1991) made him a major figure of thirteenth-century Sienese painting"
-      - "The exhibition 'Duccio: Alle origini della pittura senese' (Siena, 2003-2004) set his work in the context of painting before Duccio"
-      - "The Madonna del Voto became famous as miraculous in the fourteenth century, as the 'Madonna delle Grazie'; Francesco and Andrea Vanni added a predella in 1400; it was placed on the altar of San Bonifacio in 1420"
-      - "Around the mid-fifteenth century the City of Siena built the Cappella delle Grazie for the Madonna del Voto; its present layout is by Gian Lorenzo Bernini for Pope Alexander VII Chigi"
-      - "The Madonna del Voto is still venerated as Advocata Senensium"
-      - "The Madonna di San Bernardino passed to Abbot Ciaccheri in 1783, then to the Municipal Library, and in 1816 to the present gallery"
-      - "The Dossale di Badia Ardenga was recorded on the high altar in 1575 and dismembered around 1840; Johann Anton Ramboux drew its fragments, and the drawings are in the Städel, Frankfurt"
-      - "Duccio di Buoninsegna and the younger generation later superseded his style"
+      - "Romagnoli collected the payments about 1835"
+      - "Lisini published the four covers and their payments in 1901"
+      - "Bellosi proposed the group of paintings in 1991"
+      - "Palladino criticised the group in the Yale catalogue of 2023"
 
 scholars:
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
+  - title: "Brandi, Cesare"
+    url: "/scholars.html#brandi-cesare"
+  - title: "Carli, Enzo"
+    url: "/scholars.html#carli-enzo"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
+  - title: "Giorgi, Silvia"
+    url: "/scholars.html#giorgi-silvia"
+  - title: "Labriola, Ada"
+    url: "/scholars.html#labriola-ada"
+  - title: "Lisini, Alessandro"
+    url: "/scholars.html#lisini-alessandro"
+  - title: "Maginnis, Hayden B. J."
+    url: "/scholars.html#maginnis-hayden"
+  - title: "Muller, Norman E."
+    url: "/scholars.html#muller-norman-e"
+  - title: "Palladino, Pia"
+    url: "/scholars.html#palladino-pia"
+  - title: "Romagnoli, Ettore"
+    url: "/scholars.html#romagnoli-ettore"
+  - title: "Sandberg-Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
+  - title: "Stubblebine, James H."
+    url: "/scholars.html#stubblebine-james-h"
+  - title: "Van Marle, Raimond"
+    url: "/scholars.html#van-marle-raimond"
+  - title: "Van Os, Hendrik Willem"
+    url: "/scholars.html#hendrik-willem-van-os"
+  - title: "Weigelt, Curt"
+    url: "/scholars.html#weigelt-curt"
 ---
 
-*Dietisalvi di Speme* was an Italian painter active in Siena during the second half of the thirteenth century, specifically documented between 1250 and 1291. His artistic career coincided with a crucial period in the development of Sienese painting, preceding the work of [Duccio di Buoninsegna](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) and representing a transitional phase between Byzantine tradition and the emerging Gothic style. The artist's contributions to Sienese civic and religious art were substantial, though much of his production has been lost to time. His work demonstrates the evolution of painting in thirteenth-century Tuscany, particularly the gradual departure from rigid Byzantine iconography toward more naturalistic representations. 
+## Introduction
 
-Dietisalvi's significance extends beyond his artistic output to his role as a civic painter, serving the financial administration of Siena for over three decades. The painter's career intersected with major historical events, including the aftermath of the Battle of Montaperti<a href="/endnotes.html#fn-montaperti" class="footnote"><sup>1</sup></a> in 1260, which profoundly shaped Sienese civic and religious identity. His collaborations with contemporary artists, particularly [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html), illustrate the workshop practices and artistic networks of medieval Siena. The attribution of works to Dietisalvi has evolved significantly through modern scholarship, particularly following [Luciano Bellosi](/scholars.html#bellosi-luciano)'s reassessments in 1991. His documented residency in various contrade of Siena provides insight into the urban structure and social organization of the medieval city. The artist's legacy, though not as celebrated as that of Duccio or [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html), represents an essential chapter in the formation of the Sienese school of painting.
+*Dietisalvi di Speme* was a painter in Siena in the second half of the thirteenth century. The accounts of the commune name him from 1250 to 1291. They record payments for painted book covers, a banner, chests and an inscription in gold letters. Four of the covers survive, and they are his only documented works.
 
-## Family Origins and Early Life
+A second group of works goes under his name today. In 1991 [Luciano Bellosi](/scholars.html#bellosi-luciano) proposed that the painter of the covers also made several panels and some wall paintings in Siena and Arezzo. He called him the "probable" Dietisalvi di Speme and put a question mark after the name under every painting. Other scholars have rejected the link between the covers and the panels, or have divided the panels among several painters.
 
-The name "Dietisalvi di Speme" carries profound significance regarding the artist's origins and social status within thirteenth-century Siena. The given name *Dietisalvi* translates literally as *May-God-Save-You,* a nomenclature typically bestowed upon children abandoned by their mothers and raised as orphans. The addition of "di Speme," meaning "of Hope," further reinforces the likelihood that he was a foundling child raised in charitable circumstances. Such naming conventions were common in medieval Italian cities, where abandoned infants were often placed under the protection of religious institutions or charitable confraternities. 
+This page keeps the two groups apart. The first part presents the documents and the four covers. The second part presents the attributed works, with the different opinions about each one.
 
-The absence of a patronymic surname in most documentary references suggests that Dietisalvi lacked knowledge of his biological father's identity. This social status as a presumed orphan would have positioned him outside the noble families that dominated Sienese political and economic life. However, his eventual success as a painter demonstrates the opportunities available through craft guilds and artistic patronage networks. The charitable institutions of Siena included the Casa della Misericordia<a href="/endnotes.html#fn-casa-misericordia-siena" class="footnote"><sup>2</sup></a>, which the Dizionario Biografico degli Italiani dates to about 1240 and which cared for the poor, pilgrims and the sick. The single documented instance where the name "di Speme" appears in archival records dates to 18 January 1290, recorded according to Sienese usage as 1289.
+## What the Documents Say
 
-No records exist regarding Dietisalvi's date of birth, though scholars generally place it in the early decades of the thirteenth century based on his documented activity beginning in 1250. The city of Siena appears to have been his birthplace, as all documentary evidence places him exclusively within this urban center throughout his life. Unlike many medieval artists who traveled between cities seeking commissions, Dietisalvi's entire documented career unfolded within Siena's walls. 
+### The First Record, 1250
 
-This geographical constancy suggests deep integration into the city's civic and religious networks. The absence of information about his parents or siblings is typical for individuals of presumed orphan status in medieval records. No documents mention a wife or children, leaving his personal life largely obscure. The social mobility achieved through his artistic profession would have been remarkable for someone of his presumed origins. Medieval Siena, despite its hierarchical social structure, allowed skilled craftsmen to achieve economic stability and civic recognition. The painter's sustained employment by the Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>3</sup></a> administration indicates his reliability and artistic competence were recognized by civic authorities. His integration into Siena's urban fabric is further evidenced by documented residencies in specific contrade of the city.
+The earliest record concerns a city gate. A register of the commune for 1250, now lost, recorded a payment to the painter Dietisalvi for repairing and marking the gate of Camporegio. The text is known from a copy made about the middle of the eighteenth century by the scholar Giovan Girolamo Carli, in the municipal library of Siena. Daniela Bruschettini used this copy in 1991 to correct the date 1256, which earlier writers had given as the first record. Bellosi and the *Enciclopedia dell'Arte Medievale* begin the documented activity in 1259, with the first of the book covers.
 
-## Artistic Training and Workshop Formation
+### The Covers for the Biccherna
 
-The specifics of Dietisalvi's artistic training remain undocumented, requiring inference from stylistic analysis and the practices typical of thirteenth-century Sienese workshops. Medieval artistic education typically began with apprenticeship to an established master, often around age ten or twelve, involving years of menial labor before progressing to actual painting. The young apprentice would have learned to prepare wooden panels, grind pigments, mix tempera, apply gold leaf, and master the technical foundations of panel painting. 
+The Biccherna was the finance office of the commune.<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>1</sup></a> Its account books were bound between wooden boards. The custom of painting the boards began in 1258, according to Bruschettini, with four covers each year. Two of them showed the arms of the four Provveditori, and two showed the camarlingo, who headed the office together with them. The covers are the subject of [a separate page](/Content/Papers/The-Tavolette-di-Biccherna-of-Siena.html).
 
-Given the Byzantine-influenced style evident in his early attributed works, Dietisalvi likely trained under a master working in the Italo-Byzantine manner prevalent in mid-thirteenth-century Tuscany. The influence of *Coppo di Marcovaldo* on Dietisalvi's work suggests possible contact with or knowledge of this Florentine master's productions, particularly [Coppo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html)'s 1261 Madonna del Bordone in Siena. This monumental work, executed by a Florentine artist for Sienese patrons following the Battle of Montaperti, would have been accessible for study by local painters. The workshop system of medieval painting involved collaborative production, with masters, journeymen, and apprentices working collectively on commissions. Dietisalvi's eventual collaboration with *Guido da Siena* on the reliquary of Beato Andrea Gallerani demonstrates his integration into Siena's network of established painters. The technical competence required for painting biccherna covers, which demanded precision in small-scale work and heraldic accuracy, indicates thorough training. By 1259, when he received his first documented commission from the Biccherna, Dietisalvi had clearly achieved master status as an independent painter.
+Dietisalvi received these commissions without a break from 1259 to 1272. After that he received them from time to time until 1288. Bruschettini and the *Enciclopedia dell'Arte Medievale* count twenty-nine covers in all. The survivors are those of 1264, 1267, 1270 and 1282.
 
-The economic and social structure of thirteenth-century Sienese artistic production shaped Dietisalvi's professional development and opportunities. Painters in medieval Siena organized themselves according to guild structures, though documentation of specific guild affiliations for individual artists remains sparse. The civic authorities' consistent patronage of Dietisalvi from 1259 to 1272 suggests he either maintained his own workshop or worked as a principal painter for civic commissions. 
+### Other Payments and Taxes
 
-The production of fifty-six biccherna covers between 1259 and 1288 would have required sustained workshop capacity and reliable execution. Such steady civic employment provided economic stability and social prestige, elevating the painter's status within urban society. The materials required for panel painting—wood, gesso, gold leaf, pigments—represented significant capital investment, indicating Dietisalvi had achieved financial viability. His workshop would have required space for storing materials, preparing panels, and executing commissions. 
+[Ettore Romagnoli](/scholars.html#romagnoli-ettore) searched the registers of the commune for his lives of Sienese artists, written about 1835. The table follows his extracts, with the payments printed by [Alessandro Lisini](/scholars.html#lisini-alessandro) in 1901. Romagnoli's volume numbers have not been checked against the registers for this page.
 
-The documented decoration of gonfalons, chests, and inscriptions alongside panel paintings demonstrates workshop versatility. After 1272, when the Biccherna began employing multiple painters including Duccio, Dietisalvi's workshop competed within an increasingly sophisticated artistic market. Nevertheless, he continued to receive the majority of civic commissions through 1288, testifying to his sustained reputation. The absence of documented apprentices or workshop assistants may simply reflect gaps in archival preservation rather than actual workshop organization.
+| Year | Record | Source |
+| --- | --- | --- |
+| 1259 | Payment of 12 soldi for a painted board, and smaller payments | Romagnoli |
+| 1260 | Payment of 10 soldi for paintings in a book of the commune | Romagnoli |
+| 1261 | Payments of 12 soldi and of 12 lire for the books of the camarlingo and the Provveditori | Romagnoli |
+| 1262 | Payment of 10 soldi for the books; payment of 40 soldi for two books and the banner of the Terzo di San Martino | Romagnoli |
+| 1264 | Payment of 10 soldi for the books of the camarlingo and the Four | Lisini |
+| 1266 | Payments of 10, 10 and 8 soldi for books with coats of arms | Romagnoli |
+| 1267 | Payment of 40 soldi for two books and the banner of the Terzo di San Martino | Lisini |
+| 1270 | Payment of 10 soldi for the books of the camarlingo and the Four, under the Sienese year 1269 | Romagnoli, Lisini |
+| 1272 | Payment of 10 soldi for books of the camarlingo | Romagnoli |
+| 1276 | Several payments for books, among them 8 and 10 soldi | Romagnoli |
+| 1278 (uncertain) | Payment of 8 soldi for the cover of a book | Romagnoli |
+| 1281 | Payments for books; tax of 4 lire in the Terzo di Camollia | Romagnoli |
+| 1281 (uncertain) | Payment of 20 soldi for gold letters before the Maestà in the palace of the commune | Romagnoli |
+| 1282 | Payment of 8 soldi for the book of the camarlingo and the Four, 24 July | Lisini |
+| 1283 | Payment of 20 soldi for a painted chest | Romagnoli |
+| 1284 | Payment of 8 soldi for two books; tax of 7 soldi and 8 denari | Romagnoli |
+| 1285 | Tax of 15 soldi and 3 denari, 3 September, in the district of San Gidio dei Malavolti | Romagnoli |
+| 1286 | Tax of 20 soldi and 7 denari | Romagnoli |
+| 1290 | Payments for the chest of the August candle and for a Virgin Mary | Romagnoli |
+| 1291 | Tax of 2 lire in the district of Sant'Egidio dei Malavolti | Romagnoli |
 
-## Patronage Networks and Civic Commissions
+Three of these records raise questions of date. Romagnoli places the banner of the Terzo di San Martino in 1262. Lisini prints the text of the same kind of payment, with the same sum, from the register of the second half of 1267. The two writers may be reporting one payment under two dates, or two different payments.
 
-The *Biccherna*, Siena's chief financial administration established in 1168, served as Dietisalvi's primary patron throughout his documented career. This institution comprised a chamberlain (camarlingo) responsible for expenditures and four provisors (provveditori) managing revenues, all serving six-month terms. At the conclusion of each administrative term, working accounts were transferred to parchment registers presented to the Consiglio Generale for inspection. 
+The gold letters were painted "before the Maestà of Saint Mary" in the palace of the commune. Romagnoli reports them under 1281, but he cites volumes 88 and 89 of the registers. His volumes for 1281 are numbers 66 and 67, and volume 90 belongs to 1290. The payment may therefore be later than 1281. The payment that he places in 1278 also comes from volume 88, so its year is uncertain too.
 
-These registers received painted wooden covers depicting the camarlingo at work or displaying the provisors' names and coats of arms. The commissioning of decorated covers served both practical purposes—protecting valuable financial records—and symbolic functions—displaying civic authority and administrative probity. Dietisalvi's first documented mention appears in a 1250 biccherna tablet, recorded in an eighteenth-century transcription by Giovan Girolamo Carli, though the original document is now lost. 
+The records also give two places of residence. Romagnoli found the painter taxed in the district of Sant'Egidio dei Malavolti in 1285 and in 1291. Lisini, in an article of 1898 cited by Bruschettini, placed him in the district of San Donato.
 
-Subsequent documented commissions for book covers appear in 1261, 1262, 1276, 1278, 1282-1283, and 1284. Archival reconstruction indicates he painted approximately fifty-six covers between 1259 and 1288, of which only four survive today. From 1259 to 1272, civic authorities employed Dietisalvi exclusively for these commissions, demonstrating sustained confidence in his abilities. After 1272, the administration instituted competitive commissioning, engaging other painters including Duccio di Buoninsegna, though Dietisalvi continued to receive the majority of contracts.
+### The Petroni Legend
 
-The surviving biccherna covers attributed to Dietisalvi provide crucial documentation of his artistic development and civic patronage relationships. The cover from July-December 1264 depicts the camarlingo Ildebrandino Pagliaresi, preserved in the Archivio di Stato di Siena with inventory number 2. The tablet from July-December 1267 displays only the heraldic devices of the four provisors, preserved in the Archivio di Stato with inventory number 3. 
+Romagnoli gave the painter a family. He made him the son of a master Guido Petroni and the father of six sons, among them the painters Fazio and Petruccio, a notary and two ambassadors. He also placed his birth in 1216. Joseph Archer Crowe and Giovanni Battista Cavalcaselle still called him "Dietisalvi Petroni" in 1864. Bruschettini rejects the connection with the Petroni as an error of some of the older sources. None of the sources used for this page names a parent, a wife or a child of the painter from a document.
 
-The cover from January-June 1270 represents camarlingo Ranieri Pagliaresi, preserved in the Archivio di Stato with inventory number 4. The tablet from July-December 1282 depicts don Griffolino, currently held in Budapest's Museum of Fine Arts with inventory number 2-36. These works demonstrate stylistic evolution over nearly two decades, showing increased assimilation of influences from [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and [Cimabue](/Content/Artists/XIII-c/Cimabue.html). The paintings reveal more fluid brushwork and softer coloristic effects compared to the more diligent contemporary work of Guido da Siena. The precision required for heraldic representation and portraiture in miniature format showcases technical mastery. These civic commissions provided Dietisalvi with regular income and enhanced his reputation within Siena's administrative circles. The public presentation of these covers before the Consiglio Generale meant his work received visibility among Siena's governing elite. This civic patronage network formed the foundation of his professional success and economic stability throughout his career.
+Romagnoli also gave him the Madonna of the church of the Servi in Siena. A note in the margin of his manuscript corrects this: the panel is a work of [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html), of 1261.
 
-Beyond the biccherna covers, Dietisalvi received additional civic commissions that expanded his repertoire and demonstrated his versatility. In 1262, he painted a gonfalone for the Terzo di San Martino, one of Siena's three main territorial divisions, though this processional banner is now lost. Civic gonfalons served important ceremonial functions, carried in religious processions and displaying territorial identity and loyalty. In 1281, or according to alternate documentation in 1291, he executed an inscription for the Palazzo Pubblico, Siena's civic headquarters. This commission indicates his competence extended beyond figural painting to include calligraphic work for monumental inscriptions. In 1285 and August 1291, he decorated two chests or trunks, also now lost, suggesting involvement in decorative arts beyond panel painting. 
+## The Four Documented Covers
 
-These civic commissions reflect the multifaceted demands placed upon medieval painters, who were expected to execute diverse projects. The consistent engagement by Siena's civic authorities over four decades demonstrates Dietisalvi's reliability and sustained reputation. His work contributed to the visual culture of civic administration, reinforcing governmental authority through artistic representation. The loss of many of these civic works—gonfalons, chests, inscriptions—leaves significant gaps in understanding his full artistic production. Nevertheless, the documented commissions establish Dietisalvi as an integral figure in Siena's thirteenth-century civic artistic enterprise. His role in creating visual symbols of civic identity and administrative competence positioned him as more than merely a craftsman, but as a participant in Siena's political culture.
-
-Dietisalvi's artistic production extended significantly beyond civic commissions to encompass religious patronage from Siena's ecclesiastical institutions and confraternities. The most significant of the religious works attributed to him is the Madonna del Voto, created circa 1267 for an altar in Siena Cathedral. This painting, executed in tempera and gold on panel measuring 122 x 70 cm, became one of the most venerated images in Siena. Following the Sienese victory at the Battle of Montaperti in 1260, civic authorities promoted the foundation of a new altar dedicated to the Virgin Mary in the cathedral's third bay of the left nave. 
-
-The altar's promotion began in 1262, with final approval and likely completion of the painting occurring in 1267. The Madonna del Voto was intended as part of a larger polyptych, though the complete configuration remains uncertain. In the fourteenth century, the image acquired fame as miraculous, earning the appellation "Madonna delle Grazie" (Madonna of Graces). The painting is not documented in its current location before 1420, when it was elevated on the altar of San Bonifacio. Francesco and Andrea Vanni enriched the work in 1400 with a predella depicting the Marriage of the Virgin and at least one story of Saint Boniface. The Madonna del Voto epitomizes Sienese devotion to the Virgin Mary as Advocata Senensium, the city's celestial protector. This commission demonstrates Dietisalvi's ability to execute large-scale devotional works for major ecclesiastical patrons.
-
-The Cathedral of Siena, one of the most ambitious architectural projects of thirteenth-century Tuscany, provided Dietisalvi with prestigious opportunities for artistic contribution. Beyond the Madonna del Voto, the painter is attributed with fresco decorations in the cathedral's crypt, rediscovered in recent times. These frescoes include a depiction of the Kiss of Judas, demonstrating his competence in fresco technique alongside panel painting. The crypt frescoes are dated to the second half of the thirteenth century and represent work by multiple Sienese painters including Guido da Siena, [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html), and [Rinaldo da Siena](/Content/Artists/XIII-c/Rinaldo-da-Siena.html). 
-
-The attribution of specific sections to Dietisalvi rests on stylistic analysis comparing the frescoes to his documented panel paintings. Working in fresco required different technical skills than panel painting, including rapid execution on wet plaster and understanding of plaster chemistry. The cathedral crypt frescoes would have been less publicly visible than the main church decorations, serving more intimate devotional functions. Nevertheless, participation in the cathedral's decorative program indicates Dietisalvi's integration into major ecclesiastical projects. The cathedral's importance as Siena's principal religious institution meant that artists working there achieved enhanced prestige. The Opera del Duomo, the cathedral's building and maintenance administration, served as an important patron for Sienese artists throughout the Middle Ages. Dietisalvi's contributions to both panel painting and fresco decoration in the cathedral demonstrate the versatility expected of medieval painters.
-
-The reliquary diptych of Beato Andrea Gallerani represents another significant religious commission involving Dietisalvi's collaboration with Guido da Siena. This work, preserved in Siena's Pinacoteca Nazionale with inventory number 5, comprised two painted wooden doors functioning as a reliquary cabinet. Dietisalvi executed the outer doors, while Guido da Siena painted the inner doors, demonstrating collaborative workshop practices. The outer panels depict the Blessed Andrea Gallerani welcoming mendicants and pilgrims, reflecting the charitable mission that defined Gallerani's sanctity. Andrea Gallerani, member of a noble Sienese family, founded the Casa della Misericordia around 1250, establishing a confraternity of laymen dedicated to caring for sick poor. 
-
-He died in 1251 in an odor of sanctity and was buried in the Dominican church, though his cult was not officially confirmed until Pope Pius VI<a href="/endnotes.html#fn-pope-pius-vi" class="footnote"><sup>4</sup></a>'s beatification in 1798. The reliquary's creation circa 1270 indicates the early development of Gallerani's cult within Siena's religious culture. The diptych measures 128 x 77 cm and employs tempera and gold on panel. The inner doors by Guido da Siena depict five narrative scenes: the Stigmatization of Saint Francis, Gallerani's Charity, the Apparition of the Holy Women to Reginald of Orléans, Saint Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>5</sup></a> Praying for Reginald's Healing, and Gallerani Praying before the Crucifix. The collaboration between Dietisalvi and Guido on this prestigious reliquary commission demonstrates their professional relationship and comparable artistic standing.
-
-The Dossale di Badia Ardenga represents a major collaborative project between Guido da Siena and Dietisalvi di Speme, originally created circa 1280 for Siena Cathedral before transfer to the abbey at Montalcino. This altarpiece retable, now fragmentary and dispersed across five European and American museums, originally comprised at least twelve rectangular panels depicting Passion scenes surmounted by a cusped panel showing the Coronation of the Virgin. In 1576, Monsignor Francesco Bossio<a href="/endnotes.html#fn-francesco-bossi" class="footnote"><sup>6</sup></a> during his apostolic visit to Badia Ardenga near Montalcino noted the presence of a panel with Passion Stories on the high altar. Around 1840, the complex was dismembered, though Johann Anton Ramboux during his second Italian sojourn drew all twelve fragments and the Coronation cusp, with these drawings preserved in Frankfurt's Städel. These reproductions prove invaluable for assigning mutilated panels to the original complex. 
-
-The five panels attributed to Dietisalvi and preserved in Siena's Pinacoteca Nazionale depict the Massacre of the Innocents (33 x 40 cm), Kiss of Judas (34 x 32.5 cm), Crucifixion (33 x 48 cm), Deposition from the Cross (33.5 x 47 cm), and Lamentation over the Dead Christ (34 x 47.5 cm). These works demonstrate Dietisalvi's narrative capabilities and his handling of complex multi-figure compositions. The dispersal of the altarpiece's components to Siena, Altenburg, Utrecht, London, and Princeton reflects the fragmentary survival typical of medieval panel paintings. The collaborative nature of the commission, with panels divided between Guido and Dietisalvi, illustrates workshop practices for large-scale projects. The Badia Ardenga dossal represents one of the most ambitious religious commissions of Dietisalvi's career, demonstrating his capacity for complex narrative cycles.
-
-## Painting Style and Technical Characteristics
-
-Dietisalvi di Speme's painting style evolved significantly over his four-decade career, reflecting broader transformations in Tuscan painting during the late thirteenth century. His early work demonstrates strong adherence to Byzantine iconographic conventions, characterized by hieratic figure arrangement, gold backgrounds, and stylized drapery patterns. The influence of Coppo di Marcovaldo appears particularly pronounced in Dietisalvi's works from the 1260s, especially in the treatment of the Madonna's facial features and the rigid frontality of enthroned figures. Coppo's monumental 1261 Madonna del Bordone in Siena's Santa Maria dei Servi provided a crucial model for Sienese painters, establishing conventions for Marian iconography that Dietisalvi absorbed. However, Dietisalvi's style gradually diverged from Coppo's more severe Byzantine manner toward greater corporeality and chromatic refinement. If both panels are his, the evolution can be seen by comparing the Madonna di San Bernardino from 1262 with the later Madonna del Voto from circa 1267. The paintings reveal progressively more naturalistic modeling of forms, softer transitions between light and shadow, and more refined color harmonies. Dietisalvi's drapery treatment shows increasing attention to the fall of fabric and the suggestion of bodily mass beneath garments. His figures acquire greater volumetric presence through more sophisticated chiaroscuro, moving away from the flat, linear quality of strict Byzantine painting. The technical execution demonstrates mastery of tempera technique, gold leaf application, and panel preparation according to thirteenth-century standards.
-
-The influence of *Cimabue* on Dietisalvi's mature style represents a crucial dimension of his artistic development and connection to broader Italian painting trends. Cimabue's innovations in scale, spatial construction, and emotional expressiveness profoundly impacted Tuscan painting in the 1270s and 1280s. Dietisalvi's late works, particularly the crucifix preserved in Siena's Museo delle Pie Disposizioni, demonstrate assimilation of Cimabue's monumental style and pathos. This crucifix appears influenced by Cimabue's Maestà, then a recent and revolutionary work that established new standards for scale and expressiveness. The stylistic evolution visible in the four surviving biccherna covers shows Dietisalvi moving toward the freer brushwork and paler coloristic effects associated with Cimabue and Giunta Pisano. Comparison with the contemporary work of Guido da Siena reveals Dietisalvi's somewhat looser, more spontaneous handling compared to Guido's more meticulous, diligent execution. The panels from the Dossale di Badia Ardenga demonstrate Dietisalvi's mature narrative style, with increased attention to spatial coherence and psychological interaction between figures. His treatment of the Passion scenes shows growing interest in dramatic intensity and emotional communication. The Kiss of Judas panel particularly exemplifies this increased expressiveness, with more animated figure groupings and gesture. Dietisalvi's chromatic palette evolved toward greater subtlety, employing softer transitions and more nuanced color relationships than strict Byzantine painting permitted.
-
-The technical aspects of Dietisalvi's panel painting reflect standard thirteenth-century Tuscan workshop practices while demonstrating individual characteristics. Panel preparation involved constructing wooden supports from poplar planks, joining them with glue and sometimes wooden dowels, then covering the surface with fabric and multiple layers of gesso. The gesso ground was carefully smoothed and prepared to receive both the gold leaf background and painted areas. Gold leaf application required burnishing to achieve the characteristic brilliant surface that defines medieval panel painting. Pigments were ground by hand and mixed with egg tempera medium, creating the characteristic matte surface and jewel-like color intensity of medieval painting. Dietisalvi's technical competence is evident in the well-preserved condition of surviving works, indicating proper preparation and execution. The small scale of the biccherna covers demanded particular precision in handling the brush and achieving fine detail. The larger devotional panels required different approaches to composition, figure scale, and spatial organization. Fresco painting, as evidenced by the cathedral crypt decorations, involved entirely different technical procedures including rapid execution on fresh plaster. The range of techniques mastered by Dietisalvi—panel painting, fresco, miniature work, decorative arts—demonstrates the versatility expected of medieval painters.
-
-## Artistic Influences and Cultural Context
-
-The artistic milieu of thirteenth-century Siena provided the formative context for Dietisalvi di Speme's stylistic development and professional opportunities. Siena in the mid-thirteenth century stood at a crucial juncture in Italian painting, with Byzantine traditions still dominant but new influences beginning to transform artistic conventions. The city's political and economic prosperity, particularly following the Battle of Montaperti in 1260, generated substantial demand for artistic production in both civic and religious contexts. Sienese painting before Duccio di Buoninsegna remains less thoroughly studied than Florentine developments, yet constituted a vital regional school with distinctive characteristics. Guido da Siena, Dietisalvi's contemporary and occasional collaborator, represents the other major figure in pre-Duccio Sienese painting. The relationship between Guido and Dietisalvi—collaborative on some projects, contemporaneous on others—illustrates the interconnected nature of Siena's artistic community. Both painters worked within Byzantine-influenced conventions while gradually incorporating new approaches to figuration and space. The influence of Florentine painting, particularly through Coppo di Marcovaldo's 1261 commission in Siena, introduced stylistic alternatives and technical innovations. Coppo's presence in Siena in 1261 brought Florentine approaches directly to Sienese painters. This cross-pollination between Florence and Siena enriched both artistic traditions and accelerated stylistic evolution.
-
-The Byzantine artistic tradition, transmitted through various channels including imported works, traveling artists, and established workshop conventions, profoundly shaped Dietisalvi's foundational training. Byzantine painting emphasized hierarchical scale, frontal presentation of sacred figures, gold backgrounds signifying divine space, and stylized rather than naturalistic representation. The elongated proportions, almond-shaped eyes, and linear drapery patterns in Dietisalvi's early works reveal this Byzantine foundation. However, the late thirteenth century witnessed gradual modification of Byzantine conventions toward greater naturalism and emotional expressiveness. Dietisalvi's progressive departure from Coppo di Marcovaldo's influence demonstrates this evolution toward more expansive corporeality and refined chromatic exploration. The work of Giunta Pisano, active earlier in the thirteenth century, provided models for crucifix painting and narrative composition. Cimabue's revolutionary innovations in the 1270s and 1280s established new possibilities for monumental scale, spatial depth, and psychological intensity. Dietisalvi's assimilation of Cimabue's influence appears particularly in his late crucifix, which demonstrates awareness of Cimabue's Maestà. The younger generation, particularly Duccio di Buoninsegna, would eventually supersede Dietisalvi's style, establishing new standards for Sienese painting. Nevertheless, Dietisalvi's work represents an essential transitional phase between rigid Byzantine conventions and the emerging Gothic sensibility.
-
-The civic and religious culture of thirteenth-century Siena provided the ideological context for Dietisalvi's artistic production. Siena's intense Marian devotion, formalized through the city's dedication to the Virgin Mary as Advocata Senensium, generated substantial demand for images of the Madonna. This devotion intensified following the Battle of Montaperti, when Sienese attributed their victory over Florence to the Virgin's intercession. The Madonna del Voto, commissioned in the aftermath of Montaperti, embodies this civic-religious ideology. The Madonna panels attributed to Dietisalvi—Madonna di San Bernardino, Madonna Galli-Dunn, Madonna del Voto—responded to this devotional demand. The cult of local beati, including Andrea Gallerani, generated commissions for hagiographic imagery. Gallerani's charitable work, founding the Casa della Misericordia, exemplified ideals of lay religious devotion that characterized thirteenth-century Italian cities. The reliquary diptych depicting Gallerani's life demonstrates how artistic patronage served to promote local sanctity. Civic pride and republican ideology found expression in the biccherna covers, which visualized governmental authority and administrative competence. These small panels functioned as instruments of "visual governance," making abstract governmental processes tangible through artistic representation. Dietisalvi's sustained production of these civic images positioned him as a participant in Siena's political culture.
-
-## Geographic Mobility and Artistic Travels
-
-Unlike many medieval Italian painters who traveled extensively seeking commissions and encountering diverse artistic traditions, Dietisalvi di Speme appears to have spent his entire documented career within Siena. All archival evidence consistently places him in Siena from his first mention in 1250 through his final documented appearance in August 1291. This geographical constancy distinguishes Dietisalvi from more itinerant contemporaries and suggests deep integration into Siena's civic and religious networks. In 1285, documents record his residence in the contrada of Sant'Egidio de' Malavolti, located in the Terzo di Camollia area of the city. By 1291, he had relocated to the contrada of San Donato, indicating residential mobility within Siena's urban structure but not departure from the city. The contrada system divided Siena into neighborhood units providing social organization and civic identity. Dietisalvi's documented residencies in specific contrade offer insight into the urban topography and social geography of medieval Siena. The absence of any documentary evidence for activity outside Siena contrasts with artists like Duccio, who received commissions from Florence and other cities. This local focus may reflect satisfaction with Siena's patronage opportunities, personal circumstances preventing travel, or simple gaps in documentary survival. The steady civic commissions from the Biccherna provided economic stability that reduced pressure to seek work elsewhere.
-
-The question of whether Dietisalvi traveled for artistic formation, despite absence of documentation, merits consideration given typical medieval workshop practices. Young painters commonly traveled to study with renowned masters in major artistic centers, acquiring techniques and exposure to diverse styles. However, no evidence suggests Dietisalvi undertook such formative travels to Florence, Pisa, or other Tuscan cities. His stylistic development appears explicable through influences accessible within Siena itself, particularly Coppo di Marcovaldo's presence following Montaperti. 
-
-The circulation of portable panel paintings, manuscript illuminations, and artistic ideas through traveling works rather than traveling artists could account for stylistic transmission. Siena's position on pilgrimage routes and trade networks meant that imported artworks and artistic information reached the city despite individual artists' immobility. The documented collaboration with Guido da Siena and the eventual competition with Duccio indicate Dietisalvi's integration into a local artistic community sufficient for professional development. The concentration of patronage opportunities within Siena—civic administration, cathedral, churches, confraternities—provided adequate support for a full career. Medieval painters' geographic mobility varied considerably based on individual circumstances, regional opportunities, and personal factors. Dietisalvi's apparent immobility should not be interpreted as provincialism or lack of ambition, but rather as evidence of Siena's robust artistic economy.
-
-The transmission of artistic influences to Dietisalvi, given his apparent geographic stability, occurred through mechanisms other than personal travel. Coppo di Marcovaldo's presence in Siena in 1261 brought Florentine painting directly to Sienese painters for observation and study. The Madonna del Bordone in Santa Maria dei Servi provided a monumental example of Coppo's style accessible to Dietisalvi without requiring travel to Florence. Similarly, Cimabue's influence on Dietisalvi's later work suggests either knowledge of Cimabue's productions through portable works or through artistic information transmitted via traveling painters. 
-
-The circulation of drawing patterns, workshop models, and technical knowledge through informal networks supplemented direct visual experience. Siena's cathedral construction and decoration attracted artists from various centers, creating opportunities for local painters to encounter diverse approaches. The presence of manuscript illuminators, metalworkers, and other craftsmen in Siena's workshops facilitated exchange of technical knowledge and artistic ideas. Religious institutions, particularly monastic orders with networks spanning multiple cities, sometimes facilitated artistic circulation and patronage. Dietisalvi's work on ecclesiastical commissions might have brought contact with patrons possessing knowledge of artistic developments elsewhere. The remarkable stylistic evolution evident in Dietisalvi's oeuvre—from Byzantine rigidity toward Cimabuesque expressiveness—demonstrates successful assimilation of external influences without documented travel.
-
-## Death and Historical Legacy
-
-The final documented reference to Dietisalvi di Speme appears in August 1291, when archival records note his decoration of chests for civic patrons. No subsequent documentation mentions the painter, suggesting he died in late 1291 or shortly thereafter. The precise date of death remains unknown, typical for medieval artisans whose lives were recorded primarily through professional transactions rather than biographical commemoration. Similarly, the cause of death remains undocumented, whether from illness, age, or other circumstances. Given that Dietisalvi's documented career spanned over four decades from 1250 to 1291, he presumably reached at least middle age, perhaps sixty years or more by late thirteenth-century standards. His place of death was almost certainly Siena, given his lifelong residence in the city. Medieval painters typically died in their workshops or homes, surrounded by family or workshop associates if such existed. No documentary evidence indicates Dietisalvi had descendants who continued his workshop, a common pattern for succession in artistic families. The absence of an artistic dynasty associated with Dietisalvi suggests either he had no children or they did not pursue painting. His presumed status as a foundling complicates questions of family legacy and genealogical continuation. The painter's professional legacy continued through his works rather than through familial or workshop succession.
-
-The critical assessment of Dietisalvi's artistic significance has evolved considerably since the late nineteenth century, reflecting broader developments in art historical methodology. Early scholars of Sienese painting focused primarily on Duccio and later masters, relegating pre-Duccio painters to preliminary status. The difficulty of attributing undocumented works to specific painters, combined with the loss of many thirteenth-century paintings, complicated assessment of individual artists' contributions. Dietisalvi's documented works—the four biccherna covers—provided limited basis for constructing a larger oeuvre through stylistic analysis. [Luciano Bellosi](/scholars.html#bellosi-luciano)'s 1991 study "Per un contesto cimabuesco senese" revolutionized understanding of Dietisalvi by attributing major works previously assigned to Guido da Siena. Bellosi argued that the Madonna di San Bernardino, Madonna Galli-Dunn, Madonna del Voto, and other significant panels demonstrated stylistic consistency warranting attribution to Dietisalvi. This reassessment elevated Dietisalvi from a minor painter known only through civic commissions to a major figure in thirteenth-century Sienese painting. Subsequent scholarship has accepted many of Bellosi's attributions and continues to refine understanding of stylistic development and workshop collaborations. The *Enciclopedia dell'Arte Medievale* calls the attribution of the Madonna del Voto far from certain. The 2003-2004 exhibition "Duccio: Alle origini della pittura senese" at Siena provided comprehensive context for pre-Duccio painting, including Dietisalvi's contributions. Contemporary scholarship recognizes Dietisalvi as representing a crucial transitional phase in Sienese painting, bridging Byzantine conventions and emerging Gothic sensibility.
-
-Dietisalvi di Speme's historical significance extends beyond purely aesthetic considerations to encompass social, civic, and cultural dimensions of medieval urban life. His sustained employment by Siena's Biccherna administration demonstrates how civic governments utilized visual culture to project authority and administrative competence. The biccherna covers functioned as instruments of "visual governance," making abstract bureaucratic processes tangible through artistic representation. Dietisalvi's participation in this civic visual culture positioned him as more than a craftsman but as a contributor to Siena's political identity. His religious commissions, particularly the Madonna del Voto, participated in constructing Siena's distinctive Marian devotion and civic theology. The painting's continued veneration demonstrates how medieval art transcends historical periods, maintaining religious and cultural significance across centuries. Dietisalvi's probable status as an orphan who achieved professional success and civic recognition illustrates social mobility possibilities within medieval guild structures. His career demonstrates how artistic talent could transcend disadvantageous social origins, providing economic stability and professional respect. The preservation of his works in Siena's museums and churches ensures continued accessibility for scholarly study and public appreciation. Dietisalvi di Speme remains an essential, if not widely celebrated, figure in the development of Italian painting, representing the foundations upon which Duccio, Simone Martini, and later Sienese masters built their achievements.
-
-## Major Works and Artistic Legacy
-
-### Madonna di San Bernardino
+### The Cover of 1264
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01-zoom.jpg" alt="Madonna di San Bernardino">
-  <figcaption>Madonna di San Bernardino, 1262, tempera and gold on panel, 142 x 100 cm, Pinacoteca Nazionale, Siena. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0252_-_Attr._a_Guido_da_Siena_o_Dietisalvi_di_Speme,_Madonna_col_Bambino_e_due_angeli_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04-zoom.jpg" alt="Painted book cover with a Latin inscription in black capitals, a red and white shield, and a man in a dark cap standing under a red gabled arch behind a table with coins, a purse and an open book">
+  <figcaption>Dietisalvi di Speme, Biccherna cover for July–December 1264, with the camarlingo Ildebrandino Pagliaresi, tempera on panel, 36 × 24 cm. Siena, Archivio di Stato, Museo delle Biccherne, no. 2. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_Tavoletta_di_biccherna_del_camarlengo_Ildebrandino_Pagliaresi,_1264.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
-
-The work was commissioned by the Confraternity of the Blessed Ever-Virgin Mary, as attested by a document from 1655 that recorded the panel’s original inscription: Ista tabula est Fraternitatis Beate Mariae Semper Virginis qua fecit fieri in AD MCCLXII. The panel was thus housed in the church of the Compagnia di Santa Maria degli Angeli, which over the centuries became the church of San Bernardino, from which the work takes its current name. In 1783, following the dissolution of the confraternity, it entered the collections of Abbot Ciaccheri, then passed to the Municipal Library, and finally, in 1816, was acquired by the current National Art Gallery.
-
-The panel should be viewed in the immediate context of the Battle of Montaperti in 1260, in which the Sienese defeated the Florentines. The Sienese attributed that victory to the miraculous intercession of the Virgin, and this sparked a surge in the production of Marian panels in Siena during the following decade. The work is chronologically situated between the Madonna del Bordone by Coppo di Marcovaldo (1261) and the Maestà di San Domenico by Guido da Siena (circa 1270), constituting a critical link in the evolutionary chain of 13th-century Sienese painting.
-
-The Madonna is depicted according to the Hodigitria (Hodegetria) typology, literally “She Who Shows the Way”: the Virgin holds the Child and points him out to viewers as the path to salvation. The Child, in turn, turns to his mother with the gesture of blessing, holding a scroll in his hand in the Greek manner, like a small, blessing philosopher. This gesture refers directly to Byzantine iconographic models, filtered through the mediation of Coppo di Marcovaldo, to whom the artist clearly looks for the plastic volumes of the figures.
-
-The elements bearing an exquisitely Byzantine imprint are numerous and pervasive. The chrysography—the fine golden lines that run through the robes of the Madonna and the Child—creates an effect of immaterial and sacred light typical of the Eastern tradition. The Child’s garment, which leaves his legs uncovered, also directly recalls Greek models. Of particular note are the small angels depicted in medallions arranged around the Madonna’s halo: an unusual element for Italian painting of the time, which derives from direct Greek models and suggests the artist’s personal knowledge of Byzantine art, perhaps mediated by artifacts brought to Italy after 1204.
-
-The original dimensions of the panel were even larger than the current ones: the work was likely resized in the 17th century, as documented by sources.
-
-The attribution is far from settled among critics. For a long time, the work was attributed to an anonymous Master of San Bernardino, until in 1991 Luciano Bellosi proposed the name of Dietisalvi di Speme, a Sienese painter documented in Siena from 1250 to 1291, known above all for the covers of the Biccherna tablets. Bellosi identified him as the leader of the generation of Sienese painters of the 13th century, and this attribution was reaffirmed in the catalog of the 2014 exhibition *La fortuna dei primitivi*, although it remains a matter of debate.
-
-### Madonna del Voto
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-02.jpg" alt="Madonna del Voto">
-  <figcaption>Madonna del Voto, 1267-68, tempera and gold on panel, 122 x 70 cm, Cattedrale di Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_Speme_Madonna.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-06.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-06-zoom.jpg" alt="Upper part of the cover: the camarlingo in a green gown with a white collar points to an open book on a red trestle table, with a purse and a heap of coins">
+  <figcaption>Dietisalvi di Speme, upper part of the Biccherna cover for July–December 1264, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 2. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_02,_dietisalvi_di_speme,_ildibrandino_pagliaresi_camarlingo,_lug-dic_1264,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The work was created during a period of exceptional civic and religious fervor in Siena. Following the victory at the Battle of Montaperti (1260), in which the Sienese defeated the Florentines, the city sought to dedicate its triumph to the Virgin Mary, commissioning the construction of a new altar in the Cathedral. In 1262, plans were initiated to build the altar in the third bay of the left aisle, and by 1267 final approval was granted and, most likely, the panel was completed. The work was intended to be part of a larger ensemble, probably a polyptych, of which only this central panel remains today.
+The cover belongs to the accounts of the second half of 1264. The camarlingo Ildebrandino Pagliaresi stands behind a red table under a gabled arch. He wears a dark green gown with a white collar and a dark cap tied under the chin. His eyes turn to the left. In his right hand he holds a small white object, and with the left he points to an open book. A tied purse and a heap of coins lie beside it. The painting fills only the upper part of the board, and the wood below is bare.
 
-From an iconographic perspective, the Madonna is of the Hodigitria type, a Byzantine-derived typology in which the Virgin holds the Child with one arm and, with the other hand, points to him as the guide and savior of humanity. The Child is depicted in the act of blessing, with a solemn, frontal gesture of Greco-Eastern origin. This iconographic choice places the work squarely within the medieval Sienese tradition, which even in the late 13th century drew deeply from the formal repertoire of Byzantine art, while beginning to distance itself from it.
+The inscription stands to the left of the figure:
 
-The style of the work reveals a transitional phase in the production of Dietisalvi di Speme. Compared to his earlier works—the Madonna di San Bernardino and the Madonna Galli-Dunn—there is a shift away from the influence of Coppo di Marcovaldo, the great Florentine master who had worked in Siena, moving instead closer to the artistic explorations of the Sienese painter [Gilio di Pietro](/Content/Artists/XIII-c/Gilio-di-Pietro.html). 
+> "[…]BER ILD[I]B(R)A(N)DINI PALIA[RE]SIS CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)RE D(OMI)NI UGOLINI DE SEXU DEI REGIA GR(ATI)A SEN(ARUM) POT(ESTA)TIS ULTIMIS SEX M(EN)SIBUS SUI REGIMINI IN ANNO D(OMI)NI MCCLXIIII".
+{: .quote-latin}
 
-A revealing stylistic detail is the nearly unbroken shadow line that descends from the inner corner of the Virgin’s left eye to her upper lip, creating a subtle yet sculptural facial modeling. Equally significant is the rigid, metallic edge of the headdress beneath the veil, rendered with a precision bordering on goldsmithing that betrays the artist’s training in the field of wooden panel decoration—the famous Sienese Biccherne.
-In 1991 Luciano Bellosi attributed the Madonna del Voto to him. The attribution is far from certain, according to the *Enciclopedia dell'Arte Medievale*. His works clearly show the influence of Cimabue and a gradual departure from the Byzantine tradition.
+> The book of Ildebrandino Pagliaresi, camarlingo of the commune of Siena, in the time of messer Ugolino de Sexu, by the royal grace of God podestà of Siena, in the last six months of his term, in the year of the Lord 1264.
+{: .quote-translation}
 
-The work is not documented in its current location prior to 1420, when it was placed on the altar of San Bonifacio. Its fame grew rapidly: around the mid-15th century, the City of Siena financed the construction of a special chapel, the Cappella delle Grazie, to house it with due dignity. The chapel’s current layout is the work of Gian Lorenzo Bernini, commissioned by Pope Alexander VII Chigi in the 17th century: the medieval panel is now framed by a sumptuous Baroque altar, supported by gilded bronze angels against a backdrop of blue lapis lazuli, the color symbolizing divinity. The Madonna is still venerated by the Sienese as *Advocata Senensium* (Advocate of the Sienese), a testament to an uninterrupted devotion that has lasted for more than seven centuries.
+The red and white shield below bears the arms of the Pagliaresi family (Lisini). The register for the same half-year records ten soldi paid to the painter Dietisalvi for painting the books of the camarlingo and the Four. The cover came to the Archivio di Stato from the picture gallery of Siena. Lisini gives its size as 36 × 24 cm.
 
-### Madonna Galli-Dunn
+### The Cover of 1267
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-03.jpg" alt="Madonna Galli-Dunn">
-  <figcaption>Madonna Galli-Dunn, c. 1262, tempera and gold on panel, 120 x 70 cm, Pinacoteca Nazionale, Siena. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_Speme_Madonna2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-07.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-07-zoom.jpg" alt="Wooden book cover with five lines of black capitals on white, a green band with small letters and four coats of arms on a black ground, above bare wood with leather straps">
+  <figcaption>Dietisalvi di Speme, Biccherna cover for July–December 1267, with the arms of the four Provveditori, tempera on panel, 36 × 24 cm. Siena, Archivio di Stato, Museo delle Biccherne, no. 3. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_03,_dietisalvi_di_speme,_stemma_dei_quattro_provveditori,_lug-dic_1267.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The work depicts the Madonna and Child Enthroned with Angels, an iconographic scheme known as the Maestà, which was the dominant visual motif for Marian devotion in 13th-century Siena. Compared to Coppo di Marcovaldo’s Madonna (dated 1261), Dietisalvi introduces several significant innovations: the more pronounced lateral spread of Mary’s legs and the Child’s clothing, which abandons the attire of the “little philosopher” in favor of a more informal tunic, cinched at the waist by a knotted cord. Jesus blesses in the Greek manner, with his little finger raised, and crosses his legs, in a manner similar to Guido da Siena’s Maestà di San Domenico.
+This cover has no figure. An inscription in black capitals fills the top of the board. Below it runs a green band with the names in small white letters, and then four shields on a black ground. Lisini identifies the arms, from left to right, as those of the Buonsignori, Saracini, Amidei and Pagliaresi. The lower half of the board is bare wood with leather straps.
 
-The throne is wooden and lavishly decorated, displaying an early and unique reversed foreshortening: instead of converging as they recede, as in correct perspective, the sides open out in a trapezoidal shape, revealing themselves to the viewer in a staggered manner, with greater prominence on the left than on the right. Even the platform on which Mary rests her feet is rendered with an intuitive perspective, this time with an angle that is at least consistent. This solution attests to the tension characteristic of 13th-century painting between the two-dimensional Byzantine tradition and a nascent—still empirical—exploration of space.
+> "LIBER D(OMI)NI ORLANDI BO(N)SIGNORI, UGONIS D(OMI)NI ILD[…], […] D(OMI)NI ARIGHERI ANDEI(?) IUDIC(IS) ET RANERII PALIAR(ESI), QUATUOR P(RO)VISOR(UM) CO(MMUN)IS SEN(ARUM) I(N) ULTIMIS SEX ME(N)SIB(US) TE(M)PORE D(OMI)NI PAGANELLI [ID] CAPIT(ANEI) SEN(ARUM)".
+{: .quote-latin}
 
-The decorative aspect is sumptuous and of great visual impact. The dazzling blues, reds, and whites of the drapery are enriched by gold fillet work (thin golden threads inserted into the folds of the fabric), while the halos of Jesus and Mary are embellished with oval rock crystal settings, mounted in either copper or silver. These crystals are echoed in the round brooch at the Virgin’s neck, made of the same material, creating an ornamental coherence that spans the entire pictorial surface.
+> The book of messer Orlando Bonsignori, Ugo di messer Ild[…], […] di messer Arigheri Andei(?), judge, and Ranieri Pagliaresi, the four Provveditori of the commune of Siena, in the last six months, in the time of messer Paganello […], captain of Siena.
+{: .quote-translation}
 
-To further enhance the luminosity, the drapery was retouched with lacquer, and the cuff of Mary’s sleeve was painted over the gold with a brilliant green, now oxidized. The same technique is employed on the throne, where imperial eagles appear painted within medallions—an element of strong symbolic connotation alluding to the kingship of Christ and Mary.
+Lisini read the third name as Aringhieri Amidei. The inscription gives no year. He prints the payment from the register of this half-year: forty soldi to the painter Dietisalvi, because he painted two books of the camarlingo and the Four and a banner of the Terzo di San Martino. The cover was a gift of the Chigi family, counts Benedetti. Bellosi judged its coats of arms of little importance for the study of his painting.
 
-Architecturally, the crowning element of the panel features a trefoil arch beyond which two small angels peer out, figures marking the transition between the sacred and the celestial realms. The pointed-arch panel is enclosed by an original frame, decorated with gilded motifs and small flowers in relief made in pastiglia on a blue background. This surviving frame is a rare and precious element, as most medieval panels have lost their original frames over the centuries.
-
-Despite the overall compositional flair, the folds of the drapery reveal a certain geometric rigidity that simplifies and elegantly punctuates the natural randomness of the fabric’s drape. This balance between ornament and structure is a stylistic hallmark of the Sienese school of the mid-13th century, which mediated between the formal Byzantine legacy and the new demands for the humanization of sacred figures. 
-
-### Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi
+### The Cover of 1270
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-04-zoom.jpg" alt="Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi, 1264">
-  <figcaption>Tavoletta di biccherna del camarlengo Ildebrandino Pagliaresi, 1264, tempera on panel, 36,4 x 24,2 cm, Archivio di Stato, Siena. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_Tavoletta_di_biccherna_del_camarlengo_Ildebrandino_Pagliaresi,_1264.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-08.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-08-zoom.jpg" alt="Whole wooden book cover: a Latin inscription and a man in profile at a counter under a red arch at the top, and bare dark wood below">
+  <figcaption>Dietisalvi di Speme, Biccherna cover for January–June 1270, with the camarlingo Ranieri Pagliaresi, tempera on panel, 35 × 24 cm. Siena, Archivio di Stato, Museo delle Biccherne, no. 4. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_04,_dietisalvi_di_speme,_ranieri_pagliaresi_camarlingo,_gen-giu_1270,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-The scene depicts the camarlengo Ildebrandino Pagliaresi standing behind a desk, set within an arched architectural structure that clearly alludes to the Biccherna office. On the table lie an open book, a bag of money, and scattered coins, while the Pagliaresi family coat of arms is visible nearby—elements that immediately define the administrative role of the figure depicted.
-
-This composition is typical of the early Biccherna panels, which in Siena served as wooden covers for public accounting registers and were decorated with images related to the activities of the chamberlain and the magistrates. The practice of painting such covers was a specifically Sienese custom; the oldest surviving cover dates from the second half of 1258.
-
-Among the oldest panels that have survived, this one bears an inscription referring to the six-month period from July to December 1264:
-**[L]IBER ILDIBRA[N]DINI P[A]LLIA[R]E[N]SIS CAM [ERARII] COM[UN]IS SEN[ARUM] T[EM]P[OR]E D[OMI]NI UGOLINI DE SEXU DEI REGIA GRA[TIA] SEN[ENSIS] POT[EST]ATIS ULTIMIS SEX M[EN]SIBUS SUI REGIMINIS ANNO D[OMI]NI MCCLXIIII**
-
-Translation: “Book of the chamberlain of the commune of Siena, Ildebrandino Pagliaresi, during the time of Lord Ugolino di Sesso, magistrate of Siena by divine grace, in the last six months of his regency, in the year of our Lord 1264.”
-
-From a stylistic point of view, critics place it outside the strictly Byzantine-influenced current then dominant in Siena, aligning it instead with a Romanesque tradition. This is another reason why the 1264 tablet is important: it combines a documentary function, a civil portrait, and a concrete observation of the objects of administrative work.
-
-### Madonna col Bambino in trono
 
 <figure>
-  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05-zoom.jpg" alt="Madonna col Bambino in trono">
-  <figcaption>Madonna col Bambino in trono, 1270-80, tempera on panel, 198 x 122 cm, Museo Nazionale d'Arte Medievale e Moderna, Arezzo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_madonna_col_bambino_in_trono,_1270-80_ca._da_s._francesco,_arezzo,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-09.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-09-zoom.jpg" alt="Close view of a man in profile with a dark cap, white gown and black cape, leaning over an ochre table with both hands and holding a long pale object">
+  <figcaption>Dietisalvi di Speme, the camarlingo Ranieri Pagliaresi, upper part of the Biccherna cover for January–June 1270, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 4. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_04,_dietisalvi_di_speme,_ranieri_pagliaresi_camarlingo,_gen-giu_1270,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The composition follows the iconographic canon of the 13th-century Maestà of Byzantine origin: the Virgin is depicted in a frontal, solemn pose, seated on a throne, with the Child resting on her lap or left arm. The background is in pure gold, in accordance with the tradition of 13th-century Sienese painting, which lends the scene a transcendent and supernatural character, removing the figures from any realistic spatial context. The almost monumental dimensions of the panel—nearly two meters in height—were functional to its placement in the church, where the sacred image was meant to be visible and venerated from a distance.
+The camarlingo Ranieri Pagliaresi leans over an ochre table under a red arch with a small ribbed roof. He is shown in profile, with a dark cap, a white gown and a black cape. Both hands lie on the table, and one holds a long pale object. Lisini describes him as gathering coins to put them in a purse.
 
-The work belongs to the Sienese tradition of the late 13th century, a transitional period between the hieratic rigidity of Italo-Byzantine painting and the first signs of formal softening that would pave the way for the great era of Duccio di Buoninsegna. The Virgin’s face displays the typical features of this stylistic phase: elongated almond-shaped eyes, a slender nose, and veiled hair; the Child is rendered as a miniature adult (Christus parvulus), in accordance with the medieval convention that prioritized theological significance—Christ as the incarnate Logos—over a naturalistic depiction of childhood.
+> "[LIBER] RAN(ERII) PAGL(IA)RESI CAM(ERARII) CO(MMUN)IS SEN(ARUM) T(EM)P(O)R(E) D(OMI)NI COMITIS GUIDONIS NOVELLI POT(ESTATIS) ET CAPIT(ANEI) G(E)N(ER)ALIS CIVITATIS SEN(ARUM) IN PRIMIS SEX M(EN)SIB(US) SUI REGIMINIS ANNO D(OMI)NI MILL(ESIM)O CCLXVIIII".
+{: .quote-latin}
 
-Originally from the Church of San Francesco in Arezzo, the panel was transferred to the National Museum of Medieval and Modern Art, where it is now on display in the first room of the exhibition, alongside other 13th- and 14th-century works, including the panels by [Margaritone](/Content/Artists/XIII-c/Margarito.html) d’Arezzo. Its attribution to Dietisalvi di Speme is well-established by critics, although some catalogs list it as “attributed,” highlighting the methodological difficulties typical of the study of anonymous or semi-anonymous artists of the 13th century. The work serves as a key point of reference for understanding the spread of Sienese painting in the Arezzo and Tuscan regions during the third quarter of the 13th century.
+> The book of Ranieri Pagliaresi, camarlingo of the commune of Siena, in the time of count Guido Novello, podestà and captain general of the city of Siena, in the first six months of his term, in the year of the Lord 1269 [1270].
+{: .quote-translation}
+
+The Sienese year began later than the modern one, so January to June 1270 still appears as 1269. The register records ten soldi paid to the painter Dietisalvi for the books of the camarlingo and the Four. The cover came to the Archivio di Stato from the picture gallery of Siena. Lisini gives its size as 35 × 24 cm.
+
+### The Cover of 1282
+
+<figure>
+  <img src="/Images/Biccherna/biccherna-30.jpg" alt="Black-and-white plate of a painted book cover: a monk in a hooded habit sits at a counter under an arch, gathers coins with one hand and holds a purse with the other, beside a Latin inscription">
+  <figcaption>Dietisalvi di Speme, Biccherna cover for July–December 1282, with the camarlingo don Ghiffolino, tempera on poplar, 35.5 × 23.5 cm. Budapest, Museum of Fine Arts, inv. 2. Reproduced from the plate published by Lisini in 1901. Image: <a href="https://doi.org/10.11588/diglit.71511">Lisini 1901, pl. IX</a>, Universitätsbibliothek Heidelberg, public domain.</figcaption>
+</figure>
+
+A monk in a hooded habit sits at a counter under an arch with thin painted ornament. He gathers coins with his right hand and holds an open purse in the left. The figure is larger than those of 1264 and 1270 and is shown at half length. The museum calls the monk don Griffolo, of the Vallombrosan abbey of San Michele in San Donato in Siena.<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>2</sup></a> Lisini wrote Griffolino. Bruschettini calls him Ghiffolino Nazi and makes him abbot of San Donato, as the inscription does.
+
+As Lisini transcribed it in 1901, the inscription reads:
+
+> "Liber doni Grhiffollino (sic) Nazi Abbate Sancti Donati, Camerarii Comunis senensis in ultimis sex mensibus regiminis domini Guidonis Salvatici Dei gratia in Tuscia comitis palatini".
+{: .quote-latin}
+
+> The book of don Ghiffolino Nazi, abbot of San Donato, camarlingo of the commune of Siena, in the last six months of the term of messer Guido Salvatico, by the grace of God count palatine in Tuscany.
+{: .quote-translation}
+
+The register records eight soldi paid to the painter Dietisalvi on 24 July for the book of the camarlingo and the Four. The cover was number 7 in the collection of Johann Anton Ramboux, whose catalogue gave it to [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html). It has been in Budapest since 1872, as a gift of the collector Ipolyi.
+
+[Edward Garrison](/scholars.html#garrison-edward) listed the cover with a question mark in 1949. He suspected that its painter was not the Dietisalvi of 1264 and 1270 (Bellosi). [Pia Palladino](/scholars.html#palladino-pia) also considers a different painter possible. Bellosi, Bruschettini and the museum keep it under his name.
+
+A guide to the Archivio di Stato of Siena, printed in 1911, gives the painter of this cover as Guido di Dietisalvi, without an explanation.
+
+### Covers Removed from His Work
+
+A cover of 1278, with the camarlingo don Bartolomeo de Alexis, monk of San Galgano, was long given to Dietisalvi. It passed through the same Ramboux collection and was dispersed at the sale of 1867. In 1974 Anna Maria Giusti found it in the museums of Berlin and showed that it is the work of a painter named Rinaldo (Bruschettini). It is discussed on the page about [Rinaldo da Siena](/Content/Artists/XIII-c/Rinaldo-da-Siena.html).
+
+The guide of 1911 also names Dietisalvi for covers with coats of arms of 1272, 1273, 1274 and 1275. It gives the painter of the covers of 1264 and 1267 as unknown. Lisini gave the painter of the cover of 1273 as unknown. Bruschettini and the *Enciclopedia dell'Arte Medievale* count none of these covers among his surviving works.
+
+## From the Covers to the Panels
+
+### Bellosi's Proposal
+
+Bellosi began with the panels under the name of [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html). He separated a second painter, with a denser and more fluid touch, whose main works were the Galli-Dunn Madonna, the Madonna del Voto and five narrative panels in the Pinacoteca. He then looked for a name in the documents of the same years. Dietisalvi was documented in the right period, and three of his covers have figures.
+
+The comparison rests on details. Bellosi found the long pointed fingers of Ildebrandino Pagliaresi again in the left hand of the Galli-Dunn Madonna. He compared the tight curls on Pagliaresi's fur cap with the hair of the Child in the same panel, and his face with the men around Christ in the Kiss of Judas. In the cover of 1270 he pointed to the frayed edge of the cloak and the rapid brush. The cover of 1282 led him to the painted cross of the Pie Disposizioni.
+
+From these links he built a career. The Madonna of San Bernardino came first, and the cross came last, under the influence of [Cimabue](/Content/Artists/XIII-c/Cimabue.html). Bellosi described Dietisalvi as Guido's alter ego, freer and livelier than Guido, and more valued by his contemporaries. He still called him the "possible" Dietisalvi at the end of the article.
+
+### The Objections
+
+Bruschettini reached a different result in the same year. For her the covers show a painter foreign to the Byzantine manner that then prevailed in Siena. She linked him to an older tradition of Romanesque character. She named the four covers as his only known works.
+
+Giusti had taken a similar view in 1982. She denied that the cover of 1270 had any relation to the current of Guido, and connected it with the older Romanesque tradition kept alive by the illuminators of books. She named the choir books made in 1271 for Santa Maria dei Servi. In 2002 [Ada Labriola](/scholars.html#labriola-ada) compared the covers of 1264 and 1270 with one of the illuminators of the Servi books. Both views are known here through Palladino.
+
+[Hayden Maginnis](/scholars.html#maginnis-hayden) noted in 2002 how small and coarse the figures on the covers are. Palladino repeats this point in the Yale catalogue of 2023 and considers any comparison with large panels tentative. She also divides the group itself. For her the Galli-Dunn Madonna, the Madonna of San Bernardino and the Madonna del Voto are by three separate painters. She calls the painter of the Madonna del Voto "Pseudo-Dietisalvi di Speme". Barbara John had preferred the name "Master of the Madonna del Voto" in 2001.
+
+The *Enciclopedia dell'Arte Medievale* takes no single line. One passage places Dietisalvi among the painters influenced by Guido, with a reference to Bellosi. Another passage reports the attribution of the Madonna del Voto and calls it far from certain.
+
+[James Stubblebine](/scholars.html#stubblebine-james-h) had sorted the same paintings in 1964 without Dietisalvi. He gave them to several assistants in the workshop of Guido. His opinions are given below under each work.
+
+## The Attributed Works
+
+### The Madonna of San Bernardino
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-01-zoom.jpg" alt="Round-topped panel of the Virgin in a white veil and dark blue mantle with the Child in an orange tunic on her arm, two small angels in roundels on the gold ground">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to Guido da Siena, Madonna of San Bernardino, with an inscription of 1262 now lost, tempera on panel, 142 × 100 cm. Siena, Pinacoteca Nazionale, inv. 16. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0252_-_Attr._a_Guido_da_Siena_o_Dietisalvi_di_Speme,_Madonna_col_Bambino_e_due_angeli_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin wears a white veil, a red tunic with gold lines and a dark blue mantle. She bends her head towards the Child and points to him with her right hand. The Child sits on her left arm in an orange tunic with a blue sash, raises his right hand in blessing and holds a scroll. A white cloth with coloured stripes hangs below him. Two small angels appear in roundels on the gold ground. The haloes and the curved back of the throne have round settings, many of them empty.
+
+The panel was originally larger. Bellosi observed that it has been cut on at least three sides. The Italian state catalogue places the reduction towards the eighteenth century and records settings of glass paste. It gives the size as 142 × 100 cm.
+
+The painting came from the Oratory of San Bernardino, earlier the seat of the company of Santa Maria degli Angeli. In 1655 the notary Francesco di Giovanni Battista de Panichis certified an inscription on it, which said that the fraternity of the Virgin had the panel made in 1262. [Cesare Brandi](/scholars.html#brandi-cesare) published this evidence in 1933 (cited by Bellosi). The catalogue adds that the panel reached the gallery through a gift of the abbot Ciaccheri.
+
+Opinions on the date and the painter differ:
+
+- Stubblebine did not accept the date 1262 and placed the panel in the 1270s, with an assistant of Guido (Bellosi).
+- The *Enciclopedia dell'Arte Medievale* gives the painting to Guido and accepts 1262 on the documentary evidence.
+- Bellosi gives it to Dietisalvi, with a question mark, as his earliest surviving painting. He wrote cautiously that it seems to have been dated 1262.
+- The state catalogue names Guido and records Dietisalvi as another attribution.
+- Palladino sees a painter different from those of the Galli-Dunn Madonna and the Madonna del Voto.
+
+Bellosi thought the panel impossible to explain without Coppo's Madonna of 1261 in the church of the Servi. He compared the two angels in roundels with Byzantine icons, and the ornament of the throne with cloisonné enamel.
+
+### The Galli-Dunn Madonna
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-03.jpg" alt="Gabled panel of the Virgin enthroned under a trefoil arch, in a white veil, red tunic and dark mantle, with the Child on a patterned white cloth and two small angels in the upper corners">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme, Galli-Dunn Madonna, about 1280 (Italian state catalogue), tempera on panel with glass paste, 120 × 68 cm. Siena, Pinacoteca Nazionale, inv. 587. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_Speme_Madonna2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The Virgin sits on a wide throne under a trefoil arch. She wears a white veil, a red tunic and a dark mantle with gold lines. The Child sits on a white cloth with small flowers and crosses his bare legs. Large settings mark the haloes. Two small angels fill the corners beside the arch. The sides of the throne have painted panels with small arcades, leaves and eagles.
+
+The panel takes its name from Marcello Galli-Dunn, from whose collection it came in 1906. The state catalogue describes the gabled frame as original and the settings as glass paste. It measures the panel at 120 × 68 cm and records a restoration of 1997.
+
+Bellosi described the surface as heavily cleaned, so that the green preparation under the flesh now shows. This explains the green faces in the photograph. Stubblebine called the panel a secondary work derived from Guido's large Madonna in San Domenico (Bellosi). [Curt Weigelt](/scholars.html#weigelt-curt) thought in 1911 that one painter made this panel and the Madonna del Voto. Bellosi agreed on this point and made the two works the centre of his group. Palladino separates them. The state catalogue follows Bellosi's name and dates the panel about 1280.
+
+### The Madonna del Voto
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-02.jpg" alt="Half-length Virgin in a dark mantle covered with gold lines, with the blessing Child in a red tunic and dark cloak holding a scroll, under a trefoil arch on gold">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme, Madonna del Voto, date discussed, between 1262 and the 1280s, painting on panel, 112 × 82 cm. Siena Cathedral, chapel of the Madonna del Voto. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_Speme_Madonna.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The Virgin appears at half length under a trefoil arch. A dark mantle covers her head and body, and fine gold lines describe its folds. Her right hand points to the Child. He wears a red tunic under a dark cloak, blesses with his right hand and holds a white scroll in the left. No white veil appears, unlike in the two panels above.
+
+#### A fragment of a larger work
+
+The painting is part of a larger panel, sawn on all sides. Bellosi thought it almost certainly the centre of a long altarpiece, with half-length figures in five or seven compartments. He gives its size as 112 × 82 cm, and [Silvia Giorgi](/scholars.html#giorgi-silvia) gave the same measures in 2003. An unpublished conservation report by Edith Liebhauser gives 113 × 87 cm (Kayoko Ichikawa).
+
+#### The history of the painting
+
+The first records that certainly concern the painting date from 1400 and later. Two records of the thirteenth century are often connected with it, but neither mentions it.
+
+- In September 1262 the statutes of Siena asked for a place where a chapel could be built. It was to honour God, the Virgin and the saints who had given the city its victory, that is, at the battle of Montaperti.<a href="/endnotes.html#fn-montaperti" class="footnote"><sup>3</sup></a>
+- In 1267 the commune paid for wax, including candles for the feast of Saint Boniface, the day of the battle. The record mentions neither an altar nor a painting.
+- In 1420 an inventory of the cathedral records an altar of Saint Boniface for the first time.
+- In 1423 the inventory describes an old panel of the Virgin on that altar, known as the "Madonna degli occhi grossi". It calls it the former main panel of the church and mentions a predella with the story of Saint Boniface.
+- In October 1448 the council allowed the panel to be cut so that it could be carried in procession. A second permission followed in July 1455.
+- In 1451 and 1452 the sculptor Urbano da Cortona and his brother Bartolomeo received the commission to decorate its chapel.
+- In 1659 the old chapel was demolished, and in 1660 Pope Alexander VII decided to build the present one.
+- The title "Madonna del Voto" is documented from 1763. Before that the painting was called the Madonna delle Grazie.
+
+These data come from the thesis of Ichikawa (2015). She also reports two campaigns of work before 1420. Francesco and Andrea Vanni were paid in 1380 for work on a Madonna delle Grazie, perhaps a different and older painting now in the Opera. In 1400 Paolo di Giovanni Fei and Martino di maestro Agostino worked on the panel of Saint Boniface. Andrea Vanni only valued that work.
+
+#### Where it first stood
+
+The first place of the painting is disputed. The old chronicles and the inventory of 1423 connect it with the high altar, before Duccio's Maestà was set there in 1311. [Hendrik Willem van Os](/scholars.html#hendrik-willem-van-os), Bellosi, John and Ichikawa accept the high altar. Monika Butzek argued in 2001 that the panel was made for a side altar in the nave, the chapel requested in 1262. She considered the chronicle on which the other view rests unreliable. Giorgi followed her, and Ichikawa calls this the leading opinion. Ichikawa herself favours the high altar but does not exclude either solution.
+
+#### Date and painter
+
+No document gives the date of the painting. Bellosi found no support for the "dedication of 1267" that others had mentioned.
+
+- Weigelt placed it in 1261.
+- Stubblebine dated it to the 1280s and gave it to an assistant of Guido, who also painted the dossal no. 6 in Siena and a Madonna in the Accademia in Florence (Bellosi).
+- Van Os gave it to Guido himself (Bellosi).
+- Bellosi gave it to Dietisalvi, with a question mark, and saw in it a first possible echo of Cimabue.
+- Butzek dated it between 1270 and 1280, and Giorgi thought 1267 a possible date for the commission (Ichikawa).
+- Ichikawa places the commission between 1262 and 1267. Her thesis uses the name of Guido for convenience.
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-10.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-10-zoom.jpg" alt="The Madonna del Voto behind glass in a gilded frame, with metal crowns above both heads and gilded figures of angels around the frame">
+  <figcaption>The Madonna del Voto in its frame, with the crowns added above the heads of the Virgin and Child. Siena Cathedral, chapel of the Madonna del Voto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme_(attr.),_madonna_del_voto,_1267_circa_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-11.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-11-zoom.jpg" alt="Round chapel with green marble columns and marble statues in niches; the small painting hangs above the altar on a blue ground with gilded angels">
+  <figcaption>The chapel of the Madonna del Voto, Siena Cathedral, planned in 1660, with the painting above the altar. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_chigi_(siena),_madonna_del_voto_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The Outer Shutters of the Blessed Andrea Gallerani
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-12.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-12-zoom.jpg" alt="Two gabled wooden shutters, bare above and below, with a painted strip in the middle: a man in a dark cloak with a red halo stands before towers and receives four poor men and pilgrims">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme, the Blessed Andrea Gallerani and the pilgrims, outer sides of the shutters of a reliquary, about 1270 (Italian state catalogue), painting on panel, 127 × 75 cm closed. Siena, Pinacoteca Nazionale, inv. 5. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0262_-_Dietisalvi_di_Speme,_Il_beato_Andrea_Gallerani_accoglie_mendichi_e_pellegrini,_facce_esterne_di_armadio,_circa_1270.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two shutters once closed a reliquary of Andrea Gallerani. On the outside a painted strip crosses the bare wood. Gallerani stands on the left in a dark cap and cloak, with a red halo, before a pink and a blue tower. Four men come towards him from the right, and one of them wears a hat with a shell, the sign of a pilgrim. The four men have only three pairs of legs, as Stubblebine remarked. The name S. ANDREAS stands above.
+
+Gallerani died in 1251. The Domus Misericordiae, a house for the poor, pilgrims and the sick, arose in Siena about 1240.<a href="/endnotes.html#fn-casa-misericordia-siena" class="footnote"><sup>4</sup></a> He has long been called its founder, but some scholars doubt this. A papal concession for his feast came only in 1798, from Pius VI.<a href="/endnotes.html#fn-pope-pius-vi" class="footnote"><sup>5</sup></a> The *Dizionario Biografico degli Italiani*, the source for these facts, calls the shutters the oldest work dedicated to him and dates them no later than the last decade of the thirteenth century.
+
+Bellosi separated two painters. He gave the inner sides to Guido and the outer sides to the painter of the Galli-Dunn Madonna. Stubblebine had given both sides to one assistant, the Master of Saint Peter, about 1275 (Bellosi). Weigelt thought that these shutters and those with Saint Clare were by one hand, about 1250. The state catalogue follows Bellosi. The inner sides are shown on the page about Guido da Siena.
+
+### Five Panels from Badia Ardenga
+
+Twelve small panels with scenes from the childhood and the Passion of Christ came from Badia Ardenga, a former abbey south of Siena. They are now divided among Siena, Altenburg, Paris, Princeton and Utrecht. Five are in the Pinacoteca Nazionale of Siena. Bellosi gave these five to the second painter, later his Dietisalvi, and the other seven to Guido.
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-18.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-18-zoom.jpg" alt="Five small painted panels fixed to a white museum wall with gaps between them">
+  <figcaption>The five panels from Badia Ardenga on display in Siena, Pinacoteca Nazionale, inv. 9–13. Photo: <a href="https://commons.wikimedia.org/wiki/File:Guido_da_siena_e_dietisalvi_di_speme,_frammenti_di_un_dossale_da_badia_di_ardenga,_già_nel_duomo_di_siena_(IIa_metà_XIII_sec).JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-13.jpg" alt="Herod looks out from a window on the right while soldiers kill children in front of a group of mothers on the left">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to Guido da Siena, Massacre of the Innocents, 1270–1280, painting on panel, 33 × 40 cm. Siena, Pinacoteca Nazionale, inv. 9. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_Da_Siena_-_Massacre_of_the_Innocents_-_WGA10981.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+In the Massacre of the Innocents Herod gives his order from a window. The mothers crowd together on the left, and a soldier in red stands before them. The panel has lost seven centimetres on the left. Stubblebine saw the hand of an assistant working on Guido's design.
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-14.jpg" alt="Judas embraces Christ in front of a crowd with lances and lanterns, while a bearded man in blue with a club strides at the right">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to Guido da Siena, Kiss of Judas, 1270–1280, painting on panel, 34 × 32.5 cm. Siena, Pinacoteca Nazionale, inv. 10. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_Da_Siena_-_Kiss_of_Judas_-_WGA10987.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+In the Kiss of Judas the traitor throws his arms around Christ. Lances, axes and lanterns rise behind them, and a bearded man in blue with a club stands on the right. The left side has lost 14.5 centimetres. Stubblebine recognised Guido only in Christ and the man with the club.
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-15.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-15-zoom.jpg" alt="Christ on the cross with the Virgin in a black mantle and Saint John on the left, and the centurion with raised arm before a crowd of soldiers on the right">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to Guido da Siena, Crucifixion, 1270–1280, painting on panel, 33 × 48 cm. Siena, Pinacoteca Nazionale, inv. 11. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_Da_Siena_-_Crucifixion_-_WGA10990.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+In the Crucifixion the Virgin and Saint John stand on the left. On the right the centurion raises his arm towards Christ, with the soldiers behind him. Stubblebine gave Christ and the Virgin to Guido and the rest to an assistant. He connected the composition with Cimabue's Crucifixion in Assisi.
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-16.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-16-zoom.jpg" alt="Badly damaged panel: the dead Christ is taken down from the cross in the centre, a woman in blue stands at the right, and large areas of paint are lost">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to Guido da Siena, Deposition, 1270–1280, painting on panel, 33.5 × 47 cm. Siena, Pinacoteca Nazionale, inv. 12. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_Da_Siena_-_Deposition_-_WGA10991.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-17.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-17-zoom.jpg" alt="Damaged panel: mourners with haloes bend over the body of Christ between two steep hills with trees on a gold ground">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to Guido da Siena, Entombment, 1270–1280, painting on panel, 34 × 47.5 cm. Siena, Pinacoteca Nazionale, inv. 13. Image: <a href="https://commons.wikimedia.org/wiki/File:Guido_Da_Siena_-_Entombment_-_WGA10992.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The Deposition and the Entombment are the most damaged. In the first the dead Christ is lowered into the arms of the mourners. In the second the mourners bend over his body between two steep hills. Stubblebine gave both to assistants on Guido's design, found them much repainted, and thought the trees later additions.
+
+#### The question of the painter
+
+The state catalogue dates the five panels between 1270 and 1280. It names Dietisalvi, but it also states that they have generally been given to Guido. It says that the exhibition of 2003 in Siena included them in the work of Dietisalvi, and that [Miklós Boskovits](/scholars.html#boskovits-miklos) returned them to Guido in 2008. Palladino finds Bellosi's division of the twelve panels between two painters unconvincing, and sees no evidence of Guido's hand in them. She refers to John, who found a single vision in the whole complex.
+
+#### The question of the altarpiece
+
+The abbey church is the first recorded home of the panels. In 1575 the visitor Francesco Bossi saw there, on the only altar, a panel painted with the Passion of Christ (Stubblebine).<a href="/endnotes.html#fn-francesco-bossi" class="footnote"><sup>6</sup></a> Five panels entered the gallery of Siena in 1843. The sources disagree on the site of the abbey: Weigelt, Ichikawa and the state catalogue place it near Montalcino, and Stubblebine near Murlo.
+
+The panels were probably made for another place. Weigelt and Stubblebine joined them to Guido's Madonna of San Domenico. Bellosi suggested instead that they formed the back of a double-sided altarpiece for the high altar of Siena Cathedral, with the Madonna del Voto on the front. He took the idea of such an altarpiece from Van Os. The cathedral origin is a hypothesis. An exhibition in Altenburg in 2001 presented a reconstruction by John and Holger Manzke, with the scenes around the Madonna del Voto on a single gabled panel (Ichikawa). Giorgi questioned the link with the Madonna del Voto in 2003, and [Norman Muller](/scholars.html#muller-norman-e) defended it in 2004 on technical grounds (Palladino). Boskovits left the Madonna del Voto out of the complex in 2008 (Ichikawa).
+
+### The Shutters with Saint Clare and Other Saints
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-19.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-19-zoom.jpg" alt="Two gabled shutters with four scenes on gold: the stigmata of Saint Francis, the flaying of Saint Bartholomew, Saint Clare and her nuns above falling soldiers, and Saint Catherine at the wheel">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to Guido da Siena, shutters of a reliquary with scenes of Saints Francis, Bartholomew, Clare and Catherine, about 1280 (Italian state catalogue), painting on panel, 127 × 76.5 cm. Siena, Pinacoteca Nazionale, inv. 4. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0245_-_Dietisalvi_di_Speme,_Dittico_di_S._Chiara,_ca_1280_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Four scenes fill these shutters. Saint Francis receives the stigmata at the upper left. A king watches the flaying of Saint Bartholomew at the upper right. Below, Saint Clare and her nuns drive the Saracens from the walls of their convent, and Saint Catherine stands at the wheel. The panels came from the commune of Siena in 1866.
+
+Bellosi linked the shutters to his group, although he found them closer to Guido than the other works. He compared the seraph above Saint Francis with the angels of the Galli-Dunn Madonna. The king under his arch, and the thin white lines of the buildings, reminded him of the covers of the Biccherna. Stubblebine had made the shutters an early work of Guido, about 1260. Other critics usually dated them later (Bellosi). The state catalogue gives them to Dietisalvi, about 1280, and measures them at 127 × 76.5 cm.
+
+### The Madonna in Arezzo
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-05-zoom.jpg" alt="Tall round-topped panel of the Virgin on a red throne with a curved back, in a white veil and dark mantle, with the Child in an orange tunic on her left arm">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme; also attributed to assistants of Guido da Siena, Madonna and Child enthroned, second half of the thirteenth century, tempera on panel, 198 × 122 cm. Arezzo, Museo Nazionale d'Arte Medievale e Moderna. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_madonna_col_bambino_in_trono,_1270-80_ca._da_s._francesco,_arezzo,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-20.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-20-zoom.jpg" alt="Upper half of the panel: the Virgin in a white veil points to the blessing Child in an orange tunic; coloured stones are set in the haloes and the throne">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme, Madonna and Child enthroned, upper half. Arezzo, Museo Nazionale d'Arte Medievale e Moderna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_madonna_col_bambino_in_trono,_1270-80_ca._da_s._francesco,_arezzo,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel shows the full figure of the Virgin on a throne with a curved red back. She wears a white veil, a red tunic and a dark mantle. The Child sits on her left arm on a white cloth, in an orange tunic with a white sash, and blesses. Greek letters stand on the gold beside the Virgin's halo. The coloured settings are not original. The restorer Fiscali replaced lost pieces of glass paste before 1920.
+
+According to the state catalogue the panel came first from Poggio del Sole. Vasari saw it in the chapel of the Conception in San Francesco in Arezzo and gave it to [Margarito](/Content/Artists/XIII-c/Margarito.html). Later it passed through the church of Sant'Ignazio and the town gallery. Garrison gave it to Guido and his collaborators. Stubblebine gave it to an assistant, the Master of San Bernardino, in the early 1270s. The *Enciclopedia dell'Arte Medievale* gives it to Guido himself.
+
+Bellosi judged it a second version of the Madonna of San Bernardino by the same painter, with variations and in poor condition. He used it to show how that cut panel may once have looked. He found the hair of the Child here closest to the Madonna del Voto.
+
+### The Cross of the Pie Disposizioni
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-21.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-21-zoom.jpg" alt="Painted cross with the dead Christ, his head bowed on a gold halo and his body curved, beside panels with a red and dark lozenge pattern; the ends of the cross are plain blue">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme, painted cross, dated by Garrison between 1280 and 1290, painting on panel. Siena, Società di Esecutori di Pie Disposizioni. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Siena,_museo_pie_disposizione,_crocifisso_di_dietisalvi_di_speme.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The dead Christ hangs with his head on his shoulder and his body in a strong curve. A transparent cloth covers his hips. The panels beside the body have a red and dark lozenge pattern, and the ends of the cross are plain. The sources read for this page give no measurements.
+
+The cross came from the chapel of San Nicola near the asylum of Siena. [Raimond van Marle](/scholars.html#van-marle-raimond) suggested that it is the cross that Alessandro da Morrona described in 1812 in the nearby church of the Servi, as a work of Giunta Pisano or his school. Bellosi considered this possible.
+
+All critics have seen the influence of Cimabue in it, according to Bellosi. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) dated it not before the last decade of the thirteenth century. She placed it near the crosses of San Gimignano and of the [Master of the Loeser Crucifix](/Content/Artists/XIII-c/Maestro-del-Crocifisso-Loeser.html). Garrison dated it between 1280 and 1290. [Enzo Carli](/scholars.html#carli-enzo) placed it in the circle of the Rucellai Madonna. Bellosi made it the last work of Dietisalvi. He compared the thin beard and the hooked nose of Christ with don Ghiffolino on the cover of 1282.
+
+### The Crypt of Siena Cathedral
+
+Two groups of wall paintings must be kept apart here. The first is a set of fragments published by Carli in 1977 and known to Bellosi in 1991. The second is the larger cycle found after work began in 1999.
+
+#### The fragments known in 1991
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-22.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-22-zoom.jpg" alt="Wall painting of Judas in a pale robe embracing Christ in front of a crowd, with Peter crouching at the lower left and a headless figure in a short red tunic at the right">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme, Kiss of Judas, wall painting. Siena Cathedral, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme_(attr.),_bacio_di_giuda,_1280_circa_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the Kiss of Judas the traitor wraps his arms around Christ, whose blue mantle is edged with gold. A crowd stands behind them. A man with a gold halo, probably Peter, bends over a smaller figure at the lower left. A figure in a short red tunic on the right has lost its head.
+
+Carli compared the scene with the panel of the same subject from Badia Ardenga, and also with the two pairs of shutters. Bellosi agreed. Bellosi pointed to the gold lines that cover even the robe of Judas. He compared the blessing hand of Christ with the hand of the Child in the Madonna of San Bernardino.
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-23.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-23-zoom.jpg" alt="Damaged wall painting with the Washing of the Feet: figures around a large yellow basin, and a narrow strip with fragments of other figures at the far left">
+  <figcaption>Wall with the Washing of the Feet, and at the far left the fragment of the Last Supper, Sienese painters, second half of the thirteenth century, wall painting. Siena Cathedral, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_senese,_lavanda_dei_piedi,_1280_circa_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-23-d01.jpg" alt="Fragment of wall painting: a hand held to a bearded face at the top, a second hand on white cloth, and a bowed head with a halo below">
+  <figcaption>Attributed by Bellosi, with a question mark, to Dietisalvi di Speme, fragment of the Last Supper, wall painting. Siena Cathedral, crypt. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_senese,_lavanda_dei_piedi,_1280_circa_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Very little remains of the Last Supper. A hand held to a face survives at the top, and a second hand and a bowed head with a halo survive below. Bellosi compared the tubular fingers with the hands of the Madonna of San Bernardino. The *Enciclopedia dell'Arte Medievale* reports that the paintings of the crypt have been placed near a gifted collaborator of Guido.
+
+#### The cycle found after 1999
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-24.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-24-zoom.jpg" alt="Wall painting of the Deposition on a deep blue ground: Christ is lowered from the cross by men on a ladder, with mourners in red and blue on both sides">
+  <figcaption>Sienese painter, Deposition from the Cross, last quarter of the thirteenth century, wall painting. Siena Cathedral, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Deposition_of_the_Cross_-_Crypt_-_Duomo_-_Siena_2016.jpg">José Luiz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-25.jpg" data-zoom-src="/Images/Dietisalvi-di-Speme/dietisalvi-di-speme-25-zoom.jpg" alt="Interior of the crypt with painted walls in two registers above an ornamental band, a modern wooden floor and steel supports">
+  <figcaption>The south wall of the painted rooms under Siena Cathedral, Sienese painters, second half of the thirteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:South_wall_-_Crypt_-_Duomo_-_Siena_2016.jpg">José Luiz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Work ordered by the Opera della Metropolitana in 1999 led to the discovery of a large painted space under the choir. Scenes from the Old Testament fill the upper register, and scenes from the New Testament the lower one. The Opera names Guido da Siena, Dietisalvi di Speme, [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html) and Rinaldo da Siena as examples of the painters who worked there. It labels the single scenes only as the work of a Sienese painter. A division among the painters was proposed in the catalogue of the Duccio exhibition of 2003 (cited by Palladino).
+
+### Related Works
+
+Palladino gives three more works to her "Pseudo-Dietisalvi". They are the Crucifixion at Yale, the Last Judgment in Grosseto and the Flagellation from Badia Ardenga, now in Altenburg. She finds links between them and the crypt, the outer sides of the two pairs of shutters and the panels in Siena. Bellosi gave all three to Guido, and they are shown on the page about Guido da Siena.
+
+## Sources
+
+**Documents and early sources**
+
+Siena, Archivio di Stato, registers of the Biccherna, payments and taxes concerning Dietisalvi, 1259–1291 (known here through Romagnoli, Lisini 1901 and Bruschettini).
+
+Siena, Biblioteca comunale, ms C.VII.20, c. 131, copy by Giovan Girolamo Carli of a payment of 1250, about the middle of the eighteenth century (cited by Bruschettini).
+
+Siena Cathedral, statutes of 1262, inventories of 1420 and 1423, and deliberations of 1448 and 1455 (quoted by Ichikawa).
+
+Bossi, Francesco, visitation of 1575 (quoted by Stubblebine from Brandi).
+
+Della Valle, Guglielmo, *Lettere sanesi*, I, Venice, 1782, p. 273 (cited by Bruschettini and Romagnoli).
+
+Da Morrona, Alessandro, *Pisa illustrata nelle arti del disegno*, III, Livorno, 1812, p. 149 (cited by Bellosi).
+
+De Angelis, *Ragguaglio del nuovo Istituto delle belle arti*, Siena, 1816, pp. 17–18 (cited by Bruschettini).
+
+Romagnoli, Ettore, *Biografia cronologica de' bellartisti senesi*, about 1835, facsimile edition, Florence, 1976, I, pp. 155–169 (read in the transcription of the Fondazione Memofonte).
+
+**Modern studies**
+
+Bagnoli, Alessandro, Bartalini, Roberto, Bellosi, Luciano, and Laclotte, Michel (editors), *Duccio. Alle origini della pittura senese*, exhibition catalogue, Cinisello Balsamo, 2003, pp. 107–147 (cited by Palladino).
+
+Bellosi, Luciano, "Per un contesto cimabuesco senese: a) Guido da Siena e il probabile Dietisalvi di Speme", *Prospettiva*, 61, 1991, pp. 6–20.
+
+Boskovits, Miklós, "Guido da Siena", in *Maestri senesi e toscani nel Lindenau-Museum di Altenburg*, exhibition catalogue, Siena, 2008, pp. 13–25 (cited by Ichikawa).
+
+Brandi, Cesare, "Una Madonna del 1262 ed ancora il problema di Guido da Siena", *L'Arte*, 1933, pp. 3–13 (cited by Bellosi).
+
+Bruschettini, Daniela, "Diotisalvi di Speme", in *Dizionario Biografico degli Italiani*, 40, Rome, Istituto della Enciclopedia Italiana, 1991.
+
+Butzek, Monika, "Per la storia delle due 'Madonne delle Grazie' nel duomo di Siena", *Prospettiva*, 103–104, 2001, pp. 97–109 (cited by Ichikawa).
+
+Carli, Enzo, "Affreschi senesi del Duecento", in *Scritti di storia dell'arte in onore di Ugo Procacci*, I, Milan, 1977, pp. 82–93 (cited by Bellosi and the *Enciclopedia dell'Arte Medievale*).
+
+Crowe, Joseph Archer, and Cavalcaselle, Giovanni Battista, *A New History of Painting in Italy*, I, London, 1864, pp. 179–180.
+
+*Enciclopedia dell'Arte Medievale*, "Siena", section on painting and miniature, Rome, Istituto della Enciclopedia Italiana, 1999.
+
+Garrison, Edward B., *Italian Romanesque Panel Painting*, Florence, 1949, nos 583, 622, pp. 17, 225–226 (cited by Bellosi and Bruschettini).
+
+Garrison, Edward B., "Toward a New History of the Siena Cathedral Madonnas", in *Studies in the History of Mediaeval Italian Painting*, IV, Florence, 1960, pp. 5–22 (cited by Bellosi and Ichikawa).
+
+Giorgi, Silvia, "Dietisalvi di Speme, Madonna col Bambino ('Madonna del Voto')", in *Duccio. Siena fra tradizione bizantina e mondo gotico*, edited by Alessandro Bagnoli and others, Milan, 2003, pp. 38–41 (cited by Ichikawa).
+
+Giusti, Anna Maria, "Una biccherna…", *Commentari*, 25, 1974, pp. 275–278 (cited by Bruschettini and Palladino).
+
+Giusti, Anna Maria, in *Il gotico a Siena*, exhibition catalogue, Florence, 1982, pp. 37–38 (cited by Bruschettini and Palladino).
+
+Heywood, William, *A Pictorial Chronicle*, Siena, 1902, pp. 23, 32–33, 106 (cited by Bruschettini).
+
+Ichikawa, Kayoko, *Guido da Siena's Narrative Panels and the Madonna del Voto: The Formation of the Marian Civic Identity in Sienese Art c. 1260*, doctoral thesis, University of Warwick, 2015.
+
+John, Barbara, Manzke, Holger, and Penndorf, Jutta, *Claritas. Das Hauptaltarbild im Dom zu Siena nach 1260. Die Rekonstruktion*, Altenburg, 2001 (cited by Palladino).
+
+Labriola, Ada, De Benedictis, Cristina, and Freuler, Gaudenz, *La miniatura senese, 1270–1420*, ed. Cristina De Benedictis, Milan, 2002, pp. 14, 256–258 (cited by Palladino).
+
+*Le Biccherne*, Rome, 1984, pp. 22, 46, 50, 52, 62 (cited by Bruschettini).
+
+Lisini, Alessandro, "Notizie di Duccio pittore", *Bullettino senese di storia patria*, 5, 1898, pp. 39–41 (cited by Bruschettini).
+
+Lisini, Alessandro, *Le tavolette dipinte di Biccherna e di Gabella del R. Archivio di Stato in Siena*, Siena, 1901, plates III–VI and IX.
+
+Maetzke, Anna Maria, in *Arte nell'Aretino*, exhibition catalogue, Florence, 1979, pp. 14–20 (cited by Bellosi).
+
+Maginnis, Hayden B. J., "Everything in a Name? or The Classification of Sienese Duecento Painting", in *Italian Panel Painting of the Duecento and Trecento*, edited by Victor Schmidt, Washington, 2002, pp. 471–485 (cited by Palladino).
+
+Milanesi, Gaetano, *Sulla storia dell'arte toscana*, Siena, 1873, pp. 43, 95 (cited by Bruschettini).
+
+Morandi, *Le Biccherne senesi*, Siena, 1964, pp. 36, 38, 40 (cited by Bruschettini).
+
+Muller, Norman E., "Guido da Siena's *Annunciation* in Context", *Record of the Art Museum, Princeton University*, 63, 2004, pp. 28–39 (cited by Palladino and Ichikawa).
+
+Palladino, Pia, "'Pseudo-Dietisalvi di Speme', *The Crucifixion with the Penitent Magdalen*", in Laurence Kanter and Pia Palladino, *Italian Paintings at the Yale University Art Gallery*, New Haven, Yale University Art Gallery, 2023.
+
+Pigler, *Katalog der Galerie Alter Meister*, Budapest, 1967, p. 190 (cited by Bruschettini).
+
+R. Archivio di Stato in Siena, *La sala della mostra e il museo delle tavolette dipinte della Biccherna e della Gabella*, Siena, Lazzeri, 1911, pp. 67–68, 79.
+
+Sandberg-Vavalà, Evelyn, *La croce dipinta italiana e l'iconografia della passione*, Verona, 1929, p. 811 (cited by Bellosi).
+
+Stubblebine, James H., *Guido da Siena*, Princeton, Princeton University Press, 1964 (pp. 21–60 consulted; pp. 61–81 cited by Bellosi).
+
+Torriti, Piero, catalogue of the Pinacoteca Nazionale of Siena, 1990, pp. 11, 16 (cited by the Catalogo generale dei beni culturali).
+
+Van Marle, Raimond, *The Development of the Italian Schools of Painting*, I, The Hague, 1923, p. 316 (cited by Bellosi).
+
+Van Os, Hendrik Willem, *Sienese Altarpieces 1215–1460*, I, Groningen, 1984, pp. 17–20 (cited by Bellosi and Ichikawa).
+
+Weigelt, Curt, *Duccio di Buoninsegna*, Leipzig, 1911, pp. 211–229.
+
+Weigelt, Curt, "Guido da Siena's Great Ancona: A Reconstruction", *The Burlington Magazine*, 59, 1931, pp. 15–22 (cited by Bellosi and Ichikawa).
+
+Zarrilli, Carla, "Gallerani, Andrea", in *Dizionario Biografico degli Italiani*, Rome, Istituto della Enciclopedia Italiana, 1998.
+
+**Museum records**
+
+Budapest, Museum of Fine Arts, [inv. 2](https://www.mfab.hu/artworks/9712/); Catalogo generale dei beni culturali, records for Siena, Pinacoteca Nazionale, inv. 4, 5, 9–13, 16 and 587, and for the Madonna in Arezzo; Opera della Metropolitana, Siena, page on the [crypt](https://operaduomo.siena.it/en/crypt/) (consulted in December 2026).
