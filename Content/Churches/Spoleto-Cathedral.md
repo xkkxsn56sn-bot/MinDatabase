@@ -121,6 +121,8 @@ scholars:
     url: "/scholars.html#toscano-bruno"
   - title: "Venturi, Adolfo"
     url: "/scholars.html#venturi-adolfo"
+  - title: "Wadding, Luke"
+    url: "/scholars.html#wadding-luke"
 ---
 
 ## Introduction
@@ -403,6 +405,20 @@ The cathedral keeps a letter written by Saint Francis<a href="/endnotes.html#fn-
   <figcaption>Saint Francis of Assisi, <em>Autograph letter to Brother Leo</em>. Ink on goatskin parchment, 13 × 6 cm, nineteen lines. Spoleto, Cathedral of Santa Maria Assunta, Chapel of the Relics. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spoleto_-_Duomo,_lettera_autografata_da_S._Francesco.jpg">Luca Aless</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The Latin text is given here as the Franciscan editors of Quaracchi printed it in 1904:
+
+> F. Leo, F. Francisco tuo salutem et pacem.<br>
+> Ita dico tibi, fili mi, et sicut mater, quia omnia verba, quae diximus in via, breviter in hoc verbo dispono et consilio, et si te post oportet propter consilium venire ad me, quia ita consilio tibi: In quocumque modo melius videtur tibi placere Domino Deo et sequi vestigia et paupertatem suam, faciatis cum benedictione Domini Dei et mea obedientia. Et, si tibi est necessarium propter animam tuam aut aliam consolationem tuam, et vis, Leo, venire ad me, veni.
+
+In English:
+
+> Brother Leo, your brother Francis wishes you health and peace.<br>
+> I speak to you, my son, also as a mother, because all the words that we said on the road I put briefly into this word and advice. And if afterwards you need to come to me for advice, this is how I advise you: in whatever way it seems best to you to please the Lord God, and to follow his footsteps and his poverty, do it with the blessing of the Lord God and with my obedience. And if it is necessary for you, for your soul or for some other comfort of yours, and you wish, Leo, to come to me, come.
+
+The first line is unusual. Its Latin words seem to make Leo greet Francis. The Quaracchi editors explain them as an Italian way of writing, in which Francis is the sender, and the translation follows them. Paschal Robinson, who translated the letter in 1906, thought that Francis was asking Leo for a greeting.
+
+Some words are hard to read, and the editions differ. Before *oportet* the Quaracchi editors print *si te post*, where [Luke Wadding](/scholars.html#wadding-luke) had read *si postea* and Faloci Pulignani, with a doubt, *si dopo*. On the parchment the words near the end stand in another order, *animam tuam propter aliam consolationem tuam*, "your soul, for the sake of some other comfort of yours".
+
 The letter is shown in the Chapel of the Relics, in a reliquary shaped like a small temple.
 
 <figure>
@@ -495,6 +511,8 @@ Serafini, notes on the history of Spoleto, 17th century (cited by Sordini 1908).
 
 Fontana, Pietro, *Descrizione della chiesa metropolitana di Spoleto*, Spoleto, Vincenzo Bossi, 1848.
 
+*Opuscula sancti patris Francisci Assisiensis*, edited by the Fathers of the Collegium S. Bonaventurae, Quaracchi, 1904, p. 116 and pp. 193–194 (the Latin text of the letter of Saint Francis; also the source for the readings of Wadding and Faloci Pulignani).
+
 Sansi, Achille, "Iscrizioni antiche spoletine", pp. 255 ff.; the copy consulted does not carry the title of the book.
 
 **Modern studies**
@@ -506,6 +524,8 @@ Guardabassi, Mariano, *Indice-guida dei monumenti pagani e cristiani riguardanti
 Sansi, Achille, *Documenti storici inediti in sussidio delle memorie umbre*, Foligno, 1879 (cited by Savi and Lunghi).
 
 Faloci Pulignani, Michele, *Una pagina di arte umbra*, Foligno, 1903 (cited by the national catalogue and by Gangemi).
+
+Robinson, Paschal, *The Writings of Saint Francis of Assisi*, Philadelphia, 1906, pp. 130–133.
 
 Sordini, 1906, pp. 46–47 (cited by the national catalogue).
 
