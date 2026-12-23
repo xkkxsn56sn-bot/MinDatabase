@@ -443,7 +443,16 @@ Bicci di Lorenzo and his assistant Stefano d'Antonio declared work in this chape
 
 Fra Angelico painted the great Crucifixion in the chapter house of San Marco. John is one of the saints who kneel at the foot of the crosses. He is dressed in grey-brown. He covers his face with one hand and lays the other on his chest. The *Dizionario Biografico* names him among the figures.
 
-### XIV. Neri di Bicci, John enthroned among Vallombrosan saints
+### XIV. Filippo Lippi or Fra Diamante, the choir of Prato cathedral
+
+<figure data-no-download>
+  <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-82.jpg" alt="A bearded, tonsured monk with a dark halo, in a wide grey habit with a hood, stands in a painted niche with columns, a round arch and a coffered ceiling; he turns his head towards a cross with lobed ends that he holds up in his left hand, and rests his right hand on the short crossbar of a faded staff; an inscription in capitals runs along the base below him.">
+  <figcaption>Filippo Lippi or Fra Diamante, Saint John Gualbert, 1452–1465. Prato, cathedral, choir. Image: Diocesi di Prato, reproduced with permission.</figcaption>
+</figure>
+
+Filippo Lippi, or his helper Fra Diamante, painted John in the choir of the cathedral of Prato, 1452–1465.
+
+### XV. Neri di Bicci, John enthroned among Vallombrosan saints
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-26.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-26-zoom.jpg" alt="A large arched fresco: under a painted architecture with a starry dome, columns and a coffered arch, a bearded monk in a dark habit sits enthroned before a gold cloth, holding an open book and a staff; groups of monks in dark habits stand at both sides, with a cardinal in red and a bishop with a mitre among them; a monk kneels at the lower left; two roundels with prophets are set in the spandrels.">
@@ -471,7 +480,7 @@ John sits under a painted vault with stars. He holds a slender staff and shows t
 
 The state catalogue lists the saints and blessed of the order who stand around him. Among them are Bernardo degli Uberti in cardinal's red, Atto, Pietro Igneo, Rustico, Torello of Poppi, Benedetto Cerretani and Migliore. Abbot Toschi kneels at the lower left.
 
-### XV. Domenico di Michelino, altarpiece
+### XVI. Domenico di Michelino, altarpiece
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-47.jpg" alt="The Virgin in a red dress and dark blue cloak sits on a marble throne with the naked Child; three saints stand on each side on a gold ground; the last at the right is a bearded monk in grey with a small gold cross and a dark book; two vases of flowers stand in front.">
@@ -480,7 +489,7 @@ The state catalogue lists the saints and blessed of the order who stand around h
 
 John stands at the far right, in a grey habit, with a cross and a dark book. The other saints are Lawrence, Anthony Abbot, Julian, Lucy and Cyriacus. The Zeri catalogue dates the panel 1458 and gives its size as 167 × 167 cm. Berenson had given it to Andrea di Giusto in 1936.
 
-### XVI. Embroidered roundel from Santa Verdiana
+### XVII. Embroidered roundel from Santa Verdiana
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-48.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-48-zoom.jpg" alt="A round embroidery in silk and gold thread: Christ crowns the Virgin on a wide throne with a red patterned cloth; angels with musical instruments surround them; a woman saint with a snake stands at the left and a small monk in brown at the right; a wide gold border encloses the scene.">
@@ -489,7 +498,7 @@ John stands at the far right, in a grey habit, with a cross and a dark book. The
 
 This roundel in silk and gold thread shows the Coronation of the Virgin. Saint Verdiana stands at the left, with a snake beside her. John stands opposite, small and in a brown habit, behind Christ's shoulder. The other figures are angels, most of them with musical instruments. The Cleveland museum dates the work 1459. The Zeri catalogue records the cartoon as the work of Paolo Schiavo, and the provenance as the Vallombrosan nunnery of Santa Verdiana in Florence.
 
-### XVII. Alesso Baldovinetti, Trinity with Benedict and John
+### XVIII. Alesso Baldovinetti, Trinity with Benedict and John
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-49.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-49-zoom.jpg" alt="A wide altarpiece: God the Father, in black, holds the cross with the crucified Christ, ringed by red and white angels; two bearded monks in dark habits kneel at the lower left and right; a skull lies at the foot of the cross; angels hold back a patterned curtain.">
@@ -498,7 +507,7 @@ This roundel in silk and gold thread shows the Coronation of the Virgin. Saint V
 
 Bongianni Gianfigliazzi ordered the altarpiece in 1470 for the high altar of Santa Trinita. Baldovinetti finished it in 1472 and received 89 florins. The Father holds the cross among red and white angels. Benedict kneels at the left with a bundle of rods, and John at the right with the crossbar staff. The state catalogue gives 235 × 280 cm.
 
-### XVIII. Shutter of a tabernacle in San Miniato
+### XIX. Shutter of a tabernacle in San Miniato
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-41.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-41-zoom.jpg" alt="A narrow panel with an arched top behind glass: a young monk with a tonsure and a gold halo, in a brown habit, lit by reflections on the glass, closes one hand on an object now hard to read and holds a red book in the other; the surface is worn and dark.">
@@ -507,7 +516,7 @@ Bongianni Gianfigliazzi ordered the altarpiece in 1470 for the high altar of San
 
 A young monk with a halo carries a red book. The panel is one of a pair of shutters, 66 × 27 cm; the other shows Saint Miniatus. The state catalogue gives them to a Tuscan workshop between the fifteenth and the sixteenth centuries. It also reports the name of Antonio di Francesco, proposed in the nineteenth century.
 
-### XIX. Two printed images
+### XX. Two printed images
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-51.jpg" alt="A woodcut of a half-length monk with a halo and a cap, in a hooded habit, holding a crozier in one hand and pointing with the other; above him the printed words “S. Joannes gualbertus monachus”.">
@@ -525,7 +534,7 @@ Giambullari's poem had a picture made for the subject. The copy in Florence is u
 
 Villoresi reports an edition of 1497 with three woodcuts designed by Bartolomeo di Giovanni. The poem was ordered by Don Bartolomeo, prior of Santa Verdiana.
 
-### XX. Perugino, the Vallombrosa altarpiece
+### XXI. Perugino, the Vallombrosa altarpiece
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-53.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-53-zoom.jpg" alt="A tall altarpiece with a rounded top: God the Father in a circle above, the Virgin seated in a yellow glory among angels with musical instruments, and four saints standing in a landscape below; the frame stands on a base with two small portraits.">
@@ -541,7 +550,7 @@ Perugino signed and dated this Assumption in 1500. It stood on the high altar of
 
 John is the second from the left. He is clean-shaven and wears a black cope with a red border over his habit. He holds a small cross, leans on a tall staff and looks up.
 
-### XXI. Leaf from an antiphonary
+### XXII. Leaf from an antiphonary
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-27.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-27-zoom.jpg" alt="A large parchment leaf with square notes on red staves and Latin text in Gothic letters: at the upper left, a large initial in pink, blue and green encloses a scene in front of an altar with a crucifix; a young man with a halo stands at the left, in mail under a blue tunic, with a horse behind him, and a man in red kneels before him; flowers and leaves run down the left margin.">
@@ -557,7 +566,7 @@ The leaf comes from an antiphonary, a book of chants for the office. The museum 
 
 John stands at the left. He wears mail under a blue tunic, and a horse looks in behind him. The man in red kneels and stretches out his hands. The crucifix stands on the altar between two lights, and its base carries the letters "YHS".
 
-### XXII. Raffaellino del Garbo, Coronation of the Virgin
+### XXIII. Raffaellino del Garbo, Coronation of the Virgin
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-69.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-69-zoom.jpg" alt="A tall arched altarpiece: Christ crowns the Virgin among angels in a golden light; below stand a bearded monk in a rich cope, a bishop, a monk in brown with a crucifix, and a cardinal in red.">
@@ -573,7 +582,7 @@ The altarpiece came from San Salvi. It was in the Louvre before it passed to the
 
 John faces the viewer in a brown habit. He holds a wooden crucifix in one hand and rests the other on the head of his staff.
 
-### XXIII. Marco Palmezzano, John before the crucifix
+### XXIV. Marco Palmezzano, John before the crucifix
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-64.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-64-zoom.jpg" alt="An altarpiece in a carved gilt frame: a crucifix stands on an altar under an open arch; a young man in armour stands at the left with a kneeling man in mail beside him; a woman in yellow and pink stands at the right with a jar.">
@@ -589,7 +598,7 @@ The altarpiece is in the abbey of San Mercuriale at Forlì. John is a young man 
 
 He rests his hand on the shoulder of the pardoned man, who kneels in mail beside him. The state catalogue describes the group in the same way.
 
-### XXIV. Benedetto da Rovezzano, the unfinished tomb
+### XXV. Benedetto da Rovezzano, the unfinished tomb
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-55.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-55-zoom.jpg" alt="A marble relief: a monk in a wide habit, without a head, bends over a man lying in a curtained bed; a winged demon without a head flies off above; a veiled woman and a bearded man look out behind the bed; monks, several without heads, stand at both sides.">
@@ -654,7 +663,7 @@ A lunette in grey stone over a door at San Salvi belongs to the same years. The 
 
 Other pieces of the tomb were built into a tabernacle for relics in the same church.
 
-### XXV. Baldassarre Carrari, Coronation of the Virgin
+### XXVI. Baldassarre Carrari, Coronation of the Virgin
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-71.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-71-zoom.jpg" alt="A tall arched altarpiece: Christ crowns the Virgin among small angels under a dove; below stand a monk with a long white beard, a bishop with a model of a town, a monk in black with a cross and a cardinal in red with a book.">
@@ -675,7 +684,7 @@ Carrari signed this altarpiece in 1512 for San Mercuriale at Forlì. It is now i
 
 John is an old man with a white beard. He holds a metal crucifix. The head of his staff is carved as a lion's head at one end and a paw at the other.
 
-### XXVI. Benedetto Buglioni, Virgin and Child with Francis and John
+### XXVII. Benedetto Buglioni, Virgin and Child with Francis and John
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-63.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-63-zoom.jpg" alt="An arched relief in glazed terracotta: the Virgin in blue sits with the Child on a stepped throne under three winged heads; a friar with a book stands at the left; at the right a tonsured monk in a dark habit holds a yellow cross and leans on a yellow staff; two green shields at the base.">
@@ -684,7 +693,7 @@ John is an old man with a white beard. He holds a metal crucifix. The head of hi
 
 The relief is made of glazed terracotta. The Cleveland museum dates it about 1510–1520. Francis stands at the left. John stands at the right with a yellow cross and a yellow staff. Two coats of arms are set in the base. The relief measures 174 × 96 cm.
 
-### XXVII. Francesco Granacci, Assumption of the Virgin
+### XXVIII. Francesco Granacci, Assumption of the Virgin
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-74.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-74-zoom.jpg" alt="An altarpiece in an arched gilt frame: the Virgin with joined hands sits among flying angels; below, in a wide landscape, stand a cardinal in red, a man in grey armour with a sword, a monk in black with a cross and staff, and a young woman with a wheel.">
@@ -700,7 +709,7 @@ Granacci painted the altarpiece for San Giorgio alla Costa in Florence. The stat
 
 John bends his head over a cross and holds a tall staff. He wears a black habit.
 
-### XXVIII. Half-length figure from the convent of the Spirito Santo
+### XXIX. Half-length figure from the convent of the Spirito Santo
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-80.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-80-zoom.jpg" alt="A half-length painting in a gilt frame: a tonsured monk with a long brown beard and a gold halo, in a brown habit with a hood, holds in his left hand a gilt processional cross with the crucified Christ and quatrefoil ends, and rests his right hand on a staff with a carved head; behind him, a landscape of green hills with a walled monastery with towers and a small chapel under a dark sky.">
@@ -709,7 +718,7 @@ John bends his head over a cross and holds a tall staff. He wears a black habit.
 
 The panel measures 82 × 65 cm and belongs to the Florentine galleries (Inv. 1890, no. 6189). The state catalogue places it in the museum of the Cenacolo di Fuligno and dates it to the first quarter of the sixteenth century. It came from the convent of San Giorgio dello Spirito Santo. The cross has the symbols of the four evangelists at its ends. The staff has a lion's head. The state catalogue recognises Vallombrosa in the landscape.
 
-### XXIX. Andrea del Sarto, the altarpiece of the Celle
+### XXX. Andrea del Sarto, the altarpiece of the Celle
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-68.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-68-zoom.jpg" alt="Two tall panels with pairs of standing saints hang on a white wall, with a small panel of two child angels between them and four small scenes below.">
@@ -732,7 +741,7 @@ John stands behind Michael in a brown habit. He leans with both hands on his sta
 
 The trial by fire belongs to the predella (Inv. 1890, no. 8396). The state catalogue gives it to the workshop. The monk stands in the flames in white. John watches from the left with raised hand, and two men look on at the right.
 
-### XXX. Bust in San Salvi
+### XXXI. Bust in San Salvi
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-81.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-81-zoom.jpg" alt="A painted bust of an old bald monk with a long white beard, in a dark grey habit with a hood and many vertical folds, with a thin metal halo behind his head; it stands on a grey pedestal with a gilt Latin inscription.">
@@ -760,8 +769,6 @@ The reliquary bust of Passignano contains the skull. The base has fourteenth-cen
 The Pinacoteca Vaticana owns panels with the pardon, by a Florentine painter of the fifteenth century.
 
 Lorenzo Monaco and his workshop painted John with Saint Agatha on a wing of the triptych in the Museo Civico of Prato, 1410–1415.
-
-Filippo Lippi, or his helper Fra Diamante, painted John in the choir of the cathedral of Prato, 1452–1465.
 
 Zanobi Strozzi painted a Glory of John about 1457, now in the Fondazione Cini in Venice.
 
