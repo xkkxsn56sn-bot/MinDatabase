@@ -206,10 +206,24 @@ Bohemond first sent silver fetters to Noblac through Richard of the Principate, 
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-02.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-02-zoom.jpg" alt="A parchment page written in a single column of brown Romanesque minuscule with many abbreviations. Near the bottom a large red initial S opens a new text, whose first lines include the name Walerannus.">
-  <figcaption>The end of Anselm of Canterbury's reply on the sacraments and the beginning of a letter of Walram of Naumburg to Anselm, from a collection of Anselm's letters, twelfth century. Paris, Bibliothèque nationale de France, Latin 2478, fol. 120v. Source: gallica.bnf.fr / Bibliothèque nationale de France.</figcaption>
+  <figcaption>The end of a letter of Anselm of Canterbury to Walram of Naumburg and the beginning of Walram's letter to Anselm, from a collection of Anselm's letters, twelfth century. Paris, Bibliothèque nationale de France, Latin 2478, fol. 120v. Source: gallica.bnf.fr / Bibliothèque nationale de France.</figcaption>
 </figure>
 
-The leaf in Paris shows Walram as a writer in another matter. In the lower part, after a large red S, begins his letter to Anselm of Canterbury. The text above it is the end of Anselm's reply to him on the sacraments.
+The leaf in Paris shows Walram as a writer in another matter. The first five lines in the image are the end of a letter from Anselm to him, about customs of the Latin Church that the Greeks rejected. The last of these is marriage between relatives. After the large red S begins Walram's letter to Anselm. It goes on to complain that the sacraments are celebrated in different ways in different regions, and Anselm answered it in a second letter.
+
+The leaf reads, in English:
+
+> [Nor ought they to blame our marriages, when relatives are joined] to relatives of another kindred, which no authority or reason forbids. Or else it is impossible, as I have said, to keep what they command: namely, that for the marriages of one kindred as many other kindreds should be sought out as there are men and women in it who seek marriage. But what is done against reason, without any authority or reason, is without doubt reasonably judged fit to be rejected.
+>
+> To the most serene lord A[nselm], most reverend archbishop of the holy Church of Canterbury, Walram, by the grace of God bishop of Naumburg, offers humble service, constancy in prayer, and himself, wholly devoted in all things. To presume to say anything about the profession of letters in the company of Minerva is most foolish, and [to win belief by plausible reasoning among learned followers of letters is beyond my powers].
+
+The longer passages in square brackets are not in the image. They complete the two broken sentences from the printed text in the *Patrologia Latina*. Minerva was the Roman goddess of wisdom.
+
+The Latin of the leaf, with the abbreviations written out:
+
+> […]*tis de alia cognatio[ne], quod nulla prohibet auctoritas vel ratio; aut impossibile est, ut dixi, servare quod precipiunt, ut scilicet tot cognationes exquirantur ad unius cognationis conubia, quot sunt in illa viri et mulieres petentes coniugia. Quod autem sine omni auctoritate et ratione fit contra rationem, absque dubio rationabiliter repudiandum iudicatur.*
+>
+> *Serenissimo domino A. sancte Cantuariensis ecclesie reverentissimo archiepiscopo, Walerannus Dei gratia Nuienburgensis episcopus servile obsequium, instantiam orationum, ac semet ipsum omnino in omnibus deditissimum. Cum Minerva de litterarum professione aliquid presumere ineptissimum est, atque* […]
 
 ## The spread of the cult
 
@@ -810,6 +824,8 @@ The works in this section are not reproduced here; no free reproduction is avail
 *Acta Sanctorum*, Novembris III, ed. Poncelet, Albert, Brussels, 1910, pp. 139–209: *Vita* (BHL 4862), first and second books of miracles, letter of Walram of Naumburg (BHL 4872), finding of the relics, miracles of Inchenhofen.
 
 Ademar of Chabannes, *Chronicon* (cited by Poncelet and by Martin and Sparhubert).
+
+Anselm of Canterbury and Walram of Naumburg, letters on the customs of the Greeks and the Latins and on the sacraments, in *Patrologia Latina*, 158, ed. Migne, Jacques-Paul, cols 541–554.
 
 Jacobus de Voragine, *Legenda aurea*, chapter 155, in the old English version of the *Golden Legend*, https://christianiconography.info/goldenLegend/leonard.htm
 
