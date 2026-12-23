@@ -13394,11 +13394,116 @@
       "sha256": "3c6007b6cad5a2e4d5145a5cddfeecdaf7353d7deba79eb0f14bad25f1c51f64"
     },
     {
-      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-04-zoom.jpg",
-      "width": 1516,
-      "height": 2271,
-      "bytes": 655082,
-      "sha256": "bed5ec7ddeec4b8c3362b3c8b435625dc6694fa836c6d6d8581c52bd40b960be"
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-05-zoom.jpg",
+      "width": 2261,
+      "height": 3000,
+      "bytes": 1344375,
+      "sha256": "9ab9eaac772b537bf4fe30abcdad91d3592a7b0f773cebb2eb5e6718beca8339"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-06-zoom.jpg",
+      "width": 3000,
+      "height": 2402,
+      "bytes": 1584328,
+      "sha256": "3d8561f59ac1a5d478109044a04a24acc11c379dff6dba31342e3252e6cd46be"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-07-zoom.jpg",
+      "width": 3000,
+      "height": 1786,
+      "bytes": 983360,
+      "sha256": "818a219ea6127274a3cc07cde56059bd9aa2ba86e896f72fff2c1a4580ed6797"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-08-zoom.jpg",
+      "width": 3000,
+      "height": 2687,
+      "bytes": 2005497,
+      "sha256": "66976a061d05434c1ec592b819629de10c7b0363cefd898d5c2a9548a8b202c8"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-09-zoom.jpg",
+      "width": 2290,
+      "height": 1031,
+      "bytes": 464188,
+      "sha256": "a9b9636d4e37357bf65feec23ba8f8ebe3408c769f2bc03ea207f78589f4b106"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-12-zoom.jpg",
+      "width": 3000,
+      "height": 1979,
+      "bytes": 1523555,
+      "sha256": "103e9d06c3974e08440c606d3b471531f3e1d46204fd878caf6e6b23a48619c5"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-13-zoom.jpg",
+      "width": 1846,
+      "height": 3000,
+      "bytes": 1391390,
+      "sha256": "55a2feb03527599317bb8b968d94a35b13bf38ea4c46082ae5d9f36837a4e4f1"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-14-zoom.jpg",
+      "width": 1625,
+      "height": 3000,
+      "bytes": 1176596,
+      "sha256": "3e9f216f4f11e57e3622651ab55fe6690e7316fa922b73c9b9c67494feab98af"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-15-zoom.jpg",
+      "width": 1986,
+      "height": 1668,
+      "bytes": 754413,
+      "sha256": "af993f40f947e7404971648ec45c3a75a9add9a95a9c988deb0e28f27de7dda5"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-16-zoom.jpg",
+      "width": 2048,
+      "height": 2016,
+      "bytes": 883485,
+      "sha256": "cecb00bc35bac1f6cc2281491d593ecf849746c98be441c3a0df23e4611f445f"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-17-zoom.jpg",
+      "width": 2208,
+      "height": 2144,
+      "bytes": 940694,
+      "sha256": "23899e0c086edd96e170ca9009ce8766190c1877888c846095b138b2280a1a2a"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-18-zoom.jpg",
+      "width": 1761,
+      "height": 1830,
+      "bytes": 744755,
+      "sha256": "5c16bb44af125112431051f2cb8fe9be0c878f3b267aa3b80aa77c00ade9c658"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-19-zoom.jpg",
+      "width": 1079,
+      "height": 3000,
+      "bytes": 759826,
+      "sha256": "8a491b79c25a4a2c627777060e34063aa00a124faced3afa9f074ccc4a276760"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-20-zoom.jpg",
+      "width": 889,
+      "height": 3000,
+      "bytes": 659534,
+      "sha256": "e50ef95ccf5de67b769ccc0cf0db8b22582952834ef7b5c7a44383e41ac0defb"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-21-zoom.jpg",
+      "width": 3000,
+      "height": 2571,
+      "bytes": 1263182,
+      "sha256": "c9542be5a3331eca1a05779ddd4364986e26279517f552bdca23248bae71ee4d"
+    },
+    {
+      "path": "Images/Maestro-del-Vescovado/maestro-del-vescovado-22-zoom.jpg",
+      "width": 2015,
+      "height": 3000,
+      "bytes": 1039501,
+      "sha256": "0ad14d237b2e11daad659dd63ef982d7c0f4ff1d97c46e7111666266caf5331b"
     },
     {
       "path": "Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-02-zoom.jpg",
