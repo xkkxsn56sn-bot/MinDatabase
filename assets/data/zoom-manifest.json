@@ -23061,6 +23061,181 @@
       "sha256": "4352d448485e800610f4a64faec53098372b0735e7f9065a2b35463fd4bf9541"
     },
     {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-16-zoom.jpg",
+      "width": 3000,
+      "height": 1994,
+      "bytes": 1303239,
+      "sha256": "ca6944706014f74fd9c2595b38cd8258c6384c35121c40fe35303a6a15394cac"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-18-zoom.jpg",
+      "width": 1934,
+      "height": 3000,
+      "bytes": 1369791,
+      "sha256": "e071d25b6b31cf228accddaf1fcb6ab31b60c893cc9d24e934eadb1bcb61b3e8"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-19-zoom.jpg",
+      "width": 1630,
+      "height": 3000,
+      "bytes": 1106144,
+      "sha256": "0c543f43b2c2425009ba82942a84c6bc97c95a32cbf854e4e06b741aede66ed7"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-20-zoom.jpg",
+      "width": 1828,
+      "height": 3000,
+      "bytes": 1415026,
+      "sha256": "69ede0b7650883949ab762368dd4c26c2a553f6a91aee09f32e82a8711898bb5"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-22-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 1679725,
+      "sha256": "0fe5195ccef34910cce6b1cfe767f592d178d6f74365eb21ad23ddbefdcbf618"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-23-zoom.jpg",
+      "width": 3000,
+      "height": 2491,
+      "bytes": 1318282,
+      "sha256": "ca0f326614d7c49fabcc6088207614a2cc4232b5f262f9d34233ba5af2232869"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-24-zoom.jpg",
+      "width": 3000,
+      "height": 2236,
+      "bytes": 1713431,
+      "sha256": "427e1630d6810c8eee46da1a82e5e032f0db6fbf363246f4a04b8f64b5bbb48e"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-25-zoom.jpg",
+      "width": 3000,
+      "height": 1549,
+      "bytes": 1277373,
+      "sha256": "16b9e85210a99b6a5c23ac606cc28089384ff0f48acf470e7ea1201ae8bbc4d6"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-27-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 1932053,
+      "sha256": "bd24aa345254b0f8c4a27382e1d5144dab5a297b2c2a4826e230ce629614b8c8"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-28-zoom.jpg",
+      "width": 2310,
+      "height": 1538,
+      "bytes": 1385072,
+      "sha256": "2ac4191645d2c27590fceb8a6799fe3e2bddd59b830a4263360030472e31eda7"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-29-zoom.jpg",
+      "width": 3000,
+      "height": 1996,
+      "bytes": 2365544,
+      "sha256": "5f50fbaed7bd51f23b3d28b4a3b78acf58751787a16e74f001da35a7820cfc7a"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-30-zoom.jpg",
+      "width": 1952,
+      "height": 2592,
+      "bytes": 1295267,
+      "sha256": "a239200a0737d00fbc8309a9f1bbe83769ba96652fe3f06213de92349fb7593a"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-31-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1836149,
+      "sha256": "08bc0ef70b23097a4d02b1767096e70bfdaf3bd3a38f2238b96b39cb9146a18d"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-32-zoom.jpg",
+      "width": 2640,
+      "height": 1764,
+      "bytes": 623665,
+      "sha256": "46ab64ca121ed053ef56687f5485e908fb96388cc64d14814acc6a4c65572d09"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-33-zoom.jpg",
+      "width": 2651,
+      "height": 3000,
+      "bytes": 1194077,
+      "sha256": "4b7bef050afdd3e77e3ee63e6221295468b4b0f119e9d4d66aafe79c551a2ec0"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-34-zoom.jpg",
+      "width": 1970,
+      "height": 3000,
+      "bytes": 1704906,
+      "sha256": "2ac945f567cc5076ee54d509217c2b9a933978ad8a3adbe0199fb3e27cac9f0d"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-37-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1343620,
+      "sha256": "9a225c0c268b753dd963b59cb0b1449813fd7c84c103591cd461b3b6269c3973"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-38-zoom.jpg",
+      "width": 1864,
+      "height": 3000,
+      "bytes": 1351795,
+      "sha256": "2ea6ba58baaded53037aa3d22ada6850c0fe000fb157fd83d9b495ffbcb33c39"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-40-zoom.jpg",
+      "width": 1970,
+      "height": 3000,
+      "bytes": 1452312,
+      "sha256": "fc35d8adbb593a935e4c85729ea0f7e09591f3948eb47602c85735197c4dd369"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-41-zoom.jpg",
+      "width": 2412,
+      "height": 3000,
+      "bytes": 2158980,
+      "sha256": "11a22b6594a6a1c3e032cb54ca1f6939b7d108d8225e34b25518384d468db1c2"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-42-zoom.jpg",
+      "width": 2192,
+      "height": 3000,
+      "bytes": 1572668,
+      "sha256": "8d509a5d518524a87f7485509931fae30191369627d8702d1dde953f6b6e5199"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-43-zoom.jpg",
+      "width": 1984,
+      "height": 1323,
+      "bytes": 848969,
+      "sha256": "3bfece37d0dd31ce129f31b11cc4451bafc6659ca26b61e35058616874ebcf5a"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-44-zoom.jpg",
+      "width": 3000,
+      "height": 1996,
+      "bytes": 2347808,
+      "sha256": "0e0f28c6be41a6737b0bd53781ca17d2ae11f6341ff97b8da726bb5adddf811d"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-45-zoom.jpg",
+      "width": 3000,
+      "height": 2203,
+      "bytes": 1648551,
+      "sha256": "33baed3b9d5e8e33b300b4dd7ed0155ca67db2e6c0e2acc821fda7108c0f18c7"
+    },
+    {
+      "path": "Images/Spoleto-Cathedral/spoleto-cathedral-46-zoom.jpg",
+      "width": 3000,
+      "height": 2238,
+      "bytes": 2014882,
+      "sha256": "468f125bc06f1e51947aa4353feb3b58656bb1e8df908ee6bc260ae5a04080c2"
+    },
+    {
       "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-11-zoom.jpg",
       "width": 2320,
       "height": 1440,
