@@ -869,7 +869,7 @@ The Pentecost is again by the Master of the Dominican Effigies. The Virgin and t
 
 <figure data-no-download>
   <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-123.jpg" alt="Leaf with two scenes in one frame. Above, Christ and eleven apostles with gold haloes sit behind a long table, and a man without a halo sits alone in front and reaches for a blue bowl. Below, inside a large round initial with blue leaves, a priest in red raises the host at an altar with a chalice and an open book, while other people pray around him. The gold words ORRIVERENÇA ET run below a stave. Twelve medallions with half-length saints fill the borders.">
-  <figcaption>Master of the Dominican Effigies, the Last Supper and the Eucharist, leaf from the Laudario of Sant'Agnese, fol. LXXXV (no. 17). Antwerp, Museum Mayer van den Bergh, MMB.0608.001. Image: Museum Mayer van den Bergh, MMB.0608.001, foto: Bruno Vandermeulen - KU Leuven, reproduced with permission.</figcaption>
+  <figcaption>Master of the Dominican Effigies, the Last Supper and the Eucharist, leaf from the Laudario of Sant'Agnese, fol. LXXXV (no. 17), 44 × 34 cm. Antwerp, Museum Mayer van den Bergh, MMB.0608.001. Image: Museum Mayer van den Bergh, MMB.0608.001, foto: Bruno Vandermeulen - KU Leuven, reproduced with permission.</figcaption>
 </figure>
 
 The leaf in Antwerp is by the same master. It sets the Last Supper above the Mass. At the table, one apostle rests his head beside Christ, and a man without a halo reaches for the blue bowl from the near side. In the initial below, a priest lifts the host in front of the altar. A kneeling man behind him holds a tall twisted candle, and more people pray on both sides of the letter.
