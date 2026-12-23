@@ -278,7 +278,7 @@ A guide to the Archivio di Stato of Siena, printed in 1911, gives the painter of
 
 A cover of 1278, with the camarlingo don Bartolomeo de Alexis, monk of San Galgano, was long given to Dietisalvi. It passed through the same Ramboux collection and was dispersed at the sale of 1867. In 1974 Anna Maria Giusti found it in the museums of Berlin and showed that it is the work of a painter named Rinaldo (Bruschettini). It is discussed on the page about [Rinaldo da Siena](/Content/Artists/XIII-c/Rinaldo-da-Siena.html).
 
-The guide of 1911 also names Dietisalvi for covers with coats of arms of 1272, 1273, 1274 and 1275. It gives the painter of the covers of 1264 and 1267 as unknown. Lisini gave the painter of the cover of 1273 as unknown. Bruschettini and the *Enciclopedia dell'Arte Medievale* count none of these covers among his surviving works.
+The guide of 1911 also names Dietisalvi for covers with coats of arms of 1272, 1273, 1274 and 1275. It gives the painter of the covers of 1264 and 1267 as unknown. Lisini gave the painter of the cover of 1273 as unknown. Bruschettini and the *Enciclopedia dell'Arte Medievale* count the covers of 1264 and 1267 among his surviving works, but none of the four with coats of arms of 1272 to 1275.
 
 ## From the Covers to the Panels
 
