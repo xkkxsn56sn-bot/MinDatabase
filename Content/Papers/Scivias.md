@@ -116,7 +116,7 @@ Tongues of red flame descend from the top of the arch and touch Hildegard's head
 
 Hildegard holds a wax tablet on her knees and writes on it with a stylus. Her feet rest on a small footstool. Volmar holds an open book or a set of tablets and leans towards her. The preface says that she wrote with the help of a monk and of a noble girl, whom she does not name. The image shows only the monk, who copied her words.
 
-The copy differs from the Eibingen copy, which is reproduced on the page of the codex. Its colours are flatter, and the gold of the original is rendered as ochre. The painter of Singer's plate is not named in his book. The image therefore shows the miniature as it was seen in about 1913, through the eyes of a modern copyist.
+The copy differs from the Eibingen copy, which the Abbey of St Hildegard shows on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/). Its colours are flatter, and the gold of the original is rendered as ochre. The painter of Singer's plate is not named in his book. The image therefore shows the miniature as it was seen in about 1913, through the eyes of a modern copyist.
 
 Singer chose this image as the frontispiece of his essay of 1917. The version reproduced here is the coloured copy he published, not the lost original.
 
@@ -167,12 +167,7 @@ At the right a figure lies on a ledge beside a flowering plant and bends towards
 
 The photograph is in black and white, so the colours of the original cannot be judged from it. The stars appear as white points on a dark ground. The rings of the disc appear as lines of different tone. Singer cited this miniature for its concentric circles, which he compared with the visual disturbances of migraine.
 
-<figure>
-  <img src="/Images/Scivias/scivias-12.jpg" data-zoom-src="/Images/Scivias/scivias-12-zoom.jpg" alt="Painted copy of the same miniature in colour: a circle of gold and fire above, a band of six small circles, stars on a dark blue ground, and a reclining figure.">
-  <figcaption>The same miniature, Scivias II.1, in the painted copy made at the abbey of Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Bingen_Six_Days_of_Creation.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
-*The* Eibingen copy shows the same page in colour. The great disc at the top is gold, with wavy red lines, and its centre is a dark blue whirl. The pillar is white. The band of sky is dark green and brown, crossed by wavy lines, and its stars are gold and white.
+The Eibingen copy shows the same page in colour. The great disc at the top is gold, with wavy red lines, and its centre is a dark blue whirl. The pillar is white. The band of sky is dark green and brown, crossed by wavy lines, and its stars are gold and white.
 
 The roundels of the days of creation are painted in clear colours. The angel is painted in soft colours, the sun is red, and the water is blue. The animals of the sixth day are red and brown. The colours make the six steps of creation easier to read than in the photograph.
 
@@ -180,7 +175,7 @@ The figures are also more distinct. The figure on the ledge is pale and bends to
 
 The copy was made by the nuns of Eibingen from the original, before it was lost. It is the only full colour record of the manuscript. It is also a modern work, painted in the 1920s and 1930s. Where the photograph and the copy differ, the photograph is the safer guide to the drawing, and the copy the only guide to the colour.
 
-The two images above show the same page in two forms. The photograph records the original but not its colours. The Eibingen copy records the colours, but as a painter of the twentieth century saw them. Singer cited this miniature for its concentric circles, which he compared with the visual disturbances of migraine. Neither form allows a modern viewer to judge the original surface.
+The photograph and the Eibingen copy show the same page in two forms. The photograph records the original but not its colours. The Eibingen copy records the colours, but as a painter of the twentieth century saw them. Singer cited this miniature for its concentric circles, which he compared with the visual disturbances of migraine. Neither form allows a modern viewer to judge the original surface.
 
 The date of the codex matters for every argument based on its images. The editors of the critical edition cite a dating between 1160 and 1180. [Katherine Foxhall](/scholars.html#foxhall-katherine), a historian of medicine, gives about 1165. Sacks wrote «about 1180». Other scholars, following Lieselotte Saurma-Jeltsch, place the manuscript shortly after Hildegard's death in 1179. The *Scivias* had been finished in 1151, so the miniatures are at least fourteen years later than the text, and perhaps thirty.
 
@@ -272,14 +267,9 @@ The image illustrates the second vision of the second book. Hildegard sees «a m
 
 Singer quoted this description in 1917 and used the image for its concentric circles. The colours of his plate are those of his copyist. The disc is dull orange rather than gold, and the outer ring is grey-white. These details affect the impression of light, which was the very point of Singer's argument.
 
-<figure>
-  <img src="/Images/Scivias/scivias-17.jpg" alt="Painted copy of the same miniature: a blue human figure within concentric rings of gold and silver light, inside a coloured frame.">
-  <figcaption>The same miniature, Scivias II.2, in the painted copy made at the abbey of Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_003.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
+The Eibingen copy shows the same composition with stronger colours. The figure is blue, with a darker blue robe. The disc behind it is bright gold, crossed by wavy red lines. The outer ring is white with thin yellow lines, and the ground is a deep, even blue.
 
-*The* Eibingen copy shows the same composition with stronger colours. The figure is blue, with a darker blue robe. The disc behind it is bright gold, crossed by wavy red lines. The outer ring is white with thin yellow lines, and the ground is a deep, even blue.
-
-The photograph also shows part of the facing page, with lines of text in red and gold. The border of the miniature has red, blue and yellow motifs on a light ground. The figure's hands are raised in the same gesture, and its feet rest on the lower edge of the gold disc.
+The border of the miniature has red, blue and yellow motifs on a light ground. The figure's hands are raised in the same gesture, and its feet rest on the lower edge of the gold disc.
 
 Compared with Singer's plate, the Eibingen copy is brighter and more ordered. The rings are more regular, and the contrast between gold, white and blue is sharper. The figure's face is smaller and less individual. Each copyist made choices that the original no longer allows us to check.
 

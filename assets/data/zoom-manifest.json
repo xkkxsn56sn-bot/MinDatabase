@@ -9306,20 +9306,6 @@
       "sha256": "3e1fc9a77db702345ae7001c6fb9e4bf13314d6715fc130d16b1abb6dc9496a2"
     },
     {
-      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-01-zoom.jpg",
-      "width": 1354,
-      "height": 1980,
-      "bytes": 1551290,
-      "sha256": "a38f3c7ba53d594399097e0c44c122fe644d8a2473c11c0bbbcaa88bd857f067"
-    },
-    {
-      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-03-zoom.jpg",
-      "width": 2199,
-      "height": 2576,
-      "bytes": 2453802,
-      "sha256": "725968f719fda15dcad1eb4c1c101e4f1d4dc09626ac219f268502592966639e"
-    },
-    {
       "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-09-zoom.jpg",
       "width": 1504,
       "height": 2256,
@@ -9383,13 +9369,6 @@
       "sha256": "1177c05a50656868d2a568267ff80b29a3d65f8ebe502573f0eed5a82e74abb4"
     },
     {
-      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-26-zoom.jpg",
-      "width": 961,
-      "height": 2824,
-      "bytes": 1262971,
-      "sha256": "4bf7b4748df9fd98dbbc63e4e7310beddbf6fa8fb8bafb97b4ee6f337e5f7bd8"
-    },
-    {
       "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-27-zoom.jpg",
       "width": 2104,
       "height": 2578,
@@ -9402,13 +9381,6 @@
       "height": 3000,
       "bytes": 4327235,
       "sha256": "55e4032900d3f9f12cd5058abe24b45a1530dd3a08af08181a5ed15a1fc1eb01"
-    },
-    {
-      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-29-zoom.jpg",
-      "width": 1458,
-      "height": 1628,
-      "bytes": 1168575,
-      "sha256": "16ee525d54dd9d7d0dcd019c5d7c128a5e52fd5a6ed28b9f660362a87116b8ba"
     },
     {
       "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-31-zoom.jpg",
@@ -9668,6 +9640,20 @@
       "height": 3000,
       "bytes": 1351205,
       "sha256": "e6ad2c442666986976761fc9d67821ecfd38e1ef16d7a6f055e0f5f956f067b1"
+    },
+    {
+      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-78-zoom.jpg",
+      "width": 2202,
+      "height": 2706,
+      "bytes": 1028710,
+      "sha256": "a116ff2864ac4b01c02bd23d4b64b70df178045cbf462754c235d4e0e39e06bf"
+    },
+    {
+      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-79-zoom.jpg",
+      "width": 1540,
+      "height": 1906,
+      "bytes": 608403,
+      "sha256": "4ff01390848ecac4971f404153f187aa902be7ff6dc07721380e9bb762adef7d"
     },
     {
       "path": "Images/Ieuan-ap-Sulien/ieuan-ap-sulien-01-zoom.jpg",
@@ -21430,18 +21416,18 @@
       "sha256": "5b4639df37415cdb36d30d46291baa7e149ac76191f06f77ba98294f416ef51a"
     },
     {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f001r-alt-alt-zoom.jpg",
+      "width": 2286,
+      "height": 3000,
+      "bytes": 2949933,
+      "sha256": "bf77f5f4f417e0a53e2eb9e764993019736c1f8a8b434b3dcf1635942e93dc61"
+    },
+    {
       "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f001r-alt-zoom.jpg",
       "width": 1000,
       "height": 1500,
       "bytes": 339507,
       "sha256": "ad1b4aaca70cbfb3d076f3636af4f44c3a4a07cd2a902d7a557ab8ffff42984c"
-    },
-    {
-      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f001r-zoom.jpg",
-      "width": 1354,
-      "height": 1980,
-      "bytes": 1551290,
-      "sha256": "a38f3c7ba53d594399097e0c44c122fe644d8a2473c11c0bbbcaa88bd857f067"
     },
     {
       "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f002r-zoom.jpg",
@@ -21486,11 +21472,18 @@
       "sha256": "3f9da076322ca06cc44e4d979eba6fc40db4a336bf775f041c66a67689f5e257"
     },
     {
-      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f038r-zoom.jpg",
-      "width": 2199,
-      "height": 2576,
-      "bytes": 2453802,
-      "sha256": "725968f719fda15dcad1eb4c1c101e4f1d4dc09626ac219f268502592966639e"
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f014r-alt-zoom.jpg",
+      "width": 1540,
+      "height": 1906,
+      "bytes": 608403,
+      "sha256": "4ff01390848ecac4971f404153f187aa902be7ff6dc07721380e9bb762adef7d"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f047r-alt-zoom.jpg",
+      "width": 2202,
+      "height": 2706,
+      "bytes": 1028710,
+      "sha256": "a116ff2864ac4b01c02bd23d4b64b70df178045cbf462754c235d4e0e39e06bf"
     },
     {
       "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f073r-zoom.jpg",
@@ -21561,13 +21554,6 @@
       "height": 3000,
       "bytes": 4418560,
       "sha256": "fe879b84aa56cc54f7fdcfa1bd9afb690595e317769a25be0723a2947ff32d70"
-    },
-    {
-      "path": "Images/Scivias/scivias-12-zoom.jpg",
-      "width": 1458,
-      "height": 1628,
-      "bytes": 1168575,
-      "sha256": "16ee525d54dd9d7d0dcd019c5d7c128a5e52fd5a6ed28b9f660362a87116b8ba"
     },
     {
       "path": "Images/Scivias/scivias-13-zoom.jpg",

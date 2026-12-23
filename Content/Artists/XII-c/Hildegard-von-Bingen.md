@@ -179,7 +179,7 @@ The illustrated codex from the Rupertsberg was Hs. 1 of the library at Wiesbaden
 
 The nuns saved the book in 1632 and took it to Eibingen. It came to Wiesbaden in 1814. In 1942 it was sent to Dresden for safety, together with the *Riesencodex* (Abbey of St Hildegard). It has been missing since 1945. A photographic copy in the original size was made in 1927. The nuns of Eibingen also made a painted copy on parchment between 1927 and 1933; Josepha Knips painted the miniatures.
 
-The figures below are of three kinds, and each caption says which one is shown: the Eibingen copy, a photograph of the lost original, or a plate published by Singer in 1917. Singer's colour plates were made from copies painted for him.
+The figures below are of two kinds, and each caption says which one is shown: a photograph of the lost original, or a plate published by Singer in 1917. Singer's colour plates were made from copies painted for him. For the third vision there is also a simplified line drawing from the same book.
 
 ### The thirty-five miniatures
 
@@ -193,20 +193,20 @@ The list follows the order of the text. Subjects and numbers come from the editi
 
 - Vision 1, miniature 2: God on the iron mountain, with the fear of God and poverty of spirit.
 - Vision 2, miniature 3: the fall of Lucifer, with Adam and Eve (fol. 4r). Reproduced below.
-- Vision 3, miniature 4: the universe in the shape of an egg (fol. 14r). Reproduced below.
+- Vision 3, miniature 4: the universe in the shape of an egg (fol. 14r).
 - Vision 4, miniature 5: the soul enters the child, and its trials (fol. 22r). Reproduced below.
 - Vision 4, miniature 6: the soul in temptation.
 - Vision 4, miniature 7: the soul leaves the body (fol. 25r). Reproduced below.
 - Vision 5, miniature 8: the Synagogue, with Moses, Abraham and the prophets.
-- Vision 6, miniature 9: the choirs of angels (fol. 38r). Reproduced below.
+- Vision 6, miniature 9: the choirs of angels (fol. 38r).
 
 **Book II**
 
 - Vision 1, miniature 10: the Redeemer and the days of creation (fol. 41v). Reproduced below.
 - Vision 2, miniature 11: the Trinity (fol. 47r). Reproduced below.
-- Vision 3, miniature 12: the Church and baptism. Reproduced below.
+- Vision 3, miniature 12: the Church and baptism.
 - Vision 4, miniature 13: confirmation, with the tower behind the Church.
-- Vision 5, miniature 14: the Church and her orders. Reproduced below.
+- Vision 5, miniature 14: the Church and her orders.
 - Vision 6, miniature 15: the Crucifixion, the espousal of the Church and the altar.
 - Vision 6, miniature 16: the priest at the altar and the communicants.
 - Vision 7, miniature 17: the worm in chains.
@@ -232,16 +232,11 @@ The list follows the order of the text. Subjects and numbers come from the editi
 - Vision 12, miniature 34: the new heaven and the new earth (fol. 224v). Reproduced below.
 - Vision 13, miniature 35: the choirs of the blessed.
 
-The other nineteen miniatures are not reproduced here; no free reproduction is available. The Abbey of St Hildegard shows its copy of all thirty-five on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/).
+The other twenty-three miniatures are not reproduced here; no free reproduction is available. The Abbey of St Hildegard shows its copy of all thirty-five on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/). See also the [St. Hildegard-Akademie Eibingen](https://www.hildegard-akademie.de/).
 
 ### Hildegard and Volmar (preface, fol. 1r)
 
 Hildegard sits with a wax tablet while flames descend on her head. Volmar leans in from the next room. The image follows the preface, where she tells how a fiery light came down on her. Singer used his own painted copy as the first plate of his essay.
-
-<figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-01.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-01-zoom.jpg" alt="Miniature in a broad frame. Within an arched opening on a yellow ground a nun in a dark habit and veil sits on a cushioned seat with her feet on a footstool, holding a stylus and a red-framed wax tablet on her knees; five long red tongues of flame descend from above onto her head. To the right, in a narrow tower-like building, a tonsured monk in a brown habit leans his head through a gap in the wall, holding a book or a bundle of leaves. The buildings have small arched windows, red domes and a roof of grey scale-like tiles.">
-  <figcaption><em>Hildegard receiving the vision, with Volmar</em>, opening miniature of the <em>Scivias</em>, fol. 1r of the Rupertsberg codex, c. 1165 (others 1160–1180). Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-22.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-22-zoom.jpg" alt="Painted copy of a miniature in blue, dark red and pink. A nun in a dark habit sits under a round arch between two small domed towers. She holds a writing tablet on her knees, and red flames rise from her head to the top of the arch. A monk with a book leans in from the narrow room at the right.">
@@ -261,23 +256,20 @@ The upper field is full of stars. A dark mass with pointed ends rises from a pit
 
 The text explains the layers one by one. The bright outer fire is God, and the sun within it, with three lights above, is Christ. The dark fire beneath is the zeal of God. In the pure ether the moon stands for the Church and the stars for the faithful. A zone of water with a white skin beneath it refers to baptism and to innocence. At the centre is the earth, which stands for human beings. Each of the four zones around the earth sends out its own wind.
 
+The work is not reproduced here; no free reproduction is available. The figure is a simplified line drawing published by Singer in 1917.
+
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-02.jpg" alt="Full-page miniature on a blue starry ground within a pink and lilac scrolling border. At the centre an upright oval shape, pointed at the top, is formed by concentric bands: an outer ring of golden flames, then a dark band with red flickers and white clusters, then a blue field sown with red and gold stars with a crescent moon and a pale orb near the top. At the centre lies a small circular earth surrounded by wavy bands of water. Above the flames a large red star is topped by three smaller ones; small grey and red heads at the sides and bottom blow streams of wind towards the centre.">
-  <figcaption><em>The Cosmos as an Egg</em>, <em>Scivias</em> I.3, fol. 14r of the Rupertsberg codex, c. 1165 (others 1160–1180). Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-79.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-79-zoom.jpg" alt="Black line drawing on pale paper of an egg-shaped universe with its point at the top. The outer zone is made of flames. In its point stand three stars, with a large flower-like sun below them. Inside is a narrow band with clusters of small balls and rays. An oval field of stars follows, with two larger stars and a round moon near the top. At the centre a small globe in several parts lies inside wavy rings. Small groups of heads blow from the top of the inner rings, the left, the right and the bottom. Printed labels name the parts in English and Latin, and East, North, South and West stand around the drawing.">
+  <figcaption><em>Hildegard's First Scheme of the Universe</em>, simplified line drawing after the miniature of <em>Scivias</em> I.3, fol. 14r of the Rupertsberg codex, with labels by Singer. From Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, fig. 2, p. 9. Cropped from the page for this site. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(IA_studiesinhistory01sing_0).pdf">Internet Archive, scan of Singer 1917</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 ### The soul and its journey (I.4, fols 22r and 25r)
 
-In the first miniature a woman lies with a child in her womb. A golden four-cornered shape full of eyes stands above, and a line runs from it to the child. People beside her carry milk and cheeses in bowls. The text explains these as the human seed, from which different kinds of people are formed. The scenes on the right show the trials of the soul: its tent, a mountain with torrents, scorpions and serpents, a wine-press and a meal with pigs.
+In the first miniature a woman lies with a child in her womb. A four-cornered shape full of eyes stands above, and a line runs from it to the child. People beside her carry milk and cheeses in bowls. The text explains these as the human seed, from which different kinds of people are formed. The scenes on the right show the trials of the soul: its tent, a mountain with torrents, scorpions and serpents, a wine-press and a meal with pigs.
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-25.jpg" alt="Black-and-white plate of a page divided into two. At the left a four-cornered shape full of eyes stands in a starry sky, with a line running down to a child in the body of a woman who lies in an oval field; men and women around her carry bowls. At the right five scenes stand one above the other: a tent with demons and an angel, a mountain with streams, two figures with scaly monsters, a press, and a figure among pigs.">
   <figcaption><em>The Soul Enters the Child, and Its Trials</em>, <em>Scivias</em> I.4, fol. 22r of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XIX. Photo: <a href="https://commons.wikimedia.org/wiki/File:Singer,_Studies_in_the_History_and_Method..._Wellcome_L0027755.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-26.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-26-zoom.jpg" alt="Tall detail of a painted miniature. A gold square set on its point and covered with eyes stands on a starry blue ground. A gold cord runs from it into the body of a child inside a woman, who lies wrapped in a blue and white cloth at the bottom. People in red and white stand on both sides with bowls of round cheeses; a small brown demon bends over one bowl.">
-  <figcaption>Detail of the same miniature, <em>Scivias</em> I.4: the soul enters the child. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the painted copy made at Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_%E2%80%94_fertility-birth_in_Scivias_%E2%80%94_c._1185.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The last miniature of this vision shows a dying person. The soul leaves through the mouth as a small naked figure, between angels and dark spirits. Above are fields with fire and darkness, and a garden with a gathering of people.
@@ -289,55 +281,41 @@ The last miniature of this vision shows a dying person. The soul leaves through 
 
 ### The choirs of angels (I.6, fol. 38r)
 
-Nine rings of angels surround an empty centre. Hildegard describes them from the outside inwards. Angels and archangels form the two outer rings. Five more follow: virtues, powers, principalities, dominations and thrones. The gold band with red outlines of faces is one of these five. It is probably that of the powers, whose brightness, the text says, no one can look at. Next come the cherubim, full of eyes and wings, and then the seraphim, who burn like fire and form the innermost ring. The vision does not explain the empty circle.
+Nine rings of angels surround an empty centre. Hildegard describes them from the outside inwards. Angels and archangels form the two outer rings. Five more follow: virtues, powers, principalities, dominations and thrones. In the painted copy a gold band with red outlines of faces is one of these five. It is probably that of the powers, whose brightness, the text says, no one can look at. Next come the cherubim, full of eyes and wings, and then the seraphim, who burn like fire and form the innermost ring. The vision does not explain the empty circle.
 
-<figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-03.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-03-zoom.jpg" alt="Full-page miniature with a large circle that extends beyond a rectangular gold-ground frame with a cloud border. The circle is formed of nine rings of angels. The two outer rings have winged figures with haloes, in blue, pink, green and white. Within them come a ring of green heads, a gold band covered with faces drawn in red lines, a ring of pale blue-white heads, a ring of grey-white helmeted heads, and a blue ring with arches of gold and red. Next is a ring of light red winged figures, and innermost a ring of fiery red ones around an empty pale circle.">
-  <figcaption><em>The Choirs of Angels</em>, <em>Scivias</em> I.6, fol. 38r of the Rupertsberg codex, c. 1165 (others 1160–1180). Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:07angels-hildegard_von_bingen.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 ### The Redeemer and the days of creation (II.1, fol. 41v)
 
-At the top is a disc of light, which stands for the living fire of God. A band leads down to a circle with six small roundels, the days of creation. Adam appears twice: at a flower at the upper right, and in the darkness with raised hands. From the lower edge the golden figure of the Redeemer rises towards him. The stars in the dark band are the prophets.
+At the top is a disc of light, which stands for the living fire of God. A band leads down to a circle with six small roundels, the days of creation. Adam appears twice: at a flower at the upper right, and in the darkness with raised hands. From the lower edge the figure of the Redeemer rises towards him. The stars in the dark band are the prophets.
 
-The first figure is a photograph of the lost original; the second is a colour reproduction of the painted copy.
+The figure is a photograph of the lost original.
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-28.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-28-zoom.jpg" alt="Black-and-white photograph of a miniature. A large disc of concentric rings hangs over the upper frame. A band leads from it to a circle with six small roundels in a dark, starry zone. A naked man bends towards a flower at the upper right, and an old man stands in the darkness below him. From the bottom edge a robed figure with rays reaches upwards.">
   <figcaption><em>The Redeemer and the Days of Creation</em>, <em>Scivias</em> II.1, fol. 41v of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXII. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_arrivae_and_trials_of_the_soul._Wellcome_M0006203.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-<figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-29.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-29-zoom.jpg" alt="The same miniature in colour. The disc has gold rings around a blue centre. The dark zone is sown with gold and white stars, the six roundels are blue, gold and red, the old man in the darkness is red, and the figure rising from the lower edge is entirely gold with gold rays. The frame has pink leaves on a grey ground between red lines.">
-  <figcaption><em>The Redeemer and the Days of Creation</em>, <em>Scivias</em> II.1. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Bingen_Six_Days_of_Creation.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
 ### The Trinity (II.2, fol. 47r)
 
-A figure the colour of sapphire stands in the middle and raises its hands. It is the Son. In the explanation of the text, the bright light around it is the Father and the glowing fire is the Holy Spirit. In the miniature the light is silver and the fire is gold with red lines.
+A figure the colour of sapphire stands in the middle and raises its hands. It is the Son. In the explanation of the text, the bright light around it is the Father and the glowing fire is the Holy Spirit. In the plate the light is silver-grey and the fire is brownish orange with red lines.
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-15.jpg" alt="Full-page miniature on a deep blue ground within a narrow border of white, red and gold ring ornament. At the centre a large pale silver-white disc encloses a smaller disc of concentric wavy rings in gold and orange outlined in black. In the middle stands a frontal male figure in a long blue-grey robe, with dark shoulder-length hair, both hands raised with palms outward at chest height; his figure is outlined by a narrow silver contour that separates him from the rings.">
-  <figcaption><em>The Trinity</em>, <em>Scivias</em> II.2, fol. 47r of the Rupertsberg codex, c. 1165 (others 1160–1180). Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_003.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-78.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-78-zoom.jpg" alt="Printed colour plate of a painted copy. A man in a blue-grey robe, with long dark hair and bare feet, stands facing us and raises both hands with the palms outwards. A pale outline surrounds him. Behind him is a brownish orange disc with fine wavy red lines, inside a broad silver-grey ring with thin red and yellow lines. The ground is violet-grey, and the border has grey and white scrolls.">
+  <figcaption><em>The Trinity</em>, <em>Scivias</em> II.2, fol. 47r of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXIII. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788732593).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
 ### The Church and baptism (II.3)
 
-The Church appears three times as a large crowned woman. She stands among small figures, at the altar with Christ, and at the lower right as a mother. There dark children enter her body and she brings them forth again through her mouth, washed by baptism. In the fourth field Christ holds a scroll above red flames.
+The Church appears three times as a large crowned woman. She stands among small figures, at the altar with Christ, and at the lower right as a mother. There dark children enter her body and she brings them forth again through her mouth, washed by baptism. In the fourth field Christ holds a scroll above flames.
 
-<figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-30.jpg" alt="Miniature divided into four fields by a purple and green frame. At the upper left a crowned woman in gold holds a scroll among many small figures. At the upper right she stands beside an altar with Christ above it. At the lower left Christ holds a scroll above red flames. At the lower right the crowned woman has dark red figures in her body and near her hand, and a small figure at her mouth; a blue disc ringed in gold stands above.">
-  <figcaption><em>The Church and Baptism</em>, <em>Scivias</em> II.3. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_004.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 ### The Church and her orders (II.5)
 
 The vision surrounds the Church with three splendours. The first, white as snow and crystal, reaches from her head to her throat. The second, red as dawn mixed with purple, reaches from the throat to the navel. In it stands a girl in a red tunic, the image of virginity. Around her are virgins, and also men with mitres and with the pallium of bishops. The third splendour, from the navel down, is like a white cloud, and the text refers it to lay people. The painter gave this cloud heavy black outlines.
 
-<figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-05.jpg" alt="Full-page miniature on a pale pink ground within a purple and orange scroll border. A large crowned woman with long brown hair and a white face stands facing us. Golden shapes like flames or wings rise on both sides of her head and hang down at her sides. In front of her breast she holds a group of small figures: a girl in a red tunic with raised hands in the middle, and others in grey, white and red around her. From the waist down her body is hidden by white, rounded, cloud-like forms with black outlines.">
-  <figcaption><em>Ecclesia and the Orders of the Church</em>, <em>Scivias</em> II.5, from the Rupertsberg codex, c. 1165 (others 1160–1180). Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from the hand-painted copy made at the Abbey of St Hildegard, Eibingen, 1927–1933. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_des_Hildegardis-Codex_002.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
 ### The fall of the angels (III.1, fol. 123r)
 
