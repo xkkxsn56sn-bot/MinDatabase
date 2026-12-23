@@ -1,8 +1,8 @@
 ---
 layout: entry
 title: "Saint Leonard of Noblac"
-subtitle: "The hermit of the Limousin whose legend, written down in the eleventh century, made him the patron of prisoners, women in labour and livestock, and whose cult spread from Noblac along the pilgrimage roads to England, Bavaria and Italy"
-dates: "Traditionally died 6 November 559; first Vita eleventh century; cult international from the early twelfth century"
+subtitle: "The hermit of the Limousin known only from a Life of about 1030, whose power to free prisoners filled his church at Noblac with chains and made fetters his attribute in the art of Europe"
+dates: "Legendary hermit of the sixth century; first recorded for about 1017; first Vita about 1030; relics found again in 1403"
 century: "VI"
 
 meta:
@@ -11,257 +11,772 @@ meta:
       - label: "Name"
         value: "Leonardus; Leonard of Noblac, of Limoges or of the Limousin; Léonard, Leonhard, Leonardo"
       - label: "Status"
-        value: "Hermit and founder of a monastic community at Noblac, according to legend; confessor saint"
+        value: "Hermit and founder of a community at Noblac, according to legend; confessor saint"
+      - label: "Oldest witness"
+        value: "Ademar of Chabannes, on events of about 1017"
+      - label: "Oldest Life"
+        value: "Vita sancti Leonardi (BHL 4862), about 1030, not before that year according to Poncelet"
       - label: "Cult centre"
-        value: "Saint-Léonard-de-Noblat (Haute-Vienne), collegiate church with the saint's tomb"
+        value: "Collegiate church of Saint-Léonard-de-Noblat (Haute-Vienne), with the tomb"
       - label: "Patronage"
-        value: "Prisoners and captives; women in labour; horses and cattle, above all in Bavaria and Austria"
+        value: "Prisoners and captives; women in childbirth; horses and cattle mainly from the Baroque period"
       - label: "Attributes"
-        value: "Chains, fetters or manacles; habit of a monk or abbot, or, especially in Italy, the dalmatic of a deacon"
+        value: "Fetters, shackles or chain; book; crozier; habit of a monk or abbot, or dalmatic of a deacon"
       - label: "Feast"
         value: "6 November"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "No source earlier than the eleventh century mentions him: his life is known only from the legend"
-      - "Not a documented member of the court of Clovis, nor a documented godson of Remigius"
-      - "Micy was not a Benedictine house in his time: the Rule of Benedict reached Gaul later"
-      - "Not to be confused with Leonard of Vandœuvre (Saint-Léonard near Le Mans) or other saints of the same name"
-      - "Walram of Naumburg did not write in 1103: his text follows Bohemond's visit to Noblac in 1106"
+      - "No text earlier than the eleventh century names him"
+      - "His link with Clovis and Remigius is known only from the Vita"
+      - "The year 559 for his death is not in the Vita"
+      - "Not to be confused with Leonard of Vandœuvre, nor with the Leotard venerated at Corbigny"
+      - "The deacon's dress is explained by Poncelet as a confusion with Leonard of Vandœuvre"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Sixth century"
-        value: "Traditional date of Leonard's life and death (6 November 559)"
-      - label: "Eleventh century"
-        value: "Anonymous Vita sancti Leonardi, written at or for Noblac"
+      - label: "About 1017"
+        value: "Miracles of Leonard, reported by Ademar of Chabannes"
+      - label: "1021–1028"
+        value: "Hildegar asks Fulbert of Chartres for a Life of Leonard"
+      - label: "About 1030"
+        value: "First Vita and first book of miracles; walls of the nave and transept"
       - label: "1103"
-        value: "Bohemond of Antioch released from Danishmend captivity, a release he attributed to Leonard"
+        value: "Release of Bohemond of Antioch; second book of miracles afterwards"
       - label: "1106"
-        value: "Bohemond's pilgrimage to Noblac and his offering at the tomb"
-      - label: "Before 1111"
-        value: "Walram of Naumburg writes the Vita et miracula sancti Leonardi, with the account of Bohemond's visit"
-      - label: "Twelfth century"
-        value: "Romanesque collegiate church and bell tower at Noblac; rapid spread of the cult in France, England and the Empire"
-      - label: "Later Middle Ages"
-        value: "Leonard among the most popular saints of Europe; votive chains at Inchenhofen and other Bavarian shrines"
+        value: "Bohemond visits Noblac"
+      - label: "1130–1150"
+        value: "Choir with ambulatory and seven chapels"
+      - label: "About 1175"
+        value: "Portal of San Leonardo al Frigido"
+      - label: "17 February 1403"
+        value: "Finding of the relics"
       - label: "1998"
-        value: "The collegiate church inscribed on the UNESCO list as part of the Routes of Santiago de Compostela in France"
+        value: "The church inscribed on the World Heritage List"
 
   - title: "KEY WORKS"
     list:
-      - "Collegiate church of Saint-Léonard-de-Noblat, eleventh–twelfth century, with its Limousin bell tower - in situ"
-      - "Maestro del Dossale di Yale, Virgin and Child between Saints Leonard and Peter, c. 1265–1270 - New Haven, Yale University Art Gallery"
-      - "Lippo Vanni, frescoes of the presbytery, c. 1360–1370 - San Leonardo al Lago, near Siena"
-      - "Walram of Naumburg, Vita et miracula sancti Leonardi - Trier, twelfth-century manuscript"
-      - "Walram's correspondence with Anselm of Canterbury - Paris, BnF, Latin 2478"
+      - "Collegiate church and tomb, Saint-Léonard-de-Noblat"
+      - "Workshop of Biduinus, portal, c. 1175 - New York, The Metropolitan Museum of Art"
+      - "Maestro del Dossale di Yale, dossal, c. 1265–1270 - New Haven, Yale University Art Gallery"
+      - "Aert de Maelder, retable, 1476–1478 - Zoutleeuw, Sint-Leonardus"
+      - "Boltraffio and Marco d'Oggiono, Resurrection, 1491–1494 - Berlin, Gemäldegalerie"
+      - "Winged altar, 1495 - Pesenbach, church of Saint Leonard"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Historicity of Leonard: unprovable; the Vita of the eleventh century has no independent historical value"
-      - "Baptism with Clovis at Christmas 496, Remigius as godfather, the bishopric refused, Micy under Mesmin: legend"
-      - "His brother Lifard (Liphard) of Meung: a later hagiographical connection"
-      - "The 'apostolic journeys' through the Limousin and the taming of wild beasts: unsupported elaborations"
-      - "Leonard holding chains on the Yale dossal: not so; he is identified there by an inscription"
+      - "Jordan of Laron as patron of the Vita: stated by Martin and Sparhubert, a conjecture for Poncelet"
+      - "Walram of Naumburg as author of the Paris chapter on Bohemond: doubted by Poncelet"
+      - "Panel in the Museo Horne: Leonard, or Benedict according to Maginnis; Pietro Lorenzetti or Master of Monticchiello"
+      - "Provenance of the Yale dossal from San Leonardo in Arcetri: suggested by Seymour, unproved"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "A legend built on the model of the aristocratic convert who renounces the world"
-      - "The liberator of prisoners: chains broken by prayer, captives who bring their fetters to his tomb"
-      - "The hermit in the forest who becomes founder of a community"
-      - "The intercessor for a queen in labour, from whose reward the place-name Nobiliacum was explained"
+      - "Monk or abbot in a dark habit, often with a crozier"
+      - "Young deacon in a dalmatic, frequent in Florence"
+      - "Narrative scenes: the prisoners at the gaol, the stocks, the king and the queen, the sermon"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The canons of Noblac and the bishops of Limoges, guardians of the tomb"
-      - "Crusaders and prisoners of war, beginning with Bohemond of Antioch"
-      - "Pilgrims on the Via Lemovicensis to Santiago de Compostela"
-      - "In Italy, parishes, hospitals and hermitages dedicated to him, such as San Leonardo in Arcetri and San Leonardo al Lago"
-      - "In Bavaria and Austria, farmers who placed their horses and cattle under his protection"
+      - "Sanctuary of Noblac, on the road from Vézelay to Santiago"
+      - "Bohemond of Antioch, who sent silver fetters and visited in 1106"
+      - "Inchenhofen in Bavaria, served by the Cistercians of Fürstenfeld"
+      - "Hermitage of San Leonardo al Lago near Siena, Augustinian from 1239"
+      - "Donors named Leonardo: Salutati in Fiesole, Grifi in Milan, Morelli in Florence"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Hundreds of dedications in France, England, Germany, Austria and Italy"
-      - "Votive chains, iron figures of animals and processions on horseback in Bavaria"
-      - "In Italian painting, a young deacon in a dalmatic, later with fetters or manacles"
-      - "Related pages on the site: Maestro del Dossale di Yale"
+      - "Speculum historiale of Vincent of Beauvais and Legenda aurea"
+      - "More than 1,200 places of worship, by the count of Martin and Sparhubert"
+      - "More than 160 medieval churches in England, by the count of Poncelet"
+      - "Patron of horses and cattle in Bavaria from the seventeenth century"
 
 scholars:
+  - title: "Bellosi, Luciano"
+    url: "/scholars.html#bellosi-luciano"
+  - title: "Berenson, Bernard"
+    url: "/scholars.html#berenson-bernard"
   - title: "Kaftal, George"
     url: "/scholars.html#kaftal-george"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Maginnis, Hayden"
+    url: "/scholars.html#maginnis-hayden"
   - title: "Offner, Richard"
     url: "/scholars.html#offner-richard"
-  - title: "Sirén, Osvald"
-    url: "/scholars.html#siren-osvald"
+  - title: "Padoa Rizzo, Anna"
+    url: "/scholars.html#padoa-rizzo-anna"
+  - title: "Procacci, Ugo"
+    url: "/scholars.html#procacci-ugo"
+  - title: "Volpe, Carlo"
+    url: "/scholars.html#volpe-carlo"
   - title: "Walram of Naumburg"
     url: "/scholars.html#walram-of-naumburg"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
 ---
 
-## A Saint Known through His Cult
+## Introduction
 
-*Saint Leonard of Noblac* is one of the most widely venerated saints of the Middle Ages and one of the least documented. No letter, chronicle, calendar or church dedication earlier than the eleventh century mentions him. Everything that is told of his life comes from a *Vita sancti Leonardi* written by an anonymous author in the eleventh century, at or for the community that kept his tomb at Noblac, in the Limousin, east of Limoges. Modern historians agree that this text cannot be used as a source for a sixth-century life: it tells us how the eleventh century imagined its saint, not who he was.
+Saint Leonard of Noblac is known only through his cult. No text earlier than the eleventh century names him, and all that is told of his life comes from a Latin *Vita* written about 1030 for the sanctuary that kept his body, at Noblac in the Limousin. The Bollandist<a href="/endnotes.html#fn-bollandists" class="footnote"><sup>1</sup></a> Albert Poncelet, who published the critical edition of the texts in 1910, wrote elsewhere that this Life "has no historical value whatever".
 
-The paradox is that the saint without a history became, within a few decades of the writing of the *Vita*, one of the great saints of Europe. From the early twelfth century his cult spread from Noblac across France, into England and the Empire, and into Italy, and in the later Middle Ages his churches, chapels, hospitals and confraternities could be counted by the hundred. He was invoked by prisoners and captives, by women in labour and, especially in the Alpine lands, by farmers for the health of their horses and cattle.
+The cult, by contrast, is well documented. It is first recorded for about 1017, draws pilgrims and crusaders in the twelfth century, and by the end of the Middle Ages has reached most of Latin Europe. Guillaume Martin and Éric Sparhubert count more than 1,200 places of worship dedicated to him. His speciality was the freeing of prisoners. The chains that former captives left at his tomb became his attribute, and artists from the Limousin to Tuscany, Brabant and Austria painted and carved him with fetters in his hand.
 
-For the history of art and of religion, Leonard is therefore a figure of reception rather than of biography. His importance lies in the texts that shaped his image, in the shrine at Noblac that became a station on the road to Santiago, in the crusader who carried his name across Europe, and in the images that represented him, in France as a monk with chains, in Italy as a young deacon. This page follows that history.
+This page sets out the texts and the sanctuary first, then the works that show him, in order of date, down to about 1530.
 
-The older version of this page treated the legend as a life and expanded it with general accounts of the Merovingian court, of monastic formation and of the saint's supposed travels. That material has been removed. The legend is summarised below as what it is: the founding story of a cult.
+## The Life and the miracles
 
-## The Legend
+The oldest witness is the chronicler Ademar of Chabannes. He reports, for a time that Poncelet puts at about 1017, that Leonard in the Limousin and Antoninus in the Quercy were famous for miracles and that people streamed to them from everywhere. Martin and Sparhubert read the passage as placing the beginning of the miracles about the year 1000.
 
-According to the *Vita*, Leonard was a Frankish nobleman at the court of Clovis, converted with the king at Christmas 496 and baptised by Remigius of Reims, who stood as his godfather. From Remigius he obtained the privilege of visiting prisoners and freeing those he found deserving, and many captives were released through him. Offered a bishopric by the king, he refused it, and entered the monastery of Micy near Orléans, then under the direction of Mesmin (Maximinus). His brother, in a later development of the story, was Lifard (Liphard), the saint of Meung-sur-Loire.
+Between 1021 and 1028 Hildegar wrote to Fulbert of Chartres on behalf of Jordan, bishop of Limoges, and asked for a Life of Leonard if one could be found. Poncelet concludes that none existed at that time in Limoges or Noblac. The *Vita* (BHL 4862) followed. Poncelet dates it, with the first book of miracles by the same author, not before 1030, because it speaks of Duke William the Great, who died in that year, as dead. Martin and Sparhubert state that Jordan of Laron, who had been provost of Noblac before he became bishop, ordered the text. For Poncelet this is only a conjecture.
 
-Seeking solitude, Leonard left Micy and settled as a hermit in the forest of Pauvain, in the Limousin. There, the legend continues, a Frankish king hunting in the forest with his pregnant queen found her in danger in childbirth; Leonard's prayers brought her safely through, and in gratitude the king granted him as much land as he could ride around on a donkey in one night. On this land he founded a community, which drew followers and freed prisoners, who came with their chains to serve him. The place took the name *Nobiliacum*, Noblac, which the hagiographer derived from the "noble" gift of the king.
+The first book tells nine miracles. A second book was added after the release of Bohemond of Antioch in 1103. More than 150 manuscripts of these texts are known to Poncelet. In the thirteenth century the legend entered the two great compilations of the age, the *Speculum historiale* of Vincent of Beauvais and the *Legenda aurea* of Jacobus de Voragine. Martin and Sparhubert note that Leonard is the only saint of the Limousin in both.
 
-Leonard is said to have died at Noblac on 6 November, a date fixed in tradition as 559. His feast has been kept on that day ever since the cult spread.
+## The legend
 
-The elements of the legend are recognisable. The nobleman who renounces the court, the saint linked to Clovis and Remigius, the founder of the Frankish Church, the hermit in the forest, the land granted by a grateful king and measured by a ride, are motifs that the hagiography of the eleventh century used for many saints. They served to give the community of Noblac an ancient and royal origin, a title to its land and a powerful patron. The two miracles that defined the cult, the freeing of prisoners and the help of women in labour, were already present in the first *Vita*.
+According to the *Vita*, Leonard was born of a noble Frankish family in the time of the emperor Anastasius. King Clovis stood as his godfather and Remigius of Reims taught him the faith. He obtained the right to free the prisoners he visited, refused a bishopric and entered the monastery of Micy near Orléans, under the abbot Maximinus. His brother Lifard, the saint of Meung, already appears in this first Life, although the older Life of Lifard knows nothing of a brother.
 
-## Noblac and the Pilgrimage
+Leonard then went to live in a forest called *Pavum* in the Limousin. A king, whom the text does not name, came there to hunt with his queen, who was close to giving birth and in danger. Leonard's prayer saved her and the child. The king offered him the forest. Leonard accepted only as much land as he could ride round on his donkey in one night. He built an oratory in honour of the Virgin with an altar of Remigius, obtained water from a dry well by prayer, and called the place *Nobiliacum* because a most noble king had given it. Prisoners who had called on him in their cells came to him with their broken fetters. He died on 6 November. The year 559, often given for his death, is not in the *Vita*.
 
-The town that grew around the tomb, now Saint-Léonard-de-Noblat, became one of the major sanctuaries of the Limousin. The community that served the shrine was organised as a chapter of canons, and its collegiate church was rebuilt in the Romanesque period, from the eleventh century into the twelfth. The church preserves the tomb of the saint in the choir, which was the focus of pilgrimage.
+## Noblac
 
-Noblac stood on the *Via Lemovicensis*, the route to Santiago de Compostela that runs from Vézelay through Limoges to the Pyrenees, and the *Pilgrim's Guide* in the twelfth-century *Liber Sancti Jacobi* recommended a visit to Leonard's body. Pilgrims on their way to Galicia stopped at his tomb, and the reputation of the saint travelled with them. In 1998 the collegiate church was inscribed on the UNESCO World Heritage List as part of the Routes of Santiago de Compostela in France.
-
-The prisoners freed through his intercession were expected, according to the miracle stories, to come to Noblac and leave their chains at the tomb. The fetters hung in the church as ex-votos were the visible proof of his power, and they became the attribute with which he was represented. The church thus served as an archive of miracles in iron, in a form that later shrines of Leonard in Germany and Austria would imitate.
-
-The collegiate church is also an important building in its own right. Its east end, with an ambulatory and radiating chapels, follows the plan of the pilgrimage churches of the period, designed to let pilgrims circulate around the relics. Its bell tower, rising in several stages of decreasing size with gables at the corners, is one of the finest examples of the Limousin type and the most visible sign of the town's prosperity in the twelfth century.
-
-## Bohemond and Walram of Naumburg
-
-The cult became international through a crusader. Bohemond, prince of Antioch, one of the leaders of the First Crusade, was captured by the Danishmend Turks in 1100 and released in 1103, after a ransom had been paid. He attributed his release to Leonard, and when he came to the West in 1106 to raise troops he visited Noblac and made an offering at the tomb. His gratitude, the most famous miracle of liberation of the age, made Leonard known across the Latin world, and gifts that followed contributed to the building of the Romanesque church.
-
-The visit was recorded by a German bishop, Walram of Naumburg, who was present and who wrote a *Vita et miracula sancti Leonardi*, including the account of Bohemond's visit, probably for Gertrude of Brunswick. The text survives in a single twelfth-century manuscript at Trier and is known under two titles, *Scriptum Galeranni episcopi de miraculo Boimundi* and *Vita et miracula sancti Leonardi*. It is notable for its report of Bohemond's sharp criticism of the Byzantine emperor Alexios I Komnenos. Walram's account dates from between 1106 and his death in 1111, not from 1103.
-
-Walram was a figure of the Investiture Controversy, a former canon of Bamberg who became bishop of Naumburg in 1090 or 1091 and later went over to the papal side. He also corresponded with Anselm of Canterbury on the differences between the Latin and Greek churches over the bread of the Eucharist, and Anselm's reply on the sacraments survives in the collections of his letters. That correspondence places the author of Leonard's later *Vita* in the circle of the most important theologians of the age.
-
-Through Bohemond and Walram, the saint of a regional shrine became a saint of the crusading world. The liberation of a prince from captivity in Asia Minor showed that Leonard's power extended over all captives, and his cult spread quickly in the twelfth century among those exposed to captivity: crusaders, knights, merchants and, later, prisoners of every kind.
-
-## The Spread of the Cult
-
-In England Leonard became one of the most popular saints of the later Middle Ages, with numerous dedications and hospitals, among them the great hospital of St Leonard at York. In France his cult extended far beyond the Limousin. In the Empire it was particularly strong in Bavaria and Austria, where Leonard became the patron of farmers and livestock, and the chains of the prisoners were reinterpreted as the chains of the stable.
-
-The Bavarian shrines developed their own forms of devotion. At Inchenhofen, promoted by the Cistercians<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>1</sup></a> of Fürstenfeld, pilgrims offered iron figures of animals and votive chains; at other Bavarian shrines of Leonard a chain was even hung around the outside of the church. Processions on horseback in honour of Leonard on or around 6 November, still held in several Bavarian towns such as Bad Tölz, preserve the memory of this agricultural patronage.
-
-In Italy the cult was early and widespread. Churches, hospitals and hermitages dedicated to *San Leonardo* are found from the Alps to Sicily and Sardinia, often on roads and at bridges, where hospitals for pilgrims and travellers were placed under his protection. In Tuscany two foundations are particularly important for the images discussed on this page: San Leonardo in Arcetri, outside the gates of Florence, and the hermitage of San Leonardo al Lago, near Siena.
-
-The geography of the cult thus follows the lines of medieval mobility. Leonard was a saint of roads, pilgrims, prisoners and travellers, and his dedications mark the routes along which people moved and the places where they needed protection.
-
-## The Image of Leonard
-
-The representation of Leonard varied with the regions of his cult. North of the Alps he is usually shown as a monk or an abbot, with a crosier or a book, holding a chain or fetters. In Italy he is more often a young deacon, tonsured and dressed in the dalmatic, the vestment of the deacon, sometimes with a book, and in the fourteenth and fifteenth centuries with fetters or manacles in his hand. The Italian image reflects a tradition in which Leonard, like Stephen and Lawrence, was regarded as a deacon.
-
-In the Limousin itself, the saint's own region, the earliest images show him not as an attribute-bearing figure but in action. In the church of Saint-Étienne at Lubersac, in Corrèze, a wall painting of the thirteenth century on the southern arch of the transept crossing, the oldest painting in the church, represents Leonard freeing a chained prisoner. The saint, nimbed and dressed in a long robe, is named by an inscription, *S(anctus) Leonard(us)*, and bends to take the hands of a kneeling captive. The image condenses the miracle that defined his cult in the region of Noblac: the chains are not yet an emblem held by the saint, but the bonds from which he releases the prisoner.
-
-The earliest important Italian image of the saint discussed here is the dossal of the [Maestro del Dossale di Yale](/Content/Artists/XIII-c/Maestro-del-Dossale-di-Yale.html), a Florentine painter of the second half of the thirteenth century, now at Yale. Leonard stands at the left of the enthroned Virgin, in a red dalmatic, holding a book and raising his hand; he has no chains and is identified by an inscription. The panel was probably painted for San Leonardo in Arcetri, and the presence of the saint beside the Virgin reflects the dedication of its church.
-
-In Siena, the hermitage of San Leonardo al Lago, belonging to the Augustinian hermits<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>2</sup></a> of Lecceto, was decorated in the third quarter of the fourteenth century by Lippo Vanni with frescoes of the life of the Virgin. The cycle is not about Leonard, but it is the most important group of paintings in a church dedicated to him in Tuscany, and it shows how a hermitage of the saint could be decorated with the full resources of Sienese painting.
-
-Figures of Leonard in polyptychs of the fourteenth century are less common than those of the great universal saints, and depend on local dedications and confraternities. George Kaftal, in his repertory of the iconography of the saints in Tuscan painting, recorded his attributes and the scenes of his legend in the painting of the region. The rarity of his image in major altarpieces contrasts with the density of his dedications, a reminder that the popularity of a cult and its place in monumental painting did not always coincide.
-
-## Historiography
-
-Modern study of Leonard began with the critical editions of hagiographical texts by the Bollandists<a href="/endnotes.html#fn-bollandists" class="footnote"><sup>3</sup></a>, which separated the eleventh-century *Vita* and the later miracle collections and showed that nothing in them could be traced back to the sixth century. The *Catholic Encyclopedia* of 1910 summed up this conclusion when it stated that his earliest life "has no historical value whatever".
-
-The interest of historians has since shifted from the question of Leonard's existence to the history of his cult: the role of the canons of Noblac, the significance of Bohemond's pilgrimage, the place of Leonard among the saints invoked by prisoners, and the transformation of his patronage in the agricultural world of the Alps. Walram's text, in particular, has been studied as a source for the politics of the crusade and for relations between Bohemond and Byzantium.
-
-For the art historian, the essential tools remain the repertories of iconography, Kaftal's volumes for Italy, and the studies of the individual works that represent the saint. For the Yale dossal, <a href="/scholars.html#offner-richard">Richard Offner</a> and <a href="/scholars.html#siren-osvald">Osvald Sirén</a> associated it with the workshop of the [Magdalen Master](/Content/Artists/XIII-c/Maestro-della-Maddalena.html), and the catalogue of the Yale collection now attributes it to a follower of [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) called the Master of the Yale Dossal. <a href="/scholars.html#kaftal-george">George Kaftal</a>'s repertory places it among the Tuscan images of the saint.
-
-The study of Leonard is therefore a study of how a saint without a documented life acquired, through texts, a shrine, a famous miracle and the roads of pilgrimage, a presence in the devotion and the art of all Europe. The images that follow document that presence at its sources and in its Italian reception.
-
-## Catalogue Entry
-
-### The Collegiate Church of Saint-Léonard-de-Noblat (Haute-Vienne)
+The collegiate church of Saint-Léonard-de-Noblat still stands over the tomb. Martin and Sparhubert distinguish the following phases. The walls of the nave and the transept go back to about 1030, when the nave, about 33 metres long and 11 wide, had a flat ceiling. The round chapel of the Sepulchre, with eight columns and four small apses, was added in the second half of the eleventh century and largely rebuilt in the nineteenth. About 1100 the two eastern bays of the nave were vaulted and the octagonal lantern was raised over the crossing. The bell tower on the north side was begun early in the twelfth century. The octagonal upper storeys and the spire were entirely rebuilt in the nineteenth. The choir, with an ambulatory and seven radiating chapels, dates from 1130–1150, and the west front, with a portal without tympanum between two trefoil niches, from about 1230–1240. Pillars and flying buttresses were added in the seventeenth century.
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-03.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-03-zoom.jpg" alt="The east end of a Romanesque church of pale granite under a blue sky. Semicircular radiating chapels with tiled roofs, arched windows and engaged columns step up towards the apse; behind them rises a tall bell tower in several stages, with arched openings, gables at the corners of the upper stage and a pointed stone spire topped by a cross.">
-  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the east end with the radiating chapels and the bell tower, eleventh–twelfth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:F09.St.-L%C3%A9onard-de-Noblat.0010.JPG">Jochen Jahnke</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the choir with the radiating chapels, 1130–1150, and the bell tower, whose octagonal storeys and spire were rebuilt in the nineteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:F09.St.-L%C3%A9onard-de-Noblat.0010.JPG">Jochen Jahnke</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-The collegiate church of Saint-Léonard-de-Noblat stands at the centre of the town that grew around the saint's tomb. The view from the east shows the chevet, with its radiating chapels set around the apse and stepping up towards the choir, and behind it the bell tower that dominates the town and the surrounding country.
-
-The building was rebuilt in the Romanesque period, from the eleventh century into the twelfth, when the community of canons that served the shrine was at the height of its prosperity. The gifts that followed Bohemond's pilgrimage of 1106 contributed to this work, and the size and quality of the church reflect the wealth that the cult brought to Noblac.
-
-The plan of the east end, with an ambulatory and radiating chapels, was designed for the circulation of pilgrims around the relics. It belongs to the family of pilgrimage churches of the routes to Santiago, in which the faithful could move around the choir, visiting the chapels and approaching the tomb without disturbing the liturgy of the clergy.
-
-The bell tower, built in the twelfth century, rises in stages of decreasing size. Its upper storeys are octagonal, with arched openings and small gables set diagonally at the corners, a solution characteristic of the Limousin belfries, and it ends in a stone spire. It is one of the most accomplished examples of the type and the emblem of the town.
-
-The church is built in the local granite, whose hardness explains the sobriety of its carved decoration. The capitals and corbels of the chevet are simple, and the effect of the building rests on its masses, the rhythm of its chapels and the elegance of its tower rather than on sculpture.
-
-In 1998 the collegiate church was inscribed on the UNESCO World Heritage List as part of the Routes of Santiago de Compostela in France. The inscription recognises the role that Noblac played on the *Via Lemovicensis*, and the part of Leonard's shrine in the network of sanctuaries that marked the road to Galicia.
-
-### San Leonardo al Lago (Monteriggioni, near Siena)
 
 <figure>
-  <img src="/Images/Saint-Leonard/saint-leonard-04.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-04-zoom.jpg" alt="A tall stone church with a high gabled end wall and a single arched window, joined to a long two-storey building of stone and brick with small windows. In the foreground a low stone wall and a vaulted gateway with a dark wooden door, under a clear sky.">
-  <figcaption>The hermitage and church of San Leonardo al Lago, near Siena, twelfth–fourteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:MonteriggioniSanLeonardoAlLago5.jpg">LigaDue</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Saint-Leonard/saint-leonard-06.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-06-zoom.jpg" alt="The rounded east end of a grey granite church under a cloudy sky: a ring of semicircular chapels with round-arched windows and red tiles, flying buttresses above them, and at the right a bell tower with a pointed spire.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the choir with its radiating chapels, 1130–1150. Photo: <a href="https://commons.wikimedia.org/wiki/File:St_Leonard_collegiate_in_St-Leonard-de-Noblat_(3).jpg">Tournasol7</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-The hermitage of San Leonardo al Lago stands on a wooded hill near Siena, in the territory of Monteriggioni, close to the former lake that gave it its name. It belonged to the Augustinian hermits, the community connected with the nearby hermitage of Lecceto, one of the centres of the eremitic movement in the Sienese countryside.
-
-The photograph shows the tall church, built of stone with a high gabled wall and a narrow arched window, joined to the long conventual building of stone and brick. A precinct wall with a vaulted gateway encloses the complex, which preserves the austere appearance of a medieval hermitage.
-
-The dedication to Leonard reflects the spread of his cult in Tuscany. Leonard was a hermit before he was a founder, and a hermitage in a forest was a fitting place for his name. His patronage of prisoners and of the poor also suited communities of hermits who offered shelter to travellers on the roads around Siena.
-
-The church was rebuilt and enlarged in the fourteenth century, when the community, protected by the commune of Siena, was able to commission a major cycle of frescoes for its presbytery. The building thus combines the simplicity of an eremitic foundation with the ambition of a Sienese patron.
-
-The interior of the church is known above all for the frescoes of Lippo Vanni, painted in the third quarter of the fourteenth century, which are among the most important works of the painter and of Sienese painting after the plague of 1348.
-
-The hermitage has had a long and varied later history, and the fabric shows traces of successive phases. Its isolated position, outside the main routes of modern traffic, has preserved its medieval character and its frescoes, now visited as one of the minor treasures of the Sienese countryside.
-
-### Lippo Vanni, The Presentation of the Virgin (San Leonardo al Lago)
 
 <figure>
-  <img src="/Images/Saint-Leonard/saint-leonard-05.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-05-zoom.jpg" alt="A fresco in a pointed arch framed by bands of geometric ornament. In the centre a flight of steps leads up to an open temple with columns and a domed lantern, where a high priest receives a small girl in white; at the left a group of women led by an older woman in a dark mantle, at the right bearded men. Below, a painted frieze with three small half-figures of female saints, one labelled Maria Magdalena; on the pilaster at the left a standing female saint and medallions with virtues.">
-  <figcaption>Lippo Vanni, The Presentation of the Virgin in the Temple, c. 1360–1370. Fresco. Monteriggioni, San Leonardo al Lago, presbytery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lippo_Vanni,_Presentazione_al_Tempio,_1360-1370.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Saint-Leonard/saint-leonard-07.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-07-zoom.jpg" alt="A long, low view of a granite church: at the left chapels with red tiled roofs, at the centre right a round building with a tiled roof, at the far right the base of a bell tower; a paved square in front.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the north side with the round chapel of the Sepulchre beside the bell tower. Photo: <a href="https://commons.wikimedia.org/wiki/File:Saint-L%C3%A9onard-de-Noblat_Coll%C3%A9giale_3953.jpg">Reinhardhauke</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-The presbytery of San Leonardo al Lago is decorated with a cycle of the life of the Virgin by the Sienese painter Lippo Vanni, painted around 1360–1370. The fresco of the Presentation of the Virgin in the Temple fills one of the lunettes under the vault, framed by bands of geometric ornament.
-
-The young Mary, dressed in white, climbs a long flight of steps to the temple, where the high priest, in rich vestments, bends to receive her. At the foot of the stairs her mother Anne, in a dark mantle, follows her with a group of women; at the right Joachim and other bearded men watch. The temple is an open structure of slender columns crowned by a domed lantern, seen in a perspective that leads the eye to the central figure.
-
-The composition follows a Sienese model. The Presentation was one of the scenes of the life of the Virgin painted in the great cycles of the cathedral of Siena and the hospital of Santa Maria della Scala, and Lippo Vanni drew on the architectural settings and the narrative clarity developed by Pietro and [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html) in the first half of the century.
-
-Around the lunette, the painter placed smaller figures: female saints in the frieze below, one labelled *Maria Magdalena*, others in the panels of the pilasters, and personifications of virtues in medallions on the arch. The decoration of the whole space, with its ornamental bands and painted architecture, gives the presbytery the character of a richly adorned chapel.
-
-The cycle is not devoted to Leonard but to the Virgin, to whom the Augustinian hermits had a special devotion. Its presence in a church of Leonard shows that the dedication of a church did not dictate the programme of its frescoes: the titular saint was honoured by the altar and the name, while the walls served the devotions of the community that lived there.
-
-Lippo Vanni was one of the leading Sienese painters and illuminators of the third quarter of the fourteenth century. His frescoes at San Leonardo al Lago, with their bright colours, elegant figures and spatial settings, are among his principal works, and they document the continuity of the Lorenzettian tradition in Siena after the Black Death.
-
-### Maestro del Dossale di Yale, Virgin and Child between Saints Leonard and Peter (New Haven, Yale University Art Gallery)
 
 <figure>
-  <img src="/Images/Saint-Leonard/saint-leonard-01.jpg" alt="A horizontal painted panel with a gold ground. In the centre the Virgin, in a dark blue mantle, sits enthroned nursing the Child, with two angels above. At the left stands a young tonsured saint in a red dalmatic holding a book and raising his hand, with an inscription beside his head; at the right Saint Peter in a pink mantle holding keys. At both sides small narrative scenes in three registers, including a figure behind a grille and an upside-down crucifixion. The panel is cracked horizontally and damaged at the bottom.">
-  <figcaption><a href="/Content/Artists/XIII-c/Maestro-del-Dossale-di-Yale.html">Maestro del Dossale di Yale</a>, Virgin and Child Enthroned between Saints Leonard and Peter, with Scenes from the Life of Saint Peter, c. 1265–1270. Tempera and gold on panel, 106 × 160 cm. New Haven, Yale University Art Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_Heiligen_Magdalena_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Saint-Leonard/saint-leonard-08.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-08-zoom.jpg" alt="A stone bell tower with a pointed spire and a weathercock rises between the grey houses of a narrow street; tall arched openings, gables at the corners and an eight-sided upper stage.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the bell tower, lower storeys early twelfth century, octagonal storeys and spire rebuilt in the nineteenth. Photo: <a href="https://commons.wikimedia.org/wiki/File:St_Leonard_collegiate_in_St-Leonard-de-Noblat_(1).jpg">Tournasol7</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The dossal at Yale is the most important early Italian image of Saint Leonard. It was painted in Florence in the second half of the thirteenth century by an anonymous painter now known as the Maestro del Dossale di Yale, and it was probably made for the church of San Leonardo in Arcetri, on the hill south of Florence.
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-09.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-09-zoom.jpg" alt="A tall, narrow church interior of pale stone under a plain pointed barrel vault crossed by arches; two large ring-shaped chandeliers hang one behind the other above rows of wooden benches; a lit altar stands at the far end.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the nave seen towards the choir, walls about 1030, vaults later. Photo: <a href="https://commons.wikimedia.org/wiki/File:Saint-L%C3%A9onard-de-Noblat_-_Coll%C3%A9giale_Saint-L%C3%A9onard_-_Nef.jpg">MOSSOT</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-At the centre the Virgin, in a dark blue mantle marked with stars, sits enthroned and nurses the Child, a type known as the *Virgo lactans*. Two angels lean towards her from above. At the left stands Leonard, at the right Saint Peter with his keys, the two saints of the altar for which the panel was made.
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-10.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-10-zoom.jpg" alt="View upwards into the crossing of a stone church: a drum pierced by small round-arched windows opens above large arches; a ring-shaped iron and painted chandelier hangs at the left; a dark apse with two windows is seen beyond.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, vaults and lantern of the crossing, about 1100. Photo: <a href="https://commons.wikimedia.org/wiki/File:Saint-L%C3%A9onard-de-Noblat_-_Coll%C3%A9giale_Saint-L%C3%A9onard_-_Coupole_de_la_crois%C3%A9e_du_transept.jpg">MOSSOT</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Leonard is a young man with a tonsure, dressed in the red dalmatic of a deacon, holding a book and raising his right hand in blessing or speech. He has no chains: his identity is given by the inscription beside his head, *LEO NAR(DUS)*. The image shows that in thirteenth-century Florence the saint was represented as a deacon, before the fetters became his usual attribute in Italian painting.
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-11.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-11-zoom.jpg" alt="A round stone chapel lit from the sides, with thick columns standing in a ring; at the centre a carved stone font on an eight-sided foot.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, the round chapel of the Sepulchre with the font, second half of the eleventh century, largely rebuilt in the nineteenth. Photo: <a href="https://commons.wikimedia.org/wiki/File:St_Leonard_collegiate_in_St-Leonard-de-Noblat_(8).jpg">Tournasol7</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The narrative scenes at both sides belong to Peter, the other titular saint: among them the calling of Peter and Andrew, the fall of Simon Magus, Peter freed from prison by an angel, the handing over of the keys, the healing of a cripple and the martyrdom of Peter and Paul. The figure behind a grille at the lower left is Peter in prison, not one of Leonard's captives, though the subject of liberation from chains links the two saints.
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-12.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-12-zoom.jpg" alt="Two old wooden doors stand open in a granite doorway; beyond them, down some steps, a stone font under a narrow window between columns.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, entrance to the chapel of the Sepulchre. Photo: <a href="https://commons.wikimedia.org/wiki/File:St_Leonard_collegiate_in_St-Leonard-de-Noblat_(9).jpg">Tournasol7</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The panel is damaged, with horizontal cracks and losses along the bottom, but its colours and gold remain bright. Its style, with large heads, linear drapery and strongly patterned surfaces, belongs to the Florentine painting of the generation before [Cimabue](/Content/Artists/XIII-c/Cimabue.html), and it was long associated with the workshop of the Magdalen Master by <a href="/scholars.html#offner-richard">Offner</a> and <a href="/scholars.html#siren-osvald">Sirén</a>, before the Yale catalogue assigned it to a separate follower of Meliore.
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-13.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-13-zoom.jpg" alt="A granite wall with a shallow niche under a pointed moulded arch; the opening is cut in three lobes and is filled with plain masonry.">
+  <figcaption>Collegiate church of Saint-Léonard-de-Noblat, west front, one of the two trefoil niches beside the portal, about 1230–1240. Photo: <a href="https://commons.wikimedia.org/wiki/File:Saint-L%C3%A9onard-de-Noblat_Coll%C3%A9giale_4116.JPG">Reinhardhauke</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The dossal documents the presence of Leonard's cult on the outskirts of Florence by the thirteenth century, and it shows how a saint of the Limousin, known in Tuscany through the roads of pilgrimage, was given a place of honour beside the Virgin in a local church.
+The iron of the freed prisoners was the pride of the church. The *Pilgrim's Guide* to Santiago, of the twelfth century, places Noblac on the road that begins at Vézelay and says that thousands of iron chains, more than can be described, hung around the church inside and out, with handcuffs, neck irons, shackles and fetters on wooden racks. A twelfth-century copy of the miracles from Farfa, now in Rome, also describes columns and beams loaded with irons, and tree-like stands of ironwork in the middle of the church. The guide has a quarrel to settle as well. It tells the monks of Corbigny to blush for claiming that they had the body of Leonard, and says that they venerate in his place a man named Leotard.
 
-### Walram of Naumburg to Anselm of Canterbury (Paris, BnF, Latin 2478, fol. 120v)
+The relics were found again on 17 February 1403, a day that the sources of the time still count in 1402. From then on, according to Martin and Sparhubert, the cult stressed his kinship with the royal house, his help in childbirth and his power over the burning sickness, and the relics were shown to the people every seven years. Charles VII gave a reliquary in 1449. The tomb is today marked by a chain with shackles. In 1998 the church was inscribed on the World Heritage List as one of the 78 components of the Routes of Santiago de Compostela in France.
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-14.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-14-zoom.jpg" alt="A stone tomb under a round arch, its sloping lid carved with rows of scales; on the wall above hangs a heavy iron chain with rings and shackles at both ends; a sign reads &quot;Tombeau de St Léonard&quot;; lit candles stand in front.">
+  <figcaption>Tomb of Saint Leonard with the chain and fetters. Saint-Léonard-de-Noblat, collegiate church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomb_of_St_Leonard_01.JPG">Sjwells53</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## Bohemond and Walram
+
+The most famous prisoner linked with Leonard is Bohemond of Antioch, captured by the Turks in 1100 and released in 1103. The oldest account in the second book of miracles says that he was freed by agreement and for a ransom, after the saint had appeared in dreams to him and to his captors. A later version, in a twelfth-century passional from Santa Maria Maggiore in Rome, has the saint break the chains with the sign of the cross.
+
+Bohemond first sent silver fetters to Noblac through Richard of the Principate, as Orderic Vitalis reports. In 1106 he came himself, in the company of Bruno, bishop of Segni. The book of miracles says that he gave many gifts for the restoration of the church and had chains of gold and silver hung above the body. No source ties these gifts to a particular part of the building.
+
+[Walram](/scholars.html#walram-of-naumburg), bishop of Naumburg, visited Noblac shortly afterwards, not with Bohemond, and copied the story there some time before 1111. He sent it with a letter to a noblewoman named Gertrude. Edmond Martène and Ursin Durand, followed by later scholars, took her to be the margravine Gertrude of Brunswick, mother-in-law of Lothar, duke of Saxony. The identification is probable, not proved. The letter survives, with the beginning of an enlarged *Vita* and three miracles, in a twelfth-century manuscript of the cathedral of Trier. The chapter called *Scriptum Galeranni episcopi de miraculo Boimundi* belongs instead to a manuscript in Paris (BnF, Latin 5347), from Saint-Martial in Limoges. Poncelet doubts that Walram composed it, since the verses attached to it say only that he transcribed it.
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-02.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-02-zoom.jpg" alt="A parchment page written in a single column of brown Romanesque minuscule with many abbreviations. Near the bottom a large red initial S opens a new text, whose first lines include the name Walerannus.">
   <figcaption>The end of Anselm of Canterbury's reply on the sacraments and the beginning of a letter of Walram of Naumburg to Anselm, from a collection of Anselm's letters, twelfth century. Paris, Bibliothèque nationale de France, Latin 2478, fol. 120v. Source: gallica.bnf.fr / Bibliothèque nationale de France.</figcaption>
 </figure>
 
-This page from a twelfth-century collection of the letters of Anselm of Canterbury contains a text by the author of Leonard's later *Vita*. In the lower part, after a large red initial S, begins a letter addressed by Walram, bishop of Naumburg, to Anselm: *Serenissimo domino A(nselmo) sancte Cantuariensis ecclesie reverentissimo archiepiscopo Walerannus Dei gratia Nuenburgensis episcopus*.
+The leaf in Paris shows Walram as a writer in another matter. In the lower part, after a large red S, begins his letter to Anselm of Canterbury. The text above it is the end of Anselm's reply to him on the sacraments.
 
-The upper part of the page belongs to Anselm's reply to Walram on the sacraments of the Church. Anselm discusses the use of unleavened and leavened bread in the Eucharist, which divided the Latin and the Greek churches, and the Greek prohibition of marriage between kin, concluding that a practice without authority or reason may be rejected. The exchange belongs to the years after the schism of 1054, when such differences were the subject of controversy.
+## The spread of the cult
 
-Walram, a former canon of Bamberg, was bishop of Naumburg from 1090 or 1091 until his death in 1111. At first a supporter of Emperor Henry IV in the Investiture Controversy, he later went over to the papal side, and his correspondence with Anselm belongs to this context of reconciliation with Rome.
+In England the council of Oxford of 1222 already placed the feast of Leonard among those that the clergy were to keep, and Poncelet counts more than 160 medieval churches in his name. Martin and Sparhubert give the present totals as 299 places of worship in Italy, 257 in Great Britain, 215 in Germany, 111 in Austria and 90 in France. Poncelet also records a stone statue and mosaics of the saint in San Marco in Venice. In the Holy Land he was painted in the twelfth century on a column of the church of the Nativity at Bethlehem, with his name in Latin and Greek.
 
-The same bishop was present at Noblac when Bohemond of Antioch visited the tomb of Leonard in 1106, and he wrote the *Vita et miracula sancti Leonardi* that recorded the visit. The page therefore shows the author of one of the key texts of Leonard's cult in the company of the greatest theologian of his time.
+The chief sanctuary of the German lands was Inchenhofen in Bavaria, served by the Cistercians<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>2</sup></a> of Fürstenfeld. Robert Böck dates their charge of the pilgrimage from 1259. Poncelet finds the chapel first mentioned in 1289 and given to Fürstenfeld in 1330. About 1346 the chaplain Eberhard began to write down the miracles. He mentions the fetters, chains, locks and irons that hung in the church, and pilgrims brought gifts of wax, iron and silver.
 
-The manuscript is written in a regular Romanesque minuscule with many abbreviations, in a single column, with red initials marking the beginnings of letters. It is one of the collections in which Anselm's correspondence was gathered and copied in the twelfth century, and it transmits Walram's letter together with Anselm's answers.
+Leonard became the protector of horses and cattle much later. Josef Dünninger shows that this side of the cult is mainly a creation of the Baroque. The first figure of the saint with a cow that he knows, at Peitzkofen, is of the middle of the seventeenth century, and the ride at Tölz took shape in the nineteenth.
 
-The page cannot illustrate Leonard himself, of whom no early image survives. It illustrates instead the world in which his legend was written down and spread: a world of bishops, theologians and crusaders, in which the liberation of a prince from captivity could become, through the pen of a German bishop, a miracle known throughout Latin Christendom.
+## How he is shown
+
+Two types stand side by side. In the first Leonard is a monk or an abbot, in a dark habit, often with a crozier. In the second he is a young deacon in a dalmatic. Poncelet explains the deacon's dress by a confusion with another saint, Leonard of Vandœuvre, whose Life says that he was made a deacon, and derives the chains and the captives from the miracles of liberation. Most of the Florentine works on this page follow the second type, but it is not limited to Italy: the seated statue at Zoutleeuw also wears the dalmatic. Tuscan and Bolognese painters knew the monk as well.
+
+His attributes are a book, a crozier and above all fetters, shackles or a chain. In narrative scenes he takes prisoners by the hands or stands before the stocks. George [Kaftal](/scholars.html#kaftal-george) recorded his images in his repertory of the saints in Tuscan painting.
+
+## The works
+
+### I. The portal of San Leonardo al Frigido
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-16.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-16-zoom.jpg" alt="A Romanesque marble portal set in a museum wall around a dark wooden door: a carved arch, a lintel with a procession, two capitals with crouching figures, two reliefs one above the other on the left jamb and a tall saint with a crozier on the right jamb.">
+  <figcaption>Workshop of Biduinus, portal from the church of San Leonardo al Frigido, c. 1175, Carrara marble, 401.3 × 193 × 35.6 cm. New York, The Metropolitan Museum of Art, The Cloisters, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-17.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-17-zoom.jpg" alt="A tall relief in grey marble: a tonsured saint in a robe with fine curved folds, seen partly from the side, with a crozier at the right, holds a small human figure against his body at the left; below his feet an animal crouches over a base.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, right jamb: Saint Leonard. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-18.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-18-zoom.jpg" alt="The same marble saint seen at an angle: his frontal face, the crozier behind his shoulder and the small figure held on his arm.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, right jamb seen from the side. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-19.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-19-zoom.jpg" alt="Two marble reliefs one above the other: above, an angel with a raised leg turns to a standing veiled woman; below, two veiled women face each other and join hands; a damaged animal lies on the base.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, left jamb: Annunciation and Visitation. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-20.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-20-zoom.jpg" alt="A marble lintel under a half-circular arch carved with rosettes: a row of standing men in pleated robes walks behind Christ on a donkey with its foal; at the right small figures climb in a tree.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, lintel: Entry into Jerusalem. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-21.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-21-zoom.jpg" alt="A marble capital with two crouching ape-like creatures back to back above upright leaves, a rosette between them.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, left capital. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-22.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-22-zoom.jpg" alt="A marble capital seen from its corner, with crouching ape-like creatures and leaves; below it large worn letters are cut in the edge of the jamb.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, left capital seen from the corner, with an inscription below. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-23.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-23-zoom.jpg" alt="A marble capital with a winged creature with a coiled neck and a four-legged beast, their human-like heads at the corners, above a row of leaves.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, right capital. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-24.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-24-zoom.jpg" alt="A marble capital seen from its corner: a crouching creature with a human face at the angle, a winged beast beside it, leaves below.">
+  <figcaption>Workshop of Biduinus, portal from San Leonardo al Frigido, right capital seen from the corner. New York, The Metropolitan Museum of Art, 62.189. Photo: <a href="https://www.metmuseum.org/art/collection/search/471911">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+This portal comes from the church of San Leonardo al Frigido in Tuscany. The Metropolitan Museum attributes it to the workshop of Biduinus and dates it about 1175. It is the oldest image of the saint on this page. Leonard fills the right jamb, tonsured, with a crozier, and holds a small figure against his body. On the left jamb are the Annunciation and the Visitation, on the lintel the Entry into Jerusalem. Creatures with human faces crouch on the capitals.
+
+### II. The dossal at Yale
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-25.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-25-zoom.jpg" alt="A horizontal panel in a plain light frame: the Virgin in a dark blue mantle nurses the Child on a throne between two angels; at the left a young tonsured saint in a scarlet cloak over a brown tunic holds a book and raises his hand; at the right Saint Peter with a scroll; three small scenes at each side; large losses toned to a neutral colour.">
+  <figcaption><a href="/Content/Artists/XIII-c/Maestro-del-Dossale-di-Yale.html">Maestro del Dossale di Yale</a>, Virgin and Child enthroned with Saints Leonard and Peter and scenes from the life of Saint Peter, c. 1265–1270, tempera and gold on panel, 106 × 160 cm. New Haven, Yale University Art Gallery, 1871.3. Image: <a href="https://artgallery.yale.edu/collections/objects/286">Yale University Art Gallery</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+The dossal by the Maestro del Dossale di Yale, of about 1265–1270, is discussed in full on the page of the painter. Leonard stands in the place of honour at the right hand of the Virgin. The catalogue of the Yale collection describes him as a young deacon in a scarlet chlamys over a brown dalmatic, with a book in one hand, blessing with the other. The inscription is read "S[AN]C[TU]S LEONAR[DUS]". He has no fetters. The scenes at the sides belong to Peter.
+
+Charles Seymour suggested that the panel was made for San Leonardo in Arcetri, outside Florence, and Luciano [Bellosi](/scholars.html#bellosi-luciano) agreed. The catalogue treats the proposal as unproved.
+
+### III. An initial in a manuscript of the Life
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-26.jpg" alt="A pen drawing in brown and red ink on parchment: a bearded saint with a red halo leans forward and takes the arms of two men who look out of a small castle with barred doors; red and black capital letters beside him give the beginning of the Life of Saint Leonard.">
+  <figcaption>Saint Leonard frees two prisoners, initial of the Vita sancti Leonardi, thirteenth century, parchment, leaf 335 × 255 mm. Paris, Bibliothèque nationale de France, Latin 5134, fol. 38r. Source: <a href="https://gallica.bnf.fr/ark:/12148/btv1b525002880/f79.item">gallica.bnf.fr</a> / Bibliothèque nationale de France.</figcaption>
+</figure>
+
+This thirteenth-century manuscript in Paris contains the history of the First Crusade by Baldric, the *Life and Miracles of Saint Leonard* and other texts. The drawing stands at the beginning of the *Life*. The saint is bearded and wears a long cloak. He takes the arms of two men who look out of the upper and the lower door of a small castle.
+
+### IV. The wall painting at Lubersac
+
+The church of Saint-Étienne at Lubersac, in the Corrèze, has a wall painting of Leonard of the thirteenth century. The guide of the town calls it the oldest painting in the building. The work is not reproduced here; no free reproduction is available.
+
+### V. The retable and the statue at Zoutleeuw
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-27.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-27-zoom.jpg" alt="A wooden statue of a seated young saint with a wide tonsure, in a gilded dalmatic set with large stones, holding a small book in one hand.">
+  <figcaption>Saint Leonard as a deacon, 1291–1310, oak, height 107 cm; polychromy of 1587. Zoutleeuw, church of Sint-Leonardus. Background darkened for this page. Photo: <a href="https://hdl.handle.net/20.500.14037/object.29223">KIK-IRPA, Brussels</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-28.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-28-zoom.jpg" alt="The same seated wooden saint against a grey ground, here with a long gilded crozier in one hand and a book in the other.">
+  <figcaption>Saint Leonard, the same statue shown with a crozier. Zoutleeuw, church of Sint-Leonardus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Zittende_H._Leonardus_van_Noblac_-_anoniem_-_Sint-Leonarduskerk_-_1.jpg">Cedric Verhelst</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-29.jpg" alt="A carved and gilded wooden retable in the shape of an upturned T: the tall middle compartment is empty, with traces of a figure on its gilded back, the two side compartments hold crowded scenes of small figures below rich Gothic tracery; at the far left a baptism at a font.">
+  <figcaption>Aert de Maelder and Brussels workshop, retable of Saint Leonard, 1476–1478, oak, polychromed and gilded. Zoutleeuw, church of Sint-Leonardus. Background darkened for this page. Photo: <a href="https://hdl.handle.net/20.500.14037/object.28567">KIK-IRPA, Brussels</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+</figure>
+
+The church of Sint-Leonardus at Zoutleeuw, in Brabant, keeps a seated oak statue of its patron as a deacon. The Royal Institute for Cultural Heritage in Brussels dates it 1291–1310. The present colours were applied in 1587. The two photographs show it without and with a crozier.
+
+The retable of the saint is much later. It was designed by Aert de Maelder and carved in Brussels in 1476–1478, in oak, and it bears the mark of the city. The institute's photograph shows the central compartment empty. In the side compartments small gilded figures act out scenes, beginning at the far left with a baptism.
+
+### VI. The panel in the Museo Horne
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-30.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-30-zoom.jpg" alt="A gold-ground panel with a pointed arch and twisted columns: a young tonsured saint in a black habit, seen to below the waist, leans on a staff with a curved handle and holds a red book.">
+  <figcaption>Pietro Lorenzetti or Master of Monticchiello, Saint Leonard (or Saint Benedict), first half of the fourteenth century, panel. Florence, Museo Horne, inv. 47, 48, 50 (with two companion panels). Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti,_Tre_santi,_1315_circa_02_benedetto_o_leonardo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This panel belongs to three in the Museo Horne in Florence, from the church of Santi Leonardo e Cristoforo at Monticchiello. The saint is young, wears a black habit and holds a red book and a staff with a curved handle. The museum, Carlo [Volpe](/scholars.html#volpe-carlo) and the Fondazione Zeri call him Leonard. Hayden [Maginnis](/scholars.html#maginnis-hayden) calls him Benedict. The painter is also in dispute: Bernard [Berenson](/scholars.html#berenson-bernard) and Volpe gave the panels to [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html), Federico [Zeri](/scholars.html#zeri-federico) to an anonymous Master of Monticchiello.
+
+### VII. The hermitage of San Leonardo al Lago
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-04.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-04-zoom.jpg" alt="A tall stone church with a high gabled end wall and a single arched window, joined to a long two-storey building of stone and brick with small windows. In the foreground a low stone wall and a vaulted gateway with a dark wooden door, under a clear sky.">
+  <figcaption>The hermitage and church of San Leonardo al Lago, near Siena, twelfth–fourteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:MonteriggioniSanLeonardoAlLago5.jpg">LigaDue</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The hermitage of San Leonardo al Lago stands in the woods west of Siena, by a lake that was drained in the eighteenth century. The Italian Ministry of Culture gives its history. The first certain record of the hermits is of 1112. In 1239 the house passed to the Augustinians<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>3</sup></a>, and in 1250 a papal bull united it with the nearby hermitage of Lecceto. Agostino Novello spent his last years there and died in 1309, and the place became a goal of pilgrims. In 1366 it was fortified to shelter the people of Santa Colomba. The convent was closed in 1783 and has belonged to the state since 1957.
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-31.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-31-zoom.jpg" alt="A painted cross vault seen from below: in each of the four sections a row of angels in white, green, pink or gold and blue, many with musical instruments, below a crowd of red-winged angels on a blue ground.">
+  <figcaption>Lippo Vanni, choirs of angels, c. 1360–1370, fresco. Monteriggioni, San Leonardo al Lago, vault of the choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Eremo_San_Leonardo_al_Lago_abside_di_Lippo_Vanni.jpg">Wolfgang Moroder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-33.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-33-zoom.jpg" alt="The whole vault of a small choir, with four groups of angels between ribs painted with geometric ornament; the tops of the painted walls are seen around it.">
+  <figcaption>Lippo Vanni, choirs of angels, c. 1360–1370, fresco, the vault with the upper parts of the walls. Monteriggioni, San Leonardo al Lago, choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lippo_Vanni,_Schiere_di_angeli,_1360-1370.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-05.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-05-zoom.jpg" alt="A fresco in a pointed arch framed by bands of geometric ornament. In the centre a flight of steps leads up to an open temple with columns and a domed lantern, where a high priest receives a small girl in white; at the left a group of women led by an older woman in a dark mantle, at the right bearded men. Below, a painted frieze with three small half-figures of female saints, one labelled Maria Magdalena; on the pilaster at the left a standing female saint and medallions with virtues.">
+  <figcaption>Lippo Vanni, The Presentation of the Virgin in the Temple, c. 1360–1370. Fresco. Monteriggioni, San Leonardo al Lago, presbytery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lippo_Vanni,_Presentazione_al_Tempio,_1360-1370.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-35.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-35-zoom.jpg" alt="A fresco in a pointed arch below a vault with angels: a crowd of men and women stands before a building with arches; near the centre a woman in white and a man face each other beside a priest.">
+  <figcaption>Lippo Vanni, Marriage of the Virgin, c. 1360–1370, fresco. Monteriggioni, San Leonardo al Lago, choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Eremo_San_Leonardo_al_Lago_sposalizio_della_Vergine_di_Lippo_Vanni.jpg">Wolfgang Moroder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-36.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-36-zoom.jpg" alt="An angel in a white robe scattered with stars, with long coloured wings, steps to the right on a tiled floor and holds out an open scroll with writing.">
+  <figcaption>Lippo Vanni, angel of the Annunciation, c. 1360–1370, fresco. Monteriggioni, San Leonardo al Lago, choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lippo_Vanni,_Angelo_annunziante,_1360-1370.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-37.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-37-zoom.jpg" alt="The Virgin in a dark mantle stands with her hand on her breast beside a reading desk and a red curtain, turned to the left; a line of writing runs from her face.">
+  <figcaption>Lippo Vanni, Virgin of the Annunciation, c. 1360–1370, fresco. Monteriggioni, San Leonardo al Lago, choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lippo_Vanni,_Vergine_annunciata,_1360-1370.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Between 1360 and 1370 Lippo Vanni painted the choir with the story of the Virgin. The cycle does not show Leonard. On the walls are the Presentation of the Virgin in the Temple, her marriage and the Annunciation, on the vault choirs of angels with musical instruments. In the Presentation the girl climbs a high flight of steps to the temple, with women at the left and men at the right.
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-38.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-38-zoom.jpg" alt="The upper part of a damaged fresco: Christ on the cross with outstretched arms against a dark red ground, a sign with &quot;I.N.R.I.&quot; above, two small angels below his arms and an ornamental border with busts; plain plaster below.">
+  <figcaption>Giovanni di Paolo (attributed), Crucifixion, c. 1445, fresco, detail: Christ. Monteriggioni, San Leonardo al Lago, former refectory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_Paolo_di_Grazia,_Crocifissione,_1445_ca._01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-39.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-39-zoom.jpg" alt="A detail of a fresco in greyish tones: a small child in a red patterned dress stands with joined hands among the heavy folds of the clothes of adults.">
+  <figcaption>Giovanni di Paolo (attributed), Crucifixion, c. 1445, fresco, detail: child among the figures. Monteriggioni, San Leonardo al Lago, former refectory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_Paolo_di_Grazia,_Crocifissione,_1445_ca._02.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A Crucifixion fills one wall of the former refectory. The ministry attributes it to Giovanni di Paolo and dates it about 1445. Much of the lower part is lost.
+
+### VIII. Andrea di Bonaiuto, polyptych in the Carmine
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-40.jpg" alt="A gold-ground polyptych of five pointed panels: in the centre the Virgin with the Child; at the far left a young tonsured saint in a red robe, then a bishop, at the right John the Baptist and an old man with a scroll.">
+  <figcaption>Andrea di Bonaiuto, Virgin and Child with saints, c. 1360–1362, tempera and gold on panel. Florence, Santa Maria del Carmine; Saint Leonard at the far left. Image: <a href="https://commons.wikimedia.org/wiki/File:Andrea_di_Bonaiuto._Madonna_and_Child_with_Saints_Santa_Maria_del_Carmine,_Florence_1360-62_(2).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+This polyptych by [Andrea di Bonaiuto](/Content/Artists/XIV-c/Andrea-di-Bonaiuto.html), of about 1360–1362, is in Santa Maria del Carmine in Florence. Leonard is at the far left, young and tonsured, in a red dalmatic, with a book and hanging fetters. The page of the painter treats the work in full.
+
+### IX. A miniature for the French Vincent of Beauvais
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-41.jpg" alt="A framed miniature with a chequered red and black ground: a young saint in a blue robe with a gold halo holds the chains that bind two half-naked men, who kneel at both sides with joined hands; two more chains hang from a bar above.">
+  <figcaption>Master of the Coronation Book (Maître du sacre) or workshop, Saint Leonard between two prisoners, c. 1370–1380, in the French Speculum historiale of Vincent of Beauvais. Paris, Bibliothèque nationale de France, NAF 15944, fol. 37v. Source: <a href="https://gallica.bnf.fr/ark:/12148/btv1b8449708p/f82.item">gallica.bnf.fr</a> / Bibliothèque nationale de France.</figcaption>
+</figure>
+
+The miniature belongs to a copy of the *Speculum historiale* in the translation of Jean de Vignay, painted about 1370–1380. The Bibliothèque nationale attributes the decoration, of 707 miniatures, to the Master of the Coronation Book and his workshop. Leonard stands in a blue robe between two half-naked prisoners and holds the chains that bind them.
+
+### X. Bartolo di Fredi, Leonard as a monk
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-42.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-42-zoom.jpg" alt="A small gold-ground panel: a tonsured saint stands facing the viewer in a black habit, a book in one hand, iron fetters hanging at the left.">
+  <figcaption>Bartolo di Fredi, Saint Leonard, 1380–1390, tempera and gold on panel. Montalcino, Museo Civico e Diocesano d'Arte Sacra. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bartolo_di_fredi,_polittico_dell%27incoronazione_della_vergine,_1388,_da_s._francesco_a_montalcino,_predella_10_leonardo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Fondazione Zeri records four saints by Bartolo di Fredi at Montalcino, Francis, Peter, Leonard and Paul, on panels of 98 × 38 cm, and dates them 1380–1390. Two altarpieces by Bartolo in Montalcino are signed and dated 1382 and 1388. Leonard wears a black habit and holds a book. His fetters hang beside him on the gold ground.
+
+### XI. Simone dei Crocifissi, Coronation of the Virgin
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-43.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-43-zoom.jpg" alt="A large gold polyptych in a Gothic frame: the Coronation of the Virgin at the centre, three full-length saints at each side, the Crucifixion and half-length saints above; second from the right in the lower row a bearded monk in a brown habit holds a book, a staff and a pair of fetters.">
+  <figcaption>Simone dei Crocifissi, Coronation of the Virgin with saints and the Crucifixion, 1381–1390, tempera and gold on panel, 142.5 × 186.5 cm. Bologna, Pinacoteca Nazionale, inv. 298. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simone_dei_crocifissi,_polittico_dai_ss._leonardo_e_orsola,_1385-90_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The signed polyptych by [Simone dei Crocifissi](/Content/Artists/XIV-c/Simone-dei-Crocifissi.html) comes from the church of San Leonardo in Bologna. The Fondazione Zeri dates it 1381–1390. Leonard, second from the right in the lower row, is an old monk with a long beard and a brown habit. He holds a book and a staff, and a pair of fetters hangs from his hand.
+
+### XII. Bicci di Lorenzo, two works
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-44.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-44-zoom.jpg" alt="Two framed gold-ground panels side by side: at the left the Virgin in blue on a throne with the Child, a small donor in dark blue kneeling at her feet; at the right two standing saints under two arches.">
+  <figcaption>Bicci di Lorenzo, Virgin and Child with the donor Simone Guiducci, and Saints John the Evangelist and Leonard, 1423, tempera and gold on panel. Empoli, Museo della Collegiata. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_lorenzo,_madonna_in_trono_col_bambino,_donatore_e_santi,_1423,_dalla_cappella_s._leonardo_in_collegiata_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-45.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-45-zoom.jpg" alt="Two saints on a gold ground: at the left a dark-bearded man in blue and red with a book; at the right a young tonsured saint in a red and gold dalmatic and a pale cloak holds a large iron shackle and a book.">
+  <figcaption>Bicci di Lorenzo, Saints John the Evangelist and Leonard, 1423, tempera and gold on panel. Empoli, Museo della Collegiata. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_lorenzo,_madonna_in_trono_col_bambino,_donatore_e_santi,_1423,_dalla_cappella_s._leonardo_in_collegiata_04_giovanni_evangelista_e_leonardo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-46.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-46-zoom.jpg" alt="The young saint seen to the waist, turned to the left, with a broad tonsure, a tooled gold halo, a red dalmatic with gold bands, a book with a blue cover and an iron shackle.">
+  <figcaption>Bicci di Lorenzo, Saint Leonard, 1423, detail. Empoli, Museo della Collegiata. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bicci_di_Lorenzo,_San_Leonardo_(1423)_01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panels at Empoli are dated 1423. Simone Guiducci, the donor, kneels before the Virgin. Leonard stands beside John the Evangelist, in a red and gold dalmatic, with a large iron shackle and a book.
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-48.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-48-zoom.jpg" alt="A worn fresco in a half-circular field above a gateway: the Virgin in blue sits at the centre, a figure with a red cross on a shield stands at the left, a paler standing figure at the right.">
+  <figcaption>Bicci di Lorenzo, Virgin and Child enthroned between Saints George and Leonard, c. 1430, fresco. Florence, Porta San Giorgio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Porta_san_giorgio,_interno_05_affresco.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+About 1430 Bicci painted the Virgin between George and Leonard above an arch of the Porta San Giorgio in Florence. Ugo [Procacci](/scholars.html#procacci-ugo) published the fresco and its underdrawing in 1961. It is much faded. George, with the red cross, is at the left, Leonard at the right.
+
+### XIII. The fresco at Beram
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-49.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-49-zoom.jpg" alt="A framed fresco with a green ground: at the left a woman saint in red and yellow, in the middle a tonsured saint in a dark cloak with a crozier, an open book and a chain, at the right a crowned woman in yellow with a small tower.">
+  <figcaption>Anonymous painter or Vincent of Kastav, Saints Apollonia, Leonard and Barbara, c. 1450–1480, fresco. Beram (Vermo), Sveta Marija na Škriljinah, north wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Beram_Maria_im_Fels_-_Heilige_Apollonia_Leonhard_Barbara.jpg">Wolfgang Sauber</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The church of Sveta Marija na Škriljinah at Beram, in Istria, was painted in the second half of the fifteenth century. The Fondazione Zeri dates the frescoes about 1450–1480 and records an attribution to Vincent of Kastav beside its own label of an anonymous painter. On the north wall Leonard stands between Apollonia and Barbara, in a dark cloak, with a crozier, a book and a chain.
+
+### XIV. Domenico di Michelino, three works
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-50.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-50-zoom.jpg" alt="A painted wall under a round arch: at the top a scene with a saint and prisoners; below it a band with ornament; then a cross with the instruments of the Passion on a dark ground between two standing women saints.">
+  <figcaption>Domenico di Michelino, chapel of Saint Leonard, second half of the fifteenth century, fresco. Florence, Santa Maria a Peretola. Photo: <a href="https://commons.wikimedia.org/wiki/File:Domenico_di_Michelino,_cappella_di_s._leonardo,_1449_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-51.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-51-zoom.jpg" alt="The upper scene of the wall: a saint in a pink robe and a pale green mantle bends towards men who come out of a doorway and hold out their hands; at the left a barred window with faces behind it, at the right two men walk away.">
+  <figcaption>Domenico di Michelino, Saint Leonard frees the prisoners, second half of the fifteenth century, fresco. Florence, Santa Maria a Peretola. Photo: <a href="https://commons.wikimedia.org/wiki/File:Domenico_di_Michelino,_cappella_di_s._leonardo,_1449_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The chapel of Leonard in Santa Maria a Peretola, near Florence, has frescoes that the Fondazione Zeri places between 1450 and 1491. Richard [Offner](/scholars.html#offner-richard) connected them with Domenico di Michelino in 1933, and Anna [Padoa Rizzo](/scholars.html#padoa-rizzo-anna) wrote on them in 1985. In the upper field Leonard bends to the prisoners at the door of their gaol. Lucy and Catherine stand below, beside a cross with the instruments of the Passion.
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-53.jpg" alt="A gold-ground panel: the Virgin in a dark blue mantle holds the naked Child; at the left John the Baptist and Peter with a red book; at the right Francis and a tonsured saint in a black habit holding fetters and a blue book; a donor in purple kneels before them.">
+  <figcaption>Domenico di Michelino, Virgin and Child enthroned with Saints John the Baptist, Peter, Francis and Leonard and a donor, 1450–1480, tempera and gold on panel, 122 × 151 cm. Dijon, Musée des Beaux-Arts, inv. D 93. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_%C3%A0_l%27enfant_-_Domenico_di_Michelino_-_MBA_Dijon_DA_93.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The panel at Dijon is dated 1450–1480 by the Fondazione Zeri. Berenson gave it to Giusto d'Andrea. Leonard, at the far right, wears the black habit of a monk and holds his fetters and a blue book.
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-54.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-54-zoom.jpg" alt="A narrow gilded panel with a lobed frame: a young tonsured saint stands on a brown floor in a dark green dalmatic lined with red, a red book in one hand, thin iron fetters hanging from the other.">
+  <figcaption>Domenico di Michelino, Saint Leonard, from a small pilaster, fifteenth century, tempera and gold on panel. Florence, Galleria dell'Accademia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Domenico_di_michelino,_due_pilastrini,_1460-63_(fi,_galleria_dell%27accademia)_05_leonardo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The third work is one of two small painted pilasters with saints. Here Leonard is a deacon in a dark green dalmatic, with a red book in one hand and thin fetters hanging from the other.
+
+### XV. Neri di Bicci, Trinity
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-55.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-55-zoom.jpg" alt="God the Father, framed by dark angels, holds the arms of the cross on which Christ hangs; at the left a deacon with a gridiron stands behind a kneeling John the Baptist; at the right a young deacon in a red dalmatic holds up iron fetters behind a kneeling Francis.">
+  <figcaption>Neri di Bicci, Trinity with Saints Lawrence, John the Baptist, Francis and Leonard, 1463, tempera and gold on panel, 158 × 164 cm. Florence, San Niccolò Oltrarno, sacristy. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Neri_di_bicci,_Trinit%C3%A0_coi_ss._lorenzo,_g._battista,_francesco_e_leonardo,_1463.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Neri di Bicci entered this altarpiece of 1463 in his account book. It is in the sacristy of San Niccolò Oltrarno in Florence. Leonard stands at the right in a red dalmatic and holds up his fetters, opposite Lawrence with the gridiron. John the Baptist and Francis kneel at the foot of the cross.
+
+### XVI. Mino da Fiesole, two altarpieces
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-57.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-57-zoom.jpg" alt="A white marble altarpiece with three shell niches between pilasters: the seated Virgin with the standing Child at the centre, a young deacon with a pair of fetters at the left, another deacon at the right; dark marble panels below.">
+  <figcaption>Mino da Fiesole, Neroni altarpiece: Virgin and Child between Saints Leonard and Lawrence, 1464–1470, marble. Florence, Badia Fiorentina. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mino_da_Fiesole,_dossale_neroni,_1464-70_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-58.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-58-zoom.jpg" alt="A marble relief of a young curly-haired deacon in a niche with a shell: he looks down at an open book in one hand and lets a pair of fetters hang from the other.">
+  <figcaption>Mino da Fiesole, Saint Leonard, detail of the Neroni altarpiece, 1464–1470, marble. Florence, Badia Fiorentina. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mino_da_Fiesole,_dossale_neroni,_1464-70_ca._03_san_leonardo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Diotisalvi Neroni ordered the first altarpiece in 1464 for the church of San Lorenzo in Florence. According to Francesco Sorce, it was still in the workshop when Neroni went into exile in 1466, and in 1470 the monks of the Badia bought it. Leonard, at the left of the Virgin, reads a book and lets his fetters hang from the other hand.
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-59.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-59-zoom.jpg" alt="A marble altarpiece in a dim chapel, seen from the side: the Virgin with joined hands stands at the centre between two saints in shallow niches; two children and a seated man are placed in front on steps; a bust stands on top.">
+  <figcaption>Mino da Fiesole, altarpiece with the Virgin between Saints Leonard and Remigius, about 1466, marble. Fiesole, cathedral, Salutati chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mino_da_Fiesole,_dossale_con_la_madonna_tra_i_ss._leonardo_e_remigio,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The second altarpiece faces the tomb of the bishop Leonardo Salutati in the cathedral of Fiesole. The inscription on the tomb is of 1466. Mino placed the Virgin between Leonard, the bishop's name saint, and Remigius, the saint who in the legend taught Leonard the faith. In front are the Child, the young John the Baptist and a seated man, perhaps Joseph.
+
+### XVII. The altarpiece in Arcetri
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-61.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-61-zoom.jpg" alt="A wide panel in a painted frame, photographed from the side with a strong reflection: the archangel with Tobias under the middle arch, a naked saint pierced by arrows at the left, a young deacon in a dark dalmatic with fetters at the right.">
+  <figcaption>Master of the Arcetri Altarpiece, Tobias and the Archangel Raphael between Saints Sebastian and Leonard, 1450–1474, panel, 129 × 170 cm. Florence, San Leonardo in Arcetri. Photo: <a href="https://commons.wikimedia.org/wiki/File:Neri_di_bicci_(ambiente),_arcangelo_raffaele_tra_i_ss._sebastiano_e_leonardo,_1478_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+San Leonardo in Arcetri has this panel of Raphael and Tobias between Sebastian and Leonard. Zeri gave it to a painter he called the Master of the Arcetri Altarpiece and the foundation dates it 1450–1474. Others placed it in the school of Neri di Bicci. Leonard is a deacon in a dark dalmatic, with fetters.
+
+### XVIII. Nicola di Maestro Antonio, altarpiece
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-62.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-62-zoom.jpg" alt="A large altarpiece in a gold frame: the Virgin sits under an arch with the Child; at the left a dark-skinned saint in a red robe with a dark blue panel and Jerome in red reading; at the right John the Baptist and Francis; a very small female donor kneels on the chequered floor.">
+  <figcaption>Nicola di Maestro Antonio, Virgin and Child enthroned with Saints Leonard, Jerome, John the Baptist and Francis and a female donor, 1472, panel, 153 × 200 cm. Pittsburgh, Carnegie Museum of Art, 71.4. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nicola_di_maestro_antonio_d%27ancona,_madonna_col_bambino_in_trono_tra_santi,_1472,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-63.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-63-zoom.jpg" alt="Two saints on a patterned gold ground: at the left a tonsured man with a short beard in a red robe with a dark blue panel, a book and iron fetters in one hand, points to the right; beside him the old Jerome in red reads a book.">
+  <figcaption>Nicola di Maestro Antonio, Saints Leonard and Jerome, 1472, detail. Pittsburgh, Carnegie Museum of Art, 71.4. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nicola_di_maestro_antonio_d%27ancona,_madonna_col_bambino_in_trono_tra_santi,_1472,_02_leonardo_e_girolamo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The painter from Ancona signed the altarpiece, which bears the date 1472. Leonard, at the far left, has a short beard and a red robe with a dark blue panel. He carries a book and his fetters and points towards the Virgin.
+
+### XIX. Girolamo da Cremona, Redeemer with saints
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-64.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-64-zoom.jpg" alt="A tall round-topped panel on a stone wall: Christ in a white cloth stands on a green base and blesses; at the left a young man in pink and, behind him, a young saint in dark clothes; at the right an old bearded saint and John the Baptist in red; the head of a donor at the bottom.">
+  <figcaption>Girolamo da Cremona, Redeemer blessing between Saints John the Evangelist, Leonard, Bernard (?) and John the Baptist, with a donor, 1472, panel, 275 × 180 cm. Viterbo, cathedral of San Lorenzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Girolamo_da_cremona_(attr.),_redentore_tra_i_ss._giovanni_battista,_evangelista,_leonardo_e_pietro_martire,_1472,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-65.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-65-zoom.jpg" alt="The upper half of the panel: Christ with raised hand among four saints, below hanging strings of coral beads and glass balls on a dark blue ground.">
+  <figcaption>Girolamo da Cremona, Redeemer with saints, 1472, detail of the upper half. Viterbo, cathedral of San Lorenzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Girolamo_da_cremona_(attr.),_redentore_tra_i_ss._giovanni_battista,_evangelista,_leonardo_e_pietro_martire,_1472,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel in the cathedral of Viterbo is dated 1472. Zeri published it as a work of Girolamo da Cremona in 1950. Other scholars, among them Roberto [Longhi](/scholars.html#longhi-roberto), thought of Liberale da Verona. The Fondazione Zeri names Leonard among the four saints. He is the young man in dark clothes behind John the Evangelist, at the left.
+
+### XX. The fresco at Orta
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-66.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-66-zoom.jpg" alt="A fresco of a tonsured young saint standing under a painted arch, in a dalmatic with a rich gold and dark pattern and a dark stole across the breast; he holds up a pair of fetters in one hand and a book in the other; the letters &quot;S. LE NARDV&quot; stand beside his head.">
+  <figcaption>Anonymous Piedmontese painter, Saint Leonard, 1475–1499, fresco. Orta San Giulio, basilica of San Giulio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Orta_Basilica_San_Giulio_Affresco_San_Leonardo_Noblac.jpg">Laurom</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The fresco in the basilica on the island of San Giulio is by an anonymous Piedmontese painter of the last quarter of the fifteenth century, according to the Fondazione Zeri. Leonard is named by an inscription. He wears a richly patterned dalmatic and a deacon's stole across the breast, and holds up his fetters.
+
+### XXI. Boltraffio and Marco d'Oggiono, Resurrection
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-67.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-67-zoom.jpg" alt="Christ in a grey cloth rises with a white banner with a red cross above an open red marble tomb; at the lower left a tonsured saint in a dark, richly worked dalmatic kneels with joined hands, iron fetters on the ground in front of him; at the lower right a kneeling woman in red and green holds a dish.">
+  <figcaption>Giovanni Antonio Boltraffio and Marco d'Oggiono, Resurrection of Christ with Saints Leonard and Lucy, 1491–1494, panel, 234.5 × 185.5 cm. Berlin, Staatliche Museen, Gemäldegalerie, 90B. Image: <a href="https://commons.wikimedia.org/wiki/File:1492_Boltraffio_Auferstehung_Christi_mit_dem_hl_Leonhard_von_Noblac_und_Lucia_anagoria.JPG">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The confraternity of Santa Liberata in Milan ordered this altarpiece on 14 June 1491 from Marco d'Oggiono and Giovanni Antonio Boltraffio. It was made for the new oratory of Saint Leonard beside San Giovanni sul Muro, founded according to the wish of Leonardo Grifi, bishop of Benevento, by his family. The painters were called upon to finish it in March 1494. The contract, published by Shell and Sironi in 1989, ended a long debate in which Wilhelm Bode had given the picture to Leonardo da Vinci himself.
+
+The contract asked for Leonard at the right hand of Christ and Lucy at his left. Leonard kneels in a dark dalmatic, with his fetters on the ground. The museum follows the view that Boltraffio painted the two saints and Marco the figure of Christ and the landscape.
+
+### XXII. The high altar of Pesenbach
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-68.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-68-zoom.jpg" alt="A painted and gilded relief: a crowned queen lies back at the lower left among women; a crowned king stands with joined hands beside a tonsured saint in a gold cope, with a mitred bishop behind him; a deer hunt and horsemen in the hills behind.">
+  <figcaption>Winged high altar, 1495, painted and gilded wood, relief: the saint, the king and the queen. Pesenbach, church of Saint Leonard. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pesenbach_St.Leonhard_-_Hochaltar_Fl%C3%BCgel_1a_Segnung_K%C3%B6nigin.jpg">Wolfgang Sauber</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-69.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-69-zoom.jpg" alt="A gilded relief: a tonsured saint in a gold habit takes the bound hands of a man who leans out of a tower with a gold spire; a companion with a book stands behind; an armed guard sleeps below.">
+  <figcaption>Winged high altar, 1495, painted and gilded wood, relief: the saint draws a prisoner from a tower. Pesenbach, church of Saint Leonard. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pesenbach_St.Leonhard_-_Hochaltar_Fl%C3%BCgel_2_Befreiung_Gefangener.jpg">Wolfgang Sauber</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-70.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-70-zoom.jpg" alt="A gilded relief: men sit with their feet locked in a large set of wooden stocks; a tonsured saint in a gold cope raises his hands towards them; a small figure kneels at his feet and a companion stands at the right.">
+  <figcaption>Winged high altar, 1495, painted and gilded wood, relief: the saint with prisoners in the stocks. Pesenbach, church of Saint Leonard. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pesenbach_St.Leonhard_-_Hochaltar_Fl%C3%BCgel_3_Tr%C3%B6stung_Gefangener.jpg">Wolfgang Sauber</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-71.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-71-zoom.jpg" alt="A gilded relief: a tonsured saint speaks from a pulpit at the upper right to a crowd of seated and standing listeners in varied hats; a town with a tower at the left.">
+  <figcaption>Winged high altar, 1495, painted and gilded wood, relief: the saint preaches. Pesenbach, church of Saint Leonard. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pesenbach_St.Leonhard_-_Hochaltar_Fl%C3%BCgel_4_Heidenpredigt.jpg">Wolfgang Sauber</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The church of Pesenbach in Upper Austria is dedicated to Leonard and dates from the second half of the fourteenth century. Its winged altar bears the date 1495. The four reliefs shown here follow his legend. In the first the saint stands beside a king while a queen lies back among her women. In the second he draws a prisoner by the hands from a tower while the guard sleeps. The third shows him with men in the stocks, the fourth in a pulpit.
+
+### XXIII. Pinturicchio in Spoleto
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-72.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-72-zoom.jpg" alt="A fresco in a curved wall: the Virgin sits with the Child before a wide landscape with trees and a lake; at the left John the Baptist; at the right a young tonsured saint in a red dalmatic; damaged areas at the lower edge.">
+  <figcaption>Pinturicchio, Virgin and Child between Saints John the Baptist and Leonard, 1497, fresco. Spoleto, cathedral, Eroli chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pinturicchio,_cappella_eroli,_1497,_04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-73.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-73-zoom.jpg" alt="The middle of the fresco: the Virgin and Child between a palm and another tree, with the young deacon in red at the right.">
+  <figcaption>Pinturicchio, Virgin and Child between Saints John the Baptist and Leonard, 1497, detail. Spoleto, cathedral, Eroli chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pinturicchio,_cappella_eroli,_1497,_05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Pinturicchio painted the end wall of the Eroli chapel in the cathedral of Spoleto in 1497. The Virgin sits in a wide landscape between John the Baptist and Leonard, who wears a red dalmatic. Parts of the surface are lost.
+
+### XXIV. Dürer and the pilgrim's badge
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-74.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-74-zoom.jpg" alt="A small woodcut in a frame with curling leaves: a tonsured bearded saint with rays around his head stands before a fence and a landscape with a town, a book in one hand and a chain hanging from the other.">
+  <figcaption>Albrecht Dürer, Saint Leonard, from the series Salus anime, c. 1500, woodcut on laid paper, sheet 6.4 × 4.3 cm. Washington, National Gallery of Art, 1969.3.5. Image: <a href="https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Saint_Leonard,_c._1500,_NGA_51101.jpg">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-75.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-75-zoom.jpg" alt="A small dark metal badge in the shape of a standing figure in a pointed headdress and long robe: one hand is raised, a chain with a ring hangs at the left, a tall crozier with a leafy head stands at the right; worn letters run along the base.">
+  <figcaption>Pilgrim's badge with Saint Leonard, British or French, fifteenth century, lead and tin alloy, 5.6 × 3 × 0.4 cm. New York, The Metropolitan Museum of Art, The Cloisters, 1986.77.1. Background darkened for this page. Photo: <a href="https://www.metmuseum.org/art/collection/search/469900">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+Two small objects close the fifteenth century. Albrecht Dürer's woodcut, of about 1500, belongs to the series *Salus anime*. It is only 6.4 cm high. Leonard has a book and a long chain.
+
+The pilgrim's badge of lead and tin was made in England or France in the fifteenth century. The figure has a crozier at one side and a chain with a ring at the other.
+
+### XXV. Andrea del Sarto, Raphael with Tobias
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-76.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-76-zoom.jpg" alt="The archangel in green walks hand in hand with a boy in blue and orange, a small dog at the right; at the left a young saint in a dark green dalmatic with red sleeves holds a book and fetters above a kneeling man with long hair.">
+  <figcaption>Andrea del Sarto, Archangel Raphael with Tobias, Saint Leonard and the donor Leonardo Morelli, 1512, panel, 178 × 153 cm. Vienna, Kunsthistorisches Museum, inv. 182. Image: <a href="https://commons.wikimedia.org/wiki/File:Andrea_del_Sarto,_L%27Arcangelo_Raffaele_con_Tobias,_Viena,_Kunsthistorisches_Museum,_1512.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+Andrea del Sarto painted this panel in 1512. It was in the church of Santa Lucia at Settimello and later in the Palazzo Pitti. Leonardo Morelli, the donor, kneels at the left below his name saint, who holds a book and fetters.
+
+### XXVI. Lorenzo Bregno in Cesena
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-77.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-77-zoom.jpg" alt="Three marble statues on brackets against a wall: a bearded man with a child on his shoulder, a bearded saint in a long habit in the middle, a young man in Roman dress with a small stag at the right.">
+  <figcaption>Lorenzo Bregno, Saints Christopher, Leonard and Eustace, 1514, marble. Cesena, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lorenzo_bregno,_santi_cristoforo,_leonardo_ed_eustachio,_1514.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-78.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-78-zoom.jpg" alt="A marble statue of a bearded saint in a long habit with a hood: one hand is raised, the other holds a pair of iron fetters at his side.">
+  <figcaption>Lorenzo Bregno, Saint Leonard, 1514, marble. Cesena, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lorenzo_bregno,_san_leonardo,_1514.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Lorenzo Bregno received the contract for the three statues in the cathedral of Cesena in 1514. They were carved in Venice between that year and 1517. Leonard stands between Christopher and Eustace. He is a bearded man in a monk's habit and holds a pair of fetters.
+
+### XXVII. Correggio, four saints
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-79.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-79-zoom.jpg" alt="Four full-length saints in a dark wood: Peter with keys, Martha in a green veil with a small dragon at her feet, Mary Magdalen in yellow and red with a jar, and at the right a bearded man in a brown habit who looks up and holds iron fetters.">
+  <figcaption>Correggio, Saints Peter, Martha, Mary Magdalen and Leonard, c. 1515, oil on canvas, 221.6 × 161.9 cm. New York, The Metropolitan Museum of Art, 12.211. Photo: <a href="https://www.metmuseum.org/art/collection/search/435992">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+The Metropolitan Museum dates the canvas about 1515. Leonard is the bearded man in a brown habit at the right, who looks up and holds his fetters. The other saints are Peter, Martha and Mary Magdalen.
+
+### XXVIII. Benedetto Buglioni in Badia Tedalda
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-80.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-80-zoom.jpg" alt="A glazed terracotta altarpiece in white, blue, green and purple within a frame of classical form: the Virgin and Child on a throne between four standing saints; small scenes in the base.">
+  <figcaption>Benedetto Buglioni, Virgin and Child enthroned between Saints Leonard, Michael, Jerome and Benedict, 1517, glazed terracotta. Badia Tedalda, San Michele Arcangelo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_buglioni,_madonna_in_trono_con_quattro_santi,_1516-17,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-81.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-81-zoom.jpg" alt="The figures of the altarpiece in white glaze: at the far left a tonsured saint in a habit holds large grey fetters, beside him Michael with scales and sword; at the right two saints, one with a long beard.">
+  <figcaption>Benedetto Buglioni, the Virgin and Child and the four saints, 1517, detail. Badia Tedalda, San Michele Arcangelo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Benedetto_buglioni,_madonna_in_trono_con_quattro_santi,_1516-17,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Payments for this altarpiece in glazed terracotta are recorded in 1517. Leonard stands at the far left, tonsured, with large fetters. Michael, Jerome and Benedict are the other saints. In the base are Francis receiving the stigmata, the dead Christ and Jerome in the desert.
+
+### XXIX. Girolamo dai Libri, Virgin and Child with saints
+
+<figure>
+  <img src="/Images/Saint-Leonard/saint-leonard-83.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-83-zoom.jpg" alt="A tall round-topped painting: the Virgin and Child sit below a large laurel tree in a hilly landscape with a peacock on a bare branch; four saints stand at the sides, second from the left a young tonsured deacon in a yellow dalmatic with fetters; three angels make music in front.">
+  <figcaption>Girolamo dai Libri, Virgin and Child with Saints Catherine, Leonard, Augustine and Apollonia, c. 1520, tempera and oil on canvas, 398.8 × 207 cm. New York, The Metropolitan Museum of Art, 20.92. Photo: <a href="https://www.metmuseum.org/art/collection/search/436518">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+This tall canvas of about 1520 comes from the church of San Leonardo nel Monte at Verona. Leonard, second from the left, wears a yellow dalmatic. He holds fetters and stands between Catherine and the Virgin, opposite Augustine and Apollonia.
+
+## Works without a free image
+
+The works in this section are not reproduced here; no free reproduction is available. They are listed in order of date.
+
+- Pietro Lorenzetti, Saint Leonard, 1310–1320, panel, 97 × 58 cm. Riggisberg, Abegg-Stiftung.
+- Lorenzo Veneziano, Saint Leonard, 1368, panel, 34.5 × 27.5 cm, from the high altar of San Giacomo Maggiore in Bologna. Syracuse, Palazzo Bellomo, inv. 95.
+- Angelo Puccinelli, Saints Leonard and Sebastian, 1380–1407, panel, 133 × 50 cm. Antwerp, Museum Mayer van den Bergh, inv. 38.
+- Anonymous painter, Saints Leonard and Stephen, c. 1388–1390, frescoes on the piers of the arch in the former chapel. Pavia, Castello Visconteo, Musei Civici.
+- Workshop of the Embriachi, small plaque with Leonard as a deacon with book and fetters, c. 1391–1410, bone, 14.9 × 2.3 × 1.2 cm. Ravenna, Museo Nazionale.
+- Lorenzo di Niccolò, triptych with Saints Leonard, Anthony Abbot, James and Lawrence, c. 1390–1410. Florence, San Leonardo in Arcetri.
+- Jacobello del Fiore, triptych with the Adoration of the Magi, c. 1405–1410. Stockholm, Nationalmuseum, inv. 2099.
+- Pietro Lianori, Virgin and Child with Saints James, John the Baptist, Leonard and Christopher, c. 1420, canvas, 206 × 225 cm. Bologna, Pinacoteca Nazionale, inv. 7102.
+- Stained-glass window with Leonard, fifteenth century. Eymoutiers, collegiate church of Saint-Étienne.
+- Hours of Catherine of Cleves, Utrecht, c. 1440. New York, Morgan Library & Museum, M.917/945, pp. 288–289.
+- Giovanni da Modena, Virgin and Child between Saints Leonard and Catherine, c. 1450, fresco. Bologna, San Petronio.
+- Panel of a rood screen commissioned by Ralph Segrym, Leonard with crozier and manacles, Norwich, c. 1450–1470, 102.2 × 79 cm. London, Victoria and Albert Museum, 23-1894.
+- Bartolomeo Caporali, Pietà with Saints Jerome and Leonard, 1469, panel, 123 × 178 cm. Perugia, San Pietro.
+- Workshop of Domenico Ghirlandaio, Anthony Abbot between Saints Leonard and Julian, 1480–1494, with a scene of Leonard and the prisoners. Florence, San Lorenzo.
+- Bernardino Butinone, triptych with Saints Leonard and Bernardino, 1484. Milan, Pinacoteca di Brera.
+- Agnolo di Donnino, Saints Leonard and James, c. 1490–1499, panel, 78 × 65 cm. Avignon, Musée du Petit Palais, MI 557.
+- Bernardino Detti, Virgin and Child between Saints Leonard and Jerome, 1494–1495, panel, 202 × 183 cm. Naples, Museo e Gallerie Nazionali di Capodimonte, inv. Q44.
+- Pietro Orioli, Visitation with saints, c. 1495, panel, 260 × 188 cm. Siena, Pinacoteca Nazionale, inv. 436.
+- Matteo Civitali, Saint Leonard, c. 1497, painted terracotta, height 145 cm. Lammari, church of Santi Jacopo e Maria Assunta.
+- Cosimo Rosselli, frescoes with Leonard and John the Baptist, between 1460 and 1507. Fiesole, cathedral, Salutati chapel.
+
+## Sources
+
+**Documents and early sources**
+
+*Acta Sanctorum*, Novembris III, ed. Poncelet, Albert, Brussels, 1910, pp. 139–209: *Vita* (BHL 4862), first and second books of miracles, letter of Walram of Naumburg (BHL 4872), finding of the relics, miracles of Inchenhofen.
+
+Ademar of Chabannes, *Chronicon* (cited by Poncelet and by Martin and Sparhubert).
+
+Jacobus de Voragine, *Legenda aurea*, chapter 155, in the old English version of the *Golden Legend*, https://christianiconography.info/goldenLegend/leonard.htm
+
+Orderic Vitalis, *Historia ecclesiastica*, X, 23 and XI, 12 (cited by Poncelet).
+
+*Pilgrim's Guide* to Santiago de Compostela, in the *Codex Calixtinus*, chapter VIII, twelfth century, in English translation.
+
+Vincent of Beauvais, *Speculum historiale*, French translation by Jean de Vignay, Paris, Bibliothèque nationale de France, NAF 15939–15944.
+
+**Modern studies**
+
+Alzheimer, "Leonardo – Leonhard", University of Bamberg, DOI 10.20378/irbo-51939; first published in *Lexikon des Mittelalters*, 1991, cols 1894–1895.
+
+Berenson, Bernard, *The Central Italian Painters of the Renaissance*, 1909, p. 188 (cited by the Fondazione Zeri).
+
+Böck, Robert, "Zur Verehrung des heiligen Leonhard", *Amperland*, 55, 2019, pp. 64–68.
+
+Dünninger, Josef, "Das Viehhelferpatronat des hl. Leonhard", *Münchener Theologische Zeitschrift*, 1950, pp. 51–54.
+
+Kaftal, George, *Iconography of the Saints in Tuscan Painting*, 1952 (cited by the Fondazione Zeri).
+
+Martin, Guillaume, and Sparhubert, Éric, *Focus: Collégiale Saint-Léonard-de-Noblat*, Bujaleuf, Pays d'art et d'histoire Monts et Barrages, 2018.
+
+Offner, Richard, "The Mostra del Tesoro di Firenze Sacra – II", *The Burlington Magazine*, 1933, p. 174, note 27 (cited by the Fondazione Zeri).
+
+Padoa Rizzo, Anna, and Casini Wanrooij, "Appunti sulla pittura fiorentina del Quattrocento: Benozzo Gozzoli, Domenico di Michelino", *Antichità viva*, 1985, pp. 10, 12 (cited by the Fondazione Zeri).
+
+Poncelet, Albert, "St. Leonard of Limousin", *Catholic Encyclopedia*, 1910, https://www.newadvent.org/cathen/09178b.htm
+
+Procacci, Ugo, *Sinopie e affreschi*, 1961, p. 59 (cited by the Fondazione Zeri).
+
+Shell and Sironi, 1989, contract of 14 June 1491 (cited by the Staatliche Museen zu Berlin).
+
+Sorce, Francesco, "Mino da Fiesole", *Dizionario Biografico degli Italiani*, 74, Rome, 2010.
+
+"Bartolo di Fredi", 6, 1964, "Bregno, Lorenzo", 14, 1972, and "Buglioni, Benedetto", in *Dizionario Biografico degli Italiani*, Rome.
+
+Volpe, Carlo, *Pietro Lorenzetti*, 1989, p. 113, nos 86–88 (cited by the Fondazione Zeri).
+
+Zeri, Federico, "Una pala d'altare di Gerolamo da Cremona", *Bollettino d'arte*, 1950, pp. 36, 39 (cited by the Fondazione Zeri).
+
+**Museum and catalogue records**
+
+Austria-Forum, Pesenbach, church of Saint Leonard and winged altar (consulted 23 December 2026).
+
+Bibliothèque nationale de France, Archives et manuscrits, Latin 5134 and NAF 15939–15944 (consulted 23 December 2026).
+
+Fondazione Federico Zeri, Catalogo della fototeca, https://catalogo.fondazionezeri.unibo.it/ (records 4470, 5959, 7128, 7131, 7414, 7559, 9216, 9312, 12401, 12485, 13436, 13459, 14325, 14667, 14961, 18171, 20102, 20150, 20745, 21982, 24165, 24378, 25027, 25438, 26780, 28785, 29914, 30382, 39937, 76384, 104236, 106788, 108089, 110824, 111188 and 112104; consulted 23 December 2026).
+
+Istituto Centrale per il Catalogo e la Documentazione, record ICCD12260152, plaque in Ravenna.
+
+KIK-IRPA, Brussels, BALaT, objects 28567 and 29223, Zoutleeuw (consulted 23 December 2026).
+
+Metropolitan Museum of Art, New York, records 12.211, 20.92, 62.189 and 1986.77.1.
+
+Ministero della Cultura, Eremo di San Leonardo al Lago, https://cultura.gov.it/luogo/musei-nazionali-di-siena-eremo-di-san-leonardo-al-lago
+
+Morgan Library & Museum, New York, Hours of Catherine of Cleves, M.917/945.
+
+Musei Civici di Pavia, page on the former chapel of the Castello Visconteo, https://museicivici.comune.pavia.it/organizza-la-visita/percorsi-di-visita/visita-del-castello-visconteo/lantica-cappella-e-la-raccolta-delle-reliquie (consulted 23 December 2026).
+
+National Gallery of Art, Washington, open data, 1969.3.5.
+
+Staatliche Museen zu Berlin, Gemäldegalerie, 90B, https://id.smb.museum/object/862843 (consulted 23 December 2026).
+
+Town of Lubersac, *Tour de ville*, guide to the town.
+
+Victoria and Albert Museum, London, 23-1894, https://collections.vam.ac.uk/item/O131973
+
+Yale University Art Gallery, *Italian Paintings at the Yale University Art Gallery*, 2023, volume 1, the Florentine School, no. 2.
