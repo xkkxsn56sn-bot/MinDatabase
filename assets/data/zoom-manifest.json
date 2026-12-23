@@ -14073,6 +14073,69 @@
       "sha256": "f7158b908728c3ec314799a5e4761b767ca5404c818e717b9cd4f96294472aa3"
     },
     {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-03-zoom.jpg",
+      "width": 1331,
+      "height": 1680,
+      "bytes": 464477,
+      "sha256": "956bffc02ff45595c266ed86fcbe0c245c3eac4e7a6106faa8de035c1997c12f"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-04-zoom.jpg",
+      "width": 1745,
+      "height": 3000,
+      "bytes": 1458721,
+      "sha256": "3c97a96134061c04cce08b971ca8b3c5cf4f2d087ee51cd7d95faf33feb97cf9"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-05-zoom.jpg",
+      "width": 3000,
+      "height": 2216,
+      "bytes": 2461380,
+      "sha256": "c534affea3e1440a0990549f34c0293aba60213a22f57abe84375bc318fb6300"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-06-zoom.jpg",
+      "width": 2253,
+      "height": 3000,
+      "bytes": 1780792,
+      "sha256": "018c140c79e1f1dcf321512f584c21eb8ccd761824ff37a3b840c848b63dc259"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-07-zoom.jpg",
+      "width": 3000,
+      "height": 2309,
+      "bytes": 764310,
+      "sha256": "c0f9eb3bc093c88a3839cf226292c918fb8c395e4828a55d1ed9dc1964a60d1c"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-08-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1087879,
+      "sha256": "25037331754281c7bf53c75dcc02ed6a5139167e528c0bb69a99e5dbb53cc06d"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-09-zoom.jpg",
+      "width": 1583,
+      "height": 2047,
+      "bytes": 620138,
+      "sha256": "b2bf21a6236660760c8dd7cfa9c8ed9fd0c734468d9f5f4c8a813a75ac973600"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-10-zoom.jpg",
+      "width": 1952,
+      "height": 2592,
+      "bytes": 953690,
+      "sha256": "630ca3056865cd626306a4549b50d85ccc9ba88f8e61f55759c3991c72c7232a"
+    },
+    {
+      "path": "Images/Maestro-della-Maesta-delle-Volte/maestro-della-maesta-delle-volte-11-zoom.jpg",
+      "width": 1960,
+      "height": 3000,
+      "bytes": 1226294,
+      "sha256": "a7147e751dde82fa651b60298a4a6ffdeec2edefaf21ae36ccc849f7b0275fd3"
+    },
+    {
       "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-02-zoom.jpg",
       "width": 2160,
       "height": 1976,
