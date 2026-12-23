@@ -800,7 +800,7 @@ The table follows her list. The order depends on the old folio numbers and on th
 | 14 | not preserved | Zenobius | Chicago, Art Institute, 1926.1573n | Master of the Dominican Effigies |
 | 15 | not preserved | Three miracles of Zenobius | formerly Rome, Salmi collection | Master of the Dominican Effigies |
 | 16 | LXXXIII | Pentecost | Los Angeles, J. Paul Getty Museum, Ms. 80 | Master of the Dominican Effigies |
-| 17 | LXXXV | Last Supper and Eucharist | Antwerp, Museum Mayer van den Bergh, 303 | Master of the Dominican Effigies |
+| 17 | LXXXV | Last Supper and Eucharist | Antwerp, Museum Mayer van den Bergh, MMB.0608.001 | Master of the Dominican Effigies |
 | 18 | LXXXVII | Trinity | New York, Morgan Library and Museum, MS M.742 | Usually Pacino; separate master (Chelazzi Dini) |
 | 19 | LXXXXII | Martyrdoms of Peter and Paul | Cambridge, Fitzwilliam Museum, Marlay cutting It.83 | Workshop |
 | 20 | LXXXXIIII | Last communion of the Magdalene | Cambridge, Fitzwilliam Museum, MS McClean 201.4 | Pacino |
@@ -866,6 +866,13 @@ The cutting with Zenobius is by the Master of the Dominican Effigies. The bishop
 </figure>
 
 The Pentecost is again by the Master of the Dominican Effigies. The Virgin and the apostles sit inside a Gothic building with slender pinnacles. The hall is open at the front, and rays fall from the dove above.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-123.jpg" alt="Leaf with two scenes in one frame. Above, Christ and eleven apostles with gold haloes sit behind a long table, and a man without a halo sits alone in front and reaches for a blue bowl. Below, inside a large round initial with blue leaves, a priest in red raises the host at an altar with a chalice and an open book, while other people pray around him. The gold words ORRIVERENÇA ET run below a stave. Twelve medallions with half-length saints fill the borders.">
+  <figcaption>Master of the Dominican Effigies, the Last Supper and the Eucharist, leaf from the Laudario of Sant'Agnese, fol. LXXXV (no. 17). Antwerp, Museum Mayer van den Bergh, MMB.0608.001. Image: Museum Mayer van den Bergh, MMB.0608.001, foto: Bruno Vandermeulen - KU Leuven, reproduced with permission.</figcaption>
+</figure>
+
+The leaf in Antwerp is by the same master. It sets the Last Supper above the Mass. At the table, one apostle rests his head beside Christ, and a man without a halo reaches for the blue bowl from the near side. In the initial below, a priest lifts the host in front of the altar. A kneeling man behind him holds a tall twisted candle, and more people pray on both sides of the letter.
 
 <figure>
   <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-28.jpg" alt="Leaf with a large square miniature of Christ in a round glory with an open book, cherubs and two angel musicians, above an arc with stars, sun, moon, animals and people. The gold words ALTA TRINITA BEATA run below a stave. In the medallions of the border, three haloed figures sit at a table at the lower left, a donor kneels in the middle and a three-headed figure is enthroned at the lower right.">
