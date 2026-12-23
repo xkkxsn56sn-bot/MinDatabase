@@ -11770,6 +11770,111 @@
       "sha256": "ce6eb4a0bfe8c580e2c98d97c28647ef24b4e73897604b3db85960ebbea09108"
     },
     {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-09-zoom.jpg",
+      "width": 1287,
+      "height": 1772,
+      "bytes": 381498,
+      "sha256": "ea840f4f947d112741ace1ad75e65728e13610ae49f14a79bce1d9ab3161b94f"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-25-zoom.jpg",
+      "width": 2245,
+      "height": 3000,
+      "bytes": 1505190,
+      "sha256": "7bc990c2fbca90371f91192cd3a8939aa806b8ea35725def423b825e774dc50a"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-26-zoom.jpg",
+      "width": 2777,
+      "height": 3000,
+      "bytes": 2402880,
+      "sha256": "364d8406c1117b25068a8c59483b2e62356303f6d6802baf6b1250eb192257c1"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-27-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1267857,
+      "sha256": "0e361d22e1be5450ed522a5fcb4ae14075e62ba221fcc0541382d898896c56e0"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-28-zoom.jpg",
+      "width": 1961,
+      "height": 3000,
+      "bytes": 572339,
+      "sha256": "02482592a72fa92ed7be5c9c933aefe90d9da3f972de99df023a93636b9fd696"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-29-zoom.jpg",
+      "width": 1652,
+      "height": 3000,
+      "bytes": 1449923,
+      "sha256": "6faf588e6da014e619992d1f7ea9ace2309158eb04af3f56c92095e623236de5"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-30-zoom.jpg",
+      "width": 1270,
+      "height": 1630,
+      "bytes": 508801,
+      "sha256": "10085df4b6aa4e1c2aa3b74892abf8642da4ece6d7aca49ac81807feb2c8a90a"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-32-zoom.jpg",
+      "width": 2475,
+      "height": 3000,
+      "bytes": 660041,
+      "sha256": "14b7757d1c5c5589ad192a66e0ee4c022f7ff6046410902d3f79726ec34b3688"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-33-zoom.jpg",
+      "width": 2215,
+      "height": 3000,
+      "bytes": 974411,
+      "sha256": "c84d3f8f45510c486fd65e0e42e1da80c32ffe458aaa1ea06e85ab73ee55b531"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-34-zoom.jpg",
+      "width": 3000,
+      "height": 1905,
+      "bytes": 1016851,
+      "sha256": "83db4b9c73c436a0ff14549643d3c52d3f697c58416a8b88bc35f522ee2ecc32"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-35-zoom.jpg",
+      "width": 3000,
+      "height": 1948,
+      "bytes": 985744,
+      "sha256": "d17a6fa4c0fd7a7dbea269d0a7c52070fcbe2ae9d889851cb0ed70e1c463ee2a"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-36-zoom.jpg",
+      "width": 1525,
+      "height": 3000,
+      "bytes": 1142951,
+      "sha256": "b23c4191910e5fc4d43ff40ffce6c593321a12d1dac134972734fd5304d2832f"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-37-zoom.jpg",
+      "width": 1610,
+      "height": 3000,
+      "bytes": 1185091,
+      "sha256": "41d63a063b914656c94351f509a3152ed7b9d3c5892b693d0a43987fab3ace37"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-38-zoom.jpg",
+      "width": 2140,
+      "height": 2400,
+      "bytes": 421537,
+      "sha256": "450b019c2ee982e39d26eed8a5275e95d639ab84f112d0efa8073a99e092e62b"
+    },
+    {
+      "path": "Images/Maestro-Guglielmo/maestro-guglielmo-39-zoom.jpg",
+      "width": 1556,
+      "height": 3000,
+      "bytes": 972532,
+      "sha256": "5b554b447f9d71300c0cb6cfde74fc50dc125cc8a3122801372192348070ce80"
+    },
+    {
       "path": "Images/Maestro-Isacco/maestro-isacco-11-zoom.jpg",
       "width": 1821,
       "height": 3000,

@@ -1,7 +1,7 @@
 ---
 layout: entry
 title: "Maestro Guglielmo"
-subtitle: "The painter who signed and dated in verse the painted cross of Sarzana, 1138, the earliest dated painted cross in the history of Western art"
+subtitle: "Painter known only from the painted cross of Sarzana, signed and dated 1138 in two Latin verses"
 dates: "Documented by the inscription of 1138 on the cross of Sarzana"
 century: "XII"
 
@@ -9,354 +9,538 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Guglielmo; GUILLIELMUS in the inscription; also called Mastro Guglielmo"
+        value: "Guglielmo; Guillielmus in the inscription; also called Mastro or Maestro Guglielmo"
       - label: "Activity"
-        value: "Painter and author of Latin verse, known only from the inscription on the cross of Sarzana"
+        value: "Painter and author of Latin verses, known only from the inscription on the cross of Sarzana"
       - label: "Work"
-        value: "Painted cross, 1138, tempera and gold on panel, 299 × 214 cm - Sarzana, concattedrale di Santa Maria Assunta, cappella del Crocifisso"
+        value: "Painted cross, 1138; Sarzana, concattedrale di Santa Maria Assunta, chapel of the Crucifix"
+      - label: "Measurements"
+        value: "297 × 214 cm (Castelli, from the restoration); 300 × 210 cm (Garrison, ICCD, Fondazione Zeri)"
+      - label: "Technique"
+        value: "Paint with a pine oleoresinous component emulsified with egg, and gold leaf without bole, on chestnut; the later parts are in egg tempera (Bellucci)"
       - label: "Inscription"
         value: "Anno milleno centeno ter quoque deno / octavo pinxit Guillielmus et hec metra finxit"
-      - label: "Region"
-        value: "Lunigiana and Lucca; a Lucchese training is proposed on stylistic grounds"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Known only from his signature on the cross: nothing is recorded of his birth, family, training, career or death"
-      - "Not the sculptor Guglielmo of the Pisa pulpit of 1159–1162, now in Cagliari"
-      - "The present figure of Christ is a complete repainting of about fifty years later; Guglielmo's own work survives in the mourners, the scenes, the cimasa and the arms"
-      - "That he was a monk is a hypothesis (Ciatti); his Lucchese origin is a stylistic attribution (Garrison)"
-      - "The Christus triumphans, the living Christ with open eyes, is the Western type of the period, not a Byzantine model"
+      - "Known only from the inscription: birth, family, training and death are unknown"
+      - "The visible figure of Christ is a later repainting; parts of the side scenes were also repainted (Bellucci)"
+      - "The title 'magister' is used by modern scholars but does not appear in the published transcriptions of the inscription"
+      - "Hypothesis: a religious working in a monastic workshop (Ciatti)"
+      - "Not the sculptor Guglielmo who signed the pulpit of Pisa Cathedral in 1162"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "1138"
-        value: "The cross painted by Guglielmo, according to the inscription"
-      - label: "c. 1190"
-        value: "The figure of Christ entirely repainted, about fifty years later according to the recent literature"
-      - label: "25 June 1602"
-        value: "Agreement between the cathedral chapter and the Cattani family: the cross moved from above the sacristy door to the Cattani chapel"
-      - label: "1712–1713"
-        value: "The chapel passes to Cardinal Lorenzo Casoni and is rebuilt; Francesco Solimena paints a canvas that covers the cross, leaving only the face of Christ visible"
-      - label: "1940s"
-        value: "The canvas of Solimena separated from the cross"
-      - label: "1991–1998"
-        value: "Restoration by the Opificio delle Pietre Dure, Florence; the repainting of Christ is confirmed and kept"
+        value: "Date of the cross in the inscription"
+      - label: "1204"
+        value: "The see of Luni is moved to Sarzana; the cross may have come from Luni only then (Monciatti)"
+      - label: "After 1138, date disputed"
+        value: "Christ is repainted: a century later (ICCD); first half of the thirteenth century (Gianni); about fifty years later (hypotheses reported by the town's tourist site)"
+      - label: "1602"
+        value: "The cross is moved to the Cattani chapel of the cathedral, according to Donati as reported by the local press"
+      - label: "1678"
+        value: "The cross is brought from Sant'Andrea to the present chapel, according to the cathedral's website"
+      - label: "1712"
+        value: "The chapel is granted to Cardinal Lorenzo Casoni"
+      - label: "1942–1946"
+        value: "Restoration by Marchig (ICCD); the repainted Christ is kept"
+      - label: "1990s"
+        value: "Restoration at the Opificio delle Pietre Dure, Florence; 1991–1998 according to the town's tourist site"
 
   - title: "KEY WORKS"
     list:
-      - "Painted cross, signed and dated 1138 - Sarzana, concattedrale di Santa Maria Assunta"
-      - "Cimasa: the Ascension; arms: the symbols of the Evangelists and the prophets Isaiah and Jeremiah with scrolls"
-      - "Beside the body: the Virgin and two Marys, Saint John"
-      - "Six Passion scenes: the Kiss of Judas, the Flagellation, the Holy Women at the Tomb; the Way to Calvary, the Deposition, the Entombment"
+      - "Painted cross, signed and dated 1138; Sarzana, concattedrale di Santa Maria Assunta; the only known work"
+      - "Top: the Ascension; arms: the symbols of the Evangelists, Isaiah and Jeremiah"
+      - "Beside Christ: the Virgin and Saint John, each with a holy woman"
+      - "Six scenes: the Kiss of Judas, the Flagellation, the Way to Calvary, the Deposition, the Entombment and the Holy Women at the Tomb; also the Denial of Peter, beside the legs of Christ"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Miniatures of the Passionary P+, Lucca, Biblioteca Capitolare: related to the cross by Garrison (1953), attributed on style only"
-      - "Original destination: the church of Sant'Andrea in Sarzana (Landinelli, Donati) rather than the cathedral of Luni"
-      - "Primacy: the cross of Rosano, considered older by Boskovits, would deprive Sarzana of the title of earliest painted cross, though not of earliest dated one"
-      - "Rejected: biographical details on his family, journeys and death; the cross as a Byzantine model"
+      - "No other work is given to Guglielmo in the studies used here"
+      - "Passionary P+, Lucca, Biblioteca Capitolare: related to the cross by Garrison (1953, cited by Monciatti), not a work by Guglielmo"
+      - "Crosses of San Michele in Foro, Santa Maria dei Servi and Santa Giulia, Lucca: works by other painters, shown here for comparison"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Large figures with wide open eyes and strong outlines, in the original mourners and the cimasa"
-      - "Small narrative scenes under inscribed bands, crowded and lively"
-      - "Gold ground and bands of ornament imitating precious borders"
-      - "Latin hexameter verse composed by the painter himself"
+      - "Lucchese for Garrison; probably Lucchese for Ascani"
+      - "Very fine incised lines and charcoal drawing; flesh in a single layer with drawn features (Bellucci)"
+      - "Script of the signature close to twelfth-century Tuscan manuscripts (Riccioni)"
+      - "Byzantine schemes in the Ascension, the Deposition and the Holy Women; Western features in the arrest and the Flagellation (Sandberg-Vavalà)"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The diocese of Luni, whose see was moving from the decaying Roman town of Luni to Sarzana"
-      - "The church of Sant'Andrea, Sarzana, then the cathedral of Santa Maria"
-      - "The Cattani family (1602) and Cardinal Lorenzo Casoni (1712–1713)"
+      - "Patron and first church are unknown (Bellucci)"
+      - "Luni by tradition; Sant'Andrea at Sarzana according to Donati"
+      - "Probably set in a slotted base: on a choir screen for Bellucci and perhaps for Castelli, on an altar for Garrison"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The earliest dated painted cross, a fixed point for the chronology of Tuscan painting"
-      - "Related Lucchese crosses of the second half of the twelfth century, such as that of San Michele in Foro"
-      - "Restoration and study by the Opificio delle Pietre Dure (1991–1998)"
+      - "One of only two early painted crosses with a certain date in an inscription (Bellucci)"
+      - "Model of the Lucchese crosses for Sandberg-Vavalà (1929); this is rejected by Calderoni Masetti (1980) and Monciatti (2012)"
+      - "Monciatti proposes a lost and older cross in Lucca as the common model"
 
 scholars:
-  - title: "Boskovits, Miklós"
-    url: "/scholars.html#boskovits-miklos"
+  - title: "Ammannati, Giulia"
+    url: "/scholars.html#ammannati-giulia"
+  - title: "Ascani, Valerio"
+    url: "/scholars.html#ascani-valerio"
+  - title: "Bellucci, Roberto"
+    url: "/scholars.html#bellucci-roberto"
   - title: "Calderoni Masetti, Anna Rosa"
     url: "/scholars.html#masetti-anna-rosa-calderoni"
-  - title: "Caleca, Antonino"
-    url: "/scholars.html#caleca-antonino"
   - title: "Ciatti, Marco"
     url: "/scholars.html#ciatti-marco"
   - title: "Donati, Piero"
     url: "/scholars.html#donati-piero"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
+  - title: "Gianni, Alessandra"
+    url: "/scholars.html#gianni-alessandra"
+  - title: "Kessler, Herbert Leon"
+    url: "/scholars.html#kessler-herbert-leon"
+  - title: "Monciatti, Alessio"
+    url: "/scholars.html#monciatti-alessio"
+  - title: "Riccioni, Stefano"
+    url: "/scholars.html#riccioni-stefano"
+  - title: "Rosini, Giovanni"
+    url: "/scholars.html#rosini-giovanni"
+  - title: "Sandberg-Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
 ---
+## Introduction
 
-## A Painter Known from One Inscription
+*Maestro Guglielmo* is known from one work, the painted cross in the cathedral of Sarzana, near the ancient city of Luni. Two Latin verses on the cross give the date 1138 and say that Guglielmo painted it and composed the verses. According to [Roberto Bellucci](/scholars.html#bellucci-roberto), it is one of only two early painted crosses with a certain date in an inscription. The other is the cross of 1187 connected with the name of [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html), in Spoleto.
 
-*Maestro Guglielmo* is known from a single work and a single line of verse. Below the titulus of the painted cross in the cathedral of Sarzana, on the Ligurian border of Tuscany, an inscription in hexameters reads *Anno milleno centeno ter quoque deno / octavo pinxit Guillielmus et hec metra finxit*, "in the year one thousand, one hundred, three times ten and eight, Guglielmo painted this and composed these verses". The cross is the earliest dated painted cross in the history of Western art.
+The Christ that we see today is not the Christ of 1138. The figure was repainted later, over the original, and parts of the side scenes were repainted too. The other figures and scenes, the top and the ends of the arms are the place to look for Guglielmo's own work. In this page, "the repainted Christ" always means the later figure.
 
-Nothing else is known of him. No document records his birth, his family, his training, his other works or his death. The inscription tells us only that he was a painter and that he could write Latin verse, and that he wished both facts to be remembered. Everything else that has been written about his life is conjecture.
+Nothing else is recorded about the painter. His birthplace, training, patron and death are unknown, and so is the church for which he made the cross.
 
-His importance comes from the date. The painted cross, a large wooden cross with the figure of Christ and scenes painted on it, hung above the altar or on the screen of the church, was the most important form of panel painting in central Italy in the twelfth and thirteenth centuries. Most early crosses are undated, and the Sarzana cross, fixed to 1138, is the anchor from which their chronology is built.
+## The inscription
 
-Nothing is known of his family, his death or any journeys. Several facts about the cross need precision. The ends of the arms show the prophets Isaiah and Jeremiah, not the Virgin and Saint John; the cimasa shows the Ascension; the Passion scenes are six and do not include a Crucifixion; and the living Christ with open eyes, the *Christus triumphans*, is the Western type of the period, not a Byzantine model.
+The verses stand below the titulus, above the head of Christ, in three lines of pale capitals on a dark ground. [Marco Ciatti](/scholars.html#ciatti-marco) transcribes them as follows:
 
-The painter is also distinct from the sculptor Guglielmo who carved the pulpit of Pisa Cathedral between 1159 and 1162, now in the cathedral of Cagliari. The two artists share a common name and a Tuscan setting, but nothing else connects them.
+> Anno milleno centeno ter quoque deno<br>
+> octavo pinxit Guillielmus et hec metra finxit
 
-The account that follows describes the cross and its inscription, its history from the twelfth century to the restoration of 1991–1998, the question of the repainting of the figure of Christ, the attributions proposed for Guglielmo and his place in the history of the painted cross. The catalogue then examines the cross part by part, its setting and a Lucchese cross for comparison.
+"In the year one thousand, one hundred, three times ten and eight, Guglielmo painted this and composed these verses." They are leonine hexameters, verses in which the middle rhymes with the end: *centeno* with *deno*, *pinxit* with *finxit*.
 
-The cross is also a rare witness to the self-awareness of a painter in the first half of the twelfth century. Most painted crosses of the period are anonymous; a few carry the name of a painter, and still fewer a date. That Guglielmo gave both, in verse and in a prominent place, sets his work apart from the anonymous production of his time.
+The letters are worn and abbreviated. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) reported in 1929 that part of the text could still be seen, and quoted the reading published by [Giovanni Rosini](/scholars.html#rosini-giovanni) about 1840. Rosini read the name as "GUGLIELMO". [Edward B. Garrison](/scholars.html#garrison-edward) read "GUILLIEM" in 1949.
 
-The entry is based on the published literature on the cross, especially the studies connected with its restoration, and on the documents of its later history collected by [Piero Donati](/scholars.html#donati-piero). Where the literature is uncertain or divided, the entry says so; where it gives a hypothesis, the hypothesis is presented as such.
+Bellucci writes that the painter calls himself *magister*, and [Alessio Monciatti](/scholars.html#monciatti-alessio) also uses the title. The word is in none of these transcriptions, including the one that Monciatti prints.
 
-## The Cross and Its Programme
+For [Stefano Riccioni](/scholars.html#riccioni-stefano), the script of the signature belongs to the same culture as Tuscan manuscripts of the twelfth century. Ciatti asks who could be skilled both with the brush and in Latin metre. He finds it more likely that Guglielmo was a religious, active in a monastic workshop that produced panels and probably miniatures. This is a hypothesis, not a documented fact.
 
-The cross measures 299 by 214 centimetres and is painted in tempera and gold on panel. Christ is shown alive, standing on the cross with his eyes open, his arms stretched straight along the crossbar, his body frontal, wearing a long loincloth knotted at the waist. This is the type of the *Christus triumphans*, Christ triumphant over death, which prevailed in Western painted crosses until the thirteenth century, when the suffering, dead Christ, the *Christus patiens*, took its place.
+## The cross and its making
 
-Above the head of Christ are the titulus, *Iesus Nazarenus Rex Iudeorum*, and the inscription with the date and the name of the painter. The cimasa, the top of the cross, shows the Ascension: Christ in a mandorla above the Virgin and the apostles. At the ends of the arms are the symbols of the Evangelists and the prophets Isaiah and Jeremiah, with scrolls quoting their prophecies of the Passion: *Sicut ovis ad occisionem ducetur*, "he shall be led as a sheep to the slaughter", and *Spiritus oris nostri Christus Dominus captus est in peccatis nostris*, "the breath of our mouth, Christ the Lord, was taken in our sins".
+The restoration at the Opificio delle Pietre Dure in Florence made it possible to study how the cross was built. Ciro Castelli gives its size as 297 × 214 cm. Garrison and the catalogue records give 300 × 210 cm.
 
-Beside the body of Christ, on the broad panel behind him, stand the mourners: the Virgin and a holy woman on the left, Saint John and a holy woman on the right. Below them, six small scenes tell the Passion and the Resurrection: on the left the Kiss of Judas, the Flagellation and the Holy Women at the Tomb; on the right the Way to Calvary, the Deposition and the Entombment. Inscriptions above each scene, now almost illegible, once explained them in verse.
+The wood is chestnut. The state catalogue record, first written in 1974, says oak. Castelli counts six main pieces and six small ones, two of which are lost. A single upright board, 63 cm wide, carries the figure of Christ. The two arms are separate and enter the upright with tenons, and two narrow boards at the sides help to support them. The arms become thinner towards the ends, which reduces their weight. Ciatti notes that this last solution was never used again. The halo is one separate piece, set at an angle, and its rim is carved to imitate the crown of thorns.
 
-The programme joins the image of Christ triumphant with the story of his suffering and his victory. The prophets announce the Passion, the scenes narrate it, the mourners lament it, and the Ascension above shows its end in glory. The cross is at once an icon of the living Christ and a narrative of the redemption.
+Guglielmo prepared the wood with a very fine canvas and thin layers of gesso and glue (Ciatti). The gold leaf was laid without bole, the reddish clay used under gold in later panels. The drawing combines very fine incised lines with charcoal. The flesh is a single layer of colour, on which the eyes, nose and mouth are drawn in line (Bellucci).
 
-The painted cross of this kind developed in central Italy from the late eleventh century. It replaced or accompanied the carved crucifix, and its broad panel behind the body of Christ, the *tabellone*, offered space for figures and scenes that a sculpted cross could not carry. The cross of Sarzana shows the type fully formed, with all its elements in place.
+The most unexpected result concerns the paint. In the parts by Guglielmo the analyses found an oleoresinous substance from pine in emulsion with egg. The later parts are in traditional egg tempera.
 
-The living Christ of these crosses is not a Byzantine type. In Byzantine art of the eleventh and twelfth centuries the Crucifixion normally showed Christ dead, with closed eyes and bowed head. The open-eyed, upright Christ, the image of the triumph over death, belonged to the older Western tradition, which continued in Italy until the thirteenth century, when the Byzantine dead Christ was adopted by the painters of Pisa and Umbria.
+The lower end of the cross was never prepared or painted, and it is thinner than the rest. Castelli and Bellucci think that it stood in a slotted base. Bellucci finds a choir screen the easier explanation, and Castelli also mentions a screen as a possibility. Garrison calls the unpainted part, about 30 cm high, original and thinks of a base or a step on an altar. For Bellucci the decorated edges and the ground laid on the back suggest that the cross was also seen from behind. Nails in the sides probably held cables that kept it steady.
 
-The choice of the six scenes is significant. The Passion is told from the arrest to the burial, and the Holy Women at the Tomb add the announcement of the Resurrection; the Crucifixion is not shown as a scene because the whole cross is its image. The narrative surrounds the icon and explains it, and the Ascension at the top completes it.
+## The programme
 
-The inscriptions are part of the programme. The titulus names Christ as king; the scrolls of the prophets quote the Scriptures that announced his Passion; the verses above the scenes, now almost lost, described them; and the inscription of the painter records the making of the work. Text and image together turn the cross into a book to be read as well as an image to be venerated.
+The *titulus*, "Jesus of Nazareth, King of the Jews", runs across two red bands. Much of its left part is lost. Above it is the Ascension. Christ sits in a mandorla, an almond-shaped frame of light, over the Virgin, two angels and the apostles. Sandberg-Vavalà counted eleven apostles. She recognised the complete Byzantine scheme, except for the angels that normally hold up the mandorla.
 
-## History of the Cross
+At the ends of the arms the four Evangelists appear as their symbols, two on each side. Below them are two prophets with scrolls. Isaiah announces that he shall be led "as a sheep to the slaughter". Jeremiah carries words from Lamentations: "The breath of our mouth, Christ the Lord, is taken in our sins."
 
-The original destination of the cross is not recorded. The canon Ippolito Landinelli (1568–1629), historian of Sarzana, reported the tradition that it came from Luni, the ancient Roman town and seat of the bishops, but did not seem convinced, and stated that it first hung in the church of Sant'Andrea in Sarzana. Recent scholarship, following Piero Donati, considers Sarzana the more likely destination, since the cathedral of Luni was in decay by 1138 and the see was moving to Sarzana.
+The Virgin and Saint John stand beside the body of Christ, each with a holy woman. Six scenes follow below them. The story goes down the left side, with the Kiss of Judas and the Flagellation. It then goes down the right side, with the Way to Calvary, the Deposition and the Entombment. It ends at the bottom left, with the Holy Women at the Tomb. In the narrow spaces between the legs of Christ and the scenes there is also the Denial of Peter.
 
-The first secure document dates from 25 June 1602, when an agreement between the cathedral chapter and the Cattani family, approved by Bishop Giovanni Battista Salvago, moved the cross from the wall above the sacristy door of Santa Maria to the Cattani chapel, dedicated to Saint John the Baptist. In 1712 the chapel passed to Cardinal Lorenzo Casoni, and in 1713 it was rebuilt in its present form.
+Bands above the scenes once held explanatory captions. [Herbert Leon Kessler](/scholars.html#kessler-herbert-leon) calls them illegible, and in 2012 Monciatti still described them as unpublished. Riccioni notes that such captions are rare on Tuscan crosses. He finds them only here and on the cross of Rosano.
 
-Casoni commissioned from the Neapolitan painter Francesco Solimena (1657–1747) a canvas to protect the cross like a case. It showed Pope Saint Clement with Saints Philip Neri and Lawrence pointing to an oval carried by angels, in which the face of Christ on the cross could be seen; the rest of the cross was hidden. For more than two centuries the cross was thus visible only through its face.
+Sandberg-Vavalà compared the scenes with Byzantine and Western models. The Holy Women at the Tomb and the Deposition follow Byzantine tradition, although the same Deposition was common in Italy too. The healing of Malchus and the choice of the Flagellation go against it. Monciatti sees French parallels for a detail of the Way to Calvary and for the flying angels, the first with reference to Derbes.
 
-The canvas was separated from the cross in the 1940s, and the cross was restored by the Opificio delle Pietre Dure of Florence between 1991 and 1998. The restoration revealed the full painting, studied its technique and confirmed that the figure of Christ had been entirely repainted. The cross now hangs in the chapel of the Crucifix, behind glass, against a red damask.
+## The repainted Christ
 
-The move of the see from Luni to Sarzana was a long process. Luni, a Roman colony at the mouth of the Magra, declined through the early Middle Ages, threatened by malaria and by raids from the sea, and its bishops gradually transferred their residence and their institutions to Sarzana, a short distance inland. The cross of 1138 was painted while this transfer was under way.
+The repainting was known long before the last restoration. In 1929 Sandberg-Vavalà wrote that the drawing of the face, above all the nose, was not medieval work. She compared it with the faces of the Virgin and Saint John, and thought that only the fringe of beard kept the original drawing. In 1949 Garrison described the face and torso as later additions that had not been removed. Bellucci calls the repainting of the figure almost total, and Castelli calls it total. Bellucci adds that parts of the side scenes were also repainted.
 
-The church of Sant'Andrea, where Landinelli places the cross first, is one of the oldest churches of Sarzana. Its role as first setting of the cross is accepted by Donati, but it rests on a tradition reported in the seventeenth century, not on a medieval document.
+The sources do not agree on the date:
 
-The documents of 1602 and 1712 show how the cross became the object of private patronage within the cathedral. The Cattani family, and then Cardinal Casoni, obtained the right to keep it in their chapel and to honour it with altars, marbles and paintings, and their names were attached to its veneration.
+- the state catalogue record says a century after 1138, on the evidence of radiographs;
+- [Alessandra Gianni](/scholars.html#gianni-alessandra) says the first half of the thirteenth century;
+- the town's tourist site reports hypotheses of about fifty years after 1138, without naming their author;
+- Bellucci leaves the period open.
 
-The Solimena canvas, though it concealed the cross, also protected it. For more than two centuries the panel was shielded from light, smoke and handling, a circumstance that may help to explain the survival of so much of its original paint around the repainted figure of Christ.
+They also differ on the loincloth. The tourist site calls it original, while Bellucci speaks of the whole body of Christ.
 
-## The Repainting of Christ
+The reasons proposed vary too. Bellucci thinks of several motives: perhaps to bring a revered image up to date, and to refresh colours that looked altered. Ciatti stresses the need to repair small damages. He notes the cracks where the arms join the body. Gianni also starts from the damage, at the joints and in the Passion scenes. She argues that the painter wanted to add new content too, above all the blood that flows from the side, hands and feet.
 
-The restoration confirmed that the figure of Christ visible today is not Guglielmo's. It is a complete repainting, executed according to the most recent hypotheses about fifty years after 1138, by a later painter who followed the outlines of the original figure but gave it a new face and a new modelling. The restorers decided not to remove it, since it is itself a work of the twelfth century and the original beneath is damaged.
+Infrared images show something of the first Christ. He too was alive, with open eyes. According to Monciatti, only two things were different: the head was more frontal, and the features were closer to those of the mourners, with a finer and more arched nose. The state catalogue record adds that the eyes were wider open.
 
-Radiography has allowed a partial reconstruction of the original figure. [Anna Rosa Calderoni Masetti](/scholars.html#masetti-anna-rosa-calderoni) described a head more strongly frontal, with large, wide open eyes and a broad nose, closer to the mourners and to the figures of the scenes than the gentler face of the repainting. [Antonino Caleca](/scholars.html#caleca-antonino) has discussed the reasons for the repainting, which may have been an updating of the image to the taste of the later twelfth century.
+## History
 
-The repainting means that Guglielmo's own style must be judged from the parts he painted that survive: the mourners, the scenes, the prophets, the symbols and the cimasa. These show strong outlines, flat areas of colour, large eyes and expressive gestures, and a lively narrative in the small scenes.
+By tradition the cross comes from Luni, whose bishops moved to Sarzana in 1204. Monciatti accepts that it may have arrived only then. No source used here documents the journey.
 
-The repainting of an important image was not unusual in the Middle Ages. Images were renewed when they were damaged, when their appearance seemed old-fashioned, or when a new devotion required a different image. Painted crosses in particular were often repainted, and some were transformed from the living to the dead Christ.
+Ippolito Landinelli, a historian of Sarzana in the early seventeenth century, wrote that the cross came from Luni. He added that it hung in the church of Sant'Andrea, on a long beam that divided off the choir. He also placed it later in the oratory of the Holy Cross, before it reached the cathedral. [Piero Donati](/scholars.html#donati-piero) thinks it more likely that it was made for Sant'Andrea from the start. Both opinions are known here only through a newspaper article of 2026.
 
-At Sarzana the repainter kept the type of the living Christ, with open eyes and upright head, but changed the face and the modelling of the body. The result is a figure softer and more naturalistic than the original, closer to the taste of the late twelfth century.
+There are two accounts of how the cross reached its present chapel:
 
-The decision of the restorers to keep the repainting reflects the principles of modern conservation. The repainting is itself a work of the twelfth century, part of the history of the cross, and its removal would have revealed an original figure probably too damaged to be read. The radiographs make it possible to study the original without destroying the later layer.
+- **The cathedral's website** says that it stayed in Sant'Andrea until 1678, when it was brought to the chapel. The state catalogue record has it in Sant'Andrea until the sixteenth century. It was then in the cathedral, near the entrance and in a chapel of San Crispino, and after 1678 in the Casoni chapel.
+- **Donati**, as reported in the same article, says that it was already in the cathedral in 1602. In that year, at the wish of Bishop Salvago, it was moved from above the sacristy door to the Cattani chapel.
 
-For the history of art, the repainting is a reminder that the most famous dated cross of the twelfth century shows, at its centre, a figure that is not by its signed painter. Descriptions of Guglielmo's style based on the face of Christ, as in some older literature, describe in fact the work of his anonymous successor.
+In 1712 the chapel was granted to Cardinal Lorenzo Casoni of Sarzana. A canvas by Francesco Solimena then covered the cross and left only the face visible, through an oval opening. The cathedral's website names Cardinal Filippo Casoni as the patron of the canvas; the newspaper names Lorenzo.
 
-The date of the repainting, about fifty years after 1138, is an estimate based on style and technique, not on a document. It places the intervention in the last decades of the twelfth century, the period of the Lucchese crosses with which the repainted figure has been compared.
+Marchig restored the cross between 1942 and 1946. The Opificio delle Pietre Dure restored it again in the 1990s. The town's tourist site gives the years 1991–1998 in one passage and 2005 in another. It adds that the restorers kept the repainted Christ because it was so old. The results were published in 2001 in a volume entitled *Pinxit Guillielmus*, which has not been consulted for this page.
 
-## Attributions and Formation
+## Sarzana and Lucca
 
-[Edward Garrison](/scholars.html#garrison-edward), in his survey of Italian Romanesque panel painting (1949) and in a study of 1953, related the cross to the illuminated Passionary P+ of the Biblioteca Capitolare of Lucca, and proposed that Guglielmo was trained in Lucca. [Marco Ciatti](/scholars.html#ciatti-marco) has suggested that he worked in a monastic milieu, where the learning shown by his verses and the practice of illumination would have been at home. Both are hypotheses based on style and on the inscription.
+Garrison catalogued the cross as Lucchese. He called this kind of cross the "Lucchese type", and thought that it need not have been invented much before 1138. In 1953 he also related the cross to a Lucchese manuscript, the Passionary P+ (cited by Monciatti). [Valerio Ascani](/scholars.html#ascani-valerio) calls the cross "probably" Lucchese.
 
-The relation between Sarzana and Lucca is supported by the later Lucchese crosses, such as the one in San Michele in Foro, which share its type and some of its forms. The cross of Rosano, near Florence, has been considered by [Miklós Boskovits](/scholars.html#boskovits-miklos) earlier than Sarzana; if so, Sarzana would be the earliest dated, but not the earliest, painted cross. The cross of Rosano is discussed in its own entry.
+Four painted crosses of similar type come from churches in Lucca. Sandberg-Vavalà studied three of them with the cross of Sarzana, and saw in Guglielmo's work the prototype of the group. In 1980 [Anna Rosa Calderoni Masetti](/scholars.html#masetti-anna-rosa-calderoni) observed that Sarzana could not be the oldest of the group or its model (cited by Monciatti).
 
-The Passionary P+ is a large illuminated book of saints' lives preserved in the chapter library of Lucca. Its miniatures, with their expressive figures and their decorative initials, show the style of the Lucchese scriptoria of the first half of the twelfth century. The resemblance with the figures of the Sarzana cross, noted by Garrison, suggests a common culture rather than necessarily a single hand.
+Monciatti reached the same conclusion in 2012. In his view only the living Christ and the mourners correspond in the images, and the many scenes at Sarzana strain a shape that was not designed for them. The cross of San Michele in Foro does not derive from Sarzana, nor Sarzana from San Michele. He proposes a lost, monumental cross in Lucca, older than the twelfth century, with Christ in relief.
 
-Garrison's survey of Italian Romanesque panel painting remains the basic catalogue of the painted crosses and panels of the period. His grouping of works by regions and workshops, and his attention to the relations between panel painting and illumination, shaped all later study of Guglielmo and his contemporaries.
+The cross of the [Maestro di Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html) is close in time but has no date in its inscriptions. Bellucci places it in a different cultural area. Its body and arms are joined in another way, and its flesh is built up in shaded layers over a grey-green base.
 
-The hypothesis of a monastic painter, proposed by Ciatti, rests on the learning of the inscription and on the practice, common in the period, of painting and illumination within religious communities. It is plausible but not demonstrated: by the twelfth century lay painters also worked in the cities of Tuscany, and Latin verse was taught in cathedral schools as well as in monasteries.
+## Another Guglielmo
 
-The cross of Rosano, preserved in the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> nunnery of Santa Maria a Rosano near Florence, has been dated by Boskovits and others to the first decades of the twelfth century. If this dating is right, it shows that the type of the Sarzana cross already existed before 1138, and that Guglielmo worked within an established tradition rather than creating it.
+A sculptor of the same name signed the pulpit of Pisa Cathedral in 1162. The pulpit was sent to Cagliari in 1311 or 1312. In 2026 [Giulia Ammannati](/scholars.html#ammannati-giulia) identified his tomb in the Camposanto of Pisa, a reused Roman sarcophagus with a verse epitaph that calls him "Germanus", and concluded that he came from Germany. Nothing links him with the painter of Sarzana.
 
-Other attributions to Guglielmo have not found acceptance. No other panel painting can be securely connected with his hand, and the Passionary remains a stylistic comparison. The corpus of Guglielmo is, in practice, the cross of Sarzana alone.
+## Catalogue
 
-The technical study carried out during the restoration, discussed by Ciro Castelli among others, showed a mature workshop practice in the preparation of the panel, the ground and the gilding. It suggests that the painter worked within a tradition of craftsmanship already well established in the region.
-
-## Significance
-
-The cross of Sarzana marks the beginning of the history of the painted cross in Italy as a dated sequence. Its type, with the living Christ, the mourners and the scenes of the Passion on a broad panel, was developed in Lucca, Pisa and Florence through the twelfth century, until the Pisan and Umbrian painters of the thirteenth century turned to the dead Christ and the image of suffering.
-
-Its inscription is also one of the earliest signatures of a painter in Italy, contemporary with the signatures of the sculptors [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) and [Nicholaus](/Content/Artists/XII-c/Nicholaus.html) in the Po valley. Like them, Guglielmo placed his name on his work in verse, and claimed for himself both the painting and the poem.
-
-The date of 1138 has made the cross a fixed point for the dating of other works. Crosses and panels that resemble it are placed before or after it according to their degree of development, and the chronology of twelfth-century Tuscan painting depends in large part on this single inscription.
-
-The cross also documents the place of the painted cross in the liturgy and devotion of the period. Its size, its programme and its inscriptions show an object made to be seen from the nave, read by the learned and venerated by all, at the centre of the church.
-
-Its later history, from the private chapels of the seventeenth and eighteenth centuries to its rediscovery and restoration in the twentieth, shows how such images were valued in different ages: first as venerable devotional objects, then as relics of the past, and finally as works of art and historical documents.
-
-For modern visitors, the cross of Sarzana is one of the few places where the beginnings of Italian painting can be seen in a dated work. Its strong figures, its gold and its inscriptions show the art of the twelfth century in the generation before the great developments of Lucca, Pisa and Florence.
-
-Guglielmo himself remains, beyond his signature, an unknown figure. His name and his verses survive because he chose to write them on his work, and the choice has made him, by a single line of Latin, one of the first known painters of Italy.
-
-The catalogue that follows examines the cross in its parts, as far as the available photographs allow, and sets it in its present setting in Sarzana and beside a later cross from Lucca.
-
-## Catalogue Entry
-
-### The Cross of Sarzana
+### I. The cross of Sarzana
 
 <figure>
-  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-02.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg" alt="A large painted wooden cross in a glass case against a red damask. Christ stands upright with open eyes and outstretched arms, in a long white loincloth, his halo set with stones. At the top a small panel shows Christ in a mandorla above the Virgin and apostles, with red and blue bands of inscription below it. The arms end in panels with Evangelist symbols and scrolls. Beside his body stand the Virgin with a holy woman at the left and Saint John with a holy woman at the right; below them small scenes of the Passion fill the panel.">
-  <figcaption>Guglielmo, painted cross, signed and dated 1138, tempera and gold on panel, 299 × 214 cm; the figure of Christ is a repainting of about fifty years later. Sarzana, concattedrale di Santa Maria Assunta, chapel of the Crucifix. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-02.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg" alt="A large painted wooden cross behind glass, against red damask. Christ stands upright with open eyes and outstretched arms, in a long pale loincloth, with a raised halo. The top panel shows Christ in a mandorla above standing figures, with two red bands of letters and a dark panel of writing below. Beside the body stand the Virgin with a woman, on the left, and Saint John with a woman, on the right, above rows of small scenes.">
+  <figcaption>Guglielmo, painted cross, signed and dated 1138, 297 × 214 cm; the visible figure of Christ is a later repainting. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
-
-The cross hangs today in the chapel of the Crucifix of the concattedrale of Santa Maria Assunta in Sarzana, in a glass case against a red damask. It is a large cross of panel, with a broad central panel behind the body of Christ, short square-ended arms, a cimasa at the top and a small panel at the foot. Its outline, with the stepped projections at the ends of the arms, is the typical shape of the Tuscan painted crosses of the twelfth century.
-
-Christ stands frontally on the cross, his arms stretched horizontally, his head upright with open eyes, his feet side by side on the suppedaneum. His body is pale and smooth, modelled with soft shadows; a long white loincloth, knotted with a gold band, falls to his knees. Blood flows from the wounds of the hands, the feet and the side.
-
-The figure of Christ is the repainting of about fifty years after 1138, confirmed by the restoration of 1991–1998. Its gentle face and soft modelling differ from the strong outlines and large eyes of the figures painted by Guglielmo around it.
-
-Around the body, the panel is filled with the work of Guglielmo: the mourners at the sides, the six Passion scenes below, the prophets and symbols on the arms, the titulus, the inscription and the Ascension at the top. These parts, details of which are reproduced below, are the evidence for his style.
-
-The cross is painted on a gold ground, with borders of ornament in red, black and gold, and with a band of blue along the arms behind Christ's hands. The colours, cleaned in the restoration, are red, deep blue, white and gold, with touches of green.
-
-The dimensions, 299 by 214 centimetres, made the cross visible from a distance. Painted crosses of this size were hung above the altar or on the screen that separated the choir from the nave, where they presided over the liturgy and the devotion of the faithful.
-
-The type of the cross, with the living Christ and the narrative scenes, was used throughout Tuscany in the twelfth century. The cross of Sarzana is its earliest dated example, and for this reason it occupies a central place in the history of Italian painting.
-
-The photograph, taken through the glass of the case, shows the cross as it is seen today. The red damask behind it and the lamps on the frame belong to the modern installation of the chapel.
-
-### The Cimasa, the Titulus and the Inscription
 
 <figure>
-  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-05.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-05-zoom.jpg" alt="The top of a painted cross: in an oval mandorla Christ ascends, seated; below, the Virgin stands between two groups of apostles. Under the panel two red bands carry the letters AZARENU and IDEORU, and a blue panel below has three lines of white capitals. At the bottom, the top of a gold halo and the forehead of Christ.">
-  <figcaption>Guglielmo, the cimasa with the Ascension, the titulus and the inscription with the date 1138 and the name of the painter. Detail of the cross of Sarzana. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-09.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-09-zoom.jpg" alt="The whole painted cross on a black ground, without its case. Both hands of Christ can be seen to the fingertips, and behind the hand on the right is part of a red half-circle. The foot of the cross is dark and worn around the painted feet.">
+  <figcaption>Guglielmo, painted cross, signed and dated 1138; the visible figure of Christ is a later repainting. Sarzana, concattedrale di Santa Maria Assunta. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Crusifix._Master_Guglielmo..jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The top of the cross is a small cruciform panel. In its upper part, within an oval mandorla, Christ ascends to heaven, seated and blessing; below him the Virgin stands in the centre, in a dark mantle, between two groups of apostles who look up and gesture in wonder. The scene is the Ascension, the conclusion of the story told on the cross.
+Painted cross, signed and dated 1138. Sarzana, concattedrale di Santa Maria Assunta, chapel of the Crucifix. Garrison no. 498; ICCD 0700004539; Fondazione Zeri 831.
 
-Below the cimasa, on two red bands, is the titulus in white letters: *(Iesus) Nazarenus / (Rex I)udeorum*. The beginning of each line is lost or hidden in the photograph, but the text is the inscription that Pilate had placed on the cross.
+Christ stands upright against the cross, alive, with open eyes and level arms. This is the type called *Christus triumphans*. The long pale loincloth is held by a knotted brown belt. Behind the hand on the right is part of a red half-circle.
 
-Below the titulus, on a blue panel, three lines of white capitals carry the inscription of the painter: *Anno milleno centeno ter quoque deno / octavo pinxit Guillielmus et hec metra finxit*. The verse is a hexameter couplet: the first line gives the year by a learned periphrasis, one thousand, one hundred, three times ten and eight; the second names the painter and claims the verses as his own.
-
-The formula *pinxit … et hec metra finxit*, "painted … and composed these verses", distinguishes two activities, the painting and the poem, and attributes both to Guglielmo. It suggests a painter with a literary education, able to compose Latin verse, and proud of it.
-
-The inscription is placed immediately above the head of Christ, where all who looked at the cross would see it. Its position, at the centre of the vertical axis, gives the painter's name an unusual prominence for the period.
-
-The Ascension in the cimasa is painted in Guglielmo's style: small figures with large heads and expressive gestures, set against a gold ground, with garments in red, green and white. The scene is damaged, with losses in the gold and in the faces of some apostles.
-
-The Ascension on the top of the cross completes the programme. The prophets on the arms announce the Passion, the scenes below narrate it, and the Ascension shows Christ returning in glory to the Father, the triumph that the living Christ of the cross already proclaims.
-
-The detail is taken from the photograph of the whole cross and has the same source; its resolution allows the inscription to be seen but not read in every letter. The text given here is the one transmitted by the literature.
-
-### The Left Side: the Virgin, the Kiss of Judas and the Flagellation
+### II. The top: Ascension, titulus and inscription
 
 <figure>
-  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-06.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-06-zoom.jpg" alt="A narrow vertical strip of a painted cross. At the top the Virgin in a dark blue mantle over a red robe raises her hand to her breast, with a holy woman behind her. Below, under bands of faded inscription, a crowded scene of Christ seized by soldiers, and Christ bound naked to a column between two men with whips.">
-  <figcaption>Guglielmo, the Virgin and a holy woman, the Kiss of Judas and the Flagellation. Detail of the cross of Sarzana, left side. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-05.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-05-zoom.jpg" alt="The top of the painted cross. In a pointed mandorla Christ sits facing the front; below him the Virgin stands between two groups of figures. Under this panel two red bands carry the letters AZARENU and DEORU, and a dark blue panel has three lines of pale capitals. At the bottom are the halo and the forehead of Christ.">
+  <figcaption>Guglielmo, the cimasa with the Ascension, the titulus and the inscription of 1138. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
-
-On the left of the body of Christ stands the Virgin, in a dark blue mantle over a red robe, her right hand raised to her breast, her head turned towards her son. Behind her a holy woman, in a red headdress, looks out. The Virgin is a tall, slender figure, with a long oval face, large eyes and a small mouth, outlined in dark lines.
-
-The mourners are among the parts of the cross that preserve Guglielmo's own painting. Their faces, with wide open eyes and strong outlines, correspond to the original face of Christ reconstructed from the radiographs. They show the expressive intensity of his style.
-
-Below the Virgin, under a band with an inscription now almost illegible, is the Kiss of Judas: Christ, in a dark mantle, stands at the centre of a crowd of soldiers, and Judas embraces him. Peter, at the lower left, cuts off the ear of the servant Malchus. The scene is crowded, with many heads packed into a small space.
-
-Below it, under another inscribed band, is the Flagellation: Christ, naked, bound to a column, between two tormentors who raise their whips. The figures are lively, with exaggerated gestures, and stand against a gold ground.
-
-The third scene on the left, the Holy Women at the Tomb, is below the part shown here. It continues the story beyond the death of Christ, towards the Resurrection.
-
-The scenes are arranged from top to bottom, in alternation with the scenes on the right: the order of the story does not run down one side and then the other, but crosses from left to right. This arrangement, common in Tuscan crosses, requires the viewer to follow the narrative back and forth across the body of Christ.
-
-The inscriptions above each scene were Latin verses composed, like the date, by Guglielmo. They are now almost entirely illegible, but traces of letters survive on the red bands.
-
-The detail is a narrow strip taken from the photograph of the whole cross; it shows the colour and the composition of the scenes but not the finest detail of the painting.
-
-### The Right Side: Saint John, the Way to Calvary and the Deposition
 
 <figure>
-  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-07.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-07-zoom.jpg" alt="A narrow vertical strip of a painted cross. At the top Saint John in a pale mantle over a red robe bows his head onto his hand, with a holy woman behind him. Below, under bands of faded inscription, Christ in a dark mantle among a group of figures before buildings, and the body of Christ lowered from the cross.">
-  <figcaption>Guglielmo, Saint John and a holy woman, the Way to Calvary and the Deposition. Detail of the cross of Sarzana, right side. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-10.jpg" alt="A cross-shaped top panel with a dark ornamental border. Christ sits in a pointed mandorla. Below its point stands the Virgin in a dark mantle and red robe, with a pale-robed figure beside her on the right and a damaged one on the left, and groups of haloed men at both ends.">
+  <figcaption>Guglielmo, the Ascension, with the Virgin, two angels and the apostles. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
-
-On the right of the body of Christ stands Saint John the Evangelist, in a light mantle over a red robe, his head bowed and resting on his hand in a gesture of grief. Behind him a holy woman looks out. John's pose, his head inclined on his hand, is the traditional gesture of mourning in images of the Crucifixion.
-
-The figure of John, like that of the Virgin, preserves the original painting of Guglielmo. His face, with its large eyes and fine outlines, has the same character as the Virgin's, and his gesture gives the figure an expression of quiet sorrow.
-
-Below John, under an inscribed band, is the Way to Calvary: Christ, in a dark mantle, walks among a group of figures, led to the place of his execution. The scene is set before a background of buildings, the city of Jerusalem.
-
-Below it is the Deposition: the body of Christ is lowered from the cross by Joseph of Arimathea and Nicodemus, while the Virgin and other figures receive it. Boskovits noted the realism of this scene, in comparison with earlier examples.
-
-The third scene on the right, the Entombment, is below the part shown here. Together with the Holy Women at the Tomb on the left, it closes the cycle with the burial and the empty tomb.
-
-The six scenes thus run from the arrest of Christ to his burial and Resurrection, while the Crucifixion itself is represented by the great figure of Christ on the cross. The scenes surround the central image as a commentary on it.
-
-The narrative style of the scenes, with crowded figures, lively gestures and architectural backgrounds, has been compared with manuscript illumination, and especially with the Passionary P+ of Lucca. The comparison, proposed by Garrison, is the basis for the attribution of miniatures to Guglielmo.
-
-The detail, like the others, is taken from the photograph of the whole cross. A complete documentation of the scenes, with the readings of the inscriptions, can be found in the publications of the restoration of 1991–1998.
-
-### The Chapel of the Crucifix
 
 <figure>
-  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-04.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-04-zoom.jpg" alt="A Baroque chapel lined with red, grey and yellow marble, under a cupola painted with frescoes and lit by windows. On the altar wall, between two columns of red marble and below two kneeling marble angels on the cornice, a painted cross hangs in a glass case against red damask. Marble busts stand in niches on the side walls.">
-  <figcaption>The chapel of the Crucifix, rebuilt in 1713 for Cardinal Lorenzo Casoni, with the cross of Guglielmo in its case. Sarzana, concattedrale di Santa Maria Assunta. Photo: <a href="https://commons.wikimedia.org/wiki/File:Concattedrale_di_Santa_Maria_Assunta_(Sarzana)_-_cappella_del_Crocifisso_1_2022-08-26.jpg">Parma1983</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-11.jpg" alt="Two red bands with gold capitals, AZARENU and DEORU, much of their left part lost, and below them a dark blue panel with three lines of small pale capitals between red and gold strips. The ridged upper edge of a halo closes the view.">
+  <figcaption>Guglielmo, the titulus and the two verses with the date and the name. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
 
-The cross is kept in the chapel of the Crucifix, on the left side of the concattedrale of Sarzana. The chapel was the Cattani chapel, dedicated to Saint John the Baptist, to which the cross was moved in 1602; in 1712 it passed to Cardinal Lorenzo Casoni, who rebuilt it in 1713 in its present form.
+Christ sits in a pointed mandorla that reaches down between the figures. The Virgin stands under its point. The pale figure to the right of her is one of the two angels. The other, on the left, is badly damaged. The apostles stand in two groups at the ends.
 
-The chapel is a Baroque space of coloured marbles, with pilasters and panels in red, grey and yellow, a cupola painted with frescoes and lit by windows, and a carved and gilded entablature. On the altar wall, between two columns of red marble, the cross hangs in its glass case against a red damask.
+The first letters of the titulus are damaged; AZARENU and DEORU can still be read. The three lines with the date and the name are on the dark panel below.
 
-Above the altar, two marble angels kneel on the cornice beside a cartouche. Marble busts are set in niches on the side walls, commemorating members of the families who held the chapel. The decoration is of high quality, and the chapel is one of the most important Baroque interiors of Sarzana.
-
-For more than two centuries the cross was hidden in this setting by the canvas of Francesco Solimena, which covered it like a case and showed only the face of Christ in an oval held by angels, above the figures of Pope Saint Clement and Saints Philip Neri and Lawrence. The canvas was separated from the cross in the 1940s.
-
-The chapel was built to frame the cross as a relic and a devotional image, not as a work of art. The Baroque setting, with its marbles and its angels, honoured the venerable image of the Crucified, whose face alone was offered to the devotion of the faithful.
-
-The photograph shows the cross in its case at the centre of the altar wall, small in relation to the architecture. Seen from the entrance of the chapel, it appears as the focus of the whole space, below the light of the cupola.
-
-The present arrangement, with the cross fully visible, results from the separation of the Solimena canvas and the restoration of 1991–1998. The glass case protects the painting and controls its environment.
-
-The chapel thus records the history of the cross: its veneration in the seventeenth and eighteenth centuries, its concealment behind a modern painting, and its rediscovery as the earliest dated painted cross.
-
-### The Cathedral of Sarzana
+### III. The arms: Evangelists and prophets
 
 <figure>
-  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-03.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-03-zoom.jpg" alt="A white marble church façade under a deep blue sky, with a rose window, a round-arched portal with a painted lunette and statues of saints on the gable, where the date A N D MCCCCLXXIIII is carved. At the right rises a tall bell tower of dark rough stone with mullioned windows and a crenellated top.">
-  <figcaption>Sarzana, concattedrale di Santa Maria Assunta, the façade dated 1474 and the bell tower. Photo: <a href="https://commons.wikimedia.org/wiki/File:Concath%C3%A9drale_Santa_Maria_Assunta_-_Sarzana_(IT42)_-_2022-08-28_-_6.jpg">Chabe01</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-12.jpg" alt="An arm of the cross, with the right hand of Christ at the left. Above the hand are an angel in a red mantle and a winged lion with a book, on gold. Below the hand a small figure holds a curved scroll with dark letters. Blood runs in drops from a round black wound.">
+  <figcaption>Guglielmo, the symbols of Matthew and Mark and the prophet Isaiah; the arm of Christ is repainted. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
-
-The concattedrale of Santa Maria Assunta in Sarzana became the seat of the bishops of Luni when the see moved from the ancient town, which had fallen into decay. The present façade, of white marble, with a rose window and a round-arched portal, bears the date 1474 (A·N·D·MCCCCLXXIIII) under the gable; its statues and later parts were added in the following centuries.
-
-The bell tower, on the right, is older, built of rough stone with mullioned windows on several storeys and a crenellated top. The contrast between the white marble of the façade and the dark stone of the tower shows the different phases of the building.
-
-The cross of Guglielmo was not made for this building, which was rebuilt after the twelfth century. According to Landinelli and to Donati, it hung first in the church of Sant'Andrea in Sarzana, and was later moved to Santa Maria, where a document of 1602 records it above the sacristy door.
-
-The move of the cross from Sant'Andrea to the cathedral reflects the growth of Sarzana as the episcopal city of the diocese. The cathedral gathered the most venerable images and relics of the town, and the cross of 1138 was among them.
-
-The portal of the façade has a lunette with an image of the Assumption of the Virgin, the patron of the church. The rose window, with its tracery, belongs to the fifteenth-century façade.
-
-The cathedral contains other important works, among them the marble altarpieces of the fifteenth century; the cross of Guglielmo is its most celebrated treasure.
-
-The photograph shows the façade in full sunlight, against a deep blue sky, with the statues of saints on the gable and the steps in front of the portal.
-
-The cathedral is the present setting of the cross, but not its original one. Its history, from the decline of Luni to the rise of Sarzana, explains how a cross painted in 1138 for a smaller church came to be kept in a cathedral rebuilt three centuries later.
-
-### Comparison: the Cross of San Michele in Foro, Lucca
 
 <figure>
-  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-08.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-08-zoom.jpg" alt="A large painted cross hanging in a dark stone apse. Christ stands upright with open eyes, a severe long face and a gold-bordered halo, in a short gilded loincloth. The ends of the arms and the top are rounded and painted with angels and a seated figure. Beside his body stand the Virgin and Saint John, and small arched scenes of the Passion fill the panel below.">
-  <figcaption>Lucchese painter, painted cross, c. 1150–1200, for comparison. Lucca, San Michele in Foro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_lucchese,_crocifisso_di_san_michele,_1150-1200_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-13.jpg" alt="The other arm of the cross, with the left hand of Christ at the right. Above the hand are an eagle and a red winged ox, on gold. Below it a bearded man holds a curved scroll with dark letters.">
+  <figcaption>Guglielmo, the symbols of John and Luke and the prophet Jeremiah; the arm of Christ is repainted. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
 
-The painted cross of San Michele in Foro in Lucca, by a Lucchese painter of the second half of the twelfth century, follows the same type as the cross of Sarzana. Christ stands alive on the cross with open eyes, his arms stretched along the crossbar; the mourners stand beside his body, and small Passion scenes fill the panel below them.
+On the left are the angel of Matthew and the winged lion of Mark, with Isaiah below. On the right are the eagle of John and the winged ox of Luke, with Jeremiah below. The cathedral's website places the lion on the right and the ox on the left, but the painting shows the opposite.
 
-The comparison shows the continuity of the type in the region of Lucca after 1138. Garrison and later scholars have related the Lucchese crosses to Sarzana, and the relation is the basis for the hypothesis that Guglielmo was trained or worked in Lucca.
+The arms and hands of Christ belong to the repainting, with the round black wounds and the drops of blood.
 
-The differences are also clear. The Lucca Christ wears a shorter, gilded loincloth; his face is longer, with a more severe expression; the ends of the arms and the cimasa are trilobed, and filled with angels and a seated Christ. The Passion scenes, set under arches, include the Flagellation, the Deposition and the Holy Women at the Tomb.
+### IV. The head of Christ
 
-The mourners, the Virgin on the left and Saint John on the right, are taller and more isolated than at Sarzana, where they are accompanied by two holy women. The panel at the foot carries further small figures.
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-14.jpg" alt="The head of Christ, turned slightly to one side, with wide brown eyes, a long narrow nose and a short beard. Brown hair falls to the shoulders. The gilded halo has empty round settings and a raised rim carved like a plait.">
+  <figcaption>The head of Christ, repainted over the original, with the carved halo. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
 
-The cross of San Michele in Foro hangs in the apse of the church, against the dark stone of the wall, as such crosses were hung in the twelfth century. Its present position gives an idea of how the cross of Sarzana may have looked in its first setting.
+The face is painted over the original. It turns slightly to one side, with wide eyes, a long narrow nose and a short beard. The carved rim of the halo looks like a plait. The round settings on the gold are now empty.
 
-The date of the Lucca cross is given in the source of the photograph as about 1150–1200. Its relation to Sarzana, and its exact date, are discussed in the literature on Lucchese painting.
+### V. The mourners
 
-The comparison also makes the repainting of Sarzana clearer. The Christ of Lucca, with his large staring eyes and long nose, is closer to the original face reconstructed from the radiographs of Sarzana than the gentle repainted Christ visible today.
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-06.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-06-zoom.jpg" alt="A tall strip from the left side of the cross. At the top the Virgin, in a dark mantle over a red robe, stands before a woman in red. Below are the arrest of Christ among soldiers and Christ tied to a column between two men with whips.">
+  <figcaption>Guglielmo, the Virgin and a holy woman, the Kiss of Judas and the Flagellation. Detail, left side. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
 
-The two crosses together show the early development of the painted cross in the region between Lucca and the Lunigiana, from the dated work of Guglielmo to the anonymous crosses of the following decades.
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-07.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-07-zoom.jpg" alt="A tall strip from the right side of the cross. At the top Saint John, in a pale mantle and red tunic, rests his cheek on his hand, with a woman behind him. Below are Christ walking out of a city gate among a crowd and the body of Christ taken down from the cross.">
+  <figcaption>Guglielmo, Saint John and a holy woman, the Way to Calvary and the Deposition. Detail, right side. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-15.jpg" alt="The Virgin stands in a dark mantle over a long red robe. One hand is open on her breast; the other lifts the edge of a white cloth beside her face. Behind her a woman in red holds a hand below her chin.">
+  <figcaption>Guglielmo, the Virgin and a holy woman. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-16.jpg" alt="Saint John, young and beardless, tilts his head and presses a white cloth to his cheek; the other hand is open before him. He wears a red garment and a pale mantle. Behind him a woman in a dark veil holds her cheek.">
+  <figcaption>Guglielmo, Saint John and a holy woman. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+The Virgin stands on the left in a dark mantle and a red robe. One hand is open on her breast, and with the other she lifts a white cloth towards her face. Saint John, on the right, leans his cheek on a white cloth. The women behind them put a hand to the chin or the cheek.
+
+These faces show how Guglielmo drew. The brows and the nose are marked with firm, simple lines, and Sandberg-Vavalà used them to show how different the face of Christ is.
+
+### VI. The Kiss of Judas and the Flagellation
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-17.jpg" alt="Christ, in a dark mantle, is embraced by a man on the right and stretches a hand towards the left. At the lower left kneels a haloed man in red. Soldiers with helmets and lances fill the background, and a bearded man stands at each side. Two lines of worn capitals run above.">
+  <figcaption>Guglielmo, the Kiss of Judas and the healing of Malchus. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-18.jpg" alt="Christ, naked and with crossed hands, stands before a red column. A man on each side raises a whip. Two angels fly above and bend towards him.">
+  <figcaption>Guglielmo, the Flagellation with two weeping angels. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+Judas embraces Christ from the right, but Christ looks and reaches the other way. Sandberg-Vavalà explains the gesture: he is healing Malchus, whom Peter has struck down. Soldiers with helmets and lances fill the background, and two bearded men lead the groups.
+
+In the Flagellation Christ is bound to a red column between two men with whips. Two weeping angels fly above him. Sandberg-Vavalà considered them very rare in this scene, and perhaps unique.
+
+### VII. The Denial of Peter
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-19.jpg" alt="The legs of Christ between two narrow painted strips. On the left a small dark-haired figure raises a hand. On the right a man in a red tunic and dark mantle sits with a hand before his chest.">
+  <figcaption>Guglielmo, the Denial of Peter, divided by the repainted legs of Christ. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+The two figures are separated by the legs of Christ. The maid stands on the left and raises a hand. Peter sits on the right, in a red tunic and a dark mantle. In the cross of San Michele in Lucca the same scene is placed beside the feet.
+
+### VIII. The Way to Calvary and the Deposition
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-20.jpg" alt="Christ, in a red tunic and dark mantle, walks to the right with joined hands and turns his head back. Behind him, before a gate with battlements, stand the Virgin and other women. A man in a red hood and a crowd go before him.">
+  <figcaption>Guglielmo, the Way to Calvary. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-21.jpg" alt="The body of Christ is lowered from the cross. Women stand on the left; Saint John bends over an arm of Christ on the right; a man in red kneels at the feet. A ladder leans on the cross, two discs are at the upper right and an angel at the upper left. In a separate strip on the left sits Peter.">
+  <figcaption>Guglielmo, the Deposition; on the left, Peter from the scene of the Denial. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+Christ has left the gate of Jerusalem and turns back towards his mother. His hands are tied. Sandberg-Vavalà identified Simon, who carries the cross for him.
+
+In the Deposition the Virgin and Saint John hold the arms of the dead Christ, and a man in red kneels at his feet. Sandberg-Vavalà counted six holy women. The sun and moon are together at the upper right, with an angel at the upper left, which she called a rare arrangement.
+
+### IX. The Entombment and the Holy Women at the Tomb
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-22.jpg" alt="The wrapped body of Christ lies on a red sarcophagus under a curved ornamental border. Behind it are the Virgin in a dark mantle, a young man in red, a bearded man bending over the body and a row of women.">
+  <figcaption>Guglielmo, the Entombment. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-23.jpg" alt="Four women stand side by side in dark and red mantles. On the right a winged angel sits before an open tomb. A curved ornamental border cuts the scene below.">
+  <figcaption>Guglielmo, the Holy Women at the Tomb. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+These two scenes are fitted into the curved lower edge of the cross. On the right the body of Christ is laid in a red sarcophagus. The Virgin, Saint John and other women mourn behind it.
+
+On the left four women stand before the angel, who sits beside the open tomb. Sandberg-Vavalà found the scheme Byzantine and the number of women exceptional.
+
+### X. The feet and the base
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-24.jpg" alt="The feet of Christ side by side, each with a round black wound and drops of red blood, on a rectangular foot where much of the wood is bare. Gold and red painted bands survive on the left.">
+  <figcaption>The repainted feet of Christ and the worn wood at the foot of the cross. Detail. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+</figure>
+
+The feet are side by side, each with its own wound. Blood runs down from the wounds. Traces of gold and of the painted border survive beside them. The lowest part of the wood was never painted and probably stood in a base (Bellucci, Castelli).
+
+### XI. The chapel of the Crucifix
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-04.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-04-zoom.jpg" alt="A Baroque chapel lined with coloured marble, under a painted cupola. On the altar wall, between two red marble columns, the painted cross hangs in a glazed case against red damask. Two marble angels sit above, and busts stand in niches on the side walls.">
+  <figcaption>Sarzana, concattedrale di Santa Maria Assunta, chapel of the Crucifix with the cross of Guglielmo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Concattedrale_di_Santa_Maria_Assunta_(Sarzana)_-_cappella_del_Crocifisso_1_2022-08-26.jpg">Parma1983</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-25.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-25-zoom.jpg" alt="The altar wall of the chapel seen from below. The cross hangs in a gilded frame with small lamps along its sides, between columns of red marble, above an altar table with a white cloth.">
+  <figcaption>Sarzana, concattedrale di Santa Maria Assunta, altar wall of the chapel of the Crucifix. Photo: <a href="https://commons.wikimedia.org/wiki/File:Concattedrale_di_Santa_Maria_Assunta_(Sarzana)_-_cappella_del_Crocifisso_2_2022-08-26.jpg">Parma1983</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The chapel is to the left of the presbytery. According to the cathedral's website, it was built in the seventeenth century to house the cross. Cardinal Lorenzo Casoni helped to decorate it after 1712. The two busts show popes: Innocent XI on the left and Clement XI on the right, by Giovanni Baratta. Two marble medallions show Agostino Favoriti and Cardinal Filippo Casoni.
+
+**Francesco Solimena, canvas for the cross.** Saints Clement, Philip Neri, Lawrence and Lazarus adore the face of Christ. The canvas is now in the presbytery of the cathedral. The work is not reproduced here; no free reproduction is available.
+
+### XII. Sant'Andrea, Sarzana
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-26.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-26-zoom.jpg" alt="The tall plain front of a church in rough brown stone, seen from below. It has a small double window above a white marble doorway and a round window higher up. A bell tower with arched openings rises behind it on the left.">
+  <figcaption>Sarzana, church of Sant'Andrea, façade and bell tower. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pieve_di_Sant%27Andrea_(Sarzana)_-_facciata_2022-08-26.jpg">Parma1983</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-27.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-27-zoom.jpg" alt="A wide single nave with white pilasters, arches on both sides and patches of bare stone wall. Rows of dark benches lead to an altar, with a crucifix in front of a rounded apse.">
+  <figcaption>Sarzana, church of Sant'Andrea, interior. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sarzana-pieve-navata_centrale.jpg">Davide Papalini</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The cathedral's website calls Sant'Andrea the oldest building in the town. It distinguishes three main phases, in the twelfth, fourteenth and sixteenth centuries. The cross was kept here before it came to the cathedral, according to the same website. Whether it was made for this church or for Luni is not known.
+
+### XIII. The cathedral of Sarzana
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-03.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-03-zoom.jpg" alt="A white marble church front with a rose window, a round-arched portal with a coloured lunette and three statues on the gable, where a date in Roman numerals is carved. A tall bell tower of dark stone with battlements rises at the right.">
+  <figcaption>Sarzana, concattedrale di Santa Maria Assunta, façade with the date 1474 and bell tower. Photo: <a href="https://commons.wikimedia.org/wiki/File:Concath%C3%A9drale_Santa_Maria_Assunta_-_Sarzana_(IT42)_-_2022-08-28_-_6.jpg">Chabe01</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The cathedral stands on the site of the older church of San Basilio, recorded in 1148. After the see was moved in 1204, the church was enlarged. The marble façade carries the date 1474. Some scholars, quoted without names on the cathedral's website, see the bell tower as the only remnant of San Basilio.
+
+### XIV. For comparison: the cross of San Michele in Foro, Lucca
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-08.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-08-zoom.jpg" alt="A large painted cross in a dark stone apse. Christ stands with open eyes in a gilded loincloth, his body raised from the surface. The arms and the top end in rounded lobes. Beside the body are the Virgin and Saint John, with small scenes below them.">
+  <figcaption>Lucchese painter, painted cross, second half of the twelfth century (Garrison), for comparison. Not by Guglielmo. Lucca, San Michele in Foro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_lucchese,_crocifisso_di_san_michele,_1150-1200_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-28.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-28-zoom.jpg" alt="The same cross in full light on a black ground. An angel fills the round lobe at the end of each arm.">
+  <figcaption>Lucchese painter, painted cross, for comparison. Lucca, San Michele in Foro. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:18_Die_Kirche_San_Michele_in_Foro_in_Lucca.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-29.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-29-zoom.jpg" alt="The upper body of Christ, modelled in low relief. The long face is turned to one side, with large staring eyes, a thin nose and a moustache. The raised halo has a scalloped rim. The Virgin and Saint John stand beside the chest.">
+  <figcaption>Lucchese painter, Christ in relief, with the Virgin and Saint John. Detail, for comparison. Lucca, San Michele in Foro. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:19_Die_Kirche_San_Michele_in_Foro_in_Lucca.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-30.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-30-zoom.jpg" alt="The gilded loincloth of Christ in relief, with empty settings along the belt. On each side, from top to bottom, are a mourner, a man on a cross beside a figure with a raised club, and a scene under an arch: a burial on the left, women and an angel on the right.">
+  <figcaption>Lucchese painter, the mourners, the two thieves, the Entombment and the Holy Women at the Tomb. Detail, for comparison. Lucca, San Michele in Foro. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:18_Die_Kirche_San_Michele_in_Foro_in_Lucca.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-31.jpg" alt="The feet of Christ side by side on a rectangular painted panel. A small figure stands in the strip on the left and a figure in pale clothes in the strip on the right.">
+  <figcaption>Lucchese painter, the feet of Christ between the doorkeeper and Peter. Detail, for comparison. Lucca, San Michele in Foro. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:18_Die_Kirche_San_Michele_in_Foro_in_Lucca.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Lucchese painter, second half of the twelfth century (Garrison no. 504). Measurements: 370 × 313 cm (Monciatti); 360 × 306 cm (Garrison). A document of 1170 mentions a "cross made on panel" at the church (cited by Monciatti).
+
+The great difference from Sarzana is that the body of Christ is in relief. Castelli explains that the wood around it was cut lower. The loincloth is gilded, and the settings on the belt are empty.
+
+The scenes are also different. The Virgin and Saint John stand alone. Below them two executioners break the legs of the thieves. The Entombment is on the left and the Holy Women at the Tomb are on the right. The Denial of Peter is beside the feet. The arms have the symbols of the four Evangelists, one in each panel, and a flying angel in each rounded end. At the top Christ is enthroned between two angels. Garrison considered the right part of this panel a late replacement.
+
+### XV. For comparison: the cross from Santa Maria dei Servi, Lucca
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-32.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-32-zoom.jpg" alt="A painted cross on a black ground. Christ stands with open eyes in a dark red loincloth with a gold belt. The top and the arms end in rounded lobes. Three small scenes on each side stand on gold.">
+  <figcaption>Lucchese painter, painted cross from Santa Maria dei Servi, second half of the twelfth century (Garrison), for comparison. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_lucchese,_crocifisso_con_christus_triumphans_detto_croce_dei_servi,_1140-1160,_dalla_chiesa_dei_servi_a_lucca_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-33.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-33-zoom.jpg" alt="The top of the cross. Christ sits in a round frame, blessing and holding a book, between two angels with covered hands. Below are bands of letters and the head of Christ with a large gold halo.">
+  <figcaption>Lucchese painter, Christ enthroned between two angels. Detail of the cross from Santa Maria dei Servi, for comparison. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_lucchese,_crocifisso_con_christus_triumphans_detto_croce_dei_servi,_1140-1160,_dalla_chiesa_dei_servi_a_lucca_03_cristo_giudice.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-34.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-34-zoom.jpg" alt="An arm of the cross with an angel above the hand of Christ and a winged lion below it. A spray of leaves fills the rounded end.">
+  <figcaption>Lucchese painter, the symbols of Matthew and Mark. Detail of the cross from Santa Maria dei Servi, for comparison. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_lucchese,_crocifisso_con_christus_triumphans_detto_croce_dei_servi,_1150-1200_ca,_dalla_chiesa_dei_servi_a_lucca_04_simboli_evangelisti_matteo_e_marco.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-35.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-35-zoom.jpg" alt="The other arm of the cross with an eagle above the hand of Christ and a winged ox below it. A spray of leaves fills the rounded end.">
+  <figcaption>Lucchese painter, the symbols of John and Luke. Detail of the cross from Santa Maria dei Servi, for comparison. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_lucchese,_crocifisso_con_christus_triumphans_detto_croce_dei_servi,_1150-1200_ca,_dalla_chiesa_dei_servi_a_lucca_05_simboli_evangelisti_giovanni_e_luca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-36.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-36-zoom.jpg" alt="Three scenes on gold beside the body of Christ. Saint John holds the Virgin by the hand; a man raises a club beside a crucified thief; two men lay a body in a sarcophagus under a canopy, with a third behind.">
+  <figcaption>Lucchese painter, Saint John and the Virgin, a thief and the Entombment. Detail of the cross from Santa Maria dei Servi, for comparison. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_lucchese,_crocifisso_con_christus_triumphans_detto_croce_dei_servi,_1150-1200_ca,_dalla_chiesa_dei_servi_a_lucca_06_dolenti,_ladrone_e_sepoltura.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-37.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-37-zoom.jpg" alt="Three scenes on gold beside the body of Christ. Two women stand together; a man raises a club beside a bearded crucified thief; women meet a winged angel under an arch.">
+  <figcaption>Lucchese painter, two holy women, a thief and the Holy Women at the Tomb. Detail of the cross from Santa Maria dei Servi, for comparison. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_lucchese,_crocifisso_con_christus_triumphans_detto_croce_dei_servi,_1150-1200_ca,_dalla_chiesa_dei_servi_a_lucca_07_dolenti,_ladrone_e_pie_donne_al_sepolcro.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Lucchese painter, second half of the twelfth century (Garrison no. 501), 221 × 181 cm. Lucca, Museo Nazionale di Villa Guinigi, inv. 331. It is made of chestnut (D'Aniello). Castelli finds its shape and construction perfectly similar to those of Sarzana, though it is a little smaller.
+
+Saint John holds the Virgin by the hand on the left, and two holy women stand on the right. The thieves, the Entombment and the Holy Women at the Tomb follow, as at San Michele. The rounded ends of the arms have leaves instead of angels, and there is no Denial of Peter.
+
+Garrison gave this cross and that of San Michele to one painter. Monciatti thinks that it was modelled on San Michele, but by a different hand.
+
+### XVI. For comparison: the cross from Santa Giulia, Lucca
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-38.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-38-zoom.jpg" alt="A painted cross with rectangular ends to the arms and a small round panel at the top. Christ bends his head to one side and wears a white loincloth with a yellow belt.">
+  <figcaption>Lucchese painter, painted cross from Santa Giulia, late twelfth or early thirteenth century (Garrison), for comparison. Now recorded in the cathedral of San Martino, Lucca (Monciatti 2012). Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_lucchese,_croce_di_santa_giulia,_xii_secolo_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-39.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-39-zoom.jpg" alt="The body of Christ with rounded chest and white loincloth. On the left stands the Virgin and on the right Saint John. Below them are the two thieves with their executioners, then the burial of Christ on the left and the angel with the women at the tomb on the right.">
+  <figcaption>Lucchese painter, Christ, the mourners and the scenes. Detail of the cross from Santa Giulia, for comparison. Now recorded in the cathedral of San Martino, Lucca (Monciatti 2012). Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_lucchese,_croce_di_santa_giulia,_xii_secolo_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Lucchese painter, late twelfth or early thirteenth century (Garrison no. 503), 275 × 230 cm. The cross was moved from Santa Giulia to the cathedral of San Martino in 1980 (Monciatti).
+
+The ends of the arms are plain rectangles, and the head of Christ is lowered to one side. The thieves have two executioners each. The Entombment is on the left and the Holy Women at the Tomb are on the right.
+
+This was the most famous of the painted crosses in the city. A legend, already recorded in 1295, says that a stone was thrown at the face and that blood came from it (Sandberg-Vavalà, Monciatti).
+
+## Sources
+
+**Documents and early sources**
+
+Sarzana, concattedrale di Santa Maria Assunta, inscription of 1138 on the painted cross: "Anno milleno centeno ter quoque deno octavo pinxit Guillielmus et hec metra finxit" (Ciatti 2012, p. 45; Monciatti 2012, p. 171, note 11; other readings in Garrison 1949, no. 498, and in Sandberg-Vavalà 1929, p. 519, from Rosini).
+
+Landinelli, Ippolito, writings on Luni and Sarzana, early seventeenth century (cited by Bufano).
+
+Lucca, document of 1170 on the land of San Michele in Foro (cited by Monciatti from Palla Scoditti 2005).
+
+**Modern studies**
+
+Ammannati, Giulia, "Prestantior arte modernis. Il ritrovamento della sepoltura di maestro Guglielmo, scultore del pergamo del Duomo di Pisa (1162)", *Annali della Scuola Normale Superiore di Pisa. Classe di Lettere e Filosofia*, series 5, 18/1, 2026, pp. 211–219.
+
+Ascani, Valerio, "Toscana", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 2000.
+
+Bellucci, Roberto, "Dall'insieme al particolare: la Croce di Rosano e alcuni esempi di tecnica pittorica del XII secolo", in *La pittura su tavola del secolo XII*, 2012, pp. 51–64.
+
+Calderoni Masetti, Anna Rosa, "Il Passionario 'P' della Biblioteca Capitolare di Lucca e le croci dipinte toscane del XII secolo", 1980, pp. 501–514, at p. 511 (cited by Monciatti).
+
+Castelli, Ciro, "Le costruzioni lignee delle croci dipinte del XII secolo", in *La pittura su tavola del secolo XII*, 2012, pp. 65–80.
+
+Ciatti, Marco, "Il restauro delle pitture su tavola del XII secolo e il loro contributo alla storia dell'arte", in *La pittura su tavola del secolo XII*, 2012, pp. 43–50.
+
+D'Aniello, Antonia, "Materia e colore, le croci dipinte lucchesi dopo i recenti restauri", in *La pittura su tavola del secolo XII*, 2012, pp. 183–192.
+
+Derbes, *Picturing the Passion in Late Medieval Italy. Narrative Painting, Franciscan Ideologies, and the Levant*, Cambridge, 1996, pp. 113–118 (cited by Monciatti).
+
+Garrison, Edward B., *Italian Romanesque Panel Painting. An Illustrated Index*, Florence, Leo S. Olschki, 1949, pp. 176 and 197, and nos 498, 501, 503 and 504.
+
+Garrison, Edward B., "A Lucchese Passionary Related to the Sarzana Crucifix", *Art Bulletin*, 35, 1953, pp. 109–119 (cited by Monciatti).
+
+Gianni, Alessandra, "Le ridipinture delle Madonne di Coppo di Marcovaldo e di Guido da Siena: aggiornamento stilistico o esigenze devozionali?", 2011–2012, pp. 70–83, at p. 72.
+
+Kessler, Herbert Leon, "The French Connection. Word and Image on the Rosano Cross", in *La pittura su tavola del secolo XII*, 2012, pp. 133–140.
+
+*La pittura su tavola del secolo XII. Riconsiderazioni e nuove acquisizioni a seguito del restauro della Croce di Rosano*, ed. Cecilia Frosinini, Alessio Monciatti and Gerhard Wolf, Florence, Edifir, 2012.
+
+Monciatti, Alessio, "Le croci dipinte di area lucchese: modelli e tipi figurali", in *La pittura su tavola del secolo XII*, 2012, pp. 163–173.
+
+*Pinxit Guillielmus. Il restauro della Croce di Sarzana*, ed. Marco Ciatti and Cecilia Frosinini, Florence, 2001 (cited by Castelli and Monciatti).
+
+Riccioni, Stefano, "La Croce di Rosano oltre il Lazio e la Toscana. Riflessi 'europei' della Riforma Gregoriana", in *La pittura su tavola del secolo XII*, 2012, pp. 119–132, at p. 120 and note 131.
+
+Sandberg-Vavalà, Evelyn, *La croce dipinta italiana*, Verona, Apollo, 1929, pp. 517–538.
+
+**Museum and catalogue records**
+
+Catalogo generale dei Beni Culturali, ICCD record 0700004539, painted cross of Sarzana, 1974, revised 2006.
+
+Cattedrale di Sarzana, http://www.cattedraledisarzana.it/ (pages on the chapel of the Crucifix, the presbytery, the façade, the bell tower, the history of the building and Sant'Andrea; consulted 23 December 2026).
+
+Fondazione Federico Zeri, Catalogo della fototeca, record 831.
+
+**Local press and tourist information**
+
+Bufano, Paolo, "La croce di Mastro Guglielmo e la sua storia quasi millenaria", *Città della Spezia*, 4 April 2026 (consulted 23 December 2026).
+
+Visit Sarzana, "Croce di Sarzana", https://visitsarzana.it/attrazioni/croce-di-sarzana/ (consulted 23 December 2026).
