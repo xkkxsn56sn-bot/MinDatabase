@@ -24,7 +24,7 @@ OPEN_CONFLICTS = set()
 # foliazione propria (Vienna, Cod. Theol. gr. 31, ff. 25-26 non sono i ff. 25-26
 # di San Pietroburgo). Prefisso -> parola che la didascalia deve contenere.
 COLLECTIONS = {
-    "Codex-Petropolitanus-Purpureus": {"vienna": "Vienna"},
+    "Codex-Petropolitanus-Purpureus": {"london": "London", "vienna": "Vienna"},
 }
 
 LABELS = ("cover-front", "cover-back", "spine", "binding", "shrine", "satchel")
