@@ -6541,13 +6541,6 @@
       "sha256": "94ed17bd37a5e76458410d47ef180daee250e8ffd282899a4fc05ad7241a70dc"
     },
     {
-      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-09-zoom.jpg",
-      "width": 2216,
-      "height": 3000,
-      "bytes": 726564,
-      "sha256": "87637da325b55b3ca89268443b3976728e5da52984ed8086116a90f464cefde0"
-    },
-    {
       "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-10-zoom.jpg",
       "width": 3000,
       "height": 2046,
@@ -6966,6 +6959,195 @@
       "height": 2048,
       "bytes": 565989,
       "sha256": "3acda60319ed673145a6c18edb167f27dcc523a2ff7123122835e931b6440b7e"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-71-zoom.jpg",
+      "width": 3000,
+      "height": 2216,
+      "bytes": 768149,
+      "sha256": "e2c5e29e74e17aa9fe21f2116772112e886645840b72a9874699b3ec1ad76f27"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-72-zoom.jpg",
+      "width": 3000,
+      "height": 2570,
+      "bytes": 1725051,
+      "sha256": "afc0eff64d90dc51070aaae459f82b1adbbb31ea59e92927345958aa17195e16"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-73-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 893638,
+      "sha256": "82204c10b0fddd9e9322f5ba6efc471dee5d439cb4b0bfec5ddf2b2dc60ef593"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-74-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 804038,
+      "sha256": "1e2a088ab6d0372e75540ba57be169a1d9ec589b67d62709bccb5a045e48a0ca"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-75-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 809817,
+      "sha256": "9681c206d9835e19815adfe310d1e47d3511358651f2760f20dfb8472acc2be7"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-76-zoom.jpg",
+      "width": 1698,
+      "height": 1203,
+      "bytes": 589110,
+      "sha256": "6f67990dcfd7fb41b7879d3c5160b985f0670afee32c25897b4874a35d671c73"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-77-zoom.jpg",
+      "width": 1714,
+      "height": 1155,
+      "bytes": 575126,
+      "sha256": "b12a779cd2968839365e3539d2bff9b6ba1bc43cdfd28f3c5772f9a0b5364fce"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-78-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 981514,
+      "sha256": "704222f08288591f8b78291650c779a436c19967cd2933c60ab880a9329895a8"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-79-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 966520,
+      "sha256": "172c20f9615b715c500153f987f02259012578587e7b525c7ba4a496ded4521d"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-80-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1592526,
+      "sha256": "97807e2533fc58b9ec7faa6be53877bdc3d3770a8aa69b7930aefc2da96fdd7f"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-81-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 635212,
+      "sha256": "24ad2af6d0f8a4b453cd85294d5ff1dc2211747e9ce9ed5833f5abd00e9dcc1f"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-82-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 613894,
+      "sha256": "7a285bea9632eef9bc156c433cfc8d37123792ce3b391d158e0cd5bc73ea34eb"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-83-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 629351,
+      "sha256": "c11b58670dbffe0071a0ff8d059d619e8e231c403bba56ac4d50a90cb4ac005d"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-84-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1121975,
+      "sha256": "c1102a78ef2fee43a34d384ac6a2a5ee7757f97225adec5fedacd684096000b8"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-85-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 684611,
+      "sha256": "6d5ee390e8128588f6ad46b84a6557b57c88ece65ce43cf5cca02337fe59c4d5"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-86-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 525898,
+      "sha256": "cda80bb87c7227f4dd94e2bc10127367d50e6bb6463b7ff364d10867e84b0c5d"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-87-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 571210,
+      "sha256": "e44ab9df39bafff08fd69156dd09baf867da3cc8d0256d1e33a82934d4260df5"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-88-zoom.jpg",
+      "width": 3000,
+      "height": 2190,
+      "bytes": 2701249,
+      "sha256": "6bd72af57270624ddca7223fa808dacd9c690352797e438d4f0fd66c63f7c5d3"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-89-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 642622,
+      "sha256": "2ef9e3ac51cca610a3b26535b855635407a3667b53b242c525579bfe0086d0dc"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-90-zoom.jpg",
+      "width": 3000,
+      "height": 2051,
+      "bytes": 1768099,
+      "sha256": "3f802ca6b68e735c98e4efe5bad5d906e25c904629fdc3b9e304694b539d5343"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-91-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 943556,
+      "sha256": "4b038144dc890124327b08e12a9d3881d7c6dbae8becbbab7f3704e5f6888a57"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-92-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1669164,
+      "sha256": "73ace060e719752c990410fdba6417145e0c4d5cb2795c80e3109b6c0ca8d12e"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-93-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 644245,
+      "sha256": "96063d4541071e177dabd10fe4c0d44e05a1b470f12149f17a7ead5861a562eb"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-94-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1960298,
+      "sha256": "17d57966cdaf2f94781bd4be946ca4338dd8b9ed32e12b51d65adf32b707c6cb"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-95-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1455340,
+      "sha256": "9e0c99eee26c6ec1153ad82b556b94a0bcff3d80fb55391569e3fcb14bc6a5a4"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-96-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1729076,
+      "sha256": "a0023ab9bfcf8becab9f321b9ffd623ba208ea97a8faf57b0ef7768990cd5c0d"
+    },
+    {
+      "path": "Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-97-zoom.jpg",
+      "width": 3000,
+      "height": 2249,
+      "bytes": 3081605,
+      "sha256": "16df858b0cf5801786e76c4ab71f2426e1b8d1c00d3edad22f30de8ece4475f9"
     },
     {
       "path": "Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-02-zoom.jpg",
