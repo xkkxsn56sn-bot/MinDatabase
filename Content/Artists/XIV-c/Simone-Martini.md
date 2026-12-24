@@ -1164,7 +1164,7 @@ The haloes of both figures are tooled with elaborate punched patterns, and the g
 
 The frame, painted dark with small gold flame motifs and with a base inscribed S. ANTONIUS DE PADUA, evidently comes from another work, perhaps an image of Saint Anthony of Padua, and was fitted to the Madonna at some point in its later history. Its presence explains the discrepancy between the dimensions published by the museum, 79.5 × 57 cm, and the smaller dimensions recorded for the painted panel alone, about 59.7 × 35.8 cm.
 
-As the central image of the polyptych, the Madonna would originally have been flanked by Saint Michael on the left and Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>21</sup></a> on the right, with Saint Geminianus and Saint Catherine at the outer ends. Its intimacy and its warm, saturated colour contrast with the more formal figures of the saints, and its gesture of the Child turning to the viewer would have addressed the faithful directly from the centre of the altar.
+As the central image of the polyptych, the Madonna would originally have been flanked by Saint Michael on the left and [Saint Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html)<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>21</sup></a> on the right, with Saint Geminianus and Saint Catherine at the outer ends. Its intimacy and its warm, saturated colour contrast with the more formal figures of the saints, and its gesture of the Child turning to the viewer would have addressed the faithful directly from the centre of the altar.
 
 #### Saints Geminianus, Michael and Augustine (Cambridge, Fitzwilliam Museum)
 

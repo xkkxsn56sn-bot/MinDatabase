@@ -821,7 +821,7 @@ The photograph was taken in the museum. The background has been darkened for thi
 
 The Virgin is raised in the air by red seraphim. She holds the Child in her lap. In her hand she holds a small bird, a goldfinch. The Child draws back from the bird in fear. Around her kneel and stand eight saints.
 
-Rowley identified the saints. Saint Catherine and Saint Agatha offer a severed head and severed breasts on dishes. Saint Apollonia holds pincers with a tooth, and Saint Bartholomew holds the knife of his martyrdom. Saint Michael, Saint Clare with a vase from which a seraph rises, Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>8</sup></a> and Saint Anthony Abbot complete the group. The DBI calls the female saint with the vase Mary Magdalene, while Rowley considers this an error.
+Rowley identified the saints. Saint Catherine and Saint Agatha offer a severed head and severed breasts on dishes. Saint Apollonia holds pincers with a tooth, and Saint Bartholomew holds the knife of his martyrdom. Saint Michael, Saint Clare with a vase from which a seraph rises, [Saint Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html)<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>8</sup></a> and Saint Anthony Abbot complete the group. The DBI calls the female saint with the vase Mary Magdalene, while Rowley considers this an error.
 
 Niccoli attributed the fresco to Ambrogio after its discovery. The DBI and the national catalogue accept this attribution. The catalogue dates the fresco about 1335–1340, preferring about 1335. The DBI connects it with Ambrogio's work in the chapter house, which Ghiberti described. Ghiberti, however, did not mention this Maestà.
 

@@ -88,7 +88,7 @@ scholars:
 
 ## Introduction
 
-The *Maestro di Sant'Agostino* is the modern name of an anonymous painter of the thirteenth century. He is known from three frescoes that come from the convent of Sant'Agostino in Fabriano, in the Marche. They show the Crucifixion, Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>1</sup></a> giving his Rule to a group of friars, and a hermit usually called Saint William of Malavalle.
+The *Maestro di Sant'Agostino* is the modern name of an anonymous painter of the thirteenth century. He is known from three frescoes that come from the convent of Sant'Agostino in Fabriano, in the Marche. They show the Crucifixion, [Saint Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html)<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>1</sup></a> giving his Rule to a group of friars, and a hermit usually called Saint William of Malavalle.
 
 The frescoes have been taken off their walls and are now in the Pinacoteca Civica of the town. No document names the painter, and none of the three works carries a date.
 

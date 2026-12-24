@@ -1117,7 +1117,7 @@ A predella compartment in the Pinacoteca Vaticana, 19.5 by 39.5 centimetres, pai
 
 The quatrefoil format ties it to the chapter house. Half-length holy figures in mixtilinear quatrefoils on coloured grounds are the formula of the borders of the Spanish Chapel, where prophets with scrolls lean from such frames along the ribs of the vault.
 
-The museum's inventory links the panel to a second compartment, MV.40115.2.2, with Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>11</sup></a> (?) and Saint Julian, recorded only in a black-and-white photograph. The predella thus ran to at least four quatrefoils across two sections.
+The museum's inventory links the panel to a second compartment, MV.40115.2.2, with [Saint Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html)<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>11</sup></a> (?) and Saint Julian, recorded only in a black-and-white photograph. The predella thus ran to at least four quatrefoils across two sections.
 
 Of the main tier of the altarpiece, a Virgin and Child at least with lateral saints, nothing has been identified. The predella is a fragment of a lost whole, like most of the panel works attributed to Andrea.
 

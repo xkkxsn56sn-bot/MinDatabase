@@ -206,7 +206,7 @@ The painter Nicoletto Semitecolo collaborated on these frescoes. According to [L
 
 In the apse Guariento painted a Last Judgment, which was completely destroyed by the bombing of 11 March 1944. It is now known only from old photographs, which show a marked Gothic character in its figures.
 
-The walls of the presbytery survived the bombing. They contain two cycles of stories, dedicated to Saint Augustine<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>4</sup></a>, the founder of the order, and to Saint Philip, one of the patrons of the church, which is dedicated to Saints Philip and James.
+The walls of the presbytery survived the bombing. They contain two cycles of stories, dedicated to [Saint Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html)<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>4</sup></a>, the founder of the order, and to Saint Philip, one of the patrons of the church, which is dedicated to Saints Philip and James.
 
 Below the stories runs a painted base in monochrome and imitation marble, which contains images of the seven Planets. Bussagli has argued that the figures beside them are not the Ages of Man, as Flores d'Arcais proposed, but the children of the Planets, a theme widely known in late medieval astrology.
 

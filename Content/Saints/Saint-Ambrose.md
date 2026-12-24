@@ -125,7 +125,7 @@ His episcopate was a series of confrontations with the imperial court. He oppose
 
 In 388 he forced Theodosius to withdraw an order that the Christians of Callinicum rebuild the synagogue they had burned. In 390, after the massacre at Thessalonica, he wrote to Theodosius refusing him communion until he had done penance, and the emperor submitted. From these episodes came the principle, quoted through the Middle Ages, that the emperor is within the Church, not above it.
 
-Ambrose was also a writer of great range: treatises on faith and the Holy Spirit, on virginity and the duties of the clergy, sermons on the six days of creation, funeral orations for his brother and for the emperors, letters and hymns. In 387 he baptised Augustine, who had come to Milan as a teacher of rhetoric and whom his preaching had helped to convert.
+Ambrose was also a writer of great range: treatises on faith and the Holy Spirit, on virginity and the duties of the clergy, sermons on the six days of creation, funeral orations for his brother and for the emperors, letters and hymns. In 387 he baptised [Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html), who had come to Milan as a teacher of rhetoric and whom his preaching had helped to convert.
 
 He died on 4 April 397, Holy Saturday, and was buried on Easter Day in the basilica he had built for the martyrs, beside the relics of Gervasius and Protasius. The basilica took his name, and his tomb made it the heart of the church of Milan, whose rite and whose citizens are still called Ambrosian.
 
