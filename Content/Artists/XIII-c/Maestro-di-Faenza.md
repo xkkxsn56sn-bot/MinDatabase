@@ -1,279 +1,320 @@
 ---
 layout: entry
 title: "Maestro di Faenza"
-subtitle: "Anonymous Duecento painter active between Faenza and Bologna"
-dates: "Active c. 1260-1290 (probable peak around 1280)"
+subtitle: "Anonymous painter named after a panel in the Pinacoteca Comunale of Faenza"
+dates: "Works dated between about 1275 and 1285"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Maestro di Faenza, a conventional name coined by Edward Garrison in 1949"
+        value: "Maestro di Faenza, a conventional name; \"Faenza Master\" in Garrison, 1949"
       - label: "Name-piece"
-        value: "Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Pinacoteca Comunale di Faenza"
+        value: "Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm; Faenza, Pinacoteca Comunale, inv. 98"
       - label: "Activity"
-        value: "Emilia-Romagna, probably around Faenza and Bologna, in the last quarter of the thirteenth century"
-      - label: "Documents"
-        value: "None: no birth date, birthplace, family record or death date survives"
+        value: "Panels dated 1275–1285 in Bologna and c. 1280 in Faenza by the two museums; painter active about 1260–1280 in the regional catalogue record, after Tambini"
+      - label: "Places"
+        value: "Romagna, Emilia or Bologna, according to different scholars"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Known only through a small corpus of paintings and scholarly attributions"
-      - "Described as Romagnol, Emilian-Romagnol or Bolognese"
-      - "His parents, marriage, children and workshop are unknown; recent scholarship has raised the possibility of a workshop"
-      - "Related to the Master of the Franciscan Crucifixes, but not necessarily the same painter"
-      - "Date and cause of death unknown"
+      - "No document names the painter"
+      - "Five panels are connected with him, and one of them is stolen"
+      - "Scholars disagree on whether all five are by one hand"
+      - "The original place of every panel is unknown"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 1260–1280"
-        value: "Range of activity given in the entries on the Bolognese panels"
       - label: "1266–1290"
-        value: "Building of the Augustinian church of San Giovanni Evangelista, Faenza, the possible origin of the Faenza panel"
-      - label: "1275–85"
-        value: "Nativity, Deposition and Entombment, Pinacoteca Nazionale di Bologna"
-      - label: "c. 1280"
-        value: "The Faenza panel, dated by Giovanni Valagussa (2002)"
+        value: "Building of the Augustinian church of San Giovanni Evangelista in Faenza, proposed by Tambini as the origin of the Faenza panel"
+      - label: "1820"
+        value: "A manuscript catalogue in Bologna lists four paintings identified with the Bolognese panels"
+      - label: "1844"
+        value: "The four panels enter the picture gallery of the Academy in Bologna"
       - label: "1884"
-        value: "The Faenza panel enters the public collections by bequest of the Ospedale Civile"
+        value: "The Faenza panel comes to the Pinacoteca by bequest of the Ospedale Civile"
       - label: "1949"
-        value: "Edward Garrison coins the name"
-      - label: "1963"
-        value: "Theft of the Stripping of Christ"
+        value: "Garrison names the painter"
+      - label: "1961, 1962 or 1963"
+        value: "Theft of the Stripping of Christ; the sources give different years"
 
   - title: "KEY WORKS"
     list:
-      - "Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Pinacoteca Comunale di Faenza"
-      - "Nativity of Christ, 1275–85, tempera and gold on panel, 22 × 27.5 cm, Pinacoteca Nazionale di Bologna (attribution debated)"
-      - "Deposition from the Cross, 1275–85, tempera and gold on panel, 21 × 25 cm, Pinacoteca Nazionale di Bologna"
-      - "Entombment of Christ, 1275–85, tempera on panel, 20.7 × 25 cm, Pinacoteca Nazionale di Bologna"
-      - "Stripping of Christ, stolen in 1963"
+      - "Crucifixion and Ascension of Saint John the Evangelist, c. 1280; Faenza, Pinacoteca Comunale, inv. 98"
+      - "Nativity of Christ, 1275–1285; Bologna, Pinacoteca Nazionale, inv. 310 (attribution debated)"
+      - "Stripping of Christ and Ascent of the Cross, c. 1275–1285; formerly Bologna, Pinacoteca Nazionale, stolen"
+      - "Deposition from the Cross, 1275–1285; Bologna, Pinacoteca Nazionale, inv. 310"
+      - "Entombment of Christ, 1275–1285; Bologna, Pinacoteca Nazionale, inv. 310"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Nativity: included in the corpus by Luciano Cuppini; given to the Master of Forlì by later scholars, including Giovanni Valagussa (2002)"
-      - "Altarpiece: Cuppini proposed reading the Bolognese panels as fragments of a single six-panel altarpiece, with the Faenza panel at the centre"
-      - "Faenza panel: dated around 1280 by Valagussa, as more mature than the Bolognese panels; some earlier writers proposed a Bolognese origin"
-      - "Lower scene of the Faenza panel: long misidentified as a Descent into Limbo; now read as the Ascension of Saint John the Evangelist"
-      - "Provenance from San Giovanni Evangelista in Faenza: a hypothesis of Anna Tambini, without documentary confirmation"
-      - "Saint Peter in the Crucifixion: read as a reference to the patron's name saint"
+      - "Nativity: given to the Maestro di Forlì by Cuppini (1951–1952); kept with the other panels by Tambini (1982) and Valagussa (2002); placed in a different artistic sphere by Giorgi (2004); in the circle of the Maestro di Forlì for Minardi (2019)"
+      - "One altarpiece with the Faenza panel at the centre: proposed by Cuppini, supported by Tambini, rejected by Valagussa, Giorgi and Lollini"
+      - "One vertical complex for the Bologna panels: suggested by Minardi from their size and wood"
+      - "Lower scene of the Faenza panel: Descent into Limbo in the older literature, Ascension of Saint John the Evangelist in recent studies"
+      - "Crucifixion in Budapest: considered by Valagussa as a possible early work"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Between Byzantine formal order and the emotional naturalism of the late Duecento"
-      - "Close to the illuminations then produced in Bologna"
-      - "The Christus patiens of Giunta Pisano, especially in the mature phase"
-      - "Figures that step on the red frame dividing the registers, an early suggestion of depth"
-      - "Sharp contours, calligraphic drapery, and dark flesh with light highlights in the Greek manner"
+      - "Giunta Pisano: noted by Corbara, Tambini, Valagussa and Giorgi"
+      - "Bolognese manuscript illumination: noted by Servolini, Tambini, Giorgi and Lollini"
+      - "Venice: Bettini and Lazarev; mediation of eastern models through Venice in the Bologna museum entry"
+      - "Baptistery of Parma: Valagussa and the Bologna museum entry"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Ecclesiastical communities, rectors of churches and donors at local altars, not courtly patrons"
-      - "Possibly the Augustinians of San Giovanni Evangelista in Faenza"
-      - "Franciscan and mendicant contexts"
-      - "The urban culture of Bologna, with its manuscripts and panel painting"
+      - "Faenza panel: Augustinian church of San Giovanni Evangelista, a hypothesis of Tambini without confirmation"
+      - "Bologna panels: a Franciscan church in or near Bologna, a hypothesis of D'Amico and Pajić"
+      - "Saint Peter in the Faenza Crucifixion might allude to the patron"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "A scholarly construction grounded in objects; his recognition began only in modern connoisseurship"
-      - "The Entombment of Christ is catalogued in the general catalogue of the Pinacoteca Nazionale di Bologna (Marsilio, 2004, pp. 48–51)"
-      - "A witness to the transition of panel painting in central and northern Italy in the late thirteenth century"
+      - "The Bologna panels were called Greek work in the nineteenth century"
+      - "Sandberg-Vavalà placed them in Bolognese art of the late thirteenth century in 1929"
+      - "Garrison joined them to the Faenza panel in 1949"
 
 scholars:
   - title: "Cuppini, Luciano"
     url: "/scholars.html#cuppini-luciano"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
+  - title: "Giorgi, Silvia"
+    url: "/scholars.html#giorgi-silvia"
+  - title: "Lazarev, Viktor Nikitich"
+    url: "/scholars.html#lazarev-viktor-nikitich"
+  - title: "Lollini, Fabrizio"
+    url: "/scholars.html#lollini-fabrizio"
+  - title: "Sandberg-Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
   - title: "Tambini Strocchi, Anna"
     url: "/scholars.html#tambini-strocchi-anna"
   - title: "Valagussa, Giovanni Francesco Maria"
     url: "/scholars.html#valagussa-giovanni-francesco-maria"
+  - title: "Van Marle, Raimond"
+    url: "/scholars.html#van-marle-raimond"
 ---
 
-The **Maestro di Faenza** is an anonymous thirteenth-century painter active in Emilia-Romagna, probably around Faenza and Bologna, and modern scholarship places his working career roughly in the last quarter of the 1200s. No secure birth date, birthplace, or family record survives, and the artist is known only through a small corpus of paintings and scholarly attributions rather than documentary biography.
+## Introduction
 
-## Identity and chronology
+The *Maestro di Faenza* is the modern name of an anonymous painter of the late thirteenth century. The name comes from a small panel in the Pinacoteca Comunale of Faenza. It shows the Crucifixion above and the Ascension of Saint John the Evangelist below.
 
-The name “Maestro di Faenza” was coined by [Edward Garrison](/scholars.html#garrison-edward) in 1949 on the basis of the panel now in the Pinacoteca Comunale di Faenza, and the artist has since remained an anonymous but important figure of Duecento painting. Most scholars describe him as active in the late thirteenth century, with a probable date around the 1280s for the Faenza panel, though some earlier attributions proposed a broader Romagnol or Bolognese origin. Because the painter is anonymous, there is no reliable birth date, no recorded place of birth, and no known death date or cause of death.
+Four other small panels, with scenes from the life of Christ, have been connected with the same painter. Three are in the Pinacoteca Nazionale of Bologna. The fourth was stolen from there in the early 1960s and is known only from photographs.
 
-## Family and personal life
+No document names the painter. Scholars do not agree on where he came from, on whether the five panels are all by one hand, or on whether they once belonged together.
 
-Nothing is known about his parents, marriage, children, workshop lineage, or social background, and any reconstruction of family life would be speculative. The absence of documentary traces is typical for many medieval painters who worked before the rise of stable archival identification. His personality must therefore be inferred from style, technique, and the devotional function of his works rather than from biographical records. Even his name is an historiographical label, not a family name. In practice, the artist’s “life” is reconstructed through the movement of objects and the development of visual language.
+## The name and the painter
 
-The lack of family information also makes it impossible to place him securely inside a dynastic craft tradition. No evidence identifies him as the son of a painter, illuminator, or woodworker. Yet the sophistication of his panel painting suggests a professional milieu in which artistic knowledge was transmitted through training rather than written theory. The possibility that he belonged to a workshop has been raised in recent scholarship. That hypothesis would explain both the consistency and the slight variability of the works assigned to him.
+[Edward Garrison](/scholars.html#garrison-edward) called him the "Faenza Master" in 1949, in his index of early Italian panel paintings. The entry of the Faenza museum, by Daria Borisova, adds that he was also the first to give the Bologna panels to the same master.
 
-His anonymity has encouraged scholars to define him through geography instead of genealogy. He has been described as Romagnol, Emilian-Romagnol, or Bolognese, but none of these labels can be turned into a family history. The painter’s identity is therefore primarily the identity of a corpus. In this sense, the family question remains unanswered not because it is unimportant, but because the sources do not allow it to be posed responsibly. A cautious biography must acknowledge that silence. This is especially important in medieval art history, where later attributions can easily create the illusion of a documented life.
+The painter's origin has been described in different ways. According to Borisova, Servolini (1944) and Archi (1957) thought him Romagnol, [Anna Tambini](/scholars.html#tambini-strocchi-anna) (1982) spoke of Emilia-Romagna, and Garrison thought him Bolognese. Rosa D'Amico and Sanja Pajić, in a study of 2019, report Garrison differently: for them, he placed the painter's origins in the artistic setting of Romagna. The Bologna museum lists him as active in Romagna.
 
-For a scholar, the absence of family data is itself meaningful. It shows how little survives about artisanal careers outside major civic or monastic archives. It also indicates that the painter’s reputation was not preserved through lineage, but through the later recognition of his works. That recognition began only in modern connoisseurship. The “Maestro di Faenza” is thus a scholarly construction grounded in objects, not in genealogy.
+The dates rest on style. The Bologna museum dates its panels between 1275 and 1285, and the Faenza museum dates its own to about 1280. The regional catalogue of Emilia-Romagna, which summarises Tambini's book of 2006, has the painter active between about 1260 and 1280.
 
-## Patrons and commissions
+Nothing is known of his life, his training or his workshop. No contract, payment or signature has been connected with him, and no early source says who ordered the panels.
 
-The artist’s patrons can be identified only indirectly, through iconography, liturgical function, and the sites where the works are believed to have belonged. The Faenza panel, for example, may have come from the old Augustinian church of San Giovanni Evangelista in Faenza, built between 1266 and 1290, though this remains a hypothesis. If that origin is correct, the commission would have come from an Augustinian religious context rather than from a private lay patron. The work’s devotional narrative and compact format suit a church setting. Its intended use would have been public, meditative, and didactic.
+## One altarpiece or several?
 
-The presence of St. Peter in the upper register of the Faenza panel has been read as a possible allusion to the commissioner, which suggests a patron with a specific devotional identity or personal name saint. That interpretation is cautious, not definitive, but it is one of the few clues available for patronage. The panel’s carefully layered imagery also implies a patron who valued learned iconography. A commission of this kind required both doctrinal clarity and a painter capable of narrative compression. The patron was likely attentive to the local prestige of image-making in Faenza and Bologna.
+### The reconstruction of Cuppini
 
-More broadly, the artist seems to have worked for Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> and mendicant contexts, or at least for communities influenced by Franciscan devotional culture. The close relation of his style to [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and to the new *Christus patiens* iconography places him within a religious environment in which the suffering Christ became central. The Franciscan orbit is especially important for the related [Master of the Franciscan Crucifixes](/Content/Artists/XIII-c/Maestro-dei-Crocifissi-francescani.html), whose works are linked to Assisi, Bologna, and the Umbria-Romagna area. Although that is a related but not identical attribution, it shows the same devotional market. Such commissions favored emotionally direct imagery and large, legible forms.
+[Luciano Cuppini](/scholars.html#cuppini-luciano), in an article of 1951–1952, proposed that the panels came from one altar frontal with six compartments. The Faenza panel stood at the centre. Around it were the Stripping of Christ, the Deposition and the Entombment, which share the same decoration of the haloes and are close in size.
 
-The likely patrons of the Faenza artist were therefore ecclesiastical communities, rectors of churches, or donors attached to local altars and devotional institutions. The surviving works do not suggest aristocratic court patronage. Instead, they point to the urban religious culture of central-northern Italy in the later Duecento. The panel paintings would have served prayer, processions, or altar display. This makes patronage less personal than institutional, even when a saintly dedication may reflect the donor’s identity.
+Cuppini left out the Nativity and gave it to the Maestro di Forlì, another anonymous painter. Borisova, Mauro Minardi, and D'Amico and Pajić all report this. D'Amico and Pajić add that Cuppini thought this second painter might be a pupil of the first. Only the Bologna museum entry differs: it says that Cuppini considered all three surviving Bologna panels part of one complex with the Faenza panel and the lost one.
 
-In Bologna, where the painter is often connected stylistically, the circulation of illuminated manuscripts and panel painting created a shared visual language. A patron commissioning such work would have been familiar with that urban artistic ecosystem. The emphasis on narrative sequence and theological legibility fits a learned clerical audience. At the same time, the painter’s modest scale suggests not a grand public commission but a focused devotional one. His patrons appear to have wanted intensity rather than spectacle.
+### One set?
 
-The strongest documentary certainty is simply that the artist’s major surviving panel was in Faenza by the time it entered the civic collection, having come by bequest from the Ospedale Civile in 1884. That later history does not reveal the original patron, but it does show the work’s enduring civic value. The panel’s preservation in a civic museum has shaped the artist’s modern identity. In this way, the patronage history of the object extends far beyond its medieval commission. Modern institutional care has become part of the work’s biography.
+Tambini supported the single altarpiece in 1982 and again in 2006, as Borisova reports.
 
-## Painting style
+[Giovanni Valagussa](/scholars.html#valagussa-giovanni-francesco-maria) rejected Cuppini's reconstruction in 2002. In his view the Faenza panel belongs to a more mature phase than the Bologna panels. [Silvia Giorgi](/scholars.html#giorgi-silvia) (2004) and [Fabrizio Lollini](/scholars.html#lollini-fabrizio) (2023) agreed with him. D'Amico and Pajić (2019) also keep the Faenza panel out of the ensemble. They note that Saint John's mantle is grey in Faenza, but pink in the Deposition and the Entombment.
 
-The Maestro di Faenza belongs to the transitional world between Byzantine formalism and the emerging emotional naturalism of late Duecento Italian painting. Scholars repeatedly note his closeness to the illuminations then produced in Bologna, which suggests that his visual language was shared across media. His figures remain controlled, hieratic, and linear, yet they already move toward spatial suggestion. This combination gives his work a distinctive place in Emilia-Romagna painting. He is neither fully conservative nor fully innovative.
+Minardi, writing in 2019, says that Giorgi and Tambini (2006) tended to separate the origin of the Nativity from that of the other Bologna panels. He himself points to what the panels share: their size, the proportions of their figures and the vertical grain of the wood. He therefore thinks of a complex that developed vertically, with the Nativity probably at the beginning of the story.
 
-The Faenza panel is especially important because it presents two superimposed registers separated by a red frame, with the upper scene built around the Crucifixion and the lower around the Ascension of St. John the Evangelist. The division of space is not merely decorative; it organizes theological time and narrative hierarchy. The figures appear to tread on the frame, creating a modest illusion of depth. This detail shows an interest in spatial realism uncommon in earlier frontal icon painting. The painter thus combines schematic clarity with a new sensitivity to pictorial space.
+### One painter?
 
-The handling of the Crucifixion reveals a solemn compositional discipline. Christ is framed by the sorrowing women, St. John, and St. Peter, whose presence is unusual enough to suggest a commemorative or patronal reference. The emotional register is restrained rather than dramatic, but the pathos is real. The grieving figures are arranged to guide the viewer’s eye without overcrowding the surface. The result is a devotional image that is both legible and affective.
+The question of the painter is separate, since one set could contain the work of two hands. It concerns above all the Nativity, and the opinions differ:
 
-The lower scene is more intellectually demanding, because it represents the Ascension of St. John the Evangelist from an apocryphal text, the *Acts of John*. The painter distinguishes the episode through costume repetition, narrative continuity, and a clear separation from the upper register. This choice suggests not only iconographic learning but also confidence in the viewer’s interpretive abilities. The artist expects a cultivated audience or a clerical mediator. His painting is therefore didactic in a sophisticated way.
+- Tambini (1982), as reported by D'Amico and Pajić, did not accept its removal from the group. She gave it to the Maestro di Faenza, or to a moment when he worked with the younger Maestro di Forlì.
+- Valagussa (2002), quoted by the same authors, held that its differences of style do not point to another painter. He explained them by restoration, by changes to the original setting, or by assistants.
+- Giorgi (2004), again as they report, placed it in a completely different artistic sphere. She found its sense of space weak and its figures still stiff in a Romanesque way.
+- D'Amico and Pajić (2019) see differences of style and technique, for example in the finer punchwork of the haloes, and leave the question open.
+- Minardi (2019) notes that it is usually given to the workshop of the Maestro di Faenza, but places it in the circle of the Maestro di Forlì. He compares the cradle, the rocks and the depth of the cave with that painter's works, and finds the figures more rigid.
+- The Bologna museum entry, which is undated, calls the attribution to the Maestro di Forlì definitively superseded.
 
-Attributional studies link the master with small panel fragments in Bologna, including the *Stripping of Christ*, the *Deposition from the Cross*, and the *Entombment of Christ*, once considered parts of a larger altarpiece front. Whether or not that reconstruction is accepted, the group shows a coherent narrative habit. He prefers condensed scenes, solemn faces, and rhythmic drapery. Ornament is present, but never allowed to dominate structure. This balance is one of the clearest signs of his stylistic identity.
+One more work has been mentioned. In 2000 Valagussa proposed, with a question mark, that a small Crucifixion in the Museum of Fine Arts in Budapest was an early work of the painter. According to D'Amico and Pajić, it had long been given to the painter of the frescoes in the Baptistery of Parma.
 
-His technique also shows an awareness of contemporary developments associated with Giunta Pisano, especially in the more mature phase of his work. That influence does not erase his individuality; rather, it sharpens it by giving him a more forceful conception of the crucified body and of devotional gravity. In his hands, the Byzantine legacy becomes less static and more emotionally focused. He is important precisely because he stands at a historical hinge. The painter shows how regional Italian art transformed inherited formulas without abandoning their sacred authority.
+### What kind of object
 
-Taken as a whole, his style is best described as severe, compact, and iconographically intelligent. It is a style of transition, but not of hesitation. The painter understands the older tradition well enough to refine it, and the newer language well enough to adopt it selectively. That is why his surviving works remain valuable for the study of late thirteenth-century panel painting. They illuminate the moment when image, text, and devotion converged in a more narrative form.
+D'Amico and Pajić suggest three possible forms for the Bologna panels: a dossal, a diptych, or the side wings of a venerated image. They compare the panels from Badia Ardenga, now divided among several museums and given to [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) and [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html).
 
-## Influences
+They also propose a Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> church in Bologna or nearby as the first home of the panels. The argument rests on the subject of the stolen panel, which they connect with the Franciscans.
 
-The most decisive influence on the Maestro di Faenza is *Giunta Pisano*, whose work helped disseminate the *Christus patiens* type in Italy. The Faenza artist adopts that more sorrowful and embodied conception of the crucified Christ while retaining a strong sense of formal order. Giunta’s importance lies not only in style but in theology of image. He made suffering visible in a way that reshaped panel painting across central Italy. The Maestro di Faenza participates in that shift.
+## Style
 
-A second major influence is the Bolognese manuscript environment. The Pinacoteca Comunale di Faenza description explicitly notes the closeness of his style to illuminations then being produced in Bologna. This matters because manuscript painters and panel painters often shared motifs, facial types, and ornamental habits. The Faenza master’s compressed narrative and linear discipline make sense in such a context. His art appears to belong to a broad visual culture rather than a single isolated school.
+**Giunta Pisano.** Borisova writes that the painter of the Faenza panel seems to know the late work of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). For Valagussa this is a sign of its later date. Corbara, Tambini and Giorgi also noted the closeness to Giunta. In 1995 Valagussa placed the painter halfway between Giunta and the painters who decorated the dome of the Baptistery of Parma.
 
-The painter also reflects the legacy of Byzantine art, especially in formal frontality and controlled gesture. Yet he does not simply copy Byzantine models; he adapts them to the changed devotional climate of the late Duecento. The move from triumph to suffering, from timeless icons to narrated episodes, marks this adaptation. His work therefore preserves continuity while acknowledging change. That duality is central to his historical interest.
+**Bolognese illumination.** Servolini, Tambini, Giorgi and Lollini connected the painter with the miniatures made in Bologna. Giorgi compared the Stripping, the Deposition and the Entombment with the work of the Master of the Gerona Bible, an illuminator of the last quarter of the thirteenth century. She pointed in particular to a gradual in the Museo Civico Medievale of Bologna, ms 526.
 
-Regional influence is equally important, especially the art of Emilia-Romagna and the Bolognese sphere. Scholars have described him variously as Romagnol, Bolognese, or Emiliano-Romagnolo because his language seems to sit at the intersection of those territories. Such descriptions point not to uncertainty alone but to cultural permeability. Artists, objects, and patrons moved across ecclesiastical and urban networks. The Maestro di Faenza is one product of that circulation.
+**Venice.** Sergio Bettini (1944) believed that the Bologna panels were Venetian. He compared the Nativity and the Stripping with the mosaics of San Marco, and the other two scenes with frescoes in the church of the Santi Apostoli. [Viktor Lazarev](/scholars.html#lazarev-viktor-nikitich) (1965) also supported a Venetian origin. The Bologna museum entry speaks instead of a culture of Emilia-Romagna, with eastern influences that probably came through Venice.
 
-Related scholarship on the Master of the Franciscan Crucifixes helps clarify the broader milieu in which this kind of painting developed. Even though that master is not necessarily the same artist, the overlap of devotional iconography, Franciscan settings, and Giunta-inspired composition shows a shared artistic horizon. The appeal of suffering Christ imagery was not accidental. It answered new forms of devotion that valued empathy and contemplation. The Faenza master should be read within that climate.
+**Parma and the Balkans.** The same entry compares the painters of Emilia-Romagna with the paintings in the Baptistery of Parma. It notes that some scholars see there a more direct contact with artists from the Balkans. D'Amico and Pajić compare the Deposition with the fresco of the same subject at Mileševa in Serbia.
 
-His influences were therefore not only formal but also institutional and devotional. He learned from painted crosses, illuminated books, and mendicant piety. He also absorbed the narrative demands of altar and panel formats. That combination allowed him to create works that were doctrinally precise and visually memorable. Influence in his case should be understood as a network, not a single source.
+**Central Italy.** Giorgi saw echoes of the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html) in the drapery of the Nativity. D'Amico and Pajić find central Italian models in the Entombment.
 
-## Travels and activity
+[Raimond Van Marle](/scholars.html#van-marle-raimond), one of the first to write about the Faenza panel, saw Gothic elements in it in 1923.
 
-The painter’s movements are difficult to reconstruct, but the sources strongly suggest activity between Assisi, the Umbria-Romagna region, Bologna, and Faenza. The Master of the Franciscan Crucifixes, a related figure, is explicitly said to have begun in Assisi and later moved into the Umbria-Romagna area in the 1260s and 1270s. That pattern helps define the wider mobility of painters working in this visual environment. The Maestro di Faenza belongs to the same world of itinerant or regionally circulating workshops.
+## The works
 
-His connection with Bologna is especially important. The Faenza panel has long been linked stylistically to Bolognese illumination, and some scholars even proposed a Bolognese origin. This does not prove that he lived there permanently, but it does indicate sustained contact with the city’s artistic culture. Bologna was a major center of manuscript production, religious patronage, and cross-fertilization between media. A painter of his kind would have found both models and clients there.
-
-Faenza itself was evidently one of his significant points of activity, perhaps even the site from which his modern name derives. If the panel did originate in San Giovanni Evangelista, then he was at least connected with local ecclesiastical commissions in the city. The fact that his surviving principal work is preserved in Faenza gives the impression of a local master, even if his actual range may have been wider. In medieval art, the geography of survival often differs from the geography of production. His travels must therefore be inferred cautiously.
-
-The broader notion of travel in his case includes not only physical movement but also the circulation of forms. Panels, drawings, icons, and manuscripts moved from one religious center to another, carrying motifs with them. His art reflects that itinerant circulation, especially in the repeated use of compositional schemes and devotional types. Even when he stayed in one place, his visual vocabulary was traveling. That is why he is best understood as a painter of a networked region rather than of a single city.
-
-## Death
-
-The date of death of the Maestro di Faenza is unknown, and no source records the cause of death. Modern references usually place both birth and death simply in the thirteenth century because that is the limit of secure evidence. This uncertainty is not unusual for medieval anonymous masters. It should be treated as a historical fact, not as a gap to be filled with conjecture. The proper academic conclusion is that his life cannot be biographically closed.
-
-## Main works
-
-### Crucifixion and Ascension of St. John the Evangelist
+### Crucifixion and Ascension of Saint John the Evangelist
 
 <figure data-no-download>
   <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-08.jpg" alt="A small panel divided into two scenes by a red band, with dark bands down both sides. Above, on a gold ground, Christ hangs dead on a dark cross, blood running from his hands and feet, in front of a low wall carved with foliage; at the top, fragments of two figures are cut off by the edge of the panel, and a red building rises at the left. On the left the fainting Virgin is held up by two haloed women; on the right Saint John, his hand to his cheek, and Saint Peter in pink holding the keys. Below, under an arcade of three arches with a tower at the right, three men watch from the left. In the centre a winged angel in red holds up a kneeling, haloed young man in a dark robe, who stretches out his arms towards a bearded, haloed figure in brown; this figure stands on a red block with a sloping white top at the right and takes him by the wrist, followed by two haloed young men. Two haloed heads appear above a pale cloth or cloud in the central arch.">
-  <figcaption>Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Faenza, Pinacoteca Comunale. Image: Faenza, Pinacoteca Comunale, reproduced with permission, with thanks to the Comune di Faenza, Pinacoteca Comunale, for the concession.</figcaption>
+  <figcaption>Crucifixion and Ascension of Saint John the Evangelist, c. 1280, tempera on panel, 35 × 28 cm, Faenza, Pinacoteca Comunale, inv. 98. Image: Faenza, Pinacoteca Comunale, reproduced with permission, with thanks to the Comune di Faenza, Pinacoteca Comunale, for the concession.</figcaption>
 </figure>
 
-The composition is arranged across two overlapping registers separated by a red frame that appears to be supported by small, foreshortened corbels, creating an effect of depth that was unusual for the time.
+A red frame divides the panel into two scenes. It seems to rest on small foreshortened brackets, and the figures of the upper scene stand on it. Borisova sees in this an effect of depth.
 
-The scene of the Crucifixion occupies the upper register of the panel. At the center is Christ on the cross, depicted in the tradition of the 13th-century Christus Patiens, with his body yielding to the weight of death, clearly influenced by the style of Giunta Pisano, whom the painter regards with conscious stylistic admiration.
-On either side of the cross are the Three Marys and Saint John the Evangelist, canonical figures in medieval Crucifixion scenes. The entirely unusual presence of Saint Peter—who plays no narrative role in this Gospel episode—is generally interpreted by critics as an explicit reference to the panel’s patron, who thus intended to include his patron saint in the sacred image.
+**The Crucifixion.** Christ hangs dead on a dark cross. At the left the Virgin faints, and two women hold her up. Saint John stands at the right with his hand to his cheek. Behind him is Saint Peter with the keys, who does not normally belong to the scene. Borisova suggests that he might refer to the patron of the panel. D'Amico and Pajić think instead of a place where Peter was especially venerated.
 
-Noteworthy is the spatial effect created by the figures in this upper register: their figures step on the red frame that divides the two levels of the panel, suggesting a hint of depth and spatial realism that is quite early in the context of late 13th-century Italian painting.
-At the upper edges of the scene, the remains of two angels are visible, mutilated since the panel was cut by several centimeters at the top and bottom margins at an unknown date.
+At an unknown date the panel was cut by a few centimetres at the top and bottom. The two mourning angels above the cross are therefore incomplete.
 
-The lower register depicts the Ascension of Saint John the Evangelist, an episode drawn from the Acta Ioannis, a Gnostic apocryphal text already in circulation in the 2nd century AD. The scene had long been misidentified by critics as a Descent into Limbo, and only a careful analysis of the iconography allowed for the correct interpretation: the saint is recognizable because he is wearing the same clothes he wears in the Crucifixion above.
+**The Ascension of Saint John.** In the lower scene an angel lifts a kneeling young man. He stretches out his arms to Christ, who takes him by the wrist. Three men watch from the left, and two saints stand behind Christ. Two more haloed heads appear above a cloth or cloud in the central arch. None of the sources used here explains them.
 
-The narrative illustrates the climax of the apocryphal story: Saint John the Evangelist has been lowered by men into a pit that he himself had asked to be dug, and he prays to Christ to welcome him into Paradise. In the story the response is immediate and miraculous: John ascends to heaven with his body still intact. In the panel John, young and beardless as in the Crucifixion above, kneels, held up from behind by an angel, and stretches out his arms to a bearded, haloed figure at the right, presumably Christ, who takes him by the wrist. Three men watch from the left, and in the central arch two haloed figures appear in the clouds.
+Older scholars read the scene as Christ's Descent into Limbo, and the Fondazione Zeri still uses that title. The regional catalogue also keeps it as a title, although its text explains the newer reading. The kneeling man has the same face and dark clothes as Saint John in the Crucifixion above.
 
-Behind Christ are two additional figures not mentioned in the apocryphal text: critics interpret them as saints welcoming John into Paradise, or as characters belonging to some now-unknown medieval variant of the Acts of John.
+The story goes back to the *Acts of John*, a text known from the second century. John asks some men to dig a deep grave, goes down into it and prays to Christ. In the text translated by Montague Rhodes James, he then lies down and dies. The ending changes in the manuscripts: in one Greek copy his companions return the next day and find that the body has been taken away. The regional catalogue also cites the *Golden Legend* of Jacopo da Varagine for the medieval belief that John was taken to heaven with his body.
 
-The Master of Faenza worked at a crucial moment for central-northern Italian painting, straddling the Byzantine-influenced tradition and the first openings toward naturalism that would characterize [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)’s fourteenth century. His training is invariably placed in the Emilia-Romagna region, with close ties to contemporary Bolognese miniature painting, then among the most advanced in Europe.
+The two saints behind Christ are not in the story. Borisova suggests that they welcome John into Paradise, or that they come from a medieval version of the text.
 
-The style of the Faenza panel, however, appears more mature than that of the Bolognese panels attributed to the anonymous master, and this led [Giovanni Valagussa](/scholars.html#valagussa-giovanni-francesco-maria) (2002) to date it to the years around 1280, a phase in which the artist had already assimilated the teachings of Giunta Pisano.
-
-[Anna Tambini](/scholars.html#tambini-strocchi-anna) has hypothesized, without finding documentary confirmation, that the panel comes from the old Augustinian church of San Giovanni Evangelista in Faenza, built between 1266 and 1290, a dedication that would perfectly explain the choice of the apocryphal episode of the Ascension as the work’s main theme. The panel entered the public collections of Faenza in 1884 through a bequest from the Civil Hospital.
+**Origin.** Tambini proposed that the panel was made for the old church of San Giovanni Evangelista in Faenza. It belonged to the Augustinians<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>2</sup></a> and was built between 1266 and 1290. The dedication would explain the rare subject, but no document confirms the idea. The panel came to the museum in 1884 with a bequest of the Ospedale Civile.
 
 ### Nativity of Christ
 
 <figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-05.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-05-zoom.jpg" alt="Nativity of Christ">
-  <figcaption>Nativity of Christ, 1275-85, tempera and gold on panel, 22 x 27.5 cm, Pinacoteca Nazionale di Bologna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-05.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-05-zoom.jpg" alt="Small panel with a gold ground and an ochre mountain. The Virgin, in a dark mantle, lies on a red bed with a white cloth. Beside her, in a dark cave, the swaddled Child lies in a manger with the ox and the ass. One angel stands behind the Virgin, one rises above the mountain with a written scroll, and one at the right holds a longer, damaged scroll towards two shepherds with a dog. Joseph, in white, sits with his cheek on his hand. At the lower left two women bathe the Child in a red basin; at the lower right sheep graze. Reflections of light cover part of the photograph.">
+  <figcaption>Nativity of Christ, 1275–1285, tempera and gold on panel, 22 × 27.5 cm, Pinacoteca Nazionale di Bologna, inv. 310. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel preserved at the Pinacoteca Nazionale in Bologna is one of the most significant works by the painter conventionally known as the Master of Faenza. The work measures just 22 × 27.5 cm and is a rare example of a small-format panel painting from central-northern Italy in the late 13th century, likely intended for private devotion or as an altar frontal.
+The Virgin rests on a red bed covered with a white cloth. D'Amico and Pajić write that her dark mantle was once blue and that old restorations changed the colour. Behind her the Child lies in a cave, watched by the ox and the ass. They compare the manger with an ancient sarcophagus, a reminder of the Passion to come.
 
-Modern scholarship has long debated the attribution of this Nativity. [Luciano Cuppini](/scholars.html#cuppini-luciano) initially included the panel in the corpus of the Master of Faenza, along with other Bolognese panels depicting the Descent from the Cross and the Entombment of Christ. However, subsequent scholars, including Giovanni Valagussa (2002), have proposed attributing this specific Nativity to the *Master of Forlì*, noting stylistic differences from the other Bolognese panels. The painter, active between approximately 1260 and 1280, is generally situated within the Emilia-Romagna region and shows close ties to Bolognese miniature painting and to the late work of Giunta Pisano.
+Two women bathe the Child at the lower left. Joseph sits at the right with his cheek on his hand. Two shepherds look up at an angel, while their dog rears beside them and their flock grazes below.
 
-The panel is organized according to the Byzantine compositional tradition of the Nativity, which does not depict a single moment but condenses multiple simultaneous narrative episodes into a single pictorial space, following the principle of continuous narration typical of Eastern iconography. The gold ground unifies the space, negating naturalistic depth and conferring a sacred and timeless quality on the entire scene.
-The composition is punctuated by stylized pyramidal rocks that delimit distinct narrative zones.
+There are three angels. One stands behind the Virgin. Another rises behind the top of the mountain and holds a scroll with the words of the angels in the Gospel of Luke (2:14). D'Amico and Pajić read it as *GLA IN EXCELSIS DEO*, "Glory to God in the highest", with the first word shortened. The third angel shows a scroll to the shepherds. Its text was badly damaged in an old restoration and can hardly be read today.
 
-At the dominant center of the panel, the Virgin Mary is depicted in a semi-reclining position, according to the iconographic type of the Byzantine-derived Theotokos anaklite, wrapped in a dark blue maphorion edged in red, lying on a dark cushion/bed. The reclining position—a departure from the image of the Madonna kneeling in adoration typical of Western Gothic art—emphasizes the physical reality of childbirth and draws directly on Italo-Byzantine models. Above her, at the center of the composition, is the manger-cave, black in color and contrasting with the gold background, within which the Infant Jesus, wrapped in swaddling clothes, can be seen lying in the manger; behind him, the donkey and the ox are clearly visible, animals traditionally present in apocryphal accounts but which have become canonical elements of the Nativity.
+The wooden support is raised along three sides, and a red strip runs along the bottom. In the Deposition and the Entombment the red strip is at the top. Minardi notes that the Nativity has lost some of its paint and gold, while the other two panels are better preserved. According to Giorgi, as D'Amico and Pajić report, this panel and the stolen one suffered from a harsh cleaning, probably in 1946.
 
-The scene is populated by four angelic figures. Two winged angels are positioned at the upper sides of the composition. The angel at the top center, depicted within a stylized architectural frame above the grotto, appears to hold a scroll with an inscription, recalling the tradition of the angelic announcement to the shepherds. The angel on the right also holds a written scroll, likely a messianic prophecy, a typical element of late 13th-century iconography in the Bologna area influenced by legal miniatures. The angel on the left, with a halo, turns his head toward Mary in a contemplative pose.
+### Stripping of Christ and Ascent of the Cross
 
-On the right side of the panel sits Saint Joseph, depicted in a meditative pose, wearing white or light-colored garments in accordance with traditional iconography that portrays him as a withdrawn and reflective figure, distant from the center of the miraculous event. Beside him are figures identified as the shepherds, one of whom appears to be receiving the angelic announcement.
+The work is not reproduced here; no free reproduction is available. The Fondazione Zeri records it as a panel of 21.5 × 27 cm, dated about 1275–1285, with two subjects: Christ stripped of his clothes and Christ climbing the cross.
 
-In the lower right corner are additional figures in dark clothing, likely other shepherds or devotees, looking toward the central scene.
+D'Amico and Pajić describe it from a photograph. A ladder leans against a large dark cross. Christ, on its lowest rung, bends forward and hands his robe to a group of standing men. On the other side a soldier with a sword points to the cross. The Virgin and Mary Magdalene stand grieving at the right edge.
 
-In the lower left area, a narrative episode of great iconographic importance unfolds: the washing of the Infant Jesus, explicitly mentioned in the title of the Zeri Foundation’s catalog entry. Two female figures—the midwives mentioned in the apocryphal Gospels (particularly the Protoevangelium of James)—assist with the newborn’s first ablution: one appears to be holding the child over a basin, while the other prepares the water. This scene, clearly of apocryphal-Byzantine origin, was common in Eastern Nativity iconography and entered 13th-century Italian art precisely through the mediation of Greek models.
-
-In the lower central and right sections, among the rocks, there are various nativity animals: goats and sheep grazing freely, a naturalistic detail that alludes to the presence of shepherds and serves as a narrative element of the setting. The rendering of the animals, though stylized, displays a liveliness of observation that anticipates the naturalistic trends of the fourteenth century.
-
-From a technical and stylistic standpoint, the panel reveals a training deeply rooted in the Italo-Byzantine tradition filtered through the Bolognese milieu. The figures feature sharp contours and calligraphic lines defining the drapery; the faces, rendered with dark complexions and light highlights, follow the canons of the Greek manner. The fine brushwork and the precious gold-leaf background, the decoration of the halos, and the use of intense blues, reds, and whites attest to the hand of an artist of remarkable technical refinement, influenced—as Valagussa noted—by the work of the late Giunta Pisano.
+The subject is rare. The same authors say that it is unknown in Byzantine art, although it grew out of a Byzantine scene, the preparation of the cross. The oldest known example is a fresco by the Maestro di San Francesco in the Lower Church of San Francesco at Assisi, which they date between 1250 and 1265. They connect the scene with Saint Francis, who gave up his own clothes. The ladder also points to the next moment, when Christ climbs the cross by his own will.
 
 ### Deposition from the Cross
 
 <figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-06.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-06-zoom.jpg" alt="Deposition from the Cross">
-  <figcaption>Deposition from the Cross, 1275-85, tempera and gold on panel, 21 x 25 cm, Pinacoteca Nazionale di Bologna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-06.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-06-zoom.jpg" alt="Small panel with a gold ground. An old man with a white beard, standing behind a large black cross, lowers the dead Christ, who wears a red loincloth. A woman in a dark mantle, raised on a red stool, holds Christ and lays her cheek against his. Two women below her hold his right arm, and one of them kisses the hand. At the far left a woman in red rests her head on her hand. At the right a young man in pink and dark blue lifts Christ's left hand to his face, and a man in red kneels at the feet, from which blood runs down. Two half-length angels mourn above. Behind are a low red-brown wall, a pale tower at the left and a grey tower at the right.">
+  <figcaption>Deposition from the Cross, 1275–1285, tempera and gold on panel, 21 × 25 cm, Pinacoteca Nazionale di Bologna, inv. 310. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Descent from the Cross is one of the most representative works in the oeuvre of the Master of Faenza, a painter active between approximately 1260 and 1280 in the Emilia-Romagna region. The panel measures 21 × 25 cm, is executed in tempera on wood, and belongs to a cycle of panels—along with the Nativity, the Entombment of Christ, and the lost Stripping of Christ—which Luciano Cuppini has proposed interpreting as fragments of a single six-panel altarpiece, with the Faenza panel at the center.
+No inscription names the figures. D'Amico and Pajić identify most of them. Joseph of Arimathea stands behind the cross and holds the body. The Virgin, raised on a stool, takes her son in her arms and kisses his cheek. Two holy women hold his right arm, and Saint John lifts the left hand to his face. The man in red who kneels at the feet is Nicodemus, taking out the nails.
 
-The scene unfolds before a large black cross that stands out horizontally in the upper band, a dominant element that compresses the pictorial space downward. On the right side, a stylized architectural element—a tower with an arched opening—emerges, representing Jerusalem, depicted according to the Italo-Byzantine convention of indicating urban space with an emblematic building. The gold background unifies the composition within a timeless sacred dimension, while the decorative band at the base of the cross’s pedestal features refined ornamentation that punctuates the space.
+A woman in red stands apart at the left, with her head on her hand. The two authors connect her with Mary Magdalene.
 
-At the top appear three mourning angels, depicted in half-length, in the upper corners and at the center, with lowered wings and faces contorted with grief: their presence, situated between the cross and the upper edge of the panel, amplifies the cosmic dimension of the mourning.
+Two angels mourn above the arms of the cross. A low wall runs behind the figures, between two towers. Blood falls from Christ's feet onto grey shapes on the ground. They may be rocks, or a skull and bones, but the photograph does not settle the question.
 
-At the very center of the composition lies the body of Christ, slightly detached from the cross. The figure is characterized by an anatomical rendering that is deliberately non-naturalistic yet of great expressive intensity: the body appears olive-greenish, with prominent ribs and lifeless flesh yielding to the weight of death. The white shroud (sindon) is wrapped around the hips and falls in broad folds.
+The composition follows a Byzantine model that was widely known in Italy. In a second study, published in 2023, D'Amico and Pajić note two differences from the fresco at Mileševa. Christ's body is less bent, and the Virgin stands in front of him and receives him from below. For these details they refer to an older type, known from a fresco at Nerezi in Macedonia.
 
-Christ’s arms are still outstretched in the crucified position, but the body bends softly to the left, supported by the surrounding figures. This compositional scheme—the body sliding from the cross, held by multiple hands—derives directly from the Italo-Byzantine models of the Kathairesis, the Deposition as codified by medieval Greek iconography.
-
-The elderly figure with a long white beard supporting Christ from behind, with his arms encircling him under the armpits, is traditionally identified as Joseph of Arimathea, the wealthy member of the Sanhedrin who obtained permission from Pilate to receive the body. The other figure assisting with the deposition, visible on the left side, can be interpreted as Nicodemus, the Pharisee who brought ointments for the burial according to the Gospel of John.
-
-Both figures bear a golden halo, indicating their sanctity in medieval Christian tradition.
-The figure in a pink tunic who devoutly approaches Christ’s face, almost resting his cheek against that of the dead Master, is Saint John the Evangelist, recognizable by the youthfulness of his beardless face and by the gesture of extreme tenderness that iconographic tradition reserves for him as the beloved disciple. This type of physical contact—faces side by side as if in an embrace—appears in the Deposition as a variation on the motif of the “farewell kiss,” of clear Byzantine origin (philema), and is one of the most emotionally charged elements of the entire scene.
-
-In the lower central area, kneeling on the step of the cross, a figure in a red robe with a halo bends toward Christ’s feet. The most likely identification is with Mary Magdalene, traditionally associated with the anointing of Jesus’ feet and her presence on Calvary. The figure appears to be gathering or touching the base of the cross, in a gesture of prostration and grief that recalls the iconography of the Penitent Magdalene.
-On the left side of the composition, two female figures emerge.
-
-The one closest to the center, wrapped in a gray-blue cloak, leaning forward to support Christ’s legs, can be identified as one of the pious women (mulieres) present on Calvary, perhaps Mary of Cleophas or Mary Salome. The taller, isolated figure on the far left, wearing a red cloak and blue veil, standing upright in dignified and restrained grief, is the Virgin Mary: her separation from the central group expresses the inner drama of the Mother who helplessly witnesses the deposition of her Son. The red of the cloak is unusual compared to the tradition of the blue maphorion, but it appears in some 13th-century examples from the Emilia region as a chromatic variant of royal mourning.
-
-From a stylistic point of view, the Deposition shares with the other panels of the Bolognese cycle the same halo decoration (with geometric engravings on a gold background), the same dimensions, and an identical color scheme based on the contrast between the black/dark blue of the garments and the reds, pinks, and whites of the figures. The figures feature sharp contours, drapery with calligraphic lines, and faces rendered using the technique of dark, highlighted flesh tones typical of the Greek manner. The emotional intensity of the composition—exceptional given the panel’s small size—testifies to the painter’s maturity, capable of condensing the entire theology of Redemption into just a few square centimeters.
-
-### The Entombment of Christ
+### Entombment of Christ
 
 <figure>
-  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-07.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-07-zoom.jpg" alt="The Entombment of Christ">
-  <figcaption>The Entombment of Christ, 1275-85, tempera on panel, 20.7 x 25 cm, Pinacoteca Nazionale di Bologna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-di-Faenza/maestro-di-faenza-07.jpg" data-zoom-src="/Images/Maestro-di-Faenza/maestro-di-faenza-07-zoom.jpg" alt="Small panel with a gold ground. The dead Christ, in a red loincloth, lies on a white cloth over a large pale sarcophagus, his head to the right. A woman in a dark mantle leans over him, holds his head and lays her cheek against his. At the left a young man in pink and dark blue bends down and holds his feet. Behind stand a bearded man in red, an old man with a long white beard, a woman in blue-grey, a woman in brown with her cheek on her hand and, apart at the right, a woman in red. Two angels fly above. Red numerals are painted in the lower right corner.">
+  <figcaption>The Entombment of Christ, 1275–1285, tempera on panel, 20.7 × 25 cm, Pinacoteca Nazionale di Bologna, inv. 310. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_faenza,_storie_di_cristo,_1275-85_ca.,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Entombment of Christ is the third panel of the Master of Faenza’s Bolognese cycle, closely linked to the Descent from the Cross and the Nativity due to their identical dimensions and the decoration of the halos. According to the reconstruction proposed by Luciano Cuppini, this panel—together with the Deposition, the Stripping (stolen in 1963), and the Nativity—originally formed part of a single six-panel altarpiece, with the Faenza panel at the center. The panel is catalogued in Jadranka Bentini, Gian Piero Cammarota and Daniela Scaglietti Kelescian (eds), *Pinacoteca Nazionale di Bologna: Catalogo generale, 1. Dal Duecento a Francesco Francia* (Venice: Marsilio, 2004), pp. 48–51. The title follows the Fondazione Zeri, which catalogues the panel as *Deposizione di Cristo nel sepolcro*. The panel is also known as the Lamentation.
+The scene is also called the Lamentation. Christ lies on a white cloth over a large sarcophagus. The Virgin lifts his head and presses her face to his, and Saint John bends over the feet. He wears the same pink and dark blue as in the Deposition.
 
-The scene belongs to the Greek iconographic type of the *Threnos* (funeral lament), known in the West also as Lamentatio or Lamentation, which has no direct counterpart in the canonical Gospels but developed between the 11th and 12th centuries in Byzantine iconography before spreading to Italy through Eastern models. The episode depicts the moment between the deposition from the cross and the burial: Christ’s body already lies on the white sarcophagus, but has not yet been sealed in the tomb. At the top of the panel, two angels in flight soar on opposite sides—one on the left in dark robes, one on the right in white robes—both leaning downward in a gesture of cosmic grief. This angelic presence, typical of 13th-century Italo-Byzantine Threnos, extends the mourning from the human to the celestial realm.
+Four mourners stand in a row behind the tomb. D'Amico and Pajić recognise Joseph of Arimathea and Nicodemus among them. A woman in red, perhaps Mary Magdalene, stands apart at the right. Two angels fly above, one hiding its face in its hands.
 
-At the center of the composition, the body of Christ lies horizontally on the lid of the white sarcophagus that occupies the lower register of the panel. As in the Deposition, the complexion is olive-greenish, rendered using the technique of a dark underpainting highlighted with white, a pictorial convention of Greek origin to indicate death and the transfiguration of the flesh. His ribs are prominent, his belly sunken, his arms lying limp along his body. The red loincloth is still wrapped around his hips, an iconographic gesture that maintains the visual connection with the crucifixion that has just taken place. The body lies on a *sindon* (white sheet) that spills over the edge of the sarcophagus.
+In most Byzantine versions Christ lies with his head to the left. Here his head is to the right, as in a fresco by the Maestro di San Francesco in the Lower Church at Assisi. For D'Amico and Pajić the painter followed central Italian models here, not Venetian ones.
 
-The figure on the right, wrapped in a dark mantle and wearing a halo, holds and cradles Christ’s head and presses its cheek against his face. Like the women of the scene, the figure has its head covered by the mantle. The gesture—Christ’s head held in the mourner’s arms as if in an embrace—represents the emotional climax of the composition and directly evokes the iconographic motif of the philema (farewell kiss) already seen in the Deposition.
+The red numerals in the lower right corner read 316, although the last figure is damaged. Catalogues of the Bologna gallery from 1846 and 1928 list the panels under number 316, so this is probably an old inventory mark. Today all the Bologna panels share the number 310.
 
-The mourner leans forward, the body almost stretched out over the sarcophagus to draw closer to Christ’s face, and conveys a physical and visceral pain of rare intensity given the panel’s very small dimensions.
-Behind the sarcophagus, five figures with halos stand in a close row. At the far right is a woman in a red-orange cloak, her head bowed and one hand raised to her chest. Next to her, a woman in a brown mantle tilts her head to the side. In the middle of the row, a woman in a light blue-grey *maphorion*, drawn over her head, looks down towards Christ with composed grief and raises one hand, palm outward, before her chest.
+## Provenance and theft
 
-Further left stand two men: an old man with white hair and a long white beard, in a dark robe, and a younger man with brown hair and a short beard, in a red robe, who holds one hand open before his chest.
+The first home of the Bologna panels is unknown. Scholars generally suppose that they came from churches or monasteries closed between 1797 and 1810, under Napoleonic rule. A manuscript catalogue of 1820 lists a Nativity and a Deposition. It also lists two paintings of Christ about to be crucified and Christ laid in the tomb. D'Amico and Pajić identify them with the four panels.
 
-No inscription names any of these figures.
+In 1844 the panels were moved to the gallery of the Academy of Fine Arts, the later Pinacoteca Nazionale. They were placed together in one frame. The early catalogues called them Greek work. In 1929 [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) placed them in the art of Bologna in the late thirteenth century.
 
-At the far left of the composition, a figure with a halo, in a pink mantle over a dark tunic, bends over Christ’s feet, holds them in both hands and lowers its face to them, in a gesture of kissing or anointing. The gesture recalls Mary Magdalene, associated since the Gospels with the anointing of Jesus’ feet, but the figure wears no veil and its hair is short, so the identification is uncertain.
+The sources give three different years for the theft of the Stripping of Christ. D'Amico and Pajić have 1961. Borisova, Minardi and the Fondazione Zeri have 1963. The title of an old photograph by the firm Villani, in the Zeri archive, says "stolen in 1962, not recovered".
 
-In the lower right corner, on a black triangle, there are red characters, partly lost, that look like numerals. They are more probably a later inventory mark than an inscription of the painter’s time: the Fondazione Zeri catalogue gives the panel’s inventory number in the Pinacoteca as 310.
+## Sources
 
-From a stylistic perspective, the panel confirms all the characteristics already noted in the other panels of the cycle: the gold background as a sacred space, the dotted decoration of the engraved golden halos, the dark-green complexion of the faces highlighted with white, the sharp contours of the drapery with calligraphic lines, and the chromatic palette based on blue, red, white, and black. The horizontal composition with the recumbent body—typical of the Threnos—breaks the verticality of the other panels and creates an effect of pause and contemplation, as if time had stopped in the moment of mourning, before the Resurrection breaks the silence of the tomb.
+**Early texts**
+
+*Acts of John*, translated by Montague Rhodes James in *The Apocryphal New Testament*, Oxford, 1924, §§ 111–115 (read in the online text of the Gnostic Society Library).
+
+**Museum and catalogue entries**
+
+Borisova, Daria, "Crocifissione e Ascensione di San Giovanni Evangelista", online entry, inv. 98, Faenza, Pinacoteca Comunale.
+
+Fondazione Federico Zeri, Bologna, online catalogue of the photograph archive, entries 999, 2201, 2202, 2203 and 2204.
+
+Francesconi, record 55238, 2005, online catalogue of the cultural heritage of Emilia-Romagna (a summary of Tambini 2006).
+
+"Natività. Deposizione dalla Croce. Cristo nel sepolcro", online entry, inv. 310, Bologna, Pinacoteca Nazionale.
+
+**Modern studies**
+
+Archi, *La Pinacoteca di Faenza*, Faenza, 1957, p. 19 (cited by Borisova).
+
+Bettini, Sergio, *Mosaici antichi di San Marco a Venezia*, Bergamo, 1944, p. 28 (cited by D'Amico and Pajić).
+
+Cammarota, *Le origini della Pinacoteca Nazionale di Bologna. Una raccolta di fonti*, I, *1797–1815*, Bologna, 1997, p. 733 (cited by D'Amico and Pajić).
+
+Casadei, *Pinacoteca di Faenza*, Bologna, 1991, p. 28 (cited by Borisova).
+
+Corbara, record for the Soprintendenza alla Galleria di Bologna, 1951 (cited by Borisova).
+
+Cuppini, Luciano, "Aggiunte al Maestro di Forlì e al Maestro di Faenza", *Rivista d'Arte*, XXVII, 1951–1952, pp. 15–22 (cited by Borisova, Minardi, and D'Amico and Pajić).
+
+D'Amico, Rosa, and Pajić, Sanja, "Maestro di Faenza: Artistic Links between the East and the West in the 13th Century", *Saopštenja*, LI, 2019, pp. 27–44 (in Serbian, with an English summary).
+
+D'Amico, Rosa, and Pajić, Sanja, "Descent from the Cross and the Reception of the Byzantine Models in the Italian Painting in the Second Half of the 13th Century and the Beginning of the 14th Century", *Saopštenja*, LV, 2023, pp. 85–105 (in Serbian and English).
+
+Derbes, *Picturing the Passion in Late Medieval Italy*, Cambridge, 1996, pp. 138–157 (cited by D'Amico and Pajić).
+
+Garrison, Edward B., *Italian Romanesque Panel Painting. An Illustrated Index*, Florence, 1949, pp. 17, 114 and 236, nos 294 and 664 (cited by Borisova).
+
+Giordani, Gaetano, *Catalogo dei quadri che si conservano nella Pinacoteca*, Bologna, 1846, p. 40, no. 316 (cited by D'Amico and Pajić).
+
+Giorgi, Silvia, in *Pinacoteca Nazionale di Bologna*, I, *Dal Duecento a Francesco Francia*, edited by Bentini, Cammarota and Scaglietti Kelescian, Venice, 2004, pp. 48–51, no. 5a–d (cited by Borisova and Minardi).
+
+Hamburger, *St. John the Divine*, Berkeley, 2002, p. 273, note 133 (cited by Borisova).
+
+Kaftal, George, *Iconography of the Saints in Tuscan Painting*, Florence, 1952, p. 570 (cited by Borisova).
+
+Lazarev, Viktor, "Saggi sulla pittura veneziana del secolo XIII–XIV: la maniera greca e il problema della scuola cretese, I", *Arte Veneta*, XIX, 1965, pp. 17–31 (cited by D'Amico and Pajić).
+
+Lollini, Fabrizio, "Ai tempi di Umiltà (circa 1230–1320)", in *Il Polittico della Beata Umiltà di Pietro Lorenzetti, l'arte di raccontare una santa*, edited by Bartoli and Parenti, Livorno, 2023, p. 55 (cited by Borisova).
+
+Malaguzzi Valeri, Francesco, *Guida della R. Pinacoteca di Bologna*, Bologna, 1928, p. 22, no. 316 (cited by D'Amico and Pajić).
+
+Minardi, Mauro, "Per la ricomposizione e la provenienza di un trittichetto del Maestro di Forlì", *Studi di Storia dell'Arte*, 30, 2019, pp. 39–54.
+
+Sandberg-Vavalà, Evelyn, "Italo-Byzantine Panels at Bologna", *Art in America*, XVII, 1929, pp. 64–87 (cited by D'Amico and Pajić; Minardi cites pp. 74–77 and 83–84).
+
+Sandberg-Vavalà, Evelyn, *La Croce dipinta italiana e l'iconografia della Passione*, Verona, 1929 (cited by D'Amico and Pajić).
+
+Servolini, *La pittura gotica romagnola*, Forlì, 1944, pp. 11–12 (cited by Borisova).
+
+Tambini, Anna, *Pittura dall'Alto Medioevo al Tardogotico nel territorio di Faenza e Forlì*, Faenza, 1982, pp. 45–48 (cited by Borisova).
+
+Tambini, Anna, *Storia delle arti figurative a Faenza*, I, *Le origini*, Faenza, 2006, pp. 74–88 (cited by Borisova).
+
+Valagussa, Giovanni, in *Il Trecento riminese. Maestri e botteghe tra Romagna e Marche*, exhibition catalogue, edited by Benati, Milan, 1995, pp. 72–81 and 146–151, nos 2–3 (cited by Borisova and by D'Amico and Pajić).
+
+Valagussa, Giovanni, "Maestro di Faenza (?), Crocifissione", in *Duecento. Forme e colori del Medioevo a Bologna*, edited by Medica, Padua, 2000, pp. 184–185, no. 46 (cited by D'Amico and Pajić).
+
+Valagussa, Giovanni, in *Il Trecento adriatico. Paolo Veneziano e la pittura tra Oriente e Occidente*, exhibition catalogue, edited by Flores d'Arcais and Gentili, Cinisello Balsamo, 2002, p. 120, no. 9 (cited by Borisova and by D'Amico and Pajić).
+
+Van Marle, Raimond, *The Development of the Italian Schools of Painting*, I, The Hague, 1923, p. 360 (cited by Borisova).
