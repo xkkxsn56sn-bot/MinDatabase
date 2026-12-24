@@ -163,7 +163,7 @@ From the 1320s Pacino directed a workshop with many assistants, who had little s
 
 ## Panel paintings
 
-Some panels named in this section have no free reproduction. The work is not reproduced here; no free reproduction is available. This applies to the small altarpieces of the Alana Collection and of Altenburg, the Horne Madonna, the *Crucifixion* of the Fondazione Longhi and the triptychs discussed by Offner.
+No free reproduction is available for the small altarpieces of the Alana Collection and of Altenburg, the Horne Madonna, the *Crucifixion* of the Fondazione Longhi and the triptychs discussed by Offner.
 
 ### The dossal in Baltimore
 
@@ -676,7 +676,7 @@ Two groups of windows in the Museo dell'Opera di Santa Croce have been connected
 
 ## Illuminated books
 
-Some of the books named in this section have no free reproduction. The work is not reproduced here; no free reproduction is available. This applies to the other early manuscripts, the choir books of Santa Croce and Pistoia, the Trivulziana Bible, the cuttings in London and the manuscripts of Cavalca, Villani and Bartolomeo da San Concordio.
+No free reproduction is available for the other early manuscripts, the choir books of Santa Croce and Pistoia, the Trivulziana Bible, the cuttings in London and the manuscripts of Cavalca, Villani and Bartolomeo da San Concordio.
 
 ### The first manuscripts
 
