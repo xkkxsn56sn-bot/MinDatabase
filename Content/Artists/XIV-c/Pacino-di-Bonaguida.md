@@ -676,7 +676,7 @@ Two groups of windows in the Museo dell'Opera di Santa Croce have been connected
 
 ## Illuminated books
 
-Some of the books named in this section have no free reproduction. The work is not reproduced here; no free reproduction is available. This applies to the early manuscripts, the choir books of Santa Croce and Pistoia, the Trivulziana Bible, the cuttings in London and the manuscripts of Cavalca, Villani and Bartolomeo da San Concordio.
+Some of the books named in this section have no free reproduction. The work is not reproduced here; no free reproduction is available. This applies to the other early manuscripts, the choir books of Santa Croce and Pistoia, the Trivulziana Bible, the cuttings in London and the manuscripts of Cavalca, Villani and Bartolomeo da San Concordio.
 
 ### The first manuscripts
 
@@ -685,6 +685,156 @@ Pasut gives several modest books to the beginning of his work as an illuminator.
 A gradual made for the abbey of Settimo in 1315–20 is now in the library of Santa Croce in Gerusalemme in Rome (Graduale D). Its initials come from the circle of the Master of Saint Cecilia and already show features of Pacino. The statutes of the Compagnia di Via San Gallo contained a miniature datable to 1317. The manuscript was once in the Gillet collection in Lyon and is now lost. For Pasut it is an important fixed point.
 
 A manuscript of the *Fatti dei Romani* dated 1313 is divided between the Riccardiana (Riccardiano 2418) and Berlin (Hamilton 67). In 1986 [Angelo Tartuferi](/scholars.html#tartuferi-angelo) saw in it a gentler variation on the style of Pacino, perhaps open to Siena (Colalucci).
+
+### The *Meditationes Vitae Christi* in the Vallicelliana
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-145.jpg" alt="Complete parchment page. A large ownership note in black ink fills the upper half: Questo libro è di Simone Berti, nell'Accademia della Crusca cognominato lo Smunto. A red rubric follows, then the miniature at the lower left with a few lines of text beside it. The number 1 stands at the upper right, with a pencilled shelfmark below it, and 48 in pencil at the foot. A round metal weight lies on the right margin. In the miniature a woman with a gold halo, in a worn orange-red veil and mantle, reads an open book against a blue ground.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Saint Cecilia reading, <em>Meditationes Vitae Christi</em> in Italian, fol. 1r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The manuscript A 43 contains three texts. The first is an Office of the Virgin in Italian. The second is the *Meditationes*, with forty-two miniatures. The third is the seven penitential psalms in Latin. The leaves are numbered afresh from the beginning of the *Meditationes*, and this page follows that numbering. Twenty of the miniatures are shown here, each on its whole page. The Italica catalogue dates the manuscript to 1310–1335.
+
+The prologue begins with Saint Cecilia, and the first miniature shows her with a book. Above it, a later owner wrote his name: Simone Berti, a member of the Accademia della Crusca, where he was called "lo Smunto".
+
+Most of the miniatures shown here have the form of an L. The painted frame leaves a corner free for the initial that opens the chapter. The scenes follow the order of the story, from the debate in heaven to the appearances of the risen Christ.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-146.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric begins in the third line, and the miniature below it extends into the left margin. A later note in brown ink stands in the left margin beside the last lines. The lower part of the page is empty. A round metal weight lies below the miniature. In the miniature three figures with gold haloes stand side by side. The bearded one in the middle holds a green book, and the other two turn towards him with open hands.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with three haloed figures, <em>Meditationes Vitae Christi</em> in Italian, fol. 11v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The rubric on fol. 11v announces the dispute of Mercy with Truth. In the text, Mercy asks the Father to help mankind and has Peace at her side. Truth speaks against her, together with Justice. The miniature has only three figures. The two at the sides speak to the one in the middle.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-147.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric stands above the miniature, which extends into the left margin. The name Elisabetta is written in brown ink in the right margin. The number 17 stands at the upper right and 64 in pencil at the foot. A round metal weight lies on the right margin. In the miniature the Virgin, in a dark blue mantle, sits on an ochre throne with a green curtain at the left.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the Virgin before the Incarnation, <em>Meditationes Vitae Christi</em> in Italian, fol. 17r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-148.jpg" alt="Complete parchment page with one column of dark brown text. A single red line opens the page, and the miniature stands just below it at the left, close to the fold. The number 23 is at the upper right and 70 in pencil at the foot. The lower part is empty. A round metal weight lies on the right margin. In the miniature a figure with a gold halo sits on a rounded white seat and blesses a small kneeling angel in pink.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with a seated figure blessing a kneeling angel, <em>Meditationes Vitae Christi</em> in Italian, fol. 23r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The next chapters lead to the Incarnation. The text on fol. 17r says that Mary was offered in the temple when she was three years old, and stayed there until she was fourteen. On fol. 23r God calls the angel Gabriel, and the miniature shows an angel on his knees before a seated figure.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-149.jpg" alt="Complete parchment page with one column of dark brown text. The miniature and a red rubric stand beside the last lines, and the final word of the rubric runs down the right margin. Red pen strokes from the initial reach into the empty lower part. A faint note is in the left margin. A round metal weight lies on the left margin. In the miniature an angel with raised hand stands before the Virgin, who is under a green arch.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the Annunciation, <em>Meditationes Vitae Christi</em> in Italian, fol. 27v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-150.jpg" alt="Complete parchment page with one column of dark brown text. The miniature stands at the upper left, against the edge of the leaf, beside the first lines. There is no rubric. Later notes in brown ink stand in the right margin, and a catchword, uolo, is at the foot. A round metal weight lies on the left margin. In the miniature two women with gold haloes, in blue mantles, embrace, and a woman looks on from a window in a pink building.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the Visitation, <em>Meditationes Vitae Christi</em> in Italian, fol. 32v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-151.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric crosses the middle of the column, and the miniature below it extends into the left margin. The number 37 stands at the upper right and 84 in pencil at the foot. The lower part is empty. A round metal weight lies on the right margin. In the miniature bearded Joseph sits with folded arms and a lowered head, and the Virgin sits opposite and looks towards him.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Joseph and the Virgin, <em>Meditationes Vitae Christi</em> in Italian, fol. 37r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+At the Visitation another woman watches from a window. On fol. 37r the rubric says that Joseph wanted to leave his bride. The text adds that he looked at her often with great sorrow. In the miniature he sits with folded arms and does not look at the Virgin.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-152.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric of two lines follows the third line, and the miniature stands below it at the left. The number 41 is at the upper right and 88 in pencil at the foot. The lower part is empty, with some yellow stains. A round metal weight lies on the right margin. In the miniature the wrapped Child lies in a green manger with the ox and the donkey. The Virgin lies in front of him in a dark blue mantle, and Joseph sits at the lower right.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the Nativity, <em>Meditationes Vitae Christi</em> in Italian, fol. 41r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-153.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric of two lines stands below the middle of the column, and the miniature beside the last lines extends into the left margin. The number 66 is at the upper right and 113 in pencil at the foot. A round metal weight lies on the right margin. In the miniature the Virgin rides a grey donkey with the Child in her arms, and Joseph follows on foot, half cut by the frame.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the Flight into Egypt, <em>Meditationes Vitae Christi</em> in Italian, fol. 66r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-154.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric of two lines follows the third line, and the miniature below it extends far into the left margin. A long pale brown stain runs down towards the miniature. The lower part is empty. A round metal weight lies on the left margin. In the miniature the Virgin, Christ and a bearded man, all with haloes, sit in a row on an ochre bench.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ seated between the Virgin and Joseph, <em>Meditationes Vitae Christi</em> in Italian, fol. 98v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The rubric on fol. 98v introduces the years of Christ between twelve and thirty. He sits between his parents in Nazareth. The text says that he lived there under their authority.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-155.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric stands in the middle, with the word Battesimo added beside it in brown ink. The miniature below extends into the left margin. The lower part is empty. A round metal weight lies on the left margin. In the miniature the Virgin and Christ kneel face to face and hold out their hands to each other.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ and the Virgin kneeling, <em>Meditationes Vitae Christi</em> in Italian, fol. 110v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The chapter on fol. 110v concerns the baptism, but the miniature shows the farewell before it. In the text Christ is twenty-nine years old and tells his mother that it is time to go. He kneels and asks for her blessing. She kneels too, and embraces him in tears.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-156.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric stands in the lower half of the column, and the miniature below it reaches further down than the last line. A later note in brown ink is split between the right and the left margin. The number 117 stands at the upper right and 164 in pencil at the foot. A round metal weight lies on the right margin. In the miniature Christ kneels among ochre and green rocks and raises both hands, and an animal with long ears lies under a small tree.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ in the wilderness, <em>Meditationes Vitae Christi</em> in Italian, fol. 117r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-157.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric of two lines follows the third line, and the miniature below it extends into the left margin. A catchword, o chelgli, stands at the foot. A round metal weight lies on the left margin. In the miniature Christ stands before the Virgin with both hands held out, and a bearded man with a halo stands behind her.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ speaking with the Virgin and a haloed man, <em>Meditationes Vitae Christi</em> in Italian, fol. 128v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+In the wilderness Christ prays on his knees, and an animal lies quietly near him. The rubric on fol. 128v says only that he answered the questions humbly and with respect. It does not name the person who asks. In the miniature he speaks with the Virgin, and a man with a halo stands behind her.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-158.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric stands in the lower half of the column, and its last word runs down the right margin. The miniature is at the left beside the last lines. A brown stain marks the left margin. A catchword, come, stands at the foot inside a frame drawn with the pen. A round metal weight lies on the left margin. In the miniature Christ kneels before ochre rocks and lifts his hands towards a hand from heaven, and haloed apostles sit at the left. Much paint is lost.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the Agony in the Garden, <em>Meditationes Vitae Christi</em> in Italian, fol. 160v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-159.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric stands near the end of the column, and the miniature below it reaches further down than the last line. A later note in brown ink is in the right margin. The number 177 stands at the upper right and 224 in pencil at the foot. A round metal weight lies on the right margin. In the miniature Christ stands with raised hands, with a man in green and spears behind him. The seated figure opposite is largely rubbed away.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ before a seated figure, <em>Meditationes Vitae Christi</em> in Italian, fol. 177r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The Passion is divided by the hours of prayer. The prayer in the garden belongs to matins. At prime Christ is taken to Pilate and to the chief priests, as the rubric on fol. 177r says. The figure on the seat is almost entirely lost. Losses of paint are also visible on fols 1r and 160v.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-140.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric stands in the middle, and below it the small Crucifixion projects into the left margin beside a red initial I. The lower part of the page is empty. A round metal page weight lies on the left margin. In the miniature Christ hangs on the cross. Two women with gold haloes sit on the ground at the left, and a young man with a halo sits at the right.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the Crucifixion, <em>Meditationes Vitae Christi</em> in Italian, fol. 199v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The Crucifixion belongs to vespers. The text says that the mother of Christ was sitting with two sisters, with John and with the Magdalene. The miniature has two women and John, all seated on the ground. The whole page shows how small the picture is, and how it reaches into the margin.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-160.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric of two lines stands below the middle of the column, and the miniature is at the left beside the last lines. A later note in brown ink is in the right margin. The number 209 stands at the upper right and 256 in pencil at the foot. A round metal weight lies on the right margin. In the miniature the naked body of Christ lies on a green tomb, and six figures with haloes stand behind it.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with the mourning over the body of Christ, <em>Meditationes Vitae Christi</em> in Italian, fol. 209r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+At compline six people stand behind the tomb. The text says that evening is near, and that Joseph asks the Virgin to let the body be wrapped in a sheet.
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-161.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric of four lines begins in the third line, and the miniature below it extends into the left margin. The lower part is empty and yellowed. The edge of the leaf slants at the left and shows the leaf beneath. A round metal weight lies on the left margin. In the miniature Christ stretches out one hand, and Mary Magdalene, in an orange-red mantle, lies face down before him.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ appearing to Mary Magdalene, <em>Meditationes Vitae Christi</em> in Italian, fol. 237v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-162.jpg" alt="Complete parchment page with one column of dark brown text. A red rubric begins in the fourth line, and its last letters run down the right margin. The miniature below extends into the left margin. The lower part is empty, with a few yellow stains. A round metal weight lies on the left margin. In the miniature Christ takes the hand of a bearded man with a gold halo, who steps out of an open door.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ appearing to Joseph of Arimathea, <em>Meditationes Vitae Christi</em> in Italian, fol. 242v. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-163.jpg" alt="Complete parchment page with one column of dark brown text, partly blurred in the upper lines. A red rubric of two lines stands above the miniature at the left. Dark green stains mark the text and the right margin, where the word giurato is added in brown ink. The number 243 stands at the upper right and 290 in pencil at the foot. A round metal weight lies on the right margin. In the miniature Christ gives a small round white object to a man with a gold halo, who kneels before him.">
+  <figcaption>Attributed to Pacino di Bonaguida, text page with Christ appearing to Saint James the Less, <em>Meditationes Vitae Christi</em> in Italian, fol. 243r. Rome, Biblioteca Vallicelliana, MS A 43. Su concessione della Biblioteca Vallicelliana – MiC. Fotografie di Corrado Bonora.</figcaption>
+</figure>
+
+The last scenes shown here are appearances of the risen Christ, and the rubrics number them. The second is to Mary Magdalene. The fourth is to Joseph, the man who had buried him, and the rubric names the Gospel of Nicodemus as its source. The fifth is to Saint James the Less. He had sworn not to eat until he saw Christ risen from the dead.
+
+### The history of the Vallicelliana manuscript
+
+The manuscript is a small book of parchment. Its leaves measure 114 × 90 mm, and there are 343 of them. Two hands take turns in the writing. The catalogue Manus Online assigns script and decoration to a Florentine workshop of the first half of the fourteenth century, and connects the miniatures with the workshop of Pacino. No source names the first owner.
+
+The book has three parts. The Office of the Virgin, in Italian, fills forty-seven leaves and has lost its first leaf. The *Meditationes* follow on 286 leaves. The seven penitential psalms and the litany, in Latin, come last. They break off in the middle of the litany, because the last gatherings are missing.
+
+The Latin *Meditationes* were long given to Bonaventure. Manus Online thinks an anonymous Franciscan more likely, and notes that some scholars propose Johannes de Caulibus of San Gimignano. The question is open. The Italian text in A 43 is the short version, with about forty chapters. It tells the childhood of Christ, leaves out most of his public life, and goes on with the Passion, the Resurrection and Pentecost. A longer translation has a hundred chapters. Bartolomeo Sorio published it in 1847.
+
+It is not certain that the three parts were always together. Francesca Manzari has proposed that the Office and the psalms are independent and later, probably of the fifteenth century. In her view, the composite book reflects the interest of a later owner in old Italian (cited by Manus Online). The leaves themselves show two links between the parts. A catchword, "conforto", stands at the foot of the last page of the Office. It announces the first word of the next page. That page is now the opening of the *Meditationes*, where the upper lines have been erased. The psalms begin on the back of the last leaf of the *Meditationes*.
+
+The later owner was Simone Berti. He wrote his note of ownership over the erased lines on fol. 1r. Salvino Salvini told his life in 1717. Berti was a Florentine gentleman, born in 1589, the son of Giovanni Berti and Gostanza Nacci. He became a doctor of law and an advocate. In 1650 he was elected secretary of the Accademia della Crusca, the Florentine academy that compiled the great dictionary of Italian. Later he was its head. He died on 28 July 1659, unmarried and the last of his family. His name in the academy, "lo Smunto", means "the gaunt one".
+
+Father and son both collected old manuscripts. Giovanni lent his to the members of the academy. Simone wrote his name and learned notes in his books, and by 1717 these were in many hands (Salvini). It is not known how A 43 came to him.
+
+Berti used the book for his work on the language. He corrected the text and added variants between the lines and in the margins. Notes of this kind can be seen on several of the pages shown above. At the end, on fol. 286r, he wrote: "Riscontrato con un altro testo; ma assai scorretto". He had compared it with another copy, which was full of mistakes.
+
+The dictionary of the Crusca quotes the *Meditationes* from the copy of "lo Smunto". Sorio saw that several words in it come from this version alone, among them "grandicciuolo", "solettamente" and "scaletta". He thought that A 43 was either the copy of Berti or a transcript of it. Two quotations point to the book itself, because the dictionary gives the number of the leaf. Under "ignudo" it quotes a sentence on the stripping of Christ from leaf 233, and under "improntezza" a remark on Mary Magdalene from leaf 239. In A 43 the two sentences stand on fols 233v and 239v.
+
+How the book travelled from Florence to Rome is unknown. It is missing from the oldest catalogue of the Vallicelliana manuscripts, which was probably compiled by Fabiano Giustiniani between 1605 and 1617. It appears in the inventory of Vincenzo Vettori of 1749. Vettori also gave it the title page that it still has, and dated it to the fifteenth century. The Vallicelliana was then the library of the Oratorians, the congregation founded by Filippo Neri. It became a public library in 1874.
+
+In 1847 Ottavio Gigli described the manuscript in his preface to the edition of Sorio. He was convinced that it was Berti's own copy, and wished to print its text. An edition based on "the codex of lo Smunto" appeared in Rome in the same year (cited by Manus Online). The binding was restored in 1973. Two pieces of the leather cover of the fifteenth century are kept on the new boards. Patrizia Formica described the book in 1994. In 2014 Manzari connected its miniatures with the workshop of Pacino, and Pasut listed it among his early books. A new catalogue of the manuscripts with the shelfmark A was published in 2021.
 
 ### The *Life of Christ* in the Morgan Library
 
@@ -987,6 +1137,12 @@ Florence, Galleria dell'Accademia, inv. 1890 no. 8568, polyptych, inscription: "
 
 Florence, Archivio de' Contratti, protocol of ser Lapo Gianni, 20 February 1303, dissolution of the partnership between Pacino and Tambo; edition: Milanesi, Gaetano, *Nuovi documenti per la storia dell'arte toscana dal XII al XV secolo*, Florence, 1901, pp. 17–18, no. 29.
 
+Rome, Biblioteca Vallicelliana, MS A 43, microfilm on Italica: title page, last page of the Office, fols 1r, 232v–233v, 238v–239v and 285v–286v (consulted 24 December 2026).
+
+Salvini, Salvino, *Fasti consolari dell'Accademia fiorentina*, Florence, 1717, pp. 474–476 and 560–563.
+
+*Vocabolario degli Accademici della Crusca*, II, Naples, 1746, entries "Ignudo" and "Improntezza" (reprint of the last Florentine edition).
+
 **Modern studies**
 
 Boskovits, Miklós, "The Painters of the Miniaturist Tendency", in *A Critical and Historical Corpus of Florentine Painting*, section III, volume IX, Florence, 1984, pp. 48–54 (cited by Pasut).
@@ -999,7 +1155,13 @@ Colalucci, "Pacino di Buonaguida", in *Enciclopedia dell'Arte Medievale*, Rome, 
 
 Conti, Alessandro, "Un disegno del Trecento", *Paragone*, 20, 1969, no. 231, pp. 61–63 (cited by Pasut).
 
+D'Urso, Valentina, and Formica, Patrizia (eds), *Catalogo dei manoscritti della Biblioteca Vallicelliana*, II, Rome, Istituto Poligrafico e Zecca dello Stato, 2021, pp. 278–280, no. 43 (cited by Manus Online).
+
 *Florence at the Dawn of the Renaissance: Painting and Illumination, 1300–1350*, ed. Christine Sciacca, exhibition catalogue, Los Angeles, 2012 (cited by Pasut).
+
+Formica, Patrizia, entry no. 58, in *Pregare nel segreto. Libri d'Ore e testi di spiritualità nella tradizione cristiana*, ed. Guglielmo Cavallo, Rome, De Luca, 1994, pp. 67–68 (cited by Manus Online).
+
+Gigli, Ottavio (ed.), *Le Meditazioni di S. Bonaventura sulla vita di Gesù Cristo, secondo la lezione del codice dello Smunto*, Rome, 1847 (cited by Manus Online).
 
 Guernelli, Daniele, "Un dimenticato 'cutting' di Pacino di Buonaguida", pp. 459–462 (journal and year not given in the copy consulted).
 
@@ -1008,6 +1170,8 @@ Hueck, Irene, "Le matricole dei pittori fiorentini prima e dopo il 1320", *Bolle
 Labriola, Ada, "Pacino di Bonaguida", in *Dizionario biografico dei miniatori italiani. Secoli IX–XVI*, ed. Bollati, Milan, 2004, pp. 841–843 (cited by Pasut).
 
 Lazzi, Giovanna, "Ancora sulla bottega di Pacino: un messale miniato della Biblioteca Nazionale di Firenze", *Antichità viva*, 33, 1994, no. 4, pp. 5–8 (cited by Colalucci).
+
+Manzari, Francesca, "Migration de textes et images entre livres d'heures et livres de dévotion en Italie (XIII–XV siècles)", in *Des Heures pour prier*, ed. Christine Raynaud, Paris, Le Léopard d'or, 2014, pp. 269–299 (cited by Manus Online).
 
 Offner, Richard, "Pacino di Bonaguida, a Contemporary of Giotto", *Art in America*, 11, 1922, pp. 3–27 (cited by Pasut).
 
@@ -1023,6 +1187,8 @@ Pasut, Francesca, "La Bibbia Trivulziana di Pacino di Bonaguida", *Libri e docum
 
 Pasut, Francesca, "Pacino di Buonaguida", in *Dizionario Biografico degli Italiani*, 80, Rome, Istituto della Enciclopedia Italiana, 2014.
 
+Sorio, Bartolomeo (ed.), *Cento meditazioni di S. Bonaventura sulla vita di Gesù Cristo*, Rome, 1847, with a preface by Ottavio Gigli, pp. 7–9, and a list of the examples in the dictionary of the Crusca.
+
 Spagnesi, Alvaro, "Per il pacinesco Maestro della 'Bibbia Trivulziana'", *Antichità viva*, 33, 1994, no. 1, pp. 34–39 (cited by Colalucci and Pasut).
 
 Tartuferi, Angelo, "I 'Fatti dei Romani' e la miniatura fiorentina del primo Trecento", *Paragone*, 37, 1986, no. 441, pp. 3–21 (cited by Colalucci).
@@ -1037,15 +1203,21 @@ Art Institute of Chicago, 1926.1573n (consulted 22 December 2026).
 
 Barnes Foundation, Philadelphia, *Saint Bartholomew*, BF833 (consulted 22 December 2026).
 
+Biblioteca Vallicelliana, Rome, "La storia" (consulted 24 December 2026).
+
 British Library, London, Royal MS 6 E IX (consulted 22 December 2026).
 
 Galleria dell'Accademia, Florence, *L'Albero della Vita*, inv. 1890 no. 8459 (consulted 22 December 2026).
 
 Harvard Art Museums, Cambridge, Massachusetts, 1943.110 and 1943.111 (consulted 22 December 2026).
 
+Italica, Rome, Biblioteca Vallicelliana, MS A 43, record CNMD0000387881 (consulted 23 December 2026).
+
 J. Paul Getty Museum, Los Angeles, 85.PB.311, Ms. 80, Ms. 80a, Ms. 80b, Ms. Burke 7 and Ms. Burke 8 (consulted 22 December 2026).
 
 Kress Collection, digital archive, National Gallery of Art, Washington, K1717 (consulted 22 December 2026).
+
+Manus Online, Rome, Biblioteca Vallicelliana, MS A 43, record CNMD0000387881 (consulted 24 December 2026).
 
 Metropolitan Museum of Art, New York, 64.189.3ab and 2006.250 (consulted 22 December 2026).
 
