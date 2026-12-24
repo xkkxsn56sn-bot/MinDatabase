@@ -14892,6 +14892,69 @@
       "sha256": "db51465e93d8a58a477e567615c48864bbc742720e511711492c8898ec91bc72"
     },
     {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-14-zoom.jpg",
+      "width": 3000,
+      "height": 1617,
+      "bytes": 2162020,
+      "sha256": "865678b887a44c26a45efe36622764e23ec4e5b61f7688359f97a7f1c9a4ad66"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-15-zoom.jpg",
+      "width": 3000,
+      "height": 2432,
+      "bytes": 2636446,
+      "sha256": "a1aef835ca3b229d9396a5b545dca7776d05d8684e8d10d4a7e03b8cef1fcbc1"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-16-zoom.jpg",
+      "width": 2380,
+      "height": 3000,
+      "bytes": 2507061,
+      "sha256": "154d9e2ad6c5ff2b95be7a43b3eead81d1361dfefd5c58f6b4ceb14c34d03a64"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-18-zoom.jpg",
+      "width": 2126,
+      "height": 3000,
+      "bytes": 2570176,
+      "sha256": "e27d404828817afbc3147474addecbb61aa25ae9cb679fca7e9e14a6062cbec3"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-20-zoom.jpg",
+      "width": 3000,
+      "height": 2166,
+      "bytes": 1564711,
+      "sha256": "858d94598eb791eafc75ebcfbc9146751d25150cee7c2aef5199d5590711e809"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-21-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1162007,
+      "sha256": "3f923f9a0f321710d57fd0dd99c2683dedf26c3709aed305ab798becdafeab60"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-22-zoom.jpg",
+      "width": 2385,
+      "height": 3000,
+      "bytes": 2892012,
+      "sha256": "dd838ff01db453f89e303283b4c73c4b65060345b5cb9c46c6cb971ce45ccaba"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-23-zoom.jpg",
+      "width": 2341,
+      "height": 3000,
+      "bytes": 2860504,
+      "sha256": "18fa0ae14228972c74f172b9f97533aadb2d4c72dd5a71b3bb0a66f850bda242"
+    },
+    {
+      "path": "Images/Maestro-di-Soriguerola/maestro-di-soriguerola-24-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2572582,
+      "sha256": "1b26597b4e221ca2d3c67b06c29ff5216d448195a8779adedb31ca6c0c89b77c"
+    },
+    {
       "path": "Images/Maestro-di-Varlungo/maestro-di-varlungo-02-zoom.jpg",
       "width": 1388,
       "height": 2869,
