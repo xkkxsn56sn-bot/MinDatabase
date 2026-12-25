@@ -9691,6 +9691,104 @@
       "sha256": "f187cd480d25bbc52ee17ce677b0c5ec1c1140b0a235ce5d8d8b9661ea9fb3f3"
     },
     {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-100-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1203881,
+      "sha256": "04da49abbfb00de0583539a9c8e28de4c9ce0faf9e4d755df49c9b0e338ded27"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-101-zoom.jpg",
+      "width": 2056,
+      "height": 1200,
+      "bytes": 585665,
+      "sha256": "fb37d6d5f8068d1473b416006199b692e649885bf7f122591bdc4db48002f8ef"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-102-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1362080,
+      "sha256": "b67281e9e19d4de21cfa0642b8bf26bd8b46d059f6280310643de4fe40eb404d"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-103-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1683128,
+      "sha256": "847944835ae303644a26d588aa7905037b2ed546b9e68727c37d622008abdb32"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-106-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1333344,
+      "sha256": "8f0bef9efcbfa2af23fdccc0f8cb5f3542b6c89f69a76ec0ab225c5171d43b2b"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-107-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1209526,
+      "sha256": "a85266b7d2ed008a009199f10108d74a5be6418488521bc8ea4d338914237455"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-108-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1398183,
+      "sha256": "c63c0cb5f9f89706498a716f50231205c2c1a014de2c8d7a0dc8e43253191eb8"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-109-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1403393,
+      "sha256": "979fe8be512d90f0da1bf9b2708fab4830788f733ea07eaa2589a9d3013c0548"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-110-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1481552,
+      "sha256": "538882192c8e45f565879b1a7479fc123a236b6eae49835e379562d80db69692"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-111-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1519618,
+      "sha256": "5d24045d85b2653ca61a7630ec99dfabc8363ebcb6508883e21505ea98847806"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-112-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1427222,
+      "sha256": "f1b250d850e0d2ee19dae263151271cac050a16abe60554105f716627df26f45"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-113-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1424630,
+      "sha256": "60af0ca30b500e5d50189dae23aa6495c443b4f701e7fab81a295ea06564d5de"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-114-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1084663,
+      "sha256": "ac4d122a0d7a0a0877cc186ecab91002c3d312a8ebcb99ab431e026a5cbdb6b9"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-115-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1417027,
+      "sha256": "9aad2d58f6492e38d39fa068b7b112a031af3713bb3f708054e5af477354d3ff"
+    },
+    {
       "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-12-zoom.jpg",
       "width": 1062,
       "height": 1800,
@@ -9787,6 +9885,503 @@
       "height": 3000,
       "bytes": 1908185,
       "sha256": "3e1fc9a77db702345ae7001c6fb9e4bf13314d6715fc130d16b1abb6dc9496a2"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-29-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2108035,
+      "sha256": "c59cdc13f3df3dc25616806710d890c3737e65cd15f8e990d3b676f0bc3e1203"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-30-zoom.jpg",
+      "width": 3000,
+      "height": 1850,
+      "bytes": 1688245,
+      "sha256": "fdb0aa2b78812be75192b3cc5b28545057caccda380988defb2b04a506523e1e"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-31-zoom.jpg",
+      "width": 3000,
+      "height": 2029,
+      "bytes": 1328916,
+      "sha256": "2476805147e1a8766693a43d8753b42164ea52de55adf502cf8529f4381111c3"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-32-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1887788,
+      "sha256": "51275caeadabb3d793d48db047fd48183b8500b00d81b0fc6d9648715a676eac"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-33-zoom.jpg",
+      "width": 2002,
+      "height": 3000,
+      "bytes": 1468324,
+      "sha256": "e0ab164ea52a9e919867432d4f5bbbb2d1f8c05557dd3e06238fa72f3f931929"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-34-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1593715,
+      "sha256": "059c2508452032f79102b4fd362cb7a657a331896bd45f45c01525dbb59a38fe"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-35-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1550727,
+      "sha256": "0faeeb5a8ff813bb20dcc56e710253f614b5dbfdbc4d6e092abdacda44636906"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-36-zoom.jpg",
+      "width": 1959,
+      "height": 1482,
+      "bytes": 989128,
+      "sha256": "fba9c8cc841c4daeebe57643b8f1f18521e92961d13a92a2859cb4e7e2d6613b"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-37-zoom.jpg",
+      "width": 2424,
+      "height": 912,
+      "bytes": 774412,
+      "sha256": "a0b6881cb7bf21fa92aa69f75af06a5ac54afa387ffb78caad5cdfafa3902a3e"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-38-zoom.jpg",
+      "width": 1236,
+      "height": 2001,
+      "bytes": 850702,
+      "sha256": "ecf4ea78029cdca610256160c7cf575e9796954d63ecac7c3f21496f35f39091"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-39-zoom.jpg",
+      "width": 1234,
+      "height": 2016,
+      "bytes": 941182,
+      "sha256": "19c38b4acefe3a7b49b410c5cb6fa4873ea08b6d9c7587d5ebbb798bda76a37a"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-40-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1542972,
+      "sha256": "e770af8de1b6a2b0c0c553f550474c7d5f52753b30fe3de4f8937a8bceaad1ad"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-41-zoom.jpg",
+      "width": 2595,
+      "height": 1062,
+      "bytes": 885090,
+      "sha256": "6d24465319295fb0199d36f5e28e50d643d27f74219ce61f59df3efa6a77c7e8"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-42-zoom.jpg",
+      "width": 1948,
+      "height": 1240,
+      "bytes": 827329,
+      "sha256": "0bf1949be551ba42b5e4df94c2de70a549844965d5d00256f0905d967c29f30e"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-43-zoom.jpg",
+      "width": 1976,
+      "height": 1280,
+      "bytes": 886505,
+      "sha256": "56cfb934b6c5aea01383a88869562ca5b770179da3e24739bbd3d6c325b59c0d"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-44-zoom.jpg",
+      "width": 1974,
+      "height": 1204,
+      "bytes": 950601,
+      "sha256": "360471cc16e7d76a886002de55b12bac3f1084604fc2f36cdf859b6b42c5e9b6"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-45-zoom.jpg",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 908653,
+      "sha256": "fc13c764e69abbc35a3684f02b8fbff26683fdf733d2885861fb9317b2818372"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-46-zoom.jpg",
+      "width": 1998,
+      "height": 3000,
+      "bytes": 1949140,
+      "sha256": "e4eba4dd1e8cd32771bd9823781a5ac9cb3ea6fa9c20c6d6c7596ef87f1ed166"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-47-zoom.jpg",
+      "width": 1985,
+      "height": 3000,
+      "bytes": 1945763,
+      "sha256": "82764f8b2e32c3008137b3a4243339a6df188a7960c20dcdde0dc50d9efd2e97"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-48-zoom.jpg",
+      "width": 2041,
+      "height": 3000,
+      "bytes": 2235271,
+      "sha256": "234899be81a17d99c2f176d38dae8d94c50acf5d2b0d130b24ba43d2eb79f8a0"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-49-zoom.jpg",
+      "width": 1985,
+      "height": 3000,
+      "bytes": 1845688,
+      "sha256": "52c31e2157031246d06254dacb02ffa2b493d0532a1de7d8aa44a9f1b424d3fb"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-50-zoom.jpg",
+      "width": 2043,
+      "height": 3000,
+      "bytes": 1810202,
+      "sha256": "92c43893fcff007908861b461fd087e12ca2323ca235db566b055eddf46cedd6"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-51-zoom.jpg",
+      "width": 2008,
+      "height": 3000,
+      "bytes": 1690560,
+      "sha256": "c327f61fbda2db3962ccfda66ade5d13e902a829bad9f729364347c450309c8a"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-52-zoom.jpg",
+      "width": 2005,
+      "height": 3000,
+      "bytes": 1851965,
+      "sha256": "d48981ef6a4ceb40a23a256f226463a54e5779b33552488766e4ab21ceccf8b6"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-53-zoom.jpg",
+      "width": 2002,
+      "height": 3000,
+      "bytes": 1883410,
+      "sha256": "2b6b34a52545f9721abbea3c9671aa2087185be153339c6791b62eddb26779d9"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-54-zoom.jpg",
+      "width": 2036,
+      "height": 3000,
+      "bytes": 1830773,
+      "sha256": "0b7989932612fc5c847ea869d0aefee733a56e3358a63ceb90d7aeb2c061baa8"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-55-zoom.jpg",
+      "width": 2028,
+      "height": 3000,
+      "bytes": 1716031,
+      "sha256": "6a2aceb8efde536af53d943b978468476793681f5e0613812173d76d71d74980"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-56-zoom.jpg",
+      "width": 2049,
+      "height": 3000,
+      "bytes": 2011751,
+      "sha256": "afca856a60e0eee3b963069d1ba1f12b339268cef58446ae22fc7e88bf9b0e81"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-57-zoom.jpg",
+      "width": 2049,
+      "height": 3000,
+      "bytes": 1982665,
+      "sha256": "ced87e4a2b915770e204ed79306570de25720d1cf74e56571f21df05bd0e19ad"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-58-zoom.jpg",
+      "width": 2058,
+      "height": 3000,
+      "bytes": 1775781,
+      "sha256": "2cc13d0e13c186ccc162b8242ffbee583023e6ae4b2ee380f85396cd9ccb5af4"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-59-zoom.jpg",
+      "width": 2031,
+      "height": 3000,
+      "bytes": 1745116,
+      "sha256": "69fc4f150d1b575a39dc892cf161a2fc4f7dbfc478173c072d983d7c795fa0e9"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-60-zoom.jpg",
+      "width": 2012,
+      "height": 3000,
+      "bytes": 1913345,
+      "sha256": "2bec21fe39bb8b39d0e8970d77ca23a06c695ad06bffb0d539a0a44c7dc7a3cc"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-61-zoom.jpg",
+      "width": 2005,
+      "height": 3000,
+      "bytes": 1949685,
+      "sha256": "5bae38318f4387ce897539f34dbb12b09cba1932dc35892b05fb3c2f1380413a"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-62-zoom.jpg",
+      "width": 2018,
+      "height": 3000,
+      "bytes": 2096307,
+      "sha256": "831f87361abc2a88ff5fd0773b7f87b92f9e7eeefce11172e65ad16901d81b9a"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-63-zoom.jpg",
+      "width": 2031,
+      "height": 3000,
+      "bytes": 1883781,
+      "sha256": "c69b81d4d82a1b7ac478be1a89fc92cefc61968d7d575c0c83470fd363d768c6"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-64-zoom.jpg",
+      "width": 2028,
+      "height": 3000,
+      "bytes": 2016317,
+      "sha256": "b159c9f5bc13a595caa4083bd9f5f47883bb6393a17ee8bdba1f44fa9c9c1e4e"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-65-zoom.jpg",
+      "width": 2019,
+      "height": 3000,
+      "bytes": 1650816,
+      "sha256": "f6794f1f5631aa6b5327dc3e4c7e62ea440ce0ce0dcee142365065769c33f187"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-66-zoom.jpg",
+      "width": 2304,
+      "height": 3000,
+      "bytes": 2049383,
+      "sha256": "13cb346c06b1aa4f214dd44df1e76c1a6adf929c60eb0d968cde684e80b6ea89"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-67-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1333434,
+      "sha256": "308ac9e90ca8ed2f68e3576ceac0c85b7409d7e7ee8754e92ae2b4ea7d5aa11a"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-68-zoom.jpg",
+      "width": 2077,
+      "height": 3000,
+      "bytes": 2484107,
+      "sha256": "0e47cb5e7820e79f5e290fc704d81389a4022fab0aef8c7fc0edb9af78cc7f98"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-69-zoom.jpg",
+      "width": 2076,
+      "height": 3000,
+      "bytes": 2225921,
+      "sha256": "1813a199426ba211f1bb78b332e50d750b73a5387f88ae10758cf59c172e7c80"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-70-zoom.jpg",
+      "width": 2016,
+      "height": 3000,
+      "bytes": 1845058,
+      "sha256": "7b6f45ea100e927a29d2b9d542563ef0e4d57d0884adb516d90974ce510b5d1e"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-71-zoom.jpg",
+      "width": 2249,
+      "height": 3000,
+      "bytes": 1896256,
+      "sha256": "106f0857bb0fd1660bdea336847b5747cc408a8c80bb6dd131ff15f0f6a85c61"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-72-zoom.jpg",
+      "width": 2230,
+      "height": 3000,
+      "bytes": 1597293,
+      "sha256": "c9c373f820aff29012082948a8894f1569b6a52f6ceded24e0938c5b61e04de8"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-73-zoom.jpg",
+      "width": 2246,
+      "height": 3000,
+      "bytes": 1894044,
+      "sha256": "f2906447d3c36e0c31373cd40060b7561214dc1c282fdbd251fa41d31f92e9eb"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-74-zoom.jpg",
+      "width": 2219,
+      "height": 3000,
+      "bytes": 2034167,
+      "sha256": "298577b371c5948dc13d408ddd3841dab5af58b2ac6e534c651834eb3ab1d524"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-75-zoom.jpg",
+      "width": 2198,
+      "height": 3000,
+      "bytes": 2077421,
+      "sha256": "32241bab386934c24a747fff5b8e5b5809e48e0bd38b6a2d439976220adfb482"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-76-zoom.jpg",
+      "width": 2275,
+      "height": 3000,
+      "bytes": 2147488,
+      "sha256": "0d945374c100a8beb6c553c5bd548504897f2101adedb32d4b7d9759b674ab04"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-77-zoom.jpg",
+      "width": 2286,
+      "height": 3000,
+      "bytes": 2145348,
+      "sha256": "e4579774b067a1e8b801b644dd500e736323dbbd6814dd79134a3377bbb8675c"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-78-zoom.jpg",
+      "width": 2287,
+      "height": 3000,
+      "bytes": 2150536,
+      "sha256": "dcb26091b089bfc5f2fb3f958d98c219105f934eaa33e59734d317d6c4ecbede"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-79-zoom.jpg",
+      "width": 2284,
+      "height": 3000,
+      "bytes": 2110855,
+      "sha256": "a9d0fed7c9e7fb8b7fc697e62c4e34ee665aa5c0a2b3213eeb6f3eb54ab4b32c"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-80-zoom.jpg",
+      "width": 2203,
+      "height": 3000,
+      "bytes": 2108633,
+      "sha256": "19fa8177133d71a8b0c118817b69a39afc2c2a123e91cba3e598e56cc63d4873"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-81-zoom.jpg",
+      "width": 2260,
+      "height": 3000,
+      "bytes": 2133449,
+      "sha256": "5247b1ff2354aa910bb0ad2df5882fe9026645c1cec25bcf0259396c64c61a32"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-82-zoom.jpg",
+      "width": 2201,
+      "height": 3000,
+      "bytes": 2031316,
+      "sha256": "4c65b875431a3d0ad590fbb879d0c4c9612f1095f1f847907ab4968ea6eb4f25"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-83-zoom.jpg",
+      "width": 2242,
+      "height": 3000,
+      "bytes": 2117012,
+      "sha256": "d2d912f30171b44e514b7e1a4312629467dabb0aabd1e8f185f240e6e4d13825"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-84-zoom.jpg",
+      "width": 2206,
+      "height": 3000,
+      "bytes": 1967913,
+      "sha256": "8df8e5339ed0736794e2e0a69f29c594ecf22dc11bbd884dbb9dca9e7b922117"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-85-zoom.jpg",
+      "width": 2221,
+      "height": 3000,
+      "bytes": 2154390,
+      "sha256": "45201d3848b7c7b432cbace864028728204d91ee001433b277586b2a1f0217d4"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-86-zoom.jpg",
+      "width": 2245,
+      "height": 3000,
+      "bytes": 2200107,
+      "sha256": "e80361e0d340aa8a93fd901d356433365c2ba7cdc1b5b5e547664965f4512cc4"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-87-zoom.jpg",
+      "width": 2223,
+      "height": 3000,
+      "bytes": 2070846,
+      "sha256": "b8edb7f38be56075174454dc534d545626b5bdbd560ea10353558a155e0a7c60"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-88-zoom.jpg",
+      "width": 2150,
+      "height": 3000,
+      "bytes": 2008946,
+      "sha256": "d80dc9f58142887130c4373b84c9cfc2a83006610b423f53e6956ea383aeb888"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-89-zoom.jpg",
+      "width": 2177,
+      "height": 3000,
+      "bytes": 2007841,
+      "sha256": "ffd800dcc7079a021921c5d1dee779f351e46e78d55951e308e7f6eb33d78ec8"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-90-zoom.jpg",
+      "width": 2217,
+      "height": 3000,
+      "bytes": 2082531,
+      "sha256": "7b1bcebcfe2a6fad69b3cd10f6748617486a82a5d4a72ecc86d06246455457a8"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-91-zoom.jpg",
+      "width": 2146,
+      "height": 3000,
+      "bytes": 1870574,
+      "sha256": "ef19aefb5ae1ff8c60272b710696d9cad2f39ee9d58dc6a21ae9c9ee2acd641c"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-92-zoom.jpg",
+      "width": 2115,
+      "height": 3000,
+      "bytes": 1952129,
+      "sha256": "bac1fd99df2301734b3ea22d8ad2acb8fb17498098de04af1c583d0b080f12ef"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-93-zoom.jpg",
+      "width": 2195,
+      "height": 3000,
+      "bytes": 2154312,
+      "sha256": "5121df59aa99318b23f47a184fe313ab49c31561486694d8a3e1bb2f3625867f"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-94-zoom.jpg",
+      "width": 2186,
+      "height": 3000,
+      "bytes": 2113733,
+      "sha256": "905ba59461ca4c57452a221b8fc86dc34c93ec862c7d3da5f916a954991fb36b"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-95-zoom.jpg",
+      "width": 2271,
+      "height": 3000,
+      "bytes": 2157037,
+      "sha256": "737f16e13343277c625c9dd212c13d3d32d83fc3371001adf7ad29e5cf4d93bc"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-96-zoom.jpg",
+      "width": 2251,
+      "height": 3000,
+      "bytes": 2155062,
+      "sha256": "f83966a722534c33df573b84ac43312887d7838911958ca8bd74e81bfb0da854"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-97-zoom.jpg",
+      "width": 2173,
+      "height": 3000,
+      "bytes": 2077567,
+      "sha256": "84d01cef0c6f191b4b06154af33d6394bc7d11ad2fa1b225a57f80b0606d3a00"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-98-zoom.jpg",
+      "width": 3000,
+      "height": 1687,
+      "bytes": 1801579,
+      "sha256": "6e49e03235420318789e8c37dffaba2bb4c2090f1b97aef55eefde4a54e0c283"
+    },
+    {
+      "path": "Images/Helmarshausen-Abbey/helmarshausen-abbey-99-zoom.jpg",
+      "width": 2607,
+      "height": 3000,
+      "bytes": 2386396,
+      "sha256": "fb3f3b1d79ee5974024d6a26118a00986436fa258ac79caa47f251324f745b80"
     },
     {
       "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-09-zoom.jpg",

@@ -1,458 +1,898 @@
 ---
 layout: entry
 title: "Helmarshausen Abbey"
-subtitle: "Benedictine abbey on the Diemel, a proprietary monastery of the bishops of Paderborn from 1017, whose goldsmiths and scriptorium produced the Paderborn portable altars and the Gospels of Henry the Lion"
-dates: "Community before 997; first church consecrated 1011; relics of St Modoald 1107; dissolved 1538"
+subtitle: "Benedictine abbey on the Diemel in northern Hesse, subject to the bishops of Paderborn from 1017, with a goldsmiths' workshop and a scriptorium of the twelfth century"
+dates: "Founded 997–1000; church consecrated 1011; relics of Saint Modoald 1107; dissolved 1538"
 century: "X"
 
 meta:
   - title: "CORE DATA"
     pairs:
-      - label: "Dedication"
-        value: "The Virgin, the Saviour and St Peter; St Modoald co-patron from 1107"
-      - label: "Type"
-        value: "Benedictine abbey; first church a three-aisled basilica with apses at both ends (consecrated 1011), later rebuilt to more than 60 metres in length"
+      - label: "Institution"
+        value: "Benedictine abbey, first dedicated to the Saviour and from the mid-twelfth century to Saint Peter and the Virgin (Fahlbusch)"
       - label: "Location"
-        value: "Helmarshausen on the lower Diemel, now part of Bad Karlshafen, county of Kassel, Hesse"
+        value: "Helmarshausen on the Diemel, now part of Bad Karlshafen, Hesse, Germany"
+      - label: "Foundation"
+        value: "Count Eckehard and his wife Mathilde, 997–1000; diploma of Otto III of 997, falsified by later additions"
       - label: "Status"
-        value: "Royal privileges of 997 (diploma probably forged or reworked); transferred to the church of Paderborn at Leitzkau in 1017"
-      - label: "Surviving remains"
-        value: "Outline of the church in the paving; an eastern range and a chapel of the conventual buildings; the chapel of St John the Baptist on the Krukenberg (1126) within the ruins of the Krukenburg"
+        value: "Royal abbey until 1017, then subject to the bishops of Paderborn"
+      - label: "Surviving buildings"
+        value: "East wing of the cloister with a chapel; a wall and two columns of the church; the ruined chapel of St John on the Krukenberg"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "The monk 'Rogkerus' is named only in a charter dated 1100 that is a thirteenth-century forgery"
-      - "The identification of Roger with Theophilus, author of De diversis artibus, is a hypothesis"
-      - "The 'Helmarshausen workshop' is a group defined by style; its boundaries are disputed"
-      - "Herimann, who signed the Gospels of Henry the Lion, is the only Helmarshausen artist securely documented by a surviving work"
-      - "The abbey church has vanished; its form is known from excavation and from Dilich's view of 1591"
+      - "The goldsmith Rogkerus is named only in a charter dated 1100 that was falsified in the thirteenth century"
+      - "Herimann is named as the maker of the Gospels of Henry the Lion in the poem on fol. 4v"
+      - "The church is known mainly from the excavations of 1964–1968"
+      - "Abbot Thietmar is called Dietmar I or Thietmar II, and his dates differ from author to author"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "944"
-        value: "Otto I gives the royal estate of 'Helmerateshusa' to the matrona Helmburg"
-      - label: "Before 997"
-        value: "Benedictine community founded by Count Ekkehard and Mathilde"
+        value: "Otto I gives a royal estate at Helmarshausen to Helmburg"
+      - label: "997–1000"
+        value: "Foundation of the monastery"
       - label: "1011"
-        value: "First church consecrated by Bishop Meinwerk of Paderborn"
+        value: "Bishop Meinwerk of Paderborn consecrates the church"
       - label: "1017"
-        value: "Henry II transfers the abbey to the church of Paderborn"
+        value: "Henry II gives the abbey to Paderborn"
       - label: "1107"
-        value: "Abbot Thietmar brings the relics of St Modoald from Trier"
-      - label: "1120s"
-        value: "Portable altars of Paderborn; Modoald cross (c. 1107 or 1120s)"
+        value: "Abbot Thietmar brings the relics of Saint Modoald from Trier"
       - label: "1126"
-        value: "Consecration of the chapel on the Krukenberg"
-      - label: "c. 1158"
-        value: "Liber vitae of Corvey made at Helmarshausen"
-      - label: "c. 1188"
-        value: "Gospels of Henry the Lion, signed by Herimann (date disputed: 1173–1189)"
-      - label: "c. 1215–1220"
-        value: "Krukenburg castle built under Abbot Conrad III; protection of Cologne from 1223"
+        value: "Consecration of the chapel of St John on the Krukenberg"
+      - label: "Mid-twelfth century"
+        value: "Rebuilding of the church with towers and vaults"
+      - label: "1220"
+        value: "Half of the town given to the archbishop of Cologne"
+      - label: "1479"
+        value: "The abbot accepts the protection of Hesse"
       - label: "1538"
-        value: "Abbey dissolved by Landgrave Philip I of Hesse"
+        value: "The monastery is dissolved"
 
   - title: "KEY WORKS"
     list:
-      - "Portable altar of Bishop Henry of Werl, c. 1120–1127 - Paderborn, Diözesanmuseum"
-      - "Portable altar from Abdinghof, c. 1120–1130 (Helmarshausen?) - Paderborn, Diözesanmuseum"
-      - "Modoald cross - Cologne, Museum Schnütgen"
-      - "Oldest Helmarshausen Gospels and its cover - Trier, Dombibliothek and cathedral treasury"
+      - "Portable altar of Paderborn Cathedral, c. 1120–1127 - Paderborn, Diözesanmuseum"
+      - "Portable altar from Abdinghof, 1120–1130 (Helmarshausen?) - Paderborn, Diözesanmuseum"
+      - "Altar cross with Saint Modoald, probably shortly after 1107 - Cologne, Museum Schnütgen"
+      - "Gospel book, Hs. 139, and its cover - Trier"
       - "Gospel book, c. 1120–1140 - Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3"
-      - "Psalter for a noblewoman - Baltimore, Walters Art Museum, W.10"
-      - "Gospels of Henry the Lion, c. 1188 - Wolfenbüttel, Herzog August Bibliothek"
-      - "Chapel of St John the Baptist on the Krukenberg, 1126"
+      - "Psalter of Henry the Lion and Matilda, 1168–1189 - London, British Library, Lansdowne MS 381/1"
+      - "Psalter, second half of the twelfth century - Baltimore, Walters Art Museum, W.10"
+      - "Gospels of Henry the Lion - Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "The Paderborn cathedral altar as Roger's 'scrinium' of 1100: rejected since the 2006 Paderborn volume"
-      - "The two Paderborn altars as works of one hand: rejected"
-      - "Gospel book of 1194 in Wolfenbüttel (Cod. Guelf. 65 Helmst.): attribution to Helmarshausen rejected on palaeographical grounds"
-      - "The Shrine of St Godehard, Hildesheim (1131–1132): made in Hildesheim, in the circle of the Helmarshausen workshop"
-      - "Theophilus identified with 'Northungus' of St Michael's, Hildesheim: a rival hypothesis"
+      - "The Paderborn cathedral altar as the scrinium of Rogkerus: accepted by von Euw, rejected by Bayer and Beuckers"
+      - "The two Paderborn altars as works of one hand: rejected by Peter"
+      - "The Abdinghof altar: Helmarshausen with a question mark in the museum's record"
+      - "The Gospels of Henry the Lion: about 1180 (panels at the site), 1185–1188 (Biermann) or about 1188 (Weigel)"
+      - "The Krukenburg: 1220–1223 (Hömberg and Biermann) or 1194–1218 (Pfaff)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Romanesque forms from the Meuse and the Rhine received in Saxony after 1100"
-      - "Metalwork in silver and niello, engraved and openwork copper, repoussé and enamel"
-      - "The 'parcelling' style of drapery shared by metalwork and illumination"
-      - "Scriptorium heir to Corvey: textile pages, ornamental frames, evangelist portraits"
-      - "Late phase for the Welf court: luxury psalters for lay use, probably on English models"
+      - "A style that divides the drapery into small fields, in metalwork and in book painting (von Euw, Worm)"
+      - "Roots on the Meuse, in Italy and perhaps in Islamic metalwork (Brandt)"
+      - "Pages with gold and silver letters on a ground painted like a textile"
+      - "The chapel of St John as a copy of the Holy Sepulchre in Jerusalem (Untermann, Biermann)"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The bishops of Paderborn, above all Meinwerk and Henry of Werl"
-      - "The cult of St Modoald and the pilgrims it attracted"
-      - "Henry the Lion, advocate of the abbey, and the women of the Welf court"
-      - "A network of confraternities with Corvey, Stavelot, St Pantaleon in Cologne and the houses of Trier"
-      - "Conflict with Paderborn, protection of Cologne, Mainz and Hesse"
+      - "Bishops Meinwerk and Henry of Werl of Paderborn"
+      - "Henry the Lion, advocate of the abbey from 1152, and Matilda of England"
+      - "Prayer links with Hersfeld, Fulda, Hildesheim, Lüneburg, Minden, Paderborn and Lund"
+      - "Protection of Cologne, then of Mainz and Hesse"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Theophilus published from the Wolfenbüttel codex in 1774; identified with Roger in 1872"
-      - "Monographs on the scriptorium of 1933 and 1972; Freise's study of Roger, 1981"
-      - "Gospels of Henry the Lion bought at Sotheby's, 1983, for Lower Saxony, Bavaria and the federal government"
-      - "Kassel volume of 2003 and Paderborn volume of 2006 ('Schatzkunst am Aufgang der Romanik')"
-      - "From the genius to the network: the workshop as a collaborative enterprise"
+      - "Theophilus discussed by Lessing in 1774 and identified with Roger by Ilg"
+      - "Studies of the scriptorium by Jansen (1933), Krüger (1972), Klemm and Hoffmann (1992)"
+      - "Excavation of the church, 1964–1968; plan marked in stone since 2006"
+      - "Symposia at Cologne (2003) and Paderborn (2005), published in 2006"
+
 scholars:
+  - title: "Dodwell, Charles Reginald"
+    url: "/scholars.html#dodwell-charles-reginald"
   - title: "Freise, Eckhard"
     url: "/scholars.html#freise-eckhard"
+  - title: "Hoffmann, Hartmut"
+    url: "/scholars.html#hoffmann-hartmut"
   - title: "Westermann-Angerhausen, Hiltrud"
     url: "/scholars.html#westermann-angerhausen-hiltrud"
-  - title: "Wolter-von dem Knesebeck, Harald"
-    url: "/scholars.html#wolter-von-dem-knesebeck-harald"
 ---
 
-## A small house of outsized consequence
+## Introduction
 
-Few monasteries of medieval Germany have so modest a physical afterlife and so large a presence in the history of art as the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> abbey of Helmarshausen. Almost nothing remains at the site, a small town on the lower Diemel shortly before its confluence with the Weser, now part of Bad Karlshafen in the north Hessian county of Kassel. Paving stones trace the outline of the vanished abbey church; an eastern range and a chapel survive from the conventual buildings; and on the spur above the town the ruins of the Krukenburg enclose the shell of a twelfth-century centrally planned chapel. Yet the objects which left this place in the twelfth century are among the most closely studied works of Romanesque art anywhere: two portable altars in the Erzbischöfliches Diözesanmuseum at Paderborn, an engraved cross in the Museum Schnütgen in Cologne, a jewelled book cover in the cathedral treasury at Trier, Gospel books in Trier, Los Angeles and Gniezno, a psalter in Baltimore, the Corvey Liber vitae in Münster, and above all the Gospels of Henry the Lion<a href="/endnotes.html#fn-henry-the-lion" class="footnote"><sup>2</sup></a> and Mathilda of England in the Herzog August Bibliothek at Wolfenbüttel. That book was sold at Sotheby's in London on 6 December 1983 for a price reported as £8,140,000. According to the published sale record it remained the most expensive book in the world until the Codex Leicester was sold by Christie's on 11 November 1994.
+Helmarshausen was a Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> abbey on the river Diemel, close to its meeting with the Weser. The place is now part of Bad Karlshafen, in northern Hesse. The abbey was founded at the end of the tenth century, came under the bishops of Paderborn in 1017 and was dissolved in 1538.
 
-The significance of Helmarshausen has always been bound up with a name. The monk Roger, "Rogkerus" in the single documentary source that mentions him, has served since the nineteenth century as one of the very few named artists of the early twelfth century north of the Alps, and he has been identified with the author who called himself "Theophilus, humilis presbyter" and wrote the most comprehensive technical treatise on the arts to survive from the Middle Ages. The scholarship of the last four decades has turned both Roger and the abbey from fixed points into problems. The primary sources allow a fairly precise account of the foundation, the political fortunes, the relic cult, the workshops and the decline of Helmarshausen, and the image of the abbey has moved from a romantic portrait of the monk-artist towards an understanding of collaborative production within a network of monasteries, bishops and princes.
+In the twelfth century Helmarshausen was a place of goldsmiths and painters. A group of metalwork is connected with its workshop: two portable altars in Paderborn, an engraved cross in Cologne and the cover of a Gospel book in Trier. Its scriptorium made Gospel books, psalters and, for Duke Henry the Lion, the most famous of its manuscripts, signed by the monk Herimann.
 
-## Foundation and the first decades (944–1017)
-
-The place enters the written record before the monastery does. In 944 King Otto I gave a royal estate at "Helmerateshusa" to a noblewoman, a matrona named Helmburg. By the later tenth century the property had passed to a Count Ekkehard, usually identified as a member of the Reinhausen family, and to his wife Mathilde. Local tradition holds that the couple were moved to found a monastery by the death of their young son; the firmer evidence is that a Benedictine community dedicated to the Virgin, the Saviour and St Peter existed here before 997. The historical gazetteer of Hesse records the settlement successively as a villa in 944, a locus in 997 and, around 1000, an oppidum. The last term comes from the abbey's own early twelfth-century translation narrative, whose opening words, "Est oppidum in provincia Saxoniae", place Helmarshausen firmly in the Saxon world rather than in the Hessian identity it would acquire much later.
-
-The foundation was placed under royal and papal protection with unusual speed. A diploma in the name of Otto III dated 997 confers market, mint and toll rights together with immunity on the same terms as the great Carolingian abbey of Corvey downstream on the Weser. Pope Silvester II is recorded as approving the foundation, and the gazetteer of Hessian monasteries notes a further papal confirmation by Benedict VIII in 1014. Coins struck at Helmarshausen survive, so the mint was no paper privilege. The diploma itself, however, needs critical handling: the text published in the Monumenta Germaniae Historica is flagged in the Hessian gazetteer as "vermutlich Fälschung", probably a forgery, or at least reworked in the abbey's later interest. This is the first sign of a problem that runs through Helmarshausen's documentary history. The abbey that became famous for the artistry of its scribes became equally notable for the creativity of its archive, and a careful modern historian of the house has called it a "convent of calligraphers, artists and forgers".
-
-The early fabric is known from excavation. The first church, built after 997, was a three-aisled basilica with apses at both east and west ends, a type characteristic of Ottonian Saxony. It was consecrated in June 1011 by Bishop Meinwerk of Paderborn, the great builder-bishop of the early eleventh century, an event that foreshadows the decisive turn of the abbey's constitutional history six years later.
-
-## Between empire and bishop: Meinwerk, Leitzkau and the advocates
-
-The imperial status granted in 997 proved short-lived. When Count Ekkehard's heirs complained to Henry II that the foundation had stripped them of their rights, the case came before an assembly of princes at Leitzkau in 1017, and the emperor resolved it by transferring the abbey to Bishop Meinwerk and the church of Paderborn. The decision was not quietly accepted. Among the disappointed heirs was Thietmar, brother of the Billung duke Bernhard II of Saxony, who answered the judgment by raiding Paderborn territory; a final settlement was reached only in 1024. From then on Helmarshausen was in practice a proprietary monastery of the bishops of Paderborn, who promoted it, consecrated its buildings and used it as a seat of archidiaconal authority over the lower Diemel and the adjoining Weser region. Its abbots never forgot that the house had begun as a royal abbey.
-
-The bond with Paderborn also linked Helmarshausen to one of the most ambitious artistic programmes of the eleventh-century Empire. The Life of Meinwerk records that the bishop sent Wino, the second abbot of Helmarshausen, to Jerusalem to bring back the measurements of the church of the Holy Sepulchre, and the Busdorf church that Meinwerk built at Paderborn, consecrated in 1036, was conceived as a copy of the Jerusalem rotunda. Helmarshausen was thus involved from its earliest decades in the transfer of architectural forms across great distances, and its own later Jerusalem chapel on the Krukenberg would carry the same idea into the twelfth century.
-
-Secular protection was organised through advocacy. The counts of Northeim and then the counts of Winzenburg held the office of advocate (Vogt) in succession, and in the twelfth century it passed to Henry the Lion, duke of Saxony and Bavaria, until his fall in 1180. The patronage that produced the most famous Helmarshausen manuscript thus came from the man who was, for several decades, the abbey's lay protector. The convent also attracted donations from a wide circle of regional nobility, among them the counts of Reinhausen, Poppenburg, Schwalenberg, Dassel and Ziegenberg and the Malsburg and Padberg families. These gifts, recorded in the abbey's tradition book now preserved at Marburg, gave the house the material base for rebuilding its church and supporting its workshops.
-
-## Abbot Thietmar and the coming of St Modoald (1107)
-
-The decisive turn in the abbey's fortunes, and in its artistic history, came under Abbot Thietmar, who ruled from about 1080 to 1112. His great achievement was the acquisition of relics, above all the bones of St Modoald, a seventh-century bishop of Trier, which he obtained in 1107 from the collegiate church of St Paulin in Trier, where they had lain since a translation of 1047–49. Thietmar also brought back relics of the Trier bishop Abrunculus and of St Auctor, whose cult would later have a significant afterlife in Brunswick. Modoald became co-patron of the abbey alongside St Peter.
-
-The event is documented by the Translatio s. Modoaldi, composed at Helmarshausen between 1107 and 1112, attributed in the standard repertory of German medieval sources to a Helmarshausen author of Thietmar's circle, and dedicated to Abbot Stephen of Saint-Jacques at Liège. At Thietmar's request Stephen had written a Life of Modoald, already judged by nineteenth-century source critics to be historically almost worthless, a work of hagiographic invention that even made Modoald a kinsman of the Carolingians. The Translatio is a different matter. It opens with an account of the foundation and early history of Helmarshausen, narrates the abbot's negotiations and journeys to Trier, and follows the relics through the Eifel to Cologne, where the cortège stopped at the Benedictine abbey of St Pantaleon, and on through Soest and Paderborn to the Diemel. Printed in the Acta Sanctorum and edited by the Monumenta Germaniae Historica in the twelfth volume of the Scriptores, with a separate collection of Modoald's miracles, it has been read both as a source for the topography and sacred furnishings of Trier around 1100 and as evidence of the "spiritual network" that bound Helmarshausen to the monasteries of the Rhine and Meuse.
-
-For the art historian the Translatio matters in two ways. It describes the setting into which the relics were received, mentioning the textile hangings that adorned the walls of the abbey church on their arrival. More importantly, the translation explains why Helmarshausen suddenly needed and could afford precious objects on a new scale: pilgrims came in hope of miracles, gifts of money and land followed, and a saint of this rank required a shrine, liturgical books and altar furnishings. The shrine of Modoald does not survive, but contributors to the 2006 Paderborn colloquium volume have argued that this lost reliquary was the principal project of the Helmarshausen goldsmiths and perhaps the very reason a skilled metalworker was recruited from the west. The stop at St Pantaleon has in turn become a cornerstone of the reconstructed biography of Roger.
-
-## The goldsmith workshop and the problem of Roger
-
-The name of Roger rests on one sentence in one document: a charter in the name of Bishop Henry II of Paderborn<a href="/endnotes.html#fn-henry-ii-of-werl" class="footnote"><sup>3</sup></a>, a member of the comital house of Werl who held the see from 1084 to 1127, dated 1100 and recording the bishop's dealings with Helmarshausen. In it the bishop refers to a "scrinium, quod nostro sumptu frater eiusdem ecclesie Rogkerus satis expolito opere in honorem sancti kyliani atque liborii fabricauerat", a shrine which Brother Rogkerus of that same church had made at the bishop's expense, in highly polished work, in honour of Saints Kilian and Liborius, the patrons of Paderborn cathedral. A 1916 study of the "Rogerus altars" connected the scrinium with the silver portable altar of Henry of Werl in the Paderborn cathedral treasury, a connection that held for most of the twentieth century and made the altar the anchor of an entire oeuvre.
-
-The charter, however, is not what it claims to be. Diplomatic criticism had long recognised that the document dated 1100 is a later fabrication; the Enciclopedia dell'Arte Medievale dates the forgery to around 1215, and the review literature describes it as falsified in the thirteenth century. For decades scholars accepted the forgery while trusting its information about Roger. A diplomatic reassessment in the 2006 Hirmer volume changed the terms of the debate. The review in *sehepunkte* describes it as amounting to "einer Destruktion bisheriger Gewissheiten", a destruction of previous certainties. Its author pointed out that "scrinium" is an unusual word for a portable altar, that the charter singles out Kilian and Liborius whereas the cathedral altar gives the Virgin pride of place, and that the document speaks of the bishop restoring (restituimus) the scrinium, together with a golden cross, to the monastery. The older reading, in which the bishop paid for the two works with property, could not stand; the charter looks instead like part of the abbey's thirteenth-century effort to claim treasures that had remained at Paderborn, and at least the cross evidently did remain there. The volume was reviewed in sehepunkte 7 (2007), no. 10, by an art historian of the Institut für Kunstgeschichte at the University of Stuttgart. In that reviewer's words, one can no longer believe that the cathedral altar is the scrinium of Henry of Werl, yet the origin of the works in the Helmarshausen workshop "ist jedoch kaum zu bezweifeln", is scarcely to be doubted.
-
-The fullest biography of Roger was built from the commemorative books of the monasteries. In a long study published in Frühmittelalterliche Studien in 1981, "Roger von Helmarshausen in seiner monastischen Umwelt", the historian <a href="/scholars.html#freise-eckhard">Eckhard Freise</a> used confraternity lists and necrologies to place a monk of this name in a precise setting. On his reconstruction Roger was first a monk at Stavelot in the Meuse valley, one of the centres of Mosan art; around 1100 he moved to St Pantaleon in Cologne; and in 1107, perhaps with Modoald's relics, he came to Helmarshausen. Freise also identified the goldsmith with a deceased monk "Roggerus" entered among the Helmarshausen brethren in the Liber vitae of Corvey, itself decorated at Helmarshausen around 1158; if the identification holds, Roger was dead by then. The reconstruction is elegant and fits the strongly Mosan and Rhenish character of the Helmarshausen metalwork, but it remains a chain of prosopographical inferences: names in memorial books are rarely unique, and the decisive link to the Paderborn altar has now been loosened. The commemorative sources were re-examined in the chapter on memorial books and necrologies (pp. 28–41) of the 2006 Hirmer volume. That re-examination kept Freise's monastic setting while treating the biographical details as hypothesis.
-
-Recent catalogues therefore speak more cautiously of a "Helmarshausen workshop" or a "Roger group". <a href="/scholars.html#westermann-angerhausen-hiltrud">Hiltrud Westermann-Angerhausen</a>, who co-edited the 2006 Paderborn volume and examined the two Paderborn altars in a separate study, has criticised both the older and the newer image of Roger and shifted attention to the objects themselves, their makers' intentions and the conditions of production available to them. The goldsmith remains a historical possibility, but neither the objects nor the documents can carry the weight of the personal style once attributed to him.
-
-## The portable altars of Paderborn and the works around them
-
-The cathedral portable altar (Paderborn, Hoher Dom, inv. DS 2), now shown in the Diözesanmuseum, is dated by the museum to "Helmarshausen, um 1120–1127". It is an oak box about 34.5 cm long, clad in partly gilt silver, engraved and nielloed, with gold and silver filigree, gemstones and pearls, a front in repoussé, bronze feet and an altar stone of green verde antico. On one narrow end Christ sits as Judge and Creator on the rainbow within a circular glory, flanked by Kilian and Liborius, whose relics had come to Paderborn from Würzburg and Le Mans in the period of the Saxon conversion. On the opposite end the Virgin, patroness of the cathedral since its Carolingian foundation, raises her hands in prayer between John and James, and along the long sides five enthroned apostles sit under arcades, with Peter and Paul at the centre. The top plate, framed by the evangelist symbols, carries two engraved scenes: the donor, Henry of Werl, censing the altar while holding his crozier, with the verse "Let my prayer rise like incense before your face, Lord God" (Ps. 141:2), and his predecessor Meinwerk raising the chalice, with "I will take the cup of salvation and call upon the name of the Lord" (Ps. 116:13). A metrical inscription around the base plate names the gift: Bishop Henry offers this ornamented gift to the holy Mary in pious devotion, so that he may not be shut out of eternal life, and asks Liborius and Kilian to stretch out their hands to him.
-
-The museum reads the iconography convincingly as a statement of legitimacy. Henry of Werl held his see during the Investiture Controversy and his position was contested; showing him at the altar with the crozier, which the celebrant would normally hand to the deacon, says that here stands a rightful bishop, and pairing him with the revered Meinwerk places him in an unbroken line of Paderborn's great pastors. The altar's later history is equally revealing. By the seventeenth century at the latest it had a lock and hinges and served as a reliquary, and Prince-Bishop Dietrich Adolf von der Recke (1650–1661) turned its interior into a display of relics. A nineteenth-century inventory calls it the "Markuskasten" and records that it was carried in the mounted rogation procession on St Mark's day; technical examination found that the gilding at the centre of the underside, which shows St Liborius under a turreted arcade, has been completely worn away and the plate deformed, apparently by repeated contact with a saddle pommel.
-
-The second Paderborn altar comes from the Benedictine abbey of Abdinghof, west of the cathedral. After secularisation it passed to the Franciscans and is now on loan to the Diözesanmuseum (inv. PR 50), whose catalogue is notably more cautious about its origin: "Westfalen oder Wesergebiet (Helmarshausen?), 1120–1130". Instead of silver and niello the oak box is covered on all four walls with gilt copper in opus interrasile, the openwork technique in which the background is cut away. On the top plate the abbey's patrons Peter and Paul stand under arcades with Felix and Blasius, whose relics the altar contained, and the long sides narrate the martyrdoms in crowded scenes: Felix of Aquileia is beheaded and Blasius of Sebaste is torn with iron combs. The figure of Felix and part of the foliage on the top are nineteenth-century restorations, a warning against reading every detail as original.
-
-A detailed comparison of motifs and stylistic devices in the 2006 Hirmer volume, summarised in the sehepunkte review, concluded that the two altars are not by the same hand. It grouped the cathedral altar with two works generally accepted as Helmarshausen products and set the Abdinghof altar apart. The first is the so-called Modoald cross in the Museum Schnütgen in Cologne (inv. G 579), a sheet of engraved and gilt copper about 42 by 33.5 cm that once formed the back of a lost jewelled cross, with the evangelist symbols at the ends of the arms, the Lamb of God at the centre and St Modoald on the shaft; the museum dates it to around 1107, while other catalogues place it in the 1120s. The second is the cover of the oldest Helmarshausen Gospel book in the Trier cathedral treasury (Hs. 139), an assembly of gilt copper figures in repoussé, gemstones and rock crystal that the treasury presents as a book cover "of Roger of Helmarshausen" and whose enamels agree strikingly with the instructions of the Theophilus treatise. Other contributors stressed the shared "parcelling" style of the Helmarshausen metalwork and book painting, in which surfaces are divided into small, sharply bounded fields, and showed how much the workshop owed to Mosan, Cologne, Italian and even Islamic models. The influence of Helmarshausen can in turn be traced in Hildesheim, notably in the disc crosses of the cathedral treasury of about 1120–1140.
-
-The most consequential result concerns dating. Once the altar is detached from the forged charter of 1100, nothing obliges us to place the group at the start of the century. A stylistic dating to the 1120s and 1130s, argued in the same volume and accepted by its principal reviewer, fits the objects far better, and the museum's dating of 1120–1127 reflects this consensus. As that reviewer put it, all the relationships built on the supposedly secure date of the Paderborn altar have to be revised, and the chronology of Romanesque metalwork in the first half of the twelfth century redrawn.
-
-## Theophilus and De diversis artibus
-
-Much of the fame of Roger, and therefore of Helmarshausen, comes from his supposed identity with Theophilus. Under the pseudonym "Theophilus, humilis presbyter" there survives a Latin treatise in three books, known as De diversis artibus or Schedula diversarum artium, which gives detailed instructions for almost every kind of medieval artistic production. The first book deals with painting: pigments, inks, binding media and the laying of gold on parchment and walls. The second treats glass, from furnaces and the blowing of vessels to the design and painting of windows. The third and longest, clearly the work of someone with first-hand knowledge of the craft, covers metalwork, from the setting up of a workshop and the making of tools to chalices, censers, niello, cloisonné enamel, filigree, gem setting, the casting of bells and the building of organs.
-
-Each book opens with a prologue, and these prologues are important twelfth-century reflections on the religious value of skilled labour. Artistic skill is presented as a divine gift, inherited by human beings from the first creation, to be exercised in the service of God's house without pride or greed. In the prologue to the first book the author advertises the range of his compilation: the reader will find whatever Greece possesses in kinds and mixtures of colours; whatever another land knows of enamel and niello, the manuscripts differing between Tuscia and Ruscia; whatever Arabia shows in work of casting, chasing and engraving; whatever Italy decorates with gold in vessels and in the carving of gems and ivory; whatever France loves in its precious variety of windows; and whatever industrious Germany approves in work of gold, silver, copper and iron, of wood and of stone. The passage is a programme rather than a factual geography, the claim of a self-conscious author to gather the techniques of the known world into a single body of knowledge.
-
-The textual tradition is old and broad. A Viennese manuscript (Österreichische Nationalbibliothek, Cod. 2527) and a Wolfenbüttel manuscript (Herzog August Bibliothek, Cod. Guelf. 69 Gud. lat.) both date from the twelfth century, the latter from St Pantaleon in Cologne, a provenance that sits suggestively beside Freise's reconstruction of Roger's career. The most complete text is in London (British Library, Harley MS 3915), written in north-west Germany early in the thirteenth century and later owned by Nicholas of Cusa. A 2010 University of Michigan doctoral dissertation, "Theophilus' On Diverse Arts: The Persona of the Artist and the Production of Art in the Twelfth Century", counts eight nearly complete copies, two of them from the mid-twelfth century, and seventeen further witnesses with incomplete texts or excerpts. The modern reception of the work began at Wolfenbüttel. In 1774 the ducal librarian of the Herzog August Bibliothek, in office there since 1770, published extracts from the Gudian codex in his essay "Vom Alter der Ölmalerey aus dem Theophilus Presbyter". In 1872, according to the Neue Deutsche Biographie, the Viennese art historian who went on to edit the treatise in 1874 read the words "qui et Rugerus" ("who is also called Rugerus") attached to the author's name in the Vienna manuscript and identified Theophilus with [Roger of Helmarshausen](/Content/Artists/XI-c/Roger-di-Helmarshausen.html). This founded the long-lived hypothesis of a practising and literate monk-craftsman who headed a Saxon workshop and was a key figure in the emergence of Romanesque style in Germany. Even the status of that note is contested: the Dictionary of Scientific Biography describes it as a seventeenth-century addition on the title page, while other recent studies read it as part of the prologue signature.
-
-Freise's prosopographical work gave the identification new support in 1981, but the consensus has since moved in the opposite direction. The 2016 article on Theophilus in the Neue Deutsche Biographie states plainly that the author-and-workshop hypothesis has been called into question by recent research, and that interest has shifted to the character of the text and its complex transmission: the treatise passes on traditional and contemporary practice to a literate public, reflects the twelfth-century revaluation of the mechanical arts, and in its encyclopaedic arrangement points to the context of natural-philosophical, technical and medical writing shaped by Arabic learning since the mid-eleventh century. The same article reports a rival hypothesis based on a fifteenth-century Helmstedt codex (Wolfenbüttel, Cod. Guelf. 1127 Helmst.) whose excerpts from the first two books are attributed to "Northungus humilis Theophilus", a name borne by a priest-monk of St Michael's at Hildesheim who appears in the cathedral necrology under 11 September and who may have compiled a late-twelfth-century medical treatise preserved at Bamberg. Whether the Schedula is the work of a single author at all is now also doubted.
-
-The relationship between the treatise and the abbey's works should therefore be described as one of affinity rather than authorship. The techniques Theophilus describes, especially niello, engraved silver, openwork copper and cloisonné enamel, are precisely those seen in the Paderborn altars and the Trier cover, and specialists have repeatedly noted agreements in detail, so the Schedula remains the most important single text for understanding how such objects were made. Hiltrud Westermann-Angerhausen, writing with a philosopher in the 2006 volume under the title "Ein Handbuch mittelalterlicher Kunst? Zu einer relecture der Schedula diversarum artium", has proposed reading the text as a literary and theological construction rather than a workshop manual. Even so, as its reviewer observed, the volume as a whole was not willing to draw a sharp line between the Helmarshausen Roger and Roger-Theophilus. The cautious conclusion is that Roger may have been Theophilus, that the treatise and the workshop drew on a shared culture of technique, and that neither the charter nor the manuscript note proves the identity.
-
-## The scriptorium: from Corvey's heir to a supra-regional workshop
-
-If the goldsmiths' work stands at the beginning of Helmarshausen's artistic fame, the scriptorium sustained it far longer. A modern account is <a href="/scholars.html#wolter-von-dem-knesebeck-harald">Harald Wolter-von dem Knesebeck</a>'s "Buchkultur im geistlichen Beziehungsnetz. Das Helmarshausener Skriptorium im Hochmittelalter", published in the 2003 Kassel volume on the abbey's book culture and goldsmith work. It builds on a monograph of 1933 on Helmarshausen illumination in the age of Henry the Lion, a three-volume study of 1972 on the abbey's writing and painting workshop, and the palaeographical census of books and charters from Helmarshausen and Corvey published by the Monumenta Germaniae Historica in 1992. Its central argument is announced in its title: Helmarshausen book culture must be understood within a network of confraternities, relic exchanges, patronage and commissions, rather than as the output of an isolated house.
-
-In the twelfth century Helmarshausen took over from Corvey the role of the leading centre of book production in northern Germany, producing charters as well as luxury manuscripts between about 1120 and 1200. The beginnings of its style lie in close contact with the Rhine and Meuse, the same orientation seen in the metalwork, and through the reception of western models Romanesque book painting entered Saxony at Helmarshausen around 1120–1130. Collaboration with other houses was part of the system: in some cases ornament was cultivated at Helmarshausen while figural decoration was supplied elsewhere, and Helmarshausen manuscripts were delivered to distant patrons. Around the middle of the century output grew while the circle of patrons narrowed to Saxony and lay patrons appeared in increasing numbers. In the last quarter of the century commissions from Henry the Lion brought a renewed flowering and a new type of book, the luxury psalter for lay use, probably on English models.
-
-Several surviving manuscripts allow this development to be followed. The Gospel book in the J. Paul Getty Museum (Ms. Ludwig II 3), formerly Dyson Perrins MS 120, is dated by the museum to about 1120–1140; its leaves measure 22.9 by 16.5 cm, and it has painted architectural frames for the canon tables and an evangelist portrait and decorated text opening for each Gospel. A Morgan Library exhibition text describes how its evangelist portraits combine new styles from the Rhine-Meuse region with local Saxon tradition: the Luke portrait is drawn in strong outlines with nested V-folds and heavy bands of shading, while the facing page imitates textile patterns cultivated at nearby Corvey in the tenth century. In the Trier cathedral treasury the manuscript census of Rhineland-Palatinate distinguishes an "oldest" (Hs. 139) and a "middle" (Hs. 138) Helmarshausen Gospel book, together with a Gospel book from Abdinghof. A study of the textile pages in Hs. 138 and 139 has shown that their miniatures were painted on separate bifolia, which complicates any simple choice between Paderborn and Helmarshausen as place of origin and supports a model of divided labour. A later Trier Gospel book (Hs. 142), probably painted at Helmarshausen around 1195, shows a clear change of style under English and Byzantine influence, its narrative scenes even drawing on models of the older Winchester school.
-
-Further afield, a Helmarshausen Gospel book in Gniezno is the subject of a detailed study of its programme and iconography published in 2002/2003, and the Gniezno Archdiocesan Archive lists among its treasures a twelfth-century Gospel book attributed to the Saxon-Westphalian school of Helmarshausen. The Walters Art Museum in Baltimore owns a small Helmarshausen psalter (W.10) of the second half of the twelfth century, with three miniatures of very high quality, made for the private devotion of a noblewoman whose portrait appears on fol. 6v. Because the portrait has no inscription and the facing page is missing, her identity remains open; Gertrud, daughter of Henry the Lion, Clementia of Zähringen, his first wife, and Mathilda, his second, have all been proposed. Wolfenbüttel holds a Gospel book dated 1194 (Cod. Guelf. 65 Helmst.) whose attribution to Helmarshausen has been rejected on palaeographical grounds by the editor of the 1992 census, a reminder that the boundary of the "Helmarshausen school" is still under negotiation.
-
-The Liber vitae of Corvey (Münster, Landesarchiv NRW, Msc. I 133) is a key document for both the scriptorium and the Roger question. Made at Helmarshausen around 1158 for the neighbouring abbey, this parchment book of 192 leaves with a dedication miniature contains lists of Corvey's abbots and of the monks professed under them from 822 to 1146, a register of the dead, and the names of the houses joined to Corvey in prayer confraternity, including Helmarshausen itself. A Helmarshausen-made book thus preserves the list in which Freise found his "Roggerus", a neat example of how the abbey's artistic and memorial cultures were bound together. After the Reformation the abbey's books were dispersed, and its manuscripts and fragments now lie in Marburg, Darmstadt, Göttingen, Wolfenbüttel, Berlin and Trier, and also in Copenhagen, Uppsala, London, Baltimore and Los Angeles; the Royal Library in Copenhagen keeps a distinct group of fragments catalogued as "Helmarshauseniana", most of them reused as wrappers for documents in the sixteenth and seventeenth centuries.
-
-Production of luxury manuscripts ended around 1200. Wolter-von dem Knesebeck explains the end through several factors working together: a division of labour within the scriptorium, visible in the late Trier Gospels; a break with Romanesque tradition that never found its way into the emerging Gothic idiom; the competition of scriptoria in the episcopal cities, some of them lay workshops closer to the book market; and the absorption of the abbey's energies in its struggle with Paderborn over the restoration of its imperial status.
-
-## The Gospels of Henry the Lion
-
-The Gospels commissioned by Henry the Lion and Mathilda of England<a href="/endnotes.html#fn-matilda-of-england-saxony" class="footnote"><sup>4</sup></a> are generally regarded as the principal work of twelfth-century Romanesque illumination in northern Germany. The book is held by the Herzog August Bibliothek as Cod. Guelf. 105 Noviss. 2° and is co-owned by the federal government, Lower Saxony, Bavaria and the Stiftung Preußischer Kulturbesitz, which is why it also carries the Munich shelfmark Clm 30055. The library's catalogue describes a parchment manuscript of 225 leaves (226 in most of the literature), measuring 34.2 by 25.5 cm, made at Helmarshausen around 1188. The usual count of fifty full-page miniatures includes seventeen canon tables, four evangelist portraits and nine decorated pages alongside twenty figural pictures, and the text is articulated by some fifteen hundred smaller initials.
-
-The manuscript names its makers. On fol. 4v a Latin dedication poem of twenty hexameters in gold capitals praises Duke Henry and his consort, recalls his descent from Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>5</sup></a> and the gift of Mathilda by England, and declares that "this book shining with gold" is offered to Christ in hope of eternal life: "Inter que Christe fulgens auro liber iste / offertur rite spe perpetue tibi vite". The last three lines record that the work was carried out at the command of Abbot Conrad of Helmarshausen, acting on the duke's order, and end with the signature "Petre tui monachi liber hic labor est Herimanni", "this book, O Peter, is the labour of your monk Herimann", Peter being the patron of the abbey. Herimann's name is thus attested by the manuscript itself, and he is the one Helmarshausen artist whose responsibility for a surviving work is beyond dispute.
-
-The book was destined for the altar of the Virgin in the collegiate church of St Blasius at Brunswick, the Welf foundation that Henry rebuilt from 1173 as the setting for his memoria and tomb. The dedication image on fol. 19r shows the ducal couple led by St Blasius and St Aegidius into the presence of the enthroned Virgin. The coronation image on fol. 171v is the manuscript's most discussed page. Above, Christ unrolls a scroll among apostles, saints and bishops; below, two crossed hands descend from heaven to place crowns on the heads of the kneeling duke, who holds the Gospel book, and of Mathilda, surrounded by their ancestors, among them Emperor Lothar III and Richenza on the duke's side and King Henry II of England<a href="/endnotes.html#fn-henry-ii" class="footnote"><sup>6</sup></a> and the Empress Matilda on hers. The figures carry crosses, and scrolls promise that those who venerate the saints will be established in life.
-
-The meaning of the crowns cannot be separated from the date of the book, and the date has been fiercely contested. Some scholars, and the 1983 sale catalogue, placed the book around 1173–1175, at the height of Henry's power, when the crowns could express royal ambitions before his conflict with Frederick Barbarossa<a href="/endnotes.html#fn-barbarossa" class="footnote"><sup>7</sup></a>. Since the 1980s the majority has preferred a date around 1188, after the duke's fall and exile, linking the book to the consecration of the Marian altar in that year; on this reading the crowns are eschatological, the crowns of life promised to the just, and the image becomes a statement of hope for heavenly reward from a dynasty stripped of its earthly rank. Wolter-von dem Knesebeck supports the late dating on stylistic grounds, and his study "Göttliche Weisheit und Heilsgeschichte" reads the cycle of miniatures as a structured theology of salvation history centred on divine Wisdom. The Heidelberg historian who wrote the companion study in the 2003 volume, on the Welf images in the book, prefers to leave the span 1173–1189 open, a fair reflection of a debate that rests on interpretation rather than on a dated document.
-
-The book's later history is a chapter in the history of European collecting. At an unknown date it reached the cathedral chapter of Prague, where it was by 1593 at the latest, and in 1594 it was rebound at the expense of Georg Barthold Pontanus von Breitenberg, dean of St Vitus; the surviving binding has a front board of dark red silk velvet containing relics of Saints Sigismund and Mark and bears the dean's arms. In 1861 King George V of Hanover bought it from the chapter for his Guelph museum. After Prussia's victory in 1866 it went with the family's private property to Schloss Cumberland at Gmunden in Austria, where, as the "Gmunden Gospels", it was last made available for study in 1932/33, and its whereabouts were then unknown for almost forty years. In August 1983 an unnamed consignor offered it at Sotheby's in London. On 6 December 1983 it was bought for about 32.5 million Deutschmarks, a price reported in sterling as £8,140,000, with funds from Lower Saxony, Bavaria, the federal government and the Stiftung Preußischer Kulturbesitz and substantial public donations. Exhibited at Brunswick in 1985, the book is now at Wolfenbüttel, which makes it available in full digital reproduction.
-
-## The Krukenburg and the architecture of Helmarshausen
-
-The abbey church has vanished, but its excavated plan and later views give some sense of its scale. After several building phases the church, begun as the double-apsed basilica consecrated in 1011, reached a length of more than sixty metres, its rebuilding financed by the donations that followed the arrival of Modoald's relics. A view of the abbey with the Krukenburg by Wilhelm Scheffer, called Dilich, of 1591 is the principal visual record of the complex before the church partly collapsed in 1604; in 1749 its stones were reused for a large tithe barn.
-
-The most important surviving monument of the abbey's architectural ambitions stands on the Krukenberg above the town: the chapel of St John the Baptist. Its cruciform plan is formed by four lower, barrel-vaulted arms around a rotunda more than thirteen metres in diameter, originally domed, with a stair tower at the side. Its model was the church of the Holy Sepulchre, and the excavations of 1934–1939 found that the crypt held a replica of the Holy Sepulchre itself. The chapel was consecrated in 1126 as a foundation of Bishop Henry of Werl, built according to local tradition as a substitute for a vowed pilgrimage to the Holy Land; some regional accounts add that the consecration was performed by Bishop Sigward of Minden. The building belongs to the tradition of Meinwerk's Busdorf church, in which Helmarshausen had been involved through Abbot Wino's journey a century earlier. Whether a wooden baptismal church of the Carolingian mission stood on the hill before it, as regional writers claim, cannot be proved from the written record. Regional heritage literature describes the chapel as the most completely preserved Romanesque copy of the Holy Sepulchre north of the Alps.
-
-The castle that now surrounds the chapel is a century later. It was built in about 1215–1220 under Abbot Conrad III, first mentioned in 1220, and enlarged with the "Paderborn house" of 1338 and a residential tower of 1401–1415; it decayed after 1617. The fortification belongs to a phase in which the abbey sought armed protection against its own diocesan bishop, and the juxtaposition of a twelfth-century Jerusalem chapel and a thirteenth-century castle is a fitting emblem of the abbey's fortunes, as spiritual prestige gave way to territorial politics.
-
-## Forgers, protectors and the long decline (c. 1150–1538)
-
-From the second half of the twelfth century the relationship with Paderborn deteriorated sharply. Under Abbot Conrad II, the abbot named in the dedication poem of the Gospels, the abbey produced forged documents to support its claim to independence, so that the scriptorium which wrote some of the finest books of Saxony also wrote tendentious charters. Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>8</sup></a> confirmed Helmarshausen's subjection to Paderborn around 1160. The dispute reached its climax in 1191, when Pope Celestine III<a href="/endnotes.html#fn-pope-celestine-iii" class="footnote"><sup>9</sup></a> confirmed the abbey's possessions and privileges and the newly elected Abbot Thietmar III refused investiture from Bishop Bernhard II of Paderborn, who excommunicated him. The forged charter dated 1100, with its account of Roger's scrinium, belongs to this continuing effort to assert the abbey's rights. Eckhard Freise's characterisation of the house as a "convent of calligraphers, artists and forgers" captures this unity of artistic, memorial and documentary production.
-
-The conflict drew in a more powerful neighbour. Archbishop Engelbert I of Cologne, extending the ducal authority of his church in Westphalia towards the Weser, exploited the quarrel. Around 1220 the abbey ceded half of the town of Helmarshausen to Cologne in return for protection, and in 1223 it formally placed itself under that protection despite the economic losses involved. The town was fortified, the Krukenburg was built, and Helmarshausen became one of Cologne's most important outposts on the Weser; it acquired urban status around 1230, and the archbishop confirmed its rights in 1254. The arrangement collapsed with Cologne's power after the defeat at Worringen in 1288. By 1326 Bishop Bernhard V of Paderborn had regained spiritual supervision of the abbey and come into possession of Cologne's half of the town and of the Krukenburg, and Abbot Reimbold turned to the archbishopric of Mainz, to which he sold half of the part of the town still held by the abbey.
-
-These manoeuvres went together with internal decline. Income no longer sufficed, and more and more properties were pledged or sold. After the Mainz–Hesse war of 1427 the landgraves of Hesse brought the Mainz possessions of the region under their control, and in 1479 the abbot had to place himself under landgravial protection. The once imperial abbey had become a minor monastic lordship caught between Paderborn, Cologne, Mainz and Hesse, and it had long since ceased to produce art of supra-regional importance.
-
-## Dissolution and afterlife
-
-The end came with the Reformation in Hesse. Landgrave Philip I dissolved the abbey in 1538; some accounts give 1540 for the effective end of the convent. A long legal dispute with Paderborn followed, ending only in 1597 when the bishopric renounced its rights. The landgrave established a tithe office in the conventual buildings, and the abbey's properties were granted as fiefs to noble families. In 1848 the town took over the surviving buildings for use as a school, and since 1965 they have housed a Protestant kindergarten and a youth centre. The objects dispersed far more widely than the buildings: the Paderborn altars stayed in the city for which they were made, the Modoald cross went to Cologne, the Trier cover and Gospel books remained in the Trier treasury, and the Gospels of Henry the Lion travelled from Brunswick to Prague, Hanover, Gmunden, London and finally Wolfenbüttel. Locally, the memory of the abbey is cultivated by a civic heritage association, a facsimile of the Gospels in the local museum, and an archaeological trail leading from the abbey site to the Krukenburg.
-
-## Historiography: from the genius to the network
-
-The historiography of Helmarshausen can be read as a gradual movement away from the personalisation of artistic achievement. The first phase, from the Enlightenment publication of Theophilus at Wolfenbüttel to the Viennese identification of Theophilus with Roger in 1872, produced the figure of the monk-artist who both made and theorised art, an image that suited nineteenth-century ideas of individual creativity. In the 1916 study of the Paderborn altars this image took the form of a creative partnership between an artist and his episcopal patron, a construction that rested on the forged charter. The twentieth century added the systematic study of the scriptorium in the monographs of 1933 and 1972.
-
-The second phase belongs to the historians of memoria and monastic community. Freise's study of 1981 placed Roger within the commemorative culture of Stavelot, St Pantaleon, Helmarshausen and Corvey and gave the old identification a new documentary underpinning. Exhibitions then brought the objects back into view: the Salian exhibition at Speyer in 1992 showed the metalwork attributed to Roger, and the Brunswick exhibition of 1995 presented the Helmarshausen manuscripts in their Welf setting. The repurchase of the Gospels in 1983, and the dating debate that followed, made Helmarshausen briefly a matter of national attention in Germany.
-
-The third phase, since about 2000, has been critical and contextual. The Kassel volume of 2003 drew together history, archaeology, art history and the study of books, with Freise's history of the abbots and monks, Wolter-von dem Knesebeck's account of the scriptorium and of the programme of the Gospels, and studies of the abbey's goldsmith work, its Welf images and its buildings. The two colloquia on Roger held at Cologne in 2003 and Paderborn in 2005, published in 2006 as "Schatzkunst am Aufgang der Romanik. Der Paderborner Dom-Tragaltar und sein Umkreis" and co-edited by Hiltrud Westermann-Angerhausen, took the critique to its logical conclusion: they dismantled the documentary link between Roger and the cathedral altar, separated the altars into distinct hands, moved the group's date into the 1120s and 1130s, and reopened the question of what the Schedula is. Studies of the treatise as a text, including the digital critical edition prepared at the University of Cologne, have moved it away from Helmarshausen and into the broader intellectual history of the twelfth century.
-
-What emerges is not a diminished Helmarshausen but a different one. In place of a single master there is a workshop able to execute silver and niello, gilt openwork copper, enamel and repoussé to the highest standard. In place of a self-contained scriptorium there is a house that collaborated with other monasteries, sent its books as far as Poland, and adapted its production to new lay patrons and new types of book. And in place of an untroubled monastic idyll there is a convent whose artistic excellence went hand in hand with relic politics, memorial culture and the forging of its own legal past.
-
-## Conclusion
-
-Helmarshausen's importance rests on its position at a moment of transition, when Romanesque forms from the Meuse and the Rhine entered Saxony in the decades after 1100. The abbey was one of the main channels of that transfer, through the circulation of relics, monks and models and through goldsmiths and painters of exceptional ability. The translation of St Modoald in 1107 gave the house the cult, the wealth and the need for precious furnishings; the bishops of Paderborn, above all Henry of Werl, provided patronage and a demanding iconographic agenda; and in the second half of the century Henry the Lion turned the scriptorium into a court workshop in all but name. The Gospels signed by the monk Herimann at the command of Abbot Conrad are the summit of that development and also mark its end, for the scriptorium did not find a way into the Gothic, and the abbey's attention turned to its struggle with Paderborn.
-
-The name of Roger will continue to be attached to the Paderborn altars, the Modoald cross and the Trier cover, and his identity with Theophilus will continue to be discussed, but both connections rest on evidence that is suggestive rather than conclusive: a forged charter, a disputed annotation and a memorial-book entry. The more secure conclusion is the one that the objects themselves support. Helmarshausen was a community in which technical mastery, liturgical need, relic cult, princely and episcopal ambition and the memory of the dead were inseparably bound together, and its art cannot be understood apart from that community, its network of houses, and the forgeries with which it defended its own past.
-
-## Catalogue Entry
-
-### The Modoald Cross (Cologne, Museum Schnütgen)
+This page tells the history of the abbey and of its buildings, and then presents the works one by one. The life of the goldsmith Roger, whose name is tied to the abbey, is told on the page on <a href="/Content/Artists/XI-c/Roger-di-Helmarshausen.html">Roger of Helmarshausen</a>.
 
 <figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-21.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-21-zoom.jpg" alt="Photograph of a flat copper cross with square terminals, engraved all over, against a black ground. At the centre, a roundel shows the Lamb of God with a cross-staff, surrounded by an inscription. The four square terminals contain the evangelist symbols, each with a short inscription: the eagle at the top, the lion at the left, the ox at the right, the angel at the bottom. The arms carry scrolling foliage within borders of small stars; the lower shaft shows a standing archbishop in mitre and pallium holding a crozier and a book, under the inscription S MODOALDUS ARCHIEP. Small nail holes are visible along the edges.">
-  <figcaption>Helmarshausen workshop (formerly attributed to Roger of Helmarshausen), <em>The Modoald Cross</em>, back plate of a lost jewelled cross, c. 1107 (or 1120s). Engraved copper with traces of gilding, height 41.7 cm. Cologne, Museum Schnütgen, inv. G 579. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modoaldus-Kreuz_(Museum_Schn%C3%BCtgen_Inv.Nr._G_579)-WUS-05138.jpg">Wuselig</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-29.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-29-zoom.jpg" alt="View from a road of a group of buildings below a wooded hill: a half-timbered house in front, a tall gabled building with a dark timber gable behind it, and a long plastered wing with a tiled roof and small round-arched windows.">
+  <figcaption>Helmarshausen, buildings on the site of the abbey. Photo: <a href="https://commons.wikimedia.org/wiki/File:Helmarshausen_-_Abteigeb%C3%A4ude_-_2.jpg">Ath</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The so-called Modoald cross is a single sheet of copper, cut in the shape of a cross with square terminals and engraved on its whole surface. It was not an independent object. The nail holes along its edges show that it was fixed to a wooden core, and it formed the back of a cross whose front, presumably covered with gold, gems and a figure of the Crucified or a cross of precious stones, has been lost. Back plates of this kind were meant to be seen when a processional or altar cross was carried or turned, and they were often decorated with a programme complementary to the front.
+## Foundation and the transfer to Paderborn (944–1017)
 
-The programme is concentrated in the roundel at the crossing and in the four terminals. In the centre the Lamb of God, carrying a cross-staff, stands within a circular inscription that can be read as *Agnus qui occisus est ab origine mundi*, "the Lamb that was slain from the foundation of the world", the words of the Apocalypse. In the terminals the four evangelist symbols each hold or accompany a book, and each is labelled with the opening words of its Gospel: *In princ(ipio)* for the eagle of John at the top, *Vox cla(mantis)* for the lion of Mark at the left, *Fuit in die(bus)* for the ox of Luke at the right, and *Liber ge(nerationis)* for the angel of Matthew at the bottom.
+In 944 Otto I gave a royal estate at Helmarshausen to a noblewoman named Helmburg. According to Friedrich Bernward Fahlbusch, the monastery was founded on this land in the years 997–1000 by Count Eckehard and his wife Mathilde, who presumably belonged to the family of the Esikonen-Billunger. Friedhelm Biermann calls the founder Count Ekkart and places the foundation just before the privilege of 997.
 
-The lower shaft carries the figure that gives the cross its name. A standing archbishop in mitre, chasuble and pallium, holding a crozier and a book, is identified by the inscription above him as *S(anctus) Modoaldus archiep(iscopus)*. Modoald was archbishop of Trier in the seventh century, and his relics were brought to Helmarshausen in 1107 under Abbot Thietmar, an event that brought the abbey prestige, pilgrims and donations. The presence of the saint on the cross ties the object to the abbey and to the cult that the translation established.
+The abbey told its own story of the foundation at the beginning of the twelfth century, in the *Translatio sancti Modoaldi*. The village took its name from a first settler called Helmward. Count Ekkihard and Mahthild had only one son, who died young, and they made the Saviour, his mother and the prince of the apostles their heirs. They then went to Rome and obtained from Pope Silvester the freedom of the monastery and the right of the monks to choose their abbot. The text adds that both founders died before the building was half finished.
 
-The rest of the surface is covered with ornament. The arms carry continuous scrolls of foliage with rosettes and heart-shaped leaves, enclosed by borders of small engraved stars; the terminals are framed in the same way. The engraving is fine and even, and the contrast between the linear figures and the dense ornamental ground was originally heightened by gilding, of which only traces remain. In the black-and-white photograph the engraved lines appear as light marks on a dark ground, which makes the drawing particularly legible.
+A diploma of Otto III, dated 997, gave the monastery the same freedom as Corvey<a href="/endnotes.html#fn-corvey" class="footnote"><sup>2</sup></a>, with the rights of market, mint and toll. Biermann describes the document as falsified by later additions. Coins of Helmarshausen are known: he lists them in hoards buried at Niederkaufungen about 1290 and at Bevern about 1310.
 
-The style of the engraving is the main reason for grouping the cross with the altar of Henry of Werl. The figure of Modoald, with its drapery divided into small sharp fields and its hems broken into angular folds, belongs to the same linear manner as the apostles on the long sides of the Paderborn altar, and the evangelist symbols are drawn with the same compact, hatched forms. The comparison in the 2006 Paderborn volume placed the cross, the Henry of Werl altar and the cover of the Trier Gospels together as a coherent group, distinct from the Abdinghof altar.
+Independence did not last long. The heirs of the founder claimed the abbey, and the case came before the emperor Henry II at Leitzkau on 11 July 1017. The *Vita Meinwerci*, the life of Bishop Meinwerk of Paderborn, says that the abbey was adjudged to the kingdom and that Henry then gave it to Meinwerk. The *Translatio* remembers the event from the side of the monks: Meinwerk asked for the abbey and wished to move it to the Wartberg, but a vision in the night stopped him.
 
-The date is uncertain. The Museum Schnütgen dates the cross to about 1107, linking it directly to the translation of Modoald's relics, which would make it the earliest dated work of the group. Other catalogues, following the redating of the Paderborn altar, place it in the 1120s, on the grounds that the stylistic relationship with the altar makes so wide a gap unlikely. The connection with the translation of 1107 explains the choice of saint, but it does not require the cross to have been made in that year.
+Meinwerk also gave Helmarshausen a part in one of his building projects. He had appointed as abbot a monk named Wino, from his own city, and he sent him to Jerusalem to bring back the measurements of the church of the Holy Sepulchre. Matthias Untermann dates the journey to 1033. The church built at Paderborn after Wino's return, the Busdorfkirche, was dedicated in May 1036.
 
-The place of making is also debated. The photographic record of the Bildarchiv Foto Marburg gives Fritzlar as the place of origin, while most of the literature places the cross in the Helmarshausen workshop, to which the cult of Modoald points. The two hypotheses need not be far apart, since Fritzlar and Helmarshausen lie in the same region of northern Hesse, but they illustrate how uncertain the boundaries of the "Helmarshausen workshop" remain.
+The advocates, the lay protectors of the abbey, were powerful families. Biermann finds the counts of Northeim in this office from 1089, with the counts of Everstein as their deputies; the Winzenburg family followed, and then Henry the Lion, whose advocacy Fahlbusch dates from 1152. Gifts came from many noble houses, among them Reinhausen, Poppenburg, Schwalenberg and Dassel.
 
-The cross shows, on a small scale, the qualities for which Helmarshausen metalwork is known: precise engraving, a clear programme linking the Lamb, the Gospels and a local saint, and a decorative system in which figure and ornament are equally carefully worked. Detached from its lost front and now displayed as an independent object in Cologne, it remains one of the few works that can be linked to the abbey through its subject as well as its style.
+## The abbey church
 
-### Portable Altar of Bishop Henry of Werl (Paderborn, Erzbischöfliches Diözesanmuseum)
+Only parts of the church survive above ground, but its plan is known from excavations. Günther Binding reported on the first campaign, of 1964. The information panels at the site, based on the results of the digs, distinguish five phases.
 
 <figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-22.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-22-zoom.jpg" alt="Black-and-white photograph of the short end of a small casket on lion-paw feet, seen from an angle. In the centre of the end, a seated Christ raising his hand in blessing and holding a book sits in a circular glory set with stones, between two standing bishops in relief, one on each side; stone-studded strips frame the panel and inscribed bands run along the top and the base. At the right edge a part of the engraved long side with figures under arcades is visible. The feet end in lion paws.">
-  <figcaption>Helmarshausen workshop (formerly attributed to Roger of Helmarshausen), <em>Portable altar of Bishop Henry of Werl</em>, short end with Christ enthroned between Saints Kilian and Liborius, c. 1120–1127. Oak core clad in partly gilt silver, engraved, nielloed and in repoussé; engraved gilt copper; gold and silver filigree; gems and pearls; gilt bronze feet with niello; altar stone of green marble; 16.5 × 21.2 × 34.5 cm. Paderborn, Hoher Dom, inv. DS 2, in the Erzbischöfliches Diözesanmuseum. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Meisterwerke_der_deutschen_Goldschmiedekunst_der_Vorgotischen_Zeit._T._1,_9.-12._Jahrhundert_1922_(125269064).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-30.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-30-zoom.jpg" alt="A long barn of brown and red squared stones under a steep slate roof with a boarded gable; two large round-arched openings in the long wall and an outside stair at the left.">
+  <figcaption>Helmarshausen, the barn of 1749, built with stones from the abbey church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Helmarshausen_-_Kloster_-_Scheune.jpg">Ath</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The portable altar made for Bishop Henry of Werl is the object around which the modern image of the Helmarshausen goldsmiths was built. It is a small casket on four feet, about thirty-five centimetres long, of a type designed to carry a consecrated altar stone and relics and to allow Mass to be celebrated away from a fixed altar. Its oak core is entirely clad in metal, and almost every technique of the twelfth-century goldsmith is present on its surfaces: repoussé, engraving, niello, filigree, the setting of stones and pearls, and the gilding of silver, copper and bronze.
+The first church, of 997–1011, was a basilica with a nave, two aisles and an apse at each end. It was 43.30 m long. The high altar stood in the west, above a crypt, and the entrance was on the north side. Meinwerk consecrated the building in 1011. Fahlbusch adds that it presumably had no transept and that its ceiling was flat.
 
-The top is organised around the altar stone, a slab of green speckled marble set in a frame of gold filigree. Around it, engraved silver plates carry the evangelist symbols and the two scenes of the donor and his predecessor at the altar, described above; in the photograph they appear only as faint lines on the silver surface, which explains why they are best studied in detail views. The outer border, set with cabochon stones and small gilt rosettes, and the vertical strips at the corners of the ends are later Gothic additions, a reminder that the casket was repaired and adapted during its long use as a reliquary.
+About 1100 the arcades of the nave were rebuilt with columns and piers, and the main choir was moved to the east. From 1107 the crypt held the relics of Saint Modoald. The outer walls did not change.
 
-The short end with Christ is the most sculptural part of the altar. The figures are worked in repoussé in gilt silver and stand out strongly from the flat ground. Christ sits on an arc within a circular glory bordered with stones and pearls, bearded and with a cross-nimbus, raising his right hand in blessing and holding an open book. At his sides stand the two patrons of Paderborn cathedral, each in chasuble and pallium with a crozier: Kilian on the left, blessing, and Liborius on the right, holding a book. Their names and Christ's monogram run along the upper band, *S(anctus) Kilianus · Xpc · S(anctus) Liborius*. The figures are stocky, with large heads and hands, and their drapery is described by parallel ridges and sharp, nested folds.
+About the middle of the twelfth century square choir towers with side buildings took the place of the two apses, and the church became longer. A great fire broke out, probably in this phase, and destroyed part of the building. In the next phase the nave and aisles received stone vaults as a protection against fire. Fahlbusch describes the new supports as alternating, and dates to the same years a change of dedication: the church of the Saviour became the church of Saint Peter and the Virgin. In the west tower he places an open hall on four columns, two of which survive with their cubic capitals.
 
-The lower band of this end carries the dedication, *Offert mente pia decus hoc tibi*: "with a devout mind he offers this ornament to you". The line is addressed to Christ above it, and it completes the statement of the top plate, where the donor appears at the altar. The bronze feet, decorated with a chequer pattern in niello and ending in lion paws, show that the care given to the object extended to its least visible parts.
+In the second half of the century the eastern tower received an apse, and buildings were added on both sides. The northern one, called the Paradise, was the entrance for lay people and a burial place. The abbot and the monks entered from the cloister in the south. The church was now 65.35 m long, and it kept this form until the end of the monastery.
 
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-23.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-23-zoom.jpg" alt="Historical photograph of the long side of a metal casket. On a plate with a stippled ground, five apostles sit on thrones under a row of round arches carried by twisted and fluted columns, with scrolling foliage in the spandrels; the central figure holds keys. An inscribed band runs along the top, naming the apostles, and another along the base.">
-  <figcaption>Portable altar of Bishop Henry of Werl, long side with five enthroned apostles, Peter at the centre. Image: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Tragaltar,_Langseite_1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
+Burial at Helmarshausen was sought after. Biermann notes that nobles joined the prayer community of the abbey in order to be buried before the door of its church. He also mentions a monastic school.
 
-The long sides use a different technique and a different visual register. Here the figures are not in relief but engraved on gilt copper plates against a finely stippled ground. On the side shown, five apostles sit on thrones under a continuous arcade carried by twisted and fluted columns, with scrolling foliage in the spandrels: Thaddeus, Andrew, Peter, Thomas and Simon, named on the band above. Peter, holding the keys, sits at the centre, as Paul does on the opposite side. The figures turn towards one another in pairs, gesturing and holding books, so that the row reads as a conversation rather than a static series.
+## Abbot Thietmar and the relics of Saint Modoald
 
-The engraved figures show the linear style that the literature has called the "parcelling" manner of Helmarshausen. Each figure is divided into small, sharply bounded fields of drapery, separated by double lines and filled with parallel hatching; the folds over the knees form tight ovals, and the hems break into zigzags. The same manner appears in the engraved plate of the Modoald cross and in the miniatures of the Helmarshausen scriptorium, and it is the main basis for grouping the altar with those works. The contrast between the relief figures of the ends and the linear figures of the sides suggests that different procedures, and perhaps different hands, contributed to a single object.
+The relics came to Helmarshausen under Abbot Thietmar. The *Translatio* counts him as the sixth abbot. Fahlbusch calls him Dietmar I, dates him 1080–1112 and says that he came from Corvey; the panels at the site call him Thietmar II and date him from 1080 or 1081 to 1115 or 1120.
 
-The altar is the work by which the dating of the whole group was revised. Once detached from the charter of 1100, which proved to be a later forgery, it could be placed on stylistic grounds in the 1120s, and the museum now dates it to about 1120–1127, at the end of Henry of Werl's long episcopate. Its later history as the "Markuskasten" carried in procession, and the wear of its underside, are described above. What the photographs show is the object as it survives: a liturgical instrument of great technical range, adapted over centuries, in which the workshop associated with Helmarshausen combined relief, engraving and ornament into a single programme for the bishop of Paderborn.
+The main witness is the *Translatio sancti Modoaldi*. It opens with a letter in which "brother Tietmarus" sends the text to Abbot Stephen of Saint-Jacques at Liège and asks him to correct it. The Geschichtsquellen database of the Bavarian Academy of Sciences gives the text to Thietmar himself. Jaffé, who edited it in 1856, thought that a monk of Helmarshausen wrote it, perhaps with help from the abbot. Stephen wrote the life of Modoald at Thietmar's request. Both texts were written between 1107 and 1112.
 
-### Portable Altar from the Abbey of Abdinghof (Paderborn, Erzbischöfliches Diözesanmuseum)
+Thietmar had restored buildings that were almost in ruins, and he wanted relics for them. A first embassy to Archbishop Bruno of Trier brought back an arm of Saint Auctor and other relics, which reached the abbey on 14 May 1105. In 1106 the abbot attended the council that Pope Paschal II held in Italy. On 25 March 1107 he set out for Trier in person.
 
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-24.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-24-zoom.jpg" alt="Historical photograph of the long side of a rectangular casket. The side is a continuous frieze of engraved openwork figures against a dark ground: at left a man stands beside an idol on a column; a crowned ruler on a throne, with two hanging lamps above, hands a sword to a mounted soldier with a shield; soldiers in mail with shields and spears follow; an executioner swings his sword over a kneeling figure whose head falls to the ground; at right a figure raises his hands among fallen bodies and a rider.">
-  <figcaption>Westphalia or the Weser region (Helmarshausen?), <em>Portable altar from the Benedictine abbey of Abdinghof</em>, long side with the refusal of Felix to worship the idol, the ruler handing a sword to a horseman, and the beheading of the saint and his companions, c. 1120–1130. Oak core, engraved gilt copper in openwork (opus interrasile) over brown varnish, silver sheet, gilt bronze feet. Paderborn, Erzbischöfliches Diözesanmuseum, inv. PR 50 (on loan from the Franciscan friary). Image: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Franziskanerkirche-Tragaltar,_Langseite_1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
+He was looking for the body of Saint Legontius, but it could not be found. At Saint Paulin, outside the walls of Trier, he was offered a choice between three early bishops of the city: Abrunculus, Bonosus and Modoald. He chose Modoald, who had been bishop in the seventh century. He also received relics of Auctor, Abrunculus and Bonosus and of two Theban martyrs.
 
-The second portable altar from Paderborn belonged to the Benedictine abbey of Abdinghof, the other great monastery of the city, whose patrons were the apostles Peter and Paul. It is of the same type as the altar of Henry of Werl, an oak casket on four feet with an altar stone set into the top, but its decoration takes a different form. Instead of silver, niello and relief, the walls are clad in gilt copper worked in *opus interrasile*: the background of each plate is cut away, so that the engraved figures stand as a gilt lattice against the dark, varnished wood beneath.
+The journey home was a public event. The relics were received at Saint Pantaleon in Cologne, in the cathedral of Paderborn and at the abbey of Abdinghof. On 25 April they spent the night in the church of Saint John the Baptist, near the monastery. The next day a procession brought them to the abbey, and the provost of Corvey came to meet them with relics of Saint Stephen in a shrine of gold and gems. The walls of the church were hung with many different textiles. The relics of Modoald were placed above the altar of the Virgin, in a wooden chest closed with iron, and a light burned there day and night.
 
-The technique gives the altar its distinctive appearance. Seen from a distance, the walls read as a pattern of gold and shadow; seen closer, every figure is outlined by the cut edge of the metal and modelled by engraved lines inside it. The method is described in detail in the third book of Theophilus's treatise, and it requires great control, since each figure must remain connected to the frame by enough metal to hold the plate together. The narrow bridges that join heads, weapons and limbs to one another and to the border are part of the design, and they give the frieze its dense, interlocking rhythm.
+Gifts followed. The *Translatio* records land from Count Siegfried, and stones and gold from Count Erpo for the work of the sanctuary. Fahlbusch, following <a href="/scholars.html#freise-eckhard">Eckhard Freise</a>, suggests that the arrival of the relics gave the impulse for the goldsmiths' workshop.
 
-The long side shown in the photograph narrates the martyrdom of Felix, one of the two saints whose relics the altar contained. The story runs from left to right without dividing frames. At the left, Felix stands beside a pagan idol, a small naked figure with shield and spear raised on a column, and refuses to worship it. Next, a crowned ruler sits enthroned under two hanging lamps and hands a sword to a mounted soldier, giving the order for the execution. The horseman rides on, followed by soldiers in mail with long shields and spears.
+The abbey was linked by prayer to other churches: Fahlbusch names Hersfeld, Fulda, Hildesheim, Lüneburg, Minden, Paderborn and Lund. He connects the spread of its art in northern Germany and Scandinavia with these links.
 
-The right half shows the execution itself. An executioner swings his sword, and a head falls to the ground; further to the right a figure raises his hands, and bodies and shields lie on the ground among the horses' legs. The catalogue of the Bildarchiv Foto Marburg identifies the scene as the beheading of the saint and his two companions. The compression of several moments into a single continuous strip, without architectural divisions, recalls the narrative friezes of earlier metalwork and ivory and gives the side the character of a chronicle rather than a sequence of separate images.
+## The chapel of Saint John on the Krukenberg
 
-The opposite long side tells the martyrdom of Blaise of Sebaste, torn with iron combs, and the top plate, between the frames of the altar stone, shows the patrons of the abbey, Peter and Paul, under arcades with Felix and Blaise. The figure of Felix on the top and part of the foliage are nineteenth-century restorations. The altar stone, dark and veined, is framed by engraved silver bands, and the base and the cornice carry gilt and silver borders with small foliate motifs.
-
-The figure style is related to that of the Henry of Werl altar but not identical with it. The faces are smaller and more lively, the movements more violent, the drapery less divided into the small sharp fields typical of the cathedral altar. The horses, with their arched necks and stiff legs, and the soldiers in mail, with their long kite-shaped shields, give the scene an air of contemporary life, close to the world of the knights who served the bishops and abbots of the region.
-
-The attribution is the most uncertain point. The museum's catalogue describes the altar as made in "Westfalen oder Wesergebiet (Helmarshausen?)", and the comparison of motifs in the 2006 Paderborn volume concluded that it is not by the same hand as the cathedral altar. The Foto Marburg catalogue still lists it under the name of Roger of Helmarshausen, reflecting the older view. The safest description is that the altar belongs to the same milieu of Paderborn and the Weser region in the 1120s, in which Helmarshausen was the leading workshop, without being securely assigned to it.
-
-The altar's history reflects the fate of the monastic treasures of Paderborn. After the secularisation of Abdinghof in the nineteenth century it passed to the Franciscans of the city, who still own it, and it is now shown on loan in the Diözesanmuseum beside the altar of Henry of Werl. Placed together, the two caskets show how a single object type could be realised in two very different techniques within a few years, one rich in silver, relief and gems, the other built almost entirely from engraved and pierced gilt copper.
-
-### The Oldest Helmarshausen Gospels (Trier, Dombibliothek, Hs. 139)
-
-The work is not reproduced here; no free reproduction is available.
-
-The Gospel book kept in Trier as Hs. 139, and in the cathedral treasury as no. 68, is the earliest of the Helmarshausen Gospel books, distinguished in the manuscript census of the Rhineland-Palatinate as the "oldest" from the "middle" Gospels, Hs. 138. It joins the two arts for which the abbey was known: its pages were decorated in the scriptorium, and its binding carries a cover of goldsmith's work that the treasury presents as a work "of Roger of Helmarshausen". The book is therefore the only object in which the illumination and the metalwork of Helmarshausen can be seen together.
-
-The cover, an assembly of gilt copper figures in repoussé, gemstones and rock crystal, is the part most often cited in the literature, because its enamels agree closely with the instructions given in the third book of Theophilus's treatise. The inside of the front board is lined with a Byzantine silk of the ninth century, woven with large roundels and pearl borders enclosing stylised plants, a precious fabric reused to protect the board and the first leaf.
-
-The silk links the book to the long tradition of Byzantine textiles in the treasuries of western churches. Such fabrics arrived as diplomatic gifts, as wrappings for relics or through trade, and were kept and reused for centuries. In the Helmarshausen books they had a further role: the scriptorium imitated them on parchment in the so-called textile pages, decorative leaves painted with patterns of roundels and animals that recall woven silks, a practice inherited from the scriptorium of Corvey. A study of the textile pages of Hs. 138 and 139 has shown that their miniatures were painted on separate bifolia and inserted into the books, which suggests a division of labour between scribes and painters.
-
-The portrait of Matthew on fol. 14v shows the scriptorium's early figure style. The evangelist stands in a shallow, stage-like space between two twisted columns with leafy capitals, before a curtain drawn back in heavy loops. He rests one hand on an open book on a lectern at the left and holds a closed book in the other. Above, in the gable of a pediment edged with scrolls, his symbol, the winged man or angel, holds a book. The whole is enclosed in a broad frame of interlaced chain ornament, an old motif of Ottonian and Corvey illumination.
-
-The figure is drawn with firm outlines and simple, strongly marked folds: the mantle falls in a series of dark parallel stripes over the hip, and the tunic in long vertical pleats. Compared with the small, sharply divided fields of drapery on the Paderborn altar, the style is broader and less nervous, closer to the late Ottonian tradition from which Helmarshausen illumination developed. The architecture, with its pediment and twisted columns, belongs to the same repertory of framing forms that the scriptorium used in its canon tables and evangelist portraits throughout the twelfth century.
-
-The text is written in a regular late Caroline minuscule<a href="/endnotes.html#fn-caroline-minuscule" class="footnote"><sup>10</sup></a>, with titles and explicits in capitals. A page photographed by the Bildarchiv Foto Marburg (fol. 78) shows the end of the Gospel of Mark, *Explicit evangelium secundum Marcum*, followed by the chapter list of Luke, in alternating lines of coloured capitals. The book was made for liturgical use, and its layout, with large clear script and articulated openings, serves reading aloud at the altar.
-
-The date of the book depends on the date of its cover and on the chronology of the Helmarshausen group. The older literature placed it around 1100, together with the Paderborn altar and the forged charter; the redating of the altar to the 1120s has made a date in the first quarter of the twelfth century more likely, though the illumination may be somewhat earlier than the metalwork. How the book reached Trier is not known; a label inside the front cover records its later place in the cathedral library.
-
-As a whole, the oldest Trier Gospels is the clearest witness to Helmarshausen as a centre in which several crafts worked together. The scribe, the painter of the miniatures and textile pages, the goldsmith of the cover and the reuse of an imported silk are all present in a single volume. Whether or not the cover is the work of a monk called Roger, the book shows the conditions in which the abbey's reputation was formed: a house able to produce, decorate and bind a liturgical book of the highest quality within its own walls.
-
-### Gospel Book (Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3)
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-25.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-25-zoom.jpg" alt="Full-page miniature in a frame of colourful foliate ornament. Under a heading in gold and silver capitals, INICIUM SCI EVANGELII SCDM LUCAM, the evangelist Luke, haloed, with long dark hair, sits on a cushioned chair with a high back before a gold rectangle on a blue ground. Wrapped in a green mantle over a pink tunic with a red cloak, he looks up and sharpens his quill with a knife. A scroll falls from a lectern on a baluster at the right, inscribed Fuit in diebus Herodis.">
-  <figcaption>Helmarshausen, <em>Saint Luke</em>, fol. 83v of a Gospel book, c. 1120–1140. Tempera colours, gold and silver on parchment, 22.9 × 16.5 cm. Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/103S22">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
-</figure>
-
-The Gospel book in the J. Paul Getty Museum, formerly in the Dyson Perrins and Ludwig collections, is the best preserved of the early Helmarshausen manuscripts outside Germany. It is a small book, its leaves measuring 22.9 by 16.5 cm, and its decoration follows a fixed scheme: painted architectural frames for the canon tables, and for each Gospel a full-page portrait of the evangelist facing a decorated opening of the text. The two openings shown here, for Luke and John, illustrate that scheme and the two currents that meet in the book.
-
-The portrait of Luke on fol. 83v sets the evangelist on a cushioned chair with a high back, before a rectangle of burnished gold on a blue ground. He looks up, as if listening for inspiration, and sharpens his quill with a knife; on the lectern at the right a scroll unrolls the first words of his Gospel, *Fuit in diebus Herodis*, "There was in the days of Herod". The heading above, in alternating gold and silver capitals, reads *Inicium s(an)c(t)i evangelii s(e)c(un)d(u)m Lucam*. The figure is drawn with strong outlines; the green mantle over his knees is built of nested curved folds and heavy bands of shading, the features singled out in the Morgan Library's description of the book as a sign of new styles from the Rhine and Meuse.
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-26.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-26-zoom.jpg" alt="Full-page decorated text page. Within a border of fret pattern in blue, green and white with gilt bosses, a large gold initial Q filled with interlaced foliage in gold and silver on blue and green grounds occupies the upper left. The following letters, QUONIAM QUIDEM MULTI CONATI SUNT ORDINARE NARRATIONEM, are written in alternating gold and silver capitals. The background imitates a woven textile with a pattern of pinkish-red arches and palmettes.">
-  <figcaption>Helmarshausen, decorated opening of the Gospel of Luke, <em>Quoniam quidem multi</em>, fol. 84 of the same Gospel book. Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5Y">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
-</figure>
-
-Facing the portrait, the opening of the Gospel is written on a page that imitates a textile. The great initial Q, of gold filled with interlaced scrolls of gold and silver foliage on blue and green grounds, stands at the upper left; the following words, *Quoniam quidem multi conati sunt ordinare narrationem*, run in alternating gold and silver capitals. Behind them the ground is painted in pinkish red with a pattern of arches and palmettes, in the manner of a woven silk, and the page is framed by a fret border with gilt bosses. These "textile pages" were a tradition inherited from the Ottonian scriptorium of Corvey, and the Getty book shows how Helmarshausen kept it alive.
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-27.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-27-zoom.jpg" alt="Full-page miniature in a frame of interlace and fret ornament. Under the heading INITIUM SCI EVANGELII SCDM IOHANNEM, the evangelist John, haloed and bearded, sits on a cushioned throne before a gold rectangle on a blue ground, wearing an orange mantle over a green tunic and a blue robe falling over his knees; he holds a pen-knife and an unrolled scroll inscribed In principio erat. At the right a lectern on a twisted column carries an open book.">
-  <figcaption>Helmarshausen, <em>Saint John</em>, from the same Gospel book. Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/103S28">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
-</figure>
-
-The portrait of John uses the same scheme with a different figure. The evangelist sits frontally on a cushioned throne, bearded and grave, holding a pen-knife and a scroll on which the opening words *In principio erat* are written in red. The lectern at the right, carried on a twisted column, holds an open book. The drapery is more schematic than Luke's: the blue robe falls over the knees in a series of parallel curved lines, and the hems are bordered with gold bands. The frame of interlace and stepped fret, with gilt knots, is again different from the frames of the other portraits, so that each opening has its own decorative identity within a common structure.
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-28.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-28-zoom.jpg" alt="Full-page decorated text page. A tall initial I of interlaced gold and silver ribbons with foliage on blue and green grounds runs down the left side, followed at upper right by a gold and silver N. The words of the opening of John, IN PRINCIPIO ERAT VERBUM ET VERBUM ERAT APUD DEUM, are written below in gold and silver capitals. The ground imitates a textile with pinkish-red roundels and rosettes, and the page is framed by striped bands with roundels containing gilt rosettes.">
-  <figcaption>Helmarshausen, decorated opening of the Gospel of John, <em>In principio erat verbum</em>, fol. 128 of the same Gospel book. Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5W">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
-</figure>
-
-The opening of John is the most elaborate of the decorated pages. A tall initial I, made of interlaced gold and silver ribbons enclosing foliage, runs down the left side, and a smaller N stands at the upper right; the text, *In principio erat verbum, et verbum erat apud Deum*, follows in descending lines of gold and silver capitals. The ground is again painted as a textile, here with large roundels and rosettes recalling imported Byzantine silks, and the frame is made of striped bands with medallions containing gilt rosettes. A page devoted entirely to the opening words of the Gospel makes the word itself the object of decoration.
-
-The book combines two traditions. The portraits, with their strong outlines, layered folds and gold grounds, belong to the Romanesque style that reached Saxony from the Rhine and Meuse around 1120–1130; the textile pages and the ornamental frames continue the local tradition of Corvey. This combination is the characteristic achievement of the early Helmarshausen scriptorium, and the Getty book shows it with exceptional clarity because its decoration is complete and well preserved.
-
-Compared with the Matthew of the oldest Trier Gospels, the Getty evangelists are more richly coloured and more fully modelled, and their setting, with throne, lectern and gold ground, is more consistently worked out. Compared with the Gospels of Henry the Lion, made at the end of the century, they are simpler and more restrained. The Getty book thus marks an intermediate stage in the development of the scriptorium, between its Ottonian beginnings and the elaborate manuscripts made for the Welf court.
-
-### The Helmarshausen Psalter (Baltimore, Walters Art Museum, W.10)
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-12.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-12-zoom.jpg" alt="Full-page miniature of a standing woman on a gold ground, within a frame of gold fleur-de-lis stems on a blue and green ground with gold quatrefoils at the corners. She wears a white veil and a long pale robe with patterned sleeves, and a red mantle lined and patterned with gold crescents, fastened at the throat with a gold clasp. With a faint halo-like band around her head, she turns to the right and raises both hands, palms together, in prayer. She stands on a scalloped strip of ground.">
-  <figcaption>Helmarshausen, <em>A noblewoman at prayer</em>, fol. 6v of a psalter, second half of the twelfth century. Tempera and gold on parchment. Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
-</figure>
-
-The small psalter in the Walters Art Museum was made at Helmarshausen in the second half of the twelfth century for the private devotion of a noblewoman, probably a relative of Henry the Lion. The museum's provenance record assigns it to Herimann, the monk who signed the Gospels of Henry the Lion, and calls it the work of the same monastery; it is much smaller and simpler than the Gospels, with only three full-page miniatures, but the quality of its painting is very high. Its later history took it to Salzburg, where in the early fifteenth century it belonged to Petrus Grillinger, canon of the cathedral, and then to the Gruel and Engelmann collection in Paris before Henry Walters bought it; it came to Baltimore with his bequest in 1931.
-
-The book opens with a double page. On the left, fol. 6v, a woman stands alone on a gold ground, turned to the right with her hands raised and joined in prayer. She wears a white veil, a long pale robe with tight patterned sleeves, and a red mantle lined and patterned with gold crescents, fastened at the throat by a gold clasp. She stands on a narrow scalloped strip of ground, and the gold behind her is framed by stems of gold fleurs-de-lis on a blue and green ground. The figure is tall and slender, its long robe falling in fine parallel folds to the feet.
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-13.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-13-zoom.jpg" alt="Decorated opening of a psalm. A large gold initial B, its bowls filled with scrolling foliage in gold, grey-blue and green, occupies most of a pinkish-purple field within a double frame bordered with small gold fleurs-de-lis. The letters EATUS follow vertically at the right in gold capitals, and the faint gold lines of the opening verse run below.">
-  <figcaption>The Helmarshausen Psalter, initial B of Psalm 1, <em>Beatus vir</em>, fol. 7r. Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
-</figure>
-
-On the facing page, fol. 7r, Psalm 1 begins with a large gold initial B, its two bowls filled with scrolling foliage, set on a pinkish-purple field within a double frame bordered with gold fleurs-de-lis; the rest of the word, *eatus*, follows in gold capitals, and the first verse, *Beatus vir qui non abiit in consilio impiorum*, runs below. The woman of fol. 6v therefore stands before the opening of the Psalter, turned towards it in prayer: she is the reader for whom the book was made, shown in the act for which it was intended.
-
-Her identity cannot be established. The portrait bears no inscription, and the page that faced it before the present opening, which may have shown her patron saint, is missing. Scholars have proposed three women of the Welf court: Gertrud, Henry the Lion's daughter; Clementia of Zähringen, his first wife; and Mathilda of England, his second. The faint band around her head has sometimes been read as a halo, which would make the figure a saint rather than a portrait, but the costume and the position before the opening psalm favour the reading as the owner of the book.
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-14.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-14-zoom.jpg" alt="Full-page miniature of the Crucifixion on a gold ground framed by a border of gold arches enclosing pale blue and white rosettes. Christ hangs dead on a red cross with a titulus IHC NAZ REX IUD, his head bowed, wearing a red and white loincloth. Above the crossbar are a gold eight-pointed star or sun at left and a grey crescent moon at right. The Virgin, in a green mantle and red veil, stands at left with her hands crossed on her breast; Saint John, in a green mantle, stands at right raising one hand and holding a book.">
-  <figcaption>The Helmarshausen Psalter, <em>The Crucifixion with the Virgin and Saint John</em>, fol. 41v, before Psalm 51. Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
-</figure>
-
-The other two miniatures mark the main divisions of the Psalter, before Psalms 51 and 101, following the traditional threefold division of the psalms. On fol. 41v the Crucifixion is reduced to its essentials. Christ hangs dead on a red cross against a gold ground, his head bowed and his body marked by fine red lines; the titulus reads *Ihc Naz(arenus) rex Iud(aeorum)*. The sun, as an eight-pointed gold star, and the moon, as a grey crescent, appear above the arms of the cross. The Virgin, in a green mantle and red veil, crosses her hands on her breast; Saint John, holding a book, raises one hand. The border of gold arches enclosing pale rosettes gives the scene the look of a jewelled panel.
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-15.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-15-zoom.jpg" alt="Full-page miniature of Christ in Majesty. Within a red-edged mandorla on a gold ground, Christ sits on an arc with his feet on a green globe, wearing a pale tunic, a green mantle and a red cloak, with a cross-nimbus; he raises his right hand in blessing and holds an open book. In the corners outside the mandorla, on a pale blue ground, the four evangelist symbols with gold haloes hold books: the angel and the eagle above, the lion and the ox below. A frame of green, blue and red leaves surrounds the scene.">
-  <figcaption>The Helmarshausen Psalter, <em>Christ in Majesty with the symbols of the Evangelists</em>, fol. 77v, before Psalm 101. Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
-</figure>
-
-On fol. 77v Christ sits in majesty within a red-edged mandorla on a gold ground, enthroned on an arc with his feet on a green globe. He raises his right hand in blessing and holds an open book. In the corners, on a pale blue ground, the four evangelist symbols with gold haloes hold their books: the angel of Matthew and the eagle of John above, the lion of Mark and the ox of Luke below. A frame of green, blue and red leaves encloses the scene. The image is the same theophany that appears on the end of the Henry of Werl altar and in the roundel of the Modoald cross, here transposed into the idiom of late twelfth-century painting.
-
-The figure style of the Psalter is lighter and more elegant than that of the earlier Helmarshausen books. The figures are slender, the drapery falls in fine, closely spaced lines, and the faces are small and delicately drawn; the gold grounds are large and smooth, and the borders, of fleurs-de-lis, rosettes and leaves, are varied and precise. These features link the book to the late phase of the scriptorium, when commissions from Henry the Lion and his circle brought a new type of book, the luxury psalter for lay use, probably on English models. The Walters Psalter is one of the earliest surviving examples of that type in Germany, and it shows Helmarshausen working, at the end of its history, for a private and courtly reader rather than for an altar.
-
-### The Gospels of Henry the Lion: the Coronation Miniature (Wolfenbüttel, Herzog August Bibliothek)
-
-<figure>
-  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-16.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-16-zoom.jpg" alt="Detail of a densely painted miniature on a blue and gold ground. At the centre a duke in a patterned robe and a duchess in a white veil and gold-patterned mantle kneel facing each other, holding small crosses; two hands emerge from an arc of heaven above them and lower crowns onto their heads. On each side stand rows of crowned and richly dressed figures holding crosses, identified by inscriptions along the top: at left the empress Richenza, the emperor Lothar, the duchess Gertrud and Duke Henry; at right a king and a queen. Fragments of haloed saints appear in the lower corners.">
-  <figcaption>Herimann of Helmarshausen, <em>The coronation of Henry the Lion and Mathilda</em>, lower register of fol. 171v (detail), Gospels of Henry the Lion, c. 1188. Tempera and gold on parchment. Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2° (also Munich, Clm 30055). Image: <a href="https://commons.wikimedia.org/wiki/File:Heinrich_der_L%C3%B6we_und_Mathilde_von_England.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
-The Gospels of Henry the Lion, written and painted at Helmarshausen and signed by the monk Herimann, are discussed at length above. The entry concentrates on the most famous of its pages, the coronation on fol. 171v, reproduced here in a detail of its lower register. It is the image through which the Gospels, and with them the late phase of the Helmarshausen scriptorium, are best known.
-
-In the upper register of the page, not shown here, Christ unrolls a scroll among apostles, saints and bishops. Below, in the scene reproduced, two hands descend from an arc of heaven and lower crowns onto the heads of Duke Henry and his wife Mathilda, who kneel facing each other at the centre. The duke wears a robe patterned with blue quatrefoils and holds a small cross; Mathilda, in a white veil and a gold-patterned mantle, holds a cross in the same way. Their hands are raised, as if receiving the crowns and offering themselves at once.
-
-They are surrounded by their ancestors, each identified by an inscription along the upper edge. On the duke's side stand the empress Richenza and the emperor Lothar III, his maternal grandparents, and his parents, the duchess Gertrud and Duke Henry the Proud. On Mathilda's side stand her father, King Henry II of England, and her grandmother, the empress Matilda, here named *regina*. All hold crosses, a sign that they too are shown among the blessed. The genealogy runs from emperors and kings to the couple at the centre, joining the Welf and the Angevin lines in a single image.
-
-The miniature shows the late style of Helmarshausen at its most ambitious. The figures are tall and solid, their faces drawn with firm outlines, large eyes and carefully modelled cheeks; their garments are covered with dense patterns of flowers, quatrefoils and stars, painted with a precision that recalls embroidered and woven textiles. The ground is divided into zones of deep blue and burnished gold, and the whole is framed by striped borders. Compared with the Getty Gospels and the Walters Psalter, the forms are heavier and more richly ornamented, and the composition more crowded.
-
-The meaning of the crowns has been the subject of the debate summarised above. If the book was made around 1173–1175, at the height of Henry's power, the crowns could be read as an expression of royal ambition. If, as most scholars now believe, it dates from about 1188, after his fall and exile, they are the crowns of life promised to the just, and the image is a statement of hope in heavenly reward. The crosses held by all the figures, and the scrolls in the full page promising that those who venerate the saints will be established in life, support the eschatological reading.
-
-The image also illustrates how the scriptorium served its patrons. The ancestors are identified individually, their dress and attributes are differentiated, and the scene combines liturgical and dynastic meaning in a way that only a workshop accustomed to courtly commissions could achieve. The same scriptorium that had made Gospel books for altars and psalters for private devotion here produced a monument of dynastic memory, intended for the altar of the Virgin in the church of St Blasius at Brunswick, where the duke and his wife would be buried.
-
-The page is the last great work of Helmarshausen illumination. Within a few years of its making, the production of luxury manuscripts at the abbey came to an end, for the reasons discussed above. The coronation miniature therefore stands both as the summit of the scriptorium's achievement and as its conclusion, the point at which a monastic workshop of the Weser region reached the highest level of courtly patronage in twelfth-century Germany.
-
-### The Chapel of St John the Baptist on the Krukenberg (Helmarshausen)
+On the hill above the monastery stands the ruin of a round chapel. Bishop Henry II of Paderborn, Henry of Werl,<a href="/endnotes.html#fn-henry-ii-of-werl" class="footnote"><sup>3</sup></a> consecrated it in 1126. According to Fahlbusch it took the place of a chapel used for baptism that is mentioned in 1107. The *Translatio* of that year speaks of a church of Saint John the Baptist, where the relics rested for a night, but it does not say that baptisms took place there.
 
 <figure>
   <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-17.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-17-zoom.jpg" alt="Ruins of a Romanesque church on a grassy hilltop against a blue sky. A tall cylindrical stone rotunda with small round-arched windows rises at the centre; lower, roofless rectangular arms project from it, one with a large open arch at the junction. At the left stand the ruined walls of a later castle building with tall window openings. Trees frame the view.">
-  <figcaption>Chapel of St John the Baptist on the Krukenberg, consecrated 1126, with the ruins of the Krukenburg castle (c. 1215–1220 and later). Helmarshausen (Bad Karlshafen, Hesse). Photo: <a href="https://commons.wikimedia.org/wiki/File:Krukenburg_helmarshausen.jpg">Magnus Mertens</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The chapel of St John the Baptist on the Krukenberg among the ruins of the Krukenburg. Photo: <a href="https://commons.wikimedia.org/wiki/File:Krukenburg_helmarshausen.jpg">Magnus Mertens</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The chapel on the Krukenberg, the hill above the town of Helmarshausen, is the most important surviving building connected with the abbey. Little remains of the abbey church itself, but the chapel of St John the Baptist, consecrated in 1126 as a foundation of Bishop Henry of Werl, still stands to almost its full height, enclosed within the ruins of the castle that was later built around it. It is the only monument that allows the architectural ambitions of Helmarshausen in the age of its goldsmiths to be seen directly.
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-31.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-31-zoom.jpg" alt="Ruin of a tall round building of small brown stones on a lawn. Half of the cylinder stands to its full height, with round-arched windows on two levels; low walls of side arms spread out at its foot.">
+  <figcaption>Chapel of St John the Baptist on the Krukenberg, consecrated in 1126, from outside. Photo: <a href="https://commons.wikimedia.org/wiki/File:Helmarshausen_-_Krukenburg_-_Johanneskapelle_-_1.jpg">Ath</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The plan is a central one. A rotunda more than thirteen metres in diameter forms the core, and four lower arms, originally barrel-vaulted, project from it to form a cross. In the photograph the rotunda rises as a tall cylinder of reddish sandstone rubble, pierced by small round-arched windows at two levels; the arms, now roofless, extend at its foot, and the large open arch at the junction of one of them shows where a vault once met the drum. The rotunda was originally domed, and a stair tower at the side gave access to the upper parts.
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-32.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-32-zoom.jpg" alt="Close view of the round central building from below: a windowed cylinder of coursed rubble between the ends of two lower walls, each with the start of a barrel vault.">
+  <figcaption>Chapel of St John the Baptist, the rotunda between two of the lower arms. Photo: <a href="https://commons.wikimedia.org/wiki/File:Helmarshausen_-_Krukenburg_-_Johanneskapelle_-_3.jpg">Ath</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The model of the building was the church of the Holy Sepulchre in Jerusalem, whose round Anastasis over the tomb of Christ was copied, more or less freely, in many western churches from the Carolingian period onwards. The excavations of 1934–1939 found that the crypt held a replica of the Sepulchre itself, so that the chapel reproduced not only the form of the Jerusalem church but its most sacred object. Local tradition holds that Henry of Werl built it in place of a vowed pilgrimage to the Holy Land, a common motive for such foundations.
+The building is a circle, once covered by a dome, with four lower arms that form a cross. The arms had barrel vaults. A stair tower stood in the west. The eastern arm ended in an apse, and the western arm was made longer during the work, with a porch.
 
-The chapel belongs to a regional tradition. In the early eleventh century Bishop Meinwerk of Paderborn had built the Busdorf church as a copy of the Holy Sepulchre, sending Abbot Wino of Helmarshausen to Jerusalem to obtain its measurements. The Krukenberg chapel, a century later and founded by one of Meinwerk's successors, renewed that link between Paderborn, Helmarshausen and Jerusalem. The same bishop for whom the portable altar was made thus also commissioned, at the same moment, a monumental image of the holy places on the hill above the abbey.
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-33.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-33-zoom.jpg" alt="Interior of the ruined rotunda, open to the sky: a high curved wall with small round-arched windows, lit by the sun, and a circle of grass inside a low wall.">
+  <figcaption>Chapel of St John the Baptist, interior of the rotunda. Photo: <a href="https://commons.wikimedia.org/wiki/File:Krukenburg_(3).jpg">Bodo Kubrak</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The building is plain. Its walls are of roughly coursed rubble with dressed stone at the openings, and the windows are small and widely spaced; there is no surviving sculptural decoration. Its effect depends entirely on its mass and geometry, the tall drum rising above the cross-shaped arms. The contrast with the jewelled and engraved surfaces of the Paderborn altars is striking, but the two belong to the same programme of patronage: the altar made the bishop's devotion portable, the chapel fixed it in the landscape.
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-34.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-34-zoom.jpg" alt="The ruined rotunda seen from above, cut open on one side. The inner wall shows a large blocked arch and small windows; low walls trace the lost part of the circle on the grass.">
+  <figcaption>Chapel of St John the Baptist, seen from above. Photo: <a href="https://commons.wikimedia.org/wiki/File:Johanneskapelle_der_Krukenburg_von_oben_2015.jpg">Sebastian Martin Dicke</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The castle around the chapel is later. It was built under Abbot Conrad III in about 1215–1220, enlarged in 1338 with the so-called Paderborn house and in the early fifteenth century with a residential tower, and abandoned in the seventeenth century. Its ruined walls, visible at the left of the photograph, belong to the period in which the abbey sought armed protection against its own bishop. The juxtaposition of the twelfth-century Jerusalem chapel and the thirteenth-century fortification sums up, in a single view, the change in the abbey's fortunes from spiritual prestige to territorial conflict.
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-35.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-35-zoom.jpg" alt="A roofless arm of the chapel between two ruined side walls, closed at the end by a high blocked arch in the wall of the rotunda, which rises above it with a round-arched window.">
+  <figcaption>Chapel of St John the Baptist, one of the lower arms, looking towards the rotunda. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ruins_of_the_Saint_John_the_Baptist_chapel,_Krukenburg,_former_entrance.jpg">Nemracc</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Regional heritage literature describes the chapel as the most completely preserved Romanesque copy of the Holy Sepulchre north of the Alps. Whatever the comparison with other examples, it is certainly the most substantial surviving witness to Helmarshausen in its greatest period. Standing above the town where the abbey once stood, it is the visible counterpart of the objects now dispersed among the museums and libraries of Paderborn, Cologne, Trier, Baltimore, Los Angeles and Wolfenbüttel.
+The model was the church of the Holy Sepulchre in Jerusalem. Untermann writes that Henry had the chapel built in place of a pilgrimage that he had promised, that the plan went back to the drawing brought home by Abbot Wino, and that a crypt in the middle held a copy of the tomb of Christ. Biermann also names the Holy Sepulchre as the model.
 
-### Comparison: The Shrine of Saint Godehard (Hildesheim, Cathedral)
+An information panel at the site describes the crypt. It was uncovered in excavations between 1934 and 1939 and then filled in again. It was a rectangular room with a flat barrel vault, reached by two flights of stairs, with a round-arched niche in the north wall. It did not lie exactly in the centre of the rotunda. The panel takes this, together with a record of 1107, as a sign that the crypt may be older than the chapel. The panel on the castle calls the chapel the most completely preserved Romanesque copy of the church of Jerusalem north of the Alps.
 
-The shrine is not illustrated here, because the photographs available are published for non-commercial use only.
+## The goldsmiths
 
-The shrine of Saint Godehard is not a Helmarshausen work in the strict sense, and it is included here as a comparison. Godehard, bishop of Hildesheim from 1022 to 1038, was canonised in 1131, and his relics were translated in the following year into this shrine, made for the cathedral and, according to the catalogue, in Hildesheim itself. The Bildarchiv Foto Marburg catalogues it under the "school" of Roger of Helmarshausen, and it is the largest surviving work of the circle of goldsmiths whose manner was formed by the Helmarshausen workshop. It shows how the forms developed for small portable altars were transferred, within a decade, to the scale of a monumental reliquary.
+### The charter of 1100 and the name of Roger
 
-The shrine has the form of a house, about 1.2 metres long, with a pitched roof. Its oak core is clad in gilt silver and copper, its roof covered with small gilt tiles in relief, and its ridge crowned by an openwork crest of gilt foliage with knobs of rock crystal. The crest and other parts were renewed in 1787, and the shrine was restored in 1971–1972, so not every detail of the present surface is twelfth-century. The rings at the feet, for carrying poles, show that the shrine was meant to be carried in procession.
+One document connects a named goldsmith with Helmarshausen. In a charter dated 1100, Bishop Henry of Werl mentions a *scrinium* that a brother of the abbey, Rogkerus, had made at the bishop's expense "with well-polished work", in honour of Saints Kilian and Liborius. The word was understood as the portable altar of Paderborn Cathedral, and a group of works was gathered round it under the name of Roger. Anton von Euw still accepted this reading in 1999, although he noted that the charter is a forgery of 1215. Freise traced the career of a monk Roger from Stavelot through Cologne to Helmarshausen.
 
-The long sides are organised as arcades. On each, six apostles sit under round arches, separated by broad panels set with cabochon stones and rock crystals in regular rows. One long side, known as the side of Saint Paul, carries Simon, Thaddeus, James, Philip, Bartholomew and Paul, each named on a silver band at the springing of his arch. At the end, three standing figures form a Deesis, Christ between intercessors, under a gable with a further figure in relief; a silver band with an inscription runs around the base.
+Two symposia, held at Cologne in 2003 and at Paderborn in 2005, examined the question again. Their papers were edited by Christoph Stiegemann and <a href="/scholars.html#westermann-angerhausen-hiltrud">Hiltrud Westermann-Angerhausen</a> in 2006, and Klaus Gereon Beuckers reviewed them in 2007. Clemens Bayer argued that the charter, falsified in the thirteenth century, fits the cathedral altar badly. *Scrinium* is an unusual word for a portable altar. The charter names Kilian and Liborius, while the altar honours above all the Virgin. The bishop also promises to give the object back to the monastery.
 
-The apostles are worked in high relief in gilt silver, and they are the shrine's principal point of comparison with Helmarshausen. Philip sits frontally on a throne shaped like a small building, with arched windows in its sides and cushions on its seat, raising his right hand in speech and holding a closed book in his left. His head is large, with wide-open eyes, a long straight nose and a beard divided into regular strands. The drapery falls in broad planes edged by sharp, double-lined folds, and the hem breaks into angular zigzags over the feet.
+Beuckers concluded that the altar can hardly be the *scrinium* any longer, but that the origin of the works in the workshop of Helmarshausen is scarcely in doubt. He placed them in the 1120s and 1130s, a date for which Andrea Worm also argued. The name of Roger is therefore open, while the workshop remains.
 
-Thaddeus, beside him, turns slightly to one side, wrapped in a mantle whose folds form deep, curving ridges over the knees, and holds a book whose cover is engraved with a geometric pattern. The variety of pose within a fixed scheme, the architectural thrones and the strongly patterned drapery link these figures to the repoussé figures on the end of the Henry of Werl altar, where Kilian and Liborius stand in the same compact proportions and the same linear treatment of folds. The relation is one of family resemblance rather than identity of hand.
+The scholars also divide the group in different ways. Michael Peter compared the two Paderborn altars and found that they are not by one hand; he put the cathedral altar, the Cologne cross and the Trier cover together and set the Abdinghof altar apart. Worm stressed what the works share, a style that divides the drapery into small fields, found in metalwork and in book painting alike. Michael Brandt thought that the main work of the goldsmiths was the lost shrine of Saint Modoald, and he looked for the roots of their art on the Meuse, in Italy and perhaps in Islamic metalwork.
 
-The difference of scale is significant. On the Paderborn altar the relief figures are a few centimetres high and fill a narrow field; on the Godehard shrine they are large enough to be read across a church, and the goldsmith has given them heavier bodies, deeper relief and more individual faces. The rows of stones around them turn the walls of the shrine into a jewelled architecture, a celestial city in which the apostles sit as its foundations.
+### The portable altar of Paderborn Cathedral
 
-The shrine also shows how the Helmarshausen manner spread. Hildesheim was a major episcopal city with its own tradition of metalwork going back to Bishop Bernward, and its goldsmiths in the 1130s took up the forms and techniques associated with Helmarshausen while working for their own cathedral. The catalogue label "school of Roger" expresses this diffusion, but it should not be read as evidence that the abbey itself made the shrine: the catalogue gives Hildesheim as the place of making.
+The altar is a box of oak on four lion-paw feet, covered with silver sheet, filigree, stones and pearls, with a slab of green marble in the top. The museum in Paderborn dates it about 1120–1127 and gives it to Helmarshausen.
 
-The comparison therefore helps define the limits of the Helmarshausen group. The Paderborn altars and the Modoald cross form its core, bound by style, technique and, in the case of the cross, subject. The Godehard shrine stands at its edge, a work made elsewhere by goldsmiths who shared the same visual language. Together they show that what the literature calls the Helmarshausen workshop was less a single shop than a regional style, centred on the abbey and carried by goldsmiths active in Paderborn, Hildesheim and the Weser region in the first half of the twelfth century.
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-22.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-22-zoom.jpg" alt="Black-and-white photograph of the short end of a small casket on lion-paw feet, seen from an angle. In the centre of the end, a seated Christ raising his hand in blessing and holding a book sits in a circular glory set with stones, between two standing bishops in relief, one on each side; stone-studded strips frame the panel and inscribed bands run along the top and the base. At the right edge a part of the engraved long side with figures under arcades is visible. The feet end in lion paws.">
+  <figcaption>Portable altar of Paderborn Cathedral, Helmarshausen, c. 1120–1127, short end with Christ between Saints Kilian and Liborius, oak core with silver sheet, filigree, stones, pearls, copper and bronze, 16.5 × 34.5 × 21.2 cm, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. DS 2. Image: <a href="https://commons.wikimedia.org/wiki/File:Meisterwerke_der_deutschen_Goldschmiedekunst_der_Vorgotischen_Zeit._T._1,_9.-12._Jahrhundert_1922_(125269064).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-36.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-36-zoom.jpg" alt="Black-and-white photograph of a short end of a casket on lion-paw feet: three haloed half-length figures in relief under round arches, the middle one with raised hands, the other two with scrolls; an inscription runs along the upper edge.">
+  <figcaption>Portable altar of Paderborn Cathedral, short end with the Virgin between the apostles John and James, c. 1120–1127, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. DS 2. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Tragaltar,_Breitseite_2.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+One short end shows Christ in a round glory between Saints Kilian and Liborius. The other shows the Virgin with raised hands between the apostles John and James. On each long side five apostles sit under arches, with Peter in the middle of one side and Paul in the middle of the other.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-23.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-23-zoom.jpg" alt="Historical photograph of the long side of a metal casket. On a plate with a stippled ground, five apostles sit on thrones under a row of round arches carried by twisted and fluted columns, with scrolling foliage in the spandrels; the central figure holds keys. An inscribed band runs along the top, naming the apostles, and another along the base.">
+  <figcaption>Portable altar of Paderborn Cathedral, long side with Peter among the apostles, c. 1120–1127, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. DS 2. Image: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Tragaltar,_Langseite_1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-37.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-37-zoom.jpg" alt="Black-and-white photograph of a long side of the casket: five seated haloed figures engraved under round arches on a dense linear ground, with a keyhole cut through the plate; inscriptions on the upper edge and on the base.">
+  <figcaption>Portable altar of Paderborn Cathedral, long side with Paul among the apostles, c. 1120–1127, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. DS 2. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Tragaltar,_Langseite_2.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The inscription round the base speaks to Mary. Bishop Henry gives her the ornament so that he may not lose eternal life, and he asks Liborius and Kilian to reach out their hands to him. The donor is Henry of Werl, bishop from 1084 to 1127, who gave the altar to his cathedral near the end of his life.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-38.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-38-zoom.jpg" alt="Black-and-white photograph of the top of the casket: a slab of strongly veined stone framed by bands of ornament; an engraved plate at each end shows a bishop at an altar between two roundels, and a border set with stones runs round the edge.">
+  <figcaption>Portable altar of Paderborn Cathedral, top with the altar stone and the plates of Bishops Henry of Werl and Meinwerk, c. 1120–1127, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. DS 2. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Tragaltar,_Oberseite.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two engraved plates on the top show bishops at Mass between the symbols of the evangelists. Henry burns incense, and Meinwerk lifts the chalice. Henry holds his crozier, which a bishop normally hands to the deacon at this moment. The museum reads this as a claim: here stands a lawful bishop. His right to the see had been disputed in the Investiture Controversy.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-39.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-39-zoom.jpg" alt="Black-and-white photograph of the underside: a standing figure under an arch crowned by a gable and domed towers, worn almost smooth in the middle, inside a border of leaf ornament; the four feet show at the corners.">
+  <figcaption>Portable altar of Paderborn Cathedral, underside with Saint Liborius, c. 1120–1127, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. DS 2. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Tragaltar,_Unterseite.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The underside carries a standing Saint Liborius under an arch. Its gilding is worn away in the middle. In the nineteenth century a priest on horseback held the altar before him in the procession of Saint Mark's Day, and the museum explains the damage by the pommel of the saddle. By then the box also held relics. Prince-Bishop Dietrich Adolf von der Recke had turned the inside into a display for them in the seventeenth century.
+
+### The portable altar from Abdinghof
+
+The second altar comes from the Benedictine abbey of Abdinghof in Paderborn. After the abbey was closed it passed to the Franciscans, who have lent it to the museum. The museum gives its origin with a question mark, "Westphalia or the Weser region (Helmarshausen?)", and dates it 1120–1130.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-40.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-40-zoom.jpg" alt="Colour photograph of a gilded casket in a glass case: a grey and white veined stone set into the gilt top, and cut-out gilt figures of horsemen and soldiers on a dark ground along the side.">
+  <figcaption>Portable altar from the abbey of Abdinghof, Westphalia or the Weser region (Helmarshausen?), 1120–1130, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. PR 50 (on loan from the Franciscan friary of Paderborn). Photo: <a href="https://commons.wikimedia.org/wiki/File:Tragaltar_aus_dem_Benediktinerkloster_Abdinghof-DSC2401.jpg">Wuselig</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Here the figures are cut out of gilt copper and stand against a dark ground, a technique called *opus interrasile*. The altar held relics of Saints Felix and Blasius, patrons of Abdinghof with Peter and Paul, and the scenes tell of martyrdom.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-24.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-24-zoom.jpg" alt="Historical photograph of the long side of a rectangular casket. The side is a continuous frieze of engraved openwork figures against a dark ground: at left a man stands beside an idol on a column; a crowned ruler on a throne, with two hanging lamps above, hands a sword to a mounted soldier with a shield; soldiers in mail with shields and spears follow; an executioner swings his sword over a kneeling figure whose head falls to the ground; at right a figure raises his hands among fallen bodies and a rider.">
+  <figcaption>Portable altar from Abdinghof, long side with the refusal to worship an idol, a ruler giving a sword to a horseman, and a beheading, 1120–1130, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. PR 50. Image: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Franziskanerkirche-Tragaltar,_Langseite_1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-41.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-41-zoom.jpg" alt="Black-and-white photograph of a long side with cut-out figures on a dark ground. At the left two men beat a figure lying on the ground under rays from a round disc with a small figure; in the middle two men tear the body of a bearded man bound to a beam; at the right a man with a sword beheads a kneeling figure.">
+  <figcaption>Portable altar from Abdinghof, long side with a saint torn with iron combs, the martyrdom of Blasius, 1120–1130, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. PR 50. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Franziskanerkirche-Tragaltar,_Langseite_2.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The museum names two subjects on the long sides: the beheading of Felix of Aquileia, and Blasius of Sebaste torn with iron combs. On the first side an idol stands on a column, a ruler hands a sword to a horseman and soldiers follow. On the second side Blasius is bound to a beam between two torturers; at the left a figure is beaten on the ground, and at the right a kneeling figure is beheaded.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-42.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-42-zoom.jpg" alt="Black-and-white photograph of a short end with cut-out figures: a crowned ruler on a throne gives an order to two men, and at the right a man seizes a kneeling figure by the hair and raises his sword.">
+  <figcaption>Portable altar from Abdinghof, short end with a ruler and a beheading, 1120–1130, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. PR 50. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Franziskanerkirche-Tragaltar,_Breitseite_1.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-43.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-43-zoom.jpg" alt="Black-and-white photograph of the other short end: a haloed man with a companion lays his hand on the head of a man standing in a wooden tub, under a round disc with a star; at the right an executioner swings his sword at a kneeling man in a tonsure with raised hands, behind whom wings appear.">
+  <figcaption>Portable altar from Abdinghof, short end with a baptism and a beheading, 1120–1130, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. PR 50. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Franziskanerkirche-Tragaltar,_Breitseite_2.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The short ends show more scenes of the same kind: a ruler who gives an order and an executioner with his sword, and a haloed man who baptises another in a wooden tub.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-44.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-44-zoom.jpg" alt="Black-and-white photograph of the top: an empty dark field in the middle, framed by scrolling foliage above and below, and four half-length haloed saints under arches, two at each end.">
+  <figcaption>Portable altar from Abdinghof, top with Saints Peter, Paul, Felix and Blasius, 1120–1130; Felix and part of the scrolls are of the nineteenth century, Erzbischöfliches Diözesanmuseum und Domschatzkammer, Paderborn, inv. PR 50. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Franziskanerkirche-Tragaltar,_Oberseite.jpg">Albert Ludorff</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The altar has been repaired more than once. The stone has been renewed, its frame is of the fifteenth century, and the figure of Felix on the top and part of the scrolls were made in the nineteenth.
+
+### The cross with Saint Modoald
+
+The plate in the Museum Schnütgen in Cologne is the reverse of an altar cross. It is a sheet of copper engraved over its whole surface.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-21.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-21-zoom.jpg" alt="Photograph of a flat copper cross with square terminals, engraved all over, against a black ground. At the centre, a roundel shows the Lamb of God with a cross-staff, surrounded by an inscription. The four square terminals contain the evangelist symbols, each with a short inscription: the eagle at the top, the lion at the left, the ox at the right, the angel at the bottom. The arms carry scrolling foliage within borders of small stars; the lower shaft shows a standing archbishop in mitre and pallium holding a crozier and a book, under the inscription S MODOALDUS ARCHIEP. Small nail holes are visible along the edges.">
+  <figcaption>Reverse of an altar cross with Saint Modoald, probably shortly after 1107, engraved copper with remains of gilding, 42 × 33.5 cm, Museum Schnütgen, Cologne, inv. G 579. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modoaldus-Kreuz_(Museum_Schn%C3%BCtgen_Inv.Nr._G_579)-WUS-05138.jpg">Wuselig</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Lamb of God is at the centre. The symbols of the evangelists fill the ends of the arms, and each carries the first words of a Gospel or a phrase from its opening. The eagle of John has *In princ[ipio]*, the angel of Matthew *Liber ge[nerationis]*, the lion of Mark *Vox cla[mantis]* and the ox of Luke *Fuit in die[bus]*. On the shaft stands Saint Modoald in the vestments of an archbishop, with his name above him.
+
+Von Euw placed the cross in the style of the two altars and thought that it was probably made for Helmarshausen shortly after 1107. In Peter's group it stands close to the cathedral altar.
+
+### The cover of the Trier Gospels
+
+The oldest Gospel book from Helmarshausen, described below, kept its precious cover. Repoussé figures of the four evangelist symbols fill the quarters of a cross set with stones and pearls. Von Euw counted it among the works in the style of the Paderborn altar, and Peter placed it with that altar and the Cologne cross.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-45.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-45-zoom.jpg" alt="Colour photograph, taken through glass, of a gilt book cover: four winged evangelist symbols in relief in the quarters of a cross, a large oval stone at the centre and a border thick with coloured stones and pearls; a white reflection covers the lower middle.">
+  <figcaption>Cover of the oldest Gospel book from Helmarshausen, Domschatz, Trier. Photo: <a href="https://commons.wikimedia.org/wiki/File:Evangeliar_aus_Helmershausen.jpg">Tom Lemmens</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Related works
+
+Von Euw added three works to the group: a processional cross in Frankfurt, a plaque with Christ holding the winnowing fan in the Museum Schnütgen, and the cross from Enger in Berlin. Albrecht saw the influence of Roger in the bronze crucifix of Minden Cathedral. These works are described on the page on Roger of Helmarshausen.
+
+The art of the abbey was soon known in Hildesheim. Brandt stressed this link, and Di Flumeri Vatielli describes the shrine of Saint Godehard, of about 1132, and its companion, the shrine of Saint Epiphanius, as early examples of the reliquary shrines of the twelfth century. They were made in Hildesheim and are mentioned here only for comparison.
+
+## Theophilus
+
+A treatise on painting, glass and metalwork, the *De diversis artibus*, was written under the name of Theophilus. A copy in Vienna adds "qui et Rugerus", "who is also Roger". Gotthold Ephraim Lessing wrote about the text in 1774. Albert Ilg identified the author with Roger of Helmarshausen in the nineteenth century. Freise supported the identification with his studies of the monk's life; <a href="/scholars.html#dodwell-charles-reginald">Charles Reginald Dodwell</a> edited and translated the treatise in 1961. Beuckers pointed out that the link between the treatise and the works also depends on the name of Roger, and so on the disputed charter.
+
+## The scriptorium
+
+Several scholars have studied the books of the abbey. Franz Jansen wrote on the manuscripts of the time of Henry the Lion in 1933. The dissertation of Ekkehard Krüger followed in 1972, and in 1992 came the essays of Elisabeth Klemm and the book of <a href="/scholars.html#hoffmann-hartmut">Hartmut Hoffmann</a> on the books and charters of Helmarshausen and Corvey.
+
+### The Gospel books in Trier
+
+Three Gospel books from Helmarshausen are kept in Trier. The census of medieval manuscripts in Rhineland-Palatinate calls them the oldest Helmarshausen Gospels (Hs. 139), the middle Gospels (Hs. 138) and the Kesselstatt Gospels (Hs. 142). Von Euw linked the evangelist symbols on the cover of the first with the earliest painting of the abbey. The pages of the three books are not reproduced here; no free reproduction is available.
+
+One leaf of the third book can be shown. The Cleveland Museum of Art bought it in 1933 and dates it about 1190. The recto has the Nativity under a scene with four scrolls: Justice looks down from heaven, Truth rises from the earth, and two crowned figures stand at the sides. The verso opens the Gospel of Matthew, with the evangelist inside the letter L.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-68.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-68-zoom.jpg" alt="Miniature in two parts. Above, two crowned figures with scrolls stand on either side of a half-figure that bends down from an arc of heaven towards another that rises from an arc of earth. Below, the Virgin lies on a bed beside the Child in the manger, with the ox and the ass, a servant and the seated Joseph.">
+  <figcaption>Leaf from a Gospel book, c. 1190, ink, tempera, silver and gold on parchment, 34.6 × 23.4 cm, The Cleveland Museum of Art, 1933.445.a, recto with the Nativity. Image: <a href="https://clevelandart.org/art/1933.445.a">The Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-69.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-69-zoom.jpg" alt="Decorated page: a large gold initial L with scrolls encloses a bust of Matthew holding a scroll; the letters I, BER follow in blue and gold panels, and lines of worn gold capitals fill the lower half.">
+  <figcaption>Leaf from a Gospel book, c. 1190, ink, tempera, silver and gold on parchment, 34.6 × 23.4 cm, The Cleveland Museum of Art, 1933.445.b, verso with Saint Matthew in the initial L. Image: <a href="https://clevelandart.org/art/1933.445.b">The Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+### The Gospels in Los Angeles
+
+The J. Paul Getty Museum owns a small Gospel book from Helmarshausen, 22.9 × 16.5 cm, dated about 1120–1140. Its decoration consists of canon tables, four portraits of the evangelists and four decorated openings. In the early twentieth century it was in the collections of Fairfax Murray and of Dyson Perrins; it was sold in London in 1958 and came to the Getty with the Ludwig manuscripts in 1983.
+
+The canon tables, which list the passages shared by the Gospels, fill sixteen pages. The columns of numbers stand between pillars painted like marble, with gilt capitals. Busts of the evangelists fill the arches above. On the last four pages, for the passages found in one Gospel only, the angel, the lion, the ox and the eagle appear in turn.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-46.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-46-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: four columns headed Matthew, Mark, Luke and John under four arches; a half-length figure in each tympanum.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 1v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S56">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-47.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-47-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: four columns under four arches, with the busts of the evangelists above and pillars painted as red, green and grey marble.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 2, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S59">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-48.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-48-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: three columns headed Matthew, Mark and Luke, divided by a pillar painted with a green wave.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 2v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S58">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-49.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-49-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: three columns under three arches with a half-length figure in each tympanum; a dark pillar with zigzags stands on the left.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 3, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5A">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-50.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-50-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: three columns headed Matthew, Mark and Luke between green, red and grey pillars.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 3v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5B">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-51.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-51-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: three columns headed Matthew, Luke and John; a red pillar with angular ribbons stands between them.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 4, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5D">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-52.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-52-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: three columns headed Matthew, Mark and John between green and grey pillars with waves.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 4v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5E">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-53.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-53-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: two columns headed Matthew and Luke under one large arch with two busts holding a scroll; added numbers are framed in red below.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 5, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5F">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-54.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-54-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: two columns headed Matthew and Luke under a large arch with two busts; added numbers are framed in red below.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 5v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5G">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-55.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-55-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: four narrow columns under two large arches, each with a pair of busts.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 6, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5H">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-56.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-56-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: four narrow columns under two large arches, each with a pair of busts, and short lists of numbers.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 6v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5J">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-57.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-57-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: two columns headed Luke and John under one large arch with two busts.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 7, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5K">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-58.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-58-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: three columns under a large arch filled by the winged man of Matthew with a scroll.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 7v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5M">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-59.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-59-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: three columns under a large arch filled by the winged lion of Mark.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 8, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5N">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-60.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-60-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: four columns under a large arch filled by the winged ox of Luke.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 8v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5P">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-61.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-61-zoom.jpg" alt="Page with columns of numbers in red and brown ink between painted pillars with gilt capitals: four columns under a large arch filled by the dark eagle of John with spread wings.">
+  <figcaption>Gospel book from Helmarshausen, canon table, fol. 9, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5Q">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+Each Gospel begins with a double page. On the left the evangelist sits before a panel of gold on a blue ground, under a title in gold and silver letters. On the right the first words fill a page painted like a patterned textile.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-62.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-62-zoom.jpg" alt="Full-page miniature in a frame of red, green and blue leaves. Under a heading in gold and silver letters Matthew, with short dark hair and beard and a green mantle, bends over an open book on a lectern and writes; behind him is a gold panel on a blue ground.">
+  <figcaption>Gospel book from Helmarshausen, Saint Matthew, fol. 9v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/103S1Z">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-63.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-63-zoom.jpg" alt="Decorated page: a large letter L of gold and silver ribbons and scrolls on green and blue, joined to a tall I, and lines of gold and silver capitals on a red-brown ground patterned like a textile.">
+  <figcaption>Gospel book from Helmarshausen, opening of the Gospel of Matthew, fol. 10, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5S">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-64.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-64-zoom.jpg" alt="Full-page miniature in a frame of blue and green leaves. Mark, grey-haired, in a red tunic with a dark fringed cape, sits facing the viewer; he dips one pen into an inkhorn at the left and holds a knife to the open book at the right.">
+  <figcaption>Gospel book from Helmarshausen, Saint Mark, fol. 51v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/103S21">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-65.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-65-zoom.jpg" alt="Decorated page: a tall gold and silver initial IN with interlace on a blue and green panel, on a red-brown ground patterned like a textile, with a frame of blue leaves and gilt squares.">
+  <figcaption>Gospel book from Helmarshausen, opening of the Gospel of Mark, fol. 52, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5R">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+Every portrait has its own action. Matthew bends over his book and writes. Mark dips his pen with one hand and holds a knife to the open book with the other. Luke looks up and cuts his quill, and the scroll on his lectern begins with the words *Fuit in diebus Herod[is]*. John holds a scroll with *In principio erat verbum*.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-25.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-25-zoom.jpg" alt="Full-page miniature in a frame of colourful foliate ornament. Under a heading in gold and silver capitals, INICIUM SCI EVANGELII SCDM LUCAM, the evangelist Luke, haloed, with long dark hair, sits on a cushioned chair with a high back before a gold rectangle on a blue ground. Wrapped in a green mantle over a pink tunic with a red cloak, he looks up and sharpens his quill with a knife. A scroll falls from a lectern on a baluster at the right, inscribed Fuit in diebus Herodis.">
+  <figcaption>Gospel book from Helmarshausen, Saint Luke, fol. 83v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/103S22">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-26.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-26-zoom.jpg" alt="Full-page decorated text page. Within a border of fret pattern in blue, green and white with gilt bosses, a large gold initial Q filled with interlaced foliage in gold and silver on blue and green grounds occupies the upper left. The following letters, QUONIAM QUIDEM MULTI CONATI SUNT ORDINARE NARRATIONEM, are written in alternating gold and silver capitals. The ground is patterned like a woven textile, with pinkish-red arches and palmettes.">
+  <figcaption>Gospel book from Helmarshausen, opening of the Gospel of Luke, fol. 84, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5Y">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-27.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-27-zoom.jpg" alt="Full-page miniature in a frame of interlace and fret ornament. Under the heading INITIUM SCI EVANGELII SCDM IOHANNEM, the evangelist John, haloed and bearded, sits on a cushioned throne before a gold rectangle on a blue ground, wearing an orange mantle over a green tunic and a blue robe falling over his knees; he holds a pen-knife and an unrolled scroll inscribed In principio erat. At the right a lectern on a twisted column carries an open book.">
+  <figcaption>Gospel book from Helmarshausen, Saint John, fol. 127v, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/103S28">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-28.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-28-zoom.jpg" alt="Full-page decorated text page. A tall initial I of interlaced gold and silver ribbons with foliage on blue and green grounds runs down the left side, followed at upper right by a gold and silver N. The words of the opening of John, IN PRINCIPIO ERAT VERBUM ET VERBUM ERAT APUD DEUM, are written below in gold and silver capitals. The ground imitates a textile with pinkish-red roundels and rosettes, and the page is framed by striped bands with roundels containing gilt rosettes.">
+  <figcaption>Gospel book from Helmarshausen, opening of the Gospel of John, fol. 128, c. 1120–1140, Los Angeles, J. Paul Getty Museum, Ms. Ludwig II 3. Image: <a href="https://www.getty.edu/art/collection/object/107S5W">J. Paul Getty Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+### The Liber vitae of Corvey
+
+The *Liber vitae*<a href="/endnotes.html#fn-liber-vitae" class="footnote"><sup>4</sup></a> of Corvey lists the people for whom its monks prayed. The Geschichtsquellen database of the Bavarian Academy of Sciences says that the book was presumably made at Helmarshausen. It was put together about 1154, apparently by Wibald, abbot of Stavelot and Corvey, and the lists were continued from 1164 to 1200. Albrecht dates it 1160–1175 and also names it as a work of Helmarshausen.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-66.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-66-zoom.jpg" alt="Miniature under a painted city wall with towers: a young haloed saint in a dalmatic with a palm stands between two monks with croziers on a gold ground. Below, a monk in a brown habit bows low and holds up a book before a small gate with a hanging lamp.">
+  <figcaption>Liber vitae of Corvey, c. 1154, Münster, Landesarchiv Nordrhein-Westfalen, Abteilung Westfalen, Msc. I 133, Saint Stephen between two abbots; below, a monk offers the book. Photo: <a href="https://commons.wikimedia.org/wiki/File:Liber_Vitae_aus_Kloster_Corvey-WUS04536.jpg">Wuselig</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-67.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-67-zoom.jpg" alt="An open manuscript in a display case: on the left page the miniature of the saint between two abbots, on the right page columns of names under two painted arches with a bust of a saint above.">
+  <figcaption>Liber vitae of Corvey, c. 1154, Münster, Landesarchiv Nordrhein-Westfalen, Abteilung Westfalen, Msc. I 133, opening with the miniature and the list of the monks of Corvey under Abbot Wibald. Photo: <a href="https://commons.wikimedia.org/wiki/File:Liber_Vitae_aus_Kloster_Corvey-WUS04535.jpg">Wuselig</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A miniature shows Saint Stephen, a patron of Corvey, between two abbots, while a monk below holds up the book. The page opposite lists the monks under two painted arches, beginning with Abbot Wibald, "of pious memory".
+
+### A Gospel book in Gniezno
+
+The Gospels of Kruszwica, now in Gniezno (Ms. 2), came from the old collegiate church of Kruszwica in Poland. Grzybkowski gives them to the school of Helmarshausen and dates them 1160–1170. The work is not reproduced here; no free reproduction is available.
+
+### The psalter in London
+
+Eleven leaves survive from a psalter made for Henry the Lion<a href="/endnotes.html#fn-henry-the-lion" class="footnote"><sup>5</sup></a> and his wife Matilda of England<a href="/endnotes.html#fn-matilda-of-england-saxony" class="footnote"><sup>6</sup></a>. The British Library gives its origin as Helmarshausen and dates it between their marriage in 1168 and Matilda's death in 1189. The catalogue also reports the attribution to Heriman of Helmarshausen, with a reference to Turner.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-70.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-70-zoom.jpg" alt="Miniature of the Crucifixion on a gold and blue ground in a frame of coloured leaves. The Virgin and Saint John stand beside the cross; under two arches below, a man and a veiled woman hold up long inscribed scrolls that rise beside the cross.">
+  <figcaption>Psalter of Henry the Lion and Matilda, 1168–1189, London, British Library, Lansdowne MS 381/1, fol. 10v, the Crucifixion with Henry and Matilda. Photo: <a href="https://commons.wikimedia.org/wiki/File:Psalter_of_Henry_the_Lion_and_Mathilda_of_England-WUS04541.jpg">Wuselig</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-71.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-71-zoom.jpg" alt="Miniature of the three women at the tomb: they stand at the left with ointment jars before an open sarcophagus, an angel with a scroll sits on the lid at the right, small soldiers sleep below, and four half-length figures with scrolls fill the corners.">
+  <figcaption>Psalter of Henry the Lion and Matilda, 1168–1189, London, British Library, Lansdowne MS 381/1, fol. 11r, the Resurrection: the women at the empty tomb. Photo: <a href="https://commons.wikimedia.org/wiki/File:Psalter_of_Henry_the_Lion_and_Mathilda_of_England-WUS04542.jpg">Wuselig</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+There are four full-page miniatures: the Annunciation, the Presentation in the Temple, the Crucifixion and the Resurrection. The duke and the duchess appear below the cross, each with a name and a scroll. The words come from the feast of the Finding of the Cross. Henry says "We adore you, O Christ, and we bless you", and Matilda asks to be saved by the power of the cross.
+
+### The psalter in Baltimore
+
+The psalter in the Walters Art Museum is a very small book of 12.4 × 7.4 cm, made in the second half of the twelfth century. Saint Modoald is written in gold in its calendar and is named in its litany.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-12.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-12-zoom.jpg" alt="Full-page miniature of a standing woman on a gold ground, within a frame of gold fleur-de-lis stems on a blue and green ground with gold quatrefoils at the corners. She wears a white veil and a long pale robe with patterned sleeves, and a red mantle lined and patterned with gold crescents, fastened at the throat with a gold clasp. With a faint halo-like band around her head, she turns to the right and raises both hands, palms together, in prayer. She stands on a scalloped strip of ground.">
+  <figcaption>Psalter from Helmarshausen, a woman at prayer, fol. 6v, second half of the twelfth century, Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-13.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-13-zoom.jpg" alt="Decorated opening of a psalm. A large gold initial B, its bowls filled with scrolling foliage in gold, grey-blue and green, occupies most of a pinkish-purple field within a double frame bordered with small gold fleurs-de-lis. The letters EATUS follow vertically at the right in gold capitals, and the faint gold lines of the opening verse run below.">
+  <figcaption>Psalter from Helmarshausen, initial B of Psalm 1, fol. 7r, second half of the twelfth century, Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
+</figure>
+
+A woman in a white veil and a red mantle prays on fol. 6v. Three names have been proposed for her: Gertrud, the daughter of Henry the Lion; Clementia, his first wife; and Matilda, his second. The museum leaves the question open in its description, although its provenance begins with the words "made for Matilda". The page that once faced her is lost. Psalm 1 now follows, with a large gold initial B.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-14.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-14-zoom.jpg" alt="Full-page miniature of the Crucifixion on a gold ground framed by a border of gold arches enclosing pale blue and white rosettes. Christ hangs dead on a red cross with a titulus IHC NAZ REX IUD, his head bowed, wearing a red and white loincloth. Above the crossbar are a gold eight-pointed star or sun at left and a grey crescent moon at right. The Virgin, in a green mantle and red veil, stands at left with her hands crossed on her breast; Saint John, in a green mantle, stands at right raising one hand and holding a book.">
+  <figcaption>Psalter from Helmarshausen, the Crucifixion, fol. 41v, before Psalm 51, second half of the twelfth century, Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-15.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-15-zoom.jpg" alt="Full-page miniature of Christ in Majesty. Within a red-edged mandorla on a gold ground, Christ sits on an arc with his feet on a green globe, wearing a pale tunic, a green mantle and a red cloak, with a cross-nimbus; he raises his right hand in blessing and holds an open book. In the corners outside the mandorla, on a pale blue ground, the four evangelist symbols with gold haloes hold books: the angel and the eagle above, the lion and the ox below. A frame of green, blue and red leaves surrounds the scene.">
+  <figcaption>Psalter from Helmarshausen, Christ in Majesty, fol. 77v, before Psalm 101, second half of the twelfth century, Baltimore, Walters Art Museum, W.10. Image: <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W10/">The Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
+</figure>
+
+The other two miniatures stand before Psalms 51 and 101. In the first, Christ hangs dead on a red cross between the Virgin and Saint John. In the second he sits in a mandorla among the symbols of the evangelists.
+
+In 1430 the book belonged to Petrus Grillinger, chamberlain of the archbishop of Salzburg, as a note on fol. 126v records. Later it was with the dealer Léon Gruel. Henry Walters bought it in 1903 and left it to the museum in 1931.
+
+### Wall painting
+
+Albrecht also gives monks of Helmarshausen a work outside the scriptorium: the wall paintings in the cemetery church of Bishop Sigward of Minden at Idensen. According to Albrecht they follow Italian models.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-106.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-106-zoom.jpg" alt="View straight up into a painted vault. Two framed scenes lie side by side, one with two groups of haloed figures and one with figures at the windows of a building; below them an arch with a row of roundels frames the top of an apse.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, general view of the painted vault in front of the apse, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sigwardskirche_Idensen_Fresken.JPG">Bigmeck</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 DE</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-107.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-107-zoom.jpg" alt="Painted apse with three round-arched windows. In the half-dome Christ sits in a red-edged circle with one hand raised and a book; the arch in front carries roundels with haloed busts.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, Christ in a circle, in the apse, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:04_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The paintings cover the vaults, the arches and the apse. In the apse Christ sits in a circle. The scenes on the vaults have painted frames, and in several of them long scrolls carry the words. Much of the colour has been lost.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-108.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-108-zoom.jpg" alt="Wall painting on a vault. Christ, with a gold halo and a red mantle that leaves one side bare, sits with raised arms between two scrolls. A winged angel holds a large cross beside him, and men in white and yellow robes stand on both sides.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, Christ with raised arms and an angel with the cross, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:01_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-109.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-109-zoom.jpg" alt="Wall painting on a vault: rays fall from the top of the picture on two groups of haloed men who stand close together, a white-haired man in a dark red mantle near the middle; the lower left part is lost.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, haloed men under rays of light, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:02_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-110.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-110-zoom.jpg" alt="Wall painting on a vault. Under a long building with towers a white-haired haloed man with companions holds out a written sheet over a small figure in a cross-shaped font; three haloed figures in long robes stand opposite. At the right, three roundels hold veiled busts.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, a baptism in a cross-shaped font, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:03_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-111.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-111-zoom.jpg" alt="Wall painting on a vault: two haloed men, one in red and one in green with a long scroll, meet a man in a short tunic who leans on a stick before a tower of coloured bricks; below, the top of a niche with Christ in a circle.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, two haloed men and a man with a stick before a tower, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:12_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-112.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-112-zoom.jpg" alt="Damaged wall painting on a vault: a white-haired haloed man bends with a scroll towards a figure that sits up with outstretched arms, while several people stand behind; the lower part is lost.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, a haloed man and a figure that sits up, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:11_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-113.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-113-zoom.jpg" alt="Wall painting on a vault above a window: a man in a short red tunic swings a rod at a naked figure tied to a column with raised arms, while two men look on from the right.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, a man beaten at a column, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:15_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-114.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-114-zoom.jpg" alt="Wall painting of a tall haloed man standing between two columns, in a yellow chasuble over a white robe, with pointed white shoes; much of the face is lost.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, a standing saint in vestments, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:16_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-115.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-115-zoom.jpg" alt="Underside of a painted arch with a row of roundels: three hold haloed, veiled busts in white on a dark ground, two of them with a book; parts of other scenes appear on both sides.">
+  <figcaption>Idensen, cemetery church of Bishop Sigward of Minden, roundels with veiled saints on an arch, wall painting attributed by Albrecht to monks of Helmarshausen. Photo: <a href="https://commons.wikimedia.org/wiki/File:17_Fresken_Sigwardskirche.jpg">Rabanus Flavus</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## The Gospels of Henry the Lion
+
+The Gospel book of Henry the Lion is kept in the Herzog August Bibliothek at Wolfenbüttel (Cod. Guelf. 105 Noviss. 2°). Fahlbusch, citing Klemm, calls it the most luxurious German Gospel book of the twelfth century.
+
+### The poem and the date
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-72.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-72-zoom.jpg" alt="A page of parchment with twenty lines of verse written in gold.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 4v, dedication poem, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+A poem in gold letters on fol. 4v explains the gift. Duke Henry and his wife put nothing before the love of Christ. She is of royal blood and he of imperial blood, a descendant of Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>7</sup></a> to whom England gave Matilda. The duke has adorned the city with churches and relics and enlarged its walls. Among these gifts the golden book is offered to Christ in the hope of eternal life. The last lines name the makers: "Peter, this book is the work of your monk Herimann." It was made on the order of Conrad, the abbot, who carried out the command of the duke.
+
+The poem has no date. The panels at Helmarshausen give the book to about 1180, and Biermann to the years 1185–1188. Weigel dates it about 1188, because its verses are close to the inscription on the altar of the Virgin in Brunswick Cathedral, given by Henry and Matilda in that year. He concludes that the book was meant for that altar.
+
+### The dedication
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-73.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-73-zoom.jpg" alt="Canon table: columns of gold and red text between marbled pillars under a large arch; a half-length figure with a scroll fills the tympanum, and two winged figures stand on the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 11r, canon table, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-74.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-74-zoom.jpg" alt="Miniature in two parts. Above, the crowned Virgin with the Child in a round disc sits in a mandorla between John the Baptist and Bartholomew. Below, Saint Blaise in a mitre leads the duke, who holds a gold book, and Saint Giles leads the duchess.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 19r, the dedication, with Henry and Matilda led to the Virgin, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+Eleven pages of canon tables come before the pictures. On fol. 19r the duke and the duchess are led towards the Virgin. Saint Blaise takes the duke, who carries the golden book, and Saint Giles takes the duchess. John the Baptist and Saint Bartholomew stand above, beside the throne.
+
+### The pictures of the four Gospels
+
+Each Gospel has its own group of pictures, and the portrait of the evangelist closes the group. Many pages have two scenes, one above the other. Prophets, kings, the Bridegroom and the Bride of the Song of Songs look out from the corners, and long scrolls carry their words into the scenes.
+
+For Matthew there are the ancestors of Christ in the branches of a tree, the Nativity with the Magi, Herod and the scribes, the Baptism and the Temptation, the Transfiguration and the Entry into Jerusalem.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-75.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-75-zoom.jpg" alt="Fifteen busts in gold medallions formed by the branches of a tree, in five rows: Abraham is at the foot and Christ at the top beside Mary, under a white dove. Four larger roundels with half-length figures fill the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 19v, the ancestors of Christ, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-76.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-76-zoom.jpg" alt="Miniature in two parts. Above, the Virgin lies beside the Child in the manger as three crowned Magi approach. Below, Herod sits among scribes and the Magi with crossing scrolls. Roundels with busts fill the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 20r, the Nativity with the Magi, and Herod with the scribes, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-77.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-77-zoom.jpg" alt="Miniature in two parts. Above, Christ stands in the water under a white dove, between two haloed men with a scroll at the left and two angels holding a red cloth at the right. Below, he stands with a scroll between a horned brown devil and three angels. Busts fill the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 20v, the Baptism of Christ and the Temptation, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-78.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-78-zoom.jpg" alt="Miniature in two parts. Above, Christ stands in rays of light between Moses with the tablets and another prophet, with the apostles on the ground. Below, he rides an ass while a man spreads a cloak on the road and boys cut branches.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 21r, the Transfiguration and the Entry into Jerusalem, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-79.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-79-zoom.jpg" alt="Matthew sits writing under an arch, turned to an angel at his side; bands of gold letters on purple fill the page above and below.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 21v, Saint Matthew, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+For Mark there are the feast of Herod and the death of John the Baptist, the calling of the fishermen, the preaching of John, the Entombment, the women at the tomb and the Ascension. The page with the tomb has a phoenix, a pelican, a lion and an eagle in its corners.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-80.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-80-zoom.jpg" alt="Miniature in two parts. Above, Herod sits at a table with guests and the daughter of Herodias stands beside it. Below, an executioner beheads John at the door of a prison.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 73v, the Feast of Herod and the Beheading of John the Baptist, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-81.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-81-zoom.jpg" alt="Miniature in two parts. Above, Christ stands between two boats with fishermen. Below, John preaches to a group with a scroll, beside a tree with an axe at its root.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 74r, the calling of the apostles and the preaching of John the Baptist, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-82.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-82-zoom.jpg" alt="Miniature in two parts. Above, an angel with a scroll sits on the empty tomb before three women. Below, mourners lay the body of Christ in the tomb. Roundels at the corners hold a phoenix, a pelican, a lion and an eagle.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 74v, the women at the tomb and the Entombment, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-83.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-83-zoom.jpg" alt="Christ stands on a green hill in the middle of the page with inscribed scrolls, under an arc of heaven that holds a half-length figure of Christ. A crowned figure stands at each side, and a veiled figure and apostles in rows of arches look up. Two deer climb a hill above the frame, and busts fill the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 75r, the Ascension, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-84.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-84-zoom.jpg" alt="Mark sits writing under a row of arches, turned to a lion with a book; bands of gold letters on purple fill the page above and below.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 75v, Saint Mark, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+For Luke there are the Annunciation and the Visitation, the shepherds and the Presentation in the Temple, the woman at the table of Simon, Mary and Martha, the Good Samaritan and Pentecost.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-85.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-85-zoom.jpg" alt="Miniature in two parts. Above, the angel with a scroll stands before the Virgin. Below, Mary and Elizabeth embrace beside two women with scrolls. Roundels with busts fill the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 110v, the Annunciation and the Visitation, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-86.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-86-zoom.jpg" alt="Miniature in two parts. Above, an angel with a long scroll speaks to three shepherds under a row of angels. Below, the Virgin hands the Child to the white-bearded Simeon over an altar.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 111r, the angel and the shepherds, and the Presentation in the Temple, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-87.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-87-zoom.jpg" alt="Miniature in two parts. Above, Christ sits at table and a woman bows over his feet. Below, he sits on a throne between Martha, standing, and Mary, seated on the ground, with two long scrolls.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 111v, the supper in the house of Simon, and Christ with Mary and Martha, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-88.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-88-zoom.jpg" alt="Miniature in two parts. Above, robbers strip and beat a traveller. Below, the Samaritan leads the wounded man on an ass and gives a coin to the innkeeper; two men who did not stop stand behind.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 112r, the Good Samaritan, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-89.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-89-zoom.jpg" alt="Red and gold rays fall from an arc of heaven through a row of white doves on the seated apostles, with the Virgin in the middle.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 112v, Pentecost, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-90.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-90-zoom.jpg" alt="Luke sits writing under an arch with a winged ox at his side; two armed men stand in the architecture above, and bands of gold letters on purple fill the page above and below.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 113r, Saint Luke, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+For John there are the healing of the blind man and the raising of Lazarus, the Last Supper and the washing of the feet, the Flagellation and the Crucifixion, and Mary Magdalene with the risen Christ. Under the cross stand the Church and the Synagogue.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-91.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-91-zoom.jpg" alt="Miniature in two parts. Above, Christ touches the eyes of a blind man, who then washes in the water and kneels before him. Below, he calls Lazarus, who stands in his bandages in the tomb, beside two women.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 169v, the healing of the blind man and the raising of Lazarus, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-92.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-92-zoom.jpg" alt="Miniature in two parts. Above, Christ sits at a long table with the apostles. Below, he washes the feet of Peter.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 170r, the Last Supper and the washing of the feet, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-93.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-93-zoom.jpg" alt="Miniature in two parts. Above, two men scourge Christ, tied to a column, on a ground of scrolling foliage. Below, he hangs on the cross between the Virgin and John and the figures of the Church and the Synagogue. Roundels with busts fill the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 170v, the Flagellation and the Crucifixion, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-94.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-94-zoom.jpg" alt="Miniature in two parts. Above, Mary Magdalene speaks to a group of apostles. Below, she meets the risen Christ beside two angels at the empty tomb. Roundels with busts fill the corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 171r, Mary Magdalene with the apostles and with the risen Christ, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+### The coronation
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-95.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-95-zoom.jpg" alt="Miniature in two parts. Above, Christ holds a long scroll among angels and saints. Below, two hands from heaven lower crowns on a kneeling duke and duchess between their relatives.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 171v, the coronation of Henry and Matilda, whole page, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-16.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-16-zoom.jpg" alt="Detail of a densely painted miniature on a blue and gold ground. At the centre a duke in a patterned robe and a duchess in a white veil and gold-patterned mantle kneel facing each other, holding small crosses; two hands emerge from an arc of heaven above them and lower crowns onto their heads. On each side stand rows of crowned and richly dressed figures holding crosses, identified by inscriptions along the top: at left the empress Richenza, the emperor Lothar, the duchess Gertrud and Duke Henry; at right King Henry of England, Queen Matilda and a woman without a name. Fragments of haloed saints appear in the lower corners.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 171v, detail of the coronation of Henry and Matilda, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Image: <a href="https://commons.wikimedia.org/wiki/File:Heinrich_der_L%C3%B6we_und_Mathilde_von_England.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The coronation on fol. 171v also belongs to the pictures of John. Christ stands above among saints with the words "Whoever wishes to come after me". Below, two hands from heaven place crowns on Henry and Matilda. Behind the duke stand his parents, Duke Henry and Duchess Gertrud, and his grandparents, the emperor Lothar and the empress Richenza. Behind the duchess stand her father, King Henry of England,<a href="/endnotes.html#fn-henry-ii" class="footnote"><sup>8</sup></a> and a queen named Matilda, with a woman who has no name. All of them hold crosses.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-96.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-96-zoom.jpg" alt="Christ sits in an oval mandorla with an open book; six round scenes of the creation and the symbols of the evangelists surround him.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 172r, Christ as Creator with the six days of creation, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-97.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-97-zoom.jpg" alt="John, with white hair and beard, sits before an open book held by an eagle, and a dove speaks at his ear; four half-length virtues fill the corners: one in armour, one with a book and a snake, one with scales and one with a vessel and flowers.">
+  <figcaption>Herimann, Gospels of Henry the Lion, fol. 172v, Saint John, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°. Cropped to the leaf. Image: <a href="http://diglib.hab.de/mss/105-noviss-2f/start.htm">Herzog August Bibliothek Wolfenbüttel</a>, public domain.</figcaption>
+</figure>
+
+The group ends with Christ as Creator, surrounded by the six days of creation, and with Saint John. A dove speaks at his ear, and an eagle holds his book.
+
+## Forged charters, Cologne, Mainz and Hesse
+
+In the second half of the twelfth century the abbey tried to free itself from Paderborn. Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>9</sup></a> confirmed the rights of the bishop in the 1160s. Biermann sets the first forged charters, made in the abbey under Abbot Conrad II, at about the same time. Fahlbusch dates the forgeries to about 1165 and to the years between 1179 and 1192, and says that they followed the model of Corvey.
+
+In 1192 Pope Celestine III<a href="/endnotes.html#fn-pope-celestine-iii" class="footnote"><sup>10</sup></a> confirmed the possessions and old privileges of the monastery. In the same year Thietmar III, the abbot elect, refused investiture by the bishop, and Bishop Bernhard II excommunicated him. An agreement reached in 1196 soon failed.
+
+The town grew at the same time. Biermann sees it developing from 1179. Fahlbusch states that it was fortified before 1194, that a council is attested from 1237 and that the abbot and the archbishop confirmed the rights of the citizens in 1254.
+
+The abbey found a new protector in Archbishop Engelbert I of Cologne. On 16 July 1220 he received half of the town and its income. According to Fahlbusch half of the castle, the Krukenburg, went with it, and the archbishop laid out a new town of about 20 hectares.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-98.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-98-zoom.jpg" alt="Three ruins on a lawn under a blue sky: a tall square house with large window openings, a slender round tower behind trees and the broken rotunda of the chapel.">
+  <figcaption>The Krukenburg, with the chapel of St John the Baptist at the right. Photo: <a href="https://commons.wikimedia.org/wiki/File:Burgruine_Krukenburg.jpg">GZagatta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The date of the castle is debated. The treaty of 1220 does not mention a fortification; a *munitio* appears in 1223, and the name "castrum Crukenberg" in 1241. Albert Hömberg and Biermann therefore date the building between 1220 and 1223. Friedrich Pfaff placed it between 1194 and 1218. Heinz Stoob referred the text of 1223 to the new town and not to the castle, and Otto Gaul left the question open. The panel at the site gives 1220 as the first mention of the castle. In 1225 the bishop of Paderborn punished the abbey with a ban because of the fortification.
+
+The plan on the panel at the site names two houses inside the ring wall, the Paderborn House and the Mainz House. The round keep now serves as a lookout.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-99.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-99-zoom.jpg" alt="A tall roofless stone building with three rows of large rectangular and round-arched openings, standing among trees.">
+  <figcaption>The Krukenburg, the building known as the Paderborn House. Photo: <a href="https://commons.wikimedia.org/wiki/File:Helmarshausen_-_Krukenburg_-_Paderborner_Haus_-_1.jpg">Ath</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-100.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-100-zoom.jpg" alt="A fragment of a thick stone wall with a tall pier at one end, against the evening sky.">
+  <figcaption>The Krukenburg, remains of the building known as the Mainz House. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castle_ruin_Krukenburg,_remains_of_house_Mainz_2.jpg">Nemracc</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The power of Cologne on the Weser declined after the battle of Worringen in 1288. Its share was pledged to the count of Everstein in 1319. In 1326 the bishop of Paderborn had recovered the spiritual supervision of the abbey, and in 1336 he obtained the half that belonged to Cologne; Biermann speaks of a purchase in one place and of a pledge in another. In 1337 or 1338 Abbot Reimbold and his monks sold half of their own share to Mainz. Paderborn and Mainz agreed on common possession in 1341.
+
+By then the abbey was in decline, and it lived by pledges and sales. The town burned in 1464. In 1479 the abbot placed himself under the protection of Hesse. The monastery was dissolved in 1538, and in 1540 it passed to the landgrave as a pledge. Paderborn and Hesse settled their dispute on 5 January 1597 with an exchange of rights.
+
+## The site today
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-101.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-101-zoom.jpg" alt="Engraved view across a river: a walled town with towers, a large ruined church with tall windows at its left end, and a castle with several towers on a steep hill behind it.">
+  <figcaption>View of Helmershausen with the Krukenburg, engraving from the <em>Topographia Hassiae</em> of Matthäus Merian and Martin Zeiller. Image: <a href="https://commons.wikimedia.org/wiki/File:Helmershausen_(Merian).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+After 1538 the buildings decayed. The church partly collapsed in 1604 and was then taken down. An engraving in the *Topographia Hassiae* of Matthäus Merian and Martin Zeiller shows the town from across the river, with a large ruined church at its edge and the castle on the hill. A barn of 1749 is built with stones from the church.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-102.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-102-zoom.jpg" alt="A wide round arch in a stone wall opens on a yard with half-timbered and stone buildings.">
+  <figcaption>Helmarshausen, gateway to the yard of the former abbey. Photo: <a href="https://commons.wikimedia.org/wiki/File:Blick_durch_das_Tor_des_Klosters_Helmarshausen.jpg">Sebastian Martin Dicke</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The east wing of the cloister still stands. Its west side has round-arched windows from the time of the monastery, and a chapel with an apse opens on its east side. Fahlbusch also mentions a wall in the western part of the church. After the excavations of 1964–1968 the remains were covered again to protect them, and since 2006 stone slabs in the ground have marked the plan of the church.
+
+<figure>
+  <img src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-103.jpg" data-zoom-src="/Images/Helmarshausen-Abbey/helmarshausen-abbey-103-zoom.jpg" alt="A small town with red and grey roofs beside a river, seen from a hill, with fields and woods beyond.">
+  <figcaption>Helmarshausen and the Diemel seen from the Krukenburg. Photo: <a href="https://commons.wikimedia.org/wiki/File:View_of_Helmarshausen_and_the_river_Diemel_seen_from_Krukenburg.jpg">Nemracc</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## Sources
+
+**Documents and early sources**
+
+*Translatio sancti Modoaldi*, ed. Jaffé, in *Monumenta Germaniae Historica, Scriptores*, XII, Hanover, 1856, pp. 289–310.
+
+*Vita Meinwerci episcopi Patherbrunnensis*, ed. Franz Tenckhoff, *Monumenta Germaniae Historica, Scriptores rerum Germanicarum*, 59, Hanover, 1921, chapters 144 and 216–217.
+
+Diploma of Otto III for Helmarshausen, 997 (MGH, D O III 256), and diploma of Henry II, 1017 (MGH, D H II 371), cited by Biermann.
+
+Dedication poem of the Gospels of Henry the Lion, Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 105 Noviss. 2°, fol. 4v, read on the photograph of the library.
+
+**Modern studies**
+
+Albrecht, "Sassonia", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1999.
+
+Albrecht, "Vestfalia", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 2000.
+
+Beuckers, Klaus Gereon, review of Christoph Stiegemann and Hiltrud Westermann-Angerhausen (eds), *Schatzkunst am Aufgang der Romanik*, in *sehepunkte*, 7, 2007, no. 10, online.
+
+Biermann, Friedhelm, *Die Adelsherrschaften an Ober- und Mittelweser des 13. und 14. Jahrhunderts*, dissertation, Münster, 2005.
+
+Binding, Günther, "Die Benediktiner-Klosterkirche Helmarshausen. Grabungsbericht 1964", *Deutsche Kunst und Denkmalpflege*, 23, 1965, pp. 108–117, cited by Fahlbusch.
+
+Di Flumeri Vatielli, "Oreficeria", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1997.
+
+Dodwell, Charles Reginald, *Theophilus, The Various Arts / De diversis artibus*, London, 1961, cited by the British Library.
+
+Euw, Anton von, "Roger di Helmarshausen", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1999.
+
+Fahlbusch, Friedrich Bernward, "Helmarshausen", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1996.
+
+Freise, Eckhard, "Roger von Helmarshausen in seiner monastischen Umwelt", *Frühmittelalterliche Studien*, 15, 1981, pp. 180–293, cited by Fahlbusch.
+
+Grzybkowski, "Gniezno", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1996.
+
+Hoffmann, Hartmut, *Bücher und Urkunden aus Helmarshausen und Corvey*, MGH Studien und Texte, 4, Hanover, 1992, cited by Fahlbusch.
+
+Jansen, Franz, *Die Helmarshausener Buchmalerei zur Zeit Heinrichs des Löwen*, Hildesheim, 1933, cited by Fahlbusch and the British Library.
+
+Klemm, Elisabeth, "Beobachtungen zur Buchmalerei von Helmarshausen. Am Beispiel des Evangelistenbildes", in Martin Gosebruch and Frank Steigerwald (eds), *Helmarshausen und das Evangeliar Heinrichs des Löwen*, Göttingen, 1992, pp. 133–164, cited by Fahlbusch.
+
+Krüger, Ekkehard, *Die Schreib- und Malwerkstatt der Abtei Helmarshausen bis in die Zeit Heinrichs des Löwen*, Darmstadt and Marburg, 1972, cited by the Geschichtsquellen des deutschen Mittelalters.
+
+Pfaff, Friedrich, "Die Abtei Helmarshausen", *Zeitschrift des Vereins für Hessische Geschichte und Landeskunde*, 44, 1910, pp. 188–286, and 45, 1911, pp. 1–80, cited by Biermann and Fahlbusch.
+
+Speer, Andreas, "Theophilus Presbyter", in *Neue Deutsche Biographie*, 26, 2016, pp. 100–101, online.
+
+Stiegemann, Christoph, and Westermann-Angerhausen, Hiltrud (eds), *Schatzkunst am Aufgang der Romanik. Der Paderborner Dom-Tragaltar und sein Umkreis*, Munich, 2006, with the essays of Clemens Bayer, Michael Peter, Michael Brandt and Andrea Worm, cited by Beuckers.
+
+Untermann, Matthias, "Santo Sepolcro", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1999.
+
+Weigel, "Brunswick", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1992.
+
+**Museums and catalogue records**
+
+Bayerische Akademie der Wissenschaften, *Geschichtsquellen des deutschen Mittelalters*, entries "Translatio s. Modoaldi", "Vita s. Modoaldi" and "Liber memorialis Corbeiensis", online.
+
+British Library, Lansdowne MS 381/1, Archives and Manuscripts Catalogue, online.
+
+Census of medieval manuscripts in Rhineland-Palatinate, entries for the Trier Gospel books (Hs. 138, 139 and 142), online.
+
+Cleveland Museum of Art, 1933.445.a and 1933.445.b, collection online.
+
+Eco Pfad Archäologie Helmarshausen, information panels "Das Kloster Helmarshausen", "Die Baugeschichte des Klosters" (drawings dated 2006), "Krukenburg mit Johanneskapelle" and "Die Krypta der Kapelle St. Johannes Baptist", online.
+
+Erzbischöfliches Diözesanmuseum und Domschatzkammer Paderborn, "Tragaltar des Paderborner Doms" and "Tragaltar aus dem Kloster Abdinghof", collection online.
+
+Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 105 Noviss. 2°, digital library.
+
+J. Paul Getty Museum, Gospel Book, Ms. Ludwig II 3 (83.MB.67), collection online.
+
+Walters Art Museum, W.10, collection online.
