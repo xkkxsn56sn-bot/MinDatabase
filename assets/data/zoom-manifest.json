@@ -19778,6 +19778,104 @@
       "sha256": "91153906763babe7a63b499e1de42eb313dd4b809f3eb09a2b8835027b0e3252"
     },
     {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-01-zoom.jpg",
+      "width": 2896,
+      "height": 1944,
+      "bytes": 1302292,
+      "sha256": "92b20237e3008cb613307a32f6f0f44b98096c94b14993ed24a0f6643261054d"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-02-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1906042,
+      "sha256": "aa70f1e557430c22079ca4e6a471ff48de8eef91ef1c7838838d134d451b0e91"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-03-zoom.jpg",
+      "width": 2262,
+      "height": 3000,
+      "bytes": 2345035,
+      "sha256": "d22261d41c6c6d6b6a2ec3d9262388091df8dbea074aced676a4cd849dd2c4db"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-04-zoom.jpg",
+      "width": 2448,
+      "height": 2216,
+      "bytes": 1740790,
+      "sha256": "45e1c244da31ccb5d657ec370c3e92642bb0317a620b4bb1101f34a84e426d37"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-05-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1635165,
+      "sha256": "18606ce623facd9863034098a0d779f64a6ab7a47558a2e4e82fffca8f97c3a7"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-09-zoom.jpg",
+      "width": 2660,
+      "height": 1860,
+      "bytes": 512065,
+      "sha256": "27f208323c151cb547f67d2ce94e732aae723aba7c307162f370b5d6c49a89d9"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-10-zoom.jpg",
+      "width": 1230,
+      "height": 1880,
+      "bytes": 372922,
+      "sha256": "f612d296e42dccf571c081c0126569cccbc2a3bcbf709e02a35d3bd69797d459"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-37-zoom.jpg",
+      "width": 1840,
+      "height": 2660,
+      "bytes": 544815,
+      "sha256": "13b70bb210c5d8bab74f25d5e2ae07e84241010478a52885fe1f099faa21dcd0"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-45-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 2169522,
+      "sha256": "f1d33667598089cd6035c6b1e198a33088573596c707051681809c48a6eaa381"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-49-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2001336,
+      "sha256": "2659a6d4ca1a1c1f82a50ccb43025fe6f3f2218aebe8508723868b874625f50c"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-51-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1738873,
+      "sha256": "a08f902afc6c9b86ebc02eb3ab7f51d2943cf23c89bedfbaf749cb4c363956bd"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-71-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1732613,
+      "sha256": "3eafa925329985a2c947c04979c90fbde6ce8306591d77df3b1a0dbe5d417493"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-73-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1557355,
+      "sha256": "7e3a29b04562f40c46c5a70f5ea876fd336e5ff608daf46df606cd4a7644e9ab"
+    },
+    {
+      "path": "Images/Rotonda-di-San-Tome-Almenno/rotonda-di-san-tome-almenno-75-zoom.jpg",
+      "width": 1814,
+      "height": 2682,
+      "bytes": 2323733,
+      "sha256": "20b8bc28479f0d29eda2b4ad07982f14f857f648477d129f415e8c14a58486f5"
+    },
+    {
       "path": "Images/Saint-Ambrose/saint-ambrose-02-zoom.jpg",
       "width": 1599,
       "height": 2576,
