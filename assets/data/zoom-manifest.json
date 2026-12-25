@@ -22837,6 +22837,132 @@
       "sha256": "f601a715687698c08e2787e541457ce95237c47d40ca916b1285da99d5807b59"
     },
     {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-01-zoom.jpg",
+      "width": 3000,
+      "height": 2362,
+      "bytes": 2728393,
+      "sha256": "60df8978b353e98b0170c5e0ac2cad1e7efa9b202b9b5cca1740295bba66d3f9"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-03-zoom.jpg",
+      "width": 3000,
+      "height": 1489,
+      "bytes": 926901,
+      "sha256": "7e84d301b937cb6d12247bc74fac6aff833669eb892f3a4f09fed2ce1e221147"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-04-zoom.jpg",
+      "width": 3000,
+      "height": 2306,
+      "bytes": 1500775,
+      "sha256": "3e864cb0436840f1b168b2a5d44e276def187fac1857728b4e15b1f5114c002c"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-05-zoom.jpg",
+      "width": 3000,
+      "height": 2189,
+      "bytes": 1550534,
+      "sha256": "0bc7df253fbd15a1e1693f2a9dee8a90d786f532e7126fcb61cd489cd21b2451"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-06-zoom.jpg",
+      "width": 3000,
+      "height": 2221,
+      "bytes": 1480759,
+      "sha256": "4e5dc9feaa37e638291e0d93006a080830b07d7dcd24f5ff149857091169aa78"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-10-zoom.jpg",
+      "width": 2896,
+      "height": 1944,
+      "bytes": 1020170,
+      "sha256": "8cf82749eedbfa383fef60c7f6b4f8fcd869d3b661a54db81b3f6d1a28cf1c40"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-15-zoom.jpg",
+      "width": 3000,
+      "height": 1857,
+      "bytes": 1658399,
+      "sha256": "2bcdb7042acd3f38254ec059b885a23c16c9062d4cbe1c1fade1d94b8c31660a"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-16-zoom.jpg",
+      "width": 3000,
+      "height": 2152,
+      "bytes": 1619809,
+      "sha256": "6dd6e5d41bff5d182a953c045ecb7f877292844de234b1eb3ea3f4632dea6965"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-17-zoom.jpg",
+      "width": 3000,
+      "height": 2133,
+      "bytes": 1613858,
+      "sha256": "f8ed00e828c3b41bcbc0e8a072fb2cb2e84706851d5a756f46e7f46cc81a42ee"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-18-zoom.jpg",
+      "width": 3000,
+      "height": 2111,
+      "bytes": 1393775,
+      "sha256": "33b76c559b2a0f078bc2925e18b36030bdb38900531ddccf308787e22ebe5ec4"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-19-zoom.jpg",
+      "width": 3000,
+      "height": 2065,
+      "bytes": 1639185,
+      "sha256": "0cc89bc1b684c2a81ca814602834101ebe73964abc207fb259aa602aa48ebebe"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-20-zoom.jpg",
+      "width": 3000,
+      "height": 2140,
+      "bytes": 1677737,
+      "sha256": "93182885ab23fcb4da9501cbcda06336a682807e2e3555d3110524dfeb0abebe"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-21-zoom.jpg",
+      "width": 3000,
+      "height": 1921,
+      "bytes": 1334680,
+      "sha256": "68a5357b73c6b70179996e20bc5c1a4fdd8a0ba82d68e144a62fc754ffca132b"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-22-zoom.jpg",
+      "width": 3000,
+      "height": 2095,
+      "bytes": 1390619,
+      "sha256": "17f392b45166e8b7d92c3d089c6bf886a5c78f753e9bc4ffa0f2fb5007a48561"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-25-zoom.jpg",
+      "width": 3000,
+      "height": 2175,
+      "bytes": 1790382,
+      "sha256": "933033e4a408ac2814d97f410790a8c42b18e59495bc82f1dd3609e9d12b5183"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-34-zoom.jpg",
+      "width": 3000,
+      "height": 2223,
+      "bytes": 1751853,
+      "sha256": "64979c42642e3d3be1010daae634320fecc34e8c10c6f826c6182b5f13fcb6c8"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-42-zoom.jpg",
+      "width": 3000,
+      "height": 2716,
+      "bytes": 1519460,
+      "sha256": "d71825d8067e2e64885e4705a62f430991e1da3975b01f424f8dc2eb8de75b35"
+    },
+    {
+      "path": "Images/San-Giorgio-in-Lemine-Almenno/san-giorgio-in-lemine-almenno-44-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 932338,
+      "sha256": "d48e2ebbd4fec8880e90da8338715b127e1e65f6828c3df0bc3438e8b60e95d9"
+    },
+    {
       "path": "Images/Sant-Ambrogio/sant-ambrogio-01-zoom.jpg",
       "width": 2576,
       "height": 1932,
