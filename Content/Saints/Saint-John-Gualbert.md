@@ -760,7 +760,7 @@ Taddeo Gaddi painted John among holy bishops on a vault of the crypt of San Mini
 
 Pietro Nelli is the painter proposed by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) in 2009 for a detached roundel from the first cloister of Santa Croce, 1370–1390. It is 122 cm across.
 
-The Master of the San Niccolò Altar is the name that Offner gave to the painter of a panel in San Miniato, 220 × 89 cm. John stands above four small scenes: a donor, the killing, the prayer before the crucifix and the taking of the habit. The state catalogue dates it 1380–1399 and notes the arms of the Carducci; the Zeri catalogue dates it 1351–1360.
+The Master of the San Niccolò Altar is the name that Offner gave to the painter of a panel in San Miniato, 220 × 89 cm. John stands above four small scenes: a donor, the killing, the prayer before the crucifix and the taking of the habit. The state catalogue dates it 1380–1399 and notes the arms of the Carducci; the Zeri catalogue dates it 1351–1360, and records that Zeri once wrote the name of [Giovanni Bonsi](/Content/Artists/XIV-c/Giovanni-Bonsi.html), with a question mark, on a photograph of it.
 
 Verona, Museo Canonicale, keeps fragments of a fresco cycle of his life, from the cloister of the Santissima Trinità, 1370–1399.
 

@@ -8025,6 +8025,181 @@
       "sha256": "1346a1a313135f691a1fe0ae80b3cd47117bac0b12210cd9e55423dba71714e9"
     },
     {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-01-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1876295,
+      "sha256": "50b1f63311f87b30b7d316e5674107ea52358724d882244ee54681d2d8c5137c"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-02-zoom.jpg",
+      "width": 1097,
+      "height": 270,
+      "bytes": 142338,
+      "sha256": "8ca81c8e42b88071e13f982e5c999256393480634ffea231e075d390037e9513"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-03-zoom.jpg",
+      "width": 2155,
+      "height": 3000,
+      "bytes": 1555138,
+      "sha256": "37a51cbbae2ebcaa02893fdb21feca08fbdf2e28b31366271924d6c7419450bd"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-04-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1110416,
+      "sha256": "cc1445c1c82e55fb46fb51f1404c0f98c549658cad5aeecc0e9191fd4062089c"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-05-zoom.jpg",
+      "width": 3000,
+      "height": 2023,
+      "bytes": 1120743,
+      "sha256": "a52e50be0ec4243ba5158717850cc435ec0849b840a4cb38c7e2c58c8984cc86"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-06-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 821494,
+      "sha256": "32837e28d8b12f39247b35f37d31f26f63fdd2d46dcd56d66e0d1686c0f3544a"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-07-zoom.jpg",
+      "width": 1318,
+      "height": 2918,
+      "bytes": 1376565,
+      "sha256": "bdc5b32b20a57a479e8c3eab7a7b21566ad763755b80e2d2b85f0c2a8cdb8596"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-08-zoom.jpg",
+      "width": 1793,
+      "height": 2778,
+      "bytes": 1688995,
+      "sha256": "25ba5afa87fe27d3043630d014be64d65fef55e18bdc3ea697b5bc47736ed785"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-09-zoom.jpg",
+      "width": 1793,
+      "height": 2778,
+      "bytes": 1793900,
+      "sha256": "cc7e12da9f5508abf491f72aae7bde0bcacbc83a9fddcd91eddefba61827f570"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-10-zoom.jpg",
+      "width": 2021,
+      "height": 3000,
+      "bytes": 1256863,
+      "sha256": "4e6fd2cde109d1a23f8e7afaa0a48ac51202c9974a5b72751213469d26397b3c"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-11-zoom.jpg",
+      "width": 1497,
+      "height": 2515,
+      "bytes": 683092,
+      "sha256": "7913ff5d789c25602cee5fbc65b9a78375b47c40f999d00e7cda8b1c7f6c42fb"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-12-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1006372,
+      "sha256": "ed37e0f921d1c0d13464f95c297377940b4f01d33239ba0e763722ec985cb9c9"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-13-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 892643,
+      "sha256": "2c9ffea0c9443dc94a8caf0592f5a1ba7fb87ec9add95628141ed2e8509f9cb5"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-14-zoom.jpg",
+      "width": 1168,
+      "height": 3000,
+      "bytes": 779216,
+      "sha256": "7c0b19ae7c34318f98329ffd620c0b7a135b91fe2d5985c0a0f606c19ca80b6e"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-15-zoom.jpg",
+      "width": 1145,
+      "height": 3000,
+      "bytes": 768640,
+      "sha256": "c80c77a5331edfbcbd995c1909f69e90176acb300ad0ef89199c8aa4536a5357"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-16-zoom.jpg",
+      "width": 1516,
+      "height": 2412,
+      "bytes": 385261,
+      "sha256": "de65aac7da6dfb53775f500ed142ed065d3b4450f27b287fea4f7146852e0e33"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-18-zoom.jpg",
+      "width": 1934,
+      "height": 3000,
+      "bytes": 1174606,
+      "sha256": "ce566db95b2d5b809a4063423bf5efd27ccdaa3c02e3f59cba9089ae8ab613bb"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-19-zoom.jpg",
+      "width": 2089,
+      "height": 3000,
+      "bytes": 1540512,
+      "sha256": "293f04e25d2675e09d79162c4f942e06fc143c697d52e85a4e95b1e3c50ad780"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-20-zoom.jpg",
+      "width": 2068,
+      "height": 3000,
+      "bytes": 1736361,
+      "sha256": "036460f90ec329cbaca9962854958d4976654c9aa87214093bb27ef08c6fafd3"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-21-zoom.jpg",
+      "width": 1320,
+      "height": 1888,
+      "bytes": 448012,
+      "sha256": "1589d343218256e504ff7496e5398a27eeb5e751d717dcafd3686a6a1e8eeca4"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-22-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1383135,
+      "sha256": "649b1b4176d3060298e860554868e6110ab89e59e5c92a5f49f1e6bc50f1e11d"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-23-zoom.jpg",
+      "width": 1793,
+      "height": 3000,
+      "bytes": 1001430,
+      "sha256": "ac402f81d7f0fb541aa08e7d6b117f444a63e17c5f6c0c9bf5ece0f958dd5a08"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-24-zoom.jpg",
+      "width": 1196,
+      "height": 3000,
+      "bytes": 665542,
+      "sha256": "f281b806ca60756055e4d0c835023d9ff345356353cf58345d95c1ad0fb3e10f"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-25-zoom.jpg",
+      "width": 1318,
+      "height": 1129,
+      "bytes": 230366,
+      "sha256": "5f1c6c6010270fb1888762efad883bc1c17fe98f1ada8a343cc81cf722bb49e6"
+    },
+    {
+      "path": "Images/Giovanni-Bonsi/giovanni-bonsi-26-zoom.jpg",
+      "width": 1508,
+      "height": 3000,
+      "bytes": 757688,
+      "sha256": "4983136fa469443f840890378b04ad6944af5f1aefc6eebf6a322cad41a2023f"
+    },
+    {
       "path": "Images/Giovanni-Pisano/giovanni-pisano-30-zoom.jpg",
       "width": 3000,
       "height": 3000,

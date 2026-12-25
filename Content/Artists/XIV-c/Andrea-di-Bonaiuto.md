@@ -153,7 +153,7 @@ Andrea di Bonaiuto was born in Florence. No baptismal record survives. The date 
 
 He enrolled in the Arte dei Medici e Speziali<a href="/endnotes.html#fn-guild-physicians-apothecaries" class="footnote"><sup>3</sup></a>, the guild of physicians and apothecaries to which Florentine painters belonged, between 1343 and 1346. The *Dizionario Biografico degli Italiani* places the enrolment after 1343; the National Gallery in London records him as a member of the guild in 1346. The conventional statement that he was active from 1343 derives from this enrolment.
 
-He lived in the parish of Santa Maria Novella from 1351 to 1376, close to the Dominican convent whose chapter house he was to paint. In 1366 and 1367 he was one of the painters and masters summoned to give advice and drawings for the works of Florence Cathedral, then under discussion for the design of its east end.
+He lived in the parish of Santa Maria Novella from 1351 to 1376, close to the Dominican convent whose chapter house he was to paint. In 1366 and 1367 he was one of the painters and masters summoned to give advice and drawings for the works of Florence Cathedral, then under discussion for the design of its east end. Among the other painters called in 1366 was [Giovanni Bonsi](/Content/Artists/XIV-c/Giovanni-Bonsi.html).
 
 In 1374 he was enrolled in the Compagnia di San Luca<a href="/endnotes.html#fn-compagnia-san-luca" class="footnote"><sup>4</sup></a>, the confraternity of Florentine painters, and from September to December of the same year he served as one of the consuls of the Arte dei Medici e Speziali. The office shows that by the 1370s he was a senior and trusted member of his profession.
 
