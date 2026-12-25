@@ -4532,6 +4532,391 @@
       "sha256": "a51a9b4cb10eca9346fd2ab21ffc9ffd60514587664e91ed4c18dbd682a661cf"
     },
     {
+      "path": "Images/Cimabue/cimabue-09-zoom.jpg",
+      "width": 1576,
+      "height": 2645,
+      "bytes": 677013,
+      "sha256": "4bd79fc4d98a062c18634cbc309ad406d63b4ecf0d6b17de4df8ec87c7a6bcca"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-10-zoom.jpg",
+      "width": 1576,
+      "height": 2519,
+      "bytes": 625264,
+      "sha256": "8237c4c19a8bcd7963e94e222e3745f6c7b303772b3c997732b0e2e2bd99f28a"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-11-zoom.jpg",
+      "width": 1394,
+      "height": 3000,
+      "bytes": 873178,
+      "sha256": "bc4fbdb2f8c9e3cd0a7b8d0758cc411142a0fc4e56560afa912a43253d10a74d"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-12-zoom.jpg",
+      "width": 2540,
+      "height": 3000,
+      "bytes": 1089874,
+      "sha256": "b3545a4f448f4e4bb2a48699d6cb9f73c2f6761fb16604d056d57b6b586ab7a4"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-13-zoom.jpg",
+      "width": 2320,
+      "height": 2892,
+      "bytes": 1554950,
+      "sha256": "48e46703280cff15efe3b2e23d9a21f6a393de85e5a55df3826acf6a8c2c09dc"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-14-zoom.jpg",
+      "width": 2418,
+      "height": 2882,
+      "bytes": 1636492,
+      "sha256": "ee642357f79051ba3a13db38e82111a3bdae570b316b3924497fe1fc3aaa7cce"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-15-zoom.jpg",
+      "width": 3000,
+      "height": 2432,
+      "bytes": 1272899,
+      "sha256": "c0b4e9cdda332d95b84c3beea1816d1ce4dc32d0bc39e625ab79ee14c2fa0b01"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-16-zoom.jpg",
+      "width": 3000,
+      "height": 2171,
+      "bytes": 1327681,
+      "sha256": "37ae5be04a6490cb8e971425d348fc8e7812b7e93c1b45a8d08a0d5d19d5b2d2"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-17-zoom.jpg",
+      "width": 2218,
+      "height": 3000,
+      "bytes": 1405910,
+      "sha256": "d21a39ff56e748e2f8fed45308aad4a4138e42d76ff1435c65d0bbb03da5c7ce"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-18-zoom.jpg",
+      "width": 1828,
+      "height": 2751,
+      "bytes": 1170303,
+      "sha256": "4126280c6ed0c5a7e33c646aee771277368e8c4ad2fb7274f09e421ae47327c1"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-20-zoom.jpg",
+      "width": 2336,
+      "height": 3000,
+      "bytes": 1553566,
+      "sha256": "24d23142eadd7f7b14c592e8c7efe48a8b0454653c89c8b28f804613652d2043"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-22-zoom.jpg",
+      "width": 2580,
+      "height": 3000,
+      "bytes": 1062911,
+      "sha256": "cde604919dd9b7991f8629a17378bad019670fca02c5056e433eaed192ddcad6"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-23-zoom.jpg",
+      "width": 1680,
+      "height": 2144,
+      "bytes": 807714,
+      "sha256": "90ecfb1bb065c694e23ee6f4c874d1573f631599f05e43ae3e2967bf1c6b37e8"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-25-zoom.jpg",
+      "width": 2112,
+      "height": 2110,
+      "bytes": 1206415,
+      "sha256": "830a901967df05f52e679aa1b37a35f868666f769b2a61b4e2a50e1f0044e7eb"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-29-zoom.jpg",
+      "width": 2024,
+      "height": 2467,
+      "bytes": 861402,
+      "sha256": "531e529ea55d125c5860ef918edb1b20b3db1cdab22c222af2682f368a0eb350"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-34-zoom.jpg",
+      "width": 2111,
+      "height": 2081,
+      "bytes": 1909022,
+      "sha256": "5d2d1a9320154f472e07f39caed165525c89a43a68d35a8ff178f0b8029062da"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-35-zoom.jpg",
+      "width": 2147,
+      "height": 2074,
+      "bytes": 2041080,
+      "sha256": "bce309d1958b7fdedfb9d73ccfa91eb0a6c9c03a08b004a6d443fdb7a5539878"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-37-zoom.jpg",
+      "width": 2132,
+      "height": 2177,
+      "bytes": 2115835,
+      "sha256": "2397f7b14e04c0d165117b611643d5a662a60ca88eec7bc1350b5fb863a165c6"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-40-zoom.jpg",
+      "width": 2155,
+      "height": 2484,
+      "bytes": 2661453,
+      "sha256": "a7eb8a234d85c3326a8117ef1dfdd1c47637c6f1908d58b90282a164a6fd233d"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-41-zoom.jpg",
+      "width": 2147,
+      "height": 2462,
+      "bytes": 2710665,
+      "sha256": "2a82ebc48767fc0d5f483d7845127c64ecc58f4971db07ac9a1b8f2e20353583"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-42-zoom.jpg",
+      "width": 1912,
+      "height": 2133,
+      "bytes": 1845700,
+      "sha256": "52db384ac3f9ae3d2c2c1d46f9523b2a99036a4f475836b2fc74caeb42382607"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-43-zoom.jpg",
+      "width": 2024,
+      "height": 2476,
+      "bytes": 611181,
+      "sha256": "ef349927d79a6147c06cba592befd7a700c2fb367d73cdfe291cd809e2335993"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-44-zoom.jpg",
+      "width": 2140,
+      "height": 2133,
+      "bytes": 2049420,
+      "sha256": "7dde09cae89d853d14de459fc26b36b7d823ecab42b6619cab1d13e85a9cb70a"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-46-zoom.jpg",
+      "width": 2059,
+      "height": 1481,
+      "bytes": 1424888,
+      "sha256": "6dfd590d6d7e6c709e13f634161bc044544c51951b0010a6e47b641f08a4165d"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-47-zoom.jpg",
+      "width": 2139,
+      "height": 2638,
+      "bytes": 2664686,
+      "sha256": "2bcedcb8ec32ae4e1d4023428033357cb2c04a0a0b4466a6a01c98237ca484e6"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-48-zoom.jpg",
+      "width": 2047,
+      "height": 1441,
+      "bytes": 1366876,
+      "sha256": "5b945fffb91ddf519aa0a03982745b177dba288aaa6b30f9ffc10729af0f4929"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-53-zoom.jpg",
+      "width": 2140,
+      "height": 2448,
+      "bytes": 2375165,
+      "sha256": "c9036fc37218a7a08f03608aa8dbb8d533057d78a9a40f77583eb8a0d3ac975a"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-56-zoom.jpg",
+      "width": 1627,
+      "height": 1913,
+      "bytes": 1180540,
+      "sha256": "6f6845ac561962c466c4f1b5938f0c759d940731a2bfa5e8f13b1be1f68092ac"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-57-zoom.jpg",
+      "width": 2059,
+      "height": 1399,
+      "bytes": 1168914,
+      "sha256": "810b3099765904255a3dbb0daa15ca5210033261876edc068a2c69cd5324280b"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-58-zoom.jpg",
+      "width": 2486,
+      "height": 2288,
+      "bytes": 1400400,
+      "sha256": "e282d105c525f0fc2700ef0a55bedd530c8124155f031925ab5e05e827b1fc2a"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-59-zoom.jpg",
+      "width": 2024,
+      "height": 2464,
+      "bytes": 751365,
+      "sha256": "871584549fc48aca1a201fbf7e436592f43cd8373a53bdbfa4f5ef2f3a0620a8"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-60-zoom.jpg",
+      "width": 2024,
+      "height": 2463,
+      "bytes": 890779,
+      "sha256": "2c1a4738e1358969479f7ac0b8bbd7904ae89a8af2bd941b8f5a05902000dc5d"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-61-zoom.jpg",
+      "width": 1005,
+      "height": 3000,
+      "bytes": 1052623,
+      "sha256": "6ead439e2d7d41c83e0d374f748ad9dba71406d34b6a179373d772d5d9a0eab8"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-62-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1515912,
+      "sha256": "62d779c69d3d893d5ea0f1b5a216cb35150d020aadac86960a9d867ae8f8a89f"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-63-zoom.jpg",
+      "width": 1850,
+      "height": 3000,
+      "bytes": 1250306,
+      "sha256": "75676fc7bc8f6f0385ef4b1b4caf0071bc46c19fcd6ab24fa3bd2eefd8be261d"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-64-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1326876,
+      "sha256": "e58e9a19054406af1ea570567840e02b27b950765e714a159dabef8329f76eab"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-65-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1510429,
+      "sha256": "8ada073f72757439936b89d6c326ac0d9a04bab312289f299534fc1183eed28d"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-66-zoom.jpg",
+      "width": 2347,
+      "height": 3000,
+      "bytes": 1400649,
+      "sha256": "92a7039d6efe4b955e9befb760d8672d134ce65338770945bf35591fd9361e45"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-67-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1866160,
+      "sha256": "ee347eccdbf0278ad9292ee17f2980df9ea91411cb2914d7c544a8069fc79ed8"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-68-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1485016,
+      "sha256": "bda23cf5a6d01f63eb8686db7f1968b99336a7de75c483859b8dcd525f53326e"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-69-zoom.jpg",
+      "width": 2024,
+      "height": 1741,
+      "bytes": 515397,
+      "sha256": "7604aa846d95d620dd7e4c58a55ddeea1a4dc62596a68c2e2696bf0d49dc65db"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-70-zoom.jpg",
+      "width": 2560,
+      "height": 3000,
+      "bytes": 1560956,
+      "sha256": "c8f03c9e821f8e699b33b122171dee431d90e5b7d9e774bc24683e6a84380178"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-71-zoom.jpg",
+      "width": 2024,
+      "height": 2471,
+      "bytes": 684761,
+      "sha256": "2bda5395dec83f1bfd3ec9ff97abe99d0176ee40621aabc3e2ae0f8b5e3a80de"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-72-zoom.jpg",
+      "width": 3000,
+      "height": 2380,
+      "bytes": 2193046,
+      "sha256": "0205126bca4c87d39f0dd57b2785ee89054bb862d83041f447b2b6c50d1a1275"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-73-zoom.jpg",
+      "width": 3000,
+      "height": 2325,
+      "bytes": 2395059,
+      "sha256": "8ef2dfab9837e8ac78718484de921c8191ac12159f6848c5a13f4fc033e1ee23"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-74-zoom.jpg",
+      "width": 1656,
+      "height": 2390,
+      "bytes": 969796,
+      "sha256": "16c7c04390dcc732f115fe4a5f13530462cc38ebec87479c48ef78daac8515a3"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-75-zoom.jpg",
+      "width": 1486,
+      "height": 2632,
+      "bytes": 954091,
+      "sha256": "f60fffd2038afef57d976dd1628807ceb3f0e648927ed146279cb9bbd410d924"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-76-zoom.jpg",
+      "width": 3000,
+      "height": 1792,
+      "bytes": 1788364,
+      "sha256": "c9566dedf4f8d0841bdde60ca4e0959100cd45819d428277a0987a48fa71eaf1"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-77-zoom.jpg",
+      "width": 3000,
+      "height": 1931,
+      "bytes": 1745675,
+      "sha256": "2cec26fece5fe13d9dd429a314f76b112a079f96ddb104eef819806983232df1"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-78-zoom.jpg",
+      "width": 2480,
+      "height": 1860,
+      "bytes": 1622442,
+      "sha256": "67f0a8c7fe5174a96dea7ef90baeda72f8bd61b71242abd2df9bb8b0a86ea8db"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-79-zoom.jpg",
+      "width": 2476,
+      "height": 1828,
+      "bytes": 1696599,
+      "sha256": "994cd914248135bd154b9965dc2adcd8ab762e976e247d3e88617b79f5e25cef"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-80-zoom.jpg",
+      "width": 1944,
+      "height": 2820,
+      "bytes": 1113540,
+      "sha256": "d64adb3391fea814e3761386160246b9cb3281b97421dd52615bdd5fed649dc6"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-81-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 2618943,
+      "sha256": "a22e224c37dbb0618bf097d1cd8708c62e141c52f58cab28c13d0d71da3d7785"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-82-zoom.jpg",
+      "width": 2192,
+      "height": 3000,
+      "bytes": 1109438,
+      "sha256": "ca4043f3a405c8652e109f28a397bea442d20d7b1ab1fc12d5603dc8bffa0eec"
+    },
+    {
+      "path": "Images/Cimabue/cimabue-85-zoom.jpg",
+      "width": 1565,
+      "height": 2250,
+      "bytes": 901896,
+      "sha256": "6429493cdfb884ccd280dcae65e745467cd14698e371cb2f4fe6133562414f43"
+    },
+    {
       "path": "Images/Codex-Amiatinus/codex-amiatinus-context-jarrow-dedication-alt-zoom.jpg",
       "width": 1770,
       "height": 1210,

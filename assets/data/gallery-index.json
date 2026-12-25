@@ -5157,27 +5157,45 @@
   "url": "/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html"
  },
  {
-  "src": "/Images/Cimabue/cimabue-01.jpg",
-  "alt": "Santa Trinita Maestà",
-  "caption": "Madonna and Child Enthroned with Angels and Prophets (Santa Trinita Maestà), c. 1290–1300 according to the Uffizi, 1280–90 according to the Fondazione Zeri catalogue, tempera on panel, 384 × 223 cm, Galleria degli Uffizi, Florence. Background darkened for this page. Image: Wikimedia Commons, public domain.",
-  "entry": "Cimabue",
-  "section": "Artists",
-  "century": "XIII",
-  "url": "/Content/Artists/XIII-c/Cimabue.html"
- },
- {
-  "src": "/Images/Cimabue/cimabue-02.jpg",
-  "alt": "Crucifix of Santa Croce",
-  "caption": "Crucifix, before 1288, tempera and gold on panel, 433 × 390 cm, Museo dell'Opera di Santa Croce, Florence. Image: Wikimedia Commons, public domain.",
-  "entry": "Cimabue",
-  "section": "Artists",
-  "century": "XIII",
-  "url": "/Content/Artists/XIII-c/Cimabue.html"
- },
- {
   "src": "/Images/Cimabue/cimabue-03.jpg",
-  "alt": "Crucifix of San Domenico, Arezzo",
-  "caption": "Crucifix, 1265-71, tempera and gold on panel, 336 × 267 cm, church of San Domenico, Arezzo. Background darkened for this page. Image: Wikimedia Commons, public domain.",
+  "alt": "A painted cross with the dead Christ in a red loincloth, a red patterned field beside his body, the Virgin and Saint John at the arms and the Redeemer in a roundel above.",
+  "caption": "Crucifix, c. 1268–1271 according to Ciatti, tempera and gold on panel, 336 × 267 cm, San Domenico, Arezzo. Background darkened for this page. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-09.jpg",
+  "alt": "Detail of the mourning Virgin, head bent and cheek resting on her hand, in a dark mantle striped with gold lines.",
+  "caption": "Crucifix, detail of the mourning Virgin on the left arm, tempera on panel, San Domenico, Arezzo. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-10.jpg",
+  "alt": "Detail of the young Saint John, leaning his head on his hand, with a red garment under a dark mantle striped with gold.",
+  "caption": "Crucifix, detail of Saint John on the right arm, tempera on panel, San Domenico, Arezzo. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-11.jpg",
+  "alt": "The body of Christ, seen from the head to the foot of the cross, with a red loincloth and a red field patterned with dark rosettes.",
+  "caption": "Crucifix, the body of Christ and the patterned textile, tempera on panel, San Domenico, Arezzo. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-12.jpg",
+  "alt": "The whole cross hanging in front of Gothic windows, with the roundel of the blessing Redeemer at the top.",
+  "caption": "The Crucifix in the choir of San Domenico, Arezzo, with the Redeemer in the roundel at the top. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
   "entry": "Cimabue",
   "section": "Artists",
   "century": "XIII",
@@ -5185,8 +5203,107 @@
  },
  {
   "src": "/Images/Cimabue/cimabue-04.jpg",
-  "alt": "Maestà",
-  "caption": "The Madonna and Child in Majesty Surrounded by Angels (Maestà), 1275-90, tempera and gold on panel, 427 × 280 cm, Louvre Museum, Paris. Background darkened for this page. Image: Wikimedia Commons, public domain.",
+  "alt": "A gabled panel in a frame with small medallions: the Virgin in blue with the Child on a brown wooden throne, and three angels on each side.",
+  "caption": "The Madonna and Child in Majesty Surrounded by Angels (Maestà), c. 1280–1285 according to the studies in Technè (2025), tempera and gold on panel, 427 × 280 cm, Musée du Louvre, Paris. Background darkened for this page. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-13.jpg",
+  "alt": "The Child in a red-orange tunic and a greenish cloak, looking straight ahead and holding a closed scroll in his lap.",
+  "caption": "Maestà, detail of the Child with the scroll, before the restoration completed in 2024, tempera on panel, Musée du Louvre, Paris. Photo: Fabrizio Chiti, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-14.jpg",
+  "alt": "Face of the Virgin, slightly bent, under a hood that looks dark green because of the old varnish.",
+  "caption": "Maestà, face of the Virgin before the restoration, when the varnish made the blue mantle look green, Musée du Louvre, Paris. Photo: Fabrizio Chiti, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-15.jpg",
+  "alt": "Head of the Virgin in a bright blue hood, with a large incised halo on a gold ground.",
+  "caption": "Maestà, head and halo of the Virgin after the restoration, Musée du Louvre, Paris. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-16.jpg",
+  "alt": "Part of a gilded frame with a round medallion of a bearded apostle on blue, beside a red moulding covered with dark letter-like signs.",
+  "caption": "Maestà, medallion of an apostle on the frame and red moulding with imitation letters, Musée du Louvre, Paris. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-17.jpg",
+  "alt": "The whole panel in its frame, with dark blue and brown tones under an old varnish.",
+  "caption": "Maestà before the restoration, tempera on panel, Musée du Louvre, Paris. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-18.jpg",
+  "alt": "The whole panel in its frame after cleaning, with a clear blue mantle and red, blue and white wings.",
+  "caption": "Maestà after the restoration, as shown in 2025, Musée du Louvre, Paris. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-02.jpg",
+  "alt": "The painted cross with the curved, greenish body of Christ in a transparent loincloth, and the Virgin and Saint John at the ends of the arms.",
+  "caption": "Crucifix before the flood of 1966, painted before 1288, tempera and gold on panel, 433 × 390 cm, now in the sacristy of Santa Croce, Florence. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-20.jpg",
+  "alt": "Old black-and-white photograph of the cross, mounted on brown card with an Italian caption.",
+  "caption": "Old photograph of the Crucifix of Santa Croce, print in the Rijksmuseum, Amsterdam, RP-F-00-7987. Photo: Rijksmuseum, CC0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-21.jpg",
+  "alt": "A white museum room with a wooden ceiling; the great cross stands on a base in the middle, with two gabled panels beside it.",
+  "caption": "The Crucifix of Santa Croce in the Uffizi, photograph of 1957. Photo: Paolo Monti, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-22.jpg",
+  "alt": "The restored cross hanging on a white wall, with large neutral areas on the face, chest and belly of Christ.",
+  "caption": "Crucifix, present state, sacristy of Santa Croce, Florence. Photo: Rufus46, CC BY-SA 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-23.jpg",
+  "alt": "Three small panels set side by side on black: the Virgin above the Mocking, the Flagellation to the right of it, and an empty black space above the Flagellation.",
+  "caption": "The panels of London, Paris and New York shown together in Paris in 2025: the Virgin above the Mocking, with the Flagellation beside it. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
   "entry": "Cimabue",
   "section": "Artists",
   "century": "XIII",
@@ -5194,8 +5311,8 @@
  },
  {
   "src": "/Images/Cimabue/cimabue-08.jpg",
-  "alt": "The Virgin and Child with Two Angels",
-  "caption": "The Virgin and Child with Two Angels, 1280-85, egg tempera on wood (probably poplar), 25.6 × 20.8 cm, National Gallery, London. Image: Wikimedia Commons, public domain.",
+  "alt": "The Virgin in dark blue on a wooden throne with a red cloth, the Child holding her hand, and an angel standing on each side, on a gold ground.",
+  "caption": "The Virgin and Child with Two Angels, c. 1280–1285 according to the National Gallery, egg tempera on wood (probably poplar), 25.6 × 20.8 cm, National Gallery, London. Image: Wikimedia Commons, public domain.",
   "entry": "Cimabue",
   "section": "Artists",
   "century": "XIII",
@@ -5203,8 +5320,17 @@
  },
  {
   "src": "/Images/Cimabue/cimabue-06.jpg",
-  "alt": "The Mocking of Christ",
-  "caption": "The Mocking of Christ, 1280-85, tempera and gold on poplar panel, 25.6 × 20.3 × 1.2 cm, Louvre Museum, Paris. Image: Wikimedia Commons, public domain.",
+  "alt": "Christ in a red tunic and blue mantle, with a thin white blindfold, pressed by a crowd of men between two buildings with blue roofs, on a gold ground.",
+  "caption": "The Mocking of Christ, tempera and gold on poplar panel, 26 × 20.1 cm, Musée du Louvre, Paris. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-24.jpg",
+  "alt": "Detail of the men on the left of Christ, with a red sheath raised over his head; the cloth over his eyes is so thin that they show through.",
+  "caption": "The Mocking of Christ, detail of the crowd and of the head of Christ, Musée du Louvre, Paris. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
   "entry": "Cimabue",
   "section": "Artists",
   "century": "XIII",
@@ -5212,8 +5338,566 @@
  },
  {
   "src": "/Images/Cimabue/cimabue-07.jpg",
-  "alt": "The Flagellation of Christ",
-  "caption": "The Flagellation of Christ, 1280-85, tempera and gold on poplar panel, 24.7 × 20 cm, The Frick Collection, New York. Image: Wikimedia Commons, public domain.",
+  "alt": "Christ tied to a red marble column between two men with raised scourges, a low wall and two buildings behind, on a gold ground.",
+  "caption": "The Flagellation of Christ, tempera and gold on panel, 24.7 × 20 cm, The Frick Collection, New York. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-25.jpg",
+  "alt": "A cross vault with four painted triangles, each with an evangelist and a walled city, between ribs covered with ornament.",
+  "caption": "The vault of the Evangelists before 1997, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-26.jpg",
+  "alt": "Saint Luke writing at a desk in the triangle of the vault, with a dark walled city on the right and an angel flying down above him.",
+  "caption": "Saint Luke and Greece, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-27.jpg",
+  "alt": "Saint Mark writing on a high seat, with the city of Rome inside its walls on the right.",
+  "caption": "Saint Mark and Italy, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-28.jpg",
+  "alt": "Saint John writing at a desk, with a dark walled city on the right.",
+  "caption": "Saint John and Asia, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-29.jpg",
+  "alt": "A walled city with towers, a large dome, a church front with a figured mosaic and the word YTALIA.",
+  "caption": "The view of Rome beside Saint Mark, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-30.jpg",
+  "alt": "Saint Matthew, an old man in pink and blue, bending over his book with his hand to his chin; his name is written beside him.",
+  "caption": "Saint Matthew, destroyed in the earthquake of 26 September 1997, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-31.jpg",
+  "alt": "Old black-and-white photograph of a flying angel above a rocky hill, with a worn seated figure at the foot of the rock.",
+  "caption": "The Annunciation to Joachim, old photograph, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-32.jpg",
+  "alt": "Old black-and-white photograph of a pointed wall field: at the top a woman reclines under a building, below are traces of figures and large bare patches.",
+  "caption": "The Birth of the Virgin, old photograph, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-33.jpg",
+  "alt": "Old black-and-white photograph of a group of standing figures with haloes under a coffered building, much worn.",
+  "caption": "The Marriage of the Virgin, old photograph, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-34.jpg",
+  "alt": "The Virgin half raised on a white bed, surrounded by seated apostles; one apostle stands on the right with his arm stretched out, under a wide painted arch.",
+  "caption": "The Virgin Taking Leave of the Apostles, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-35.jpg",
+  "alt": "Rows of figures with haloes around the bed of the Virgin; Christ stands in the centre with a small figure in his arms, and the left part has lost its plaster.",
+  "caption": "The Dormition of the Virgin, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-36.jpg",
+  "alt": "Christ and the Virgin seated together in an oval glory carried by four angels, above three rows of saints and an open tomb.",
+  "caption": "The Assumption of the Virgin, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-37.jpg",
+  "alt": "Christ and the Virgin side by side on a tall throne with steps, between rows of saints and angels.",
+  "caption": "The Glorification of the Virgin, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-38.jpg",
+  "alt": "Old black-and-white photograph of three painted arches with faint half figures above a gallery of three real arches.",
+  "caption": "Half figures in the gallery of the apse, old photograph, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-39.jpg",
+  "alt": "Old black-and-white photograph of a pointed wall field with traces of an angel with large wings and many bare patches.",
+  "caption": "Angels fighting the demons, old photograph, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-40.jpg",
+  "alt": "A throne in a blue oval at the top, surrounded by circles, elders and rows of angels that lead the eye upwards.",
+  "caption": "The Adoration of the Lamb, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-41.jpg",
+  "alt": "Four large winged angels standing in front of the walls of a city with red houses; above them fragments of a flying angel.",
+  "caption": "The Angels at the Four Corners of the Earth, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-42.jpg",
+  "alt": "Christ in a blue oval between angels with long trumpets, an angel bending over an altar, and a kneeling crowd below.",
+  "caption": "Christ in Glory and the Angel with the Golden Censer, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-43.jpg",
+  "alt": "Three angels, one above the other, blowing long trumpets that point down to the left.",
+  "caption": "Angels with trumpets, detail of the same scene, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-44.jpg",
+  "alt": "City walls with open gates, tilted and falling houses behind them, an angel at the top left and strange creatures and a long-necked bird in front.",
+  "caption": "The Fall of Babylon, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-45.jpg",
+  "alt": "An angel with spread wings holding an old man with a halo on an island, in a yellowed field with waves and faint fish.",
+  "caption": "Saint John on Patmos, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-46.jpg",
+  "alt": "The crucified Christ among flying angels; on the left the Virgin, Saint John and a woman with raised arms, on the right a dense crowd, and Saint Francis kneeling at the foot of the cross.",
+  "caption": "The Crucifixion, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-47.jpg",
+  "alt": "The left half of the scene: Christ on the cross, angels, and the mourners with a woman throwing up her arms.",
+  "caption": "The Crucifixion, detail of the left side, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-48.jpg",
+  "alt": "The same Crucifixion as a blue photographic negative, in which the darkened lights appear pale again.",
+  "caption": "The Crucifixion of the south transept in a photographic negative, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-49.jpg",
+  "alt": "Old black-and-white photograph of a gallery: large standing angels behind small columns, and six half-length angels in painted frames above.",
+  "caption": "The gallery with angels, old photograph, south transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-50.jpg",
+  "alt": "Old black-and-white photograph of a standing angel seen from the front, with lowered wings.",
+  "caption": "Angel in the gallery of the transept, old photograph, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-51.jpg",
+  "alt": "Half-length angel with a white band in his hair and a garment with a chequered collar, his right side lost.",
+  "caption": "Half-length angel, south transept, fresco, Upper Church of San Francesco, Assisi. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-52.jpg",
+  "alt": "Saint Peter bending forward to a man on the ground, in front of a building with a large dome and between groups of people.",
+  "caption": "Saint Peter Healing the Cripple, north transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-53.jpg",
+  "alt": "Saint Peter with two apostles stretching out his arm towards a crowd of sick people beside a tall canopy on columns.",
+  "caption": "Saint Peter Healing the Sick and Driving out Devils, north transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-54.jpg",
+  "alt": "A tall wooden tower between two groups of buildings; flying demons above it, Peter raising his arm on the left with Paul kneeling behind.",
+  "caption": "The Fall of Simon Magus, north transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-55.jpg",
+  "alt": "Saint Peter crucified head down between a pyramid and a stepped tower, with onlookers on both sides.",
+  "caption": "The Martyrdom of Saint Peter, north transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-56.jpg",
+  "alt": "Groups of heads among three steep mountains, with a small building on the left; the lower half is almost empty.",
+  "caption": "The Martyrdom of Saint Paul, north transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-57.jpg",
+  "alt": "A very worn Crucifixion with angels around the cross, two men with a lance and a pole below, and the fainting Virgin at the lower left.",
+  "caption": "The Crucifixion, north transept, fresco, Upper Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-58.jpg",
+  "alt": "The Virgin and Child on a wooden throne with steps, four angels holding its posts, and Saint Francis standing alone on the right against a blue ground.",
+  "caption": "Virgin and Child with Four Angels and Saint Francis, fresco, c. 320 × 340 cm, after the restoration of 2023, Lower Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-59.jpg",
+  "alt": "The hands of Saint Francis, one laid over the other, with the wounds and a book against his habit.",
+  "caption": "Saint Francis, detail of the hands with the wounds and the book, Lower Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-60.jpg",
+  "alt": "Head of an angel with curled hair and a gilded halo in relief, turned slightly to one side.",
+  "caption": "Head of an angel, Lower Church of San Francesco, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-61.jpg",
+  "alt": "A tall narrow panel with Saint Francis standing in a brown habit, with a red book, a gold halo and bare feet.",
+  "caption": "Attributed to Cimabue, Saint Francis, tempera and gold on panel, 107 × 57 cm, Museo di Santa Maria degli Angeli, Assisi. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-62.jpg",
+  "alt": "A gabled panel with the Virgin on a wooden throne, the Child standing on her knee and reaching for her neck, and two angels behind the back of the throne.",
+  "caption": "Virgin and Child Enthroned with Two Angels, attribution debated, tempera on panel, 218 × 118 cm, Santa Maria dei Servi, Bologna. Photo: Mongolo1984, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-63.jpg",
+  "alt": "Detail of the Virgin in a dark blue mantle and the Child in pink, who stands on her knee.",
+  "caption": "Virgin and Child Enthroned, detail, Santa Maria dei Servi, Bologna. Photo: Nicola Quirico, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-01.jpg",
+  "alt": "A tall gabled panel: the Virgin and Child on a great inlaid throne, four angels on each side, and four prophets with scrolls in the arches below.",
+  "caption": "Madonna and Child Enthroned with Angels and Prophets (Santa Trinita Maestà), c. 1290–1300 according to the Uffizi, tempera on panel, 384 × 223 cm, Galleria degli Uffizi, Florence. Background darkened for this page. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-64.jpg",
+  "alt": "The Virgin in a dark blue mantle and the Child in red, blessing, both against gold.",
+  "caption": "Santa Trinita Maestà, the Virgin and Child, tempera on panel, Galleria degli Uffizi, Florence. Photo: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-65.jpg",
+  "alt": "Four angels, one above the other, on the left of the throne, with gold haloes and coloured wings.",
+  "caption": "Santa Trinita Maestà, angels on the left, Galleria degli Uffizi, Florence. Photo: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-66.jpg",
+  "alt": "Angels on the right of the throne beside the red and gold frame, with scaled wings that pass from white to dark.",
+  "caption": "Santa Trinita Maestà, angels on the right, Galleria degli Uffizi, Florence. Photo: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-67.jpg",
+  "alt": "The feet of the Virgin on a curved step inlaid with square stones.",
+  "caption": "Santa Trinita Maestà, the step of the throne, Galleria degli Uffizi, Florence. Photo: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-68.jpg",
+  "alt": "An old bearded man in a small arch, looking up, with a scroll in his hands.",
+  "caption": "Santa Trinita Maestà, Jeremiah, Galleria degli Uffizi, Florence. Photo: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-69.jpg",
+  "alt": "Two old men under one arch: one bald with a long beard, the other crowned and in a red cloak, both with scrolls.",
+  "caption": "Santa Trinita Maestà, Abraham and David, Galleria degli Uffizi, Florence. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-70.jpg",
+  "alt": "A bearded man in a violet cloak in a small arch, looking up, with a scroll below his hands.",
+  "caption": "Santa Trinita Maestà, Isaiah, Galleria degli Uffizi, Florence. Photo: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-71.jpg",
+  "alt": "Head of an angel bent to one side, with wavy hair, a blue ribbon and an incised halo.",
+  "caption": "Santa Trinita Maestà, head of an angel, Galleria degli Uffizi, Florence. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-72.jpg",
+  "alt": "The apse of the cathedral with a large mosaic of Christ enthroned on gold, seen through the arches of the choir.",
+  "caption": "The apse of Pisa Cathedral with the mosaic of Christ Enthroned between the Virgin and Saint John. Photo: Zairon, CC BY 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-73.jpg",
+  "alt": "Christ on a throne with an open book; the Virgin in blue on the left and Saint John, with a dark mantle and a closed book, on the right.",
+  "caption": "Christ Enthroned between the Virgin and Saint John the Evangelist, mosaic, Pisa Cathedral; Saint John, on the right, is the figure by Cimabue, 1301–1302. Photo: Zairon, CC BY 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-85.jpg",
+  "alt": "Saint John with curly hair and a large halo, leaning towards the left in a dark violet mantle over a blue tunic, with a closed book in his hands.",
+  "caption": "Saint John the Evangelist, mosaic, 1301–1302, Pisa Cathedral. Detail. Photo: Zairon, CC BY 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-74.jpg",
+  "alt": "The Virgin in a dark mantle holding the Child, who climbs towards her and pushes his hand against her face.",
+  "caption": "Virgin and Child (known as the Madonna of Castelfiorentino), attribution debated, tempera on panel, 68 × 47 cm, Museo di Santa Verdiana, Castelfiorentino. Background darkened for this page. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-75.jpg",
+  "alt": "The Virgin on a throne with the Child on her arm and two small angels at the top.",
+  "caption": "Virgin and Child (known as the Gualino Madonna), attribution debated between Duccio and Cimabue, tempera and gold on panel, 157 × 86 cm, Galleria Sabauda, Turin. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-76.jpg",
+  "alt": "Elizabeth lies on a bed on the left with a group of women and men behind her; a woman holds out the child to Zacharias, who sits and writes.",
+  "caption": "The Naming of John the Baptist, attributed to Cimabue by Toesca, mosaic, Baptistery, Florence. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-77.jpg",
+  "alt": "The young Saint John walks with a cross and a scroll towards a steep mountain with trees; a modern inscribed plaque is set in the rock.",
+  "caption": "Saint John the Baptist Goes into the Desert, attributed to Cimabue by Boskovits, mosaic, Baptistery, Florence. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-78.jpg",
+  "alt": "Young men in cloaks on the left, a boy standing in a square well in the middle, and bearded merchants on the right, on a gold ground.",
+  "caption": "Joseph Sold by His Brothers, attributed to Cimabue by Salmi, mosaic, Baptistery, Florence. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-79.jpg",
+  "alt": "A group of young men on the left before a seated old man with a halo and a woman with raised arms under a domed canopy.",
+  "caption": "Joseph's Father and Mother Mourn His Loss, attributed to Cimabue by Toesca, mosaic, Baptistery, Florence. Photo: Sailko, CC BY 3.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-80.jpg",
+  "alt": "A gabled panel with the Virgin and Child enthroned, two angels behind the throne and two friars, Francis and Dominic, at the sides.",
+  "caption": "Virgin and Child with Saints Francis and Dominic and Two Angels (Contini Bonacossi Madonna), attribution debated, tempera on panel, 133 × 82 cm, Galleria degli Uffizi, Florence. Photo: Francesco Bini, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-81.jpg",
+  "alt": "A round stained-glass window divided into nine parts, with scenes of the Virgin in the centre and evangelists and saints around.",
+  "caption": "Stained-glass window, attributed to Duccio, given by White to Cimabue, 1287–1288, Museo dell'Opera del Duomo, Siena. Photo: José Luiz, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-82.jpg",
+  "alt": "A small tabernacle with open red shutters, each with the drawing of a standing saint cut out and laid on the cloth.",
+  "caption": "Tabernacle with Saints Chrysanthus and Abundius, attributed to Cimabue by Boskovits with hesitation, drawings on parchment laid on silk, Museo Comunale, Gubbio. Photo: Ismoon, CC BY-SA 4.0, via Wikimedia Commons.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-83.jpg",
+  "alt": "Christ kissed by Judas in a dense group of men, with Peter bending over a man at the left and trees and towers behind.",
+  "caption": "The Arrest of Christ, attribution debated, tempera on panel, Portland Art Museum. Image: Wikimedia Commons, public domain.",
+  "entry": "Cimabue",
+  "section": "Artists",
+  "century": "XIII",
+  "url": "/Content/Artists/XIII-c/Cimabue.html"
+ },
+ {
+  "src": "/Images/Cimabue/cimabue-84.jpg",
+  "alt": "Christ and the apostles around a large round table with dishes, on a gold ground, the lower part of the panel lost.",
+  "caption": "The Last Supper, attribution debated, tempera on panel, New Orleans Museum of Art. Image: Wikimedia Commons, public domain.",
   "entry": "Cimabue",
   "section": "Artists",
   "century": "XIII",
