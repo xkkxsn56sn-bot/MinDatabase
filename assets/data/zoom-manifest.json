@@ -17811,11 +17811,137 @@
       "sha256": "5706d8d2f3c4c733dff810756eb805de3a5d03cfcbe69c6d358c4fd2f1053e73"
     },
     {
+      "path": "Images/Morgan-Beatus/morgan-beatus-context-escalada-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 1005397,
+      "sha256": "01257751345dc31a1ff5db5f53070941c0dffcaf9320e0c291505cd45c06e6d7"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-context-tabara-beatus-tower-zoom.jpg",
+      "width": 1256,
+      "height": 1975,
+      "bytes": 384947,
+      "sha256": "1e1286bc3af84c44318c2282db1cf8956292f953720674a81d7e57b3c4d2790e"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-context-tabara-tower-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1304379,
+      "sha256": "2f4b57ee89ffb39e551d79384a36eb6224c0d239835acfa48a53513a514c8aa1"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f003r-alt-zoom.jpg",
+      "width": 2266,
+      "height": 3000,
+      "bytes": 1527870,
+      "sha256": "1a8844f6447f42abb4446e2a07ee4784388dceb8bb5380bbede51a4a8c98f711"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f010r-alt-zoom.jpg",
+      "width": 1896,
+      "height": 2730,
+      "bytes": 895472,
+      "sha256": "67a215cb37cc58ae59eb4bf1f29ad07d051e9e8e7d6cb613012fb8f268888723"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f023r-alt-zoom.jpg",
+      "width": 2249,
+      "height": 3000,
+      "bytes": 1378272,
+      "sha256": "389fee3ed47464b7343d033c25a0e5618f7ab8b1a282e132336e4c7f1bd21ea5"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f087r-alt-alt-zoom.jpg",
+      "width": 2299,
+      "height": 3000,
+      "bytes": 1692310,
+      "sha256": "1d735883bd21ec3f873933ba597af7ae224632b35056106083330a1d42a28dd8"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f112r-alt-zoom.jpg",
+      "width": 2231,
+      "height": 3000,
+      "bytes": 1430097,
+      "sha256": "8845b73a19819ab7e623471a038226e0b07f5e853d5e458aa145dc19ec9c0d1d"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f112r-zoom.jpg",
+      "width": 1282,
+      "height": 1829,
+      "bytes": 1154124,
+      "sha256": "895bfda16cacb500771765cba502b32399b19e545a056b75acaf48c30763c56c"
+    },
+    {
       "path": "Images/Morgan-Beatus/morgan-beatus-f115v-alt-zoom.jpg",
       "width": 1576,
       "height": 2112,
       "bytes": 528939,
       "sha256": "50567f7b556a149779d7f2b67be720b8e36cc41df79bcf1bba9a3cbbdc7311cb"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f142v-alt-zoom.jpg",
+      "width": 2183,
+      "height": 3000,
+      "bytes": 1528758,
+      "sha256": "aab27198dc5fd5794295bebb3aa11834e15316e464e8e68de41829aa007eb70e"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f154v-zoom.jpg",
+      "width": 1218,
+      "height": 1808,
+      "bytes": 1189976,
+      "sha256": "14ef2ca6909ec9884621b276aee112f4b78be55e965187eee422a9320c2d65a3"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f174v-zoom.jpg",
+      "width": 1933,
+      "height": 3000,
+      "bytes": 1357685,
+      "sha256": "5efafd8bf011a0a306de9cc975adb3a84d9ff02fb6086b62af7767b5b483a57e"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f176v-alt-zoom.jpg",
+      "width": 2183,
+      "height": 3000,
+      "bytes": 1772959,
+      "sha256": "c65c3e1223594c3aebfe9d5140a1be8df2b9941a3dfccc13b5b1ec96ae938dc1"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f181v-zoom.jpg",
+      "width": 1942,
+      "height": 3000,
+      "bytes": 1588318,
+      "sha256": "e0cc363025d860d1c998aa937d6360a41d71fc0d8f2c894e57b9fe1770ac2c56"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f222v-alt-zoom.jpg",
+      "width": 2171,
+      "height": 3000,
+      "bytes": 1695297,
+      "sha256": "7ebc1a42c6cd439f73c29b6e7bb11887e291f2c8487f1f2d3fbcc15732c01af6"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f241r-alt-zoom.jpg",
+      "width": 2280,
+      "height": 3000,
+      "bytes": 1297732,
+      "sha256": "316814ab6e35929be120f8a797264bcca7fdf98acd19c17a33c19a5904d11c25"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f248v-alt-zoom.jpg",
+      "width": 2237,
+      "height": 3000,
+      "bytes": 1461512,
+      "sha256": "4bf101b6832d12eaa1d6c0115f172fd1c2415ae066b59ab4a3e9751b5693acbd"
+    },
+    {
+      "path": "Images/Morgan-Beatus/morgan-beatus-f252v-alt-zoom.jpg",
+      "width": 2234,
+      "height": 3000,
+      "bytes": 1196178,
+      "sha256": "e6779c006a4582d7c5a2a69480acaaa8576f3e33467b0a34e4acc9eaf2020eda"
     },
     {
       "path": "Images/Nerezi/nerezi-04-zoom.jpg",

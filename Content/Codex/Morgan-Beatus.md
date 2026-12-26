@@ -1,125 +1,123 @@
 ---
 layout: entry
 title: "Morgan Beatus (MS M.644)"
-subtitle: "Beatus manuscript of the Kingdom of León — Mozarabic / repoblación tradition"
-dates: "c. 940–945 (colophon cryptogram read by some as 926; proposals range 922–958)"
+subtitle: "Illuminated copy of the Commentary on the Apocalypse of Beatus of Liébana, written and painted by Maius in the Kingdom of León"
+dates: "c. 940–945 (Williams); the ciphered date in the colophon is read as 926"
 century: "X"
 
 meta:
   - title: "CORE DATA"
     pairs:
+      - label: "Shelfmark"
+        value: "New York, Morgan Library & Museum, MS M.644"
       - label: "Type"
-        value: "Illuminated copy of the Commentary on the Apocalypse by Beatus of Liébana, the earliest substantially complete one to survive"
-      - label: "Location"
-        value: "New York, Pierpont Morgan Library, MS M.644"
+        value: "Illuminated copy of the Commentary on the Apocalypse of Beatus of Liébana, the oldest surviving complete copy (Williams)"
       - label: "Maker"
-        value: "Maius, who names himself in the colophon (fol. 293r) as both scribe and painter"
+        value: "Maius, who names himself in the colophon on folio 293r"
       - label: "Patron"
-        value: "Abbot Victor, for a monastery of the Archangel Michael, according to the colophon"
-      - label: "Place of making"
-        value: "The tower scriptorium of San Salvador de Tábara (Zamora), in the Kingdom of León"
+        value: "Abbot Victor, in the usual reading of the colophon, for a monastery of the Archangel Michael"
+      - label: "Origin"
+        value: "San Salvador de Tábara, in the present province of Zamora (Williams; perhaps, for Christe)"
       - label: "Date"
-        value: "c. 940–945 by scholarly consensus, on stylistic grounds; the colophon's cryptic date is read by some as Era 964 (AD 926)"
-      - label: "Physical description"
-        value: "Some 300 parchment leaves, 387 × 285 mm; Visigothic minuscule in two columns; bound in two volumes since 1993"
+        value: "c. 940–945 (Williams); probably in the 940s, from the script (Shailor); the riddle in the colophon is usually read as 926, and modern proposals run from 922 to 962; c. 950–960, perhaps 962 (Christe)"
+      - label: "Make-up"
+        value: "300 leaves, about 387 × 285 mm; two columns of 34 or 35 lines; now in two volumes of 149 and 151 leaves"
       - label: "Contents"
-        value: "Beatus's Commentary (roughly fols. 1–233); excerpts from Isidore of Seville's De adfinitatibus et gradibus (fols. 234–237); Jerome's Commentary on Daniel (fols. 238v–292v); the colophon (fol. 293); an anonymous exposition of the Apocalypse (fols. 294–299)"
+        value: "Preliminary leaves (fols. 1–9); Beatus, Commentary on the Apocalypse (fols. 10–233); Isidore of Seville, on kinship (fols. 234r–237r); Jerome, Commentary on Daniel, with the colophon (fols. 239–293); a further exposition of the Apocalypse, apparently a later addition (fols. 294–299) (Shailor)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "The colophon on fol. 293r, an acrostic poem on the name of Maius, is the single most important documentary source for the origin of the book"
-      - "Maius appears to have written most of the Latin text; a second scribe is generally thought to have written a small portion, and a second painter may have assisted toward the end"
-      - "Maius left a second trace of himself, 'MAIUS MEMENTO', on fol. 233v"
-      - "The identification of the Morgan's Maius with the Magius of Tábara, who died in 968, is a strong inference held as consensus, not a proof"
-      - "The epithet archipictor belongs to Emeterius's tribute in the Tábara Beatus, not to the Morgan colophon"
-      - "Leaves have been lost and the opening quires appear to be a later reworking, so the original collation is difficult to reconstruct"
+      - "The colophon names Maius, the abbot and the saint, but not the place of the monastery"
+      - "Maius also signs with the words Maius memento on folio 233"
+      - "A second, unnamed scribe wrote folios 11r–26v and 28r–30v (Shailor)"
+      - "Part of the date in the colophon has been scraped, perhaps by Maius himself (Williams)"
+      - "What is known of the life of Maius comes from the colophon of another book, the Tábara Beatus of 970"
+      - "Ten illustrations of the usual series are missing, among them the opening of the first seal (Williams)"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 776, 784, 786"
-        value: "Beatus of Liébana first compiles his Commentary around 776; second and third redactions generally dated to 784 and 786"
+      - label: "776"
+        value: "First edition of the Commentary of Beatus (Williams 2017; 775 in Williams 1991)"
+      - label: "c. 900"
+        value: "Froilanus founds San Salvador de Tábara and San Miguel de Moreruela (Williams)"
+      - label: "913"
+        value: "Consecration of San Miguel de Escalada, according to its lost inscription"
       - label: "c. 940–945"
-        value: "Date of the manuscript argued by Williams on stylistic grounds, now the most widely accepted"
+        value: "The Morgan Beatus is made (Williams)"
       - label: "968"
-        value: "Maius suspends work on the Tábara Beatus on 13 October and dies on 30 October; Emeterius completes that codex in 970"
-      - label: "Until the fourteenth century"
-        value: "The manuscript remains at San Miguel de Escalada, by the usual account"
+        value: "Maius leaves his work on 13 October and dies on 30 October (Williams 1993); his pupil Emeterius completes the Tábara Beatus in 970"
+      - label: "Thirteenth or fourteenth century"
+        value: "A note at the end of the manuscript records the death of a canon and places the book at Escalada (Williams, who dated the note to the early thirteenth century in 1991 and to the fourteenth in 2017)"
       - label: "1566"
-        value: "Martín Pérez de Ayala, archbishop of Valencia, bequeaths it to the Order of Santiago at Uclés"
-      - label: "c. 1840–1848"
-        value: "Reportedly handed over in Madrid to Roberto Frassinelli for a silver watch; via Francisque Michel to Guglielmo Libri in 1847, who sells it through Boone to the fourth Earl of Ashburnham"
+        value: "Martín Pérez de Ayala, archbishop of Valencia, leaves the book to the monastery of Uclés"
+      - label: "c. 1840"
+        value: "Roberto Frasinelli obtains it in Madrid for a silver watch"
+      - label: "1847"
+        value: "Sold to Francisque Michel, then to Guglielmo Libri; the Earl of Ashburnham buys it before 1852 (Williams) or in 1848 (Hermoso Cuesta)"
       - label: "1897"
-        value: "Bought by Henry Yates Thompson"
+        value: "Sold to Henry Yates Thompson in London"
+      - label: "1912"
+        value: "Yates Thompson publishes plates of the book"
       - label: "3 June 1919"
-        value: "Bought at the Yates Thompson sale at Sotheby's, London (lot 21), by Quaritch for J. P. Morgan Jr."
-      - label: "1993"
-        value: "Rebound by Deborah Evetts into two volumes of alum-tawed calf (fols. 1–149 and 150–300)"
+        value: "Sold at Sotheby's, London, as lot XXI, and bought by Bernard Quaritch for the Morgan library"
 
   - title: "KEY WORKS"
     list:
-      - "Evangelist cycle, fols. 1v–4r: portraits beneath horseshoe arches facing angel pages that display the Gospels"
-      - "Mappa mundi, fols. 33v–34r, one of the earliest surviving Beatus world maps"
+      - "Evangelists and angels with the Gospels, fols. 1v–4r"
+      - "Map of the world, fols. 33v–34r"
       - "Adoration of the Lamb, fol. 87r"
-      - "The four winds restrained, fol. 115v, and the multitude before the Lamb, fols. 117v–118r"
-      - "The trumpet angels and the angel with the censer, fol. 133v; the locusts of the fifth trumpet, fol. 142v; John measuring the temple, fol. 146r"
-      - "The Woman clothed with the sun and the fall of the Dragon, fols. 152v–153r"
-      - "The Last Judgment, fols. 219v–220r"
-      - "The Heavenly Jerusalem and the river of life, fols. 222v–223r, the earliest surviving Heavenly Jerusalem of the Beatus family"
+      - "The sixth seal, fol. 112r, and the winds restrained, fol. 115v"
+      - "The Woman clothed with the sun and the dragon, fols. 152v–153r"
+      - "The Lamb on Mount Sion, fol. 174v"
+      - "The Last Judgement, fols. 219v–220r"
+      - "The Heavenly Jerusalem, fol. 222v"
+      - "Belshazzar's feast, fol. 255v, and Daniel in the lions' den, fol. 260r"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Date: Era 964 (AD 926) by one reading of the colophon, printed on the mid-twentieth-century facsimile; other readings from about 922 to 958 (Camón Aznar argued for 958); c. 940–945 on stylistic grounds (Williams)"
-      - "Destination: San Miguel de Escalada (traditional) or San Miguel de Moreruela, Zamora (the Morgan Library's current description)"
-      - "Maius of the Morgan and Magius of Tábara: one artist by strong inference from name, milieu and style, not by proof"
-      - "Archipictor: wrongly attributed in some literature to the Morgan colophon, which is also wrongly given to Emeterius"
-      - "Number of miniatures: 68 full-page and 48 smaller (Morgan catalogue), about 110 (Morgan), eighty-nine figural scenes (Facsimile Finder), 131 (mid-century facsimile)"
-      - "Stemma: Neuss's single archetype and his reliance on the Saint-Sever Beatus now regarded as flawed; IIb held to descend through IIa (Williams among others) rather than in parallel"
-      - "Beatus map: whether the Morgan version or that of the later Osma codex better preserves the archetype"
-      - "Buyer in 1919: J. P. Morgan Jr., not his father, who had died in 1913, as popular accounts claim"
+      - "Monastery: San Miguel de Escalada (Williams 1991); San Miguel de Moreruela, possible, even probable (Williams 2017)"
+      - "Place of work: Escalada, with Maius as head of its scriptorium and perhaps as its abbot Recesvindo (García Lobo, cited by Williams); Tábara (Williams)"
+      - "Date in the colophon: Era 964, or 926 (Gómez-Moreno); Era 932, or 894 (the Yates Thompson catalogue of 1902); 922 (Neuss); 962, with words added (Díaz y Díaz)"
+      - "Date of the book: c. 940–945 (Williams); 950–960, perhaps 962 (Christe)"
+      - "Maius and the Magius of the Tábara Beatus: one man (Williams); an open question (Christe)"
+      - "New format: Maius is the probable author, but he may have inherited it; the case for Florentius is weaker (Williams); no leading place for the Morgan Beatus (Gryson, as reported by Christe)"
+      - "The label Mozarabic, coined for this painting by Gómez-Moreno, is misleading for Williams"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Flat figures, frontal or in strict profile, against broad horizontal bands of pure colour, without modelling or spatial recession"
-      - "A synthesis of Islamic (Andalusian), Visigothic-Hispanic and Carolingian elements; the label 'Mozarabic' is contested and 'repoblación art' is now often preferred"
-      - "Islamic forms: horseshoe arches, red-and-white voussoirs as in the Great Mosque of Córdoba, cushions, Muslim-type saddles, fish and animal ornament"
-      - "Interlace of the initials compared to the work of the scriptorium of Saint-Martin at Tours"
-      - "Maius is credited with the prefatory Evangelist portraits, the genealogical tables and scenes set on framed bands of colour within decorative borders"
-      - "An intense palette of primary colours, with deep blue mixed with red for purple, made possible by animal-based binding media"
-      - "Close kinship with the Moralia in Job written by Florentius at Valeránica in 945"
-      - "Several compositions spread across a full opening, such as fols. 117v–118r and 219v–220r"
+      - "Large framed pictures, on full pages and across two facing pages, on grounds of coloured bands"
+      - "Genealogies and Daniel scenes from the Bible tradition of Florentius of Valeránica; for the Evangelists Williams left Spanish Bibles or Carolingian models open in 1991 and chose Florentius in 2017"
+      - "Initials, frames and painted grounds linked to manuscripts of Saint-Martin at Tours (Williams)"
+      - "Islamic motifs, such as cushions, lute players and horseshoe arches, but no Islamic contribution to the style (Williams)"
+      - "An intense blue, and a purple of blue and red; silver, now oxidised, in the first pages (Williams)"
+      - "Gold used in many small initials of the first two hundred leaves and then replaced during the work (Shailor)"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Commissioned at the command of Abbot Victor for a monastery of the Archangel Michael, according to the colophon"
-      - "San Salvador de Tábara, with its tower scriptorium, where Maius worked, died and was buried"
-      - "San Miguel de Escalada, restored by monks from Córdoba under an abbot named Alfonso; its consecration dated 913 (Spanish Era 951 in the inscription)"
-      - "The tenth-century Kingdom of León and the repopulation (repoblación) of the Duero basin"
-      - "The Commentary compiled by Beatus, monk of San Martín de Turieno in Liébana, from Tyconius, Augustine, Ambrose and other Fathers, in the time of the Adoptionist dispute"
-      - "The colophon states the purpose of the images: that the wise may fear the coming of the future judgment"
+      - "Made at the command of an abbot for a monastery of Saint Michael, according to the colophon"
+      - "Tábara was a double house of monks and nuns founded by Froilanus; its scriptorium made at least six copies of Beatus (Williams)"
+      - "The colophon gives the purpose of the pictures: that the wise may fear the coming judgement"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The touchstone against which every later Beatus is measured"
-      - "One of the earliest European manuscripts in which a named artist declares himself both scribe and painter"
-      - "Earliest substantially complete witness of Family IIa in the classification of Neuss (1931); Sanders independently reached essentially the same groupings"
-      - "Klein reconstructed the tenth-century recension and its filiation; Williams studied it in The Illustrated Beatus and in his census of twenty-nine illustrated copies (2017)"
-      - "Mentré and Yarza Luaces read its style as a deliberate, 'transfigured' reality rather than a failed naturalism"
-      - "Known also as the 'Ashburnham-Morgan' or 'Thompson' Beatus, after its nineteenth-century owners"
-      - "Described as the most important Spanish illuminated manuscript in the United States"
+      - "Subjects and arrangements known from the Morgan Beatus are largely repeated, in a Romanesque style, in the Cardeña Beatus of about 1175–80 (Wixom)"
+      - "Published in black-and-white plates by Henry Yates Thompson in 1912 and in the Sotheby's catalogue of 1919"
+      - "Classed by Neuss in 1931 within his second branch of the Beatus manuscripts, a family tree since modified by Gryson"
+      - "Earliest surviving Beatus in the format of framed full-page and double-page pictures, but not the first of its kind or of its own family (Williams)"
 
 scholars:
-  - title: "Camón Aznar, José"
-    url: "/scholars.html#camon-aznar-jose"
   - title: "Klein, Peter K."
     url: "/scholars.html#klein-peter-k"
-  - title: "Mentré, Mireille"
-    url: "/scholars.html#mentre-mireille"
+  - title: "Lowe, Elias Avery"
+    url: "/scholars.html#lowe-elias-avery"
   - title: "Neuss, Wilhelm"
     url: "/scholars.html#neuss-wilhelm"
   - title: "Sanders, Henry A."
     url: "/scholars.html#sanders-henry-a"
   - title: "Shailor, Barbara A."
     url: "/scholars.html#shailor-barbara-a"
+  - title: "Werckmeister, Otto Karl"
+    url: "/scholars.html#werckmeister-otto-karl"
   - title: "Williams, John Wesley"
     url: "/scholars.html#williams-john-wesley"
   - title: "Yarza Luaces, Joaquín"
@@ -128,541 +126,497 @@ scholars:
 
 ## Introduction
 
-Among the manuscripts that define the visual culture of early medieval Iberia, none occupies a more foundational place than the codex preserved in New York as Pierpont Morgan Library, MS M.644 — the manuscript conventionally called the *Morgan Beatus*, and known in Spanish scholarship as the Beato de San Miguel de Escalada or Beato Morgan. It is the earliest substantially complete illuminated copy of the Commentary on the Apocalypse composed in the eighth century by the Asturian monk Beatus of Liébana. Written and painted by an artist-scribe who names himself Maius, and produced in the second quarter of the tenth century in the Kingdom of León, the Morgan codex stands, in a real sense, at the head of a tradition. It is the touchstone against which every later "Beatus" is measured, the earliest witness in which the mature pictorial cycle survives intact enough to be read as a whole, and the manuscript in which a named artist first articulated, in his own words, both his authorship and the eschatological purpose of his images.
+The Morgan Beatus is an illuminated copy of the Commentary on the Apocalypse of Beatus of Liébana. It is now in New York, in the Morgan Library & Museum, as MS M.644. A monk named [Maius](/Content/Artists/X-c/Maius.html) wrote and painted it in the Kingdom of León around the middle of the tenth century. He names himself in the colophon at the end of the book. The colophon also says that the book was made for a monastery of the Archangel Michael, and it is usually read as naming an Abbot Victor<a href="/endnotes.html#fn-abbot-victor" class="footnote"><sup>1</sup></a>.
 
-This entry surveys the Morgan Beatus across its principal dimensions: the historical and theological context of Beatus of Liébana and the Commentary tradition; the León monastic milieu into which the manuscript was born; the vexed questions of its origin, date, and patronage as transmitted through its remarkable colophon; the figure of Maius and his self-identification; the manuscript's codicology and contents; the components of its so-called Mozarabic style; its iconographic program and key miniatures; its position within the stemma of Beatus manuscripts; and finally its later history, provenance, and scholarly reception. Throughout, care is taken to distinguish what is documented (above all the colophon), what commands scholarly consensus, and what remains hypothesis or debate — and to correct several errors that recur in the popular and even scholarly literature.
+For [John Williams](/scholars.html#williams-john-wesley) it is the oldest surviving complete copy of the Commentary. It is also the earliest surviving copy with large framed pictures on painted grounds, some of them spread across two facing pages. This page follows the order of the book. The descriptions of the miniatures rest on the iconographic database of the Morgan Library and, where an image can be shown, on the image itself.
 
-## Beatus of Liébana and the Commentary on the Apocalypse
+## Beatus and his commentary
 
-The text that the Morgan codex transmits was written roughly a century and a half before Maius painted it. Beatus was a monk — and, by tradition, abbot — of the monastery of San Martín de Turieno (later Santo Toribio) in the valley of Liébana, in the mountains of what is now Cantabria, in the Christian north of the Iberian Peninsula. He was active in the second half of the eighth century, dying around the year 798. His Commentary on the Apocalypse (Commentaria in Apocalypsin) was, on the standard account, first compiled around 776 and subsequently revised, with a second redaction generally dated to 784 and a third to 786.
+Beatus was a monk in Liébana, in the mountains of northern Spain. His monastery was San Martín de Turieno, today Santo Toribio de Liébana. Williams dates the first edition of the Commentary to 776 in his study of 2017, and to 775 in that of 1991. In 785 Beatus was at the Asturian court when Adosinda, the widow of King Silo, took her vows as a nun. The Commentary is dedicated to his disciple Etherius.
 
-The Commentary is not an original work of exegesis in the modern sense. It is a compilation, a florilegium of patristic authority assembled to expound the Book of Revelation. Beatus drew on a chain of earlier commentators — most heavily on the lost commentary of the fourth-century Donatist Tyconius, and also on [Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html)<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>1</sup></a>, Ambrose<a href="/endnotes.html#fn-ambrose-of-milan" class="footnote"><sup>2</sup></a>, Irenaeus, Victorinus of Pettau, Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>3</sup></a>, and Isidore of Seville, among others. He divided the Apocalypse into sixty-eight sections, or storiae, each followed by its explanatio. The decisive fact for art history is that the work was conceived, from an early stage, to be illustrated: each storia was accompanied by a picture. Whether Beatus himself devised these images or an associate did, and whether he had ever seen an illustrated book, are questions that cannot be answered with certainty; but the illustrations became inseparable from the text, and it is to them that the Beatus manuscripts owe their fame.
+Beatus put his book together from older writers. In his introduction he names Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>2</sup></a>, [Augustine](/Content/Saints/Saint-Augustine-of-Hippo.html)<a href="/endnotes.html#fn-augustine-of-hippo" class="footnote"><sup>3</sup></a>, Ambrose<a href="/endnotes.html#fn-ambrose-of-milan" class="footnote"><sup>4</sup></a>, Fulgentius, Gregory<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>5</sup></a>, Tyconius, Irenaeus, Apringius and Isidore of Seville. More than half of the text comes from Tyconius, a North African writer of the fourth century, according to Williams.
 
-Beatus lived in a period of acute religious and political tension. Most of the peninsula lay under Islamic rule following the conquest of 711; the Christian kingdoms clung to the northern rim. Beatus was a protagonist in one of the great theological controversies of the age, the Adoptionist dispute. He opposed the doctrine — associated with Elipandus, archbishop of Toledo, and Felix, bishop of Urgell — that Christ in his human nature was the adopted rather than the natural Son of God. Together with Etherius of Osma, Beatus composed a polemic against Elipandus. Scholars have long debated the degree to which the Commentary is bound up with this controversy; the sober position is that the first redaction of the Commentary antedated the height of the Adoptionist campaign, so the two projects, while contemporary and doubtless related in spirit, should not be collapsed into one. It is likewise frequently claimed that the Commentary was driven by fear of the year 800 as an apocalyptic terminus; here too caution is warranted, for the eschatological horizon of the text is patristic and computational rather than a simple countdown to a single date.
+The text of the Apocalypse is divided into sixty-eight sections, called *storiae*. Each *storia* is followed by a picture and then by an explanation, the *explanatio*. The pictures follow the words of the *storia* and not the allegories of the explanation. A map of the world was also part of the work from the beginning. Whether Beatus had an illustrated Tyconius as his model is an open question. Williams held it to be virtually certain in 1991. He later rejected the idea, and in 2017 he left the question open.
 
-The popularity of the Commentary was, in the main, an Iberian phenomenon, and its life as an illustrated book stretched from the ninth to the thirteenth century. [John Williams](/scholars.html#williams-john-wesley)'s posthumous census, published in *Visions of the End in Medieval Spain* (Amsterdam University Press, 2017), brings together all twenty-nine extant illustrated copies of the medieval Commentary on the Apocalypse; many of these are incomplete or fragmentary, and further unillustrated and later copies exist besides. Within this corpus, the Morgan codex holds pride of place as the earliest to survive in substantially complete form.
+Christian tradition expected the end of the world in the year 800, which was the year 838 of the Spanish era. Beatus knew that the Church warned against such reckonings. He nevertheless told his readers that twenty-five years remained, and that they should think of them as no more than an hour. Williams takes this as a sign of what Beatus himself believed. He thinks it less likely that Maius shared the same fear. Spanish chronicles of the tenth century do not dwell on the approach of the year 1000, and every monk expected a judgement in any case. Yves Christe counts the years that remained as twenty-four for the edition of 776, and as sixteen for that of 784.
 
-## The Kingdom of León and San Miguel de Escalada
-
-The Morgan Beatus was produced in the tenth-century Kingdom of León, the successor and southward extension of the older Kingdom of Asturias, in a period of Christian consolidation and repopulation (repoblación) of the Duero basin. This was the milieu that produced the distinctive art and architecture often labelled "Mozarabic" — a term that has itself become contested, since much of this culture was the work not of Arabized Christians emigrating from al-Andalus but of northern communities, and many scholars now prefer "repoblación art." Whatever the label, the visual culture of tenth-century León absorbed and transformed forms of Andalusian, Visigothic, and trans-Pyrenean origin.
-
-Two monasteries are central to the Morgan Beatus. The first is San Miguel de Escalada, some distance east of the city of León, near the Camino de Santiago. According to a foundation narrative preserved in a now-lost inscription (published by Father Risco in 1786), a community of monks who had come from Córdoba, led by an abbot named Alfonso, restored a ruined church dedicated to the Archangel Michael on the site of an earlier, probably Visigothic, sanctuary. The surviving church is one of the masterpieces of tenth-century Iberian architecture, celebrated for its basilical plan, its horseshoe arcades, and its southern portico of twelve horseshoe arches. Its consecration is dated 913 and associated with the bishop Genadio of Astorga. The year 951 in the lost inscription is a date of the Spanish Era and corresponds to 913.
-
-The second monastery is San Salvador de Tábara, in the province of Zamora, home to a famous tower-scriptorium — depicted, in the later Tábara Beatus, in what is often described as the earliest Western representation of a scriptorium. It was at Tábara that Maius worked, and there that he died and was buried. The relationship between the place for which the book was made and the place where it was made lies at the heart of the localization debate discussed below.
-
-## Origin, Date, and Patronage: The Evidence of the Colophon
-
-Unusually for a medieval manuscript, the Morgan Beatus supplies, in its own voice, a detailed account of its making. On folio 293r Maius set down a colophon — arranged as an acrostic poem spelling his name — that records who made the book, at whose command, for what purpose, and, in a deliberately riddling form, when. It is one of the most informative colophons in all of medieval book production, and it is the single most important documentary source for everything we claim about the manuscript's origin. Because so much rests on it, it deserves quotation and careful parsing.
-
-Modern critical editions of the colophon read, in the manuscript's own idiosyncratic Latin orthography, a text beginning
-
-> Resonet vox fidelis, resonet et concrepet, Maius quippe pusillus…
-
-"Let the faithful voice resound, let it resound and ring out, Maius indeed the little one…"
-
-The poem addresses the future servants of Christ who will dwell "in the monastery of the supreme messenger of God, Michael the Archangel"
-
-> cenobii summi Dei nuntii Micaelis archangeli,
-
-asks them to remember the scribe, and states that he wrote "at the command of Abbot Victor"
-
-> imperansque abba Victoris,
-
-"out of love for the book of the vision of John the beloved disciple."
-
-Then comes the celebrated statement of purpose:
-
-> Inter eius decus verba mirifica storiarumque depinxi per seriem, ut scientibus terreant iudicii futuri adventui peracturi seculi,
-
-rendered in the Morgan Library's standard translation as: "As part of its adornment I have painted a series of pictures for the wonderful words of its stories, so that the wise may fear the coming of the future judgment of the world's end."
-
-Several documented facts follow directly from this text. First, the maker names himself: Maius. Second, he claims a double role — he both wrote (the script) and painted (the pictures). Third, the patron is an abbot named Victor. Fourth, the intended house is a monastery of the Archangel Michael. Fifth — and this is a point of real art-historical importance — Maius articulates an eschatological rationale for the images themselves: they are not mere decoration but a spur to fear the Last Judgment. In addition to the colophon on folio 293r, Maius left a second, briefer trace of himself, the poignant "MAIUS MEMENTO" ("Maius, remember [me]") on folio 233v, at the close of Beatus's Commentary proper. The pun "Maius quippe pusillus" — Maius the "little" or "lesser," playing on the sense of maius as "greater" — is a characteristic flourish of monastic humility inverted into wit.
-
-The date is the crux. Maius encoded it in a cabalistic formula:
-
-> …duo gemina, ter terna centiese et ter dena bina era.
-
-This is a piece of arithmetic disguised as verse, and it must be computed. One parsing reads it as 2 × 2 + 3 × 300 + 3 × 10 × 2, yielding Spanish Era 964. Because the Hispanic Era runs thirty-eight years ahead of the year of the Incarnation, Era 964 corresponds to AD 926. A date of 926 has in fact circulated widely — it appears, for example, on the title page of the mid-twentieth-century facsimile, which described the manuscript as "written and illuminated in Spain in 926 by Maius." Yet this literal reading of the cryptogram is not generally accepted as the true date of production, and here documentation, consensus, and hypothesis must be carefully separated.
-
-The reasons for doubt are twofold. First, the formula is ambiguous and has been parsed in more than one way, generating a spread of proposed dates running from roughly 922 to 958 ([José Camón Aznar](/scholars.html#camon-aznar-jose), for instance, argued for 958); the reading is not stable enough to serve as a secure datum. Second, and decisively for most scholars, the style of the miniatures points to the 940s rather than the 920s.
-
-John Williams argued for a date of about 940–945 on stylistic grounds, above all the close kinship between Maius's illumination and the Moralia in Job of 945 written by Florentius at the monastery of Valeránica; this is now the most widely accepted dating. The prudent formulation is therefore: the colophon contains a cryptic date that some read as Era 964 (AD 926), but the scholarly consensus, following stylistic analysis, places the manuscript around 940–945.
-
-The Morgan Library itself catalogues the manuscript as "ca. 945," and in some descriptions "ca. 950," reflecting this range. There is, moreover, codicological and physical evidence that the early leaves were reworked — gold was applied and then removed and letters redrawn — which further complicates any naïve trust in the surface of the manuscript as a witness to a single moment of manufacture.
-
-The patronage and localization are equally layered. The abbot is usually named Victor, from the genitive *Victoris* in the colophon. John Williams instead translates the phrase as "the abbot of the victor", the victor being Saint Michael. The identity of the "monastery of the Archangel Michael," however, is genuinely disputed. The traditional and still most common identification is San Miguel de Escalada, in León — hence the manuscript's Spanish name.
-
-On this reading the book was commissioned for Escalada. But the Morgan Library's own current description favors a different identification: it holds that the commissioning abbot "can be identified as an abbot of San Miguel de Moreruela," in Zamora, a house geographically much closer to the Tábara scriptorium where the book was physically made — Tábara lies, in the Morgan's own words, "about 24 kilometers west of Moreruela."
-
-What is not in dispute is that Maius worked at San Salvador de Tábara. The Morgan Library states plainly that although the book was ordered for a monastery of St Michael, "it was not made there, as Maius worked in the tower scriptorium at San Salvador de Tábara." This entry reports the colophon's wording — a monastery of the Archangel Michael, at the command of Abbot Victor<a href="/endnotes.html#fn-abbot-victor" class="footnote"><sup>4</sup></a> — and then lays out the two candidate houses (Escalada in León; Moreruela in Zamora) and the consensus that the physical place of execution was Tábara.
-
-## Maius the Scribe-Illuminator
-
-The Morgan Beatus is one of the earliest European manuscripts whose principal artist is known to us by name and by self-declaration. Maius (also spelled [Magius](/Content/Artists/X-c/Maius.html), and in some older literature Maio) presents himself as both scribe and painter, an unusually complete claim of authorship. He appears to have written most of the Latin text himself; it is generally thought that a second scribe was responsible for a small portion, and that a second painter may have assisted toward the end of the book, but the undertaking was overwhelmingly his.
-
-The high esteem in which Maius was held is documented not in the Morgan manuscript but in a later one, and the distinction matters because the two are frequently conflated. In the colophon of the Tábara Beatus (Madrid, Archivo Histórico Nacional, Cod. 1097B), completed in 970, Maius's pupil Emeterius pays tribute to his late master. Williams renders the tribute: "This was Magius, priest and monk, the worthy master-painter" — the Latin arcipictore onestum, "prince of painters" or "master painter."
-
-This precious epithet is Emeterius's, applied to Maius after the master's death; it does not appear in the Morgan colophon. A common error in the secondary and popular literature is to attribute the word archipictor to the Morgan Beatus itself, or to state that Emeterius wrote the Morgan colophon. Neither is correct: the Morgan colophon is Maius's own acrostic; the archipictor tribute belongs to the Tábara codex and to Emeterius's hand.
-
-The identification of the Morgan's Maius with the Magius of the Tábara scriptorium is itself, strictly, an inference, a very strong and widely accepted one, but an inference nonetheless. Maius suspended work on the Tábara Beatus and died in 968; per Williams's translation of the Tábara colophon, Magius "gave up the work he began when he went eternally to Christ" — he suspended his labor on 13 October and died on 30 October 968, the feast of San Fausto, in Era 1006.
-
-Emeterius then completed the codex. The equation of the two artists rests on the shared name, the shared milieu, and stylistic continuity; the scholarship generally admits, with Williams, that the Magius of Tábara was the Maius of the Morgan Beatus, while noting that the two manuscripts represent different sub-branches of the textual and pictorial family. On present evidence the identification is treated as consensus rather than proof.
-
-What Maius contributed was not merely a faithful copy of a lost model. He was an innovator. He is credited with introducing the prefatory Evangelist portraits that open the manuscript, the genealogical tables, and — a hallmark of his manner — the practice of setting scenes against broad, framed bands of saturated color and enclosing them within decorative borders.
-
-His palette is famous for its intensity: a bright range dominated by primary colors, with a particularly deep blue frequently mixed with red to produce purple, made possible by his use of animal-based binding media that yielded unusually dense pigment. In the Morgan codex a named artist thus becomes, for the first time in this tradition, a shaping personality — a "master painter" who reconceived the illustrated Apocalypse and set the terms for two centuries of successors.
-
-## Codicology and Contents
-
-The Morgan Beatus is a large codex of some 300 parchment leaves. Its leaves are of fine, thick, uniformly colored parchment, with wide margins; the script is a Visigothic minuscule arranged in two columns. Its current dimensions, per the Morgan's codicological description, are 387 × 285 mm (15 3/32 × 11 1/8 inches). Following conservation, the manuscript is now bound in two volumes; it was rebound in 1993 by the Morgan's conservator Deborah Evetts into two volumes of alum-tawed calf, the first comprising folios 1–149 and the second folios 150–300, superseding earlier bindings (it had formerly been in purple velvet over boards, and had been rebound by Marguerite Duprez Lahey in three-quarter niger).
-
-Because leaves have been lost and the opening quires appear to be a later reworking, the original collation is difficult to reconstruct; intact quires consist of eight leaves (four bifolios). Notably, the manuscript does not use catchwords but marks its quires with signatures of Roman numerals followed by the letter "Q" — a detail that has been read both as evidence for a date in the first half of the tenth century and as a hint about the scribes' background, the use of Roman rather than Arabic numerals arguing against local Mozarab craftsmen.
-
-The contents of the manuscript are more than the Commentary alone, and one component requires particular care because it is often misreported. The sequence, as catalogued by the Morgan and in the Spanish scholarship, runs as follows: the Commentary of Beatus on the Apocalypse (roughly folios 1–233, with the preliminary Evangelist matter at the front); excerpts from Isidore of Seville's De adfinitatibus et gradibus (folios 234–237); the Commentary of St Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>5</sup></a> on the Book of Daniel (folios 238v–292v); the colophon (folio 293); and an anonymous exposition of the Apocalypse and of Beatus's work (folios 294–299).
-
-A recurring question is whether M.644 contains Jerome's commentary on Daniel. It does. The Jerome Commentary on Daniel is a standard companion to the Beatus text, added because Daniel, like Revelation, is an apocalyptic and eschatological book; its inclusion suits the millenarian tenor of the whole and its reminder to prepare for the Last Judgment. The same pairing recurs in the Morgan's own later Beatus, the Las Huelgas Apocalypse of 1220. So the presence of Jerome on Daniel in M.644 is documented and secure; it is the manuscripts that lack it, not those that include it, that are the exceptions.
-
-The count of miniatures is a genuine source of confusion, and the literature gives different figures. The Morgan's catalogue record states that the decoration comprises "68 full-page miniatures, 48 smaller miniatures; diagrams, colored initials, and ornaments; Spanish Mozarabic style," and elsewhere gives a round figure of 110 miniatures "including some illustrating Jerome's Commentary on Daniel." Other reputable descriptions give different tallies: the Morgan-based Facsimile Finder description speaks of "eighty-nine figural scenes, mostly framed miniatures," together with "eleven pages of illustrated genealogical tables; and additional painted embellishment"; the mid-century facsimile advertised 131 illustrations.
-
-These figures are not all counting the same things — full-page versus smaller images, figural scenes versus genealogical and diagrammatic pages, and so on — and the safe statement is that the manuscript contains something on the order of 110 to 130 painted elements depending on what one counts, with the Morgan's own "68 full-page and 48 smaller" being the most precise breakdown. The manuscript survives, moreover, in remarkably good condition, its colors vivid, though several folios show damage from damp or fire and the opening leaves have been reworked.
-
-## The Mozarabic Style and Its Components
-
-The Morgan Beatus is a foundational monument of what is conventionally called Mozarabic painting — a term derived from the Arabic musta'rib, "Arabized," and applied to the Christian art of tenth-century Iberia, though, as noted, "repoblación art" is now often preferred. Whatever the label, the style is a synthesis, and its components can be disentangled into three principal strands: Islamic (Andalusian), Visigothic-Hispanic, and Carolingian (trans-Pyrenean).
-
-The most immediately visible feature of Maius's manner is its abstraction. His figures are flat, frontal or in strict profile, without illusionistic modelling or coherent spatial recession; they float against grounds divided into broad horizontal bands of pure, contrasting color — orange, brown, blue, yellow — which function not as landscape or architecture but as fields of chromatic energy. This is a pictorial language of surface and symbol rather than of naturalistic representation, and it is precisely this quality — the "unreal" or transfigured character of the imagery — that later scholars, among them [Joaquín Yarza Luaces](/scholars.html#yarza-luaces-joaquin), have identified as central to the expressive power of the Beatus miniatures. Yarza Luaces's characterization of these images as a kind of "transfigured reality" captures how the abstraction is not a failure of technique but a deliberate visual theology.
-
-The Islamic component is unmistakable. Architectural settings are dominated by the horseshoe arch, and in some scenes by the caliphal device of voussoirs alternating in two colors — white and red — in direct echo of the Great Mosque of Córdoba; this feature frames, for example, the scene of Belshazzar's Feast in the Daniel section of the Morgan codex, where the alternating voussoirs schematically represent the royal palace. Figures sit on cushions in the Andalusian manner; horsemen ride on Muslim-type saddles with pendant trappings; cup-bearers pour from flasks of Islamic form; and the encircling oceans of the world map teem with the decorative fish and geometric motifs of Andalusian ornament. The intertwined, red- and purple-tongued dragons of the apocalyptic scenes, with their bulging eyes, likewise draw on the vocabulary of Islamic animal ornament.
-
-The Visigothic-Hispanic strand is present in the script — a Visigothic minuscule — and in the deep continuity of Hispanic biblical illustration, from which Maius drew the models for many scenes, including those he adapted from illustrated Bibles of the León tradition. The Carolingian, trans-Pyrenean element appears above all in the ornamental initials, whose interlace has been compared to the work of the scriptorium of Saint-Martin at Tours, and which testify to the circulation of northern models into the peninsula. The French scholar [Mireille Mentré](/scholars.html#mentre-mireille), whose study of Mozarabic painting (La peinture mozarabe, 1995) is among the standard treatments, situated Maius's art within exactly this web of Christian-Hispanic invention around the year 1000, emphasizing the coherence of the style as a chapter of European medieval art in its own right rather than a provincial derivative.
-
-The result is a pictorial idiom of extraordinary originality: a Christian, eschatological subject matter rendered through forms partly borrowed from the Islamic world against which its theology was, at some level, defined — a paradox that has made the Beatus miniatures a favorite case study in the entanglement of the three cultures of medieval Iberia.
-
-## The Iconographic Program and Key Miniatures
-
-The pictorial cycle of the Morgan Beatus unfolds across the whole codex, from prefatory matter through the Apocalypse proper and into the Daniel commentary. A survey of its most significant images conveys both the range of Maius's invention and the character of his style.
-
-### The Matthew Page of the Morgan Beatus
-
-The work is not reproduced here; no free reproduction is available.
-
-Morgan Beatus, MS M.644, fol. 1v.
-
-The opening image of the Evangelist cycle presents its figures within a monumental horseshoe arch — the Islamic-inflected form that runs through the whole of Maius's architectural vocabulary — framed by a band of white interlace and carried on marbled columns with stylized foliate capitals. Two yellow birds, one grasping a sprig, perch on the imposts at either side, flanking the composition like heraldic sentinels. The upper lunette is divided into flat registers of blue, orange, and green, against which appears the half-length symbol of Matthew: a nimbed, winged man holding a slender staff, leaning over a parapet ornamented with interlaced motifs, as though surveying the scene below from a celestial balcony.
-
-Beneath him, patterned blue-grey curtains are drawn back from a scalloped orange pelmet, a conventional sign of revelation that transforms the arch into a sanctuary and the moment into a disclosure. Two figures occupy this space. At the left, a cross-nimbed figure sits frontally on a cushioned throne with footstool, wrapped in a deep crimson mantle whose folds are traced in fine white calligraphic lines, and displays a gabled, house-shaped tablet — the Gospel book rendered as an almost architectural object.
-
-To the right stands a younger, fair-haired figure in a green mantle over a red tunic, a furled scroll in his left hand, his right raised in the gesture of speech. The identification is deliberately unstable, and the Morgan's own catalogue preserves the ambiguity: either Christ enthroned receives the witness of Matthew, or the Evangelist himself sits in the place of authority, addressed by a testifying companion. Above the arch, in red rustic capitals, a verse from Sedulius's *Carmen Paschale* (I, 355)
-
-> HEC MATHEUS GENUS HOMINEM GENERALITER IMPLET
-
-glosses the image, linking the Evangelist to the human face of the tetramorph.
-
-The page announces the visual grammar of the entire codex: saturated orange grounds, banded backgrounds indifferent to naturalistic space, and figures with wide, fixed eyes whose expressive force lies entirely in silhouette and gesture. It also declares the theological programme of the prefatory cycle — by opening the Apocalypse commentary with the apparatus of a Gospel book, Maius stakes John's revelation a claim to evangelical authority. The extensive staining and cockling of the parchment in the lower half of the leaf, visible in the facsimile, bear witness to the codex's long material history without diminishing the clarity of the painted field.
-
-### The Gospel Displayed: The Angel Page of Mark
-
-The work is not reproduced here; no free reproduction is available.
-
-Morgan Beatus, MS M.644, fol. 2r.
-
-The second surviving leaf of the cycle introduces the complementary half of Maius's two-page scheme: where the portrait pages stage an encounter between author and witness, the facing pages exhibit the Gospel itself. Within the same architectural frame — horseshoe arch, marbled columns, and the pair of attendant birds — two nimbed angels stand on either side of a slender column, together supporting an open book. Their crossed legs, a small mannerism that animates the otherwise ceremonial symmetry, lend the pair the air of courtiers at ease in the presence of the object they display. In the lunette above, the symbol of Mark appears in half-length: a winged, human-bodied hybrid holding an open book, presiding over the exhibition below.
-
-The inscription supplies the page's voice. Where the portrait pages carry Sedulius's metrical glosses, the angel pages speak in the words of the Gospels themselves: here
-
-> VOX CLAMANTIS IN DESERTO (Mark 1:3),
-
-the cry of the forerunner, so that the displayed codex is, as it were, caught in the act of speaking its own opening.
-
-The leaf is also the pivot of the cycle's codicological puzzle. As the manuscript is bound today, this angel page of Mark faces the portrait of Matthew (fol. 1v), while the units of Luke and John further on remain intact. Matthew's angel page and Mark's portrait have both disappeared, and the mismatched opening at the front of the book is the clearest evidence that the prefatory quire — unsigned and differently composed from the rest of the codex — was disturbed, reworked, or reassembled at some point in its long history.
-
-### The Priestly Evangelist: The Luke Page
-
-The work is not reproduced here; no free reproduction is available.
-
-Morgan Beatus, MS M.644, fol. 2v.
-
-The Luke portrait repeats the ceremonial formula of the Matthew page and, in doing so, confirms that Maius conceived the cycle as a liturgy in images rather than a series of individual author portraits. Beneath the horseshoe arch with its drawn curtains, a cross-nimbed figure holding an open book sits enthroned on a cushioned bench with footstool; before him stands his companion, scroll in hand, in the attitude of address. The same calculated ambiguity governs the pair — Christ receiving the Evangelist's testimony, or Luke himself enthroned as author — and the same flat, saturated grounds and wide-eyed faces carry the composition. Above, in the lunette, the symbol of Luke keeps watch; the framing birds resume their station on the capitals.
-
-The titulus above the arch is again drawn from Sedulius's Carmen Paschale (I, 357):
-
-> IURE SACERDOTII LUCAS ORE IUBENCI
-
-Luke, "with the mouth of the young bull, by right of priesthood." The verse compresses the traditional exegesis of the tetramorph: the ox, the sacrificial animal, marks Luke as the Evangelist of the Temple, whose Gospel opens with a priest at the altar of incense. It is precisely this priestly note that the facing page will take up.
-
-Unlike the Matthew opening, the Luke unit survives intact: portrait on the verso, angel page on the facing recto, exactly as Maius intended the cycle to be read — an encounter on the left, an exhibition on the right.
-
-### Zacharias at the Threshold: The Angel Page of Luke
-
-The work is not reproduced here; no free reproduction is available.
-
-Morgan Beatus, MS M.644, fol. 3r.
-
-The angel page of Luke completes the intact central opening of the cycle. Two nimbed angels stand within the arch, each supporting an open book, while the winged, human-bodied symbol of Luke leans from the lunette above; the attendant birds flank the frame. The composition holds to the ceremonial symmetry of the Mark page, the angels serving as honour guard and lectern at once, presenting the Gospel to the reader as a cult object.
-
-The inscription is the page's most eloquent detail:
-
-> FUIT SACERDOS QUIDAM NOMINE ZACHARIAS (Luke 1:5).
-
-As on the other angel pages, the displayed book speaks its own incipit — but here the choice resonates with the Sedulian verse on the facing portrait. The priest Zacharias, standing at the altar as the Gospel opens, answers the "ius sacerdotii" claimed for Luke across the gutter. Read together, as Maius designed them to be read, the two pages of the opening form a single argument: the Evangelist of the ox is the Evangelist of the priesthood, and his Gospel begins in the Temple.
-
-### The Eagle's Flight: The John Page
-
-The work is not reproduced here; no free reproduction is available.
-
-Morgan Beatus, MS M.644, fol. 3v.
-
-The final portrait of the cycle belongs, fittingly for a commentary on the Apocalypse, to John. The architecture of the page is by now familiar — horseshoe arch, curtains, throne with footstool, the symbol in the lunette, the two birds at their posts — but the Morgan catalogue registers a quiet inversion of the established roles: here it is the standing figure who holds the open book, while the nimbed, enthroned figure holds the furled scroll and addresses him. Whether one reads the seated figure as Christ commissioning the seer or as John enthroned in authority, the exchange of attributes subtly distinguishes this page from its predecessors, as though the visionary's book were still in the making, passing between revelation and record.
-
-The Sedulian titulus (Carmen Paschale I, 358) rises to the occasion:
-
-> MORE VOLANS AQUILE VERBO PETIT ASTRA IOHANNES,
-
-"flying in the manner of the eagle, John seeks the stars with the Word."
-
-Within the economy of the prefatory cycle the verse carries particular weight, for the eagle-Evangelist is also the author of the Apocalypse that fills the rest of the codex. The portrait thus functions as a hinge: the last of the four witnesses of the Gospel, and the first appearance of the protagonist whose visions Maius will unfold across more than a hundred miniatures.
-
-### In Principio Erat Verbum: The Angel Page of John
-
-The work is not reproduced here; no free reproduction is available.
-
-Morgan Beatus, MS M.644, fol. 4r.
-
-The cycle closes with the angel page of John, and Maius marks the conclusion with a discreet heightening of ceremony. The two angels within the arch bear decorated nimbi and carry, besides the book, staves of office — the insignia of a heavenly honour guard — while the winged, human-bodied symbol of John presides from the lunette, open book in hand. The framing apparatus of columns and birds completes the series for the last time.
-
-The inscribed incipit is the most solemn of the four:
-
-> IN PRINCIPIO ERAT VERBUM ET D(EU)S ERAT VERBUM (John 1:1).
-
-Where Mark's page cried out from the desert and Luke's began in the Temple, John's opens before creation itself. Placed at the threshold of an Apocalypse commentary, the verse performs a double office: it seals the claim of the whole prefatory cycle — that the book to follow stands within the canon of the four witnesses — and it names the Word whose final unveiling the remaining folios will depict. From here the manuscript turns, on the very next page (fol. 4v), to Adam and Eve and the genealogical tables: from the Word in the beginning to the history of the flesh that descends from the Fall to the Incarnation.
-
-### The Earth Encircled by Fish: The Mappa Mundi
-
-The work is not reproduced here; no free reproduction is available.
-
-Morgan Beatus, MS M.644, fols. 33v–34r.
-
-Spread across a full opening of the codex, the map of the world — the earliest surviving witness of the entire Beatus cartographic tradition — transforms geography into theology. Its placement is exegetical rather than ornamental: the map illustrates the prologue to Book II of the commentary, which recounts the apostles' dispersal to evangelize the nations, so that the world is presented here not as a physical curiosity but as the theatre of the Gospel's diffusion — a visual gloss on the *sortes apostolorum*, the allotment of the earth among the Twelve. The format is emphatically rectangular, the inhabited world enclosed on all four sides by a broad band of ocean, its surface now a mottled olive-gold, teeming with blue fish that swim in orderly procession around the frame. Rectangular islands, several still bearing their labels, are set into this circumfluent sea like gems into a border.
-
-The map is oriented with East at the top, and the East is marked by its defining event: in a dark rectangular panel set against the upper margin of fol. 34r, Adam and Eve stand nude on either side of the serpent — Paradise located at the world's summit, so that every reading of the map begins, literally and doctrinally, at the Fall which the apostolic mission exists to repair.
-
-From this eastern edge the earth unfolds across both pages in the flat, diagrammatic idiom of the Tábara scriptorium: mountain ranges rendered as lobed, scalloped masses of crimson and purple from whose crests sprout stylized trees; rivers as sinuous bands of grey-blue and ochre that branch across the parchment and divide the continents; cities reduced to compact vignettes, including a turreted, crenellated structure pressed against the inner margin of fol. 33v (left). Scattered across the open field, dozens of toponyms in red minuscule chart provinces, peoples, and seas, while the continents themselves are announced in large red display letters strewn across the emptiness — an emptiness that is itself expressive, the blank parchment standing for the breadth of a world still to be traversed.
-
-What the map renounces is as significant as what it records. There is no attempt at coastline or measured distance; the Mediterranean and the great rivers are conventional bands, the mountains ornamental arcs, the whole a diagram of relations rather than a survey of terrain. Its intellectual ancestry is Isidorean, filtered through the lost model that Maius copied and enriched, but its function is homiletic: to show that no region of the encircled earth lies beyond the reach of the Word. In this it forms a deliberate pendant to the visionary images that follow — the same impulse that maps the heavenly Jerusalem at fol. 222v here maps the terrestrial world, both rendered as bounded, legible, providentially ordered spaces.
-
-The material condition of the opening, frankly visible in the facsimile, tells its own story: the ocean border is abraded and discoloured, extensive staining invades the lower half of fol. 33v, and the paint of the frame has flaked where centuries of readers turned the leaf. Yet the essential structure — the fish-filled ocean, the crimson mountains, the red constellation of names — survives with remarkable clarity, preserving the moment, around 940, when a Leonese painter set down the oldest map of the world that the Beatus tradition would carry forward for four centuries.
-
-The Morgan map is one of the earliest surviving Beatus world maps and a document of the first importance for the history of medieval cartography; scholars from [Wilhelm Neuss](/scholars.html#neuss-wilhelm) onward have used it as a key witness in reconstructing the archetype of the Beatus map, even as they have debated whether the Morgan version or that of the later Osma codex better preserves the original.
-
-### The Wheel of Heaven: The Adoration of the Lamb
+The original manuscript is lost. Williams counted forty-one surviving witnesses, some of them mere fragments, and twenty-nine of them are illuminated. He thought that at least a hundred complete copies may once have existed. The oldest witness is a single leaf in the monastery of Santo Domingo de Silos, from the last quarter of the ninth century. It came there from Nájera in the eighteenth century.
 
 <figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f087r-alt.jpg" alt="The Wheel of Heaven: The Adoration of the Lamb">
-  <figcaption>The Wheel of Heaven: The Adoration of the Lamb in the Morgan Beatus (MS M.644, fol. 87r). Image: <a href="https://commons.wikimedia.org/wiki/File:Morgan_Beatus,_Adoration_of_the_Lamb.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-context-silos-fragment.jpg" alt="A worn parchment leaf with two columns of script; in the lower left column a small framed picture in yellow, red and black shows an altar with birds and rows of small heads around it.">
+  <figcaption>Fragment of a Beatus with the souls under the altar, last quarter of the ninth century. Santo Domingo de Silos, monastery library. Photo: <a href="https://commons.wikimedia.org/wiki/File:FOLIO.BEATO-CIRUE%C3%91A.25.jpg">Cenobio</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-If a single page justifies the epithet *archipictor* that his pupil Emeterius bestowed on Maius, it is this one. The vision of Revelation 5:8–14 is resolved into a great rotal composition: a vast circle, bordered by a green band strewn with white eight-pointed stars, floats free of any architectural frame on the open parchment, as though the page itself had opened onto heaven. At its centre, within a smaller medallion of deep crimson ringed in gold, stands the white Lamb, cross-staff at its shoulder — the still point of the design, from which the entire celestial court radiates.
+## The colophon
 
-Around the Lamb, on a ground of pale violet, the heavenly liturgy revolves. The four *animalia*, labelled
+The colophon stands on folio 293r, after the end of Jerome's Commentary on Daniel. It is written in pairs of lines. From the second pair on, the first letters spell the name MAIUS. The text below follows the transcription printed by Williams in 1991 and the reproduction in the same volume, with the abbreviations written out.
 
-> QUATUOR ANIMALIA,
+> Resonet vox fidelis, resonet et concrepet. Maius quippe pusillus exobtansque iubilet et modulet, resonet et clamitet.
+>
+> Mementote enim mihi, vernuli Christi, quorum quidem hic degetis cenobii summi Dei nuntii Micahelis arcangeli.
+>
+> Ad paboremque patroni arcisummi scribens ego, imperansque abba Victoris, equidem udus amoris uius libri visione Iohanni dilecti discipuli.
+>
+> Inter eius decus verba mirifica storiarumque depinxi per seriem, ut scientibus terreant iudicii futuri adventui peracturi seculi.
+>
+> Ut suppleti videlicet codix huius inducta reducta quoque duo gemina ter terna centiese et ter dena bina era.
+>
+> Sit gloria Patri soli Filioque, Spiritu simul cum sancto Trinitate, per cuncta secla seclis infinitis temporis.
 
-appear in Maius's strikingly archaic guise as winged, human-bodied hybrids mounted on wheels — a conflation of the Apocalyptic beasts with the wheeled throne-bearers of Ezekiel's vision — each displaying an open book, their plumage rendered as fans of parallel golden strokes. Between and around them, twelve of the twenty-four Elders enact the three moments of the biblical text that the inscriptions carefully distinguish: four prostrate themselves before the Lamb
+In plain English, the voice of the faithful is to sound again and again. Maius, small but eager, is to rejoice, sing and cry out. The servants of Christ who live in the monastery of the Archangel Michael, messenger of the highest God, are to remember him. He writes in awe of the exalted patron and at an abbot's command, out of love for the book of the vision of John, the beloved disciple. For its adornment he has painted the wonderful words of the stories in a series, so that those who know them may fear the coming judgement at the end of the world. The book is then said to be complete, and the date follows. The last lines praise the Trinity.
 
-> ISTI PROSTERNUNT SE ANTE AGNUM,
+"Small" is a play on the name, since *maius* means "greater". The words *abba Victoris* are usually taken as the name of an abbot, Victor. The translation in the volume of 1991 takes them in this way. Williams later credited it to [Elias Avery Lowe](/scholars.html#lowe-elias-avery). The translation he printed in 2017 has instead "the abbot of the victor", and the victor is Saint Michael.
 
-four raise their vials of incense — painted as marvellous parti-coloured disks, like segmented rosettes of blue, green, and gold
+The two translations also differ in the lines on the completion of the book. The version of 2017 says that two complementary works of similar tenor have been added. The version of 1991 does not have this sentence.
 
-> FIALAM
+### The date
 
-and four are seated with their instruments
+The date is given as a riddle: *duo gemina, ter terna centiese et ter dena bina era*. Read as sums, this is twice two, three times three hundred, and three times twice ten. The total is 964. The Spanish era was thirty-eight years ahead of the Christian one, so the year would be 926. Manuel Gómez-Moreno held in 1919 that this reading was beyond doubt. The catalogue of the manuscripts of Henry Yates Thompson, published in 1902, had instead read the era as 932, which gives the year 894.
 
-> TENENS CITHARAM,
+The passage is not intact. Between *duo gemina* and *ter terna* the text has been scraped. Under ultraviolet light two words of four or five letters each seem to appear, but they cannot be read. Williams thought that Maius himself may have made the change. For him 926 is an impossibly early date for painting of this kind.
 
-the "citharae" of the text rendered as the bowed fiddles of tenth-century León, one of the earliest depictions of such instruments in Iberian art. The figures do not stand on a common ground line but pinwheel around the centre, heads oriented toward the Lamb, so that the reader must in principle rotate the codex — or rotate in imagination — to follow the liturgy around its full circuit: adoration conceived not as a scene but as a motion.
+Williams dated the book by comparison. In 945 the scribe Florentius of Valeránica finished a copy of the *Moralia in Job* of Gregory the Great, now in Madrid. Its picture of Christ in Majesty has a starry circle held by angels that is very close to the Adoration of the Lamb in the Morgan Beatus. Williams concluded that Florentius had borrowed from Maius. This book, or an earlier one by Maius, was therefore available before 945. In 1993 he called the Morgan Beatus a contemporary of the *Moralia*, but slightly older, and gave its date as about 940–945. [Barbara Shailor](/scholars.html#shailor-barbara-a) reached a similar result from the script, which she placed in the middle of the century, probably in the 940s.
 
-The whole sphere is carried by four angels stationed at its cardinal points, their immense blue-black wings spread flat against the parchment like heraldic supporters. The inscriptions promote them to the ranks of the celestial hierarchy — CERUBIN and SERAFIN flank the topmost pair, with TRONUM between them, while below runs
+Other readings of the riddle have been proposed. [Wilhelm Neuss](/scholars.html#neuss-wilhelm) read it as 922, but from the script he too placed the book in the middle of the century. Manuel Díaz y Díaz suggested that the words *decies et* had dropped out, which gives 962. Miguel Hermoso Cuesta reports proposals from 922 to 958. With the reading of Díaz y Díaz they run from 922 to 962.
 
-> ANGELI TRONUM TENENTES,
+Christe places the book a little later than Williams, in the years 950–960. The year could even be 962, if the date read under the erasure is right.
 
-"the angels holding the throne."
+## Maius and Tábara
 
-The upper two kneel on the rim in profile, straining against the weight of glory; the lower two dive beneath it, so that heaven is at once disc, wheel, and burden. It is a conception of extraordinary boldness: the starred circle reads simultaneously as the *caelum stellatum*, as the medallion of a consular diptych magnified to cosmic scale, and as the wheel within a wheel of Ezekiel, here turned by angelic hands.
+Almost all that is known of Maius comes from another book, the Tábara Beatus, now in Madrid. Its colophon was written by his pupil Emeterius. It calls him Magius, priest and monk, and a worthy master-painter, *arcipictore onestum*. He had begun that book and died before it was finished, in the year 968. His body lay in a coffin in the cloister. Emeterius was then called to the monastery and completed the work on 27 July 970.
 
-Chromatically the page is among the most refined in the codex. Maius abandons the hot orange grounds of the narrative miniatures for this cool harmony of violet, green, and gold, reserving crimson for the innermost medallion so that the eye is drawn inexorably to the Lamb. The condition of the leaf is remarkably good — the pigments retain their body, the inscriptions their legibility — with only minor cockling of the parchment and slight staining toward the fore-edge. Read within the programme of the manuscript, the image is the doctrinal counterweight to the terrors that follow: before the seals are opened and the trumpets sound, the reader is shown the ordered, musical, wheeling stability of heaven — the liturgy that the Apocalypse's catastrophes interrupt but never overthrow.
+The colophon gives two days. Maius left his work on the feast of Saint Faustus, which Williams in 1993 took as 13 October. He died on 30 October 968. Williams argued that Magius and the Maius of the Morgan Beatus are the same man. Two famous painters of that name in the same region seemed to him unlikely. Christe leaves the question open.
 
-### MULIER AMICTA SOLE: The Woman, the Dragon
+San Salvador de Tábara lies in the present province of Zamora. It was founded around 900 by Froilanus<a href="/endnotes.html#fn-froilan" class="footnote"><sup>6</sup></a>, whose *Life* says that six hundred souls lived there. It was a double house, for monks and nuns. The family tree of the texts shows that at least six copies of the Commentary were made there, and three of them survive. They are the Morgan Beatus, the Tábara Beatus and the Beatus of Girona of 975. Senior wrote the Girona book, and Ende and Emeterius painted it. Shailor found that the main page layout of the Morgan Beatus is also used in the other two.
 
 <figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f152v-153r.jpg" alt="MULIER AMICTA SOLE: The Woman, the Dragon">
-  <figcaption>MULIER AMICTA SOLE: The Woman, the Dragon, and the War in Heaven (MS M.644, fols. 152v–153r). Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Morgan_Beatus.jpg">manuscript_nerd</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-context-tabara-tower.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-context-tabara-tower-zoom.jpg" alt="A square stone tower against a blue sky, with three storeys of round-arched openings.">
+  <figcaption>Tower of Santa María, Tábara, twelfth century, on the site of San Salvador de Tábara. Photo: <a href="https://commons.wikimedia.org/wiki/File:T%C3%A1bara_Santa_Mar%C3%ADa_117.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-For the twelfth chapter of the Apocalypse — the most dramatic sustained narrative in John's book — Maius deploys his signature device at its most ambitious: the page is divided into broad horizontal bands of colour, star-strewn indigo, ochre, violet-grey, slate blue, and orange, which serve not as landscape but as a chromatic firmament through which a single continuous vision unfolds. Across and against these bands, three distinct moments of the chapter coexist in one synoptic field, each anchored by its inscription, so that the miniature must be read the way the commentary itself proceeds: episode by episode, around the coiling body of a single adversary.
-
-At the upper left stands the protagonist, labelled
-
-> MULIER AMICTA SOLE,
-
-the Woman clothed with the sun, nimbed and frontal, her body sheathed in a mandorla of radiating golden flames, the crescent moon a thin white sickle beneath her feet on the violet band, and above her head — as the titulus running along the upper margin declares,
-
-> SUPER CAPUT EIUS STELLAS DUODECIM,
-
-the field of white stars into which her crown dissolves. Confronting her, and dominating the entire right half of the page, rears the great red Dragon: a magnificent invention of ornament turned menace, its serpentine body patterned with rosettes like a bolt of figured silk, coiled upon itself in a knot at the centre, its seven necks fanning outward into crested, gaping heads of green and blue, the seven disks of its diadems and the horns of its armoury carefully enumerated.
-
-Above, in the star band, the third moment breaks in:
-
-> MICAEL ET ANGELI EIUS CUM DRACO PUGNANT,
-
-Michael and his angels, spears levelled, hurl themselves against the beast from the height of heaven.
-
-The lower registers carry the chapter's denouement with a narrative economy that borders on the laconic. The Woman appears a second time at the lower left, now small, humbled, and winged — the two wings of the great eagle given to her for her flight rendered as sweeping green pinions — kneeling amid the stylized shrubs of the wilderness band.
-
-Toward her, from the mouth of the lowest dragon-head, pours the serpent's final weapon: a long, sinuous river of black that snakes across the orange ground of the bottom register, its inky trail accompanied by the inscriptions recording how the serpent cast water like a flood after the Woman, and how the earth opened her mouth and swallowed the river. The black stream is one of the most memorable strokes in the entire codex — a line of pure calligraphic malice, the only element in the composition allowed to violate the discipline of the bands.
-
-The composition does not end at the page's edge: the frame of interlaced triangles closes the miniature on only three sides, and the vision spills across the gutter onto fol. 153r, where the drama of the chapter continues — one of the openings in which Maius thinks in terms of the full spread rather than the single leaf.
-
-The condition of the leaf is more worn than that of the Adoration page: the pigment surface is abraded throughout, with losses in the violet and blue bands and considerable rubbing across the dragon's body, yet the essential drawing, the inscriptions, and the extraordinary chromatic architecture remain fully legible. Within the iconographic programme of the manuscript, the page carries a weight beyond its narrative: in the commentary tradition the Woman is the Church, pursued but nourished in the desert, and the tenth-century Leonese reader — heir to a Christianity that understood itself as living *in* the wilderness — could hardly have missed the force of that consolation.
-
-### Cast Down to Earth: The Fall of the Dragon and His Angels
-
-The recto completes the vision begun on fol. 152v, and the very fabric of the page declares its continuity: the interlace frame closes the miniature on three sides only, opening toward the gutter, while the banded firmament — indigo sown with white stars, yellow, grey, slate blue, violet — carries the same chromatic architecture across the spread. Here Maius gathers the remaining episodes of Revelation 12 into a single downward cascade, so that the page reads from heaven to earth, from the throne at its summit to the sprawled bodies at its base: a vertical theology of the Fall.
-
-At the upper right, the chapter's moment of rescue: within a panel of deep blue, a nimbed figure sits enthroned in majesty, and before him an angel presents a small orant figure — the male child of the Woman, caught up to God and to his throne (Rev. 12:5) — while further nimbed attendants flank the scene. At the upper left, a company of winged angels, seated and standing in their own compartment of blue and yellow, completes the heavenly court; a smaller angel below them plunges already toward the lower registers, anticipating the direction the whole page is about to take. Between these two groups, the field of stars is invaded by the poem's most sinister instrument: the Dragon's tail, patterned with the same silk-like rosettes as its body on the facing verso, snakes horizontally across the starry band — the tail that drew after it the third part of the stars of heaven (Rev. 12:4), its sweep literally threading between the white eight-pointed blossoms it has come to harvest.
-
-The lower half of the page enacts the sentence of the war in heaven. Across the slate-blue band, two great angels dive headlong, wings raked back, arms extended toward the depths — the executors of the expulsion, driving their defeated enemies before them; tumbling nude figures in ochre-orange, limbs flailing, fall through and below them. The bottom register, on a ground of bruised violet strewn with vegetation, receives them: a landscape littered with the fallen, naked bodies sprawled, inverted, collapsing — the Dragon's angels, cast out with him. And at their centre lies the page's most arresting invention: a prone, blackened, quadruped creature stretched full length upon the earth. This is the adversary himself after the fall — the Dragon who on the facing page rears in crested, bejewelled magnificence here reduced to a black silhouette, stripped of ornament, colour, and posture alike. The chromatic argument is the theological one: splendour belonged to the rebel only in heaven; cast down, he is shadow.
-
-Read as Maius designed it, the opening of fols. 152v–153r is among the great narrative achievements of the codex. The verso states the conflict — Woman, Dragon, Michael's assault, the serpent's river; the recto delivers the verdict — the child enthroned above, the enemy prone below, and between them the diving angels who convert the horizontal bands of the firmament into a shaft of judgment. The condition of the leaf matches its companion: the pigments are abraded, with losses across the blue and violet fields, but drawing and inscriptions remain legible, and the black of the fallen Dragon — fittingly — has held fast.
-
-### The Four Winds Restrained: The Angel with the Seal of the Living God
+The Tábara Beatus has a picture of its own scriptorium. A bell tower of five storeys is built of coloured blocks, and men climb its ladders. In the room beside it sit two scribes, Emeterius and Senior, while a third man cuts parchment with shears. Williams calls it the oldest surviving picture of a medieval scriptorium. The present church of Santa María was consecrated in 1137 on the site of San Salvador. Its twelfth-century tower may still enclose the older one.
 
 <figure>
-  <img src="/Images/Morgan-Beatus/morgan-beatus-f115v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f115v-alt-zoom.jpg" alt="The Four Winds Restrained: The Angel with the Seal of the Living God">
-  <figcaption>The Four Winds Restrained: The Angel with the Seal of the Living God (MS M.644, fol. 115v). Image: <a href="https://commons.wikimedia.org/wiki/File:Magius_(Meister_der_Schule_von_Távara)_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-context-tabara-beatus-tower.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-context-tabara-beatus-tower-zoom.jpg" alt="A tall tower of coloured blocks with men on ladders inside; on the right, in a narrow room, two seated scribes at work and a third man with shears.">
+  <figcaption>The tower and scriptorium of Tábara, Tábara Beatus, 970. Madrid, Archivo Histórico Nacional, Cod. 1097B, fol. 167v. Image: <a href="https://commons.wikimedia.org/wiki/File:Emetrius_(Meister_der_Schule_von_T%C3%A1vara)_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-With the sixth seal opened and the sky unstitched, the Apocalypse grants the earth a reprieve — "Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God" — and Maius turns that reprieve into one of the most original cosmological images of the codex. The page abandons the horizontal band-structure of the preceding seal miniatures for something closer to the mappa mundi: a view of the whole inhabited earth, its scalloped edge pressed on every side by a dark encircling sea through which blue fish swim in silent procession. The reader who has travelled from fol. 33v recognises the schema at once — this is the world-disk of the map, now become the stage of the drama; the border of braided interlace encloses ocean, and ocean encloses the earth that is, for a moment, spared.
+The Tábara Beatus was copied in its turn. It was the model for the Beatus of 1220 from the convent of Las Huelgas near Burgos. That copy is now also in the Morgan Library, as MS M.429.
 
-At the four corners of the earth, wedged into the angles between land and sea, crouch the four angels of Revelation 7:1, each labelled VENTUS: strange, magnificent inventions, their bodies furled inside great cornucopia-like sheaths of wing, from whose mouths the restrained winds escape as fans of feathery, quill-like rays — breath made visible, held at the very lip of release. The two upper angels plunge head-downward into the frame, the two lower kneel and blow upward, so that the four gusts bracket the earth like the cardinal points of a compass rose that has been forbidden to turn. Scattered red display letters punctuate the grounds between them, in the manner of the map's continent-labels, knitting image and diagram together.
+Christe raises a doubt about the leaf with the tower, and refers to a study by Carmen Crespo. The leaf may come from another Beatus, now lost, which Magius and Emeterius made at Tábara and finished in 970. The rest of the present codex would then have no certain painter or date. This is a hypothesis. The leaf was already part of the codex around 1220, when the Las Huelgas copy was made.
 
-Down the central axis descends the page's protagonist. From a red, serrated sun inscribed SOL at the top of the vault — the same dead disk that hung extinguished on fol. 112r, here rekindled as the point of origin — the angel of the sixth chapter's answer dives head-first, grey wings scything the yellow sky, bearing in his outstretched hand the SIGNUM DEI: the seal of the living God, rendered as a jewelled Greek cross on a hasta, aimed like a gift at the crowds below. The titulus running above the frame names him:
+Not all scholars place Maius at Tábara when he made the Morgan Beatus. Vicente García Lobo, cited by Williams, saw him as the head of a scriptorium at Escalada. He also argued that Recesvindo, abbot of Escalada, was another name of Maius. The word "Victor" in the colophon would then be a metaphor for Saint Michael. For Christe the book was perhaps made at Tábara and meant for Escalada.
 
-> ANGELUM ASCENDENTEM AB ORTU SOLIS HABENTEM SIGNUM DEI
+## For which Saint Michael?
 
-the angel ascending from the rising of the sun, whom Maius, with perfect visual logic, shows *descending* from the sun itself toward the world that awaits marking.
+The book itself does not say where the monastery of Saint Michael was. An acrostic on the first leaf reads *Sancti Micaeli liber*, "book of Saint Michael". Two houses have been proposed.
 
-The earth he enters is laid out in zones of yellow, violet, and rose, planted with flowering trees — the very trees the winds are commanded to spare, given unusual prominence and delicacy, their foliage in dry, feathery clusters of ochre and green. Among them gather the *servi Dei*: dense choirs of figures, many nimbed, pressed shoulder to shoulder in Maius's familiar crowd-formula, wide eyes all turned toward the descending seal — the hundred and forty-four thousand of the sealing, represented not by number but by density, humanity packed like grain awaiting the mark that will exempt it from the harvest of the trumpets. Below the frame a second inscription glosses the whole:
+The first is San Miguel de Escalada, some thirty kilometres south-east of the city of León. A note at the end of the manuscript records the death of a deacon named Petrus with the letters CSR, taken to mean a canon of Saint-Ruf. Canons of Saint-Ruf at Avignon replaced the monks of Escalada in the middle of the twelfth century, so the book must have been at Escalada when the note was written. Williams dated the note to the early thirteenth century in 1991 and to the fourteenth in 2017.
 
-> HIC DE ANGELIS DICIT QUI TENENT QUATTUOR VENTOS TERRAE.
+An inscription of Escalada, now lost, told the history of the house. A small old sanctuary of Saint Michael had fallen into ruin. Abbot Alfonso came from Córdoba with his companions and restored it with the help of King Alfonso III<a href="/endnotes.html#fn-alfonso-iii" class="footnote"><sup>7</sup></a>. When the monks grew in number they built a new church in twelve months. Bishop Genadio of Astorga consecrated it on 20 November 913.
 
-The leaf has suffered more than its neighbours — a long diagonal crease with associated flaking cuts across the middle zone, and damp-staining invades the lower margin — yet the chromatic force of the page survives intact. Within the seals cycle it is the essential pause: between the wrath of the sixth seal and the silence of the seventh, Maius shows the world held motionless in the fists of four angels, the sea stocked, the trees in leaf, and salvation arriving vertically, out of the sun.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-context-escalada.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-context-escalada-zoom.jpg" alt="A long stone church on bare ground, with a square tower in the middle and an open portico of slender columns on the left.">
+  <figcaption>San Miguel de Escalada, the church with its portico, tenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fachada_San_Miguel_de_Escalada.jpg">Miguel Alan Córdova Silva</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-### A Multitude No Man Could Number: The Sealed of Israel and the Palm-Bearers before the Lamb
+No Abbot Victor is documented at Escalada. In 940 the abbot there was Recesvindo. An Abbot Victor appears in the region of Astorga in 920, and a monk of that name lived at Escalada in 955.
 
-The work is not reproduced here; no free reproduction is available.
+The second house is San Miguel de Moreruela, which Froilanus founded at the same time as Tábara. Williams places it six kilometres south-east of Tábara. Escalada is much farther away: Tábara lies some 125 kilometres to its south-west. Moreruela would have been destroyed in the raids of al-Mansur at the end of the tenth century. The book could then have come to Escalada through the royal daughters of León, who held the monasteries of the kingdom and made gifts to Escalada.
 
-Morgan Beatus, MS M.644, fols. 117v–118r.
+Williams changed his mind on this point. In 1991 he saw little doubt that the book was made for Escalada. In 2017 he wrote that there is no other evidence of contact between Tábara and Escalada, and that Moreruela is "possible, even probable". The iconographic database of the Morgan Library gives San Miguel de Escalada, in one place with the word "probably".
 
-For the great doxology that closes the seventh chapter — the interlude between the sixth seal and the seventh — Maius unfolds his most expansive compositional idea: a single miniature stretched across the entire opening, its three registers running unbroken over the gutter, so that the two pages cease to be pages at all and become one continuous field of vision, framed on the outer edges by bands of knotted interlace. If the sixth seal showed the world ending, this spread shows what the ending is *for*: the liturgy of the redeemed, laid out with the breadth of a processional frieze.
+## The book
 
-The upper register belongs to heaven. Against a ground of deep slate, the Lamb stands within a concentric medallion — white against green, ringed in red and white — cross-staff at its shoulder, the fixed point around which the whole spread turns. Toward it, from both sides of the opening, pour the worshippers of Revelation 7:11: ranks of angels in banded robes of red, violet, and yellow, their green and rose wings raked in long diagonals, tumbling forward in attitudes of prostration that Maius renders with astonishing kinetic freedom — the inscriptions spell it out,
+The manuscript has 300 leaves of parchment, about 387 × 285 mm. The text is in two columns of 34 or 35 lines. It is written in Visigothic script. The surviving complete quires have eight leaves. Most are signed at the end with a Roman numeral and the letter *q* or *Q*, for *quaternio*. There are no catchwords, and Shailor saw this as a sign of a date in the earlier rather than the later part of the century.
 
-> ANGELI ET QUATTUOR ANIMALIA PROCIDERUNT... SUPER FACIES SUAS IN CONSPECTU AGNI,
+The book holds several texts, listed here after Shailor:
 
-"they fell on their faces before the Lamb."
+- Folios 1–9: preliminary leaves with the Evangelists and the genealogies.
+- Folios 10–233: the Commentary of Beatus on the Apocalypse.
+- Folios 234r–237r: extracts from the *Etymologiae* of Isidore of Seville on kinship.
+- Folios 239–293: the Commentary of Jerome on Daniel, with the colophon.
+- Folios 294–299: a further exposition of the Apocalypse, which appears to be a later addition.
 
-Among them plunge the four *animalia* in their archaic Morgan form, human-bodied, beast-headed, books in hand, their parti-coloured wheels — those pinwheel disks of green, red, and yellow — spinning beneath them as they bow. At the far right, on a separate ground of orange, the vision acquires its witness and its exegete: a winged figure — one of the elders of verse 13, given angelic dignity — turns to John, who clasps his book, in the dialogue the text records: *these that are arrayed in white robes, who are they?* The question the whole spread exists to answer.
+Maius was the principal scribe. Shailor found a second, less skilled hand on folios 11r–26v and 28r–30v. Maius signed the book in three places. One is on folio 233, where the words *Maius memento*, "remember Maius", follow a passage of Isidore on the words *liber*, *codex* and *volumen*.
 
-The middle register answers it in procession. On a ground of unbroken yellow, two long files of figures — some nimbed, all in Maius's densely striped and folded draperies — advance toward the gutter from both pages, each shouldering a great green palm frond, the fronds arching overhead in a continuous canopy like a grove set walking. The blue band above them carries their song, the doxology of verse 12: blessing, and glory, and wisdom, and honour, and power. This is the multitude which no man could number, of all nations and kindreds and peoples and tongues — and Maius's decision to make them *walk*, rather than stand, turns the register into something profoundly familiar to any tenth-century monk: a liturgical procession with palms, heaven imagined as an unending Palm Sunday.
+Counts of the miniatures differ. Hermoso Cuesta gives sixty-eight full-page pictures and forty-eight of other sizes. The database of the Morgan Library describes 106 decorated pages. Yates Thompson spoke of ninety pictures. Ten illustrations of the usual series are missing, according to Williams. Shailor compared the book with other copies and listed the lost leaves:
 
-The lowest register grounds the vision in the arithmetic of election. Beneath a blue titulus that counts them,
+- Between folios 1 and 2: the angels of Matthew. Williams adds the portrait of Mark.
+- Between folios 5 and 6: the fourth and fifth pages of the genealogies.
+- Between folios 9 and 10: the last page of the genealogies.
+- Between folios 105 and 106: the opening of the first seal.
+- Between folios 144 and 145: the horsemen who bring death.
+- Between folios 161 and 162: the reign of the beast with seven heads.
+- Between folios 170 and 171: the first table on Antichrist.
+- Between folios 190 and 191: the spirits like frogs.
+- Between folios 195 and 196: the woman on the beast.
+- Between folios 208 and 209: the rider called Faithful and True.
 
-> ISTI SUNT FILIORUM ISRAEL SIGNATI, NUMERUM CENTUM QUADRAGINTA QUATTUOR (MILIA)
+Williams describes a wide range of colours, with an intense blue that is rare in other manuscripts of the century, and a purple made from blue and red. Hermoso Cuesta connects the strength of the colours with binders of animal origin.
 
-presses the most concentrated crowd in the entire codex: the hundred and forty-four thousand sealed of the sons of Israel, rendered as a wall of heads, hundreds of wide-eyed faces packed rank upon rank until individuality dissolves into sheer census. The contrast between the registers is the theology of the chapter made visible: above, the numbered tribes, humanity as multitude; in the middle, the unnumberable host, humanity as procession; at the summit, the Lamb, single and still.
+For [Otto Karl Werckmeister](/scholars.html#werckmeister-otto-karl) the colours rest on an older scheme of four: red, dark blue, dark green and yellow. Manuscripts such as the Morgan Beatus kept these four as the base and added four to six others.
 
-The spread has not passed through its millennium unscathed — long creases cross fol. 118r, with flaking and surface losses scattered through the crowds and the palm-bearers — but the whole remains overwhelmingly legible, and the yellow of the great procession still carries across the opening like a shout. Within the seals cycle this is the architectural keystone: the consolation set between the wrath of the sixth seal and the silence of the seventh, and the visual ancestor of the codex's other great assemblies, from the Adoration of fol. 87r to the Judgment of fols. 219v–220.
+Oxidised metal in the haloes and column bases of the first pages shows that silver was used. Small initials have traces of gilding.
 
-### Fire upon the Earth: The Seven Trumpet Angels and the Angel with the Censer
+Shailor studied these initials. In the first two hundred leaves many of them were first made with gold, then scraped, redrawn and painted again. The book in the picture of the church of Thyatira on folio 62r also seems to have been in gold at first. The new designs belong with the rest of the decoration. She therefore thought that the trouble with the gold arose while the book was being made.
 
-The work is not reproduced here; no free reproduction is available.
+## A new kind of Beatus
 
-Morgan Beatus, MS M.644, fol. 133v.
+The earliest illustrated copies of the Commentary looked different. [Peter Klein](/scholars.html#klein-peter-k), as reported by Williams, traced a first stage with seventy-four subjects. Its pictures were hardly wider than a column of text, and had no frames or painted grounds. The Morgan Beatus is the earliest surviving copy of the new kind. Its pictures are large and framed, and stand against broad bands of colour. Some fill a page and some cover two facing pages. For Williams this was the first time in the history of illustrated books that pictures ran across an opening.
 
-The seventh seal opens onto silence — *silentium in caelo quasi media hora* — and out of that silence Maius builds the page that launches the second great cycle of the codex. The miniature illustrates Revelation 8:1–5 as a single vertical event in four zones, from the enthroned Lord at the summit to the bombarded earth at the base, framed by borders of running palmette-scroll in white, green, and red: heaven's stillness at the top of the page, and at the bottom the first noise of the world's punishment.
+The text had changed too. After the editions of 776 and 784 came a third version, which was not by Beatus. Klein dated it to about 900, and Williams to about 940. According to Christe the later date is now commonly accepted. The copies of this version form two branches. The Morgan Beatus is the oldest witness of the first. The Tábara Beatus is the oldest of the second, unless its last leaf comes from another book.
 
-The upper zone, on a ground of warm ochre, states the scene's two poles. At the left, within a great pearled medallion, the Lord sits enthroned — nimbed in gold, robed in the familiar striped grey-violet, hand raised in address — flanked by slender golden candelabra, the seven lamps of the throne room compressed into heraldic emblems. Facing the medallion stands the page's chorus: the seven angels of the presence, packed shoulder to shoulder in banded robes of green, crimson, and violet, wings raked upward in seven parallel diagonals, each brandishing his newly received trumpet — seven horns raised but not yet sounded, the whole register holding its breath. The rubric above the frame fixes the moment:
+Christe lists five pictures that entered the Commentary with this version. They are the twelve Apostles, the beasts and the statue of Daniel, the ark of Noah, the palm, and the fox with the cock. The Morgan Beatus has the last four, on folios 40r–40v, 79r, 131r and 166v.
 
-> UBI SEPTEM ANGELI CUM SEPTEM TUBAS STANT IN CONSPECTU TRONI,
+Other new subjects stand before and after the Commentary. Williams traced them to the Bibles of Florentius of Valeránica. The Bible of 943 is lost except for a few leaves, but the Bible of 960 in León follows it. The genealogies in the Morgan Beatus match those of the León Bible, and the Daniel scenes come from the same tradition. For the Evangelists Williams was cautious in 1991. He left two sources open, the illustrated Bibles of Spain and the Gospel books of the Carolingian world. In 2017 he counted them among the images that Maius took from Florentius.
 
-the angels standing before the throne, given their trumpets, in the interval before the blowing begins.
+The large initials point to another source. The opening letter of the Commentary on folio 10r has square panels filled with rosettes and palmettes. This form was used at Saint-Martin in Tours. Williams thought that the frames and the striped grounds also came from the Bibles of Tours. No manuscript from Tours is known in a Spanish library today, and he called the way in which its models reached Tábara a mystery.
 
-The central zones enact the verse that fills that interval. Against a band of deep salmon, labelled
+Gómez-Moreno gave this kind of painting the name "Mozarabic", which points to Christians living under Muslim rule. Williams found the name misleading. None of the Beatus manuscripts was made in al-Andalus. He saw no Islamic part in the style, in the flat forms or in the colour. He did see Islamic motifs, such as cushions used as thrones, lute players, and horseshoe arches in a rectangular frame. The closest parallels for the musicians are on ivories carved in Córdoba.
 
-> ALTARE AUREUM,
+In 1993 Williams called it probable that Maius created the new version, and in 2017 he knew of no rival for the honour. He did not claim that this was proved. The case for Florentius seemed weaker to him, and he allowed that Maius could have used the work of a painter now forgotten. The Morgan Beatus is not the first book of its kind. Neuss found that it was not the head even of its own family of five manuscripts.
 
-rises the golden Tau-altar — the same jewelled Tau at which the souls of the martyrs waited on fol. 109r, and the identity is doctrinal, not decorative: the altar of the incense *is* the altar of the slain, and what ascends from it now is the answer to their *usquequo*.
+Other scholars give Maius a smaller part. According to Christe, Roger Gryson often sides with Klein against Williams and denies the Morgan Beatus a leading place. Christe also regrets that a book by [Joaquín Yarza Luaces](/scholars.html#yarza-luaces-joaquin) gives Magius too much importance.
 
-Beside it stands the
+The new kind of picture lasted. William Wixom compared the Morgan Beatus with the leaves of the Cardeña Beatus in the Metropolitan Museum, painted around 1175–80. More than two centuries later, they largely repeat the same subjects and arrangements in a Romanesque style.
 
-> ANGELUM CUM INCENSARE,
+## The miniatures
 
-a figure of great elegance in a green mantle patterned with red, dark wings spread, swinging a bronze thurible on its chains over the altar — an object every monk at Tábara handled daily, heaven furnished from the sacristy — while the incense-smoke of the saints' prayers climbs in a striated column of red and blue. Then the offering reverses: across the slate-black band below, inscribed
+### The Evangelists and the angels, fols. 1r–4r
 
-> FULGURA VOCES TONITRUA HIC,
+The book opens on folio 1r with the acrostic of Saint Michael in a diamond-shaped frame. It served as a mark of ownership. The arabesque in the lower left corner seems to be a later addition, according to Williams.
 
-a second angel plunges head-first out of heaven, red wings streaming behind him, hurling the altar's fire earthward — the censer filled with coals and cast down upon the world.
+The Evangelists follow on pairs of facing pages. On the left are a seated figure and a standing one, with a book and a roll. On the right two angels present the Gospel. Architectural frames enclose the scenes, and birds stand on them. The symbol of each Evangelist fills the arch above. On the pages of the angels it has a human body with wings.
 
-The lowest zone receives the cast fire, and it is one of Maius's most startling passages of pure graphic invention. Across a broad field of yellow, the *fulgura, voces et tonitrua* fall as a storm of signs: long red arrows raining down in diagonals, grey worm-like squiggles wriggling between them — lightning and voices rendered as almost abstract notation, a meteorology of judgment. Beneath the barrage stands the earth itself, its name split among the mounds (TER...RA): feathery blue-green trees on slender stems, and the lobed, scalloped hills in deep russet, cousins of the mappa mundi's ranges, absorbing the first blows of the trumpet cycle to come. The leaf is in excellent condition — the yellows and salmons nearly pristine, the gold of altar and medallion oxidised to a burnished bronze, with only light creasing of the parchment — and its design distils the theology of the chapter: prayer ascends as incense, and returns as fire.
+The two figures have no certain names. In the Greek East an Evangelist could be shown with a scribe or with another Evangelist. In the Latin West the seated figure of a similar scene was Christ. Williams found that no clear sign settles the question here. The verses above the arches come from the *Carmen paschale* of Sedulius, a poem of the fifth century.
 
-### The Locusts of the Abyss: The Fifth Trumpet and the Angel of Perdition
+Folio 1v belongs to Matthew, with the verse *Hec Matheus genus hominem generaliter implet*. The database sees a cross in the halo of the seated figure, but leaves open whether he is Christ or the Evangelist. The next leaf is lost. Folio 2r has the symbol of Mark above two angels with crossed legs, and the words *Vox clamantis in deserto*. Folio 2v belongs to Luke, with the verse *Iure sacerdotii Lucas tenet ore iubenci*.
 
-The work is not reproduced here; no free reproduction is available.
+Folio 3r is the page of the angels of Luke. The symbol of Luke, a winged half-figure with the head of an ox, holds a book in the lunette. Below, two angels hold one object together. The database calls it an open book. Yates Thompson took it for a reliquary. The inscription begins the story of Zacharias, *Fuit sacerdos quidam nomine Zaccarias*.
 
-Morgan Beatus, MS M.644, fol. 142v.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f003r-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f003r-alt-zoom.jpg" alt="Black-and-white photograph of a page: under a large arch, a winged half-figure with an ox head holds a book; below, two standing angels hold one object between them; two birds stand on the frame.">
+  <figcaption>Angels with the Gospel of Luke. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 3r, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n30/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-At the fifth trumpet the pit is opened, and Maius — who has spent the seals cycle perfecting his liturgies of order — is at last unleashed upon disorder. The page is given over entirely to the plague of Revelation 9:1–11: no throne, no medallion, no sanctuary, only a field of banded colour — yellow, green, salmon, ochre — across which four monstrous locusts rampage diagonally, scattering their human prey toward the corners. The frame itself seems to register the change of key: in place of interlace or trellis, a rippling wave-scroll of palmettes in orange, white, and slate runs around the miniature like agitated water.
+Folio 3v belongs to John, with the verse *More volans aquile verbo petit astra Iohannes*. On folio 4r his symbol stands above two angels with a book and staffs, and the text is the beginning of his Gospel. The pages without a figure are not reproduced here; no free reproduction is available.
 
-The locusts are among the most extraordinary zoological inventions of the entire Beatus tradition, and Maius renders the composite monsters of the text — "like unto horses prepared unto battle... faces of men... hair of women... teeth of lions... tails like scorpions" — with the confidence of a heraldic designer. Each is a massive quadruped with clawed leonine feet; each body is armoured in overlapping lozenge-scales of contrasting colour (orange on violet, blue on crimson, red on blue), less like insect chitin than like the figured silks from which Maius drew the Dragon's rosettes; each head is horned like a bull, wreathed behind the horns with a golden disk — the "crowns like gold" of the text — and fringed with long, streaming black whiskers, the *capilli mulierum* turned to something between mane and flame.
+### The genealogies, fols. 4v–9v
 
-And from each hindquarters springs the weapon of the plague: a segmented, bristling scorpion-tail, articulated joint by joint like a chain, curling forward over the beast's back to seize its victim. The tails, not the jaws, do the hurting — Maius is exact on this point of the text (*potestas earum in caudis earum*) — and the four small human figures of the page are all caught precisely there: one snatched head-downward out of the top corner, one flung backward across the green band with arms thrown wide, one dragged to his knees at the right, one sprawled beneath the lowest beast, reaching vainly away. These are the men who have not the seal of God on their foreheads; the sealed multitudes of fols. 115v–118r are conspicuously absent, and their absence is the page's silent doctrine.
+The genealogies lead from Adam and Eve to Mary and Christ in chains of linked circles. The full set has fourteen pages, with about six hundred names. Three of them are lost here: two with the descendants of Noah, and the last one. In 1991 Williams thought that the last page had the Annunciation. In 2017 he wrote that the series ends with the Adoration of the Magi. The database of the Morgan Library describes four of the surviving pages.
 
-Presiding at the upper left, on the yellow band, stands the plague's commander. A tall winged figure in green mantle and striped rose tunic, dark blue wings folded like a cloak of knives, levels a long lance toward the foremost beast — and the inscriptions assign him his terrible office:
+Folio 4v has Adam and Eve beside the tree. Folio 5r has part of the family tree under horseshoe arches, drawn without any depth. Wixom compares them with the arches in the church of San Miguel de Escalada. The comparison concerns their form, and does not show where the book was made. On folio 5v Noah stands before an altar with two doves. On folio 6r Abraham holds the bound Isaac by the hair, and the hand of God appears in the sky. The pages are not reproduced here; no free reproduction is available.
 
-> HIC LOCUSTE UBI ANGELUS PERDITIONIS SUPER EAS IMPERAT,
+### The opening of the Commentary and the first vision, fols. 10r–27r
 
-the locusts, where the angel of perdition commands over them." This is Abaddon-Apollyon, the *rex* whom the text sets over the army of the pit (Rev. 9:11) — yet Maius paints him with the same dignity, the same elegant drapery and great wings, as the censing angel of fol. 133v. The likeness is deliberate and profoundly unsettling: the Exterminator is still an angel, and destruction, in the economy of the Apocalypse, is still an office held under command.
+The Commentary begins on folio 10r with a tall initial I, filled with interlace and panels of rosettes. Large coloured letters fill the rest of the page. Yates Thompson noticed the likeness to initials from Tours in 1912.
 
-A second titulus threads between the beasts
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f010r-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f010r-alt-zoom.jpg" alt="Black-and-white photograph of a page with a tall initial I filled with interlace and square panels of rosettes, beside lines of large ornamental capitals.">
+  <figcaption>Initial I at the opening of the Commentary. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 10r, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n28/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-> UBI LOCUSTE LEDUNT HOMINES,
+Folio 22r has the title of the first book under a horseshoe arch with two birds. Folio 22v closes the preface with a rosette above two birds.
 
-glossing the carnage below.
+Folio 23r shows how the revelation reached John. Above, Christ sits between two angels and holds a book. Below, an angel with a book speaks to John, and another man stands on the right. The inscriptions name the two moments: the book is handed to the angel, and John speaks with the angel for the first time.
 
-The leaf is in fine condition, its saturated bands and scale-patterns largely intact, with only scattered surface rubbing on the salmon ground and light creasing of the parchment; the facing text page shows through at the right edge with its rubricated initials. Within the trumpet cycle the page marks a turning: the first four trumpets struck earth, sea, rivers, and sky, but the fifth strikes *men*, and Maius announces the escalation by abandoning architecture altogether — no altar now, no throne in sight, only colour, monster, and prey, and an angel with a lance keeping perfect, dreadful order.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f023r-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f023r-alt-zoom.jpg" alt="Black-and-white photograph of a page in two zones within an interlace border: above, Christ on a throne with a book between two angels; below, an angel with a book, John and another man; text at the foot.">
+  <figcaption>Christ sends the angel to John. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 23r, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n32/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-### The Book, the Reed, and the Measured Temple: John between the Mighty Angel and the Sanctuary
+On folio 26r Christ stands in the clouds, and two groups of men look up at him. Folio 27r has John lying before Christ, who holds a key, below seven hanging lamps and seven stars. In the lower part John turns towards seven arches with the names of the churches of Asia. The pages without a figure are not reproduced here; no free reproduction is available.
 
-The work is not reproduced here; no free reproduction is available.
+### The world map and the second prologue, fols. 33v–42r
 
-Between the sixth and seventh trumpets the Apocalypse turns inward, and its seer becomes an actor in his own vision: he eats the book, he takes the reed, he measures the temple. Maius devotes fol. 146r to this interlude of Revelation 10–11, compressing three moments into two superimposed scenes, and produces one of the most quietly programmatic pages of the codex — the page in which the visionary is commissioned, equipped, and set to work, as though the manuscript were pausing to depict its own making.
+The map covers folios 33v–34r. The ocean surrounds the land, with fish and oared ships in the water, and with square islands. Countries, cities, rivers and mountains are named. Adam and Eve with the tree and the serpent stand in a rectangle at the top, in the east. Williams connects the map with a text of Isidore on the lands where the Apostles preached. In 1991 he thought that it was probably taken from a copy of the *Etymologiae* of Isidore, which in turn used older models. The versions closer to the original Beatus map are oval. The Morgan Beatus is the oldest with a rectangular map. It also leaves out the heads of the Apostles, which marked the lands of their preaching.
 
-The upper scene unfolds beneath heaven's proscenium: a swagged canopy of deep blue sown with white star-rosettes, dipping across the top of the miniature under a lunette of salmon-pink — the cloud and the rainbow of the text (*amictum nube, et iris super caput eius*) translated into Maius's emblematic shorthand. At the left stands the mighty angel, and Maius has taken the description literally with magnificent results: the figure strides out of a towering mass of blue, scalloped, flame-like swirls — the cloud in which he comes wrapped, rendered as a solid, almost geological formation — while beneath his feet the frame itself gives way: a dark inset of sea, stocked with three blue fish, breaks through the miniature's border at the lower left, so that the angel's right foot can rest upon the sea and his left upon the land, exactly as the inscription beside him spells out
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f033v-034r.jpg" alt="Two facing pages with a rectangular map of the world: a yellow ocean with fish runs around the land; Adam and Eve stand with the serpent in a dark panel at the top; rivers, hills and small towns are spread over the land.">
+  <figcaption>Map of the world. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fols. 33v–34r, c. 940–945. The colours are stronger here than in the manuscript. Image: <a href="https://commons.wikimedia.org/wiki/File:Mapa_Ashburnham.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-> UBI ANGELUS POSUIT PEDEM DEXTRUM SUPER MARE, SINIXTRUM SUPER TERRAM.
+Folio 40r has the four beasts of the vision of Daniel, each explained as a kingdom. On folio 40v the stone cut without hands strikes the statue in the dream of Nebuchadnezzar. The stone is explained as Christ. This part of the text had no pictures in the earliest version, and Williams saw both pages as additions of the tenth century. Folio 42r has the woman with a cup, seated on the beast. The pages without a figure are not reproduced here; no free reproduction is available.
 
-With raised arm he extends the opened LIBER — its label written across the pages — to the nimbed John, who steps forward to receive it:
+### The seven churches and the ark, fols. 48r–79r
 
-> UBI IOHANNES LIBRUM ACCEPIT.
+Seven miniatures belong to the letters to the churches of Asia. In each, John and an angel stand beside a church and hold or hand over a book. The churches are Ephesus (fol. 48r), Smyrna (fol. 52v), Pergamon (fol. 57v), Thyatira (fol. 62r), Sardis (fol. 66r), Philadelphia (fol. 70v) and Laodicea (fol. 77r). There are small differences. Pergamon has a curtain in the doorway, Philadelphia has a key, and at Laodicea the angel holds a spear.
 
-To the right the seer appears a second time, in the continuous-narrative doubling Maius uses throughout the codex, now receiving from a second, violet-winged angel the long measuring reed
+Folio 79r shows the ark of Noah. Noah takes the olive branch from the dove, with his family around him. The compartments below hold birds, serpents and other animals, among them a monkey, a lion and an elephant. Outside, a raven pecks at a corpse. The pages are not reproduced here; no free reproduction is available.
 
-> UBI IOHANNES AB ANGELO ARUNDINEM ACCEPIT;
+### The throne and the Lamb, fols. 83r–87r
 
-between the two Johns, the ground is labelled TER-RA, the earth on which the whole transaction stands.
+On folio 83r Christ sits in a circle with a starred border. The twenty-four elders are placed above and below him, with crowns set on their haloes. Seven lamps, darts for the lightning, and the sea of glass follow the words of the fourth chapter.
 
-The lower scene shows the commission executed. Centred on the deep madder ground rises a golden horseshoe arch on slender columns — the Islamic arch of the Evangelist portraits returned, now serving as the *templum Dei* — flanked by the pitched roofs, tiled in salmon and ornamented gables of a small architectural panorama: a tenth-century builder's dream of the Jerusalem sanctuary, its side-aisles sheltering the faithful.
+Folio 87r is the Adoration of the Lamb. The Lamb stands with a cross and a book in a red circle at the centre. Around it are the four beasts, as winged half-figures on wheels, and twelve of the elders. Four elders lie face down, four hold vials and four hold stringed instruments. The outer ring is dark blue with white stars. Four angels hold it from outside, and the inscriptions name the cherubim and seraphim.
 
-Within the arch, John himself, grasping the reed in both hands, plants it diagonally across the opening in the physical act of measurement
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f087r-alt.jpg" alt="A large circle with a dark blue border of white stars on bare parchment; in a red disc at the centre stands the Lamb, surrounded by four winged figures on wheels and by elders lying down, holding vials and playing instruments; four angels hold the circle from outside.">
+  <figcaption>Adoration of the Lamb. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 87r, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:Morgan_Beatus,_Adoration_of_the_Lamb.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-> UBI IOHANNES MENSURAT TEMPLUM DEI;
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f087r-alt-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f087r-alt-alt-zoom.jpg" alt="The same page, cropped to the painting: the Lamb with a cross in a red disc, the four winged figures on wheels around it, elders with vials and stringed instruments, and the starry border held by angels.">
+  <figcaption>Adoration of the Lamb. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 87r, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:Morgan_Beatus,_Vision_of_the_Lamb.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-beside him, labelled ALTARE, stands the blue Tau-altar — third appearance of that charged form, after the golden altars of fols. 109r and 133v. Under the aisles to either side, rows of the faithful bow low in adoration, their striped bodies stacked in overlapping waves of yellow, red, and violet, wide eyes peering from beneath the roofline:
+Williams compared this page with the Majesty of Florentius of 945, and Christe confirms how close they are. Williams also linked the seated musicians to scenes of princes on ivories from Córdoba. The page on folio 83r is not reproduced here; no free reproduction is available.
 
-> ISTI ADORANT TEMPLUM,
+### The seals and the chosen, fols. 109r–133r
 
-"these worship in the temple" — the worshippers whom the measuring is commanded to count, and whom Maius counts by painting.
+The fifth seal is on folio 109r. Doves beside a golden altar stand for the souls of the martyrs, and votive gifts hang above. Below, three crowns hang between two groups of martyrs, who are given white robes.
 
-The page's deeper wit lies in its economy of instruments. Book and reed are the twin attributes of the scriptorium — the codex to be read and the rule by which the page is laid out — and Maius, scribe and *archipictor*, can hardly have missed that the seer's commission mirrors his own: to take the book, to measure the sanctuary, to render the count of the faithful in ordered ranks. The leaf is well preserved — some creasing at the upper corner, scattered ink trials by a later hand in the top margin, and rubbing along the right edge of the frame — and its yellows and madders retain their full saturation. Within the cycle it is the hinge between the woes: after the locusts and before the Witnesses, the Apocalypse hands its pen, so to speak, to the man who will write it down.
+The sixth seal is on folio 112r. Christ sits in a starred circle held by two angels, named as cherub and seraph, with two elders on each side. The sun is dark and the moon is red. Stars fall over the trees, and men hide in the hills. The inscription has them ask the mountains to fall on them, *Hic ubi homines dicebunt montibus cadete super nos*.
 
-### The Thrones and the Lake of Fire: The Last Judgment
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f112r.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f112r-zoom.jpg" alt="A framed page: Christ with a book in a starred circle held by two angels, with two men on each side; below, a dark sun and a red moon, falling stars and trees, and men hiding inside three hills.">
+  <figcaption>Opening of the sixth seal. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 112r, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:B_Pierpont_112.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The work is not reproduced here; no free reproduction is available.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f112r-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f112r-alt-zoom.jpg" alt="Black-and-white photograph of the same page: Christ in a starred circle between two angels and four elders; below, sun, moon, stars, trees and men in the hills.">
+  <figcaption>Opening of the sixth seal. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 112r, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n34/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-Morgan Beatus, MS M.644, fols. 219v–220r.
+Folio 115v shows the angels who hold back the winds. Four of them, at the corners of the earth, are inscribed *ventus* and blow from their mouths. A fifth angel comes down from the red sun with a cross, the sign of the living God, *signum Dei*. Four groups of saints stand for the tribes of Israel and wait for the seal on their foreheads. A dark sea with fish runs around the whole scene. Large single letters are set around the land. Williams read them in one direction as *mare*, "sea", and in the other as *terra*, "land".
 
-For the judgment of Revelation 20, Maius returns a final time to his grandest format — the miniature spread across a full opening — and puts the format itself to work as theology: the verso is heaven's tribunal, the recto is damnation, and the gutter between them is the sentence. No other design in the codex makes the physical act of reading so complicit in its meaning; the eye must cross from the thrones to the fire, and the crossing *is* the judgment.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f115v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f115v-alt-zoom.jpg" alt="The earth surrounded by a dark sea full of fish; at the corners four angels blow winds from their mouths; from a red sun at the top an angel flies down with a cross towards four groups of saints.">
+  <figcaption>The four winds restrained and the sealing of the tribes. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 115v, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:Magius_(Meister_der_Schule_von_Távara)_001.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The left page is a machine of order. At its summit, within a great roundel ringed in dark blue against a ground of orange and olive, the Judge sits enthroned — the label TRONUM split across the medallion — flanked, as at the visions of fols. 87r and 112r, by the winged CERUBIN and SERAFIN, the celestial guard now attending not adoration or catastrophe but verdict. Beneath, in three stacked registers of yellow, slate blue, and orange, unfolds the millennial tribunal of the chapter's opening verses — *I saw thrones, and they sat upon them, and judgment was given unto them*. The red titulus running across the first register announces them:
+Folios 117v–118r form one picture of the great multitude. The Lamb is at the top, between angels and the four beasts. Below are martyrs with palm branches. The lowest row holds the hundred and forty-four thousand of Israel. Williams counted no more than 112 figures there.
 
-> HI SUNT QUI... IUDICABUNT... ET IUDICES SUNT
+Folio 131r has six figures with palms beside a palm tree. The picture belongs to a comparison that Beatus took from the *Moralia* of Gregory. The just flourish in self-denial as the palm flourishes in the desert. Folio 133r marks the silence at the seventh seal with twelve stars in a rectangle. The pages without a figure are not reproduced here; no free reproduction is available.
 
-these are they who shall judge, and are judges. At either end of each register sit the enthroned assessors, books open on their laps, hands lifted in the gestures of verdict; between them stand clusters of the nimbed blessed, conferring, pointing, pressing forward — a court in session rendered as pure repetition, rank upon rank, the same scene restated three times in three colour-keys, as though the judging of the nations required the pattern itself to be inexhaustible.
+### The trumpets, fols. 133v–146r
 
-The right page answers with a machine of ruin, in three movements that read downward like a descent. In the first register, on burnt orange beneath the dark titulus
+On folio 133v seven angels stand before Christ with their trumpets. Below, an angel swings a censer before the altar, and then empties it over the earth.
 
-> ISTI SUNT IUDICATI ET DAMNATI ET COPULANTES IN UNUM,
+The trumpets follow one by one. On folio 134v hail and fire strike the earth, and the angel lies sideways, as if the reader were to turn the book. On folio 137r a burning mountain falls into a sea with empty boats, fish and corpses. On folio 137v a burning star falls on the rivers and springs. On folio 138v the sun and the moon lose a third of their light, shown as a wedge cut from each disc. An eagle flies between the stars. On folio 140v smoke rises from the pit of the abyss, and locusts sting men. A figure without wings holds the key. Wixom notes that the figures lie scattered with almost no up or down, and that the heads of the locusts are seen only from above.
 
-"these are the judged and the damned, bound together as one", the condemned stand in a single interlocked file, each figure gripping the next, arm woven through arm: the terrible parody of communion in which the damned are made one body precisely by their sentence. Below, on yellow, the same figures come apart: no longer linked but straggling, they clutch their breasts, raise hands to weeping faces, bend under the weight of the verdict — the *fletus et stridor dentium* staged as a slow dissolution of the procession above.
+Folio 142v belongs to the fifth trumpet as well. The angel of the abyss has a spear and a pointed cap. Williams describes the cap as red and identifies the figure as the devil. Four locusts attack four men with the tails of scorpions. They have long hair and round yellow crowns. Maius did not give them the human faces or the wings of the biblical text. The inscription places them under the angel of perdition, *angelus perdictionis*.
 
-And at the base, framed in a checkerboard border of red and blue like the rim of a furnace, opens the STAGNUM IGNIS itself: a broad field of bruised violet across which naked bodies tumble in complete disorder — sprawled, inverted, heaped, tongues of red flame licking between them — humanity stripped of clothing, rank, orientation, and number. Against the serried verticals of the judges' court, the lake is pure entropy; Maius needs no devils, and paints none. Damnation here is simply the loss of formation — the undoing of every ordered assembly the codex has celebrated, from the wheeling Elders of fol. 87r to the palm procession of fols. 117v–118r.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f142v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f142v-alt-zoom.jpg" alt="Black-and-white photograph of a page: an angel with a pointed cap and a spear, and four beasts with long hair and round crowns whose scorpion tails sting four men.">
+  <figcaption>The angel of the abyss and the locusts. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 142v, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n36/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The opening has paid for its importance: this is among the most worn of the great spreads, with extensive surface abrasion whitening the crowds of the tribunal, flaking throughout the lower registers, heavy creasing along the fold — where part of the composition disappears into the gutter — and damp-staining in the margins. Yet the architecture of the double page carries undiminished. Read as a whole, it is the codex's summa of crowd and colour: every multitude Maius has painted for two hundred folios — sealed, singing, hiding, adoring — arrives here to be sorted into the two registers that remain, the throne-room and the fire, facing each other forever across the fold.
+On folio 144r the sixth angel sounds his trumpet beside a golden altar. Four angels stand at the Euphrates, which has fish in it. At the upper left Christ sits in an arc of sky with an open book. On folio 146r an angel stands with one foot on the sea and one on the land, and gives John a book. John then receives a rod and measures the temple and its altar. The pages without a figure are not reproduced here; no free reproduction is available.
 
-### The City and the River: The Heavenly Jerusalem and the Water of Life
+### The witnesses, the Woman and the dragon, fols. 149r–156v
 
-The work is not reproduced here; no free reproduction is available.
+A wrong binding has changed the order of the leaves here, as Williams noted. This page follows the order of the biblical text.
 
-Morgan Beatus, MS M.644, fols. 222v–223r.
+On folio 149r the two witnesses stand between two lamps and two olive trees. The inscription names them as Elijah and Enoch, and flames come from their mouths. On folio 151r Antichrist's men destroy Jerusalem and behead the witnesses.
 
-The codex's visionary narrative ends where the Apocalypse ends — in a city and a river — and Maius closes his cycle with a facing pair of miniatures that are also a pair of opposed pictorial systems: on the verso, the most rigorously diagrammatic page of the manuscript; on the recto, one of its most fluent. Together they form the architectural and the organic faces of beatitude.
+Folio 154v shows the witnesses going up to heaven in a dark cloud. The inscription reads *Enoc et Elias ascenderunt in celum in nube*, "Enoch and Elijah went up to heaven in a cloud". Christ sits above between two angels. Five men watch, and thirteen lie face down in fear. At the bottom, buildings fall on the dead.
 
-Fol. 222v is the founding image of the most influential iconography the Beatus tradition ever produced: the earliest surviving Heavenly Jerusalem of the entire family, the ancestor of four centuries of copies. Maius solves the problem of the *civitas in quadro posita* — the foursquare city whose length, breadth, and height are equal — not by perspective but by cartography: the city is shown in flattened, exploded plan, as though seen from directly above with its walls folded outward onto the page, the same logic that governed the mappa mundi of fols. 33v–34r. The result reads simultaneously as plan, elevation, and jewel.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f154v.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f154v-zoom.jpg" alt="A framed page: at the top Christ with a book between two angels; below, two men in a dark, looping cloud, five men looking up, two rows of men lying face down, and falling buildings.">
+  <figcaption>Ascension of the two witnesses. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 154v, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:B_Pierpont_154v.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-At the centre lies the city itself, a great square of gold-and-yellow checkerwork — *aurum mundum simile vitro mundo*, pure gold like clear glass, rendered as a textile of light — and within it stand the actors of the vision: the angel who "had a golden reed to measure the city," his rod planted diagonally across the checkered field toward the nimbed John, and beneath them the white Lamb, the city's only temple and lamp. Around this core run the walls as four broad polychrome bands, pierced by the twelve gates — three to each quarter — each gate a horseshoe-arched niche sheltering a standing figure surmounted by a great pearl-disk: the twelve angels of the gates and the twelve pearls of the text, with the names of the tribes lettered along the fabric, while crenellated towers spring from the corners. The margins around the frame carry a fine web of cursive glosses, the commentary pressing close about the city like pilgrims at the walls. Nothing on the page casts a shadow or stands on a ground line; the Jerusalem of fol. 222v is not a place seen but a scheme revealed — architecture as doctrine, the perfect square of the Bride laid flat for contemplation like a paten on the altar.
+On folio 156r the seventh angel sounds his trumpet and stands on his book. Folio 156v has the open temple with the Ark of the Covenant, and the beast rising from the abyss below.
 
-Fol. 223r sets this crystal against moving water. Within a frame of Greek-key meander — unique in feel among the codex's borders, a last flourish of antique memory — the upper half presents the court of the throne as a double-storeyed arcade: tier upon tier of horseshoe niches in alternating colours, each housing a seated elder, ranged about the tall central arch where the Lord sits enthroned above the orb of heaven, hand raised, against deep blue. The titulus running along the top proclaims the promise of Revelation 22:5 — they shall reign
+The Woman and the dragon cover folios 152v–153r. The Woman, inscribed *mulier amicta sole*, stands at the upper left, with a red sun with rays before her body, the moon at her feet and twelve stars above. She appears again below, seated and with wings, beside the stream that comes from the mouth of the serpent. The dragon with seven heads lies across both pages. The angels of Michael attack it with spears. At the upper right the child is brought before the throne of Christ.
 
-> IN SECULA SECULORUM.
+At the lower right the fallen angels are thrown into hell, where a black figure lies bound. The database describes it as Satan in stocks, held on a chain by an angel. Williams speaks of the dragon in a black, satanic body.
 
-And then, from beneath the throne, the page's great gesture: the *flumen aquae vitae*, labelled along its course, pours downward in a single broad, dark, sinuous stream — now reading almost black, whether by design or through the darkening of its pigment — cutting through the arcaded order of heaven into the parti-coloured earth below, where feathery trees rise on its banks: the *lignum vitae* bearing its twelve harvests, its leaves for the healing of the nations. At the lower right the vision finds its human ending: John, shown a final time with the angel among the scalloped mounds, in the closing exchange of the book — the seer overwhelmed, the angel deflecting his worship toward God alone. The river's dark descent is the perfect inversion of the codex's other great serpentine line, the black flood the Dragon vomited after the Woman on fol. 152v: there the water pursued and destroyed; here it proceeds and heals — malice and grace drawn with the same unforgettable calligraphic stroke.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f152v-153r.jpg" alt="Two facing pages on bands of colour: at the upper left a woman with a red sun before her body; across the middle a spotted dragon with seven heads, attacked by angels with spears; at the upper right a child before a throne; at the lower right falling figures and a black figure lying down.">
+  <figcaption>The Woman clothed with the sun and the dragon. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fols. 152v–153r, c. 940–945. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Morgan_Beatus.jpg">manuscript_nerd</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Both leaves bear the wear of their celebrity — creasing and cockling on the verso, surface rubbing across the arcades of the recto, staining in the margins — but the essential structures survive with full authority. As a closing statement the opening could hardly be bettered: the mapped city and the flowing river, geometry and life, the Bride prepared and the water freely given — Maius's last word before the Daniel cycle and the colophon in which he names himself, and the image with which the whole Beatus tradition would learn to imagine its ending.
+The pages without a figure are not reproduced here; no free reproduction is available.
 
-## The Morgan Beatus in the Beatus Stemma
+### The beasts and Antichrist, fols. 164v–171v
 
-To understand the Morgan codex's place in the tradition requires the scholarly apparatus developed principally by Wilhelm Neuss, whose 1931 study, Die Apokalypse des hl. Johannes in der altspanischen und altchristlichen Bibel-Illustration, remains the foundation of Beatus studies. Neuss classified the manuscripts, on the basis of both text and illustration, into families: Family I, the oldest, corresponding to the redactions made in Beatus's own lifetime (776 and 784); and Family II, subdivided into IIa and IIb, deriving from an enlarged, posthumous recension of the text generally dated to the tenth century, around 940. This posthumous, expanded edition — with its fuller cycle of images — came to dominate the later tradition, and it is this version that shapes our very image of what a "Beatus" looks like.
+Folio 164v shows the false prophet as a horned beast. Folio 166v has a fable, a fox that carries off a cock. Folio 171v has a table on Antichrist under an arcade. It is not the table with the number 666, which is one of the lost pages. Wixom notes that at least nine other Beatus manuscripts have a table of that kind. The pages are not reproduced here; no free reproduction is available.
 
-The Morgan Beatus belongs to Family IIa. It is among the earliest and most important witnesses to the branch that would prove most influential in the twelfth and thirteenth centuries. Neuss's contemporary [Henry A. Sanders](/scholars.html#sanders-henry-a) independently arrived at essentially the same textual groupings, and later scholarship — Williams among others — refined the picture, tending to hold that IIb descended through IIa rather than that the two branches descended in parallel from a common archetype, as Neuss had supposed. [Peter Klein](/scholars.html#klein-peter-k), whose comparative studies of the illustration across all branches (including his facsimile commentaries on the Urgell, Lorvão and Berlin codices) are among the most authoritative, reconstructed the genesis and filiation of the tenth-century recension and its two sub-branches, proposing a modified stemma and framing the expanded tenth-century version in terms of successive recensions of the illustrated text.
+### The Lamb on Mount Sion and the harvest, fols. 174v–178v
 
-Two cautions belong here, in the spirit of epistemic layering. First, Neuss's assumption of a single pictorial archetype, and his reliance on the Romanesque Saint-Sever Beatus as the best witness to that archetype, are now regarded as flawed; the stemma has been repeatedly modified. Second, the relationship between the Morgan Beatus and the Tábara Beatus is a delicate one: although both are associated with Maius/Magius and the Tábara scriptorium, they are held to represent different sub-branches of Family II, so the connection between them is one of shared artistic personality and scriptorium rather than of straightforward textual descent. The Morgan codex's importance in the stemma is therefore twofold: it is the earliest substantially complete witness to the dominant Family IIa recension, and it stands at the fountainhead of the whole later illustrated tradition — the manuscript against which, as the Spanish literature repeatedly says, all the others are compared.
+On folio 174v the Lamb stands with a cross on Mount Sion, a hill of overlapping curves with plants. Musicians with stringed instruments stand and sit around it. The inscription says that they follow the Lamb, *hii secuntur Agnum*. Above are the four beasts and twelve elders with books. Williams found the closest parallels for the musicians on ivory boxes from the workshop of the caliphs in Córdoba, such as the pyxis of al-Mughira of 968.
 
-## Later History and Provenance
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f174v.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f174v-zoom.jpg" alt="A framed page: above, elders with books and four winged figures on wheels under a starry arc; below, the Lamb with a cross on a hill of overlapping curves, with musicians holding stringed instruments on both sides.">
+  <figcaption>The Lamb on Mount Sion. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 174v, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:Morgan_Beatus_or_B_Pierpont,_174v.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The subsequent history of the Morgan Beatus is a dramatic itinerary from a tenth-century León monastery to Gilded Age New York, and its outlines are unusually well documented, though a few details deserve careful handling.
+Folio 176v shows three angels in a starry sky. The first flies with the everlasting Gospel. Below, men fall and buildings tilt over, with the words *Ubi Babilon cecidit*, "where Babylon fell".
 
-The manuscript remained at San Miguel de Escalada — the house with which it is traditionally associated — into the later Middle Ages, by the usual account until the fourteenth century. At some point it passed into the possession of Martín Pérez de Ayala (1504–1566), archbishop of Valencia, who in 1566 bequeathed it to the Order of Santiago at its mother house of Uclés. There it remained until the upheavals of the nineteenth-century Spanish disentailment (desamortización) dispersed such monastic and ecclesiastical collections.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f176v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f176v-alt-zoom.jpg" alt="Black-and-white photograph of a page: one angel flies across a starry sky above two standing angels; below, men fall among two tilted buildings with horseshoe arches.">
+  <figcaption>Three angels and the fall of Babylon. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 176v, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n38/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The nineteenth-century chapter is the most colorful and the most cautionary. Around 1840 the manuscript is reported to have been handed over in Madrid, in exchange for a silver watch, to Roberto Frassinelli (1811–1887), an Italian antiquarian and bibliophile then living in Spain. From Frassinelli it passed, via the philologist Francisque Michel, to the notorious Guglielmo Libri — the mathematician and bibliophile who was also a prolific thief of manuscripts — in 1847. Libri sold it, through the agent Boone, around 1847–1848 to Bertram, fourth Earl of Ashburnham (1797–1878), and it entered the celebrated Ashburnham collection, where it remained until 1897. In that year it was purchased by the English collector Henry Yates Thompson. It is from these ownerships that the manuscript acquired one of its alternative names, the "Ashburnham-Morgan" (or "Thompson") Beatus.
+Folio 178v has the harvest and the vintage of the earth. An angel on a cloud holds a sickle, and others cut the grain and the grapes. Blood flows from the winepress as high as the bridles of the horses. The page is not reproduced here; no free reproduction is available.
 
-The final transfer took place at auction. At the Yates Thompson sale at Sotheby's in London on 3 June 1919 (lot 21), the manuscript was bought by the dealer Quaritch on behalf of the Morgan. Here a persistent error must be corrected. The purchaser in 1919 was not the elder John Pierpont Morgan, the founder of the collection, who had died in 1913; it was his son, J. P. Morgan Jr. (1867–1943), who continued to build the library. The Morgan's own provenance record documents the 3 June 1919 sale "to Quaritch for J.P. Morgan (1867-1943)," with the credit line "Purchased by J.P. Morgan (1867-1943) in 1919" — and the birth and death dates make clear that this is the son, not the father. Popular accounts that speak of "Pierpont Morgan" buying the Beatus in 1919 conflate the two men. Since 1919 the manuscript has been one of the treasures of the Pierpont Morgan Library in New York, where it is shelved as MS M.644 and where it is regularly described as the most important Spanish illuminated manuscript in the United States.
+### The seven vials, fols. 181v–193r
 
-## Scholarly Reception and Significance
+On folio 181v seven angels hold the vials of the last plagues, *plagas que venture sunt in nouissimis diebus*. The vials are drawn in section. Below, the Lamb stands with eight figures on the sea of glass. Seven of them play instruments. A broad band of interlaced ribbons lies between the two scenes. For Wixom it separates those who punish from those who celebrate.
 
-The modern study of the Morgan Beatus is inseparable from the study of the Beatus tradition as a whole, and a small number of scholars have defined that field. Wilhelm Neuss laid the foundations in 1931 with the first systematic comparative study of the manuscripts, establishing the family classification and assembling a vast corpus of comparative plates; his work, for all that later scholarship has revised its stemmatic assumptions, remains the point of departure.
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f181v.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f181v-zoom.jpg" alt="A framed page: seven angels in a row hold vials; a broad band of interlaced ribbons runs across the middle; below, the Lamb with a cross stands among eight figures, most of them with stringed instruments, above a dark sea.">
+  <figcaption>The seven angels with the plagues and the Lamb on the sea of glass. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 181v, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:Morgan_Beatus,_musicians_with_the_Lamb_of_God.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-Peter Klein carried the comparative analysis of the illustrations forward across all branches, producing detailed facsimile commentaries and refining the reconstruction of the tenth-century recension and its filiations. John Williams became, in the later twentieth century, the preeminent authority on the illustrated Beatus in English, above all through his multi-volume corpus, The Illustrated Beatus, and his dedicated study of the Morgan manuscript; it was Williams who argued most influentially for the date of about 940–945 on stylistic grounds and who did most to clarify the Morgan codex's authorship, sources, and place in the tradition.
+On folio 183v one of the four beasts hands a vial to an angel before the open temple. On folio 185r the seven angels stand ready with their vials.
 
-On the side of style and meaning, Mireille Mentré's work on Mozarabic painting and Joaquín Yarza Luaces's studies of medieval Hispanic illumination have shaped the interpretation of the aesthetic and the reading of the images as a transfigured, symbolic reality rather than a naïve or failed naturalism. (These five — Neuss, Klein, Williams, Mentré, and Yarza Luaces — represent the core of the relevant scholarship; the codicological studies of the Morgan and its sister manuscripts by collaborators such as [Barbara Shailor](/scholars.html#shailor-barbara-a) also underpin much of what is known, though the essential framework is the work of the five named here.)
+One angel after another then pours out a vial. The first pours on the earth (fol. 186v). The second pours on the sea and the third on the rivers (fol. 187r). The fourth pours on the sun (fol. 189r), the fifth on the beast with seven heads (fol. 190r) and the sixth on the Euphrates (fol. 190v). The seventh pours into the air, and hail falls on the divided city (fol. 193r). The pages without a figure are not reproduced here; no free reproduction is available.
 
-The significance of the Morgan Beatus can be stated on several levels. Materially and historically, it is the earliest substantially complete illuminated Beatus, the head of the series and the indispensable witness to the mature Family IIa cycle. As a document of authorship, it is one of the earliest European manuscripts in which a named artist declares himself both scribe and painter and states, in his own words, the purpose of his images — a rare and precious insight into how a tenth-century monk understood the work of illumination.
+### Babylon, fols. 194v–207r
 
-Artistically, it is a masterpiece of the Mozarabic style and a laboratory of cross-cultural synthesis, in which Islamic, Visigothic, and Carolingian elements are fused into an original and powerful pictorial language. And as an object of reception, it has become, since its arrival in New York in 1919, one of the most studied and exhibited medieval manuscripts in the world, the anchor of the Morgan's distinguished holdings in Spanish illumination and a perennial subject of scholarly and popular fascination.
+On folio 194v the woman sits on the waters and gives a cup to one of two kings. A crescent moon decorates her crown. Christe describes the crescent as turned upside down and the woman as seated on cushions, in the Turkish manner, and sees a sign against Islam. Only the oldest manuscripts of the new version have such signs, and later copies corrected them. Yet Christe does not read the Commentary as a weapon against Islam. The use of Islamic motifs weighs more than the few hostile signs.
 
-If there is a single lesson in the historiography of the Morgan Beatus, it is the value of distinguishing carefully among kinds of knowledge. The colophon is documented; its cryptic date is legible but ambiguous, and the reading "926" should not be presented as fact; the date of about 940–945 is a well-founded scholarly consensus, not a certainty; the identification of the monastery of St Michael with Escalada rather than Moreruela is traditional but contested; the identity of the Morgan's Maius with the Tábara Magius is a strong inference; and the honorific archipictor belongs to the Tábara Beatus and to Emeterius, not to the Morgan colophon. To read the Morgan Beatus well is to hold all these layers in mind at once — and, in doing so, to appreciate all the more the achievement of the "little" Maius, who painted, as he said, so that the wise might fear the coming of the world's end, and who thereby created one of the enduring monuments of medieval art.
+On folio 200r the Lamb is at the top. Below are two men with swords and shields, the remains of the beast, three headless bodies, and the dragon in the form of a serpent.
 
-## Conclusion
+Folios 202v–203r form one picture. On the left Babylon burns, with cups and jugs under its arches. On the right six kings and six merchants mourn. Jerrilynn Dodds compared the burning house, with its patterns, vases and boxes, to a palace of the Umayyads in Spain. She saw rejection in the picture, but also admiration for precious things. On folio 205v an angel throws a millstone into the sea.
 
-The Morgan Beatus repays being read as a book rather than mined as a quarry of famous pictures. Its sequence has a shape: the prefatory Evangelist portraits and their angels, the genealogical tables unrolling the descent of Christ through the generations of the world, the *mappa mundi* that fixes the theatre of the apostolic mission and encircles it with fish, the sixty-eight *storiae* of the Apocalypse with their commentaries, the excerpts from Isidore on the degrees of kinship, Jerome on Daniel, and at last the colophon in which the maker names himself. Read straight through, the codex moves from genealogy to geography to eschatology — from where the world came from, to where its peoples were sent, to how it ends — and the pictures are not illustrations hung upon that argument but the argument's principal instrument. Maius said as much: he painted *per seriem*, in a series, and the series is the point.
+Folio 207r shows Christ between the four beasts, with the twenty-four elders lying before him. Below, the angel raises John from his feet. The pages are not reproduced here; no free reproduction is available.
 
-At the centre of the book stands its maker, and it is the rarest of the manuscript's gifts that he speaks. Tenth-century painters are, with few exceptions, silent; Maius is not. He tells us his name, embedded acrostically in his own verse; he tells us he both wrote and painted; he tells us who commissioned the work and for what house; and, most unusually, he tells us why the pictures exist at all — so that the wise might fear the coming judgment. Then, a few folios earlier and in a different register altogether, he asks simply to be remembered: *MAIUS MEMENTO*. The pun on his own name, *Maius quippe pusillus* — Maius the little, the lesser, the not-greater — is monastic humility turned into wit, and it is characteristic of a personality that emerges from the colophon as confident, playful, and wholly serious about the stakes of his craft. That a pupil, Emeterius, would call him *arcipictore onestum* a generation later, in another book and after his master's death, only confirms what the Morgan codex already shows.
+### The last battles and the Last Judgement, fols. 209v–220r
 
-What that craft produced has too often been described by what it lacks. Maius's figures do not stand in modelled space; they do not recede, cast shadows, or obey a horizon. They are frontal or in strict profile, weightless, arranged against broad bands of orange, blue, brown, and yellow that are neither ground nor sky but pure chromatic field. To call this a failure of naturalism is to misread the object entirely: the abstraction is the theology. These are visions, not scenes, and the bands of colour do to the picture surface what the Apocalypse does to history — flatten it, saturate it, and hold it open to be read as sign. The codex's own internal rhymes make the deliberateness plain. The black flood the Dragon vomits after the Woman on fol. 152v and the *flumen aquae vitae* pouring from beneath the throne on fol. 223r are the same broad, dark, sinuous stroke, drawn twice: once as pursuit and destruction, once as procession and healing. No painter working by instinct alone builds an inversion of that precision across seventy folios.
+On folio 209v an angel in the sun calls eighteen birds. On folio 211r the beast and the false prophet are captured and killed. On folio 212r an angel holds the dragon by a chain, and Satan lies in stocks in the pit. Folio 214r has Christ with fourteen saints on thrones, and twelve doves for the souls of the martyrs.
 
-The language in which Maius worked was itself an act of synthesis, and one of the more instructive paradoxes in medieval art. The horseshoe arch and the alternating red-and-white voussoirs of caliphal Córdoba build both Belshazzar's palace and the arcaded courts of heaven; figures recline on Andalusian cushions, riders sit Muslim saddles, the encircling ocean teems with the decorative fish of Islamic ornament, and the dragons coil with the bulging eyes and interlaced bodies of the same repertoire — all in the service of a Christian eschatology formulated, at some level, against the world from which those forms came. To this Maius joined a Visigothic script and the deep continuity of Hispanic biblical illustration, and initials whose interlace looks north across the Pyrenees. The old label "Mozarabic" gestures at one of these strands and misdescribes the others, which is why "repoblación art" has gained ground; but no single term will carry a style assembled from three inheritances and answerable to none of them. The Morgan Beatus is not a provincial derivative of anything. It is a chapter of European art written in a vocabulary that existed nowhere else.
+On folio 215v Antichrist and his army surround Jerusalem. On folio 218r the beast and two naked figures are in the lake of fire. The figure of Satan has been scratched out. Folio 219r has a cross with the letters alpha and omega. Williams explains it as a way to fill an empty page.
 
-Set against the richness of the object, the state of our knowledge about it is instructively uneven, and the discipline of saying so is not pedantry but the condition of understanding the manuscript at all. The colophon is documented, and everything in it — Maius, Abbot Victor, a monastery of the Archangel Michael, the stated purpose — may be reported as fact. The cryptic date is legible but not stable: Era 964, hence AD 926, is one parsing among several that have yielded dates from about 922 to 958, and it cannot be given without qualification as the manuscript's date. The consensus of about 940–945, resting on the kinship with Florentius's *Moralia in Job* of 945, is a well-founded scholarly judgment, not a documented fact.
+The Last Judgement covers folios 219v–220r. On the left Christ sits in a circle held by two angels. Below him the twelve apostles sit in pairs in three rows. One inscription reads *Hii sunt qui non iudicabuntur et iudices sunt*, "these are the ones who will not be judged, and are judges". Williams traced the words to a passage of the Commentary on the first trumpet, which draws on the *Moralia* of Gregory.
 
-That the monastery of St Michael is Escalada rather than Moreruela is traditional and contested; that the book was physically made at Tábara is agreed; that the Morgan's Maius is the Magius who died at Tábara in 968 is a strong inference held as consensus, not a proof. And two errors deserve to be retired: *archipictor* belongs to Emeterius's tribute in the Tábara codex, not to the Morgan colophon, and the buyer at Sotheby's in June 1919 was J. P. Morgan Jr., his father having died six years before. The manuscript's own itinerary — traded in Madrid, by report, for a silver watch, passing through the hands of the thief Guglielmo Libri before reaching Ashburnham, Yates Thompson, and finally New York — is a standing reminder of how contingently such objects survive at all, and how easily the record of their survival accumulates error.
+On the right the damned stand in two rows and are inscribed *Isti sunt iudicati et damnati et copulant se inuicem*, "these are judged and damned, and join themselves together". Below them corpses lie in hell. Williams found no source for the linked figures in the Apocalypse or in the Commentary. Older versions of the scene filled only one page. The pages are not reproduced here; no free reproduction is available.
 
-What remains, when the layers have been sorted, is a book that founded a way of seeing. As the earliest substantially complete witness to the expanded Family IIa recension, the Morgan codex stands at the head of the line that the twelfth and thirteenth centuries would follow, and the images it fixed — the Woman clothed with the sun, the four winds restrained, the multitude before the Lamb, the measured temple, the thrones of judgment, the city and the river — became the shapes in which the Latin West imagined the end of the world for the next two hundred years. Maius did not set out to found a tradition; he set out, by his own account, to make the wise afraid. That his pictures did the second so well that they accomplished the first is the measure of his achievement. A thousand years on, in a library on Madison Avenue, the last of his great openings still delivers its intended shock: the mapped and jewelled city, the dark river breaking out of the order of heaven into the parti-coloured earth, the tree bearing its twelve harvests on the banks — and, in the corner, a small figure overwhelmed by what he has been shown, which is where Maius, and his book, would have us stand.
+### The Heavenly Jerusalem, fols. 222v–231v
+
+Folio 222v shows the Heavenly Jerusalem as a square with its walls laid flat. An angel with a measuring rod, John with a book, and the Lamb stand inside. The twelve apostles stand in the gates. The discs above their heads are precious stones, each with its name, such as jasper for Peter and sapphire for Andrew. The texts on the stones come from the *Etymologiae* of Isidore. Williams thought that this plan of the city was already in the first illustrated Beatus. He linked the horseshoe arches and the stepped battlements to the Islamic architecture of Córdoba.
+
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f222v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f222v-alt-zoom.jpg" alt="Black-and-white photograph of a page: a square city seen from above with its walls laid flat outwards; twelve men stand in horseshoe-arched gates with a disc above each head; in the chequered court stand an angel with a rod, a man with a book and the Lamb with a cross.">
+  <figcaption>The Heavenly Jerusalem. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 222v, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n40/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+On folio 223r Christ sits in the middle, and eighteen saints are seated around him under arcades. The river of life flows down from his throne to the tree of life, which is shown twice. At the lower right the angel shows John the city from Mount Sion, as the inscription says.
+
+Folio 231v closes the Apocalypse. Christ sits in a circle held by two angels. Below, John kneels before the angel, who tells him not to worship him. John then stands with his book beside the arches of the seven churches. The pages without a figure are not reproduced here; no free reproduction is available.
+
+### The tables of kinship, fols. 236v–237r
+
+Folio 236v has a table of blood relations in a frame of leaves. Folio 237r has a tree of kinship with a cross at the top. Both belong to the extracts from Isidore. According to Williams, the Morgan Beatus is the first surviving Beatus with this table. The pages are not reproduced here; no free reproduction is available.
+
+### The Book of Daniel, fols. 238v–276v
+
+Jerome's Commentary on Daniel has its own pictures. It is missing from the earliest branch of the Beatus manuscripts. Williams thought that it was added in the reform of the tenth century, perhaps through the work of Maius and Florentius together. In 2017 he wrote that this was perhaps the first time that Daniel was joined to a Beatus.
+
+The pictures of this part have no frames and no coloured bands. They stand on the bare parchment, as in the Spanish Bibles from which they come. Williams saw no reason to think that a new painter was at work.
+
+Folio 238v shows the city of Babylon between two huge serpents. Inside are the tombs of the three Hebrews, Ananias, Azarias and Misael. The inscription gives the size of the walls and says that dragons, ostriches, owls and sirens live in the wicked city. This picture is not in the Castilian Bibles, and Williams thought that it may come from a book of history. Another large initial opens the text on folio 239r.
+
+The siege of Jerusalem covers folios 240v–241r. On the left men defend the city, and Jeremiah sits and weeps. On the right Nebuchadnezzar sits on a bench with a spear. King Zedekiah is blinded, and his sons are beheaded, as the inscription says: *Ubi Nabuquodonosor Sedeciam orbat et filios eius iugulat*. Horsemen and foot soldiers attack below. Christe sees the horsemen as Moors, from their look and their way of riding, and counts them among the signs against Islam.
+
+The blinding of the king and the weeping prophet are not part of the Book of Daniel. They belong to an earlier siege. For Williams they show that the Daniel pictures came from the Bibles of Florentius, where the siege illustrates the Book of Jeremiah.
+
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f241r-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f241r-alt-zoom.jpg" alt="Black-and-white photograph of a page: a crowned king with a spear sits on a bench; at the left edge a man is being blinded, and on the right a man with a sword beheads a victim, while a headless body lies on the ground; below, three riders and five foot soldiers with bows, spears and shields.">
+  <figcaption>Nebuchadnezzar at the siege of Jerusalem. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 241r, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n42/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+Folios 243v–244r have the dream of Nebuchadnezzar. He lies in bed, and the statue stands below and then breaks in pieces. On the right the stone has become a mountain, and the king questions his wise men. His red mantle has medallions edged with pearls, like Islamic textiles, and marks him as a ruler of the East.
+
+On folio 248v people bow to the ground around the golden statue, *isti adorant statuam*. Below, the king looks on as an angel protects the three Hebrews in the furnace.
+
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f248v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f248v-alt-zoom.jpg" alt="Black-and-white photograph of a page: above, a statue between two groups of people bowing to the ground; below, a king on a stool and an angel spreading its arms over three young men in a furnace.">
+  <figcaption>The golden statue and the three Hebrews in the furnace. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 248v, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n44/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+On folio 252r Daniel explains the second dream of the king. Folio 252v shows the dream: a great tree with many birds, and three nests where young birds are fed. Below, Nebuchadnezzar has become like an animal. He is naked and eats leaves beside an ox, *erbas pascens uelud bos*, "grazing on plants like an ox".
+
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f252v.jpg" alt="A large green tree with coloured birds and three nests; below, a yellow ox and a naked man who puts leaves into his mouth.">
+  <figcaption>The dream and the madness of Nebuchadnezzar. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 252v, c. 940–945. Image: <a href="https://commons.wikimedia.org/wiki/File:B_Pierpont_252v.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Morgan-Beatus/morgan-beatus-f252v-alt.jpg" data-zoom-src="/Images/Morgan-Beatus/morgan-beatus-f252v-alt-zoom.jpg" alt="Black-and-white photograph of the same page: a large tree with birds and three nests; below, an ox and a naked man eating leaves.">
+  <figcaption>The dream and the madness of Nebuchadnezzar. Morgan Beatus, New York, Morgan Library & Museum, MS M.644, fol. 252v, c. 940–945. Black-and-white photograph, published by Henry Yates Thompson in 1912. Image: <a href="https://archive.org/details/illustrationsofo03thom/page/n46/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+Folio 255v is the feast of Belshazzar under a large horseshoe arch of red and white stones. A hand writes on the arch, and Daniel reads the words beside a tall candlestick. The king and his guests lie around a curved table below. The arch recalls the Great Mosque of Córdoba. Dodds read it as a statement against Islam: the Muslims of al-Andalus are likened to the godless king, and their fall is foretold.
+
+Williams was less certain. Similar forms appear in the Heavenly Jerusalem of the same book. An arch of the same kind stood in the church of San Cebrián de Mazote, on the door used by the monks. In 2017 he set out several readings: a judgement on Islam, a taste for its beauty, or a neutral sign of the East.
+
+Folio 260r has Daniel between two lions that lick his feet, while an angel brings Habakkuk with food. Below, King Darius lies awake between two guards. The visit of Habakkuk is not in the text of Daniel used by Jerome, but it is in the Bibles of Florentius. Helmut Schlunk compared the scene with a capital in the church of San Pedro de la Nave, of the seventh century. Williams took this as a sign that the Daniel pictures go back at least that far.
+
+Folio 261v shows the Ancient of Days between wheels of fire, with twenty-three angels and the four beasts. The fourth beast is a goat with ten horns, and a small horn carries a human head.
+
+On folio 266r a goat defeats a ram, and Daniel looks out from the gate of Susa. On folio 268r Gabriel explains the vision to Daniel. Folio 268v joins two moments, Daniel ill on his bed and Gabriel flying to him beside a burning altar. On folio 276v a man in linen stands on the river Tigris, with an angel on each bank. The pages without a figure are not reproduced here; no free reproduction is available.
+
+## Later history
+
+The book was at Escalada when the note on the death of Petrus was written. In 1566 the archbishop of Valencia, Martín Pérez de Ayala, left it to the military order at Uclés, near Cuenca. It stayed there until 1837, when the religious houses of Spain lost their property.
+
+Around 1840 Roberto Frasinelli, a dealer in Madrid, obtained it in exchange for a silver watch. In 1847 he sold it to Francisque Michel for 1,040 francs. Guglielmo Libri bought it soon after for 1,500 francs. He sold it for 12,500 francs to the Earl of Ashburnham, before 1852 according to Williams and in 1848 according to Hermoso Cuesta.
+
+Henry Yates Thompson bought the manuscript in 1897. He published plates of it in 1912, slightly smaller than the pages. They are the black-and-white photographs used on this page. He still gave the date as 894. At his sale at Sotheby's in London on 3 June 1919 it was lot XXI. The catalogue describes a modern binding of purple velvet. Bernard Quaritch bought it for the Morgan library. It is now in two volumes, of 149 and 151 leaves.
+
+## Studies
+
+Gómez-Moreno discussed the date and the monastery of Escalada in 1919. [Henry Sanders](/scholars.html#sanders-henry-a) published the text of the Commentary in 1930, and Neuss followed in 1931 with a study of the illustrated copies and their family tree. In 1976 Klein connected the stages of the text with the stages of the pictures. Williams and Shailor published the Morgan Beatus in 1991, with a study of the script and the making of the book. Williams returned to it in his corpus of the illustrated Beatus manuscripts and in his last book, of 2017. Gryson's critical edition of 2012 is the basis of the present family tree. In 2015 Christe reviewed the studies published since 1976.
+
+## Sources
+
+**Editions and early literature**
+
+*A Descriptive Catalogue of the Second Series of Fifty Manuscripts in the Collection of Henry Yates Thompson*, 1902, no. 97, p. 304. Cited by Gómez-Moreno 1919 and in the sale catalogue of 1919, which gives the description to "Dr. James".
+
+Thompson, Henry Yates, *Illustrations from One Hundred Manuscripts in the Library of Henry Yates Thompson*, III, London, Chiswick Press, 1912, no. 97, plates IX–XIX. Online: [Internet Archive](https://archive.org/details/illustrationsofo03thom).
+
+*Illustrated Catalogue of Twenty-Eight Illuminated Manuscripts and Two Illuminated Printed Books, the Property of Henry Yates Thompson*, London, Sotheby, Wilkinson & Hodge, 3 June 1919, lot XXI, pp. 41–42, plates 28–29. Online: [Internet Archive](https://archive.org/details/catalogueoftwent00thom).
+
+Gómez-Moreno, Manuel, *Iglesias mozárabes: arte español de los siglos IX a XI*, I, 1919, pp. 131, 140–143, 209–210. Online: [Internet Archive](https://archive.org/details/iglesiasmozrab01gmuoft).
+
+Sanders, Henry A. (ed.), *Beati in Apocalipsin libri duodecim*, Papers and Monographs of the American Academy in Rome, 7, Rome, 1930. Cited by Williams 1992.
+
+Gryson, Roger (ed.), *Beati Liebanensis Tractatus de Apocalipsin*, Turnhout, 2012. Cited by Williams 2017.
+
+**Studies**
+
+Neuss, Wilhelm, *Die Apokalypse des Hl. Johannes in der altspanischen und altchristlichen Bibel-Illustration*, 2 vols, Münster, 1931. Cited by Williams 1991 and 2017.
+
+Klein, Peter K., *Der ältere Beatus-Kodex Vitr. 14-1 der Biblioteca Nacional zu Madrid*, 2 vols, Hildesheim, 1976. Cited by Williams 2017.
+
+Crespo, Carmen, "Notas sobre el Beato de Tábara del Archivo Histórico Nacional", in *Actas del Simposio para el estudio de los códices del "Comentario al Apocalipsis" de Beato de Liébana*, I, Madrid, 1978, pp. 251–257. Cited by Christe 2015.
+
+García Lobo, Vicente, "El Beato de San Miguel de Escalada", *Archivos leoneses*, 33, 1979, pp. 205–270. Cited by Williams 1991.
+
+Díaz y Díaz, Manuel, *Códices visigóticos en la monarquía leonesa*, León, 1983, p. 338. Cited by Williams 1991.
+
+Williams, John, "Tours and the Early Medieval Art of Spain", in *Florilegium in Honorem Carl Nordenfalk Octogenarii Contextum*, Stockholm, 1987, pp. 197–208. Cited by Williams 2017.
+
+Williams, John, and Barbara A. Shailor, *A Spanish Apocalypse. The Morgan Beatus Manuscript*, New York, George Braziller, in association with The Pierpont Morgan Library, 1991. Read in extracts: pp. 11–30, 167–169, 173–174, 180, 181, 183–184, 188, 193, 207–210, 213–223 and 225–230.
+
+Williams, John, "Beato di Liébana, santo", in *Enciclopedia dell'Arte Medievale*, 1992. Online: [Treccani](https://www.treccani.it/enciclopedia/beato-di-liebana-santo_(Enciclopedia-dell'-Arte-Medievale)/).
+
+Williams, John, "Commentary on the Apocalypse by Beatus and Commentary on Daniel by Jerome", in *The Art of Medieval Spain, A.D. 500–1200*, New York, The Metropolitan Museum of Art, 1993, nos. 78 and 79, pp. 153–156.
+
+Dodds, Jerrilynn D., "Islam, Christianity, and the Problem of Religious Art", in *The Art of Medieval Spain, A.D. 500–1200*, 1993. Read in an extract: pp. 29–30.
+
+Werckmeister, Otto Karl, "Art of the Frontier: Mozarabic Monasticism", in *The Art of Medieval Spain, A.D. 500–1200*, 1993. Read in an extract: p. 127.
+
+Williams, John, *The Illustrated Beatus*, II, *The Ninth and Tenth Centuries*, London, 1994, pp. 21–33. Cited by Williams 2017.
+
+Yarza Luaces, Joaquín, *Beato de Liébana. Manuscritos iluminados*, Barcelona, 1998. Cited by Christe 2015.
+
+Wixom, William D., and Margaret Lawson, "Picturing the Apocalypse: Illustrated Leaves from a Medieval Spanish Manuscript", *The Metropolitan Museum of Art Bulletin*, 59/3, Winter 2002. Read for the comparisons with the Morgan Beatus, pp. 9–46.
+
+García Lobo, Vicente, "El Beato de Tábara", in *Beato de Tábara: original conservado en el Archivo Histórico Nacional. Estudios*, Madrid, 2005, pp. 5–143. Cited by Williams 2017.
+
+Christe, Yves, "Beatus : un bilan des études sur son commentaire de l'Apocalypse depuis 1976", *Bulletin Monumental*, 173/4, 2015, pp. 357–368. Online: [Persée](https://www.persee.fr/doc/bulmo_0007-473x_2015_num_173_4_12198).
+
+Williams, John, *Visions of the End in Medieval Spain. Catalogue of Illustrated Beatus Commentaries on the Apocalypse and Study of the Geneva Beatus*, ed. Therese Martin, Amsterdam, Amsterdam University Press, 2017, pp. 21–57 and 69–72. Online: [Internet Archive](https://archive.org/details/oapen-20.500.12657-30053).
+
+Hermoso Cuesta, Miguel, "Beatus Morgan (Beatus of San Miguel de Escalada)", in *Nostra et Mundi. Cultural Heritage from Castile and Leon around the World*, Fundación Castilla y León, 2025. Online: [Nostra et Mundi](https://inventario.nostraetmundi.com/en/work/282).
+
+**Catalogues and online resources**
+
+Morgan Library & Museum, *Medieval & Renaissance Manuscripts Online*, MS M.644, descriptions of 106 pages. Online: [ica.themorgan.org](https://ica.themorgan.org/manuscript/thumbs/110807).
