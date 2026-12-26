@@ -3538,6 +3538,13 @@
       "sha256": "dae19f87155520e7763c6f9475668a37c4315101b6e1e197599d3e104576ecec"
     },
     {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-02-zoom.jpg",
+      "width": 2199,
+      "height": 3000,
+      "bytes": 1248682,
+      "sha256": "fc0a7f60e204a4027913fd43fd7a3a7c84a37c387259163707eaf7682250959f"
+    },
+    {
       "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-07-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -3550,6 +3557,125 @@
       "height": 3000,
       "bytes": 2936093,
       "sha256": "d8cbf6fca246a9de6ad947bcb14a0af901c122a19f26ecebd7015899ab204d1b"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-11-zoom.jpg",
+      "width": 2177,
+      "height": 3000,
+      "bytes": 1087669,
+      "sha256": "78e3e4e972dbbf854967f57489f0a9ad69f3c3ba9100cfe24d790d1f4f5e05c6"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-12-zoom.jpg",
+      "width": 1805,
+      "height": 670,
+      "bytes": 212872,
+      "sha256": "34d0bd4f4be16b7ef4120095d78b064d3b4a0141600cf1b7ad5127b76f2d0286"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-13-zoom.jpg",
+      "width": 1790,
+      "height": 1860,
+      "bytes": 886301,
+      "sha256": "7cd1f7c3eb22279b7d9ee72ced0354a1614f4b893d77c7288a97dea546d4701c"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-14-zoom.jpg",
+      "width": 1940,
+      "height": 1954,
+      "bytes": 841273,
+      "sha256": "58aa9eb1d9629066056d1028d531d7efb4f3aeec043ae6b295e00619ff6d769e"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-15-zoom.jpg",
+      "width": 1956,
+      "height": 2000,
+      "bytes": 793230,
+      "sha256": "afad4ee2e4a0d1455007aa1ad7e49ab0ce4ca7dd7f04a550b23980e358bfd553"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-16-zoom.jpg",
+      "width": 1607,
+      "height": 1620,
+      "bytes": 503305,
+      "sha256": "24afd716e4c8910e22da6739bee897aa5b5e3552256864bded8bf4d3bbc74a00"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-17-zoom.jpg",
+      "width": 3000,
+      "height": 2085,
+      "bytes": 1197804,
+      "sha256": "11599baa9ac2d7698c305682a837faaff180baa1c76922fb90fc62a4688fabef"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-18-zoom.jpg",
+      "width": 1579,
+      "height": 1644,
+      "bytes": 503146,
+      "sha256": "9a8aba7db09f7b09a9f567a6d3399d6c0990b576aa25ded9649d639ddcea9feb"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-20-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1244781,
+      "sha256": "efc638b5c974606d3ee6a1f65e116d94bc2532c529abd7ffbc3c3a5e0120580f"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-21-zoom.jpg",
+      "width": 3000,
+      "height": 2570,
+      "bytes": 1827374,
+      "sha256": "1b66abf795a7665798df03ff18f6f985ccdc3787aa8d06648e92e6b551bffbbd"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-22-zoom.jpg",
+      "width": 3000,
+      "height": 2188,
+      "bytes": 1829725,
+      "sha256": "5a408d1e4ce619aec969a9c8ba7810dd9c548a9a91e3173ac6edb44d77f76008"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-23-zoom.jpg",
+      "width": 3000,
+      "height": 2208,
+      "bytes": 1626218,
+      "sha256": "7a5c65205c6b1fa71d75ba71eaa5eab78af9383101cc7062da94a38ba754e8fb"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-24-zoom.jpg",
+      "width": 2616,
+      "height": 3000,
+      "bytes": 1848295,
+      "sha256": "8f1ef36dc844f79eb803723c86cbd71c763e29143b707eaacc11ee169bf9cb6f"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-25-zoom.jpg",
+      "width": 2616,
+      "height": 3000,
+      "bytes": 1884654,
+      "sha256": "45912624d446b3960b30f3cd687f8e2e60ec154acda6f56ddc3c2dffb1b7404c"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-26-zoom.jpg",
+      "width": 2542,
+      "height": 3000,
+      "bytes": 1809568,
+      "sha256": "7056e9c5bf73d117bb5a53df82ec85f850eaf4862b3c5bcdb75496d3fa0091f3"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-27-zoom.jpg",
+      "width": 3000,
+      "height": 2340,
+      "bytes": 1340559,
+      "sha256": "90e473996c1e000c9a732efa8989bc5d7c1256b348eb6ea58900813866c8196b"
+    },
+    {
+      "path": "Images/Bonaventura-Berlinghieri/bonaventura-berlinghieri-28-zoom.jpg",
+      "width": 1815,
+      "height": 3000,
+      "bytes": 1383186,
+      "sha256": "cead3ab7aef5a1cd76bfd3af53e0f3e5e4f3da5bde7a9130743e1a9e7fe25806"
     },
     {
       "path": "Images/Bonino-da-Campione/bonino-da-campione-01-zoom.jpg",
