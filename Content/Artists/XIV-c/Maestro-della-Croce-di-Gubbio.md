@@ -454,7 +454,7 @@ The photograph is by Sailko on Wikimedia Commons. It shows the panel on the wall
 
 <figure>
   <img src="/Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-28.jpg" data-zoom-src="/Images/Maestro-Croce-Gubbio/maestro-croce-gubbio-28-zoom.jpg" alt="Painted cross hanging in a church with striped arches. The dead Christ bends strongly to one side, with golden flesh and a red loincloth, against a red and gold patterned ground. The mourning Virgin and Saint John are in the ends of the arms, and a round panel with Christ blessing is at the top.">
-  <figcaption>Cimabue, Crucifix, about 1260–1265. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_crocifisso_di_san_domenico_di_arezzo,_1260-65_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Cimabue, Crucifix, c. 1268–1271 according to Ciatti. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_crocifisso_di_san_domenico_di_arezzo,_1260-65_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
@@ -471,7 +471,7 @@ The photograph is by Sailko on Wikimedia Commons. It shows the panel on the wall
 
 Giotto's Christ differs from the earlier type. His body does not curve in a graceful arc but sags under its weight. The head falls forward, not to the side. The knees are bent and the feet are placed one over the other. This new image spread quickly among the painters of Umbria.
 
-The second work is the crucifix of Cimabue in San Domenico at Arezzo. It is an early work of Cimabue, dated about 1260–1265 in the title of the photograph. Christ's body bends in a strong curve, with the hip pushed far out. The ground behind him is patterned with red and gold, like a precious cloth. The Gubbio cross has a similar patterned ground and a similar round panel at the top.
+The second work is the crucifix of Cimabue in San Domenico at Arezzo. It is an early work of Cimabue. Most of the proposed dates fall between 1260 and 1275. Christ's body bends in a strong curve, with the hip pushed far out. The ground behind him is patterned with red and gold, like a precious cloth. The Gubbio cross has a similar patterned ground and a similar round panel at the top.
 
 The comparison with Cimabue explains the views of the earliest scholars. Gnoli saw in the Perugia cross a pupil of Cimabue, and Boskovits a painter of Cimabuesque and Roman formation. The Gubbio cross, with its dark patterned ground, recalls Cimabue's crosses more than Giotto's. Its Christ, however, bends less than Cimabue's. The master seems to stand between the two.
 

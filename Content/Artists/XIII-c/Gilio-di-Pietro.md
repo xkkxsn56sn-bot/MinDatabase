@@ -192,10 +192,10 @@ Nothing connects Gilio himself with San Galgano. He was paid by the Biccherna, o
 
 <figure>
   <img src="/Images/Gilio-di-Pietro/gilio-di-pietro-04.jpg" data-zoom-src="/Images/Gilio-di-Pietro/gilio-di-pietro-04-zoom.jpg" alt="A tall wooden board with its upper part painted. On the left, on a cream ground, an inscription in black Gothic capitals. On the right, in an arched niche with a dark blue ground, a monk in a white hooded habit leans over a large brown table and spreads white coins across it with his right hand, holding a small object in his left. Below the table is a green ground; the lower half of the board is bare wood.">
-  <figcaption>Attributed to Guido da Siena, cover of the Biccherna register with the camarlengo don Bartolomeo, monk of San Galgano, January–June 1276, tempera on panel. Siena, Archivio di Stato, Tavolette di Biccherna, no. 6. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_06,_guido_da_siena,_don_bartolomeo_monaco_di_san_galgano_camarlingo,_gen-giu_1276,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Attributed to Guido da Siena by Bellosi, cover of the Biccherna register with the camarlengo don Bartolomeo, monk of San Galgano, January–June 1276, tempera on panel. Siena, Archivio di Stato, Tavolette di Biccherna, no. 6. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_06,_guido_da_siena,_don_bartolomeo_monaco_di_san_galgano_camarlingo,_gen-giu_1276,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The covers that followed Gilio's kept its formula and changed its details. A cover of 1276, attributed to Guido da Siena, shows how far the type had moved in less than twenty years.
+The covers that followed Gilio's kept its formula and changed its details. A cover of 1276 shows how far the type had moved in less than twenty years. The payment of ten soldi does not name the painter. Bellosi attributed this cover to Guido da Siena in 1991. It had earlier been given to Guido di Graziano.
 
 Its inscription is written in black on a cream ground and follows the same formula: LIBER CAMERARII COMUNIS SENARUM, the name of the podestà, a lord Iacopino de Rodillia, and the first six months of his second term of office. Its camarlengo is don Bartolomeo, another monk of San Galgano.
 
@@ -205,7 +205,7 @@ The niche behind the monk, with its arched top and dark ground decorated with a 
 
 Yet the structure is the same: inscription on the left, figure on the right, bare board below. The tablet of 1276 is the work of a stronger painter, but it follows the form fixed in the first covers of the 1250s.
 
-Between Gilio and Guido stood other painters of the early covers. Dietisalvi di Speme, documented from 1259, painted several of them in the 1260s and 1270s, and the cover of 1264 with the camarlengo Ildebrandino Pagliaresi is among the works given to him.
+Between Gilio and Guido stood other painters of the early covers. Dietisalvi di Speme, documented from 1259, painted several of them in the 1260s and 1270s. The cover of 1264 with the camarlengo Ildebrandino Pagliaresi is documented as his by a payment of ten soldi.
 
 Gilio's own family may have continued the work. Massarello di Giglio, perhaps his son, is documented from 1291, painted a cross for the Palazzo Pubblico in 1306, and died in 1340. The craft of the covers may thus have been in part a family trade, passed from father to son within the circle of painters who worked for the Commune.
 
@@ -247,7 +247,7 @@ Giunta's crucifixes show the dead Christ, the *Christus patiens*, with his head 
 
 The painters of the Master of Saints Cosmas and Damian group took from Giunta the faces with large eyes and long noses, the hard outlines and the contrasts of light and dark in the flesh. These features are what led Garrison and Bellosi to call the group Giuntesque.
 
-Siena in these years had its own painters, of whom little survives. The dossal of 1215 from the Badia Berardenga, now in the Pinacoteca Nazionale, is the oldest dated Sienese painting; the Madonna of Tressa and the first works of Guido da Siena belong to the following decades.
+Siena in these years had its own painters, of whom little survives. The dossal of 1215 from the Badia Berardenga, now in the Pinacoteca Nazionale, is the oldest dated Sienese painting. Garrison dated the Madonna of Tressa to 1215–1225. Silvia Giorgi places it before the end of the 1220s or around the 1230s. The first works attributed to Guido da Siena are later, from 1262 or from the 1270s according to different scholars.
 
 Gilio's cover is one of the very few Sienese paintings from the 1250s that carry a firm date and a documented name. Its importance for the history of Sienese painting lies there: it fixes a point in a period otherwise known through anonymous and undated works.
 

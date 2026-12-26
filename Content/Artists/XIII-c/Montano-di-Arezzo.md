@@ -564,7 +564,7 @@ The photograph shows the whole wall, with modern furniture. A confessional with 
 
 <figure>
   <img src="/Images/Montano-Arezzo/montano-arezzo-24.jpg" data-zoom-src="/Images/Montano-Arezzo/montano-arezzo-24-zoom.jpg" alt="A large painted cross hanging in front of a stained-glass window: Christ hangs dead with his head fallen on his right shoulder and his body curved strongly to the left, wearing a pink loincloth; the panel behind his body is decorated with a red and gold pattern; at the ends of the arms are half-length figures of the mourning Virgin at the left and Saint John at the right; above, a red plaque with a gold inscription and a roundel with the blessing Christ.">
-  <figcaption>Cimabue, Crucifix, about 1265, tempera and gold on panel. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20,_2010-Perspective_correction_and_crop_with_GIMP_by_Paolo_Villa_2019.jpg">Senet and Paolo Villa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Cimabue, Crucifix, c. 1268–1271 according to Ciatti, tempera and gold on panel. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20,_2010-Perspective_correction_and_crop_with_GIMP_by_Paolo_Villa_2019.jpg">Senet and Paolo Villa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Cimabue's Crucifix in Arezzo* hangs in the church of San Domenico. It is one of Cimabue's earliest works. Christ hangs dead on the cross. His head falls on his right shoulder. His body curves strongly to the side.

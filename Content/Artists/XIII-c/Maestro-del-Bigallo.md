@@ -430,7 +430,7 @@ The Chicago cross shows the master at the end of his known career, adapting his 
   <figcaption>Maestro del Bigallo (attributed), Madonna and Child, c. 1215–1220, tempera on panel. Fiesole, cathedral of San Romolo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_bigallo,_madonna_del_duomo_di_fiesole,_1215-20_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Madonna in the cathedral of Fiesole is the earliest work attributed to the master, dated about 1215–1220. The attribution is tentative: the panel is placed by scholars slightly before the dossal of San Zanobi and the crosses.
+The Madonna from the cathedral of Fiesole is the earliest work attributed to the master, dated about 1215–1220. Tartuferi in 1990 and Giorgi in 2003 place it in the Museo Bandini in Fiesole, while the photograph of 2019 is catalogued as taken in the cathedral. The attribution is tentative: the panel is placed by scholars slightly before the dossal of San Zanobi and the crosses. Carlo Ludovico Ragghianti proposed it in 1955, and Tartuferi rejected it. Silvia Giorgi gives the panel to a different painter, before 1228.
 
 The Virgin is shown to below the waist, seated, holding the Child on her lap. Her head projects into a large halo that forms the arched top of the panel, giving her a monumental presence.
 

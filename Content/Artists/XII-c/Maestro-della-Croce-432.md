@@ -632,7 +632,7 @@ Either way, the comparison places the cross no. 432 within a Tuscan, and probabl
 
 <figure>
   <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-02.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg" alt="A large painted wooden cross in a glass case against a red damask. Christ stands upright with open eyes and outstretched arms, in a long white loincloth, his halo set with stones. At the top a small panel shows Christ in a mandorla above the Virgin and apostles, with red and blue bands of inscription below it. The arms end in panels with Evangelist symbols and scrolls. Beside his body stand the Virgin with a holy woman at the left and Saint John with a holy woman at the right; below them small scenes of the Passion fill the panel.">
-  <figcaption>Guglielmo, painted cross, signed and dated 1138, tempera and gold on panel, 299 × 214 cm; the figure of Christ is a repainting of about fifty years later; for comparison. Sarzana, concattedrale di Santa Maria Assunta, chapel of the Crucifix. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+  <figcaption>Guglielmo, painted cross, signed and dated 1138, tempera and gold on panel, 297 × 214 cm; the visible figure of Christ is a later repainting; for comparison. Sarzana, concattedrale di Santa Maria Assunta, chapel of the Crucifix. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
 
 The cross of Sarzana, signed by Guglielmo and dated 1138 in a Latin inscription in verse, is the oldest dated painted cross. It is the fixed point from which the chronology of the twelfth-century crosses, the cross no. 432 among them, is reckoned.
@@ -641,15 +641,15 @@ The two crosses share the *Christus triumphans*, upright, frontal and alive, wit
 
 The arrangement of the mourners differs. At Sarzana the Virgin and a holy woman stand at the left of the body and Saint John and a holy woman at the right, in the upper part of the broad panel, and the ends of the arms carry the symbols of the Evangelists and the prophets with scrolls. In the cross no. 432 the mourners stand on the arms, and the broad panel is given entirely to the scenes.
 
-The scenes at Sarzana are six, three on each side, placed below the mourners: the Kiss of Judas, the Flagellation and the holy women at the tomb on one side, the Way to Calvary, the Deposition and the Entombment on the other. Five of them, the Arrest, the Flagellation, the Way to Calvary, the Deposition and the Entombment, are shared with the cross no. 432.
+The scenes at Sarzana are six, three on each side, placed below the mourners: the Kiss of Judas, the Flagellation and the holy women at the tomb on one side, the Way to Calvary, the Deposition and the Entombment on the other. The Denial of Peter is added in the narrow spaces beside the legs of Christ. Five of the six scenes, the Arrest, the Flagellation, the Way to Calvary, the Deposition and the Entombment, are shared with the cross no. 432.
 
 The cimasa of Sarzana is preserved, with the Ascension, Christ in a mandorla above the Virgin and the apostles, and the titulus and the inscription below. The cimasa of the cross no. 432 is cut at the top, and the Sarzana cross shows the kind of image that may have been lost.
 
-The figure of Christ at Sarzana is not original. It was entirely repainted about fifty years after 1138, and the present Christ belongs to the late twelfth century, as the restoration of 1991–1998 confirmed. The comparison of the two Christs is therefore a comparison with the late twelfth century, not with 1138.
+The figure of Christ at Sarzana is not original. The visible figure is a later repainting. Its date is disputed: a century later for the national catalogue, the first half of the thirteenth century for Alessandra Gianni, and about fifty years later in hypotheses reported by the town's tourist site. Roberto Bellucci leaves it open. The comparison of the two Christs is therefore a comparison with this repainting, not with 1138.
 
 The style of the original parts of Sarzana, the mourners, the scenes and the cimasa, is harder and more graphic than that of the cross no. 432, with large figures, strong outlines and dense, lively scenes under inscribed bands. The painter of the cross no. 432 is more refined in his colour and more subtle in his characterisation.
 
-The comparison shows that the cross no. 432 belongs to the same family as Sarzana, the Tuscan narrative cross of the twelfth century, but to a different branch. Its painter did not follow the Lucchese and Lunigiana model of Sarzana, with mourners beside the body, but the model of Rosano, with mourners on the arms.
+The comparison shows that the cross no. 432 belongs to the same family as Sarzana, the Tuscan narrative cross of the twelfth century, but to a different branch. Its painter did not follow the model of Sarzana, with mourners beside the body, but the model of Rosano, with mourners on the arms.
 
 ### Comparison: the Cross of the Santo Sepolcro, Pisa
 
@@ -685,9 +685,9 @@ The cross of San Michele in Foro in Lucca represents the third Tuscan centre of 
 
 The cross is a *Christus triumphans*, upright and open-eyed, with a long, severe face and a halo bordered in gold. Like the Christ of the cross no. 432, he stands before the cross rather than hanging from it, his arms stretched horizontally, his body frontal.
 
-The structure follows the Lucchese model of Sarzana. The Virgin and Saint John stand beside the body, in the upper part of the broad panel, and small scenes of the Passion, framed by arches, fill the panel below them. The ends of the arms and the cimasa are rounded and painted with angels and a seated figure.
+The structure is close to that of Sarzana. Evelyn Sandberg-Vavalà saw Sarzana as the prototype of the Lucchese crosses. Anna Rosa Calderoni Masetti (1980) and Alessio Monciatti (2012) reject this. The Virgin and Saint John stand beside the body, in the upper part of the broad panel, and small scenes of the Passion, framed by arches, fill the panel below them. Among them two executioners break the legs of the thieves. The body of Christ is in relief. The rounded ends of the arms have flying angels, and at the top Christ is enthroned between two angels.
 
-The difference from the cross no. 432 is evident. There the mourners stand on the arms and the broad panel is given entirely to the scenes; here the mourners take the upper part of the panel, and the scenes are smaller and fewer. The two crosses represent the two models of the Tuscan narrative cross, the Florentine of Rosano and the Lucchese of Sarzana.
+The difference from the cross no. 432 is evident. There the mourners stand on the arms and the broad panel is given entirely to the scenes; here the mourners take the upper part of the panel, and the scenes are smaller and fewer. The two crosses represent the two models of the Tuscan narrative cross, the Florentine of Rosano and the Lucchese, to which Sarzana is close.
 
 The loincloth is short and gilded, very different from the long dark blue loincloth of the cross no. 432. The face of Christ is long and severe, with large eyes and a straight nose, closer in type to the Christ of Spoleto than to that of the cross no. 432.
 

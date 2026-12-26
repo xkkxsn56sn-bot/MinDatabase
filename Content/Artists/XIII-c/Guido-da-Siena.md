@@ -521,7 +521,7 @@ Bellosi gives the painting to Guido. Stubblebine gave it to the Master of the Ma
   <figcaption>Attributed to Guido da Siena or to the Master of Saint Peter, inner sides of the shutters of the Blessed Andrea Gallerani, Siena, Pinacoteca Nazionale, no. 5. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0264_-_Guido_da_Siena,_Il_beato_Andrea_Gallerani_e_suoi_miracoli,_facce_interne_di_armadio,_circa_1270_-FG02.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The two shutters closed a reliquary (Stubblebine). They are in the Pinacoteca Nazionale of Siena and are painted on both sides. Andrea Gallerani died on 19 March 1251. Weigelt described him as the founder of the brotherhood and hospital of the Misericordia.
+The two shutters closed a reliquary (Stubblebine). They are in the Pinacoteca Nazionale of Siena and are painted on both sides. Andrea Gallerani died in Lent, in 1251 or perhaps 1252. The Bollandists gave the day as 19 March 1251, but it is uncertain (Carla Zarrilli). Weigelt described him as the founder of the brotherhood and hospital of the Misericordia.
 
 The inner sides have scenes on gold. At the upper left Saint Francis receives the stigmata, with a seraph on a cross above him. Two dark animals appear in the landscape, one in a tree and one in a cave. At the upper right three women with haloes stand above a sick man in bed, and one of them holds out a white garment. Below this a friar with a halo kneels in prayer; Weigelt names Saint Dominic as the third saint of the panel. In the lower scenes Gallerani and a young man give alms to the poor, and Gallerani prays before a Crucifix. A cord runs from a beam to his neck.
 
@@ -580,12 +580,12 @@ The painting has been altered several times (Angelelli). In 1969 an article in *
 
 <figure>
   <img src="/Images/Guido-da-Siena/guido-da-siena-45.jpg" data-zoom-src="/Images/Guido-da-Siena/guido-da-siena-45-zoom.jpg" alt="The Virgin with a yellow veil points to the Child, who holds a scroll; two small angels above">
-  <figcaption>Attributed to Guido da Siena, to the Master of San Bernardino or to Dietisalvi di Speme, the Virgin and Child, 1262, Siena, Pinacoteca Nazionale, no. 16. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0252_-_Attr._a_Guido_da_Siena_o_Dietisalvi_di_Speme,_Madonna_col_Bambino_e_due_angeli_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Attributed to Guido da Siena, to the Master of San Bernardino or to Dietisalvi di Speme, the Virgin and Child, with a lost inscription of 1262, Siena, Pinacoteca Nazionale, no. 16. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0252_-_Attr._a_Guido_da_Siena_o_Dietisalvi_di_Speme,_Madonna_col_Bambino_e_due_angeli_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Madonna no. 16 in the Pinacoteca Nazionale of Siena is linked with the year 1262 by documentary evidence, according to the *Enciclopedia dell'Arte Medievale*. The panel has been cut below. The Virgin turns her head to the Child and points to him with a large hand. The Child wears an orange tunic with a blue sash. Glass or stone inserts decorate the haloes and the throne, and two small angels appear in the gold ground.
 
-Stubblebine named his Master of San Bernardino after this painting. The article "Siena" in the same encyclopaedia puts it at the start of Guido's career. The page on Dietisalvi di Speme describes it among his works.
+Stubblebine named his Master of San Bernardino after this painting. He did not accept the year 1262 and placed the panel in the 1270s. The article "Siena" in the same encyclopaedia puts it at the start of Guido's career. The page on Dietisalvi di Speme describes it among his works.
 
 #### The Madonna Galli-Dunn
 

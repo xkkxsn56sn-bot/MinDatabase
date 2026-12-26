@@ -26,7 +26,7 @@ meta:
       - "Known from two signatures; no document records his birth, family, training or death"
       - "His father's name, Ranuccio, and his city, Spoleto, are known only from the Fabriano inscription"
       - "The Florentine cross of the Galleria Frascione is no longer accepted as his (Tartuferi 2015, Delpriori 2016)"
-      - "The triptych of Santa Chiara in Assisi is attributed to him by Giorgi (1987) and the Dizionario Biografico, but given by other scholars to Guido da Siena or Dietisalvi di Speme"
+      - "The triptych of Santa Chiara in Assisi is attributed to him by Giorgi (1987) and the Dizionario Biografico"
       - "Training with Simeone and Machilone is a hypothesis, not a documented fact"
 
   - title: "CHRONOLOGY"
@@ -55,7 +55,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "Painted cross, Florence, Galleria Enrico Frascione: given to him by Longhi (1966), rejected by Tartuferi (2015, Umbrian-Marchigian painter, c. 1295) and Delpriori (2016)"
-      - "Triptych with the Madonna and scenes of the life of Christ, Assisi, Santa Chiara: given to him by Giorgi (1987) and dated 1265–1272 in the Dizionario Biografico; given by others to Guido da Siena or Dietisalvi di Speme"
+      - "Triptych with the Madonna and scenes of the life of Christ, Assisi, Santa Chiara: given to him by Giorgi (1987) and dated 1265–1272 in the Dizionario Biografico"
       - "Tabernacle of the Madonna dei Crociati, Assisi, Santa Chiara: attributed to him by Benazzi (2014)"
       - "Crosses at Montefalco (Museo di San Francesco), Massa Fermana and Montalto Marche, and the tabernacle and cross of the Blessed Mattia Nazzarei at Matelica: attributed by Garrison (1949), De Marchi (2009) and Benazzi (2014)"
 
@@ -116,7 +116,7 @@ The name appears in several forms. The Fabriano inscription has *Rainaldictus*, 
 
 His importance lies in the crosses. Both are of the type of the *Christus patiens*, the dead Christ on the cross, which [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) had spread through central Italy in the second quarter of the thirteenth century. Rainaldetto is one of the painters through whom Giunta's model reached Spoleto, the Marches and Bologna, and his signed and dated works give a fixed point for the chronology of the type.
 
-Several attributions remain uncertain. The painted cross of the Galleria Enrico Frascione in Florence, sometimes given to him, has been rejected by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) (2015) and [Alessandro Delpriori](/scholars.html#delpriori-alessandro) (2016). The triptych of Santa Chiara in Assisi is disputed between him, [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) and [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html). These works are discussed below as attributions, not as certain works.
+Several attributions remain uncertain. The painted cross of the Galleria Enrico Frascione in Florence, sometimes given to him, has been rejected by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) (2015) and [Alessandro Delpriori](/scholars.html#delpriori-alessandro) (2016). The triptych of Santa Chiara in Assisi is attributed to him by Giorgi (1987) and by the *Dizionario Biografico*. These works are discussed below as attributions, not as certain works.
 
 It also mistranslated the inscription of the Fabriano cimasa and described the mourners of the Fabriano cross as standing beside the body rather than in the terminals. Its accounts of the provenance of the Bologna cross, which seemed contradictory, are reconciled by the *Dizionario Biografico*. These points are treated below, with the evidence of the photographs of the Fabriano cross, the catalogues of the two museums and the entry of Rossi.
 
@@ -186,7 +186,7 @@ The portable triptych in the Frick Art Museum in Pittsburgh, inv. 1970.52, with 
 
 The painted cross of the Galleria Enrico Frascione in Florence, 160 by 119 centimetres, in tempera, gold and silver on panel, with Saints Francis and Clare in the terminals, was published by [Roberto Longhi](/scholars.html#longhi-roberto) in 1966 as a work of Rainaldetto. Tartuferi (2015) rejected the attribution and placed the cross in the Umbrian-Marchigian area around 1295; Delpriori (2016) also rejected it, keeping a Spoletan context.
 
-The triptych in the basilica of Santa Chiara in Assisi, with the Madonna and Child and scenes from the life of Christ, was related to the Bologna cross by Giorgi (1987); the *Dizionario Biografico* reports its attribution to Rainaldetto, with a date between 1265 and 1272, on the strength of the dramatic tension and emotional reading of its scenes. Other scholars give it to Guido da Siena or to Dietisalvi di Speme. The attribution is therefore disputed.
+The triptych in the basilica of Santa Chiara in Assisi, with the Madonna and Child and scenes from the life of Christ, was related to the Bologna cross by Giorgi (1987); the *Dizionario Biografico* reports its attribution to Rainaldetto, with a date between 1265 and 1272, on the strength of the dramatic tension and emotional reading of its scenes.
 
 The *Dizionario Biografico* records further attributions: a cross in the Museo di San Francesco at Montefalco, a cross in the Franciscan convent of Massa Fermana, another in the convent of Santa Chiara at Montalto Marche, and the tabernacle and cross of the Blessed Mattia Nazzarei at Matelica, given to him by Garrison (1949), [Andrea De Marchi](/scholars.html#de-marchi-andrea) (2009) and Benazzi (2014). Rossi notes that they show, in some decorative details, a strong link with the Umbrian tradition spread by Rainaldetto. No free images of these works could be found.
 

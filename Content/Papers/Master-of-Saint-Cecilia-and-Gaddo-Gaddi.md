@@ -281,7 +281,7 @@ The sources before Vasari are brief. The Libro di Antonio Billi and the Codice M
 
 Vasari's first edition of 1550 gave Gaddo only Florentine works. In the second edition of 1568 he wrote a longer and more celebratory life. Gaddo became a pupil and companion of [Andrea Tafi](/Content/Artists/XIII-c/Andrea-Tafi.html) and of Cimabue. He worked as a mosaicist in Florence, Rome, Arezzo and Pisa. Labriola notes that his career now followed the main stages of Cimabue's.
 
-Most of these works have been taken from him. The mosaics on the façade of Santa Maria Maggiore in Rome are by [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html). Bellosi gave the mosaic of the Assumption in Pisa Cathedral to a mosaicist working under [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html). The panel in the Minerbetti chapel in Santa Maria Novella is by [Pacino di Bonaguida](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html). Vasari's Gaddo is, in large part, a literary creation.
+Most of these works have been taken from him. The mosaics on the façade of Santa Maria Maggiore in Rome are by [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html). Bellosi gave the mosaic of the Assumption in Pisa Cathedral to a mosaicist working under [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html). The panel in the Minerbetti chapel in Santa Maria Novella can probably be recognised in four saints by [Pacino di Bonaguida](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html), as Boskovits proposed. Vasari's Gaddo is, in large part, a literary creation.
 
 ## VII · Gaddo the Mosaicist and the Cimabuesque Gaddo
 

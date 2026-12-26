@@ -193,7 +193,7 @@ Meliore's art and Coppo's can be compared without these inventions. Coppo builds
 
 ## Meliore in Florentine Painting
 
-Meliore belongs to the generation between the Maestro del Bigallo, active in the second quarter of the century, and Cimabue, whose first works date from the 1270s. His formation is placed by most critics in the tradition of the Bigallo master, with Lucchese elements in the early works that Richter first noticed.
+Meliore belongs to the generation between the Maestro del Bigallo, active in the second quarter of the century, and Cimabue, whose Crucifix of Arezzo is dated by most scholars between 1260 and 1275. His formation is placed by most critics in the tradition of the Bigallo master, with Lucchese elements in the early works that Richter first noticed.
 
 His art is an art of line. Faces are drawn with a few constant contours, draperies with fine highlights in gold and white, and the figures stand flat against the gold or the dark ground. Within these limits the heads are carefully differentiated, and the tooled haloes and relief ornaments of the 1271 dossal show a painter attentive to the richness of the object.
 

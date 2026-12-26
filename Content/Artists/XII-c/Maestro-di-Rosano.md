@@ -591,7 +591,7 @@ Boskovits considered the San Paolo all'Orto cross perhaps by the same hand as re
 
 <figure>
   <img src="/Images/Maestro-Guglielmo/maestro-guglielmo-02.jpg" data-zoom-src="/Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg" alt="A large painted wooden cross in a glass case against a red damask. Christ stands upright with open eyes and outstretched arms, in a long white loincloth, his halo set with stones. At the top a small panel shows Christ in a mandorla above the Virgin and apostles, with red and blue bands of inscription below it. The arms end in panels with Evangelist symbols and scrolls. Beside his body stand the Virgin with a holy woman at the left and Saint John with a holy woman at the right; below them small scenes of the Passion fill the panel.">
-  <figcaption>Guglielmo, painted cross, signed and dated 1138, tempera and gold on panel, 299 × 214 cm; the figure of Christ is a repainting of about fifty years later; for comparison. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
+  <figcaption>Guglielmo, painted cross, signed and dated 1138, tempera and gold on panel, 297 × 214 cm; the visible figure of Christ is a later repainting; for comparison. Sarzana, concattedrale di Santa Maria Assunta. Photo: Benjamin Smith / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sarzana_-_Crucifix_by_Master_Guglielmo.jpg">original</a>.</figcaption>
 </figure>
 
 The cross of Sarzana, signed by Guglielmo and dated 1138 in a Latin inscription in verse, is the earliest painted cross with a secure date, and Rosano's nearest dated contemporary. If Rosano dates from 1129–1134, it precedes Sarzana by only a few years.
@@ -606,9 +606,9 @@ Their technique differs most of all. At Sarzana the restoration found purely lin
 
 Their programmes differ in arrangement. At Sarzana the mourners stand beside the body, with the scenes below them, and the terminals carry the symbols of the Evangelists and the prophets; at Rosano the mourners stand on the terminals and the *tabellone* is given entirely to the scenes.
 
-The figure of Christ at Sarzana is not original: it was entirely repainted about fifty years after 1138. The comparison of the two Christs is therefore a comparison with the late twelfth century; the comparison of the scenes and mourners is with Guglielmo himself.
+The figure of Christ at Sarzana is not original. The visible figure is a later repainting. Its date is disputed: a century later for the national catalogue, the first half of the thirteenth century for Alessandra Gianni, and about fifty years later in hypotheses reported by the town's tourist site. Bellucci leaves it open. The comparison of the two Christs is therefore a comparison with this repainting; the comparison of the scenes and mourners is with Guglielmo himself.
 
-The two crosses, roughly contemporary, show two different schools of the early Tuscan painted cross, Lucchese and Lunigianese at Sarzana, Roman-inflected and Florentine at Rosano. Guglielmo has his own entry, Maestro Guglielmo.
+The two crosses, roughly contemporary, show two different branches of the early Tuscan painted cross, one at Sarzana and the other, Roman-inflected and Florentine, at Rosano. Guglielmo has his own entry, Maestro Guglielmo.
 
 ### Comparison: the Cross 432 of the Uffizi
 

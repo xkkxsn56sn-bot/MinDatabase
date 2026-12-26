@@ -95,7 +95,7 @@ meta:
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Formation generally traced to anonymous Tuscan masters of the first half of the Duecento, such as the Master of the Bigallo and the Master of Tressa"
+      - "Formation linked with the Master of Tressa by Giorgi, and with the painting of the area between Arezzo, Umbria and Lazio by Tartuferi"
       - "Aretine manuscript illumination and Umbrian and Roman-Lazio references, from the Umbrian painter Petrus to Spoletan models"
       - "Through Giunta Pisano, the classicizing tendencies of Byzantine neo-Hellenism; close links with Coppo di Marcovaldo and the mosaics of the Florence Baptistery"
       - "Italo-Byzantine maniera greca: frontal, hieratic figures, bold contour, bright and limited colour, no spatial recession"
@@ -670,7 +670,7 @@ It shows the Christus triumphans, the living, open-eyed Christ of the earlier me
 
 The proximity to works such as Coppo's cross of 1255–1260 in San Gimignano, and to the mosaics of the Florence Baptistery, has led the DBI to date Margarito's cross to the 1260s, though a date around 1250–1260 has also been proposed. A second painted cross, in the Chigi-Saracini collection in Siena, is also attributed to Margarito. Its blue loincloth, formed of small geometric folds and gathered in a knot just below the navel, is almost identical to that of the Pieve cross.
 
-This network of comparisons defines Margarito's place in the Tuscan painting of his century. His formation is generally traced to the milieu of anonymous Tuscan masters of the first half of the Duecento, such as the Florentine Master of the Bigallo and the Sienese Master of Tressa. To these are added the Aretine tradition of manuscript illumination and a body of Umbrian and Roman-Lazio references, from the Umbrian painter Petrus to Spoletan models.
+This network of comparisons defines Margarito's place in the Tuscan painting of his century. Scholars do not agree on his formation. Luigi Coletti and Roberto Longhi linked him with the Florentine Master of the Bigallo, and Silvia Giorgi with the Sienese Master of Tressa. Angelo Tartuferi excludes a direct relation with the Master of the Bigallo, and thinks of the painting of the area between Arezzo, Umbria and Lazio. To these are added the Aretine tradition of manuscript illumination and a body of Umbrian and Roman-Lazio references, from the Umbrian painter Petrus to Spoletan models.
 
 In his mature and late phases he responded to the more dynamic figurative language of Spoletan painting. Through Giunta Pisano, he also responded to the classicizing tendencies of Byzantine neo-Hellenism that were spreading in Tuscany around the middle of the century. Margarito was therefore neither an isolated provincial nor a rival of Cimabue and Giotto in the Vasarian sense. He was a painter working squarely within the Italo-Byzantine maniera greca, in fruitful contact with the leading Tuscan currents of his time.
 

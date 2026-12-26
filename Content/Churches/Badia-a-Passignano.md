@@ -36,7 +36,7 @@ meta:
       - label: "April 1049"
         value: "First document naming Leto as abbot of a part of the monastery; the monastery is given to John Gualbert"
       - label: "1051"
-        value: "Pope Leo IX visits John Gualbert at Passignano (Fornaciai)"
+        value: "Pope Leo IX visits John Gualbert at Passignano (Fornaciai); summer of 1050 for Salvestrini"
       - label: "13 February 1068"
         value: "Ordeal by fire of Pietro Igneo at Settimo (Nicastro)"
       - label: "12 July 1073"
@@ -157,7 +157,7 @@ The first document of the Vallombrosan period is dated April 1049. In it Leto is
 
 Leto made Passignano a large house. Fornaciai writes that he founded a hospital at Passignano and seven others, among them those of Pian d'Alberti, Cambiate, Val di Marina and Porta Camullia at Siena. In 1055, at the Council of Florence, Victor II suppressed a college of secular clerics that had been attached to the monastery. Families gave the abbey land and rights of patronage over churches: Fornaciai names the Cattani di Cambiate, the Alberti, the Cadolingi, the Benzi, the Uberti di Gaville, the Cavalcanti, the Firidolfi di Panzano, the Gherardini, the Buondelmonti and the Scolari. In 1009 Count Guglielmo had given the monastery the castle of Petroio, about three kilometres away. In the nineteenth century the abbey still held forty-one farms (Repetti, cited by Fornaciai).
 
-John Gualbert spent much time at Passignano. Fornaciai writes that Pope Leo IX<a href="/endnotes.html#fn-pope-leo-ix" class="footnote"><sup>3</sup></a> visited him there in 1051. Pietro Aldobrandini was the first prior of the Vallombrosan house. On 13 February 1068 he passed through fire at Settimo to prove the simony of the bishop of Florence, and took the name of Pietro Igneo<a href="/endnotes.html#fn-pietro-igneo" class="footnote"><sup>4</sup></a> (Nicastro, after Salvestrini). Gregory VII<a href="/endnotes.html#fn-pope-gregory-vii" class="footnote"><sup>5</sup></a> later made him cardinal bishop of Albano (Fornaciai). John Gualbert died at Passignano on 12 July 1073 and was buried in the crypt.
+John Gualbert spent much time at Passignano. Fornaciai writes that Pope Leo IX<a href="/endnotes.html#fn-pope-leo-ix" class="footnote"><sup>3</sup></a> visited him there in 1051. Francesco Salvestrini places the visit in the summer of 1050. A monk named Pietro was the first prior of the Vallombrosan house. An older tradition made him a member of the Aldobrandini family, but this has not been proved. On 13 February 1068 he passed through fire at Settimo to prove the simony of the bishop of Florence, and took the name of Pietro Igneo<a href="/endnotes.html#fn-pietro-igneo" class="footnote"><sup>4</sup></a> (Nicastro, after Salvestrini). Gregory VII<a href="/endnotes.html#fn-pope-gregory-vii" class="footnote"><sup>5</sup></a> later made him cardinal bishop of Albano (Fornaciai). John Gualbert died at Passignano on 12 July 1073 and was buried in the crypt.
 
 Abbot Gregorio Visdomini obtained the canonisation of John Gualbert. Celestine III<a href="/endnotes.html#fn-pope-celestine-iii" class="footnote"><sup>6</sup></a> canonised him on 1 October 1193 (Nicastro). On 27 March 1210 Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>7</sup></a> allowed the body to be raised. On 10 October 1210 it was moved from the crypt to a chapel in the upper church (Fornaciai; Nicastro).
 

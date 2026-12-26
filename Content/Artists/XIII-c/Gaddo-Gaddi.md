@@ -497,7 +497,7 @@ Vasari mentions a panel by Gaddo in the Minerbetti chapel, on the screen that on
 
 <figure>
   <img src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-19.jpg" data-zoom-src="/Images/Pacino-di-Bonaguida/pacino-di-bonaguida-19-zoom.jpg" alt="Four pointed panels with half-length saints on a dark, worn ground. Left, an archbishop in a red chasuble and white pallium with black crosses, holding a crozier and a green book. Second, a bearded saint in a pink mantle over a patterned robe, holding a scroll. Third, John the Baptist in a camel-skin tunic and pink cloak, with a thin red cross. Right, a bishop in a yellow chasuble with an elaborate orphrey, holding a crozier. Names are painted beside the figures.">
-  <figcaption>Pacino di Bonaguida, Saints Thomas Becket, Bartholomew, John the Baptist and Zanobius, c. 1315–1320. Florence, art collection of the Cassa di Risparmio di Firenze. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_bonaguida,_ss._tommaso_becket,_bartolomeo,_g._battista_e_zanobi,_1315-20_ca.,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pacino di Bonaguida, Saints Thomas Becket, Bartholomew, John the Baptist and Zanobius, 1300–10 (Pasut). Florence, art collection of the Cassa di Risparmio di Firenze. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_bonaguida,_ss._tommaso_becket,_bartolomeo,_g._battista_e_zanobi,_1315-20_ca.,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ### The upper church at Assisi

@@ -149,7 +149,7 @@ The surname «Guarnieri», given to him in some modern summaries, has no source 
 
 ## Father and Death: Two Hypotheses
 
-Since the eighteenth century Meo's father has been identified with the [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) who signed the Maestà in San Domenico in Siena with the date 1221. In the nineteenth century the identification was declared certain by a scholar who noticed the problem of the date, but resolved it by merging the San Domenico painter with [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html), documented in Siena in the late thirteenth century.
+Since the eighteenth century Meo's father has been identified with the [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html) who signed the Maestà in San Domenico in Siena with the date 1221. Walter Angelelli, Norman Muller and James Stubblebine agree that the panel was not painted in that year, and explain the date in different ways. In the nineteenth century the identification was declared certain by a scholar who noticed the problem of the date, but resolved it by merging the San Domenico painter with [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html), documented in Siena in the late thirteenth century.
 
 Specialists rejected the identification in the early twentieth century, and no document has revived it. The *Dizionario Biografico* concludes that the identity of the father «remains an open problem».
 

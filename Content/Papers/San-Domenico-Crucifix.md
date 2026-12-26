@@ -54,7 +54,7 @@ meta:
       - "Giunta Pisano, painted cross, signed - Bologna, San Domenico"
       - "Giunta Pisano, painted cross, signed, 174 × 131 cm - Assisi, Santa Maria degli Angeli (comparison)"
       - "Giunta Pisano, painted cross from San Ranierino, signed, 184 × 134 cm - Pisa, Museo Nazionale di San Matteo (comparison)"
-      - "Cimabue, painted cross, c. 1265–1270 - Arezzo, San Domenico (comparison)"
+      - "Cimabue, painted cross, c. 1268–1271 according to Ciatti - Arezzo, San Domenico (comparison)"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
@@ -245,10 +245,10 @@ None of these chronologies rests on documents. The only fixed date in Giunta's c
 
 <figure>
   <img src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-08.jpg" data-zoom-src="/Images/San-Domenico-Crucifix/san-domenico-crucifix-08-zoom.jpg" alt="A painted cross on a black ground. At the top a roundel with a bust of Christ blessing and a red titulus with three lines of gold letters. Christ, dead, with closed eyes and inclined head, hangs with his body swung in a deep arc to the left, in a pink loincloth; his legs descend to crossed feet with streams of blood. The apron is filled with a red and gold pattern of quatrefoils. In the terminals, the grieving Virgin and Saint John, each resting a cheek on one hand.">
-  <figcaption>Cimabue, painted cross, c. 1265–1270, tempera and gold on panel. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20,_2010-Perspective_correction,_crop_and_blackframe_with_GIMP_by_Paolo_Villa_2019.jpg">Senet, perspective correction by Paolo Villa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Cimabue, painted cross, c. 1268–1271 according to Ciatti, tempera and gold on panel. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20,_2010-Perspective_correction,_crop_and_blackframe_with_GIMP_by_Paolo_Villa_2019.jpg">Senet, perspective correction by Paolo Villa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Cimabue's cross for the church of San Domenico in Arezzo, datable around 1265–1270, is his first interpretation of the dead Christ. It was made, like Giunta's cross in Bologna, for a Dominican church.
+Cimabue's cross for the church of San Domenico in Arezzo is his first interpretation of the dead Christ. Most of the proposed dates fall between 1260 and 1275. It was made, like Giunta's cross in Bologna, for a Dominican church.
 
 The design is Giunta's: the body swung in a deep arc to the left, the head fallen on the shoulder, the abdomen bulging over the edge of the upright, the legs returning to crossed feet, the mourners in the terminals and an ornamental pattern beside the body. The resemblance to the Bologna cross is visible at a glance.
 

@@ -448,7 +448,7 @@ The photograph comes from the Web Gallery of Art. Its size does not allow a zoom
 
 <figure>
   <img src="/Images/Maestro-Isacco/maestro-isacco-20.jpg" data-zoom-src="/Images/Maestro-Isacco/maestro-isacco-20-zoom.jpg" alt="A large damaged wall painting in yellow and grey tones: the crucified Christ on a tall cross in the centre, his body bent to the left, surrounded by flying angels; below, two crowds of figures stand on either side of the cross, some raising their arms; a small kneeling figure embraces the foot of the cross; the light parts look dark, like a photographic negative.">
-  <figcaption>Cimabue, Crucifixion, 1280s, fresco. Assisi, basilica of San Francesco, upper church, left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_crocifissione_del_transetto_sinistro.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Cimabue, Crucifixion, 1277–1280 or 1288–1292, fresco. Assisi, basilica of San Francesco, upper church, left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_crocifissione_del_transetto_sinistro.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 *Cimabue's Crucifixion* covers a wall of the left transept of the upper church. Cimabue and his workshop painted the transept and the apse before the decoration of the nave. Their date is discussed between the pontificates of Nicholas III and Nicholas IV. The Crucifixion is the most famous of their frescoes. It shows the art that the master of Isaac knew when he came to Assisi.
