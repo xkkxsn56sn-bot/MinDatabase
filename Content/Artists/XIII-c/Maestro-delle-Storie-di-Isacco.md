@@ -59,7 +59,7 @@ meta:
     list:
       - "Pietro Cavallini: proposed by Strzygowski (1888) and Venturi (1907); not accepted by the Dizionario Biografico entry on Cavallini"
       - "Gaddo Gaddi: suggested by Crowe and Cavalcaselle (1864) and Mather (1932); called improbable by Tomei"
-      - "Arnolfo di Cambio: proposed by Angiola Maria Romanini (1983–1989) and followed by Tomei; no source records any painting by Arnolfo"
+      - "Arnolfo di Cambio: proposed by Angiola Maria Romanini (1987 and 1989) and followed by Tomei; no source records any painting by Arnolfo"
       - "The young Giotto: Thode (1885), Toesca, Longhi, Meiss, Previtali, Boskovits, Bellosi and others; denied by Belting (1977), Romanini and Tomei"
       - "Painted cross of the Aracoeli, Rome, Museo di Palazzo Venezia, and the prophets in roundels of Santa Maria Maggiore: works connected with the master by some scholars"
 
@@ -176,7 +176,7 @@ In the twentieth century the attribution to the young Giotto gained many support
 
 Millard Meiss took a special position in 1960. He denied that Giotto painted the cycle of Saint Francis, but accepted that he painted the Stories of Isaac. Other scholars, such as Richard Offner, stressed the difference between the cycle of Saint Francis and the Isaac scenes. The two problems are linked. If Giotto painted the life of Saint Francis, it is difficult for many to believe that he also painted the Isaac scenes.
 
-[Hans Belting](/scholars.html#belting-hans) argued in 1977 that the master of Isaac could not be Giotto. He underlined how far the two scenes differed from the rest of the decoration. Angiola Maria Romanini went further in a series of studies between 1983 and 1989. She proposed that the author was Arnolfo di Cambio, the great sculptor and architect. Several scholars had already noticed that the figures of Isaac seem modelled on sculptures in the style of Arnolfo.
+[Hans Belting](/scholars.html#belting-hans) argued in 1977 that the master of Isaac could not be Giotto. He underlined how far the two scenes differed from the rest of the decoration. Angiola Maria Romanini went further in studies published in 1987 and 1989. She proposed that the author was Arnolfo di Cambio, the great sculptor and architect. Several scholars had already noticed that the figures of Isaac seem modelled on sculptures in the style of Arnolfo.
 
 Romanini's thesis was followed by Alessandro Tomei in the *Enciclopedia dell'Arte Medievale*. In his view Arnolfo came to Assisi around 1290, perhaps called by Nicholas IV, and painted the two scenes. The young Giotto would then appear only in the later scenes of the nave and in the vault of the Doctors. Boskovits objected that the sources never mention any painting by Arnolfo. He thought it more likely that the master of Isaac led the works in the following bays and was Giotto himself.
 

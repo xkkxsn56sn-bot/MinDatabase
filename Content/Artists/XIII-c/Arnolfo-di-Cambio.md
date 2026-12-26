@@ -869,7 +869,7 @@ The church of the Benedictine<a href="/endnotes.html#fn-benedictine-order" class
 
 ### Santa Croce
 
-The Franciscan church has a broad nave with polygonal pillars, pointed arches, a gallery on brackets and an open timber roof. Villani gives 3 May 1294 for the foundation; Romanini gives 1294 or 1295. No document names the architect, and Vasari is the source of the attribution. Romanini calls it indisputable, and Poeschke, with Paatz, considers it well founded. When Arnolfo died the east end and the transept were standing. The church was finished in the fifteenth century and consecrated in 1442.
+The Franciscan church has a broad nave with polygonal pillars, pointed arches, a gallery on brackets and an open timber roof. Villani gives 3 May 1294 for the foundation, and the inscription in the church gives 3 May 1295; Romanini gives 1294 or 1295. No document names the architect, and Vasari is the source of the attribution. Romanini calls it indisputable, and Poeschke, with Paatz, considers it well founded. When Arnolfo died the east end and the transept were standing. The church was finished in the fifteenth century and consecrated in 1442.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-29.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-29-zoom.jpg" alt="The interior of a large church, looking down the nave toward the east end. Tall pointed arches on octagonal stone piers line both sides. Above them a walkway runs on brackets along the walls. The open timber roof has painted beams. At the far end, the main chapel has tall stained-glass windows, below a round window. Visitors sit on wooden benches on a red brick floor.">

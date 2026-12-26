@@ -49,8 +49,8 @@ meta:
         value: "Rubeus signs and dates the bronze cup"
       - label: "1278"
         value: "Date of the verse inscription; the fountain completed under the podestà Matteo da Correggio and the capitano del popolo Ermanno da Sassoferrato"
-      - label: "January 1281"
-        value: "Arnolfo di Cambio documented completing the smaller fountain at the foot of the square"
+      - label: "4 February 1281"
+        value: "Perugia pays Arnolfo di Cambio for his work on the smaller fountain at the foot of the square"
       - label: "1308"
         value: "The aqueduct is out of commission; a programme of repair follows"
       - label: "1322"
@@ -1096,7 +1096,7 @@ No discussion of the fountain's authorship can avoid the name of Arnolfo di Camb
 
 The prevailing modern view, however, distinguishes two fountains. Perugia built not one but two public fountains in these years: the great fountain in the piazza, and a second, smaller monument set, as the documents put it, "in pede platee" or "a piè della piazza grande," at the foot of the square in the market area along the axis of the present Corso Vannucci.
 
-It is this second, lesser fountain that the majority of scholars now assign to Arnolfo, who is documented completing it in January 1281; it was subsequently dismembered, and only a few fragments survive, conserved in the Galleria Nazionale dell'Umbria. On this reading, Arnolfo's Perugian work is the lost Fontana Minore, not the Fontana Maggiore, and the 1277 documents concerning him refer to the beginning of his own commission rather than to a role on the great fountain. The biographical entry for Arnolfo in the standard national biographical dictionary treats this Perugian fountain of 1280–81 as his first documented independent work.
+It is this second, lesser fountain that the majority of scholars now assign to Arnolfo, who was paid for his work on it on 4 February 1281; it was subsequently dismembered, and only a few fragments survive, conserved in the Galleria Nazionale dell'Umbria. On this reading, Arnolfo's Perugian work is the lost Fontana Minore, not the Fontana Maggiore, and the 1277 documents concerning him refer to the beginning of his own commission rather than to a role on the great fountain. The biographical entry for Arnolfo in the standard national biographical dictionary treats this Perugian fountain of 1280–81 as his first documented independent work.
 
 The older tradition that entangled Arnolfo with the Fontana Maggiore has a distinguished pedigree — it is reflected in the engraved corpus of the fountain's imagery published in the 1830s — and a minority of scholars have continued to argue for some Arnolfian presence on the great fountain. But the weight of the documentary and stylistic evidence favours the separation of the two enterprises. The prudent formulation is that Arnolfo was in Perugia in these years and made a fountain there, that this was in all probability the smaller, now-lost fountain at the foot of the square, and that his hand on the Fontana Maggiore remains unproven.
 

@@ -311,7 +311,7 @@ The individual subjects of these three (originally five) scenes are not securely
 
 - The loggia: the effigy and the curtain-bearing angels
 
-Above a dentilled cornice rises the funerary chamber proper: a loggia of six spiral (salomonic) colonnettes with foliate capitals, carrying small round arches. Behind them the archbishop lies in effigy on his bier, in full pontificals. At either end stands a monumental angel drawing back a curtain (*angelo reggicortina*), the drapery swagged across the front of the loggia and gathered in the angels' hands. This is the decisive typological borrowing. The figures drawing back the curtains come from the wall tombs of [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html), where they are clerics; [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) turned them into angels and made the curtain-parting angel a hallmark of Tuscan tombs. Its presence here places the Saltarelli tomb squarely in the mainstream of Tuscan sepulchral design of the previous generation. The gesture is not decorative — it is an unveiling. The dead man is shown to us.
+Above a dentilled cornice rises the funerary chamber proper: a loggia of six spiral (salomonic) colonnettes with foliate capitals, carrying small round arches. Behind them the archbishop lies in effigy on his bier, in full pontificals. At either end stands a monumental angel drawing back a curtain (*angelo reggicortina*), the drapery swagged across the front of the loggia and gathered in the angels' hands. This is the decisive typological borrowing. The figures who hold the curtains come from the wall tombs of [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html). In the monument of Cardinal de Braye at Orvieto they are clerics, and scholars differ on whether they open or close the curtain; [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) turned them into angels and made the curtain-parting angel a hallmark of Tuscan tombs. Its presence here places the Saltarelli tomb squarely in the mainstream of Tuscan sepulchral design of the previous generation. The gesture is not decorative — it is an unveiling. The dead man is shown to us.
 
 - The zoccolo: the soul carried to heaven, flanked by two saints
 
@@ -403,7 +403,7 @@ The modern attribution begins with [Schmarsow](/scholars.html#schmarsow-august) 
 
 Reparata is a virgin martyr of Caesarea in Palestine, said to have suffered under the persecution of Decius (c. 250). Her *passio* is late and historically unreliable; nothing about her can be recovered as fact.
 
-Her Florentine importance is a separate matter and is real. She was venerated in the city from the fifth century, and the first cathedral bore her name — Santa Reparata, on whose foundations Arnolfo's Santa Maria del Fiore was raised. The 1330 rediscovery of San Zanobi's relics beneath the old church gave fresh impetus to the new cathedral's construction, and it was into this campaign that Andrea was drawn.
+Her Florentine importance is a separate matter and is real. She was venerated in the city from the fifth century, and the first cathedral bore her name — Santa Reparata, which Arnolfo's Santa Maria del Fiore was built to replace. The 1330 rediscovery of San Zanobi's relics beneath the old church gave fresh impetus to the new cathedral's construction, and it was into this campaign that Andrea was drawn.
 
 The legend explains why a small marble Reparata was commissioned for a prominent place in the new cathedral. It does not tell us anything about the fifth century.
 
