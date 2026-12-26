@@ -37,7 +37,7 @@ meta:
         value: "The painted cross for Santi Giovanni e Paolo, signed and dated"
       - label: "c. 1180–1190"
         value: "The Mourning Virgin, fragment of a painted cross, now Baltimore, Walters Art Museum"
-      - label: "1887"
+      - label: "1876 or 1887"
         value: "The cross moved from Santi Giovanni e Paolo to the cathedral of Spoleto"
       - label: "1961"
         value: "The fresco of the martyrdom of the titular saints detached from the crypt; now in the Museo Nazionale del Ducato di Spoleto"
@@ -46,7 +46,7 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "Painted cross, signed and dated 1187 - Spoleto, cathedral, first chapel on the left"
+      - "Painted cross, signed and dated 1187 - Spoleto, cathedral, left aisle"
       - "Martyrdom of Saints John and Paul, detached fresco, 168 × 238 cm - Spoleto, Museo Nazionale del Ducato"
       - "The Mourning Virgin, tempera and gold on parchment on panel, 84.5 × 24.5 cm (painted surface) - Baltimore, Walters Art Museum, 37.1155"
       - "Head of the Virgin from a Maestà, tempera on panel, 32.5 × 35.5 cm - Milan, Pinacoteca di Brera, inv. 7412"
@@ -112,7 +112,7 @@ scholars:
 
 *Alberto* is known from a signature and a date. At the foot of the painted cross that once hung in the church of Santi Giovanni e Paolo in Spoleto, and now hangs in the cathedral of the city, an inscription records the year 1187 and the name of the painter. It is the earliest signed and dated painting in Umbria, and one of the few twelfth-century painted crosses in Italy that carry both a name and a date.
 
-The inscription is damaged. The nineteenth-century historian of Spoleto Achille Sansi read it in 1869 as *A. D. MCLXXXVII … Opus Alberto Sotii*, and the painter has been called Alberto Sotio, Sozio or Sotii ever since. Only the first letters of the surname survive with certainty, and [Cochetti Pratesi](/scholars.html#cochetti-pratesi-lorenza), in the *Enciclopedia dell'Arte Medievale* (1991), notes that the traditional completion Sotio is now rejected. The name used here, Alberto Sozio, is a convention, kept because it is the one under which the painter is best known.
+The inscription is damaged. The nineteenth-century historian of Spoleto Achille Sansi read it in 1869 as *A. D. MCLXXXVII … Opus Alberto Sotii*, and the painter has been called Alberto Sotio, Sozio or Sotii ever since. Only the first letters of the surname survive with certainty, and [Cochetti Pratesi](/scholars.html#cochetti-pratesi-lorenza), in the *Enciclopedia dell'Arte Medievale* (1991), notes that the traditional completion Sotio is now rejected. The national catalogue raises another doubt: the text has "Alberto", not "Alberti", and may name the person for whom the cross was made. The name used here, Alberto Sozio, is a convention, kept because it is the one under which the painter is best known.
 
 Nothing else is documented. No record names his parents, his birthplace, his master, his workshop or his death. His date of birth, his training and his journeys are unknown, and no contract or payment in his name survives.
 
@@ -140,7 +140,7 @@ In the cimasa Christ ascends in a blue mandorla, carried by angels, while other 
 
 At the foot of the cross, below the footrest, a small image has been read as the skull of Adam, buried according to tradition beneath the place of the Crucifixion. Below it run the two lines of the inscription with the date and the name of the painter. The inscription, placed where the viewer's eye ends, gives the cross its documentary value.
 
-The cross was painted for the church of Santi Giovanni e Paolo, consecrated in 1174, and remained there until 1887, when it was moved to the cathedral of Spoleto. It now hangs in the first chapel on the left of the cathedral. It was restored in the early 1980s; the restoration was reported by Virilli and the cross studied by Benazzi in the catalogue of the exhibition *Quando Spoleto era romanica* (1984).
+The cross was painted for the church of Santi Giovanni e Paolo, consecrated in 1174. The *Enciclopedia dell'Arte Medievale* gives this year in its section on painting and 1172 in its section on architecture. The cross remained there until the nineteenth century, when it was moved to the cathedral of Spoleto. The national catalogue dates the move to 1876, *Key to Umbria* to 1887. It was kept in the Chapel of the Relics until 1984, and then at the beginning of the left aisle, according to the national catalogue. It was restored in the early 1980s; the restoration was reported by Virilli and the cross studied by Benazzi in the catalogue of the exhibition *Quando Spoleto era romanica* (1984).
 
 Cochetti Pratesi described the style of the cross as combining elements derived from Lazio, in the figures of Christ and the Virgin, with features of late Comnenian Byzantine painting, and noted close parallels with the mosaics of Monreale in Sicily. The angular, sharp-edged drapery with curling hems, visible in the mourners and the angels of the cimasa, is the most characteristic mark of the painter's hand.
 
@@ -243,7 +243,7 @@ For the reader, the works themselves remain the best introduction to the painter
   <figcaption>Alberto Sozio, painted cross, signed and dated 1187, tempera on parchment laid on panel. Spoleto, cathedral of Santa Maria Assunta, from the church of Santi Giovanni e Paolo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The cross of Spoleto is Alberto's signed work and the basis of his catalogue. It was painted for the church of Santi Giovanni e Paolo, signed and dated in 1187, and moved to the cathedral of Spoleto in 1887. It hangs in the first chapel on the left of the cathedral.
+The cross of Spoleto carries the name of Alberto, usually read as his signature, and is the basis of his catalogue. It was painted for the church of Santi Giovanni e Paolo, dated 1187, and moved to the cathedral of Spoleto in 1876 or 1887. The national catalogue records it at the beginning of the left aisle.
 
 The photograph shows the cross against a dark background. The painted surface is surrounded by bare wood, darkened with age and studded with the heads of iron nails, which once held the parchment and the frame. At the ends of the crossbar the painting is largely lost, and the bare wood shows through.
 
@@ -274,7 +274,7 @@ Above the doorway, under a small wooden canopy, a faded fresco shows standing fi
 
 The church is built over an older crypt, dating from the eleventh century and originally a separate church on Roman foundations. In the crypt Alberto painted the martyrdom of the titular saints, detached in 1961 and now in the Museo Nazionale del Ducato.
 
-The upper church, built in the twelfth century, received the cross of 1187. The cross stood in the church for seven centuries, until its transfer to the cathedral in 1887, and the church was the setting for which Alberto conceived it.
+The upper church, built in the twelfth century, received the cross of 1187. The cross stood in the church for seven centuries, until its transfer to the cathedral in 1876 or 1887, and the church was the setting for which Alberto conceived it.
 
 The walls of the upper church preserve the fresco of Thomas Becket, fragments of saints attributed to a follower of Alberto, a Madonna della Cintola and a Crucifixion of the fourteenth century, frescoes by the Maestro di Eggi dated 1445, and sixteenth-century paintings in the presbytery.
 

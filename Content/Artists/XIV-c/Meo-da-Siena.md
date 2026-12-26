@@ -267,7 +267,7 @@ The Maestro dei Dossali di Montelabate and the Maestro dei Dossali di Subiaco st
 
 The connection with illumination is close. The *Enciclopedia dell'Arte Medievale* notes that one of the illuminators of the choir books of the cathedral of San Lorenzo, who drew simplified formulas from the Assisi painters, has been confused with Meo himself.
 
-Other Perugian painters of the period, such as the [Maestro della Maestà delle Volte](/Content/Artists/XIV-c/Maestro-della-Maesta-delle-Volte.html) and the [Maestro della Madonna di Perugia](/Content/Artists/XIV-c/Maestro-della-Madonna-di-Perugia.html), were more vividly descriptive and less bound to rule. Beside them, Meo represented the prestigious imported norm.
+Antonino Caleca describes the many local painters of Perugia in this period as less academic and more vividly descriptive. Among them were the [Maestro della Maestà delle Volte](/Content/Artists/XIV-c/Maestro-della-Maesta-delle-Volte.html) and the [Maestro della Madonna di Perugia](/Content/Artists/XIV-c/Maestro-della-Madonna-di-Perugia.html). Beside them, Meo represented the prestigious imported norm.
 
 No document names an assistant of Meo, and no contract shows how his workshop was organised. The workshop is inferred from the quantity of production, from the repetition of types already visible in the signed polyptych and from the many works catalogued as by his followers.
 

@@ -376,7 +376,7 @@ Meo da Siena is the third name in this group. Perkins and Weigelt thought the ma
 
 The church of the Maestà delle Volte stands near the Piazza IV Novembre in Perugia. Its present façade is of a later period. The fresco of the Maestà gives its master his name. The church is close to the Palazzo dei Priori, where the Galleria Nazionale is housed.
 
-The photograph of Marino's Maestà is by Björn Goldecker and is used by permission, as on the page for Marino. The photograph of the church is by Accurimbono on Wikimedia Commons. An old photograph of the fresco, by Anderson, is reproduced on the page on the Maestro della Maestà delle Volte, which gives more details.
+The photograph of Marino's Maestà is by Sailko on Wikimedia Commons. The photograph of the church is by Accurimbono, also on Wikimedia Commons. An old photograph of the fresco, by Anderson, is reproduced on the page on the Maestro della Maestà delle Volte, which gives more details.
 
 ### The Galleria Nazionale dell'Umbria
 

@@ -57,7 +57,7 @@ meta:
       - "The Temptation of Eve, fragment of the lintel of the north portal, Autun, Musée Rolin"
       - "Historiated capitals of the nave and choir, several now in the salle capitulaire: the Dream of the Magi, the Adoration of the Magi, the Flight into Egypt, the Suicide of Judas, the Triumph of the Virtues over the Vices"
       - "The Death of Cain, historiated capital, Cathedral of Saint-Lazare, Autun"
-      - "God's Reproach of Adam, historiated capital, Cathedral of Saint-Lazare, Autun (salle capitulaire)"
+      - "God Speaking to Cain, historiated capital, Cathedral of Saint-Lazare, Autun (salle capitulaire)"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
@@ -257,16 +257,16 @@ A further and much-discussed strand of interpretation, developed by Seidel among
 
 ## Narrative in Stone: The Historiated Capitals of Saint-Lazare
 
-### God's Reproach of Adam
+### God Speaking to Cain
 
 <figure>
-  <img src="/Images/Gislebertus/gislebertus-08.jpg" alt="God's Reproach of Adam">
-  <figcaption>God's Reproach of Adam, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_chapiteau_4.jpg">Christophe.Finot</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0/">CC BY-SA 1.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Gislebertus/gislebertus-08.jpg" alt="Capital with two figures among leaves. On the left stands God with a cross in his halo and a long robe. On the right a man in a short tunic has one hand on his hip and holds a club that rests on the ground. A slender tree with fruit rises between them.">
+  <figcaption>God Speaking to Cain, historiated capital in Autun limestone, 1125–1130, Cathedral of Saint-Lazare, Autun (salle capitulaire). Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_chapiteau_4.jpg">Christophe.Finot</a>, <a href="https://creativecommons.org/licenses/by-sa/1.0/">CC BY-SA 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The capital retains the Corinthian-derived architecture typical of the Autun workshop: large acanthus volutes unfurl at the upper corners, while slender fluted stems rise from the base to frame the figural scene, so that the sacred narrative appears to grow organically out of the vegetal order of the capital itself. At the left stands the Creator, identified by a cruciform nimbus whose segments are enlivened with delicately incised ornament — a decorative refinement characteristic of the finest Autun carving.
 
-Draped in long, close-pleated robes whose parallel folds fall in the nervous linear rhythms of Burgundian Romanesque, he leans slightly forward and extends his right hand toward the newly formed man in a gesture at once of command and of animation. Adam, nude to the waist, stands at the right in a subtly contrapposto-like sway, his head inclined toward his Maker, one hand drawn to his body in a gesture of nascent self-awareness. Between the two figures rises a slim tree crowned by a cluster of fruit — an anticipation, perhaps, of the Tree of Knowledge and of the drama to come. The dialogue of gazes and hands across the intervening stem gives the scene its quiet dramatic tension, condensing the mystery of creation into two figures and a tree.
+Draped in long, close-pleated robes whose parallel folds fall in the nervous linear rhythms of Burgundian Romanesque, he leans slightly forward and extends his hands toward the man in front of him. Denis Grivot and George Zarnecki identified this man as Cain, at the moment when God asks him where his brother Abel is. Cain wears a short tunic and stands defiantly, one hand on his hip and a club in the other. Round the angle of the capital, not visible in this photograph, the body of Abel lies hidden in the foliage. Between the two figures rises a slim tree crowned by a cluster of fruit. The dialogue of gazes and hands across the intervening stem gives the scene its quiet dramatic tension.
 
 ### The Death of Cain
 

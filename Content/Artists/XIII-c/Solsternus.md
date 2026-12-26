@@ -31,7 +31,7 @@ meta:
       - label: "1155"
         value: "Spoleto destroyed by Frederick Barbarossa"
       - label: "c. 1178"
-        value: "After the peace of 1177, Bishop Transarico moves to San Gregorio Maggiore so that the old bishop's palace can be demolished for the new cathedral"
+        value: "According to Key to Umbria, after the peace of 1177 Bishop Transarico moves to San Gregorio Maggiore so that the old bishop's palace can be demolished for the new cathedral"
       - label: "1198"
         value: "Innocent III consecrates the cathedral, perhaps still incomplete (an altar, in some accounts), and asserts papal sovereignty over the city"
       - label: "1207"
@@ -112,7 +112,7 @@ When the mosaic was set up, Spoleto was recovering from catastrophe and redefini
 
 The destruction of 1155 struck the area of the cathedral directly. Barbarossa's biographer describes the highest part of the city, which the imperial troops stormed, as lying opposite the principal church, the seat of the bishop, and the episcopal complex was very probably badly damaged. Frederick is said to have left the city the next morning because of the stench of fire and of the dead. In the two decades that followed, a series of bishops of imperial obedience held the see during the schism, and the cathedral and the bishop's palace probably remained in ruins.
 
-Recovery began with the peace of Venice of 1177 between Frederick and Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>3</sup></a>, who invested a new bishop, Transarico. Around 1178 Transarico moved his residence to San Gregorio Maggiore so that the old bishop's palace could be pulled down to make room for a new cathedral. The building on which Solsternus worked was thus begun about thirty years before the mosaic.
+Recovery began with the peace of Venice of 1177 between Frederick and Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>3</sup></a>. The website *Key to Umbria* says that the pope invested a new bishop, Transarico, and that around 1178 Transarico moved his residence to San Gregorio Maggiore so that the old bishop's palace could be pulled down to make room for a new cathedral. If this is right, the building on which Solsternus worked was begun about thirty years before the mosaic.
 
 The papal takeover of 1198 was a matter of rapid political action. Elected after the death of Henry VI, Innocent III called Duke Conrad of Spoleto to Narni and obtained his submission, then travelled through the duchy, receiving at Spoleto the submission of Terni and Norcia. The commune was meanwhile extending its own power: it fought a war with Foligno in 1200–1201, and a podestà of Spoleto is first recorded in 1201, when Norcia accepted the city's protection. The mosaic of 1207 therefore belongs to a city that was both newly papal and an expanding commune.
 
@@ -262,7 +262,7 @@ In Umbria figurative wall mosaic was not a local tradition. Before 1207 the regi
 
 ## Restoration History and Conservation
 
-The physical history of the mosaic is known only in outline. According to the diocesan publication, the mosaic, which measures about thirty-two square metres, has undergone several restorations, and in one of the last, in 1927, the head of Saint John was almost completely remade. A local account counts five restorations, the last in 1976 by the Coo.Be.C., and attributes the remaking of the lost head of Saint John in 1927 to the Opificio delle Pietre Dure of Florence.
+The physical history of the mosaic is known only in outline. Pietro Fontana wrote in 1848 that unskilled mosaicists had damaged the work, above all the faces. Pope Leo XII, who reigned from 1823 to 1829, sent mosaicists from Rome, who improved the draperies but could do little for the faces. According to the diocesan publication, the mosaic, which measures about thirty-two square metres, has undergone several restorations, and in one of the last, in 1927, the head of Saint John was almost completely remade. A local account counts five restorations, the last in 1976 by the Coo.Be.C., and attributes the remaking of the lost head of Saint John in 1927 to the Opificio delle Pietre Dure of Florence.
 
 These accounts agree on the two dates and on the remaking of the saint's head; they differ on whether the head was remade almost completely or completely, and only one names the Opificio and the firm responsible in 1976. The cathedral was the subject of major studies and works after the earthquake of 1997 in Umbria and the Marche, and the monograph of 2002 was produced in that context, but whether the mosaic itself was treated in the campaign that followed has not been established.
 

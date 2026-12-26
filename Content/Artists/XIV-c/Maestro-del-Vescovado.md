@@ -32,7 +32,7 @@ meta:
       - label: "21 October 1328"
         value: "His body and that of Bishop Guido Tarlati reach Arezzo"
       - label: "28 January 1334"
-        value: "Contract between the agent of Roberto Tarlati, brother of Ciuccio, and the sculptor Giovanni d'Agostino for the marble chapel"
+        value: "Contract between the agent of Roberto Tarlati, brother of Ciuccio, and the sculptor Giovanni di Agostino for the marble chapel"
       - label: "About 1334"
         value: "Frescoes of the chapel (Bartalini)"
       - label: "November 1341"
@@ -70,7 +70,7 @@ meta:
   - title: "PATRONAGE AND SETTING"
     list:
       - "Roberto Tarlati ordered the marble chapel in memory of his brother Ciuccio, who kneels in armour at the foot of the cross"
-      - "Giovanni d'Agostino made the marble structure and its sculptures"
+      - "Giovanni di Agostino made the marble structure and its sculptures"
       - "Three attributed works are in the Dominican church of Arezzo and one in the Franciscan church"
 
   - title: "RECEPTION AND LEGACY"
@@ -116,22 +116,22 @@ All the works given to him are attributions, and this is true also of the fresco
 
 ## The Tarlati and the chapel
 
-Ciuccio di Vanni Tarlati belonged to the lords of Pietramala, the family that led the Ghibelline party in Arezzo. He was a military commander and a cousin of Guido Tarlati<a href="/endnotes.html#fn-guido-tarlati" class="footnote"><sup>1</sup></a>, bishop and lord of the city. He died in September 1327 under the walls of Pisa, while Louis of Bavaria was besieging the city. Guido died a few weeks later. The *Annales Arretinorum* record that the two bodies reached Arezzo on 21 October 1328, with great honour (cited by Bartalini).
+Ciuccio di Vanni Tarlati<a href="/endnotes.html#fn-ciuccio-tarlati" class="footnote"><sup>1</sup></a> belonged to the lords of Pietramala, the family that led the Ghibelline party in Arezzo. He was a military commander and a cousin of Guido Tarlati<a href="/endnotes.html#fn-guido-tarlati" class="footnote"><sup>2</sup></a>, bishop and lord of the city. He died in September 1327 under the walls of Pisa, while Louis of Bavaria was besieging the city. Guido died a few weeks later. The *Annales Arretinorum* record that the two bodies reached Arezzo on 21 October 1328, with great honour (cited by Bartalini).
 
-The chapel was ordered by Ciuccio's brother, the knight Roberto Tarlati. On 28 January 1334 his agent, Cecco di Rinuccio, made a contract with the Sienese sculptor [Giovanni d'Agostino](/Content/Artists/XIV-c/Giovanni-di-Agostino.html). Bartalini printed the Latin text in 2011. The sculptor promised to build a chapel of good marble in the cathedral by 1 July. It was to be as wide, as high and as beautiful as the chapel of the sons of Ghino in the Pieve of Santa Maria, with all the figures and sculptures found there. [Agostino di Giovanni](/Content/Artists/XIV-c/Agostino-di-Giovanni.html) and his son Giovanni had made that model in 1332.
+The chapel was ordered by Ciuccio's brother, the knight Roberto Tarlati. On 28 January 1334 his agent, Cecco di Rinuccio, made a contract with the Sienese sculptor [Giovanni di Agostino](/Content/Artists/XIV-c/Giovanni-di-Agostino.html). Bartalini printed the Latin text in 2011. The sculptor promised to build a chapel of good marble in the cathedral by 1 July. It was to be as wide, as high and as beautiful as the chapel of the sons of Ghino in the Pieve of Santa Maria, with all the figures and sculptures found there. [Agostino di Giovanni](/Content/Artists/XIV-c/Agostino-di-Giovanni.html) and his son Giovanni had made that model in 1332.
 
-The price was fifty-five gold florins<a href="/endnotes.html#fn-gold-florin" class="footnote"><sup>2</sup></a>. Giovanni declared that he had received eighteen of them, and the rest was to be paid at dates still to be fixed. The contract states that he did not have to make the altar, and the present altar is later. Paola Vitolo (2020) sees the sculptor as the contractor for the whole work, in which the painter was also involved. In her view the painter's fee cannot be separated from the total.
+The price was fifty-five gold florins<a href="/endnotes.html#fn-gold-florin" class="footnote"><sup>3</sup></a>. Giovanni declared that he had received eighteen of them, and the rest was to be paid at dates still to be fixed. The contract states that he did not have to make the altar, and the present altar is later. Paola Vitolo (2020) sees the sculptor as the contractor for the whole work, in which the painter was also involved. In her view the painter's fee cannot be separated from the total.
 
 <figure>
   <img src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-05.jpg" data-zoom-src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-05-zoom.jpg" alt="Tall marble canopy against the stone wall of a church, with two columns, a round arch and a low gable with carved figures. It frames a painted Crucifixion. In front stands a carved marble sarcophagus on a high inscribed base, with a chair on each side.">
-  <figcaption>Giovanni d'Agostino and Maestro del Vescovado (attributed), Tarlati chapel, marble and fresco, 1334 and about 1334. Arezzo, cathedral, right aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_di_ciuccio_tarlati,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Giovanni di Agostino and Maestro del Vescovado (attributed), Tarlati chapel, marble and fresco, 1334 and about 1334. Arezzo, cathedral, right aisle. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_di_ciuccio_tarlati,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The chapel stands against the wall of the right aisle, in the penultimate bay. It is about five metres wide and projects 122 centimetres. Two octagonal columns carry an arch and a low gable. The capitals bear the Tarlati arms, six white dice on blue under the imperial eagle. Statues of the Archangel Gabriel and the Virgin of the Annunciation stand above them. In the gable Christ appears in glory between two angels, with a seraph above.
 
 <figure>
   <img src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-06.jpg" data-zoom-src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-06-zoom.jpg" alt="Upper part of the marble chapel seen from below. In the gable Christ sits in a lobed frame between two angels. Statues of the angel Gabriel and the Virgin stand on the capitals, which bear shields. Under the arch are saints in medallions and the upper part of the painted Crucifixion.">
-  <figcaption>Giovanni d'Agostino, gable with Christ in glory and statues of the Annunciation, marble, 1334, with frescoes by the Maestro del Vescovado (attributed). Arezzo, cathedral, Tarlati chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arezzo_Cattedrale_dei_Santi_Donato_e_Pietro_Interno_Navata_Cappella_di_Ciuto_Tarlati_3.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Giovanni di Agostino, gable with Christ in glory and statues of the Annunciation, marble, 1334, with frescoes by the Maestro del Vescovado (attributed). Arezzo, cathedral, Tarlati chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arezzo_Cattedrale_dei_Santi_Donato_e_Pietro_Interno_Navata_Cappella_di_Ciuto_Tarlati_3.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 An early Christian sarcophagus now stands in front of the painted wall and hides the lowest part of the fresco.
@@ -145,7 +145,7 @@ An early Christian sarcophagus now stands in front of the painted wall and hides
 
 ### The Crucifixion
 
-The fresco fills the wall under the arch. Christ hangs on a tall cross against a blue ground, his feet fixed with a single nail. The red panel above him reads IHS NAZARENUS REX IUDEORUM. On the left stand the Archangel Michael, with the point of his sword on the ground, and the Virgin, with her hands crossed on her breast. On the right stand Saint John the Evangelist, resting his cheek on his hand, and Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>3</sup></a>, who raises his right hand and holds a red book. A small wound is visible on the hand that holds the book.
+The fresco fills the wall under the arch. Christ hangs on a tall cross against a blue ground, his feet fixed with a single nail. The red panel above him reads IHS NAZARENUS REX IUDEORUM. On the left stand the Archangel Michael, with the point of his sword on the ground, and the Virgin, with her hands crossed on her breast. On the right stand Saint John the Evangelist, resting his cheek on his hand, and Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>4</sup></a>, who raises his right hand and holds a red book. A small wound is visible on the hand that holds the book.
 
 <figure>
   <img src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-10.jpg" alt="On the left the Archangel Michael, with fair hair, pink wings, a blue mantle over a pink tunic and red leggings, rests both hands on a sword that points to the ground. On the right the Virgin, wrapped in a dark mantle, bows her head and crosses her hands on her breast.">
@@ -236,7 +236,7 @@ A full-length saint stands on each of the narrow side walls, under a painted Got
 
 ### Programme and date
 
-Bartalini reads the sculptures and the frescoes as one programme. The Annunciation is the beginning of salvation, the Crucifixion is its centre, and the Christ in the gable is the one who will return as judge. The saints pray for the dead man, and Michael guides souls after death. The chapel was a foundation for the soul of Ciuccio, and in this reading the painting and the marble were planned together. The article on Giovanni d'Agostino in the *Dizionario Biografico degli Italiani* suggests a more practical reason for the large share of painting: it presumably kept the cost down.
+Bartalini reads the sculptures and the frescoes as one programme. The Annunciation is the beginning of salvation, the Crucifixion is its centre, and the Christ in the gable is the one who will return as judge. The saints pray for the dead man, and Michael guides souls after death. The chapel was a foundation for the soul of Ciuccio, and in this reading the painting and the marble were planned together. The article on Giovanni di Agostino in the *Dizionario Biografico degli Italiani* suggests a more practical reason for the large share of painting: it presumably kept the cost down.
 
 The contract gives a date for the marble, not for the frescoes. For Bartalini, however, the two cannot be far apart, and he dates the painting to about 1334. He adds a political argument. The Tarlati were driven out of Arezzo in November 1341, and he takes that year as the latest possible date for any work that the family ordered in the city. The Pasqui (1880) had already argued on historical grounds that the Crucifixion existed in 1343, and [Pier Paolo Donati](/scholars.html#donati-pier-paolo) (1966) agreed with them (both cited in the national catalogue). The catalogue itself gives the wider date 1300–1349.
 
@@ -258,7 +258,7 @@ Scholars have compared the master with both Sienese and Florentine painting. Bar
 
 ### The triptych in San Domenico
 
-The triptych shows Saint Michael between Saints Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>4</sup></a> and Paul, on a gold ground. Michael wears dark armour and a pink mantle, and drives his lance into a dragon under his feet. Dominic holds a lily and a red book. Paul holds a sword and another red book. Four small medallions are set between the arches. The two in the middle show the Annunciation. The outer two show Dominican saints, whom the national catalogue names as [Peter of Verona](/Content/Saints/Saint-Peter-of-Verona.html) and Thomas Aquinas<a href="/endnotes.html#fn-thomas-aquinas" class="footnote"><sup>5</sup></a>. The saint on the right holds a scroll with the beginning of Proverbs 8:7, *Veritatem meditabitur*.
+The triptych shows Saint Michael between Saints Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>5</sup></a> and Paul, on a gold ground. Michael wears dark armour and a pink mantle, and drives his lance into a dragon under his feet. Dominic holds a lily and a red book. Paul holds a sword and another red book. Four small medallions are set between the arches. The two in the middle show the Annunciation. The outer two show Dominican saints, whom the national catalogue names as [Peter of Verona](/Content/Saints/Saint-Peter-of-Verona.html) and Thomas Aquinas<a href="/endnotes.html#fn-thomas-aquinas" class="footnote"><sup>6</sup></a>. The saint on the right holds a scroll with the beginning of Proverbs 8:7, *Veritatem meditabitur*.
 
 <figure>
   <img src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-02.jpg" data-zoom-src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-02-zoom.jpg" alt="Triptych with three saints standing under pointed arches on a gold ground. On the left Saint Dominic, in a black mantle over a white habit, holds a lily and a red book. In the centre the Archangel Michael, in dark armour and a pink mantle, drives a lance into a dragon. On the right Saint Paul, bearded, in green and mauve, holds a sword and a red book. Four small medallions show the Annunciation and two Dominican saints.">

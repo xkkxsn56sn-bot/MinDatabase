@@ -26,7 +26,7 @@ meta:
       - "The documentary surname is de Equis (degli Equi); de' Cavalli, found in older literature, is an Italian translation and not a form found in the records"
       - "No source gives the cause of death; the plague of 1361 is a conjecture"
       - "Balduccio di Francesco (contracts of 1353 and 1357) is the only assistant named in the documents; no work is securely identified as his"
-      - "Andrea di Deolao de' Bruni, named by the Dizionario Biografico as his principal follower, is a different person from the painter and illuminator Andrea de' Bartoli"
+      - "Andrea di Deolao de' Bruni, named by the Dizionario Biografico among his principal followers, is a different person from the painter and illuminator Andrea de' Bartoli"
       - "That he trained as an illuminator has no documentary or securely attributed basis"
       - "No document names his master or connects him with the Commune of Bologna, the Pepoli or the papal legates"
       - "The archival record is taken from the Dizionario Biografico degli Italiani (2020), with the archival publications it cites, and the Enciclopedia dell'Arte Medievale (2000)"
@@ -50,7 +50,7 @@ meta:
       - label: "28 June 1348 – 4 October 1349"
         value: "Witness of a will in San Francesco at Udine; payments of 1348 and of 4 October 1349 for the chapel of San Nicolò dei Fabbri in Udine Cathedral"
       - label: "1351"
-        value: "Date read in the inscription of the Pomposa apse, accepted by the Dizionario Biografico only if the inscription is authentic"
+        value: "Date read in the inscription of the Pomposa apse, accepted by the Dizionario Biografico if the inscription is authentic, with support from the style"
       - label: "6 July 1353"
         value: "Contract with Raniero Ghisilieri, prior of San Salvatore, for the polyptych of the altar of Saint Thomas Becket, with an advance of 100 lire"
       - label: "3 October 1353"
@@ -85,7 +85,7 @@ meta:
       - "Stories of Saint Maurelius, Ferrara, Museo di Casa Romei: attributed on their discovery in 1949 and supported by later studies, judged by others too damaged or too weak"
       - "Udine, high chapel of the cathedral: fragments given to Vitale on stylistic grounds, the lost scenes known through the copy at Spilimbergo; the extent of his own hand is argued"
       - "Mezzaratta: the Descent into Limbo and the Baptism depend on a reconstruction of his involvement; Benati adds work in the apse and a return after an interval"
-      - "Pomposa: the middle band and the Eustace stories are uneven, with assistants working to his designs; the nave cycles are attributed to painters of his circle"
+      - "Pomposa: the middle band and the Eustace stories are uneven, with assistants working to his designs; the nave cycles are attributed to painters of his circle, and by the Fondazione Zeri to Andrea de' Bruni"
       - "Edinburgh–Florence diptych: the design is given to Vitale with an assistant, Simone di Filippo being the name most often proposed (Enciclopedia dell'Arte Medievale)"
       - "Head of Christ, San Martino Maggiore: attributed by Gnudi (1962)"
       - "Viterbo panel: the sponsoring figure is a holy pope in the Fondazione Federico Zeri entry, a holy bishop in another proposal; the cardinal is unnamed"
@@ -220,7 +220,7 @@ The semidome shows Christ blessing, enthroned in a mandorla and surrounded by an
 
 The programme combines three themes. The semidome is a Last Judgement in compressed form: Christ in glory, the Virgin as intercessor, Michael with the scales. The middle band sets the authority of Scripture and of the Fathers beneath it. The Eustace legend at eye level offers the monks and the faithful a narrative of conversion, loss and restoration. Why Eustace should occupy the apse of Pomposa has not been fully explained; the choice is usually connected with a relic or an altar dedication in the abbey, but no document has been published that settles it.
 
-The year 1351 is read in an inscription in the apse. The inscription is damaged, and the *Dizionario Biografico* accepts the date only on condition that it is authentic. If it is, the apse follows Vitale's return from Udine and precedes the San Salvatore contract by two years, a placement that most scholars find compatible with the style of the semidome.
+The year 1351 is read in an inscription in the apse. The inscription is damaged. The *Dizionario Biografico* gives the date on condition that the inscription is authentic, but adds that the style, close to Udine and to the polyptych of San Salvatore, allows it to be accepted. If it is, the apse follows Vitale's return from Udine and precedes the San Salvatore contract by two years, a placement that most scholars find compatible with the style of the semidome.
 
 The hand of Vitale is most evident in the semidome. The middle band and the Eustace stories are more uneven, and most scholars recognise assistants working to his designs. For that reason the Eustace scenes are credited here to Vitale da Bologna and workshop, unless a specific study assigns a scene to the master. [Benati](/scholars.html#benati-daniele)'s essay of 2017 on the fourteenth-century painters and programmes at Pomposa is the current reference for these distinctions.
 
@@ -846,7 +846,7 @@ Vitale is often called the founder of a Bolognese school. The phrase is fair if 
 
 That assistant is Balduccio di Francesco, whose contracts of 1353 and 1357 appear among the documents above. No work has been securely identified as his; the contract of 1353 is nonetheless the first proof that Vitale ran a workshop with assistants under contract, at the time of the San Salvatore polyptych.
 
-The uneven quality of Pomposa, Udine and the later parts of Mezzaratta shows that Vitale worked with collaborators from the 1340s, and two names recur. The first is Simone di Filippo, called Simone dei Crocifissi, who worked at Mezzaratta and is the assistant proposed for the Edinburgh–Florence diptych. He became the leading Bolognese painter of the following generation; that he trained with Vitale is a reasonable inference from this collaboration, not a documented fact. The second is Andrea di Deolao de' Bruni, whom the *Dizionario Biografico* names as Vitale's principal follower. He is a different person from the painter and illuminator [Andrea de' Bartoli](/Content/Artists/XIV-c/Andrea-de-Bartoli.html); the two are sometimes confused, and both are called "Andrea da Bologna" in the older literature.
+The uneven quality of Pomposa, Udine and the later parts of Mezzaratta shows that Vitale worked with collaborators from the 1340s, and two names recur. The first is Simone di Filippo, called Simone dei Crocifissi, who worked at Mezzaratta and is the assistant proposed for the Edinburgh–Florence diptych. He became the leading Bolognese painter of the following generation; that he trained with Vitale is a reasonable inference from this collaboration, not a documented fact. The second is Andrea di Deolao de' Bruni, whom the *Dizionario Biografico* names among Vitale's principal followers. He is a different person from the painter and illuminator [Andrea de' Bartoli](/Content/Artists/XIV-c/Andrea-de-Bartoli.html); the two are sometimes confused, and both are called "Andrea da Bologna" in the older literature.
 
 Other painters of the next generation are linked to Vitale only by the general debt of Bolognese painting to his example: [Dalmasio degli Scannabecchi](/Content/Artists/XIV-c/Dalmasio-degli-Scannabecchi.html) and his son [Lippo di Dalmasio](/Content/Artists/XIV-c/Lippo-di-Dalmasio-degli-Scannabecchi.html), though no document connects Dalmasio with Vitale's workshop; [Nicolò di Giacomo](/Content/Artists/XIV-c/Nicolò-di-Giacomo.html), the city's leading illuminator in the second half of the century, whose figures are often described as Vitalesque; and Jacopo Avanzi and Jacopo di Paolo, who worked at Mezzaratta in a later phase and carried a "neo-Vitalesque" manner into the 1370s and beyond. The relationships among these painters are treated in their own entries.
 

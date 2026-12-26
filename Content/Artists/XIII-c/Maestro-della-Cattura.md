@@ -149,7 +149,7 @@ On 14 and 15 May 1288 the pope again allowed the friars to use the alms. Delprio
 
 The programme of the nave was planned as a whole. The upper registers show the Old Testament on the right wall and the New Testament on the left. The lower register shows the Life of Saint Francis in twenty-eight scenes. The vaults show figures of Christ, the Virgin, saints, the four Doctors of the Church and the starry sky. The design presents Francis as a second Christ, within the history of salvation.
 
-Jacopo Torriti began the work with his Roman workshop. He painted the Creation of the world on the right wall and a vault with figures in roundels. His workshop painted the first scenes of the Old Testament and the first scenes of the New Testament, in the bay next to the transept. Torriti then left for Rome, where Nicholas IV employed him at the Lateran and at Santa Maria Maggiore. Delpriori suggests that he left before finishing the scenes he had planned.
+Jacopo Torriti began the work with his Roman workshop. Most scholars give him the Creation of the world on the right wall and a vault with figures in roundels. Some, among them Bologna and Belting, gave the Creation to a very close collaborator. His workshop painted the first scenes of the Old Testament and the first scenes of the New Testament, in the bay next to the transept. Torriti then left for Rome, where Nicholas IV employed him at the Lateran and at Santa Maria Maggiore. Delpriori suggests that he left before finishing the scenes he had planned.
 
 The painters who followed Torriti continued his programme. On the right wall, the Expulsion from Paradise followed the stories of Adam and Eve. On the left wall, the Nativity and the Arrest of Christ followed the first New Testament scenes. Below the Expulsion, Giotto, or the painter known as the [Isaac Master](/Content/Artists/XIII-c/Maestro-delle-Storie-di-Isacco.html), painted the two stories of Isaac. The Maestro della Cattura worked at this moment of change, between Torriti and Giotto.
 
@@ -335,7 +335,7 @@ Delpriori notes that Torriti's Roman manner left almost no trace on local painte
 
 <figure>
   <img src="/Images/Maestro-Cattura/maestro-cattura-14.jpg" alt="Black-and-white photograph of a damaged fresco under the curve of an ornamented arch: an angel with large wings and a halo, on the left, pushes Adam and Eve, naked, towards the right; Adam turns his head back while Eve walks ahead; trees fill the background; much of the surface is worn.">
-  <figcaption>Roman painter (Maestro della Cattura according to Boskovits; Cimabue according to Bellosi), The Expulsion from Paradise, about 1290, fresco. Assisi, Upper Church of San Francesco, nave, right wall, third bay from the transept, upper register. Historical photograph (Bencini and Sansoni). Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_romano,_cacciata_dal_paradiso_terrestre_00.jpg">Fondazione Zeri, via Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Roman painter (Maestro della Cattura according to Boskovits in 1981, later probably Torriti; Cimabue according to Bellosi), The Expulsion from Paradise, about 1290, fresco. Assisi, Upper Church of San Francesco, nave, right wall, third bay from the transept, upper register. Historical photograph (Bencini and Sansoni). Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_romano,_cacciata_dal_paradiso_terrestre_00.jpg">Fondazione Zeri, via Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 *The Expulsion from Paradise* stands on the opposite wall, in the upper register of the third bay. It is the last scene of the story of Adam and Eve. An angel with large wings drives the first parents out of Paradise. Adam and Eve walk to the right, naked. Trees fill the background behind them.
@@ -344,7 +344,7 @@ The angel stands on the left, with a gold halo. He places one hand on Adam's bac
 
 The fresco is much damaged. The surface is worn, and many details are lost. The photograph, an old black-and-white print, shows the scene before modern cleaning. It is the best free photograph available. The colours of the original cannot be judged from it.
 
-Boskovits gave the Expulsion to the Maestro della Cattura in 1981. Bellosi gave it instead to Cimabue himself. Delpriori finds it fully in keeping with Torriti's canons, yet different in style. He counts it among the scenes that Torriti planned before leaving. The attribution remains open.
+Boskovits gave the Expulsion to the Maestro della Cattura in 1981, and later, in the *Dizionario Biografico*, probably to Torriti. Bellosi gave it instead to Cimabue himself. Delpriori finds it fully in keeping with Torriti's canons, yet different in style. He counts it among the scenes that Torriti planned before leaving. The attribution remains open.
 
 The Fondazione Zeri files the scene under an anonymous Roman painter. The photograph's caption calls it "school of Torriti". On Wikimedia it appears as the work of a "Roman master". These labels show how hard it is to assign the scenes of this part of the nave. The Expulsion was painted at the meeting point of several workshops.
 

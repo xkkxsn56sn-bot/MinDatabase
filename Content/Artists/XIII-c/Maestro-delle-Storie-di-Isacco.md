@@ -138,9 +138,9 @@ The programme of the nave is simple and grand. On the two upper registers of the
 
 The first part of the nave was painted under the direction of the Roman painter Jacopo Torriti. Tomei gives to Torriti the vault with roundels, the Creation of the World and perhaps the Hospitality of Abraham, on the upper register of the right wall. Other painters worked beside him, among them the [Maestro della Cattura](/Content/Artists/XIII-c/Maestro-della-Cattura.html), named after the Capture of Christ on the left wall. Their style is a Roman language of workshop, with figures drawn in clear outlines and flat colours. The Isaac scenes break with this language.
 
-Torriti left Assisi in the early 1290s for great works in Rome. He made the apse mosaic of San Giovanni in Laterano, about 1291, and that of Santa Maria Maggiore, signed and dated 1295. Both were commissions of Nicholas IV. [Miklós Boskovits](/scholars.html#boskovits-miklos), in the *Dizionario Biografico degli Italiani*, links the change of painter at Assisi to Torriti's departure. The change, he writes, must have taken place around 1290–1291.
+Torriti left Assisi in the early 1290s for great works in Rome. He made the apse mosaic of San Giovanni in Laterano, about 1291, and that of Santa Maria Maggiore, which he signed in 1295 or 1296; the date has since disappeared. Nicholas IV ordered both. The second was completed after his death through Cardinal Giacomo Colonna. [Miklós Boskovits](/scholars.html#boskovits-miklos), in the *Dizionario Biografico degli Italiani*, links the change of painter at Assisi to Torriti's departure. The change, he writes, must have taken place around 1290–1291.
 
-Torriti probably also painted the damaged Expulsion from Paradise on the right wall of the bay of the Isaac scenes. Below this scene, the frescoes of Isaac were painted by a painter not present before in the works. The new master thus worked in the same bay as Torriti, one register lower. The contrast between the two hands is clear even in photographs. It marks the moment when the decoration of the nave took a new direction.
+Scholars disagree about the damaged Expulsion from Paradise, on the right wall of the bay of the Isaac scenes. Boskovits gave it in 1981 to the Maestro della Cattura and later, in the *Dizionario Biografico*, probably to Torriti. Bellosi gave it to Cimabue. For Delpriori it is one of the scenes that Torriti planned before he left. Below this scene, the frescoes of Isaac were painted by a painter not present before in the works. The new master thus worked in the same bay, one register lower. The contrast between the two hands is clear even in photographs. It marks the moment when the decoration of the nave took a new direction.
 
 ## The Two Stories of Isaac
 
@@ -315,7 +315,7 @@ The photograph comes from the Web Gallery of Art. It is a horizontal detail of t
 
 *This photograph* shows the bay in which the master worked. It is the third bay from the transept on the right wall of the nave, the second from the entrance. In the centre rises a tall window with two lights and stained glass. The two Stories of Isaac stand on either side of the window. Each is enclosed in a painted frame.
 
-The two scenes occupy the middle register of the wall. Above them, in the lunettes under the vault, are older scenes, much damaged. Boskovits gives the Expulsion from Paradise in this bay probably to Jacopo Torriti. Below the scenes of Isaac runs the lowest register, with the life of Saint Francis. The three registers thus show three phases of the work.
+The two scenes occupy the middle register of the wall. Above them, in the lunettes under the vault, are older scenes, much damaged. The Expulsion from Paradise in this bay is probably by Jacopo Torriti according to Boskovits in the *Dizionario Biografico*; other scholars give it to the Maestro della Cattura or to Cimabue. Below the scenes of Isaac runs the lowest register, with the life of Saint Francis. The three registers thus show three phases of the work.
 
 The view shows the scale of the frescoes. Each scene of Isaac is much smaller than the scenes of Saint Francis below. The figures can be seen from the floor of the nave, but their details are small at this distance. The master had to make his figures legible from far below. The strong colours and simple forms help.
 
@@ -471,10 +471,10 @@ The photograph shows the whole fresco with its frame at the bottom. Its yellow t
 
 <figure>
   <img src="/Images/Maestro-Isacco/maestro-isacco-21.jpg" alt="A damaged fresco under a curved band of rich ornament: the bust of Christ, with long hair and a beard, appears in a large circle of light, his arms spread; below, against a dark background, a small naked figure stands inside an oval, a white dove flies over water with fish, and animals stand on the land at the left; a large part of the right side is lost.">
-  <figcaption>Jacopo Torriti, The Creation of the World, about 1288–1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, upper register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti_-_Creation_of_the_World_-_WGA23028.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Attributed to Jacopo Torriti, The Creation of the World, about 1288–1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, upper register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti_-_Creation_of_the_World_-_WGA23028.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Creation of the World* is the first scene of the Old Testament cycle on the right wall of the nave. It stands in the upper register, in the bay next to the crossing. Tomei attributes it to Jacopo Torriti himself. Torriti probably directed the works when the decoration of the nave began under Nicholas IV. The scene shows the style of the painters who preceded the master of Isaac.
+*The Creation of the World* is the first scene of the Old Testament cycle on the right wall of the nave. It stands in the upper register, in the bay next to the crossing. Tomei attributes it to Jacopo Torriti himself, as most scholars do. Some, among them Bologna and Belting, gave it to a very close collaborator. Torriti probably directed the works when the decoration of the nave began under Nicholas IV. The scene shows the style of the painters who preceded the master of Isaac.
 
 The Creator appears at the top in a large circle of light. He has the face of Christ, with long hair and a beard. His arms are spread as he creates the world. The circle is surrounded by small figures of angels. The image follows a tradition of Roman and Byzantine art.
 
@@ -482,7 +482,7 @@ Below, the world takes shape against a dark background. A white dove, the Spirit
 
 A large part of the fresco is lost, especially at the right. The plaster is bare in many places. The upper border with its rich ornament survives better. The curve of the vault cuts the upper part of the scene. The fresco is one of the most damaged of the nave.
 
-Torriti was a Roman painter and mosaicist. In Rome he made the apse mosaics of San Giovanni in Laterano, about 1291, and of Santa Maria Maggiore, dated 1295. Both were commissioned by Nicholas IV. At Assisi he also painted the vault with the roundels of Christ, the Virgin, Saint John the Baptist and Saint Francis. His art joins the tradition of Roman mosaic with a new sense of volume.
+Torriti was a Roman painter and mosaicist. In Rome he made the apse mosaics of San Giovanni in Laterano, about 1291, and of Santa Maria Maggiore, 1295 or 1296. Both were begun for Nicholas IV; Cardinal Giacomo Colonna had the second completed. At Assisi he also painted the vault with the roundels of Christ, the Virgin, Saint John the Baptist and Saint Francis. His art joins the tradition of Roman mosaic with a new sense of volume.
 
 The comparison with the Isaac scenes is instructive. Torriti's figures are drawn with clear outlines and placed against flat backgrounds. They float in an undefined space. The master of Isaac built rooms with depth and placed solid figures in them. The change took place in the same bay, one register apart.
 

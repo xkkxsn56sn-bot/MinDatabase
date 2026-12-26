@@ -657,7 +657,7 @@ The fragment shows Guariento as a lively and inventive narrator, able to tell ma
 
 ### The Presbytery of the Eremitani: History
 
-The church of the Eremitani in Padua belonged to the Augustinian friars, and it is dedicated to the apostles Philip and James. Guariento painted the apse and the presbytery of the church in the last decade of his career, after his first stay in Venice. Bussagli places the work after 1364, when the painter was again documented in Padua. The painter Nicoletto Semitecolo collaborated on the frescoes, according to Luigi Coletti. The decoration was one of the largest undertakings of Guariento's career.
+The church of the Eremitani in Padua belonged to the Augustinian friars, and it is dedicated to the apostles Philip and James. Guariento painted the apse and the presbytery of the church in the last decade of his career, after his first stay in Venice. Bussagli thinks that he was already at work here in 1364, when he was again documented in Padua, and the *Enciclopedia dell'Arte Medievale* dates the paintings before 1365. The website cassiciaco.it dates the stories of Augustine to 1338. The painter Nicoletto Semitecolo collaborated on the frescoes, according to Luigi Coletti. The decoration was one of the largest undertakings of Guariento's career.
 
 In the apse, Guariento painted a Last Judgment, which was completely destroyed by the bombing of 11 March 1944. Only old photographs taken by the Soprintendenza preserve its memory. According to Bussagli, they are sufficient to show the marked Gothic character of the painter's late style. The loss of the Last Judgment is one of the gravest losses in the history of Guariento's art. The same bombing destroyed much of the church and the nearby Ovetari chapel painted by Mantegna.
 

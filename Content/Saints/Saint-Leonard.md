@@ -410,10 +410,10 @@ This polyptych by [Andrea di Bonaiuto](/Content/Artists/XIV-c/Andrea-di-Bonaiuto
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-84.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-84-zoom.jpg" alt="A half-length saint with long reddish-brown hair and a large tooled gold halo, in a dark green tunic and a red cloak patterned with gold; he points with one hand and holds a thin rod in the other; dark bare wood around the lobed gold ground.">
-  <figcaption>Lorenzo Veneziano, Saint Leonard, 1368, panel, 34.5 × 27.5 cm. Syracuse, Palazzo Bellomo, inv. 95. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fragment_de_polyptyque_avec_saint_L%C3%A9onard,_Lorenzo_Veneziano_(attr.).jpg">AICIXHXAN</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Lorenzo Veneziano (attributed), Saint Leonard, 1368 (Fondazione Zeri), panel, 35 × 28 cm. Syracuse, Palazzo Bellomo, inv. 27330. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fragment_de_polyptyque_avec_saint_L%C3%A9onard,_Lorenzo_Veneziano_(attr.).jpg">AICIXHXAN</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This small panel is a pinnacle of the polyptych that Lorenzo Veneziano painted in 1368 for the high altar of San Giacomo Maggiore in Bologna, according to the record of the Fondazione Zeri. It is now in Palazzo Bellomo in Syracuse. Leonard is seen to the waist, with long hair and no visible tonsure. He wears a dark green tunic and a red cloak with gold scrolls, closed by a round clasp. The hand at the left points outwards, the other holds a thin rod. No fetters and no book are visible. Worn red letters at the top of the gold ground begin with LEO.
+This small panel is a pinnacle of the polyptych that Lorenzo Veneziano painted in 1368 for the high altar of San Giacomo Maggiore in Bologna, according to the record of the Fondazione Zeri. It is now in Palazzo Bellomo in Syracuse, where the museum label calls it only attributed to Lorenzo and gives Syracuse as its provenance. Leonard is seen to the waist, with long hair and no visible tonsure. He wears a dark green tunic and a red cloak with gold scrolls, closed by a round clasp. The hand at the left points outwards, the other holds a thin rod. No fetters and no book are visible. Worn red letters at the top of the gold ground begin with LEO.
 
 ### X. A miniature for the French Vincent of Beauvais
 
@@ -446,10 +446,10 @@ The signed polyptych by [Simone dei Crocifissi](/Content/Artists/XIV-c/Simone-de
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-85.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-85-zoom.jpg" alt="A tall pointed gold-ground panel with two standing saints: behind, at the left, a young tonsured monk in a white habit holds up iron fetters and a dark book; in front, at the right, a fair-haired man in an orange-red robe with gold bands holds an arrow and a palm leaf.">
-  <figcaption>Angelo Puccinelli, Saints Leonard and Sebastian, 1380–1407, panel, 133 × 50 cm. Antwerp, Museum Mayer van den Bergh, inv. 38. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Angelo_di_Puccinelli_-_Leonardus_en_Sebastiaan_(retabelluik)_-_MMB.0197_-_Museum_Mayer_van_den_Bergh.tiff">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Angelo Puccinelli, Saints Leonard and Sebastian, second half of the fourteenth century (museum) or 1380–1407 (Fondazione Zeri), panel, 133 × 50 cm. Antwerp, Museum Mayer van den Bergh, inv. 38. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Angelo_di_Puccinelli_-_Leonardus_en_Sebastiaan_(retabelluik)_-_MMB.0197_-_Museum_Mayer_van_den_Bergh.tiff">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The panel was a compartment of a triptych by Angelo Puccinelli, a painter from Lucca. It once belonged to Cardinal Stefano Borgia at Velletri. The Fondazione Zeri dates it 1380–1407. Leonard stands at the left, partly behind Sebastian, young and tonsured. His habit is white, not dark as in the other paintings on this page that show him as a monk. He holds up a pair of iron fetters and carries a dark book with clasps.
+The panel was a compartment of a triptych by Angelo Puccinelli, a painter from Lucca. It once belonged to Cardinal Stefano Borgia at Velletri. The museum label dates it to the second half of the fourteenth century, the Fondazione Zeri to 1380–1407. Leonard stands at the left, partly behind Sebastian, young and tonsured. His habit is white, not dark as in the other paintings on this page that show him as a monk. He holds up a pair of iron fetters and carries a dark book with clasps.
 
 ### XIV. Lorenzo di Niccolò, triptych in Arcetri
 
@@ -464,15 +464,15 @@ The triptych stands in the church of San Leonardo in Arcetri, outside Florence. 
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-87.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-87-zoom.jpg" alt="An open triptych with gilded frames: in the centre the Adoration of the Magi in a rocky landscape, with the Crucifixion above; on the wings the Annunciation at the top and pairs of small saints under arches below.">
-  <figcaption>Jacobello del Fiore, triptych with the Adoration of the Magi, c. 1405–1410, panel, width 123 cm. Stockholm, Nationalmuseum, inv. 2099. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Triptych_with_the_Adoration_of_the_Magi_and_Saints_(Jacobello_del_Fiore)_-_Nationalmuseum_-_19159.tif">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Jacobello del Fiore, triptych with the Adoration of the Magi, c. 1410, tempera and gold on wood, centre 123 × 72 cm, wings 123 × 36 cm. Stockholm, Nationalmuseum, inv. 2099. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Triptych_with_the_Adoration_of_the_Magi_and_Saints_(Jacobello_del_Fiore)_-_Nationalmuseum_-_19159.tif">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-88.jpg" alt="A tonsured man with a short grey beard stands under a gilded arch in a long black habit; small iron fetters on two thin rods rise from the hand at his breast.">
-  <figcaption>Jacobello del Fiore, Saint Leonard, detail of the left wing, c. 1405–1410. Stockholm, Nationalmuseum, inv. 2099. Detail cropped for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Triptych_with_the_Adoration_of_the_Magi_and_Saints_(Jacobello_del_Fiore)_-_Nationalmuseum_-_19159.tif">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Jacobello del Fiore, Saint Leonard, detail of the left wing, c. 1410. Stockholm, Nationalmuseum, inv. 2099. Detail cropped for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Triptych_with_the_Adoration_of_the_Magi_and_Saints_(Jacobello_del_Fiore)_-_Nationalmuseum_-_19159.tif">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The Fondazione Zeri gives this folding triptych to the Venetian painter Jacobello del Fiore and dates it about 1405–1410. It also records an attribution to an unknown painter of Romagna. The journey and the Adoration of the Magi fill the centre. Leonard is in the lowest row of the left wing, beside George. He is a monk in a black habit, with a tonsure and a short grey beard. His fetters are small and thin, and he holds them up in front of his shoulder.
+The Fondazione Zeri gives this folding triptych to the Venetian painter Jacobello del Fiore and dates it about 1405–1410. The museum dates it about 1410. The Fondazione Zeri also records an attribution to an unknown painter of Romagna. The journey and the Adoration of the Magi fill the centre. Leonard is in the lowest row of the left wing, beside George. He is a monk in a black habit, with a tonsure and a short grey beard. His fetters are small and thin, and he holds them up in front of his shoulder.
 
 ### XVI. Pietro Lianori, Virgin and Child with saints
 

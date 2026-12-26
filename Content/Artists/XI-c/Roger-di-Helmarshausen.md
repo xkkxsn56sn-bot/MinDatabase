@@ -15,14 +15,14 @@ meta:
       - label: "Places"
         value: "Probably Stavelot (formation); St Pantaleon in Cologne around 1100; Helmarshausen from 1107 or soon after, until his death"
       - label: "Documented work"
-        value: "A scrinium for Saints Kilian and Liborius, named in a charter dated 1100 that is a forgery of 1215, identified with the portable altar of Paderborn Cathedral"
+        value: "A scrinium for Saints Kilian and Liborius, named in a charter dated 1100 that is a forgery of 1215; identified by von Euw with the portable altar of Paderborn Cathedral, a link rejected by Bayer and Beuckers"
       - label: "Death"
         value: "15 February, in a year after 1125"
 
   - title: "IDENTITY AND LIMITS"
     list:
       - "His life has been reconstructed from necrologies and memorial books (Freise, 1981)"
-      - "Only one document names him, the charter dated 1100, which is a forgery of 1215; its statement about Roger has been accepted"
+      - "Only one document names him, the charter dated 1100, which is a forgery of 1215; its statement about Roger was accepted by von Euw"
       - "The other works are attributed to him on grounds of style, and it cannot be established how far they come from his workshop or from his followers"
       - "The identification with Theophilus rests on the words 'qui et Rugerus' in the Vienna manuscript of the treatise"
 
@@ -43,7 +43,7 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "Portable altar of Saints Kilian and Liborius, Helmarshausen, c. 1120–1127. Paderborn Cathedral, inv. DS 2, in the Erzbischöfliches Diözesanmuseum und Domschatzkammer (the documented work)"
+      - "Portable altar of Saints Kilian and Liborius, Helmarshausen, c. 1120–1127. Paderborn Cathedral, inv. DS 2, in the Erzbischöfliches Diözesanmuseum und Domschatzkammer (the documented work, according to von Euw)"
       - "Portable altar from the abbey of Abdinghof, 1120–1130. Paderborn, Diözesanmuseum, inv. PR 50, on loan from the Franciscan friary"
       - "Reverse of an altar cross with Saint Modoald, probably shortly after 1107. Cologne, Museum Schnütgen"
       - "Cover of a Gospel book with the symbols of the evangelists in repoussé. Trier, Domschatz, 139"
@@ -117,7 +117,7 @@ The abbey church consecrated in 1011 was a basilica with three aisles and apses 
 
 ## The documented work: the portable altar of Saints Kilian and Liborius
 
-In 1916 Alois Fuchs published a charter in the name of Henry II of Werl<a href="/endnotes.html#fn-henry-ii-of-werl" class="footnote"><sup>4</sup></a>, bishop of Paderborn from 1084 to 1127. The charter is dated 1100. It states that the bishop had paid for a scrinium, a shrine or chest, which "Rogkerus" had made "satis expolito opere", with very refined work, in honour of Saint Kilian and Saint Liborius. Research has shown that the charter is a forgery of 1215. Its statement about the scrinium has nevertheless been accepted. The scrinium has been identified with a portable altar from Paderborn Cathedral, now shown in the Erzbischöfliches Diözesanmuseum und Domschatzkammer.
+In 1916 Alois Fuchs published a charter in the name of Henry II of Werl<a href="/endnotes.html#fn-henry-ii-of-werl" class="footnote"><sup>4</sup></a>, bishop of Paderborn from 1084 to 1127. The charter is dated 1100. It states that the bishop had paid for a scrinium, a shrine or chest, which "Rogkerus" had made "satis expolito opere", with very refined work, in honour of Saint Kilian and Saint Liborius. Research has shown that the charter is a forgery of 1215. Its statement about the scrinium has nevertheless been accepted. The scrinium has been identified with a portable altar from Paderborn Cathedral, now shown in the Erzbischöfliches Diözesanmuseum und Domschatzkammer. Von Euw still held this view in 1999. In 2006 Clemens Bayer argued that the charter fits the altar badly, and in 2007 Klaus Gereon Beuckers concluded that the altar can hardly be the scrinium. For Beuckers its origin in the workshop of Helmarshausen is still scarcely in doubt.
 
 <figure>
   <img src="/Images/Roger-di-Helm/roger-di-helm-08.jpg" data-zoom-src="/Images/Roger-di-Helm/roger-di-helm-08-zoom.jpg" alt="Black-and-white photograph of a short end of the Paderborn portable altar: Christ enthroned in a jewelled medallion between Saint Kilian on the left and Saint Liborius on the right, above two lion-paw feet.">

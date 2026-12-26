@@ -77,7 +77,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "End of his life: documented until 1349 (Kreytenberg); active in Lombardy until at least 1365 in a minority tradition going back to Stefano Ticozzi, a hypothesis that depends on attribution, not on documents"
-      - "Arca di Sant'Agostino in Pavia: attributed to him by Girelli; its precise authorship remains open"
+      - "Arca di Sant'Agostino in Pavia: attributed to him by Girelli; for Ascani a later work, further from his style; its precise authorship remains open"
       - "Earliest Pisan works: monumental heads and two small telamones in the Camposanto (Kreytenberg, after Tolaini and Carli); more cautiously, the angel-telamones of the main portal (Ascani, after Novello)"
       - "Date of the Arca di San Pietro Martire: 1339 in the reading of the Museo di Sant'Eustorgio and Kreytenberg; 1338 in the Victoria and Albert Museum record of a nineteenth-century cast, most plausibly a miscount"
       - "Bologna polyptych: the reconstructions by Kreytenberg (1990) and Medica (1996) need revision, according to Kreytenberg"
@@ -180,7 +180,7 @@ The documented biography of Giovanni di Balduccio is thin, and it is essential t
 
 Twenty years later, on 19 August 1349, the same Pisan account book records that the Opera del Duomo offered him the post of capomastro (master of works) — an honour that, on the evidence assembled by Novello and others, he declined, since he remained in Milan. The notarial act of 19 November 1349, in which he appears as a witness in Milan, is the last secure trace of him; scholars therefore conventionally describe him as documented until 1349 and presumed to have died after that date. Kreytenberg concludes that he probably died after 1349 without returning to his native Pisa.
 
-There is, however, a genuine scholarly divergence about the very end of his life, and it is important to flag it honestly. A minority tradition, associated with the nineteenth-century writer Stefano Ticozzi and revived by recent scholarship on the Arca di Sant'Agostino in Pavia, holds that Giovanni did not die around 1349 but remained active in Lombardy at least until 1365. This position is a hypothesis dependent on attribution rather than on any document naming Giovanni after 1349.
+There is, however, a genuine scholarly divergence about the very end of his life, and it is important to flag it honestly. A minority tradition, associated with the nineteenth-century writer Stefano Ticozzi and revived by recent scholarship on the Arca di Sant'Agostino in Pavia, holds that Giovanni did not die around 1349 but remained active in Lombardy at least until 1365. This position is a hypothesis dependent on attribution rather than on any document naming Giovanni after 1349. The two Treccani entries do not support it: Kreytenberg presumes that he died after the act of November 1349, and Ascani calls the Arca a later work, further from Giovanni's art, that shows the vitality of his workshop.
 
 The four signed works form the documentary backbone of the oeuvre. Kreytenberg lists them explicitly: the sepulchral monument of Gualtiero (Guarniero) degli Antelminelli at Sarzana (1327–28); the reliefs of the pulpit of Santa Maria del Prato at San Casciano (c. 1330–31); the Arca di San Pietro Martire at Sant'Eustorgio in Milan (dated 1339); and the fragmentary sculptures from the façade of Santa Maria di Brera in Milan, a fourth signed and dated work of 1347. Everything else in the reconstructed corpus rests on stylistic attribution.
 

@@ -107,6 +107,8 @@ scholars:
     url: "/scholars.html#de-rossi-giovanni-battista"
   - title: "Della Valle, Guglielmo"
     url: "/scholars.html#della-valle-guglielmo"
+  - title: "Delpriori, Alessandro"
+    url: "/scholars.html#delpriori-alessandro"
   - title: "Demus, Otto"
     url: "/scholars.html#demus-otto"
   - title: "Gardner, Julian"
@@ -200,7 +202,7 @@ The upper walls of the nave of San Francesco carry stories from the Old Testamen
 
 Nothing in the nave is signed. Tomei limits the presence of Torriti to the first two and a half bays from the transept, as far as the stories of Isaac, where the style changes. He dates it between the eighth and the ninth decade of the century. In his earlier entry on Assisi (1991) Tomei gave him the vault, the Creation and perhaps the Hospitality of Abraham, and made him the likely head of the workshop.
 
-Gianandrea writes that critics almost agree on two works only: the vault of the second bay and the Creation of the World. All the rest is divided between him, his assistants and [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html), whose part has still to be clarified.
+Gianandrea writes that critics almost agree on two works only: the vault of the second bay and the Creation of the World. All the rest is divided between him, his assistants and [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html), whose part has still to be clarified. Scholars also disagree about the Expulsion from Paradise. Boskovits gave it in 1981 to the [Maestro della Cattura](/Content/Artists/XIII-c/Maestro-della-Cattura.html) and later, in the *Dizionario Biografico*, probably to Torriti. Bellosi gave it to Cimabue. For [Alessandro Delpriori](/scholars.html#delpriori-alessandro) it is one of the scenes that Torriti planned before he left.
 
 ### The vault of the second bay
 

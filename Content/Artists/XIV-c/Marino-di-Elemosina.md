@@ -46,8 +46,8 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "The Valdiponte panel itself: formerly given to Guido da Siena and to Meo da Siena, before the discovery of the signature"
-      - "Frescoes of the Maestà delle Volte (Perugia), Badia di Valfabbrica, Maestà di Piazza (Assisi), Pieve Pagliaccia and Sant'Egidio: grouped around the signed panel by Scarpellini (1980); no longer homogeneous for Lunghi (2015)"
-      - "The Maestro della Maestà delle Volte and choir books for San Domenico before 1321: identified with Marino by Todini"
+      - "Frescoes of the Maestà delle Volte (Perugia), Badia di Valfabbrica, Maestà di Piazza (Assisi), Pieve Pagliaccia, Sant'Egidio and the Madonna del Verde (Sant'Angelo, Perugia): grouped around the signed panel by Scarpellini (1980); no longer homogeneous for Lunghi (2015)"
+      - "The Maestro della Maestà delle Volte, choir books for San Domenico before 1321, a Madonna in Gubbio, a Saint Paul in Naples and frescoes at Deruta: identified with Marino by Todini"
       - "The Primo maestro dei corali di San Lorenzo: at times confused with Marino (Caleca)"
       - "The crosses of the Maestro della Croce di Gubbio: perhaps early works of Marino for Delpriori (2015); the Yale processional cross given to Elemosina di Forte and Marino by Kanter (2023)"
 
@@ -142,11 +142,11 @@ If the documents of 1309–1310 concern the same painter, Marino was also a prac
 
 ## The Group around the Signed Panel
 
-Around the Valdiponte panel scholars have assembled other works. [Pietro Scarpellini](/scholars.html#scarpellini-pietro), in 1980, connected with it a group of frescoes in Perugia and its contado: the Maestà delle Volte in Perugia, a Madonna in the Badia di Valfabbrica, the Maestà di Piazza at Assisi, a Madonna with two angels at Pieve Pagliaccia and the Maestà at the gates of the castle of Sant'Egidio.
+Around the Valdiponte panel scholars have assembled other works. [Pietro Scarpellini](/scholars.html#scarpellini-pietro), in 1980, connected with it a group of frescoes in Perugia and its contado: the Maestà delle Volte in Perugia, a Madonna in the Badia di Valfabbrica, the Maestà di Piazza at Assisi, a Madonna with two angels at Pieve Pagliaccia, the Maestà at the gates of the castle of Sant'Egidio and the Madonna del Verde in Sant'Angelo, Perugia.
 
 These are votive images, many of them in roadside shrines later enclosed in chapels, which repeat the type of the enthroned Madonna with angels and saints. Scarpellini's grouping made Marino the head of a current of Perugian painting active in the city and the countryside in the second decade of the fourteenth century.
 
-[Filippo Todini](/scholars.html#todini-filippo) went further and identified Marino with the anonymous [Maestro della Maestà delle Volte](/Content/Artists/XIV-c/Maestro-della-Maesta-delle-Volte.html), the painter of the fresco in the Perugian church of that name, attributing to him also choir books made for San Domenico before 1321. On this view Marino would have been active both as a painter of altarpieces and frescoes and as an illuminator.
+[Filippo Todini](/scholars.html#todini-filippo) went further and identified Marino with the anonymous [Maestro della Maestà delle Volte](/Content/Artists/XIV-c/Maestro-della-Maesta-delle-Volte.html), the painter of the fresco in the Perugian church of that name, attributing to him also choir books made for San Domenico before 1321, a Madonna in Gubbio, a Saint Paul in a private collection in Naples and the frescoes of San Francesco at Deruta. On this view Marino would have been active both as a painter of altarpieces and frescoes and as an illuminator.
 
 [Elvio Lunghi](/scholars.html#lunghi-elvio), returning to the question in 2015 after the restoration of several of these frescoes, found that the group no longer appeared homogeneous. Rather than the work of a single painter, he saw in it repetitions of a venerated prototype that must have stood in a Perugian church, perhaps the cathedral of San Lorenzo, and perhaps a Maestà by Duccio, to which the painters of the country Madonnas looked.
 

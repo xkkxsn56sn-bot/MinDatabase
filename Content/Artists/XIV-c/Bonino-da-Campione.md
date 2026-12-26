@@ -1523,7 +1523,7 @@ The image is cropped from the scan of Meyer's book made by the Internet Archive.
   <figcaption>Tomb of Saint Augustine, begun 1362. Marble. Pavia, San Pietro in Ciel d'Oro, then in the cathedral at the time of the photograph. Photograph by C. Lose, Milan, published in Alfred Gotthold Meyer, Lombardische Denkmäler des vierzehnten Jahrhunderts (Stuttgart 1893), p. 34. Image: <a href="https://archive.org/details/lombrschedenkmlr00agmeyer/page/n60/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*The* tomb of Saint Augustine in Pavia was once attributed to Bonino. It is a large marble monument in several tiers. It was begun on 14 December 1362, according to Meyer. It was finished about 1370 or later. The photograph published by Meyer shows it in the cathedral of Pavia, where it stood in his time.
+*The* tomb of Saint Augustine in Pavia was once attributed to Bonino. It is a large marble monument in several tiers. It was begun on 14 December 1362, according to Meyer. In 1399 Gian Galeazzo Visconti still ordered his heirs to have it finished, and it was probably complete in 1402, according to the Lombardy heritage catalogue. The photograph published by Meyer shows it in the cathedral of Pavia, where it stood in his time.
 
 The tomb was made for the church of San Pietro in Ciel d'Oro, where the relics of Saint Augustine are kept. It was first placed in the sacristy. Meyer reported that it was moved to the church of the Gesù in 1799 and then to the cathedral. It remained in pieces until 1820 and was put together again in 1832. It is now again in San Pietro in Ciel d'Oro.
 
