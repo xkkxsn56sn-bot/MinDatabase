@@ -63,7 +63,7 @@ meta:
       - "Ambrose, mosaic, late fifth century - Milan, Sant'Ambrogio, chapel of San Vittore in Ciel d'Oro"
       - "Wolvinius and other masters, golden altar, 824–859 - Milan, Sant'Ambrogio"
       - "Apse mosaic with Christ between Gervasius and Protasius and two scenes of Ambrose, Carolingian with medieval and modern remakings - Milan, Sant'Ambrogio"
-      - "Anselmus, Ambrose driving out the Arians, relief from the Porta Romana, 1171 - Milan, Castello Sforzesco"
+      - "Ambrose driving out the Arians, relief from the Porta Romana, 1171 - Milan, Castello Sforzesco; Anselmus in the regional catalogue, anonymous for Natoli"
       - "Workshop of Giovanni di Balduccio, Madonna and Child with Saints Lawrence, Ambrose, Eustorgius and Peter Martyr, from the Porta Ticinese, c. 1336–1338 - Milan, Castello Sforzesco; copies in situ"
       - "Carlo Braccesco, Saint Ambrose, from the Four Doctors of the Church, 1480–1499 - Venice, Ca' d'Oro (later comparison)"
 
@@ -94,7 +94,7 @@ meta:
       - "Patron of Milan; the Milanese are still called 'ambrosiani'"
       - "One of the four Latin Doctors, with Jerome, Augustine and Gregory the Great"
       - "The principle that the emperor is within the Church, not above it"
-      - "Related pages on the site: Anselmo, Giovanni di Balduccio, San Zanobi"
+      - "Related pages on the site: Anselmus, Giovanni di Balduccio, San Zanobi"
 
 scholars:
   - title: "Bertelli, Carlo"
@@ -103,6 +103,8 @@ scholars:
     url: "/scholars.html#cameron-alan"
   - title: "McLynn, Neil B."
     url: "/scholars.html#mclynn-neil-b"
+  - title: "Natoli, Barbara"
+    url: "/scholars.html#natoli-barbara"
   - title: "Ramsey, J. Boniface"
     url: "/scholars.html#ramsey-j-boniface"
   - title: "Washburn, Daniel A."
@@ -356,13 +358,15 @@ Its message joins the three themes of the cult of Ambrose: the martyrs he discov
 ## Ambrose with the Scourge
 
 <figure>
-  <img src="/Images/Saint-Ambrose/saint-ambrose-20.jpg" data-zoom-src="/Images/Saint-Ambrose/saint-ambrose-20-zoom.jpg" alt="A marble impost block with a moulded cornice. A Latin inscription runs along the cornice: AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. Below, a frieze of small, stocky figures in a row: at the left a bishop in a low mitre, labelled AMBROSIUS, reaches out to a figure holding a staff; to the right, a long line of men, women and children in pleated tunics, some carrying bundles, stand side by side.">
-  <figcaption>Anselmus, Saint Ambrose driving out the Arians, impost relief from the Porta Romana, 1171, marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:2124_-_Milano,_Castello_sforzesco_-_Fregio_di_Porta_Romana_(1171)_-_Foto_Giovanni_Dall%27Orto_-_14-Feb-2008.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Anselmo/anselmo-16.jpg" data-zoom-src="/Images/Anselmo/anselmo-16-zoom.jpg" alt="Carved stone frieze seen at an angle, under a cornice inscribed AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. At the left a bishop in a low mitre stretches out his arm, the broken end of a scourge in his hand and its thongs behind the head of the nearest figure, beside a man with a cross on a pole. In front of them a long row of people in pleated tunics walks to the right, carrying a flask, a cup, a sack and chests.">
+  <figcaption>Saint Ambrose driving out the Arians, from the Porta Romana, 1171, stone, 71 × 202 × 96 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 770. Attributed to Anselmus in the regional catalogue. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_117.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-In the high Middle Ages Ambrose became the symbol of the city of Milan, and the image of the bishop changed with it. The first step is the relief from the Porta Romana, carved in 1171, when the Milanese rebuilt their walls after the destruction of the city by Frederick Barbarossa<a href="/endnotes.html#fn-barbarossa" class="footnote"><sup>1</sup></a>. It is discussed on the site's page on [Anselmo](/Content/Artists/XII-c/Anselmo.html).
+In the high Middle Ages Ambrose became the symbol of the city of Milan, and the image of the bishop changed with it. The first step is the relief from the Porta Romana, carved in 1171, when the Milanese rebuilt their walls after the destruction of the city by Frederick Barbarossa<a href="/endnotes.html#fn-barbarossa" class="footnote"><sup>1</sup></a>. It is discussed on the site's page on [Anselmus](/Content/Artists/XII-c/Anselmo.html).
 
-The relief shows Ambrose in mitre and vestments, named by an inscription, beside a line of eighteen men, women and children identified as Arians, whom he drives out of the city. The Lombard regional catalogue describes him striking one of them with a scourge or staff. A second inscription on the cornice reads AMBROSIUS CELEBS IUDEIS ABSTULIT EDES, "Ambrose the celibate took their temples from the Jews", recalling another tradition about the bishop. The scene recalls the conflict of 385–386, but it was carved for a city that had just driven out an emperor: the Arians of the fourth century stood for the enemies of the twelfth.
+The relief shows Ambrose in mitre and vestments, named by an inscription, beside a line of eighteen men, women and children identified as Arians, whom he drives out of the city. The Lombard regional catalogue describes him striking one of them with a scourge or staff. A second inscription on the cornice reads AMBROSIUS CELEBS IUDEIS ABSTULIT EDES, "Ambrose the celibate took their buildings from the Jews", recalling another tradition about the bishop. The scene recalls the conflict of 385–386, but it was carved for a city that had just driven out an emperor: the Arians of the fourth century stood for the enemies of the twelfth.
+
+The relief is not signed. The regional catalogue gives it to Anselmus, whose signature is on another relief of the gate, the return of the soldiers of the Lombard League. [Barbara Natoli](/scholars.html#natoli-barbara) gives it to an anonymous sculptor.
 
 The commune made Ambrose its emblem on its coins as well. From the middle of the thirteenth century Milan struck a silver *grosso*, the *ambrosino*, recorded in a document of Cremona of 30 March 1256. It shows the saint enthroned, with halo and crosier, blessing. Under Henry VII (1310–1313) Gervasius and Protasius appeared beside him, until the time of Giovanni Visconti<a href="/endnotes.html#fn-giovanni-visconti" class="footnote"><sup>2</sup></a>; thereafter Ambrose stood alone, as Mario Limido has shown in his study of the saint on Milanese coins.
 
@@ -402,8 +406,8 @@ By the end of the Middle Ages the scourge had become Ambrose's standard attribut
 - Mosaic portrait, late fifth century, Sant'Ambrogio, chapel of San Vittore in Ciel d'Oro.
 - Golden altar, by Wolvinius and other masters, for Archbishop Angilbert II (824–859): twelve scenes of the life of Ambrose on the back; Ambrose crowning Angilbert and Wolvinius on the doors of the fenestella.
 - Apse mosaic of Sant'Ambrogio: Christ between Gervasius and Protasius, with Ambrose at Tours and at Milan; several phases from the Carolingian period to the thirteenth century; destroyed in part in 1943 and rebuilt.
-- Anselmus, Ambrose driving out the Arians, Porta Romana, 1171 (Castello Sforzesco).
+- Ambrose driving out the Arians, Porta Romana, 1171 (Castello Sforzesco); Anselmus in the regional catalogue, anonymous for Natoli.
 - Milanese coins: the *ambrosino* (c. 1250–1310), the coins of Henry VII with Gervasius and Protasius, and the coins of Bernabò and Galeazzo II Visconti (1355–1378) with the scourge.
 - Tabernacles of the gates of Milan by the workshop of Giovanni di Balduccio, 1330s–1350s (Porta Ticinese, Porta Orientale; Castello Sforzesco).
 
-**Bibliography:** Paulinus of Milan, *Vita Ambrosii*; S. Tatum, "The Paliotto of Sant'Ambrogio in Milan", *Art Bulletin* 26, 1944; F. Reggiori, *La basilica di Sant'Ambrogio*, 1945 and 1966; N. B. McLynn, *Ambrose of Milan: Church and Court in a Christian Capital*, 1994; C. Bertelli (ed.), *La basilica di S. Ambrogio: il tempio ininterrotto*, 1995; C. Capponi, *L'altare d'oro di Sant'Ambrogio*, 1996; C. Capponi, *Il mosaico di Sant'Ambrogio*, 1997; B. Ramsey, *Ambrose*, 1997; S. Bandera, *L'altare d'oro di Sant'Ambrogio*, 2006; A. Cameron, *The Last Pagans of Rome*, 2011; C. Bertelli, "L'Altare di Volvinio", *Rivista dell'Istituto per la Storia dell'Arte Lombarda* 5, 2012; M. Limido, "Sant'Ambrogio guerriero"; Lombardia Beni Culturali, catalogue entries for the golden altar (3o210-01285), the apse mosaic (3o210-01283) and the tabernacle of the Porta Orientale (RL480-00013).
+**Bibliography:** Paulinus of Milan, *Vita Ambrosii*; S. Tatum, "The Paliotto of Sant'Ambrogio in Milan", *Art Bulletin* 26, 1944; F. Reggiori, *La basilica di Sant'Ambrogio*, 1945 and 1966; N. B. McLynn, *Ambrose of Milan: Church and Court in a Christian Capital*, 1994; C. Bertelli (ed.), *La basilica di S. Ambrogio: il tempio ininterrotto*, 1995; C. Capponi, *L'altare d'oro di Sant'Ambrogio*, 1996; C. Capponi, *Il mosaico di Sant'Ambrogio*, 1997; B. Ramsey, *Ambrose*, 1997; S. Bandera, *L'altare d'oro di Sant'Ambrogio*, 2006; A. Cameron, *The Last Pagans of Rome*, 2011; C. Bertelli, "L'Altare di Volvinio", *Rivista dell'Istituto per la Storia dell'Arte Lombarda* 5, 2012; B. A. Natoli, "Precisazioni sugli scultori Anselmus e Girardus, la porta Romana di Milano di età comunale e il pulpito di Sant'Ambrogio", *Arte Lombarda*, 2020 (abstract only); M. Limido, "Sant'Ambrogio guerriero"; Lombardia Beni Culturali, catalogue entries for the golden altar (3o210-01285), the apse mosaic (3o210-01283), the relief from the Porta Romana (B0310-00456) and the tabernacle of the Porta Orientale (RL480-00013).

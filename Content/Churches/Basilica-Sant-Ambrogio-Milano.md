@@ -52,7 +52,7 @@ meta:
       - label: "1128–1144"
         value: "Bell tower of the canons, given by Archbishop Anselm V; completed only in the nineteenth century"
       - label: "1196–1201"
-        value: "Pulpit rebuilt by Guglielmo da Pomo after the collapse of the earlier one"
+        value: "Pulpit rebuilt by Guglielmo da Pomo after the collapse of the earlier one (regional catalogue); 1202–1212 for the Enciclopedia dell'Arte Medievale"
       - label: "1492–1498"
         value: "Bramante's canonica; Cistercians replace the Benedictines (1497)"
       - label: "1631–1632"
@@ -70,7 +70,7 @@ meta:
       - "Ciborium: porphyry columns of late antiquity, stucco gables of the ninth century"
       - "Golden altar of Wolvinius, 824–859"
       - "Apse mosaic, Carolingian with medieval and modern remakings"
-      - "Pulpit recomposed by Guglielmo da Pomo, 1196–1201, over the late Roman sarcophagus called of Stilicho"
+      - "Pulpit recomposed by Guglielmo da Pomo, 1196–1201 (regional catalogue) or 1202–1212 (Enciclopedia dell'Arte Medievale), over the late Roman sarcophagus called of Stilicho"
       - "Chapel of San Vittore in Ciel d'Oro, mosaics of the fifth century"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
@@ -99,11 +99,13 @@ meta:
     list:
       - "Long considered the model of Lombard Romanesque architecture"
       - "The centre of the cult of Ambrose and of the Ambrosian identity of Milan"
-      - "Related pages on the site: Saint Ambrose, Anselmo"
+      - "Related pages on the site: Saint Ambrose, Anselmus"
 
 scholars:
   - title: "Bertelli, Carlo"
     url: "/scholars.html#bertelli-carlo"
+  - title: "Natoli, Barbara"
+    url: "/scholars.html#natoli-barbara"
   - title: "Porter, Arthur Kingsley"
     url: "/scholars.html#porter-arthur-kingsley"
   - title: "Riva, Laura"
@@ -133,7 +135,7 @@ The sculpture of the church received less attention than its architecture. Seven
 
 This entry follows that path. It begins with the foundation of Ambrose and the Carolingian monastery, describes the Romanesque church and its towers, and then enters the atrium, the narthex and the portal, where most of the sculpture is concentrated. It continues inside the church with the ciborium, the golden altar, the apse mosaic and the pulpit, and ends with the later transformations, the restorations and the war.
 
-The facts of the building's history follow the records of the regional catalogue of Lombardy, which collects the results of the literature. The analysis of the sculpture of the narthex follows Laura Riva. Where the two disagree, as on the dates of the restorations, both are given. The golden altar, the apse mosaic and the chapel of San Vittore are discussed more fully on the site's page on [Saint Ambrose](/Content/Saints/Saint-Ambrose.html), and the pulpit on the page on [Anselmo](/Content/Artists/XII-c/Anselmo.html).
+The facts of the building's history follow the records of the regional catalogue of Lombardy, which collects the results of the literature. The analysis of the sculpture of the narthex follows Laura Riva. Where the two disagree, as on the dates of the restorations, both are given. The golden altar, the apse mosaic and the chapel of San Vittore are discussed more fully on the site's page on [Saint Ambrose](/Content/Saints/Saint-Ambrose.html), and the pulpit on the page on [Anselmus](/Content/Artists/XII-c/Anselmo.html).
 
 ## The Basilica Martyrum of Ambrose
 
@@ -506,12 +508,12 @@ The altar, the ciborium and the mosaic form a single ensemble around the tomb. T
 
 <figure>
   <img src="/Images/Anselmo/anselmo-13.jpg" data-zoom-src="/Images/Anselmo/anselmo-13-zoom.jpg" alt="A marble pulpit in a dim Romanesque church, raised on a portico of arches carried by columns with carved capitals, its arches decorated with interlace, animals and figures. On the upper chest of smooth slabs an inscription begins GUILIELMUS DE POMO SUPERSTES. Through the columns a carved sarcophagus with standing figures is visible.">
-  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo, 1196–1201, above the late Roman "sarcophagus of Stilicho". Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo, 1196–1201 (regional catalogue) or 1202–1212 (<em>Enciclopedia dell'Arte Medievale</em>), above the late Roman "sarcophagus of Stilicho". Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The pulpit of Sant'Ambrogio is the only medieval pulpit preserved in a church of Milan. The regional catalogue describes its unusual structure: the upper chest, made of smooth marble slabs joined by plain marble pilasters, does not stand on the ground but on a richly carved portico, carried by seven columns with decorated capitals.
 
-An inscription on one of the slabs, on the left side of the pulpit, records that the work was carried out by Guglielmo da Pomo: GUGLIELMUS DE POMO SUPERSTES HUP ECCLE HOC OPUS MULTAQUE ALIA FIERI FECIT. According to the regional catalogue, the earlier pulpit collapsed in 1196, and the new one was finished by 1201.
+An inscription on one of the slabs, on the left side of the pulpit, records that the work was carried out by Guglielmo da Pomo: GUGLIELMUS DE POMO SUPERSTES HUP ECCLE HOC OPUS MULTAQUE ALIA FIERI FECIT. According to the regional catalogue, the earlier pulpit collapsed in 1196, and the new one was finished by 1201. The *Enciclopedia dell'Arte Medievale* says instead that the pulpit was recomposed and altered between 1202 and 1212.
 
 The work of Guglielmo was not the carving of new sculpture but the recomposition of the old. The regional catalogue explains that the rebuilding reused materials from the damaged pulpit and, to complete its bold composition, marbles from the older basilica, of different types and subjects. The frieze of the portico, with its animals, interlace and figures, was recovered in this way.
 
@@ -523,7 +525,7 @@ The sarcophagus is of the type called "with city gates", with urban gateways as 
 
 The regional catalogue records three restorations of the pulpit: in 1866–1869, when its marble staircase was replaced and some columns and capitals were remade; in 1943–1949, under Ferdinando Reggiori, with cement fills, consolidation with colophony resin and a coat of wax and oil on the sarcophagus; and in 2000, under Maria Chiara Ceriotti, which removed the oily layer and the altered fills and consolidated the surfaces.
 
-Barbara Natoli has proposed that one of the reliefs of the pulpit, the so-called Last Supper or Agape, should be attributed to Anselmus, the sculptor of the Porta Romana, and inserted in a reworking of the pulpit ordered by Archbishop Galdino della Sala in 1174. Her proposal is discussed on the site's page on Anselmo.
+[Barbara Natoli](/scholars.html#natoli-barbara) has attributed one of the reliefs of the pulpit, the so-called Last Supper or Agape, to Anselmus, "albeit doubtfully". Anselmus signed one of the reliefs of the Porta Romana. In her view the relief was added in a possible reworking of the pulpit in 1174, under Archbishop Galdino della Sala. The *Enciclopedia dell'Arte Medievale* dates it much earlier, about 1110–1120. Her proposal is discussed on the site's page on Anselmus.
 
 ## Later Transformations
 
@@ -585,10 +587,10 @@ From the late 1980s the restorations moved to the centre of attention. Roberto C
 
 **Foundation:** By Ambrose, c. 379; relics of Gervasius and Protasius deposited 386; Ambrose buried 397.
 
-**Main phases:** Benedictine monastery from 784 (monks' bell tower); golden altar and stucco gables of the ciborium, ninth century; Romanesque nave with rib vaults, eleventh century; narthex doubled and atrium completed, late eleventh to early twelfth century; canons' bell tower, 1128–1144 (completed in the nineteenth century); pulpit recomposed, 1196–1201; Bramante's canonica, from 1492; Richini's restoration of the atrium, 1631–1632; restoration of 1857–1876 (regional catalogue) or 1858–1881 (Riva); bombing of 1943 and reconstruction under Ferdinando Reggiori.
+**Main phases:** Benedictine monastery from 784 (monks' bell tower); golden altar and stucco gables of the ciborium, ninth century; Romanesque nave with rib vaults, eleventh century; narthex doubled and atrium completed, late eleventh to early twelfth century; canons' bell tower, 1128–1144 (completed in the nineteenth century); pulpit recomposed, 1196–1201 (regional catalogue) or 1202–1212 (*Enciclopedia dell'Arte Medievale*); Bramante's canonica, from 1492; Richini's restoration of the atrium, 1631–1632; restoration of 1857–1876 (regional catalogue) or 1858–1881 (Riva); bombing of 1943 and reconstruction under Ferdinando Reggiori.
 
 **Sculpture of the narthex:** capitals with the cross, the lamb, rams, an ox and a deer, lions guarding the tree, angels with bread and with a solar wheel, a monk assailed by monsters, griffins and dragons seizing animals, a centaur and a player of the cithara; central portal with the Lamb among the four living creatures on the lintel and eagles at the top of the archivolt. Many capitals remade in 1630–1632 and in the nineteenth century.
 
 **Furnishings:** golden altar of Wolvinius, 824–859; ciborium with porphyry columns of the fourth to sixth century and stucco gables of the ninth century; apse mosaic, Carolingian with later remakings; pulpit of Guglielmo da Pomo over the sarcophagus called of Stilicho; mosaics of San Vittore in Ciel d'Oro, fifth century.
 
-**Bibliography:** C. Torre, *Il ritratto di Milano*, 1674; V. Forcella, *Iscrizioni delle chiese e degli altri edifici di Milano dal secolo VIII ai giorni nostri*, III, Milano 1890, p. 276; S. Latuada, *Descrizione di Milano*, 1737; G. Allegranza, 1757; F. De Dartein, *Étude sur l'architecture lombarde*, 1865–1882; R. Cattaneo, 1888; G. T. Rivoira, 1908; A. K. Porter, *Lombard Architecture*, 1915–1917; P. Toesca, 1927; F. Reggiori, *La basilica di Sant'Ambrogio a Milano*, 1945 and 1966; E. Arslan, "La scultura romanica", in *Storia di Milano*, III, 1954; A. Peroni, on the stuccoes, 1972; C. Bertelli et al., on the ciborium, 1981; J. E. McKinne, 1985; R. Cassanelli, 1988; A. Peroni, 1988; C. Bertelli (ed.), *La basilica di S. Ambrogio: il tempio ininterrotto*, 1995; A. Summa, "La decorazione medievale di Sant'Ambrogio", 1995; C. Capponi, *La basilica di Sant'Ambrogio a Milano: guida storico-artistica*, 2003; L. Riva, *Alle porte del paradiso. Le sculture del vestibolo di Sant'Ambrogio a Milano*, Milano 2006; Lombardia Beni Culturali, catalogue records LMD80-00028 (basilica), 3o210-01282 (pulpit), 3o210-01283 (apse mosaic), 3o210-01284 (ciborium), 3o210-01285 (golden altar).
+**Bibliography:** C. Torre, *Il ritratto di Milano*, 1674; V. Forcella, *Iscrizioni delle chiese e degli altri edifici di Milano dal secolo VIII ai giorni nostri*, III, Milano 1890, p. 276; S. Latuada, *Descrizione di Milano*, 1737; G. Allegranza, 1757; F. De Dartein, *Étude sur l'architecture lombarde*, 1865–1882; R. Cattaneo, 1888; G. T. Rivoira, 1908; A. K. Porter, *Lombard Architecture*, 1915–1917; P. Toesca, 1927; F. Reggiori, *La basilica di Sant'Ambrogio a Milano*, 1945 and 1966; E. Arslan, "La scultura romanica", in *Storia di Milano*, III, 1954; A. Peroni, on the stuccoes, 1972; C. Bertelli et al., on the ciborium, 1981; J. E. McKinne, 1985; R. Cassanelli, 1988; A. Peroni, 1988; C. Bertelli (ed.), *La basilica di S. Ambrogio: il tempio ininterrotto*, 1995; A. Summa, "La decorazione medievale di Sant'Ambrogio", 1995; C. Capponi, *La basilica di Sant'Ambrogio a Milano: guida storico-artistica*, 2003; L. Riva, *Alle porte del paradiso. Le sculture del vestibolo di Sant'Ambrogio a Milano*, Milano 2006; B. A. Natoli, "Precisazioni sugli scultori Anselmus e Girardus, la porta Romana di Milano di età comunale e il pulpito di Sant'Ambrogio", *Arte Lombarda*, 2020 (abstract only); "Milano", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana; Lombardia Beni Culturali, catalogue records LMD80-00028 (basilica), 3o210-01282 (pulpit), 3o210-01283 (apse mosaic), 3o210-01284 (ciborium), 3o210-01285 (golden altar).
