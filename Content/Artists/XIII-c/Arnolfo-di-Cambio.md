@@ -1,7 +1,7 @@
 ---
 layout: entry
 title: "Arnolfo di Cambio"
-subtitle: "Sculptor and architect from Colle di Val d'Elsa, pupil of Nicola Pisano, active in Rome for the Angevin court and the papacy, and first architect of the cathedral of Florence"
+subtitle: "Sculptor and architect from Colle di Val d'Elsa, pupil of Nicola Pisano, active in Rome, Perugia and Orvieto, and first documented master of the works of Florence Cathedral"
 dates: "Documented 1265 – 1300; died on 8 March of a year between 1302 and 1310"
 century: "XIII"
 
@@ -9,1034 +9,1066 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Arnolfus, son of Cambio; he signs Arnolfus or Arnulfus. «Arnolfo di Lapo» is Vasari's invention"
+        value: "Arnolfus, son of Cambio, from Colle; he signs Arnolfus or Arnulfus. Vasari called him Arnolfo di Lapo"
       - label: "Birth"
-        value: "Colle di Val d'Elsa, about 1240–1245 (estimated; no document)"
+        value: "No document. About 1240–1245 (Romanini), about 1245 (Bottari), 1245 to about 1250 (Caglioti)"
       - label: "Parents"
-        value: "Cambio and Perfetta («domina Perfetta mater magistri Arnolfi» in the necrology of Florence Cathedral)"
+        value: "Cambio, already dead in 1300, and Perfetta"
       - label: "Death"
-        value: "Florence, 8 March of a year between 1302 and 1310, recorded in the cathedral necrology"
+        value: "8 March, from the necrology of Florence Cathedral, in a year between 1302 and 1310; Poeschke thinks 1302 probable"
       - label: "Activity"
         value: "Siena, Rome, Perugia, Orvieto, Florence"
       - label: "Media"
-        value: "Marble sculpture, architecture, liturgical furnishings; probably bronze"
+        value: "Marble sculpture, architecture, altar canopies and tombs; bronze, if the Saint Peter is his"
       - label: "Signed works"
-        value: "Monument of Cardinal de Braye, Orvieto (after 1282); ciborium of San Paolo fuori le Mura (1284, with «Petrus»); ciborium of Santa Cecilia (1293); chapel of Boniface VIII (lost inscription)"
+        value: "Monument of Cardinal de Braye, Orvieto; ciborium of San Paolo fuori le Mura, 1285, with Petrus; ciborium of Santa Cecilia, 20 November 1293; chapel of Boniface VIII (lost inscription)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Known from documents of 1265–1268 (Siena), 1277 and 1281 (Perugia) and 1300 (Florence), from three signatures and from the cathedral necrology"
-      - "In Siena he is Nicola Pisano's «discipulus», not an independent master"
-      - "His share in the Arca of Saint Dominic in Bologna is not documented"
-      - "Many works rest on style or on Vasari: the statue of Charles of Anjou, the Annibaldi monument, the presepe, the bronze Saint Peter, Santa Croce, Palazzo Vecchio"
-      - "The tomb of Adrian V in Viterbo and the effigy of Honorius IV are doubtful or rejected"
+      - "Known from the documents of Siena (1265–1268), Perugia (1277 and 1281) and Florence (1300), from the cathedral necrology and from his signatures"
+      - "In Siena he is called pupil of Nicola Pisano; no contract says which figures he carved"
+      - "The statue of Charles of Anjou, the Annibaldi monument, the presepe and the two statues of Saint Peter are attributions, not documented works"
+      - "The scholars disagree on the tombs of Adrian V and Honorius IV"
+      - "Florence Cathedral is the only building for which a document names him"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "1265–1268"
-        value: "Works on the pulpit of Siena Cathedral as a pupil of Nicola Pisano; on 11 May 1266 the cathedral demands his return to Siena"
-      - label: "1277"
-        value: "Perugia asks for him; he needs the leave of Charles of Anjou, granted on 10 September from Lagopesole"
-      - label: "1281"
-        value: "Paid by Perugia for twenty-four days of work «pro labore et opere fontis»"
-      - label: "After 1282"
-        value: "Signs the monument of Cardinal Guillaume de Braye in San Domenico, Orvieto"
-      - label: "1284"
-        value: "Ciborium of San Paolo fuori le Mura, signed with his companion Petrus"
-      - label: "c. 1285–1291"
-        value: "Presepe chapel of Santa Maria Maggiore"
+      - label: "29 September 1265"
+        value: "Named among the assistants of Nicola Pisano for the pulpit of Siena Cathedral"
+      - label: "11 May 1266"
+        value: "Fra Melano orders Nicola to have him come to Siena, on pain of a fine of 100 lire"
+      - label: "10 September 1277"
+        value: "Charles I of Anjou lets him leave Rome to work for Perugia"
+      - label: "4 February 1281"
+        value: "Paid by Perugia for twenty-four days of work and for the journey"
+      - label: "After 29 April 1282"
+        value: "Signs the monument of Cardinal Guillaume de Braye, who died on that day"
+      - label: "1285"
+        value: "Date on the ciborium of San Paolo fuori le Mura; Romanini printed 1284"
+      - label: "1285–1292"
+        value: "Presepe of Santa Maria Maggiore: under Honorius IV for Bottari and Poeschke, under Nicholas IV for Romanini in 1991"
       - label: "20 November 1293"
-        value: "Ciborium of Santa Cecilia in Trastevere, signed and dated"
-      - label: "1296"
-        value: "Chapel of Boniface VIII in Saint Peter's consecrated on 6 May; new cathedral of Florence begun, consecrated 8 September"
+        value: "Date on the ciborium of Santa Cecilia in Trastevere"
+      - label: "6 May 1296"
+        value: "Consecration of the chapel of Boniface VIII in old Saint Peter's"
+      - label: "8 September 1296"
+        value: "New Florence Cathedral: consecrated (Romanini, 1969) or begun (Romanini, 1991); Poeschke speaks of the foundation stone in 1296"
       - label: "1 April 1300"
-        value: "The Florentine Council exempts him from taxes as capudmagister of the cathedral works"
-      - label: "1302–1310"
-        value: "Dies on 8 March of one of these years"
+        value: "Freed from taxes in Florence as head master of the cathedral works"
+      - label: "8 March, 1302–1310"
+        value: "Dies; the necrology does not give the year"
 
   - title: "KEY WORKS"
     list:
-      - "Monument of Cardinal Guillaume de Braye, San Domenico, Orvieto, signed"
-      - "Ciborium of San Paolo fuori le Mura, Rome, 1284, signed"
-      - "Ciborium of Santa Cecilia in Trastevere, Rome, 1293, signed"
-      - "Statues and fragments of the chapel of Boniface VIII, Vatican Grottoes; bust of Boniface VIII"
-      - "Fragments of the fountain «in pede plateae», Perugia, Galleria Nazionale dell'Umbria"
-      - "Statue of Charles of Anjou, Rome, Musei Capitolini"
-      - "Fragments of the Annibaldi monument, San Giovanni in Laterano"
-      - "Presepe of Santa Maria Maggiore, Rome"
-      - "Statues of the first façade of Florence Cathedral, Museo dell'Opera del Duomo; Dormitio Virginis, Berlin"
-      - "Florence Cathedral, as first architect (documented 1300)"
+      - "Signed or documented: fountain of Perugia, five marbles in the Galleria Nazionale dell'Umbria"
+      - "Signed or documented: monument of Cardinal de Braye, San Domenico, Orvieto"
+      - "Signed or documented: ciborium of San Paolo fuori le Mura, Rome, 1285"
+      - "Signed or documented: ciborium of Santa Cecilia in Trastevere, Rome, 1293"
+      - "Signed or documented: chapel and tomb of Boniface VIII, fragments in the Vatican Grottoes"
+      - "Signed or documented: Florence Cathedral, with sculpture from its first façade in Florence, Berlin and Cambridge, Massachusetts"
+      - "Attributed: statue of Charles of Anjou, Musei Capitolini, Rome"
+      - "Attributed: Annibaldi monument, San Giovanni in Laterano, Rome"
+      - "Attributed: presepe, Santa Maria Maggiore, Rome"
+      - "Attributed: marble and bronze statues of Saint Peter, Vatican City"
+      - "Attributed: Santa Croce and the Badia, Florence"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Bronze Saint Peter, Vatican Basilica: dated by some to late antiquity; accepted by Angiola Maria Romanini, with thermoluminescence analysis (Angelucci, 1990) against a late antique date"
-      - "Tomb of Adrian V, Viterbo: «assai ipotetica» for Romanini"
-      - "Effigy of Honorius IV on the Savelli tomb, Aracoeli: not autograph"
-      - "Arca of Saint Dominic, Bologna: Nicola Pisano and workshop; Arnolfo's share undocumented"
-      - "Santa Croce, the Badia and Palazzo Vecchio, Florence: attributed by Vasari and by style, without documents"
-      - "Cathedral of Orvieto: not his, according to Romanini"
-      - "Pietro Cavallini as the «socius Petrus» of the San Paolo ciborium: rejected; Pietro di Oderisio is proposed"
+      - "Tomb of Adrian V, Viterbo: accepted by Venturi, Bottari and Poeschke; very hypothetical for Romanini"
+      - "Tomb of Honorius IV, Rome: accepted by Poeschke; the effigy excluded by Romanini"
+      - "Transept of Santa Maria in Aracoeli, Rome: a hypothesis of Romanini, rejected by Poeschke"
+      - "Palazzo Vecchio, Florence: given by Vasari; probable for Romanini, doubted by most scholars according to Poeschke"
+      - "Stories of Isaac, Assisi: proposed by Romanini as a hypothesis"
+      - "Orvieto Cathedral: excluded by Romanini and Poeschke"
+      - "Prophet in the Museo Bardini, Florence: by Isaia da Pisa (Caglioti)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Trained in the workshop of Nicola Pisano in the 1260s"
-      - "Contact with Parisian Rayonnant Gothic, probably through the Angevin court"
-      - "Study of Roman sculpture and architecture, and use of Roman spolia"
-      - "Cosmatesque inlay and mosaic integrated in tombs and ciboria"
-      - "Compact, clearly outlined figures, simple drapery, faces of individual character"
-      - "Sculpture conceived together with its architectural frame"
+      - "Trained with Nicola Pisano; Romanini adds a Cistercian workshop, which Poeschke thinks unlikely"
+      - "Reuse of ancient marble: the de Braye Virgin and the marble Saint Peter are recarved Roman statues"
+      - "Gothic canopies with trefoil arches, gables and pinnacles, joined with Roman mosaic inlay"
+      - "Sculpture planned together with its architectural frame"
+      - "Figures finished for the side that is seen, sometimes hollowed at the back"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Charles I of Anjou, king of Sicily and senator of Rome"
-      - "Cardinals of the curia: Riccardo Annibaldi, Guillaume de Braye"
-      - "The abbots of San Paolo fuori le Mura and the canons of Santa Maria Maggiore"
-      - "Pope Boniface VIII"
-      - "The commune of Perugia; the commune and cathedral works of Florence"
+      - "Charles I of Anjou, king of Sicily"
+      - "The communes of Perugia and Florence"
+      - "The papal court: Cardinal de Braye, the Annibaldi family, Pope Boniface VIII"
+      - "Abbot Bartolomeo of San Paolo fuori le Mura"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Vasari wrote his life, with the invented name Arnolfo di Lapo and a German father"
-      - "Angiola Maria Romanini's monograph (1969) reconstructed his career from the documented works"
-      - "Julian Gardner studied his tombs; the Opera del Duomo of Florence has reassembled the façade sculpture"
-      - "His wall tomb with curtains and attendants became a model for Tino di Camaino and later sculptors"
-      - "Related pages on the site: Nicola Pisano, Giovanni Pisano, Pietro Cavallini, Giotto, Tino di Camaino"
+      - "Vasari wrote his life under the name Arnolfo di Lapo"
+      - "The de Braye monument was the model for the tomb of Benedict XI in Perugia"
+      - "The tomb of Boniface VIII was followed in Roman tombs of prelates (Gardner)"
+      - "Romanini published the main monograph in 1969"
+      - "Exhibitions in Florence, Perugia and Orvieto in 2005–2006"
 
 scholars:
+  - title: "Becherucci, Luisa"
+    url: "/scholars.html#becherucci-luisa"
+  - title: "Bottari, Stefano"
+    url: "/scholars.html#bottari-stefano"
+  - title: "Carli, Enzo"
+    url: "/scholars.html#carli-enzo"
+  - title: "De Francovich, Géza"
+    url: "/scholars.html#de-francovich-geza"
   - title: "Frey, Karl"
     url: "/scholars.html#frey-karl"
   - title: "Gardner, Julian"
     url: "/scholars.html#gardner-julian"
+  - title: "Garibaldi, Vittoria"
+    url: "/scholars.html#garibaldi-vittoria"
   - title: "Gnudi, Cesare"
     url: "/scholars.html#gnudi-cesare"
+  - title: "Lunghi, Elvio"
+    url: "/scholars.html#lunghi-elvio"
   - title: "Neri Lusanna, Enrica"
     url: "/scholars.html#neri-lusanna-enrica"
+  - title: "Nicco Fasola, Giusta"
+    url: "/scholars.html#nicco-fasola-giusta"
   - title: "Romanini, Angiola Maria"
     url: "/scholars.html#romanini-angiola-maria"
   - title: "Salmi, Mario"
     url: "/scholars.html#salmi-mario"
+  - title: "Santi, Francesco"
+    url: "/scholars.html#santi-francesco"
+  - title: "Seidel, Max"
+    url: "/scholars.html#max-seidel"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
   - title: "Venturi, Adolfo"
     url: "/scholars.html#venturi-adolfo"
 ---
 
 ## Introduction
 
-*Arnolfo di Cambio* was a sculptor and architect born at Colle di Val d'Elsa about 1240–1245. He trained with [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html) and became the leading sculptor of Rome in the last quarter of the thirteenth century.
+Arnolfo di Cambio was a sculptor and architect from Colle di Val d'Elsa. The documents name him first in Siena in 1265, as a pupil of [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html). They follow him to Rome in 1277, to Perugia between 1277 and 1281, and to Florence, where in 1300 he was master of the works of the new cathedral. He died on 8 March of a year between 1302 and 1310.
 
-He worked for Charles of Anjou, king of Sicily, and for the cardinals and popes of the curia. His tombs, ciboria and portrait statues set new standards for Italian sculpture.
+Three works that still stand carry his name: the monument of Cardinal Guillaume de Braye in Orvieto, the ciborium of San Paolo fuori le Mura and the ciborium of Santa Cecilia in Trastevere, both in Rome. A fourth inscription, in the chapel of Pope Boniface VIII, is lost and known from transcriptions. Documents cover his work for the fountain of Perugia and for Florence Cathedral. Everything else on this page is an attribution, old or modern.
 
-From the mid-1290s he directed the building of the new cathedral of Florence. A document of 1300 calls him the head master of the works and praises the «magnificent and visible beginning» of the church.
+The page therefore keeps three groups apart: signed or documented works; works attributed to him and discussed; and works given to him and rejected, or lost. Within each monument it says which parts are assigned to Arnolfo, to a partner or to the workshop, and by whom.
 
-Three of his works carry his signature: the monument of Cardinal de Braye at Orvieto and the ciboria of San Paolo fuori le Mura and Santa Cecilia in Rome. A fourth signature, now lost, was recorded in the chapel of Boniface VIII in Saint Peter's.
+## Name and documents
 
-Other works are attributed to him by style, by later sources or by documents that do not name a surviving object. The fragments of a fountain in Perugia, the statue of Charles of Anjou and the presepe of Santa Maria Maggiore are among them.
+The name comes from two Florentine documents. A tax exemption of 1 April 1300 calls him «Arnolphus de Colle filius olim Cambii», Arnolfo of Colle, son of the late Cambio. The necrology of the cathedral records his mother, Perfetta, and the day of his death, 8 March, without the year.
 
-His art joins the classicism of Nicola Pisano with the clear lines of Parisian Gothic. It also uses the coloured inlay of the Roman marble workers and the forms of ancient sculpture.
+Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>1</sup></a> told another story. In the edition of 1568 the artist is Arnolfo di Lapo, born in 1232, son of a German master called Lapo or Jacopo, and dead in 1300 at the age of seventy. The document of 1300 proves the father's name and the place of origin, and Joachim Poeschke considers the birth date of 1232 too early. Lapo was in fact another pupil of Nicola Pisano.
 
-He died in Florence on 8 March of a year between 1302 and 1310. The necrology of the cathedral records his death and that of his mother.
+No document gives the date of birth. The proposals are three: [Angiola Maria Romanini](/scholars.html#romanini-angiola-maria) gave about 1240–1245, [Stefano Bottari](/scholars.html#bottari-stefano) about 1245, and Francesco Caglioti between 1245 and about 1250. For the death, Romanini leaves the years from 1302 to 1310 open, Bottari says before 1310, Caglioti gives 1302, and Poeschke thinks 1302 probable.
 
-His work stands at the start of the new Italian art of the years around 1300. [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html) and the builders of Florence learned from it.
+**Siena, 1265–1268.** On 29 September 1265 Nicola Pisano contracted for the pulpit of Siena Cathedral. Arnolfo appears among the assistants, with Lapo, Donato and Nicola's son [Giovanni](/Content/Artists/XIII-c/Giovanni-Pisano.html), and is called «discipulus», pupil. On 11 May 1266 Fra Melano, the Cistercian who directed the cathedral works, ordered Nicola to have Arnolfo come at once, on pain of a fine of 100 lire. Romanini counts eleven documents up to October 1268. They show that Arnolfo was paid as much as Donato and Lapo, and more than Giovanni. She also believes that he had trained in a Cistercian workshop; Poeschke finds this unlikely.
 
-## Name, Family and Birth
+**Perugia, 1277–1281.** In August 1277 the council of Perugia asked King Charles I of Anjou<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>2</sup></a> for the services of Arnolfo, «subtilissimus et ingeniosus magister», for a fountain in the square. The king answered from Lagopesole on 10 September. He allowed Arnolfo to leave the work entrusted to him in Rome, and to keep buying marble in Rome for the fountain. On 4 February 1281 Perugia paid him for twenty-four days of work and for the journey.
 
-The documents call him *Arnolfus* or *Arnulfus*, and in Florence *magister Arnolphus*. The name «di Cambio» comes from his father, Cambio.
+**Florence, 1300.** On 1 April 1300 the Council of the Hundred freed Arnolfo from taxes because he was «capudmagister», head master, of the church of Santa Reparata, the cathedral. The act praises his skill and says that the commune hopes for a more beautiful temple than any other in Tuscany, judging by the «magnificent and visible beginning» he had made.
 
-The necrology of Florence Cathedral names his mother: «domina Perfetta mater magistri Arnolfi». She died not long before or after her son.
+**The signatures.** The formula is almost always the same: «Hoc opus fecit Arnolfus», Arnolfo made this work. It stands on the monument of Cardinal de Braye<a href="/endnotes.html#fn-cardinal-de-braye" class="footnote"><sup>3</sup></a>, who died in 1282; on the ciborium of San Paolo, dated 1285, with the name of a partner, Petrus; and on the ciborium of Santa Cecilia, dated 20 November 1293. In the lost inscription of the chapel of Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>4</sup></a> the artist called himself «architectus».
 
-Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>1</sup></a> called him Arnolfo di Lapo and made him the son of a German architect named Lapo. Modern scholars treat this as an invention.
-
-His birthplace was Colle di Val d'Elsa, between Siena and Florence. The town later honoured him as its most famous son.
-
-His date of birth is not recorded. Since he was still a pupil in Siena in 1266–1268, he was probably born about 1240–1245.
-
-Nothing is known of his childhood or of his first training. The first documents show him already working with Nicola Pisano.
-
-Some scholars have asked whether the Roman «Arnolfus» and the Florentine Arnolfo are the same man. The majority view is that they are.
-
-His family seems to have been of modest standing. His later rank came from his skill and from the patrons he served.
+Was the sculptor the same man as the architect? In 1908 [Karl Frey](/scholars.html#frey-karl) denied it. Poeschke notes that the identity is no longer doubted.
 
 ## With Nicola Pisano
 
-The first documents concern the pulpit of Siena Cathedral, carved by Nicola Pisano between 1265 and 1268. Arnolfo appears there from 29 September 1265.
+### The pulpit and the capitals of Siena Cathedral
 
-On 11 May 1266 the cathedral's officer, Fra Melano, ordered Nicola to bring back to Siena his pupil Arnolfo. The penalty was a hundred pounds.
+Arnolfo's presence in Siena is documented, but no contract says which figures he carved. The scholars propose different lists. On the pulpit Romanini gives him Christ in triumph, the Virgin of the Annunciation and the Doctor of the Church at the centre of a corner group. She adds part of the drapery of the kneeling Magus and of two of the blessed. Bottari sees his hand in passages of the Nativity and in parts of the scenes that follow it, always on the master's models. The search was opened by [Adolfo Venturi](/scholars.html#venturi-adolfo) in 1906. Poeschke, who cites the Nativity among the pieces most often assigned to Arnolfo, finds that the discipline of the workshop makes full certainty impossible.
 
-The document calls Arnolfo Nicola's «discipulus». He worked under Nicola's direction, like Donato, Lapo and Nicola's son [Giovanni](/Content/Artists/XIII-c/Giovanni-Pisano.html).
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-30.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-30-zoom.jpg"
+     alt="Part of a carved marble pulpit. Four rows of small crowded figures, many with joined hands, fill the panel. At the left corner stands a young deacon with a book. At the right corner Christ sits above an angel who carries a tall cross.">
+<figcaption>Nicola Pisano and assistants, the blessed, with Christ in judgement at the corner, relief of the pulpit, 1265–1268, marble. Siena, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nicola,_giovanni_pisano_e_altri,_pulpito_del_duomo_di_siena,_1265-68,_Giudizio_Universale_-_gli_Eletti.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The cathedral wanted him on the work, and it pressed Nicola with threats to get him. He was therefore already valued, though still a pupil.
+In the cathedral itself Romanini accepts two capitals, the third on the south side in the third row and the second on the north side in the fifth, which [Enzo Carli](/scholars.html#carli-enzo) had attributed to him.
 
-The documents do not say which parts of the pulpit he carved. Attempts to identify his hand there remain hypotheses.
+### The Arca of Saint Dominic in Bologna
 
-The Arca of Saint Dominic in Bologna was made by Nicola's workshop in 1264–1267. Cesare Gnudi saw Arnolfo's ideas in some reliefs, but no document names him.
+The marble tomb of Saint Dominic, in the church of San Domenico in Bologna, comes from Nicola Pisano's workshop and dates from about 1264–1267. No document names Arnolfo there. In 1948 [Cesare Gnudi](/scholars.html#gnudi-cesare) recognised his ideas on the rear face. Romanini adds the design of two side scenes, the Approval of the Order and the Miracle of the Loaves, carved by others. Bottari believes that Arnolfo directed the whole rear face, helped by Fra Guglielmo of Pisa. Poeschke records the attribution of the rear and end reliefs and keeps the same reserve as for Siena.
 
-From Nicola he learned the study of Roman sarcophagi and a solid, classical form. He soon moved away from his master's rich, flowing drapery.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-31.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-31-zoom.jpg"
+     alt="A long marble relief on a sarcophagus. Friars, laymen and bishops stand and sit in two scenes, separated by a standing figure of Christ in the middle. A frieze of leaves and birds runs above.">
+<figcaption>Nicola Pisano and workshop, rear face of the Arca of Saint Dominic, about 1264–1267, marble. Bologna, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nicola_Pisano_e_aiuti,_sarcofago_dell%27Arca_di_S._Domenico,_lato_posteriore.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-After 1268 there is no trace of Arnolfo for about eight years. When he reappears, he is in the service of a king.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-32.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-32-zoom.jpg"
+     alt="Black and white photograph of a marble relief. Friars sit in two rows behind a long table. In front, two young figures carry bread in a cloth. A standing figure closes each end.">
+<figcaption>Nicola Pisano and workshop, the Miracle of the Loaves, side of the Arca of Saint Dominic, about 1264–1267, marble. Bologna, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:S%C3%A9pulcre_saint_Dominique,_miracle_des_pains.jpg">Pietro Poppi</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
 
-## At the Angevin Court
+## For Charles of Anjou
 
-In 1277 the commune of Perugia wanted Arnolfo for a public fountain. He replied that he could not accept without the leave of Charles of Anjou<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>2</sup></a>, king of Sicily, whom he served.
+### The statue of the king
 
-The Perugians wrote to the king. On 10 September 1277, from Lagopesole, Charles granted the leave and allowed Arnolfo to obtain marble in Rome.
-
-The letter shows that Arnolfo was bound to the king by a contract. He probably lived in Rome, where Charles was senator.
-
-Charles was the brother of Louis IX of France. His court linked Rome and southern Italy with the art of Paris.
-
-Angiola Maria Romanini saw in this link the source of Arnolfo's Gothic. His ciborium of San Paolo echoes the ciborium of the Sainte-Chapelle and other Parisian works.
-
-The statue of Charles seated on a throne, now in the Musei Capitolini, is attributed to Arnolfo. It is one of the first portrait statues of a living ruler since antiquity.
-
-Charles was senator of Rome several times between 1263 and 1284. The statue belonged to a larger monument, now dismembered, on the Capitoline Hill.
-
-Charles died in 1285. By then Arnolfo had become an independent master with his own commissions.
-
-## Rome and the Curia
-
-In Rome Arnolfo worked for the cardinals of the curia. The monument of Cardinal Riccardo Annibaldi in San Giovanni in Laterano survives in fragments.
-
-Riccardo Annibaldi died between April 1275 and October 1276. Romanini dated the monument soon after; in 1991 she proposed a date in the early 1290s, linked to a nephew.
-
-The tomb of Pope Adrian V at Viterbo, after 1276, has also been given to Arnolfo. Romanini found the attribution very hypothetical.
-
-In Perugia, Arnolfo was paid in 1281 for twenty-four days of work on a fountain. It stood at the foot of the square and was demolished by 1308.
-
-Its fragments, in the Galleria Nazionale dell'Umbria, show thirsty figures drinking or reaching for water. They are among his most intense works.
-
-After 1282 he made the monument of Cardinal Guillaume de Braye<a href="/endnotes.html#fn-cardinal-de-braye" class="footnote"><sup>3</sup></a> at Orvieto. Its inscription ends «Hoc opus fecit Arnolfus».
-
-The de Braye monument fixed a new form of wall tomb. Acolytes draw back curtains to show the dead man, and above him the Virgin receives him.
-
-These works joined the Roman tradition of mosaic and inlay with Gothic forms. They made Arnolfo the most sought-after sculptor of the curia.
-
-## The Roman Ciboria
-
-In 1284 Arnolfo completed the ciborium over the high altar of San Paolo fuori le Mura. The inscription reads «Hoc opus fecit Arnolfus cum suo socio Petro».
-
-The companion Petrus has been identified with [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html), but the inscription suggests a subordinate. Romanini proposed Pietro di Oderisio, the author of the tomb of Clement IV<a href="/endnotes.html#fn-clement-iv" class="footnote"><sup>4</sup></a> at Viterbo.
-
-The San Paolo ciborium is a canopy on four porphyry columns, with gables, pinnacles and statues. Its forms come from Parisian Rayonnant architecture.
-
-On 20 November 1293 Arnolfo signed and dated the ciborium of Santa Cecilia in Trastevere. The inscription is on a small pier, now hidden by the raised floor.
-
-At Santa Cecilia no companion is named, and the workshop is more visible. The four corner statues are by Arnolfo himself.
-
-Between the two ciboria his style changed. The Parisian line gave way to a fuller, more Roman sense of mass.
-
-The ciboria are works of architecture as much as of sculpture. They show Arnolfo as a designer of spaces.
-
-They also show him at the head of a workshop. Assistants carved the minor parts, while he kept the main figures for himself.
-
-## Santa Maria Maggiore and Boniface VIII
-
-Vasari records a marble chapel of the presepe in Santa Maria Maggiore, made by Arnolfo for Pandolfo Ipotecorvo. Pandolfo has been identified with a canon of the basilica in 1291.
-
-The presepe dates from the years 1285–1291, under Honorius IV and Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>5</sup></a>. Its surviving figures are among the first sculptural cribs in Europe.
-
-Vasari linked the presepe to a tomb of «Honorius III», a mistake for Honorius IV. The effigy of Honorius IV now in Santa Maria in Aracoeli is not by Arnolfo.
-
-Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>6</sup></a> commissioned from Arnolfo a chapel in Old Saint Peter's. It was consecrated on 6 May 1296.
-
-In 1300 the pope declared the chapel complete and chose it for his burial. Its inscription read «Hoc opus fecit Arnolphus architectus».
-
-The chapel was destroyed with the old basilica in the early seventeenth century. The effigy, the bust of the pope and other pieces survive in the Vatican Grottoes.
-
-The bronze Saint Peter in the basilica is attributed to Arnolfo by many scholars. Others date it to late antiquity.
-
-Romanini accepted it as his, about 1285–1300. Thermoluminescence analysis published in 1990 was read as excluding a late antique date.
-
-## Florence
-
-The rebuilding of Santa Reparata, the old cathedral of Florence, began soon after 1293. In February 1296 a bull of Boniface VIII spoke of a new church «de novo».
-
-On 8 September 1296 the new church was founded. Arnolfo was its architect.
-
-On 1 April 1300 the Council of the Hundred exempted him from taxes. The decree calls him «capudmagister» of the cathedral works.
-
-It hopes that the city, through his skill, will have a church more beautiful than any in Tuscany. It speaks of the «magnifico et visibili principio» he had made.
-
-For several years Arnolfo worked both in Rome and in Florence. Romanini explained this by frequent journeys and by a large workshop.
-
-The first façade of the cathedral carried statues of the Virgin and of the city's saints. They were removed in 1587 when the façade was demolished.
-
-A drawing made before the demolition records the lower part of the façade. The statues are now in the Museo dell'Opera del Duomo, in Berlin and elsewhere.
-
-Arnolfo died on 8 March of a year between 1302 and 1310. A century later an inscription in the cathedral named him as its builder.
-
-## Architecture
-
-Arnolfo was an architect as well as a sculptor. The inscription of Boniface's chapel called him «architectus».
-
-The cathedral of Florence is his only documented building. Its eastern parts were later changed, and how much of his plan survives is debated.
-
-Vasari attributed to him Santa Croce, the Badia, Palazzo Vecchio and other works. None of these is documented.
-
-Santa Croce was begun about 1294–1295 and consecrated only in 1442. Romanini thought its forms so close to his ciboria that the attribution was almost certain.
-
-Palazzo Vecchio was built from 1299 to about 1310. Its first architect was probably Arnolfo, but later alterations hide his work.
-
-The cathedral of Orvieto, begun in 1290, has sometimes been given to him. Romanini rejected the attribution.
-
-Romanini also proposed that he built a structure on the north side of Santa Maria in Aracoeli for Charles of Anjou. This too remains a hypothesis.
-
-In all these buildings the same principles recur: clear spaces, flat walls and simple proportions. They are the architectural side of his sculpture.
-
-## Critical Fortune
-
-Vasari's life of Arnolfo, in 1550 and 1568, fixed his fame as the builder of Florence. It also introduced errors that lasted for centuries.
-
-In the nineteenth century the documents of Siena, Perugia and Florence were published. They gave a firmer frame for his career.
-
-[Adolfo Venturi](/scholars.html#venturi-adolfo) published the fragments of the presepe in 1905. [Karl Frey](/scholars.html#frey-karl) edited Vasari and discussed the lost inscription of the Vatican chapel.
-
-[Angiola Maria Romanini](/scholars.html#romanini-angiola-maria) published her monograph in 1969. She separated the documented works from the attributions and studied each with care.
-
-[Julian Gardner](/scholars.html#gardner-julian) studied the Roman tombs and their place in the art of the curia. [Cesare Gnudi](/scholars.html#gnudi-cesare) and [Mario Salmi](/scholars.html#salmi-mario) discussed Bologna and the Florentine buildings.
-
-In 2005 an exhibition in Florence, curated by [Enrica Neri Lusanna](/scholars.html#neri-lusanna-enrica), presented Arnolfo as the founder of Florentine art. The Opera del Duomo has since reassembled the façade sculpture.
-
-Debate continues on the bronze Saint Peter, on the Annibaldi monument and on the Florentine buildings. His identity as both sculptor and architect is no longer doubted.
-
-Arnolfo is now seen as one of the creators of Italian Gothic. His work stands beside that of Giotto at the turn of the fourteenth century.
-
-## Works
-
-### Charles of Anjou: History
-
-Charles of Anjou, brother of Louis IX of France, conquered the kingdom of Sicily in 1266. He was also senator of Rome several times between 1263 and 1284. The office gave him power over the city and its government on the Capitoline Hill. Arnolfo entered his service in the 1270s and was bound to him by contract in 1277. The statue of the king seated on a throne is attributed to Arnolfo by style and by this documented link.
-
-The statue was part of a larger monument, now dismembered, on the Capitoline Hill. Its original setting has been debated, and some scholars have placed it in Santa Maria in Aracoeli. Angiola Maria Romanini connected it with a structure built for Charles on the north side of that church. A figure of a trumpeter, also in the Capitoline collections, belonged to the same complex according to her. The statue of the king is now in the Musei Capitolini.
-
-The statue is carved in the round, but it was designed to be seen from the front. Its forms are broad and simple, with few deep cuts. Romanini compared its hard, compact style with the figures of the Annibaldi monument. She saw in it the direct influence of Parisian art, filtered through the Angevin court. The statue thus belongs to the years when Arnolfo was closest to the king.
-
-The type of the seated ruler recalls ancient statues of magistrates and emperors. It also recalls the statue of Frederick II on the gate of Capua, a model known to Nicola Pisano's circle. Charles had defeated the heirs of Frederick and claimed their place. A portrait in the classical manner suited this claim. Arnolfo gave the king the dignity of a Roman senator.
-
-The face is individual and unidealised. The long nose, the heavy eyelids and the drawn cheeks seem to record the features of a real man. For this reason the statue is often called one of the first portraits of a living ruler since antiquity. Romanini dated it to the years of Arnolfo's Angevin service, before the de Braye monument. Its hard, compact forms fit an early date.
-
-The king holds a short staff in his right hand. His left hand is open, in a gesture of speech or of judgement. These gestures recall the role of the senator as judge and lawgiver. The lions of the throne recall the throne of Solomon, the model of the wise king. The statue presented Charles as a just ruler of Rome.
-
-### Charles of Anjou
+The marble king sits frontally on a throne whose arms end in lions' heads. He wears a crown, a long tunic and a mantle that crosses the chest and is fixed at the shoulder. The right hand grips a short staff and the left is open, palm upwards. The face is long, with a straight nose, folds beside the mouth and wide, carefully outlined eyes. The statue is in the Musei Capitolini in Rome.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-10.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-10-zoom.jpg" alt="A marble statue of a crowned king seated on a throne against a black background. He wears a long tunic and a mantle draped across his chest and over one shoulder. His right hand holds a short staff upright and his left hand is open, palm up. The arms of the throne end in carved lion heads. His face is long and lined, with a straight nose and heavy eyelids.">
-  <figcaption>Arnolfo di Cambio (attributed), Charles of Anjou, c. 1277–1281, marble. Rome, Musei Capitolini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Statue_of_Charles_I_of_Anjou_by_Arnolfo_di_Cambio,_Capitoline_Museums.jpg">Wilfredor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio (attributed), Charles of Anjou, about 1277 (Romanini) or about 1281 (Poeschke), marble. Rome, Musei Capitolini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Statue_of_Charles_I_of_Anjou_by_Arnolfo_di_Cambio,_Capitoline_Museums.jpg">Wilfredor</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the statue from the front, against a black background. The light falls from above and from the left. The marble is pale, with darker stains in the folds. The figure fills almost the whole height of the image. It is set on a low base of rough marble.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-33.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-33-zoom.jpg"
+     alt="The marble head of a crowned man, seen from below and slightly from the side. The crown has a band of round and oblong ornaments. The hair curls behind the ear. The nose is long and straight, the lips are closed and folds mark the cheeks.">
+<figcaption>Arnolfo di Cambio (attributed), Charles of Anjou, detail of the head, about 1277 (Romanini) or about 1281 (Poeschke), marble. Rome, Musei Capitolini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Some_Old_Guy_2_(5642308121)_(cropped).jpg">Son of Groucho from Scotland</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The king sits upright on a throne, facing forward. His body is broad and square, his shoulders level. His knees are apart and his feet rest flat on the base. The pose is calm and stable. It expresses authority without movement.
+There is no signature and no contract. The case for Arnolfo rests on style and on the letter of 1277, which shows that he was working for the king in Rome. Wickhoff doubted the attribution in 1890, and Weinberger thought of a French sculptor. Poeschke calls these doubts unjustified and compares the face with the monument of Cardinal de Braye. The dates also differ: about 1277 for Romanini, about 1281 for Poeschke, who connects the statue with Charles's new appointment as senator of Rome. Its model, according to [Mario Salmi](/scholars.html#salmi-mario), is the enthroned Emperor Frederick II on the gate of Capua.
 
-On his head he wears a low crown, a band with square ornaments. His hair falls in short locks over his ears. His face is long and thin, with hollow cheeks. His nose is straight and long, his mouth small and firm. His eyes are heavy-lidded and look straight ahead.
+### The trumpeter
 
-He wears a long tunic that falls to his ankles. Over it a mantle is draped across his chest from the left shoulder. The mantle forms broad, shallow folds on the chest and over the knees. The edge of the tunic is cut straight above the feet. The folds are simple and few.
+A fragment with a standing figure is shown beside the king in the same museum. The head is lost, and both arms are raised to shoulder height. The tunic falls straight in long vertical folds. The slab behind the figure has a curved edge that follows an arch. Bottari and Romanini identify it as a trumpeter by Arnolfo. Romanini reports the supposition that it belonged to the arch framing the throne.
 
-In his right hand he holds a short staff upright, resting on his thigh. The hand is large and grips the staff firmly. His left arm is bent, with the hand open and the palm turned up. The open hand seems to speak or to grant. The gesture gives life to the otherwise still figure.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-34.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-34-zoom.jpg"
+     alt="A marble fragment of a standing figure without a head, carved against a slab with a curved left edge. Both arms are raised to the height of the shoulders. A long tunic falls in straight folds to the ankles.">
+<figcaption>Arnolfo di Cambio (attributed), trumpeter, fragment, marble. Rome, Musei Capitolini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_monumento_a_carlo_I_d%27angi%C3%B2,_1277_ca._06.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The throne is broad and low. Its arms end in two carved lion heads, one on each side. The lions have thick manes and open mouths. They recall the throne of Solomon and the strength of the king. Their rough surfaces contrast with the smooth tunic.
+### The «tribunal» and the Savelli tombs at the Aracoeli
 
-The feet are shod in pointed shoes. They emerge from under the hem of the tunic. The base below is irregular and partly broken. The back of the statue cannot be seen in this view. Its shallow depth is hidden by the frontal pose.
+In 1955 Cellini identified, beside the church of Santa Maria in Aracoeli on the Capitoline, the remains of a building with three chapels. He read it as a tribunal where the statue of Charles would have stood, and gave it to Arnolfo. Romanini dates the building to about 1279–1280. She writes that the attribution cannot be proved, and that the statue is older than the building. Poeschke excludes Arnolfo from the works at the Aracoeli.
 
-The statue is simple in its forms but strong in its effect. The few large folds give the body weight and order. The face, by contrast, is detailed and individual. The figure joins the dignity of an ancient magistrate with the features of a living man. It is one of the founding works of portrait sculpture in Italy.
+The Savelli chapel in the same church holds two family tombs. On the tomb of Luca Savelli, Romanini and Bottari assign to Arnolfo only the small Virgin and Child in the gable; the rest, for Romanini, is too careless for the master. The second tomb bears the effigy of Pope Honorius IV, son of Luca. It is discussed at the end of this page.
 
-### The Annibaldi Monument: History
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-35.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-35-zoom.jpg"
+     alt="A wall tomb between two columns. An ancient sarcophagus with garlands of fruit and small figures forms the base. Above it is a chest with coats of arms in mosaic and a gabled top with a small Virgin and Child in a niche.">
+<figcaption>Tomb of Luca Savelli, with the small Virgin and Child attributed to Arnolfo di Cambio in the gable, marble and mosaic. Rome, Santa Maria in Aracoeli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Aracoeli;_Grabmal_Luca_Savelli.JPG">Peter1936F</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Riccardo Annibaldi was a cardinal from a powerful Roman family. He died between April 1275 and October 1276. His monument stood in San Giovanni in Laterano, the cathedral of Rome. It was dismantled when the basilica was rebuilt, and its fragments are now in the cloister. The monument carries no signature, and its attribution rests on style.
+## The Annibaldi monument
 
-Romanini, in 1969, dated the monument soon after the cardinal's death, about 1276. She saw in it the first independent work of Arnolfo in Rome. In 1991 she proposed a later date, in the early 1290s, linked to a nephew who died in 1289. The question of the date is therefore open. Julian Gardner also studied the monument in his work on Roman tombs.
-
-According to Romanini, the effigy lay in a rectangular niche with an architrave on small columns. Above or behind it ran a frieze of clerics in procession. The clerics carry the objects of the funeral rite: censers, holy water, books and a cross. Their figures stand against a background of mosaic. The arrangement prepared the later monument of Cardinal de Braye.
-
-The effigy shows the cardinal lying on his bier, with his head on cushions. His face is young and calm, his eyes closed. His hands rest on his body, and his vestments fall straight. The figure was meant to be seen from the side and slightly from below. Its simple forms make it clear at a distance.
-
-The frieze of clerics is one of the most vivid works of its time. Each figure has its own gesture and its own face. Some look down, some turn toward their companions. The procession seems to move slowly toward the bier. It recalls the funeral rite as it was actually performed.
-
-The background of the frieze is inlaid with gold and coloured mosaic. This Cosmatesque technique was typical of Roman marble workers. Arnolfo joined it with figures in high relief. The contrast between the white figures and the glittering ground is strong. The monument shows the fusion of Roman and Tuscan traditions.
-
-### The Annibaldi Monument
+Two pieces survive in San Giovanni in Laterano: a frieze with clerics at a funeral, set on a ground of mosaic, and the effigy of the dead man. A drawing in the Vatican Library, Barb. lat. 4423, folio 23 recto, shows the monument before it was taken apart.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-11.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-11-zoom.jpg" alt="Marble fragments mounted on a pink wall. Above, a relief with five clerics standing in a row against a background of dark mosaic, and to the right a smaller slab with one cleric. Below, on a white base, the effigy of a young man lying on his back with his head on cushions at the right and his hands on his body.">
-  <figcaption>Arnolfo di Cambio (attributed), fragments of the monument of Cardinal Riccardo Annibaldi, after 1276, marble and mosaic. Rome, San Giovanni in Laterano, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Annibaldi_Letr%C3%A1n_01.jpg">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio (attributed), fragments of the monument of Riccardo Annibaldi, soon after 1276 (Romanini, 1969) or after 1289 (Herklotz, Poeschke), marble and mosaic. Rome, San Giovanni in Laterano, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Annibaldi_Letr%C3%A1n_01.jpg">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the fragments as they are mounted today. The wall behind them is painted a warm pink. The light is even and soft. Above the fragments, the edge of a marble plaque is visible. The arrangement is modern and does not reproduce the original monument.
+The effigy lies with the head on cushions and the hands crossed. In 1969 Romanini found it inside the church, in a niche of the left aisle where it had been since the eighteenth century, while the frieze was in the cloister. The photograph shows both on one wall of the cloister.
 
-In the upper part hangs the relief of the clerics. Five figures stand in a row on a narrow ledge. Behind them, panels of dark mosaic are set into the marble. The ends of the slab are broken. The relief is mounted on metal supports.
-
-To the right hangs a smaller slab with a single cleric. He bends forward and carries something on his shoulder. His figure is cut at the edge of the slab. A plain area of marble fills the left part of this fragment. It once continued the procession.
-
-Below, the effigy lies on a white modern base. The cardinal lies on his back, with his head to the right. His head rests on cushions decorated with patterns. His face is turned slightly toward the viewer. His eyes are closed.
-
-The cardinal's body is covered by long vestments. They fall in straight, parallel folds to his feet. His hands lie one above the other on his body. His feet emerge at the left end of the effigy. The figure is long and calm.
-
-At the right, beyond the cushions, part of a draped cloth hangs over the end of the bier. Its folds are carved in deep, regular curves. It once belonged to the covering of the bier. The fragment shows the care given to every surface. Little of the architecture survives.
-
-The effigy and the frieze are carved in white marble. Their surfaces are smooth, with some stains and breaks. The mosaic is the only colour in the composition. The contrast of white figures and dark ground is strong. It recalls the original effect of the monument.
-
-The fragments give only an idea of the whole. The niche, the columns and the inscription are lost. Yet the effigy and the procession keep their force. They show a new attention to the human body and to ritual. They are among the most important remains of Roman sculpture of the thirteenth century.
-
-### The Procession of Clerics: History
-
-The frieze of clerics is the best-preserved part of the Annibaldi monument. It shows the clergy who accompanied the funeral of the cardinal. Each figure carries an object used in the rite of burial. The frieze was placed near the effigy, as an image of the ceremony around the dead. It is one of the earliest representations of a funeral procession in Italian sculpture.
-
-The objects can be identified in part. One cleric carries a vessel for holy water and a sprinkler. Another raises an incense boat or a censer. A third holds a book, and another a mitre or a cross. These were the instruments of the liturgy of the dead.
-
-The figures wear the long vestments of the clergy. Their faces are young and serious, with short curly hair. Their heads turn in different directions. The variety of their poses gives life to the procession. The frieze recalls the reliefs of ancient sarcophagi, but with a Christian subject.
-
-The mosaic background is of Roman type. It is made of small tesserae of gold and coloured glass in geometric patterns. Behind the figures, the mosaic is interrupted by panels of plain marble. The figures thus stand out against a varied ground. This technique links the monument to the Roman marble workers known as Cosmati.
-
-Romanini saw in these figures the hand of Arnolfo himself. She compared their compact bodies and linear drapery with the acolytes of the de Braye monument. The clerics have the same calm gravity and the same economy of form. Their gestures are restrained but clear. They show Arnolfo's interest in real actions observed with care.
-
-The frieze has been dated either about 1276 or about 1290. The answer affects the reconstruction of Arnolfo's early career in Rome. If it is early, it is his first Roman work; if late, it belongs to his mature years. In either case it shows his mastery of the relief. It is one of the most admired fragments of his work.
-
-### The Procession of Clerics
+The figures of the frieze stand almost free of the ground, although Romanini speaks of low relief. Five clerics follow one another. The first folds his hands under a cloth. The second lifts an open censer to his face and, as Romanini explains, blows on the coals. The third, in a dalmatic, carries a bucket and a sprinkler for holy water. The fourth holds a mitre and a staff. The last reads from an open book that a small altar boy, standing in front of him, supports on his head. A smaller slab carries one more figure.
 
 <figure>
-  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-12.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-12-zoom.jpg" alt="A marble relief of five young clerics in long vestments standing in a row against a background of gold and dark mosaic. From left to right: one with hands folded, one raising a small vessel to his face, one bending over a bucket with a sprinkler, one holding a mitre and a staff, and one carrying a book on his shoulder.">
-  <figcaption>Arnolfo di Cambio (attributed), procession of clerics from the monument of Cardinal Riccardo Annibaldi, after 1276, marble and mosaic. Rome, San Giovanni in Laterano, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_frammento_del_monumento_a_riccardo_annibaldi,_m._1289,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-12.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-12-zoom.jpg" alt="A marble relief of five clerics in long vestments, standing in a row against a ground of gold and dark mosaic. From left to right: one holds a cloth in front of him, one lifts an open censer to his face, one carries a bucket and a sprinkler, one holds a mitre and a staff, and one reads from an open book that a small boy supports on his head.">
+  <figcaption>Arnolfo di Cambio (attributed), procession of clerics from the monument of Riccardo Annibaldi, soon after 1276 (Romanini, 1969) or after 1289 (Herklotz, Poeschke), marble and mosaic. Rome, San Giovanni in Laterano, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_frammento_del_monumento_a_riccardo_annibaldi,_m._1289,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the relief from the front, against the pink wall. The light is soft and even. The marble is pale grey with some darker stains. The relief is long and low. Five figures fill its whole length.
+De Nicola attributed the monument to Arnolfo in 1907; Weinberger disagreed. The procession is compared by [Julian Gardner](/scholars.html#gardner-julian) with French Gothic tombs, and by Romanini with that of Louis of France, once at Saint-Denis.
 
-At the left stands a cleric in a long mantle. He holds his hands together at his waist. His head is turned slightly to the right. His mantle falls in long folds to his feet. He looks down with a quiet expression.
+Two men were called Riccardo Annibaldi, and this is the main question. Romanini in 1969 and Bottari in 1962 thought of the cardinal, who died between April 1275 and October 1276, and dated the monument to that year or soon after. Herklotz in 1985 proposed the cardinal's nephew, a notary and subdeacon of the pope who died in 1289. Poeschke follows him, and so does Romanini in 1991, when she moves the work to the opening of the 1290s.
 
-The second cleric raises a small vessel to his face. He seems to look into it or to smell it. His head bends over the object. His mantle hangs from his arms in broad folds. His gesture is the most lively of the group.
+## The fountain of Perugia
 
-The third cleric bends forward over a bucket. With one hand he dips a sprinkler into it. He wears a dalmatic with an embroidered border. His face is seen in profile, looking down. His action seems to be the blessing of the body with holy water.
+The square of Perugia had two fountains. The [Fontana Maggiore](/Content/Papers/Fontana-Maggiore-Perugia.html), by Nicola and Giovanni Pisano, still stands at the top. Arnolfo's fountain stood at the lower end, «in pede plateae», and was his first documented work as an independent master. Its shape is unknown. Romanini suggested a polygon with two basins, perhaps crowned by the bronze griffin and lion of the commune; [Francesco Santi](/scholars.html#santi-francesco) proposed a different reconstruction in 1960. It did not last: Poeschke says that it had gone by 1301, and Romanini cites a decree of 1308 for its removal.
 
-The fourth cleric holds a mitre in one hand and a staff in the other. He looks to the left, toward his companions. His vestment is decorated with a band at the neck. The mitre and the staff were the insignia of a prelate. He carries them as the cardinal's emblems.
+Five marbles from it are in the Galleria Nazionale dell'Umbria: three thirsty figures and two scribes. The three thirsty figures are poor people at the water. Martinelli, Cuccini and [Giusta Nicco Fasola](/scholars.html#nicco-fasola-giusta) read the group as a praise of the commune's good government, while Reinle and Simi Varanelli looked for biblical themes. Restoration showed that the backs of the three thirsty figures and of the headless scribe are hollowed out behind the relief, as [Vittoria Garibaldi](/scholars.html#garibaldi-vittoria) and Brillarelli reported in 1990.
 
-The fifth cleric, at the right, carries a book on his shoulder. He bends his head under its weight. A small figure stands beside him at the edge of the relief. His mantle falls in deep folds. He closes the procession.
+### The old woman at the spring
 
-Behind the figures runs a background of mosaic. It is made of gold and dark tesserae in a pattern of small stars and squares. In the centre the mosaic is interrupted by a panel of plain marble. The upper edge of the relief is a simple moulding. The base is a narrow ledge on which the figures stand.
-
-The relief is lively and restrained at once. Each cleric has his own action and his own face. The figures are compact, with few but decisive folds. Their heads, with short curly hair, recall ancient portraits. The procession seems to move slowly, in silence, toward the dead.
-
-### The Fountain of Perugia: History
-
-In 1277 the commune of Perugia asked Arnolfo to make a public fountain. The request was made through Fra Bevignate<a href="/endnotes.html#fn-bevignate" class="footnote"><sup>7</sup></a>, the director of the city's works. Arnolfo needed the leave of Charles of Anjou, who granted it on 10 September 1277. In 1281 Perugia paid Arnolfo for twenty-four days of work on the fountain. The documents call him «subtilissimus et ingeniosus magister».
-
-This fountain is not the Fontana Maggiore, which still stands in the centre of the square. The Fontana Maggiore was made by Nicola and Giovanni Pisano and completed in 1278. Its inscription names them as its sculptors and does not mention Arnolfo. Arnolfo's fountain stood «in pede plateae», at the foot of the square. It was demolished by 1308.
-
-Some fragments of Arnolfo's fountain survive in the Galleria Nazionale dell'Umbria. They show figures who reach for water or drink, known as the «Assetati», the thirsty. Other fragments show a seated scribe. Romanini attributed the thirsty figures and one scribe to Arnolfo himself. She dated them about 1281.
-
-The thirsty figures were set along the basin of the fountain. They lean, kneel or lie as they reach for the water. Their bodies are bent and stretched in difficult poses. Their faces show effort and longing. They gave a human meaning to the public water supply.
-
-The fountain also had a symbolic sense. Water was a gift of the commune to its citizens, and also an image of grace. The thirsty figures may refer to the poor, the sick and the old who needed water. Their presence recalls the works of mercy, such as giving drink to the thirsty. The fountain was both useful and edifying.
-
-The Perugia fragments are among Arnolfo's most intense works. Romanini called them «archaic» in their roughness and strength. Their figures are full of physical life. They show a new interest in the human body in action. They also show the influence of ancient sculpture, reinterpreted with freedom.
-
-### The Fountain of Perugia
+An old woman kneels in profile, leans forward and reaches with both hands to the upright slab in front of her. A cloth covers her head, and the mantle clings to the bent back. Romanini observes that the gesture turns the bare slab into a wall from which water drips.
 
 <figure>
-  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-13.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-13-zoom.jpg" alt="A marble figure of a young man with curly hair reclining on a slab, his upper body propped against a block. His chest is partly bare, a cloth covers his hips and legs, his right arm reaches across the top of the block and his legs are bent at the knee. A dark museum background.">
-  <figcaption>Arnolfo di Cambio, reclining figure from the fountain «in pede plateae», c. 1281, marble. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_sculture_dalla_fontana_in_pede_fori,_1278-1281,_malato_alla_fonte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-36.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-36-zoom.jpg"
+     alt="A marble relief of an old woman in profile, kneeling on both knees. A cloth covers her head. She bends forward and reaches with both hands to the upright slab in front of her.">
+<figcaption>Arnolfo di Cambio, old woman at the spring, from the fountain of Perugia, 1277–1281, marble. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_sculture_dalla_fontana_in_pede_fori,_1278-1281,_donna_alla_fonte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the fragment in a museum case, against a dark background. The light falls from above and from the left. The marble is white and smooth. The figure lies on a rectangular slab. Behind it rises a plain block.
+### The young woman with the jug
 
-The figure is a young man reclining on his left side. His upper body leans against the block behind him. His head is turned away, with the face hidden. His hair is short and curly, carved in tight locks. Only the back of his head and his ear are visible.
+A young woman lies on the ground and turns her back to the viewer. A dress pinned at the shoulder leaves the arm and part of the back bare; Romanini adds that the breast is uncovered. One arm supports her, the other hand is raised to her head, and her face is lifted. An overturned jug lies under her hand.
 
-His chest is partly bare. A cloth falls from his shoulder across his body. His ribs and the muscles of his chest are lightly modelled. His body is thin rather than strong. It suggests weakness or illness.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-37.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-37-zoom.jpg"
+     alt="A marble relief of a young woman lying on the ground, seen from behind. The dress is pinned on the shoulder and leaves the back partly bare. One hand touches her hair, and an overturned jug lies under the other.">
+<figcaption>Arnolfo di Cambio, young woman with a jug, from the fountain of Perugia, 1277–1281, marble. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_sculture_dalla_fontana_in_pede_fori,_1278-1281,_donna_assetata_con_brocca_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-His right arm reaches across the top of the block. His hand grasps the edge of a cloth or the rim of a basin. The arm is long and stretched. The gesture seems to seek something beyond reach. It gives the figure its tension.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-38.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-38-zoom.jpg"
+     alt="Close view of the marble head of a young woman who looks upwards. The eyes have carved irises, and the tip of the nose is damaged.">
+<figcaption>Arnolfo di Cambio, young woman with a jug, detail of the head, 1277–1281, marble. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_sculture_dalla_fontana_in_pede_fori,_1278-1281,_donna_assetata_con_brocca_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-His legs are bent at the knee and drawn up. A cloth covers his hips and thighs, falling in folds over the slab. His feet are bare and rest at the right end of the slab. One foot is raised on its toes. The pose is uncomfortable and unstable.
+### The sick man
 
-The drapery is carved with deep, sharp folds. It falls from the arm and the knee in heavy curves. Its edges are crisp and clear. It contrasts with the smooth surfaces of the body. The folds lead the eye along the figure.
+A man with curly hair half lies on the ground and throws back his head, whose face is damaged. One arm rests behind him on the remains of a low support. With the other he lifts the mantle and uncovers his legs. Romanini identifies him as a cripple: the support is the small stool with which he moved, and the gesture shows his sick limbs as he begs. She recognises the pose of an ancient river god.
 
-The slab below is rough on its sides. The block behind is plain and smooth. These surfaces once belonged to the structure of the fountain. The figure lay along the rim of the basin. The water would have flowed close to it.
+<figure>
+  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-13.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-13-zoom.jpg" alt="A marble relief of a man with curly hair, half lying on the ground with his head thrown back. One arm rests behind him on a broken support. The other is stretched out and lifts the mantle from his bare legs.">
+  <figcaption>Arnolfo di Cambio, sick man lifting the mantle from his legs, from the fountain of Perugia, 1277–1281, marble. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_sculture_dalla_fontana_in_pede_fori,_1278-1281,_malato_alla_fonte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The fragment is small but powerful. Its pose is bold and its body full of life. The hidden face concentrates attention on the gesture. The figure shows Arnolfo's interest in the human body under strain. It is one of the most original works of Italian sculpture of its time.
+### The headless scribe
 
-### The de Braye Monument: History
+A man sits with an open book on his knees. The head is lost. Wavy lines on the pages stand for writing, and the right hand rests on the book as if to write. Mariani published the figure in 1938. Romanini considers it certainly by Arnolfo.
 
-Guillaume de Braye was a French cardinal, created by Pope Urban IV<a href="/endnotes.html#fn-urban-iv" class="footnote"><sup>8</sup></a>. He was cardinal priest of San Marco in Rome. He died in 1282. His monument was placed in the Dominican church of San Domenico at Orvieto. Its inscription gives the date of his death and ends with the words «Hoc opus fecit Arnolfus».
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-39.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-39-zoom.jpg"
+     alt="A headless marble figure seated on a low seat, seen from the front. An open book with wavy lines rests on the knees, and the right hand lies on the page. The robe falls in deep folds to pointed shoes.">
+<figcaption>Arnolfo di Cambio, headless scribe, from the fountain of Perugia, 1277–1281, marble. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_sculture_dalla_fontana_in_pede_fori,_1278-1281,_giurista_acefalo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The monument has been dismantled and rebuilt more than once. Its parts were rearranged in 1680, when the church was altered. In 1934 most of the church was demolished, except the transept. The monument was then reassembled, with some parts missing or misplaced. Romanini proposed a reconstruction of its original form.
+### The second scribe
 
-The monument rises in several levels. At the bottom stands a base with inlaid panels. Above it, the dead cardinal lies on a bier, while two acolytes draw back the curtains. Above him, in a niche, the Virgin sits enthroned with the Child. At her sides stand two saints, one of whom presents the kneeling cardinal to her.
+The second seated man keeps his head, turned to one side, and holds a large open book or tablet on his knees. Santi published it in 1968. Its back is not hollowed like the others, and Romanini in 1991 doubted for this reason, and for its quality, that Arnolfo carved it.
 
-The structure expresses the passage from death to salvation. The cardinal lies on earth, revealed to the living by the acolytes. Above, he kneels before the Virgin, received by her. The saints act as his intercessors. The monument shows both his funeral and his hope of heaven.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-40.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-40-zoom.jpg"
+     alt="A marble figure of a man with short hair, seated on a high-backed chair. He turns his head to one side and holds a large open book on his knees with both hands.">
+<figcaption>Arnolfo di Cambio (attribution doubted by Romanini), second scribe, from the fountain of Perugia, 1277–1281, marble. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_sculture_dalla_fontana_in_pede_fori,_1278-1281,_giurista.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The de Braye monument became a model for Italian wall tombs. The motif of attendants drawing curtains recurs in later tombs. Tino di Camaino and other sculptors adopted it in Siena, Florence and Naples. The combination of effigy, curtains and Virgin became standard. Arnolfo's invention shaped funerary art for a century.
+### Date and the head of a deacon
 
-Some scholars have identified the Virgin of the monument as a reworked ancient Roman statue. If so, Arnolfo adapted a classical figure to a Christian subject. Her high headdress, earrings and necklace with a crescent pendant recall Roman female portraits. The other figures, including the acolytes and the cardinal, are carved by him and his workshop. Romanini thought that a second master carved the group of the kneeling cardinal with his patron saint.
+The payment of 1281 gives the likely moment of the figures. Romanini and Poeschke date them between 1277 and 1281; Gnudi placed them among Arnolfo's last works. A marble head of a deacon in the Museo Capitolare of Perugia was given to Arnolfo by Martinelli and Berti Toesca. Garzelli rejected it in 1968. The work is not reproduced here; no free reproduction is available.
 
-### The de Braye Monument
+## The monument of Cardinal de Braye
+
+The cardinal died in 1282, and his monument in San Domenico at Orvieto is the earliest work that Arnolfo signed. It is a wall tomb in several storeys. From below one sees a high base with inlaid panels, a row of small arches, the chamber with the effigy, the inscription, and the Virgin and Child between two saints. Mosaic in geometric patterns fills the frames.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-14.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-14-zoom.jpg" alt="A tall marble wall tomb under a pointed gable. At the bottom, a base with inlaid panels between two twisted columns. Above, a row of small arches with mosaic, then the bier with an effigy and two acolytes holding curtains. Higher up, an inscription panel, a niche with the Virgin and Child enthroned under a mosaic arch, and two standing saints at the sides.">
   <figcaption>Arnolfo di Cambio, monument of Cardinal Guillaume de Braye, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio,_monumento_al_cardinal_De_Braye,_1285,_Orvieto.jpg">Andreas Manessinger</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the whole monument from the front. It stands against a white wall under a painted pointed gable. The light is soft and even. The marble is white with touches of colour from the mosaic. The monument rises in clear horizontal levels.
+What stands today is not Arnolfo's arrangement. Poeschke writes that the tomb was taken down in 1680 and put together again, incomplete, in 1934. Romanini, in a study cited by the Italian state catalogue, calls the present setting a free composition of the seventeenth century. She adds that most of the church was demolished in 1934, leaving the transept. Paniconi in 1906, Fiocca in 1911 and Romanini in 1969 and 1990 proposed reconstructions. For Romanini the whole surface was once painted, faces included.
 
-At the bottom lies a broad base. Its front is divided into panels of inlaid marble with geometric patterns. Two twisted columns stand at the corners. They rise to the level of the bier. Their spiral shafts are inlaid with mosaic.
+### The effigy and the two acolytes
 
-Above the base runs a row of small arches on colonnettes. The spaces between them are filled with mosaic and coats of arms. This arcade forms the front of the sarcophagus. Its rhythm is regular and light. It recalls the arcades of Roman Cosmatesque work.
-
-Over the arcade lies the bier with the effigy of the cardinal. A sloping roof with ornament covers it like a canopy. At each end an acolyte stands and holds back a curtain. The cardinal lies between them, with his head to the left. The scene is seen as through an opened tent.
-
-Above the bier rises the upper part of the monument. A panel with a long inscription stands in the centre. Above it, in a niche, the Virgin sits enthroned with the Child. The niche is framed by twisted colonnettes and a mosaic arch. A small pointed gable crowns it.
-
-At the sides of the niche stand two saints on brackets. At the left, a saint with a book presents the small figure of the kneeling cardinal. At the right stands Saint Dominic, in his habit. The two saints turn toward the Virgin. They act as intercessors for the dead man.
-
-The whole monument is framed by a pointed arch and a gable painted on the wall. Pilasters with capitals rise at the sides. The frame is partly modern, from the reconstruction of 1934. The proportions of the monument may differ from the original. Yet the sequence of levels is preserved.
-
-The monument joins architecture, sculpture and colour in one design. Its levels lead the eye from the earthly bier to the heavenly throne. The white figures stand out against the coloured inlay. The structure is clear, orderly and rich. It is the masterpiece of Arnolfo's early maturity.
-
-### The Effigy and the Acolytes: History
-
-The central scene of the de Braye monument shows the dead cardinal on his bier. Two young acolytes, one at each end, draw back the curtains of the funeral chamber. The motif shows the body to the living, as during the exposition before burial. It also recalls the curtains of a bed or of a canopy of honour. Arnolfo turned a moment of the rite into a permanent image.
-
-The cardinal wears his liturgical vestments and a mitre. His head rests on a cushion, his hands are crossed on his body. His face is thin and marked by age, with sunken cheeks. The figure is close to the deceased as he was seen at his funeral. Some writers have suggested a death mask, but no source proves it.
-
-The acolytes are young, with short curly hair and long tunics. They bend forward slightly as they hold the curtains. Their gestures are calm and practical, without display of grief. They seem to perform a duty rather than to mourn. Romanini compared their drapery with the corner statues of the San Paolo ciborium.
-
-Behind the effigy, the back wall of the chamber is covered with mosaic. Gold stars and geometric patterns glitter on a dark ground. The chamber thus becomes a precious space, like a reliquary. Above it, a sloping roof with carved ornament closes the scene. The whole recalls a small house or tent for the dead.
-
-The motif of the curtain-drawing attendants had a long future. Tino di Camaino and many later sculptors repeated it in their tombs. In Florence, Siena and Naples it became a standard part of the wall tomb. The idea combined theatre and liturgy in a new way. It is one of Arnolfo's most influential inventions.
-
-The figures were carved separately and set in place. Their present arrangement comes from the reconstruction of 1934. Some parts were lost or moved during the alterations of the church. Fragments of the monument are kept in the Museo dell'Opera del Duomo of Orvieto. The scene of the effigy and the acolytes is nevertheless well preserved.
-
-### The Effigy and the Acolytes
+The cardinal lies on a bier with a mitre on his head and his hands crossed. A curtain hangs from the cornice in scalloped folds. At each end a young acolyte with curly hair stands behind the cloth, grasps it with one hand and leans towards the dead man.
 
 <figure>
-  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15-zoom.jpg" alt="Detail of a marble tomb. At the left, a young acolyte with curly hair stands and holds back a fringed curtain. Beside him lies the effigy of a cardinal wearing a mitre, his head on a dark cushion, his hands crossed on his chest. Behind the effigy, the back wall is inlaid with gold mosaic in a star pattern. A carved sloping roof closes the scene above.">
-  <figcaption>Arnolfo di Cambio, effigy of Cardinal Guillaume de Braye with an acolyte drawing the curtain, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_15_catafalco_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-15-zoom.jpg" alt="Detail of a marble tomb. At the left a young acolyte with curly hair stands behind a hanging curtain, grasps it with one hand and leans inwards. Beside him lies the effigy of a cardinal with a mitre, his head on a cushion and his hands crossed. The back wall is inlaid with mosaic in a star pattern.">
+  <figcaption>Arnolfo di Cambio, effigy of Cardinal Guillaume de Braye with an acolyte holding the curtain, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_15_catafalco_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the left part of the funeral chamber, seen slightly from the left. The light is soft and warm. The marble is white and smooth. The mosaic behind glitters with gold. The upper edge of the image cuts the roof of the chamber.
-
-At the left stands a young acolyte. He wears a long tunic with a narrow collar. His hair is short and curly, framing a round face. He bends his head and looks toward the dead cardinal. His expression is calm and attentive.
-
-With both hands the acolyte holds a curtain and draws it back. The curtain falls in long, heavy folds from a rod above. Its lower edge ends in a fringe. The cloth is carved thin and supple. It almost covers the acolyte's body.
-
-Beside the acolyte lies the effigy of the cardinal. His head, at the left, rests on a dark cushion. He wears a low mitre, decorated with a band. His face is thin, with closed eyes and a pointed nose. His expression is peaceful.
-
-The cardinal's hands are crossed on his chest. One hand wears a glove, with a ring on the finger. His vestments fall in long, shallow folds over his body. A cloth covers the bier beneath him. Its folds hang over the front edge.
-
-Behind the effigy, the back wall is covered with mosaic. It forms a pattern of six-pointed stars in gold and dark glass. Small panels of plain marble divide the mosaic into sections. The pattern is dense and regular. It gives the chamber a jewelled background.
-
-Above the chamber runs a projecting roof. Its slope is carved with fine ornament. Its edge is a moulding with small leaves. Below the bier runs another moulding with dentils. The chamber is enclosed like a precious box.
-
-The image shows Arnolfo's art of contrast. The white figures stand out against the gold mosaic. The calm effigy is set against the active gesture of the acolyte. The soft curtain contrasts with the hard architecture. The scene is clear, solemn and close to life.
-
-### The Virgin and Child: History
-
-At the top of the de Braye monument the Virgin sits enthroned with the Child. She receives the cardinal, who kneels at her side, presented by his patron saint. The image shows the hope of the dead man for intercession and salvation. It places the Virgin at the summit of the monument, above the inscription. The whole tomb leads the eye upward to her.
-
-Some scholars have identified the Virgin as a reworked ancient Roman statue. In this reading, Arnolfo adapted a seated female figure of the imperial period. He would have given her a crown, a veil and the Child on her knee. Her jewellery, with acorn-shaped earrings and a necklace with a crescent pendant, is of Roman type. The reuse of an ancient statue would have joined Christian devotion with the dignity of antiquity.
-
-Romanini, in 1969, admired the Virgin for her silky drapery. She compared it with the flying angels of the San Paolo ciborium. The identification with a Roman statue would explain part of the classical character of the figure. Arnolfo's work lay in the adaptation and in the setting. The result is a figure both ancient and new.
-
-The niche around the Virgin is richly decorated. Twisted colonnettes inlaid with mosaic frame it. Above her head runs an arch decorated with discs and panels. The panels carry golden fleurs-de-lis on a blue ground. The lilies recall the arms of France and of the Angevin house.
-
-The Virgin holds in her right hand an orb or round fruit. The Child sits on her left knee and turns toward the viewer. Behind her head shines a large halo inlaid with mosaic. The throne is simple, with plain sides. The figure dominates the niche.
-
-The Virgin addresses the kneeling cardinal and the viewer below. Her calm face and frontal pose express majesty. She is the queen of heaven receiving a faithful servant. The image completes the story told by the monument. Death on the bier leads to presentation before the Virgin.
+The stone does not say which way the curtain moves, and the scholars differ. Poeschke sees it drawn aside, and so did Romanini in 1969. In 1991 Romanini read the opposite gesture: the acolytes close the curtain on the scene of earthly death. The Italian state catalogue follows this second reading.
 
 ### The Virgin and Child
 
+The Virgin sits enthroned in the upper niche with the Child on her left knee. She wears a diadem, acorn-shaped earrings and a necklace with a crescent pendant, and holds a round object in her right hand. Red discs and golden fleurs-de-lis on blue decorate the arch.
+
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-16.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-16-zoom.jpg" alt="A marble Virgin seated in a niche with the Child on her left knee. She wears a crown and a veil and holds a round object in her right hand. A large halo inlaid with mosaic surrounds her head. The niche is framed by twisted columns with mosaic inlay and an arch decorated with red discs and blue panels with golden fleurs-de-lis.">
-  <figcaption>Arnolfo di Cambio, Virgin and Child from the monument of Cardinal Guillaume de Braye, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_11_madonna.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Roman statue of the second century, partly recarved by Arnolfo di Cambio as the Virgin and Child, from the monument of Cardinal Guillaume de Braye, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_11_madonna.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the niche of the Virgin from the front. The light falls from the left. The marble is white, the mosaic bright and colourful. The pointed niche fills the upper part of the image. A plain white wall surrounds it.
+Salmi had compared her with an ancient statue of Abundance in Rome. In 1994 Romanini showed that she really is an ancient work: a Roman statue that Arnolfo partly recarved. That statue is of the second century, according to [Elvio Lunghi](/scholars.html#lunghi-elvio).
 
-The Virgin sits upright on her throne. Her body is broad and solid. Her knees are apart, covered by a long robe. Her feet rest on a low base. The pose is frontal and stable.
+### The cardinal, Saint Mark and Saint Dominic
 
-On her head she wears a crown over a veil. The veil falls to her shoulders and frames her face. Her face is oval and smooth, with a small mouth. Her eyes look out calmly. Her expression is grave and serene.
+To one side of the Virgin the cardinal kneels again, alive, with Saint Mark behind him, the patron of his titular church in Rome. Romanini reads him as the dead man risen to heaven, in contrast with the body below. Saint Dominic stands on the other side. For Romanini the group with Saint Mark is by a second master, perhaps Pietro di Oderisio, and the present position of Saint Dominic is wrong. Bottari also gives these figures to an assistant, and thinks of Fra Guglielmo.
 
-Behind her head shines a large halo. It is inlaid with mosaic in a pattern of small squares. Its colours are red, white, gold and black. The halo stands out against the white marble of the niche. It marks her as a holy figure.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-41.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-41-zoom.jpg"
+     alt="Two marble figures against a white wall. A man in a cope and a mitre kneels in profile; his hands are not visible. A bearded saint in a mantle stands behind him.">
+<figcaption>Workshop of Arnolfo di Cambio, Saint Mark and the kneeling cardinal, from the monument of Cardinal Guillaume de Braye, after 1282, marble. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_13_san_marco_presenta_il_cardinale_a_maria.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-In her right hand the Virgin holds a round object, perhaps an orb or a fruit. Her arm rests on the side of the throne. The Child sits on her left knee. He leans against her and turns toward the viewer. His body is plump, his head round.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-42.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-42-zoom.jpg"
+     alt="A marble statue of a friar with a tonsure, in a hooded habit and cloak, against a white wall. He turns his head to the left and looks up. He holds a book and gathers the cloak with one hand.">
+<figcaption>Workshop of Arnolfo di Cambio, Saint Dominic, from the monument of Cardinal Guillaume de Braye, after 1282, marble. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_14_san_domenico.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The niche is framed by two twisted colonnettes. Their spirals are inlaid with red, gold and black mosaic. Their capitals are carved with leaves. Inside the niche, small panels of mosaic decorate the sides of the throne. The colours echo those of the halo.
+### The inscription
 
-Above the Virgin runs an arch decorated with discs and panels. The red discs alternate with blue panels carrying golden fleurs-de-lis. Small black and white circles complete the pattern. Above the arch the niche ends in a pointed gable. The arch frames the Virgin like a crown.
-
-The image joins ancient sculpture and medieval colour. The calm, massive Virgin keeps the dignity of a Roman statue. The mosaic around her adds the brilliance of Cosmatesque art. The fleurs-de-lis recall the French origin of the cardinal and the Angevin court. The niche is a small shrine at the summit of the tomb.
-
-### The Inscription and Signature: History
-
-The inscription of the de Braye monument is set in a panel above the effigy. It is written in Gothic capitals, carved and filled with dark paste. Its verses commend the cardinal to Christ and to Saint Mark, the titular saint of his church. They name him as Guillaume de Braye, «Marci titulo decoratus». The text ends with the date of his death and the name of the sculptor.
-
-The date is given in a learned riddle. «Bis sex centenus binus bisque vicenus annus erat Christi quando mors affuit isti»: twice six hundred, two, and twice twenty. The sum gives the year 1282. The next line, «Obiit tercio kalendas Maii», gives the day, 29 April.
-
-The last line reads «Hoc opus fecit Arnolfus», «Arnolfo made this work». It is the first surviving signature of Arnolfo. Romanini called it the first true artistic document of his career. The formula is short and direct. The monument must have been made soon after the cardinal's death.
-
-The panel is framed by pilasters inlaid with mosaic. Narrow strips of red, gold and black tesserae run beside the text. The inscription is thus part of the decoration of the monument. It stands between the effigy below and the Virgin above. It explains the scene and names its author.
-
-The verses also mention France, the cardinal's country. They speak of his virtues and of the grief caused by his death. Such epitaphs were common on the tombs of prelates. Few of them, however, include the name of the sculptor. Arnolfo placed his own name beside that of the cardinal.
-
-The signature shows Arnolfo's status in the early 1280s. He was no longer a pupil but an independent master. He signed his most important works from this time on. The signatures of the San Paolo and Santa Cecilia ciboria follow the same formula. Together they form the solid core of his documented work.
-
-### The Inscription and Signature
+The panel holds twelve lines of capitals, in Latin verse. They ask Christ and Saint Mark to receive Guillaume, born in Braye, and call on France, law, poetry and the sciences to weep. They end with the date, the third day before the calends of May 1282, that is 29 April, and with the signature «Hoc opus fecit Arnolfus».
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-17.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-17-zoom.jpg" alt="A marble panel with twelve lines of Gothic capitals filled with dark paste, beginning SIT XPO GRAT HIC GUILLEM TUMULAT and ending HOC OPUS FECIT ARNOLFUS. On each side of the panel run two vertical strips of mosaic in red, gold and black. Mouldings frame the panel above and below.">
   <figcaption>Arnolfo di Cambio, inscription with signature on the monument of Cardinal Guillaume de Braye, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_12_iscrizione.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the inscription panel from the front. The light is even and soft. The marble is white, the letters dark. The panel fills the centre of the image. Pilasters and mouldings frame it.
+### The fragments in the museum
 
-The inscription has twelve lines of text. The letters are Gothic capitals, carved and filled with dark paste. Words are separated by small dots. Many words are abbreviated with marks above the letters. The lines fill the panel from edge to edge.
+Pieces of the architectural frame and two headless acolytes with censers are in the Museo dell'Opera del Duomo in Orvieto. Romanini warns that the fragments are not all of one kind.
 
-The first line begins «SIT XPO GRAT HIC GUILLEM TUMULAT». It commends to Christ the Guillaume buried here. The second line names him «DE BRAYO» and adds «MARCI TITULO DECORATUS». The next lines invoke Saint Mark and ask God to spare him. The text continues with praise of the dead man.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-43.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-43-zoom.jpg"
+     alt="A headless marble figure in a belted tunic with wide sleeves, on a modern mount. The skirt swings to one side. The hands hold the chain of a large censer that hangs at the knee.">
+<figcaption>Arnolfo di Cambio and workshop, headless acolyte with a censer, from the monument of Cardinal Guillaume de Braye, after 1282, marble. Orvieto, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_due_accoliti,_dal_monumento_funebre_del_cardinale_de_braye_in_san_domenico_a_orvieto,_1282_ca.,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Further down, a line mentions «FRANCIA», the cardinal's country. Other lines speak of grief and of the virtues of the dead. The letters vary slightly in size and spacing. Some lines are crowded at the end. The carver adapted the text to the space.
+### Models and followers
 
-Near the bottom, the date appears in the line beginning «BIS SEX CENTENUS BINUS». The next line continues «ANNUS ERAT XPI QUANDO MORS AFFUIT ISTI». Then comes «OBIIT TERCIO KL MAII». These lines give the year 1282 and the day of death. They are carved with the same care as the rest.
+Poeschke places the monument after the smaller wall tombs of Popes Clement IV<a href="/endnotes.html#fn-clement-iv" class="footnote"><sup>5</sup></a> and Adrian V in San Francesco at Viterbo. The tomb of Pope Benedict XI in San Domenico at Perugia imitates it closely. Bottari follows its influence as far as the Neapolitan tombs of [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html).
 
-The last line reads «HOC OPUS FECIT ARNOLFUS». It is set slightly apart from the lines above. The name Arnolfus closes the text. The letters are clear and well spaced. The signature is easy to read from below.
+## The ciborium of San Paolo fuori le Mura
 
-On each side of the panel run two vertical strips of mosaic. They are made of small diamonds and squares in red, gold, white and black. The strips stand on pilasters with simple bases. Above the panel, the base of the Virgin's niche is visible. Below, mouldings separate the panel from the chamber of the effigy.
-
-The panel joins writing and ornament. The dark letters form a pattern on the white marble. The bright mosaic strips frame the text like a border on a page. The inscription is both a document and a decoration. It records the death of the cardinal and the name of his sculptor.
-
-### The Ciborium of San Paolo: History
-
-San Paolo fuori le Mura is one of the great basilicas of Rome. It stands over the tomb of the apostle Paul. The ciborium over its high altar was made by Arnolfo and completed in 1284. An inscription at the centre of the western gable gives the date. At its sides, in two scrolls, runs the signature «Hoc opus fecit Arnolfus cum suo socio Petro».
-
-The commission came from the Benedictine monastery<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>9</sup></a> that served the basilica. A double scene of donation on the western side shows the offering of the work. The ciborium marks the place of the apostle's tomb and of the main altar. It was the focus of the liturgy and of pilgrimage. Its forms had to be worthy of one of the holiest sites of Rome.
-
-The ciborium rests on four columns of porphyry. Above them rise four gables with trefoil arches, pinnacles and statues. In the corners stand statues of Saint Paul, Saint Peter, Saint Timothy and Saint Benedict. Reliefs show Adam and Eve, Cain and Abel and flying angels. A rose window opens in each gable.
-
-Romanini compared the ciborium with Parisian works of the Rayonnant style. She saw in it an echo of the ciborium of the Sainte-Chapelle in Paris. The pointed arches, gables and pinnacles come from French architecture. The mosaic inlay and the porphyry come from Rome. The ciborium joins the two traditions in one structure.
-
-The companion Petrus has been much discussed. An old hypothesis identified him with the painter Pietro Cavallini. Romanini rejected this, because the inscription implies a subordinate role. She proposed Pietro di Oderisio, the sculptor of the tomb of Clement IV in Viterbo. She attributed to him the capital with four heads and some reliefs of the ciborium.
-
-The basilica of San Paolo burned in 1823. The ciborium survived the fire and was restored. It stands today in the rebuilt basilica, under the apse mosaic. Its statues and reliefs keep much of their original quality. It is one of the most important Gothic monuments in Rome.
-
-### The Ciborium of San Paolo
+A ciborium is a stone canopy over an altar. This one stands on four ancient porphyry columns with leaf capitals. Trefoil arches open on the four sides, each under a pointed gable with a rose, and a pinnacled turret rises in the middle. Statues stand in the corner niches, reliefs fill the spandrels and gables, and mosaic patterns cover the ground. Romanini compares the design with the ciborium of the Sainte-Chapelle in Paris. Poeschke finds the resemblance slight.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-18.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-18-zoom.jpg" alt="A Gothic marble canopy over an altar in a basilica, seen from the side. It stands on dark porphyry columns with gilded capitals. Above them rise pointed gables with rose windows, small statues in corner niches and tall pinnacles. Behind it, a golden apse mosaic shows Christ and saints. Visitors stand at the bottom near a railing.">
-  <figcaption>Arnolfo di Cambio with Petrus, ciborium, 1284, marble, porphyry and mosaic. Rome, San Paolo fuori le Mura. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ciborio_S._Paolo_fuori_le_mura.jpg">Livioandronico2013</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio with Petrus, ciborium, 1285, marble, porphyry and mosaic. Rome, San Paolo fuori le Mura. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ciborio_S._Paolo_fuori_le_mura.jpg">Livioandronico2013</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the ciborium from the front left, in the light of the basilica. Behind it rises the golden apse mosaic. The marble of the ciborium glows warm in the light. The columns are dark red and almost black. The image is tall and narrow.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-44.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-44-zoom.jpg"
+     alt="A tall Gothic canopy with gilded details over an altar, seen from the front. Four dark red columns with gold capitals carry it. A pointed gable with a rose rises over the arch, and an inscribed plaque sits under the rose. Behind are the apse mosaic and the marble walls of the church.">
+<figcaption>Arnolfo di Cambio with Petrus, ciborium, 1285, west front with the inscriptions, marble, porphyry and mosaic. Rome, San Paolo fuori le Mura. Photo: <a href="https://commons.wikimedia.org/wiki/File:Baldachin_of_Saint_Paul_Outside_the_Walls.jpg">StPaul.jpg</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The ciborium stands on four columns of porphyry. Their shafts are smooth and dark. Their capitals are carved with leaves and gilded. They rest on simple bases above the altar platform. Between them the altar can be seen.
+### The date and the signature
 
-Above the capitals rise pointed arches with trefoil openings. They carry the gables of the four sides. Each gable is decorated with a rose window in a circle. Small carved figures fill the spaces around the rose. The edges of the gables carry crockets.
+A plaque in the west gable carries the verse of the patron, Abbot Bartolomeo. It reads «Anno milleno centum bis et octuageno quinto», the year 1285. Romanini printed 1284 in 1969 and again in 1991, although she also writes 1285 in other passages of the book; Poeschke, Bottari and Caglioti give 1285. On the same side two small panels hold the signature, «Hoc opus fecit Arnolfus» on the left and «cum suo socio Petro» on the right. The basilica burned in 1823, and Poletti restored the ciborium afterwards.
 
-At the corners stand statues in small niches. They represent saints, standing upright. One of them, at the front left corner, is clearly visible. His mantle falls in long folds. Above each niche rises a pinnacle.
+### The corner statues
 
-The upper part of the ciborium is crowned by a small lantern. It is surrounded by pinnacles and gables. Its top ends in a spire with a cross. The whole structure grows lighter as it rises. The French Gothic model is clear.
+Four saints stand in the niches: Paul, Peter, Timothy and Benedict. Romanini assigns all four to Arnolfo. She stresses the thin robe that shows Paul's bent arm and knee, the broad build of Peter and the individual face of Benedict. In 1991 she explained that they are high reliefs worked on three sides, cut from reused ancient marble and meant to look like free-standing statues.
 
-The surfaces of the ciborium are rich in ornament. Mosaic inlay fills panels and bands. Small reliefs decorate the spandrels of the arches. Crockets and finials punctuate the outline. The effect is precious, like a large reliquary.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-45.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-45-zoom.jpg"
+     alt="The upper part of the canopy seen from below against a gilded coffered ceiling. Statues stand in niches at the corners, under slender pinnacles. Two figures fly beside the rose in the gable.">
+<figcaption>Arnolfo di Cambio with Petrus, ciborium, 1285, gable with flying angels and corner statues. Rome, San Paolo fuori le Mura. Photo: <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Basilica_of_Saint_Paul_Outside_the_Walls_01.jpg">Antoine Taveneaux</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Behind the ciborium, the apse mosaic shows Christ enthroned with saints. Their large figures stand on a gold ground. Palms and decorative bands frame them. The ciborium stands in front of this image. It frames the altar under the gaze of Christ.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-46.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-46-zoom.jpg"
+     alt="The canopy seen from below at an angle. A bearded saint stands in the niche at the nearest corner above a gold capital. Reliefs fill the corners beside the trefoil arch.">
+<figcaption>Arnolfo di Cambio with Petrus, ciborium, 1285, corner statues and reliefs of the arches. Rome, San Paolo fuori le Mura. Photo: <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Basilica_of_Saint_Paul_Outside_the_Walls_03.jpg">Antoine Taveneaux</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The ciborium is both architecture and sculpture. Its structure is clear and light, its decoration rich. The dark porphyry contrasts with the pale marble and the gold. The tall pinnacles give it a strong vertical movement. It is the first great Gothic ciborium in Rome.
+### The reliefs
 
-### The Ciborium of Santa Cecilia: History
+Romanini divides the reliefs between the two masters. To Arnolfo go Adam and Eve, Cain and Abel, and the flying angels in profile on the south side. To the partner go the four capitals, the angels of the west side, the two crowned prophets with scrolls on the south, the keystone and the scene of the gift. In that scene, on the west front, Abbot Bartolomeo offers a model of the ciborium to Saint Paul. The angels with censers are by the workshop. For the angels of the north side her pages do not agree with one another.
 
-Santa Cecilia in Trastevere is an ancient basilica, rebuilt in the ninth century by Pope Paschal I. It keeps the relics of the martyr Cecilia and her companions. In 1293 Arnolfo made a new ciborium over its high altar. The signature «Hoc opus fecit Arnulfus» and the date, 20 November 1293, are carved on a small pier. The inscription is now hidden by the raised floor.
+### Who was Petrus?
 
-No companion is named in this inscription. Romanini noted that the workshop is more visible here than at San Paolo. The angels holding the rose windows and the crowned virgins are by assistants. The four corner statues, the evangelists and the prophets with scrolls are by Arnolfo. The corner statues represent Cecilia, Tiburtius on horseback, Valerian and Pope Urban.
+Two names have been proposed. The older tradition, from Moreschi in 1840, thought of the painter [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html), who worked in the same basilica. Bottari is certain that he was Pietro di Oderisio, the marble worker of the papal tomb in Viterbo. Romanini in 1969 excluded Cavallini and leaned towards Oderisio, without a final conclusion. Poeschke finds no evidence for either man.
 
-The ciborium rests on four columns of black and white marble. Its arches have trefoil openings and its gables carry rose windows. The corners are cut obliquely, unlike those of San Paolo. This change gives the structure a new, prismatic form. Romanini saw in it a new sense of space and volume.
+## The ciborium of Santa Cecilia in Trastevere
 
-Between the two ciboria, Arnolfo's style changed. The Parisian Rayonnant line gave way to a fuller, more Roman sense of mass. Romanini linked the change to the death of Charles of Anjou in 1285. Arnolfo was now more deeply rooted in Rome and its traditions. His figures became more solid and more free.
-
-The relief of the Annunciation, at the base of the western columns, raised questions for Romanini. It is noble in form but frontal in design. She doubted that it was carved by Arnolfo himself. The reliefs are now hidden from view. The ciborium also lost part of its original setting when the church was altered.
-
-Below the altar lies the famous statue of Saint Cecilia by Stefano Maderno, of 1600. Above it rises the apse mosaic of the ninth century. Arnolfo's ciborium stands between the two. It frames the altar and the tomb of the saint. It remains one of the finest works of Roman Gothic.
-
-### The Ciborium of Santa Cecilia
+The second ciborium stands over the high altar of Santa Cecilia. Four dark marble columns carry it. It is lighter than that of San Paolo, and the central turret is octagonal. The corner figures no longer stand in niches: they come forward on the diagonal, under tall pinnacles.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-19.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-19-zoom.jpg" alt="A white marble Gothic canopy over an altar, seen from the front, under an apse mosaic of Christ with saints and a row of lambs on a dark blue ground. The canopy stands on dark speckled columns and has a trefoil arch, a gable with a rose window, small angels and statues at the corners and tall pinnacles. Below the altar, candles, flowers and gilded angels.">
   <figcaption>Arnolfo di Cambio, ciborium, 1293, marble. Rome, Santa Cecilia in Trastevere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Cecilia_in_Trastevere_altare.jpg">Mari27454</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the ciborium from the front, in the apse of the basilica. Above it rises the apse mosaic. Behind it, the walls are covered with marble panels in grey and red. The light is warm and even. The image is tall and narrow.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-47.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-47-zoom.jpg"
+     alt="The upper part of a white marble canopy seen at an angle under an apse mosaic with sheep. Two gables with roses meet at a corner where a statue of a young man stands. A turret with many small gables rises behind.">
+<figcaption>Arnolfo di Cambio, ciborium, 1293, upper part with Saint Valerian at the corner, marble and mosaic. Rome, Santa Cecilia in Trastevere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_Santa_Cecilia_02.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The ciborium stands on four dark columns. Their shafts are of speckled black and white marble. Their capitals are white and carved with leaves. Between them rises the altar, covered with a cloth. Candles stand on the altar.
+The signature gives the day: «Hoc opus fecit Arnulfus», 20 November 1293. Poeschke places it on the pedestal of the front left column, hidden by Baroque alterations. Romanini describes a small pillar covered by the raised floor.
 
-Above the capitals opens a trefoil arch. Its curves are outlined with thin mouldings. In the spandrels small angels are carved in relief. Below the arch, a small rose shape hangs from the vault. The interior of the canopy is visible through the arch.
+### The corner figures
 
-Above the arch rises the front gable. In its centre opens a rose window with six lobes. Small figures of angels support it on both sides. The gable is edged with crockets. Its top ends in a finial.
+The four figures tell the story of the titular saint. They are Cecilia, her husband Valerian, his brother Tiburtius and Pope Urban, who converted them. Tiburtius rides a horse that has just begun to walk. Wickhoff and Romanini derive the group from the ancient bronze of Marcus Aurelius, which then stood near the Lateran. Romanini gives all four to Arnolfo, with some help perhaps in Cecilia.
 
-At the corners stand small statues in niches. They are framed by colonnettes and gables. Above each corner rises a slender pinnacle. In the centre, above the gable, a small lantern crowns the structure. Its top ends in a spire.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-48.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-48-zoom.jpg"
+     alt="The upper part of a marble canopy with a gable, a rose and a tall turret. At the left corner a rider on a horse is seen from the side. At the right corner stands a crowned woman.">
+<figcaption>Arnolfo di Cambio, ciborium, 1293, with Saint Tiburtius on horseback at the left corner and Saint Cecilia at the right, marble and mosaic. Rome, Santa Cecilia in Trastevere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_ciborio_di_santa_cecilia_in_trastevere,_1293,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Behind the ciborium, the apse mosaic shows Christ in the centre. Saints stand on either side, among them Cecilia and Pope Paschal. Below them runs a row of lambs, the apostles' symbols. The figures stand on a dark blue background. An inscription in gold runs at the bottom.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-49.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-49-zoom.jpg"
+     alt="The corner of a marble canopy. A crowned young woman in a long patterned robe and mantle stands in front of a pinnacle. Seated bearded men with scrolls fill the spaces beside the arches.">
+<figcaption>Arnolfo di Cambio, Saint Cecilia, from the ciborium, 1293, marble. Rome, Santa Cecilia in Trastevere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_ciborio_di_santa_cecilia_in_trastevere,_1293,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-In front of the altar, gilded angels and candlesticks decorate the confession. Flowers stand at the right. Below lies the tomb of Saint Cecilia, with Maderno's statue. Its white form is visible at the bottom of the image. The baroque decoration surrounds the medieval ciborium.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-50.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-50-zoom.jpg"
+     alt="A young man with curly hair stands at the corner of a marble canopy in a short belted tunic and mantle. The hem of the tunic keeps a painted pattern. At the right a seated figure turns to an eagle.">
+<figcaption>Arnolfo di Cambio, Saint Valerian, with an evangelist beside him, from the ciborium, 1293, marble with remains of colour. Rome, Santa Cecilia in Trastevere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_ciborio_di_santa_cecilia_in_trastevere,_1293,_07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The ciborium is white, clear and light. Its forms are simpler and more compact than those of San Paolo. The trefoil arch and the rose window give it a strong centre. The small figures add life to its edges. It shows Arnolfo's mature balance of architecture and sculpture.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-51.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-51-zoom.jpg"
+     alt="The corner of a marble canopy seen from the side. A pope with a pointed tiara stands in profile and looks down. In the corner of the arch behind him a seated bearded man holds a book beside a winged animal.">
+<figcaption>Arnolfo di Cambio, Saint Urban, with an evangelist beside him, from the ciborium, 1293, marble. Rome, Santa Cecilia in Trastevere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_ciborio_di_santa_cecilia_in_trastevere,_1293,_08.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-### The Presepe of Santa Maria Maggiore: History
+### The reliefs
 
-Santa Maria Maggiore, on the Esquiline, kept relics of the crib of Bethlehem. In the late thirteenth century a marble chapel was built to house them, with a sculptural group of the Nativity. Vasari attributed it to Arnolfo and said it was made for Pandolfo Ipotecorvo. Onofrio Panvinio identified Pandolfo with Pandulphus de Postrennio, a canon of the basilica in 1291. Romanini dated the work between 1285 and 1291.
+Evangelists and prophets with scrolls sit in the spandrels. Romanini counts them among Arnolfo's own works. She gives the wise virgins and the angels beside the roses to the workshop. An Annunciation carved at the base of the western columns is by another hand for her; in 1969 it was hidden from view.
 
-Vasari connected the presepe with the tomb of a pope Honorius of the Savelli family. He wrote Honorius III, but the pope in question was Honorius IV, who reigned from 1285 to 1287. Romanini thought that a companion of Arnolfo carved both the standing Magi and the effigy of Honorius IV. She attributed to Arnolfo himself Saint Joseph, the kneeling Magus, the heads of the ox and the ass and two prophets. The presepe was thus a work of master and workshop.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-52.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-52-zoom.jpg"
+     alt="One side of a marble canopy, seen from the front. A gable with a rose and two angels stands over a trefoil arch. In each corner beside the arch a bearded man bends over a long scroll, on a ground of mosaic.">
+<figcaption>Arnolfo di Cambio and workshop, prophets with scrolls and angels beside the rose, from the ciborium, 1293, marble and mosaic. Rome, Santa Cecilia in Trastevere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_ciborio_di_santa_cecilia_in_trastevere,_1293,_04,1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The original chapel was a small marble shrine, inlaid with mosaic inside and out. Panvinio described it as a small altar, and Domenico Fontana called it the «house and chapel» of the crib. In the late sixteenth century, under Pope Sixtus V, Fontana moved the chapel into the new Sistine Chapel of the basilica. The surviving figures were rearranged during this move. A new statue of the Virgin and Child was added at that time.
+## The presepe of Santa Maria Maggiore
 
-Romanini tried to reconstruct the original arrangement. The figures were meant to be seen from the front, at eye level, against a back wall. Saint Joseph and the kneeling Magus were turned obliquely toward the Child. The standing Magi stood in a row beside the kneeling one. The ox and the ass looked out from behind, above the manger.
-
-The presepe is one of the first sculptural Nativity scenes in Europe. It translated into marble the devotion to the crib of Christ. In the same years the Franciscans promoted the memory of the crib of Greccio. The figures are life-size and placed close to the viewer. They invited the faithful to stand as witnesses of the Nativity.
-
-The figures are now displayed in the museum of the basilica. They stand together in a glass case, with the later Virgin in the centre. Their surfaces are worn and some parts are missing. Yet they keep their clarity of form and their quiet intensity. They are among the most moving works of Arnolfo's Roman years.
-
-### The Presepe of Santa Maria Maggiore
+Santa Maria Maggiore in Rome kept the relics of the manger in a small chapel. Arnolfo furnished it with marble figures of the Nativity and the Adoration of the Magi. In the late sixteenth century Domenico Fontana moved the chapel under the new Cappella Sistina of the basilica: in 1586 for Bottari and Poeschke, in 1590 for Romanini. The figures are now shown in a museum case.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-20.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-20-zoom.jpg" alt="Marble figures in a dark museum case. At the left, the heads of an ox and an ass above a stone manger. Beside them a standing bearded Joseph leaning on a staff. In the centre a seated Virgin holding the Child on her lap. At the right two standing Magi, one bearded with a vessel, and in front of them a kneeling bearded Magus.">
-  <figcaption>Arnolfo di Cambio and workshop, figures of the presepe, c. 1285–1291, marble; the Virgin and Child late sixteenth century. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:01-_Presepe,_statue_di_Arnolfo_di_Cambio_(1288-92)_e_di_anonimo_scultore_(1585-90_circa)_-FG1.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio and workshop, figures of the presepe, about 1285–1292, marble; the Virgin and Child sixteenth century. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:01-_Presepe,_statue_di_Arnolfo_di_Cambio_(1288-92)_e_di_anonimo_scultore_(1585-90_circa)_-FG1.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the group in a glass case, against a dark wall. Spotlights shine from the ceiling. The marble glows pale in the darkness. The figures stand on a grey platform. The arrangement is modern.
+No document names the artist. The tradition goes back to Vasari and to Panvinio. The scholars date the chapel differently: 1285–1287, under Pope Honorius IV, for Bottari and probably for Poeschke; between 1285 and 1291 for Romanini in 1969; 1290–1292, under Pope Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>6</sup></a>, for Romanini in 1991.
 
-At the left, the heads of the ox and the ass rise above a stone block. The ox is at the front, with short horns and wide eyes. The ass stands behind, with long ears. Only their heads and necks are carved. They seem to look out of a manger.
+### Joseph
 
-Beside them stands Saint Joseph. He is bearded and wears a long mantle. He leans on a staff held with both hands. His head is bent and his face thoughtful. His figure is set against a narrow slab of marble.
+Joseph stands with his weight against the back slab and rests both hands on a stick. His bearded head leans forward and to the side. Romanini believes that he stood at the corner of a niche and came out diagonally towards the visitor.
 
-In the centre sits the Virgin with the Child on her lap. She is larger and smoother than the other figures. Her hair is uncovered and falls to her shoulders. The Child sits upright and looks out. This group was added in the late sixteenth century.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-53.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-53-zoom.jpg"
+     alt="A marble statue of a bearded man standing against a narrow upright slab. He wears a long mantle, leans his head forward and rests both hands on a stick. The head of an ass appears at the lower left.">
+<figcaption>Arnolfo di Cambio, Joseph, from the presepe, about 1285–1292, marble. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio,_statua_di_Giuseppe,_1291._Gruppo_del_Presepe_di_Santa_Maria_Maggiore_a_Roma_-FG_01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-At the right stand two Magi. The first is bearded, with curly hair, and holds a covered vessel. The second is young and beardless. He turns toward his companion. Both wear long robes with borders.
+### The Magi
 
-In front of them kneels the third Magus. He is old and bearded, with long hair. He bends forward toward the Child. His robe is decorated with embroidered bands. His hands are joined in front of him.
-
-The figures differ in finish and in style. Joseph and the kneeling Magus are compact and intense. The standing Magi are heavier and smoother. The Virgin is clearly of a later period. The group mixes medieval and later work.
-
-The case gives the figures a theatrical setting. The light picks out their faces and hands. The dark background isolates them. They recall the scene of the Nativity as a sacred performance. Their simple forms speak directly to the viewer.
-
-### The Kneeling Magus: History
-
-The kneeling Magus is the most admired figure of the presepe. Romanini considered him without doubt by Arnolfo himself. She compared his drapery with that of the Saint Peter of the San Paolo ciborium. The heavy silk of his robe falls in waves and hollows. His figure expresses devotion through the whole body.
-
-The Magus is the oldest of the three kings. In medieval tradition the Magi represented the three ages of man. The oldest kneels first before the Child, offering his gift. His beard and long hair mark his age. His gesture is the centre of the scene.
-
-The figure is turned obliquely, toward the place where the Child once lay. Romanini compared this pose with that of an old woman among the fragments of Perugia. In both, the figure needs a wall behind it. The diagonal pose creates depth in a shallow space. It also directs the viewer's eye toward the Child.
-
-The robe of the Magus is decorated with embroidered bands. The patterns are carved in low relief on the sleeves and the collar. They show the wealth of the king. Their fine detail contrasts with the broad forms of the body. They recall the rich fabrics of the time.
-
-The face of the Magus is lined and grave. His eyes look forward with concentration. His long beard falls over his chest. His hair falls in long strands behind his shoulders. The head joins nobility and humility.
-
-The figure is carved in the round, though its back is less finished. It was meant to stand in front of a wall, seen from the front and the side. Its base is irregular. Its surface is worn in places. It remains one of the masterpieces of Arnolfo's sculpture.
-
-### The Kneeling Magus
+The oldest Magus kneels, seen from the side, with long hair and beard and embroidered bands on his robe. The hands are held forward. Only three sides are carved.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-21.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-21-zoom.jpg" alt="A marble statue of an old bearded king kneeling and bending forward, seen from the side against a grey background. He has long hair and a long beard. His robe has embroidered bands at the collar and on the sleeves, and his hands are joined in front of him. He kneels on an irregular base.">
-  <figcaption>Arnolfo di Cambio, kneeling Magus from the presepe, c. 1285–1291, marble. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio,_statue_dei_Magi,_1291._Gruppo_del_Presepe_di_Santa_Maria_Maggiore_a_Roma_-FG_06.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio, kneeling Magus from the presepe, about 1285–1292, marble. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio,_statue_dei_Magi,_1291._Gruppo_del_Presepe_di_Santa_Maria_Maggiore_a_Roma_-FG_06.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the kneeling Magus from the front left. The background is grey and blurred. The light falls from above and from the left. The marble is pale, with darker spots. The figure fills most of the image.
-
-The Magus kneels on both knees. His body leans forward from the hips. His back is rounded and his shoulders bent. His head is raised and looks ahead. The pose expresses reverence and attention.
-
-His face is long and lined. His nose is straight, his eyes deep-set under heavy brows. His mouth is hidden by his moustache. His expression is serious and absorbed. He seems to gaze at something just in front of him.
-
-His beard is long and full, carved in wavy strands. It falls over his chest. His hair is long and falls behind his shoulders. Strands of hair are carved in parallel grooves. They frame the face on both sides.
-
-He wears a long robe with wide sleeves. The collar is decorated with an embroidered band of patterns. Similar bands run along the sleeves. The patterns are carved as small lozenges and scrolls. They show the rich cloth of a king.
-
-His hands are joined in front of his chest. They are large and simple in form. They may once have held a gift. Their gesture is the centre of the figure. The arms frame them in a triangle.
-
-The robe falls over his knees and spreads on the ground. Its folds are broad and soft. At the back the cloth forms deep hollows. The lower edge rests on an irregular base. The base is roughly carved.
-
-The figure is compact and full of inner life. Its forms are simple, but its pose is eloquent. The forward movement of the body expresses devotion. The detailed embroidery contrasts with the plain surfaces. The kneeling Magus is one of the most human figures of medieval sculpture.
-
-### Bust of Boniface VIII: History
-
-Boniface VIII, Benedetto Caetani, was pope from 1294 to 1303. He commissioned from Arnolfo a chapel in Old Saint Peter's, dedicated to his predecessor Boniface IV. The chapel was consecrated on 6 May 1296. In 1300 the pope declared it complete and chose it for his own burial. He was buried there after his death in 1303.
-
-The chapel stood near the entrance of the old basilica. It had an altar, a sarcophagus with the effigy of the pope and decoration in mosaic. Its inscription read «Hoc opus fecit Arnolphus architectus». The chapel was destroyed when the old basilica was demolished in the early seventeenth century. Drawings by Giacomo Grimaldi record its appearance before the demolition.
-
-The surviving pieces are now in the Vatican Grottoes. They include the sarcophagus with the effigy of the pope and fragments of the architecture. The bust of Boniface VIII is also kept there. Romanini considered the bust, the effigy and a flying angel among Arnolfo's finest works. In 1991 Romanini dated the bust about 1300, the year of the Jubilee.
-
-The bust shows the pope wearing a tall tiara. His right hand is raised in blessing, his left holds the keys of Peter. His face is calm but marked by age. Romanini noted in it a sense of human weakness, both physical and moral. The portrait is solemn and yet individual.
-
-Boniface VIII made wide use of images of himself. His statues stood in Rome, Florence, Bologna, Orvieto and Anagni. His enemies later accused him of idolatry for this reason. The bust belongs to this policy of self-representation. It is one of the most powerful papal portraits of the Middle Ages.
-
-The photograph reproduced here was taken by the firm of Domenico Anderson. It shows the bust in the Vatican Grottoes, against painted walls. Old photographs of this kind preserve the appearance of works before modern restorations. The bust has since been cleaned. Its setting in the Grottoes has also changed.
-
-### Bust of Boniface VIII
+The other two stand on a single slab. The bearded one carries a covered vessel and turns to his younger companion, who raises one hand and holds his gift in a fold of the mantle.
 
 <figure>
-  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-22.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-22-zoom.jpg" alt="A black and white photograph of a marble bust of a pope wearing a tall tiara decorated with ornaments, a pallium with crosses and a mantle. His right hand is raised at his chest and his left hand holds a large key. Behind him are painted walls with tombs and fragments of inscriptions. A caption at the bottom reads ROMA – Bonifazio VIII – Arnolfo di Cambio – Grotte Vaticane.">
-  <figcaption>Arnolfo di Cambio, bust of Boniface VIII, c. 1300, marble. Vatican City, Vatican Grottoes. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio._Busto_di_Bonifacio_VIII_presso_le_Grotte_vaticane.jpg">Domenico Anderson</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-54.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-54-zoom.jpg"
+     alt="Two marble figures standing on one slab. The one on the left has long hair and a curly beard and holds a covered vessel. The younger one turns to him, raises a hand and holds a bunch of round objects in his mantle.">
+<figcaption>Arnolfo di Cambio and assistant, the two standing Magi, from the presepe, about 1285–1292, marble. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio,_statue_dei_Magi,_1291._Gruppo_del_Presepe_di_Santa_Maria_Maggiore_a_Roma_-FG_03.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph is an old black and white print. A caption at the bottom names the work, the sculptor and the place. The light falls from the left. The marble appears grey and smooth. The bust fills the centre of the image.
+### The ox and the ass
 
-The pope wears a tall, pointed tiara. It is decorated with a crown of ornaments at the base. Above, rows of carved patterns rise to the tip. A band hangs from the tiara behind his ears. The tiara gives the figure great height.
+The two heads lean side by side over a stone manger, carved from one small block.
 
-His face is broad and full. His eyes are set under heavy lids. His nose is straight and his mouth small and closed. His cheeks are round and smooth. His expression is calm and remote.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-55.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-55-zoom.jpg"
+     alt="The marble heads of an ox and an ass rise side by side behind a rough trough, in a dark museum room. The statue of Joseph stands behind them.">
+<figcaption>Arnolfo di Cambio, the ox and the ass, with Joseph behind, from the presepe, about 1285–1292, marble. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:01-_Presepe,_statue_di_Arnolfo_di_Cambio_(1288-92)_e_di_anonimo_scultore_(1585-90_circa)_-FG3.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-He wears a mantle that covers his shoulders and arms. Over it lies the pallium, a band with small crosses. The pallium falls in a vertical strip down his chest. The mantle forms a broad triangle around the body. Its edges are decorated with borders.
+### Whose hand?
 
-His right hand is raised at his chest. The fingers are extended, perhaps in a gesture of blessing. The hand is carved with care. His left hand holds a large key. The key rests against his body, its bit turned outward.
+Romanini assigns to Arnolfo the Joseph, the kneeling Magus, the ox and ass and the two prophets, and sees an assistant in the standing Magi. Salmi and Bottari accept only the kneeling Magus among the figures, and Bottari adds the prophets. The kneeling Magus and the youngest one are accepted by [Pietro Toesca](/scholars.html#toesca-pietro). Keller and White give the whole group to the workshop.
 
-The bust stands on a low base. Its lower edge is cut straight. The back is not visible. The bust was made to be seen from the front. It may have stood in a niche or on a bracket.
+### The Virgin and Child
 
-Behind the bust, painted walls show other monuments. At the left a tomb is painted with the name of Pope Paul II. At the right a fragment of an inscription reads «ALTARE S. B… A BONI…». These are parts of the decoration of the Grottoes. They place the bust among the papal tombs.
+The Virgin seated on a rock with the Child on her lap is of the sixteenth century. Romanini in 1969 and Bottari name Francesco da Pietrasanta; Romanini in 1991 reports an attribution to Pietro Olivieri. Romanini, following Pomarici, thinks that the original Virgin lay beside the animals, with the Child.
 
-The bust is solemn and simple. The tiara and the pallium mark the pope's authority. The raised hand and the key express his power to bless and to bind. The face, however, is that of a man. The portrait joins office and person in one image.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-56.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-56-zoom.jpg"
+     alt="A marble statue of a young woman with a veil, seated on a rock. She looks down and holds a naked child on her lap. Folds of cloth gather over her knees.">
+<figcaption>Sixteenth-century sculptor, Virgin and Child added to the presepe of Arnolfo di Cambio, marble. Rome, Santa Maria Maggiore, museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_col_Bambino,_di_scultore_sconosciuto,_inserita_nel_gruppo_del_Presepe_di_Arnolfo_di_Cambio_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-### The Bronze Saint Peter: History
+### The two prophets
 
-The bronze statue of Saint Peter stands in the nave of Saint Peter's Basilica. It shows the apostle seated, blessing with his right hand and holding the keys in his left. For centuries pilgrims have touched and kissed its right foot, which is now worn smooth. On the feast of Saints Peter and Paul, 29 June, the statue is dressed in papal vestments and a tiara. It is one of the most venerated images in Rome.
+Two half-length prophets with scrolls, David and Isaiah according to Bottari, fill the triangular spaces beside the arch of the chapel, on a ground of mosaic. The work is not reproduced here; no free reproduction is available.
 
-The date of the statue has long been debated. Some scholars have thought it a work of late antiquity, of the fourth or fifth century. Others have attributed it to Arnolfo or his circle, in the late thirteenth century. Mario Salmi discussed the problem in 1960. Romanini, in 1969, accepted the attribution to Arnolfo and dated the statue about 1285–1300.
+## The two statues of Saint Peter
 
-Romanini compared the drapery of the bronze with that of the Saint Peter on the San Paolo ciborium. She saw the same broad, simple folds and the same calm dignity. She also saw in the statue the interest in antiquity typical of Arnolfo's Roman years. In 1990 Angelucci published thermoluminescence analyses of the statue. According to Romanini's later account, these analyses excluded a late antique date.
+### The marble Saint Peter in the Vatican Grottoes
 
-Other scholars have continued to defend an ancient date. The question is therefore not entirely closed. The statue may have imitated an ancient model, which would explain its classical air. Casting a large bronze was rare in thirteenth-century Rome. If the statue is by Arnolfo, it shows him as a master of bronze as well as marble.
+The apostle has a short beard and sits wrapped in a philosopher's cloak. One hand is raised in front of the neck, and the other rests at the waist. Caglioti describes it as a Roman statue of the second century, about 155 centimetres high, a portrait of an Epicurean philosopher. Arnolfo gave it a new head and turned it into Saint Peter, about 1285–1290. The arms and the keys were remade by Giovan Paolo Pasta in 1752 and by a restorer of the nineteenth century.
 
-The marble chair and base belong to the later setting of the statue. Its base and setting have changed over the centuries. The present canopy and the red and gold mosaic background are modern. A mosaic medallion of Pius IX was placed above it in 1871. The setting gives the statue the dignity of a throne.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-57.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-57-zoom.jpg"
+     alt="A marble statue of a bearded man seated on a chair, with a metal halo. He wears a tunic and a mantle. One hand is raised with bent fingers in front of the neck, and the other rests at the waist. The statue stands on an inscribed base in a niche.">
+<figcaption>Roman statue of a philosopher, second century, turned into Saint Peter by Arnolfo di Cambio, about 1285–1290 (Caglioti), with later arms and keys, marble, about 155 cm high. Vatican City, Vatican Grottoes. Photo: <a href="https://commons.wikimedia.org/wiki/File:Statues_of_Saint_Peter_in_Rome.jpg">Antoine Taveneaux</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The figure follows the type of the seated philosopher or magistrate. Peter wears a tunic and a mantle draped in the ancient way. His head has short curly hair and a short beard. His halo is a gilded disc. His pose is frontal and solemn.
+The statue stood over the central door of the old basilica. It was moved to the Grottoes, and changed place there in 1949 and in 1979. Venturi in 1906, Toesca and Romanini had already recognised Arnolfo in the head; Caglioti compares it with the Saint Peter of the San Paolo ciborium and with the Joseph of the presepe. The reworked Virgin of the de Braye monument is a close parallel.
 
-### The Bronze Saint Peter
+### The bronze Saint Peter in the basilica
+
+The bronze apostle sits on a marble chair. The right hand blesses and the left holds two keys against the chest. The hair and beard are in tight curls, and one foot projects beyond the base.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-23.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-23-zoom.jpg" alt="A dark bronze statue of Saint Peter seated on a white marble chair, against a red and gold background with large round ornaments. He has curly hair, a short beard and a gilded halo. His right hand is raised with two fingers extended and his left hand holds two keys at his chest. His bare feet in sandals rest on a marble base.">
   <figcaption>Arnolfo di Cambio (attributed), Saint Peter, late thirteenth century (dating debated), bronze. Vatican City, Saint Peter's Basilica. Photo: <a href="https://commons.wikimedia.org/wiki/File:St._Peter's_Basilica,_Bronze_Statue_of_St._Peter_(48466478846).jpg">Gary Todd</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the statue from the front. Behind it hangs a red and gold background with large round ornaments. The light is bright and even. The bronze is dark, almost black, with brown reflections. The marble chair and base are white.
+The date was long disputed between late antiquity and the thirteenth century. Wickhoff proposed the late thirteenth century in 1890. Bruno Bearzi analysed the alloy in 1957 and, according to Poeschke, confirmed it. New technical research was published in 1990: for Angelucci it excludes a late antique origin «categorically», and Romanini calls the statue a probable work by Arnolfo. She had dated it about 1285–1300 in 1969, and in 1991 she wrote of the turn of the fourteenth century. Bottari, Caglioti and Poeschke also accept him. For Poeschke the bronze depends on the marble Saint Peter.
 
-Saint Peter sits upright, facing forward. His body is broad and solid. His knees are apart and his feet rest on a footstool. His pose is frontal and stable. It expresses calm authority.
+## The chapel of Boniface VIII
 
-His head is round, with short curly hair. His beard is short and curly too. His face is broad, with large eyes and a straight nose. He looks out toward the viewer. Behind his head shines a gilded halo with rays.
+### The chapel and its destruction
 
-His right hand is raised at shoulder height. Two fingers are extended and the others folded. The gesture is one of blessing or of teaching. The hand is large and clearly modelled. It is the most active part of the figure.
+Boniface VIII had his tomb made in his lifetime, in old Saint Peter's, against the inner wall of the façade. It was a chapel on columns with an octagonal dome, dedicated to an earlier pope, Saint Boniface IV. The consecration took place on 6 May 1296. Romanini in 1969 thought the work complete about 1300; in 1991 she dated it 1295–1296. Poeschke leaves both possibilities open, and Caglioti's volume gives 1295–1300.
 
-His left hand holds two keys at his chest. The keys are large, with elaborate bits. They are the emblem of Peter's power. The hand grips them firmly. They stand out against the dark mantle.
+The niche above the altar held the sarcophagus with the effigy. Over it a mosaic by [Jacopo Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html), of about 1295–1296, showed the pope before the Virgin and Child. The chapel was demolished in 1605. Giacomo Grimaldi described it at that moment, with drawings by Domenico Tasselli; the engraving published by Ciampini in 1693 gives an idea of the tomb.
 
-He wears a tunic and a mantle. The mantle is wrapped over his left shoulder and across his lap. Its folds are broad and simple. They fall in curves over his knees. The edge of the tunic shows above his feet.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-58.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-58-zoom.jpg"
+     alt="An engraving with three old monuments side by side. The one on the right is a wall tomb: a picture of standing saints beside a round image, a niche with a curtain and a lying figure, and an altar below.">
+<figcaption>Tombs and altars of old Saint Peter's, with the tomb of Boniface VIII at the right (D, F), engraving in Giovanni Ciampini, De sacris aedificiis, 1693, plate XX. Image: <a href="https://commons.wikimedia.org/wiki/File:De_sacris_aedificiis_a_Costantino_Magno_constructis_synopsis_historica_pag._65_Tab._XX.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-His feet are bare, in sandals. The right foot projects slightly beyond the base. Its toes are worn smooth by the touch of pilgrims. The left foot rests a little behind. The feet are carefully modelled.
+### The sarcophagus and the effigy
 
-The statue is dark, simple and grave. Its forms are close to ancient models. Its expression is calm and severe. Whether ancient or medieval, it embodies the authority of the apostle. It remains a focus of devotion for pilgrims to Saint Peter's.
+The pope lies in full vestments with a tall tiara, his hands crossed. A carved cloth hangs in folds over the front of the sarcophagus, above a row of shields with the arms of his family, the Caetani. The sarcophagus is cut from an ancient block. It is now in the Vatican Grottoes.
 
-### The Façade of Florence Cathedral: History
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-59.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-59-zoom.jpg"
+     alt="A marble tomb in a vaulted niche. The effigy of a pope with a tiara lies on the sarcophagus, his head on cushions at the right. Carved cloth falls over the front above a row of shields. An inscription on the wall reads BONIFACIUS PAPA VIII.">
+<figcaption>Arnolfo di Cambio, sarcophagus and effigy of Boniface VIII, about 1295–1300, marble and mosaic. Vatican City, Vatican Grottoes. Photo: <a href="https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Basilica_2020_P10_Grotte_vaticane_Grave_of_Bonifacius_VIII.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The cathedral of Florence was begun in 1296, on the site of the old church of Santa Reparata. Arnolfo was its first architect. The documents of 1300 praise the «magnificent and visible beginning» of the work. The façade was one of the first parts to be built. Arnolfo and his workshop carved many statues for it.
+Romanini assigns the effigy to Arnolfo, except for the stiff carving of the robe and shoes.
 
-The façade was never completed. In the fourteenth century its lower part was faced with marble and decorated with statues. A fresco in the Loggia del Bigallo, of about 1342, shows the cathedral with its façade partly built. Work on the cathedral was then slowed and even interrupted. Later masters continued the building on a larger plan.
+### The angels
 
-In 1587 the medieval façade was demolished. Its statues were removed and dispersed among churches, collections and gardens. Gherardo Rondinelli, an eyewitness, described the demolition. Some statues reached Berlin, others the Boboli gardens and private collections. Many have since returned to the Museo dell'Opera del Duomo.
+Two angels held back the curtain at the ends of the sarcophagus. Romanini gives their design to Arnolfo and the carving to the workshop. In 1969 she also connected with the chapel a flying angel, which she placed among its best parts, and a standing angel with a scroll. The work is not reproduced here; no free reproduction is available.
 
-Before the demolition, a careful drawing of the façade was made. It is kept in the Museo dell'Opera del Duomo and is associated with Bernardino Poccetti. Poccetti also painted the façade in a fresco in the convent of San Marco. These images are the main evidence for the arrangement of the statues. They show three portals and rows of niches with statues.
+### The bust
 
-According to Romanini, the central portal held the Madonna enthroned with the Child, in an edicule. The left portal held the Madonna of the Nativity, the right portal the Dormition of the Virgin. Galleries above contained statues of saints and prophets. Santa Reparata stood near the Virgin over the main portal. The whole programme celebrated the Virgin and the saints of Florence.
+The pope appears half-length, with the tall tiara. The right hand blesses, and the left holds the two keys together. The bust was set into the wall beside the chapel. It is a separate work from the tomb. Romanini places it in the Vatican Palaces and Poeschke in the Vatican Museums; the caption printed on the old photograph says «Grotte Vaticane». Romanini in 1969 thought that it might have been made after the pope's death, and in 1991 connected it with the Jubilee of 1300. Poeschke dates it to the 1290s.
 
-How much of the façade was designed by Arnolfo is debated. Its lower part, with the portals, is usually given to him. The upper parts were never finished in the Middle Ages. The present façade was built only in the nineteenth century. The drawing remains the best record of Arnolfo's façade.
+<figure>
+  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-22.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-22-zoom.jpg" alt="A black and white photograph of a marble bust of a pope with a tall decorated tiara, a pallium with crosses and a mantle. His right hand is raised in blessing, and his left hand holds two keys together. Behind him are painted walls with tombs and inscriptions. A caption at the bottom reads ROMA – Bonifazio VIII – Arnolfo di Cambio – Grotte Vaticane.">
+  <figcaption>Arnolfo di Cambio, bust of Boniface VIII, 1290s (Poeschke) or about 1300 (Romanini), marble, in the Vatican Grottoes when photographed. Vatican City. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio._Busto_di_Bonifacio_VIII_presso_le_Grotte_vaticane.jpg">Domenico Anderson, Iconoteca dell'architettura, Mendrisio</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-### The Façade of Florence Cathedral
+### Tombs that follow it
+
+Gardner showed in 1973, and Poeschke repeats, that other prelates soon wanted similar tombs: Bishop Durandus in Santa Maria sopra Minerva, Cardinal Gonzalo García Gudiel in Santa Maria Maggiore and Cardinal Matteo d'Acquasparta in the Aracoeli.
+
+## The façade of Florence Cathedral
+
+### The building site
+
+Florence decided to rebuild its cathedral, Santa Reparata, about 1293–1294. Giovanni Villani places the beginning in 1294, on the feast of the Virgin in September, with a papal legate present. Romanini gives 8 September 1296: in 1969 she writes that the new church was consecrated on that day, and in 1991 that the work began. Poeschke speaks only of the foundation stone, consecrated in 1296. No building was finished then. The old church went on standing inside the site. Arnolfo is named only in the act of 1300. An inscription on the south wall of the nave, probably of 1368, repeats his name: «istud ab Arnulfo templum fuit edificatum».
+
+### The façade and its loss
+
+Arnolfo began the lower part of the façade: three portals under gables, with sculpture in the lunettes and niches. The Nativity was over the left door, the Virgin enthroned over the central door and the Death of the Virgin over the right one. The façade was removed in 1587.
+
+What it looked like is known from images. The oldest is the fresco in the Loggia del Bigallo, of 1342. The most detailed is a drawing of the late sixteenth century in the Museo dell'Opera del Duomo, made just before the demolition. Romanini adds a miniature in the Biblioteca Laurenziana, a fresco by Poccetti in San Marco and the report of an eyewitness, Rondinelli.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-24.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-24-zoom.jpg" alt="A pen drawing of a church façade on yellowed paper. The lower part has three portals with pointed gables and many niches with statues in two rows. The upper part is plain masonry with three round windows, two blind arches and a gabled top. Small figures stand in front of the façade at the bottom.">
-  <figcaption>After Bernardino Poccetti, the medieval façade of Florence Cathedral before its demolition in 1587, drawing. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Facciata_duomo_di_firenze.jpg">Italian Wikipedia</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>The medieval façade of Florence Cathedral before its removal in 1587, drawing, late sixteenth century. Florence, Museo dell'Opera del Duomo. Image: <a href="https://commons.wikimedia.org/wiki/File:Facciata_duomo_di_firenze.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The drawing shows the whole façade from the front. It is drawn in brown ink on yellowed paper. The lines are thin and precise. Light washes indicate shadows. The paper is stained and worn at the edges.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-60.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-60-zoom.jpg"
+     alt="Detail of a fresco with a view of a walled city crowded with houses and towers. An octagonal building stands in the middle, and a church front with doors is beside it. Kneeling people surround the city.">
+<figcaption>View of Florence with the unfinished façade of the cathedral beside the Baptistery, detail of the Madonna della Misericordia, 1342, fresco. Florence, Loggia del Bigallo. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_bigallo,_firenze_view.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The lower part of the façade is richly decorated. Three portals open in it, the central one larger than the others. Each portal is crowned by a pointed gable. Columns and pinnacles frame the portals. The lunettes contain figures.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-61.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-61-zoom.jpg"
+     alt="A painted lunette in a cloister. People sit and stand in the foreground, and a procession with a canopy crosses the square behind them. The front of a large church closes the view: its lower part is covered with carved marble, the upper part is bare wall. An Italian inscription runs below.">
+<figcaption>Bernardino Poccetti, the entry of Saint Antoninus as archbishop, with the old façade of Florence Cathedral, fresco. Florence, San Marco, cloister. Photo: <a href="https://commons.wikimedia.org/wiki/File:Claustro_grande_San_Marco_05.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Around the portals, rows of niches hold statues. The niches are arranged in two levels. Each contains a standing figure. Between the niches run decorated bands. The whole lower zone is full of sculpture.
+### The Virgin with the glass eyes
 
-Above the central portal, a round shape is visible in the lunette. It may represent a medallion or a window. Small details inside it are hard to read. The central portal is the most elaborate. It forms the focus of the façade.
-
-The upper part of the façade is plain. It is drawn as bare masonry, with lines of stones. Three round windows open in it, one large in the centre. Two blind arches rise on the sides. The top ends in a broad gable.
-
-The plain upper part shows that the façade was unfinished. Only the lower zone had its marble facing and statues. The upper zone remained rough. Holes for scaffolding are drawn in the wall. The drawing records the building as it stood in 1587.
-
-At the bottom, small figures of people stand in front of the façade. They give the scale of the building. Some walk, others stand in groups. The ground is drawn as a simple line. The figures are lively and quickly sketched.
-
-The drawing is a precious document. It shows the medieval façade before its destruction. It allows scholars to place the surviving statues. It also shows the scale of Arnolfo's project. Without it, the façade would be known only from scattered fragments.
-
-### The Madonna with Glass Eyes: History
-
-The Madonna with the Child, known as the Madonna with glass eyes, stood over the central portal of Florence Cathedral. According to Gherardo Rondinelli, she was set in a small, elegant chapel, an edicule with gables and pinnacles. Santa Reparata and Saint Zenobius, the patrons of the city, stood at her sides. The group was the centre of the Marian programme of the façade. It is now in the Museo dell'Opera del Duomo.
-
-The Virgin's eyes are inlaid with glass paste. Seen from below, in daylight, they would have given her a living gaze. The technique was rare in monumental sculpture. It shows Arnolfo's concern for the effect of his statues at a distance. It also brings the image close to the viewer.
-
-Romanini compared the Madonna with the bust of Boniface VIII. Both share a closed, compact block and a quiet, frontal pose. Both have broad, smooth faces with an inward expression. The two works belong to the same years around 1300. They mark the late, monumental phase of Arnolfo's art.
-
-The Virgin wears a crown over her veil. She is presented as the queen of heaven and as the patron of the cathedral. The Child sits on her arm and raises his hand in blessing. His face is serious, like that of a small adult. The group combines majesty and tenderness.
-
-The statue was removed in 1587 with the other sculptures of the façade. It was kept inside the cathedral and later in the Opera. The Museo dell'Opera del Duomo opened in 1891. Since its renovation of 2015 the statue stands in a reconstruction of the medieval façade. It can be seen again at the centre of the Marian programme.
-
-The block is carved in white marble. The back is less finished than the front. The Virgin's body is massive and simple, the drapery restrained. The statue was meant to be seen from below and from afar. Its forms remain clear at any distance.
-
-### The Madonna with Glass Eyes
+The crowned Virgin sits frontally with the Child on her left arm. The Child blesses and holds a scroll. The eyes of the Virgin are inlaid with glass. The group stood in the lunette of the main door. Romanini counts it among Arnolfo's own works, and Poeschke calls it a late work by him.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-25.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-25-zoom.jpg" alt="A seated marble Virgin wearing a crown over a veil, with blue-grey glass eyes, holding the Child on her left arm. The Child raises his right hand. The Virgin's mantle falls in broad folds over her knees to a rocky base set on a round white pedestal. Behind, a band of inlaid marble panels runs across a grey wall.">
-  <figcaption>Arnolfo di Cambio, Madonna with glass eyes, from the façade of Florence Cathedral, c. 1300, marble and glass paste. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Museo_dell'Opera_del_Duomo_(Florence)_-_48199200822.jpg">George M. Groutas</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio, Virgin with the glass eyes, from the façade of Florence Cathedral, before 1302–1310, marble and glass. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Museo_dell'Opera_del_Duomo_(Florence)_-_48199200822.jpg">George M. Groutas</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the statue from the front. It stands on a round white pedestal. Behind it, a grey wall carries a band of inlaid marble panels. The light falls from above. The marble is warm and creamy.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-62.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-62-zoom.jpg"
+     alt="A museum room with a pointed panel of coloured mosaic on a grey wall. In front of it a crowned Virgin sits with the Child between a standing woman and a bishop. Two angels hang on the wall above.">
+<figcaption>Arnolfo di Cambio and workshop, Virgin and Child between Saint Reparata and Saint Zenobius, with the curtain angels, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio_%26_workshop,_Madonna_w_the_Glass_Eyes_btw._SS_Reparata_%26_Zanobi,_1300-10,_Museo_dell%27Opera_del_Duomo,_Florence.jpg">MenkinAlRire</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Virgin sits upright on a low seat. Her body forms a broad, almost rectangular block. Her knees are apart, covered by her mantle. Her feet rest on a rocky base. The pose is frontal and stable.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-63.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-63-zoom.jpg"
+     alt="Close view of the marble face of a crowned woman with a veil. Her eyes are inlaid with pale blue glass. The crown has points and carved gems.">
+<figcaption>Arnolfo di Cambio, Virgin with the glass eyes, detail of the head, before 1302–1310, marble and glass. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_madonna_dagli_occhi_di_vetro,_1300-05_ca._04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-On her head she wears a crown with small points. A veil falls from the crown over her shoulders. Her face is oval and smooth, with a small mouth. Her eyes are inlaid with blue-grey glass. They give her a strange, living gaze.
+### The Virgin of the Nativity
 
-She holds the Child on her left arm. Her right hand is raised toward him. Her fingers touch his body lightly. The gesture is protective and tender. Her expression, however, remains grave.
-
-The Child sits upright on her arm. He wears a tunic and a mantle. His right hand is raised in blessing. His face is round, with short curly hair. He looks out at the viewer.
-
-The Virgin's mantle falls from her shoulders over her arms. It forms broad, vertical folds on her body. Over her knees it spreads in curves. At the bottom it falls in deep folds to the base. The drapery is simple and heavy.
-
-The base is carved as a rocky ground. Its surface is irregular and rough. The feet of the Virgin emerge from under the hem. The base stands on a modern pedestal. An inscription plate is fixed to the pedestal.
-
-The statue is massive and calm. Its block-like form recalls ancient seated statues. The glass eyes add a touch of life. The crown and the blessing Child express the Virgin's majesty. The statue was the heart of the cathedral's façade.
-
-### The Madonna of the Nativity: History
-
-The Madonna of the Nativity stood over the left portal of the cathedral façade. She shows the Virgin lying on a bed after the birth of Christ. The reclining pose follows the Byzantine type of the Nativity. In paintings, the Virgin lies on a mattress beside the manger. Arnolfo turned this pictorial motif into a statue.
-
-Romanini considered the Madonna of the Nativity among the surest works of Arnolfo for the façade. She saw in it a suffering, intimate emotion. Its mood contrasts with the majesty of the central Madonna. Together, the two figures show different aspects of the Virgin. The Dormition, on the right portal, completed the cycle.
-
-The reclining pose has been compared with Etruscan and Roman funerary figures. Such figures lie on a couch, leaning on one elbow. Arnolfo knew ancient sculpture well from his years in Rome. He adapted the pose to a new Christian subject. The Virgin rests after childbirth, not in death.
-
-The Virgin's face is turned toward the viewer, with an expression of thought or weariness. Her eyes look upward and away. Her veil falls over her shoulders. Her hands rest on a cushion. The figure is both natural and solemn.
-
-The statue is carved for a view from below. The bed and the cushion are simple. The Virgin's body is long and heavy. The drapery forms broad, sweeping folds along her legs. Its lines lead the eye toward her face.
-
-The statue was removed in 1587 with the rest of the façade. It returned to the Opera del Duomo and is now in its museum. Today it is displayed in the reconstruction of the façade, with angels in the spandrels above. Its surface shows small losses and stains. It remains one of Arnolfo's most poetic works.
-
-### The Madonna of the Nativity
+The Virgin half lies on her side, raised on one elbow, and looks to the right. The mantle falls in long folds down to the feet. Bottari explains the pose: she lifts herself on the bed to contemplate the Child, now lost. Romanini accepts the figure as autograph.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-26.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-26-zoom.jpg" alt="A marble statue of the Virgin reclining on her right side along a low bed, propped on her right elbow on a cushion. She wears a veil and a long robe with a belt, her head turned toward the viewer and her eyes looking upward. Her robe falls in long folds over her legs to her bare feet at the left.">
-  <figcaption>Arnolfo di Cambio, Madonna of the Nativity, from the façade of Florence Cathedral, c. 1296–1300, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_madonna_della_nativit%C3%A0,_1296-1300.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio, Virgin of the Nativity, from the façade of Florence Cathedral, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_madonna_della_nativit%C3%A0,_1296-1300.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the statue from the front, against a grey wall. It rests on a dark shelf. The light falls from above and from the left. The marble is pale and warm. The statue is long and low.
+### The Annunciation to the Shepherds
 
-The Virgin lies on her right side along a low bed. Her upper body is raised, propped on her right elbow. Her elbow rests on a cushion at the right. Her head is turned toward the viewer. Her body forms a long diagonal.
-
-Her face is oval and smooth. Her eyes look upward and to the side. Her mouth is small and closed. Her expression is thoughtful and slightly sad. She seems absorbed in her own thoughts.
-
-A veil covers her head and falls over her shoulders. It frames her face in soft folds. Her hair is hidden under it. The veil falls to her back. Its edge is thin and delicate.
-
-She wears a long robe with a belt at the waist. The sleeves are tight, with decorated cuffs. Her left hand rests on her right arm. Her hands are long and graceful. They rest on the cushion.
-
-Over her legs the robe falls in long, sweeping folds. The folds run from her hips to her feet. They form deep hollows and sharp ridges. At the left, her bare feet emerge from the hem. The feet are partly broken.
-
-The cushion under her elbow is thick and soft. Its surface is plain, with small damages. The bed beneath her is a simple slab. Its edge is straight. The base is left rough in places.
-
-The statue is quiet and intimate. Its long horizontal form expresses rest. The face and the hands carry the emotion. The drapery gives movement to the still figure. The Madonna of the Nativity joins ancient form with tender feeling.
-
-### Santa Reparata: History
-
-Santa Reparata was a virgin martyr venerated in Florence. The old cathedral of the city was dedicated to her. The new cathedral, begun in 1296, replaced her church but kept her memory. Her statue stood on the façade beside the Madonna enthroned. Rondinelli placed it above the main portal, at the Virgin's side.
-
-After the demolition of the façade, the statue was moved to the Boboli gardens. It stood there for a long time, exposed to the weather. Later it returned to the Opera del Duomo. Its surface shows the effects of its long stay outdoors. It is now in the Museo dell'Opera del Duomo.
-
-Romanini considered the statue without doubt by Arnolfo himself. She praised its compact quality and expressive intensity. She compared its heavy, fan-shaped drapery with the ciborium of Santa Cecilia and the bust of Boniface VIII. The figure is built along an open curve. Its movement rises from the feet to the raised face.
-
-The saint holds a small vessel in her hands. It may be a vase of ointment or an ampulla. Such objects were attributes of holy women and martyrs. Her raised face and parted lips suggest prayer or vision. The figure expresses devotion through gesture and gaze.
-
-The statue was meant to be seen from below, in a niche or on a bracket. Its back is flat and unfinished. Its forms are clear and strong, to be read from afar. The drapery falls in deep folds that catch the light. The figure would have stood out against the coloured façade.
-
-The statue belongs to the years around 1300. It shares the monumental character of the Madonna with glass eyes. Yet it is more open and more animated. Romanini saw in it the passionate side of Arnolfo's late art. It shows how varied his figures could be within one programme.
-
-### Santa Reparata
+A relief with sheep and oxen among small trees belonged to the same portal. Bottari gives it to assistants, together with a shepherd then in the Torrigiani collection.
 
 <figure>
-  <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-27.jpg" alt="A standing marble statue of a young woman wearing a veil over her hair, her face raised and turned to the right. She holds a small vessel against her chest with both hands. A long mantle falls from her shoulders, gathered over her left arm in heavy folds, over a long robe that reaches her feet. She stands on a low base against a grey wall.">
-  <figcaption>Arnolfo di Cambio, Santa Reparata, from the façade of Florence Cathedral, c. 1300–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_santa_reparata,_1300-10.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-64.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-64-zoom.jpg"
+     alt="A marble relief of animals in front of small trees. A ram and three grazing sheep stand at the left, and an ox faces the viewer at the right. Other animals, some damaged, stand behind.">
+<figcaption>Assistants of Arnolfo di Cambio, sheep and oxen from the Annunciation to the Shepherds, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_gregge_di_pecore_e_buoi,_da_un_gruppo_dell%27annuncio_ai_pastori,_1296-1300_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the statue from the front, against a grey wall. The light falls from the left. The marble is pale, with darker stains. The figure stands on a low rectangular base. It fills the whole height of the image.
+### The Death of the Virgin
 
-The saint stands upright, with her weight on both feet. Her body is slender and tall. Her head is raised and turned to the right. Her shoulders are slightly turned. The pose has a gentle movement.
-
-Her face is young and oval. Her eyes look upward. Her lips are slightly parted. Her expression is intense and absorbed. She seems to gaze at a vision.
-
-A veil covers her hair and falls behind her shoulders. Her hair is visible at the forehead, in wavy locks. The veil frames her face. Its edges fall in soft folds. It gives her the appearance of a holy woman.
-
-She holds a small vessel against her chest. The vessel has a round body and a lid. Both her hands hold it. Her fingers are long and thin. The vessel is the focus of her gesture.
-
-She wears a long robe with tight sleeves. Over it a mantle falls from her shoulders. The mantle is gathered over her left arm. It falls in heavy, fan-shaped folds at her side. The folds are deep and sharp.
-
-Below, the robe reaches her feet. Its folds fall straight to the base. The tips of her shoes emerge from the hem. The base is plain and squared. The surface of the marble shows weathering.
-
-The statue is graceful and strong. Its upward gaze gives it a spiritual intensity. The heavy drapery anchors it to the ground. The contrast between the two creates tension. Santa Reparata is one of the most expressive figures of the façade.
-
-### The Dormition of the Virgin: History
-
-The Dormition of the Virgin stood over the right portal of the cathedral façade. It showed the Virgin lying on her bier, surrounded by the apostles. Above her, Christ received her soul in the form of a small child. The scene follows the apocryphal tradition of the death of Mary. It completed the Marian cycle of the three portals.
-
-After the demolition of 1587, the relief was dispersed. The central part, with the Virgin and two apostle heads, reached Berlin. It is now in the Bode-Museum. It was damaged by a fire in 1945 at the Friedrichshain flak tower, where it had been stored for safety. The Museo dell'Opera del Duomo of Florence displays the group with original fragments and old plaster casts.
-
-Among the fragments in Florence are the head of Christ with the soul of the Virgin and a mourning Saint Andrew. Some of these pieces were acquired by the Opera in 2015 from a private Florentine collection. The museum has reassembled the scene in its reconstruction of the façade. The Berlin pieces are represented there by casts. The relief can thus be seen again as a whole.
-
-Romanini counted the central part of the Dormition among Arnolfo's surest works. She noted its intense, suffering emotion. The young apostle who leans over the Virgin's feet expresses grief through his whole body. The Virgin lies calm, as if asleep. The contrast between grief and peace is strong.
-
-The relief was carved in high relief, almost in the round. It was meant to be seen from below. Its figures overlap in depth. The composition leads the eye from the mourners to the Virgin and up to Christ. It was one of the most dramatic scenes of the façade.
-
-The Dormition has suffered more than any other work of the façade. Its parts are divided between two cities. The Berlin pieces carry the marks of fire. Yet what survives keeps its force. It shows Arnolfo's capacity for drama in his last years.
-
-### The Dormition of the Virgin
+The Virgin lies on the bier with her head on a cushion. A young apostle bends over her feet, and two bearded heads survive from the group behind. The pieces are in the Bode-Museum in Berlin. Romanini recognises Arnolfo in the central part. A piece showing Christ with the soul of the Virgin is, for Bottari, by assistants.
 
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-28.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-28-zoom.jpg" alt="A damaged marble relief on a dark plinth against a white wall. The Virgin lies on her back along a bier, wrapped in a mantle, with her veiled head at the right. At the left, a young apostle with curly hair leans over her feet, resting his head and arm on the bier. Above, on a small shelf, a separate fragment shows two bearded apostle heads.">
-  <figcaption>Arnolfo di Cambio, Dormition of the Virgin, central part, from the façade of Florence Cathedral, c. 1300–1310, marble. Berlin, Bode-Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio_Berl%C3%ADn_02.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Arnolfo di Cambio, Death of the Virgin, central part, from the façade of Florence Cathedral, before 1302–1310, marble. Berlin, Bode-Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_Cambio_Berl%C3%ADn_02.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the relief in the museum, against a white wall. It rests on a dark plinth. The light is soft and even. The marble is grey, with dark stains. Its surface is worn and damaged.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-65.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-65-zoom.jpg"
+     alt="A museum wall with pieces of a group of the Death of the Virgin. The Virgin lies on a dark base while a young man bends over her feet. Above, on brackets, are a fragment with two heads and one with the head of Christ beside a small child-like figure.">
+<figcaption>Death of the Virgin, casts of the pieces in Berlin, displayed with a fragment of Christ with the soul of the Virgin (top). Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_calco_del_gruppo_della_dormitio_virginis_(orig._a_berlino),_solo_cristo_con_animula_della_vergine_originale,_1300-10_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Virgin lies on her back along the bier. Her body is wrapped in a mantle. Her head, at the right, is covered by a veil. Her face is hard to read, worn by damage. Her hands lie on her body.
+### Saint Reparata
 
-The mantle covers her from head to foot. Its folds are long and shallow. They follow the line of her body. At her waist they gather in deeper curves. The drapery gives the body a calm weight.
+A young woman stands with raised face and holds a small vessel against her chest. The statue came from the Boboli Gardens. Rondinelli records Reparata beside the Virgin over the main door. Toesca published her in 1917. Romanini and Bottari agree on Arnolfo's hand.
 
-At the left, a young apostle leans over the Virgin's feet. His head rests on his arm, which lies on the bier. His hair is short and curly. His face is turned toward the viewer, with closed eyes. His grief seems to overwhelm him.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-82.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-82-zoom.jpg"
+     alt="A marble statue of a young woman with a veil, turned to the right with raised face. She holds a round vessel with a scalloped rim. The mantle is gathered over one arm and falls in deep folds.">
+<figcaption>Arnolfo di Cambio, Saint Reparata, from the façade of Florence Cathedral, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_santa_reparata,_1300-10.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The apostle's body is bent and heavy. His shoulders sink and his back is rounded. His other arm hangs down over the edge of the bier. His tunic falls in deep folds. His whole figure expresses mourning.
+### Saint Zenobius
 
-Below the Virgin, the edge of the bier is covered by a cloth. The cloth hangs down in broad folds. Its surface is damaged in places. Small breaks interrupt the outline. The lower edge rests on the plinth.
+The bishop stands with a tall mitre, raises his right hand and holds a crozier in the left. Embroidered bands cover the vestments. He was the companion of Reparata at the other side of the Virgin. The statue was published by [Luisa Becherucci](/scholars.html#becherucci-luisa) in 1928. Bottari finds the carving weaker and perhaps later; Romanini compares the folds with those of the effigy of Boniface VIII and leaves the statue outside her list of autograph works.
 
-Above, on a small shelf, stands a separate fragment. It shows two heads of apostles close together. One is bearded and older, the other younger. Their faces are worn and stained. They once belonged to the mourners above the bier.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-66.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-66-zoom.jpg"
+     alt="A marble statue of a bishop with a tall mitre. The right hand is raised, and the left holds a crozier with a curled head. Patterned bands cover the front of the vestments.">
+<figcaption>Arnolfo di Cambio and workshop, Saint Zenobius, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio_e_bottega,_san_zanobi,_1300_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The relief is damaged but moving. The calm Virgin and the grieving apostle form a strong contrast. The marks of fire add to the sense of loss. The work shows the drama of Arnolfo's late style. It is a precious survivor of the lost façade.
+### The angels
 
-### Santa Croce: History
+Two flying angels hold the cloth above the Virgin. Two more kneel in profile on blocks cut to the curve of an arch; their hands are lost. Romanini gives them to the workshop. She relates the two curtain angels to the flying angel of the Vatican chapel, and the other two to its curtain angels.
 
-Santa Croce is the Franciscan church of Florence. The friars began a new church about 1294–1295, replacing a smaller one. Vasari attributed the design to Arnolfo, and the tradition has been widely accepted. No document names him as its architect. Romanini thought its forms so close to his ciboria that the attribution was almost certain.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-67.jpg"
+     alt="A marble relief of a flying angel seen from the side, with wings and swirling skirts. One arm stretches to the right and holds the edge of a heavy cloth.">
+<figcaption>Arnolfo di Cambio and workshop, curtain angel from the main portal of Florence Cathedral, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio_e_collaboratore,_angelo_reggicortina_di_sx,_1300_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Before Arnolfo's death, at least the eastern parts were completed. These included the choir, the row of chapels at the east end and the transept. The rest of the church was built slowly, following the same design. The church was consecrated only in 1442. Its unity shows that the first plan was respected.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-68.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-68-zoom.jpg"
+     alt="A marble relief of a flying angel with damaged wings. One arm stretches to the left and holds the edge of a heavy cloth. The skirt spreads in fan-like folds.">
+<figcaption>Arnolfo di Cambio and workshop, second curtain angel from the main portal of Florence Cathedral, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio_e_collaboratore,_angelo_reggicortina_di_dx,_1300_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The church is a vast hall with a nave and two aisles. Octagonal piers carry pointed arches. The roof is an open timber structure, not a vault. Above the arcades, a walkway runs on brackets along the walls. The space is broad, high and full of light.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-69.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-69-zoom.jpg"
+     alt="A winged marble angel leaning forward in profile to the right. The hands are broken off. The base slopes in a curve, to fit an arch.">
+<figcaption>Arnolfo di Cambio and workshop, adoring angel, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio_e_bottega,_angelo_adorante,_1296-1302.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The plan has the form of a T, with a long nave and a wide transept. Along the east wall of the transept open many chapels. The central chapel holds the high altar. Its tall windows contain stained glass. The chapels were decorated by Giotto and his followers.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-70.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-70-zoom.jpg"
+     alt="A winged marble angel leaning forward in profile to the left, with raised face. The hands are broken off. The base slopes in a curve, to fit an arch.">
+<figcaption>Arnolfo di Cambio and workshop, second adoring angel, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_angelo_adorante,_1296-1302.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The walls of Santa Croce are broad and plain. They offered large surfaces for painting. The Bardi and Peruzzi chapels contain frescoes by Giotto. Other chapels were painted by Taddeo Gaddi, [Maso di Banco](/Content/Artists/XIV-c/Maso-di-Banco.html) and Agnolo Gaddi. The church became one of the great centres of Florentine painting.
+### The Censing Angel in Cambridge, Massachusetts
 
-Romanini noted the affinity of the windows and other details with Arnolfo's works. Some scholars have doubted the attribution. The debate concerns both the design and its execution. Santa Croce remains, with the cathedral, the main monument of Arnolfo's architecture in Florence. Its spacious nave expresses the ideals of the Franciscan order.
+A standing angel with raised head is in the Fogg Museum at Harvard. It measures 115.6 by 25.5 by 50.5 centimetres. The museum calls it a censing angel, dates it about 1294–1302 and places it above the main door beside the Virgin, on the evidence of the drawing. Arthur Kingsley Porter bought it in 1921, and his widow gave it in 1957. Bottari described it as an angel of the Annunciation, close to Saint Reparata. Romanini in 1991 mentions an angel in Boston. According to Harvard, however, theirs is the only sculpture from the first façade outside Europe.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-71.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-71-zoom.jpg"
+     alt="A marble statue of a standing angel with curly hair, against a pale wall. The head is raised and turned to the right. The raised hand is lost, and the other holds the end of the mantle. A mantle crosses the long robe in deep diagonal folds.">
+<figcaption>Arnolfo di Cambio, Censing Angel, about 1294–1302, marble, 115.6 × 25.5 × 50.5 cm. Cambridge, Massachusetts, Harvard Art Museums, Fogg Museum, 1957.57.A. Photo: <a href="https://commons.wikimedia.org/wiki/File:Angel_by_Arnolfo_di_Cambio,_Italy,_from_the_facade_of_the_Florence_cathedral,_c._1294-1302,_marble_-_Fogg_Art_Museum,_Harvard_University_-_DSC00957.jpg">Daderot</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The man in Casa Buonarroti
+
+A standing man in a tunic and mantle is in Casa Buonarroti in Florence. His head is of another style and does not belong to the body. Salmi identified him with a figure in the second row of niches in the drawing, on the first pillar south of the main door. Romanini, who calls the statue mutilated, accepts him as autograph.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-72.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-72-zoom.jpg"
+     alt="A marble statue of a standing young man in a tunic and a long mantle fastened at the neck. The head has short curly hair and differs in style from the body. The bare feet stand on a square base.">
+<figcaption>Arnolfo di Cambio, standing man from the façade of Florence Cathedral, before 1302–1310, marble, completed with another head. Florence, Casa Buonarroti. Photo: <a href="https://commons.wikimedia.org/wiki/File:Torso_di_arnolfo_di_cambio_(da_facciata_del_duomo)_con_testa_antica_romana_di_gusto_scopadeo,_parte_bassa_di_restauro.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Boniface VIII enthroned
+
+The pope sits frontally in a very tall tiara; the right hand blesses. The base is inscribed with his name. In the museum he stands between two prophets, one of them without a head. The folds are broader and simpler than in the bust.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-73.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-73-zoom.jpg"
+     alt="A marble statue of a pope seated frontally in a tall tiara. The right hand is raised at the chest. The left hand is lost. The base is inscribed BONIFTIVS PP VIIII. A stole hangs down the front of the robe.">
+<figcaption>Arnolfo di Cambio and collaborators, Boniface VIII enthroned, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio_e_collaboratore,_bonifacio_VIII_tra_due_profeti_(1296-1300)_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-74.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-74-zoom.jpg"
+     alt="Three marble statues against a white wall. In the middle a pope sits on a block with the letters BONIFTIVS PP VIIII. A bearded man stands on the left, and a headless man in a mantle on the right.">
+<figcaption>Boniface VIII between two prophets, before 1302–1310, marble. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio_e_collaboratore,_bonifacio_VIII_tra_due_profeti_(1296-1300).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## Buildings
+
+### Florence Cathedral
+
+This is the only building for which a document names Arnolfo. Excavations between 1965 and 1974, studied by Toker, clarified his plan. Poeschke sums up the result. The present ground plan is in substance Arnolfo's, but his church was smaller: five bays instead of four, an open timber roof and an octagonal choir. The three polygonal arms around the choir are probable, not proved. The rhythm of the pilasters on the outer walls near the façade is also his. Work stopped after his death; Giotto became master in 1334, Francesco Talenti resumed the nave from 1355, and a new model was approved in 1367.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-75.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-75-zoom.jpg"
+     alt="The long side wall of a cathedral, covered with panels of white, green and pink marble. A tall square bell tower stands at the left end, and the round forms of the apses begin at the right.">
+<figcaption>Florence Cathedral, south flank, begun by Arnolfo di Cambio in the 1290s and continued to a later plan in the fourteenth century. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:2016_Santa_Maria_del_Fiore_(Florence)_02.jpg">Jordiferrer</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The Badia
+
+The church of the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>7</sup></a> monks in Florence was rebuilt from 1284, as Villani records, and the high altar was consecrated in 1310. It was altered in 1627. Only Vasari names Arnolfo. Romanini finds the attribution among the most convincing, for the east wall divided by thin pilasters, and points to capitals in the Bargello and in the cloister of San Marco. Poeschke agrees that the Badia is seriously considered his.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-76.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-76-zoom.jpg"
+     alt="The plain stone back wall of a church with small windows, seen from below. A tall hexagonal bell tower with a pointed roof rises behind it, and the crenellated tower of another building stands at the right.">
+<figcaption>Badia Fiorentina, exterior of the choir and bell tower, church rebuilt from 1284, attributed to Arnolfo di Cambio. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_Badia_Fiorentina_Esterno_Coro.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 ### Santa Croce
 
+The Franciscan church has a broad nave with polygonal pillars, pointed arches, a gallery on brackets and an open timber roof. Villani gives 3 May 1294 for the foundation; Romanini gives 1294 or 1295. No document names the architect, and Vasari is the source of the attribution. Romanini calls it indisputable, and Poeschke, with Paatz, considers it well founded. When Arnolfo died the east end and the transept were standing. The church was finished in the fifteenth century and consecrated in 1442.
+
 <figure>
   <img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-29.jpg" data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-29-zoom.jpg" alt="The interior of a large church, looking down the nave toward the east end. Tall pointed arches on octagonal stone piers line both sides. Above them a walkway runs on brackets along the walls. The open timber roof has painted beams. At the far end, the main chapel has tall stained-glass windows, below a round window. Visitors sit on wooden benches on a red brick floor.">
-  <figcaption>Arnolfo di Cambio (attributed), Santa Croce, nave looking east, begun c. 1294–1295. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_Basilica_di_Santa_Croce_Interno_Navata_Est_01.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Santa Croce, nave looking east, begun 1294 or 1295, attributed to Arnolfo di Cambio. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_Basilica_di_Santa_Croce_Interno_Navata_Est_01.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photograph shows the nave from the west, looking toward the high altar. The space is long and tall. The light enters from windows on both sides. The floor is of red brick. Wooden benches stand in rows.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-77.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-77-zoom.jpg"
+     alt="The brown stone east end of a church seen from below. Gabled walls step up behind each other, with narrow pointed windows and one very tall window at the right.">
+<figcaption>Santa Croce, exterior of the east end, begun 1294 or 1295, attributed to Arnolfo di Cambio. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_croce,_absidi_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-On both sides, tall pointed arches open into the aisles. They rest on octagonal stone piers. The piers are of grey stone, with simple capitals. The arches are wide and high. They create a strong rhythm along the nave.
+### Palazzo Vecchio
 
-Above the arches runs a walkway on stone brackets. It forms a horizontal band along each wall. A railing protects it. The brackets are closely spaced. The walkway marks the division between the arcade and the upper wall.
+The palace of the Priors was built from 1299 to about 1310; Villani writes 1298. Vasari gives it to Arnolfo. Romanini thinks that he was in all probability the first architect. Poeschke reports that most scholars doubt it. According to Villani, the irregular plan avoided the ground where the houses of the Uberti had stood. Vasari says that an older tower was built into it.
 
-Above the walkway, the upper walls are plain and pale. Tall windows open in them. They let light into the nave. The walls are left without decoration. Their simplicity emphasizes the structure.
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-78.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-78-zoom.jpg"
+     alt="A massive palace of rough stone with paired windows and a projecting battlemented gallery. A tall tower with a clock and a crowned top rises above the front.">
+<figcaption>Palazzo Vecchio, 1299 to about 1310, given to Arnolfo di Cambio by Vasari. Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_Palazzo_Vecchio_04.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The roof is an open timber structure. Its trusses and beams are painted with patterns. They run across the nave at regular intervals. The colours are brown, red and gold. The roof gives the space warmth.
+### New towns and the Baptistery
 
-At the far end rises the main chapel. Its tall windows are filled with stained glass. Above the chapel arch opens a round window. Around the chapel, the walls are covered with frescoes. The altar stands at the centre of the chapel.
+Villani dates the new towns of San Giovanni and Castelfranco in the Arno valley to 1296, Vasari to 1295, with Arnolfo as designer. Romanini adds Terranuova and warns that later changes hide the original plans. She sees no reason to doubt Vasari when he gives Arnolfo the striped marble pilasters at the corners of the Baptistery.
 
-In the nave, visitors walk and sit. A woman sits on a bench in the foreground. Tomb slabs are set in the floor. Monuments stand along the aisles. The church is both a place of worship and a museum.
+## Disputed, rejected and lost works
 
-The view shows the clarity of the design. The broad nave, the regular arches and the open roof create a single space. The eye moves easily to the altar. The plain walls and the timber roof are typical of mendicant churches. The design joins simplicity and grandeur.
+**Tomb of Pope Adrian V, Viterbo.** The pope died in 1276 and is buried in San Francesco at Viterbo. Venturi attributed the tomb to Arnolfo in 1905; Bottari and Poeschke agree. Romanini calls the attribution «assai ipotetica», very hypothetical, sees two hands, and finds only a small head of Jove close to him.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-79.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-79-zoom.jpg"
+     alt="A tall wall tomb with coloured mosaic inlay on a dark stone wall. A pointed gable stands on twisted columns over a niche with a sarcophagus and an effigy. Below are square panels with crosses and discs.">
+<figcaption>Attributed to Arnolfo di Cambio (disputed), tomb of Pope Adrian V, after 1276, marble and mosaic. Viterbo, San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_monumento_di_papa_adriano_V,_post_1276,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-80.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-80-zoom.jpg"
+     alt="The top of a pointed marble gable with curled leaves along the edges and a cross at the tip. In the middle, above the arch, is the carved head of a bearded man.">
+<figcaption>Attributed to Arnolfo di Cambio (disputed), tomb of Pope Adrian V, gable with a bearded head, after 1276, marble and mosaic. Viterbo, San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arnolfo_di_cambio,_monumento_di_papa_adriano_V,_post_1276,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Tomb of Pope Honorius IV, Rome.** The effigy and sarcophagus have been in the Savelli chapel of the Aracoeli since 1545. Poeschke gives them to Arnolfo, about 1287. Romanini excludes the effigy and sees in it the hand that carved the two standing Magi of the presepe.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-81.jpg"
+     data-zoom-src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-81-zoom.jpg"
+     alt="A wall tomb between two columns. The marble effigy of a pope lies on a chest with coats of arms on a ground of mosaic. Bands of coloured inlay run below.">
+<figcaption>Attributed to Arnolfo di Cambio (disputed), effigy of Pope Honorius IV on the Savelli tomb, about 1287 (Poeschke), marble and mosaic. Rome, Santa Maria in Aracoeli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Aracoeli;_Grabmal_Giovanna_Aldobrandeschi.JPG">Peter1936F</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Orvieto Cathedral.** The first stone was laid on 13 November 1290. Arnolfo was proposed because the building resembles Santa Croce. Romanini and Poeschke both exclude him. Cellini thought instead of Fra Bevignate<a href="/endnotes.html#fn-bevignate" class="footnote"><sup>8</sup></a>, and Bonelli disagreed.
+
+**Santa Maria in Aracoeli, transept.** Romanini suggests Arnolfo, about 1290–1295, and calls it a hypothesis without documents. Poeschke rejects it.
+
+**The Stories of Isaac, Assisi.** In 1987 and 1989 Romanini proposed that Arnolfo himself painted the two frescoes in the upper church of San Francesco. She presents this as a hypothesis. The painter is discussed on the page of the [Master of the Isaac Stories](/Content/Artists/XIII-c/Maestro-delle-Storie-di-Isacco.html).
+
+**San Pier Maggiore, Florence.** The church is lost. Romanini thinks its foundation easy to connect with Arnolfo.
+
+<figure>
+<img src="/Images/Arnolfo-di-Cambio/arnolfo-di-cambio-83.jpg"
+     alt="An engraved view of a city square with people, dogs and a carriage. At the back stands a church with a portico of three round arches and a curved upper front. A pointed bell tower rises on its left side.">
+<figcaption>Giuseppe Zocchi, view of the church and square of San Pier Maggiore in Florence, engraving, eighteenth century. Image: <a href="https://commons.wikimedia.org/wiki/File:Giuseppe_Zocchi,_Piazza_san_Pier_Maggiore_(1744).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+**Other buildings in Florence.** Vasari also credits Arnolfo with the city walls, the loggia of Orsanmichele and the Loggia dei Lanzi. Romanini excludes the two loggias on the evidence of documents, and rejects Santa Maria Maggiore, San Remigio and Santa Trinita. Poeschke accepts only the Badia and Santa Croce among the buildings that Vasari added.
+
+**A prophet in the Museo Bardini, Florence.** Caglioti showed in 2004 that it is by Isaia da Pisa, a sculptor of the fifteenth century (cited by Poeschke).
+
+## Studies on Arnolfo
+
+Modern research began with single works: Wickhoff on the bronze Saint Peter in 1890, Venturi on Viterbo in 1905 and on the Pisano workshop in 1906, De Nicola on the Annibaldi monument in 1907. Frey wrote the entry for the Thieme-Becker lexicon in 1908. Keller, [Géza de Francovich](/scholars.html#de-francovich-geza) and Weinberger discussed the whole group of works in the following decades. Gnudi wrote on Bologna in 1948, Cellini on the Aracoeli in 1955 and Salmi on the bronze and on the architecture. Romanini's monograph of 1969 is still the fullest account, and she returned to it until 1994, often changing dates. Gardner studied the tombs in 1972 and 1973, Poeschke the Roman works in 1972, and [Max Seidel](/scholars.html#max-seidel) the Berlin relief in 1973. In 2005–2006 exhibitions in Florence, edited by [Enrica Neri Lusanna](/scholars.html#neri-lusanna-enrica), and in Perugia and Orvieto, edited by Garibaldi and Toscano, brought the sculptures together again.
+
+## Sources
+
+**Documents and early sources**
+
+Inscriptions on the monument of Cardinal de Braye in Orvieto and on the ciborium of San Paolo fuori le Mura in Rome, read from the photographs on this page.
+
+Siena, Archivio di Stato, Pergamene del duomo, 1265–1268 (cited by Romanini).
+
+Perugia, Archivio di Stato, Consigli e riformanze, 5, 3, folio 24; Diplomatico, box 2, no. 52; Massari, 15, folio 13; Annali decemvirali, folio 24 (cited by Romanini).
+
+Guasti, *Santa Maria del Fiore. La costruzione della chiesa e del campanile secondo i documenti*, Florence, 1887, documents 24 and 25 (cited by Romanini).
+
+Villani, Giovanni, *Nuova Cronica*, book IX, chapters 7, 9, 17 and 26, read in the text of Italian Wikisource; book VII, chapter 98 (cited by Poeschke).
+
+Vasari, Giorgio, *Le vite de' più eccellenti pittori, scultori e architettori*, Florence, 1568, life of Arnolfo di Lapo.
+
+Panvinio, Onofrio, *De praecipuis urbis Romae sanctioribusque basilicis, quas septem ecclesias vulgo vocant liber*, Rome, 1570 (cited by Romanini).
+
+Grimaldi, Giacomo, description of the chapel of Boniface VIII, 1605 (cited by Romanini and Poeschke).
+
+Ciampini, Giovanni, *De sacris aedificiis a Constantino Magno constructis*, Rome, 1693, plate XX.
+
+**Modern studies**
+
+Angelucci, "Primi risultati di indagini tecnico-scientifiche sul San Pietro di bronzo della Basilica Vaticana", *Arte medievale*, s. II, 4, 2, 1990, pp. 51–58 (cited by Romanini).
+
+Becherucci, Luisa, "Sculture dell'antica facciata del Duomo di Firenze", *Dedalo*, 8, 1928, p. 722 (cited by Bottari).
+
+Bottari, Stefano, "Arnolfo di Cambio", *Dizionario Biografico degli Italiani*, 4, Rome, 1962.
+
+Caglioti, Francesco, catalogue nos. 1723–1724, in *La Basilica di San Pietro in Vaticano*, ed. Antonio Pinelli, Mirabilia Italiae, Modena, Franco Cosimo Panini, 2000.
+
+Caglioti, Francesco, "Un «Profeta» vaticano d'Isaia da Pisa attribuito ad Arnolfo di Cambio (Firenze, Palazzo Mozzi-Bardini)", *Prospettiva*, 113–114, 2004, pp. 60–72 (cited by Poeschke).
+
+Carli, Enzo, "La giovinezza di Arnolfo di Cambio", *Bollettino storico pisano*, 15, 1936, pp. 7–50 (cited by Romanini and Poeschke).
+
+Cellini, "Di fra Guglielmo e di Arnolfo", *Bollettino d'arte*, 40, 1955, pp. 215–229 (cited by Bottari, Romanini and Poeschke).
+
+Cuccini, *Arnolfo di Cambio e la fontana di Perugia «pedis platee»*, Perugia, 1989 (cited by Romanini).
+
+De Francovich, Géza, "Studi recenti sulla scultura gotica toscana: Arnolfo di Cambio", *Le arti*, 2, 1939–40, pp. 236–251 (cited by Romanini and Poeschke).
+
+Fiocca, "Monumento al Cardinale Guglielmo de Braye nella chiesa di San Domenico in Orvieto", *Rassegna d'arte*, 11, 1911, pp. 116–120 (cited by Romanini).
+
+Frey, Karl, "Arnolfo di Cambio", in Thieme-Becker, II, 1908, cols 135–144 (cited by Romanini and Poeschke).
+
+Gardner, Julian, "The Tomb of Cardinal Annibaldi by Arnolfo di Cambio", *Burlington Magazine*, 114, 1972, pp. 136–141 (cited by Romanini and Poeschke).
+
+Gardner, Julian, "Arnolfo di Cambio and Roman Tomb Design", *Burlington Magazine*, 115, 1973, pp. 420–439 (cited by Romanini and Poeschke).
+
+Garibaldi, Vittoria, and Brillarelli, "Note sulla fontana «in pede fori»", *Arte medievale*, s. II, 4, 2, 1990, pp. 195–197 (cited by Romanini).
+
+Garibaldi, Vittoria, and Toscano (eds), *Arnolfo di Cambio: una rinascita nell'Umbria medievale*, exhibition catalogue, Perugia and Orvieto, 2005–06 (cited by Poeschke).
+
+Gnudi, Cesare, *Nicola, Arnolfo, Lapo. L'Arca di San Domenico in Bologna*, Florence, 1948 (cited by Romanini, Bottari and Poeschke).
+
+Harvard Art Museums, Fogg Museum, *Censing Angel*, object 1957.57.A, online record.
+
+Herklotz, *«Sepulcra» e «monumenta» del medioevo*, Rome, 1985 (cited by Romanini and Poeschke).
+
+ICCD, *Scheda OA 10/00060520*, cast of the head of the de Braye Virgin, Orvieto, Museo dell'Opera del Duomo, by Mastrigli, 1994.
+
+Keller, "Der Bildhauer Arnolfo di Cambio und seine Werkstatt", *Jahrbuch der preussischen Kunstsammlungen*, 55, 1934, pp. 205–228, and 1935, pp. 22–43 (cited by Poeschke).
+
+Lunghi, Elvio, "Orvieto", *Enciclopedia dell'Arte Medievale*, Rome.
+
+Mariani, "Una sconosciuta scultura di Arnolfo di Cambio", *Rivista dell'Istituto di archeologia e storia dell'arte*, 6, 1938, pp. 260–265 (cited by Bottari).
+
+Martinelli, "Arnolfo a Perugia", in *Storia e arte in Umbria nell'età comunale*, Gubbio, 1971, I, pp. 1–42 (cited by Romanini).
+
+Moreschi, *Descrizione del tabernacolo che orna la confessione della basilica di San Paolo sulla via Ostiense*, Rome, 1840 (cited by Romanini).
+
+Neri Lusanna, Enrica (ed.), *Arnolfo: alle origini del rinascimento fiorentino*, exhibition catalogue, Florence, 2005–06 (cited by Poeschke).
+
+Nicco Fasola, Giusta, "La fontana di Arnolfo", *Commentari*, 2, 1951, pp. 98–105 (cited by Romanini and Poeschke).
+
+Paatz, *Werden und Wesen der Trecento-Architektur in Toskana*, Burg, 1937 (cited by Romanini and Poeschke).
+
+Paniconi, *Monumento al Cardinale Guglielmo De Braye nella chiesa di S. Domenico in Orvieto*, Rome, 1906 (cited by Romanini).
+
+Poeschke, Joachim, "Betrachtung der römischen Werke des Arnolfo di Cambio", *Römische Quartalschrift*, 67, 1972, pp. 175–211 (cited by Romanini).
+
+Poeschke, Joachim, "Arnolfo di Cambio", *Grove Art Online*, Oxford University Press, 2003, bibliography updated 2012, doi 10.1093/gao/9781884446054.article.T004203.
+
+Pomarici, "Il Presepe di Arnolfo di Cambio: nuova proposta di lettura", *Arte medievale*, s. II, 2, 1988, pp. 155–175 (cited by Romanini).
+
+Reinle, "Zum Programm des Brunnens von Arnolfo di Cambio in Perugia 1281", *Jahrbuch der Berliner Museen*, n.s., 22, 1980, pp. 121–151 (cited by Romanini).
+
+Romanini, Angiola Maria, *Arnolfo di Cambio e lo «stil novo» del gotico italiano*, Milan, Ceschina, 1969; reprinted Florence, Sansoni, 1980 (consulted in extracts from pp. 23–223).
+
+Romanini, Angiola Maria, "Nuove ipotesi su Arnolfo di Cambio", *Arte medievale*, 1, 1983 (cited by Poeschke and in the ICCD record).
+
+Romanini, Angiola Maria, "Gli occhi di Isacco. Classicismo e curiosità scientifica tra Arnolfo di Cambio e Giotto", *Arte medievale*, s. II, 1, 1987, pp. 1–56 (cited by Romanini 1991).
+
+Romanini, Angiola Maria, "Arnolfo all'origine di Giotto: l'enigma del Maestro di Isacco", *Storia dell'arte*, 65, 1989, pp. 5–26 (cited by Romanini 1991).
+
+Romanini, Angiola Maria, "Nuovi dati sulla statua bronzea di San Pietro in Vaticano", *Arte medievale*, s. II, 4, 2, 1990, pp. 1–50 (cited by Caglioti).
+
+Romanini, Angiola Maria, "Arnolfo di Cambio", *Enciclopedia dell'Arte Medievale*, II, Rome, 1991, pp. 504–514.
+
+Romanini, Angiola Maria, "Une statue romaine dans la Vierge de Braye", *Revue de l'art*, 105, 1994, pp. 9–18 (cited by Caglioti).
+
+Salmi, Mario, "Arnolfiana", *Rivista d'arte*, 22, 1940, pp. 133–177 (cited by Bottari and Poeschke).
+
+Salmi, Mario, "Il problema della statua bronzea di San Pietro nella basilica vaticana", *Commentari*, 11, 1960, pp. 22–29 (cited by Poeschke).
+
+Santi, Francesco, "Considerazioni sulla fontana di Arnolfo a Perugia", *Commentari*, 11, 1960, pp. 220–230 (cited by Bottari and Poeschke).
+
+Santi, Francesco, "Un altro «scriba» di Arnolfo per la fontana perugina del 1281", *Paragone*, 225, 1968, pp. 3–10 (cited by Poeschke).
+
+Seidel, Max, "Der Marientod des Arnolfo di Cambio", *Forschungen und Berichte. Staatliche Museen zu Berlin*, 15, 1973, pp. 41–44 (cited by Romanini and Poeschke).
+
+Simi Varanelli, "Dal Maestro d'Isacco a Giotto", *Arte medievale*, s. II, 3, 2, 1989, pp. 115–143 (cited by Romanini).
+
+Toker, "Florence Cathedral: The Design Stage", *Art Bulletin*, 60, 1978, pp. 214–231 (cited by Romanini and Poeschke).
+
+Venturi, Adolfo, "Arnolfo di Cambio: opere ignote del maestro a Viterbo, Perugia e Roma", *L'Arte*, 8, 1905, pp. 254–265 (cited by Poeschke).
+
+Venturi, Adolfo, *Storia dell'arte italiana*, IV, Milan, 1906 (cited by Poeschke).
+
+Weinberger, "The First Façade of the Cathedral of Florence", *Journal of the Warburg and Courtauld Institutes*, 4, 1940–41, pp. 67–79 (cited by Romanini and Poeschke).
+
+Weinberger, "Arnolfo und die Ehrenstatue Karls von Anjou", in *Studien zur Geschichte der europäischen Plastik: Festschrift Theodor Müller*, Munich, 1965, pp. 63–72 (cited by Romanini and Poeschke).
+
+Wickhoff, "Die bronzene Apostelstatue in der Peterskirche", *Zeitschrift für bildende Kunst*, n.s., 1, 1890, pp. 109–114 (cited by Romanini and Poeschke).
