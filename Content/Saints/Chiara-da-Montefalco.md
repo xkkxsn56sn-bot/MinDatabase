@@ -349,12 +349,9 @@ The identification remains a hypothesis, and it should be presented as such. Its
 
 ### Comparison: Saint Chiara of Montefalco, fresco on a pillar of the nave (Milan, Santa Maria Incoronata)
 
-<figure>
-  <img src="/Images/Chiara-da-Montefalco/chiara-da-montefalco-09.jpg" alt="Fragment of a fresco on a pillar, surrounded by bare plaster. Above, the lower part of a larger figure in a red and blue robe stands on a ledge. Below, a painted inscription reads TA CLARA DE MONTE FALCHO, and under it, in a framed field with a mottled blue ground, the half-length figure of a nun in a black veil and white wimple, with a faint halo, holds a red heart in her right hand; a white lily rises at the right.">
-  <figcaption>Lombard painter, <em>Saint Chiara of Montefalco</em>, late fifteenth or early sixteenth century (?). Fresco fragment, pillar of the nave. Milan, Santa Maria Incoronata. Photo: <a href="https://commons.wikimedia.org/wiki/File:1566_-_Milano_-_S._Maria_Incoronata_-_S._Chiara_da_Montefalco_-_Foto_Giovanni_Dall%27Orto,_24-Sept-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
-The fragment on a pillar of the nave of Santa Maria Incoronata in Milan shows how the image of Chiara had changed by the end of the Middle Ages. The church was built from the 1450s as two parallel naves for the Augustinian hermits, and the fresco belongs to the decoration of the pillars carried out in the following decades. It is reproduced here as a later point of comparison for the fourteenth-century images of Montefalco, outside the chronological range of the catalogue.
+The fragment on a pillar of the nave of Santa Maria Incoronata in Milan shows how the image of Chiara had changed by the end of the Middle Ages. The church was built from the 1450s as two parallel naves for the Augustinian hermits, and the fresco belongs to the decoration of the pillars carried out in the following decades. It is described here as a later point of comparison for the fourteenth-century images of Montefalco, outside the chronological range of the catalogue.
 
 The saint appears in half length, in a framed field with a mottled blue ground, below the lower part of a larger standing figure whose identity is lost. She wears the black veil and white wimple of the Augustinian nuns, with a faint halo around her head. Her face is broad and grave, with heavy-lidded eyes, modelled with a softness that belongs to Lombard painting of the late fifteenth century.
 
@@ -368,4 +365,4 @@ The heart in her hand compresses into a single sign the whole history of the ope
 
 The diffusion of her image through Augustinian churches corresponds to the history of the cult described above. The order that had claimed Chiara as one of its own promoted her outside Umbria, while the Franciscans claimed her through other images, such as Benozzo Gozzoli's at Montefalco. The Milanese fresco is a witness to the Augustinian side of that competition.
 
-The fragment is damaged. Most of the field around it is lost, and the larger figure above survives only in the hem of its robe. Its date and author are not documented, and its place in the decoration of the Incoronata has not been studied in detail. It is shown here for its iconography, as an example of the fixed image of Chiara that later centuries inherited.
+The fragment is damaged. Most of the field around it is lost, and the larger figure above survives only in the hem of its robe. Its date and author are not documented, and its place in the decoration of the Incoronata has not been studied in detail. It is included here for its iconography, as an example of the fixed image of Chiara that later centuries inherited.

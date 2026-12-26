@@ -342,15 +342,15 @@ The tomb was restored in 1988. The national catalogue gives its size as 200 by 2
 ### Tomb of Bishop Lambertini: the sarcophagus and the effigy
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-02.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-02-zoom.jpg" alt="Close view of a marble sarcophagus in a dim arched recess. The front shows a row of small figures between corner panels with half-length saints. Above, on a sloping lid, lies the effigy of a bishop with a mitre, partly hidden by stone curtains. A small half-figure rises at the top of the lid.">
-  <figcaption>Bonino da Campione (attributed), Tomb of Bishop Lambertini, after 1349, detail of the sarcophagus and the effigy. Marble. Brescia, Old Cathedral (Duomo Vecchio). Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_Bs_by_Stefano_Bolognini13.JPG">Stefano Bolognini</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-54.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-54-zoom.jpg" alt="Close view of a marble sarcophagus on brackets. The front has a row of small standing figures around the seated Virgin and Child, between two corner panels with half-length saints, one holding keys and one a sword. On the sloping lid lies the effigy of a bishop with a mitre, his head on a cushion, under parted stone curtains. A small half-figure of the dead Christ rises at the top.">
+  <figcaption>Bonino da Campione (attributed), Tomb of Bishop Lambertini, after 1349, detail of the sarcophagus and the effigy. Marble. Brescia, Old Cathedral (Duomo Vecchio). Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_arca_Balduino_Lambertini_di_Bonino_da_Campione_1349_Brescia.jpg">Wolfgang Moroder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* photograph shows the tomb of Bishop Lambertini from closer and from slightly below. The lighting is darker than in the previous view. It brings out the depth of the recess and the shadows of the figures. The sarcophagus fills most of the picture. The effigy of the bishop is visible on the sloping lid above.
+*This* detail of the previous photograph shows the tomb of Bishop Lambertini more closely. The sarcophagus fills most of the picture. The effigy of the bishop is visible on the sloping lid above.
 
 The front of the sarcophagus has a simple frame. Mouldings run along the top and the bottom. The corner panels are slightly set back and hold the half-length figures of Saints Peter and Paul. Between them the central panel shows a crowded row of figures. They stand close together, as on many Lombard tombs of the period.
 
-The effigy lies on its back on the sloping lid. The bishop wears a mitre and vestments. His body is partly covered by the stone curtains that frame the scene. The curtains fall in long folds on both sides. The figure is seen from below and is partly hidden by the edge of the sarcophagus.
+The effigy lies on its back on the sloping lid. The bishop wears a mitre and vestments. His body is partly covered by the stone curtains that frame the scene. The curtains fall in long folds on both sides. The head, with the mitre, rests on a cushion at the right.
 
 At the top of the lid is a small half-figure. It shows Christ of Pity, the dead Christ rising from the tomb. This image was common on fourteenth-century tombs. It recalled the hope of resurrection for the dead man. In the tomb of Bernabò Visconti the same subject appears on one side of the sarcophagus.
 
@@ -358,18 +358,18 @@ The national catalogue describes the upper part as a pyramid. Pistilli calls it 
 
 The figures of the front are carved in high relief. They have heavy bodies and simple drapery. Their heads are large in proportion to the bodies. These features are typical of the early works attributed to Bonino. They return in the sarcophagus of Protaso Caimi in Milan.
 
-The hands of the bishop are damaged, according to the national catalogue. The other figures are generally well preserved. The marble has a warm tone in this light. Traces of colour are not visible in the photograph. The restoration of 1988 is recorded by the national catalogue.
+The hands of the bishop are damaged, according to the national catalogue. The other figures are generally well preserved. The marble has a warm tone in this light. Traces of ochre are visible on the mitre and the vestments, and traces of blue behind some of the figures. The restoration of 1988 is recorded by the national catalogue.
 
-The photograph was taken by Stefano Bolognini and published on Wikimedia Commons. It is released under an attribution licence, which requires only that the author be named. The light is low and the picture slightly soft. It is nevertheless useful for the view of the effigy. The bishop is hardly visible in the general view of the tomb.
+The detail comes from the photograph by Wolfgang Moroder shown in the previous entry. The light is even and the carving is sharp. The effigy, small in the general view of the tomb, can be studied here.
 
 ### Tomb of Bishop Lambertini: the inscription and the coats of arms
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-03.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-03-zoom.jpg" alt="A stone wall with three carved shields in a row, each with a diagonal band and letters. Between the shields are panels of rough decorative carving. Below is a rectangular tablet with five lines of Gothic capital letters. Small brackets and mouldings frame the tablet.">
-  <figcaption>Inscription and coats of arms below the tomb of Bishop Lambertini, after 1349. Stone. Brescia, Old Cathedral (Duomo Vecchio). Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_Bs_by_Stefano_Bolognini15.JPG">Stefano Bolognini</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-55.jpg" alt="A wall tomb in an arched recess, with a row of small relief figures on the sarcophagus. On the wall below are three carved shields in a row, each with a diagonal band, and under them a pale rectangular tablet with five lines of Gothic letters in a carved frame.">
+  <figcaption>Tomb of Bishop Lambertini, after 1349, with the coats of arms and the inscription below it. Marble and stone. Brescia, Old Cathedral (Duomo Vecchio). Photo: <a href="https://commons.wikimedia.org/wiki/File:Lambertini_da_Bologna_-_Lapide_in_Duomo_Vecchio_-_Brescia_(Foto_Luca_Giarelli).jpg">Luca Giarelli</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Below* the tomb of Bishop Lambertini a stone tablet records his name and death. The tablet is set into the wall under the sarcophagus. Above it are three shields with the arms of the bishop. The photograph shows the tablet and the shields in a close view. It allows the inscription to be read.
+*Below* the tomb of Bishop Lambertini a stone tablet records his name and death. The tablet is set into the wall under the sarcophagus. Above it are three shields with the arms of the bishop. The photograph shows the tablet and the shields in their place under the tomb. The inscription can be read.
 
 The inscription has five lines in Gothic capital letters. It reads: «Sepulcrum reverendi in Christo patris et domini domini Lambertini de Bononia olim bone memorie episcopi Brixie qui obiit die tercio septembris millesimo trecentesimo XL nono». This means: the tomb of the reverend father in Christ, the lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September in the year 1349. The words are abbreviated on the stone. The national catalogue transcribes them with their abbreviations.
 
@@ -383,7 +383,7 @@ The inscription does not name the sculptor. This is why the attribution to Bonin
 
 The lettering is careful and regular. The letters are cut in a rounded Gothic form, typical of the fourteenth century. Some letters are joined or abbreviated. The surface of the stone is worn in places. The text is nevertheless clear.
 
-The photograph was taken by Stefano Bolognini and published on Wikimedia Commons under an attribution licence. It was taken from below, with some distortion of the tablet. The light is even and the letters are legible. The image completes the two views of the tomb above. Together they show the tomb, the effigy and the record of the dead man.
+The photograph was taken by Luca Giarelli and published on Wikimedia Commons under a CC BY-SA licence. The resolution is modest, but the letters are legible. The image completes the two views of the tomb above. It shows how the tomb, the arms and the inscription belong together on the wall.
 
 ### Sarcophagus of Protaso Caimi
 
@@ -526,13 +526,13 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
 ### Tomb of Stefano Visconti and Valentina Doria: the sarcophagus
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-10.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-10-zoom.jpg" alt="Front of a marble sarcophagus seen from slightly below, under twisted columns and a dark canopy. A long relief panel shows a row of standing saints, two kneeling figures and the seated Virgin and Child in the centre, against a background studded with small dark holes. Above the sarcophagus rises a dark pyramid with a small statue.">
-  <figcaption>Bonino da Campione (attributed), Tomb of Stefano Visconti and Valentina Doria, shortly after 1359, the sarcophagus. Marble with traces of gilding. Milan, Sant'Eustorgio, Visconti chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:IMG_6005_-_Milano_-_Sant%27Eustorgio_-_Cappella_Visconti_-_Tomba_-_Foto_Giovanni_Dall%27Orto_-2-Mar-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-56.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-56-zoom.jpg" alt="A marble sarcophagus seen from below, between twisted columns. A long relief panel shows the seated Virgin and Child in the centre, a kneeling figure on each side presented by a saint, and two more standing saints at each end. Above the sarcophagus a grey stepped pyramid carries a small statue of the seated Virgin and Child. A thin rod crosses the view.">
+  <figcaption>Bonino da Campione (attributed), Tomb of Stefano Visconti and Valentina Doria, shortly after 1359, the sarcophagus. Marble with traces of gilding. Milan, Sant'Eustorgio, Visconti chapel. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio_e_poi_bonino_da_campione,_monumento_funebre_di_stefano_visconti,_m._1327.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This* photograph shows the sarcophagus of the tomb of Stefano Visconti and Valentina Doria. It is the part of the tomb most often given to Bonino. Meyer argued that the sarcophagus could not be by Giovanni di Balduccio. Pistilli thought that it was probably the only part carved by Bonino. The photograph shows the front from slightly below.
 
-The front is a single long panel. It is framed by deep mouldings and rests on a heavy base. Above it, the dark pyramid with the statue of the Virgin is visible. On both sides the twisted columns of the canopy frame the view. The ribs of the vault appear at the top.
+The front is a single long panel. It is framed by deep mouldings and rests on a heavy base. Above it, the dark pyramid with the statue of the Virgin is visible. On both sides the twisted columns of the canopy frame the view.
 
 The relief shows the Virgin and Child in the centre, seated on a throne. Stefano Visconti and Valentina Doria kneel on either side of her. Their patron saints stand behind them with a hand on their shoulders. Three saints stand on each side. Meyer identified Saint John the Baptist and Saint Stephen as the patrons who present the couple.
 
@@ -544,13 +544,13 @@ Meyer praised the heads of this relief. He found them more individual than those
 
 The relief is close in its structure to the sarcophagus of Protaso Caimi. Both show the dead kneeling before the Virgin, with saints on both sides. Here, however, the figures stand in a single continuous row, without panels. Two dead persons, husband and wife, are presented together. The relief is also larger and more richly carved.
 
-The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedia Commons under an attribution licence. The chapel is dark and the light falls from the left. The surface of the marble appears grey and uneven. The holes in the background are clearly visible. The next entry shows part of the relief more closely.
+The image is a detail of the photograph by Sailko shown in the previous entry. The light is warm and brings out the figures of the relief. The next entry shows part of the relief more closely.
 
 ### Tomb of Stefano Visconti and Valentina Doria: the Virgin and Child with saints
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-11.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-11-zoom.jpg" alt="Close view of the left half of a marble relief. Three standing bearded saints in long mantles stand on the left, one holding a small kneeling figure by the shoulder. On the right the crowned Virgin sits on a throne, holding the Child who leans forward with outstretched arms. Small dark holes and traces of gold dot the background.">
-  <figcaption>Bonino da Campione (attributed), Tomb of Stefano Visconti and Valentina Doria, shortly after 1359, detail of the relief: saints and the Virgin and Child. Marble with traces of gilding. Milan, Sant'Eustorgio, Visconti chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:IMG_6008_-_Milano_-_Sant%27Eustorgio_-_Cappella_Visconti_-_Tomba_-_Foto_Giovanni_Dall%27Orto_-2-Mar-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-57.jpg" alt="Close view of the left half of a marble relief in a moulded frame. Two bearded saints in long mantles stand on the left; a third saint lays his hand on a small kneeling figure with joined hands. On the right the crowned Virgin sits on a throne and stretches out her arm, while the Child stands on her knee and raises a hand towards the kneeling man.">
+  <figcaption>Bonino da Campione (attributed), Tomb of Stefano Visconti and Valentina Doria, shortly after 1359, detail of the relief: saints and the Virgin and Child. Marble with traces of gilding. Milan, Sant'Eustorgio, Visconti chapel. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio_e_poi_bonino_da_campione,_monumento_funebre_di_stefano_visconti,_m._1327.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This* detail shows the left half of the relief of the tomb of Stefano Visconti. Three saints stand on the left. The Virgin sits on her throne on the right. Between them a small figure kneels, held by the saint nearest to the Virgin. This is Stefano Visconti, presented by his patron saint.
@@ -563,11 +563,11 @@ The Virgin sits on a throne with a low back. She wears a crown and a mantle that
 
 The faces show calm devotion. Meyer described the expression of the saints as pious resignation rather than strength. He saw in it a new ideal, different from the figures of Giovanni di Balduccio. Only Saint Peter seemed to him close to the Pisan type. The others followed a new and independent model.
 
-The background is dotted with small holes. Around some of them traces of gold are visible. The holes probably held small ornaments, perhaps stars, set into the marble. The gilding of the tomb is recorded by the national catalogue. The photograph shows that some traces of it survive.
+The background is dotted with small holes. Around some of them traces of gold are visible. The holes probably held small ornaments, perhaps stars, set into the marble. The gilding of the tomb is recorded by the national catalogue.
 
 This part of the relief shows the qualities that Meyer admired. The figures are grouped in a clear way. The gestures connect the kneeling man, his patron and the Child. The heads are carefully carved and varied. The defects of proportion are visible but do not spoil the effect.
 
-The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedia Commons under an attribution licence. It was taken from a short distance and slightly from below. The light is soft and grey. The edge of the moulding appears in the foreground. The image complements the plate published by Meyer in 1893, shown in the next entry.
+The image is a closer detail of the same photograph by Sailko. The relief is seen from below, and the resolution is modest. The image complements the plate published by Meyer in 1893, shown in the next entry.
 
 ### Tomb of Stefano Visconti and Valentina Doria: the relief in 1893
 
@@ -799,20 +799,20 @@ The image of Christ of Pity appears in many works attributed to Bonino and his c
 
 The photograph was taken by Sailko and published on Wikimedia Commons under a CC BY licence. It shows the central part of the relief at close range. The light is warm and soft. The traces of gold on the cloth are visible. The image allows a close study of the faces.
 
-### Monument of Bernabò Visconti: a gilded capital
+### Monument of Bernabò Visconti: the supports and their capitals
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-22.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-22-zoom.jpg" alt="Close view of a gilded marble capital in dim light. Curling leaves with deep undercuts rise around the bell of the capital, and small volutes curl at the corners. Much of the surface still bears gold, now darkened. Behind it another capital and part of a shaft are visible, and a white relief panel appears in the background.">
-  <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, capital of one of the supports of the sarcophagus, c. 1380–1386. Marble with gilding. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Castello_sforzesco_-_Bonino_da_Campione_%28sec._XIV%29_-_Tomba_Bernab%3D_Visconti_-_Capitello_dorato_-_Foto_Giovanni_Dall%27Orto_-_6-1-2007_-_22.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-58.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-58-zoom.jpg" alt="The lower part of a marble monument in a museum room. Round columns and octagonal piers with carved leaf capitals stand on a sloping base and support a heavy moulded slab. Gold shines on the leaves of some of the inner capitals. Faint wavy bands mark the shafts of two columns on the right.">
+  <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, the supports of the sarcophagus and their capitals, c. 1380–1386. Marble with gilding. Milan, Castello Sforzesco, Museo d'Arte Antica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Castello_Sforzesco_0237.JPG">Phyrexian</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* sarcophagus of Bernabò rests on twelve supports. According to the museum catalogue there are six columns around six octagonal piers. Each support ends in a carved capital. This photograph shows one of these capitals from close by. It is still partly covered with gold.
+*The* sarcophagus of Bernabò rests on twelve supports. According to the museum catalogue there are six columns around six octagonal piers. Each support ends in a carved capital. This detail shows the supports from one corner of the monument. Some of the capitals are still partly covered with gold.
 
-The capital is decorated with leaves. The leaves rise in two rows and curl outwards at the top. Small volutes curl at the corners under the abacus. The leaves are deeply undercut, so that they stand out from the core of the capital. The carving creates strong shadows.
+The capitals are decorated with leaves. Those of the round columns have broad, smooth leaves with curled tips. Those of the octagonal piers are richer. Their leaves are deeply undercut, so that they stand out from the core of the capital, and small volutes curl at the corners. The carving creates strong shadows.
 
-The form of the capital recalls the Corinthian capitals of antiquity. Its leaves, however, are freer and more irregular. Meyer noted the same type of capital on the tomb of Cansignorio in Verona. He described these capitals as Corinthian in type, with little projection. He saw in them one of the links between the two monuments.
+The form of the richer capitals recalls the Corinthian capitals of antiquity. Their leaves, however, are freer and more irregular. Meyer noted the same type of capital on the tomb of Cansignorio in Verona. He described these capitals as Corinthian in type, with little projection. He saw in them one of the links between the two monuments.
 
-Much of the surface is still gilded. The gold has darkened with age and dirt. It covers the leaves and the volutes. In the light of the photograph it gives the capital a dark, metallic look. Originally the gilding must have shone brightly.
+On some of the inner capitals much of the surface is still gilded. The gold has darkened with age and dirt. It covers the leaves and the volutes. Originally the gilding must have shone brightly.
 
 The gilding of the capitals belongs to the rich decoration of the tomb. Meyer noted numerous traces of gilding on the monument. Venturi described it as all gilded. Wolters noted colour on the harness and the coats of arms. The tomb was conceived as a shining, coloured monument.
 
@@ -820,30 +820,30 @@ The capitals of the sarcophagus belong to the second phase of the work. The tomb
 
 Capitals of this kind appear in other works of the period in Milan. They appear on the tomb of Stefano Visconti, which Meyer also compared with the tomb of Cansignorio. They were part of the common language of the Campionese workshops. Their quality varies from work to work. These capitals are among the richest.
 
-The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedia Commons under an attribution licence. It was taken under the sarcophagus, in dim light. The gold is visible on the leaves. A relief from the museum collection appears in the background. The image shows a part of the monument that visitors rarely notice.
+The image is a detail of a photograph by Phyrexian, published on Wikimedia Commons under a CC BY-SA licence. The light under the sarcophagus is dim, but the gold is visible on the leaves. A relief from the museum collection appears in the background. The image shows a part of the monument that visitors rarely notice.
 
-### Monument of Bernabò Visconti: a painted column
+### Monument of Bernabò Visconti: the painted columns
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-23.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-23-zoom.jpg" alt="Close view of a pale marble column shaft painted with dark brown lines. The drawing shows tall stems with lily flowers and long leaves rising up the shaft, and wavy bands near the base. The floor of the museum room and part of another shaft are visible behind it.">
-  <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, painted shaft of one of the columns of the sarcophagus, c. 1380–1386. Marble with painted decoration. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Castello_sforzesco_-_Bonino_da_Campione_%28sec._XIV%29_-_Tomba_Bernab%C3%B2_Visconti_-_Colonna_dorata_-_Foto_Giovanni_Dall%27Orto_-_6-1-2007_-_23.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-59.jpg" alt="Two round marble columns with an octagonal pier between them, standing on a moulded base. Dark wavy bands run across the shafts of the columns. The capital of the pier has crisp leaves with traces of gold; the capitals of the columns have broad leaves with curled tips.">
+  <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, painted columns of the sarcophagus, c. 1380–1386. Marble with painted decoration. Milan, Castello Sforzesco, Museo d'Arte Antica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Castello_Sforzesco_0237.JPG">Phyrexian</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* columns of the sarcophagus of Bernabò were painted. This photograph shows the shaft of one of them from close by. Dark lines draw stems, flowers and leaves on the pale marble. Tall lilies rise up the shaft. Wavy bands run around its lower part.
+*The* columns of the sarcophagus of Bernabò were painted. This detail shows two of them, with an octagonal pier between them. Dark wavy bands are visible on the shafts. Elsewhere on the columns dark lines draw stems, leaves and tall lilies on the pale marble.
 
 Meyer described this painted decoration in 1893. He wrote that the shafts were still covered with painted branches of lily-like flowers, pomegranate motifs and Moorish ornaments. He found them so fine that he almost doubted their date in the fourteenth century. He thought them only poor remains of the original colour of the monument. For him the lost colour once softened the hardness of the sculpture.
 
-The decoration is drawn freely. The stems bend and cross. The lilies open in several directions. The leaves are long and narrow. The drawing gives the column the look of a rich fabric.
+The plant decoration is drawn freely. The stems bend and cross. The lilies open in several directions. The leaves are long and narrow. The drawing gives the column the look of a rich fabric.
 
 The lily appears in the arms and emblems of many princes. On this monument it may be linked with the gilded fleurs-de-lis that crown the sarcophagus. The painted decoration has received less attention than the sculpture.
 
-The museum catalogue records that the colour of the monument is mostly preserved only as faint traces. The decoration of the columns is an exception. It is still clearly visible. It shows that the whole monument was once painted. The marble was not meant to be seen bare.
+The museum catalogue records that the colour of the monument is mostly preserved only as faint traces. The decoration of the columns is an exception. It is still visible. It shows that the whole monument was once painted. The marble was not meant to be seen bare.
 
 The museum catalogue also notes that the shafts of the columns may have been rotated. In that case the painted decoration would now face in a different direction. The decoration was meant to be seen from all sides of the monument. Only some parts of it are visible today. Some of it may now face the inside of the group of columns.
 
 Painted decoration on marble was common in the fourteenth century. The tomb of Cansignorio in Verona also had colour, as the recent restoration has shown. On the tomb of Bernabò the painting is easier to see because the monument has always stood indoors. It escaped the rain that washed away the colour in Verona. The two monuments together show how important colour was for Bonino and his workshop.
 
-The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedia Commons under an attribution licence. It was taken from close by and slightly from above. The floor of the museum room is visible. The light shows the brown colour of the lines. The image documents a detail that is easy to overlook.
+The image is a closer detail of the same photograph by Phyrexian. The bands are faint but can be followed on both shafts. The lilies are not visible from this side. The image documents a detail that is easy to overlook.
 
 ### Monument of Bernabò Visconti in 1893
 
@@ -1472,26 +1472,21 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
 
 ### Sarcophagus of an unknown man, San Marco, Milan
 
-<figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-51.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-51-zoom.jpg" alt="Front of a marble sarcophagus set against a reddish wall. A long relief shows the Virgin and Child seated on the left with a kneeling figure, then standing figures, among them a man holding a book and friars in habits. A standing saint fills a narrow panel at each end. Small brackets support the sarcophagus.">
-  <figcaption>Campionese master, Sarcophagus of an unknown man, fourteenth century. Marble. Milan, San Marco. Photo: <a href="https://commons.wikimedia.org/wiki/File:8507_-_Milano_-_San_Marco_-_Maestro_campionese_%28sec_XIV%29,_Arca_di_ignoto_-_Foto_Giovanni_Dall%27Orto_-_14-Apr-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
-</figure>
+The work is not reproduced here; no free reproduction is available.
 
-*This* sarcophagus is in the church of San Marco in Milan. The name of the dead man is not known. The title of the photograph on Wikimedia Commons gives it to a Campionese master of the fourteenth century. The front shows a long relief between two narrow panels. The sarcophagus rests on small brackets.
+*This* marble sarcophagus is in the church of San Marco in Milan. The name of the dead man is not known. The title of a photograph on Wikimedia Commons gives it to a Campionese master of the fourteenth century. The front shows a long relief between two narrow panels. The sarcophagus rests on small brackets.
 
-On the left the Virgin sits with the Child on her knee. A figure kneels before her. Behind it stand other figures. Several of them wear the habit of friars. One man holds a book and raises his hand as if speaking.
+On the left the Virgin sits with the Child on her knee. One of the three Magi kneels before her and offers a bowl. The other two stand behind him with their gifts, and one of them raises his hand. On the right two people kneel with joined hands, presented by three saints. The first saint is Lawrence, who holds his gridiron. The last wears the habit of a friar.
 
 The narrow panels at the ends hold standing saints. They frame the central relief. The figures are carved in high relief and stand on a ledge. The relief is crowded but orderly. The figures turn towards the Virgin.
 
 San Marco was the church of the Augustinian friars in Milan. It contains many tombs of the fourteenth century. Meyer wrote that these tombs were usually treated as works of the same school. He tried to distinguish them by style. He gave Bonino the relief above the tomb of the Aliprandi family.
 
-The sarcophagus of the unknown man belongs to the large group of Campionese works in Milan. Its composition follows the usual type: the dead man kneels before the Virgin, presented by his patrons. The friars may refer to the order of the church. The details of the scene are not explained.
+The sarcophagus of the unknown man belongs to the large group of Campionese works in Milan. Its composition joins two subjects: the Adoration of the Magi and the presentation of the dead man by his patron saints. The saint in the habit of a friar may refer to the order of the church. The second kneeling figure is not identified.
 
 The figures are short and solid. Their heads are large. The drapery falls in simple folds. These features are common in Milanese tombs of the period. They do not allow a precise attribution.
 
 The sarcophagus shows how widely the type created by Bonino and his contemporaries spread. Many Milanese families wanted tombs of this kind. The workshops produced them in large numbers. The quality varies from tomb to tomb. This example is typical of this production.
-
-The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedia Commons under an attribution licence. It shows the sarcophagus straight on. The light is warm. The wall behind it is reddish. The resolution is modest.
 
 ### Reliefs above the tomb of the Aliprandi family, San Marco, Milan
 
