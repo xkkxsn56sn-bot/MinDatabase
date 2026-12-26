@@ -253,6 +253,20 @@
         text-wrap: balance;
       }
 
+      header .subtitle .quote-original {
+        display: block;
+        font-style: italic;
+        text-wrap: balance;
+      }
+
+      header .subtitle .quote-translation {
+        display: block;
+        margin-top: 0.35rem;
+        font-style: normal;
+        color: var(--dark-parchment);
+        text-wrap: balance;
+      }
+
       header .tagline {
         font-size: 0.95rem;
         opacity: 0.9;
@@ -1045,32 +1059,60 @@
         <div class="header-copy">
           <h1>Medieval Visions</h1>
           <p class="subtitle" id="medieval-quote">
-            &ldquo;Mater Sancta Dei, sis causa Senis requiei, sis Ducio vita, te
-            quia pinxit ita.&rdquo;<br />
-            Holy Mother of God, be the cause of peace for Siena, and life for
-            Duccio, because he painted you thus. (Inscription on Duccio&rsquo;s
-            Maest&agrave;, Siena, 1311)
+            <span class="quote-original" lang="la">&ldquo;Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.&rdquo;</span>
+            <span class="quote-translation">What writing offers to those who read, a picture offers to the unlearned who look. (Gregory the Great, letter to Serenus of Marseille, 600)</span>
           </p>
           <script>
             (function () {
+              // [language, original, English translation, source]
               var quotes = [
-                ["Mater Sancta Dei, sis causa Senis requiei, sis Ducio vita, te quia pinxit ita.", "Holy Mother of God, be the cause of peace for Siena, and life for Duccio, because he painted you thus.", "Inscription on Duccio\u2019s Maest\u00e0, Siena, 1311"],
-                ["Inter scultores quanto sis dignus onore, claret scultura nunc, Wiligelme, tua.", "Among sculptors, how worthy you are of honour is now made clear by your sculpture, Wiligelmo.", "Inscription on the fa\u00e7ade of Modena Cathedral"],
-                ["Mens hebes ad verum per materialia surgit.", "The dull mind rises to truth through material things.", "Abbot Suger, inscription on the doors of Saint-Denis"],
-                ["Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.", "What writing offers to those who read, a picture offers to the unlearned who look.", "Gregory the Great, letter to Serenus of Marseille, 600"],
-                ["Credette Cimabue ne la pittura tener lo campo, e ora ha Giotto il grido, s\u00ec che la fama di colui \u00e8 scura.", "", "Dante, Purgatorio XI, 94\u201396"],
-                ["Gislebertus hoc fecit.", "Gislebertus made this.", "Signature on the tympanum of Autun Cathedral"],
-                ["Conviene avere fantasia e operazione di mano, di trovare cose non vedute.", "Painting calls for imagination and skill of hand, to discover things not seen.", "Cennino Cennini, Il libro dell\u2019arte, c. 1400"]
+                ["la", "Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.", "What writing offers to those who read, a picture offers to the unlearned who look.", "Gregory the Great, letter to Serenus of Marseille, 600"],
+                ["la", "Mater Sancta Dei, sis causa Senis requiei, sis Ducio vita, te quia pinxit ita.", "Holy Mother of God, be the cause of peace for Siena, and life for Duccio, because he painted you thus.", "Inscription on Duccio\u2019s Maest\u00e0, Siena, 1311"],
+                ["la", "Mens hebes ad verum per materialia surgit.", "The dull mind rises to truth through material things.", "Abbot Suger, inscription on the doors of Saint-Denis"],
+                ["la", "Hoc opus insigne sculpsit Nicola Pisanus. Laudetur digne tam bene docta manus.", "Nicola Pisano carved this noble work. May so learned a hand be praised as it deserves.", "Inscription on the pulpit of the Pisa Baptistery, 1260"],
+                ["it", "Credette Cimabue ne la pittura tener lo campo, e ora ha Giotto il grido, s\u00ec che la fama di colui \u00e8 scura.", "Cimabue thought he held the field in painting, and now Giotto has the cry, so that the other\u2019s fame is dim.", "Dante, Purgatorio XI, 94\u201396"],
+                ["la", "Intrantes ecclesiam omnes, etiam literarum ignari, quaquaversum intenderent, semper amabilem Christi sanctorumque ejus, quamvis in imagine, contemplarentur aspectum.", "All who entered the church, even those who could not read, wherever they looked, might contemplate the ever lovable face of Christ and of his saints, though only in an image.", "Bede, Historia abbatum 6, on the paintings at Wearmouth, early eighth century"],
+                ["la", "Inter scultores quanto sis dignus onore, claret scultura nunc, Wiligelme, tua.", "Among sculptors, how worthy you are of honour is now made clear by your sculpture, Wiligelmo.", "Inscription on the fa\u00e7ade of Modena Cathedral"],
+                ["it", "Conviene avere fantasia, con operazione di mano, di trovare cose non vedute.", "Painting calls for imagination, with skill of hand, to discover things not seen.", "Cennino Cennini, Il libro dell\u2019arte, c. 1400"],
+                ["la", "Nec enim perpendere valet humanus oculus, cui operi primum aciem infigat.", "The human eye cannot decide on which work to fix its gaze first.", "Theophilus, De diversis artibus, prologue to Book III, twelfth century"],
+                ["la", "Gislebertus hoc fecit.", "Gislebertus made this.", "Signature on the tympanum of Autun Cathedral"],
+                ["it", "Ma certo il mio Simon fu in paradiso (onde questa gentil donna si parte), ivi la vide, et la ritrasse in carte.", "But surely my Simone was in Paradise, whence this noble lady comes; there he saw her, and portrayed her on the page.", "Petrarch, Canzoniere 77, on Simone Martini"],
+                ["la", "Pictura autem est imago exprimens speciem rei alicuius, quae dum visa fuerit ad recordationem mentem reducit.", "A picture is an image expressing the appearance of something, which, when it is seen, leads the mind to remember.", "Isidore of Seville, Etymologiae XIX, 16, early seventh century"],
+                ["it", "Colui che mai non vide cosa nova produsse esto visibile parlare.", "He who never saw a new thing produced this visible speech.", "Dante, Purgatorio X, 94\u201395"],
+                ["la", "Quid facit illa ridicula monstruositas, mira quaedam deformis formositas, ac formosa deformitas?", "What is that ridiculous monstrosity doing, that strange misshapen beauty and beautiful misshapenness?", "Bernard of Clairvaux, Apologia to William of Saint-Thierry 29, c. 1125"],
+                ["la", "Aurea purpureis pinguntur grammata scedis.", "Golden letters are painted on purple pages.", "Godescalc, dedicatory poem of the Godescalc Evangelistary, 781\u2013783"],
+                ["it", "Li angelichi fiorecti, rose e gigli, onde s\u2019adorna lo celeste prato, non mi dilettan pi\u00f9 che i buon consigli.", "The little flowers of the angels, roses and lilies, with which the heavenly meadow is adorned, do not delight me more than good counsels.", "The Virgin\u2019s words on Simone Martini\u2019s Maest\u00e0, Palazzo Pubblico, Siena, 1315\u20131321"],
+                ["la", "Pictura est quaedam litteratura illitterato.", "A picture is a kind of writing for the unlettered.", "Walafrid Strabo, De exordiis et incrementis 8, c. 840"],
+                ["la", "Ingenio clarus Lanfrancus, doctus et aptus, est operis princeps huius rectorque magister.", "Lanfranco, famous for his genius, learned and skilled, is the chief, director and master of this work.", "Inscription on the apse of Modena Cathedral"],
+                ["la", "Vere haec omnia potius angelica quam humana diligentia jam asseveraveris esse composita.", "You would truly say that all this was made by angelic rather than human care.", "Gerald of Wales, Topographia Hibernica II, 38, c. 1188, on a Gospel book at Kildare"],
+                ["it", "Avendo egli quella arte ritornata in luce, che molti secoli [\u2026] era stata sepulta, meritamente una delle luci della fiorentina gloria dirsi puote.", "He brought back to light that art which had lain buried for many centuries, and so may rightly be called one of the lights of the glory of Florence.", "Boccaccio, Decameron VI, 5, on Giotto, c. 1350"],
+                ["la", "Erat enim instar ac si mundus ipse, excutiendo semet, rejecta vetustate, passim candidam ecclesiarum vestem indueret.", "It was as if the world itself, shaking itself and casting off its old age, were putting on everywhere a white robe of churches.", "Raoul Glaber, Historiae III, 4, 13, eleventh century"],
+                ["la", "Hoc opus sculpsit Iohannes, qui res non egit inanes.", "Giovanni carved this work, who made no empty things.", "Inscription on Giovanni Pisano\u2019s pulpit, Sant\u2019Andrea, Pistoia, 1301"],
+                ["la", "Omnia disce, videbis postea nihil esse superfluum.", "Learn everything; you will see afterwards that nothing is superfluous.", "Hugh of Saint-Victor, Didascalicon VI, 3, c. 1125"],
+                ["it", "Pi\u00f9 ridon le carte che pennelleggia Franco Bolognese.", "The pages that Franco of Bologna paints smile more.", "Dante, Purgatorio XI, 82\u201383"],
+                ["la", "Nobile claret opus, sed opus quod nobile claret clarificet mentes, ut eant per lumina vera ad verum lumen.", "The noble work shines, but may the work that shines nobly enlighten minds, so that they go through true lights to the true light.", "Abbot Suger, inscription on the doors of Saint-Denis"],
+                ["it", "Laudato sie, mi signore, cum tucte le tue creature, spetialmente messor lo frate sole.", "Praised be you, my Lord, with all your creatures, especially my lord Brother Sun.", "Francis of Assisi, Canticle of the Creatures, c. 1225"],
+                ["la", "Pulchra enim dicuntur quae visa placent.", "For those things are called beautiful which please when they are seen.", "Thomas Aquinas, Summa theologiae I, q. 5, a. 4"],
+                ["la", "Vos qui transitis sursum vel forte reditis, vos legite versus quos descripsit Nicholaus.", "You who pass by, going up or perhaps coming back, read the verses that Nicholaus wrote down.", "Inscription on the Porta dello Zodiaco, Sacra di San Michele, twelfth century"],
+                ["la", "Hi sunt magistri qui nos instruunt sine virgis et ferula, sine verbis et cholera.", "These are the masters who teach us without rods or cane, without words or anger.", "Richard de Bury, Philobiblon I, on books, c. 1345"],
+                ["it", "La natura la d\u00e0 sempre scema, similemente operando a l\u2019artista ch\u2019a l\u2019abito de l\u2019arte ha man che trema.", "Nature always gives it imperfectly, working like the artist who has the practice of the art and a hand that trembles.", "Dante, Paradiso XIII, 76\u201378"]
               ];
               var el = document.getElementById("medieval-quote");
               if (!el) return;
               var now = new Date();
-              var day = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 0)) / 86400000);
+              // Days counted without a break, so the order does not jump at New Year.
+              var day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
               var q = quotes[day % quotes.length];
+              var original = document.createElement("span");
+              original.className = "quote-original";
+              original.lang = q[0];
+              original.textContent = "\u201c" + q[1] + "\u201d";
+              var translation = document.createElement("span");
+              translation.className = "quote-translation";
+              translation.textContent = q[2] + " (" + q[3] + ")";
               el.textContent = "";
-              el.appendChild(document.createTextNode("\u201c" + q[0] + "\u201d"));
-              el.appendChild(document.createElement("br"));
-              el.appendChild(document.createTextNode((q[1] ? q[1] + " " : "") + "(" + q[2] + ")"));
+              el.appendChild(original);
+              el.appendChild(translation);
             })();
           </script>
           <p class="tagline">A Database of Medieval Art & Artists</p>
