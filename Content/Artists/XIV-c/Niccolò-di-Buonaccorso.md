@@ -63,7 +63,7 @@ meta:
     list:
       - "Head of the Virgin, Frankfurt, Städel, and Saint Lawrence, Glasgow, Kelvingrove: linked to the polyptych of 1387, not securely"
       - "Crucifixion, Budapest, and Presentation of the Virgin, formerly von Kaulbach: proposed by Boskovits as predella panels"
-      - "Biccherna tablet no. 9 (1385), Siena, Archivio di Stato: contested, also given to the Master of the Richardson Tabernacle"
+      - "Biccherna tablet no. 19 (1385), Siena, Archivio di Stato: contested, also given to the Master of the Richardson Tabernacle"
       - "Workshop group: Salini triptych (Asciano), Pinacoteca no. 141, Hartford Annunciation and Metropolitan Lamentation"
       - "Rejected: Fiesole Annunciation (Jacopo di Mino del Pellicciaio), Feigen Saint John (Francesco di Vannuccio), a Crucifixion of 2011 (Paolo di Giovanni Fei), a Vatican tabernacle (Master of the Brancacci Triptych)"
 
@@ -170,7 +170,7 @@ Several proposals have been rejected. The *Annunciation* diptych in the Museo Ba
 
 ## Biccherna, Civic Imagery and the Question of Illumination
 
-The most interesting of the uncertain attributions is a Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>5</sup></a> tablet in the Archivio di Stato of Siena (no. 9), datable to 1385. Boskovits discussed it in an article of 1985 on painting "in miniature", while an article of 2008 on the Master of the Richardson Tabernacle gave it to that anonymous painter. The attribution remains contested. No work by Niccolò is documented or reliably attributed in the Palazzo Pubblico, and his civic role is documented through the offices he held, not through public commissions.
+The most interesting of the uncertain attributions is a Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>5</sup></a> tablet in the Archivio di Stato of Siena (no. 19), datable to 1385. Boskovits discussed it in an article of 1985 on painting "in miniature", while an article of 2008 on the Master of the Richardson Tabernacle gave it to that anonymous painter. The attribution remains contested. No work by Niccolò is documented or reliably attributed in the Palazzo Pubblico, and his civic role is documented through the offices he held, not through public commissions.
 
 The word "miniaturist" recurs throughout the literature, and the Metropolitan speaks of his "highly refined miniaturist technique". No illuminated manuscript has been attributed to him, however, and no document calls him *miniatore*. The term describes a technique: tiny figures, closely described objects and dense gold surfaces worked by incising, punching, *sgraffito* and mordant gilding, all suited to close viewing. It describes the way he painted, not a second profession.
 

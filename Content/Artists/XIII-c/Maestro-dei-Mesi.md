@@ -30,15 +30,15 @@ meta:
   - title: "CHRONOLOGY"
     pairs:
       - label: "After 1135"
-        value: "Nicholaus builds the Porta dei Pellegrini on the south flank of Ferrara Cathedral"
+        value: "First Porta dei Pellegrini on the south flank of Ferrara Cathedral, usually given to Nicholaus; his share in the porch is disputed"
       - label: "c. 1225–1230"
         value: "The Master carves the Months and the signs of the zodiac for the vault of the portal (dating of Guido Tigler; De Francovich proposed 1230–1235)"
       - label: "First half of the 13th century"
         value: "Lunette with the Dream and the Adoration of the Magi, San Mercuriale, Forlì"
       - label: "From c. 1230"
         value: "Probable activity in Venice, linked to the central portal of San Marco"
-      - label: "1717"
-        value: "The Porta dei Mesi is walled up during the rebuilding of the cathedral interior"
+      - label: "1714–1728"
+        value: "The Porta dei Mesi is walled up during the rebuilding of the cathedral interior; most sources give 1717, others 1714, 1718, 1720 or 1728"
       - label: "1720–1737"
         value: "The portal is demolished in stages; six reliefs are walled over the Loggia dei Merciai"
       - label: "1931–1932"
@@ -103,7 +103,7 @@ scholars:
 
 ## Introduction
 
-The *Maestro dei Mesi*, or Master of the Months, is an anonymous sculptor who takes his name from a cycle of the Months carved for a portal of Ferrara Cathedral in the second quarter of the thirteenth century. His real name, his place of birth and the dates of his life are unknown, and everything we know about him has been deduced from the works themselves.
+The *Maestro dei Mesi*, or Master of the Months, is an anonymous sculptor who takes his name from a cycle of the Months carved for a portal of Ferrara Cathedral around 1225–1230. His real name, his place of birth and the dates of his life are unknown, and everything we know about him has been deduced from the works themselves.
 
 The portal for which he worked, called the Porta dei Pellegrini or Porta dei Mesi, opened on the south side of the cathedral and was demolished in the eighteenth century. Thirteen of its marble slabs, with labours of the months and signs of the zodiac, survive today in the Museo della Cattedrale of Ferrara.
 
@@ -143,11 +143,11 @@ Ferrara Cathedral, dedicated to Saint George, was begun in 1135 and decorated by
 
 This portal was called the [Porta dei Pellegrini](/Content/Churches/Porta-dei-Pellegrini.html), the Pilgrims' Door, because travellers bound for Rome passed through it. It later took the name of Porta dei Mesi, the Door of the Months, from the sculptures that decorated its vault.
 
-Nicholaus and his workshop built the original portal after 1135. It had a deep porch on two levels, supported by columns resting on lions and griffins, and its architrave and jambs carried scenes from the Old Testament.
+The original portal, built after 1135, is usually given to Nicholaus and his workshop, but his share in the porch is disputed. The portal had a deep porch on two levels, with columns resting on griffins below and on lions above, and its architrave and jambs carried scenes from the Old Testament.
 
 About a century later, around 1225–1230, the portal was enriched with the cycle of the Months. The new sculptures were set inside the arch of the lower porch, where they formed a calendar over the heads of those who passed through.
 
-The arrangement can be reconstructed from eighteenth-century descriptions and from the portal of the Pieve of Arezzo, which copied the Ferrara cycle. In both cases the Months stood in rows along the inside of the vault, probably in two pairs of rows at different heights.
+The arrangement can be reconstructed from eighteenth-century descriptions and from the portal of the Pieve of Arezzo, which copied the Ferrara cycle. In both cases the Months stood in rows along the inside of the vault. Angelo Andreotti, Guido Tigler and Marta Boscolo Marchi propose two rows on each side, one above the other, while Nicoletta Masperi and Rita Fabbri propose one row on each side.
 
 In the gable above, a relief showed Christ blessing between two kneeling citizens, a young man and an old one. They may represent the lay patrons who paid for the new decoration of the portal.
 
@@ -157,13 +157,13 @@ The whole portal was a meeting point of city and church. Merchants, peasants and
 
 ## Destruction and Recovery
 
-In 1717 the interior of the cathedral was rebuilt, and the Porta dei Mesi was walled up. The canon Giuseppe Antenore Scalabrini recorded that the porch had been devastated and its upper gallery thrown down.
+The interior of the cathedral was rebuilt from 1712, and the Porta dei Mesi was walled up in 1717, according to most sources. Other dates given are 1714, 1718, 1720 and 1728. The canon Giuseppe Antenore Scalabrini recorded that the porch had been devastated and its upper gallery thrown down.
 
 The demolition went on in stages over the following decades. The sources give the years 1720, 1728 and 1736–1737, when a row of shops along the south flank was also closed.
 
-Scalabrini saved six of the reliefs and had them walled above the Loggia dei Merciai, near the west façade, at the request of Cardinal Ruffo. The horseman was taken to the stores of the archbishop's palace.
+Cardinal Ruffo had six of the reliefs walled above the Loggia dei Merciai, near the west façade, at the request of Scalabrini. The horseman was taken to the stores of the archbishop's palace.
 
-Other slabs disappeared. Some were taken by prelates, others were reused in the building, and several were laid face down to pave the atrium created between the old and the new façades.
+Other slabs disappeared. Some were reused in the building, and several were laid face down to pave the atrium created between the old and the new façades.
 
 In 1931–1932, during works for the eight hundredth anniversary of the cathedral, six slabs were found in this pavement. One of them, the November, had been laid upside down.
 
@@ -787,9 +787,9 @@ The display allows a comparison between the different slabs of the cycle, which 
 
 The Porta dei Mesi opened on the south flank of Ferrara Cathedral, which faces the main square of the city, today Piazza Trento e Trieste. This side of the cathedral was the most public, looking onto the market and the life of the town. In the fifteenth century a row of shops, the Loggia dei Merciai, was built along the flank, between the buttresses of the church. The shops still exist today, and their arcades run along the whole length of the cathedral. The Porta dei Mesi stood in the middle of this side, opening onto the square.
 
-The portal was built by Nicholaus and his workshop after 1135, as part of the original decoration of the cathedral. It was a deep porch on two levels, with columns resting on lions and griffins, and an upper gallery. Its architrave and jambs carried scenes from the Old Testament, such as the Eve spinning that survives in the museum. About a century later, the Master of the Months added his cycle in the vault of the lower porch. The portal thus combined the work of two great sculptors.
+The portal was built after 1135, as part of the original decoration of the cathedral. It is usually given to Nicholaus and his workshop, but his share in the porch is disputed. It was a deep porch on two levels, with columns resting on griffins below and on lions in the upper gallery. Its architrave and jambs carried scenes from the Old Testament, such as the Eve spinning that survives in the museum. About a century later, the Master of the Months added his cycle in the vault of the lower porch. The portal thus combined the work of two great sculptors.
 
-In 1717 the portal was walled up during the rebuilding of the cathedral interior. Scalabrini described how the marble vault was destroyed, the upper gallery thrown down and the columns on the lions removed. The demolition went on in stages until 1736–1737, when the shops along the flank were also rebuilt. The portal disappeared almost completely, leaving only traces in the wall. Its sculptures were dispersed, reused or lost.
+The portal was walled up during the rebuilding of the cathedral interior, in 1717 according to most sources. Scalabrini described how the marble vault was destroyed, the upper gallery thrown down and the columns on the lions removed. The demolition went on in stages until 1736–1737, when the shops along the flank were also rebuilt. The portal disappeared almost completely, leaving only traces in the wall. Its sculptures were dispersed, reused or lost.
 
 Today a large blind arch on the south flank marks the place where the portal stood. The arch is built in brick, with a stone frame and remains of capitals and mouldings. Its outline shows the size of the original opening, which was considerably larger than an ordinary door. Above it, the upper galleries of the flank continue without interruption. The arch is the only visible trace of the portal on the building.
 
@@ -822,13 +822,13 @@ The photograph shows the scar left by the destruction of the portal on the flank
 
 ### A Griffin from the Porta dei Mesi: History
 
-The porch of the Porta dei Mesi rested on columns supported by lions and griffins, as was common in the portals of the Po valley. Scalabrini described the columns of the upper gallery resting on the backs of lions, and he mentioned two griffins that were then placed at the façade of the cathedral. These animals belonged to the original portal of Nicholaus, built after 1135. They were saved when the portal was demolished in the eighteenth century. Today they stand on the square in front of the cathedral.
+The porch of the Porta dei Mesi rested on columns supported by animals, as was common in the portals of the Po valley, with griffins below and lions on the upper level. Scalabrini described the columns of the upper gallery resting on the backs of lions, and he mentioned two griffins that were then placed at the façade of the cathedral. The griffins are given to Nicholaus and his workshop. The museum and several scholars give him the lions too, while Marta Boscolo Marchi dates them later. They were saved when the portal was demolished in the eighteenth century. Today they stand on the square in front of the cathedral.
 
 The griffin was a fabulous creature with the body of a lion and the head and wings of an eagle. In medieval thought it could have both positive and negative meanings, symbolising Christ, the guardian of sacred places or the forces of evil. On church portals, griffins and lions often held prey in their claws, as images of the struggle between good and evil. They also served as guardians of the entrance, protecting the holy space. Their fierce appearance warned those who entered.
 
 The griffin in this photograph holds a small animal under its claws, perhaps a lamb or a ram. Its head is raised, with a curved beak and staring eyes. Its wings are folded along its body, and its feathers are carved in regular rows. Its body is long and powerful, resting on a base. The sculpture is carved in red Verona marble, like the Months.
 
-The griffins and lions of the Porta dei Mesi are among the most important surviving pieces of the original portal. They show the style of Nicholaus and his workshop, a century before the Months. Their massive forms and stylised details contrast with the more naturalistic figures of the Master. Yet they share the same red marble and the same delight in animal forms. Together they formed the architecture of the portal.
+The griffins and lions of the Porta dei Mesi are among the most important surviving pieces of the portal. The griffins show the style of Nicholaus and his workshop, a century before the Months; the date of the lions is disputed. Their massive forms and stylised details contrast with the more naturalistic figures of the Master. Yet they share the same red marble and the same delight in animal forms. Together they formed the architecture of the portal.
 
 The ICCD catalogue records that the lions and griffins now stand on the sagrato, the paved area in front of the cathedral. Their exposure to the weather has worn their surfaces and darkened their colours. They have become part of the everyday landscape of the square. Few people know that they once supported the porch of the Porta dei Mesi. They are a living link between the lost portal and the city.
 
@@ -859,7 +859,7 @@ The photograph shows a surviving piece of the porch of the Porta dei Pellegrini 
 
 ### The Capital of Saint John the Baptist: History
 
-In the Museo della Cattedrale of Ferrara stands a large capital carved with stories of Saint John the Baptist. Its sculptor is known as the Master of the Capital of the Baptist, from this single work. The museum dates it to about 1200–1210 and notes that it is often attributed to a collaborator of the Master of the Months. Its provenance is not known with certainty, but it probably comes from the cathedral or one of its dependent buildings. It is one of the most important works of sculpture in Ferrara from the early thirteenth century.
+In the Museo della Cattedrale of Ferrara stands a large capital carved with stories of Saint John the Baptist. Its sculptor is known as the Master of the Capital of the Baptist, from this single work. The museum dates it to about 1200 and notes that it is often attributed to a collaborator of the Master of the Months. The Enciclopedia dell'Arte Medievale dates it to 1230. According to Scalabrini, it crowned one of the columns of the lower arch of the Porta dei Mesi. It is one of the most important works of sculpture in Ferrara from the early thirteenth century.
 
 The capital is carved on all four sides with scenes and figures. Among them are the banquet of Herod and the beheading of the Baptist, the culminating episodes of his story. The figures stand close together, under a projecting abacus that forms the top of the capital. At one corner, a building with towers and arcades represents a city or a palace. The capital tells its story in a continuous band around its sides.
 
@@ -875,7 +875,7 @@ The capital is in good condition, though its surface is worn and cracked in plac
 
 <figure>
   <img src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-28.jpg" data-zoom-src="/Images/Maestro-dei-Mesi/maestro-dei-mesi-28-zoom.jpg" alt="A large marble capital seen at an angle under a broad projecting abacus. At the left corner a building with towers, arcades and windows rises in several storeys. Beside it stand two figures close together: a man in a short tunic with curly hair holding an object, and a woman with long hair and a long robe turning toward him. More figures continue around the sides of the capital.">
-  <figcaption>Master of the Capital of the Baptist, capital with stories of Saint John the Baptist, c. 1200–1210, marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_capitello_del_Battista,_dettaglio,_museo_Cattedrale_Ferrara.jpg">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of the Capital of the Baptist, capital with stories of Saint John the Baptist, c. 1200, marble. Ferrara, Museo della Cattedrale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_capitello_del_Battista,_dettaglio,_museo_Cattedrale_Ferrara.jpg">Nicola Quirico</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph shows the capital at an angle, in the soft light of the museum, with a white information panel visible in the background. The marble is pale and slightly grey, crossed by a network of fine cracks that run over the figures and the architecture. A broad abacus projects at the top, its edges worn and broken, and it casts a shadow over the heads of the figures beneath it. The figures and the building fill the visible sides of the capital, carved in high relief around its core. The image shows one corner and parts of two sides of this richly carved block.

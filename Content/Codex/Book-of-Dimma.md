@@ -201,7 +201,7 @@ The features he listed were small size; the four Gospels without most of the usu
 
 McGurk suggested that these were personal books, for study or preaching, carried by monks in satchels. The group has since become a standard category in the study of Insular manuscripts.
 
-Besides the Book of Dimma, the group usually includes the [Book of Mulling](/Content/Codex/Book-of-Mulling.html) (Trinity College Dublin MS 60), the Cadmug Gospels (Fulda, Landesbibliothek, Codex Bonifatianus 3), the MacDurnan Gospels (London, Lambeth Palace Library, MS 1370), the Book of Deer (Cambridge University Library, MS Ii.6.32), the Gospel of John of the Stowe Missal (Royal Irish Academy, MS D II 3), London, British Library, Add. MS 40618, and Bern, Burgerbibliothek, Cod. 671.
+Besides the Book of Dimma, the group usually includes the [Book of Mulling](/Content/Codex/Book-of-Mulling.html) (Trinity College Dublin MS 60), the Cadmug Gospels (Fulda, Hochschul-, Landes- und Stadtbibliothek, Codex Bonifatianus 3), the MacDurnan Gospels (London, Lambeth Palace Library, MS 1370), the Book of Deer (Cambridge University Library, MS Ii.6.32), the Gospel of John of the Stowe Missal (Royal Irish Academy, MS D II 3), London, British Library, Add. MS 40618, and Bern, Burgerbibliothek, Cod. 671.
 
 The membership varies with the criteria applied. McGurk also considered the Gospels of the [Book of Armagh](/Content/Codex/Book-of-Armagh.html), which are laid out on separate quires, though the book is a complete New Testament.
 

@@ -115,7 +115,7 @@ bibliography:
     - "Bagnoli, Alessandro, 'Alle origini della pittura senese. Prime osservazioni sul ciclo dei dipinti murali', in *Sotto il Duomo di Siena*, ed. by R. Guerrini and M. Seidel, Cinisello Balsamo, 2003, pp. 107–144."
     - "Bagnoli, Alessandro, Roberto Bartalini, Luciano Bellosi and Michel Laclotte (eds.), *Duccio. Siena fra tradizione bizantina e mondo gotico*, Cinisello Balsamo, 2003, pp. 71–83."
     - "'Siena', in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana (online edition)."
-    - "De Marchi, Andrea G., 'Guido da Siena', in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana (online edition)."
+    - "De Marchi, 'Guido da Siena', in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana (online edition)."
     - "'Meo di Guido da Siena', in *Dizionario Biografico degli Italiani*, Rome, Istituto della Enciclopedia Italiana (online edition)."
     - "Mencaroni, R., 'Sulla funzione del cosiddetto «vestibolo» del Duomo di Siena', *La Diana*, doi 10.48282/ladiana35."
 ---

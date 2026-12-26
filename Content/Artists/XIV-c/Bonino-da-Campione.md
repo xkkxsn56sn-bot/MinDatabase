@@ -152,13 +152,13 @@ The early works themselves show both traditions. The sarcophagi of Bonino are bo
 
 The tomb stands in an older arched recess in the wall of the Rotonda. It is a sarcophagus on brackets, with a front divided into panels. In the centre the Virgin and Child receive the kneeling bishop, presented by Saint Lawrence. Saints stand on both sides, and Saints Peter and Paul appear in the corner panels. Above the sarcophagus the effigy of the bishop lies between curtains under a small figure of Christ of Pity.
 
-The inscription below the tomb names the bishop and the date of his death. It reads in Latin: «the tomb of the reverend father in Christ, lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September 1349». The name of the bishop appears in different forms in modern writing. He is called Balduino Lambertini, Lamberto Baldovino or Lambertino Balduini. The inscription itself calls him only Lambertino of Bologna.
+The inscription below the tomb names the bishop and the date of his death. It reads in Latin: «the tomb of the reverend father in Christ, lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September 1349». The name of the bishop appears in different forms in modern writing. He is called Balduino Lambertini, Lamberto Baldovino or Lambertino Balduini. The inscription itself has only the genitive «Lambertini de Bononia», which can stand for Lambertino or for the family name Lambertini.
 
 Meyer, Lidia Bellone and Baroni accepted the tomb as a work of Bonino. Pistilli called it an early work in 1992. The catalogue of the Italian cultural heritage follows the same attribution, citing Antonio Morassi and Gaetano Panazza. The catalogue gives its size as 200 by 230 centimetres.
 
 Gigliola Gorio published a study of the tomb in 2021, on pages 111–120 of a volume edited by Federico Troletti: «Storia, arte e archeologia in Valcamonica, Sebino e Franciacorta. Studi in onore di don Romolo Putelli» (Capo di Ponte, Edizioni del Centro, 2021). The title of her essay means «Bonino da Campione in Brescia: an itinerant artist for a foreign bishop». It presents Bonino as an itinerant artist and the bishop as an outsider to Brescia. Gorio also wrote her degree thesis on the tomb, under the direction of Stefania Buganza.
 
-The tomb was restored in 1988. The hands of the bishop are damaged. The tomb is discussed again in the page on the Old Cathedral of Brescia on this site. That page reports the view of Panazza that the tomb derives from Giovanni di Balduccio. This view is one of the three positions described in the previous section.
+The tomb was restored in 1988. The hands of the bishop are damaged. The tomb is discussed again in the page on the Old Cathedral of Brescia on this site. That page reports that Panazza called the tomb attributable to Bonino, and that he noted ornament that comes from Giovanni di Balduccio.
 
 ## Cremona, 1357: Folchino degli Schizzi and Saint Omobono
 
@@ -319,7 +319,7 @@ Recent research has turned to new questions. Vergani has studied the history of 
 ### Tomb of Bishop Lambertini
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-01.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-01-zoom.jpg" alt="Marble sarcophagus on brackets set in a deep arched recess of rough stone in a church wall. The front of the sarcophagus has a row of small standing and kneeling figures between two corner panels with seated saints. Above it lies the effigy of a bishop between drawn curtains, with a small half-figure on top. Below the sarcophagus three shields are carved on the wall.">
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-01.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-01-zoom.jpg" alt="Marble sarcophagus on brackets set in a deep arched recess of rough stone in a church wall. The front of the sarcophagus has a row of small standing and kneeling figures between two corner panels with half-length saints. Above it lies the effigy of a bishop between drawn curtains, with a small half-figure on top. Below the sarcophagus three shields are carved on the wall.">
   <figcaption>Bonino da Campione (attributed), Tomb of Bishop Lambertini, after 3 September 1349. Marble. Brescia, Old Cathedral (Duomo Vecchio). Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_arca_Balduino_Lambertini_di_Bonino_da_Campione_1349_Brescia.jpg">Wolfgang Moroder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -327,7 +327,7 @@ Recent research has turned to new questions. Vergani has studied the history of 
 
 The recess is older than the tomb. Its arch is built of large blocks of stone, like the rest of the Romanesque wall. Pistilli noted that the sculptor adapted his tomb to this existing space. The sarcophagus rests on brackets fixed to the back wall. The upper part rises into the curve of the arch.
 
-The front of the sarcophagus is a long panel framed by mouldings. At each end a corner panel holds a seated saint, Peter on one side and Paul on the other. Between them a row of figures stands on a narrow ledge. In the centre the Virgin sits with the Child. The bishop kneels before her, presented by Saint Lawrence.
+The front of the sarcophagus is a long panel framed by mouldings. At each end a corner panel holds a half-length saint, Peter on the left and Paul on the right. Between them a row of figures stands on a narrow ledge. In the centre the Virgin sits with the Child. The bishop kneels before her, presented by Saint Lawrence.
 
 Above the sarcophagus is a sloping structure. On it lies the effigy of the bishop, in his vestments, between two curtains. The curtains are held up as if to reveal the dead man. At the top is a small half-figure of Christ of Pity. Pistilli calls this upper part a canopy with the image of the dead Christ.
 
@@ -342,13 +342,13 @@ The tomb was restored in 1988. The national catalogue gives its size as 200 by 2
 ### Tomb of Bishop Lambertini: the sarcophagus and the effigy
 
 <figure>
-  <img src="/Images/Bonino-da-Campione/bonino-da-campione-02.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-02-zoom.jpg" alt="Close view of a marble sarcophagus in a dim arched recess. The front shows a row of small figures between corner panels with seated saints. Above, on a sloping lid, lies the effigy of a bishop with a mitre, partly hidden by stone curtains. A small half-figure rises at the top of the lid.">
+  <img src="/Images/Bonino-da-Campione/bonino-da-campione-02.jpg" data-zoom-src="/Images/Bonino-da-Campione/bonino-da-campione-02-zoom.jpg" alt="Close view of a marble sarcophagus in a dim arched recess. The front shows a row of small figures between corner panels with half-length saints. Above, on a sloping lid, lies the effigy of a bishop with a mitre, partly hidden by stone curtains. A small half-figure rises at the top of the lid.">
   <figcaption>Bonino da Campione (attributed), Tomb of Bishop Lambertini, after 1349, detail of the sarcophagus and the effigy. Marble. Brescia, Old Cathedral (Duomo Vecchio). Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_Bs_by_Stefano_Bolognini13.JPG">Stefano Bolognini</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This* photograph shows the tomb of Bishop Lambertini from closer and from slightly below. The lighting is darker than in the previous view. It brings out the depth of the recess and the shadows of the figures. The sarcophagus fills most of the picture. The effigy of the bishop is visible on the sloping lid above.
 
-The front of the sarcophagus has a simple frame. Mouldings run along the top and the bottom. The corner panels are slightly set back and hold the seated figures of Saints Peter and Paul. Between them the central panel shows a crowded row of figures. They stand close together, as on many Lombard tombs of the period.
+The front of the sarcophagus has a simple frame. Mouldings run along the top and the bottom. The corner panels are slightly set back and hold the half-length figures of Saints Peter and Paul. Between them the central panel shows a crowded row of figures. They stand close together, as on many Lombard tombs of the period.
 
 The effigy lies on its back on the sloping lid. The bishop wears a mitre and vestments. His body is partly covered by the stone curtains that frame the scene. The curtains fall in long folds on both sides. The figure is seen from below and is partly hidden by the edge of the sarcophagus.
 
@@ -371,9 +371,9 @@ The photograph was taken by Stefano Bolognini and published on Wikimedia Commons
 
 *Below* the tomb of Bishop Lambertini a stone tablet records his name and death. The tablet is set into the wall under the sarcophagus. Above it are three shields with the arms of the bishop. The photograph shows the tablet and the shields in a close view. It allows the inscription to be read.
 
-The inscription has five lines in Gothic capital letters. It reads: «Sepulcrum reverendi in Christo patris domini domini Lambertini de Bononia olim bone memorie episcopi Brixie qui obiit die tercio septembris millesimo trecentesimo XL nono». This means: the tomb of the reverend father in Christ, the lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September in the year 1349. The words are abbreviated on the stone. The national catalogue transcribes them with their abbreviations.
+The inscription has five lines in Gothic capital letters. It reads: «Sepulcrum reverendi in Christo patris et domini domini Lambertini de Bononia olim bone memorie episcopi Brixie qui obiit die tercio septembris millesimo trecentesimo XL nono». This means: the tomb of the reverend father in Christ, the lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September in the year 1349. The words are abbreviated on the stone. The national catalogue transcribes them with their abbreviations.
 
-The inscription calls the bishop Lambertino of Bologna. Modern writers use other forms of his name. The page on the Old Cathedral on this site calls him Balduino Lambertini or Lamberto Baldovino. Gigliola Gorio's academic CV calls him Lambertino Balduini. One record of the national catalogue gives the form «Lambertino Balduccio», which is an error.
+The inscription gives the name of the bishop in the genitive, «Lambertini de Bononia». Modern writers use several forms of his name. The page on the Old Cathedral on this site calls him Balduino Lambertini. Gigliola Gorio's academic CV calls him Lambertino Balduini. One record of the national catalogue gives the form «Lambertino Balduccio», which is an error.
 
 The three shields bear a diagonal band. Letters are carved in the fields beside the band. They may stand for the name of the bishop. The shields are separated by panels with a rough carved texture. These panels may once have held painted or carved decoration.
 

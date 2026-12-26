@@ -86,7 +86,7 @@ meta:
       - "Géza de Francovich's monograph (1952) made him both architect and sculptor"
       - "Willibald Sauerländer, Chiara Frugoni, Saverio Lomartire and Clario Di Fabio have revised the picture"
       - "His workshop continued at Vercelli, Milan and Reggio Emilia"
-      - "Related pages on the site: Wiligelmo, Maestro Guglielmo, Anselmo da Campione, Maestro dei Mesi, Nicola Pisano"
+      - "Related pages on the site: Wiligelmo, Anselmo da Campione, Maestro dei Mesi, Nicola Pisano"
 
 scholars:
   - title: "De Francovich, Géza"

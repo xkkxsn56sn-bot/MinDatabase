@@ -142,7 +142,7 @@ The signature runs around the lunette of Saint George: *Artificem gnarum qui scu
 
 The portal has a two-storey porch, of which only the lower storey belongs to Nicholaus; the loggia and the gable with the Last Judgement were added in the thirteenth century. The jambs, with their many mouldings, carry prophets and the Annunciation; the lunette holds Saint George, the first monumental equestrian relief of Italian Romanesque sculpture, shown as a knight of the time; the lintel tells the Infancy of Christ. Comparisons with Saint-Denis, Toulouse and Chartres have often been made, but the Dizionario Biografico calls them unconvincing.
 
-A second portal of the cathedral, the Porta dei Mesi on the south flank, was walled up in 1717 and demolished in 1736 or 1737. Of its first phase, by Nicholaus, there survive griffins and lions now on the steps of the cathedral and, in the Museo della Cattedrale, an Eve spinning and a fragmentary telamon. The famous reliefs of the Months belong to a later master of about 1220–1230, not to Nicholaus.
+A second portal of the cathedral, the Porta dei Mesi on the south flank, was walled up in 1717, according to most sources, and demolished between 1720 and 1737. Of its first phase, by Nicholaus, there survive two griffins now on the steps of the cathedral and, in the Museo della Cattedrale, an Eve spinning and a fragmentary telamon. Two small lions from the upper level of the porch are also on the steps. The museum and several scholars give them to Nicholaus, while Marta Boscolo Marchi dates them later. The famous reliefs of the Months belong to a later master of about 1220–1230, not to Nicholaus.
 
 ## Verona: San Zeno and the Cathedral
 
@@ -293,7 +293,7 @@ The richness of the jambs, with their alternation of colours and patterns, gives
 
 The columns of the porch of Ferrara rest on crouching lions, on whose backs squat small telamons supporting the bases of the columns. The lion in the first photograph, of pink veined marble, holds a ram's head between its paws; the telamon above it, a bearded man in a short tunic, sits with his legs crossed and his hand at his cheek.
 
-According to the description of the photograph on Wikimedia Commons, the whole group, lion and telamon, is a modern replica of the right-hand group of the porch. Many of the lions of the Romanesque porches of the Po valley were replaced in the course of restorations; where the originals of Ferrara are kept is not recorded.
+According to the description of the photograph on Wikimedia Commons, the whole group, lion and telamon, is a modern replica of the right-hand group of the porch. Many of the lions of the Romanesque porches of the Po valley were replaced in the course of restorations. The worn originals of Ferrara are in the atrium of the cathedral, and the copies date from the restoration of 1829–1830, according to Marta Boscolo Marchi.
 
 <figure>
   <img src="/Images/Nicholaus/nicholaus-11.jpg" data-zoom-src="/Images/Nicholaus/nicholaus-11-zoom.jpg" alt="A crouching lion of pink veined marble with open jaws, holding a ram under its paws, at the foot of a porch column, lit by low sunlight. On its back a squatting youth with curly hair and a heavy pleated garment raises both arms to support the base of the column.">
@@ -308,7 +308,7 @@ The telamon, a figure bearing a load, comes from antique architecture and was re
 
 The gesture of the bearded telamon, his hand at his cheek, is a traditional gesture of weariness or melancholy, perhaps expressing the weight he bears. The youth of the second photograph raises his arms in a gesture of effort. The variety of the figures, faithfully reproduced by the copies, reflects the inventiveness of the original workshop.
 
-Of the second portal of Ferrara, the Porta dei Mesi, demolished in the eighteenth century, griffins and lions survive on the steps of the cathedral. They show that the same type of porch on animals was used on both portals of the church.
+Of the second portal of Ferrara, the Porta dei Mesi, demolished in the eighteenth century, griffins and lions survive on the steps of the cathedral. They show that the same type of porch on animals was used on both portals of the church, although Marta Boscolo Marchi dates the lions later than Nicholaus.
 
 The lions and telamons are among the most visible parts of the portal, at the height of the viewer. Their replacement by copies shows the cost of that position: exposed to rain, frost and the touch of passers-by, the original groups suffered more than the lunette and the jambs, and had to be removed from the porch.
 

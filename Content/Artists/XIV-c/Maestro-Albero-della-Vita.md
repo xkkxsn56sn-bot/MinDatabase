@@ -134,7 +134,7 @@ The text is built on the number twelve. Its twelve fruits are grouped in three s
 
 The structure lent itself to images. A painter could set the crucified Christ on the trunk, give each fruit a branch, and give each verse a roundel. The verses could be written on scrolls along the branches, so that the image could be read as a text and the text recalled through the image.
 
-The best-known early image of this kind is the panel by Pacino di Bonaguida in the Galleria dell'Accademia at Florence, painted about 1305–1310. It has twelve branches and forty-eight roundels with narrative scenes, a vision of Paradise at the top and scenes from Genesis at the foot. Its scheme is close to that of the Bergamo fresco.
+The best-known early image of this kind is the panel by Pacino di Bonaguida in the Galleria dell'Accademia at Florence, painted about 1310–1315. It has twelve branches and forty-eight roundels with narrative scenes, a vision of Paradise at the top and scenes from Genesis at the foot. Its scheme is close to that of the Bergamo fresco.
 
 A different solution was chosen by Taddeo Gaddi in the refectory of Santa Croce at Florence. His Tree of Life fills its roundels with prophets holding scrolls rather than with narrative scenes, and places Bonaventure at the foot of the cross with Franciscan saints and the mourners. The Last Supper below and four scenes at the sides complete the wall.
 
@@ -414,10 +414,10 @@ The Last Supper is therefore counted among the disputed attributions, not among 
 
 <figure>
   <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-11.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-11-zoom.jpg" alt="A tall panel with a gabled top on a black ground. At the centre Christ crucified on a green tree trunk, from which twelve branches with leafy orange borders spread, six on each side, each carrying four round gold-ground scenes. At the top, the Virgin and Christ enthroned above rows of saints and angels in choir stalls; above the cross a pelican in its nest. At the foot, two writing figures with scrolls on each side of the trunk and, along the bottom, small scenes of the creation and fall of Adam and Eve.">
-  <figcaption>Pacino di Bonaguida, Tree of Life, c. 1305–1310, tempera and gold on panel. Florence, Galleria dell'Accademia. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_buonaguida,_albero_della_vita,_00.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Pacino di Bonaguida, Tree of Life, c. 1310–1315, tempera and gold on panel. Florence, Galleria dell'Accademia. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pacino_di_buonaguida,_albero_della_vita,_00.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The panel of Pacino di Bonaguida in the Galleria dell'Accademia at Florence is the closest surviving parallel to the Bergamo fresco. It was painted about 1305–1310, a generation earlier than the Bergamo fresco.
+The panel of Pacino di Bonaguida in the Galleria dell'Accademia at Florence is the closest surviving parallel to the Bergamo fresco. It was painted about 1310–1315, a generation earlier than the Bergamo fresco.
 
 Pacino's tree has the same structure as the Bergamo fresco. Christ is crucified on a green trunk, and twelve branches, six on each side, each carry four roundels with scenes from his life: forty-eight scenes in all, following Bonaventure's forty-eight verses.
 
@@ -425,7 +425,7 @@ The narrative order is the same. The lowest branches carry the Infancy, the midd
 
 Pacino added a vision of Paradise in the gable, with the Virgin and Christ enthroned above choirs of saints and angels, and a pelican in its nest above the cross. At the foot are figures writing on scrolls and small scenes of the creation and fall of Adam and Eve.
 
-The panel is a small object for private or conventual devotion, painted with gold grounds and the fine detail of a miniaturist; Pacino was also an illuminator. The Bergamo fresco translates the same scheme into a public wall painting several metres wide.
+The panel was made for the Poor Clares of Monticelli and is 271 cm high with its frame. It is painted with gold grounds and the fine detail of a miniaturist; Pacino was also an illuminator. The Bergamo fresco translates the same scheme into a public wall painting several metres wide.
 
 The comparison shows how closely the Bergamo painter followed an established type. His originality lies less in the scheme than in its scale, in the large saints of the lower field and in the everyday detail of the roundels.
 

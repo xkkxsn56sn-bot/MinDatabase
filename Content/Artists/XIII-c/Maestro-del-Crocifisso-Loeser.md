@@ -593,7 +593,7 @@ The panel is one of the key works in the debate on the Master. Carlo Volpe in 19
 
 The name Master of San Remigio had already been used by Carlo Ludovico Ragghianti in 1955. Richard Offner had considered the panel a Cimabuesque work, and Longhi had placed it close to Cimabue. Boskovits in 1976 gave it to the painter he called Gaddo Gaddi, at the beginning of the 1280s. Tartuferi accepted this attribution. Marques dated it to about 1275–1280.
 
-The panel is discussed on this site on the page on Gaddo Gaddi. That page dates it to about 1290. The Fondazione Zeri dates it to 1290–1300. Bellosi's earlier dating is therefore not accepted by all. The date of the panel affects the date of the whole group.
+The panel is discussed on this site on the page on Gaddo Gaddi. The Fondazione Zeri dates it to 1290–1300. Bellosi's earlier dating is therefore not accepted by all. The date of the panel affects the date of the whole group.
 
 The Virgin's mantle is dark blue with gold lines. The lines follow the folds in a dense pattern, as in the Madonnas of Cimabue. The face of the Virgin is long, with a thin nose and large eyes. The Child's robe is pink and softly modelled. The figures combine Cimabue's monumentality with a gentler expression.
 
@@ -637,7 +637,7 @@ Christ hangs with his head on his shoulder and his body curved. The body is gree
 
 The panel behind the body is decorated with a pattern of lozenges. In the Cortona cross, Cavigli found silver under coloured lacquers in the lozenges of the tabelloni. The Loeser cross, by contrast, has a pattern of roundels. The Paterno cross also has a dark field behind the body. Both are decorative fields behind the body of Christ.
 
-The attribution of the cross is uncertain. The page on [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html) on this site gives it to Dietisalvi. That page considers it a late work that shows the influence of Cimabue. Boskovits listed it among the Sienese crosses of the period. The attribution is indicated here with a question mark.
+The attribution of the cross is uncertain. The page on [Dietisalvi di Speme](/Content/Artists/XIII-c/Dietisalvi-di-Speme.html) on this site reports that Bellosi gave it to Dietisalvi, with a question mark. Bellosi considered it the last work of the painter, and he wrote that all critics have seen the influence of Cimabue in it. Boskovits listed it among the Sienese crosses of the period. The attribution is indicated here with a question mark.
 
 Boskovits noted that the Master's crosses are close to this cross and to the cross of San Gimignano. He found the link in the softer painting, closer to Duccio than to Cimabue. Garrison also cited the crosses of San Gimignano, Volterra and Grosseto. These crosses show the Sienese tradition in which the Master may have trained. They are, however, by different painters.
 

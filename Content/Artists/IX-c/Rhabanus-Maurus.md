@@ -362,13 +362,13 @@ The illustrated encyclopedia is thus a later work built on Hrabanus's text. It c
 
 ## Fulda and Montecassino
 
-The illustrated encyclopedia of Montecassino recalls an ancient link between two monasteries. Mariano Dell'Omo traces this link back to the founding of Fulda. Saint Boniface founded Fulda in 744 under the Rule of Saint Benedict. In 751 he reported the foundation to Pope Zacharias. He described a wild and lonely place in the midst of the peoples to whom he preached.
+The illustrated encyclopedia of Montecassino recalls an ancient link between two monasteries. Mariano Dell'Omo traces this link back to the founding of Fulda. Sturmi founded Fulda in 744 on the initiative of Saint Boniface, under the Rule of Saint Benedict. In 751 Boniface reported the foundation to Pope Zacharias. He described a wild and lonely place in the midst of the peoples to whom he preached.
 
 Before the monastery took shape, Boniface sent his disciple Sturmi to Italy. Sturmi was to learn the monastic way of life in the houses that kept it most faithfully. His biographer Eigil speaks of Rome and of monasteries in that land. A later Fulda writer, Rudolf, names only Montecassino. Sturmi stayed a year in Italy and then returned to Fulda.
 
 Montecassino held a special place in the eyes of northern monks. It was the house of Saint Benedict, whose life had been written by Gregory the Great. It had been refounded in the early eighth century with papal support. Pope Zacharias gave the monks a copy of the Rule believed to be in Benedict's own hand. English and Frankish monks came to visit it, among them Willibald, who stayed ten years.
 
-The link with Montecassino shaped the customs of Fulda. In 812 the monks of Fulda sent a petition to Charlemagne, the *Supplex Libellus*. They asked to keep the forms of prayer that their fathers had known. They recalled that their first abbot, Sturmi, had lived a year at Montecassino. He had fixed their food and clothing on its model, by the choice of Saint Boniface.
+The link with Montecassino shaped the customs of Fulda. In 812 the monks of Fulda sent a petition to Charlemagne, the *Supplex Libellus*. A later version, of 816 or 817, was addressed to Louis the Pious. They asked to keep the forms of prayer that their fathers had known. They recalled that their first abbot, Sturmi, had lived a year at Montecassino. He had fixed their food and clothing on its model, by the choice of Saint Boniface.
 
 The petition was aimed at Abbot Ratgar. The monks complained that he changed the customs of their founders. Their complaint led in the end to his removal. Dell'Omo notes that Hrabanus took part, quietly, in these events. He lived through the most delicate years of the life of Fulda as a monk.
 

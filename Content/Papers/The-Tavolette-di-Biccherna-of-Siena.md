@@ -412,7 +412,7 @@ The guide of 1911 lists the panel among the covers of the Archivio di Stato. Lis
 {: .catalogue-entry}
 
 <figure class="figure--right figure--right-400 figure--clear-right">
-  <img src="/Images/Biccherna/biccherna-15.jpg" data-zoom-src="/Images/Biccherna/biccherna-15-zoom.jpg" alt="Painted book cover with a Latin inscription and a man in a white cap writing at a counter beneath a small red canopy; the lower half bare wood" loading="lazy" decoding="async" />
+  <img src="/Images/Biccherna/biccherna-15.jpg" data-zoom-src="/Images/Biccherna/biccherna-15-zoom.jpg" alt="Painted book cover with a Latin inscription and a man in a dark cap at a counter beneath a small red canopy, one hand open over it and the other holding a long pale object like a bag; the lower half bare wood" loading="lazy" decoding="async" />
   <figcaption>Dietisalvi di Speme, Biccherna cover for January–June 1270, with the camarlingo Ranieri Pagliaresi, tempera on panel. Siena, Archivio di Stato, Museo delle Biccherne, no. 4. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_04,_dietisalvi_di_speme,_ranieri_pagliaresi_camarlingo,_gen-giu_1270,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 

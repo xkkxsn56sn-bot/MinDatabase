@@ -116,7 +116,7 @@ Tongues of red flame descend from the top of the arch and touch Hildegard's head
 
 Hildegard holds a wax tablet on her knees and writes on it with a stylus. Her feet rest on a small footstool. Volmar holds an open book or a set of tablets and leans towards her. The preface says that she wrote with the help of a monk and of a noble girl, whom she does not name. The image shows only the monk, who copied her words.
 
-The copy differs from the Eibingen copy, which the Abbey of St Hildegard shows on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/). Its colours are flatter, and the gold of the original is rendered as ochre. The painter of Singer's plate is not named in his book. The image therefore shows the miniature as it was seen in about 1913, through the eyes of a modern copyist.
+The copy differs from the Eibingen copy, which the Abbey of St Hildegard shows on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/). The colours of Singer's plate are flatter, and the gold of the original is rendered as ochre. The painter of Singer's plate is not named in his book. The image therefore shows the miniature as it was seen in about 1913, through the eyes of a modern copyist.
 
 Singer chose this image as the frontispiece of his essay of 1917. The version reproduced here is the coloured copy he published, not the lost original.
 
@@ -173,9 +173,9 @@ The roundels of the days of creation are painted in clear colours. The angel is 
 
 The figures are also more distinct. The figure on the ledge is pale and bends towards a white lily. The seated old man is red. The large figure at the bottom is gold, with gold rays behind him, and he rises from a disc of gold and blue that repeats the colours of the disc at the top.
 
-The copy was made by the nuns of Eibingen from the original, before it was lost. It is the only full colour record of the manuscript. It is also a modern work, painted in the 1920s and 1930s. Where the photograph and the copy differ, the photograph is the safer guide to the drawing, and the copy the only guide to the colour.
+The copy was made by the nuns of Eibingen from the original, before it was lost. It is the only complete colour record of the miniatures. It is also a modern work, painted in the 1920s and 1930s. Where the photograph and the copy differ, the photograph is the safer guide to the drawing, and the copy is the guide to the colour.
 
-The photograph and the Eibingen copy show the same page in two forms. The photograph records the original but not its colours. The Eibingen copy records the colours, but as a painter of the twentieth century saw them. Singer cited this miniature for its concentric circles, which he compared with the visual disturbances of migraine. Neither form allows a modern viewer to judge the original surface.
+The photograph and the Eibingen copy show the same page in two forms. The photograph records the original but not its colours. The Eibingen copy records the colours, but as a painter of the twentieth century saw them. Neither form allows a modern viewer to judge the original surface.
 
 The date of the codex matters for every argument based on its images. The editors of the critical edition cite a dating between 1160 and 1180. [Katherine Foxhall](/scholars.html#foxhall-katherine), a historian of medicine, gives about 1165. Sacks wrote «about 1180». Other scholars, following Lieselotte Saurma-Jeltsch, place the manuscript shortly after Hildegard's death in 1179. The *Scivias* had been finished in 1151, so the miniatures are at least fourteen years later than the text, and perhaps thirty.
 
