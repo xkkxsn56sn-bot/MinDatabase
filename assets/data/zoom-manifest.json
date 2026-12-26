@@ -2019,6 +2019,48 @@
       "sha256": "48636f2e7ca8496c2c2c329924e700f6aaccb0189bf8ad37373b83c172a76987"
     },
     {
+      "path": "Images/Anselmo/anselmo-17-zoom.jpg",
+      "width": 3000,
+      "height": 1255,
+      "bytes": 576617,
+      "sha256": "c02bb740521b1b7e0aa25782a103a47870fdf081dd1df5f3ad6718235e3ab006"
+    },
+    {
+      "path": "Images/Anselmo/anselmo-18-zoom.jpg",
+      "width": 2560,
+      "height": 1920,
+      "bytes": 1078838,
+      "sha256": "b13730da62695d52d4546625e5b657f80fc6f8369e49a5e2bb80deda44a98789"
+    },
+    {
+      "path": "Images/Anselmo/anselmo-19-zoom.jpg",
+      "width": 2816,
+      "height": 1584,
+      "bytes": 1080018,
+      "sha256": "0da9365558048c0e717967632474dee0827431678bc85b1c441f61e6cd5340c5"
+    },
+    {
+      "path": "Images/Anselmo/anselmo-20-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1627346,
+      "sha256": "823d38ae8931c7dbd053de50c1e6272d17ea11a62dac3ce4365364fa6b516989"
+    },
+    {
+      "path": "Images/Anselmo/anselmo-21-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 773981,
+      "sha256": "aaa557771c8d95fedf4241dec6f74e239d04b9c11438c112fa7f0d9dd9fada63"
+    },
+    {
+      "path": "Images/Anselmo/anselmo-23-zoom.jpg",
+      "width": 1034,
+      "height": 1757,
+      "bytes": 505978,
+      "sha256": "5ac4cca0512161644ba098d573e6fb44a7354b2043d97bc4a76981e81b0fb70a"
+    },
+    {
       "path": "Images/Arnolfo-di-Cambio/arnolfo-di-cambio-10-zoom.jpg",
       "width": 2352,
       "height": 3000,

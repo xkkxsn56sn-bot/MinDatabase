@@ -1,8 +1,8 @@
 ---
 layout: entry
 title: "Anselmus"
-subtitle: "Milanese sculptor who signed himself 'a second Daedalus' on the reliefs of the Porta Romana, carved in 1171 for the city rebuilt after its destruction by Frederick Barbarossa"
-dates: "Active in Milan in the third quarter of the twelfth century; witness to a will in 1166; Porta Romana, 1171"
+subtitle: "Name signed on a relief of the Porta Romana in Milan, the gate begun in 1171, with the words Dedalus alter, 'a second Daedalus'"
+dates: "Documented in Milan in 1166 and 1171"
 century: "XII"
 
 meta:
@@ -11,276 +11,311 @@ meta:
       - label: "Name"
         value: "Anselmus; Anselmo in Italian"
       - label: "Signature"
-        value: "HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER, on the cornice of the relief of Frate Jacopo"
+        value: "HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER, on the cornice above the soldiers of the Lombard League"
       - label: "Activity"
-        value: "Milan, third quarter of the twelfth century"
-      - label: "Main work"
-        value: "Reliefs of the Porta Romana, 1171, now in the Castello Sforzesco"
-      - label: "Collaborator"
-        value: "Girardus, who signed the relief of the Return of the Milanese"
+        value: "Milan: witness to a will in 1166 (Natoli); signature on the Porta Romana, 1171"
+      - label: "Signed work"
+        value: "Return of the soldiers of the Lombard League led by Frate Jacopo, 1171, now in the Castello Sforzesco, inv. 767"
+      - label: "Other name on the gate"
+        value: "Girardus, who signed the Return of the Milanese"
       - label: "Patrons"
-        value: "The consuls of the commune of Milan"
+        value: "The consuls of Milan, named on the slab of the gate"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Known from his signature on one relief of the Porta Romana and, according to Natoli (2020), from a will of 1166 in which he appears as a witness with Girardus"
-      - "Not to be confused with Anselmo da Campione, active at Modena in the later twelfth century"
-      - "Two reliefs are given to him in the regional catalogue: Frate Jacopo leading the troops of the League, and Saint Ambrose driving out the Arians"
-      - "The Return of the Milanese is signed by Girardus, not by Anselmus"
-      - "Nothing is known of his birth, family or training"
+      - "Known from one signature and, according to Natoli, from a will of 1166 in which he and Girardus are witnesses"
+      - "Not to be confused with Anselmo da Campione, as the Dizionario Biografico degli Italiani points out"
+      - "The Enciclopedia dell'Arte Medievale thinks that Anselmus and Girardus were perhaps builders of the gate and not necessarily sculptors"
+      - "No source used here gives his birth, family, training or death"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "1162"
-        value: "Frederick Barbarossa takes Milan and orders its destruction"
+        value: "Frederick Barbarossa destroys Milan"
       - label: "1166"
-        value: "Anselmus and Girardus witnesses to a will (Natoli 2020)"
+        value: "Anselmus and Girardus are witnesses to a will (Natoli)"
       - label: "27 April 1167"
-        value: "The Milanese return to their city, as recorded on the slab of the consuls"
+        value: "The Milanese return to their city, according to the slab of the consuls"
       - label: "March 1171"
-        value: "Work begins on the towers and gates of the new walls, including the Porta Romana"
-      - label: "1174"
-        value: "Possible reworking of the pulpit of Sant'Ambrogio under Archbishop Galdino della Sala (Natoli 2020)"
+        value: "Work begins on the towers and gates, according to the same slab"
       - label: "1793"
-        value: "The Porta Romana is demolished; the reliefs pass to the Calvi house in Corso di Porta Romana"
+        value: "The gate is demolished; the reliefs are later built into the Calvi house"
       - label: "1867"
-        value: "The slab of the consuls is deposited with the city"
+        value: "The slab enters the museum on deposit"
       - label: "1895"
-        value: "The Comune di Milano buys the reliefs from the Rusconi collection; today in the Castello Sforzesco"
+        value: "The city buys the reliefs from Paolo Rusconi"
 
   - title: "KEY WORKS"
     list:
-      - "Anselmus, Frate Jacopo leads the troops of the Lombard League to Milan, signed, 1171 - Milan, Castello Sforzesco, inv. 767"
-      - "Anselmus, Saint Ambrose driving out the Arians, 1171 - Milan, Castello Sforzesco, inv. 770"
-      - "Girardus, the Return of the Milanese, signed, 1171 - Milan, Castello Sforzesco, inv. 769 (comparison)"
-      - "Girardus de Mastegnianega, slab of the consuls, signed, 1171 - Milan, Castello Sforzesco, inv. 772 (comparison)"
+      - "Anselmus, Return of the soldiers of the League with Frate Jacopo, signed, 1171 - Milan, Castello Sforzesco, inv. 767"
+      - "Saint Ambrose driving out the Arians, 1171 - Milan, Castello Sforzesco, inv. 770; Anselmus in the regional catalogue, anonymous for Natoli"
+      - "Girardus, Return of the Milanese, signed, 1171 - Milan, Castello Sforzesco, inv. 769"
+      - "Girardus de Mastegnianega, slab of the consuls, signed, 1171 - Milan, Castello Sforzesco, inv. 772"
+      - "Circle of Girardus, male figure with a dragon, called Barbarossa, 1171 - Milan, Castello Sforzesco, inv. 766"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Relief of the Agape or Last Supper on the pulpit of Sant'Ambrogio: proposed tentatively by Natoli (2020)"
-      - "Capital with the Childhood of Christ at Como: proposed by Natoli (2020)"
-      - "The Return of the Milanese: rejected; signed by Girardus"
+      - "Relief of the Last Supper or Agape, pulpit of Sant'Ambrogio: given to Anselmus 'albeit doubtfully' by Natoli; dated about 1110-1120 in the Enciclopedia dell'Arte Medievale"
+      - "Capital with the Childhood of Christ, Como, Pinacoteca Civica: 'perhaps' by Anselmus (Natoli)"
+      - "Some capitals from Santa Radegonda, Milan, Castello Sforzesco: possibly by Girardus (Natoli)"
       - "Identity with Anselmo da Campione: rejected"
-      - "A provenance from Alzate, based on an old reading 'de Ale' of the signature: rejected; the cornice reads 'Dedalus alter'"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Short, frontal figures in a dense row, with large heads and deep-cut pleats"
-      - "Narrative in a single register, read like a procession, with inscriptions on the frieze and the cornice"
-      - "Close to the Milanese sculpture of the later twelfth century, including the pulpit of Sant'Ambrogio"
-      - "Girardus, beside him, places his figures in arcades and gives them more movement"
+      - "The Enciclopedia dell'Arte Medievale calls Anselmus 'schematic' and Girardus 'lively and varied'"
+      - "It sees late antique friezes on arches as the models of the two sculptors"
+      - "Figures on one plane, side by side, under a frieze and a cornice with inscriptions"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The consuls of the commune of Milan, named on the slab of 1171"
-      - "The new walls of Milan, begun in March 1171 after the return of 1167"
-      - "The Lombard League, whose troops appear in the relief of Frate Jacopo"
-      - "The basilica of Sant'Ambrogio, if Natoli's proposal is accepted"
+      - "The Porta Romana, a gate with two arches; the reliefs crowned its piers"
+      - "Ten consuls named on the slab as those who had the work made"
+      - "Guilielmus Burrus and Prevede Marcellinus, overseers of the work according to Forcella and Romussi"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The first cycle of civic history carved in Milan"
-      - "The image of Ambrose driving out the heretics, ancestor of the scourge-bearing patron of the Visconti"
-      - "Related pages on the site: Saint Ambrose, Anselmo da Campione"
+      - "Studied and illustrated by Giulini, Forcella and Romussi"
+      - "The scourge of Ambrose, held in the relief, returns on the coins of Milan under Bernabò and Galeazzo II Visconti (Limido)"
+      - "Related pages on the site: Saint Ambrose, Basilica of Sant'Ambrogio, Anselmo da Campione"
 
 scholars:
+  - title: "Binaghi Olivari, Maria Teresa"
+    url: "/scholars.html#binaghi-olivari-maria-teresa"
   - title: "Hülsen-Esch, Andrea von"
     url: "/scholars.html#hulsen-esch-andrea-von"
   - title: "Natoli, Barbara"
     url: "/scholars.html#natoli-barbara"
+  - title: "Romanini, Angiola Maria"
+    url: "/scholars.html#romanini-angiola-maria"
 ---
 
-## The Names on the Gate
+## Introduction
 
-*Anselmus* is one of the few Milanese sculptors of the twelfth century known by name. He signed one of the reliefs of the Porta Romana, the southern gate of the walls that Milan raised in 1171, four years after its citizens had returned to the city destroyed by Frederick Barbarossa<a href="/endnotes.html#fn-barbarossa" class="footnote"><sup>1</sup></a>.
+*Anselmus* is a name carved on the Porta Romana of Milan, the gate that the city began in 1171, four years after its people had come back from the exile imposed by Frederick Barbarossa<a href="/endnotes.html#fn-barbarossa" class="footnote"><sup>1</sup></a>. He signed the relief with the soldiers of the Lombard League and called himself a second Daedalus. A second name, Girardus, stands on the relief with the return of the Milanese.
 
-His signature runs along the cornice above the relief of Frate Jacopo leading the troops of the Lombard League: HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER, "Anselmus, a second Daedalus, formed this work". The comparison with the mythical craftsman of antiquity was a common way of praising an artist's skill in medieval inscriptions.
+The gate was pulled down in 1793, but three of its reliefs, a slab with inscriptions and a carved figure survive in the Castello Sforzesco. This page follows the stones one by one: what can be seen, what is written on them, and what scholars have made of them. They do not agree on who carved the unsigned pieces, or on whether the two men were sculptors at all.
 
-A second sculptor signed beside him. On the relief of the Return of the Milanese, the frieze carries the words ISTUD SCULPSIT OPUS GIRARDUS POLLICE DOCTO, "Girardus carved this work with a learned thumb". The two signatures make the Porta Romana one of the rare monuments of the period on which two sculptors can be named.
+## The signature and the documents
 
-A third name appears on the slab of the consuls that recorded the building of the walls: GIRARDUS DE MASTEGNIANEGA FECIT HOC OPUS, carved on its left flank. Whether this Girardus is the sculptor of the Return, as has often been assumed, cannot be proved from the inscriptions alone.
+The signature runs along the cornice above the soldiers: HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER, "Anselmus, a second Daedalus, formed this work". The last word is abbreviated on the stone, and Giulini, Forcella and Romussi print it as "ale".
 
-For a long time the signatures were the only evidence. Barbara Natoli, in a study published in *Arte Lombarda* in 2020, has added a document: a will of 1166 in which Anselmus and Girardus appear together as witnesses. The document places the two men in Milan before the Porta Romana, and, according to Natoli, connects Anselmus with the building site of Sant'Ambrogio.
+A will of 1166 names Anselmus and Girardus together as witnesses. It was brought into the discussion by [Barbara Natoli](/scholars.html#natoli-barbara) in 2020. In her view it shows that Anselmus, at least, was present at the building yard of [Sant'Ambrogio](/Content/Churches/Basilica-Sant-Ambrogio-Milano.html).
 
-The signatures must be read carefully. The signature on the Return of the Milanese belongs to Girardus, not to Anselmus, and neither sculptor appears among the consuls named on the commemorative slab; only Girardus de Mastegnianega is named on its flank, as its maker.
+The author of the Porta Romana must not be confused with [Anselmo da Campione](/Content/Artists/XII-c/Anselmo-da-Campione.html). Augusta Bubani makes the distinction in the *Dizionario Biografico degli Italiani*, where she reads the signature as "Anselmus Dedalus alter".
 
-Anselmus of the Porta Romana must be kept distinct from [Anselmo da Campione](/Content/Artists/XII-c/Anselmo-da-Campione.html), the master of the Campionese family who worked at Modena cathedral in the later twelfth century. The two share only a name; their works, places and styles are different.
-
-Beyond his signature, his reliefs and Natoli's will, nothing is known of Anselmus: neither his birth nor his family, his training or his death. An old reading of the signature as "Anselmus de Ale", which made him a native of Alzate, has been abandoned; the cornice reads *Dedalus alter*.
+Were the two men sculptors? Vincenzo Forcella thought so, and saw two different hands. The *Enciclopedia dell'Arte Medievale* also distinguishes two sculptors, but adds that Girardus and Anselmus, known from the inscriptions, were perhaps builders of the gate and not necessarily the carvers. It refers to studies by [Maria Teresa Binaghi Olivari](/scholars.html#binaghi-olivari-maria-teresa) (1972), Renzo Grandi (1988), [Angiola Maria Romanini](/scholars.html#romanini-angiola-maria) (1989), Anna Segagni Malacart (1989), Maria Teresa Fiorio (1993) and Graziano Alfredo Vergani (1993).
 
 ## The Porta Romana
 
 <figure>
-  <img src="/Images/Anselmo/anselmo-07.jpg" data-zoom-src="/Images/Anselmo/anselmo-07-zoom.jpg" alt="Engraving of a narrow street leading to a tall gate tower with a pitched roof. A Gothic tabernacle with statues is set high in the wall of the tower, above a barred window; below, a wide round arch of large stones opens onto a second arch and a view of buildings beyond.">
-  <figcaption>The medieval Porta Romana of Milan before its demolition, engraving. Image: <a href="https://commons.wikimedia.org/wiki/File:Milano_Porta_Romana_medioevale.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Anselmo/anselmo-07.jpg" data-zoom-src="/Images/Anselmo/anselmo-07-zoom.jpg" alt="Engraving of a street in shadow leading to a gate tower with a low pitched roof. High on the tower is a Gothic tabernacle with small statues above a barred window. Below, a wide round arch of large stones opens onto a second arch and houses beyond; the top of another, closed arch shows in the shadow at the left.">
+  <figcaption>The medieval Porta Romana of Milan before its demolition, engraving. A plate in the 1855 edition of Giulini shows the same view. Image: <a href="https://commons.wikimedia.org/wiki/File:Milano_Porta_Romana_medioevale.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-In 1162 Frederick Barbarossa took Milan after a long siege and ordered its destruction. The inhabitants were dispersed among villages outside the city. In 1167, with the support of the cities of the newly formed Lombard League, they returned and began to rebuild.
+Barbarossa had Milan destroyed in 1162. The slab from the gate gives the two dates that followed. On 27 April 1167 the Milanese entered their city again, and in March 1171 the work of the towers and gates began.
 
-The new walls were begun in March 1171. Their gates were the monumental entrances of the city, and the Porta Romana, on the road to Lodi and Rome, received a programme of sculpture that told the story of the destruction and the return.
+The Porta Romana had two arches. Giorgio Giulini, writing in the eighteenth century, found the right-hand arch open for those entering the city and the left-hand one closed by a later building. The slab of the consuls was set between the two.
 
-The reliefs decorated the imposts of the arches, the blocks at the springing of the vaults, so that they ran along the top of the piers at the height of the passer-by's gaze. Natoli counts four scenes in high relief on the gate; three survive, together with the commemorative slab.
+The reliefs crowned the piers of the arches, like large capitals carved on several sides. Forcella describes their order. On the central pier and the pier of the left arch stood the soldiers of the League and the return of the people. On the right pier, on three sides, stood Ambrose driving out the Arians.
 
-The engraving reproduced here shows the gate in its later form, with a fourteenth-century tabernacle of statues set into the tower. The medieval structure survived until 1793, when the gate was demolished.
-
-The reliefs were then built into the house of the Calvi family at no. 54 Corso di Porta Romana. They later passed into the collection of Paolo Rusconi, from whom the Comune di Milano bought them in 1895. Today they are in the Museo d'Arte Antica of the Castello Sforzesco, inventory numbers 767 to 772.
-
-The slab of the consuls followed a different route: it was deposited with the city in 1867 from the same Calvi house. A note in the *Bollettino della Consulta* of 1895, recorded in the regional catalogue, raises the possibility of a modern replica.
-
-The regional catalogue identifies the stone of the reliefs as a sedimentary rock of the Sirone formation, the "Flysch di Bergamo". All the pieces were cleaned and maintained in 2017 and 2018.
-
-The gate is the first monument in Milan to carry a narrative of the city's recent history in sculpture. It was conceived as a fortification and as a memorial, and its reliefs were meant to be read by every citizen who passed under its arches.
-
-## The Slab of the Consuls
-
-The slab of the consuls is the documentary key to the Porta Romana. Its text records two dates: the return of the Milanese to their city and the beginning of the walls.
-
-The first sentence reads: in the year of the Lord's incarnation 1167, on Thursday, the fifth day before the kalends of May, the Milanese entered the city. The fifth day before the kalends of May is 27 April, which in 1167 fell on a Thursday.
-
-The second sentence states that in March 1171 "this work of towers and gates" was begun. It then names the consuls of the republic who were in office and had the work made: Passaguadus de Setara, Ardericus de la Turre, Pinamonte de Vimercato, Obertus de Orto, Malconventus Cotta, Arnaldus de Mariola, Adobadus Butraffus, Malagallia de Alliate, Malfilliocius de Ermenulfis and Rogerius Marcellinus.
-
-The text ends with the words IPSIMET OPUS DE LA CLUSA FIERI FECERUNT: the same consuls also had the work of the *clusa*, the sluice or barrier on the waterways, carried out.
-
-The signature on the left flank, GIRARDUS DE MASTEGNIANEGA FECIT HOC OPUS, names the maker of the slab, or of the work it records. The right flank carries two more names, Guilielmus Burrus and Prevede Marcellinus, whose role is not stated.
-
-The slab confirms that the gate was a communal work, commissioned by the consuls as magistrates of the city. It names no bishop and no emperor, only the ten consuls of 1171.
-
-The text above follows the stone and the regional catalogue of Lombardy. The names listed are those of the consuls; the sculptors of the reliefs are not among them.
-
-The dates of the slab also date the reliefs. The return of 1167 is the subject of Girardus's relief, and the walls of 1171 are the setting for which both sculptors worked.
-
-## Girardus: The Return of the Milanese
+According to Natoli the gate had four scenes in high relief. Three survive: the return of the soldiers, the return of the Milanese and the expulsion of the Arians. The fourth, a diplomatic mission to Constantinople, is lost, and its author is unknown.
 
 <figure>
-  <img src="/Images/Anselmo/anselmo-14.jpg" data-zoom-src="/Images/Anselmo/anselmo-14-zoom.jpg" alt="Photograph of a carved stone frieze with an inscription along the top. Under three arches decorated with large scrolls, small figures move to the right: at the left a cleric holding a long processional cross with a banner streaming behind it, followed by a figure with a cross; in the centre a woman with a bundle, a rider on a horse and a child; at the right a woman with a staff, a child and a man leading an animal.">
-  <figcaption>Girardus, the Return of the Milanese, relief from the Porta Romana, signed, 1171, stone, 48 × 181 × 85 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 769. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_119.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Anselmo/anselmo-23.jpg" data-zoom-src="/Images/Anselmo/anselmo-23-zoom.jpg" alt="Page with wood engravings of four carved friezes, one above the other, each under a heavy cornice. From the top: six walking figures, among them a man with an axe, a woman with a child and a man with a pig; a bishop with a cross-bearer behind a row of people carrying their goods; armed men walking to the right behind a man with a banner, towards a gate; a rider on a lion, a kneeling figure and a horseman beside two gates with soldiers.">
+  <figcaption>The reliefs of the Porta Romana, wood engraving from <em>L'Illustrazione Italiana</em>, May 1876. The two upper friezes show the Ambrose relief, with one side that the photographs on this page do not show. Image: <a href="https://commons.wikimedia.org/wiki/File:Per_il_centenario_di_Legnano._Bassorilievi_dell%E2%80%99antica_Porta_Romana_a_Milano_(xilografia).jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The Return of the Milanese is signed by Girardus, not by Anselmus, and it is the necessary comparison for understanding Anselmus's work. It shows the citizens coming back to Milan on 27 April 1167.
+After the demolition of 1793 the reliefs were built into the Calvi house, at no. 54 Corso di Porta Romana. The original slab went to the archaeological museum, and Forcella records that a copy in white marble was set into the house in its place. The city bought the reliefs from Paolo Rusconi in 1895.
 
-The inscription along the top of the frieze begins REDDENTES GRATES CHRISTO SUBEAMUS IN URBEM, "giving thanks to Christ, let us enter the city", and includes the signature of Girardus in the middle of the verses.
-
-The procession is led by a cleric with a long processional cross and a banner, followed by a second figure with a cross. Behind them come men, women and children, on foot and on horseback, carrying bundles and leading animals. The regional catalogue counts nine figures after the two clerics, some accompanied by dogs.
-
-Girardus sets the scene under three arcades crowned by large scrolls. The figures are grouped within them in twos and threes, overlapping and turning towards one another, with a sense of movement and depth.
-
-Natoli identifies many of the figures and suggests that the scene is set near the columns of San Lorenzo and the Porta Ticinese, where the returning citizens would have entered the city.
-
-The relief was long given to Anselmus.
-
-The comparison with Anselmus is instructive. Where Girardus groups his figures in an architectural frame and varies their poses, Anselmus aligns his in a continuous row, side by side, in a single plane.
-
-The two reliefs were made for the same gate, in the same years, by two sculptors who had known each other since at least 1166. Their differences are differences of temperament and training within a single workshop.
-
-## Anselmus: Frate Jacopo and the Troops of the League
+The museum inventory of 1910 gives the Porta Romana seven numbers, from 766 to 772. The regional catalogue has records for five of them: 766, 767, 769, 770 and 772. It identifies the stone of the soldiers and of the Ambrose relief as that of the Sirone formation, called Flysch di Bergamo. The pieces were last cleaned in 2018.
 
 <figure>
-  <img src="/Images/Anselmo/anselmo-15.jpg" data-zoom-src="/Images/Anselmo/anselmo-15-zoom.jpg" alt="Photograph, taken at an angle, of a carved stone frieze under a moulded cornice inscribed HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER. At the left a figure walks out of an arch carrying a sword; a line of six soldiers with conical helmets, swords and shields follows, then two bearded knights in mail; at the right a man holds a banner on a pole topped by a cross, before a crenellated gate with two arches. Short inscriptions run above the figures. Below the frieze, set into the pedestal, part of the slab of the consuls is visible.">
-  <figcaption>Anselmus, Frate Jacopo leads the troops of the Lombard League to Milan, relief from the Porta Romana, signed, 1171, stone, 72 × 201 × 131 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 767. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_Museo_d%27arte_antica_(Milan)_42.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Anselmo/anselmo-22.jpg" alt="Black and white photograph of a museum room with a vaulted ceiling. A tall rough pillar carries a carved frieze with soldiers and a gate under a broken cornice, and an inscribed slab is fixed to its side. A second pillar with a relief stands behind it, and a bell stands on a block at the left.">
+  <figcaption>The reliefs and the slab of the Porta Romana in the Castello Sforzesco, photographed in 1961. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_-_BEIC_6361999.jpg">Paolo Monti</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The relief signed by Anselmus shows the troops of the Lombard League marching towards Milan. It is the companion of the Return of the Milanese: the citizens come home, and the allied soldiers who made the return possible accompany them.
+## Works from the gate
 
-The signature runs along the moulded cornice above the frieze: HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER. It is carved in large letters, clearly visible, at the head of the relief.
-
-The procession moves from left to right. A figure steps out of an arch at the left, followed by six foot soldiers in conical helmets with long swords and shields, then by two bearded knights in mail. At the right a man holds a banner on a pole topped by a cross, before a crenellated gate with two arches that stands for the city.
-
-The man with the banner is Frate Jacopo, the friar who, according to the tradition recorded in the inscriptions, led the allied troops. The regional catalogue describes the banner as red with a silver forked cross.
-
-Short inscriptions run above the figures along the frieze, naming the participants. They are worn and partly illegible.
-
-The figures are compact and frontal, with large heads, round eyes and short legs. Their swords and shields are set diagonally across their bodies in a repeated rhythm, so that the row of soldiers forms a regular pattern across the surface.
-
-The armour is carefully rendered: the helmets with nasals, the mail of the two knights, the long kite shields. The relief is a document of the equipment of a twelfth-century Italian army, and was studied as such by Isabella Siede in the catalogue *Die Staufer und Italien* (2010).
-
-The composition is simple: a single file of figures, a gate at the end, inscriptions above. Its clarity suited a relief meant to be read by passers-by under the arch of a city gate.
-
-## Anselmus: Saint Ambrose Drives Out the Arians
+### The soldiers of the League and Frate Jacopo
 
 <figure>
-  <img src="/Images/Anselmo/anselmo-16.jpg" data-zoom-src="/Images/Anselmo/anselmo-16-zoom.jpg" alt="Photograph, taken at an angle, of a carved stone frieze under a moulded cornice inscribed AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. At the left a bishop in a low mitre reaches out towards a figure holding a staff topped by a cross; to the right a long row of men, women and children in pleated tunics, some with bundles and baskets, stand side by side facing the viewer. Spaced letters run along the upper edge of the frieze.">
-  <figcaption>Anselmus, Saint Ambrose driving out the Arians, relief from the Porta Romana, 1171, stone, 71 × 202 × 96 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 770. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_117.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Anselmo/anselmo-15.jpg" data-zoom-src="/Images/Anselmo/anselmo-15-zoom.jpg" alt="Carved stone frieze seen at an angle, under a cornice inscribed HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER, the last word abbreviated. Seven foot soldiers walk to the right with weapons and shields, the last stepping out of an arch at the left; ahead of them go two bearded men in mail and, in front, a bareheaded man with a banner on a pole topped by a cross. He reaches a crenellated gate with two arches. Part of an inscribed slab shows below.">
+  <figcaption>Anselmus, return of the soldiers of the Lombard League led by Frate Jacopo, from the Porta Romana, signed, 1171, stone, 72 × 201 × 131 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 767. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_Museo_d%27arte_antica_(Milan)_42.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The third surviving relief, given to Anselmus in the regional catalogue, shows [Saint Ambrose](/Content/Saints/Saint-Ambrose.html) driving the Arians out of Milan. It decorated an impost of the gate and runs from the side of the block onto its front.
+A column of men walks to the right and enters Milan. At its head goes a bareheaded man in a long robe. He carries a pole topped by a cross, with a banner whose cloth divides into three. He has already reached the gate. Two bearded men in mail with long shields follow him, then seven foot soldiers with shields and weapons. The last of them is still stepping out of an arch at the left, where the pikes of others can be seen.
 
-Ambrose stands at the left in pontifical vestments and mitre, preceded by a cross-bearer. According to the regional catalogue, he strikes with a whip the last of a procession of eighteen men, women and children who leave the city.
+The names are cut beside the figures. MEDIOLANENSES, "the Milanese", stands above the two men in mail, FRATE IACOBO beside the man with the banner, and MEDIOLANUM on the gate. Two lines of verse run along the frieze:
 
-Two inscriptions identify the scene. On the upper edge of the frieze, in spaced letters, is S(AN)C(TU)S AMBROSIUS E ARRIANI, "Saint Ambrose [drives out] the Arians". On the cornice above, in larger letters, is AMBROSIUS CELEBS IUDEIS ABSTULIT EDES, "Ambrose the celibate took their temples from the Jews".
+> FACTUM DECLARAT AMICOS / DANS DEUS AUT TOLLENS REDDENS ESTO BENEDICTUS
+>
+> PSALLIMUS ECCE TIBI NOSTRA DEUS URBE RECEPTA
 
-The two inscriptions refer to two different traditions about the bishop. The first recalls his conflict with the Arian court of Justina and Valentinian II in 385–386; the second, a claim that Ambrose deprived the Jews of their places of worship. The second is sometimes linked to the burning of the synagogue at Callinicum in 388, which Ambrose did not order: he opposed the emperor's order that it be rebuilt.
+"The deed shows who our friends are. God, whether you give, take away or give back, be blessed. See, we sing psalms to you, O God, now that our city is regained." Giulini read the first word as *actum*.
 
-In the Milan of 1171, the scene had a meaning beyond the fourth century. The patron saint of the city drives its enemies out of the gate, at the moment when the commune was defending its liberty against the emperor. The heretics of Ambrose's time could stand for the enemies of the present.
+The inscription gives only the friar's name. His part as leader of the return is an inference of Giulini and Forcella from his place in the relief. His order is disputed as well. Giulini thought that he was one of the Umiliati and not a Templar, because he is unarmed. Angelo Fumagalli, cited by Carlo Romussi, connected him with the hospital of the Crociferi.
 
-The figures are lined up in a single row, frontal and closely packed, with pleated tunics falling to the knees. Some carry bundles and baskets, as if leaving with their possessions. The repetition of almost identical figures turns the expulsion into a collective event.
-
-The relief is the earliest surviving image of Ambrose as a militant bishop who drives out the enemies of his city. Two centuries later, after the battle of Parabiago in 1339, the scourge became his standard attribute on Visconti coins and images.
-
-The relief belongs to the decoration of the gate built after 1167, and its date follows from the inscriptions on the gate rather than from style. Its image of Ambrose with the scourge is the bishop of the city's legend, not a portrait of the historical Ambrose.
-
-## Anselmus and Milanese Sculpture
+The regional catalogue describes the banner in heraldic terms, as red with a forked cross of silver. It puts the colours in brackets, because they are not on the stone.
 
 <figure>
-  <img src="/Images/Anselmo/anselmo-12.jpg" data-zoom-src="/Images/Anselmo/anselmo-12-zoom.jpg" alt="A long stone relief mounted on a wooden wall. At the left two men carry on a pole a gabled shrine containing an image of the Virgin and Child, with the word IDEA inscribed below; behind them follow a cross-bearer, a cleric with a book, a bishop in mitre with a crosier raising his hand in blessing, and four men in long robes, one bearded.">
-  <figcaption>Procession of the icon of the Virgin "Idea", relief from Santa Maria Beltrade, twelfth century, stone. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_Museo_d%27arte_antica_(Milan)_44.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Anselmo/anselmo-17.jpg" data-zoom-src="/Images/Anselmo/anselmo-17-zoom.jpg" alt="Carved stone frieze. At the left, under arches that end in scrolls, a man rides a lion that turns to bite his hand, a hooded figure bends towards the head of a horse, and a rider sits on the horse with one hand raised. After a joint in the stone come a crenellated gate, two soldiers in conical helmets, a second gate and three more soldiers. Letters run along the upper edge, and a plain cornice covers the right-hand part.">
+  <figcaption>The group with the verse FATA VETANT, and the soldiers of Cremona and Brescia, from the Porta Romana, 1171, stone. Milan, Castello Sforzesco, Museo d'Arte Antica. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_118.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The reliefs of the Porta Romana belong to a group of Milanese sculptures of the later twelfth century. The procession of the icon "Idea" from the church of Santa Maria Beltrade, also in the Castello Sforzesco, shows the same short figures in a row and the same use of inscriptions.
+The frieze goes on round the corner with the allied cities. BERGAMUM was read there by Giulini and Forcella. On the next side are two gates, marked CREMONA and BRIXIA (Brescia), with two soldiers beside the first and three beside the second. Above them is a verse in praise of the allies: HII MEDIOLANO LAPSO DUM FORTE RESURGIT / SUPPOSUERE [MANUS], "These put their hands under fallen Milan while it rises again". The last word is lost; Forcella and Romussi supply it.
 
-The Idea relief represents the procession of the Purification, in which the clergy of Milan carried an image of the Virgin and Child, called "Idea", through the city. The bishop, the cross-bearer and the clerics walk in file, as the citizens do on the Porta Romana.
+To the left of Cremona is a stranger scene. A man rides a lion that turns and bites his hand. A hooded figure bends in front of a horse, and its rider raises one hand. The verse above says FATA VETANT ULTRA PROCEDERE STABIMUS ERGO, "The fates forbid us to go further, so we shall stop here". Giulini and Romussi saw in it the exile of the Milanese.
+
+The place of this scene is not settled. Giulini and Forcella describe it on the same side of the pier as Cremona and Brescia. The regional catalogue transcribes its verse in the record of Girardus's relief. In the photograph a joint separates it from the gate of Cremona, and its arches end in scrolls like those of Girardus.
+
+### Saint Ambrose drives out the Arians
 
 <figure>
-  <img src="/Images/Anselmo/anselmo-13.jpg" data-zoom-src="/Images/Anselmo/anselmo-13-zoom.jpg" alt="A marble pulpit in a dim Romanesque church, raised on a portico of arches carried by columns with carved capitals, its arches decorated with interlace, animals and figures. On the upper chest of smooth slabs an inscription begins GUILIELMUS DE POMO SUPERSTES. Through the columns a carved sarcophagus with standing figures is visible.">
-  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo, 1196–1201, above the late Roman "sarcophagus of Stilicho". Milan, Sant'Ambrogio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Anselmo/anselmo-16.jpg" data-zoom-src="/Images/Anselmo/anselmo-16-zoom.jpg" alt="Carved stone frieze seen at an angle, under a cornice inscribed AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. At the left a bishop in a low mitre stretches out his arm, the broken end of a scourge in his hand and its thongs behind the head of the nearest figure, beside a man with a cross on a pole. In front of them a long row of people in pleated tunics walks to the right, carrying a flask, a cup, a sack and chests.">
+  <figcaption>Saint Ambrose driving out the Arians, from the Porta Romana, 1171, stone, 71 × 202 × 96 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 770. Attributed to Anselmus in the regional catalogue. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_117.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The pulpit of Sant'Ambrogio is the other point of comparison. According to the regional catalogue, it was rebuilt after the collapse of the earlier pulpit in 1196 by Guglielmo da Pomo, whose inscription records the work; it was finished by 1201. The rebuilding reused carved parts of the older pulpit and other marbles of the basilica.
+[Saint Ambrose](/Content/Saints/Saint-Ambrose.html) stands at the left end in mitre and vestments, with a cross-bearer. He stretches out his arm to strike. The shaft of the scourge is broken, but its thongs can still be seen behind the head of the man nearest to him, the last in a line of people leaving the city.
 
-Natoli proposes, tentatively, to attribute to Anselmus the relief known as the Last Supper or Agape on the pulpit. She reads its subject as the *Prandium in festivitate sancti Satyri*, the meal for the feast of Saint Satyrus, Ambrose's brother, and suggests that it was inserted in a reworking of the pulpit ordered by Archbishop Galdino della Sala in 1174.
+The regional catalogue counts eighteen of them, men, women and children, spread over the sides of the block. They walk to the right with their goods: a flask, a cup, a sack on a shoulder, chests on heads. One woman has a long plait. The side shown in the engraving of 1876 adds a man with an axe, a woman with a child in her arms and a man with a pig.
 
-Her argument rests on the will of 1166, which places Anselmus among the men working at Sant'Ambrogio, and on stylistic comparison. Natoli also proposes for Anselmus a capital with the Childhood of Christ at Como, and for Girardus some capitals from the monastery of Santa Radegonda in Milan.
+<figure>
+  <img src="/Images/Anselmo/anselmo-19.jpg" data-zoom-src="/Images/Anselmo/anselmo-19-zoom.jpg" alt="The same carved frieze seen almost from the front, on a rough grey pillar. A bishop and a cross-bearer stand at the left end. Thirteen people walk away from them to the right, several with vessels in their hands, one with a sack on the shoulder and two with chests on their heads; a woman near the right end has a long plait down her back.">
+  <figcaption>Saint Ambrose driving out the Arians, the front of the block. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 770. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_Museo_d%27arte_antica_(Milan)_14.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-These proposals are recent and have not yet been tested by other scholars. They suggest, however, that Anselmus was not a sculptor of a single commission but a member of the workshops active in Milan in the years of the reconstruction.
+Two inscriptions explain the scene. On the frieze the letters are widely spaced: SANCTUS AMBROSIUS and ARRIANI, the saint and the Arians. On the cornice is AMBROSIUS CELEBS IUDEIS ABSTULIT EDES, "Ambrose the celibate took their buildings from the Jews".
 
-Older literature often spoke of a "decline" of Milanese sculpture in the later twelfth century, measuring the Porta Romana against the classicising sculpture of [Wiligelmo](/Content/Artists/XI-c/Wiligelmo.html) at Modena or of the Campionese masters. The comparison misses the purpose of the reliefs, which were made to be read quickly, in public, as civic history.
+Giulini pointed out that the event is not historical. He and Romussi explained the word *celebs* by a quarrel nearer in time, that over married priests in Milan, some of whom claimed that Ambrose had allowed them to marry. Segagni Malacart saw a second meaning: by defeating the Arians, the patron of the city also defeats the heretics who supported Barbarossa (cited in the *Enciclopedia dell'Arte Medievale*).
 
-Anselmus's style is direct and legible: figures aligned like letters in a line, inscriptions above and below, gestures reduced to the essential. The regional catalogue and the studies of Andrea von Hülsen-Esch (*Romanische Skulptur in Oberitalien*, 1994) and of Graziano Alfredo Vergani (1993) remain the basis for the study of the gate.
+The relief is not signed. The regional catalogue gives it to Anselmus, while Natoli gives it to an anonymous sculptor. Forcella thought it hard to say which of the two sculptors made the unsigned pieces.
 
-## The Fortune of the Reliefs
+### Girardus: the return of the Milanese
 
-The Porta Romana reliefs are among the earliest examples in Italy of sculpture with a historical and civic subject. They do not represent saints or biblical stories alone, but events the citizens had lived through: the return to the city, the march of the allies, the protection of the patron saint.
+<figure>
+  <img src="/Images/Anselmo/anselmo-14.jpg" data-zoom-src="/Images/Anselmo/anselmo-14-zoom.jpg" alt="Carved stone frieze with letters along the upper edge. Under a row of arches that end in paired scrolls, figures move to the left. In front goes a tonsured cleric with a long processional cross and a streaming banner, then a second cleric with a cross. Behind them come a veiled woman with a box, a man on horseback, a child, a veiled woman holding a long leafy stem, a young man, and a man in a cap with an animal.">
+  <figcaption>Girardus, return of the Milanese, from the Porta Romana, signed, 1171, stone, height 48 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 769. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_119.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Their message was political. The commune, not the bishop or the emperor, commissioned the gate, and the consuls named themselves on its slab. The reliefs celebrated the alliance of the Lombard cities and the rebirth of Milan against the empire.
+Here the people of Milan come home. They move to the left, under a row of arches that end in scrolls. A cleric leads them with a long processional cross and a streaming banner, and a second cleric carries a smaller cross. Women, children, a man on horseback and a man with an animal follow. The regional catalogue counts nine figures after the two clerics.
 
-The image of Saint Ambrose driving out the heretics had the longest afterlife. It made the bishop of the fourth century into the protector of the communal city, and prepared the image of the warrior saint of the Visconti, armed with the scourge.
+The verses on the frieze enclose the signature:
 
-The two signatures, Anselmus's "second Daedalus" and Girardus's "learned thumb", are early witnesses to the pride of Italian sculptors in their craft. They continue the tradition of signed sculpture opened in the Po valley by Wiligelmo at Modena and [Nicholaus](/Content/Artists/XII-c/Nicholaus.html) at Ferrara and Verona earlier in the century.
+> REDDENTES GRATES CHRISTO SUBEAMUS IN URBEM
+>
+> ISTUD SCULPSIT OPUS GIRARDUS POLLICE DOCTO
+>
+> CHRISTUM LAUDANTES PATRIAS REMEAMUS IN EDES
 
-The demolition of 1793 separated the reliefs from their setting. Their survival depended on the Calvi family, who built them into their house, and on the purchase of 1895 that brought them to the civic museums.
+"Giving thanks to Christ, let us enter the city. Girardus carved this work with a skilled thumb. Praising Christ, let us go back to our fathers' houses." The first word is the reading of the regional catalogue; Forcella prints *redeontes*, "returning".
 
-The Museo d'Arte Antica of the Castello Sforzesco now displays them on modern supports, at a height that makes the inscriptions legible. The photographs show them in that setting.
+Natoli identifies many of the figures. She also suggests, as an alternative hypothesis, that the scene takes place at the columns of San Lorenzo and the nearby Porta Ticinese.
 
-The regional catalogue of Lombardy records the facts of each piece, its measurements, inscriptions and provenance, and Natoli's study has added the documentary evidence of 1166. Together they are the basis for any account of the gate and its sculptors.
+### Girardus de Mastegnianega: the slab of the consuls
 
-What remains uncertain is much: the original arrangement of the four scenes on the gate, the subject of the lost one, the exact share of each sculptor, and the identity of Girardus with the Girardus de Mastegnianega of the slab. Natoli's article is the starting point for any further study.
+<figure>
+  <img src="/Images/Anselmo/anselmo-18.jpg" data-zoom-src="/Images/Anselmo/anselmo-18-zoom.jpg" alt="Museum room with a rough grey pillar. On top of it is the frieze of soldiers walking towards a gate, seen from the front, under a cornice with an inscription. An inscribed slab of pale stone is fixed to the pillar below, its lower part outside the picture. On the wall at the left are three small statues on a shelf and a long relief.">
+  <figcaption>The relief of Anselmus and, below it, the slab of the consuls, signed by Girardus de Mastegnianega, 1171, stone, 101 × 60 × 8.5 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 767 and 772. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_Sforzesco_-_Milano_38.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-## Catalogue Entry
+The front of the slab records that on Thursday, 27 April 1167, the Milanese entered the city, and that in March 1171 "this work of towers and gates" had its beginning. It then names the consuls who had it made: Passaguadus de Setara, Ardericus de la Turre, Pinamonte de Vimercato, Obertus de Orto, Malconventus Cotta, Arnaldus de Mariola, Adobadus Butraffus, Malagallia de Alliate, Malfilliocius de Ermenulfis and Rogerius Marcellinus. The same men also had the work *de la clusa* carried out.
 
-**Name:** Anselmus; Anselmo.
+The two flanks add three names. On the left is GIRARDUS DE MASTEGNIANEGA FECIT HOC OPUS, "Girardus de Mastegnianega made this work". On the right are Guilielmus Burrus and Prevede Marcellinus, in a line that breaks off. Forcella completed it with *huius operis superstites fuerunt*, and Romussi took *superstites* to mean that they were the overseers of the work.
 
-**Activity:** Milan, third quarter of the twelfth century. Witness, with Girardus, to a will of 1166 (Natoli 2020). Signed one of the reliefs of the Porta Romana, 1171.
+Was this Girardus the sculptor of the return? Forcella believed that he was both architect and sculptor. Giulini and the *Enciclopedia dell'Arte Medievale* call him the architect of the gate. The slab itself says only that he made the work.
 
-**Signature:** HOC OPUS ANSELMUS FORMAVIT DEDALUS ALTER (cornice of the relief of Frate Jacopo).
+### The figure called Barbarossa
 
-**Works:**
+<figure>
+  <img src="/Images/Anselmo/anselmo-20.jpg" data-zoom-src="/Images/Anselmo/anselmo-20-zoom.jpg" alt="Tall stone slab in a dark exhibition room. In high relief a man with long curled hair, a moustache and a short beard sits facing forward with his legs crossed. He wears a cloak with a zigzag border and holds a short broken staff against his chest. Between his feet crouches a winged creature with a scaly body and a tail that divides in two.">
+  <figcaption>Circle of Girardus, male figure with a dragon, called Barbarossa, from the Porta Romana, 1171, stone, 116 × 48 × 23 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 766. Photo: <a href="https://commons.wikimedia.org/wiki/File:Barbarossa_Relief_von_der_Porta_Romana_in_Mailand-WUS05207.jpg">Wuselig</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-- Frate Jacopo leads the troops of the Lombard League to Milan, relief from the Porta Romana, signed, 1171; stone, 72 × 201 × 131 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 767.
-- Saint Ambrose driving out the Arians, relief from the Porta Romana, 1171; stone, 71 × 202 × 96 cm; inscriptions S(AN)C(TU)S AMBROSIUS E ARRIANI and AMBROSIUS CELEBS IUDEIS ABSTULIT EDES. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 770.
+A man sits with his legs crossed and holds a short staff that ends in a lily, according to the regional catalogue. Between his legs is a winged monster with scales and a forked tail. Giulini saw the slab on the outer face of the gate, between the two arches and above the inscription of the consuls.
 
-**Proposed attributions:** relief of the Agape on the pulpit of Sant'Ambrogio; capital with the Childhood of Christ, Como (Natoli 2020).
+He reports that Galvano Fiamma took the man for the Greek emperor. Giulini himself recognised Frederick Barbarossa, shown there in contempt. The regional catalogue keeps the name with caution, as a figure "called Barbarossa", and places it in the circle of Girardus.
 
-**Related works:** Girardus, the Return of the Milanese, signed, 1171 (inv. 769); slab of the consuls, signed by Girardus de Mastegnianega, 1171 (inv. 772).
+Another gate of the city, the Porta Tosa, had a mocking figure of a woman, now in the same museum (inv. 528). Giulini called her the wife of Barbarossa. The regional catalogue calls her only a "shameless female figure" and leaves her sculptor anonymous.
 
-**Provenance of the reliefs:** Porta Romana, Milan, until 1793; Calvi house, Corso di Porta Romana 54; Paolo Rusconi collection; bought by the Comune di Milano in 1895.
+## Proposed attributions
 
-**Bibliography:** G. A. Vergani, "Castello Sforzesco. Raccolta d'Arte Antica", in *Milano e la Lombardia in età comunale. Secoli XI–XIII*, 1993, p. 473, nos. 404–405; A. von Hülsen-Esch, *Romanische Skulptur in Oberitalien*, Berlin 1994; I. Siede, "Hoch zu Ross", in *Die Staufer und Italien*, Mannheim 2010; S. Lomartire, in *Die Staufer und Italien*, 2010, pp. 130–131; B. Natoli, "Precisazioni sugli scultori Anselmus e Girardus, la porta Romana di Milano di età comunale e il pulpito di Sant'Ambrogio", *Arte Lombarda*, 2020; Lombardia Beni Culturali, catalogue entries B0310-01797, B0310-00456, B0310-00455, B0310-00457, 3o210-01282.
+### The pulpit of Sant'Ambrogio
+
+<figure>
+  <img src="/Images/Anselmo/anselmo-13.jpg" data-zoom-src="/Images/Anselmo/anselmo-13-zoom.jpg" alt="Marble pulpit in a dim church, raised on an arcade of columns with carved capitals; the arches and the frieze above them are covered with interlace, animals and figures. On the plain slabs of the upper part an inscription begins GUILIELMUS DE POMO SUPERSTES. A carved sarcophagus with standing figures can be seen between the columns.">
+  <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo after 1196, above the sarcophagus called of Stilicho. Milan, Sant'Ambrogio. The relief of the Last Supper or Agape cannot be made out in this view. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+On the pulpit is a relief known as the Last Supper or Agape. Natoli attributes it to Anselmus "albeit doubtfully". Her reasons are the will of 1166 and the likeness she sees to the return of the soldiers. For her it shows the *Prandium in festivitate sancti Satyri*, the meal that the abbot offered to the canons and other religious of the city on the feast of Saint Satyrus. It would have been added in a possible reworking of 1174, under Archbishop Galdino della Sala.
+
+The *Enciclopedia dell'Arte Medievale* dates the same relief much earlier, about 1110–1120, and calls it repetitive and archaising. The regional catalogue records that the old pulpit collapsed in 1196, and that Guglielmo da Pomo put the present one together from older parts. The work is not reproduced here; no free reproduction is available.
+
+### The capital in Como
+
+<figure>
+  <img src="/Images/Anselmo/anselmo-21.jpg" data-zoom-src="/Images/Anselmo/anselmo-21-zoom.jpg" alt="Large stone capital carved with figures in high relief, their pupils filled with dark material. At the left a figure lifts a child; next to it a young figure with a halo holds up a staff with a cross-shaped head; at the corner stands a bearded man with crossed arms; at the right a veiled woman with a halo rides away to the right on an animal seen from behind.">
+  <figcaption>Capital with scenes of the Childhood of Christ, stone. Como, Pinacoteca Civica. Probably the capital that Natoli gives to Anselmus with a "perhaps". Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pinacoteca_Civica_di_Palazzo_Volpi_a_Como_05.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Natoli thinks that Anselmus is "perhaps" also the author of a capital with the Childhood of Christ in the Pinacoteca Civica of Como. The side reproduced here has a veiled woman riding an animal behind a bearded man, a group that suggests the Flight into Egypt. The identification of the capital in the photograph with the one she means rests on its subject and its museum.
+
+### The capitals of Santa Radegonda
+
+For Girardus, Natoli proposes some capitals from the monastery of Santa Radegonda in Milan, now in the Castello Sforzesco. He "may have sculpted" them, she writes. Her abstract does not say which ones. The works are not reproduced here; no free reproduction is available.
+
+## Style and critics
+
+Forcella insisted that there were two sculptors, not one. The *Enciclopedia dell'Arte Medievale* contrasts a "lively and varied" Girardus with a "schematic" Anselmus.
+
+The same work describes how the subjects are set side by side on a single plane, with schematic figures that repeat one another. It looks for the models in the celebratory friezes of late antique arches. Following Fiorio, it finds part of the explanation in the civic message, which had to recall the recent and dramatic history of the city.
+
+<figure>
+  <img src="/Images/Anselmo/anselmo-12.jpg" data-zoom-src="/Images/Anselmo/anselmo-12-zoom.jpg" alt="Long stone relief on a wooden wall. At the left two clerics carry a canopy on poles, with an image of the Virgin and Child under it and the word IDEA below. In front of them walk a man with a processional cross, a man with a book, a bishop with mitre and crosier who raises his hand, and four more clerics.">
+  <figcaption>Procession with the image of the Virgin called "Idea", from Santa Maria Beltrade, second half of the twelfth century, marble, 51 × 214 × 16 cm. Milan, Castello Sforzesco, Museo d'Arte Antica, inv. 630 bis. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_Museo_d%27arte_antica_(Milan)_44.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A relief from Santa Maria Beltrade offers a comparison from the same city and the same half century. It shows clergy walking with an image of the Virgin and Child under a canopy. The *Enciclopedia dell'Arte Medievale* finds in it, too, a simple scheme based on repetition. The regional catalogue leaves it to an anonymous Lombard sculptor.
+
+Among the later studies of the gate, the regional catalogue lists the book on Romanesque sculpture in northern Italy by [Andrea von Hülsen-Esch](/scholars.html#hulsen-esch-andrea-von) (1994), with many plates of the reliefs, and contributions by Siede and by Saverio Lomartire (2010).
+
+## Ambrose with the scourge
+
+The scourge later became the sign by which Ambrose is known in Milan. Giulini connected its spread with the battle of Parabiago of 21 February 1339, and noted that older images lack it. For him it recalled either the saint's appearance in that battle or, as on this relief, the driving out of the Arians. According to Mario Limido, the saint first appears with the scourge on the coins of the city under Bernabò and Galeazzo II Visconti (1355–1378). The later history of the image is told on the page on Saint Ambrose.
+
+## Sources
+
+**Inscriptions and older studies**
+
+Forcella, Vincenzo, *Iscrizioni delle chiese e degli altri edifici di Milano dal secolo VIII ai giorni nostri*, X, Milan 1892, pp. 4–12.
+
+Giulini, Giorgio, *Memorie spettanti alla storia, al governo ed alla descrizione della città e campagna di Milano ne' secoli bassi*, new edition, III, Milan 1855, pp. 706–718.
+
+*Notizie sul Museo patrio archeologico in Milano*, Milan 1883, nos 10 and 15.
+
+Romussi, Carlo, *Milano ne' suoi monumenti*, II, Milan 1912, pp. 104–110.
+
+**Museum and catalogue records**
+
+Lombardia Beni Culturali, regional catalogue of works of art, records [B0310-00452](https://www.lombardiabeniculturali.it/opere-arte/schede/B0310-00452/) (inv. 766), [B0310-01797](https://www.lombardiabeniculturali.it/opere-arte/schede/B0310-01797/) (inv. 767), [B0310-00455](https://www.lombardiabeniculturali.it/opere-arte/schede/B0310-00455/) (inv. 769), [B0310-00456](https://www.lombardiabeniculturali.it/opere-arte/schede/B0310-00456/) (inv. 770), [B0310-00457](https://www.lombardiabeniculturali.it/opere-arte/schede/B0310-00457/) (inv. 772), [B0310-00303](https://www.lombardiabeniculturali.it/opere-arte/schede/B0310-00303/) (Porta Tosa), [B0310-00407](https://www.lombardiabeniculturali.it/opere-arte/schede/B0310-00407/) ("Idea") and [3o210-01282](https://www.lombardiabeniculturali.it/opere-arte/schede/3o210-01282/) (pulpit).
+
+**Modern studies**
+
+Binaghi Olivari, Maria Teresa, "I rilievi di porta Romana e alcune sculture del XII secolo", in *Contributi dell'Istituto di storia dell'arte medievale e moderna*, II, Milan 1972 (cited by the *Enciclopedia dell'Arte Medievale*).
+
+Bubani, Augusta, "Anselmo da Campione", in *Dizionario Biografico degli Italiani*, 3, Rome 1961.
+
+Fiorio, Maria Teresa, "'Opus turrium et portarum': le sculture di Porta Romana", in *Milano e la Lombardia in età comunale, secoli XI–XIII*, Milan 1993, pp. 189–192 (cited by the *Enciclopedia dell'Arte Medievale*).
+
+Hülsen-Esch, Andrea von, *Romanische Skulptur in Oberitalien*, Berlin 1994 (cited by the regional catalogue).
+
+Limido, Mario, "Sant'Ambrogio guerriero", article on the coins of Milan (consulted as an undated PDF).
+
+Lomartire, Saverio, in *Die Staufer und Italien*, II, Mannheim 2010, pp. 130–131, no. IV B 2 (cited by the regional catalogue).
+
+"Milano", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, with references to Grandi 1988, Romanini 1989 and Segagni Malacart 1989.
+
+Natoli, Barbara Ambrogia, "Precisazioni sugli scultori Anselmus e Girardus, la porta Romana di Milano di età comunale e il pulpito di Sant'Ambrogio", *Arte Lombarda*, 2020, 2–3, [doi 10.26350/666112_000062](https://doi.org/10.26350/666112_000062) (abstract only).
+
+Siede, "Hoch zu Ross", in *Die Staufer und Italien*, I, Mannheim 2010, pp. 231–238 (cited by the regional catalogue).
+
+Vergani, Graziano Alfredo, "Castello Sforzesco. Raccolta d'Arte Antica", in *Milano e la Lombardia in età comunale, secoli XI–XIII*, Milan 1993, pp. 473–474, nos 404, 405 and 407 (cited by the regional catalogue).
