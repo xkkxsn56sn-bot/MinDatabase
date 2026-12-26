@@ -240,7 +240,7 @@ The Nativity of the Virgin, now in the Museo dell'Opera del Duomo in Siena, is s
 
 The Nativity is one of the most remarkable interiors of fourteenth-century painting. The painted frame of the altarpiece becomes part of the architecture of the room. Saint Anne lies in a bed that runs across the central and right panels, which form a single chamber. In the left panel Joachim receives the news in a long antechamber. Erwin Panofsky, Miriam Bunim and John White studied its system of converging lines.
 
-The altarpiece of the [Blessed Humility](/Content/Saints/Saint-Humility.html), in the Uffizi, is a much discussed late work. It shows the Vallombrosan<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>6</sup></a> saint in the centre and scenes of her life at the sides. A restoration of 1841 added an inscription with a date read as 1316 or 1341. [Luisa Marcucci](/scholars.html#marcucci-luisa) showed in 1961 that the scenes follow a legend fixed only in 1332, and that a view of Florence shows buildings finished after 1339. The Uffizi dates the altarpiece about 1335–1340, the DBI to the 1340s.
+The altarpiece of the [Blessed Humility](/Content/Saints/Saint-Humility.html), in the Uffizi, is a much discussed late work. It shows the Vallombrosan<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>6</sup></a> saint in the centre and scenes of her life at the sides. The inscription, remade in 1841, has a date read as 1316 or 1341. [Luisa Marcucci](/scholars.html#marcucci-luisa) showed in 1961 that the scenes follow a legend fixed only in 1332, and that a view of Florence shows buildings finished after 1339. The Uffizi dates the altarpiece about 1335–1340, the DBI to the 1340s.
 
 Maginnis saw a strong continuity in these late works. The Uffizi Madonna reinterprets the Cortona Madonna in a new style. The Nativity fulfils the spatial treatment already announced in the Arezzo Annunciation. For him Pietro was an original painter, but also a retrospective one, who built on his own earlier solutions. This habit of self-quotation gives his work its consistency.
 
@@ -1045,15 +1045,15 @@ The photograph was taken by Sailko in the National Gallery. The photograph has b
 ### The Altarpiece of the Blessed Humility
 
 <figure>
-  <img src="/Images/Pietro-Lorenzetti/pietro-lorenzetti-88.jpg" data-zoom-src="/Images/Pietro-Lorenzetti/pietro-lorenzetti-88-zoom.jpg" alt="A large altarpiece with gables on a black background: in the centre a tall nun in a grey habit and black veil holds a palm branch and a red book, with a small kneeling woman at her feet; on each side small rectangular scenes of her life set in buildings; small pinnacles with half-length figures above; a row of roundels with small figures along the base.">
+  <img src="/Images/Pietro-Lorenzetti/pietro-lorenzetti-88.jpg" data-zoom-src="/Images/Pietro-Lorenzetti/pietro-lorenzetti-88-zoom.jpg" alt="A large altarpiece with gables on a black background: in the centre a tall nun in a grey tunic, brownish-grey mantle and black shoulder cape, with a curly lambskin on her head, holds a palm branch and a red book, with a small kneeling woman at her feet; on each side small rectangular scenes of her life set in buildings; small pinnacles with half-length figures above; a row of roundels with small figures along the base.">
   <figcaption>Pietro Lorenzetti, The Blessed Humility and Scenes from Her Life, about 1335–1340, tempera and gold on panel, 257 × 168 cm. Florence, Gallerie degli Uffizi, inv. 1890 nos. 6120–6126, 6129–6131, 8347. Detail cropped for this page. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti,_Pietro_-_Beata_Umilt%C3%A0_Altarpiece.jpeg">Wikimedia Commons</a>, public domain (CC0).</figcaption>
 </figure>
 
 *This altarpiece* honours the Blessed Humility, founder of the Vallombrosan nuns of Florence, who died in 1310. It was painted for her convent of San Giovanni Evangelista in Florence. Around 1529 it was moved to the convent of San Salvi. It is now in the Uffizi. Two scenes are in Berlin and a pinnacle with the blessing Christ is in a private collection.
 
-Humility stands in the centre in her grey habit and black veil. She holds a palm branch and a red book. A small kneeling woman, the donor of the work, prays at her feet. The scenes of her life are set on either side in small compartments. The altarpiece revives the old format of the saint with her life.
+Humility stands in the centre in a grey tunic, a brownish-grey mantle and a black shoulder cape edged in white. She wears a white wimple, and a lambskin on her head. She holds a palm branch and a red book. A small kneeling woman, the donor of the work, prays at her feet. The scenes of her life are set on either side in small compartments. The altarpiece revives the old format of the saint with her life.
 
-The date of the altarpiece is disputed. A restoration of 1841 dismantled it and added an inscription with a date read as 1316 or 1341. Cohn used an eighteenth-century drawing to identify the pinnacles and predella in 1959. Luisa Marcucci showed in 1961 that the scenes follow the legend fixed only in 1332. A view of Florence includes buildings finished after 1339.
+The date of the altarpiece is disputed. Montgomery Carmichael wrote in 1913 that it was taken apart in November 1810 and put together again in 1841. The DBI says instead that the restoration of 1841 dismantled it. An inscription was added in 1841, with a date read as 1316 or 1341. According to the Italian state catalogue, it followed a lost original. Cohn used an eighteenth-century drawing to identify the pinnacles and predella in 1959. Luisa Marcucci showed in 1961 that the scenes follow the legend fixed only in 1332. A view of Florence includes buildings finished after 1339.
 
 The Uffizi dates the altarpiece about 1335–1340. The DBI places it after the Pistoia Madonna, in the 1340s. The Berlin museums date their two scenes about 1330–1335. DeWald had removed the altarpiece from Pietro's work. Today it is generally accepted.
 
@@ -1068,22 +1068,22 @@ The photograph was taken in the Uffizi and released into the public domain. The 
 ### The Miracle of the Ice
 
 <figure>
-  <img src="/Images/Pietro-Lorenzetti/pietro-lorenzetti-89.jpg" data-zoom-src="/Images/Pietro-Lorenzetti/pietro-lorenzetti-89-zoom.jpg" alt="A small panel: inside a simple building with a tiled roof, a sick nun lies in a bed with a striped cover while other nuns stand beside her; at right a nun hands something to another nun in a doorway near a stone basin; the gold ground appears above the roofs.">
-  <figcaption>Pietro Lorenzetti, The Miracle of the Ice, scene from the altarpiece of the Blessed Humility, about 1330–1335 (Berlin museums), tempera on poplar transferred to canvas, 43.5 × 33.7 cm. Berlin, Staatliche Museen, Gemäldegalerie, 1077A. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_miracolo_del_ghiaccio,_1330-35_ca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Saint-Humility/saint-humility-26.jpg" data-zoom-src="/Images/Saint-Humility/saint-humility-26-zoom.jpg" alt="A small panel: inside a simple building with a tiled roof, the haloed Humility, with a lambskin on her head, sits on a bed with a striped cover and joins her hands; two nuns stand behind her, one with a hand on her head, and a woman in a white veil brings her a lump of ice; at right a woman takes ice from a bucket held by another beside a stone well, watched by two nuns; the gold ground appears above the roofs.">
+  <figcaption>Pietro Lorenzetti, The Miracle of the Ice, scene from the altarpiece of the Blessed Humility, about 1330–1335 (Berlin museums), tempera on poplar transferred to canvas, 43.5 × 33.7 cm. Berlin, Staatliche Museen, Gemäldegalerie, 1077A. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti,_Pietro_-_Eiswunder_der_heiligen_Humilitas_-_Gem%C3%A4ldegalerie_Berlin_1077A.jpeg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 *This scene* comes from the altarpiece of the Blessed Humility. It is one of two scenes now in the Gemäldegalerie in Berlin. The museum bought it in 1888 from the collection of Hans Stobwasser. The other scene, with Humility healing a sick nun, came to Berlin in 1821 from the collection of Edward Solly. The museum dates both about 1330–1335.
 
-The scene takes place in a simple convent building with a tiled roof. A sick nun lies in a bed with a striped cover. Other nuns stand beside her. On the right a nun hands something to another nun at a doorway. A stone basin stands nearby.
+The scene takes place in a simple convent building with a tiled roof. Humility, with a halo and a lambskin on her head, sits on a bed with a striped cover. Two nuns stand behind her, and a woman in a white veil brings her a lump of ice. On the right a woman takes ice from a bucket beside a stone well. Two nuns look on from a doorway.
 
-The scene illustrates a miracle from the legend of the Blessed Humility. The legend was fixed in its official form in 1332. Marcucci showed that the scenes of the altarpiece follow this text. The episode belongs to the life of the saint in her convent. The title, the Miracle of the Ice, is the one used by the museum.
+The scene illustrates a miracle from the legend of the Blessed Humility. The legend was fixed in its official form in 1332. Marcucci showed that the scenes of the altarpiece follow this text. In the legend Humility has a fever in August and asks for ice. The sisters go to the well and find the water in the bucket frozen. The title, the Miracle of the Ice, is the one used by the museum.
 
 The building is shown as an open box. Its walls are cut away so that the viewer can see inside. The roof is drawn in perspective. Above it the gold ground appears. This type of setting goes back to Giotto and to Duccio's *Maestà*.
 
-The figures are simple and grave. The nuns wear grey habits and black veils. Their gestures are restrained. The sick nun lies still. The scene has the calm of daily life in the convent.
+The figures are simple and grave. The nuns wear black veils, the other women white ones. Their gestures are restrained. Humility joins her hands. The scene has the calm of daily life in the convent.
 
-The panel has been transferred from wood to canvas. This has affected the surface. The colours are somewhat flattened. The gold is worn. The forms remain clear.
+The panel has been transferred from wood to canvas. This has affected the surface. The gold is worn. The forms remain clear.
 
 The scene is one of the most charming of the altarpiece. It shows Pietro's gift for narrative on a small scale. The DBI compares these scenes with those of Simone Martini's Blessed Agostino Novello. Both painters set the miracles of local saints in contemporary settings. Their works shaped the image of the Sienese saints.
 
-The photograph was taken in the museum by Sailko. It shows the panel in its frame. The zoom shows the nuns and the building. The colours are pale and soft. The image is shared under a CC BY licence.
+The image shows the panel without its frame. The zoom shows the nuns and the building. The image is in the public domain.

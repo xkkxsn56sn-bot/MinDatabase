@@ -66,7 +66,7 @@ meta:
   - title: "KEY WORKS"
     list:
       - "Bernardo Daddi, panel with four saints, c. 1334 - Pasadena, Norton Simon Museum"
-      - "Pietro Lorenzetti, roundel from the polyptych of the Blessed Umiltà, 1340–1341 - Florence, Uffizi"
+      - "Pietro Lorenzetti, roundel from the polyptych of the Blessed Umiltà, about 1335–1340 (Uffizi) or 1340–1341 (state catalogue) - Florence, Uffizi"
       - "Giovanni del Biondo, John enthroned with four scenes, c. 1370 - Florence, Museo dell'Opera di Santa Croce"
       - "Agnolo Gaddi, panels of the chapel of the Crucifix, 1394–1396 - Florence, San Miniato al Monte"
       - "Circle of Cenni di Francesco, frescoes, 1390–1410 - Florence, San Salvi"
@@ -242,10 +242,10 @@ This small panel by [Bernardo Daddi](/Content/Artists/XIV-c/Bernardo-Daddi.html)
 
 <figure>
   <img src="/Images/Saint-John-Gualbert/saint-john-gualbert-31.jpg" data-zoom-src="/Images/Saint-John-Gualbert/saint-john-gualbert-31-zoom.jpg" alt="A round panel with a worn dark and white border: an old monk with a tonsure and a long grey beard, in a grey habit with a hood, seen to the waist against a gold ground; a staff rests against his shoulder; traces of letters run along the lower edge.">
-  <figcaption>Pietro Lorenzetti, Saint John Gualbert, roundel from the predella of the polyptych of the Blessed Umiltà, 1340–1341, tempera and gold on panel, diameter 18 cm. Florence, Uffizi, Inv. 1890, no. 6126. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_polittico_della_beata_umilt%C3%A0,_1335-40_ca.,_predella_07_giovanni_gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Pietro Lorenzetti, Saint John Gualbert, roundel from the predella of the polyptych of the Blessed Umiltà, about 1335–1340 (Uffizi) or 1340–1341 (state catalogue), tempera and gold on panel, diameter 18 cm. Florence, Uffizi, Inv. 1890, no. 6126. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_polittico_della_beata_umilt%C3%A0,_1335-40_ca.,_predella_07_giovanni_gualberto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This roundel by [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) belonged to the predella of the polyptych of the [Blessed Umiltà](/Content/Saints/Saint-Humility.html). The Italian state catalogue dates it 1340–1341. The polyptych came from the convent of San Giovanni Evangelista in Florence, a house of Vallombrosan nuns, and was later at San Salvi. John is an old man with a long beard and a grey habit. A staff rests against his shoulder. The state catalogue reads the damaged inscription as "JOHANNES GUA..".
+This roundel by [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) belonged to the predella of the polyptych of the [Blessed Umiltà](/Content/Saints/Saint-Humility.html). The Italian state catalogue dates it 1340–1341. The Uffizi dates the whole altarpiece about 1335–1340, and the Berlin museums date their two scenes from it about 1330–1335. The polyptych came from the convent of San Giovanni Evangelista in Florence, a house of Vallombrosan nuns, and was later at San Salvi. John is an old man with a long beard and a grey habit. A staff rests against his shoulder. The state catalogue reads the damaged inscription as "JOHANNES GUA..".
 
 ### III. Giovanni del Biondo, John enthroned with four scenes
 
@@ -780,7 +780,7 @@ Nicola di Maestro Antonio of Ancona painted John on a panel in the Galleria Nazi
 
 The Maestro di Marradi painted John with two angels for the abbey of Santa Reparata at Marradi, 145 × 136 cm.
 
-Vallombrosa keeps the arm reliquary by Paolo Soliani, of 1500, with enamels of the life. It also has an altarpiece by Bastiano Mainardi, John enthroned with four saints by Raffaellino del Garbo, of 1508, and a glazed terracotta of about 1520 with the Virgin, John and Umiltà.
+Vallombrosa keeps the arm reliquary by Paolo Soliani, of 1500, with enamels of the life. It also has an altarpiece by Bastiano Mainardi, John enthroned with four saints by Raffaellino del Garbo, of 1508, and a glazed terracotta with the Virgin, John and Umiltà, dated about 1520 by the Fondazione Zeri.
 
 ## The places
 
