@@ -1,377 +1,529 @@
 ---
 layout: papers-entry
 title: "Acheiropoieta Images"
-subtitle: "Origins, style, materials, and major devotional exemplars in Byzantine and Latin traditions"
+subtitle: "Images of Christ said to be made without hands: Camuliana, Edessa, Genoa, Rome and Lucca"
+dates: "Sixth to fifteenth century"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Subject"
-        value: "Acheiropoieta: sacred images held to have originated not through human artifice but through direct divine or miraculous intervention"
+        value: "Images of Christ believed not to have been made by human hands, and images venerated under their names"
       - label: "Term"
-        value: "From the Greek ἀχειροποίητα, 'made without hands'; also spelled acheropita or acheropite in Latin and Italian usage"
-      - label: "Form"
-        value: "Essay in four parts: Origins, Style, Materials, Works of Art"
-      - label: "Traditions"
-        value: "The Byzantine world and, later, the Latin West"
-      - label: "Works examined"
-        value: "Mandylion of Edessa (Genoa) and its Vatican copy; Lateran Acheropita; Veil of Veronica; Volto Santo of Lucca; Image of Camuliana"
+        value: "Greek acheiropoietos, not made by hands (plural acheiropoieta); acheropsita in the Liber Pontificalis; Acheropita in Italian"
+      - label: "Images treated"
+        value: "Image of Camuliana; Mandylion of Edessa; Holy Face of Genoa; Holy Face from San Silvestro in Capite; Lateran Acheropita; Veronica; Volto Santo of Lucca"
+      - label: "Period"
+        value: "From the sixth-century stories of Camuliana and Edessa to the chapel of the Volto Santo, 1484"
       - label: "Places"
-        value: "Edessa, Camuliana in Cappadocia, Constantinople, Rome, Lucca, Genoa"
+        value: "Camuliana, Edessa, Constantinople, Genoa, Rome, Lucca"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "A category defined by a claim: the images were held to be made not by human hands but by divine or miraculous intervention"
-      - "The category emerges in the Christian East in the sixth century; its intellectual roots reach back into the ancient world and into Platonic and Neo-Platonic thought"
-      - "The essay seeks the origins of the tradition not in a single miraculous event but in several cultural, theological and political forces"
-      - "Image and relic overlap: according to Hans Belting, the acheiropoieta are approached as a real presence rather than as a representation"
-      - "The original Image of Camuliana is lost: no copy of it survives, and its material data come only from late antique and Byzantine texts"
-      - "What is visible today of the Lateran Acheropita is a layering of later materials; the face is painted on silk pasted over a surface that has almost disappeared"
-      - "The image on the Veil of Veronica is faint and almost illegible"
-      - "The Vatican copy of the Mandylion is documented in Rome only from 1517"
+      - "The name rests on a claim about origin, told in legends of different dates"
+      - "The Image of Camuliana and the Mandylion of Edessa are lost"
+      - "The paintings in Genoa and from San Silvestro in Capite were venerated as the image of Edessa; they are not the lost original"
+      - "Little is left of the first painting of the Lateran Acheropita; the visible head is a painting on canvas of the time of Innocent III (Grisar)"
+      - "In the legend the Volto Santo is a carving by Nicodemus; its face was believed to be the work of divine intervention"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "544"
-        value: "Persian siege of Edessa; the city saved through the power of the sacred image, as Evagrius Scholasticus records in 594"
-      - label: "Mid-sixth century"
-        value: "The Image of Camuliana in Cappadocia described in the chronicle of Zacharias Rhetor"
-      - label: "Around 574"
-        value: "The Image of Camuliana arrives in Constantinople and becomes the military palladium of the Byzantine Empire"
-      - label: "626"
-        value: "The Patriarch carries the Image of Camuliana along the walls of Constantinople during the Avar siege"
-      - label: "726–843"
-        value: "The Iconoclast controversy; the Council of Nicaea endorses the veneration of images in 787"
-      - label: "753"
-        value: "Pope Stephen II carries the Lateran Acheropita barefoot in procession against the Lombard siege led by Astolfo; first attestation in the Liber Pontificalis"
-      - label: "944"
-        value: "Transfer of the Mandylion from Edessa to Constantinople under Emperor Romanos I Lekapenos; the Narratio de imagine Edessena"
+        value: "Persian siege of Edessa; Procopius tells it without an image"
+      - label: "554–561"
+        value: "A copy of the Image of Camuliana carried from city to city to collect money (Syriac chronicle)"
+      - label: "574"
+        value: "The Image of Camuliana brought to Constantinople, according to George Kedrenos"
+      - label: "586 and 587"
+        value: "An image not made by hands with the Byzantine army under Philippikos and Priskos (Theophylact Simocatta)"
+      - label: "Shortly after 593"
+        value: "Evagrius first names the image of Edessa"
+      - label: "622"
+        value: "Heraclius takes an image not made by hands to the Persian war (George of Pisidia)"
+      - label: "752 or 753"
+        value: "Stephen II carries the Lateran image to Santa Maria Maggiore: 752 (Dobschütz), 753 (Grisar)"
+      - label: "787"
+        value: "Last mention of the Image of Camuliana, at the Council of Nicaea (Dobschütz)"
+      - label: "15–16 August 944"
+        value: "The Mandylion received in Constantinople"
+      - label: "968"
+        value: "Nikephoros Phokas brings the holy tile to Constantinople"
+      - label: "1197"
+        value: "Ciborium of Celestine III for the Veronica"
       - label: "1198–1216"
-        value: "Pope Innocent III commissions the gilded silver plate that covers the Lateran Acheropita"
-      - label: "1204"
-        value: "The Fourth Crusade sacks Constantinople; the Mandylion disappears from the historical record"
-      - label: "1278–79"
-        value: "Frescoes of the Sancta Sanctorum, under the patronage of Nicholas III"
+        value: "Silver cover of Innocent III on the Lateran Acheropita"
+      - label: "1216"
+        value: "The Veronica turns upside down, as told by Matthew Paris"
+      - label: "1249"
+        value: "Jacques Pantaléon sends a copy of the Roman image to the nuns of Montreuil"
       - label: "1362"
-        value: "Leonardo Montaldo receives the Mandylion of Edessa as a gift from Emperor John V Palaiologos"
-      - label: "1369"
-        value: "The Lucchese commune donates golden shoes (scarpe d'oro) to the Volto Santo"
-      - label: "1384"
-        value: "Montaldo, by then Doge of Genoa, donates the Mandylion to the Church of St Bartholomew of the Armenians"
-      - label: "c. 1400–1405"
-        value: "Illuminated manuscript of the Legenda Vultus Sancti made in Paris for Dino and Jacques Rapondi"
-      - label: "1484"
-        value: "Tabernacle for the Volto Santo of Lucca, by Matteo Civitali"
-      - label: "1517"
-        value: "The Vatican copy of the Mandylion first documented in Rome; its current frame is dated in documents to 1623"
-      - label: "1969"
-        value: "Scientific investigations of the Genoa Mandylion by Colette Dufour Bozzo"
-      - label: "1990s"
-        value: "Restoration of the Lateran Acheropita and its covering by the workshops of the Vatican Museums"
+        value: "Leonardo Montaldo podestà of Pera"
+      - label: "14 June 1384"
+        value: "Death of Montaldo; the Holy Face passes to San Bartolomeo degli Armeni"
+      - label: "16 May 1405"
+        value: "Will of Jacobus Teoli, with money for the wings of the Lateran Acheropita"
+      - label: "1482–1484"
+        value: "Chapel of the Volto Santo by Matteo Civitali"
+      - label: "21 March 1606"
+        value: "The Veronica moved to the new Saint Peter’s"
+      - label: "1907"
+        value: "Joseph Wilpert opens the silver cover of the Lateran Acheropita"
+      - label: "2020"
+        value: "Radiocarbon tests on the Volto Santo (INFN)"
+      - label: "2023–2025"
+        value: "Restoration of the Volto Santo"
 
   - title: "KEY WORKS"
     list:
-      - "Mandylion of Edessa, egg tempera on linen glued to a poplar panel, in a gold and silver filigree frame made in Constantinople. Genoa, Saint Bartholomew's Church of the Armenians"
-      - "Mandylion of Edessa, Vatican copy, formerly in San Silvestro in Capite, Rome. Vatican City, Saint Peter's Basilica"
-      - "Lateran Acheropita, wax painting on linen canvas mounted on a wooden panel, under the silver plate of Innocent III. Rome, Sancta Sanctorum"
-      - "Veil of Veronica, in its reliquary of rock crystal and gilded metal. Vatican City, Saint Peter's Basilica"
-      - "Volto Santo of Lucca, life-size wooden crucifix. Lucca, cathedral of San Martino"
-      - "Image of Camuliana: the lost original; the type of the face of Christ on cloth is shown here by a Mandylion icon by Simon Ushakov, 1677"
-      - "Légende du Saint-Voult, illuminated for Dino and Jacques Rapondi, Paris, c. 1400–1405. Vatican City, BAV, MS Pal. Lat. 1988"
-      - "Abgar V of Edessa receiving the Mandylion from Addai (Thaddeus), after 944, encaustic. Sinai, Saint Catherine's Monastery"
-      - "Frescoes of the Sancta Sanctorum, Rome, 1278–79"
+      - "Holy Face of Genoa, San Bartolomeo degli Armeni"
+      - "Holy Face from San Silvestro in Capite, Vatican City"
+      - "Lateran Acheropita, Rome, Sancta Sanctorum"
+      - "Veronica, Vatican City, Saint Peter’s Basilica (no free image)"
+      - "Volto Santo, Lucca, cathedral of San Martino"
+      - "King Abgar with the Mandylion, icon panel, tenth century, Sinai, Monastery of Saint Catherine"
+      - "Icon of the Holy Face from Novgorod, second half of the twelfth century, Moscow, State Tretyakov Gallery"
+      - "Icon of the Holy Face, second half of the twelfth century, Laon, cathedral"
+      - "Volto Santo, Sansepolcro, cathedral"
+      - "The Saviour of Tivoli, cathedral"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Fate of the Mandylion after 1204: destroyed, carried to the West as plunder, or the same object as the Shroud of Turin viewed in folded form (Wilson and others)"
-      - "Vatican copy of the Mandylion: a high-quality copy of the original Mandylion, or a copy of the Veil of Veronica"
-      - "Date of the original panel of the Lateran Acheropita: mid-5th century (Roman workmanship) or 6th–7th century (Byzantine workmanship), according to the most widely accepted hypotheses"
-      - "Image of Camuliana: some modern scholars hypothesise a single original fabric, lost and reappearing several times"
+      - "Mandylion after 1204: claimed for the Sainte-Chapelle, for San Silvestro in Capite and for Genoa; identified by Ian Wilson with the Shroud of Turin"
+      - "Gift of the Genoa image by John V: told as a fact by Musso; doubted by Dobschütz"
+      - "Lateran Acheropita: not before the middle of the fifth century and not after the first half of the sixth (Wilpert, in Grisar); not after the middle of the sixth, perhaps fifth (Cecchelli); Byzantine, sixth or seventh century (Lafontaine-Dosogne)"
+      - "Support of the later Lateran head: coarse canvas (Grisar); silk (Lauer, with a question mark; Lafontaine-Dosogne)"
+      - "Volto Santo: late eleventh to early twelfth century (Toesca, Porter, Salmi, Caleca); late twelfth century, circle of Antelami (de Francovich); ninth century (Opificio delle Pietre Dure and Giusti, 2025)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Strict frontality, inherited from late Roman imperial imagery such as the imago clipeata"
-      - "Large, wide-open eyes; highlights rendered as light from within the figure"
-      - "A codified Christ-type: hair parted in the centre, long symmetrical locks, divided beard; earliest surviving examples in the Sinai icons of the sixth century and the apse mosaics of Sant'Apollinare in Classe"
-      - "Gold ground and chrysography as a visual analogue of divine light, concealing the evidence of human skill"
-      - "Supports: linen cloth, understood as a sindon, and wooden panels prepared with chalk or gesso and animal-hide glue"
-      - "Pigments and techniques: vermilion from cinnabar or kermes, lapis lazuli, gold leaf; encaustic in the earliest Byzantine panels"
-      - "Material accretion over centuries: metal revetments, textile wrappings, vestments, golden shoes and a silver crown"
-      - "The Volto Santo robed in a colobium, with open eyes: Christ as king rather than Christ patiens"
+      - "Mandylion: only the face, without a neck, on a cloth that is often shown with fringes or stripes"
+      - "Icons of Novgorod and Laon: after a Byzantine model (Lafontaine-Dosogne)"
+      - "Lateran Acheropita: Christ on a jewelled throne, right hand raised, scroll or book in the left"
+      - "Volto Santo: living Christ with open eyes, in a long robe with sleeves and a gold belt"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The palladion function: images carried to protect cities and armies, at Edessa, in Cappadocia, at Constantinople and in Rome"
-      - "Imperial devotion in Constantinople: the Mandylion in Hagia Sophia and in the Pharos Chapel of the Great Palace"
-      - "Papal Rome: Pope Sergius III designated the Lateran Acheropita as 'not made by human hands'; Innocent III commissioned its silver plate; Nicholas III was the patron of the Sancta Sanctorum frescoes"
-      - "Genoa: Leonardo Montaldo; the Armenian Basilian monks of St Bartholomew of the Armenians, founded in 1308, then from 1650 the Barnabite Fathers"
-      - "Lucca: the commune, which donated the golden shoes in 1369 and commissioned a tabernacle in 1484; the Lucchese banking agents Dino and Jacques Rapondi, for whom the illuminated Legenda Vultus Sancti was made"
-      - "Pilgrimage: devotees sought healing, indulgences and contact with the divine, and funded the artistic programmes around the images"
-      - "Liturgy: the Lateran Acheropita carried to Santa Maria Maggiore on the eve of the Assumption; the Veronica displayed on the Fifth Sunday of Lent and during Jubilees"
+      - "Constantinople: palace church of the Virgin of the Pharos"
+      - "Rome: Innocent III, silver cover of the Acheropita and procession of the Veronica; Celestine III, ciborium of 1197"
+      - "Jacobus Teoli, canon of the Lateran, wings of the Acheropita"
+      - "Genoa: Leonardo Montaldo and the Armenian monks of San Bartolomeo"
+      - "Lucca: Domenico Bertini, patron of Civitali’s chapel"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Iconodule theology: John of Damascus, Patriarch Nikephoros and Theodore of Stoudios drew on the logic of the acheiropoieton"
-      - "The physiognomy of the Mandylion became canonical for Byzantine representations of Christ pantokrator"
-      - "Roman copies of the Lateran Acheropita painted in Latium between the twelfth and fourteenth centuries, studied by Meredith Gill; numerous replicas, especially in northern Lazio"
-      - "Veronica images produced in huge numbers for pilgrims in the thirteenth and fourteenth centuries"
-      - "The frontal Christ face persists in the work of Duccio, Simone Martini and their workshops"
-      - "Matteo Civitali's tabernacle for the Volto Santo as a major monument of Renaissance sculpture"
-      - "Hans Belting, Likeness and Presence (1994): acheiropoieta as a 'pre-artistic' or 'pre-aesthetic' mode of engagement with images"
-      - "The Veil of Veronica displayed in the Loggia della Veronica during the Jubilee of 2025, on April 6"
+      - "Copies of the Mandylion in manuscripts, icons and wall paintings from the eleventh century"
+      - "Assumption processions with images of the Saviour in Rome, Tivoli and Subiaco"
+      - "Copies of the Veronica throughout the West; Dante, Vita nuova and Paradiso XXXI"
+      - "Crucifixes of the Volto Santo type in Barcelona, Brunswick and Cologne"
+      - "Images of Saint Wilgefortis or Kümmernis, from a misunderstanding of the Volto Santo (Lazzareschi)"
 
 scholars:
-  - title: "Belting, Hans"
-    url: "/scholars.html#belting-hans"
+  - title: "Caleca, Antonino"
+    url: "/scholars.html#caleca-antonino"
+  - title: "de Francovich, Géza"
+    url: "/scholars.html#de-francovich-geza"
   - title: "Dufour Bozzo, Colette"
     url: "/scholars.html#dufour-bozzo-colette"
-  - title: "Gill, Meredith J."
-    url: "/scholars.html#gill-meredith-j"
+  - title: "Maetzke, Anna Maria"
+    url: "/scholars.html#maetzke-anna-maria"
+  - title: "Porter, Arthur Kingsley"
+    url: "/scholars.html#porter-arthur-kingsley"
+  - title: "Salmi, Mario"
+    url: "/scholars.html#salmi-mario"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
+  - title: "Weitzmann, Kurt"
+    url: "/scholars.html#weitzmann-kurt"
   - title: "Wilson, Ian"
     url: "/scholars.html#wilson-ian"
 ---
 
-The term *acheiropoieta* (from the Greek ἀχειροποίητα, "made without hands"), also spelled *acheropita* or *acheropite* in Latin and Italian usage refers to the most theologically charged and historically complex image types in all of Christian art history, and they form a fascinating intersection of devotional practice, iconographic theory, relic culture, and material craft.
+## Introduction
 
-## I · Origins
+The Greek word *acheiropoietos* means "not made by hands". Its plural is *acheiropoieta*. Jacqueline Lafontaine-Dosogne explains that it was used above all for miraculous images of Christ, and in particular for his face printed on cloth. It was later extended to other images of Christ and the Virgin that were held to be true portraits. Other images had the same fame, such as one of Christ at Memphis in Egypt (Carlo Cecchelli) and one of the Virgin on a column in a church at Lydda (Lafontaine-Dosogne). They are only named here.
 
-The concept of *acheiropoieta* — sacred images held to have originated not through human artifice but through direct divine or miraculous intervention — emerges as a distinct theological and artistic category in the Christian East during the sixth century, though its intellectual roots reach considerably further back into the ancient world. The Greek compound ἀχειροποίητα combines the privative alpha with *cheiropoietos* (χειροποίητος), literally "made by hand," creating a term that encapsulates an entire devotional and metaphysical programme.
+This page treats seven images or groups of images. Two are lost: the Image of Camuliana and the Mandylion of Edessa. Two paintings, in Genoa and from San Silvestro in Capite in Rome, were venerated as the image of Edessa. The Lateran Acheropita and the Veronica belong to Rome. The Volto Santo of Lucca is a carved crucifix. It is included because its legend gives its making to Nicodemus, who buried Christ, and because its face was believed to be the work of divine intervention.
 
-This linguistic formulation itself carries enormous philosophical weight, for in denying human artisanship, it implicitly claims for these images an ontological status categorically different from any ordinary product of the workshop. The concept draws, however unconsciously, upon the long tradition in Greek philosophy — rooted in Platonic thought and Neo-Platonic elaboration — of distinguishing between material copies and their transcendent originals, a paradigm that early Christian thinkers adapted with considerable creativity. When Plato spoke of *arkhetypos*, meaning "first-molded" or "first-formed," he was pointing to a realm of ideal forms of which earthly objects are imperfect reflections; the acheiropoieton, in a profound sense, reverses this hierarchy by claiming that here the divine original has left its direct imprint upon the material world.
+Each section begins with the ancient texts and their dates. The legends are reported as legends. Dates proposed by scholars are given side by side with their names. Left and right are those of the viewer.
 
-The historical crystallisation of the acheiropoieton tradition in the sixth century was no accident of piety but a calculated theological and political move during a period of profound anxiety about the very legitimacy of Christian image-making. The Second Commandment's prohibition against depicting the divine remained a source of tension, and legends attributing the creation of iconic images to God himself offered a powerful rebuttal to iconophobic critics: if the images were not made by human hands, then their existence could not be condemned as the presumptuous attempt of a craftsman to represent the ineffable. One of the earliest of these images is the **Mandylion of Edessa**, whose legendary history — in which King Abgar V<a href="/endnotes.html#fn-abgar-v" class="footnote"><sup>1</sup></a>, suffering from an illness, sent messengers to Jesus requesting either his presence or his portrait, and received in return a cloth (*mandylion*) bearing the miraculous imprint of Christ's face — was already well established by the reign of the Emperor Justinian I<a href="/endnotes.html#fn-justinian-i" class="footnote"><sup>2</sup></a>.
+## The Image of Camuliana
+
+### The story of the sixth century
+
+The oldest account is in a Syriac chronicle of the sixth century. It was compiled by an anonymous author who used the history of Zacharias of Mytilene<a href="/endnotes.html#fn-zacharias-mytilene" class="footnote"><sup>1</sup></a>, and the story stands in Book XII. A woman named Hypatia asks how she can worship Christ when she cannot see him. One day she finds in a fountain in her park a picture of Jesus "painted on a linen cloth". It lies in the water but is not wet. She hides it in her head-dress, and an exact copy is printed there. One picture came to Caesarea. The other was kept in the village of Camulia, where Hypatia built a temple for it.
+
+A woman from the village of Dibudin later obtained a copy and built a temple for it as well. The chronicle says that people there called the image *acheiropoietos*. In the twenty-seventh year of Justinian<a href="/endnotes.html#fn-justinian-i" class="footnote"><sup>2</sup></a> (554–555) raiders burnt the village and its temple. The emperor gave money. A man at court advised that priests should carry the picture through the cities to collect the rest. They were still doing so in 561, when the chronicler wrote. The tour was made with the copy from Dibudin, and its purpose was to rebuild the village.
+
+Ernst von Dobschütz, who collected the texts in 1899, counted three such pictures in the time of Justinian. He also described a later version, in a sermon given at Caesarea. In it the woman is called Aquilina and lives under Diocletian. Christ himself dries his face on the cloth.
+
+### With the army
+
+George Kedrenos, a late Byzantine chronicler, writes that the image was brought from Camuliana to Constantinople in the ninth year of Justin II, 574. Dobschütz saw no reason to doubt the date.
+
+Theophylact Simocatta tells how the general Philippikos showed an image not made by hands to his soldiers before the battle on the river Arzamon in 586. He says that divine art had formed it, and that neither a weaver's hands nor a painter's colour had made it. This differs from the Syriac chronicle, which calls the picture painted. In 587 the general Priskos held up the image to calm a mutiny at Monokerta. The soldiers threw stones at him and at the image.
+
+The emperor Heraclius took such an image to the Persian war in 622, as the poet George of Pisidia says. An epigram by the same poet names the image of Camuliana. A later story makes the patriarch Sergios carry the image along the walls of Constantinople in 626. Dobschütz held that it cannot be used as a historical source.
+
+The last mention known to Dobschütz was made at the Council of Nicaea in 787. A deacon complained there that the story of the image had been cut out of a book. Lafontaine-Dosogne writes that the image was certainly lost in the disorders of the iconoclast period. Dobschütz thought that such a destruction would hardly have passed without notice. No precise description of the image survives.
+
+Simon Ushakov's icon of 1677 is a much later example of the face of Christ on cloth.
+
+<figure>
+  <img src="/Images/Acheropoieta/Camouliana.jpg" alt="Icon of the face of Christ on a light cloth, with long wavy hair, a short beard ending in two points and a nimbus with a cross. The Greek words TO AGION MANDELION are written below the face." loading="lazy" decoding="async" />
+  <figcaption>Simon Ushakov, <em>The Holy Mandylion</em>, 1677, icon inscribed ΤΟ ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ. A later icon of Christ’s face on cloth, not a copy of the lost Image of Camuliana. Image: <a href="https://commons.wikimedia.org/wiki/File:Ushakov_Nerukotvorniy.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+## The Mandylion of Edessa
+
+### The witnesses in order
+
+Edessa is today Urfa, in Turkey. Its legend begins with letters, not with an image. In the fourth century Eusebius of Caesarea reports that King Abgar<a href="/endnotes.html#fn-abgar-v" class="footnote"><sup>3</sup></a> wrote to Jesus and received an answer. He knows of no picture.
+
+The *Doctrine of Addai*, a Syriac text that Dobschütz placed at the end of the fourth century, adds a portrait. Abgar's messenger Hannan, called Ananias in the Greek texts, is also a painter. He paints Jesus with choice colours and takes the picture home. The king puts it in his palace. It works no miracle.
+
+Procopius of Caesarea wrote on the Persian wars in the sixth century. He knows the letters and the belief that Edessa could never be taken. He adds that the historians of Abgar's time did not know this promise. He then describes the siege by the Persian king Chosroes in 544. The defenders dug a tunnel under the Persian mound and burnt it with cedar oil, sulphur and bitumen. Procopius mentions no image.
+
+The Greek church historian Evagrius Scholasticus<a href="/endnotes.html#fn-evagrius-scholasticus" class="footnote"><sup>4</sup></a>, writing shortly after 593, is the first to name it. He tells the same siege with one difference. The fire under the mound would not burn. The defenders then brought "the divinely wrought image, which the hands of men did not form", sent by Christ to Abgar. They washed it with water and sprinkled the water on the timber, which caught fire at once.
+
+The *Narratio*, written after the image came to Constantinople in 944, tells the story at length. The painter Ananias fails to draw Christ. Christ washes, dries his face on a cloth and leaves his features on it. Abgar sets the cloth over the city gate in place of an idol. Later a bishop walls it up with a lamp and a tile in front of it. During the siege Bishop Eulalios finds it again. The lamp is still burning, and the face is printed on the tile.
+
+### Constantinople, 944
+
+After the victories of John Kourkouas in Mesopotamia, Byzantine troops besieged Edessa in 943–944 but did not take it. The image was handed over after long negotiations. According to the sources used by Dobschütz, the Byzantines gave back two hundred prisoners and paid twelve thousand pieces of silver. On 15 August 944 the image was received at the church of the Blachernae and taken to the palace church of the Pharos. On the next day it was carried round the city and through the Golden Gate to Hagia Sophia, where a service was held. It then went to the Chrysotriklinos, the throne room, and finally to the Pharos church. Hagia Sophia was only a stop on the way.
+
+The cloth had been stretched on a board, and the ground around the face was covered with gold. Few people could see it. Lafontaine-Dosogne connects this with the great differences between the painted copies.
+
+### The holy tile
+
+The tile that had taken the print of the face became a relic of its own, the *keramion*. Leo the Deacon tells that the emperor Nikephoros Phokas<a href="/endnotes.html#fn-nikephoros-ii-phokas" class="footnote"><sup>5</sup></a> found a holy tile during his Syrian campaign of 968. He placed it in a jewelled gold case in the palace church of the Virgin. The Byzantine writers do not agree on the place where he found it. Dobschütz thought that it was probably Hierapolis.
+
+### After 1204
+
+The image was lost after the Fourth Crusade took Constantinople in 1204. Several churches in the West later claimed it. In June 1247 the Latin emperor Baldwin II granted relics to Louis IX of France, for the Sainte-Chapelle in Paris. His charter lists a "holy cloth set in a panel". Riant, cited by Dobschütz, identified it with the Mandylion and followed it in the inventories until 1792, when it disappeared. Dobschütz found this possible but not certain. The claims of San Silvestro in Capite and of Genoa are treated below. [Ian Wilson](/scholars.html#wilson-ian) has argued that the Mandylion was the Shroud of Turin, folded so that only the face was seen.
+
+### Copies and images of the story
+
+A panel at Sinai shows Abgar on his throne with the cloth in his hands. It was painted not long after 944. The king has the features of the emperor Constantine VII. The apostle Thaddeus is seated on the matching panel, and saints stand below. [Kurt Weitzmann](/scholars.html#weitzmann-kurt) supposed that the lost central part showed the Mandylion alone (cited by Lafontaine-Dosogne).
 
 <figure class="figure--right figure--right-400">
-  <img src="/Images/Acheropoieta/acheropoieta-01.jpg" alt=" Abgar V of Edessa receiving the Mandylion from Thaddeus">
-  <figcaption> Abgar V of Edessa receiving the Mandylion from Addai (Thaddeus), after 944, encaustic painting, Saint Catherine's Monastery, Saint Catherine, Mount Sinai, Egypt. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Abgarwithimageofedessa10thcentury.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-01.jpg" alt="Painted panel, upper part. A bearded king with a pearl crown and an orange-brown mantle holds a white cloth with the face of Christ. A man in blue at the left hands it to him." loading="lazy" decoding="async" />
+  <figcaption><em>King Abgar with the Mandylion</em>, tenth century, upper part of an icon panel. Sinai, Monastery of Saint Catherine. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Abgarwithimageofedessa10thcentury.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The Syriac chronicler Evagrius Scholasticus<a href="/endnotes.html#fn-evagrius-scholasticus" class="footnote"><sup>3</sup></a> records in 594 that during the Persian siege of Edessa in 544, the city was saved through the power of the sacred image, a narrative that testifies to the *palladion* function — the city-protecting role — that acheiropoieta were called upon to fulfill.
+The Madrid manuscript of the chronicle of John Skylitzes, of the twelfth century, shows the arrival of 944. Romanos I bends to kiss the head of Christ, which lies on the cloth. The words "the holy Mandylion" are written above.
 
-By the mid-sixth century, the *Image of Camuliana* in Cappadocia had also entered the record, described in Zacharias Rhetor<a href="/endnotes.html#fn-zacharias-mytilene" class="footnote"><sup>4</sup></a>'s chronicle as a miraculous apparition of Christ's face upon water, which then replicated itself onto cloth. These twin images — the Mandylion and the Camuliana — established a template that would proliferate across the Byzantine world and, eventually, the Latin West, generating dozens of claimed acheiropoieta by the high medieval period.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-08.jpg" alt="Miniature with Greek text above and below. In the centre a man holds out a long pink cloth, on which the head of Christ lies, to an emperor in a green robe, who bends to kiss it. Groups of men stand behind them, between buildings." loading="lazy" decoding="async" />
+  <figcaption><em>The Mandylion received by Romanos I</em>, John Skylitzes, <em>Chronicle</em>, twelfth century, fol. 131r. Madrid, Biblioteca Nacional de España, Vitr. 26-2. Image: <a href="https://commons.wikimedia.org/wiki/File:Surrender_of_the_Mandylion_to_the_Byzantines.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The theological elaboration of acheiropoieta was profoundly intertwined with the Iconoclast controversy that convulsed the Byzantine Empire from 726 to 843 CE, a dispute that forced theologians to articulate with unprecedented precision what an icon was, what it represented, and what legitimated its existence.
+The oldest images of the Mandylion alone date from the eleventh century. One is in the Alaverdi Gospels in Tbilisi. The cloth is decorated with double medallions that contain crosses, and a border imitates Kufic script.
 
-The iconodule argument<a href="/endnotes.html#fn-iconodulism" class="footnote"><sup>5</sup></a> — most fully developed by John of Damascus<a href="/endnotes.html#fn-john-of-damascus" class="footnote"><sup>6</sup></a> and later by Patriarch Nikephoros<a href="/endnotes.html#fn-nikephoros-i-constantinople" class="footnote"><sup>7</sup></a> and Theodore of Stoudios<a href="/endnotes.html#fn-theodore-studite" class="footnote"><sup>8</sup></a> — drew directly upon the logic of the acheiropoieton:
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-10.jpg" alt="Open manuscript page with two columns of Georgian script. In the right column a framed gold field holds a light cloth, with the small head of Christ in the middle and red circles with crosses around it." loading="lazy" decoding="async" />
+  <figcaption><em>The Mandylion</em>, Alaverdi Gospels, eleventh century, fol. 320v. Tbilisi, Institute of Manuscripts, A 484. Image: <a href="https://commons.wikimedia.org/wiki/File:Acheiropoieton._Alaverdi_Gospels,_Apocryph_of_Augarus_A-484,_320v,_1054.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-**if Christ had truly become incarnate in human flesh, then his face could be depicted without impiety, and the Mandylion stood as divine proof of this principle**.
+Two icons date from the second half of the twelfth century (Lafontaine-Dosogne). One comes from Novgorod and is now in Moscow. The other is in the cathedral of Laon and is probably Bulgarian. Both go back to a Byzantine model, with a gentle and serious face framed by wavy hair and beard.
 
-The restored Council of Nicaea in 787 CE formally endorsed the veneration of images, but it was the acheiropoieta that had prepared the theological ground, providing empirical — or rather miraculous — evidence that God himself endorsed his own depiction.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-06.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-06-zoom.jpg" alt="Square icon with the frontal face of Christ on a yellow ground. His dark hair is drawn with fine gold lines and falls in two locks on each side, and his beard ends in two points. A pale cross fills the nimbus. There is no neck." loading="lazy" decoding="async" />
+  <figcaption><em>The Holy Face</em>, icon from Novgorod, second half of the twelfth century. Moscow, State Tretyakov Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Christos_Acheiropoietos.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The transfer of the Mandylion from Edessa to Constantinople in 944 CE under Emperor Romanos I Lekapenos transformed it into an imperial *palladion* of the highest order, and the documents produced for that occasion — including the *Narratio de imagine Edessena* — constitute some of the most important early medieval texts on image theology. The prestige of the Mandylion in Constantinople spawned a rich tradition of theological writing and artistic replication, with each copy itself acquiring a measure of the original's sacred power through proximity and contact — a logic that would drive the production of acheiropoieton-derived imagery for centuries.
+The icon at Laon has a Slavonic inscription, "image of the Lord on the cloth". The same words stood on a picture kept by the nuns of Montreuil-les-Dames, near Laon. In 1249 Jacques Pantaléon, archdeacon of Laon and later Pope Urban IV<a href="/endnotes.html#fn-urban-iv" class="footnote"><sup>6</sup></a>, had sent them a copy of the Roman image at the request of his sister. He asked them to receive it as a holy Veronica. Dobschütz concluded from the inscription that a Slavonic work passed there for a copy of the Roman one.
 
-In the Latin West, the fashion for images "not made by human hands" arrived somewhat later, gaining momentum from the mid-sixth century when Byzantine influence reached Rome, and fully establishing itself by the ninth century, by which point the Lateran Palace alone claimed to possess more than one such relic.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-07.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-07-zoom.jpg" alt="Square icon with the brown face of Christ on a gold ground, with long wavy hair and beard. The arms of the cross in the nimbus carry red and blue ornaments like jewels. A red Slavonic inscription runs below." loading="lazy" decoding="async" />
+  <figcaption><em>The Holy Face</em>, icon, second half of the twelfth century. Laon, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Icone_serbe_de_la_Sainte-Face_conservée_dans_la_cathedrale_de_Laon_DSC_0152.jpg">Pline</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Roman tradition produced its own distinctive acheiropoieta:
+The Mandylion appears in wall paintings from the twelfth century. There are four examples in the churches of Göreme in Cappadocia. In the church of the Panagia tou Arakos at Lagoudera in Cyprus both the Mandylion and the tile are painted. The Mandylion is shown as a white cloth with red stripes, stretched flat over the arch. At Bojana in Bulgaria the two images are painted in the drum of the dome, in 1259.
 
-the Lateran *Acheropita*, a panel painting of Christ that Pope Sergius III<a href="/endnotes.html#fn-pope-sergius-iii" class="footnote"><sup>9</sup></a> explicitly designated as "not made by human hands," and:
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-09.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-09-zoom.jpg" alt="Wall painting over an arch. A white cloth with red stripes at both ends is stretched on a blue ground. The head of Christ stands in a round nimbus at its centre, between red Greek letters." loading="lazy" decoding="async" />
+  <figcaption><em>The Mandylion</em>, wall painting on the triumphal arch, before cleaning. Lagoudera (Cyprus), church of the Panagia tou Arakos. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Panagia_tou_Arakos,_triumphal_arch,_wall_paintings,_Lagoudera,_Cyprus_-_Center,_Mandylion_of_Christ,_before_cleaning_-_MSBZ004_BF_S_1979_1878_-_Dumbarton_Oaks.jpg">David Winfield, Dumbarton Oaks</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-the *Veil of Veronica*, a cloth relic preserved in Old Saint Peter's Basilica that bore the Holy Face in a tradition derived from the legend of the woman who wiped Christ's face on the Via Dolorosa. The name "Veronica" is itself a telling linguistic clue: it fuses the Latin *vera* (true) with the Greek *eikon* (image), creating the *vera icona* or "true image," a formulation that perfectly expresses the acheiropoieton's claim to be the authentic, non-mediated portrait of Christ.
+## The Holy Face of Genoa
 
-The spread of these images was facilitated enormously by the growth of pilgrimage culture, for these *sacra* attracted vast numbers of devotees who came to seek miraculous healing, indulgences, and spiritual contact with the divine — and who, in turn, funded the artistic programs that surrounded and celebrated the images. By the twelfth century, acheiropoieta had become central nodes in the devotional geography of medieval Europe, connecting Rome, Edessa, Constantinople, and Lucca in a network of miraculous presences that shaped architecture, illumination, sculpture, and the full spectrum of medieval visual culture.
+The church of San Bartolomeo degli Armeni in Genoa keeps a painted face of Christ that has been venerated as the Mandylion of Edessa. It is not the lost cloth. Its owner was Leonardo Montaldo, a jurist born about 1320. In 1362 he was podestà of Pera, the Genoese colony opposite Constantinople, and captain general of the Genoese possessions in the region. According to Riccardo Musso, the emperor John V Palaiologos<a href="/endnotes.html#fn-john-v-palaiologos" class="footnote"><sup>7</sup></a> rewarded him with many relics and with the Mandylion. Montaldo became doge in 1383. He died of the plague on 14 June 1384, and the image passed to San Bartolomeo by his will. Dobschütz dates its arrival in the church to 1387.
 
-The origins of the acheiropoieton tradition are thus not to be sought in a single miraculous event but in the complex intersection of multiple cultural, theological, and political forces: the tension between Jewish-Christian aniconism and Hellenistic image culture; the need to legitimate Christian pictorial representation against iconophobic critique; the imperial politics of Constantinople; the devotional hunger of pilgrimage culture; and the deep human desire for direct, unmediated contact with the sacred. What made the acheiropoieton so powerful as a concept was precisely its paradoxical nature: it was an image that denied the conditions of its own existence as an image, claiming to transcend the very category of art while simultaneously generating an immense and richly articulated visual tradition.
+Dobschütz doubted the story of the gift. The Byzantines had lost the image in the thirteenth century. An emperor would hardly have given such a relic to a private man, and it would hardly have gone to a small monastery church. Armenian monks had settled at San Bartolomeo in 1307. The legend of Abgar was well known among the Armenians. Dobschütz suggested that they had wished to own such an image, and that Montaldo left them a Greek picture of the Mandylion.
 
-Scholars such as [Hans Belting](/scholars.html#belting-hans), in his foundational work *Likeness and Presence* (1994), have argued that the acheiropoieta represent a "pre-artistic" or "pre-aesthetic" mode of engagement with images, one in which the image is approached not as a representation but as a real presence — a relic of the highest order, a fragment of the divine body made tangible in the material world. This understanding of the image as *praesentia* rather than *repraesentatio* distinguishes acheiropoieta from all other categories of medieval sacred art and explains why they occupied a privileged position at the apex of the relic hierarchy, surpassing even the bodily relics of saints in their claim to immediate proximity to the divine. The study of acheiropoieta is therefore not merely a chapter in art history but a window into the most fundamental questions that the Christian Middle Ages posed about vision, materiality, presence, and the nature of the sacred.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-11.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-11-zoom.jpg" alt="Dark brown face of Christ with open eyes, seen through a cut-out in a gilded metal cover. The lower edge of the opening has three points, one for the beard and one for the hair on each side. Ten small reliefs are set in the frame around it; those on the left are partly cut off. Coloured stones line the outer setting." loading="lazy" decoding="async" />
+  <figcaption>The Holy Face of Genoa, venerated as the Mandylion of Edessa, with its metal cover and the frame with ten scenes, in its present setting. Genoa, church of San Bartolomeo degli Armeni. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:SanBartolomeoArmeni_mandylion.jpg">Postcrosser</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-## II · Style
+The metal cover next to the face carries the Greek words "the holy Mandylion". Its opening ends below in three points, one for the beard and two for the hair. Dobschütz noted that the painted beard is short and round. He asked whether painting and cover had first belonged together.
 
-The style of acheiropoieta and of the art they generated constitutes one of the most distinctive and influential visual languages in the history of Western and Byzantine art, characterized above all by a studied avoidance of spatial illusionism, a suppression of the individual and the contingent, and an aspiration toward a transcendent, timeless mode of presence.
+Around it runs a silver-gilt frame with ten scenes in relief, enamel and filigree. Lafontaine-Dosogne dates it before 1388 or 1362 and thinks that it was probably made in Constantinople. She lists the scenes in this order:
 
-The primary formal principle governing the acheiropoieton image is strict frontality:
+- Abgar gives Ananias a letter for Christ.
+- Ananias cannot draw the portrait of Christ.
+- Christ washes his face.
+- Christ gives Ananias a letter and the cloth.
+- Ananias brings them to Abgar.
+- Abgar sets up the image in place of a fallen idol.
+- Bishop Eulalios walls up the Mandylion.
+- A bishop finds the Mandylion and the tile.
+- The bishop burns the Persians with oil.
+- A possessed man is healed when the image reaches Constantinople.
 
-the face, or the full figure, in the case of the Lateran *Acheropita*, is **presented directly to the viewer's gaze**, without the lateral turn or conversational engagement that characterizes portrait art from antiquity onward. This frontal disposition, inherited from the formal conventions of late Roman imperial imagery — the *imago clipeata* and the official *imagines* of emperors displayed in public spaces — was deliberately adapted to create a mode of visual encounter in which the sacred presence in the image met the viewer eye-to-eye, establishing a relationship of mutual gaze rather than observation.
+The wooden panel is partly covered by a cloth, which may itself be a relic (Lafontaine-Dosogne). The painting has suffered from repainting. It might go back to the twelfth century, but the stiff hair and beard point to a later date. [Colette Dufour Bozzo](/scholars.html#dufour-bozzo-colette) devoted a study to the image in 1974.
 
-The eyes in acheiropoieton imagery are characteristically large, wide open, and of great psychological intensity, rendered with gold leaf or dark pigment to create a luminous, compelling quality that transcends ordinary portraiture and situates the image in a register of visionary experience. Theological commentators of the Byzantine period explicitly connected this visual intensity to the concept of *theoria*, the direct contemplative vision of God that constituted the highest aspiration of hesychast spirituality; to look into the eyes of the acheiropoieton was to participate, however partially, in this divine sight.
+## The Holy Face from San Silvestro in Capite
 
-The modeling of the face in acheiropoieton imagery follows a set of highly conventional and carefully maintained pictorial formulae that constitute a genuine iconographic code, decodable by the informed medieval viewer but deeply foreign to the conventions of Western naturalism. The highlights — the areas of greatest luminosity on the forehead, the bridge of the nose, and the cheekbones — are rendered not as the product of a consistent light source illuminating a three-dimensional form but as internal emanations of the figure's own sanctity, as though the sacred person were generating light from within.
+A second painting of this type comes from the church of San Silvestro in Capite in Rome and is now in the Vatican. In 1587 Cesare Baronio wrote that the image of Edessa had come from Constantinople to Rome and was venerated in San Silvestro. He did not say how it had come. Wilhelm Grimm, cited by Dobschütz, knew copies with an inscription that named the image of San Silvestro as the one sent to Abgar. He dated them to the fifteenth century. Dobschütz suggested that the claim of Genoa, from the end of the fourteenth century, had led Rome to make its own.
 
-This reversal of the normal logic of illumination is particularly evident in the treatment of Christ's face in the Mandylion tradition, where the image is understood as essentially *self-luminous*, produced not by reflected light falling upon pigmented surface but by direct contact between the divine flesh and the material support. The hair and beard of Christ in these images follow a strictly codified morphology: the hair parts in the center of the forehead and falls in long, symmetrical locks to the shoulders; the beard divides into two points at the chin; and the overall physiognomy combines the grave authority of ancient philosophical portraiture with the serene impassivity of Byzantine imperial imagery.
+Lafontaine-Dosogne judges this painting like the one in Genoa. It is damaged by repainting, and its stiff hair and beard suggest a date after the twelfth century.
 
-This Christ-type, whose earliest surviving exemplars are found in the Sinai icons of the sixth century and the apse mosaics of Sant'Apollinare in Classe in Ravenna, was crystallized precisely through the acheiropoieton tradition and remained normative for Byzantine art throughout the middle ages, its authority guaranteed by the claim that it derived ultimately from the miraculous imprint of the divine face itself.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-05.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-05-zoom.jpg" alt="Dark brown face of Christ, hard to make out, seen through an opening in a smooth gold cover. The lower edge of the opening has three points." loading="lazy" decoding="async" />
+  <figcaption>The Holy Face from San Silvestro in Capite, venerated in Rome as the image of Edessa. Vatican City. Photo: <a href="https://commons.wikimedia.org/wiki/File:39bMandylion.jpg">Wolfgang M.</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The gold ground that characterizes Byzantine iconic art more broadly acquires a special significance in the context of acheiropoieta, functioning not merely as a conventional marker of sacred space but as a visual analogue for the divine light that the image was understood to embody and transmit. Unlike the naturalistic background of Western panel painting, which situates the figures in a legible spatial environment and thus roots the sacred narrative in historical time and earthly place, the gold ground of the acheiropoieton dissolves the painted surface into luminous undifferentiation, creating an image that seems to float free of the material substrate and to exist in the timeless, spaceless medium of divine eternity.
+## The Lateran Acheropita
 
-The application of gold in Byzantine icon painting — either as burnished gold leaf or as *chrysography*, the linear application of gold in the modeling of drapery — was a highly skilled technical procedure that required specialized knowledge and workshop practice, yet its function within the devotional economy of acheiropoieta was to suppress precisely the evidence of such human skill and effort. This paradox — the expensive, highly skilled labor deployed in the service of an image that claimed to transcend all human making — is one of the defining aesthetic contradictions of the acheiropoieton tradition and has attracted much scholarly attention from historians of both art and devotion. The theological concept of *kenosis* — the divine self-emptying in the Incarnation — finds a formal parallel in this aesthetic strategy of concealment, whereby the artist's hand effaces itself before the claim of divine authorship.
+### The first witnesses
 
-In the Latin West, the stylistic impact of acheiropoieta on panel painting and illumination is discernible from the sixth century onward, manifesting above all in the distinctive *imago clipeata* tradition of Christ's face rendered in a circular or shield-shaped format and displayed without narrative context. The Roman copies of the Lateran *Acheropita* — a series of panel paintings produced in Latium between the twelfth and fourteenth centuries, studied by [Meredith Gill](/scholars.html#gill-meredith-j) and more recently by scholars published in *Gesta* — demonstrate how local Italian workshops adapted the hieratic, frontal model of the Byzantine acheiropoieton to the conventions of Italian Romanesque and proto-Gothic painting, creating a hybrid visual language that blends Byzantine *ornateness* with Latin narrative immediacy.
+The chapel of the Sancta Sanctorum belonged to the old Lateran palace. It stands at the top of the Scala Santa, outside the basilica. Behind its altar is a tall panel of the Saviour.
 
-The Veronica image gave rise in the thirteenth and fourteenth centuries to an important devotional print culture — among the earliest uses of mechanical reproduction for a sacred image — in which small-scale representations of the Holy Face were produced in huge numbers for distribution to pilgrims, presaging by almost two centuries Gutenberg's invention of the printing press and anticipating in a remarkable way Walter Benjamin's later reflections on the "aura" of the original sacred object in an age of mechanical reproduction.
+The *Liber Pontificalis* names it first, in the life of Stephen II (752–757). Rome was threatened by the Lombard king Aistulf. The pope went in procession with the "most holy image" of Christ "which is called *acheropsita*". He carried it on his own shoulder with the other priests. He and all the people walked barefoot, with ashes on their heads, to Santa Maria ad Praesepe, now Santa Maria Maggiore. The treaty that the king had broken was tied to the cross. Dobschütz dates the procession to 752, Hartmann Grisar to 753.
+
+In 817 the patriarch Nikephoros of Constantinople<a href="/endnotes.html#fn-nikephoros-i-constantinople" class="footnote"><sup>8</sup></a> wrote that Edessa and Rome were proud of having an image of the Saviour not made by hands. A later legend, told at length by Nicolaus Maniacutius about 1180 (Dobschütz), explains the name. Saint Luke drew the outline on a panel, and before he took up his colours the picture was complete.
+
+### The panel
+
+Grisar measured the panel in 1908 as 142 by 68 cm. It is of walnut, and the picture was painted on canvas laid over the wood. Joseph Wilpert removed the silver cover in 1907. After washing he found traces of Christ on a jewelled throne, with a cross in the nimbus, a scroll in his left hand and his right hand raised. Beside the head he read the letters EL, perhaps from *Emmanuel*. Lafontaine-Dosogne adds a purple robe, a light red cushion and a blue ground. She leaves open whether the object in the left hand is a scroll or a book.
+
+The dates proposed differ. Grisar held that the cross in the nimbus excludes a date before the middle of the fifth century. Wilpert, as Grisar reports, did not wish to go beyond the first half of the sixth. Cecchelli in 1929 placed it not after the middle of the sixth century and thought the fifth possible. Lafontaine-Dosogne compares it with the Christ of Sinai and calls it a Byzantine work of the sixth or seventh century.
+
+Pope John X (914–928) had the panel restored, as an inscription on the back records. A jewelled cross is painted there as well. Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>9</sup></a> (1159–1181) had the image covered with silk (Gervase of Tilbury, cited by Grisar).
+
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-04.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-04-zoom.jpg" alt="Tall panel covered with ornamented silver, with a small painted face of Christ in an opening at the top and an angel’s head with wings below it. A dark stand hides part of the lower half. Two open wings with four silver reliefs each stand at the sides." loading="lazy" decoding="async" />
+  <figcaption>The Lateran Acheropita, panel 142 × 68 cm (Grisar), with the silver cover of Innocent III (1198–1216), later additions and the wings of the early fifteenth century. Rome, Sancta Sanctorum, at the Scala Santa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Immagine_acheropita_entro_altare_argenteo_di_Innocenzo_III,_1198-1216_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-25.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-25-zoom.jpg" alt="Black-and-white photograph of a tall panel covered with ornamented silver, between two open wings with four silver reliefs each. A small dark face of Christ shows in an opening at the top, inside a jewelled halo, with a winged angel’s head below it. Near the foot of the panel is a small door with two leaves and four scenes, under a fan-shaped ornament." loading="lazy" decoding="async" />
+  <figcaption>The Lateran Acheropita with its silver cover and open wings, in a photograph taken by Philippe Lauer in 1900 and published in his <em>Le trésor du Sancta Sanctorum</em>, 1906, pl. V. Rome, Sancta Sanctorum. Image: <a href="https://archive.org/details/LeTresorDuSanctaSanctorum">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### The head and the silver cover
+
+Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>10</sup></a> (1198–1216) had a new head laid over the old one. Grisar described it as a painting on coarse canvas, with round eyes, a narrow straight nose and an undivided beard. It has a painted spot under one eye. Philippe Lauer had thought in 1906 that the fabric was perhaps silk, and Lafontaine-Dosogne also speaks of silk. Grisar examined the original and rejected this. He also mentions a veil of very fine white silk that lay between the silver and the picture.
+
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-12.jpg" alt="Black-and-white photograph of a worn painted head of Christ on coarse canvas, with round staring eyes, a long straight nose and a short undivided beard. A dark spot lies under the eye on the left." loading="lazy" decoding="async" />
+  <figcaption>Head of Christ painted on canvas and laid over the Lateran Acheropita, time of Innocent III (1198–1216). Rome, Sancta Sanctorum. Photograph by Joseph Wilpert, from Grisar, <em>Die römische Kapelle Sancta Sanctorum und ihr Schatz</em>, 1908, fig. 18, p. 41. Image: <a href="https://archive.org/details/dieromischekapel00gris">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The same pope covered the rest of the figure with silver. The inscription reads INNOCENTIVS PP. III. HOC OPVS FIERI FECIT, "Pope Innocent III had this work made". Six plates are nailed together. Their fields are filled with stars, linked circles and other patterns. The bands at the sides carry small figures, among them the symbols of the evangelists, Saints Stephen and Lawrence, the Virgin, and Saints Peter and Paul.
+
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-13.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-13-zoom.jpg" alt="Black-and-white photograph of part of a silver cover. A band with small standing saints runs down the left side. The fields beside it are filled with lozenges and with linked circles, and two large plain circles stand out among them." loading="lazy" decoding="async" />
+  <figcaption>Silver cover of Innocent III on the Lateran Acheropita, detail with the side band and the round opening. Rome, Sancta Sanctorum. Photograph by Joseph Wilpert, from Grisar, <em>Die römische Kapelle Sancta Sanctorum und ihr Schatz</em>, 1908, fig. 20, p. 46. Image: <a href="https://archive.org/details/dieromischekapel00gris">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The cover was changed later. A large round hole under a medallion with the Lamb gave access to the breast for anointing, and ten small openings were made after Innocent's time (Grisar). A small door at the feet, with four scenes, dates from about the fourteenth century. The feet were washed and kissed there. A band with ten lozenges lies below it. The winged angel's head and the jewelled halo are late additions.
+
+### The wings
+
+Two wooden wings close the panel. Their inner sides are covered with silver, with four figures on each. The Virgin and the angel of the Annunciation are at the top. Below are Saint John the Baptist and Saint James. In the third row Christ, on the left, receives a scroll from a kneeling man, and Saint Peter stands on the right. Saint Anthony and Saint Lawrence are at the bottom. The kneeling man is Jacobus Teoli, canon of the Lateran. His will of 16 May 1405 left money for the wings.
+
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-14.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-14-zoom.jpg" alt="Tall narrow silver wing with four reliefs under pointed arches: the enthroned Virgin; John the Baptist with a staff; Christ with a small kneeling man and a shield; a bearded saint in a cloak." loading="lazy" decoding="async" />
+  <figcaption>Left wing of the Lateran Acheropita, silver, early fifteenth century: the Virgin of the Annunciation, Saint John the Baptist, Christ with the donor Jacobus Teoli, Saint Anthony. Rome, Sancta Sanctorum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Immagine_acheropita_entro_altare_argenteo_di_Innocenzo_III,_1198-1216_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-15.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-15-zoom.jpg" alt="Tall narrow silver wing with four reliefs under pointed arches: a kneeling angel; a bearded saint with a staff and a book; a bearded saint in a long cloak; a young deacon with a gridiron." loading="lazy" decoding="async" />
+  <figcaption>Right wing of the Lateran Acheropita, silver, early fifteenth century: the angel of the Annunciation, Saint James, Saint Peter, Saint Lawrence. Rome, Sancta Sanctorum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Immagine_acheropita_entro_altare_argenteo_di_Innocenzo_III,_1198-1216_ca._03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The procession of the Assumption
+
+Pope Sergius I (687–701) ordered a procession for the feast of the Assumption. Whether the image was carried in it from the beginning is not known. In the twelfth century the canon Benedict described the rite. On the morning of 14 August the pope went barefoot to the chapel, opened the image and kissed its feet. At midnight cardinals and deacons carried it from the Lateran across the Forum. The city prefect and twelve nobles walked before it with torches, as did twelve doorkeepers of the chapel. Lamps hung on the houses. At Santa Maria Nova and at Sant'Adriano the feet were washed with a scented liquid called *basilicum*. The people knelt and sang *Kyrie eleison* a hundred times. At dawn the procession reached Santa Maria Maggiore, where the pope said Mass. Pius V abolished it because of abuses.
+
+### Tivoli
+
+Similar processions were held in other towns of Lazio. In 1747 Giovanni Marangoni described those of Tivoli and Subiaco. The cathedral of Tivoli has a panel of the Saviour, giving a blessing. Local writers gave it to Saint Luke and said that Pope Simplicius had presented it to the town. Marangoni reports that some people found its face similar to the one in the Sancta Sanctorum. He left it to others to decide whether it was an original or a copy.
+
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-16.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-16-zoom.jpg" alt="Panel almost covered with silver, showing Christ with a raised hand and an open book. Only the painted face is free. Open silver wings stand at the sides under an arched Gothic canopy." loading="lazy" decoding="async" />
+  <figcaption>The Saviour of Tivoli, covered with silver, between its open wings. Tivoli, cathedral. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tivoli_-_Duomo,_il_Salvatore_P1120803.jpg">Lalupa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## The Veronica
+
+### The legend
+
+The Veronica was an image of the face of Christ on a cloth, kept in Saint Peter's. Its legend is older than its cult. The *Cura sanitatis Tiberii* survives in manuscripts from the eighth century. In it the emperor Tiberius is ill and hears of the miracles of Jesus. The woman whom Christ had healed of a flow of blood owns a portrait of him. The portrait is brought to Rome and heals the emperor. In the older versions the woman has the picture made or receives it from Christ during his life. The link between the woman and the Passion appears only from the end of the twelfth century, and the meeting on the road to Calvary is later still (Dobschütz).
+
+The name is a form of *Berenike*. Gervase of Tilbury, in the early thirteenth century, already hints at another explanation, *vera icona*, "true image". Dobschütz called this a play on words and not the origin of the name. Lafontaine-Dosogne and Eugenio Ragni derive the name from it.
+
+### The cult in Saint Peter's
+
+No secure source mentions the image in Rome before the twelfth century. It then stood in a closed shrine near the altar of the Virgin founded by John VII, with ten lamps burning day and night. Petrus Mallius wrote about 1160 that Christ had wiped his face on the cloth when his sweat fell like drops of blood. Celestine III<a href="/endnotes.html#fn-pope-celestine-iii" class="footnote"><sup>11</sup></a> gave it a marble ciborium in 1197.
+
+Innocent III ordered that it should be carried every year from Saint Peter's to his hospital of the Holy Spirit, on the Sunday after the octave of the Epiphany. Matthew Paris tells what happened in 1216. The procession was over, and the image was being put back in its place. It turned by itself, so that the forehead was below and the beard above. The pope took this as a bad omen. He wrote a prayer in honour of the image and granted ten days of indulgence each time it was said. Many people then painted the face to accompany the prayer, and a drawing of it follows in the manuscript.
+
+Copies spread over the whole West, on church furniture and on vestments. One is in the Passional of Abbess Kunigunde in Prague, a manuscript written between 1312 and 1321. The head has the word *veronica* above it.
+
+<figure class="figure--right figure--right-400">
+  <img src="/Images/Acheropoieta/acheropoieta-17.jpg" alt="Frontal face of Christ with long dark wavy hair and beard in a round blue nimbus with a red and blue cross. The word veronica is written in red above it." loading="lazy" decoding="async" />
+  <figcaption><em>The Veronica</em>, Passional of Abbess Kunigunde, 1312–1321. Prague, National Library, XIV A 17. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Pasionál_Veronica.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>12</sup></a> mentions the pilgrims who went to see the image in the *Vita nuova* (XL). In *Paradiso* XXXI, 103–108, he compares himself to a man who has come "perhaps from Croatia" to see "our Veronica". The image was moved to the new Saint Peter's on 21 March 1606, as recorded by the notary Jacopo Grimaldi.
 
 The work is not reproduced here; no free reproduction is available.
 
-In the illuminated manuscript tradition, acheiropoieta appear as frontispieces and devotional images inserted at the beginning of Books of Hours and psalters, where their frontal intensity creates a direct visual address to the reader-viewer that reinforces the devotional engagement of the textual material that follows; the *Volto Santo* illuminated manuscript for the Rapondi brothers (c. 1400–1405) is an exceptionally sophisticated example of this integration, in which the narrative miniatures surrounding the miraculous image employ the full resources of the International Gothic style — bright, jewel-like color, elegant figure drawing, complex spatial recession — to frame and legitimize the hieratic acheiropoieton model at their center.
+## The Volto Santo of Lucca
 
-The influence of acheiropoieta on monumental fresco painting is equally profound, particularly in the apse programs of early Christian and Romanesque churches, where the enthroned Christ *pantokrator* — typically derived from the Mandylion physiognomy — confronts the viewer from a position of sacred authority that brooks no narrative distraction.
+### The legend
 
-The frescoes of the *Sancta Sanctorum*, executed in 1278–79 by anonymous masters under the patronage of Nicholas III<a href="/endnotes.html#fn-nicholas-iii" class="footnote"><sup>10</sup></a>, demonstrate how acheiropoieton iconography and narrative hagiography could be integrated in a single decorative program: the hieratic panel of the *Acheropita* on the altar is surrounded by fresco cycles of the martyrdoms of Saints Lawrence, Stephen, Peter, Paul, Agnes, and Nicholas, creating a visual theology in which the timeless divine presence of the acheiropoieton radiates outward into the historical time of the saints' passionate lives. The stylistic characteristics of these frescoes — their borrowing of antique decorative motifs (acanthus scrolls, display vases, doves), their combination of several painters of varying competence, their oscillation between the austere Byzantine tradition and the emergent Italian naturalism of the late Duecento — make them an important document of the moment at which Italian painting was negotiating its transition from the Greek manner to the innovations of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and the proto-Renaissance.
+The Volto Santo, or Holy Face, is a wooden crucifix larger than life. Its legend is told in a text under the name of the deacon Leboin. It says that Nicodemus carved the face of Christ. The word *acheiropoietos* does not strictly fit a carving by a man. In the Middle Ages, however, the face was believed to be the work of divine intervention, as the *Enciclopedia dell'Arte Medievale* notes.
 
-The Mandylion tradition also profoundly influenced the devotional imagery of the Sienese and Florentine trecento, where the type of the impassive, frontal Christ face — ultimately derived from acheiropoieton prototypes — persists in the work of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html), [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html), and their workshops even as those painters simultaneously developed a more naturalistic, emotionally expressive mode of sacred figuration. The tension between the hieratic and the humanized Christ, between the timeless acheiropoieton icon and the suffering God of Gothic devotion, is in fact one of the great generative conflicts of fourteenth-century Italian painting, and understanding it requires a thorough grounding in the history and ideology of acheiropoieta.
+In the text a bishop named Gualfred finds the crucifix in the Holy Land. It is placed on a ship without a crew, which drifts to the coast near Luni. The ship avoids the pirates of Luni and lets itself be taken by the people of Lucca. The bishop of Luni receives a vessel of the Holy Blood, and Bishop John takes the crucifix to San Martino. The date given is 742, which does not agree with the years of Bishop John. Eugenio Lazzareschi placed the writing of the legend between the eleventh century and the twelfth.
 
-The stylistic conventions of acheiropoieta also extended to a distinctive treatment of drapery and clothing, in which the garments of the depicted figure — whether Christ's tunic in the Mandylion tradition or the elaborate textile vestments of the Volto Santo — function not as descriptors of human anatomy but as abstract, patterned fields of color whose complexity and richness signal the sacred status of the body they contain.
+### The cult
 
-The *colobium* of the Volto Santo, a long robed garment covering the arms and torso, directly contradicts the Western iconographic convention — established by the time of the *Gero Crucifix* in Cologne (c. 965–970) — of depicting the crucified Christ in a loincloth, exposed in his bodily suffering; the Lucchese image's fully-robed Christ instead presents crucifixion as royal investiture, a visual argument for the doctrine of Christ the King that aligns the image with Byzantine rather than Latin traditions of sacred royal ideology.
+The cult is documented from the end of the eleventh century. King William II of England (1087–1100) used to swear by the Face of Lucca. In 1107 Pope Paschal II confirmed to the bishop and chapter the offerings made to it, and said that they were already an old custom. By the twelfth century a silver shoe protected the right foot from the touch of the faithful (Lazzareschi).
 
-The application of real textile vestments to the wooden figure of the Volto Santo — a practice documented from the early medieval period and continuing into the modern era — represents an extreme form of the decorative enrichment of acheiropoieta, in which the boundary between image and relic, between representation and presence, is deliberately dissolved through the addition of material objects that have touched the sacred form and thus themselves become charged with sanctifying power.
+### The figure
 
-The golden shoes (*scarpe d'oro*) donated to the Volto Santo by the Lucchese commune in 1369, and the silver crown added in the fifteenth century, exemplify this process of ongoing material accretion that transforms the original image into a composite sacred object whose identity is inseparable from the history of the devotional gifts accumulated upon its surface. This process of material enrichment also operates on two-dimensional acheiropoieta: the Lateran *Acheropita*, for example, was enclosed in a series of progressively richer protective covers — a silver-gilt *revetment* of the thirteenth century, with apertures for the face and hands — that simultaneously protected the original surface, concealed its material fragility, and created a new layer of devotional beauty that mediated the viewer's encounter with the underlying sacred imprint.
-
-## III · Materials
-
-The materials employed in the production and preservation of acheiropoieta span the full range of late antique and medieval craft practice, from the simplest organic substrates — linen cloth, poplar panel — to the most costly and symbolically loaded luxury materials available in the medieval world. The primary supports for the great acheiropoieta are invariably cloths or panel paintings, a fact that is itself theologically significant: cloth implies direct bodily contact — the cloth pressed to the living face, the veil applied in compassion to the bleeding forehead — while the panel painting echoes the Roman tradition of the *tabula*, the portable image that could be carried in procession or installed in domestic and public spaces alike.
-
-The linen of the Mandylion tradition — a fine-weave cloth of Middle Eastern manufacture, whose thread count and weave structure have been subjects of intensive scientific investigation in connection with the *Shroud of Turin* — was understood in the Byzantine theological literature as a *sindon* (σινδών), the same word used in the Gospels for the burial cloth of Christ, establishing a typological connection between the living imprint of the face and the dead body of the Passion.
-
-The panel paintings of the acheiropoieton tradition — including the Lateran *Acheropita* — were typically executed on wood cut from locally available trees (poplar and lime in Italy, cedar in the Syrian and Palestinian tradition), seasoned to prevent warping and prepared with a ground of chalk or gesso mixed with animal-hide glue applied in multiple layers, each scraped smooth before the application of the next. The preparation of the wood and ground was not merely a technical preliminary but a ritual act in Byzantine workshop practice, accompanied by prayers and incense, an acknowledgment that the material substrate about to receive the sacred image was itself being consecrated to divine purpose.
-
-The pigments employed in acheiropoieton panel painting are among the most costly and technically demanding materials in the medieval colorist's repertoire, their selection driven not merely by aesthetic preference but by a complex theology of color in which specific hues carried precise doctrinal meanings that the informed viewer was expected to decode. The deep vermilion of Christ's inner garment — derived from cinnabar (*Cinnabarite*, mercuric sulfide) or from the organic dye *kermes* — signified both the blood of the Passion and the royal purple of kingship, a deliberate ambiguity that concentrated the image's theological message in a single chromatic choice.
-
-The azure blue of the outer mantle was typically derived from lapis lazuli (*lazurite*), a semi-precious stone mined in Afghanistan and transported along the great trade routes to the workshops of Constantinople, Alexandria, and Rome at extraordinary cost; its use in sacred images was understood as an offering of material value analogous to the gifts of the Magi, a tribute that acknowledged the sacred nature of the image it adorned. Gold leaf — hammered to a thickness of approximately 0.1 micrometers from pure gold bullion and applied to the prepared ground with a mordant of egg white or size — formed both the luminous background of Byzantine acheiropoieta and the linear highlights (*chrysography*) used to model the folds of garments in a manner simultaneously visual and symbolic: each gold line was at once a representation of reflected light and an assertion of the figure's participation in divine radiance.
-
-The *encaustic* technique — pigments suspended in heated beeswax — used in the earliest Byzantine panel paintings, including the celebrated Sinai icons that are among the closest surviving relatives of the Mandylion tradition, employs an organic material whose natural golden translucency contributes to the characteristic luminosity of these images and whose great durability has allowed them to survive fifteen centuries in relatively good condition.
-
-The metalwork that encased, framed, and adorned acheiropoieta constitutes a separate but intimately connected material tradition, employing the skills of the goldsmith, silversmith, and enameler in the service of images whose sacred authority required the most sumptuous possible material setting. The silver-gilt *revetment* of the Lateran *Acheropita* — a thirteenth-century work in the tradition of Byzantine *oklade* (icon covers), with shaped apertures revealing the face and hands of the painted Christ while covering the remainder of the panel with chased and engraved precious metal — exemplifies the medieval understanding of protective metalwork as simultaneously a practical conservation measure and a theological statement:
-
-**by covering the human-painted portions of the image while revealing only the most sacred zones, the *revetment* effectively performed the acheiropoieton's theological claim, suppressing the evidence of human artifice and presenting the face of Christ as though unmediated by human hand**.
-
-The golden tabernacle constructed for the Volto Santo of Lucca in 1484 by the sculptor Matteo Civitali — a magnificent marble and gilded-bronze structure modeled on the form of a templete or small temple, topped with a pyramidal roof and decorated with candlestick angels and reliefs of the *Pietà* — demonstrates how the material framing of the acheiropoieton could itself become a major monument of Renaissance sculpture, generating a parallel aesthetic experience that simultaneously honored and transformed the medieval sacred image at its center.
-
-The reliquary caskets used to transport acheiropoieta in procession were frequently constructed of the most precious materials available: ivory, gilded copper, niello-worked silver, and semi-precious stones such as amethyst, sardius, and hyacinth, whose colors and optical properties were understood in the tradition of lapidary literature — from the *De lapidibus* of Marbod of Rennes to the *Gemmarum figuris* attributed to Damigeron — as embodying specific spiritual virtues consonant with the sacred content of the objects they contained.
-
-The textile dimension of acheiropoieta deserves particular attention because it connects the image tradition to the broader world of Byzantine and medieval luxury cloth production, a domain in which the silk workshops of Constantinople, the linen weavers of Egypt, and the embroiderers of Rome and Lucca all played significant roles. The *sindon* cloths associated with acheiropoieta — the Mandylion, the Veronica, the *Sudarium* of Oviedo — were preserved in sealed reliquaries and exposed to public veneration wrapped in additional layers of precious textile: silk, samite, and brocade from the Byzantine imperial workshops, often decorated with gold thread (*aurifrisium*) and embroidered with images of angels, seraphim, and the sacred monogram *IC XC* (Jesus Christ).
-
-This practice of wrapping the acheiropoieton in textile shrouds created a layered material object of extraordinary complexity, in which the original miraculous image was concealed at the center of a series of increasingly costly and artistically refined textile envelopes, each layer adding to the accumulated sanctity of the whole and establishing a spatial metaphor for the approach to the divine in which each outer layer of material represents a threshold to be passed in a progressive interior journey.
-
-The Lucchese tradition of dressing the Volto Santo in actual vestments — robes of precious silk and brocade changed according to the liturgical calendar, and jeweled golden shoes donated by pious patrons including, according to legend, William II of England — extended this logic of material accretion to the extreme of literally clothing the sacred image as one would clothe a living sovereign, collapsing the distinction between image and person in a manner that both intensified the devotional experience and attracted considerable theological controversy. The material culture of acheiropoieta thus encompasses not only the history of painting and mosaic but the full spectrum of luxury craft production in the medieval Mediterranean world, from the linen weavers of Syria to the goldsmiths of Constantinople and the silk embroiderers of Lucca, making these sacred images not merely theological statements but material archives of the economic and artistic networks that sustained medieval Christian civilization.
-
-## IV · Works of Art
-
-### Mandylion of Edessa
+Christ is alive, with open eyes, and his head leans forward. He wears a long robe with sleeves, tied with a gold belt whose ends hang down in front. The figure was also a reliquary for an ampoule of the Holy Blood.
 
 <figure>
-  <img src="/Images/Acheropoieta/acheropoieta-03.jpg" alt="Mandylion of Edessa">
-  <figcaption>Mandylion of Edessa, egg tempera on linen fabric mounted on a poplar wood panel, Saint Bartholomew’s Church of the Armenians, Genoa. Image: <a href="https://commons.wikimedia.org/wiki/File:Holy_Face_-_Genoa.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Acheropoieta/volto-santo-lucca.webp" alt="Wooden figure of Christ on the cross, alive and with open eyes, in a long dark robe with sleeves and a gold belt. His head leans forward, and his face, hands and feet are reddish. A large gold nimbus surrounds him, open below." loading="lazy" decoding="async" />
+  <figcaption>The Volto Santo of Lucca, walnut, painted and gilded, after the restoration of 2023–2025. Radiocarbon date of the canvas 770–880 (INFN, 2020). Lucca, cathedral of San Martino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Volto_santo_di_lucca,_780-820_dc_ca._(dopo_il_restauro_del_2025),_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The **Mandylion of Edessa** stands as the founding monument of the acheiropoieton tradition in Christian art, and its history unfolds across several centuries of extraordinary devotional intensity. The cloth — a linen *tetradiplon*, as the sources call the folded cloth, bearing a faint, dimly luminous impression of Christ's bearded face — was venerated in Edessa from at least the early sixth century, its miraculous origin described in a range of texts from Evagrius Scholasticus to the later *Narratio de imagine Edessena*, composed to celebrate its translation to Constantinople.
-
-The image depicted only the face of Christ, frontally rendered with large, grave eyes, a divided beard, and long hair falling symmetrically on either side of a central parting — a physiognomic type that would become canonical for all subsequent Byzantine representations of Christ *pantokrator*. It was venerated in the Cathedral of Hagia Sophia and in the Pharos Chapel of the Great Palace, where it became an object of intensive imperial devotion; the Emperor Nikephoros Phokas<a href="/endnotes.html#fn-nikephoros-ii-phokas" class="footnote"><sup>11</sup></a> reportedly wept before it and carried it in his military campaigns as a guarantor of victory. When the Fourth Crusade sacked Constantinople in 1204, the Mandylion disappeared from the historical record, and scholars have debated ever since whether it was destroyed, carried to the West as plunder, or — in a thesis advanced by [Ian Wilson](/scholars.html#wilson-ian) and others — whether it was one and the same object as the Shroud of Turin, merely viewed in folded form.
-
-In 1362, the Genoese captain and merchant Leonardo Montaldo, who was serving the Emperor of Byzantium, received the image venerated in Genoa as the Mandylion of Edessa as a gift from Emperor John V Palaiologos<a href="/endnotes.html#fn-john-v-palaiologos" class="footnote"><sup>12</sup></a>, most likely as a reward for the substantial military and financial aid he had provided to the imperial cause. Montaldo returned to Genoa bearing the precious icon with him, and in 1384 — by then having become Doge of the Republic — he donated it to the convent of the Armenian Basilian monks at the Church of St Bartholomew of the Armenians, where it has been kept and venerated ever since.
-
-The church housing the Mandylion was founded in 1308 by Armenian monks and originally featured a central plan with a dome and side chapels, in a typically Armenian-Eastern style. Of the original structure, only the apse area with the dome and the left-hand chapel remain today, as the other parts were destroyed at the end of the 19th century when the 19th-century palace that now encompasses the church on its sides was built. From 1650 onwards, the church passed from the Basilian monks to the Barnabite Fathers, who still manage it today and who, in 1883, had a new wing built there that forms the façade on Corso Armellini, making the small church difficult to recognise from the outside.
-
-Scientific investigations conducted in 1969 by the art historian [Colette Dufour Bozzo](/scholars.html#dufour-bozzo-colette) have shown that the face is painted in egg tempera on a linen fabric glued to a poplar wood panel. This panel is set within a second wooden frame adorned with a highly precious filigree decoration in gold and silver, made in Constantinople, which features ten embossed panels enlivened by polychrome and niello enamels: each depicting an episode from the history of the Mandylion, from the miracle at Edessa to its transfer to Constantinople, with accompanying captions in Greek. On the front, two niello-inlaid medallions bear the Greek monogram of Jesus Christ (IC XC), whilst two side panels with blue enamels bear the Greek inscription ‘the Holy Linen’. The face features an elongated nose, almond-shaped eyes framed by pronounced eyebrows, and a beard extending in three points — a Trinitarian symbol according to Eastern iconographic convention.
-
-On the reverse of the panel, fragments of Persian and Arab fabrics dating from the centuries prior to the year 1000 have been found, the so-called *brandomi*, that is, contact relics that had likely wrapped the sacred linen during the centuries of its Eastern custody: a precious material testimony to the venerability and antiquity of the object.
-
-### Mandylion of Edessa (Vatican copy)
+The crucifix was restored between 2023 and 2025 under the direction of the Opificio delle Pietre Dure. Francesca Spagnoli carried out the work. The cathedral gives the size of the figure as 250 by 270 cm, with a depth of 40 cm, and that of the cross as 442 by 286 cm. Body, head and legs are cut from one trunk of walnut, hollow at the back. A dark layer had covered figure and cross since the seventeenth century. Under it were the flesh colours, yellow-brown hair and beard, gilded borders and a dark blue robe painted with lapis lazuli. The eyes are of glass paste, made from melted Roman glass.
 
 <figure>
-  <img src="/Images/Acheropoieta/acheropoieta-05.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-05-zoom.jpg" alt="Mandylion of Edessa in Vatican">
-  <figcaption>Mandylion of Edessa (Vatican copy), Saint Peter's Basilica, Vatican City. Photo: <a href="https://commons.wikimedia.org/wiki/File:39bMandylion.jpg">Wolfgang M.</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-18.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-18-zoom.jpg" alt="Head of the wooden Christ, bent forward, with a long reddish face, wide eyes with dark pupils, long hair in strands and a forked beard. A gold ornamented collar borders the dark robe." loading="lazy" decoding="async" />
+  <figcaption>The Volto Santo of Lucca, head, after the restoration of 2023–2025. Lucca, cathedral of San Martino. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Volto_santo_di_lucca,_780-820_dc_ca._(dopo_il_restauro_del_2025),_08~2.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-This image is generally identified as the Vatican copy of the Mandylion of Edessa (also known as the Holy Shroud of the Face), an icon of extraordinary antiquity and veneration, which was preserved in the church of San Silvestro in Capite in Rome before being transferred to the Vatican.
-
-It is an acheropita—an image “not made by human hands”—and belongs to the tradition of the Mandylion of Edessa, which the Treccani *Enciclopedia dell'Arte Medievale* cites, together with the Image of Camuliana, as a main example of the face of Christ imprinted on cloth.
-The image shows in the foreground the heart of the icon, that is, the actual pictorial support, enclosed in a gilded metal reliquary frame with a contoured profile: the edge faithfully mirrors the outline of the figure, with two arched lobes in the lower part—corresponding to the shoulders or neck of the Face—and a full arch in the upper part that embraces the head.
-
- This gilded frame is of refined goldsmith craftsmanship, with a smooth, polished surface and longitudinal moldings on the side posts, and it seamlessly connects the painted panel to the outer reliquary.
-The central panel, of an approximately elongated oval shape adapted to the profile of the face, is painted on wood or panel using a technique reminiscent of traditional Byzantine wood painting. The background is a uniform dark reddish-brown, almost mahogany, which gives the image an austere and ancient appearance. Against this background emerges the Face of Christ, viewed head-on and perfectly symmetrical, with large, deep-set eyes beneath heavy eyelids, a slender, elongated nose, small closed lips, a short beard parted into two pointed locks, and long dark hair falling to the sides of the face.
-
-The style is unmistakably Byzantine iconographic: the face is hieratic, immobile, non-narrative, devoid of any earthly emotion, designed to evoke the divine presence rather than human features.
-In the original iconography, the Mandylion was described as a folded rectangular cloth (*tetradiplon*), from which only the face emerged. The Vatican version follows this tradition with a contoured edge that simulates the appearance of the face emerging from a folded cloth. A gold frame was customary for the most venerable icons of this type: the hagiographic legend already recounted that King Abgar of Edessa had the original image placed on a gold-covered panel.
-
-The current frame is dated in documents to 1623.
-
-The Vatican version is documented in Rome only from 1517. Scholars debate whether it is a high-quality copy of the original Mandylion, or a copy of the Veil of Veronica preserved in St. Peter’s, given the strong iconographic similarities between the two images.
-
-### The Lateran Acheropita
 
 <figure>
-  <img src="/Images/Acheropoieta/acheropoieta-04.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-04-zoom.jpg" alt="Lateran acheropita">
-  <figcaption>Lateran Acheropita, 5th or 6th–7th century, wax painting on linen canvas mounted on a wooden panel, 143.5 × 56.8 cm, Sancta Sanctorum, Arcibasilica Papale di San Giovanni in Laterano, Rome. Photo: <a href="https://commons.wikimedia.org/wiki/File:Immagine_acheropita_entro_altare_argenteo_di_Innocenzo_III,_1198-1216_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-19.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-19-zoom.jpg" alt="The wooden Christ on the cross in a long dark blue robe with sleeves. A gold belt is knotted at the waist, and its two ends hang down to the hem. Collar, cuffs and hem are gold." loading="lazy" decoding="async" />
+  <figcaption>The Volto Santo of Lucca, robe and belt, after the restoration of 2023–2025. Lucca, cathedral of San Martino. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Volto_santo_di_lucca,_780-820_dc_ca._(dopo_il_restauro_del_2025),_10_tunica.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Acheropita that can be seen today is not the original painted surface—dated to the mid-5th century or to the 6th–7th century—but rather a complex layering of materials accumulated over more than a thousand years of restorations and devotional additions.
-
-The work is housed within a gilded tabernacle with silver doors dating from around the 16th century, placed above the sole altar of the Sancta Sanctorum.
-The most visually dominant element is the gilded silver plate commissioned by Pope Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>13</sup></a> (1198–1216) to protect and embellish the icon, which had deteriorated due to frequent exposure to the elements during ritual processions. The plate is thin, entirely decorated with aniconic repoussé motifs, created by striking a dozen shaped punches onto an underlying layer of lead, with the raised parts gilded. Scholars interpret this ornamental scheme as a silver rendering of a sumptuous early medieval Byzantine silk fabric (7th–8th centuries), and the two figurative bands on the sides as a reproduction of clavi, decorations typical of liturgical vestments in use since late antiquity.
-
-On either side of the central panel are two vertical bands with small figures of saints embossed with a freehand chisel, identifiable as the same saints depicted in the frescoes and mosaic of the chapel—including the deacons Saint Lawrence and Saint Stephen. These bands visually correspond to the side panels, which appear in the image to be covered in silver leaf.
-
-The only visible painted part is the face of Christ, which emerges through an octagonal opening framed by a golden nimbus studded with semi-precious stones. This nimbus dates to the 15th–16th centuries and replaces the original, which was stolen during the pontificate of Martin V (1417–1431). The face currently visible is no longer the original painting: it is painted on a piece of silk pasted on during the medieval period, placed to cover the surface that has almost completely disappeared. The entire opening of the face is protected by glass, added in modern times.
-
-In the image, a relief cherub’s head is clearly visible at the top of the central panel—an element identified as a later addition, likely dating from between the 14th and 16th centuries. The striking octagonal frame surrounding the face is part of the same series of later alterations.
-
-The side panels, which in the image open symmetrically to the left and right of the main panel, are each covered with three registers featuring figures of saints within arched niches. These panels are also a 15th-century addition, not part of the original decoration of Innocent III.
-
-The arrangement of three overlapping panels on each side resembles the sections of a polyptych, and the saints depicted are linked to the chapel’s overall iconographic program.
-Particularly significant, both liturgically and visually, are the small flaps opening onto the silver panel at the level of the Savior’s hand, side, and feet. These openings allowed for the rite of anointing during solemn ceremonies, particularly during the procession on the eve of the Assumption (August 14–15), when the Acheropita was carried from the Lateran to Santa Maria Maggiore across the Roman Forum. The small doors visible in the image are also later additions to the original 13th-century cladding.
-
-The original panel dates, according to the most widely accepted hypotheses, to the mid-5th century (Roman workmanship) or to the 6th–7th century (Byzantine workmanship). In the 10th century, a golden halo was added around the face; under Alexander III (1159–1181), the face was temporarily covered with a painted silk cloth; Innocent III commissioned the silver covering in 1198–1216; further interventions took place between the 14th and 17th centuries.
-
-The icon and its covering were restored in the 1990s by the Vatican Museums’ workshops, which restored it to its current appearance.
-
-The Acheropita of the Lateran was the “palladium” of Rome throughout the Middle Ages—the miraculous image protecting the city. The first documentary attestation is in the Liber Pontificalis under Pope Stephen II (752–757), who in 753 carried it barefoot in a procession to ward off the Lombard siege led by Astolfo. Its iconography of Christ Enthroned exerted a decisive influence on Christological iconography in the 12th and 13th centuries, with numerous replicas, especially in northern Lazio.
-
-### The Veil of Veronica
-
-The work is not reproduced here; no free reproduction is available.
-
-The Veil of Veronica — also known as the *Sudarium Christi* or *Volto Santo* — is the most venerated relic preserved in St. Peter’s Basilica in the Vatican, considered an acheropita (an image not made by human hands).
-The original cloth is kept in the current reliquary case. The reliquary consists of a multi-layered rectangular structure: an outer layer of rock crystal slabs arranged in a grid, separated by thin gilded metal frames, forming a sort of window with transparent panels.
-
-In the center is an inner frame of gold-plated metal richly decorated with gilded leaf motifs (stylized acanthus leaves), granulation borders, and polychrome gemstones—rubies, amethysts, emeralds, citrines, and white crystals—set symmetrically along the four sides. The 1350 document already described the presence of a reliquary with two rock crystal plates, “of a size compatible with the veil,” which was later replaced in the mid-16th century and updated again to its current form.
-
-In the center of the reliquary, the cloth itself is visible: a fragment of ancient fabric, likely linen, appearing dark and almost indistinct due to centuries of deterioration. The image on the cloth is faint and almost illegible, reducible to a vague, blurred outline of brown-gold color on a dark background—the ancient face which, according to tradition, is the miraculous imprint of Christ’s face.
-
-Its faint visibility is also confirmed by historical sources: when displayed publicly from the loggia above the statue of Saint Veronica, the faithful can barely make out the outline of the inner frame.
-The relic is housed in a chapel carved out by Bernini inside one of the four pillars supporting the dome of St. Peter’s.
-
-On the corresponding pillar stands the famous colossal statue of Saint Veronica (1629–1640) by Francesco Mochi, which depicts the saint holding the veil with her arms outstretched in a gesture of Baroque exuberance; above the statue is the Lodge of Veronica, with a balcony from which the relic is displayed to the faithful.
-Tradition links the veil to the Sixth Station of the Cross: Veronica is said to have wiped the sweaty and bloodied face of Jesus during the ascent to Calvary, and the image of his face is said to have been miraculously imprinted on the fabric. The name “Veronica” itself is said to derive from the Latin-Greek vera icon, meaning “true image.”
-
-According to the Treccani *Enciclopedia dell'Arte Medievale*, the cult of the Veronica does not appear in Rome before the 12th century.
-
-In 1216, Pope Innocent III attributed an extraordinary event to the relic: during a procession to the Hospital of Santo Spirito, the veil is said to have turned on its own inside the reliquary.
-The relic is considered one of the three most important in the Basilica, along with a fragment of the True Cross and the lance that pierced Christ’s side. Every Fifth Sunday of Lent and during Jubilees (without interruption since 1300), the Veil is solemnly displayed for the veneration of pilgrims. During the Jubilee of 2025, the relic was displayed in the Loggia della Veronica with a special liturgy on April 6.
-
-### Volto Santo of Lucca
+A large nimbus surrounds the figure. It has fourteen silver plates with cherubs, 384 glass gems in green and red, and two lilies of gilded copper. Its date is still being studied.
 
 <figure>
-  <img src="/Images/Acheropoieta/volto-santo-lucca.webp" alt="Volto Santo di Lucca">
-  <figcaption>Volto Santo of Lucca, polychrome wood covered in carbon black, 265 x 224 cm, cathedral of San Martino, Lucca. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Volto_santo_di_lucca,_780-820_dc_ca._(dopo_il_restauro_del_2025),_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-20.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-20-zoom.jpg" alt="Part of a large curved metal band set with red and green glass gems. It ends below in a gilded lily." loading="lazy" decoding="async" />
+  <figcaption>The nimbus of the Volto Santo of Lucca, silver and gilded copper on wood, with glass gems. Its date is under study. Lucca, cathedral of San Martino. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Volto_santo_di_lucca,_780-820_dc_ca._(dopo_il_restauro_del_2025),_12_nimbo_in_lega_di_rame_e_d%27argento,_paste_vitree,_su_anima_lignea,_1410_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The *Volto Santo* of Lucca is perhaps the most important three-dimensional acheiropoieton in the Western tradition, a life-size wooden crucifix of extraordinary iconic power that has been venerated in the Cathedral of San Martino in Lucca since at least the early ninth century. According to the *Legenda Vultus Sancti*, a hagiographic account composed in the late ninth or early tenth century and subsequently elaborated through the twelfth century, the crucifix was carved by Nicodemus, the biblical figure who assisted at Christ's burial (John 19:39), and subsequently transported miraculously by sea to the Italian coast, arriving unmanned at the port of Luni before being conveyed to Lucca in a cart drawn by untamed oxen — a typical acheiropoieton legend motif in which human agency is systematically excluded from the image's arrival.
+### The date
 
-Stylistically, the Volto Santo presents Christ robed in a *colobium*, a long sleeveless tunic of Byzantine derivation, with his eyes open and his expression grave rather than agonized — a compositional choice that emphasises not suffering but triumphant sovereignty, presenting the crucified Christ as king *regnans* rather than Christ *patiens*.
+Scholars long dated the figure by its style and took it for a copy of an older work. [Pietro Toesca](/scholars.html#toesca-pietro), [Arthur Kingsley Porter](/scholars.html#porter-arthur-kingsley), [Mario Salmi](/scholars.html#salmi-mario) and [Antonino Caleca](/scholars.html#caleca-antonino) proposed the late eleventh or early twelfth century. [Géza de Francovich](/scholars.html#de-francovich-geza) proposed the end of the twelfth century and the circle of Benedetto Antelami. [Anna Maria Maetzke](/scholars.html#maetzke-anna-maria) suggested in 1994 that the older work might be the crucifix of Sansepolcro. All are cited in the *Enciclopedia dell'Arte Medievale*.
 
-The image was elaborated over centuries: a marble tabernacle by Matteo Civitali, commissioned by Domenico Bertini in 1482 and dated 1484 according to the Treccani *Dizionario Biografico*, was built for it, and it was dressed in costly embroidered robes and jeweled slippers (*scarpe d'oro*) — a sartorial tradition that added another layer to the image's sacred identity, making it simultaneously relic, portrait, and liturgical actor. The *Legenda Vultus Sancti* itself survives in an extraordinary illuminated manuscript produced in Paris around 1400–1405 for the Lucchese banking agents Dino and Jacques Rapondi, with twenty-six large miniatures by the Master of the Coronation of the Virgin narrating the crucifix's miraculous creation and translation; this manuscript, now studied as a monument of International Gothic book illumination, demonstrates how acheiropoieta inspired the full range of medieval visual culture far beyond the original sacred object itself.
+In 2020 the National Institute for Nuclear Physics (INFN) measured the radiocarbon in three samples of wood and one of the canvas that covers it. The canvas gave a date between 770 and 880, with a probability of 68 per cent. The wood gave the late eighth to the ninth century. During the restoration the National Research Council in Florence studied the tree rings of the cross, which is of the same time as the figure. The result was 860, with a small margin.
 
-### Image of Camouliana
+These are measurements of the materials. The conclusions are those of the scholars. Annamaria Giusti called the crucifix in 2020 the oldest wooden sculpture in the West. In 2025 she compared it with the crucifixes of Sansepolcro and of Tancrémont in Belgium, both assigned to the ninth century by scientific tests. She thought that it might come from the Carolingian world.
 
 <figure>
-  <img src="/Images/Acheropoieta/Camouliana.jpg" alt="Image of Camouliana">
-  <figcaption>Simon Ushakov, The Holy Mandylion, 1677, icon inscribed ΤΟ ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ. Image: <a href="https://commons.wikimedia.org/wiki/File:Ushakov_Nerukotvorniy.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Acheropoieta/acheropoieta-22.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-22-zoom.jpg" alt="Wooden Christ on the cross with open eyes, in a long dark robe with gold borders and a yellow belt with hanging ends. The arms are stretched out horizontally." loading="lazy" decoding="async" />
+  <figcaption>The Volto Santo of Sansepolcro, painted wood, assigned to the ninth century after radiocarbon tests. Sansepolcro, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arte_carolingia,_volto_santo_di_sansepolcro,_VIII-IX_secolo_circa_con_policromia_del_XII_secolo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The image illustrates the type of the Camuliana Icon (Καμουλιανή) with a later work: it is a Mandylion, the face of Christ on cloth, painted by the Russian icon painter Simon Ushakov in 1677. The Camuliana was one of the earliest recorded acheropita (icons “not made by human hands”) depicting the face of Christ in the Byzantine tradition, originating from the city of Camuliana in Cappadocia.
+### The chapel
 
-The icon depicts exclusively the frontal face of Christ, isolated and monumental, according to the iconographic type known as Mandylion — the “holy cloth” or “veil.” The face emerges at the center of the composition with perfect, solemn symmetry: long, dark hair falling neatly over the shoulders, a short, dark, forked beard, arched eyebrows, and large eyes with a penetrating, slightly asymmetrical gaze—a characteristic typical of this iconographic type, intended to convey an impression of supernatural vitality.
+Domenico Bertini ordered the chapel from Matteo Civitali in 1482. The first contract was for a square building, and a second one in the same year changed it to an octagon. The chapel is of marble with gilding. It has eight Corinthian columns and a dome covered with coloured scales. The date 1484 stands under the statue of Saint Sebastian on the outside. Civitali received 750 gold ducats and a house with a garden. The altar and the decoration of the interior were replaced when Juvarra altered the chapel in 1725.
 
-The complexion is rendered using a chromatic technique of golden-ochre tones on an olive-toned base, typical of the Eastern Byzantine painting tradition. The lips are outlined in dark red, the complexion tends toward golden brown, and a cruciferous nimbus (a halo with an inscribed cross) unfolds around the head, in a golden-beige color, divided into architectural segments.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-21.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-21-zoom.jpg" alt="Small eight-sided marble building with gilded ornament inside a dark church. Corinthian columns stand at its corners, gilded grilles close the arches, and coloured scales cover the dome." loading="lazy" decoding="async" />
+  <figcaption>Matteo Civitali, chapel (<em>tempietto</em>) of the Volto Santo, 1482–1484. Lucca, cathedral of San Martino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Matteo_civitali,_tempietto_del_volto_santo,_1482-84,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-A fundamental and distinctive element of the composition is the white drape serving as the image’s background: a pure white linen fabric, painted with soft folds, whose upper edges appear to be fastened or hanging. According to the oldest version of the legend, the image was imprinted on the linen through contact with water—the noblewoman Hypatia found the cloth floating in a basin in her garden. Later variants introduce Christ’s sweat or blood as the “material of the imprint,” bringing the Camuliana closer to the tradition of the Shroud and the Veronica. The fact that autonomous copies miraculously arose from this single cloth (one of which was carried in procession across Asia Minor for two years) has led some modern scholars to hypothesize that it was a single original fabric, which was lost and reappeared several times.
+The crucifix left the chapel for the restoration in December 2022. It was moved back on 20 May 2026 and has been on view there since 19 June 2026. On 3 May and on 13 and 14 September it is dressed with a crown and a collar. Ambrogio Giannoni made the crown in 1655 and the collar two years later.
 
-The Greek text legible at the bottom of the veil—ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ (Ágion Mandilion, “Holy Mandilion”)—explicitly confirms the identification of the work with this type of sacred image imprinted on cloth. The Greek characters on either side of the halo, Ο Ω Ν (Ho Ōn, “He Who Is”), are the biblical abbreviation taken from Revelation and Exodus, present in nearly all Byzantine icons of Christ Pantocrator.
+### Related crucifixes
 
-The Camuliana Icon is among the earliest acheropita on cloth recorded in Christian history: according to the Treccani *Enciclopedia dell'Arte Medievale*, it is described in the 6th-century chronicle of Zacharias Rhetor, while the historian Evagrius mentions the image of Edessa only shortly after 593. During the reign of Justinian I (527–565), the icon was carried in procession around the cities of Cappadocia to protect them from barbarian attacks. Around 574 AD, the icon arrived in Constantinople, where it became the military palladium of the Byzantine Empire: it was carried into battle by the generals Philip, Priscus, and Heraclius, and in 626 the Patriarch carried it in procession along the walls of Constantinople during the Avar siege. The image was likely destroyed during the Byzantine Iconoclasm (8th–9th centuries), after which all evidence of its physical existence ceases.
+Several crucifixes of the twelfth century follow the type of Lucca. They show Christ with open eyes, in a long robe with sleeves. The *Enciclopedia dell'Arte Medievale* names the Batlló Majesty in Barcelona and the cross of Imervard in Brunswick, both of about 1150. It adds a crucifix from Erp, now in Cologne, of about 1180.
 
-Its place in imperial worship was later taken by the Mandylion of Edessa, transferred to Constantinople in 944. The iconographic motif of Christ’s face on the veil, however, exerted an extraordinary influence on all medieval sacred art—from the Shroud of Turin to the Veil of Veronica—and inspired centuries of Western and Eastern Christian iconography.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-23.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-23-zoom.jpg" alt="Wooden Christ on a wide red and blue cross, with open arms. His long robe with sleeves is covered with blue and red patterns and tied with a knotted belt." loading="lazy" decoding="async" />
+  <figcaption>The Batlló Majesty, painted wood, c. 1150. Barcelona, Museu Nacional d’Art de Catalunya. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cristo_trionfante_crocifisso_(maestà_batllò),_1150_ca.,_da_una_chiesa_della_garrotxa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Unfortunately, no copy or reproduction of the original survives, and the material data are derived exclusively from late antique and Byzantine textual sources. The most established material source, attested by the chronicle of Zacharias Rhetor and other 6th-century texts, describes the image as an imprint on white linen fabric (othone in Greek), of the same type as the Mandylion of Edessa. The historian Theophylact Simocatta, describing the image before the Battle of Arzamon (late 6th century), significantly defines it as an image “that seemed neither woven nor painted”—a key phrase designating the miraculous and acheropita nature of the support, distinct from any man-made artifact. This statement excludes the use of pigments in the legendary original, attributing the image to a direct divine imprint on the textile fiber.
+<figure>
+  <img src="/Images/Acheropoieta/acheropoieta-24.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-24-zoom.jpg" alt="Wooden Christ on the cross on a white wall. The long robe with sleeves is carved in fine parallel folds and tied with a belt." loading="lazy" decoding="async" />
+  <figcaption>The Imervard Cross, wood, c. 1150. Brunswick, church of Saint Blaise. Photo: <a href="https://commons.wikimedia.org/wiki/File:Braunschweig_Domkirche_St._Blasii_Imervard-Kreuz_299.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The image shown is a seventeenth-century Russian icon of the Mandylion type, not the ancient original; the materials used belong to the Orthodox iconographic tradition: wooden panel as a rigid support, a chalk ground (levkas), tempera pigments based on egg yolk with earth tones (ochre, umber, white lead) for the face, and gold leaf or gold pigment for the cruciform halo and the architectural backgrounds. The inscription ΟΩΝ and the text ΑΓΙΟΝ ΜΑΝΔΗΛΙΟΝ at the bottom are rendered in black pigments on a light background, in accordance with the graphic conventions of Byzantine and Russian iconography.
+In German-speaking countries the robed figure was later misunderstood. It gave rise to images of a crucified and bearded woman, Saint Wilgefortis or Kümmernis (Lazzareschi).
+
+## Sources
+
+**Ancient and medieval texts**
+
+Procopius, *History of the Wars*, II.12 and II.26–27, trans. Henry Bronson Dewing, I, London and New York, 1914. Online: [Internet Archive](https://archive.org/details/procopiuswitheng01procuoft).
+
+*The Syriac Chronicle known as that of Zachariah of Mitylene*, XII.4, trans. Frederick John Hamilton and Ernest Walter Brooks, London, 1899, pp. 320–321. Online: [Internet Archive](https://archive.org/details/syriacchroniclek00zachuoft).
+
+Evagrius Scholasticus, *Ecclesiastical History*, IV.27, English translation, London, 1846, pp. 218–221. Online: [Internet Archive](https://archive.org/details/ecclesiasticalhi0000evag).
+
+*Le Liber Pontificalis*, ed. Louis Duchesne, I, Paris, 1886, p. 443. Online: [Internet Archive](https://archive.org/details/duchesne01).
+
+Matthew Paris, *Chronica majora*, ed. Henry Richards Luard, III, London, 1876, p. 7. Online: [Internet Archive](https://archive.org/details/matthiparisien03pari).
+
+Eusebius, *Doctrine of Addai*, Theophylact Simocatta, George of Pisidia, George Kedrenos, Leo the Deacon, *Narratio de imagine Edessena*, *Cura sanitatis Tiberii*, Petrus Mallius, Jacques Pantaléon, legend of Leboin (cited by Dobschütz).
+
+Gervase of Tilbury, *Otia imperialia* (cited by Dobschütz and Grisar).
+
+Canon Benedict (cited by Grisar).
+
+**Studies**
+
+Marangoni, Giovanni, *Istoria dell'antichissimo Oratorio o Cappella di San Lorenzo nel Patriarchìo Lateranense*, Rome, 1747, pp. 143–145. Online: [Internet Archive](https://archive.org/details/gri_33125008477321).
+
+Dobschütz, Ernst von, *Christusbilder. Untersuchungen zur christlichen Legende*, Leipzig, 1899. Online: [Internet Archive](https://archive.org/details/christusbilderun00dobs).
+
+Lauer, Philippe, *Le trésor du Sancta Sanctorum* (extract from *Monuments et mémoires*, Fondation Eugène Piot, XV), Paris, 1906, pp. 19–23 and pl. V. Online: [Internet Archive](https://archive.org/details/LeTresorDuSanctaSanctorum).
+
+Grisar, Hartmann, *Die römische Kapelle Sancta Sanctorum und ihr Schatz*, Freiburg im Breisgau, 1908, pp. 39–54. Online: [Internet Archive](https://archive.org/details/dieromischekapel00gris).
+
+Cecchelli, Carlo, "Acheropita", in *Enciclopedia Italiana*, 1929. Online: Treccani.
+
+Lazzareschi, Eugenio, "Volto Santo", in *Enciclopedia Italiana*, 1937. Online: Treccani.
+
+Ragni, Eugenio, "Veronica", in *Enciclopedia Dantesca*, 1970. Online: Treccani.
+
+"Civitali, Matteo", in *Dizionario Biografico degli Italiani*. Online: Treccani.
+
+Lafontaine-Dosogne, Jacqueline, "Acheropita", in *Enciclopedia dell'Arte Medievale*, 1991. Online: Treccani.
+
+"Benessius", "Crocifisso" and "Lucca", in *Enciclopedia dell'Arte Medievale*. Online: Treccani.
+
+Musso, Riccardo, "Montaldo, Leonardo", in *Dizionario Biografico degli Italiani*, 2011. Online: Treccani.
+
+Istituto Nazionale di Fisica Nucleare, press release on the radiocarbon dating of the Volto Santo, 19 June 2020. Online: [INFN](https://www.infn.it/datazione-con-carbonio-14-presentate-le-indagini-sul-volto-santo-di-lucca/).
+
+Cathedral of Lucca, press release on the end of the restoration of the Volto Santo, September 2025, press releases of 20 May and 18 June 2026, and page on the phases of the work. Online: [voltosantolucca.it](https://voltosantolucca.it/).
+
+Museo della Cattedrale, Lucca, page on the crown of the Volto Santo and notice on the removal of the crucifix, 30 November 2022. Online: [museocattedralelucca.it](https://www.museocattedralelucca.it/).
+
+Pontifical Sanctuary of the Scala Santa, page on the Sancta Sanctorum. Online: [scala-santa.com](https://www.scala-santa.com/sanctasanctorum/).
+
+**Works cited through other studies**
+
+Caleca, 1982 (cited in "Lucca", *Enciclopedia dell'Arte Medievale*).
+
+de Francovich, Géza, 1936 and 1937 (cited in "Lucca", *Enciclopedia dell'Arte Medievale*).
+
+Dufour Bozzo, Colette, 1974 (cited by Lafontaine-Dosogne).
+
+Maetzke, Anna Maria, *Il Volto Santo di Sansepolcro. Un grande capolavoro medievale rilevato dal restauro*, Cinisello Balsamo, 1994 (cited in "Lucca", *Enciclopedia dell'Arte Medievale*).
+
+Porter, 1928; Salmi, 1928; Toesca, 1927 (cited in "Lucca", *Enciclopedia dell'Arte Medievale*).
+
+Weitzmann, Kurt, 1971 and 1976 (cited by Lafontaine-Dosogne).

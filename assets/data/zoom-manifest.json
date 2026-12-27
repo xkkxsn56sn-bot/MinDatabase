@@ -17,6 +17,118 @@
       "sha256": "d7ff3bca5c9859b4f7848b7a0def71e036ab18e485502e394f76bf20e0d12b44"
     },
     {
+      "path": "Images/Acheropoieta/acheropoieta-06-zoom.jpg",
+      "width": 1500,
+      "height": 1610,
+      "bytes": 786835,
+      "sha256": "b0a04af343bf78f39e2f48c0a4e7da37303df7aee08d2dff30f34b044621afbd"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-07-zoom.jpg",
+      "width": 2100,
+      "height": 2130,
+      "bytes": 906727,
+      "sha256": "4a157ca42deeae72713e327de56c2f55a9df21c50e23b3da386915c355850afa"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-09-zoom.jpg",
+      "width": 3000,
+      "height": 1971,
+      "bytes": 1415464,
+      "sha256": "c392d9f45925f8fa8e834e50b9c572be58f602dd2efd861bd85ffb673f7cfbe9"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-11-zoom.jpg",
+      "width": 1827,
+      "height": 3000,
+      "bytes": 1243103,
+      "sha256": "ba0bdba04b7ba6a4e305e009e5a19141ad472fc3cd9c5b7dd28cd17dfdaab49f"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-13-zoom.jpg",
+      "width": 1594,
+      "height": 3000,
+      "bytes": 2601441,
+      "sha256": "9acb6ea6298b1b444c3bf9fcd22b3dc961ee00269a2434acc998533f8251805d"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-14-zoom.jpg",
+      "width": 848,
+      "height": 3000,
+      "bytes": 730782,
+      "sha256": "e01031858d718c8524e5711dd3f5115518a49cecefdaf2992760ec196b66cb66"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-15-zoom.jpg",
+      "width": 807,
+      "height": 3000,
+      "bytes": 610399,
+      "sha256": "8f6668f244d0e05f664e768ebb4b3cfddf9dcf937083e814837d5118ef8fc82d"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-16-zoom.jpg",
+      "width": 2300,
+      "height": 2370,
+      "bytes": 1199541,
+      "sha256": "e0f40b63d8377c3467592ae5d96420e6b13bc96d713aef21b463ca625dd6f18f"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-18-zoom.jpg",
+      "width": 2112,
+      "height": 2088,
+      "bytes": 557990,
+      "sha256": "f6006025a23fbe02dc0cb3850437cb59ae9468522847999f7b427b86ee0e4ff4"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-19-zoom.jpg",
+      "width": 2304,
+      "height": 3000,
+      "bytes": 800058,
+      "sha256": "526d7cc77a15c452dce8b41703b4a713e37288ff5b47777fd08f85da16727481"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-20-zoom.jpg",
+      "width": 1327,
+      "height": 3000,
+      "bytes": 450380,
+      "sha256": "d6dd3778008243eaafbc54e4a2fafcc132ba3038a849709af64da398f542a553"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-21-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1574100,
+      "sha256": "a465d1c1099d6cdd4ce7d5ee48917d3a58a46d5a660f372968e572fadd4a28f8"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-22-zoom.jpg",
+      "width": 1856,
+      "height": 2280,
+      "bytes": 839083,
+      "sha256": "2ed248ca6b8bb6f158c012d97cabeb6ca0d1fb5363a9686455536697e08b170f"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-23-zoom.jpg",
+      "width": 2317,
+      "height": 3000,
+      "bytes": 643682,
+      "sha256": "10486a7178794238151f4a7ee122d276b47a5ebba674831a26373a16a95520e5"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-24-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 892846,
+      "sha256": "fec810fdbdc1035aa452026f2fe28e567f0166657a118ad603fb17d016103bc6"
+    },
+    {
+      "path": "Images/Acheropoieta/acheropoieta-25-zoom.jpg",
+      "width": 3000,
+      "height": 2905,
+      "bytes": 1759333,
+      "sha256": "f2aff5537b0616219203b78e4bb05761691752f91d9cd16c9176b29aad4d29dc"
+    },
+    {
       "path": "Images/Adelricus/adelricus-10-zoom.jpg",
       "width": 2000,
       "height": 2358,
