@@ -23,7 +23,7 @@ meta:
     list:
       - "No document names the painter, and no work is signed"
       - "Pietro Toesca (1902) separated three hands in the crypt and called this one the Painter of the Translations"
-      - "Michael Q. Smith (1965) kept the name Master of the Translations; Miklós Boskovits (1979) introduced the numbering First, Second and Third Master"
+      - "Michael Q. Smith (1965) kept the name Master of the Translations; the numbering First, Second and Third Master is now in common use"
       - "Smith considered him responsible for more than half of the paintings of the crypt, perhaps with an assistant"
       - "Edward B. Garrison (1955) recognised his hand in two miniatures of a Sacramentary for Anagni"
 
@@ -115,11 +115,11 @@ bibliography:
 
 The *Primo Maestro di Anagni*, the First Master of Anagni, is the name given to the principal painter of the frescoes in the crypt of San Magno, beneath the cathedral of Anagni in southern Lazio. The crypt holds one of the most complete medieval painted interiors in Italy. Three painters worked there, side by side, and this one painted more than any other. No document names him. His name is a modern convention, and so is the older name of Painter of the Translations.
 
-[Pietro Toesca](/scholars.html#toesca-pietro) gave him that older name in 1902. He took it from the frescoes in which the painter told the transfer of the relics of the local saints, Magnus and Secondina, to Anagni. The British scholar Michael Q. Smith kept the name in 1965, calling him the Master of the Translations. [Miklós Boskovits](/scholars.html#boskovits-miklos), in 1979, introduced the numbering of the three hands that is now in common use. In that numbering this painter is the First Master.
+[Pietro Toesca](/scholars.html#toesca-pietro) gave him that older name in 1902. He took it from the frescoes in which the painter told the transfer of the relics of the local saints, Magnus and Secondina, to Anagni. The British scholar Michael Q. Smith kept the name in 1965, calling him the Master of the Translations. The three hands are now commonly numbered, and this painter is the First Master.
 
 Smith believed that the Master of the Translations painted more than half of the crypt. His work includes the central apse, with the stories of Saint Magnus and the vision of the Lamb. It includes the left apse, with the stories of Saint Secondina and a great enthroned Virgin. It includes the scene of Hippocrates and Galen and the diagrams of the Zodiac and the Microcosm. It includes most of the vaults of the front aisle, with visions of the Apocalypse and figures from the Old Testament.
 
-The painter also worked on parchment. In 1955 [Edward B. Garrison](/scholars.html#garrison-edward) showed that two miniatures in a Sacramentary made for Anagni are by his hand. The manuscript is now in the Vatican Library. Its evidence has become central to a long debate about the date of the painter. Most scholars place him in the second quarter of the thirteenth century, but Boskovits placed him more than a century earlier.
+The painter also worked on parchment. In 1955 [Edward B. Garrison](/scholars.html#garrison-edward) showed that two miniatures in a Sacramentary made for Anagni are by his hand. The manuscript is now in the Vatican Library. Its evidence has become central to a long debate about the date of the painter. Most scholars place him in the second quarter of the thirteenth century, but [Miklós Boskovits](/scholars.html#boskovits-miklos) placed him more than a century earlier.
 
 The page that follows describes the cathedral and its crypt, the legends of the local saints and the division of the work among the three painters. It sets out the evidence of the Sacramentary and the debate about the date. It describes the painter's style, as Toesca and Smith saw it. It also recalls the scientific and apocalyptic subjects of the crypt. It ends with the frescoes at Tivoli that some scholars give to the same hand.
 
@@ -157,7 +157,7 @@ Much of the Secondina cycle is damaged. Smith notes that the lower parts of the 
 
 Toesca was the first to separate the painters of the crypt. He wrote that a close examination had convinced him that three artists had worked there at the same time. He compared their work to three spirals of different colours enclosed in a single glass stem. The image conveys both their closeness and their difference. Each could be followed through the crypt.
 
-Toesca named the three painters after their works or their manner. He called one the Painter of the Translations and another the Ornamental Painter. He identified the third with a Frater Romanus whose name he had found at Subiaco. Smith kept the first two names and called the third the Anagni Master. Boskovits replaced them with a numbering: First, [Second](/Content/Artists/XIII-c/Secondo-Maestro-di-Anagni.html) and [Third Master](/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html).
+Toesca named the three painters after their works or their manner. He called one the Painter of the Translations and another the Ornamental Painter. He identified the third with a Frater Romanus whose name he had found at Subiaco. Smith kept the first two names and called the third the Anagni Master. They are now numbered: First, [Second](/Content/Artists/XIII-c/Secondo-Maestro-di-Anagni.html) and [Third Master](/Content/Artists/XIII-c/Terzo-Maestro-di-Anagni.html).
 
 Smith set out the share of each painter. To the Master of the Translations he gave the vaults of the Zodiac (I) and the Microcosm (II), the capture of the Ark and the death of Eli (XIII), the Vision of the Almighty (XVIII), the Ascension of Elijah (XX) and Abraham and Melchizedek (XXI). He gave him the scene of Hippocrates and Galen, the conch of the main apse and the stories of Magnus and Secondina. He also gave him, perhaps with an assistant, all the scenes from the Apocalypse and the decoration of the side apses. To the Ornate Master he gave the vaults III, IV, VII, VIII, XI and XII; to the Anagni Master the vaults V, VI, IX and X.
 

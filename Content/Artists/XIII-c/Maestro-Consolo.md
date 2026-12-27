@@ -662,7 +662,7 @@ The photograph reproduced here shows the whole figure. Its colours are faded, an
 
 <figure>
   <img src="/Images/Maestro-Consolo/maestro-consolo-18.jpg" alt="A tall, narrow fresco of Saint Francis standing frontally in a dark brown habit with a pointed hood. His face is young and bearded, without a halo. His right hand is laid on his chest, and a white knotted cord hangs from his waist. In his left hand he holds a small scroll with the words PAX HUIC DOMUI. The letters FR and FRANCISCU stand on a dark panel behind his head. A red frame with a row of pearls borders the image.">
-  <figcaption>Saint Francis of Assisi, 1228–1229, fresco. Subiaco, Sacro Speco, chapel of Saint Gregory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Stfrancis.jpg">English Wikipedia</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Saint Francis of Assisi, 1228–1229, fresco. Subiaco, Sacro Speco, chapel of Saint Gregory. Image: <a href="https://commons.wikimedia.org/wiki/File:Stfrancis.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The figure stands frontally in a tall, narrow field. Behind him a dark rectangular panel frames his head and upper body. The rest of the ground is pale and worn. A red frame with a band of white pearls runs along the right edge. Traces of another frame appear at the left.

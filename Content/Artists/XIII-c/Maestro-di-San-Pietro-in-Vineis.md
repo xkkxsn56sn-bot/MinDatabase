@@ -221,7 +221,7 @@ The question remains open in its details. A date between the late 1250s and the 
 
 Pietro Toesca, in his study of the Anagni crypt of 1902, briefly mentioned the nuns' choir. He saw only two scenes, the Last Supper and the Flagellation, the rest being whitewashed. He gave them to the Third Master, whom he called Frater Romanus. Toesca considered the choir paintings roughly contemporary with the crypt. His view was accepted by Sibilia in 1936 and by Otto Demus in 1968.
 
-The name Frater Romanus came from a figure kneeling at the feet of Saint Peter in the chapel of Saint Gregory at the Sacro Speco of Subiaco. [Federico Hermanin](/scholars.html#hermanin-federico) showed in 1904 that the figure represented Abbot Romanus, who governed the monasteries of Subiaco between 1196 and 1216. He was already dead when the chapel was painted. Toesca himself later accepted this reading. The Third Master therefore remained anonymous.
+The name Frater Romanus came from a figure kneeling at the feet of Saint Peter in the chapel of Saint Gregory at the Sacro Speco of Subiaco. [Federico Hermanin](/scholars.html#hermanin-federico) argued in 1904 that the kneeling Romanus was one of the devout patrons of the paintings, not their painter. The Third Master therefore remains anonymous.
 
 In 1970 [Carlo Bertelli](/scholars.html#bertelli-carlo) separated the San Pietro in Vineis frescoes from the Third Master. He recognized the same hand in the Old Testament frescoes of the abbey church of Grottaferrata. He also gave the painter two works in the crypt of Anagni Cathedral. They are the Christ enthroned among saints and a Virgin enthroned among saints in the room before the crypt of San Magno. This corpus has been accepted by later scholars.
 
@@ -354,7 +354,7 @@ The paintings of the crypt are among the most important of the Middle Ages in It
 
 The Italian national catalogue dates the paintings between 1231 and 1255. In 1231 the altar with the relics of Saint Magnus was removed and replaced by a new one, made by the Roman marble worker Cosma. In 1255 Pope Alexander IV consecrated a side altar of the crypt. The paintings fall between these two events. Most scholars accept this range for the work of the Second and Third Masters.
 
-Pietro Toesca, in 1902, distinguished three painters in the crypt. He called them the [Master of the Translations](/Content/Artists/XIII-c/Primo-Maestro-di-Anagni.html), the Ornamentalist and Frater Romanus. Miklós Boskovits later renamed them the First, Second and Third Masters of Anagni. The Second Master is linked with the chapel of Saint Sylvester at Santi Quattro Coronati in Rome. The Third Master is linked with the frescoes of the Sacro Speco at Subiaco.
+Pietro Toesca, in 1902, distinguished three painters in the crypt. He called them the [Master of the Translations](/Content/Artists/XIII-c/Primo-Maestro-di-Anagni.html), the Ornamentalist and Frater Romanus. They are now known as the First, Second and Third Masters of Anagni. The Second Master is linked with the chapel of Saint Sylvester at Santi Quattro Coronati in Rome. The Third Master is linked with the frescoes of the Sacro Speco at Subiaco.
 
 The dating of the First Master is disputed. Boskovits placed him early in the twelfth century. Most scholars have rejected this and keep the whole decoration in the thirteenth century. The Second and Third Masters are dated with more agreement. Their work fits between 1231 and 1255.
 
