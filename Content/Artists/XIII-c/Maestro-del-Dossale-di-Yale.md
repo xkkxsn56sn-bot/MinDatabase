@@ -564,6 +564,16 @@ Offner first linked it with the Yale dossal and the Metropolitan triptych in 192
 
 The wings of La Spezia, each 60 by 19 centimetres, bear the inventory numbers 162 and 163. They show scenes from the life of Christ and the Stigmatization of Saint Francis. They were published by Zeri and De Marchi in 1997, in the catalogue of the Lia collection, as works of the Magdalen Master, with some reservation. They remain little known.
 
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-49.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-49-zoom.jpg" alt="A tall narrow panel with three scenes: the Annunciation, the Nativity with the Virgin on a red mattress, and the Presentation in the Temple at a red altar.">
+  <figcaption>Master of the Yale Dossal (Palladino) or Magdalen Master (Garrison), left wing of a triptych: the Annunciation, the Nativity and the Presentation in the Temple, about 1265–70 (Palladino) or 1268–70 (Garrison), panel, 60 × 19 cm. La Spezia, Museo Civico Amedeo Lia, inv. 162–163. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_storie_dell%27infanzia_di_cristo,_1250-1300_ca.,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-50.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-50-zoom.jpg" alt="A tall narrow panel with three scenes: the three kings before the Virgin and Child, the Crucifixion with an angel, and Saint Francis kneeling before a winged seraph.">
+  <figcaption>Right wing of the same triptych: the Adoration of the Magi, the Crucifixion and the Stigmatization of Saint Francis, panel, 60 × 19 cm. La Spezia, Museo Civico Amedeo Lia, inv. 162–163. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_adorazione_dei_magi,_crocifissione_e_stigmate_di_s._francesco,_1250-1300_ca.,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
 The museum of La Spezia was founded on the collection of Amedeo Lia, who gave his works of art to the city, and it holds an important group of Italian paintings of the thirteenth and fourteenth centuries. The two wings entered it with the rest of Lia's collection.
 
 According to Palladino, the wings include, as in the small Yale triptych, the penitent Magdalen kneeling at the foot of the Cross, a motif still rare in Tuscan painting at this date. The Virgin of their Crucifixion repeats the Virgins of the New York and Yale Crucifixions.

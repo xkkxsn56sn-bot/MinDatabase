@@ -49,7 +49,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "The mourners of Giunta Pisano's San Ranierino cross, Pisa: a hand close to the Primerana Master according to Garrison, Carli and Bellosi"
-      - "Madonna of Compiobbi: shared with the Maestro della Maddalena, now more often given to the Maestro del Bigallo"
+      - "Madonna of Compiobbi, stolen in 1983: shared with the Maestro della Maddalena (Tartuferi, Fondazione Zeri)"
       - "Pistoia Saint Francis: Maestro della Croce 434 with the Primerana Master for the face (Scudieri, Tartuferi); Coppo di Marcovaldo with the Primerana Master for the face (Bellosi)"
       - "Rejected here: the cross of the Museo Bandini, Fiesole (146 × 110 cm), which the museum gives to the Maestro di Gagliano"
 
@@ -118,7 +118,7 @@ These works differ in kind and in condition. The Fiesole Madonna is a large proc
 
 The dates of the works are proposed rather than known. The Princeton triptych and the Cini cross are placed around 1250; the Pistoia panel around 1250–1260; the Fiesole Madonna is dated by the Italian national catalogue around 1250, by part of the literature around 1260–1270, and by Garrison as late as 1270–1280; the Dresden Madonna around 1260–1270. The painter's activity is thus placed in the middle decades of the century.
 
-Several works are shared with other painters. In the Pistoia panel the Primerana Master is credited only with the face of Saint Francis, the rest being given to the Maestro della Croce 434 or to Coppo. The Compiobbi Madonna has been divided between him and the [Maestro della Maddalena](/Content/Artists/XIII-c/Maestro-della-Maddalena.html), and is now more often given to the Maestro del Bigallo. Such divisions are common in the study of the anonymous painters of the Duecento.
+Several works are shared with other painters. In the Pistoia panel the Primerana Master is credited only with the face of Saint Francis, the rest being given to the Maestro della Croce 434 or to Coppo. The Compiobbi Madonna, stolen in 1983, is divided between him and the [Maestro della Maddalena](/Content/Artists/XIII-c/Maestro-della-Maddalena.html); Ragghianti gave the angels to the Maestro del Bigallo. Such divisions are common in the study of the anonymous painters of the Duecento.
 
 Other works have been taken away from the group. The large cross with Christ triumphant, the mourners, prophets and the Virgin among angels in the Museo Bandini at Fiesole, which some lists give to the Primerana Master, is attributed by the museum to the Maestro di Gagliano, a painter named after a Madonna at Gagliano in the Mugello. Its story is told in the paper [The Bandini Crucifix](/Content/Papers/The-Bandini-Crucifix.html).
 

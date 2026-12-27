@@ -65,6 +65,7 @@ meta:
   - title: "KEY WORKS"
     list:
       - "Altarpiece with scenes from her life, attributed to Pietro Lorenzetti, 257 × 168 cm; Florence, Gallerie degli Uffizi, inv. 1890 nos 6120–6126, 6129–6131, 8347"
+      - "Two parts of a dossal with Saints John the Evangelist and James, given to the Magdalen Master, possibly from her convent; Florence, Galleria dell'Accademia, inv. Dep. 121–122"
       - "Two scenes from the same altarpiece; Berlin, Gemäldegalerie, 1077 and 1077A"
       - "Giovanni del Biondo, predella of the triptych of Saint John Gualbert, about 1370; Florence, Museo dell'Opera di Santa Croce"
       - "Marble statue, fourteenth century, 154 × 54 cm; Florence, San Michele a San Salvi"
@@ -179,6 +180,8 @@ The sermons were printed in 1884 by Torello Sala (cited by Carmichael). Simonett
 Oil was seen to come from the stone over the tomb (§ 20). On 6 June 1311 Bishop Antonio of Florence, with the abbots of Vallombrosa, Florence and Settimo, moved her body to a new altar on the right side of the church. In 1317 prelates at Avignon granted four letters of indulgence to visitors of the church. They mention her feast.
 
 Her convent was pulled down in September 1529, when Florence was under threat of siege. Guiducci follows the nuns and the body to Santa Caterina, then to Sant'Antonio, and on 14 August 1534 to the former monastery of San Salvi. An inquiry into the cult was held in both cities, and its acts were sent off from Florence in 1629 and from Faenza in 1630.
+
+Two parts of a dossal with Saints John the Evangelist and James, given to the [Magdalen Master](/Content/Artists/XIII-c/Maestro-della-Maddalena.html), were also at San Salvi. The national catalogue thinks it possible that they came from her convent in Florence. They are now in the Galleria dell'Accademia.
 
 Carmichael tells the rest. San Salvi was closed in 1808. The nuns took the body to Santo Spirito sulla Costa in 1815, to Santa Verdiana in 1865 and to Varlungo, outside Florence, in 1873. The Church recognised the cult in 1721, and only with the title of Blessed. He adds that history and art have always called her Saint.
 

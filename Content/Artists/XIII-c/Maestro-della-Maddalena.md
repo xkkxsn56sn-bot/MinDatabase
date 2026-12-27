@@ -528,7 +528,7 @@ A Madonna once in the Albrighi collection in Florence, 58.5 × 36.5 cm, has been
 
 ## The San Diego dossal
 
-The Timken Museum of Art in San Diego owns a dossal from the convent of Santa Maria a Candeli near Florence. The Virgin and Child sit in the middle with two angels, and scenes of the Passion stand on both sides. The Fondazione Zeri lists twelve scenes, from the Last Supper to the *Noli me tangere*. Tartuferi speaks of six stories. The size is given as 60.8 × 171.3 cm by Tartuferi and 66.5 × 179 cm by the Fondazione Zeri.
+The Timken Museum of Art in San Diego owns a dossal from the convent of Santa Maria a Candeli near Florence. The Virgin and Child sit in the middle with two angels, and scenes of the Passion stand on both sides. The Fondazione Zeri lists twelve scenes, from the Last Supper to the *Noli me tangere*. Tartuferi speaks of six stories. The size is given as 67.3 × 179.4 cm by the museum, 66.5 × 179 cm by the Fondazione Zeri and 60.8 × 171.3 cm by Tartuferi.
 
 Two painters shared the work. The middle is given to the Magdalen Master, whose last works Tartuferi places here, in 1285–90. The Passion scenes are by the painter once called the Maestro di San Gaggio and now identified by many scholars with [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html). Tartuferi thinks that this younger painter was trained in a circle close to the Magdalen Master's workshop. No document records their collaboration. The work is not reproduced here; no free reproduction is available.
 
@@ -672,4 +672,4 @@ Other works once linked to his name now stand apart. Tartuferi gives a Madonna i
 
 - Italian national catalogue of cultural heritage: records 0900281045 (Saint Mary Magdalen), 0900191324 (San Salvi panels) and 0900188551 (Saint Luke) (consulted 27 December 2026).
 - Fondazione Zeri, Bologna, photo archive catalogue, records 1587, 1668, 1672, 1674, 1675, 1676, 1683, 1691, 1695, 1697, 1702, 1703, 1713, 1714, 1716, 1717, 1719, 1721, 1722, 1723, 1752, 1912 and 1925 (consulted 27 December 2026).
-- Berlin, Gemäldegalerie, record of inv. 1663; Cambridge, Mass., Harvard Art Museums, object 232014; Florence, Galleria dell'Accademia and Gallerie degli Uffizi, pages on the Magdalen and on Saint Luke; Madrid, Museo Nacional Thyssen-Bornemisza, pages on inv. 256 and on the painter; New York, Metropolitan Museum of Art, objects 436732, 437015 and 437016 (consulted 27 December 2026).
+- Berlin, Gemäldegalerie, record of inv. 1663; Cambridge, Mass., Harvard Art Museums, object 232014; Florence, Galleria dell'Accademia and Gallerie degli Uffizi, pages on the Magdalen and on Saint Luke; Madrid, Museo Nacional Thyssen-Bornemisza, pages on inv. 256 and on the painter; New York, Metropolitan Museum of Art, objects 436732, 437015 and 437016; San Diego, Timken Museum of Art, page on the dossal (consulted 27 December 2026).
