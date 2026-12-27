@@ -1,81 +1,90 @@
 ---
 layout: entry
 title: "Scivias of Hildegard of Bingen"
-subtitle: "Hildegard's first visionary book and its three key witnesses: the lost illuminated codex of the Rupertsberg, the Riesencodex of Wiesbaden and the illustrated copy from Zwiefalten and Salem in Heidelberg"
-dates: "Text 1141–c. 1151; Rupertsberg codex c. 1165–1180 (lost 1945); Riesencodex c. 1180–1190; Salem codex late 12th century – c. 1220"
+subtitle: "Hildegard's first visionary book, with the thirty-five miniatures of the lost Rupertsberg codex, the Riesencodex of Wiesbaden and the drawings of the Salem codex in Heidelberg"
+dates: "Text 1141–1151; Rupertsberg codex c. 1165–1180 (lost 1945); Riesencodex c. 1180–1190; Salem codex late 12th century – c. 1220"
 century: "XII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Work"
-        value: "Scivias ('Know the ways'), in three books and twenty-six visions, each followed by an explanation in the voice of God"
+        value: "Scivias ('Know the ways'), in three books and twenty-six visions, each followed by an explanation in the voice of heaven"
       - label: "Author"
-        value: "Hildegard of Bingen (1098–1179), magistra of the nuns of Disibodenberg and from c. 1150 abbess of the Rupertsberg"
-      - label: "Illuminated witness"
-        value: "Formerly Wiesbaden, Landesbibliothek, Hs. 1, the Rupertsberg codex with thirty-five miniatures, lost since 1945; known from black-and-white photographs, the hand-painted copy of 1927–1933 at the Abbey of St Hildegard, Eibingen, and the colour plates published by Charles Singer in 1917"
-      - label: "Rupertsberg text witness"
-        value: "Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2, the Riesencodex, with the Scivias on fols 1–135"
-      - label: "Second illustrated witness"
-        value: "Heidelberg, Universitätsbibliothek, Cod. Sal. X,16, written at Zwiefalten and Salem, late twelfth century and c. 1220"
+        value: "Hildegard of Bingen (1098–1179)"
+      - label: "Rupertsberg codex"
+        value: "Formerly Wiesbaden, Landesbibliothek, Hs. 1; 235 leaves, 32.1 × 23.1 cm, two columns of thirty-one or thirty-two lines; thirty-five miniatures; missing since 1945"
+      - label: "Riesencodex"
+        value: "Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2; 46 × 30 cm, two columns of forty-six lines; Scivias on fols 1–135v, without figures"
+      - label: "Salem codex"
+        value: "Heidelberg, Universitätsbibliothek, Cod. Sal. X,16; 200 leaves, 41.5 × 29 cm, two columns; fifteen pages with drawings and fifteen painted initials"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Not a poem: a prose work of visions and their exposition, with songs and a draft of the Ordo Virtutum in its last vision"
-      - "The Rupertsberg codex did not remain 'for centuries' in Wiesbaden: it was at the Rupertsberg until 1632, then at Eibingen, and came to Wiesbaden only in the nineteenth century"
-      - "The images of the Rupertsberg cycle known today are, in colour, those of twentieth-century copies, above all the copy of Eibingen, not of the medieval original"
-      - "Gilbert of Poitiers was not examined at Trier: his case came before the councils of Paris (1147) and Reims (1148)"
-      - "The Salem codex is not an unillustrated copy: it has an independent cycle of drawings and painted miniatures"
+      - "The original miniatures of the Rupertsberg codex are known from photographs; the colours are known from painted copies"
+      - "The copy made at Eibingen in 1927–1933 is not the medieval book and is not reproduced here"
+      - "The drawings of the Salem codex do not depend on the Rupertsberg codex (Führkötter and Carlevaris)"
+      - "The preface does not name Volmar, Richardis von Stade or the synod of Trier"
+      - "The Year on fol. 2v of the Salem codex is not a subject of the Scivias"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Call to write"
-        value: "1141, when Hildegard was forty-two years and seven months old, according to the Protestificatio"
-      - label: "Synod of Trier"
-        value: "Winter 1147–1148: Pope Eugenius III has part of the work read and encourages Hildegard to continue"
-      - label: "Completion"
-        value: "c. 1151, after the move of the community from Disibodenberg to the Rupertsberg near Bingen (c. 1150)"
-      - label: "Rupertsberg codex"
-        value: "c. 1165–1180, at the Rupertsberg"
-      - label: "Riesencodex"
-        value: "c. 1180–1190, at the Rupertsberg"
-      - label: "Salem codex"
-        value: "Begun at Zwiefalten in the late twelfth century, completed at Salem c. 1220"
-      - label: "Later history"
-        value: "Rupertsberg destroyed 1632; Eibingen dissolved early nineteenth century; Wiesbaden Hs. 1 lost 1945; Eibingen copy 1927–1933; critical edition 1978"
+      - label: "1141"
+        value: "The vision that commands Hildegard to write, at the age of forty-two years and seven months"
+      - label: "1147–1148"
+        value: "Synod of Trier; Pope Eugenius III reads from the unfinished book, according to the Vita"
+      - label: "1151"
+        value: "The Scivias is finished after ten years"
+      - label: "c. 1165–1180"
+        value: "Rupertsberg codex, with several dates proposed: 1151–1179, about 1165, 1160–1180, the 1170s, after 1179"
+      - label: "1165–1168"
+        value: "Letter of Abbot Gottfried of Salem to Hildegard"
+      - label: "c. 1180–1190"
+        value: "Riesencodex"
+      - label: "Late 12th century – c. 1220"
+        value: "Salem codex, according to the library in Heidelberg"
+      - label: "1513"
+        value: "First printed edition, Paris"
+      - label: "1814"
+        value: "The Rupertsberg codex comes to Wiesbaden"
+      - label: "1927–1933"
+        value: "Photographs of the whole codex (1927) and the painted copy of Eibingen"
+      - label: "1945"
+        value: "The Rupertsberg codex is missing"
+      - label: "1978"
+        value: "Critical edition by Führkötter and Carlevaris"
 
   - title: "KEY WORKS"
     list:
-      - "Rupertsberg codex, thirty-five miniatures - lost; copy at Rüdesheim-Eibingen, Abtei St. Hildegard"
-      - "Riesencodex, the Scivias with red rubrics and initials, fols 1–135 - Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2"
-      - "Salem codex, frontispieces of the Creation and the Year, author picture, and drawings for the visions of Book III - Heidelberg, Universitätsbibliothek, Cod. Sal. X,16"
-      - "Oxford, Merton College, MS 160 - unillustrated"
+      - "Rupertsberg codex: thirty-five miniatures, from Hildegard's vision (fol. 1r) to the choirs of the blessed (III.13)"
+      - "Salem codex: the beginning of creation (fol. 2r), the Year (fol. 2v), the author picture (fol. 3v) and the Tree of Jesse (fol. 4r)"
+      - "Salem codex: drawings for II.7 and III.1 to III.12 on fols 106r, 111r, 111v, 135v, 142r, 151r, 156r, 167v, 176v, 177r and 196r"
+      - "Riesencodex: twenty-six large red initials, one for each vision"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Hildegard as designer of the Rupertsberg miniatures: argued by Madeline Caviness, contested by those who date the codex after her death"
-      - "Date of the Rupertsberg codex: in Hildegard's last years or shortly after 1179"
-      - "The identity of the seated writer on fol. 3v of the Salem codex as Hildegard: probable, not inscribed"
-      - "Rejected: Aristotelian sources (De caelo, Meteorologica) for the cosmology; a 'Joseph Singer' (the scholar is Charles Singer)"
+      - "Hildegard's part in the Rupertsberg miniatures: designer (Caviness); spiritual author, with caution (Führkötter and Carlevaris); personal guidance (Newman)"
+      - "The painters: several artists, perhaps monks of St Eucharius at Trier (Führkötter and Carlevaris); artists without regular training (Newman); professional illuminators (Saurma-Jeltsch, Suzuki)"
+      - "The two figures on fol. 3v of the Salem codex: Hildegard above and a monk as scribe below (Oechelhaeuser); neither has an inscription"
+      - "Fol. 2r of the Salem codex as an illustration of I.2, I.6 and II.1: proposed by Clemencia Hand Kessler, not accepted by Führkötter and Carlevaris"
+      - "Rejected: the origin of the Salem codex at the Rupertsberg (Oechelhaeuser)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Rupertsberg: full-page miniatures with strong flat colour, gold and silver, frames broken by the visions, diagrams that follow the text point by point"
-      - "Salem: pen drawings tinted in green, red and blue, painted initials with interlace, architectural visions in plan and elevation, inscriptions naming the parts"
-      - "Riesencodex: a monumental text book with red rubrics and red initials, without figurative images"
+      - "Rupertsberg: framed miniatures of different sizes, with gold and silver, placed between the chapter titles and the text of each vision"
+      - "Salem: pen drawings coloured in red, blue, green and yellow, without gold or silver, with Latin inscriptions that name the parts"
+      - "Riesencodex: red titles and large red initials, without figures"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Hildegard's community at the Rupertsberg, which produced both the illuminated Scivias and the Riesencodex"
-      - "The monk Volmar of Disibodenberg, Hildegard's secretary until 1173"
-      - "Abbot Kuno of Disibodenberg, Archbishop Henry of Mainz and Pope Eugenius III, who authorised the work"
-      - "The Benedictines of Zwiefalten and the Cistercians of Salem, who copied and illustrated it"
+      - "Hildegard's convent on the Rupertsberg near Bingen, which made the illuminated codex and the Riesencodex"
+      - "The Benedictines of Zwiefalten and the Cistercians of Salem"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Excerpts in the Speculum futurorum temporum of Gebeno of Eberbach (1220), the main channel of Hildegard's prophetic fame"
-      - "First printing in Paris in 1513, in a collection of visionary texts edited by Jacques Lefèvre d'Étaples"
-      - "Critical edition by Adelgundis Führkötter and Angela Carlevaris, Corpus Christianorum, Continuatio Mediaevalis 43–43A (1978)"
+      - "Ten complete manuscripts, listed by Führkötter and Carlevaris"
+      - "Excerpts collected by Gebeno of Eberbach in 1220"
+      - "Printed by Jacques Lefèvre d'Étaples in Paris in 1513"
       - "Related pages on the site: Hildegard von Bingen, Liber Divinorum Operum, Scivias (paper)"
 
 scholars:
@@ -83,403 +92,592 @@ scholars:
     url: "/scholars.html#carlevaris-angela"
   - title: "Caviness, Madeline H."
     url: "/scholars.html#caviness-madeline-h"
-  - title: "Dronke, Peter"
-    url: "/scholars.html#dronke-peter"
   - title: "Führkötter, Adelgundis"
     url: "/scholars.html#fuhrkotter-adelgundis"
+  - title: "Newman, Barbara"
+    url: "/scholars.html#newman-barbara"
   - title: "Singer, Charles Joseph"
     url: "/scholars.html#singer-charles-joseph"
 ---
 
-## The Work
+## Introduction
 
-*Scivias*, an abbreviation of *Sci vias Domini*, "Know the ways of the Lord", is the first of the three visionary books of [Hildegard of Bingen](/Content/Artists/XII-c/Hildegard-von-Bingen.html), followed by the *Liber vitae meritorum* (1158–1163) and the [Liber Divinorum Operum](/Content/Codex/Liber-Divinorum-Operum.html) (1163–1174). It is a long prose work in three books and twenty-six visions. Each vision is first described, in the first person, as a sequence of figures, lights, colours and buildings; then a heavenly voice explains its meaning, element by element, with constant reference to Scripture. The structure is that of an extended commentary, but the text to be commented upon is not the Bible: it is the vision itself.
+*Scivias* is the first of the three visionary books of [Hildegard of Bingen](/Content/Artists/XII-c/Hildegard-von-Bingen.html). The title is short for *Sci vias Domini*, "Know the ways of the Lord". Hildegard worked on the book from 1141 to 1151. It was followed by the *Liber vitae meritorum* and by the [Liber Divinorum Operum](/Content/Codex/Liber-Divinorum-Operum.html).
 
-The three books follow the history of salvation. The first, in six visions, treats God and creation: the Lord on a mountain of iron colour, the fall of Lucifer and of Adam, the universe in the form of an egg, the relationship between the soul and the body, the Synagogue, and the choirs of angels. The second, in seven visions, treats redemption and the Church: the Redeemer, the Trinity, the Church as mother and the sacraments of baptism and confirmation, the orders of the Church, the sacrifice of Christ and the Eucharist, and the devil in chains. The third, in thirteen visions, describes the building of salvation, a great edifice on a mountain whose walls, towers and columns represent the work of God in history, and ends with the last days, the Antichrist, the Last Judgment and a symphony of the blessed, which contains songs and an early form of the play *Ordo Virtutum*.
+Two medieval manuscripts of the text have a cycle of images. The first was made at Hildegard's convent, the Rupertsberg near Bingen, and had thirty-five miniatures. It has been missing since 1945. The second is at Heidelberg and came there from the abbey of Salem. Its drawings do not depend on those of the Rupertsberg, according to [Adelgundis Führkötter](/scholars.html#fuhrkotter-adelgundis) and [Angela Carlevaris](/scholars.html#carlevaris-angela), the editors of the critical edition of 1978.
 
-For the history of art the *Scivias* matters for two reasons. Its visions are described with an exceptional precision of form and colour, so that they almost demand to be drawn; and they were drawn, in a cycle of miniatures produced at Hildegard's own convent, which is one of the most original works of twelfth-century book painting. The original of that cycle is lost, and it is known from photographs and from twentieth-century copies. This page examines the work through its three key witnesses, the lost Rupertsberg codex, the Riesencodex and the illustrated copy from Zwiefalten and Salem, and compares the two independent cycles of images that the medieval manuscripts preserve.
+This page describes every miniature of the first cycle, in the order of the text, and every illustrated page of the second, in the order of the leaves. Between them stands the *Riesencodex*, the large collection of Hildegard's works, which has the text without pictures. On this page "left" and "right" always mean the left and right of the viewer.
 
-## Composition, Approval and Structure
+## The Text
 
-The circumstances of composition are known from the *Protestificatio*, the declaration that opens the work. Hildegard records that in 1141, when she was forty-two years and seven months old, a fiery light of great brilliance came from the open heaven and poured into her whole mind, and that she suddenly understood the meaning of the Psalter, the Gospels and the other books of the Old and New Testaments. She was commanded to say and write what she saw and heard. She hesitated, fell ill, and began to write only when she had confided in the monk Volmar of Disibodenberg, who became her secretary and corrector, and with the permission of her abbot, Kuno.
+### The vision of 1141 and the synod of Trier
 
-The work occupied her for about ten years. In the winter of 1147–1148 Pope Eugenius III<a href="/endnotes.html#fn-eugenius-iii" class="footnote"><sup>1</sup></a>, who was holding a synod at Trier, had part of it read before the assembled clergy, after an inquiry conducted at Disibodenberg, and sent Hildegard a letter encouraging her to continue. The episode is reported by her *Vita* and became the foundation of her authority as a prophet. It took place while the work was still in progress, and in the following years Hildegard moved her community from Disibodenberg to the Rupertsberg, on the Rhine opposite Bingen, where the *Scivias* was completed around 1151.
+The preface is called *Protestificatio*, "declaration". Hildegard says there that in 1141, when she was forty-two years and seven months old, a fiery light came from the open heaven and poured through her. At once she understood the meaning of the Psalter, the Gospels and other books of the Bible. A voice told her to write what she saw and heard. She refused at first, out of doubt and fear of what people would say, until she fell ill. She had told only a few devout people about her visions.
 
-The text was dictated in Latin and corrected by Volmar for grammar, without changes to the substance, as Hildegard herself states. Its Latin is unusual: repetitive and rhythmical, rich in compounds and in sensory detail, and dominated by the formula of the vision, "and I saw", followed by the explanation, "this means". The relationship between the two parts is essential for the images. Every element of the description, a colour, a number, a position, carries a meaning that the explanation will spell out, and the illustrators of the *Scivias* could not omit or vary details without changing the doctrine.
+Two persons helped her to begin. Hildegard describes them without their names: a noble girl of good conduct, and a man whom she had sought and found in secret. [Barbara Newman](/scholars.html#newman-barbara) identifies them as Richardis von Stade<a href="/endnotes.html#fn-richardis-von-stade" class="footnote"><sup>1</sup></a> and the monk Volmar. The preface does name the authorities of the time: Archbishop Henry of Mainz, King Conrad, Abbot Kuno of Disibodenberg<a href="/endnotes.html#fn-kuno-disibodenberg" class="footnote"><sup>2</sup></a> and Pope Eugenius<a href="/endnotes.html#fn-eugenius-iii" class="footnote"><sup>3</sup></a>.
+
+The preface says nothing about the synod of Trier, which met in the winter of 1147–1148. That story comes from the *Vita* of Hildegard, which tells it twice. According to the narrator, the pope sent the bishop of Verdun and others to her monastery to question her. He then held the unfinished book in his own hands and read it aloud to the archbishop, the cardinals and the clergy. Abbot Bernard of Clairvaux<a href="/endnotes.html#fn-bernard-of-clairvaux" class="footnote"><sup>4</sup></a> was there and asked him to confirm so great a gift. In a second passage Hildegard speaks herself. She says that the pope had the writings read before many people and also read them on his own. He sent her his blessing with a letter and told her to write down what she saw and heard.
+
+### Three books and twenty-six visions
+
+The first book has six visions, the second seven and the third thirteen. Newman describes their subjects as creation, redemption and sanctification, and compares this plan with the *De sacramentis* of Hugh of Saint Victor.
+
+Each vision has the same form. Hildegard first tells what she saw. Then she hears a voice from heaven, which explains the vision part by part and quotes the Bible. Every vision ends with a fixed sentence, and each book has its own. Newman believes that the work was addressed above all to clergy and monks.
+
+The visions of the third book describe one great building on a mountain. Its walls, towers and pillars stand for the history of salvation. The last vision contains fourteen songs and a short play, an early form of the *Ordo Virtutum*. Newman notes that the manuscripts of the *Scivias* give these songs without musical notation.
 
 ## The Rupertsberg Codex
 
-The most famous manuscript of the *Scivias* was made at the Rupertsberg. It was a volume of 235 leaves containing the complete text and thirty-five miniatures, most of them full-page, painted with strong colours, gold and silver. It is usually dated between about 1165 and 1180, in the last years of Hildegard's life, though some scholars place it shortly after her death. Its first miniature shows Hildegard receiving the vision, with Volmar beside her; the others illustrate the visions in the order of the text, sometimes with two or more images for a single vision.
+### The book
 
-The codex stayed at the Rupertsberg until 1632, when the convent was destroyed by Swedish troops during the Thirty Years' War, and then went with the nuns to Eibingen, on the other bank of the Rhine, a house that Hildegard had founded, by tradition about 1165. After the dissolution of Eibingen in the early nineteenth century it passed to the public library at Wiesbaden, where it became Hs. 1. During the Second World War it was sent to Dresden for safety; it disappeared in 1945 and has not been seen since.
+The codex was Hs. 1 of the library at Wiesbaden. Führkötter and Carlevaris describe it from the photographs of 1927. It had 235 parchment leaves of 32.1 × 23.1 cm in twenty-nine quires, and the last leaf was blank. The text stood in two columns of thirty-one or thirty-two lines. The binding of wooden boards and brown leather was of the sixteenth century.
 
-Two main records of it survive. Black-and-white photographs of the whole manuscript were taken before the war, and between 1927 and 1933 the nuns of the refounded Abbey of St Hildegard at Eibingen made a hand-painted copy on parchment, text and images, from the original. The copy was commissioned by Abbess Regintrudis Sauter; its miniatures were painted by Sister Josepha Knips, and its colophon, dated 8 September 1933, records that the parchment and pigments were a gift and that the volume was completed in a year and a half. It is now Hs. 1 of the abbey at Rüdesheim-Eibingen. The abbey shows the thirty-five miniatures of the copy on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/); see also the [St. Hildegard-Akademie Eibingen](https://www.hildegard-akademie.de/). Apart from the colour plates published by Charles Singer in 1917, which were made from copies painted for him, the colour reproductions of the Rupertsberg miniatures in circulation are reproductions of this copy.
+Three scribes worked on it, according to De Puniet, who worked with Louis Baillet on the study published in 1912. The second began on fol. 58v and wrote most of the rest. The third corrected the whole text and noted the names of the biblical books in the margins. Marianna Schrader and Führkötter found the second and third hands again in the oldest property list and necrology of the Rupertsberg.
 
-The placement of the miniatures followed the structure of the text. Each vision was introduced by its image, set before the description, so that the reader saw the vision before reading it and then followed the explanation with the picture in mind. Because there were thirty-five miniatures for twenty-six visions, some visions received two or more images, especially those that unfold in successive stages, and some miniatures were divided into several fields. The order of the cycle is therefore the order of the text, and no image stands apart from it.
+For each vision the reader first found the chapter titles, then the miniature, then the text. Führkötter and Carlevaris know this order from no other manuscript of the work.
 
-The palette of the original is known only indirectly. The black-and-white photographs show the distribution of light and dark tones and the presence of metallic areas, which appear in them as dark or glossy surfaces; the colours themselves are known from the copy, from the plates that Singer published in 1917 and from older descriptions. Silver, used for the outer light of the Trinity and for other surfaces, had probably darkened over the centuries, as it does in most medieval manuscripts, so that even before 1945 the original no longer showed the cold brilliance it had when it was painted.
+### Dates and painters
 
-The style of the miniatures has no close parallel among surviving Rhenish manuscripts of the twelfth century. Their flat colour fields, firm contours, ornamental frames and abstract forms have been compared with metalwork, enamel and textile design as much as with book painting. This isolation has fed the debate on who painted them: a professional illuminator from outside the convent, a member of Hildegard's community, or a team working from her precise instructions.
+Scholars have proposed several dates, and most of them rest on the script or on the style of the miniatures.
 
-The date is debated within a narrow range. Most scholars place the codex in Hildegard's last years, between about 1165 and her death in 1179, when the community at the Rupertsberg was well established and Hildegard was preparing her works for posterity; others have argued that it was made shortly after her death, as part of the same effort that produced the Riesencodex. Either way it belongs to the Rupertsberg and to the generation that knew Hildegard.
+- Baillet and De Puniet: 1160–1180. In another report of Baillet's view, by Führkötter in Böckeler's book of 1954, the dates are 1151–1179.
+- Hiltgart Keller, 1933: the 1170s, as Führkötter reports.
+- Führkötter and Carlevaris, 1978: about 1165.
+- Newman, 1990: about 1165, in the writing room of the Rupertsberg.
+- Lieselotte Saurma-Jeltsch: shortly after Hildegard's death in 1179.
 
-The circumstances of the loss remain unclear. The manuscript was evacuated from Wiesbaden to Dresden during the war, together with other treasures, and was last recorded there. Whether it was destroyed in the bombing of the city in February 1945, burned, or removed and hidden at the end of the war is not known, and the hope that it might one day reappear has never been entirely abandoned.
+The painters are not known. Baillet argued that all the miniatures were made together or within a short time, because the scribe left the spaces for them as he wrote. Baillet and Keller saw the work of several artists. Führkötter and Carlevaris suggest that monks of St Eucharius at Trier may have taken part, since its abbots were friends of Hildegard. Newman thinks of one or more artists without regular training, perhaps a nun of the Rupertsberg or a monk of Disibodenberg or another house nearby. Saurma-Jeltsch and Keiko Suzuki give the miniatures to professional illuminators.
 
-The copy made at Eibingen is itself a historical document. According to its colophon, dated 8 September 1933, it was made for the twenty-fifth anniversary of Abbess Regintrudis Sauter's abbacy by three nuns of the house, with the miniatures painted by Sister Josepha Knips; the parchment and pigments were a gift of Ferdinand, former tsar of Bulgaria, through a nun of the community, Maria Benedicta, a former duchess of Württemberg, and the binding was made by craftsmen of Maria Laach and completed at the Herder publishing house in Freiburg. The copy was thus the work of a refounded community that saw itself as Hildegard's heir.
+### History, photographs and copy
 
-Its value as a witness is considerable but not unlimited. The copyists followed the layout, the forms and the details of the original with great care, and comparison with the photographs confirms their accuracy in drawing. The colours, the effects of gold and silver and the texture of the brushwork, however, are those of the twentieth century, and modern scholarship treats the copy as a faithful record of the design rather than as a substitute for the lost painting.
+A note of the thirteenth century, reported by Baillet, called the volume a book of Saint Rupert at Bingen. Witzel mentioned it in 1554. The nuns saved it in 1632 and took it to Eibingen, where a list of the eighteenth century records it. After the convent was dissolved it came to Wiesbaden in 1814, and Goethe noticed it there. During the Second World War it was sent to Dresden for safety. It has been missing since 1945.
 
-## The Riesencodex
+[Charles Singer](/scholars.html#singer-charles-joseph) published photographs of the original in 1915 and 1917, and also colour plates made from painted copies. The figures of the miniatures on this page come from these two publications. In 1927 the whole manuscript was photographed in its original size.
 
-The Riesencodex, the "Giant Codex" (Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2), was written at the Rupertsberg in the years after Hildegard's death, around 1180–1190, by five scribes of her convent, with the aim of collecting her works in an authoritative form. It measures about 46 by 30 centimetres and weighs some fifteen kilograms. The *Scivias* opens the volume, on fols 1–135, followed by the *Liber vitae meritorum*, the *Liber Divinorum Operum*, the letters, the *Vita*, minor works and the music.
+Between 1927 and 1933 the nuns of the Abbey of St Hildegard at Eibingen copied the whole book by hand on parchment. Josepha Knips painted the miniatures. The abbey writes that the copy gives an exact impression of the original, above all of its colours, and that some of the liveliness was lost in the careful painting. This copy has kept the cycle known, but it is not the medieval book, and it is not reproduced on this page. The abbey shows its thirty-five miniatures on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/). See also the [St. Hildegard-Akademie Eibingen](https://www.hildegard-akademie.de/).
 
-The codex has no figurative miniatures. Its decoration consists of red rubrics, red initials at the beginnings of chapters and larger initials, with foliate scrolls, at the opening of each vision. The binding, of wooden boards covered with pigskin, with metal corner pieces, central boss and chain, belongs to the fifteenth or sixteenth century. On the first leaf a later hand has written a long note on the book and on Hildegard as foundress, with the heading *Liber sancti Ruperti apud Pinguiam*, "book of St Rupert at Bingen". The volume shared the history of the Rupertsberg codex as far as Wiesbaden, where it survived.
+## The Thirty-Five Miniatures
 
-For the *Scivias* the Riesencodex and the lost illuminated codex are the two witnesses from Hildegard's own house, and the critical edition rests on both. The two Rupertsberg manuscripts show the community presenting the same work in two ways: once as a picture book, once as a monumental text in which the visions are announced by red rubrics and initials alone.
+The numbers, subjects and explanations follow Führkötter and Carlevaris, unless another name is given. The leaf is noted where Singer or the photographs give it. Newman warns that the pictures stay close to the text but do not agree with it in every detail. For the miniatures without a figure the entry is short.
 
-The codex has 481 leaves according to the library and 465 according to Führkötter and Carlevaris, written in two columns by several hands, and its organisation shows a clear plan. The visionary trilogy comes first, in the order of composition, followed by the correspondence, the biography and the shorter works, and the volume ends with the music of the *Symphonia* and the *Ordo Virtutum*, written with neumes on lines. It is the only manuscript that contains the visionary works, the letters, the *Vita* and the music together, and for several texts it is the principal or sole witness.
+### Preface
 
-Its purpose has been connected with the efforts of the Rupertsberg community to secure Hildegard's memory after her death. The monk Guibert of Gembloux, her last secretary, who stayed at the Rupertsberg from 1177 to about 1180, was engaged in revising her letters and writing her life, and the Riesencodex may reflect the work of collection and correction that began in his time. A compilation of this kind was also the natural basis for a petition for canonisation, which the community pursued in the following century.
-
-In the *Scivias* section the text is laid out with great regularity. Each book opens with a large initial and each vision with a rubric naming its number and its book, *Prima visio tercie partis*, *Quinta visio tercie partis*, followed by a red initial; the chapters within each vision begin with smaller red letters. The openings of the third book on fol. 73r, of its fifth vision on fol. 89r and of its twelfth on fol. 130v follow this pattern, and the *Scivias* ends on fol. 135r.
-
-The decoration is restrained but carefully hierarchised. The initials of the book openings have foliate scrolls and filled shafts; the vision initials are simpler and the chapter initials simpler still. Nothing in the volume competes with the text, and the impression it gives is of a library book rather than a liturgical or devotional one.
-
-The script is a compact late Romanesque minuscule, with many abbreviations, designed to fit a very large text into the available parchment. The margins carry corrections and occasional notes by later readers, among them indications of passages and references that show the book was consulted over a long period.
-
-The Riesencodex followed the same route as the illuminated *Scivias*: from the Rupertsberg to Eibingen in 1632 and from Eibingen to Wiesbaden after the dissolution of the convent. Unlike its companion it survived the Second World War, and it is now kept at the Hochschul- und Landesbibliothek RheinMain in Wiesbaden, which has published a complete digital reproduction under a free licence.
-
-For the study of the *Scivias* the Riesencodex offers a control on the illuminated codex. Its text was copied in the same house, probably within a few years of the miniatures, and differences between the two in wording or in the division of chapters help editors to recover the text as the Rupertsberg read it. Its existence also shows that the community regarded the text and the images as two complementary forms of the same work, one to be studied and one to be seen.
-
-## The Salem Codex
-
-The third witness is in Heidelberg (Universitätsbibliothek, Cod. Sal. X,16). According to the library's description it was written at the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>2</sup></a> abbey of Zwiefalten in Swabia at the end of the twelfth century and completed at the Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>3</sup></a> abbey of Salem, near Lake Constance, around 1220. It came to Heidelberg with the library of Salem in the nineteenth century and is fully digitised.
-
-The Salem codex has a cycle of images independent of the Rupertsberg one. It opens with two full-page frontispieces, the beginning of creation (*Initium creaturae dei*) and the Year (*Annus*), followed by a summary of the work with the picture of a writer at a lectern, a decorated opening page and the list of chapters. Within the text, the visions of the first two books are introduced by large painted initials with interlace and animals on blue and red grounds. From the end of the second book onward, drawings appear in the margins and on whole pages: the devil chained, the building of salvation, the zeal of God, the pillars of the Trinity and of the humanity of Christ, the tower of the Church, the Son of Man, the last days and the symphony of the blessed. Many of these drawings carry Latin inscriptions that name their parts in the words of the text.
-
-The cycle of Salem is not a copy of the Rupertsberg cycle, and it is not certain that its makers knew it. It shows how a monastic community outside Hildegard's circle, a generation after her death, read the *Scivias* and turned its descriptions into images, and it is the most important evidence for the reception of the work as an illustrated book.
-
-The structure of the manuscript is recorded in the library's description. After the front cover come the two frontispieces on fols 2r and 2v, the summary of the work on fols 3r–3v, the list of chapters on fols 4r–5v, the *Protestificatio* on fols 5v–7r, the first book on fols 7r–37v, the second on fols 37v–106r and the third on fols 106r–200r. The third book thus occupies almost half of the volume, and it is there that most of the drawings are found.
-
-Its two places of origin represent two different monastic traditions. Zwiefalten, in the Swabian Jura, was a Benedictine abbey of the Hirsau reform, founded in 1089, with an important scriptorium in the twelfth century; Salem, near Lake Constance, was a Cistercian abbey founded in 1137–1138, which became one of the richest and most learned houses of the order in southern Germany. The manuscript was begun in the first and completed in the second, a passage that shows how Hildegard's work circulated between Benedictine and Cistercian communities.
-
-The division of labour between the two phases is not fully clear. The library dates the manuscript to the end of the twelfth century and to about 1220, and the drawings and painted initials may belong to different stages of the work. The variation in technique between the full-page frontispieces, the painted initials and the tinted pen drawings of the third book suggests that more than one hand was involved.
-
-The drawings of the third book follow the visions in order. The devil chained closes the second book on fol. 106r; then come the one enthroned above the mountain and the building of salvation on fols 111r and 111v, the zeal of God on fol. 135v, the wall of the old law on fol. 142r, the pillar of the Trinity on fol. 151r, the pillar of the humanity of the Saviour on fol. 156r, the tower of the Church on fol. 167v, the Son of Man with the pillar of the patriarchs and prophets on fol. 176v, the last days on fol. 177r and the symphony of the blessed on fol. 196r.
-
-The inscriptions are an essential part of the cycle. They quote the text in brief, *in circulo super montem aedificium quadrangulum*, *monstruosum caput in muliere*, *Zelus dei*, and name the figures, Abraham, Moses, Joshua, Samuel, David, Isaiah, Jeremiah, Daniel and Habakkuk on the pillar of fol. 176v, or the five beasts of fol. 177r. They make the drawings into a visual index that leads the reader back to the words.
-
-The drawing of the pillar of the Trinity on fol. 151r shows how literally the illustrator worked. Hildegard describes a pillar with three sharp edges, and around it the heretics who try to attack it are compared to rotten wood, rotten straw and feathers blown by the wind; the drawing shows the three-edged pillar and, beside it, small labelled sketches of rotten wood, rotten straw and feathers. The image does not interpret the vision but lays out its elements on the page.
-
-The manuscript came to Heidelberg in 1826–1827, when the library of Salem, secularised in 1802–1804, was acquired for the university. It is now part of the digital collection of the manuscripts of Salem, with a modern description by Margit Krenn, and its images are published in the public domain, which has made the cycle widely accessible for the first time.
-
-## Other Manuscripts and the Edition
-
-A small number of medieval manuscripts of the *Scivias* survive, complete or in part, besides the excerpts that circulated widely in the *Speculum futurorum temporum* compiled by the Cistercian Gebeno of Eberbach in 1220. They include Oxford, Merton College, MS 160, without illustrations. The work was first printed in Paris in 1513 in a collection of visionary texts edited by Jacques Lefèvre d'Étaples.
-
-The critical edition by <a href="/scholars.html#fuhrkotter-adelgundis">Adelgundis Führkötter</a> and <a href="/scholars.html#carlevaris-angela">Angela Carlevaris</a>, published in 1978 in the *Corpus Christianorum, Continuatio Mediaevalis* (43–43A), is based on the Rupertsberg manuscripts and reproduces the miniatures of the Eibingen copy. It made possible the modern study of the text and its images, together with the English translation by Columba Hart and Jane Bishop (1990).
-
-## Two Cycles of Images
-
-The comparison between the two illustrated manuscripts shows two different ways of turning a visionary text into images.
-
-The Rupertsberg miniatures are large, self-contained pictures, often filling a whole page within a frame, and they reproduce the vision as a single image to be contemplated. They use flat areas of saturated colour, gold and silver, and they are faithful to the text in every detail: the number of rings, the colours of the zones, the positions of the figures. Their designer frequently lets the vision break through the frame, as if it exceeded the limits of the page. Hildegard herself appears only in the opening miniature; the visions that follow are shown directly, without a witness, as if the reader stood in her place.
-
-The Salem drawings are different in technique and purpose. They are mostly pen drawings tinted in green, red and blue, set in the margins or around the text, with inscriptions that label the parts. They often present the architectural visions of the third book as plans and elevations, sometimes in oblique views, and they read like diagrams that help the reader to follow a complex description. Their figures belong to the style of southern German book painting around 1200, with elegant contours and fluttering drapery, and their painted initials, with interlace and animals on blue grounds, are of high quality.
-
-The two cycles also differ in what they choose to illustrate. The Rupertsberg codex illustrates all three books, with a particular weight on the cosmological and ecclesiological visions of the first two. The Salem codex has most of its figurative images in the opening frontispieces and in the third book, the history of salvation as a building and the end of time; the devil on fol. 106r belongs to the second book. In both, however, the images are bound to the text, and neither invents scenes that the text does not describe.
-
-## Hildegard and the Images
-
-The relationship between Hildegard and the Rupertsberg miniatures has been discussed for a century. <a href="/scholars.html#singer-charles-joseph">Charles Singer</a>, in 1917, interpreted the bright points, concentric figures and fortification patterns of the miniatures as the visual phenomena of migraine and argued that the images record Hildegard's experience directly. The hypothesis has been widely repeated; its medical aspect is discussed in the paper on the [Scivias](/Content/Papers/Scivias.html).
-
-<a href="/scholars.html#caviness-madeline-h">Madeline Caviness</a> argued in a series of studies that Hildegard designed the miniatures herself, perhaps on wax tablets like the one she holds in the author portrait, and that their unusual features, the broken frames, the abstract forms and the visual equivalents of her symbolism, reflect her own conception. Others have placed the manuscript after Hildegard's death and attributed its design to the community that kept her memory, working from her text with great care. The question cannot be settled without the original, but the close agreement between text and image, which goes further than in any other illustrated visionary work of the period, is not in doubt.
-
-The Salem drawings do not raise the question of authorship: they were made far from the Rupertsberg and after Hildegard's death. But they show that the *Scivias* could generate images in other hands, and that its descriptions were precise enough to lead independent illustrators to results that are different in style but similar in their structure. The literary qualities of the text, which made it accessible to such readings, were studied by <a href="/scholars.html#dronke-peter">Peter Dronke</a>, who placed Hildegard among the major Latin writers of the twelfth century.
-
-## Reception
-
-During the Middle Ages the *Scivias* was read above all as prophecy. Gebeno of Eberbach's *Speculum futurorum temporum* of 1220 gathered from it and from the letters the passages on the corruption of the clergy and the coming tribulations, and it was through this compilation, more than through the complete text, that Hildegard was known as a prophet in the later Middle Ages. The image of the Church giving birth to the Antichrist, in the eleventh vision of the third book, was among the most influential.
-
-The modern rediscovery of the *Scivias* as an illustrated book began in the early twentieth century with the photographs and the copy of the Rupertsberg codex. The loss of the original in 1945 gave the Eibingen copy a role that its makers had not foreseen: it became the only complete colour witness to the cycle, and the source of the images through which Hildegard is known today.
-
-## Catalogue Entry
-
-### Hildegard Receiving the Vision (Rupertsberg codex, fol. 1r)
+**Miniature 1. Hildegard receives the vision (fol. 1r).** Hildegard sits under an arch between two small towers. She holds a stylus and a tablet, and flames come down on her head. At the right a monk with a book leans in from a narrow room. Führkötter and Carlevaris name him as Volmar, who will copy the text on parchment. The figure is a painted copy that Singer used as the first plate of his essay.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f001r-alt-alt.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f001r-alt-alt-zoom.jpg" alt="Printed colour plate of a painted copy, in a blue and pink frame. On a dark brown ground a nun in a dark blue robe and a dark veil sits under a round arch, between two small towers with red domes. She holds a stylus and a red-framed tablet on her knees, and dark red flames come down on her head from the top of the arch. At the right a grey-bearded monk in a brown habit leans in from a narrow room, with a book in his hands.">
-  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, Hildegard receiving the vision, with Volmar, Scivias, fol. 1r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate I. Photo: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_Wellcome_L0028838.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>Hildegard receiving the vision, with Volmar</em>, <em>Scivias</em>, fol. 1r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate I. Photo: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_Wellcome_L0028838.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The opening miniature illustrates the *Protestificatio*. Hildegard sits under an arch, as five tongues of flame descend on her head, the "fiery light" of the text, recalling Pentecost. On her knees she holds a wax tablet and a stylus. At the right, in a separate space, the monk Volmar leans through an opening in the wall to look at her and holds a book, in which he will write down and correct what she says.
+### Book I
 
-The composition distinguishes the two roles clearly: the nun receives and records the vision, the monk transmits the text. The wall between them stands for the enclosure and, at the same time, for a collaboration that lasted more than thirty years. The architecture, two towers and a central gable, is emblematic, a sign of the convent as the place of revelation.
+**Miniature 2. The one enthroned on the iron mountain (I.1).** A shining figure sits on a mountain the colour of iron. At its foot stand the Fear of the Lord, a figure covered with eyes, and Poverty of Spirit, a child on whose head the light falls.
 
-The image is the most frequently reproduced picture of Hildegard and one of the best-known images of authorship in medieval art. It presents the whole book as the record of a revelation rather than as a work of learning, and it was taken up a generation later in the Lucca *Liber Divinorum Operum*.
+**Miniature 3. The fall of Lucifer and of Adam and Eve (I.2, fol. 4r).** The faithful angels shine as stars in the upper field. Below, a dark mass rises from the pit of the fallen Lucifer, and an arm of mist reaches into Paradise. Eve comes from Adam's side as a pale cloud full of stars. Newman explains the stars as the children she carries. The four elements fill the corners of the frame.
 
-### The Cosmos as an Egg (Scivias I.3, Rupertsberg codex, fol. 14r)
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f004r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f004r-zoom.jpg" alt="Black-and-white plate of a tall miniature in a meander frame. The upper field is filled with stars. Below, a dark mass with long pointed ends rises from a pit at the left. A naked man lies on his side above leafy trees. From his side comes a pale cloud filled with stars, which a thin dark arm touches from above. Flames, water and earth fill the corners.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Fall of Lucifer and of Adam and Eve</em>, <em>Scivias</em> I.2, fol. 4r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XII a. Cropped from the page for this site. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(IA_studiesinhistory01sing_0).pdf">Internet Archive, scan of Singer 1917</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
 
-The work is not reproduced here; no free reproduction is available. The figure is a simplified line drawing published by Singer in 1917.
+**Miniature 4. The universe in the shape of an egg (I.3, fol. 14r).** The world is an egg with several layers. The outer layer is a bright fire, with the sun and three small lights above it. A dark fire full of storms and hail lies beneath. Then comes the pure ether, with the moon, two more lights above it, and the stars. Next are a zone of watery air and a white skin. In the middle lies the earth, with a great mountain between north and east.
+
+A wind comes from each of four zones: the bright fire, the dark fire, the ether and the watery air. In the explanation the bright fire is God, the dark fire is his judgement and the ether is faith. The sun is Christ, the moon the Church, and the watery zone baptism. The text itself says that the shape of the egg shows the stages of human history. Führkötter and Carlevaris point out that other writers had compared the world with an egg before Hildegard.
+
+The figure is not the miniature. It is a simplified line drawing, with Singer's labels.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f014r-alt.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f014r-alt-zoom.jpg" alt="Black line drawing on pale paper of an egg-shaped universe with its point at the top. The outer zone is made of flames. In its point stand three stars, with a large flower-like sun below them. Inside is a narrow band with clusters of small balls and rays. An oval field of stars follows, with two larger stars and a round moon near the top. At the centre a small globe in several parts lies inside wavy rings. Small groups of heads blow from the top of the inner rings, the left, the right and the bottom. Printed labels name the parts in English and Latin, and East, North, South and West stand around the drawing.">
   <figcaption><em>Hildegard's First Scheme of the Universe</em>, simplified line drawing after the miniature of <em>Scivias</em> I.3, fol. 14r of the Rupertsberg codex, with labels by Singer. From Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, fig. 2, p. 9. Cropped from the page for this site. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(IA_studiesinhistory01sing_0).pdf">Internet Archive, scan of Singer 1917</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-The third vision of the first book describes the universe as a great egg-shaped instrument, narrow at the top, broad in the middle and narrow again at the bottom. The miniature follows the description layer by layer: an outer ring of bright fire with a red star, the sun, at its top; a dark, shadowy fire from which storms and hail issue; a blue ether strewn with stars, with the moon; and, at the centre, a small earth surrounded by waters and moist air.
+**Miniature 5. The soul enters the child, and its trials (I.4, fol. 22r).** At the left a woman lies with a child in her womb. A four-cornered shape full of eyes stands above her, and a line runs from it to the child. Men and women beside her carry bowls of cheese, and a demon mixes evil into one of them. Newman explains the cheeses as the human seed, from which stronger and weaker people grow. The scenes at the right show the trials of the soul, from the bottom to the top. It is among pigs, in a press, and among scorpions and serpents. It then climbs a mountain and reaches its tent, which it defends against demons.
 
-Around the egg are the winds, small heads that blow towards the centre, as on medieval world maps. In Hildegard's text each of the four zones around the earth sends out its own wind. Her explanation gives the zones a religious meaning, so that the cosmological diagram is at the same time a moral one.
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f022r.jpg" alt="Black-and-white plate of a page divided into two. At the left a four-cornered shape full of eyes stands in a starry sky, with a line running down to a child in the body of a woman who lies in an oval field. Men and women around her carry bowls. At the right five scenes stand one above the other: a tent with demons and an angel, a mountain with streams, two figures with scaly monsters, a press, and a figure among pigs.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Soul Enters the Child, and Its Trials</em>, <em>Scivias</em> I.4, fol. 22r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XIX. Photo: <a href="https://commons.wikimedia.org/wiki/File:Singer,_Studies_in_the_History_and_Method..._Wellcome_L0027755.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The image has no precedent in earlier art. It combines an ancient idea of the universe as an egg with Hildegard's own description and turns the result into a strict, almost heraldic design, whose pointed shape breaks the inner frame of the page. The cosmic wheel of the *Liber Divinorum Operum*, twenty years later, develops the same conception with the human being at its centre.
+**Miniature 6. The soul in temptation (I.4).** A Christian stands in prayer and remains faithful, while evil spirits attack.
 
-### The Choirs of Angels (Scivias I.6, Rupertsberg codex, fol. 38r)
+**Miniature 7. The soul leaves the body (I.4, fol. 25r).** A dying person lies on a bed. The soul leaves through the mouth as a small naked figure. Angels stand at the left and demons at the right, and both sides claim it. Above are places of fire and darkness, and a garden and a walled place with the blessed. Führkötter and Carlevaris cite Braunfels, who called this the oldest picture of purgatory.
 
-The work is not reproduced here; no free reproduction is available.
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f025r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f025r-zoom.jpg" alt="Black-and-white plate of a page in several fields. At the top are a garden with trees and a walled place with a crowd. In the middle two dark fields are filled with flames and small figures. In the large lower field a person lies on a bed, and a small naked figure rises from the mouth. Angels stand at the left and dark demons at the right.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Soul Leaves the Body</em>, <em>Scivias</em> I.4, fol. 25r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XX. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788727323).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+</figure>
 
-The sixth vision of the first book is devoted to the nine orders of angels, which Hildegard sees arranged in the form of a crown. The miniature presents them as concentric rings: angels and archangels on the outside, then the Virtues, Powers, Principalities, Dominations and Thrones, and at the centre the Cherubim, covered with eyes, and the Seraphim, burning like flames.
+**Miniature 8. The Synagogue (I.5, fol. 35r).** A tall woman stands with closed eyes and crossed arms. She is the Synagogue, whom Hildegard calls the mother of the Incarnation of the Son of God. Moses is at her breast with the tablets of the Law. Abraham and the prophets are below, in her lap, and Singer recognises Abraham by the knife of circumcision. The text gives her feet the colour of blood, in a bright cloud. Her blindness is Hildegard's image for the Jews who did not accept Christ. Singer connected the picture with the Jewish community that lived at Bingen in those years.
 
-At the very centre the painter leaves an empty white circle. The place of God is not represented by a figure but left as pure light, a solution of great boldness in the art of the period. The repetition of faces and wings within each ring conveys the innumerable multitude of the angels that the text describes.
+The photograph shows the original page, with the chapter titles at the left and a scale of five centimetres at the right.
 
-As in the cosmic egg, the disc breaks through the frame on three sides. The device, used repeatedly in the Rupertsberg cycle, suggests that the vision exceeds the limits of the page, and shows a designer willing to depart from the conventions of framed book illustration.
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f035r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f035r-zoom.jpg" alt="Black-and-white photograph of a parchment page. At the left is a list of chapter titles in dark script. At the right a tall framed miniature shows a standing woman with closed eyes, a band around her head and crossed arms. A small man with a pointed hat and two tablets is at her breast, and a group of small bearded men sits in her lap. Her lower dress is dark, and her dark feet stand on the frame. A centimetre scale is fixed at the right edge.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Synagogue</em>, <em>Scivias</em> I.5, fol. 35r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 1. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
+</figure>
 
-### The Trinity (Scivias II.2, Rupertsberg codex)
+**Miniature 9. The choirs of angels (I.6, fol. 38r).** Nine circles of angels surround an empty centre. The angels and archangels are the outermost. Then come virtues, powers, principalities, dominations and thrones. The cherubim are full of eyes, and the seraphim burn like fire and form the innermost circle. The vision does not explain the empty centre. Newman reads it as the presence of God, which cannot be shown.
+
+The other miniatures of this book are not reproduced here; no free reproduction is available.
+
+### Book II
+
+**Miniature 10. The Redeemer and the days of creation (II.1, fol. 41v).** A disc of light hangs at the top, sapphire and red-gold on a silver ground. It is the living fire of God. A band leads from it to a circle with six small roundels, the days of creation. The stars in the dark are the prophets. The Redeemer rises from the lower edge towards Adam. Newman notes that the painter added the roundels, which are not in the text, and that Adam appears three times. The figure is a photograph of the original.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f041v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f041v-zoom.jpg" alt="Black-and-white photograph of a miniature. A large disc of concentric rings hangs over the upper frame. A band leads from it to a circle with six small roundels in a dark, starry zone. A naked man bends towards a flower at the upper right, and an old man stands in the darkness below him. From the bottom edge a robed figure with rays reaches upwards.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Redeemer and the Days of Creation</em>, <em>Scivias</em> II.1, fol. 41v of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXII. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_arrivae_and_trials_of_the_soul._Wellcome_M0006203.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Miniature 11. The Trinity (II.2, fol. 47r).** A figure the colour of sapphire stands with raised hands. It is the Son. The bright light around it is the Father, and the glowing fire is the Holy Spirit. In Singer's plate, made from a painted copy, the light is silver-grey and the fire brownish orange.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f047r-alt.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f047r-alt-zoom.jpg" alt="Printed colour plate of a painted copy. A man in a blue-grey robe, with long dark hair and bare feet, stands facing us and raises both hands with the palms outwards. A pale outline surrounds him. Behind him is a brownish orange disc with fine wavy red lines, inside a broad silver-grey ring with thin red and yellow lines. The ground is violet-grey, and the border has grey and white scrolls.">
-  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, The Trinity, Scivias II.2, from the Rupertsberg codex, fol. 47r, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXIII. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788732593).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Trinity</em>, <em>Scivias</em> II.2, from the Rupertsberg codex, fol. 47r, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXIII. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788732593).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-In the second vision of the second book Hildegard sees a very bright light, within it a glowing fire, and within the fire a figure of a man of sapphire colour. The explanation identifies the three as the Father, the Holy Spirit and the Son, one in substance and distinct in person. The miniature translates the description into three concentric forms: an outer disc of light, an inner disc of fire with wavy red lines, and at the centre the blue figure with his hands raised.
+**Miniature 12. The Church and baptism (II.3).** The miniature has four fields. Newman reads them from the top to the bottom and from right to left. The Church, a large crowned woman, embraces the altar. She then prepares to give birth, while angels make ready the places of the faithful. In the third field dark children enter her body and come out through her mouth, washed by baptism. In the last, Christ teaches the newly baptised about the two ways of justice and of sin. A sign of the Trinity stands at the lower right.
 
-The image avoids the usual personifications of the Trinity. There are no three figures, no old man and dove, but light, fire and a human form that interpenetrate. The figure's gesture, both hands raised with the palms outward, is that of prayer and of showing, and the sapphire blue, associated in medieval symbolism with the heavenly throne, marks him as the Son.
+**Miniature 13. Confirmation (II.4).** A great round tower, the gift of the Holy Spirit, stands behind the Church and supports her. The children of the Church have been anointed. Some turn towards her, and others leave.
 
-Without the text the picture could be read as a Christ in glory; with it, every element acquires a doctrinal meaning. At a time when the theology of the Trinity was debated in the schools, the miniature offers an exposition of the doctrine in visual terms, in which colour and form take the place of concepts.
+**Miniature 14. The Church and her orders (II.5).** Three splendours surround the Church. Newman explains them. The white light from her head to her throat is the teaching of the apostles. The red of dawn down to her breast is virginity. The purple and blue below it are the imitation of the Passion in the monastic life. A white cloud at the bottom stands for lay people. The girl in a red tunic is Virginity, and bishops, priests, monks and nuns stand around her.
 
-### Ecclesia as Mother: the Church and Baptism (Scivias II.3, Rupertsberg codex)
+**Miniature 15. The Crucifixion and the altar (II.6).** Above, the Church stands under the Cross and receives the blood of Christ in a chalice. The scene is their marriage. Below, she prays at an altar with the bread and wine. Pictures of the birth, Passion, burial, Resurrection and Ascension of Christ appear above the altar.
 
-The work is not reproduced here; no free reproduction is available.
+**Miniature 16. The communicants (II.6).** A priest stands at the altar in the upper part. Below, people come to communion. Some are bright and others dark. The text distinguishes five kinds, according to the state of their souls.
 
-The third vision of the second book describes the Church as a woman of immense size, crowned, joined to Christ as his bride and endowed with his gifts. The miniature divides the vision into four fields. In the upper ones Ecclesia appears among the faithful, holding a scroll, and then before Christ enthroned, receiving from the altar the dowry of the sacraments.
+**Miniature 17. The worm in chains (II.7).** The devil lies on his back as a huge worm. He is bound with a chain.
 
-The lower right field shows the core of the vision, the maternity of the Church "from the Spirit and the water". Children blackened by sin enter the body of Ecclesia and leave it through her mouth, purified, while a radiant disc shines above her: baptism as a second birth. The lower left field shows a figure in a triangle of light above the flames, an image of the divine judgment that the Church escapes.
+**Miniature 18. The tempter and the merchants (II.7, fol. 116r).** The photograph shows only the lower part of the miniature. In the vision a market place appears near the worm, where the pleasures of the world are for sale. Some people hurry past, and others stop to buy. In the picture two merchants stand behind their tables. In the foreground, in Singer's reading, a monk urges the hurrying people on. Singer recognised the merchants' hats as the hat worn by Jews in the Rhineland of the twelfth century, and Newman makes the same observation. It belongs to the picture. The passage that Singer quotes speaks only of merchants and buyers.
 
-The division of a single vision into several fields is a feature of the Rupertsberg cycle when a vision unfolds in time. It shows the designer's concern to follow the stages of the text, even at the cost of breaking the unity of the image.
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f116r.jpg" alt="Black-and-white photograph of the lower part of a framed miniature. Two merchants in pointed hats with brims stand behind tables with goods, one at the left and one at the right. Young people reach for the goods between them. In the foreground two people stand at the left, a man in a pale robe raises one hand in the middle, and a figure in dark clothes hurries away at the right.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Market of the World</em>, <em>Scivias</em> II.7, fol. 116r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the lower part of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 2. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
+</figure>
 
-### Ecclesia and the Orders of the Church (Scivias II.5, Rupertsberg codex)
+The other miniatures of this book are not reproduced here; no free reproduction is available.
 
-The work is not reproduced here; no free reproduction is available.
+### Book III
 
-The fifth vision of the second book returns to the figure of Ecclesia and shows her as the bearer of the three orders of the Church: those who live in virginity and the religious life, the clergy, and the laity. The crowned woman holds in her breast a group of figures, the virgins closest to her heart, while radiance rises from her shoulders.
+**Miniature 19. The one enthroned (III.1).** A shining figure sits on a throne above a great stone, and a wide golden circle goes out from him. The stone is the fear of God, and the throne is faith. On his breast he holds a lump of clay, the human being.
 
-Her lower body is not a dress. In the text of the vision it is a third splendour, like a white cloud, and the explanation refers it to lay people.
+**Miniature 20. The fall of the angels (III.1, fol. 123r).** Golden stars fill the upper field. Lower down they turn black and fall into dark waves. The great star is Lucifer, and the others are the angels who fell with him. Singer's plate, from a painted copy, also shows part of the page, with the opening of the third book.
 
-The figure has often been compared with the personifications of Ecclesia in Rhenish art of the twelfth century. Hildegard's Ecclesia differs from them in her monumental scale and in the way she contains the faithful in her own body, an idea that the Salem cycle would develop in architectural terms in its drawings of the third book.
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f123r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f123r-zoom.jpg" alt="Printed colour plate of a page with a tall miniature at the left and a column of Latin text at the right. In the miniature gold stars stand on a grey ground at the top. Below, black stars fall through blue and white waves and through green and black bands. The text begins with a large initial E with leaf scrolls.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Fall of the Angels</em>, <em>Scivias</em> III.1, fol. 123r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXI. Photo: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_Wellcome_L0028839.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-### The Riesencodex: Front Cover (Wiesbaden, Hs. 2)
+**Miniature 21. The building of salvation (III.2, fol. 130r).** The whole building appears in a circle, seen partly from above. Christ sits at the upper corner, and the red winged head at the left corner is the Zeal of God. One wall shines like silver, and the others are of stone. The following visions describe its parts. Newman notes that the building is square in the miniature and longer than wide in the text. Singer printed the leaf as "30 r", which must be a mistake, because the second vision of the third book cannot stand before fol. 123.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f130r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f130r-zoom.jpg" alt="Painted copy of a round miniature on a gold ground. Four walls form a slanting building: silver at the top, blue-white blocks at the right and at the lower left. Christ in red sits at the upper corner with a white rod. A winged red head stands at the left corner. Small red figures lie in two narrow compartments at the lower right. Below is a band of pale, wavy hills.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Building of Salvation</em>, <em>Scivias</em> III.2, fol. 130r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXV. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14582225449).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Miniature 22. The tower of the counsel (III.3).** This is the first of two pictures of a tower on the shining wall. It stands for the counsel of God before the Incarnation.
+
+**Miniature 23. Five virtues in the tower (III.3).** Newman names the five figures as Heavenly Love, Discipline, Modesty, Mercy and Victory. Patience and Longing stand outside.
+
+**Miniature 24. The pillar of the Word of God (III.4, fol. 145v).** The pillar has three sides, and the miniature shows two of them. At the left Abraham, Moses, Joshua and a fourth figure sit one above the other, from the bottom to the top, as if on the branches of a tree. In Singer's photograph the highest and the lowest wear a pointed hat. Along the other edge are the heads of apostles, martyrs and other saints. The third side, that of the doctors of the Church, cannot be seen. The dove of the Holy Spirit stands in flames on the capital.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f145v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f145v-zoom.jpg" alt="Black-and-white photograph of a tall, narrow miniature in a frame. A pillar with a leafy capital stands in the middle. At the left four bearded men sit one above the other, and two of them wear pointed hats. Small heads look out along the right edge of the pillar. A white bird stands on the capital in front of large flames, and dotted lines spread from the top like branches.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Pillar of the Word of God</em>, <em>Scivias</em> III.4, fol. 145v of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 3. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
+</figure>
+
+**Miniature 25. The Knowledge of God (III.4, fol. 146r).** A dark veiled figure stands among angels. Her followers press towards her from the left. At the right three others turn away and run out of the picture. Singer called them the rebellious. He saw in the foremost face perhaps an attempt to show a Jew. This is his reading, and the picture has no inscription. The photograph also shows the initial D below, with the first lines of the vision.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f146r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f146r-zoom.jpg" alt="Black-and-white photograph of the upper part of a parchment page. A long, low miniature shows a dark veiled figure between winged angels. A group of people stands close together at the left. At the far right others with raised arms move away. Below are two columns of script and a large initial D with leaf ornament. A centimetre scale is fixed at the upper right.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Knowledge of God</em>, <em>Scivias</em> III.4, fol. 146r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 4. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
+</figure>
+
+**Miniature 26. The Zeal of God (III.5, fol. 153r).** A red head with three white wings stands at the corner where the shining wall meets the stone wall. It looks towards the north, where the devil is. The Latin word is *zelus*, and Hart and Bishop translate it as "Jealousy". The head stands for the justice of God, which punishes sin.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f153r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f153r-zoom.jpg" alt="Printed colour plate of a painted copy. A red head in profile with three white and blue wings stands at the corner of a silver wall and a stone wall, on a gold ground. The frame is red, white and blue, and lines of the Latin text are visible above it.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Zeal of God</em>, <em>Scivias</em> III.5, fol. 153r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXIV. Cropped from the page for this site. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14765698071).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Miniature 27. The threefold wall (III.6).** Eight virtues stand by the stone wall in three groups. The first has Abstinence, Generosity and Piety. The second has Truth, Peace and Blessedness. The last two are Discretion and the Salvation of Souls.
+
+**Miniature 28. The pillar of the Trinity (III.7).** A pillar the colour of steel has three edges as sharp as swords. Straw, feathers and rotten wood lie beside it, cut off by the edges. In Hildegard's explanation the straw stands for Christians who oppose the faith, the feathers for the Jews and the rotten wood for the pagans. These are her words, and they belong to the polemics of her time.
+
+**Miniature 29. The pillar of the Saviour's humanity (III.8).** The virtues climb up and down a ladder on the pillar and carry stones for the building. Humility, Charity, Fear of the Lord and Obedience are at the right. Faith, Hope and Chastity are at the left. The Grace of God stands above, dressed as a bishop. Newman connects the vision with an early Christian text, the *Shepherd* of Hermas.
+
+**Miniature 30. The tower of the Church (III.9).** The tower is still unfinished. Wisdom stands on a house with seven pillars, as in the Book of Proverbs. Justice, Fortitude and Holiness are near her.
+
+**Miniature 31. The Son of Man (III.10).** Christ sits on a throne at the eastern corner, and only his upper body can be seen. Five virtues belong to the vision: Constancy, Desire for Heaven, Compunction of Heart, Contempt of the World and Concord. Contempt of the World stands inside a wheel.
+
+**Miniature 32. The end of times (III.11, fol. 213v).** Five beasts at the upper left stand for five ages before the end: a dog of fire, a yellow lion, a pale horse, a black pig and a grey wolf. Christ appears at the upper right. Below is the Church, with a monstrous head in place of her womb. Newman says that the Antichrist is here both the son and the seducer of the Church. In the text his mother is an immoral woman, so the picture does not simply show his birth. Newman also writes that this vision, more than the others, made Hildegard famous as a prophet.
+
+The figure shows only a detail, the seated figure of Christ, from a painted copy. The rest of the miniature is missing from Singer's plate.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f213v.jpg" alt="Printed colour detail of a painted copy. A bearded man in a dark red robe sits where a silver wall and a stone wall meet, on a gold ground. He raises his right hand and holds a closed red book in his left. A small grey building with battlements covers his lap.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Son of Man</em>, <em>Scivias</em> III.11, fol. 213v of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); detail of a painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXIV. Cropped from the page for this site. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14765698071).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Miniature 33. The Last Judgement (III.12, fol. 224r).** Christ sits in a circle and shows his wounds. An angel blows a long trumpet below him. At the left bones lie on the ground, and the dead rise again. In the lower circle the elements are in turmoil. The figure is a photograph of the original.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f224r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f224r-zoom.jpg" alt="Black-and-white plate of a full-page miniature. Christ with his wounds sits in a large ring at the top, among groups of standing figures, some with a cross and a lance. An angel blows a long horn below him. In the lower half a circle is filled with twisting bands of fire, water and air with small faces. Skulls and bones lie at the left, and a crowd stands at both sides.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The Last Judgement</em>, <em>Scivias</em> III.12, fol. 224r of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XIII. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14765678271).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Miniature 34. The new heaven and the new earth (III.12, fol. 224v).** After the Judgement the world is at peace. In the upper circle a bearded figure holds a disc with the Lamb. The blessed are in the middle circle. The sun, moon and stars below no longer move, and the water and plants are calm.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f224v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f224v-zoom.jpg" alt="Black-and-white plate of a tall, narrow miniature. In the upper ring a bearded seated figure holds a disc with a lamb, with a winged creature above and two standing figures at the sides. The middle ring holds two groups of people. In the lower ring are stars and flowers of light between tongues of flame, above bands of water and small plants.">
+  <figcaption>Rupertsberg, illuminator working for Hildegard of Bingen, <em>The New Heaven and the New Earth</em>, <em>Scivias</em> III.12, fol. 224v of the Rupertsberg codex, c. 1165–1180. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); reproduced from Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XII b. Cropped from the page for this site. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(IA_studiesinhistory01sing_0).pdf">Internet Archive, scan of Singer 1917</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Miniature 35. The choirs of the blessed (III.13).** The praise of the saints follows the order of the songs: Mary, the angels, the prophets, the apostles, the martyrs, the confessors and the virgins.
+
+The other miniatures of this book are not reproduced here; no free reproduction is available.
+
+## The Riesencodex
+
+The *Riesencodex*, or "giant codex", is Hs. 2 of the Hochschul- und Landesbibliothek RheinMain at Wiesbaden. It was written at the Rupertsberg. Führkötter and Carlevaris date it to about 1180–1190 and count five scribes. The library speaks of five or six. It says that the book may have been made in Hildegard's last years or shortly after her death, and that she knew and approved at least parts of it.
+
+The leaves measure 46 × 30 cm, with two columns of forty-six lines. The volume weighs fifteen kilograms without its chain. The library counts 481 leaves. Führkötter and Carlevaris write 465, but they also cite leaves up to fol. 481 for the songs.
+
+The *Scivias* comes first, on fols 1–135v. The other visionary books, the letters, the *Vita*, smaller works and the songs follow. The text of the *Scivias* has twenty-six large red initials and no figures. The book was at the Rupertsberg in 1419 and shared the later history of the illuminated codex, but it survived the war.
+
+### Binding and first leaf
+
+The library dates the two wooden boards, covered with pigskin, and the chain to the fifteenth or sixteenth century. The cover has metal corners and a metal boss in the centre.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-cover-front.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-cover-front-zoom.jpg" alt="Front cover of a large book bound in pale worn leather over wooden boards, tooled with lines and small stamps. Pierced metal corner pieces with animal motifs protect the four corners, a large pierced metal boss sits in the centre, and remains of clasps are visible on the right edge.">
   <figcaption>Riesencodex, front cover, binding of the fifteenth or sixteenth century over a manuscript of c. 1180–1190. Pigskin over wooden boards with metal fittings. Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2. Image: <a href="https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/5569957">Hochschul- und Landesbibliothek RheinMain, Wiesbaden</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
-The Riesencodex is bound in wooden boards covered with pigskin, tooled with lines and small stamps, with pierced metal corner pieces, a central boss and the remains of clasps. The library dates the binding, together with the chain by which the book was once attached to a desk, to the fifteenth or sixteenth century.
-
-The size of the volume, about 46 by 30 centimetres and some fifteen kilograms in weight, was intended to give Hildegard's collected works the status of a monumental book, comparable to a giant Bible. It was a book to be kept and consulted at a desk, not carried.
-
-The cover belongs to the later history of the codex at the Rupertsberg and Eibingen, when Hildegard's works were treasured as relics of the foundress. A fragment of a gradual contemporary with the manuscript survives in the binding waste.
-
-### The Riesencodex: First Leaf (Wiesbaden, Hs. 2, fol. 1r)
+The first leaf has a heading and notes about Hildegard in a later hand. The preface of the *Scivias* begins on the leaf that the digital edition numbers as fol. 3r.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f001r-alt.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f001r-alt-zoom.jpg" alt="Worn, stained parchment page covered with a long text in brown ink in a later cursive hand, under a heading in larger letters at the top. A number is written at the upper right margin.">
-  <figcaption>Riesencodex, fol. 1r, with a later heading Liber sancti Ruperti apud Pinguiam and notes on Hildegard as foundress, manuscript c. 1180–1190. Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2. Image: <a href="https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/5569963">Hochschul- und Landesbibliothek RheinMain, Wiesbaden</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <figcaption>Riesencodex, fol. 1r, with a later heading <em>Liber sancti Ruperti apud Pinguiam</em> and notes on Hildegard as foundress, manuscript c. 1180–1190. Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2. Image: <a href="https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/5569963">Hochschul- und Landesbibliothek RheinMain, Wiesbaden</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
-The first leaf of the Riesencodex is worn and stained, the result of centuries of use. A later hand has written at its head *Liber sancti Ruperti apud Pinguiam*, "book of St Rupert at Bingen", and below it a long text on the foundation of the convent and on Hildegard, with a date in the margin.
+### Two openings of the *Scivias*
 
-The page shows how the codex was used as a document of the community's identity. The note binds the book to the house and to its foundress and treats it as a witness of the convent's history as much as a collection of texts.
-
-Such notes are typical of manuscripts preserved as institutional treasures. They also help to trace the history of the volume, which remained with the community until the nineteenth century.
-
-### The Riesencodex: Opening of the Scivias (Wiesbaden, Hs. 2, fol. 3r)
+The preface begins with a red title and a tall red initial E, for *Et ecce*.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f003r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f003r-zoom.jpg" alt="Manuscript page in two columns of dark brown script. At the top of the left column a red rubric, and below it a tall red initial E with foliate scrolls, followed by large red capital letters; the text continues in a regular Romanesque minuscule.">
-  <figcaption>Rupertsberg, Opening of the Scivias, with the Protestificatio, Riesencodex, fol. 3r, c. 1180–1190. Ink and red pigment on parchment. Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2. Image: <a href="https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/5569967">Hochschul- und Landesbibliothek RheinMain, Wiesbaden</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <figcaption>Rupertsberg, <em>Opening of the Scivias, with the Protestificatio</em>, Riesencodex, fol. 3r, c. 1180–1190. Ink and red pigment on parchment. Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2. Image: <a href="https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/5569967">Hochschul- und Landesbibliothek RheinMain, Wiesbaden</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
-Under the rubric *Incipit prima pars libri Scivias*, a tall red E opens the words *Ecce quadragesimo tertio*, "behold, in the forty-third year", the beginning of the *Protestificatio*. The initial is the most elaborate type in the Riesencodex: its shaft is filled with a wavy line and its arms with fine scrolls.
-
-The text that begins here is the same declaration that the opening miniature of the Rupertsberg codex illustrates. Read beside that picture, the page shows the two ways in which the community presented the same moment of revelation: as an image, and as a solemn text marked by an initial.
-
-The script is a regular, compact Romanesque minuscule laid out in two columns of many lines, designed to hold a very large amount of text. The economy of the decoration matches the purpose of the book, a complete and authoritative collection rather than a book of images.
-
-### The Riesencodex: Opening of Book III (Wiesbaden, Hs. 2, fol. 73r)
+The third book opens in the same way on fol. 73r, with a large red E.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f073r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f073r-zoom.jpg" alt="Manuscript page in two columns of dark brown script. At the top of the left column a red rubric and a large red initial E with scrolls in its bowl, followed by the text in a regular minuscule.">
-  <figcaption>Rupertsberg, Opening of the third book of the Scivias, with the first vision, Riesencodex, fol. 73r, c. 1180–1190. Ink and red pigment on parchment. Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2. Image: <a href="https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/5570107">Hochschul- und Landesbibliothek RheinMain, Wiesbaden</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  <figcaption>Rupertsberg, <em>Opening of the third book of the Scivias, with the first vision</em>, Riesencodex, fol. 73r, c. 1180–1190. Ink and red pigment on parchment. Wiesbaden, Hochschul- und Landesbibliothek RheinMain, Hs. 2. Image: <a href="https://hlbrm.digitale-sammlungen.hebis.de/handschriften-hlbrm/content/pageview/5570107">Hochschul- und Landesbibliothek RheinMain, Wiesbaden</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
 </figure>
 
-The third book begins with the rubric *Prima visio tercie partis* and a large red E, opening the description of the one who sits on a throne above a great mountain. The initial repeats the form of the one at the beginning of the work and marks the hierarchy of the text: the larger initials stand at the openings of the three books, smaller ones at the openings of the visions.
+## The Salem Codex
 
-The vision introduced here is the first of thirteen that describe the history of salvation as a great building. In the Salem codex the same vision is accompanied by a drawing (fol. 111r); in the Riesencodex the text stands alone.
+### The book
 
-The juxtaposition of the two manuscripts shows the different expectations of their readers. At the Rupertsberg the Riesencodex was the reference text, while the illuminated codex offered the images; at Salem a single manuscript had to serve both purposes.
+Cod. Sal. X,16 of the university library at Heidelberg has 200 leaves of 41.5 × 29 cm. The text stands in two columns, as a rule of thirty-seven lines. According to Führkötter and Carlevaris, one scribe wrote it, close to the scriptorium of the Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>5</sup></a> abbey of Zwiefalten. A second hand of the same time corrected it and used Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>6</sup></a> punctuation.
 
-### The Beginning of Creation (Salem codex, fol. 2r)
+The dates do not agree in every point. The library places the book first at Zwiefalten, at the end of the twelfth century, and then at Salem, about 1220. Führkötter and Carlevaris give only the twelfth century. Adolf von Oechelhaeuser published the first detailed study of the drawings in 1887. He thought that the book came from the Rupertsberg, and this view has been given up. Alois Riegl reviewed the study in 1888 and placed the manuscript in the thirteenth century.
+
+Salem knew Hildegard's work while she was alive. Abbot Gottfried of Salem wrote to her between 1165 and 1168 and said *Vidi et legi*, "I have seen and read".
+
+A label of the fifteenth century and a note of the seventeenth, *B. Mariae in Salem*, show that the book belonged to that abbey. The note can still be read at the top of fol. 2r.
+
+### The drawings
+
+Oechelhaeuser gave all the drawings to one artist, who worked just after the text was written. He also saw that many lines had been retraced later in a coarser way. The drawings are made with the pen and coloured in red, blue, green and yellow, without gold or silver.
+
+Führkötter and Carlevaris treat the first illustrated leaf, fol. 2, as an addition. It was put in when the text was largely written. Both its pictures resemble those of the *Chronicon Zwifaltense minus* of the 1160s (Stuttgart, Cod. hist. fol. 415, fols 17r and 17v). Oechelhaeuser had already noticed this.
+
+The pages follow here in the order of the leaves. Some drawings stand far from the text they illustrate, and short notes beginning with *Require* send the reader to the right vision.
+
+### Fol. 2r: the beginning of creation
+
+The page has the title *Initium creaturae dei*. Christ sits in a mandorla among nine groups of angels. Michael attacks the rebel angels at the left, and they fall towards a dragon that is chained to a millstone. In the middle are six roundels with the days of creation. The sixth shows Eve rising from the side of Adam. The inscription says *dies sextus homo ex limo mulier ex viro*, "the sixth day, man from clay, woman from man".
+
+Paradise lies at the bottom, with its four rivers. Adam and Eve stand at the tree, and further left they are driven out. An angel guards the gate. The inscription calls him a cherub, while Oechelhaeuser speaks of an archangel. Clemencia Hand Kessler argued that the page joins three visions of the *Scivias*: the fall of Adam (I.2), the choirs of angels (I.6) and the Redeemer (II.1). In her view the artist changed the model known from the Stuttgart manuscript to fit the meaning of Hildegard's text. Führkötter and Carlevaris were not convinced.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f002r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f002r-zoom.jpg" alt="Full-page drawing tinted in red, blue and green. At the top Christ sits in a mandorla within a large lobed circle filled with rows of angels, with wavy bands of water at the sides. At the left a dark strip shows rebel angels and a dragon falling. In the middle six roundels show the days of creation. At the bottom, between a gate and a small tower, scenes of Paradise: an angel with a sword at the gate, the four rivers, Adam and Eve at the tree with the serpent, and their expulsion.">
-  <figcaption>Zwiefalten or Salem, Initium creaturae dei: Christ among the angels, the fall of the rebel angels, the six days of creation and Paradise, Salem codex, fol. 2r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0005">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>Initium creaturae dei: Christ among the angels, the fall of the rebel angels, the six days of creation and Paradise</em>, Salem codex, fol. 2r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0005">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The first frontispiece of the Salem codex, entitled *Initium creaturae dei*, "the beginning of God's creation", summarises the history of creation in a single page. At the top Christ sits in a mandorla within a great lobed circle of angels; at the left, in a dark strip, the rebel angels and the dragon fall, and an inscription records that the dragon and his angels were cast out. In the middle six roundels show the six days of creation, from the separation of light and darkness to the creation of Adam.
+### Fol. 2v: the Year
 
-At the bottom, within a frame with a gate and a tower, the painter represents Paradise: the four rivers, Adam and Eve at the tree with the serpent, the expulsion, and the cherub with the flaming sword at the gate. Short inscriptions name the elements.
+The Year, *Annus*, sits crowned on a blue disc and holds the heads of the Sun and the Moon. Light and Darkness kneel beside him. Four heads around the disc stand for the east, south, west and north. Next comes a ring with the signs of the weather, among them lightning, thunder, rain, dew, snow and hail. The twelve signs of the zodiac form the outer ring.
 
-The page has no direct equivalent in the text of the *Scivias*, though it corresponds to the themes of the second vision of the first book. It works as a visual prologue, placing the whole work within the history of salvation, and its precise drawing and refined colours show the quality of the Salem cycle.
+Dawn lies at the top and Storm at the bottom. Fair Weather, *Serenitas*, is a woman with flowers at the right. The man with a hat at the left, who holds his arms close to his body, is *Pruina*, "Frost".
 
-### The Year (Salem codex, fol. 2v)
+A winged wind fills each corner. It has one head and holds two smaller heads, the side winds, in its hands. At the upper left *Subsolanus* holds *Eurus* and *Vulturnus*. The Year is not a subject of the *Scivias*, as Führkötter and Carlevaris point out.
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f002v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f002v-zoom.jpg" alt="Full-page drawing of a cosmic diagram. At the centre a crowned figure on a blue disc holds personifications; around it diamonds with faces, then a ring with the sun, the moon, a star and the seasons, then an outer ring with the signs of the zodiac in red and blue roundels. Figures of Dawn and Storm lie at top and bottom, a standing man and woman at the sides, and four naked wind figures blowing horns fill the corners.">
-  <figcaption>Zwiefalten or Salem, Annus: the Year with the seasons, the zodiac and the winds, Salem codex, fol. 2v, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0006">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f002v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f002v-zoom.jpg" alt="Full-page drawing of a cosmic diagram. At the centre a crowned figure on a blue disc holds the heads of the Sun and the Moon, with two kneeling figures beside it. Around it are four lozenges with heads, then a ring with eight roundels for the weather, then an outer ring with the signs of the zodiac in red and blue roundels. Figures of Dawn and Storm lie at top and bottom. A man with a hat stands at the left and a woman with flowers at the right. In each corner a naked winged figure of a wind holds two small heads in its hands.">
+  <figcaption>Zwiefalten or Salem, <em>Annus: the Year with the weather, the zodiac and the winds</em>, Salem codex, fol. 2v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0006">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The second frontispiece, *Annus*, "the Year", is a cosmic diagram. At its centre a crowned figure, the Year, sits on a blue disc holding smaller figures; around it are the quarters, the sun with its rays, the moon, a star, the lightning and the seasons, and in the outer ring the twelve signs of the zodiac, each labelled *sol in*, "the sun in", followed by the name of the sign.
+### Fol. 3v: the author picture
 
-At the corners four naked wind figures, each with two heads and blowing, stand for the cardinal and lateral winds, named in inscriptions. At the top and bottom lie the figures of Dawn (*Aurora*) and Storm (*Tempestas*), at the sides Serenity and Rain. The page belongs to the tradition of the cosmological diagrams of the early Middle Ages, derived from Isidore and Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>4</sup></a>, rather than to the text of the *Scivias*.
+The summary of the book ends on this page. It is found again in a manuscript of 1331 at Fulda. The drawing below it has two storeys. In the upper one stands a woman with a stylus in one hand and a double tablet in the other. She lifts her head. In the lower one a hooded figure sits on a chair and writes at a desk.
 
-Placed beside the Creation, the diagram presents the order of time and nature as the frame of Hildegard's visions. It is the Salem equivalent of the cosmic egg of the Rupertsberg cycle, but conceived in the established language of the schools rather than in that of the visionary.
-
-### The Writer of the Visions (Salem codex, fol. 3v)
+Oechelhaeuser explained the picture in this way: above, Hildegard listens to the divine voice and is ready to write on her wax tablets; below, a monk makes the fair copy. Neither figure has an inscription.
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f003v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f003v-zoom.jpg" alt="Manuscript page with two columns of a chapter summary in dark script with red initials. In the lower right, a two-storey architectural frame: above, under a gable, a standing figure on a blue ground holds a tool and a pair of tablets; below, under an arch, a hooded figure sits on a chair writing at a lectern.">
-  <figcaption>Zwiefalten or Salem, The writer of the visions, with the summary of the Scivias, Salem codex, fol. 3v, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0008">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f003v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f003v-zoom.jpg" alt="Manuscript page with two columns of a chapter summary in dark script with red initials. In the lower right, a two-storey architectural frame: above, under a gable, a standing woman on a blue ground holds a stylus and a double tablet and lifts her head; below, under an arch, a hooded figure sits on a chair writing at a lectern.">
+  <figcaption>Zwiefalten or Salem, <em>Author picture: a woman with stylus and tablets, and a scribe at a desk</em>, with the summary of the <em>Scivias</em>, Salem codex, fol. 3v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0008">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-On the page with the summary of the work the illustrator placed a two-storey picture. Below, under an arch, a hooded figure sits on a chair and writes at a lectern with pen and knife; above, under a gable, a standing figure holds a tool and a pair of tablets, an image of the law or of the revelation that the writer receives.
+### Fol. 4r: the Tree of Jesse
 
-The writer is not named, but the position of the picture, at the beginning of the work, makes it the author portrait of the Salem codex. It corresponds to the opening miniature of the Rupertsberg codex, but it is conceived differently: there is no flame and no secretary, and the act of writing is shown in the traditional form of the evangelist or author at the desk.
-
-The comparison between the two author pictures sums up the difference between the two cycles. At the Rupertsberg the image insists on the visionary experience of a woman; at Salem it presents the work in the conventional terms of an authoritative book.
-
-### Opening Page of the Salem Codex (fol. 4r)
+The large painted field is itself a letter, the I of *Incipiunt*, "Here begin". It opens the list of chapters. Jesse lies at the bottom, and a tree grows from his body. Mary sits above him with her hands before her breast. Christ sits at the top, blesses and holds an open book. The dove of the Holy Spirit is in a small circle on the upper edge.
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f004r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f004r-zoom.jpg" alt="Manuscript page. At the left a tall painted panel with three linked roundels on a red, blue and green ground: at the top Christ enthroned with a book, in the middle a standing veiled figure, at the bottom a bearded man seated at the foot of a tree. At the right large display capitals in red, green and blue and a tall initial I with a climbing figure.">
-  <figcaption>Zwiefalten or Salem, Opening page with a painted panel and display capitals, Incipiunt capitula libri Scivias simplicis hominis, Salem codex, fol. 4r, late twelfth century. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0009">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f004r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f004r-zoom.jpg" alt="Manuscript page. At the left a tall painted letter I with the Tree of Jesse on a red, blue and green ground. A bearded man lies at the bottom, and a tree grows from him. Mary sits in the middle with her hands before her breast. Christ sits above with an open book, and a dove stands in a small circle at the top. At the right large display capitals in red, green and blue and a second, smaller initial I with an animal head and paws.">
+  <figcaption>Zwiefalten or Salem, <em>The Tree of Jesse in the initial I of Incipiunt</em>, at the beginning of the chapter list, Salem codex, fol. 4r, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0009">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The list of chapters opens with a page of display capitals, *Incipiunt capitula libri Scivias simplicis hominis*, "here begin the chapters of the book Scivias of a simple human being", the formula by which Hildegard described herself. At the left, a tall painted panel shows three linked roundels on a red ground.
+### Fol. 5v: the opening of the preface
 
-In the top roundel Christ sits enthroned with a book; in the middle a veiled figure stands in front of him; in the lowest a bearded man sits at the root of a tree that grows up through the panel, in the manner of a Tree of Jesse. The panel can be read as an image of descent from the root of the patriarchs to Christ, with the veiled figure, the Virgin or the Church, between them.
-
-The quality of the painting, with its fine white scrolls, its harmonious colours and its delicate drapery, places the opening of the Salem codex among the accomplished works of southern German book painting around 1200.
-
-### Opening of Book I (Salem codex, fol. 5v)
+The preface begins here under the title *Incipit liber Scivias. Prima pars. Pretestificatio*, in green and red letters. The red line below speaks of true visions that flow from God, and the scribe spelled the word as *veratium*. The painted initial E is the first of the large initials. Its stems end in animal heads.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f005v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f005v-zoom.jpg" alt="Manuscript page. In the left column the end of a list of chapters with red and green initials. At the right a heading in large green and red capitals, and below it a large painted initial E on a blue and red ground, filled with interlaced stems, leaves and small animals, followed by the letters CCE in coloured capitals.">
-  <figcaption>Zwiefalten or Salem, Opening of the first book with a painted initial E, Salem codex, fol. 5v, late twelfth century. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0012">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>Opening of the Protestificatio with a painted initial E</em>, Salem codex, fol. 5v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0012">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-After the list of chapters, the first book begins with a heading in large green and red capitals: *Incipit liber Scivias. Prima pars. Protestificatio veratium visionum a Deo fluentium*. Below it a large painted E, on a blue and red ground, is filled with interlaced stems, leaves and small animals.
+### The large initials
 
-The initial opens the same words as the red E of the Riesencodex, *Ecce quadragesimo tertio*. Set side by side, the two pages measure the difference between the austere text book of the Rupertsberg and the richly decorated copy of Salem.
+Oechelhaeuser counted fifteen painted initials, from fol. 5v to fol. 196r. The first opens the preface and the others open visions. They are filled with stems and leaves on red and blue grounds. The initials with animal heads or other figures that stand on pages without a drawing are shown here.
 
-In the first two books of the Salem codex initials of this type, with interlace on blue or red grounds, mark the beginnings of the visions in place of the miniatures of the Rupertsberg cycle; the opening of the second book, on fol. 42r, is of the same kind.
+On fol. 16v the letter P opens the vision of the egg (I.3). A dragon's head bites its shaft, and the tail ends in a human head with a pointed cap.
 
-### The Devil in Chains (Scivias II.7, Salem codex, fol. 106r)
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f016v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f016v-zoom.jpg" alt="Manuscript page in two columns with a large painted initial P. Its bowl is filled with curling stems and leaves on a coloured ground. An animal head bites the shaft, and the long tail ends below in a bearded human head with a pointed cap.">
+  <figcaption>Zwiefalten or Salem, <em>Painted initial P</em>, <em>Scivias</em> I.3, Salem codex, fol. 16v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+On fol. 46r the letter E opens the vision of the Trinity (II.2). Several animal heads grow from the stems.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f046r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f046r-zoom.jpg" alt="Manuscript page in two columns with a large painted initial E. Thick stems and leaves in red, green and blue fill the letter, and several animal heads bite the stems.">
+  <figcaption>Zwiefalten or Salem, <em>Painted initial E</em>, <em>Scivias</em> II.2, Salem codex, fol. 46r, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+On fol. 100v the letter D opens the vision of the worm (II.7), with heads of dragons at its ends.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f100v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f100v-zoom.jpg" alt="Manuscript page in two columns with a large painted initial D. Curling stems and leaves fill the letter on a coloured ground, and its ends are dragon heads.">
+  <figcaption>Zwiefalten or Salem, <em>Painted initial D</em>, <em>Scivias</em> II.7, Salem codex, fol. 100v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+On fol. 124v the letter P opens the vision of the tower of the counsel (III.3). A branch at the upper left ends in a hanging hand.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f124v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f124v-zoom.jpg" alt="Manuscript page in two columns with a large painted initial P. Leaves and stems fill the bowl. Animal heads bite the letter, and a branch at the upper left ends in a hanging human hand.">
+  <figcaption>Zwiefalten or Salem, <em>Painted initial P</em>, <em>Scivias</em> III.3, Salem codex, fol. 124v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+On fol. 142v the letter E opens the vision of the threefold wall (III.6), which is drawn on the other side of the leaf. An animal's head bites the stem at the lower right.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f142v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f142v-zoom.jpg" alt="Manuscript page in two columns with a large painted initial E filled with curling stems and large leaves in red, green and blue. An animal head bites a stem at the lower right.">
+  <figcaption>Zwiefalten or Salem, <em>Painted initial E</em>, <em>Scivias</em> III.6, Salem codex, fol. 142v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+On fol. 151v the letter D opens the vision of the pillar of the Trinity (III.7), with four animal heads.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f151v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f151v-zoom.jpg" alt="Manuscript page in two columns with a large painted initial D. Leaves and stems fill the letter, four animal heads bite its frame, and a stem at the upper left ends in a round leaf ornament.">
+  <figcaption>Zwiefalten or Salem, <em>Painted initial D</em>, <em>Scivias</em> III.7, Salem codex, fol. 151v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+On fol. 193v the letter P opens the vision of the Last Judgement (III.12). A winged dragon with a knotted tail forms the lower end of the shaft.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f193v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f193v-zoom.jpg" alt="Manuscript page in two columns with a large painted initial P. Leaves and stems fill the bowl. A winged dragon with a knotted tail forms the lower part of the shaft.">
+  <figcaption>Zwiefalten or Salem, <em>Painted initial P</em>, <em>Scivias</em> III.12, Salem codex, fol. 193v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### Fol. 106r: the worm (II.7)
+
+The devil hangs with his head down and his belly turned outwards. Blue chains bind him to a pit of fire. The text gives him eyes of blood and fire and flaming ears. Oechelhaeuser notes that the lion-like head and the paws come from the artist. The label calls him *vermis horribilis supinus iacens*, "the horrible worm lying on its back", and sends the reader to the seventh vision of the third book. This is a mistake, because the vision is in the second book. The chapter titles of the third book begin beside the drawing.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f106r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f106r-zoom.jpg" alt="Manuscript page. At the left a large pen drawing of a coiling serpent-like monster lying on its back, its tail curling upward and its head at the bottom, bound with a blue chain fixed to a circular pit of red flames. At the right a list of chapters with red and green initials.">
-  <figcaption>Zwiefalten or Salem, The horrible worm lying on its back, bound in chains, Scivias II.7, with the chapters of the third book, Salem codex, fol. 106r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0213">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>The horrible worm lying on its back, bound in chains</em>, <em>Scivias</em> II.7, with the chapters of the third book, Salem codex, fol. 106r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0213">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The last vision of the second book describes the devil as a worm of enormous size, black and hairy, lying on its back and bound with a chain, unable to harm the faithful who resist him. The Salem illustrator places the drawing in the margin, beside the chapters of the next book, and labels it *vermis horribilis supinus iacens*.
+### Fol. 111r: the one enthroned and the fallen star (III.1)
 
-The monster coils upward, its tail in a spiral, its head hanging downward; a blue chain binds its body and is fixed to a round pit of red flames. The drawing is in brown ink with touches of red and blue, a technique that suits the energetic line of the coiling body.
-
-The image marks the transition to the third book, where drawings become regular. Its placement in the margin, independent of a frame, shows the freedom with which the Salem illustrator related image and text.
-
-### The One Enthroned on the Mountain (Scivias III.1, Salem codex, fol. 111r)
+A crowned figure sits on a rainbow in a circle with an inscription. The text does not mention the crown, as Oechelhaeuser observes. A great star falls from the circle, and small devils tumble between the mountains. The falling sparks turn into blue rings, which are the extinguished stars, above the flames of hell.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f111r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f111r-zoom.jpg" alt="Manuscript page. Upper left, the end of a list of chapters. At the right a crowned figure sits on a rainbow within a circle with a scalloped blue border inscribed with text. Below, a star falls into a mass of drawn shapes with small figures, and a long curving tail of stars descends to a broad band of red flames with blue circles at the bottom.">
-  <figcaption>Zwiefalten or Salem, The one enthroned above the mountain and the fall of the star, Scivias III.1, Salem codex, fol. 111r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0223">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>The one enthroned above the mountain and the fall of the star</em>, <em>Scivias</em> III.1, Salem codex, fol. 111r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0223">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The first vision of the third book opens with God enthroned above a mountain, from whose breast a star falls with a multitude of sparks into the abyss: the fall of Lucifer and his followers. The drawing places the crowned figure on a rainbow within a circle whose scalloped border carries an inscription from the text.
+### Fol. 111v: the building and the tower of the counsel (III.2 and III.3)
 
-Below, a great falling star trails a band of stars that descends into the abyss, drawn as a long bed of red flames with blue circles. Small figures tumble within the mass. The inscription along the band, *Et haec stella magna…*, quotes the description.
+Two visions share this page. The upper half shows the building of the second vision, set at an angle on a mountain inside a circle. It has walls and towers and is almost square, although the inscription only calls it four-cornered. The one enthroned appears in a smaller circle at the right.
 
-The drawing turns the vertical movement of the text, from the throne to the abyss, into a curving line that crosses the page. It is a characteristic solution of the Salem illustrator, who uses the whole surface of the page and lets text and image share it.
-
-### The Building of Salvation (Scivias III.2, Salem codex, fol. 111v)
+The lower half belongs to the third vision, and a note at the bottom of the page says so. Five virtues stand under five arches in the tower. Two more figures are outside at the left. One wears a crown, and the other carries a cross with a banner. They agree with the two whom Newman names as Patience and Longing. At the right Abraham sits at the foot of a column and holds on to it. The inscription says *Abraham in radice sedet columnae*, "Abraham sits at the root of the column".
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f111v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f111v-zoom.jpg" alt="Full-page drawing. Upper left, a large circle contains a square fortified building with towers seen from above, set among coloured mountain shapes; upper right, a crowned figure enthroned in a small circle. Below, five haloed figures stand under an arcade of five arches; at the left a crowned figure in a mandorla and a man with a banner and cross; at the right Abraham kneels at the foot of a column.">
-  <figcaption>Zwiefalten or Salem, The four-cornered building on the mountain, with five figures under the arches and Abraham at the column, Scivias III.2, Salem codex, fol. 111v, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0224">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f111v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f111v-zoom.jpg" alt="Full-page drawing. Upper left, a large circle contains a square building with walls and towers, set at an angle above coloured mountain shapes; upper right, a crowned figure enthroned in a small circle. Below, five haloed figures stand under an arcade of five arches; at the left are a crowned figure in a mandorla and a figure with a cross and a banner. At the right Abraham sits at the foot of a column and holds on to it.">
+  <figcaption>Zwiefalten or Salem, <em>The building of salvation, and the tower of the counsel with five virtues and Abraham at the column</em>, <em>Scivias</em> III.2 and III.3, Salem codex, fol. 111v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0224">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The second vision of the third book introduces the great building that will occupy the rest of the work: a four-cornered edifice like a city on a mountain, which represents the work of God in history. The Salem drawing shows it from above, within a circle, as a square of walls with towers rising from a mountain of coloured shapes. The inscription at the top quotes the text: *in circulo super montem aedificium quadrangulum ad similitudinem urbis quadrangulae factum*.
+### Fol. 135v: the Zeal of God (III.5)
 
-The lower half shows details of the vision in elevation. Under an arcade stand five haloed figures, and at the right Abraham sits at the root of a column; at the left a crowned figure in a mandorla and a man holding a banner with a cross. Each element is labelled.
-
-The combination of plan and elevation, a bird's-eye view of the building above and its inhabitants in frontal view below, is one of the most original features of the Salem cycle. It reflects the complexity of a text in which the building is both a structure to be imagined and a stage for figures.
-
-### The Zeal of God (Scivias III.5, Salem codex, fol. 135v)
+A drawing in the lower margin shows a head with three wings at the corner of a wall. It is labelled *Zelus dei*. The wings are green and red, although the text calls them white. The head shows its teeth and tongue, which are not in the text. The large initial P above opens the vision.
 
 <figure>
   <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f135v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f135v-zoom.jpg" alt="Manuscript page in two columns. In the upper right a large painted initial P on a blue ground filled with interlace and animals, its tail descending as a long dragon. In the lower left margin a small drawing of a winged head with staring eyes and bared teeth at the corner of a framed structure, labelled Zelus dei.">
-  <figcaption>Zwiefalten or Salem, The Zeal of God, with a painted initial P, Scivias III.5, Salem codex, fol. 135v, late twelfth century. Colours and pen drawing on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0272">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>The Zeal of God</em>, with a painted initial P, <em>Scivias</em> III.5, Salem codex, fol. 135v, late twelfth century – c. 1220. Colours and pen drawing on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0272">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-In the fifth vision Hildegard sees at the northern corner of the building a head of fiery colour, with a human face and terrible to look at, which represents the zeal of God against sin. The Salem illustrator draws it in the lower margin, a winged head with staring eyes and bared teeth at the corner of a framed structure, labelled *Zelus dei*.
+### Fol. 142r: the threefold wall (III.6)
 
-Above, the vision opens with a large painted P, *Post haec vidi*, on a blue ground filled with interlace and small beasts; its long tail descends through the column as a dragon. The page combines the two kinds of decoration of the Salem codex, the painted initial and the marginal drawing.
+This drawing fills a whole page. The building stands at an angle across a simple frame. At the lower left are the two outer walls, green and red, which join at the top like a vault. Next to them runs an arcade with six people. Two groups of three figures stand inside on a green floor with a red border. The middle one of the upper group has a crown and a halo, and a dove holds a disc towards it. Another figure, with a pointed cap, sits on a stone. Two more stand outside, one at each side, and a tall pillar rises at the upper right.
 
-The terrible head is one of the most expressive images of the cycle. Its small size and position at the edge of the page do not diminish its force, and they correspond to the text, which locates the head at the corner of the building, where it watches over the north, the region of evil.
-
-### The Pillar of the Humanity of the Saviour (Scivias III.8, Salem codex, fol. 156r)
+Short inscriptions name the parts. They include the two walls joined like a vault, the six figures inside the building, the figure sitting on a stone and the curved wall with pictures of people.
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f156r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f156r-zoom.jpg" alt="Manuscript page. At the upper left a drawing of a ladder set diagonally between two columns, with half-length figures on its rungs; below it a large painted initial E with red and green foliage on a blue ground. At the right two columns of text.">
-  <figcaption>Zwiefalten or Salem, The ladder of the virtues at the pillar of the humanity of the Saviour, with a painted initial E, Scivias III.8, Salem codex, fol. 156r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0313">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f142r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f142r-zoom.jpg" alt="Full-page drawing in red, green, blue and brown. A building stands at an angle across a plain frame. Two outer walls lie at the lower left, and beside them six people stand under arches. Inside, on a green floor, are two groups of three figures. The middle figure of the upper group wears a crown, and a dove hovers beside it. Another figure sits on a stone. One person stands outside at the upper left, one raises both arms at the right, and a tall pillar stands at the upper right. Short Latin inscriptions are written around the figures.">
+  <figcaption>Zwiefalten or Salem, <em>The Threefold Wall</em>, <em>Scivias</em> III.6, Salem codex, fol. 142r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The eighth vision describes a great shaded column, the humanity of the Saviour, set against the southern wall of the building, with a ladder on which the virtues ascend and descend, carrying stones for the work. The Salem drawing places the ladder diagonally between two columns, with half-length figures on its rungs, and labels it.
+### Fol. 151r: the pillar of the Trinity (III.7)
 
-The image is compressed into the corner of the page, above a painted initial E with red and green foliage on a blue ground. Text, initial and drawing interlock, and the drawing reads almost as a gloss in images.
-
-The virtues on the ladder are a recurrent theme of the third book, and Hildegard describes each of them in detail. The Salem illustrator does not attempt to represent all their attributes but gives the structure of the vision, the column and the ascent, which the reader can complete with the text.
-
-### The Last Days and the Antichrist (Scivias III.11, Salem codex, fol. 177r)
+The pillar stands at the bottom of the right-hand column, and the inscriptions number its edges. Around it are three small drawings with labels: feathers cut in pieces, rotten wood and rotten straw. Hildegard's explanation of them is given above, under Miniature 28.
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f177r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f177r-zoom.jpg" alt="Full-page drawing in two columns. Upper left, five beasts, a dog, a lion, a horse, a pig and a wolf, hang upside down by ropes from a row of hills. Lower left, two old haloed men with staffs. Right, a woman in a blue veil stands with a monstrous head at her lower body, while a figure sits above on a disc; below, concentric circles and a large grinning monstrous head rising above coloured mountain shapes, and a second inverted head at the bottom.">
-  <figcaption>Zwiefalten or Salem, The five beasts, Enoch and Elijah, and the woman with the monstrous head, Scivias III.11, Salem codex, fol. 177r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0355">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f151r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f151r-zoom.jpg" alt="Manuscript page in two columns. At the lower right a tall three-edged pillar with a scaled dome stands beside three small drawings: pieces of rotten wood, a bundle of straw and cut feathers. Short Latin inscriptions name them.">
+  <figcaption>Zwiefalten or Salem, <em>The Pillar of the Trinity</em>, <em>Scivias</em> III.7, Salem codex, fol. 151r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The eleventh vision is the most dramatic of the work. Hildegard sees five beasts facing north, a fiery dog, a yellow lion, a pale horse, a black pig and a grey wolf, which signify the five ages of temporal rule before the end. She then sees the woman she has seen before, Ecclesia, from whose lower body a monstrous black head emerges: the Antichrist, born within the Church from the corruption of her ministers. The Antichrist rises on a mountain and is struck down.
+### Fol. 156r: the ladder of the virtues (III.8)
 
-The Salem drawing places the five beasts upside down at the upper left, hanging by ropes from a row of hills, with their names written above: *canis, leo, equus, porcus, lupus*. Below them stand Enoch and Elijah, the two witnesses who will preach against the Antichrist, labelled *Enoch et Helias*. At the right the veiled woman stands with the monstrous head at her lower body, under the inscription *monstruosum caput in muliere*; below, the great head rises above the mountains and falls again.
-
-The image of the Church giving birth to the Antichrist was the most influential of the *Scivias* in the Middle Ages and is also illustrated in the Rupertsberg cycle. The Salem version is less monumental but more analytical, and it preserves through its inscriptions the vocabulary of the text.
-
-### The Symphony of the Blessed (Scivias III.13, Salem codex, fol. 196r)
+A green ladder leans between two pillars. The one at the left is labelled as the pillar of the Trinity. The one at the right is the pillar of the Saviour's humanity. Five half-length figures carry stones up the ladder. The text names seven virtues, so two are missing. The inscription says that the virtues go up and down. The painted initial E below opens the vision.
 
 <figure>
-  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f196r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f196r-zoom.jpg" alt="Manuscript page in two columns. Upper right, a large painted initial E with a dragon-headed tail and interlace on a blue and red ground, and a red vertical heading. Lower left, a large circular drawing with a star-shaped border: rings of haloed figures in red and green surround a central blue disc with a crowned figure enthroned.">
-  <figcaption>Zwiefalten or Salem, The choirs of the blessed around Christ enthroned, with a painted initial E, Scivias III.13, Salem codex, fol. 196r, about 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0393">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f156r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f156r-zoom.jpg" alt="Manuscript page. At the upper left a green ladder leans between two pillars, with five half-length figures who carry stones; below it a large painted initial E with red and green foliage on a blue ground. At the right two columns of text.">
+  <figcaption>Zwiefalten or Salem, <em>The ladder of the virtues at the pillar of the humanity of the Saviour</em>, with a painted initial E, <em>Scivias</em> III.8, Salem codex, fol. 156r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0313">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The last vision of the *Scivias* is a symphony. Hildegard hears in the bright air a music of many kinds in praise of the citizens of heaven, of the Virgin, the angels, the patriarchs, the apostles, the martyrs and the virgins, and records the songs and a dramatic dialogue between the virtues and the soul, an early form of the *Ordo Virtutum*. The page opens with the heading *Tercia decima visio tercie partis* and a painted E with interlace and a dragon-headed tail.
+### Fol. 167v: the tower of the Church and Wisdom (III.9)
 
-In the lower left the illustrator drew a great circle with a star-shaped border, in which rings of haloed figures, the choirs of the blessed, surround Christ enthroned on a blue disc. The image returns, at the end of the book, to the form of the circle of angels on the Creation frontispiece.
+The tower is a wide building with turrets. A ladder with people in pairs leans inside it, against rows of steps. An inscription says that the tower is not yet finished and has seven bulwarks. Below stands a crowned figure on a wheel with seven columns. This is Wisdom, who has built her house on seven pillars.
 
-The circle of the blessed closes the cycle. Like the choirs of angels in the Rupertsberg codex, it presents heaven as a concentric order around a divine centre; unlike that miniature, it fills the centre with the figure of Christ, in keeping with the more conventional iconography of the Salem codex.
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f167v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f167v-zoom.jpg" alt="Manuscript page with a coloured pen drawing. A wide tower with several turrets stands above, with a ladder and pairs of people inside it against rows of steps. Below, a crowned figure stands on a wheel with seven columns. A large pen-drawn initial P in red and green stands at the right, above the text. Latin inscriptions are written beside the drawings.">
+  <figcaption>Zwiefalten or Salem, <em>The Tower of the Church and Wisdom</em>, <em>Scivias</em> III.9, Salem codex, fol. 167v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### Fol. 176v: the pillar of the Word and the Son of Man (III.4 and III.10)
+
+Two visions share this page as well. The left half shows the pillar of the Word of God from the fourth vision. Nine heads stand one above the other, and each has a name. From the bottom they are Abraham, Moses, Joshua, Samuel, David, Isaiah, Jeremiah, Daniel and Habakkuk. The dove at the top is labelled *columba*. Groups of saints and angels stand beside the pillar, with a bearded man below them. A note under the pillar sends the reader to the fourth vision.
+
+The right half belongs to the tenth vision. The Son of Man sits on a throne above a half circle that stands for seven steps. Here he is shown in full, while the text describes only his upper body. Below him are three standing figures, a small figure inside a wheel and a bearded man. In the vision the one in the wheel is Contempt of the World.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f176v.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f176v-zoom.jpg" alt="Full-page drawing in two halves. At the left a tall pillar carries nine heads, one above the other, with a dove at the top, and groups of haloed people and angels stand beside it. At the right a young man sits on a throne above a half circle. Below him stand three figures, a small figure inside a wheel and a bearded man. Latin inscriptions name the figures.">
+  <figcaption>Zwiefalten or Salem, <em>The Pillar of the Word of God and the Son of Man</em>, <em>Scivias</em> III.4 and III.10, Salem codex, fol. 176v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://archive.org/details/Hildegard_Scivias">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### Fol. 177r: the last days (III.11)
+
+The five beasts at the upper left are labelled dog, lion, horse, pig and wolf. A rope runs from the mouth of each to one of five peaks. The young man at the upper right sits on a red disc. The inscription says that he has a *lira*. Oechelhaeuser describes the instrument as a kind of hurdy-gurdy.
+
+Beside him stands the Church as a woman in a blue veil, with a monstrous head at the lower part of her body. The head appears again on a mountain, struck by thunder, and a third time at the bottom, upside down. Enoch and Elijah stand at the lower left with staffs.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f177r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f177r-zoom.jpg" alt="Full-page drawing in two columns. Upper left, five beasts, a dog, a lion, a horse, a pig and a wolf, hang with their heads down, and a rope runs from the mouth of each to one of five peaks. Lower left, two old haloed men with staffs. Right, a woman in a blue veil stands with a monstrous head at her lower body, while a young man with a cap sits above on a red disc and plays a stringed instrument; below, a disc and a large grinning monstrous head rising above coloured mountain shapes, and a second inverted head at the bottom.">
+  <figcaption>Zwiefalten or Salem, <em>The five beasts, Enoch and Elijah, and the woman with the monstrous head</em>, <em>Scivias</em> III.11, Salem codex, fol. 177r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0355">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### Fol. 196r: the wheel of the blessed (III.12 and III.13)
+
+A crowned Christ with a book sits at the centre of a wheel. The groups of the blessed surround him in two rings, and those in the outer ring stand in pairs. The drawing is in the left-hand column, directly below the end of the twelfth vision, and Oechelhaeuser connected it with that vision. The thirteenth, with the songs of the blessed, begins at the top of the next column under a painted initial E. The subject would suit either of them.
+
+<figure>
+  <img src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f196r.jpg" data-zoom-src="/Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-f196r-zoom.jpg" alt="Manuscript page in two columns. Upper right, a large painted initial E with a dragon-headed tail and interlace on a blue and red ground, and a red vertical heading. In the left column, below the end of the text, a large circular drawing with a pointed border: rings of haloed figures in red and green surround a central blue disc with a crowned figure with a book.">
+  <figcaption>Zwiefalten or Salem, <em>The choirs of the blessed around Christ enthroned</em>, with a painted initial E, at the end of <em>Scivias</em> III.12 and the beginning of III.13, Salem codex, fol. 196r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0393">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+## Hildegard and the Images
+
+No medieval source says that Hildegard painted. Newman points out that she and her biographers would have mentioned it.
+
+Many scholars have asked whether she directed the painters of the Rupertsberg codex. Singer had little doubt that she supervised it. Joseph Schomer, in 1937, called the miniatures a new creation, because they give known subjects a form that was not known before. Führkötter and Carlevaris wrote with some caution that Hildegard was the spiritual author of the images, and they took it for granted that she directed the work. Newman also thinks of her personal guidance. [Madeline Caviness](/scholars.html#caviness-madeline-h) goes further and argues that Hildegard designed the miniatures.
+
+Those who date the codex after 1179 cannot accept this in the same way. Saurma-Jeltsch and Suzuki speak of professional illuminators at a later time.
+
+Singer also explained the bright points and circles of the miniatures as signs of migraine, and this theory is discussed on the page [Scivias](/Content/Papers/Scivias.html).
+
+## Other Manuscripts and Editions
+
+Führkötter and Carlevaris list ten complete manuscripts. Besides the three described above they are:
+
+- Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 311, written at the Rupertsberg before 1179.
+- Brussels, KBR, MS 11568, from the abbey of Park, third quarter of the twelfth century.
+- A manuscript of the twelfth century from Eberbach, now lost.
+- Bernkastel-Kues, MS 63, written in 1210 by the monk Otto of St Eucharius at Trier.
+- Oxford, Merton College, MS 160, first half of the thirteenth century.
+- Fulda, MS B 6a, written in 1331 for the abbey of Weingarten.
+- Trier, MS 722/277, written in 1487 by Ewaldus Molner.
+
+A manuscript of the sixteenth century at Mainz, I 330, has only excerpts, copied from the printed edition of 1513.
+
+Many readers knew Hildegard through the excerpts that Gebeno of Eberbach collected in 1220. Jacques Lefèvre d'Étaples printed the *Scivias* for the first time in Paris in 1513, with many changes to the text. Later editions appeared at Cologne in 1628 and in the *Patrologia Latina* in 1855.
+
+The critical edition of Führkötter and Carlevaris came out in 1978. It gives the variants of all ten complete manuscripts and of the edition of 1513, and it follows the arrangement of the Rupertsberg codex. It also reproduces the miniatures in colour. Columba Hart and Jane Bishop published an English translation in 1990.
+
+## Sources
+
+**Texts of Hildegard and early editions**
+
+Hildegard, *Scivias*, ed. Adelgundis Führkötter and Angela Carlevaris, *Hildegardis Scivias*, Corpus Christianorum Continuatio Mediaevalis 43–43A, Turnhout, Brepols, 1978. Read: introduction and plates.
+
+Hildegard of Bingen, *Scivias*, trans. Columba Hart and Jane Bishop, introduction by Barbara Newman, New York and Mahwah, NJ, Paulist Press, 1990. Read in extracts: introduction, translators' notes and the openings of I.3, I.6, II.3, II.5 and III.5.
+
+*Vita sanctae Hildegardis*, in *Patrologia Latina*, 197, Paris, 1855, cols 91–131.
+
+**Studies**
+
+Oechelhaeuser, Adolf von, *Die Miniaturen der Universitäts-Bibliothek zu Heidelberg*, I, Heidelberg, 1887, pp. 75–107. Online: [Internet Archive](https://archive.org/details/dieminiaturender01univ).
+
+Riegl, Alois, review of Oechelhaeuser, *Mitteilungen des Instituts für Österreichische Geschichtsforschung*, 9, 1888, pp. 521–522. Online: [Internet Archive](https://archive.org/details/mitteilungendes14gescgoog).
+
+Baillet, Louis, "Les miniatures du *Scivias* de sainte Hildegarde conservé à la bibliothèque de Wiesbaden", *Monuments et mémoires*, Fondation Eugène Piot, 19, 1911 (Singer 1915 and Führkötter and Carlevaris give 1912). Cited by Führkötter and Carlevaris 1978 and by Singer 1915.
+
+Singer, Charles, "Allegorical Representation of the Synagogue in a Twelfth Century Illuminated MS. of Hildegard of Bingen", *The Jewish Quarterly Review*, new series, 5, 1915, pp. 267–288. Online: [Internet Archive](https://archive.org/details/jewishquarterlyr05drop).
+
+Singer, Charles, "The Scientific Views and Visions of Saint Hildegard", in *Studies in the History and Method of Science*, Oxford, Clarendon Press, 1917, pp. 1–55. Online: [Internet Archive](https://archive.org/details/studiesinhistory01sing_0).
+
+Keller, Hiltgart, *Mittelrheinische Buchmalereien in Handschriften aus dem Kreise der Hiltgart von Bingen*, dissertation, Stuttgart, 1933. Cited by Kessler and by Führkötter and Carlevaris 1978.
+
+Schomer, Joseph, *Die Illustrationen zu den Visionen der hl. Hildegard als künstlerische Neuschöpfung*, dissertation, Bonn, 1937. Cited by Kessler and by Führkötter and Carlevaris 1978.
+
+Böckeler, Maura, *Wisse die Wege. Scivias*, Salzburg, Otto Müller, 1954, with a note by Adelgundis Führkötter, pp. 388–390.
+
+Schrader, Marianna, and Adelgundis Führkötter, *Die Echtheit des Schrifttums der heiligen Hildegard von Bingen*, 1956. Cited by Führkötter and Carlevaris 1978.
+
+Kessler, Clemencia Hand, "A Problematic Illumination of the Heidelberg *Liber Scivias*", *Marsyas*, 8, 1957/59, pp. 7–21. Online: [Internet Archive](https://archive.org/details/sim_marsyas_1959_8).
+
+Caviness, Madeline, "Hildegard as the Designer of the Illustrations to her Works", 1998. Cited from our page on the *Liber Divinorum Operum*.
+
+Saurma-Jeltsch, Lieselotte, and Suzuki, Keiko, studies of the miniatures. Cited from our paper on the *Scivias*.
+
+**Library and abbey pages**
+
+Abtei St. Hildegard, Eibingen, page on the miniatures of the *Scivias*, https://abtei-st-hildegard.de/die-scivias-miniaturen/ (consulted 27 December 2026).
+
+Hochschul- und Landesbibliothek RheinMain, Wiesbaden, page on the *Riesencodex*, [https://www.hs-rm.de/en/hlb/a-z/hildegard-codex](https://www.hs-rm.de/en/hlb/a-z/hildegard-codex) (consulted 27 December 2026).
+
+Universitätsbibliothek Heidelberg, Cod. Sal. X,16, title and contents in the digital record, https://digi.ub.uni-heidelberg.de/diglit/salX16/. The drawings were studied in the complete scan at the [Internet Archive](https://archive.org/details/Hildegard_Scivias).

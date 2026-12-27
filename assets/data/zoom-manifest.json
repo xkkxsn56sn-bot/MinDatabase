@@ -25616,6 +25616,160 @@
       "sha256": "c92f2cbb5759cee766160a02285d8217277e99a75e4692346b06c10d6ce96595"
     },
     {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f004r-zoom.jpg",
+      "width": 807,
+      "height": 2003,
+      "bytes": 742169,
+      "sha256": "d9e280f0efed42f22cc31e752b68b5805b20611b2731957d086433c15306f178"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f025r-zoom.jpg",
+      "width": 2104,
+      "height": 2578,
+      "bytes": 1413551,
+      "sha256": "1d35bbb062d1dd0c96cde100ee947333661109f43897e18c0350f794a3f8f6ca"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f035r-zoom.jpg",
+      "width": 2045,
+      "height": 2815,
+      "bytes": 1305227,
+      "sha256": "16e16b0a3ae602104aa1fcd53dcc0f1c6a3484ea9234b894d4b10475d0791050"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f041v-zoom.jpg",
+      "width": 2657,
+      "height": 3000,
+      "bytes": 4418560,
+      "sha256": "fe879b84aa56cc54f7fdcfa1bd9afb690595e317769a25be0723a2947ff32d70"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f123r-zoom.jpg",
+      "width": 1259,
+      "height": 1639,
+      "bytes": 828745,
+      "sha256": "75f9b9ce066cd3b3e832493b9f2048eff8234a45d27606406dd98a2ebe0e6d74"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f130r-zoom.jpg",
+      "width": 2216,
+      "height": 2296,
+      "bytes": 943458,
+      "sha256": "71e83891536638add15f1f7a2ea220e2008d03444a09b94b6730d21be4ca3ba2"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f145v-zoom.jpg",
+      "width": 1272,
+      "height": 3000,
+      "bytes": 877583,
+      "sha256": "4e4cf6f402e1c2444752621b79f27dd93b13508ea65725f426b885c9c29bf73d"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f146r-zoom.jpg",
+      "width": 1980,
+      "height": 1400,
+      "bytes": 685295,
+      "sha256": "f63e1b7572d858fb4d005fc50325f4e84541addee1c57163a450a219e9abdeec"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f153r-zoom.jpg",
+      "width": 1920,
+      "height": 2125,
+      "bytes": 954804,
+      "sha256": "6012874a5392bf99ff1fa166dd4c34c1b15397f3dea421e3e406382295d507dc"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f224r-zoom.jpg",
+      "width": 1818,
+      "height": 2412,
+      "bytes": 1149864,
+      "sha256": "2a49a44e445a578c45447e3d718d25a62a6f8046dfc32ff0bdace7a6244279ea"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-rupertsberg-f224v-zoom.jpg",
+      "width": 866,
+      "height": 2030,
+      "bytes": 823212,
+      "sha256": "69af38eed19edf120eca07aff9f5be9b826bccad6fe3248c980fcf2b4c2b494c"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f016v-zoom.jpg",
+      "width": 1640,
+      "height": 2206,
+      "bytes": 838385,
+      "sha256": "c901dd5e1b3552c78802c4f24cd92eefb56ab1a01c5201e79b3a641f001ea70f"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f046r-zoom.jpg",
+      "width": 1607,
+      "height": 2193,
+      "bytes": 701017,
+      "sha256": "576dc58f00bfbeb30a28ba5d44c49c3489adafd6ef012ffa3442a9f5983f437c"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f100v-zoom.jpg",
+      "width": 1621,
+      "height": 2222,
+      "bytes": 664718,
+      "sha256": "5a3e2c86cc836cc97c25165903088ae1e5c1b7e7592d006fa37306b6dcf4eded"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f124v-zoom.jpg",
+      "width": 1636,
+      "height": 2218,
+      "bytes": 794092,
+      "sha256": "6f67f94df04341f068108eac5cfd46afd60e5fb993f5f8dc03d9cb1d122bca80"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f142r-zoom.jpg",
+      "width": 1614,
+      "height": 2197,
+      "bytes": 564501,
+      "sha256": "68f8c7dbbdf6a684ae32274a65c8d3eabea2bfab9504e01ca20514447100042f"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f142v-zoom.jpg",
+      "width": 1629,
+      "height": 2209,
+      "bytes": 825308,
+      "sha256": "f3d13db61eceef602bb664a1e2cf136fa4b1bd5053ffb6495c43de883047cb89"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f151r-zoom.jpg",
+      "width": 1591,
+      "height": 2190,
+      "bytes": 722600,
+      "sha256": "5100deac4239f238d03a241b58bbd53c4fda5555890b90725990845edae3a54c"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f151v-zoom.jpg",
+      "width": 1631,
+      "height": 2225,
+      "bytes": 757045,
+      "sha256": "84753d8c375e630bd16f7478b2060fe1abf0414a832279aa9c30a93079c9670c"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f167v-zoom.jpg",
+      "width": 1649,
+      "height": 2207,
+      "bytes": 653132,
+      "sha256": "2306a31744b4782794edc565ea0a6e6eaf4444951207d32acee5645441313bcf"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f176v-zoom.jpg",
+      "width": 1646,
+      "height": 2216,
+      "bytes": 724355,
+      "sha256": "97869616a0aa88a0238cee91dd69eba04f4f8b5bce6599e8f6de8768ff8eaa89"
+    },
+    {
+      "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-salem-f193v-zoom.jpg",
+      "width": 1634,
+      "height": 2219,
+      "bytes": 724257,
+      "sha256": "4312fd6df19a56511d4c47a340192131c7020e4bc09de2b673ffe09f35db9437"
+    },
+    {
       "path": "Images/Scivias/scivias-10-zoom.jpg",
       "width": 2286,
       "height": 3000,

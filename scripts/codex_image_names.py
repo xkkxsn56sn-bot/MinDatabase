@@ -26,9 +26,12 @@ OPEN_CONFLICTS = set()
 # Codici dispersi: i fogli conservati fuori dalla biblioteca principale della
 # scheda portano un prefisso di collezione davanti al foglio, perche' hanno una
 # foliazione propria (Vienna, Cod. Theol. gr. 31, ff. 25-26 non sono i ff. 25-26
-# di San Pietroburgo). Prefisso -> parola che la didascalia deve contenere.
+# di San Pietroburgo). Il prefisso puo' anche distinguere due manoscritti
+# trattati nella stessa scheda (il codice del Rupertsberg e quello di Salem
+# degli Scivias). Prefisso -> parola che la didascalia deve contenere.
 COLLECTIONS = {
     "Codex-Petropolitanus-Purpureus": {"london": "London", "vienna": "Vienna"},
+    "Scivias-of-Hildegard-of-Bingen": {"rupertsberg": "Rupertsberg", "salem": "Salem"},
 }
 
 LABELS = ("cover-front", "cover-back", "spine", "binding", "shrine", "satchel")
