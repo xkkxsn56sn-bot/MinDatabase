@@ -383,7 +383,7 @@ Garrison published this cross in 1956 as a work of the Maestro di Varlungo. Its 
 
 ### The Madonna formerly in Berlin
 
-Garrison placed near the master a Madonna and Child that had been in the museum in Berlin. Tartuferi gave it instead to the [Maestro di San Torpè](/Content/Artists/XIII-c/Maestro-di-San-Torpe.html), a painter from Pisa. The work is not reproduced here; no free reproduction is available.
+Garrison placed near the master a Madonna and Child that had been in the museum in Berlin. Tartuferi gave it instead to the [Maestro di San Torpè](/Content/Artists/XIII-c/Maestro-di-San-Torpe.html), a painter from Pisa. The Gemäldegalerie in Berlin still lists a Madonna by the Maestro di San Torpè, inv. 1306. It is not certain that it is the same panel.
 
 ### The painted cross from San Paolo in Orvieto
 
