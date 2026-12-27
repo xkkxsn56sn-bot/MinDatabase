@@ -509,7 +509,7 @@ Toesca gave to pupils of Cavallini several works outside Naples. A fragmentary L
   <figcaption>Perugia, Palazzo dei Priori, Sala dei Notari, with frescoes given by Toesca to pupils of Pietro Cavallini. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia,_Palazzo_dei_Priori,_Sala_dei_Notari_02.jpg">Parsifall</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Toesca also found that the stories of the Liberian legend in the façade mosaics of Santa Maria Maggiore recall Cavallini's school in their colour. The part signed by Filippo Rusuti has a style between Torriti and Cavallini. When the papal court moved to Avignon, many Roman painters left. In 1308 Rusuti may have been in France in the service of Philip the Fair<a href="/endnotes.html#fn-philip-iv-france" class="footnote"><sup>10</sup></a>, with his son Giovanni and with Nicola Desmarz. Painters of Cavallini's school were painting frescoes in the cathedral of Béziers at about the same time (Toesca).
+Toesca also found that the stories of the Liberian legend in the façade mosaics of Santa Maria Maggiore recall Cavallini's school in their colour. The part signed by Filippo Rusuti has a style between Torriti and Cavallini. When the papal court moved to Avignon, many Roman painters left. In 1308 Rusuti, if he is the Philippus Bizuti of the French documents, was painting in the royal palace at Poitiers for Philip the Fair<a href="/endnotes.html#fn-philip-iv-france" class="footnote"><sup>10</sup></a> (Romano 2016). Toesca names with him his son Giovanni and Nicola Desmarz. Painters of Cavallini's school were painting frescoes in the cathedral of Béziers at about the same time (Toesca).
 
 Toesca also gave some figures found in San Sisto Vecchio in Rome to an inexperienced pupil.
 
@@ -620,6 +620,8 @@ Pestelli, "«Ficus latine a fecunditate vocatur»: on a unique iconographic deta
 Ragionieri, Giovanna, "Cronologia e committenza: Pietro Cavallini e gli Stefaneschi di Trastevere", *Annali della Scuola Normale Superiore di Pisa. Classe di Lettere e Filosofia*, series III, 11, 2, 1981, pp. 447–467.
 
 Romano, Serena, *Eclissi di Roma. Pittura murale a Roma e nel Lazio da Bonifacio VIII a Martino V (1295–1431)*, Rome, Argos, 1992 (cited by Boggi).
+
+Romano, Serena, "Wonderful Rusuti. Nemo propheta in patria", *Convivium*, III/2, 2016, pp. 106–125.
 
 Salazaro, Demetrio, *Pietro Cavallini, pittore scultore ed architetto del XIII secolo*, paper read at the Accademia di Archeologia, Lettere e Belle Arti on 14 February 1882, Naples, 1882 (cited by Ragionieri).
 

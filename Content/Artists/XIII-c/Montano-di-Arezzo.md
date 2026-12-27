@@ -364,9 +364,9 @@ The photograph shows the chapel as a whole. It was taken with a wide lens from t
 
 Below the cross, at the left, is a group of figures. A small figure in gold vestments kneels in prayer. Bianco identifies him as Archbishop Filippo Minutolo. He is presented to Christ by Saint Peter and by Saint Aspren, first bishop of Naples. The grey-bearded saint with a halo is Peter.
 
-At the far left stands a large cleric in a yellow cope. He probably belongs to a procession of the clergy of the cathedral. The procession continues on the next wall, where a row of heads with dark caps is visible. Bianco sees at the head of this group the probable figure of Giacomo da Viterbo. She compares the clergy with Rusuti's mosaics at Santa Maria Maggiore.
+At the far left stands a large cleric in a yellow cope. He probably belongs to a procession of the clergy of the cathedral. The procession continues on the next wall, where a row of heads with dark caps is visible. Bianco sees at the head of this group the probable figure of Giacomo da Viterbo. She compares the clergy with the lower façade mosaics of Santa Maria Maggiore, which she gives to Rusuti.
 
-Bianco also traces the composition to Assisi. Both the Neapolitan procession and Rusuti's mosaic depend on Giotto's Renunciation of Worldly Goods in the Upper Church. The painter varied the positions of the canons' faces. Some are frontal, some turned, two in profile. The result is less spacious and less expressive than Giotto's model.
+Bianco also traces the composition to Assisi. For her, both the Neapolitan procession and the mosaic in Rome depend on Giotto's Renunciation of Worldly Goods in the Upper Church. The painter varied the positions of the canons' faces. Some are frontal, some turned, two in profile. The result is less spacious and less expressive than Giotto's model.
 
 The presence of Filippo Minutolo does not settle the date. He died in 1301, and a patron could be shown after his death. Bianco relies instead on the probable portrait of Giacomo da Viterbo. Giacomo was archbishop from 1303 to 1308. These years are, for her, the most likely date of the whole cycle.
 

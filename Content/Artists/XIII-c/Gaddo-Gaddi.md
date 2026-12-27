@@ -55,7 +55,7 @@ meta:
       - "Small Cross, Harvard Art Museums, 1929.250: 'Gaddo' for Boskovits, Corso di Buono for Bellosi"
       - "Madonna and Child, Washington, National Gallery of Art, 1952.5.60: Cimabue for Lasinio and Longhi, 'Gaddo' with reservations for Boskovits in 1976, Azzo di Mazzetto for Bellosi, Tuscan for the museum"
       - "Apse mosaic of San Miniato al Monte: its reworking given to Gaddo by Ragghianti, rejected by Tartuferi"
-      - "Façade mosaics of Santa Maria Maggiore, Rome: given by Vasari, now Filippo Rusuti and his circle"
+      - "Lower façade mosaics of Santa Maria Maggiore, Rome: given by Vasari; unsigned, author discussed"
       - "Assumption, mosaic, Pisa Cathedral: given by Vasari, now a mosaicist guided by Simone Martini (Bellosi)"
       - "Minerbetti altarpiece: given by Vasari, now identified with four Saints by Pacino di Bonaguida (Boskovits)"
       - "Scenes of the life of Saint Francis, Assisi: proposed by Crowe and Cavalcaselle, not followed by recent studies"
@@ -471,16 +471,16 @@ Garrison published the panel in 1946 as the work of a distant follower of the Ma
 
 ### The façade of Santa Maria Maggiore, Rome
 
-Vasari says that Gaddo helped to finish some of the scenes on the façade of Santa Maria Maggiore. Crowe and Cavalcaselle believed him in 1864, and gave to Gaddo the lower scenes, with the story of the foundation of the church. The mosaics of the façade are now recognised as the work of [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html). Labriola cites for this a study by [Alessandro Tomei](/scholars.html#tomei-alessandro) of 1991. The lower scenes are discussed on Rusuti's page as works of his circle.
+Vasari says that Gaddo helped to finish some of the scenes on the façade of Santa Maria Maggiore. Crowe and Cavalcaselle believed him in 1864, and gave to Gaddo the lower scenes, with the story of the foundation of the church. The upper part of the mosaic is signed by [Filippo Rusuti](/Content/Artists/XIII-c/Filippo-Rusuti.html). Labriola gives the mosaics of the façade to him, and cites for this a study by [Alessandro Tomei](/scholars.html#tomei-alessandro) of 1991. The lower scenes are unsigned, and scholars disagree about their date and author.
 
 <figure>
-  <img src="/Images/Filippo-Rusuti/filippo-rusuti-02.jpg" data-zoom-src="/Images/Filippo-Rusuti/filippo-rusuti-02-zoom.jpg" alt="The wall of a loggia covered with mosaic, framed by two great travertine columns and gilded Baroque angel statues. Above, in three arched fields cut by the vaults: at the centre Christ enthroned in a blue starry roundel with four angels; at the left an eagle above three standing saints; at the right an angel above three standing saints with inscriptions. Below, a long register with a central round window of leaded glass and, at either side, two narrative scenes with buildings, beds, enthroned figures and crowds, framed by rich borders with red shields bearing a white column. A scaffold stands at the left and a red rope barrier in front.">
-  <figcaption>Filippo Rusuti (upper register, signed) and his circle (lower register), the mosaic of the medieval façade, late thirteenth – early fourteenth century. Rome, Santa Maria Maggiore, loggia of the benedictions. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_di_fine_XIII_-_inizi_XIV_sec._della_vecchia_facciata_di_S._Maria_Maggiore_a_Roma_-FG1.jpg">Fabrizio Garrisi</a>, CC0, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Filippo-Rusuti/filippo-rusuti-02.jpg" data-zoom-src="/Images/Filippo-Rusuti/filippo-rusuti-02-zoom.jpg" alt="The wall of a loggia covered with mosaic, framed by two great travertine columns and gilded Baroque angel statues. Above, in three fields cut by the arches of the later loggia: at the centre Christ enthroned in a blue starry roundel with four angels; at the left an eagle above three standing saints; at the right an angel above three standing saints with inscriptions. Below, a long register with a central round window of leaded glass and, at either side, two narrative scenes with buildings, beds, enthroned figures and crowds, framed by rich borders with red shields bearing a white column. A scaffold stands at the left and a red rope barrier in front.">
+  <figcaption>The mosaic of the medieval façade: upper register signed by Filippo Rusuti, before 1297; lower register unsigned, date and author discussed. Rome, Santa Maria Maggiore, loggia of the benedictions. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_di_fine_XIII_-_inizi_XIV_sec._della_vecchia_facciata_di_S._Maria_Maggiore_a_Roma_-FG1.jpg">Fabrizio Garrisi</a>, CC0, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Filippo-Rusuti/filippo-rusuti-11.jpg" data-zoom-src="/Images/Filippo-Rusuti/filippo-rusuti-11-zoom.jpg" alt="A tall mosaic scene. Above, an elaborate palace with towers, galleries, coffered panels, a lunette with an eagle and a small building with a blue tiled roof. Below, two vaulted spaces with starry blue ribbed ceilings: at the left a pope in a tall white tiara and a green cope sits on a curved throne before a striped curtain, raising his hand, with a mitred bishop behind him; at the right, under a red and striped curtain, a man in a blue robe with gold crosses kneels and raises his hand, with three companions in white caps behind him; at the far right a groom holds a white horse. At the lower left, outside the frame, a small bearded figure in red kneels in prayer.">
-  <figcaption>Circle of Filippo Rusuti, the patrician John reports his dream to Pope Liberius, lower register of the façade mosaic. Rome, Santa Maria Maggiore, loggia of the benedictions. Photo: <a href="https://commons.wikimedia.org/wiki/File:Filippo_Rusuti_o_collaboratori_(attrib.),_Il_patrizio_Giovanni_riferisce_il_suo_sogno_a_papa_Liberio_-FG1.jpg">Fabrizio Garrisi</a>, CC0, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Filippo-Rusuti/filippo-rusuti-11.jpg" data-zoom-src="/Images/Filippo-Rusuti/filippo-rusuti-11-zoom.jpg" alt="A tall mosaic scene. Above, an elaborate palace with towers, galleries, coffered panels, a lunette with a pale bird and a small building with a blue tiled roof. Below, two vaulted spaces with starry blue ribbed ceilings: at the left a pope in a tall white tiara and a green cope sits on a curved throne before a striped curtain, raising his hand, with a mitred bishop behind him; at the right, under a red and striped curtain, a man in a blue robe with gold crosses kneels and raises his hand, with three companions in white caps behind him; at the far right a groom holds a white horse. At the lower left, outside the frame, a small bearded figure in red kneels in prayer.">
+  <figcaption>The patrician John reports his dream to Pope Liberius, lower register of the façade mosaic, unsigned, date and author discussed. Mosaic, almost completely remade in 1824–1826 (Romano). Rome, Santa Maria Maggiore, loggia of the benedictions. Photo: <a href="https://commons.wikimedia.org/wiki/File:Filippo_Rusuti_o_collaboratori_(attrib.),_Il_patrizio_Giovanni_riferisce_il_suo_sogno_a_papa_Liberio_-FG1.jpg">Fabrizio Garrisi</a>, CC0, via Wikimedia Commons.</figcaption>
 </figure>
 
 ### The Assumption in Pisa Cathedral
@@ -634,6 +634,8 @@ Mather, Rufus Graves, "Nuove informazioni relative alle matricole di Giotto, Gad
 Proto Pisani, Rosanna Caterina, in *Prospettiva*, 47, 1986, pp. 51–57 (cited by Floridia, Mariotti and Cappelli).
 
 Ragghianti, Carlo Ludovico, "I musaici della cupola del battistero di Firenze", *Critica d'arte*, 16, 1969, pp. 3–80 (cited by Labriola and Tartuferi).
+
+Romano, Serena, "Wonderful Rusuti. Nemo propheta in patria", *Convivium*, III/2, 2016, pp. 106–125.
 
 Sandberg Vavalà, Evelyn, *La Croce dipinta italiana*, Verona, 1929 (cited by Labriola and Tartuferi).
 

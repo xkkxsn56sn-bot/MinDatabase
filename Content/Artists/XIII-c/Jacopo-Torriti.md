@@ -646,7 +646,7 @@ De Waal, "Das Apsismosaik in der Basilica Constantiniana des Lateran", in *Fests
 
 Dupré Theseider, Eugenio, "Bonifacio VIII", in *Dizionario Biografico degli Italiani*, 12, Rome, Istituto della Enciclopedia Italiana, 1971.
 
-*Filippo Rusuti e la Madonna di San Luca in Santa Maria del Popolo a Roma. Il restauro e la nuova attribuzione di un capolavoro medievale*, ed. Antellini and Tomei, Rome, 2018 (cited by Gianandrea).
+*Filippo Rusuti e la Madonna di San Luca in Santa Maria del Popolo a Roma. Il restauro e la nuova attribuzione di un capolavoro medievale*, ed. Simonetta Antellini and Alessandro Tomei, Silvana Editoriale, 2018 (cited by Gianandrea).
 
 Fondazione Federico Zeri, Bologna, photographic archive, records 1235 (Saint Lucy), 1356 and 1373 (Santa Maria Maggiore).
 
